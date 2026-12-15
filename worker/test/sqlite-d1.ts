@@ -1,6 +1,6 @@
 // A stand-in for Cloudflare D1 on Node's built-in SQLite, so the API's real SQL runs in tests.
 
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import type { SqlDatabase, SqlResult, SqlStatement } from "../db";
@@ -35,7 +35,9 @@ export function testDatabase(): SqlDatabase & { raw: NodeDatabase } {
   const { DatabaseSync } = require("node:sqlite") as { DatabaseSync: new (path: string) => NodeDatabase };
   const db = new DatabaseSync(":memory:");
   db.exec("PRAGMA foreign_keys = ON;");
-  db.exec(readFileSync(fileURLToPath(new URL("../migrations/0001_initial.sql", import.meta.url)), "utf8"));
+  // Every migration, in order, as `wrangler d1 migrations apply` runs them.
+  const dir = fileURLToPath(new URL("../migrations/", import.meta.url));
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".sql")).sort()) db.exec(readFileSync(dir + file, "utf8"));
   return {
     raw: db,
     prepare: (sql) => statement(db, sql),

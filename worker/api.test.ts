@@ -335,4 +335,70 @@ describe("limits and abuse", () => {
   });
 });
 
+describe("reviewing at scale", () => {
+  const admin = { token: ADMIN };
+  async function seed() {
+    for (const [q, a] of [["books-fiqh", "Aaa bbb"], ["books-fiqh", "Ccc ddd"], ["quran-reciters", "Eee 100%_fff"]]) await check(q, a);
+    return (db.raw.prepare("SELECT id, input FROM archive_answers ORDER BY id").all() as { id: number; input: string }[]).map((r) => r.id);
+  }
+
+  it("filters the list by question and finds answers by text, taking % and _ literally", async () => {
+    await seed();
+    const byQuestion = await call("GET", "/api/admin/answers?status=pending&question=books-fiqh", undefined, admin);
+    expect(byQuestion.body).toMatchObject({ total: 2 });
+    expect(byQuestion.body.answers.map((a: any) => a.input)).toEqual(["Aaa bbb", "Ccc ddd"]);
+    expect((await call("GET", "/api/admin/answers?status=pending&q=ccc", undefined, admin)).body.answers.map((a: any) => a.input)).toEqual(["Ccc ddd"]);
+    expect((await call("GET", "/api/admin/answers?status=pending&q=100%25_", undefined, admin)).body.total).toBe(1);
+    expect((await call("GET", "/api/admin/answers?status=pending&q=%25", undefined, admin)).body.total).toBe(1);
+    expect((await call("GET", "/api/admin/answers?question=Bad!", undefined, admin)).status).toBe(400);
+  });
+
+  it("verifies or rejects several answers at once and records who decided", async () => {
+    const [a, b, c] = await seed();
+    const r = await call("POST", "/api/admin/answers/bulk", { ids: [a, b, 999], action: "reject", reason: "Not a book of fiqh.", reviewer: "Aisha" }, admin);
+    expect(r.body).toMatchObject({ ok: false, done: [a, b], failed: [{ id: 999 }] });
+    const rows = db.raw.prepare("SELECT status, reason, reviewed_by FROM archive_answers WHERE id IN (?, ?)").all(a, b);
+    expect(rows).toEqual([
+      { status: "reviewer_rejected", reason: "Not a book of fiqh.", reviewed_by: "Aisha" },
+      { status: "reviewer_rejected", reason: "Not a book of fiqh.", reviewed_by: "Aisha" },
+    ]);
+    // A reviewer signed in through Cloudflare Access is recorded by their address.
+    const request = new Request(`https://ghawwas.test/api/admin/answers/${c}`, {
+      method: "POST",
+      headers: { authorization: `Bearer ${ADMIN}`, "cf-access-authenticated-user-email": "reviewer@example.org", "content-type": "application/json" },
+      body: JSON.stringify({ action: "verify", level: 6 }),
+    });
+    await handleApi(request, env(), deps());
+    expect(db.raw.prepare("SELECT status, reviewed_by FROM archive_answers WHERE id = ?").get(c)).toEqual({ status: "verified", reviewed_by: "reviewer@example.org" });
+    expect((await call("POST", "/api/admin/answers/bulk", { ids: [a], action: "alias" }, admin)).status).toBe(400);
+    expect((await call("POST", "/api/admin/answers/bulk", { ids: Array.from({ length: 51 }, (_, i) => i + 1), action: "reject" }, admin)).status).toBe(400);
+  });
+
+  it("exports verified answers as entries a script can add to the content files", async () => {
+    const [, , c] = await seed();
+    await call("POST", `/api/admin/answers/${c}`, { action: "verify", canonical: "Eee Fff", level: 6, aliases: ["E. Fff"], reviewer: "Aisha" }, admin);
+    const r = await call("GET", "/api/admin/export", undefined, admin);
+    expect(r.body.questions["quran-reciters"].entries).toEqual([
+      { archiveId: c, text: "Eee Fff", textAr: null, aliases: ["E. Fff"], level: 6, reason: "Saved for a reviewer to check.", sources: [], reviewedBy: "Aisha" },
+    ]);
+  });
+});
+
+describe("errors from players' browsers", () => {
+  it("logs the error and the page's path only, and stops logging a flood", async () => {
+    const logged: string[] = [];
+    const spy = vi.spyOn(console, "error").mockImplementation((line: string) => void logged.push(line));
+    try {
+      const r = await call("POST", "/api/client-error", { message: "boom", stack: "at x", page: "https://ghawwas.test/game?secret=1#a", build: "abc" });
+      expect(r.body).toEqual({ ok: true, logged: true });
+      expect(JSON.parse(logged[0])).toMatchObject({ kind: "client-error", message: "boom", page: "/game", build: "abc" });
+      for (let i = 0; i < 25; i++) await call("POST", "/api/client-error", { message: "again" });
+      expect(logged).toHaveLength(20);
+      expect((await call("POST", "/api/client-error", "nope")).status).toBe(400);
+    } finally {
+      spy.mockRestore();
+    }
+  });
+});
+
 vi.setConfig({ testTimeout: 10_000 });

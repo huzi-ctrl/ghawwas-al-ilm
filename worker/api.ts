@@ -4,8 +4,10 @@
 //   GET  /api/health                 is the answer checker configured, is the database there
 //   POST /api/check                  check an answer that is not on a question's list
 //   GET  /api/answers?q=id,id        answers accepted since the bank was written, for some questions
-//   GET  /api/admin/answers          (reviewer) list archive answers by status
+//   POST /api/client-error           an error the game hit in a player's browser (logged only)
+//   GET  /api/admin/answers          (reviewer) list archive answers by status, question or search
 //   POST /api/admin/answers/<id>     (reviewer) verify, reject, or link an answer
+//   POST /api/admin/answers/bulk     (reviewer) verify or reject several answers at once
 //   GET  /api/admin/export           (reviewer) reviewed answers, ready to add to the content files
 //   GET  /api/admin/stats            (reviewer) archive and checker usage totals
 //
@@ -76,6 +78,7 @@ interface ArchiveRow {
   created_at: string;
   updated_at: string;
   reviewed_at: string | null;
+  reviewed_by: string | null;
   reviewer_note: string | null;
 }
 
@@ -218,7 +221,7 @@ async function addKeys(db: SqlDatabase, question: Question, answerId: number, te
   );
 }
 
-async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_submitted" | "reviewed_at" | "reviewer_note">): Promise<number> {
+async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_submitted" | "reviewed_at" | "reviewed_by" | "reviewer_note">): Promise<number> {
   const result = await db
     .prepare(
       `INSERT INTO archive_answers (question_id, input, status, canonical, canonical_ar, aliases, alias_of, level, reason, sources, checked_by, attempts, created_at, updated_at)
@@ -532,28 +535,67 @@ function isReviewer(request: Request, env: Env): boolean {
 
 const STATUSES: ArchiveStatus[] = ["pending", "ai_accepted", "ai_rejected", "verified", "reviewer_rejected", "alias"];
 
+/** A row as the review page receives it: the JSON columns parsed. */
+function forReview(row: ArchiveRow) {
+  return { ...row, aliases: parseJsonArray<string>(row.aliases), sources: parseJsonArray<Source>(row.sources) };
+}
+
+/** LIKE pattern for a search word, with LIKE's own wildcards taken literally. */
+function likePattern(text: string): string {
+  return `%${text.toLowerCase().replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
+}
+
 async function listAnswers(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const status = url.searchParams.get("status") ?? "pending";
   if (!STATUSES.includes(status as ArchiveStatus)) return problem(400, "bad_request", `status is one of ${STATUSES.join(", ")}`);
   const limit = Math.min(100, Math.max(1, Number(url.searchParams.get("limit")) || 50));
   const offset = Math.max(0, Number(url.searchParams.get("offset")) || 0);
-  const rows = await env.DB.prepare("SELECT * FROM archive_answers WHERE status = ? ORDER BY times_submitted DESC, id LIMIT ? OFFSET ?")
-    .bind(status, limit, offset)
-    .all<ArchiveRow>();
-  return json({
-    status,
-    answers: rows.results.map((r) => ({ ...r, aliases: parseJsonArray<string>(r.aliases), sources: parseJsonArray<Source>(r.sources) })),
-  });
+  const where = ["status = ?"];
+  const values: unknown[] = [status];
+  const questionId = url.searchParams.get("question") ?? "";
+  if (questionId) {
+    if (!QUESTION_ID.test(questionId)) return problem(400, "bad_request", "question must be a question id.");
+    where.push("question_id = ?");
+    values.push(questionId);
+  }
+  const search = cleanInput(url.searchParams.get("q"));
+  if (search) {
+    where.push("(LOWER(input) LIKE ? ESCAPE '\\' OR LOWER(COALESCE(canonical, '')) LIKE ? ESCAPE '\\' OR LOWER(COALESCE(reason, '')) LIKE ? ESCAPE '\\')");
+    const pattern = likePattern(search);
+    values.push(pattern, pattern, pattern);
+  }
+  const clause = where.join(" AND ");
+  const [rows, total] = await Promise.all([
+    env.DB.prepare(`SELECT * FROM archive_answers WHERE ${clause} ORDER BY times_submitted DESC, id LIMIT ? OFFSET ?`)
+      .bind(...values, limit, offset)
+      .all<ArchiveRow>(),
+    env.DB.prepare(`SELECT COUNT(*) AS n FROM archive_answers WHERE ${clause}`)
+      .bind(...values)
+      .first<{ n: number }>(),
+  ]);
+  return json({ status, total: Number(total?.n ?? 0), offset, answers: rows.results.map(forReview) });
 }
 
-async function reviewAnswer(request: Request, env: Env, deps: Deps, id: number): Promise<Response> {
-  const body = await readJson(request);
+/**
+ * Who made a review decision. Behind Cloudflare Access the reviewer's signed-in address comes
+ * with every request; otherwise the name the reviewer gave on the review page, or "reviewer".
+ * It only records who did what: being allowed to review still takes the reviewer token.
+ */
+function reviewerName(request: Request, body: Record<string, unknown> | null): string {
+  const access = cleanInput(request.headers.get("cf-access-authenticated-user-email")).slice(0, 120);
+  return access || cleanInput(body?.reviewer).slice(0, 60) || "reviewer";
+}
+
+type ReviewOutcome = { ok: true; row: ArchiveRow } | { ok: false; status: number; error: string; message: string };
+
+/** Applies one reviewer decision (verify, reject, alias or reopen) to one archive answer. */
+async function applyReview(env: Env, deps: Deps, id: number, body: Record<string, unknown> | null, reviewer: string): Promise<ReviewOutcome> {
   const action = body?.action;
   const row = await env.DB.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
-  if (!row) return problem(404, "not_found", "No archive answer with that id.");
+  if (!row) return { ok: false, status: 404, error: "not_found", message: "No archive answer with that id." };
   const question = await deps.loadQuestion(row.question_id);
-  if (!question) return problem(404, "unknown_question", "Its question no longer exists.");
+  if (!question) return { ok: false, status: 404, error: "unknown_question", message: "Its question no longer exists." };
   const stamp = deps.now().toISOString();
   const note = cleanInput(body?.note) || null;
 
@@ -563,9 +605,9 @@ async function reviewAnswer(request: Request, env: Env, deps: Deps, id: number):
     const canonicalAr = typeof body?.canonicalAr === "string" ? cleanInput(body.canonicalAr) || null : row.canonical_ar;
     const aliases = Array.isArray(body?.aliases) ? (body!.aliases as unknown[]).map(cleanInput).filter(Boolean).slice(0, 12) : parseJsonArray<string>(row.aliases);
     await env.DB.prepare(
-      "UPDATE archive_answers SET status = 'verified', canonical = ?, canonical_ar = ?, aliases = ?, level = ?, alias_of = NULL, reviewed_at = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+      "UPDATE archive_answers SET status = 'verified', canonical = ?, canonical_ar = ?, aliases = ?, level = ?, alias_of = NULL, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
     )
-      .bind(canonical, canonicalAr, JSON.stringify(aliases), level, stamp, note, stamp, id)
+      .bind(canonical, canonicalAr, JSON.stringify(aliases), level, stamp, reviewer, note, stamp, id)
       .run();
     await addKeys(env.DB, question, id, [row.input, canonical, canonicalAr, ...aliases]);
   } else if (action === "reject") {
@@ -573,40 +615,92 @@ async function reviewAnswer(request: Request, env: Env, deps: Deps, id: number):
     // "saved for review" or acceptance text the row had before.
     const earlier = row.status === "ai_rejected" || row.status === "reviewer_rejected" ? row.reason : "";
     const reason = cleanInput(body?.reason) || earlier || "Not a correct answer to this question.";
-    await env.DB.prepare("UPDATE archive_answers SET status = 'reviewer_rejected', reason = ?, reviewed_at = ?, reviewer_note = ?, updated_at = ? WHERE id = ?")
-      .bind(reason, stamp, note, stamp, id)
+    await env.DB.prepare(
+      "UPDATE archive_answers SET status = 'reviewer_rejected', reason = ?, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+    )
+      .bind(reason, stamp, reviewer, note, stamp, id)
       .run();
   } else if (action === "alias") {
     const aliasOf = typeof body?.aliasOf === "string" ? body.aliasOf : "";
     const target = question.answers.find((a) => a.id === aliasOf);
-    if (!target) return problem(400, "bad_request", "aliasOf must be the id of one of the question's listed answers.");
+    if (!target) return { ok: false, status: 400, error: "bad_request", message: "aliasOf must be the id of one of the question's listed answers." };
     await env.DB.prepare(
-      "UPDATE archive_answers SET status = 'alias', alias_of = ?, canonical = ?, reason = ?, reviewed_at = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+      "UPDATE archive_answers SET status = 'alias', alias_of = ?, canonical = ?, reason = ?, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
     )
-      .bind(target.id, target.text, `Another way of writing ${target.text}.`, stamp, note, stamp, id)
+      .bind(target.id, target.text, `Another way of writing ${target.text}.`, stamp, reviewer, note, stamp, id)
       .run();
   } else if (action === "reopen") {
-    await env.DB.prepare("UPDATE archive_answers SET status = 'pending', reviewed_at = NULL, reviewer_note = ?, updated_at = ? WHERE id = ?")
+    await env.DB.prepare("UPDATE archive_answers SET status = 'pending', reviewed_at = NULL, reviewed_by = NULL, reviewer_note = ?, updated_at = ? WHERE id = ?")
       .bind(note, stamp, id)
       .run();
   } else {
-    return problem(400, "bad_request", "action is one of verify, reject, alias, reopen.");
+    return { ok: false, status: 400, error: "bad_request", message: "action is one of verify, reject, alias, reopen." };
   }
   const updated = await env.DB.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
-  return json({ ok: true, answer: { ...updated, aliases: parseJsonArray<string>(updated!.aliases), sources: parseJsonArray<Source>(updated!.sources) } });
+  return { ok: true, row: updated! };
+}
+
+async function reviewAnswer(request: Request, env: Env, deps: Deps, id: number): Promise<Response> {
+  const body = await readJson(request);
+  const outcome = await applyReview(env, deps, id, body, reviewerName(request, body));
+  if (!outcome.ok) return problem(outcome.status, outcome.error, outcome.message);
+  return json({ ok: true, answer: forReview(outcome.row) });
+}
+
+/** Most answers one bulk decision may cover. */
+const BULK_LIMIT = 50;
+
+/** One decision for several answers at once: {"ids": [1, 2], "action": "verify" | "reject", "note", "reason"}. */
+async function reviewMany(request: Request, env: Env, deps: Deps): Promise<Response> {
+  const body = await readJson(request);
+  const ids = Array.isArray(body?.ids) ? [...new Set((body!.ids as unknown[]).filter((n): n is number => Number.isInteger(n) && (n as number) > 0))] : [];
+  if (!ids.length || ids.length > BULK_LIMIT) return problem(400, "bad_request", `Send between 1 and ${BULK_LIMIT} answer ids.`);
+  if (body?.action !== "verify" && body?.action !== "reject") return problem(400, "bad_request", "A bulk action is verify or reject.");
+  // Each answer keeps its own name, spellings and rarity; only the decision, note and reason are shared.
+  const shared = { action: body.action, note: body.note, reason: body.reason };
+  const reviewer = reviewerName(request, body);
+  const done: number[] = [];
+  const failed: { id: number; message: string }[] = [];
+  for (const id of ids) {
+    const outcome = await applyReview(env, deps, id, shared, reviewer);
+    if (outcome.ok) done.push(id);
+    else failed.push({ id, message: outcome.message });
+  }
+  return json({ ok: failed.length === 0, done, failed });
+}
+
+/** One verified answer, ready to add to a content file (scripts/merge-reviewed.mjs). */
+export interface ExportedEntry {
+  archiveId: number;
+  text: string;
+  textAr: string | null;
+  aliases: string[];
+  level: number;
+  reason: string | null;
+  sources: Source[];
+  reviewedBy: string | null;
 }
 
 async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
   const rows = await env.DB.prepare("SELECT * FROM archive_answers WHERE status IN ('verified', 'reviewer_rejected', 'alias') ORDER BY question_id, id").all<ArchiveRow>();
-  const byQuestion: Record<string, { verified: string[]; rejected: string[]; aliases: string[] }> = {};
+  const byQuestion: Record<string, { verified: string[]; rejected: string[]; aliases: string[]; entries: ExportedEntry[] }> = {};
   for (const r of rows.results) {
-    const q = (byQuestion[r.question_id] ??= { verified: [], rejected: [], aliases: [] });
+    const q = (byQuestion[r.question_id] ??= { verified: [], rejected: [], aliases: [], entries: [] });
     const sources = parseJsonArray<Source>(r.sources);
     if (r.status === "verified") {
+      const aliases = parseJsonArray<string>(r.aliases);
       // A line in the content format: text | Arabic | aliases | note | source
-      q.verified.push(
-        [r.canonical ?? r.input, r.canonical_ar ?? "", parseJsonArray<string>(r.aliases).join("; "), r.reason ?? "", sources.map((s) => `${s.title} <${s.url}>`).join("; ")].join(" | ")
-      );
+      q.verified.push([r.canonical ?? r.input, r.canonical_ar ?? "", aliases.join("; "), r.reason ?? "", sources.map((s) => `${s.title} <${s.url}>`).join("; ")].join(" | "));
+      q.entries.push({
+        archiveId: r.id,
+        text: r.canonical ?? r.input,
+        textAr: r.canonical_ar,
+        aliases,
+        level: isLevel(r.level) ? r.level : NEW_ANSWER_DEFAULT_LEVEL,
+        reason: r.reason,
+        sources,
+        reviewedBy: r.reviewed_by,
+      });
     } else if (r.status === "reviewer_rejected") {
       q.rejected.push(`${r.input} | ${r.reason ?? ""}`);
     } else {
@@ -619,9 +713,48 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
 async function stats(env: Env): Promise<Response> {
   const [byStatus, usage] = await Promise.all([
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers GROUP BY status").all<{ status: string; n: number }>(),
-    env.DB.prepare("SELECT * FROM checker_usage ORDER BY day DESC LIMIT 14").all(),
+    env.DB.prepare("SELECT * FROM checker_usage ORDER BY day DESC LIMIT 30").all(),
   ]);
   return json({ archive: Object.fromEntries(byStatus.results.map((r) => [r.status, Number(r.n)])), checkerUsage: usage.results });
+}
+
+// ── Errors from players' browsers ──────────────────────────────────────────────────────────
+
+/** Most error reports one network address may send per hour. */
+const ERROR_REPORTS_PER_HOUR = 20;
+
+/**
+ * An error the game hit in a player's browser, written to the Worker's log (Cloudflare
+ * Workers Logs, kept a few days) and nowhere else. Only the error and where it happened are
+ * kept, never what the player typed.
+ */
+async function clientError(request: Request, env: Env, deps: Deps): Promise<Response> {
+  const body = await readJson(request, 8192);
+  if (!body) return problem(400, "bad_request", "Send JSON.");
+  const now = deps.now();
+  const caller = await callerHash(request, env, now);
+  if (!(await allow(env.DB, `error:${caller}`, ERROR_REPORTS_PER_HOUR, 3_600_000, now.getTime()))) {
+    return json({ ok: true, logged: false });
+  }
+  const text = (value: unknown, max: number) => (typeof value === "string" ? value.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, " ").slice(0, max) : null);
+  let page: string | null = null;
+  try {
+    // The path only: never a query string or fragment, which could hold something personal.
+    page = typeof body.page === "string" ? new URL(body.page, "https://x.invalid").pathname.slice(0, 200) : null;
+  } catch {
+    page = null;
+  }
+  console.error(
+    JSON.stringify({
+      kind: "client-error",
+      message: text(body.message, 500),
+      stack: text(body.stack, 2000),
+      page,
+      build: text(body.build, 40),
+      userAgent: text(request.headers.get("user-agent"), 200),
+    })
+  );
+  return json({ ok: true, logged: true });
 }
 
 // ── Routing ────────────────────────────────────────────────────────────────────────────────
@@ -643,11 +776,13 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
     }
     if (path === "/api/check" && method === "POST") return await checkAnswer(request, env, deps);
     if (path === "/api/answers" && method === "GET") return await answersFor(request, env, deps);
+    if (path === "/api/client-error" && method === "POST") return await clientError(request, env, deps);
 
     if (path.startsWith("/api/admin/")) {
       if (!env.ADMIN_TOKEN) return problem(404, "not_found", "Reviewing is not set up on this site.");
       if (!isReviewer(request, env)) return problem(401, "unauthorised", "A reviewer token is needed.");
       if (path === "/api/admin/answers" && method === "GET") return await listAnswers(request, env);
+      if (path === "/api/admin/answers/bulk" && method === "POST") return await reviewMany(request, env, deps);
       const match = /^\/api\/admin\/answers\/(\d{1,12})$/.exec(path);
       if (match && method === "POST") return await reviewAnswer(request, env, deps, Number(match[1]));
       if (path === "/api/admin/export" && method === "GET") return await exportReviewed(env, deps);

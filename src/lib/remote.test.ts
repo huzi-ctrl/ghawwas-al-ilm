@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { getQuestion } from "./questions";
-import { apiHealth, checkAnswerRemotely, configureApi, loadArchive, sendQueuedAnswers, withArchiveAnswers, type ArchiveAnswerDto } from "./remote";
+import { apiHealth, checkAnswerRemotely, configureApi, installErrorReporting, loadArchive, sendQueuedAnswers, withArchiveAnswers, type ArchiveAnswerDto } from "./remote";
 import { loadReviewQueue, queueForReview } from "./storage";
 import { validateAnswer } from "./validation";
 
@@ -147,5 +147,20 @@ describe("answers saved on this device", () => {
     serve(() => new Response('{"error":"too_many_answers"}', { status: 429, headers: { "content-type": "application/json" } }));
     expect(await sendQueuedAnswers()).toBe(0);
     expect(loadReviewQueue().map((q) => q.input)).toEqual(["Aaa bbb"]);
+  });
+});
+
+describe("errors in the game", () => {
+  it("reports uncaught errors and rejections, each message once and at most five a page", async () => {
+    serve(() => ok({ ok: true, logged: true }));
+    const listeners = new Map<string, (event: unknown) => void>();
+    installErrorReporting({ addEventListener: ((type: string, fn: (event: unknown) => void) => void listeners.set(type, fn)) as Window["addEventListener"] });
+    listeners.get("error")!({ error: new Error("boom") });
+    listeners.get("error")!({ error: new Error("boom") });
+    listeners.get("unhandledrejection")!({ reason: "lost" });
+    for (let i = 0; i < 10; i++) listeners.get("error")!({ error: new Error(`e${i}`) });
+    await new Promise((r) => setTimeout(r, 0));
+    const sent = requests.filter((r) => r.path === "/client-error").map((r) => (r.body as { message: string }).message);
+    expect(sent).toEqual(["boom", "lost", "e0", "e1", "e2"]);
   });
 });

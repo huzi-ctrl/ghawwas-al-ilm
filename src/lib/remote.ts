@@ -198,3 +198,31 @@ async function sendBatch(limit: number): Promise<number> {
   return sent;
 }
 
+
+// ── Errors in the game, reported to the site's log ─────────────────────────────────────────
+
+/** Most error reports one page load sends, so a loop that keeps failing cannot flood the API. */
+const MAX_ERROR_REPORTS = 5;
+let reporting = false;
+const reported = new Set<string>();
+
+/** Sends one error to the site's log (POST /api/client-error): its message, stack and the page's path, nothing the player typed. */
+export function reportError(error: unknown): void {
+  const message = error instanceof Error ? error.message : typeof error === "string" ? error : "Unknown error";
+  const stack = error instanceof Error ? (error.stack ?? null) : null;
+  if (reported.size >= MAX_ERROR_REPORTS || reported.has(message)) return;
+  reported.add(message);
+  void getJson("/client-error", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ message: message.slice(0, 500), stack: stack?.slice(0, 2000) ?? null, page: globalThis.location?.pathname ?? null }),
+  });
+}
+
+/** Reports the page's uncaught errors from now on (once the site's API is known to be there). */
+export function installErrorReporting(target: Pick<Window, "addEventListener"> = window): void {
+  if (reporting) return;
+  reporting = true;
+  target.addEventListener("error", (event) => reportError((event as ErrorEvent).error ?? (event as ErrorEvent).message));
+  target.addEventListener("unhandledrejection", (event) => reportError((event as PromiseRejectionEvent).reason));
+}

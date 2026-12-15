@@ -27,7 +27,7 @@ import {
 } from "@/lib/game";
 import { creditDive, EMPTY_PROGRESS, type Progress } from "@/lib/progression";
 import { getQuestion, pickGameQuestions, QUESTIONS, type Question } from "@/lib/questions";
-import { apiHealth, checkAnswerRemotely, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
+import { apiHealth, checkAnswerRemotely, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
 import { setSoundEnabled, sounds } from "@/lib/sound";
 import {
   clearHistory,
@@ -194,7 +194,9 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       apiHealth().then((health) => {
         if (!live) return;
         setApi(health);
-        if (health) void sendQueuedAnswers();
+        if (!health) return;
+        installErrorReporting();
+        void sendQueuedAnswers();
       });
     void ask();
     window.addEventListener("online", ask);
