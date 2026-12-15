@@ -1,0 +1,317 @@
+import { rarityOf } from "./rarity";
+import { describe, expect, it } from "vitest";
+import { getQuestion, type Question } from "./questions";
+import { editDistance, validateAnswer } from "./validation";
+
+function q(id: string): Question {
+  const question = getQuestion(id);
+  if (!question) throw new Error(`missing question ${id}`);
+  return question;
+}
+
+/** Text of the accepted answer, or null when rejected. */
+function accepted(questionId: string, input: string): string | null {
+  const r = validateAnswer(q(questionId), input);
+  return r.status === "accepted" ? r.answer.text : null;
+}
+
+describe("transliteration and script variants", () => {
+  it("treats Ibn Aqil, Ibn 'Aqil and ابن عقيل as one answer", () => {
+    for (const input of ["Ibn Aqil", "Ibn 'Aqil", "ibn ʿaqīl", "IBN AQEEL", "ابن عقيل", "ابنُ عَقِيلٍ"]) {
+      expect(accepted("scholars-hanbali", input), input).toBe("Ibn 'Aqil");
+    }
+  });
+
+  it("folds common spelling variants", () => {
+    const cases: [string, string, string][] = [
+      ["scholars-hanbali", "Ibn Taimiyya", "Ibn Taymiyyah"],
+      ["scholars-hanbali", "ibn taymiya", "Ibn Taymiyyah"],
+      ["scholars-hanbali", "Shaykh al-Islam Ibn Taymiyyah", "Ibn Taymiyyah"],
+      ["sahabah-ten-promised", "Usman", "'Uthman ibn 'Affan"],
+      ["sahabah-ten-promised", "Othman bin Affan", "'Uthman ibn 'Affan"],
+      ["sahabah-ten-promised", "Abdur-Rahman bin Auf", "'Abd al-Rahman ibn 'Awf"],
+      ["sahabah-ten-promised", "Abdul Rahman ibn Awf", "'Abd al-Rahman ibn 'Awf"],
+      ["sahabah-ten-promised", "abdurrahman ibn awf", "'Abd al-Rahman ibn 'Awf"],
+      ["sahabah-ten-promised", "Ali bin Abu Talib", "'Ali ibn Abi Talib"],
+      ["sahabah-ten-promised", "Saeed bin Zaid", "Sa'id ibn Zayd"],
+      ["sahabah-ten-promised", "Sa'd b. Abi Waqqas", "Sa'd ibn Abi Waqqas"],
+      ["prophets-named-in-quran", "Mohammed", "Muhammad"],
+      ["prophets-named-in-quran", "Prophet Musa (AS)", "Musa"],
+      ["prophets-named-in-quran", "Muhammad ﷺ", "Muhammad"],
+      ["prophets-named-in-quran", "Daud", "Dawud"],
+      ["prophets-named-in-quran", "Zulkifl", "Dhul-Kifl"],
+      ["prophets-named-in-quran", "Noah", "Nuh"],
+      ["quran-surahs", "Surah Al-Baqarah", "Al-Baqarah"],
+      ["quran-surahs", "surat al baqara", "Al-Baqarah"],
+      ["quran-surahs", "Yaseen", "Ya-Sin"],
+      ["quran-surahs", "The Cow", "Al-Baqarah"],
+      ["quran-surahs", "سورة البقرة", "Al-Baqarah"],
+      ["quran-surahs", "الإخلاص", "Al-Ikhlas"],
+      ["quran-surahs", "الاخلاص", "Al-Ikhlas"],
+      ["quran-surahs", "Kauthar", "Al-Kawthar"],
+      ["quran-surahs", "kausar", "Al-Kawthar"],
+      ["history-umayyad-caliphs", "Umar bin Abdul Aziz", "'Umar ibn 'Abd al-'Aziz"],
+      ["history-umayyad-caliphs", "Umar ibn Abd al-Aziz", "'Umar ibn 'Abd al-'Aziz"],
+      ["history-dynasties", "The Ottoman Empire", "Ottoman"],
+      ["history-dynasties", "Seljuq", "Seljuk"],
+      ["history-dynasties", "Umayyad Caliphate of Cordoba", "Caliphate of Córdoba"],
+      ["history-ghazawat", "Battle of Uhud", "Uhud"],
+      ["history-ghazawat", "Bani Nadir", "Banu al-Nadir"],
+      ["history-ghazawat", "غزوة بدر", "Badr"],
+      ["fiqh-madhhabs", "Shafi'i", "Shafi'i"],
+      ["fiqh-madhhabs", "shafiee", "Shafi'i"],
+      ["fiqh-madhhabs", "Hanafi madhhab", "Hanafi"],
+      ["geography-caliphate-capitals", "Constantinople", "Istanbul"],
+      ["geography-quran-places", "Mecca", "Makkah"],
+      ["geography-quran-places", "Mount Judi", "Mount Judi"],
+    ];
+    for (const [question, input, expected] of cases) {
+      expect(accepted(question, input), `${question}: ${input}`).toBe(expected);
+    }
+  });
+
+  it("keeps different people with similar names apart", () => {
+    expect(accepted("sahabah-ten-promised", "Sa'd")).toBe("Sa'd ibn Abi Waqqas");
+    expect(accepted("sahabah-ten-promised", "Sa'id")).toBe(null);
+    expect(accepted("sahabah-ten-promised", "Said ibn Zayd")).toBe("Sa'id ibn Zayd");
+    expect(accepted("scholars-hanbali", "Ibn al-Jawzi")).toBe("Ibn al-Jawzi");
+    expect(accepted("scholars-hanbali", "Ibn Qayyim al-Jawziyyah")).toBe("Ibn al-Qayyim");
+    expect(accepted("scholars-hanbali", "Ibn Hazm")).toBe(null);
+    expect(accepted("scholars-hanbali", "Ibn Baz")).toBe("'Abd al-'Aziz ibn Baz");
+    expect(accepted("quran-surahs", "Nuh")).toBe("Nuh");
+    expect(accepted("quran-surahs", "Nun")).toBe("Al-Qalam");
+    expect(accepted("quran-surahs", "An-Nas")).toBe("An-Nas");
+    expect(accepted("quran-surahs", "An-Nisa")).toBe("An-Nisa");
+  });
+
+  it("reads regnal numbers", () => {
+    expect(accepted("history-umayyad-caliphs", "Yazid")).toBe("Yazid I");
+    expect(accepted("history-umayyad-caliphs", "Yazid II")).toBe("Yazid II");
+    expect(accepted("history-umayyad-caliphs", "yazid 3")).toBe("Yazid III");
+    expect(accepted("history-umayyad-caliphs", "Yazid the Third")).toBe("Yazid III");
+    expect(accepted("history-umayyad-caliphs", "Marwan 2")).toBe("Marwan II");
+    expect(accepted("history-umayyad-caliphs", "Yazid IV")).toBe(null);
+  });
+});
+
+describe("typos and plurals", () => {
+  it("accepts small typos as close matches", () => {
+    const r = validateAnswer(q("hadith-collections"), "Sahih al-Bukahri");
+    expect(r.status).toBe("accepted");
+    if (r.status === "accepted") {
+      expect(r.answer.text).toBe("Sahih al-Bukhari");
+      expect(r.method).toBe("close");
+    }
+    expect(accepted("quran-surahs", "Al-Mumtahina")).toBe("Al-Mumtahanah");
+    expect(accepted("prophets-named-in-quran", "Zakariyyah")).toBe("Zakariyya");
+  });
+
+  it("does not stretch short names into other answers", () => {
+    expect(accepted("prophets-named-in-quran", "Huda")).toBe(null);
+    expect(accepted("quran-surahs", "Nas")).toBe("An-Nas");
+    expect(accepted("quran-surahs", "Naz")).toBe(null);
+  });
+
+  it("accepts plurals of English answers", () => {
+    expect(accepted("arabic-english-loanwords", "jars")).toBe("Jar");
+    expect(accepted("quran-animals", "flies")).toBe("Fly");
+    expect(accepted("quran-animals", "mosquitoes")).toBe("Mosquito / gnat");
+    expect(validateAnswer(q("quran-animals"), "whales")).toMatchObject({ status: "accepted", method: "spelling" });
+  });
+
+  it("accepts an article typed without a hyphen", () => {
+    expect(accepted("quran-surahs", "alfatiha")).toBe("Al-Fatihah");
+    expect(accepted("quran-surahs", "Ashshams")).toBe("Ash-Shams");
+    expect(accepted("quran-surahs", "annas")).toBe("An-Nas");
+    expect(accepted("quran-surahs", "arrahman")).toBe("Ar-Rahman");
+    expect(accepted("quran-surahs", "Alkahf")).toBe("Al-Kahf");
+    expect(accepted("arabic-english-loanwords", "Algebra")).toBe("Algebra");
+  });
+
+  it("does not accept a common name as a technical term", () => {
+    expect(accepted("hadith-terms", "Ali")).toBe(null);
+    expect(accepted("hadith-terms", "isnad aali")).toBe("Isnad 'ali (high chain)");
+  });
+});
+
+describe("keywords", () => {
+  it("accepts a description that contains an answer's keywords", () => {
+    expect(accepted("hadith-destructive-sins", "associating partners with Allah")).toBe("Associating partners with Allah (shirk)");
+    expect(accepted("hadith-destructive-sins", "eating the wealth of orphans")).toBe("Consuming an orphan's wealth");
+    expect(accepted("fiqh-ihram-prohibitions", "putting on cologne")).toBe("Wearing perfume");
+    expect(accepted("fiqh-conditions-of-salah", "you must face the qibla")).toBe("Facing the qiblah");
+    expect(validateAnswer(q("hadith-seven-shaded"), "someone who gives sadaqa secretly")).toMatchObject({
+      status: "accepted",
+      method: "keyword",
+    });
+  });
+
+  it("needs every word of a group", () => {
+    expect(accepted("hadith-signs-of-the-hour", "a landslide in the east")).toBe("A landslide in the east");
+    expect(accepted("hadith-signs-of-the-hour", "a landslide in the west")).toBe("A landslide in the west");
+    expect(accepted("hadith-signs-of-the-hour", "the east")).toBeNull();
+  });
+
+  it("prefers the answer that explains more of the input", () => {
+    expect(accepted("fiqh-hajj-rites", "ghusl before ihram")).toBe("Taking a bath before ihram");
+    expect(accepted("fiqh-hajj-rites", "entering ihram")).toBe("Ihram");
+  });
+
+  it("lets a near miss's qualifying words win over an answer's keywords", () => {
+    const r = validateAnswer(q("fiqh-fast-breakers"), "eating by accident");
+    expect(r.status).toBe("rejected");
+    expect(r.status === "rejected" && r.nearMiss?.note).toMatch(/forgetfulness/);
+    expect(validateAnswer(q("fiqh-fast-breakers"), "vomiting unintentionally")).toMatchObject({ status: "rejected" });
+    expect(accepted("fiqh-fast-breakers", "eating food on purpose")).toBe("Eating");
+    expect(accepted("fiqh-fast-breakers", "making yourself vomit")).toBe("Deliberate vomiting");
+  });
+
+  it("does not use keywords for strict questions or Arabic-only input", () => {
+    expect(accepted("arabic-sun-letters", "the letter shin")).toBe("Shin");
+    expect(accepted("fiqh-fast-breakers", "طعام")).toBeNull();
+  });
+});
+
+describe("names that look like stopwords", () => {
+  it("keeps a name that is only an article-like word", () => {
+    expect(accepted("quran-destroyed-peoples", "'Ad")).toBe("'Ad");
+    expect(accepted("quran-destroyed-peoples", "Aad")).toBe("'Ad");
+  });
+
+  it("checks near misses before plural forms", () => {
+    // Surah 23 is a near miss here; surah 40 is also called "The Believer".
+    expect(validateAnswer(q("quran-muqattaat"), "The Believers")).toMatchObject({ status: "rejected" });
+    expect(accepted("quran-muqattaat", "The Believer")).toBe("Ghafir");
+  });
+
+  it("reads bare regnal names as the best-known holder", () => {
+    expect(accepted("history-ottoman-sultans", "Suleiman")).toBe("Suleiman I");
+    expect(accepted("history-ottoman-sultans", "Mehmet")).toBe("Mehmed II");
+    expect(accepted("history-ottoman-sultans", "Murad IV")).toBe("Murad IV");
+  });
+});
+
+describe("grades and points", () => {
+  it("scores by the matched answer's grade", () => {
+    const common = validateAnswer(q("prophets-named-in-quran"), "Musa");
+    const rare = validateAnswer(q("prophets-named-in-quran"), "Dhul Kifl");
+    expect(common).toMatchObject({ status: "accepted", grade: "talib", points: 10 });
+    expect(rare).toMatchObject({ status: "accepted", grade: "shaykhAlIslam", points: 100 });
+  });
+
+  it("awards the better-known answer when a spelling fits two letters", () => {
+    // "ta" could be ت or ط: it scores as whichever is better known; ط and "Ṭā'" name ط itself.
+    const letters = q("arabic-letters");
+    const taa = letters.answers.find((a) => a.textAr === "ت")!;
+    const ttaa = letters.answers.find((a) => a.textAr === "ط")!;
+    const better = taa.level <= ttaa.level ? taa : ttaa;
+    expect(validateAnswer(letters, "ta")).toMatchObject({ status: "accepted", grade: rarityOf(better).grade });
+    expect(validateAnswer(letters, "ط")).toMatchObject({ status: "accepted", answer: { textAr: "ط" }, grade: rarityOf(ttaa).grade });
+    expect(validateAnswer(letters, "Ṭā'")).toMatchObject({ status: "accepted", answer: { textAr: "ط" } });
+  });
+
+  it("is strict about Arabic letter names", () => {
+    expect(validateAnswer(q("arabic-letters"), "Ghayn")).toMatchObject({ status: "accepted" });
+    expect(validateAnswer(q("arabic-letters"), "Ghan").status).toBe("rejected");
+  });
+});
+
+describe("rejections", () => {
+  it("rejects wrong answers and explains known near-misses", () => {
+    const luqman = validateAnswer(q("prophets-named-in-quran"), "Luqman");
+    expect(luqman.status).toBe("rejected");
+    if (luqman.status === "rejected") expect(luqman.nearMiss?.text).toBe("Luqman");
+
+    const kathir = validateAnswer(q("scholars-hanbali"), "Ibn Kathir");
+    expect(kathir.status).toBe("rejected");
+    if (kathir.status === "rejected") expect(kathir.nearMiss?.note).toMatch(/Shafi'i/);
+
+    expect(validateAnswer(q("quran-animals"), "Cat")).toMatchObject({ status: "rejected", nearMiss: { text: "Cat" } });
+    expect(validateAnswer(q("quran-animals"), "Penguin")).toEqual({ status: "rejected", nearMiss: null });
+  });
+
+  it("treats blank input as empty and stopwords alone as wrong", () => {
+    expect(validateAnswer(q("quran-surahs"), "   ").status).toBe("empty");
+    expect(validateAnswer(q("quran-surahs"), "surah").status).toBe("rejected");
+    expect(validateAnswer(q("quran-surahs"), "the").status).toBe("rejected");
+  });
+});
+
+describe("editDistance", () => {
+  it("counts insertions, deletions, substitutions and transpositions", () => {
+    expect(editDistance("kitten", "sitting")).toBe(3);
+    expect(editDistance("tirmidih", "tirmidhi")).toBe(1);
+    expect(editDistance("abc", "abc")).toBe(0);
+    expect(editDistance("abcdef", "uvwxyz", 2)).toBe(3);
+  });
+});
+
+describe("fuller forms and honorifics", () => {
+  const q = (id: string) => getQuestion(id)!;
+  const id = (qid: string, input: string) => {
+    const r = validateAnswer(q(qid), input);
+    return r.status === "accepted" ? r.answer.id : r.status;
+  };
+
+  it("accepts Nafi' al-Madani as a famous reciter, in English and Arabic, with or without titles", () => {
+    for (const input of ["Nafi' al-Madani", "Nafi al Madani", "Imam Nafi'", "نافع المدني", "الإمام نافع", "Imam Nafi' al-Madani (rahimahullah)", "نافع رحمه الله"]) {
+      expect(id("quran-reciters", input), input).toBe("nafi");
+    }
+  });
+
+  it("accepts a nisba the answer's own entry mentions", () => {
+    expect(id("quran-reciters", "ابن كثير المكي")).toBe("ibn-kathir-al-makki");
+    expect(id("quran-reciters", "Shaykh Hamzah al-Kufi")).toBe("hamzah-al-zayyat");
+  });
+
+  it("accepts the full title of a listed book", () => {
+    const r = validateAnswer(q("books-fiqh"), "Al-Hawi al-Kabir fi Fiqh Madhhab al-Imam al-Shafi'i");
+    expect(r.status).toBe("accepted");
+    if (r.status === "accepted") {
+      expect(r.answer.text).toBe("Al-Hawi al-Kabir");
+      expect(r.method).toBe("fuller");
+    }
+  });
+
+  it("does not drop a title that changes who is meant", () => {
+    const prophets = getQuestion("prophets-named-in-quran")!;
+    expect(validateAnswer(prophets, "Ahmad").status).toBe("accepted");
+    expect(validateAnswer(prophets, "Imam Ahmad").status).not.toBe("accepted");
+  });
+
+  it("does not treat a different person who shares a first name as the listed one", () => {
+    const badr = q("sahabah-badr");
+    const umar = badr.answers.find((a) => a.text === "'Umar ibn al-Khattab")!;
+    expect(validateAnswer(badr, "Umar").status).toBe("accepted");
+    const r = validateAnswer(badr, "Umar al-Mukhtar");
+    expect(r.status === "accepted" && r.answer.id === umar.id).toBe(false);
+  });
+
+  it("accepts al-Kawthari however much of his name is given, with or without a title", () => {
+    for (const qid of ["scholars-hanafi", "scholars-modern"]) {
+      for (const input of ["Kawthari", "al kawthari", "Kausari", "Zahid al-Kawthari", "Muhammad Zahid al-Kawthari", "Allama Zahid al-Kawthari", "Imam al-Kawthari", "الكوثري", "زاهد الكوثري"]) {
+        expect(validateAnswer(q(qid), input).status, `${qid}: ${input}`).toBe("accepted");
+      }
+    }
+  });
+
+  it("accepts given names before a listed name, and a trailing part of a listed name", () => {
+    const r1 = validateAnswer(q("scholars-modern"), "Muhammad Rashid Rida");
+    expect(r1.status === "accepted" && r1.answer.text).toBe("Rashid Rida");
+    const r2 = validateAnswer(q("scholars-modern"), "Zakariyya Kandhlawi");
+    expect(r2.status === "accepted" && r2.answer.text).toBe("Muhammad Zakariyya Kandhlawi");
+  });
+
+  it("does not take a book, a son or a different man of the same nisba for a listed person", () => {
+    // A book named after him is not the man; "Hafiz al-Din al-Nasafi" is not Najm al-Din al-Nasafi.
+    const notPerson = (qid: string, input: string, text: string) => {
+      const r = validateAnswer(q(qid), input);
+      expect(r.status === "accepted" && r.answer.text === text, `${qid}: ${input}`).toBe(false);
+    };
+    notPerson("scholars-hanbali", "Musnad Ahmad ibn Hanbal", "Ahmad ibn Hanbal");
+    notPerson("scholars-creed", "Hafiz al-Din al-Nasafi", "Najm al-Din al-Nasafi");
+    notPerson("sahabah-badr", "'Abd Allah ibn 'Umar ibn al-Khattab", "'Umar ibn al-Khattab");
+    // Book questions are not matched by parts of names at all.
+    notPerson("hadith-collections", "Sharh Sahih Muslim", "Sahih Muslim");
+  });
+});

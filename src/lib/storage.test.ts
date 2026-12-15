@@ -1,0 +1,147 @@
+import { beforeEach, describe, expect, it } from "vitest";
+import type { RoundResult } from "./game";
+import {
+  clearHistory,
+  exportSave,
+  importSave,
+  loadDailyProgress,
+  loadHistory,
+  loadReviewQueue,
+  loadSettings,
+  queueForReview,
+  recordDive,
+  saveDailyProgress,
+  saveReviewQueue,
+  saveSettings,
+  type DiveRecord,
+} from "./storage";
+
+// A minimal in-memory localStorage for the Node test environment.
+const memory = new Map<string, string>();
+globalThis.localStorage = {
+  getItem: (k: string) => memory.get(k) ?? null,
+  setItem: (k: string, v: string) => void memory.set(k, v),
+  removeItem: (k: string) => void memory.delete(k),
+  clear: () => memory.clear(),
+  key: (i: number) => [...memory.keys()][i] ?? null,
+  get length() {
+    return memory.size;
+  },
+} as Storage;
+
+const round: RoundResult = {
+  questionId: "quran-surahs",
+  input: "Yasin",
+  outcome: "accepted",
+  answerId: "surah-36",
+  answerText: null,
+  grade: "talib",
+  points: 10,
+  method: "exact",
+  nearMiss: null,
+  elapsedMs: 4000,
+  check: null,
+};
+
+function dive(n: number, extra: Partial<DiveRecord> = {}): DiveRecord {
+  return { id: `practice-${n}`, mode: "practice", diveNumber: null, at: n, points: n % 700, grades: ["talib"], rounds: [round], ...extra };
+}
+
+beforeEach(() => memory.clear());
+
+describe("dive history", () => {
+  it("starts empty and records dives oldest first, replacing a dive with the same id", () => {
+    expect(loadHistory()).toEqual([]);
+    recordDive(dive(20));
+    recordDive(dive(10));
+    recordDive({ ...dive(20), points: 99 });
+    expect(loadHistory().map((d) => [d.id, d.points])).toEqual([
+      ["practice-10", 10],
+      ["practice-20", 99],
+    ]);
+  });
+
+  it("keeps a year of dives, with full answers only for the latest thirty", () => {
+    for (let n = 1; n <= 400; n++) recordDive(dive(n));
+    const history = loadHistory();
+    expect(history).toHaveLength(365);
+    expect(history.filter((d) => d.rounds).map((d) => d.at)).toEqual(Array.from({ length: 30 }, (_, i) => 371 + i));
+  });
+
+  it("turns the version 1 best dives into practice dives", () => {
+    localStorage.setItem("islamic-krillion.best-dives.v1", JSON.stringify([{ at: 5, points: 120, tiers: ["rare", null] }]));
+    expect(loadHistory()).toEqual([{ id: "practice-5", mode: "practice", diveNumber: null, at: 5, points: 120, grades: ["mufti", null] }]);
+  });
+
+  it("reads dives saved before the five grades, keeping their points", () => {
+    const oldRound = { questionId: "quran-surahs", input: "Yasin", outcome: "accepted", answerId: "surah-36", tier: "deepCut", points: 85, method: "exact", nearMiss: null, elapsedMs: 4000 };
+    const oldDive = { id: "daily-3", mode: "daily", diveNumber: 3, at: 9, points: 85, tiers: ["deepCut", null], questionIds: ["quran-surahs"], rounds: [oldRound] };
+    localStorage.setItem("islamic-krillion.dives.v2", JSON.stringify([oldDive]));
+    const [read] = loadHistory();
+    expect(read.points).toBe(85);
+    expect(read.grades).toEqual(["muftiAmm", null]);
+    expect(read.rounds?.[0]).toMatchObject({ grade: "muftiAmm", points: 85, outcome: "accepted" });
+    // Saving again writes the new format, which reads back the same.
+    recordDive(read);
+    expect(loadHistory()).toEqual([read]);
+  });
+
+  it("ignores damaged entries and clears everything on request", () => {
+    localStorage.setItem("islamic-krillion.dives.v2", JSON.stringify([dive(1), { id: 3 }, "x"]));
+    expect(loadHistory()).toHaveLength(1);
+    clearHistory();
+    expect(loadHistory()).toEqual([]);
+  });
+});
+
+describe("daily progress and settings", () => {
+  it("saves, loads and clears an unfinished daily dive", () => {
+    const progress = { diveNumber: 2, questionIds: ["quran-surahs"], phase: "reveal" as const, round: 0, phaseEndsAt: null, startedAt: 1, results: [round] };
+    saveDailyProgress(progress);
+    expect(loadDailyProgress()).toEqual({ ...progress, pendingInput: null });
+    saveDailyProgress(null);
+    expect(loadDailyProgress()).toBeNull();
+    localStorage.setItem("islamic-krillion.daily-progress.v1", JSON.stringify({ ...progress, phase: "finished" }));
+    expect(loadDailyProgress()).toBeNull();
+  });
+
+  it("falls back to the defaults for missing or damaged settings", () => {
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true });
+    saveSettings({ sound: false, scanlines: true, arabic: false });
+    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false });
+    localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud" }));
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true });
+  });
+});
+
+describe("answers awaiting review and backups", () => {
+  it("queues answers that could not be sent, once each, newest last", () => {
+    queueForReview({ questionId: "q1", input: "Warsh", at: 1 });
+    queueForReview({ questionId: "q1", input: "Warsh", at: 2 });
+    queueForReview({ questionId: "q2", input: "Qalun", at: 3 });
+    expect(loadReviewQueue().map((q) => [q.input, q.at])).toEqual([
+      ["Warsh", 2],
+      ["Qalun", 3],
+    ]);
+    saveReviewQueue([]);
+    expect(loadReviewQueue()).toEqual([]);
+  });
+
+  it("exports everything saved and imports it back after the device is cleared", () => {
+    recordDive(dive(30));
+    saveSettings({ sound: false, scanlines: false, arabic: true });
+    const backup = JSON.parse(JSON.stringify(exportSave(new Date(0))));
+    expect(backup).toMatchObject({ game: "ghawwas-al-ilm", version: 1, exportedAt: "1970-01-01T00:00:00.000Z" });
+    memory.clear();
+    expect(loadHistory()).toEqual([]);
+    expect(importSave(backup)).toEqual({ ok: true, dives: 1 });
+    expect(loadHistory().map((d) => d.id)).toEqual(["practice-30"]);
+    expect(loadSettings().sound).toBe(false);
+  });
+
+  it("refuses files that are not a backup of this game", () => {
+    expect(importSave({ game: "other" })).toMatchObject({ ok: false });
+    expect(importSave({ game: "ghawwas-al-ilm", version: 1, data: { "islamic-krillion.dives.v2": [{ id: 1 }] } })).toMatchObject({ ok: false });
+    expect(importSave("nonsense")).toMatchObject({ ok: false });
+  });
+});

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Answer review · Ghawwas al-Ilm</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: dark; --ink: #f6f1e7; --soft: #bccbe0; --faint: #8193b0; --gold: #ffd35c; --cyan: #66f0ff; --bad: #ff8a8a; --panel: #0b1838; --edge: #2b4f80; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #071230; color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header, main { width: min(100% - 24px, 980px); margin: 0 auto; }
+  header { padding: 18px 0 8px; }
+  h1 { margin: 0 0 4px; font-size: 22px; color: var(--gold); }
+  p { margin: 0; }
+  .muted { color: var(--soft); }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  input, select, textarea { font: inherit; color: var(--ink); background: #061230; border: 2px solid var(--edge); padding: 6px 8px; }
+  input[type="password"] { min-width: 260px; }
+  button { font: inherit; color: #120c35; background: var(--gold); border: 0; padding: 7px 12px; cursor: pointer; }
+  button.ghost { color: var(--ink); background: transparent; box-shadow: inset 0 0 0 2px var(--edge); }
+  button.bad { background: var(--bad); }
+  button[aria-pressed="true"] { background: var(--cyan); color: #06233a; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+  .entry { margin: 12px 0; padding: 12px 14px; background: var(--panel); box-shadow: inset 4px 0 0 var(--edge); }
+  .entry h2 { margin: 0; font-size: 17px; }
+  .entry .q { color: var(--soft); font-size: 13px; }
+  .entry .meta { color: var(--faint); font-size: 12px; }
+  .entry form { display: grid; gap: 6px; margin-top: 8px; }
+  .entry label { display: grid; gap: 2px; font-size: 13px; color: var(--soft); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  a { color: var(--cyan); }
+  #status { min-height: 1.5em; color: var(--cyan); }
+  [hidden] { display: none !important; }
+  .lock { width: min(100% - 24px, 420px); margin: 18vh auto 0; text-align: center; }
+  .lock .row { justify-content: center; margin-top: 18px; }
+  .lock input { min-width: 0; flex: 1 1 220px; }
+  .bad-text { color: var(--bad); min-height: 1.5em; margin-top: 8px; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<section id="lock" class="lock" aria-labelledby="lock-title">
+  <h1 id="lock-title">Answer review</h1>
+  <p class="muted">Enter the review password to see the answers players gave that are not in the bank yet.</p>
+  <form id="lock-form" class="row">
+    <label for="token" class="sr-only">Review password</label>
+    <input id="token" type="password" autocomplete="current-password" placeholder="Review password" required>
+    <button type="submit">Open</button>
+  </form>
+  <p id="lock-status" class="bad-text" role="alert"></p>
+</section>
+<div id="desk" hidden>
+<header>
+  <div class="top">
+    <h1>Answer review</h1>
+    <button id="lock-again" type="button" class="ghost">Lock</button>
+  </div>
+  <p class="muted">Answers players gave that are not on a question's list. Verify the right ones and reject the wrong ones; verified answers count in the game straight away. Download them now and then to add them to the question files.</p>
+  <div class="row" role="group" aria-label="Show answers">
+    <button type="button" class="ghost" data-status="pending">Awaiting review</button>
+    <button type="button" class="ghost" data-status="ai_accepted" data-checker>Accepted by the checker</button>
+    <button type="button" class="ghost" data-status="ai_rejected" data-checker>Rejected by the checker</button>
+    <button type="button" class="ghost" data-status="verified">Verified</button>
+    <button type="button" class="ghost" data-status="reviewer_rejected">Rejected</button>
+    <button type="button" class="ghost" data-status="alias">Other spellings</button>
+  </div>
+  <div class="row"><button type="button" class="ghost" id="export">Download reviewed answers</button></div>
+  <p id="status" role="status"></p>
+</header>
+<main id="list"></main>
+</div>
+<script src="/review/review.js" defer></script>
+</body>
+</html>

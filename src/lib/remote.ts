@@ -1,0 +1,178 @@
+// The game's connection to its API (worker/api.ts), when the site has one. Everything here
+// degrades quietly: without the API (offline, the standalone page, a network error) the game
+// still runs, and an answer that is not on a question's list waits for review on this device
+// instead of being marked wrong.
+
+import { CHECK_TIMEOUT_MS, NEW_ANSWER_DEFAULT_LEVEL } from "../config/rules";
+import type { CheckInfo, CheckOutcome } from "./game";
+import type { Answer, Question } from "./questions";
+import { isLevel } from "./rarity";
+import { loadReviewQueue, queueForReview, saveReviewQueue } from "./storage";
+
+export interface ArchiveAnswerDto {
+  id: string;
+  text: string;
+  textAr: string | null;
+  aliases: string[];
+  level: number;
+  status: "ai_accepted" | "verified";
+  reason: string | null;
+  sources: { title: string; url: string }[];
+}
+
+export interface Health {
+  checker: boolean;
+  database: boolean;
+}
+
+let apiBase = "/api";
+let fetchImpl: typeof fetch = (...args) => fetch(...args);
+
+/** For tests and other hosts: where the API lives and how to call it. */
+export function configureApi(options: { base?: string; fetch?: typeof fetch }): void {
+  if (options.base !== undefined) apiBase = options.base;
+  if (options.fetch) fetchImpl = options.fetch;
+  healthCheck = null;
+}
+
+async function getJson<T>(path: string, init: RequestInit = {}, timeoutMs = 6_000): Promise<T | null> {
+  try {
+    const response = await fetchImpl(`${apiBase}${path}`, { ...init, signal: init.signal ?? AbortSignal.timeout(timeoutMs) });
+    if (!response.ok || !(response.headers.get("content-type") ?? "").includes("application/json")) return null;
+    return (await response.json()) as T;
+  } catch {
+    return null;
+  }
+}
+
+let healthCheck: Promise<Health | null> | null = null;
+
+/** Whether this site has the API, its answer checker and its database (asked once per page load). */
+export function apiHealth(): Promise<Health | null> {
+  healthCheck ??= getJson<Health & { ok: boolean }>("/health", {}, 4_000).then((h) =>
+    h && h.ok ? { checker: !!h.checker, database: !!h.database } : null
+  );
+  return healthCheck;
+}
+
+/** An archive answer in the shape of a curated one, so the matcher and rarity treat it the same. */
+export function archiveAnswer(dto: ArchiveAnswerDto): Answer {
+  const sources = Array.isArray(dto.sources) ? dto.sources.filter((s) => typeof s?.url === "string" && /^https:\/\//.test(s.url)) : [];
+  return {
+    id: dto.id,
+    text: dto.text,
+    textAr: dto.textAr ?? null,
+    level: isLevel(dto.level) ? dto.level : NEW_ANSWER_DEFAULT_LEVEL,
+    aliases: Array.isArray(dto.aliases) ? dto.aliases.filter((a) => typeof a === "string") : [],
+    source: sources[0]?.title ?? null,
+    note: dto.reason ?? null,
+    archive: { status: dto.status === "verified" ? "verified" : "ai_accepted", sources, reason: dto.reason ?? null },
+  };
+}
+
+/** The question with archive answers added (the same object if there is nothing new). */
+export function withArchiveAnswers(question: Question, dtos: readonly ArchiveAnswerDto[]): Question {
+  const known = new Set(question.answers.map((a) => a.id));
+  const added = dtos.filter((d) => !known.has(d.id)).map(archiveAnswer);
+  return added.length ? { ...question, answers: [...question.answers, ...added] } : question;
+}
+
+/** The dive's questions that have answers accepted since the bank was written, with those answers added (null without the API). */
+export async function loadArchive(questions: readonly Question[]): Promise<Question[] | null> {
+  const ids = questions.map((q) => q.id).join(",");
+  const reply = await getJson<{ questions: Record<string, { answers: ArchiveAnswerDto[] }> }>(`/answers?q=${encodeURIComponent(ids)}`);
+  if (!reply?.questions) return null;
+  const augmented: Question[] = [];
+  for (const q of questions) {
+    const entry = reply.questions[q.id];
+    if (!entry) continue;
+    const next = withArchiveAnswers(q, entry.answers ?? []);
+    if (next !== q) augmented.push(next);
+  }
+  return augmented;
+}
+
+const UNREACHABLE: CheckInfo = {
+  verdict: "unavailable",
+  reason: "The answer checker could not be reached, so your answer is saved for review.",
+  sources: [],
+  ref: null,
+};
+
+type CheckReply =
+  | { status: "listed"; answerId: string; reason: string | null }
+  | { status: "accepted"; answer: ArchiveAnswerDto; verdict: "ai_accepted" | "verified" }
+  | { status: "rejected"; reason: string; verdict: string; sources?: { title: string; url: string }[] }
+  | { status: "pending"; reason: string };
+
+/** Sends an answer that is not on the question's list to the answer checker. */
+export async function checkAnswerRemotely(question: Question, input: string, signal?: AbortSignal): Promise<CheckOutcome> {
+  const reply = await getJson<CheckReply>(
+    "/check",
+    {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ questionId: question.id, answer: input }),
+      signal: signal ?? AbortSignal.timeout(CHECK_TIMEOUT_MS),
+    },
+    CHECK_TIMEOUT_MS
+  );
+  if (!reply) {
+    queueForReview({ questionId: question.id, input, at: Date.now() });
+    return { kind: "unverified", check: UNREACHABLE };
+  }
+  switch (reply.status) {
+    case "listed": {
+      const answer = question.answers.find((a) => a.id === reply.answerId);
+      if (!answer) return { kind: "unverified", check: { ...UNREACHABLE, reason: "Saved for review." } };
+      return {
+        kind: "accepted",
+        answer,
+        question,
+        check: { verdict: "ai_accepted", reason: reply.reason ?? `Another way of writing ${answer.text}.`, sources: [], ref: null },
+      };
+    }
+    case "accepted": {
+      const answer = archiveAnswer(reply.answer);
+      const sources = answer.archive?.sources ?? [];
+      return {
+        kind: "accepted",
+        answer,
+        question: withArchiveAnswers(question, [reply.answer]),
+        check: { verdict: reply.verdict === "verified" ? "verified" : "ai_accepted", reason: answer.archive?.reason ?? null, sources, ref: answer.id },
+      };
+    }
+    case "rejected":
+      return {
+        kind: "rejected",
+        check: {
+          verdict: reply.verdict === "reviewer_rejected" ? "reviewer_rejected" : "ai_rejected",
+          reason: reply.reason,
+          sources: Array.isArray(reply.sources) ? reply.sources : [],
+          ref: null,
+        },
+      };
+    default:
+      return { kind: "unverified", check: { verdict: "pending", reason: reply.reason ?? "Saved for a reviewer to check.", sources: [], ref: null } };
+  }
+}
+
+/** Counts a finished dive's accepted answers towards rarity (best effort, once per dive). */
+/** Sends answers that were saved for review while the checker was out of reach (a few at a time). */
+export async function sendQueuedAnswers(limit = 5): Promise<number> {
+  const queue = loadReviewQueue();
+  let sent = 0;
+  const left = [...queue];
+  for (const item of queue.slice(0, limit)) {
+    const reply = await getJson<CheckReply>("/check", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ questionId: item.questionId, answer: item.input }),
+    });
+    if (!reply) break;
+    left.splice(left.indexOf(item), 1);
+    sent++;
+  }
+  if (sent) saveReviewQueue(left);
+  return sent;
+}

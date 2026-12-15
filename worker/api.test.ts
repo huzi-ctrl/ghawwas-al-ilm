@@ -1,0 +1,271 @@
+/* eslint-disable @typescript-eslint/no-explicit-any -- the tests read loosely typed JSON replies */
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { getQuestion } from "../src/lib/questions";
+import { archiveKey, cleanInput, handleApi, type Deps, type Env } from "./api";
+import { testDatabase } from "./test/sqlite-d1";
+import type { Verdict, Verifier } from "./verifier";
+
+const NOON = new Date("2026-12-14T12:00:00Z");
+const ADMIN = "reviewer-token-0123456789abcdef";
+
+let db: ReturnType<typeof testDatabase>;
+let now: Date;
+
+beforeEach(() => {
+  db = testDatabase();
+  now = new Date(NOON);
+});
+
+function env(extra: Partial<Env> = {}): Env {
+  return { DB: db, HASH_SALT: "test", ADMIN_TOKEN: ADMIN, ...extra };
+}
+
+function verdict(v: Partial<Verdict>): Verdict {
+  return {
+    verdict: "correct",
+    sameAsListed: null,
+    canonical: null,
+    canonicalAr: null,
+    aliases: [],
+    reason: "",
+    familiarity: 4,
+    sources: [{ title: "A source", url: "https://example.org/book" }],
+    usage: { searches: 1, inputTokens: 900, outputTokens: 120 },
+    model: "claude-haiku-5-5",
+    ...v,
+  };
+}
+
+/** A verifier that answers from a queue of verdicts (or throws), counting its calls. */
+function fakeVerifier(...replies: (Verdict | Error)[]): Verifier & { calls: number } {
+  const v = {
+    calls: 0,
+    async check() {
+      const reply = replies[Math.min(v.calls, replies.length - 1)];
+      v.calls++;
+      if (reply instanceof Error) throw reply;
+      return reply;
+    },
+  };
+  return v;
+}
+
+function deps(verifier: Verifier | null = null): Deps {
+  return { now: () => now, loadQuestion: async (id) => getQuestion(id) ?? null, verifier };
+}
+
+async function call(method: string, path: string, body?: unknown, options: { env?: Env; deps?: Deps; ip?: string; token?: string } = {}) {
+  const headers: Record<string, string> = { "cf-connecting-ip": options.ip ?? "203.0.113.7" };
+  if (body !== undefined) headers["content-type"] = "application/json";
+  if (options.token) headers.authorization = `Bearer ${options.token}`;
+  const request = new Request(`https://ghawwas.test${path}`, {
+    method,
+    headers,
+    body: body === undefined ? undefined : typeof body === "string" ? body : JSON.stringify(body),
+  });
+  const response = await handleApi(request, options.env ?? env(), options.deps ?? deps());
+  return { status: response.status, body: (await response.json()) as Record<string, any>, headers: response.headers };
+}
+
+const check = (questionId: string, answer: string, options: Parameters<typeof call>[3] = {}) =>
+  call("POST", "/api/check", { questionId, answer }, options);
+
+describe("health", () => {
+  it("says whether the checker and the database are there", async () => {
+    expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, database: true, review: true });
+    expect((await call("GET", "/api/health", undefined, { deps: deps(fakeVerifier(verdict({})))})).body.checker).toBe(true);
+  });
+});
+
+describe("checking an answer", () => {
+  it("recognises answers on the curated list without asking the checker", async () => {
+    const v = fakeVerifier(verdict({}));
+    const r = await check("quran-reciters", "Nafi' al-Madani", { deps: deps(v) });
+    expect(r.body).toMatchObject({ status: "listed", answerId: "nafi" });
+    expect(v.calls).toBe(0);
+  });
+
+  it("explains a known near miss", async () => {
+    const r = await check("quran-makki-surahs", "Al-Baqarah");
+    expect(r.body).toMatchObject({ status: "rejected", verdict: "near_miss" });
+    expect(r.body.reason).toMatch(/Madani/);
+  });
+
+  it("keeps an answer for review when no checker is configured, and counts repeats", async () => {
+    const first = await check("books-fiqh", "Rahmat al-Ummah");
+    expect(first.body).toEqual({ status: "pending", reason: "Saved for a reviewer to check." });
+    await check("books-fiqh", "rahmat al ummah");
+    const row = db.raw.prepare("SELECT * FROM archive_answers").all() as any[];
+    expect(row).toHaveLength(1);
+    expect(row[0]).toMatchObject({ status: "pending", input: "Rahmat al-Ummah", times_submitted: 2 });
+  });
+
+  it("accepts a legitimate book that was not preloaded, with its sources, and reuses the verdict", async () => {
+    const v = fakeVerifier(
+      verdict({
+        canonical: "Rahmat al-Ummah",
+        canonicalAr: "رحمة الأمة",
+        aliases: ["Rahmat al-Ummah fi Ikhtilaf al-A'immah"],
+        reason: "A Shafi'i commentary on al-Shirazi's al-Tanbih by Ibn al-Rif'ah.",
+        familiarity: 5,
+      })
+    );
+    const first = await check("books-fiqh", "Rahmat al-Ummah", { deps: deps(v) });
+    expect(first.body).toMatchObject({
+      status: "accepted",
+      verdict: "ai_accepted",
+      cached: false,
+      answer: { text: "Rahmat al-Ummah", textAr: "رحمة الأمة", level: 5, status: "ai_accepted", sources: [{ url: "https://example.org/book" }] },
+    });
+    expect(first.body.answer.id).toMatch(/^arc-\d+$/);
+    // The same answer in other spellings is answered from the archive: no second check.
+    for (const spelling of ["rahmat al ummah", "رحمة الأمة", "Rahmat al-Ummah fi Ikhtilaf al-A'immah"]) {
+      const again = await check("books-fiqh", spelling, { deps: deps(v) });
+      expect(again.body, spelling).toMatchObject({ status: "accepted", cached: true, answer: { id: first.body.answer.id } });
+    }
+    expect(v.calls).toBe(1);
+    // Usage is logged for cost control.
+    expect(db.raw.prepare("SELECT calls, searches FROM checker_usage").get()).toEqual({ calls: 1, searches: 1 });
+  });
+
+  it("rejects what the checker rejects, with its reason, and remembers it", async () => {
+    const v = fakeVerifier(verdict({ verdict: "incorrect", reason: "Imam Ahmad was a jurist and hadith scholar, not known as a reciter.", sources: [] }));
+    const r = await check("quran-reciters", "Imam Ahmad", { deps: deps(v) });
+    expect(r.body).toMatchObject({ status: "rejected", verdict: "ai_rejected", reason: expect.stringMatching(/not known as a reciter/) });
+    expect((await check("quran-reciters", "imam ahmad", { deps: deps(v) })).body).toMatchObject({ status: "rejected", cached: true });
+    expect(v.calls).toBe(1);
+  });
+
+  it("files another spelling of a listed answer under that answer", async () => {
+    const v = fakeVerifier(verdict({ sameAsListed: "Warsh", reason: "Another name for Warsh." }));
+    const r = await check("quran-reciters", "Uthman ibn Said al-Misri", { deps: deps(v) });
+    expect(r.body).toMatchObject({ status: "listed", answerId: "warsh" });
+    expect((await check("quran-reciters", "uthman ibn said al misri", { deps: deps(v) })).body).toMatchObject({ status: "listed", answerId: "warsh" });
+    expect(v.calls).toBe(1);
+  });
+
+  it("keeps an answer the checker cannot confirm as awaiting review, and tries again later", async () => {
+    const v = fakeVerifier(verdict({ verdict: "uncertain", reason: "No source found." }), verdict({ canonical: "Ibn Qadi al-Jabal", familiarity: 5 }));
+    const first = await check("scholars-hanbali", "Ibn Qadi al-Jabal", { deps: deps(v) });
+    expect(first.body).toEqual({ status: "pending", reason: "No source found." });
+    // Asked again straight away: still pending, no second check.
+    expect((await check("scholars-hanbali", "Ibn Qadi al-Jabal", { deps: deps(v) })).body.status).toBe("pending");
+    expect(v.calls).toBe(1);
+    // Ten minutes later it is checked again.
+    now = new Date(NOON.getTime() + 11 * 60_000);
+    const later = await check("scholars-hanbali", "Ibn Qadi al-Jabal", { deps: deps(v) });
+    expect(later.body).toMatchObject({ status: "accepted" });
+    expect(v.calls).toBe(2);
+  });
+
+  it("treats a checker failure (network, timeout) as awaiting review, never as wrong", async () => {
+    const v = fakeVerifier(new Error("timeout"));
+    const r = await check("sahabah-women", "Umm Waraqah bint Nawfal", { deps: deps(v) });
+    expect(r.body).toEqual({ status: "pending", reason: "The answer checker could not be reached: saved for a reviewer instead." });
+    expect(db.raw.prepare("SELECT calls FROM checker_usage").get()).toEqual({ calls: 1 });
+  });
+
+  it("limits checks per player and per day", async () => {
+    const v = fakeVerifier(verdict({ verdict: "incorrect", reason: "No.", sources: [] }));
+    const limited = env({ CHECKER_PER_IP_HOURLY: "2" });
+    for (const answer of ["Aaa bbb", "Ccc ddd"]) await check("books-fiqh", answer, { env: limited, deps: deps(v) });
+    const third = await check("books-fiqh", "Eee fff", { env: limited, deps: deps(v) });
+    expect(third.body).toMatchObject({ status: "pending", reason: expect.stringMatching(/Too many/) });
+    // Another player is not affected.
+    expect((await check("books-fiqh", "Ggg hhh", { env: limited, deps: deps(v), ip: "198.51.100.2" })).body.status).toBe("rejected");
+
+    const daily = env({ CHECKER_DAILY_LIMIT: "3" });
+    const capped = await check("books-fiqh", "Iii jjj", { env: daily, deps: deps(v), ip: "198.51.100.3" });
+    expect(capped.body).toMatchObject({ status: "pending", reason: expect.stringMatching(/today's limit/) });
+    expect(v.calls).toBe(3);
+  });
+
+  it("refuses malformed requests", async () => {
+    expect((await call("POST", "/api/check", "{not json")).status).toBe(400);
+    expect((await check("Bad Id!", "x")).status).toBe(400);
+    expect((await check("books-fiqh", "   ")).status).toBe(400);
+    expect((await check("no-such-question", "x")).status).toBe(404);
+    expect((await call("GET", "/api/nothing")).status).toBe(404);
+  });
+
+  it("cleans what players type before filing it", () => {
+    expect(cleanInput("  Nafi\u0000‮  al-Madani \n")).toBe("Nafi al-Madani");
+    expect(cleanInput("x".repeat(200))).toHaveLength(80);
+    expect(archiveKey(getQuestion("quran-reciters")!, "Shaykh Nafi' al-Madani")).toBe(archiveKey(getQuestion("quran-reciters")!, "nafi al madani"));
+  });
+});
+
+describe("answers accepted since the bank was written, for the game", () => {
+  it("sends accepted archive answers with the level each was given once", async () => {
+    const v = fakeVerifier(verdict({ canonical: "Rahmat al-Ummah", familiarity: 6 }));
+    await check("books-fiqh", "Rahmat al-Ummah", { deps: deps(v) });
+    await check("books-fiqh", "Something unknown");
+
+    const r = await call("GET", "/api/answers?q=books-fiqh,quran-surahs,nonsense!");
+    expect(r.headers.get("cache-control")).toContain("max-age");
+    expect(r.body.day).toBe("2026-12-14");
+    expect(r.body.questions["books-fiqh"].answers.map((a: any) => [a.text, a.level])).toEqual([["Rahmat al-Ummah", 6]]);
+    expect(r.body.questions["books-fiqh"].counts).toBeUndefined();
+    expect(r.body.questions["quran-surahs"].answers).toEqual([]);
+    expect(r.body.questions["nonsense!"]).toBeUndefined();
+  });
+
+  it("does not record how players answer: there is no recording endpoint", async () => {
+    const r = await call("POST", "/api/record", { diveId: "daily-7", answers: [{ questionId: "quran-surahs", answerId: "surah-36" }] });
+    expect(r.status).toBe(404);
+  });
+});
+
+describe("reviewing", () => {
+  it("is closed without the reviewer token, and off when no token is set", async () => {
+    expect((await call("GET", "/api/admin/answers")).status).toBe(401);
+    expect((await call("GET", "/api/admin/answers", undefined, { token: "wrong-token-0123456789" })).status).toBe(401);
+    expect((await call("GET", "/api/admin/answers", undefined, { env: env({ ADMIN_TOKEN: undefined }) })).status).toBe(404);
+  });
+
+  it("lets a reviewer verify, reject or link answers, and export the result", async () => {
+    await check("books-fiqh", "Rahmat al-Ummah");
+    await check("books-fiqh", "The Big Book of Everything");
+    await check("quran-reciters", "Uthman al-Misri");
+    const pending = await call("GET", "/api/admin/answers?status=pending", undefined, { token: ADMIN });
+    expect(pending.body.answers.map((a: any) => a.input)).toEqual(["Rahmat al-Ummah", "The Big Book of Everything", "Uthman al-Misri"]);
+    const [nahr, big, uthman] = pending.body.answers;
+
+    const verified = await call("POST", `/api/admin/answers/${nahr.id}`, { action: "verify", canonical: "Rahmat al-Ummah", canonicalAr: "رحمة الأمة", level: 5, note: "Checked in Kashf al-Zunun" }, { token: ADMIN });
+    expect(verified.body.answer).toMatchObject({ status: "verified", canonical: "Rahmat al-Ummah", level: 5, reviewer_note: "Checked in Kashf al-Zunun" });
+    await call("POST", `/api/admin/answers/${big.id}`, { action: "reject", reason: "Not a real book." }, { token: ADMIN });
+    await call("POST", `/api/admin/answers/${uthman.id}`, { action: "alias", aliasOf: "warsh" }, { token: ADMIN });
+    expect((await call("POST", `/api/admin/answers/${uthman.id}`, { action: "alias", aliasOf: "nobody" }, { token: ADMIN })).status).toBe(400);
+
+    // The game now sees the verified answer, and the linked spelling scores as Warsh.
+    const game = await call("GET", "/api/answers?q=books-fiqh");
+    expect(game.body.questions["books-fiqh"].answers[0]).toMatchObject({ text: "Rahmat al-Ummah", status: "verified" });
+    expect((await check("quran-reciters", "uthman al misri")).body).toMatchObject({ status: "listed", answerId: "warsh" });
+    expect((await check("books-fiqh", "the big book of everything")).body).toMatchObject({ status: "rejected", verdict: "reviewer_rejected" });
+
+    const exported = await call("GET", "/api/admin/export", undefined, { token: ADMIN });
+    expect(exported.body.questions["books-fiqh"].verified[0]).toMatch(/^Rahmat al-Ummah \| رحمة الأمة \|/);
+    expect(exported.body.questions["books-fiqh"].rejected).toEqual(["The Big Book of Everything | Not a real book."]);
+    const stats = await call("GET", "/api/admin/stats", undefined, { token: ADMIN });
+    expect(stats.body.archive).toEqual({ verified: 1, reviewer_rejected: 1, alias: 1 });
+  });
+
+  it("never shows players the 'saved for review' text as a rejection reason", async () => {
+    await check("books-fiqh", "Not A Book At All");
+    const [row] = (await call("GET", "/api/admin/answers?status=pending", undefined, { token: ADMIN })).body.answers;
+    await call("POST", `/api/admin/answers/${row.id}`, { action: "reject", reason: "" }, { token: ADMIN });
+    expect((await check("books-fiqh", "not a book at all")).body).toMatchObject({ status: "rejected", reason: "Not a correct answer to this question." });
+  });
+});
+
+describe("database integrity", () => {
+  it("keeps one archive entry per spelling of a question, and refuses unknown statuses", async () => {
+    await check("books-fiqh", "Rahmat al-Ummah");
+    await check("books-fiqh", "KIFAYAT AL NABIH");
+    expect(db.raw.prepare("SELECT COUNT(*) AS n FROM archive_keys").get()).toEqual({ n: 1 });
+    expect(() => db.raw.prepare("INSERT INTO archive_answers (question_id, input, status, created_at, updated_at) VALUES ('q', 'x', 'bogus', '', '')").run()).toThrow();
+    expect(() => db.raw.prepare("INSERT INTO archive_keys (question_id, key, answer_id) VALUES ('q', 'k', 9999)").run()).toThrow();
+  });
+});
+
+vi.setConfig({ testTimeout: 10_000 });

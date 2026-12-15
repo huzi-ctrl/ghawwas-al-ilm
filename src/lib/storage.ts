@@ -1,0 +1,338 @@
+// What this device remembers between visits. Storage can be missing or throw (private
+// mode, sandboxed frames), so every call degrades to "nothing saved".
+//
+// The keys keep the prefix of the game's working title ("islamic-krillion") so that dives
+// saved before the rename to Ghawwas al-Ilm are still found. Records saved with the old six
+// rarity tiers are read as grades (see LEGACY_TIER_GRADE).
+
+import type { CheckInfo, DiveMode, Outcome, RoundResult } from "./game";
+import { gradeFromSaved, type GradeId } from "./grades";
+import { isProgress, progressFromHistory, type Progress } from "./progression";
+
+const HISTORY_KEY = "islamic-krillion.dives.v2";
+const LEGACY_BEST_KEY = "islamic-krillion.best-dives.v1";
+const RECENT_KEY = "islamic-krillion.recent-questions.v1";
+const PROGRESS_KEY = "islamic-krillion.daily-progress.v1";
+const SETTINGS_KEY = "islamic-krillion.settings.v1";
+const RANK_PROGRESS_KEY = "islamic-krillion.progress.v1";
+const REVIEW_QUEUE_KEY = "islamic-krillion.review-queue.v1";
+
+/** Every key this game writes (for exporting and importing a player's saved progress). */
+export const SAVE_KEYS = [HISTORY_KEY, LEGACY_BEST_KEY, RECENT_KEY, PROGRESS_KEY, SETTINGS_KEY, RANK_PROGRESS_KEY, REVIEW_QUEUE_KEY] as const;
+
+/** Dives kept for the score chart, and how many of the latest keep their full answers. */
+const HISTORY_LIMIT = 365;
+const ROUNDS_LIMIT = 30;
+
+export interface DiveRecord {
+  /** "daily-12" for daily dive #12, "practice-<finish time>" for practice dives. */
+  id: string;
+  mode: DiveMode;
+  diveNumber: number | null;
+  /** When the dive finished (ms since epoch). */
+  at: number;
+  points: number;
+  /** One entry per question: the answer's grade, or null when it scored nothing. */
+  grades: (GradeId | null)[];
+  questionIds?: string[];
+  /** Full answers, kept for recent dives so their results can be shown again. */
+  rounds?: RoundResult[];
+}
+
+/** A daily dive that was started but not finished, so a reload can resume it. */
+export interface DailyProgress {
+  diveNumber: number;
+  questionIds: string[];
+  phase: "preview" | "answering" | "reveal";
+  round: number;
+  phaseEndsAt: number | null;
+  startedAt: number;
+  results: RoundResult[];
+  /** An answer of the current round awaiting review, if any. */
+  pendingInput?: string | null;
+}
+
+export interface Settings {
+  sound: boolean;
+  scanlines: boolean;
+  arabic: boolean;
+}
+
+export const DEFAULT_SETTINGS: Settings = { sound: true, scanlines: true, arabic: true };
+
+function read<T>(key: string, fallback: T): T {
+  try {
+    const raw = globalThis.localStorage?.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function write(key: string, value: unknown): void {
+  try {
+    if (value === null) globalThis.localStorage?.removeItem(key);
+    else globalThis.localStorage?.setItem(key, JSON.stringify(value));
+  } catch {
+    // Storage unavailable: the game still works, it just won't remember.
+  }
+}
+
+const isObject = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
+const OUTCOMES: readonly Outcome[] = ["accepted", "rejected", "pending", "skipped", "timeout"];
+const VERDICTS: readonly CheckInfo["verdict"][] = ["ai_accepted", "ai_rejected", "verified", "reviewer_rejected", "pending", "unavailable"];
+
+function savedCheck(v: unknown): CheckInfo | null {
+  if (!isObject(v) || !VERDICTS.includes(v.verdict as CheckInfo["verdict"])) return null;
+  const sources = Array.isArray(v.sources)
+    ? v.sources.filter((s): s is { title: string; url: string } => isObject(s) && typeof s.title === "string" && typeof s.url === "string")
+    : [];
+  return {
+    verdict: v.verdict as CheckInfo["verdict"],
+    reason: typeof v.reason === "string" ? v.reason : null,
+    sources,
+    ref: typeof v.ref === "string" ? v.ref : null,
+  };
+}
+
+/** A saved round in the current format, converting rounds saved with the old rarity tiers; null if unreadable. */
+export function savedRound(v: unknown): RoundResult | null {
+  if (!isObject(v) || typeof v.questionId !== "string" || !OUTCOMES.includes(v.outcome as Outcome) || typeof v.points !== "number") {
+    return null;
+  }
+  const grade = gradeFromSaved(v.grade ?? v.tier);
+  if ((v.grade ?? v.tier) != null && grade === null) return null;
+  return {
+    questionId: v.questionId,
+    input: typeof v.input === "string" ? v.input : null,
+    outcome: v.outcome as Outcome,
+    answerId: typeof v.answerId === "string" ? v.answerId : null,
+    answerText: typeof v.answerText === "string" ? v.answerText : null,
+    grade,
+    points: v.points,
+    method: typeof v.method === "string" ? (v.method as RoundResult["method"]) : null,
+    nearMiss: isObject(v.nearMiss) ? (v.nearMiss as unknown as RoundResult["nearMiss"]) : null,
+    elapsedMs: typeof v.elapsedMs === "number" ? v.elapsedMs : null,
+    check: savedCheck(v.check),
+  };
+}
+
+export function isRoundResult(v: unknown): v is RoundResult {
+  return savedRound(v) !== null;
+}
+
+function savedGrades(v: unknown): (GradeId | null)[] | null {
+  if (!Array.isArray(v)) return null;
+  const out = v.map((g) => (g === null ? null : gradeFromSaved(g)));
+  return out.every((g, i) => g !== null || v[i] === null) ? out : null;
+}
+
+/** A saved dive in the current format (old records keep their points; their tiers become grades). */
+function savedDive(v: unknown): DiveRecord | null {
+  if (
+    !isObject(v) ||
+    typeof v.id !== "string" ||
+    (v.mode !== "daily" && v.mode !== "practice") ||
+    !(v.diveNumber === null || typeof v.diveNumber === "number") ||
+    typeof v.at !== "number" ||
+    typeof v.points !== "number"
+  ) {
+    return null;
+  }
+  const grades = savedGrades(v.grades ?? v.tiers);
+  if (!grades) return null;
+  let rounds: RoundResult[] | undefined;
+  if (v.rounds !== undefined) {
+    if (!Array.isArray(v.rounds)) return null;
+    const read = v.rounds.map(savedRound);
+    if (read.some((r) => r === null)) return null;
+    rounds = read as RoundResult[];
+  }
+  return {
+    id: v.id,
+    mode: v.mode,
+    diveNumber: v.diveNumber as number | null,
+    at: v.at,
+    points: v.points,
+    grades,
+    ...(Array.isArray(v.questionIds) ? { questionIds: v.questionIds.filter((id): id is string => typeof id === "string") } : {}),
+    ...(rounds ? { rounds } : {}),
+  };
+}
+
+/** Version 1 only kept the five best dives; they become practice dives in the history. */
+function migrateLegacy(): DiveRecord[] {
+  const legacy = read<unknown>(LEGACY_BEST_KEY, []);
+  if (!Array.isArray(legacy)) return [];
+  return legacy
+    .map((d) => (isObject(d) ? savedDive({ ...d, id: `practice-${d.at}`, mode: "practice", diveNumber: null }) : null))
+    .filter((d): d is DiveRecord => d !== null);
+}
+
+/** Every remembered dive, oldest first. */
+export function loadHistory(): DiveRecord[] {
+  const stored = read<unknown>(HISTORY_KEY, null);
+  if (stored === null) return migrateLegacy().sort((a, b) => a.at - b.at);
+  if (!Array.isArray(stored)) return [];
+  return stored
+    .map(savedDive)
+    .filter((d): d is DiveRecord => d !== null)
+    .sort((a, b) => a.at - b.at);
+}
+
+/** Adds (or replaces) a finished dive and returns the updated history. */
+export function recordDive(dive: DiveRecord): DiveRecord[] {
+  const history = [...loadHistory().filter((d) => d.id !== dive.id), dive]
+    .sort((a, b) => a.at - b.at)
+    .slice(-HISTORY_LIMIT)
+    .map((d, i, all) => (i < all.length - ROUNDS_LIMIT && d.rounds ? { ...d, rounds: undefined } : d));
+  write(HISTORY_KEY, history);
+  return history;
+}
+
+export function clearHistory(): void {
+  write(HISTORY_KEY, []);
+  write(REVIEW_QUEUE_KEY, null);
+  write(LEGACY_BEST_KEY, null);
+  write(PROGRESS_KEY, null);
+  write(RANK_PROGRESS_KEY, null);
+  write(RECENT_KEY, null);
+}
+
+export function loadRecentQuestionIds(): string[] {
+  const stored = read<unknown>(RECENT_KEY, []);
+  return Array.isArray(stored) ? stored.filter((id): id is string => typeof id === "string") : [];
+}
+
+export function saveRecentQuestionIds(ids: string[]): void {
+  write(RECENT_KEY, ids);
+}
+
+export function loadDailyProgress(): DailyProgress | null {
+  const v = read<unknown>(PROGRESS_KEY, null);
+  if (
+    !isObject(v) ||
+    typeof v.diveNumber !== "number" ||
+    !Array.isArray(v.questionIds) ||
+    !v.questionIds.every((id) => typeof id === "string") ||
+    !["preview", "answering", "reveal"].includes(v.phase as string) ||
+    typeof v.round !== "number" ||
+    !(v.phaseEndsAt === null || typeof v.phaseEndsAt === "number") ||
+    typeof v.startedAt !== "number" ||
+    !Array.isArray(v.results)
+  ) {
+    return null;
+  }
+  const results = v.results.map(savedRound);
+  if (results.some((r) => r === null)) return null;
+  return {
+    diveNumber: v.diveNumber,
+    questionIds: v.questionIds as string[],
+    phase: v.phase as DailyProgress["phase"],
+    round: v.round,
+    phaseEndsAt: v.phaseEndsAt as number | null,
+    startedAt: v.startedAt,
+    results: results as RoundResult[],
+    pendingInput: typeof v.pendingInput === "string" ? v.pendingInput : null,
+  };
+}
+
+export function saveDailyProgress(progress: DailyProgress | null): void {
+  write(PROGRESS_KEY, progress);
+}
+
+export function loadSettings(): Settings {
+  const v = read<unknown>(SETTINGS_KEY, null);
+  if (!isObject(v)) return DEFAULT_SETTINGS;
+  return {
+    sound: typeof v.sound === "boolean" ? v.sound : DEFAULT_SETTINGS.sound,
+    scanlines: typeof v.scanlines === "boolean" ? v.scanlines : DEFAULT_SETTINGS.scanlines,
+    arabic: typeof v.arabic === "boolean" ? v.arabic : DEFAULT_SETTINGS.arabic,
+  };
+}
+
+export function saveSettings(settings: Settings): void {
+  write(SETTINGS_KEY, settings);
+}
+
+/**
+ * Rank progress. Players who dived before ranks existed start from their saved dives
+ * (counted under the same rules), and from then on the progress is kept on its own, so it
+ * does not shrink when old dives drop out of the history.
+ */
+export function loadRankProgress(): Progress {
+  const stored = read<unknown>(RANK_PROGRESS_KEY, null);
+  if (isProgress(stored)) return stored;
+  const seeded = progressFromHistory(loadHistory().map((d) => ({ id: d.id, mode: d.mode, points: d.points, at: d.at })));
+  write(RANK_PROGRESS_KEY, seeded);
+  return seeded;
+}
+
+export function saveRankProgress(progress: Progress): void {
+  write(RANK_PROGRESS_KEY, progress);
+}
+
+// ── Answers awaiting review that could not be sent yet (offline, or no answer checker) ──
+
+export interface QueuedAnswer {
+  questionId: string;
+  input: string;
+  at: number;
+}
+
+const QUEUE_LIMIT = 50;
+
+export function loadReviewQueue(): QueuedAnswer[] {
+  const v = read<unknown>(REVIEW_QUEUE_KEY, []);
+  return Array.isArray(v)
+    ? v.filter((q): q is QueuedAnswer => isObject(q) && typeof q.questionId === "string" && typeof q.input === "string" && typeof q.at === "number")
+    : [];
+}
+
+export function saveReviewQueue(queue: QueuedAnswer[]): void {
+  write(REVIEW_QUEUE_KEY, queue.length ? queue.slice(-QUEUE_LIMIT) : null);
+}
+
+export function queueForReview(answer: QueuedAnswer): void {
+  const queue = loadReviewQueue().filter((q) => !(q.questionId === answer.questionId && q.input === answer.input));
+  saveReviewQueue([...queue, answer]);
+}
+
+// ── Exporting and importing a player's saved progress (a backup file) ──
+
+export interface SaveFile {
+  game: "ghawwas-al-ilm";
+  version: 1;
+  exportedAt: string;
+  data: Record<string, unknown>;
+}
+
+/** Everything this device has saved for the game, as a JSON backup the player can download. */
+export function exportSave(now = new Date()): SaveFile {
+  const data: Record<string, unknown> = {};
+  for (const key of SAVE_KEYS) {
+    const value = read<unknown>(key, undefined);
+    if (value !== undefined) data[key] = value;
+  }
+  return { game: "ghawwas-al-ilm", version: 1, exportedAt: now.toISOString(), data };
+}
+
+/**
+ * Restores a backup made by exportSave, replacing what is saved now. Only the game's own keys
+ * are written, and each dive is checked as it would be when loaded.
+ */
+export function importSave(file: unknown): { ok: true; dives: number } | { ok: false; error: string } {
+  if (!isObject(file) || file.game !== "ghawwas-al-ilm" || file.version !== 1 || !isObject(file.data)) {
+    return { ok: false, error: "This file is not a Ghawwas al-Ilm backup." };
+  }
+  const data = file.data;
+  const history = data[HISTORY_KEY];
+  if (history !== undefined && (!Array.isArray(history) || history.some((d) => savedDive(d) === null))) {
+    return { ok: false, error: "The dives in this backup could not be read." };
+  }
+  if (data[RANK_PROGRESS_KEY] !== undefined && !isProgress(data[RANK_PROGRESS_KEY])) {
+    return { ok: false, error: "The rank progress in this backup could not be read." };
+  }
+  for (const key of SAVE_KEYS) write(key, key in data ? data[key] : null);
+  return { ok: true, dives: Array.isArray(history) ? history.length : 0 };
+}

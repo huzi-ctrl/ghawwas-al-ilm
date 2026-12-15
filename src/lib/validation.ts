@@ -1,0 +1,633 @@
+// Answer validation: matches free text (English, transliterated Arabic or Arabic script)
+// against a question's accepted answers and their aliases.
+//
+// Matching runs in passes, strictest first:
+//   1. exact     – same text once case, punctuation, diacritics, articles ("al-", "ash-")
+//                  and question stopwords ("surah", "imam") are ignored
+//   2. spelling  – same text after folding common transliteration variants
+//                  (Mohammed/Muhammad, Uthman/Usman, Taymiyya/Taymiyyah, Abdur/Abd al-…)
+//   3. keyword   – for descriptive answers, the input contains every word of one of the
+//                  answer's keyword groups ("associating partners with Allah" → shirk);
+//                  qualifying words on a near miss ("eating forgetfully") win over these
+//   4. close     – a small typo (edit distance scaled to the length of the name)
+// When one input matches several answers, the best-known one is awarded. Grades and points
+// come from rarity.ts.
+
+import type { Answer, NearMiss, Question } from "./questions";
+import type { GradeId } from "./grades";
+import { answerRarity } from "./rarity";
+
+export type MatchMethod = "exact" | "spelling" | "keyword" | "close" | "fuller" | "name";
+
+export type ValidationResult =
+  | { status: "accepted"; answer: Answer; grade: GradeId; points: number; method: MatchMethod }
+  | { status: "rejected"; nearMiss: NearMiss | null }
+  | { status: "empty" };
+
+export const MAX_ANSWER_LENGTH = 80;
+
+const ARABIC = /[؀-ۿ]/;
+const APOSTROPHES = /['’‘`´ʿʾʻʼ′]/g;
+const LIGATURES = /[ﷲﷺﷻ]/g; // ﷲ ﷺ ﷻ
+
+/** Arabic definite article in transliteration, including sun-letter forms. */
+const ARTICLES = new Set(["al", "el", "ul", "il", "ar", "as", "ash", "at", "ad", "adh", "az", "an", "ath"]);
+const GLOBAL_STOPWORDS = new Set(["the"]);
+const TOKEN_EQUIVALENTS: Record<string, string> = {
+  bin: "ibn",
+  ben: "ibn",
+  b: "ibn",
+  bint: "bint",
+  bt: "bint",
+  abi: "abu",
+  aba: "abu",
+  bani: "banu",
+  bany: "banu",
+};
+const NUMERALS: Record<string, string> = {
+  i: "1", "1": "1", first: "1", "1st": "1",
+  ii: "2", "2": "2", second: "2", "2nd": "2",
+  iii: "3", "3": "3", third: "3", "3rd": "3",
+  iv: "4", "4": "4", fourth: "4", "4th": "4",
+  v: "5", "5": "5", fifth: "5", "5th": "5",
+  vi: "6", "6": "6", sixth: "6", "6th": "6",
+};
+/** "Abd" written as a separate word: joined to the following name before folding. */
+const ABD_FORMS = new Set([
+  "abd", "abdu", "abdul", "abdal", "abdel", "abdil", "abdur", "abdar", "abdus", "abdas",
+  "abdun", "abdan", "abdush", "abdash", "abdut", "abdat", "abdud", "abdad", "abduz", "abdaz",
+]);
+
+function baseNormalize(input: string): string {
+  return input
+    .replace(LIGATURES, " ")
+    .replace(/\([^)]*\)|\[[^\]]*\]/g, " ") // (ra), (as), [notes]
+    .normalize("NFKD")
+    .replace(/\p{M}/gu, "") // Latin diacritics, Arabic harakat and hamza seats
+    .toLowerCase()
+    .replace(/ٱ/g, "ا")
+    .replace(/[ةۃ]/g, "ه")
+    .replace(/ہ/g, "ه")
+    .replace(/[ىی]/g, "ي")
+    .replace(/ک/g, "ك")
+    .replace(/ـ/g, "")
+    .replace(APOSTROPHES, "")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
+}
+
+function arabicToken(token: string): string {
+  if (!ARABIC.test(token)) return token;
+  let t = token;
+  if (t.startsWith("عبدال")) t = "عبد" + t.slice(5);
+  if (t.length >= 4 && t.startsWith("ال")) t = t.slice(2);
+  if (t.length > 1) t = t.replace(/ء+$/u, "");
+  return t;
+}
+
+export function stopwordSet(words: readonly string[]): Set<string> {
+  const set = new Set<string>();
+  for (const w of words) {
+    for (const t of baseNormalize(w).split(" ")) if (t) set.add(arabicToken(t));
+  }
+  return set;
+}
+
+interface Word {
+  token: string;
+  /** Written with the article: "al-Madani", "المدني". */
+  articled: boolean;
+}
+
+/** tokenize(), keeping for each token whether it carried the article. */
+function tokenizeWords(input: string, stopwords: Set<string> = new Set()): Word[] {
+  const base = baseNormalize(input.slice(0, MAX_ANSWER_LENGTH * 2));
+  if (!base) return [];
+  const words: Word[] = [];
+  let afterArticle = false;
+  for (const raw of base.split(" ")) {
+    const token = arabicToken(raw);
+    const articled = afterArticle || (token !== raw && raw.startsWith("ال"));
+    afterArticle = ARTICLES.has(token);
+    if (token && !GLOBAL_STOPWORDS.has(token) && !stopwords.has(token)) words.push({ token, articled });
+  }
+  // A name that is only an article-like word ("'Ad", the people of Hud) keeps it.
+  const meaningful = words.some((w) => !ARTICLES.has(w.token)) ? words.filter((w) => !ARTICLES.has(w.token)) : words;
+  const kept = meaningful.map((w, i) => ({ ...w, token: (i > 0 && NUMERALS[w.token]) || TOKEN_EQUIVALENTS[w.token] || w.token }));
+
+  const merged: Word[] = [];
+  for (let i = 0; i < kept.length; i++) {
+    if (ABD_FORMS.has(kept[i].token) && i + 1 < kept.length) {
+      merged.push({ token: kept[i].token + kept[i + 1].token, articled: kept[i].articled });
+      i++;
+    } else {
+      merged.push(kept[i]);
+    }
+  }
+  return merged;
+}
+
+/** Splits text into normalised tokens with articles, stopwords and honorifics removed. */
+export function tokenize(input: string, stopwords: Set<string> = new Set()): string[] {
+  return tokenizeWords(input, stopwords).map((w) => w.token);
+}
+
+/** Folds common English transliteration variants of Arabic into one spelling. */
+function foldToken(token: string): string {
+  if (ARABIC.test(token)) return token;
+  return token
+    .replace(/^abd[uaei](?:l|(sh|th|dh|r|s|n|d|t|z)(?=\1))/, "abd") // abdul-, abdur-r… → abd
+    .replace(/ch/g, "sh")
+    .replace(/ph/g, "f")
+    .replace(/q/g, "k")
+    .replace(/c/g, "k")
+    .replace(/x/g, "ks")
+    .replace(/th/g, "s")
+    .replace(/dh/g, "z")
+    .replace(/ou|oo|uu/g, "u")
+    .replace(/ee|ii/g, "i")
+    .replace(/aw/g, "au")
+    .replace(/e/g, "a")
+    .replace(/o/g, "u")
+    .replace(/ai/g, "ay")
+    .replace(/(.)\1+/g, "$1")
+    .replace(/([^aiuy])y$/, "$1i")
+    .replace(/([aiu])h$/, "$1");
+}
+
+export function canonicalKey(tokens: readonly string[]): string {
+  return tokens.join("");
+}
+
+export function looseKey(tokens: readonly string[]): string {
+  return tokens.map(foldToken).join("");
+}
+
+function verbatimKey(input: string): string {
+  return input
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(APOSTROPHES, "")
+    .replace(/[\s\-_.]+/g, " ")
+    .trim();
+}
+
+/** Optimal string alignment distance (Levenshtein plus adjacent transpositions). */
+export function editDistance(a: string, b: string, max = Infinity): number {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  const rows = a.length + 1;
+  const cols = b.length + 1;
+  let prev2 = new Array<number>(cols).fill(0);
+  let prev = Array.from({ length: cols }, (_, j) => j);
+  for (let i = 1; i < rows; i++) {
+    const cur = new Array<number>(cols);
+    cur[0] = i;
+    let rowMin = cur[0];
+    for (let j = 1; j < cols; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        v = Math.min(v, prev2[j - 2] + 1);
+      }
+      cur[j] = v;
+      if (v < rowMin) rowMin = v;
+    }
+    if (rowMin > max) return max + 1;
+    prev2 = prev;
+    prev = cur;
+  }
+  return prev[cols - 1];
+}
+
+/** Typos allowed for a name of this length; leading ibn/abu/umm/bint/abd don't count. */
+function allowedEdits(key: string): number {
+  const len = key.replace(/^(ibn|abu|um|bint|abd)/, "").length;
+  if (len <= 4) return 0;
+  if (len <= 7) return 1;
+  if (len <= 12) return 2;
+  return 3;
+}
+
+function digits(s: string): string {
+  return s.replace(/\D/g, "");
+}
+
+interface Entry<T> {
+  target: T;
+  verbatim: string;
+  canonical: string;
+  loose: string;
+  tokens: string[];
+}
+
+interface KeywordEntry<T> {
+  target: T;
+  /** Each group holds folded tokens; all of a group's tokens must appear in the input. */
+  groups: string[][];
+}
+
+interface QuestionIndex {
+  stopwords: Set<string>;
+  answers: Entry<Answer>[];
+  nearMisses: Entry<NearMiss>[];
+  answerKeywords: KeywordEntry<Answer>[];
+  nearMissKeywords: KeywordEntry<NearMiss>[];
+}
+
+const indexCache = new WeakMap<Question, QuestionIndex>();
+
+function entriesFor<T>(target: T, forms: readonly (string | null)[], stop: Set<string>): Entry<T>[] {
+  const out: Entry<T>[] = [];
+  for (const form of forms) {
+    if (!form) continue;
+    const tokens = tokenize(form, stop);
+    const canonical = canonicalKey(tokens);
+    if (!canonical) continue;
+    out.push({ target, verbatim: verbatimKey(form), canonical, loose: looseKey(tokens), tokens });
+  }
+  return out;
+}
+
+/** Keyword groups as folded tokens; groups that normalise to nothing are dropped. */
+export function keywordGroups(groups: readonly (readonly string[])[] | undefined): string[][] {
+  if (!groups) return [];
+  return groups
+    .map((group) => group.flatMap((word) => tokenize(word)).map(foldToken))
+    .filter((group) => group.length > 0);
+}
+
+function keywordEntries<T extends { keywords?: string[][] }>(targets: readonly T[]): KeywordEntry<T>[] {
+  return targets
+    .map((target) => ({ target, groups: keywordGroups(target.keywords) }))
+    .filter((e) => e.groups.length > 0);
+}
+
+export function indexQuestion(question: Question): QuestionIndex {
+  const cached = indexCache.get(question);
+  if (cached) return cached;
+  const stopwords = stopwordSet(question.stopwords);
+  const index: QuestionIndex = {
+    stopwords,
+    answers: question.answers.flatMap((a) => entriesFor(a, [a.text, a.textAr, ...a.aliases], stopwords)),
+    nearMisses: question.nearMisses.flatMap((n) => entriesFor(n, [n.text, ...n.aliases], stopwords)),
+    answerKeywords: keywordEntries(question.answers),
+    nearMissKeywords: keywordEntries(question.nearMisses),
+  };
+  indexCache.set(question, index);
+  return index;
+}
+
+interface Probe {
+  verbatim: string;
+  canonical: string;
+  loose: string;
+  singulars: { canonical: string; loose: string }[];
+  arabic: boolean;
+}
+
+/** English singular stems of a word: "jars" → "jar", "whales" → "whale", "flies" → "fly". */
+function stemsOf(token: string): string[] {
+  if (ARABIC.test(token) || token.length <= 3 || !token.endsWith("s")) return [];
+  const stems = [token.slice(0, -1)];
+  if (token.endsWith("es")) stems.push(token.slice(0, -2));
+  if (token.endsWith("ies")) stems.push(token.slice(0, -3) + "y");
+  return stems;
+}
+
+/** The token list with its last word made singular, one list per stem. */
+function singularsOf(tokens: string[]): string[][] {
+  const last = tokens[tokens.length - 1];
+  if (!last) return [];
+  return stemsOf(last).map((stem) => [...tokens.slice(0, -1), stem]);
+}
+
+/** An article typed without a hyphen: "alfatiha" → "fatiha", "ashshams" → "shams", "annas" → "nas". */
+function withoutGluedArticle(token: string): string {
+  if (ARABIC.test(token)) return token;
+  const sunLetter = token.match(/^a(sh|th|dh|[tdrzsnl])(?=\1)/);
+  if (sunLetter && token.length - sunLetter[0].length >= 3) return token.slice(sunLetter[0].length);
+  if (/^(al|el)[a-z]{3,}/.test(token)) return token.slice(2);
+  return token;
+}
+
+function makeProbe(input: string, tokens: string[]): Probe {
+  return {
+    verbatim: verbatimKey(input),
+    canonical: canonicalKey(tokens),
+    loose: looseKey(tokens),
+    singulars: singularsOf(tokens).map((t) => ({ canonical: canonicalKey(t), loose: looseKey(t) })),
+    arabic: ARABIC.test(input),
+  };
+}
+
+/** The input as typed, then (if different) with glued articles removed. */
+function probesFor(input: string, stop: Set<string>): Probe[] {
+  const tokens = tokenize(input, stop);
+  const probes = [makeProbe(input, tokens)];
+  const unglued = tokens.map(withoutGluedArticle);
+  if (unglued.some((t, i) => t !== tokens[i])) probes.push({ ...makeProbe(input, unglued), verbatim: "" });
+  return probes;
+}
+
+/**
+ * Same text, same canonical form or same folded spelling. With `singular`, compares the
+ * input's singular forms instead; that runs only once no exact form, answer or near miss,
+ * has matched, so "The Believers" finds surah 23 before surah 40's alias "The Believer".
+ */
+function exactMatches<T>(
+  entries: Entry<T>[],
+  probe: Probe,
+  strict: boolean,
+  singular = false
+): { targets: T[]; method: MatchMethod } | null {
+  const pick = (pred: (e: Entry<T>) => boolean) => [...new Set(entries.filter(pred).map((e) => e.target))];
+  if (singular) {
+    if (strict) return null;
+    for (const s of probe.singulars) {
+      const found = pick((e) => e.canonical === s.canonical || e.loose === s.loose);
+      if (found.length) return { targets: found, method: "spelling" };
+    }
+    return null;
+  }
+  let found = pick((e) => e.verbatim === probe.verbatim);
+  if (found.length) return { targets: found, method: "exact" };
+  found = pick((e) => e.canonical === probe.canonical);
+  if (found.length) return { targets: found, method: "exact" };
+  if (strict) return null;
+  found = pick((e) => e.loose === probe.loose);
+  if (found.length) return { targets: found, method: "spelling" };
+  return null;
+}
+
+function closeMatches<T>(entries: Entry<T>[], probe: Probe): T[] {
+  if (probe.loose.length < 4) return [];
+  const inputDigits = digits(probe.loose);
+  let best = Infinity;
+  let targets: T[] = [];
+  for (const e of entries) {
+    if (digits(e.loose) !== inputDigits) continue;
+    if (ARABIC.test(e.loose) !== probe.arabic) continue;
+    const max = allowedEdits(e.loose);
+    if (max === 0) continue;
+    const d = editDistance(probe.loose, e.loose, max);
+    if (d > max) continue;
+    if (d < best) {
+      best = d;
+      targets = [e.target];
+    } else if (d === best && !targets.includes(e.target)) {
+      targets.push(e.target);
+    }
+  }
+  return targets;
+}
+
+/**
+ * Every word of the input in folded form, with singular stems and glued articles removed.
+ * Question stopwords are kept: a keyword such as "friday" may be one of them.
+ */
+function keywordTokens(input: string): Set<string> {
+  const out = new Set<string>();
+  for (const token of tokenize(input)) {
+    for (const form of new Set([token, withoutGluedArticle(token)])) {
+      out.add(foldToken(form));
+      for (const stem of stemsOf(form)) out.add(foldToken(stem));
+    }
+  }
+  return out;
+}
+
+/**
+ * Targets with a keyword group fully present in the input. When several match, those whose
+ * matched groups cover the most input words win ("ghusl before ihram" → the ghusl answer).
+ */
+/** A keyword word is present as a token, or (from five letters) as the start of one: "necessit" → "necessity". */
+function hasKeyword(tokens: Set<string>, word: string): boolean {
+  if (tokens.has(word)) return true;
+  if (word.length < 5) return false;
+  for (const token of tokens) if (token.startsWith(word)) return true;
+  return false;
+}
+
+function keywordMatches<T>(entries: KeywordEntry<T>[], tokens: Set<string>): T[] {
+  let best = 0;
+  let targets: T[] = [];
+  for (const e of entries) {
+    const covered = new Set<string>();
+    for (const group of e.groups) {
+      if (group.every((t) => hasKeyword(tokens, t))) group.forEach((t) => covered.add(t));
+    }
+    if (covered.size === 0 || covered.size < best) continue;
+    if (covered.size > best) {
+      best = covered.size;
+      targets = [e.target];
+    } else {
+      targets.push(e.target);
+    }
+  }
+  return targets;
+}
+
+/** The best-known (lowest level) of several matched answers. */
+/** Blessings said after a name, as tokens: "(ra)" is already removed with its brackets. */
+const BLESSINGS = [
+  "ra", "rah", "rh", "raa", "saw", "saws", "pbuh", "pbuhm", "swt",
+  "radiallahu anhu", "radiyallahu anhu", "radhiallahu anhu", "radiallahu anha", "radiyallahu anha", "radiallahu anhum",
+  "radiyallahu anhum", "rahimahullah", "rahimullah", "rahimahu allah", "rahimahallah", "alayhi salam", "alayhis salam",
+  "alaihi salam", "alaihis salam", "alayhi salaam", "alayhis salaam", "sallallahu alayhi wa sallam", "peace be upon him",
+  "may allah be pleased with him", "may allah have mercy on him",
+  "رضي الله عنه", "رضي الله عنها", "رضي الله عنهم", "رحمه الله", "رحمها الله", "عليه السلام", "عليها السلام",
+  "صلى الله عليه وسلم", "تعالى",
+].map((phrase) => tokenize(phrase));
+/** Words that begin the rest of a long book title: "Al-Hawi al-Kabir fi Fiqh Madhhab al-Imam al-Shafi'i". */
+const TITLE_TAIL_STARTS = new Set(["fi", "fee", "wa", "ala", "li", "sharh", "في", "على", "شرح"]);
+
+/**
+ * Drops blessings said after a name, keeping at least one word. Titles said before a name
+ * are not dropped here, because they can change who is meant ("Imam Ahmad" is Ahmad ibn
+ * Hanbal, not the Prophet; "Imam Malik" is not the angel Malik): a question whose answers
+ * are people lists the titles to ignore in its own stopwords.
+ */
+function withoutHonorifics(words: Word[]): Word[] {
+  let out = words;
+  for (let changed = true; changed; ) {
+    changed = false;
+    for (const phrase of BLESSINGS) {
+      if (phrase.length && out.length > phrase.length && phrase.every((t, i) => out[out.length - phrase.length + i].token === t)) {
+        out = out.slice(0, out.length - phrase.length);
+        changed = true;
+      }
+    }
+  }
+  return out;
+}
+
+/** Every folded word of an answer's names and note, to confirm a nisba the player added. */
+const answerWords = new WeakMap<Answer, Set<string>>();
+function wordsOf(answer: Answer): Set<string> {
+  let set = answerWords.get(answer);
+  if (!set) {
+    set = new Set([answer.text, answer.textAr, ...answer.aliases, answer.note ?? ""].flatMap((f) => tokenize(f ?? "")).map(foldToken));
+    answerWords.set(answer, set);
+  }
+  return set;
+}
+
+/**
+ * A fuller form of a listed answer: the listed name, then either the rest of a long book
+ * title ("… fi Fiqh Madhhab al-Imam al-Shafi'i") or a nisba that the answer's own entry
+ * mentions ("ابن كثير المكي" for Ibn Kathir al-Makki); blessings after the name are ignored. A nisba the entry does not mention is not enough:
+ * "Hasan al-Basri" is not al-Hasan ibn 'Ali, nor "Umar al-Mukhtar" 'Umar ibn al-Khattab.
+ */
+function fullerMatches(index: QuestionIndex, words: Word[]): Answer[] {
+  const tokens = words.map((w) => w.token);
+  const loose = tokens.map(foldToken);
+  let best = 0;
+  let found: Answer[] = [];
+  for (const entry of index.answers) {
+    const formTokens = entry.tokens;
+    if (formTokens.length === 0 || formTokens.length >= tokens.length) continue;
+    if (entry.loose.length < 4) continue;
+    if (!formTokens.every((t, i) => foldToken(t) === loose[i])) continue;
+    const tail = words.slice(formTokens.length);
+    const titleTail = TITLE_TAIL_STARTS.has(tail[0].token) && tail.length <= 10;
+    const known = wordsOf(entry.target);
+    const nisbaTail =
+      tail.length <= 3 && tail.every((w) => w.articled && (known.has(foldToken(w.token)) || known.has(foldToken(w.token.replace(/i$/, "")))));
+    if (!titleTail && !nisbaTail) continue;
+    if (formTokens.length > best) {
+      best = formTokens.length;
+      found = [entry.target];
+    } else if (formTokens.length === best && !found.includes(entry.target)) {
+      found.push(entry.target);
+    }
+  }
+  return found;
+}
+
+/** A question whose answers are people: it lists titles such as "imam" or "shaykh" to ignore. */
+function namesPeople(question: Question): boolean {
+  return PEOPLE_CATEGORIES.has(question.category) && question.stopwords.some((w) => PEOPLE_TITLES.has(w.toLowerCase()));
+}
+const PEOPLE_CATEGORIES = new Set(["scholars", "sahabah", "prophets", "quran"]);
+const PEOPLE_TITLES = new Set(["imam", "shaykh", "sheikh", "sayyiduna", "sayyidatuna", "hazrat", "allamah", "hafiz", "maulana", "mawlana", "qari"]);
+
+/** Given names that can stand before a listed name ("Muhammad Rashid Rida" for Rashid Rida). */
+const GIVEN_NAMES = new Set(
+  ["muhammad", "mohammed", "ahmad", "ahmed", "mahmud", "mustafa", "ali", "umar", "uthman", "hasan", "husayn", "ibrahim", "ismail", "yusuf", "yahya", "sulayman", "musa", "isa", "khalid", "said", "zayd"]
+);
+const GIVEN_FOLDED = new Set([...GIVEN_NAMES].map((n) => foldToken(n)));
+
+/** Second halves of compound names: a part that starts with one is cut mid-name ("al-Din al-Nasafi"). */
+const NAME_SECOND_HALVES = new Set(["din", "deen", "dawla", "dawlah", "islam", "allah", "rahman", "rahim", "haqq", "mulk", "umma", "ummah"]);
+
+/** Words that join a name to a parent or child: a name after one of these is someone else's. */
+const KINSHIP = new Set(["ibn", "bint", "abu", "abi", "umm", "ابن", "بن", "بنت", "أبو", "أبي", "أم"]);
+
+/**
+ * Other forms of a listed person's name, for questions whose answers are people:
+ *   - a trailing part of two or more words ("Zahid al-Kawthari" for Muhammad Zahid al-Kawthari);
+ *   - up to two given names before a listed name of two or more words ("Muhammad Zahid
+ *     al-Kawthari" for Zahid al-Kawthari).
+ * Kinship words guard both: "Abd Allah ibn 'Umar ibn al-Khattab" is not 'Umar ibn al-Khattab,
+ * and a part that starts mid-lineage is never matched.
+ */
+function nameFormMatches<T>(entries: Entry<T>[], words: Word[]): T[] {
+  const loose = words.map((w) => foldToken(w.token));
+  if (loose.length < 2 || loose.length > 7) return [];
+  let best = 0;
+  let found: T[] = [];
+  const take = (target: T, size: number) => {
+    if (size > best) {
+      best = size;
+      found = [target];
+    } else if (size === best && !found.includes(target)) found.push(target);
+  };
+  for (const entry of entries) {
+    const form = entry.tokens.map(foldToken);
+    if (form.length < 2 || form.join("").length < 6) continue;
+    // A trailing part of the listed form.
+    if (loose.length < form.length) {
+      const tail = form.slice(form.length - loose.length);
+      if (!KINSHIP.has(loose[0]) && !NAME_SECOND_HALVES.has(loose[0]) && tail.every((t, i) => t === loose[i]) && !KINSHIP.has(form[form.length - loose.length - 1]) && loose[loose.length - 1].length >= 4) take(entry.target, loose.length);
+    }
+    // Given names before the whole listed form.
+    const extra = loose.length - form.length;
+    if (extra >= 1 && extra <= 2 && !KINSHIP.has(form[0])) {
+      const lead = loose.slice(0, extra);
+      const given = (t: string) => GIVEN_FOLDED.has(t) || /^abd/.test(t);
+      if (form.every((t, i) => t === loose[extra + i]) && lead.every(given)) take(entry.target, form.length);
+    }
+  }
+  return found;
+}
+
+function mostCommon(answers: Answer[]): Answer {
+  return answers.reduce((best, a) => (a.level < best.level ? a : best));
+}
+
+function accepted(question: Question, answers: Answer[], method: MatchMethod): ValidationResult {
+  const answer = mostCommon(answers);
+  const { grade, points } = answerRarity(question, answer.id);
+  return { status: "accepted", answer, grade, points, method };
+}
+
+export function validateAnswer(question: Question, input: string): ValidationResult {
+  const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
+  if (!text) return { status: "empty" };
+  const index = indexQuestion(question);
+  const strict = question.strictSpelling;
+  const probes = probesFor(text, index.stopwords);
+  if (!probes[0].canonical) return { status: "rejected", nearMiss: null };
+  if (strict) probes.length = 1;
+
+  for (const singular of [false, true]) {
+    for (const probe of probes) {
+      const exact = exactMatches(index.answers, probe, strict, singular);
+      if (exact) return accepted(question, exact.targets, exact.method === "exact" && probe !== probes[0] ? "spelling" : exact.method);
+    }
+    for (const probe of probes) {
+      const near = exactMatches(index.nearMisses, probe, strict, singular);
+      if (near) return { status: "rejected", nearMiss: near.targets[0] };
+    }
+  }
+  if (!strict && (index.answerKeywords.length || index.nearMissKeywords.length)) {
+    const tokens = keywordTokens(text);
+    const qualified = keywordMatches(index.nearMissKeywords, tokens);
+    if (qualified.length) return { status: "rejected", nearMiss: qualified[0] };
+    const described = keywordMatches(index.answerKeywords, tokens);
+    if (described.length) return accepted(question, described, "keyword");
+  }
+  if (!strict) {
+    for (const probe of probes) {
+      const close = closeMatches(index.answers, probe);
+      if (close.length) return accepted(question, close, "close");
+    }
+    for (const probe of probes) {
+      const closeNear = closeMatches(index.nearMisses, probe);
+      if (closeNear.length) return { status: "rejected", nearMiss: closeNear[0] };
+    }
+    // Last, the answer without blessings after the name, then fuller forms of a listed answer.
+    const words = tokenizeWords(text, index.stopwords);
+    const plain = withoutHonorifics(words);
+    if (plain.length < words.length) {
+      const bare = plain.map((w) => w.token);
+      const probe = makeProbe(plain.map((w) => w.token).join(" "), bare);
+      probe.verbatim = "";
+      const exact = exactMatches(index.answers, probe, false) ?? exactMatches(index.answers, probe, false, true);
+      if (exact) return accepted(question, exact.targets, "spelling");
+      const near = exactMatches(index.nearMisses, probe, false);
+      if (near) return { status: "rejected", nearMiss: near.targets[0] };
+      const close = closeMatches(index.answers, probe);
+      if (close.length) return accepted(question, close, "close");
+    }
+    const fuller = fullerMatches(index, plain);
+    if (fuller.length) return accepted(question, fuller, "fuller");
+    if (namesPeople(question)) {
+      const nearName = nameFormMatches(index.nearMisses, plain);
+      if (nearName.length) return { status: "rejected", nearMiss: nearName[0] };
+      const named = nameFormMatches(index.answers, plain);
+      if (named.length) return accepted(question, named, "name");
+    }
+  }
+  return { status: "rejected", nearMiss: null };
+}

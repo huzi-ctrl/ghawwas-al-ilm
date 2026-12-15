@@ -1,0 +1,362 @@
+// The dive as a pure state machine:
+//   idle → preview → answering → (checking) → reveal → … → finished
+// Every timed phase ends at an absolute timestamp, so a dive can be resumed after a reload.
+//
+// An answer is first matched against the question's own list (validation.ts). One that is
+// not on the list and is not a known near miss goes to the answer checker when one is
+// available (phase "checking": the breath timer stops while it runs). The checker's verdict
+// arrives as a "checkResult" action. When it cannot decide, or no checker is available, the
+// answer is saved for review and the player may keep it or try another while breath lasts:
+// an unchecked answer is never counted as wrong.
+
+import { ANSWER_SECONDS, READ_SECONDS } from "../config/rules";
+import type { GradeId } from "./grades";
+import type { Answer, NearMiss, Question } from "./questions";
+import { answerRarity } from "./rarity";
+import { calculateDepth, calculateTotal } from "./scoring";
+import { validateAnswer, type MatchMethod } from "./validation";
+
+export const PREVIEW_MS = READ_SECONDS * 1000;
+export const ANSWER_MS = ANSWER_SECONDS * 1000;
+
+export type Phase = "idle" | "preview" | "answering" | "checking" | "reveal" | "finished";
+/** The numbered daily dive (the same seven questions for everyone) or an unlimited practice dive. */
+export type DiveMode = "daily" | "practice";
+/**
+ * accepted: a correct answer, scored by its rarity. rejected: not a valid answer.
+ * pending: not on the list and not yet checked, so awaiting review (not counted as wrong).
+ * skipped: the player moved on. timeout: breath ran out with no answer.
+ */
+export type Outcome = "accepted" | "rejected" | "pending" | "skipped" | "timeout";
+
+/** What the answer checker (or a reviewer) said about an answer that is not on the curated list. */
+export interface CheckInfo {
+  verdict: "ai_accepted" | "ai_rejected" | "verified" | "reviewer_rejected" | "pending" | "unavailable";
+  /** One sentence on why, shown to the player. */
+  reason: string | null;
+  sources: { title: string; url: string }[];
+  /** The archive's id for the answer, used to look up a later review. */
+  ref: string | null;
+}
+
+export interface RoundResult {
+  questionId: string;
+  /** What the player typed; null when nothing was submitted. */
+  input: string | null;
+  outcome: Outcome;
+  answerId: string | null;
+  /** The accepted answer's name when it came from the answer archive rather than the curated list. */
+  answerText?: string | null;
+  grade: GradeId | null;
+  points: number;
+  method: MatchMethod | "archive" | null;
+  nearMiss: NearMiss | null;
+  /** Milliseconds from the start of the answer window to submission. */
+  elapsedMs: number | null;
+  check?: CheckInfo | null;
+}
+
+/** An answer being checked: the breath timer is paused with this much left. */
+export interface Checking {
+  input: string;
+  remainingMs: number;
+  elapsedMs: number;
+}
+
+/** Shown under the answer box after an answer that could not be checked yet. */
+export interface Notice {
+  input: string;
+  reason: string | null;
+}
+
+export interface GameState {
+  phase: Phase;
+  questions: Question[];
+  /** Index of the current question. */
+  round: number;
+  /** When the current timed phase (preview or answering) ends. */
+  phaseEndsAt: number | null;
+  /** Latest clock reading, used for rendering countdowns. */
+  now: number;
+  /** When the dive started; identifies the dive (0 when idle). */
+  startedAt: number;
+  results: RoundResult[];
+  mode: DiveMode;
+  /** The daily dive's number, or null for practice. */
+  diveNumber: number | null;
+  /** Whether unknown answers can be sent to the answer checker. */
+  checkAvailable: boolean;
+  checking: Checking | null;
+  /** This round's latest answer awaiting review, kept if breath runs out. */
+  pendingInput: string | null;
+  notice: Notice | null;
+}
+
+/** What the answer checker decided, as the provider reports it. */
+export type CheckOutcome =
+  | { kind: "accepted"; answer: Answer; question: Question; check: CheckInfo }
+  | { kind: "rejected"; check: CheckInfo }
+  | { kind: "unverified"; check: CheckInfo };
+
+export type GameAction =
+  | {
+      type: "start";
+      questions: Question[];
+      now: number;
+      mode?: DiveMode;
+      diveNumber?: number | null;
+      checkAvailable?: boolean;
+      /** Time aboard before the first question shows (the dive's opening scene). */
+      introMs?: number;
+    }
+  | { type: "restore"; state: GameState }
+  | { type: "tick"; now: number }
+  | { type: "submit"; input: string; now: number }
+  | { type: "checkResult"; result: CheckOutcome; now: number }
+  | { type: "keepPending"; now: number }
+  | { type: "skip"; now: number }
+  | { type: "next"; now: number }
+  /** Answers accepted since the bank was written arrived for some questions (replaces those questions). */
+  | { type: "refresh"; questions?: Question[]; checkAvailable?: boolean }
+  | { type: "reset" };
+
+export const initialGameState: GameState = {
+  phase: "idle",
+  questions: [],
+  round: 0,
+  phaseEndsAt: null,
+  now: 0,
+  startedAt: 0,
+  results: [],
+  mode: "practice",
+  diveNumber: null,
+  checkAvailable: false,
+  checking: null,
+  pendingInput: null,
+  notice: null,
+};
+
+function emptyResult(question: Question, outcome: Outcome, input: string | null = null, elapsedMs: number | null = null): RoundResult {
+  return {
+    questionId: question.id,
+    input,
+    outcome,
+    answerId: null,
+    grade: null,
+    points: 0,
+    method: null,
+    nearMiss: null,
+    elapsedMs,
+  };
+}
+
+const AWAITING_REVIEW: CheckInfo = { verdict: "pending", reason: null, sources: [], ref: null };
+
+/** Breath ran out: the answer awaiting review if there is one, otherwise no answer. */
+function outOfBreath(state: GameState, question: Question): RoundResult {
+  if (!state.pendingInput) return emptyResult(question, "timeout");
+  return { ...emptyResult(question, "pending", state.pendingInput), check: AWAITING_REVIEW };
+}
+
+function finishRound(state: GameState, result: RoundResult, now: number): GameState {
+  return {
+    ...state,
+    phase: "reveal",
+    phaseEndsAt: null,
+    now,
+    results: [...state.results, result],
+    checking: null,
+    pendingInput: null,
+    notice: null,
+  };
+}
+
+function elapsedSince(state: GameState, now: number): number {
+  return state.phaseEndsAt === null ? 0 : now - (state.phaseEndsAt - ANSWER_MS);
+}
+
+export function gameReducer(state: GameState, action: GameAction): GameState {
+  switch (action.type) {
+    case "start": {
+      if (action.questions.length === 0) return state;
+      return {
+        ...initialGameState,
+        phase: "preview",
+        questions: action.questions,
+        phaseEndsAt: action.now + Math.max(0, action.introMs ?? 0) + PREVIEW_MS,
+        now: action.now,
+        startedAt: action.now,
+        mode: action.mode ?? "practice",
+        diveNumber: action.mode === "daily" ? (action.diveNumber ?? null) : null,
+        checkAvailable: action.checkAvailable ?? false,
+      };
+    }
+
+    case "restore":
+      return action.state;
+
+    case "tick": {
+      const { now } = action;
+      if (state.phaseEndsAt === null || now < state.phaseEndsAt) {
+        return state.phase === "preview" || state.phase === "answering" ? { ...state, now } : state;
+      }
+      if (state.phase === "preview") {
+        // Anchor the answer window to the scheduled end of the preview, not the tick time.
+        const answeringEnds = state.phaseEndsAt + ANSWER_MS;
+        if (now < answeringEnds) return { ...state, phase: "answering", phaseEndsAt: answeringEnds, now };
+        return finishRound(state, emptyResult(state.questions[state.round], "timeout"), now);
+      }
+      if (state.phase === "answering") return finishRound(state, outOfBreath(state, state.questions[state.round]), now);
+      return state;
+    }
+
+    case "submit": {
+      if (state.phase !== "answering" || state.phaseEndsAt === null) return state;
+      const question = state.questions[state.round];
+      const { now } = action;
+      if (now >= state.phaseEndsAt) return finishRound(state, outOfBreath(state, question), now);
+
+      const verdict = validateAnswer(question, action.input);
+      if (verdict.status === "empty") return state;
+      const elapsedMs = elapsedSince(state, now);
+      const input = action.input.trim();
+      if (verdict.status === "accepted") {
+        return finishRound(
+          state,
+          {
+            ...emptyResult(question, "accepted", input, elapsedMs),
+            answerId: verdict.answer.id,
+            answerText: verdict.answer.archive ? verdict.answer.text : undefined,
+            grade: verdict.grade,
+            points: verdict.points,
+            method: verdict.answer.archive ? "archive" : verdict.method,
+            check: verdict.answer.archive
+              ? { verdict: verdict.answer.archive.status, reason: verdict.answer.archive.reason, sources: verdict.answer.archive.sources, ref: null }
+              : undefined,
+          },
+          now
+        );
+      }
+      if (verdict.nearMiss) {
+        return finishRound(state, { ...emptyResult(question, "rejected", input, elapsedMs), nearMiss: verdict.nearMiss }, now);
+      }
+      // Not on the list and not a known near miss: check it, or keep it for review.
+      if (state.checkAvailable) {
+        return {
+          ...state,
+          phase: "checking",
+          now,
+          checking: { input, remainingMs: state.phaseEndsAt - now, elapsedMs },
+          phaseEndsAt: null,
+          notice: null,
+        };
+      }
+      return { ...state, now, pendingInput: input, notice: { input, reason: null } };
+    }
+
+    case "checkResult": {
+      if (state.phase !== "checking" || !state.checking) return state;
+      const { now, result } = action;
+      const { input, remainingMs, elapsedMs } = state.checking;
+      const question = state.questions[state.round];
+      if (result.kind === "accepted") {
+        const questions = state.questions.map((q, i) => (i === state.round ? result.question : q));
+        const rarity = answerRarity(result.question, result.answer.id);
+        return finishRound(
+          { ...state, questions },
+          {
+            ...emptyResult(question, "accepted", input, elapsedMs),
+            answerId: result.answer.id,
+            answerText: result.answer.archive ? result.answer.text : undefined,
+            grade: rarity.grade,
+            points: rarity.points,
+            method: result.answer.archive ? "archive" : "spelling",
+            check: result.check,
+          },
+          now
+        );
+      }
+      if (result.kind === "rejected") {
+        return finishRound(state, { ...emptyResult(question, "rejected", input, elapsedMs), check: result.check }, now);
+      }
+      // Could not decide: back to answering with the breath that was left.
+      return {
+        ...state,
+        phase: "answering",
+        phaseEndsAt: now + remainingMs,
+        now,
+        checking: null,
+        pendingInput: input,
+        notice: { input, reason: result.check.reason },
+      };
+    }
+
+    case "keepPending": {
+      if (state.phase !== "answering" || !state.pendingInput) return state;
+      const question = state.questions[state.round];
+      return finishRound(
+        state,
+        { ...emptyResult(question, "pending", state.pendingInput, elapsedSince(state, action.now)), check: AWAITING_REVIEW },
+        action.now
+      );
+    }
+
+    case "skip": {
+      if (state.phase !== "answering") return state;
+      const question = state.questions[state.round];
+      if (state.pendingInput) return gameReducer(state, { type: "keepPending", now: action.now });
+      return finishRound(state, emptyResult(question, "skipped", null, elapsedSince(state, action.now)), action.now);
+    }
+
+    case "next": {
+      if (state.phase !== "reveal") return state;
+      const nextRound = state.round + 1;
+      if (nextRound >= state.questions.length) {
+        return { ...state, phase: "finished", phaseEndsAt: null, now: action.now };
+      }
+      return { ...state, phase: "preview", round: nextRound, phaseEndsAt: action.now + PREVIEW_MS, now: action.now };
+    }
+
+    case "refresh": {
+      if (state.phase === "idle" || state.phase === "finished") return state;
+      const replace = new Map((action.questions ?? []).map((q) => [q.id, q]));
+      return {
+        ...state,
+        questions: replace.size ? state.questions.map((q) => replace.get(q.id) ?? q) : state.questions,
+        checkAvailable: action.checkAvailable ?? state.checkAvailable,
+      };
+    }
+
+    case "reset":
+      return initialGameState;
+  }
+}
+
+export function totalPoints(state: Pick<GameState, "results">): number {
+  return calculateTotal(state.results.map((r) => r.points));
+}
+
+export function totalDepth(state: Pick<GameState, "results">): number {
+  return calculateDepth(totalPoints(state));
+}
+
+export function currentQuestion(state: GameState): Question | undefined {
+  return state.questions[state.round];
+}
+
+/** Milliseconds left in the current timed phase (0 when untimed; the paused breath while checking). */
+export function timeLeft(state: GameState): number {
+  if (state.phase === "checking" && state.checking) return state.checking.remainingMs;
+  return state.phaseEndsAt === null ? 0 : Math.max(0, state.phaseEndsAt - state.now);
+}
+
+/** Milliseconds of the opening scene still to run: the diver is going over the side and the first question is not shown yet. */
+export function introLeft(state: GameState): number {
+  if (state.phase !== "preview" || state.round !== 0 || state.phaseEndsAt === null) return 0;
+  return Math.max(0, state.phaseEndsAt - state.now - PREVIEW_MS);
+}
+
+/** True while a dive is under way (a question is showing, open, being checked or revealed). */
+export function isDiving(state: Pick<GameState, "phase">): boolean {
+  return state.phase === "preview" || state.phase === "answering" || state.phase === "checking" || state.phase === "reveal";
+}

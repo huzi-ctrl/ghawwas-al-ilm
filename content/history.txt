@@ -1,0 +1,844 @@
+# Ghawwas al-Ilm question bank: History (التاريخ)
+# Format: see content/README.md
+
+=== history-dynasties
+prompt: Name a Muslim dynasty, caliphate or sultanate
+ar: اذكر دولة أو خلافة أو سلطنة إسلامية
+difficulty: medium
+source: Dates are approximate ruling periods (CE).
+stopwords: dynasty, dynasties, empire, caliphate, khilafah, khilafat, sultanate, sultanates, kingdom, state, emirate, house, of, period, rule, era, caliphs, sultans, the, الدولة, دولة, سلطنة, إمبراطورية, خلافة, الخلافة
+answers:
+level: 1
+Ottoman | العثمانية | Ottomans; Ottoman Empire; Osmanli; Uthmani; Uthmaniyya |  | c. 1299–1922
+Umayyad | الأموية | Umayyads; Umayyad Caliphate; Banu Umayyah; Bani Umayya; Umawi; Ommayad |  | 661–750, Damascus
+Abbasid | العباسية | Abbasids; Abbasid Caliphate; Banu Abbas; Bani Abbas; Abbasi |  | 750–1258, Baghdad; in Cairo 1261–1517
+Rashidun | الخلافة الراشدة | Rashidun Caliphate; Rightly Guided Caliphs; Rightly Guided Caliphate; Khulafa al-Rashidun; Rashidoon |  | 632–661
+Mughal | المغول | Mughals; Moghul; Mogul; Mughal Empire; Gurkani |  | 1526–1857
+level: 2
+Fatimid | الفاطمية | Fatimids; Fatimi; Fatimiyyah |  | 909–1171
+Ayyubid | الأيوبية | Ayyubids; Ayubid; Ayyubi |  | 1171–1260; founded by Salah al-Din
+Mamluk | المماليك | Mamluks; Mameluke; Mamelukes; Mamluk Sultanate |  | 1250–1517
+Seljuk | السلاجقة | Seljuks; Seljuq; Seljuqs; Saljuq; Great Seljuk |  | 1037–1194 (Great Seljuks)
+Safavid | الصفوية | Safavids; Safawi; Safavi |  | 1501–1736
+Almoravid | المرابطون | Almoravids; Murabitun; Al-Murabitun; Murabit |  | c. 1040–1147
+Almohad | الموحدون | Almohads; Muwahhidun; Al-Muwahhidun; Muwahhid |  | 1121–1269
+Nasrid | بنو نصر | Nasrids; Banu Nasr; Banu al-Ahmar; Emirate of Granada; Granada |  | 1232–1492, Granada
+Delhi Sultanate | سلطنة دلهي | Delhi |  | 1206–1526
+Timurid | التيمورية | Timurids; Timurid Empire |  | 1370–1507
+level: 3
+Caliphate of Córdoba | خلافة قرطبة | Cordoba; Cordova; Umayyads of Cordoba; Umayyad Caliphate of Cordoba; Umayyads of al-Andalus; Andalusian Umayyads |  | 929–1031
+Ghaznavid | الغزنوية | Ghaznavids; Ghaznawi |  | 977–1186
+Mali Empire | إمبراطورية مالي | Mali; Malian Empire |  | c. 1235–1600s
+Songhai Empire | إمبراطورية سونغاي | Songhai; Songhay |  | c. 1464–1591
+Sokoto Caliphate | خلافة سوكوتو | Sokoto |  | 1804–1903
+Aghlabid | الأغالبة | Aghlabids; Banu al-Aghlab |  | 800–909
+Idrisid | الأدارسة | Idrisids; Adarisa |  | 788–974
+Tulunid | الطولونية | Tulunids; Banu Tulun |  | 868–905
+Buyid | البويهية | Buyids; Buwayhid; Buwayhids |  | 934–1062
+Samanid | السامانية | Samanids |  | 819–999
+Hafsid | الحفصية | Hafsids |  | 1229–1574
+Marinid | المرينية | Marinids; Banu Marin |  | 1244–1465
+Qajar | القاجارية | Qajars; Kadjar |  | 1789–1925
+Khwarazmian | الخوارزمية | Khwarazmians; Khwarezmian; Khwarazm-Shahs; Khwarazmshah |  | 1077–1231
+Zengid | الزنكية | Zengids; Zangid |  | 1127–1250
+Ghurid | الغورية | Ghurids; Ghorid |  | c. 879–1215
+level: 4
+@alaouite-morocco Alaouite (Morocco) | العلويون | Alaouite; Alawi dynasty; Alaouites; Alawite dynasty |  | 1631–present
+Hashemite | الهاشميون | Hashemites; Hashimite |  | 1916–present (Hejaz, Iraq, Jordan)
+Bahmani | البهمنية | Bahmanid; Bahmani Sultanate |  | 1347–1527
+Bengal Sultanate | سلطنة البنغال | Bengal |  | 1352–1576
+Ikhshidid | الإخشيدية | Ikhshidids |  | 935–969
+Hamdanid | الحمدانية | Hamdanids |  | 890–1004
+Saffarid | الصفارية | Saffarids |  | 861–1003
+Tahirid | الطاهرية | Tahirids |  | 821–873
+Zirid | الزيرية | Zirids |  | 972–1148
+Hammadid | الحمادية | Hammadids |  | 1014–1152
+Rustamid | الرستمية | Rustamids |  | 777–909
+@saadi-saadian Saadi (Saadian) | السعدية | Saadi; Saadian; Saadians; Sa'dian |  | 1510–1659
+Wattasid | الوطاسية | Wattasids |  | 1472–1554
+Kanem-Bornu | كانم برنو | Kanem; Bornu; Sayfawa |  | Sayfawa dynasty, Lake Chad region
+Adal Sultanate | سلطنة عدل | Adal |  | c. 1415–1577
+Malacca Sultanate | سلطنة ملقا | Malacca; Melaka |  | c. 1400–1511
+Aceh Sultanate | سلطنة آتشيه | Aceh; Achin |  | 1496–1903
+Brunei Sultanate | سلطنة بروناي | Brunei |  | 14th century–present
+level: 5
+Afsharid | الأفشارية | Afsharids |  | 1736–1796
+Khalji | الخلجية | Khaljis; Khilji; Khiljis |  | 1290–1320, Delhi
+Tughluq | التغلقية | Tughlaq; Tughluqs; Tughlaqs |  | 1320–1414, Delhi
+Lodi | اللودية | Lodhi; Lodis |  | 1451–1526, Delhi
+Durrani | الدرانية | Durranis; Abdali |  | 1747–1826
+Qarakhanid | القراخانية | Qarakhanids; Karakhanid; Karakhanids |  | 840–1212
+Rasulid | الرسولية | Rasulids; Banu Rasul |  | 1229–1454, Yemen
+Aq Qoyunlu | آق قويونلو | Ak Koyunlu; White Sheep Turkomans |  | 1378–1503
+Qara Qoyunlu | قره قويونلو | Kara Koyunlu; Black Sheep Turkomans |  | 1374–1468
+Shaybanid | الشيبانية | Shaybanids; Shaibanid |  | Central Asia, 16th century
+Qutb Shahi | القطب شاهية | Qutb Shahis; Golconda |  | 1518–1687, Golconda
+Adil Shahi | العادل شاهية | Adil Shahis; Bijapur |  | 1490–1686, Bijapur
+Asaf Jahi | الآصفية | Asaf Jahis; Nizams of Hyderabad; Nizam |  | 1724–1948, Hyderabad
+Sulayhid | الصليحية | Sulayhids; Sulaihid |  | Yemen, 11th–12th century
+Ziyadid | الزيادية | Ziyadids |  | Yemen, 9th–11th century
+Kilwa Sultanate | سلطنة كلوة | Kilwa |  | East African coast
+level: 6
+Funj Sultanate | سلطنة الفونج | Funj; Sennar; Sultanate of Sennar |  | 1504–1821, Sudan
+Sulu Sultanate | سلطنة سولو | Sulu |  | Southern Philippines
+Ternate Sultanate | سلطنة ترناتي | Ternate |  | Maluku Islands
+Abbadid | بنو عباد | Abbadids; Banu Abbad |  | Taifa of Seville, 11th century
+Hudid | بنو هود | Hudids; Banu Hud |  | Taifa of Zaragoza, 11th–12th century
+Dhu al-Nunid | بنو ذي النون | Dhulnunids; Banu Dhi al-Nun |  | Taifa of Toledo, 11th century
+Aftasid | بنو الأفطس | Aftasids; Banu al-Aftas |  | Taifa of Badajoz, 11th century
+Shirvanshah | شروانشاه | Shirvanshahs |  | Shirvan, Caucasus
+Muzaffarid | المظفريون | Muzaffarids |  | Southern Iran, 14th century
+Kart | آل كرت | Karts; Kartid |  | Herat, 13th–14th century
+Sarbadar | السربداريون | Sarbadars; Sarbedaran |  | Khurasan, 14th century
+Hotaki |  | Hotakis; Hotak |  | 1709–1738
+Busaidi | البوسعيدية | Busaidis; Al Bu Said; Al Said |  | Oman and Zanzibar, 1744–present
+near:
+Mongols | The Mongol Empire was not Muslim at its founding; its Ilkhanate branch converted later. | Mongol Empire; Mongol
+Byzantine | The Byzantine Empire was Christian. | Byzantines; Byzantium; Rum
+
+=== history-umayyad-caliphs
+prompt: Name an Umayyad caliph or emir, of Damascus or of Córdoba
+ar: اذكر خليفة أو أميرًا من بني أمية في دمشق أو في قرطبة
+difficulty: hard
+source: Al-Tabari, Tarikh al-Rusul wa al-Muluk (Damascus); al-Maqqari, Nafh al-Tib, and Ibn 'Idhari, al-Bayan al-Mughrib (Córdoba)
+stopwords: caliph, khalifah, khalifa, amir, muminin, the
+answers:
+level: 1
+@muawiyah-i Mu'awiyah I | معاوية بن أبي سفيان | Muawiyah; Muawiya; Mu'awiya; Muawiyah ibn Abi Sufyan; Muawiya bin Abi Sufyan; Muawiyah 1 |  | Reigned 661–680 CE
+'Umar ibn 'Abd al-'Aziz | عمر بن عبد العزيز | Umar II; Umar ibn Abdul Aziz; Omar bin Abdulaziz; Umar bin Abd al-Aziz; Omar II |  | Reigned 717–720 CE
+level: 2
+Yazid I | يزيد بن معاوية | Yazid; Yazeed; Yazid ibn Muawiyah; Yazid bin Muawiya |  | Reigned 680–683 CE
+'Abd al-Malik | عبد الملك بن مروان | Abd al-Malik; Abdul Malik; Abdulmalik; Abd al-Malik ibn Marwan; Abdul Malik bin Marwan |  | Reigned 685–705 CE
+'Abd al-Rahman I (al-Dakhil) | عبد الرحمن الداخل | 'Abd al-Rahman al-Dakhil; Abd al-Rahman I; Abdur Rahman I; Saqr Quraysh | Escaped the Abbasids and founded the emirate of Córdoba (r. 756–788)
+level: 3
+Marwan I | مروان بن الحكم | Marwan; Marwan ibn al-Hakam; Marwan bin Hakam |  | Reigned 684–685 CE
+Al-Walid I | الوليد بن عبد الملك | Walid; Al-Walid; Walid I; Walid ibn Abd al-Malik |  | Reigned 705–715 CE
+Hisham | هشام بن عبد الملك | Hisham ibn Abd al-Malik; Hesham |  | Reigned 724–743 CE
+'Abd al-Rahman III (al-Nasir) | عبد الرحمن الناصر | 'Abd al-Rahman al-Nasir; Abd al-Rahman III; Al-Nasir li-Din Allah | Declared himself caliph in 929 (r. 912–961)
+Sulayman | سليمان بن عبد الملك | Sulaiman; Suleiman; Sulayman ibn Abd al-Malik |  | Reigned 715–717 CE
+level: 4
+@muawiyah-ii Mu'awiyah II | معاوية بن يزيد | Muawiyah II; Muawiya II; Muawiyah ibn Yazid |  | Reigned 683–684 CE
+Yazid II | يزيد بن عبد الملك | Yazid ibn Abd al-Malik |  | Reigned 720–724 CE
+Al-Hakam II (al-Mustansir) | الحكم المستنصر | Al-Hakam al-Mustansir; Al-Hakam II | Caliph of Córdoba (961–976), famed for his library
+Al-Walid II | الوليد بن يزيد | Walid II; Walid ibn Yazid |  | Reigned 743–744 CE
+Marwan II | مروان بن محمد | Marwan ibn Muhammad; Marwan al-Himar |  | Reigned 744–750 CE
+Yazid III | يزيد بن الوليد | Yazid ibn al-Walid; Yazid al-Naqis |  | Reigned 744 CE
+level: 5
+Ibrahim ibn al-Walid | إبراهيم بن الوليد | Ibrahim |  | Reigned 744 CE
+Hisham II (al-Mu'ayyad) | هشام المؤيد | Hisham al-Mu'ayyad; Hisham II | Caliph of Córdoba (976–1009, 1010–1013), overshadowed by al-Mansur ibn Abi 'Amir
+'Abd al-Rahman II | عبد الرحمن الأوسط | 'Abd al-Rahman al-Awsat; Abd al-Rahman II | Emir of Córdoba (822–852)
+Al-Hakam I | الحكم بن هشام | Al-Hakam ibn Hisham; Al-Hakam I | Emir of Córdoba (796–822)
+Hisham I of Córdoba | هشام بن عبد الرحمن | Hisham I; Hisham ibn 'Abd al-Rahman | Emir of Córdoba (788–796)
+Muhammad I of Córdoba | محمد بن عبد الرحمن | Muhammad ibn 'Abd al-Rahman; Muhammad I | Emir of Córdoba (852–886)
+Al-Mundhir | المنذر بن محمد | Al-Mundhir ibn Muhammad | Emir of Córdoba (886–888)
+level: 6
+'Abdullah ibn Muhammad | عبد الله بن محمد | Emir 'Abdullah | Emir of Córdoba (888–912)
+Muhammad II (al-Mahdi) | محمد المهدي | Muhammad al-Mahdi; Muhammad II | Caliph of Córdoba (1009, 1010)
+Sulayman al-Musta'in | سليمان المستعين | Al-Musta'in | Caliph of Córdoba (1009–1010, 1013–1016)
+'Abd al-Rahman IV (al-Murtada) | عبد الرحمن المرتضى | Al-Murtada; Abd al-Rahman IV | Caliph of Córdoba (1018)
+'Abd al-Rahman V (al-Mustazhir) | عبد الرحمن المستظهر | Al-Mustazhir; Abd al-Rahman V | Caliph of Córdoba (1023–1024)
+Muhammad III (al-Mustakfi) | محمد المستكفي | Al-Mustakfi; Muhammad III | Caliph of Córdoba (1024–1025)
+Hisham III (al-Mu'tadd) | هشام المعتد بالله | Al-Mu'tadd; Hisham III | The last caliph of Córdoba (1027–1031)
+near:
+'Umar ibn al-Khattab | One of the Rightly Guided Caliphs, not an Umayyad. | Umar; Umar ibn al-Khattab
+'Uthman ibn 'Affan | Of the Umayyad clan, but counted among the Rightly Guided Caliphs, not the Umayyad dynasty. | Uthman
+Harun al-Rashid | An Abbasid caliph. | Harun; Haroon al-Rashid
+Al-Mansur ibn Abi 'Amir | The all-powerful chamberlain (hajib) of Córdoba, but never caliph. | Almanzor; Al-Mansur; Ibn Abi Amir
+
+=== history-scientists
+prompt: Name a scientist, physician, philosopher or explorer of the medieval Islamic world
+ar: اذكر عالمًا أو طبيبًا أو فيلسوفًا أو رحالة من الحضارة الإسلامية
+difficulty: medium
+source: Figures of the scientific and intellectual history of the Islamic world.
+stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
+answers:
+level: 1
+@ibn-sina-avicenna Ibn Sina (Avicenna) | ابن سينا | Ibn Sina; Avicenna
+Al-Khwarizmi | الخوارزمي | Khwarizmi; Algoritmi
+@ibn-al-haytham-alhazen Ibn al-Haytham (Alhazen) | ابن الهيثم | Ibn al-Haytham; Alhazen
+@abu-bakr-al-razi-rhazes Abu Bakr al-Razi (Rhazes) | أبو بكر الرازي | Al-Razi; Rhazes; Razi
+@ibn-rushd-averroes Ibn Rushd (Averroes) | ابن رشد | Ibn Rushd; Averroes
+level: 2
+Al-Biruni | البيروني | Biruni
+Al-Farabi | الفارابي | Farabi; Alpharabius
+Al-Kindi | الكندي | Kindi
+Ibn Khaldun | ابن خلدون
+Ibn Battuta | ابن بطوطة | Battuta
+Jabir ibn Hayyan | جابر بن حيان | Geber
+level: 3
+@al-zahrawi-albucasis Al-Zahrawi (Albucasis) | الزهراوي | Al-Zahrawi; Albucasis; Abulcasis
+Ibn al-Nafis | ابن النفيس | Ibn Nafis
+'Umar al-Khayyam | عمر الخيام | Omar Khayyam; Khayyam
+Nasir al-Din al-Tusi | نصير الدين الطوسي | Al-Tusi; Tusi
+Al-Idrisi | الإدريسي | Idrisi
+'Abbas ibn Firnas | عباس بن فرناس | Ibn Firnas
+Al-Jazari | الجزري | Jazari; Ismail al-Jazari
+Al-Battani | البتاني | Albategnius
+Banu Musa | بنو موسى | Banu Musa brothers
+level: 4
+Al-Farghani | الفرغاني | Alfraganus
+Ibn Tufayl | ابن طفيل | Ibn Tufail
+@ibn-bajjah-avempace Ibn Bajjah (Avempace) | ابن باجه | Ibn Bajjah; Avempace
+'Abd al-Rahman al-Sufi | عبد الرحمن الصوفي | Al-Sufi; Azophi
+Ulugh Beg | ألغ بيك
+Ibn al-Shatir | ابن الشاطر
+@al-masudi Al-Mas'udi | المسعودي | Masudi
+Al-Khazini | الخازني
+Taqi al-Din al-Rasid | تقي الدين الراصد | Taqi al-Din
+Kamal al-Din al-Farisi | كمال الدين الفارسي
+Maslama al-Majriti | مسلمة المجريطي | Al-Majriti
+@al-zarqali-arzachel Al-Zarqali (Arzachel) | الزرقالي | Al-Zarqali; Arzachel
+level: 5
+@ibn-zuhr-avenzoar Ibn Zuhr (Avenzoar) | ابن زهر | Ibn Zuhr; Avenzoar
+Ibn al-Baytar | ابن البيطار
+Al-Qalasadi | القلصادي
+Al-Karaji | الكرجي
+Abu al-Wafa' al-Buzjani | أبو الوفاء البوزجاني | Abu al-Wafa
+Ibn Yunus | ابن يونس
+Hasan al-Rammah | حسن الرماح
+Piri Reis | بيري ريس
+Ahmad ibn Majid | أحمد بن ماجد | Ibn Majid
+Al-Muqaddasi | المقدسي | Al-Maqdisi
+Yaqut al-Hamawi | ياقوت الحموي | Yaqut
+Ibn Jubayr | ابن جبير
+Ibn Fadlan | ابن فضلان
+level: 6
+Maryam al-Ijliya | مريم الإسطرلابي | Mariam al-Astrulabi | A maker of astrolabes in 10th-century Aleppo.
+Sutayta al-Mahamali | ستيتة المحاملي |  | A mathematician of 10th-century Baghdad.
+Al-Uqlidisi | الإقليدسي
+@al-samawal-al-maghribi Al-Samaw'al al-Maghribi | السموأل المغربي | Al-Samawal
+Ibn Sahl | ابن سهل
+Kushyar ibn Labban | كوشيار بن لبان
+Al-Khujandi | الخجندي
+Jamshid al-Kashi | جمشيد الكاشي | Al-Kashi
+Qadi Zada al-Rumi | قاضي زاده الرومي
+'Ali Qushji | علي القوشجي | Ali Kuşçu
+near:
+Thabit ibn Qurrah | A Sabian of Harran who worked at the Abbasid court; he was not a Muslim. | Thabit ibn Qurra
+Hunayn ibn Ishaq | A Christian translator at the Abbasid court. | Hunain
+Maimonides | A Jewish philosopher of al-Andalus and Egypt. | Ibn Maymun; Musa ibn Maymun
+Fibonacci | An Italian mathematician who learned from Arabic sources.
+Aristotle | A Greek philosopher whose works were translated into Arabic. | Galen; Ptolemy; Plato
+
+=== history-abbasid-caliphs
+prompt: Name an Abbasid caliph of Baghdad (750–1258)
+ar: اذكر خليفة عباسيًّا
+difficulty: hard
+source: The 37 Abbasid caliphs of Baghdad, 750–1258 CE.
+stopwords: caliph, khalifah, khalifa, the
+answers:
+level: 1
+Harun al-Rashid | هارون الرشيد | Harun; Haroon al-Rasheed; Al-Rashid; Rashid |  | Reigned 786–809 CE
+Al-Mansur | المنصور | Abu Jafar al-Mansur; Mansur |  | Reigned 754–775 CE
+@al-mamun Al-Ma'mun | المأمون | Mamun; Al-Mamun |  | Reigned 813–833 CE
+level: 2
+Al-Saffah | السفاح | Abu al-Abbas al-Saffah; Saffah |  | Reigned 750–754 CE
+@al-mutasim Al-Mu'tasim | المعتصم | Mutasim |  | Reigned 833–842 CE
+Al-Mutawakkil | المتوكل | Mutawakkil |  | Reigned 847–861 CE
+level: 3
+Al-Mahdi | المهدي | Mahdi |  | Reigned 775–785 CE
+Al-Amin | الأمين | Amin |  | Reigned 809–813 CE
+Al-Wathiq | الواثق | Wathiq |  | Reigned 842–847 CE
+@al-mustasim Al-Musta'sim | المستعصم | Mustasim | The last caliph of Baghdad, killed by the Mongols. | Reigned 1242–1258 CE
+level: 4
+Al-Hadi | الهادي | Hadi |  | Reigned 785–786 CE
+@al-mutamid Al-Mu'tamid | المعتمد | Mutamid |  | Reigned 870–892 CE
+@al-mutadid Al-Mu'tadid | المعتضد | Mutadid |  | Reigned 892–902 CE
+Al-Muqtadir | المقتدر | Muqtadir |  | Reigned 908–932 CE
+Al-Qadir | القادر | Qadir |  | Reigned 991–1031 CE
+Al-Nasir li-Din Allah | الناصر لدين الله | Al-Nasir; Nasir |  | Reigned 1180–1225 CE
+level: 5
+Al-Muntasir | المنتصر | Muntasir |  | Reigned 861–862 CE
+@al-mustain Al-Musta'in | المستعين | Mustain |  | Reigned 862–866 CE
+@al-mutazz Al-Mu'tazz | المعتز | Mutazz |  | Reigned 866–869 CE
+Al-Muhtadi | المهتدي | Muhtadi |  | Reigned 869–870 CE
+Al-Muktafi | المكتفي | Muktafi |  | Reigned 902–908 CE
+Al-Qahir | القاهر | Qahir |  | Reigned 932–934 CE
+Al-Radi | الراضي | Radi |  | Reigned 934–940 CE
+Al-Muttaqi | المتقي | Muttaqi |  | Reigned 940–944 CE
+Al-Mustakfi | المستكفي | Mustakfi |  | Reigned 944–946 CE
+Al-Muti' | المطيع | Muti |  | Reigned 946–974 CE
+level: 6
+@al-tai Al-Ta'i' | الطائع | Tai |  | Reigned 974–991 CE
+@al-qaim Al-Qa'im | القائم | Qaim |  | Reigned 1031–1075 CE
+Al-Muqtadi | المقتدي | Muqtadi |  | Reigned 1075–1094 CE
+Al-Mustazhir | المستظهر | Mustazhir |  | Reigned 1094–1118 CE
+Al-Mustarshid | المسترشد | Mustarshid |  | Reigned 1118–1135 CE
+Al-Rashid billah | الراشد بالله | Rashid billah; Al-Rashid; Rashid |  | Reigned 1135–1136 CE
+Al-Muqtafi | المقتفي | Muqtafi |  | Reigned 1136–1160 CE
+Al-Mustanjid | المستنجد | Mustanjid |  | Reigned 1160–1170 CE
+Al-Mustadi' | المستضيء | Mustadi |  | Reigned 1170–1180 CE
+Al-Zahir | الظاهر | Zahir |  | Reigned 1225–1226 CE
+Al-Mustansir | المستنصر | Mustansir |  | Reigned 1226–1242 CE
+near:
+Mu'awiyah | An Umayyad caliph. | Muawiya
+Salah al-Din | An Ayyubid sultan, not a caliph. | Saladin; Salahuddin
+
+=== history-battles
+prompt: Name a battle fought after the Prophet's ﷺ lifetime
+ar: اذكر معركة وقعت بعد وفاة النبي ﷺ
+difficulty: medium
+source: Dates are CE.
+stopwords: battle, of, the, siege, conquest, day, yawm, maraka, معركة
+answers:
+level: 1
+Yarmuk | اليرموك | Yarmouk |  | 636 CE
+Qadisiyyah | القادسية | Qadisiya; Qadisiyya; Al-Qadisiyyah |  | 636 CE
+Karbala | كربلاء | Kerbala |  | 680 CE
+Hattin | حطين | Hittin; Horns of Hattin |  | 1187 CE
+level: 2
+Siffin | صفين | Siffeen |  | 657 CE
+@the-camel-al-jamal The Camel (al-Jamal) | الجمل | Camel; Jamal; Battle of the Camel |  | 656 CE
+@tours-poitiers Tours (Poitiers) | بلاط الشهداء | Tours; Poitiers; Balat al-Shuhada; Court of the Martyrs |  | 732 CE
+'Ayn Jalut | عين جالوت | Ain Jalut |  | 1260 CE
+Manzikert | ملاذكرد | Malazgirt; Malazkird |  | 1071 CE
+Nahawand | نهاوند | Nihawand |  | 642 CE
+Conquest of Constantinople | فتح القسطنطينية | Constantinople; Fall of Constantinople; Istanbul |  | 1453 CE
+level: 3
+Talas | تالاس |  |  | 751 CE
+@zallaqah-sagrajas Zallaqah (Sagrajas) | الزلاقة | Zallaqa; Sagrajas |  | 1086 CE
+Yamamah | اليمامة | Yamama |  | 632 CE
+Mohács | موهاج | Mohacs |  | 1526 CE
+Chaldiran | جالديران |  |  | 1514 CE
+First Battle of Panipat | بانيبات | Panipat |  | 1526 CE
+Siege of Vienna | حصار فيينا | Vienna |  | 1683 CE
+level: 4
+Nicopolis | نيكوبوليس |  |  | 1396 CE
+Kosovo | قوصوه | Kosovo Polje |  | 1389 CE
+Varna | فارنا |  |  | 1444 CE
+Lepanto | ليبانتو |  |  | 1571 CE
+Ajnadayn | أجنادين | Ajnadain |  | 634 CE
+@battle-of-the-masts-dhat-al-sawari Battle of the Masts (Dhat al-Sawari) | ذات الصواري | Dhat al-Sawari; Battle of the Masts |  | 654 CE
+Nahrawan | النهروان |  |  | 658 CE
+Guadalete | وادي لكة | Wadi Lakka |  | 711 CE
+Ankara | أنقرة |  |  | 1402 CE
+Dandanaqan | دندانقان |  |  | 1040 CE
+level: 5
+Mansurah | المنصورة | Al-Mansurah |  | 1250 CE
+@las-navas-de-tolosa-al-iqab Las Navas de Tolosa (al-'Iqab) | العقاب | Las Navas de Tolosa; Al-Iqab |  | 1212 CE
+Marj Dabiq | مرج دابق |  |  | 1516 CE
+Al-Harrah | الحرة | Harrah; Day of al-Harrah |  | 683 CE
+The Zab | الزاب | Zab; Great Zab |  | 750 CE
+@the-bridge-al-jisr The Bridge (al-Jisr) | الجسر | Al-Jisr; Battle of the Bridge |  | 634 CE
+Buwayb | البويب |  |  | 634 CE
+Jalula' | جلولاء | Jalula |  | 637 CE
+@fihl-pella Fihl (Pella) | فحل | Fihl; Pella |  | 635 CE
+Marj Rahit | مرج راهط |  |  | 684 CE
+Qatwan | قطوان |  |  | 1141 CE
+level: 6
+Myriokephalon | ميريوكيفالون |  |  | 1176 CE
+Covadonga | كوفادونجا |  |  | c. 722 CE
+@alarcos-al-arak Alarcos (al-Arak) | الأرك | Alarcos; Al-Arak |  | 1195 CE
+Ridaniyya | الريدانية | Ridaniya |  | 1517 CE
+@dhat-al-salasil-chains Dhat al-Salasil (Chains) | ذات السلاسل | Dhat al-Salasil; Battle of Chains; Kazima | The 633 battle against the Sasanians (also the name of an earlier expedition in 8 AH). | 633 CE
+Walaja | الولجة |  |  | 633 CE
+Ullais | أليس |  |  | 633 CE
+Firaz | الفراض |  |  | 634 CE
+'Ayn al-Tamr | عين التمر | Ain al-Tamr |  | 633 CE
+near:
+Badr | Fought in the Prophet's lifetime.
+Uhud | Fought in the Prophet's lifetime. | Ohud
+The Trench | Fought in the Prophet's lifetime. | Khandaq; Trench
+Khaybar | Fought in the Prophet's lifetime. | Khaibar
+Hunayn | Fought in the Prophet's lifetime. | Hunain
+Mu'tah | Fought in the Prophet's lifetime. | Mutah; Muta
+Tabuk | Fought in the Prophet's lifetime.
+The Crusades | A series of wars, not a single battle. | Crusades; Crusade
+
+=== history-mughal-emperors
+prompt: Name a Muslim sultan, emperor or nawab who ruled in the Indian subcontinent
+ar: اذكر سلطانًا أو إمبراطورًا أو نوابًا مسلمًا حكم في شبه القارة الهندية
+difficulty: hard
+source: Standard histories of the Delhi Sultanate, the Mughal empire and the regional sultanates (e.g. The Cambridge History of India; Encyclopaedia of Islam)
+stopwords: emperor, the, great
+answers:
+level: 1
+Akbar | أكبر | Akbar the Great; Akbar I |  | Reigned 1556–1605
+Shah Jahan | شاه جهان | Shahjahan; Shah Jahan I |  | Reigned 1628–1658
+Babur | بابر | Babar; Zahir al-Din Babur |  | Reigned 1526–1530
+Aurangzeb | أورنكزيب | Alamgir; Aurangzeb Alamgir; Alamgir I |  | Reigned 1658–1707
+level: 2
+Humayun | همايون |  |  | Reigned 1530–1540, 1555–1556
+Jahangir | جهانكير | Jahangeer |  | Reigned 1605–1627
+Tipu Sultan | تيبو سلطان | Tipu; Tippu Sultan; Tiger of Mysore | Ruler of Mysore (1782–1799)
+Mahmud of Ghazni | محمود الغزنوي | Mahmud Ghaznavi; Mahmud Ghazni; Sultan Mahmud | Ghaznavid sultan (r. 998–1030) whose campaigns reached deep into India
+Sher Shah Suri | شير شاه سوري | Sher Shah; Sher Khan | Drove out Humayun and ruled 1540–1545
+Bahadur Shah Zafar | بهادر شاه ظفر | Bahadur Shah II; Zafar; Bahadur Shah |  | Reigned 1837–1857
+level: 3
+Muhammad of Ghor | محمد الغوري | Muhammad Ghori; Mu'izz al-Din Muhammad; Shihab al-Din Ghori | Defeated Prithviraj Chauhan at Tarain (1192)
+Qutb al-Din Aybak | قطب الدين أيبك | Qutbuddin Aibak; Aibak; Aybak | First sultan of Delhi (1206–1210); began the Qutb Minar
+Raziyya Sultan | رضية سلطانة | Razia Sultana; Raziya; Radiyya | The only woman to rule the Delhi Sultanate (1236–1240)
+'Ala' al-Din Khalji | علاء الدين الخلجي | Alauddin Khilji; Ala ud-Din Khalji | Delhi sultan (1296–1316) who repelled the Mongols
+Iltutmish | شمس الدين إيلتتمش | Shams al-Din Iltutmish; Altamash | Delhi sultan (1211–1236)
+Muhammad ibn Tughluq | محمد بن تغلق | Muhammad bin Tughlaq; Muhammad Tughluq | Delhi sultan (1325–1351) who employed Ibn Battutah as a judge
+Ibrahim Lodi | إبراهيم لودي | Ibrahim Lodhi | The last Delhi sultan, defeated by Babur at Panipat (1526)
+Hyder Ali | حيدر علي | Haidar Ali | Ruler of Mysore and father of Tipu Sultan
+Firuz Shah Tughluq | فيروز شاه تغلق | Firoz Shah Tughlaq; Feroz Shah Tughlaq | Delhi sultan (1351–1388)
+level: 4
+Siraj ud-Daulah | سراج الدولة | Siraj al-Dawlah; Siraj-ud-Daula | The last independent Nawab of Bengal, defeated at Plassey (1757)
+Ghiyath al-Din Balban | غياث الدين بلبن | Balban; Ghiyasuddin Balban | Delhi sultan (1266–1287)
+Sikandar Lodi | سكندر لودي | Sikander Lodi | Delhi sultan (1489–1517) who made Agra his capital
+Bahlul Lodi | بهلول لودي | Bahlol Lodi | Founder of the Lodi dynasty (1451)
+Bahadur Shah I | بهادر شاه الأول | Bahadur Shah; Shah Alam I; Muazzam |  | Reigned 1707–1712
+Mir Osman Ali Khan | مير عثمان علي خان | Osman Ali Khan; Seventh Nizam | The last Nizam of Hyderabad (1911–1948)
+Muhammad Shah | محمد شاه | Muhammad Shah Rangila |  | Reigned 1719–1748
+Farrukhsiyar | فرخ سير | Farrukh Siyar |  | Reigned 1713–1719
+Jalal al-Din Khalji | جلال الدين الخلجي | Jalaluddin Khilji | Founder of the Khalji dynasty of Delhi (1290)
+level: 5
+Ghiyath al-Din Tughluq | غياث الدين تغلق | Ghiyasuddin Tughlaq | Founder of the Tughluq dynasty (1320)
+Shah Alam II | شاه عالم الثاني | Shah Alam |  | Reigned 1760–1806
+Islam Shah Suri | إسلام شاه سوري | Islam Shah; Salim Shah Suri | Son of Sher Shah (r. 1545–1553)
+Asaf Jah I | آصف جاه الأول | Nizam-ul-Mulk; Qamar al-Din Khan; First Nizam | Founded the state of the Nizams of Hyderabad (1724)
+Muhammad Quli Qutb Shah | محمد قلي قطب شاه | Quli Qutb Shah | Sultan of Golconda who founded the city of Hyderabad (1591)
+Ibrahim 'Adil Shah II | إبراهيم عادل شاه الثاني | Ibrahim Adil Shah | Sultan of Bijapur (1580–1627)
+Mahmud Begada | محمود بيكره | Mahmud Begarha; Mahmud Shah I of Gujarat | Sultan of Gujarat (1458–1511)
+Ahmad Shah I of Gujarat | أحمد شاه الأول | Ahmad Shah of Gujarat | Sultan of Gujarat who founded Ahmedabad (1411)
+level: 6
+'Ala' al-Din Bahman Shah | علاء الدين بهمن شاه | Bahman Shah; Hasan Gangu | Founder of the Bahmani sultanate of the Deccan (1347)
+Jahandar Shah | جهاندار شاه |  |  | Reigned 1712–1713
+Rafi ud-Darajat | رفيع الدرجات | Rafi al-Darajat |  | Reigned 1719
+Shah Jahan II | شاه جهان الثاني | Rafi ud-Daulah |  | Reigned 1719
+Ahmad Shah Bahadur | أحمد شاه بهادر |  |  | Reigned 1748–1754
+Alamgir II | عالمكير الثاني |  |  | Reigned 1754–1759
+Shah Jahan III | شاه جهان الثالث |  |  | Reigned 1759–1760
+Akbar II | أكبر الثاني |  |  | Reigned 1806–1837
+near:
+Timur | Timur sacked Delhi in 1398 but did not rule India; his descendant Babur founded the Mughal empire. | Tamerlane; Timur Lang
+Mumtaz Mahal | Shah Jahan's wife, for whom the Taj Mahal was built; she did not rule. | Mumtaz
+Nur Jahan | Jahangir's wife and the power behind his throne, but never the ruler in name. | Nur Jehan; Noor Jahan
+Ranjit Singh | Ruler of the Sikh empire, not a Muslim ruler. | Maharaja Ranjit Singh
+Shivaji | Founder of the Maratha state, not a Muslim ruler. | Shivaji Maharaj
+
+=== history-ottoman-sultans
+prompt: Name an Ottoman sultan
+ar: اذكر سلطانًا عثمانيًّا
+difficulty: medium
+source: The 36 Ottoman sultans, c. 1299–1922.
+stopwords: sultan, the, khan, han
+answers:
+level: 1
+Mehmed II | محمد الفاتح | Mehmet II; Mehmed the Conqueror; Fatih; Muhammad al-Fatih; Muhammad II; Mehmed; Mehmet; Muhammad |  | Reigned 1444–1446, 1451–1481
+Suleiman I | سليمان القانوني | Suleiman the Magnificent; Süleyman; Kanuni; Sulayman al-Qanuni; Suleyman I; Suleiman; Suleyman |  | Reigned 1520–1566
+Osman I | عثمان الأول | Osman Gazi; Uthman I; Osman; Uthman |  | Reigned c. 1299–1324
+level: 2
+Selim I | سليم الأول | Yavuz; Selim the Grim; Yavuz Sultan Selim; Selim |  | Reigned 1512–1520
+Orhan | أورخان | Orkhan; Orhan Gazi |  | Reigned 1324–1362
+Bayezid I | بايزيد الأول | Beyazit I; Bayazid I; Yildirim; Bayezid the Thunderbolt; Bayezid; Beyazit; Bayazid |  | Reigned 1389–1402
+Abdulhamid II | عبد الحميد الثاني | Abdul Hamid II; Abd al-Hamid II; Abdulhamid; Abdul Hamid; Abd al-Hamid |  | Reigned 1876–1909
+level: 3
+Murad I | مراد الأول | Murat I; Murad; Murat |  | Reigned 1362–1389
+Murad II | مراد الثاني | Murat II; Murad; Murat |  | Reigned 1421–1444, 1446–1451
+Bayezid II | بايزيد الثاني | Beyazit II; Bayazid II; Bayezid; Beyazit; Bayazid |  | Reigned 1481–1512
+Ahmed I | أحمد الأول | Ahmet I; Ahmed; Ahmet |  | Reigned 1603–1617
+Murad IV | مراد الرابع | Murat IV; Murad; Murat |  | Reigned 1623–1640
+Selim III | سليم الثالث | Selim |  | Reigned 1789–1807
+Mahmud II | محمود الثاني | Mahmud |  | Reigned 1808–1839
+level: 4
+Mehmed I | محمد الأول | Mehmet I; Muhammad I; Mehmed; Mehmet; Muhammad |  | Reigned 1413–1421
+Selim II | سليم الثاني | Selim |  | Reigned 1566–1574
+Murad III | مراد الثالث | Murat III; Murad; Murat |  | Reigned 1574–1595
+Mehmed III | محمد الثالث | Mehmet III; Mehmed; Mehmet |  | Reigned 1595–1603
+Osman II | عثمان الثاني | Osman |  | Reigned 1618–1622
+Ibrahim | إبراهيم | Ibrahim I; Deli Ibrahim; Ibrahim the Mad; Ibrahim |  | Reigned 1640–1648
+Mehmed IV | محمد الرابع | Mehmet IV; Mehmed; Mehmet |  | Reigned 1648–1687
+Ahmed III | أحمد الثالث | Ahmet III; Ahmed; Ahmet |  | Reigned 1703–1730
+level: 5
+Abdulmejid I | عبد المجيد الأول | Abdul Mejid I; Abdülmecid I; Abd al-Majid I; Abdulmejid; Abdul Mejid; Abdülmecid; Abd al-Majid |  | Reigned 1839–1861
+Abdulaziz | عبد العزيز | Abdul Aziz; Abd al-Aziz |  | Reigned 1861–1876
+Mehmed V | محمد الخامس | Mehmet V; Mehmed Reshad; Mehmed; Mehmet |  | Reigned 1909–1918
+Mehmed VI | محمد السادس | Mehmet VI; Vahideddin; Mehmed; Mehmet |  | Reigned 1918–1922
+Mustafa I | مصطفى الأول | Mustafa |  | Reigned 1617–1618, 1622–1623
+Suleiman II | سليمان الثاني | Suleyman II; Suleiman; Suleyman |  | Reigned 1687–1691
+Ahmed II | أحمد الثاني | Ahmet II; Ahmed; Ahmet |  | Reigned 1691–1695
+level: 6
+Mustafa II | مصطفى الثاني | Mustafa |  | Reigned 1695–1703
+Mahmud I | محمود الأول | Mahmud |  | Reigned 1730–1754
+Osman III | عثمان الثالث | Osman |  | Reigned 1754–1757
+Mustafa III | مصطفى الثالث | Mustafa |  | Reigned 1757–1774
+Abdulhamid I | عبد الحميد الأول | Abdul Hamid I; Abd al-Hamid I; Abdulhamid; Abdul Hamid; Abd al-Hamid |  | Reigned 1774–1789
+Mustafa IV | مصطفى الرابع | Mustafa |  | Reigned 1807–1808
+Murad V | مراد الخامس | Murat V; Murad; Murat |  | Reigned 1876
+near:
+Abdulmejid II | The last Ottoman caliph (1922–24), but never sultan. | Abdul Mejid II
+Ertugrul | Osman's father; he never ruled as sultan. | Ertuğrul
+Atatürk | Founder of the Turkish Republic. | Ataturk; Mustafa Kemal
+Hürrem Sultan | Suleiman's wife: 'Sultan' was her title, not a reign. | Hurrem; Roxelana
+Kösem Sultan | A powerful queen mother, not a reigning sultan. | Kosem
+
+=== history-commanders
+prompt: Name a famous Muslim military commander
+ar: اذكر قائدًا عسكريًّا مسلمًا مشهورًا
+difficulty: medium
+source: Commanders of Muslim armies through history.
+stopwords: general, commander, sultan, the
+answers:
+level: 1
+Khalid ibn al-Walid | خالد بن الوليد | Khalid; Khalid bin Walid; Sayf Allah
+Salah al-Din | صلاح الدين | Saladin; Salahuddin; Salahuddin Ayyubi
+Tariq ibn Ziyad | طارق بن زياد | Tariq
+level: 2
+@sad-ibn-abi-waqqas Sa'd ibn Abi Waqqas | سعد بن أبي وقاص | Saad ibn Abi Waqqas
+'Amr ibn al-'As | عمرو بن العاص | Amr ibn al-As; Amr bin Aas
+Abu 'Ubaydah ibn al-Jarrah | أبو عبيدة | Abu Ubaidah
+Muhammad ibn al-Qasim | محمد بن القاسم | Muhammad bin Qasim
+Baybars | بيبرس | Baibars; Al-Zahir Baybars
+Qutuz | قطز | Saif al-Din Qutuz
+'Uqbah ibn Nafi' | عقبة بن نافع | Uqba ibn Nafi
+level: 3
+Musa ibn Nusayr | موسى بن نصير | Musa bin Nusair
+Alp Arslan | ألب أرسلان
+Mahmud of Ghazni | محمود الغزنوي | Mahmud Ghaznavi
+Nur al-Din Zengi | نور الدين زنكي | Nur al-Din; Nuruddin Zengi
+Usamah ibn Zayd | أسامة بن زيد | Usama ibn Zaid
+Al-Muthanna ibn Harithah | المثنى بن حارثة | Muthanna
+@al-qaqa-ibn-amr Al-Qa'qa' ibn 'Amr | القعقاع بن عمرو | Qaqa
+Qutaybah ibn Muslim | قتيبة بن مسلم | Qutayba
+level: 4
+Yusuf ibn Tashfin | يوسف بن تاشفين | Yusuf ibn Tashufin
+'Abd al-Rahman al-Ghafiqi | عبد الرحمن الغافقي | Al-Ghafiqi
+@al-mansur-ibn-abi-amir-almanzor Al-Mansur ibn Abi 'Amir (Almanzor) | المنصور بن أبي عامر | Almanzor; Ibn Abi Amir
+'Imad al-Din Zengi | عماد الدين زنكي | Zengi
+Zayd ibn Harithah | زيد بن حارثة | Zaid ibn Haritha
+@jafar-ibn-abi-talib Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar
+Shurahbil ibn Hasanah | شرحبيل بن حسنة
+Yazid ibn Abi Sufyan | يزيد بن أبي سفيان
+Hayreddin Barbarossa | خير الدين بربروس | Barbarossa; Khayr al-Din
+level: 5
+'Iyad ibn Ghanm | عياض بن غنم
+@al-numan-ibn-muqarrin Al-Nu'man ibn Muqarrin | النعمان بن مقرن
+Maslamah ibn 'Abd al-Malik | مسلمة بن عبد الملك
+@hassan-ibn-al-numan Hassan ibn al-Nu'man | حسان بن النعمان
+Tughril Beg | طغرل بك
+Shirkuh | شيركوه
+level: 6
+Turgut Reis | طورغود رئيس | Dragut
+@abdullah-ibn-sad-ibn-abi-sarh 'Abdullah ibn Sa'd ibn Abi Sarh | عبد الله بن سعد بن أبي سرح
+Al-Ahnaf ibn Qays | الأحنف بن قيس
+'Utbah ibn Ghazwan | عتبة بن غزوان |  | Founded Basra.
+@abu-musa-al-ashari Abu Musa al-Ash'ari | أبو موسى الأشعري
+near:
+Genghis Khan | A Mongol conqueror, not a Muslim. | Chinggis
+Hulagu | The Mongol who sacked Baghdad; not a Muslim. | Hulegu
+Richard the Lionheart | A Crusader king. | Richard I
+
+=== history-ottoman-figures
+prompt: Name a famous Ottoman figure who was not a sultan
+ar: اذكر شخصية عثمانية مشهورة لم تكن سلطانًا
+difficulty: hard
+source: Encyclopaedia of Islam; Caroline Finkel, Osman's Dream. Years are death years CE.
+stopwords: pasha, pasa, efendi, reis
+answers:
+level: 1
+Mimar Sinan | معمار سنان | Sinan; Architect Sinan | Chief architect of the empire (d. 1588)
+Hayreddin Barbarossa | خير الدين بربروس | Barbarossa; Khayr al-Din | Grand admiral (d. 1546)
+Hürrem Sultan | خرم سلطان | Hurrem; Roxelana | Wife of Süleyman (d. 1558)
+level: 2
+Piri Reis | بيري رئيس | Piri | Admiral and mapmaker (d. 1553)
+Evliya Çelebi | أوليا جلبي | Evliya Celebi; Evliya Chelebi | Traveller and writer (d. c. 1682)
+Ertuğrul Ghazi | أرطغرل غازي | Ertugrul | Father of Osman I (d. c. 1280)
+Pargalı Ibrahim Pasha | إبراهيم باشا الفرنجي | Ibrahim Pasha; Pargali Ibrahim | Grand vizier of Süleyman (d. 1536)
+Sokollu Mehmed Pasha | صوقللي محمد باشا | Sokollu; Sokullu Mehmed | Grand vizier (d. 1579)
+Kösem Sultan | كوسم سلطان | Kosem | Valide sultan and regent (d. 1651)
+level: 3
+Ebussuud Efendi | أبو السعود أفندي | Abu al-Su'ud; Ebussuud | Shaykh al-Islam under Süleyman (d. 1574)
+Katip Çelebi | كاتب جلبي | Hajji Khalifah; Katip Celebi | Author of Kashf al-Zunun (d. 1657)
+Turgut Reis | طورغود رئيس | Dragut; Turgut | Admiral (d. 1565)
+Kara Mustafa Pasha | قره مصطفى باشا | Kara Mustafa | Grand vizier who besieged Vienna in 1683 (d. 1683)
+Köprülü Mehmed Pasha | كوبريلي محمد باشا | Koprulu Mehmed | Grand vizier (d. 1661)
+Köprülü Fazıl Ahmed Pasha | فاضل أحمد باشا | Fazil Ahmed Pasha | Grand vizier (d. 1676)
+Muhammad 'Ali Pasha | محمد علي باشا | Mehmed Ali; Muhammad Ali of Egypt | Ottoman governor of Egypt who founded a dynasty (d. 1849)
+Mihrimah Sultan | مهرماه سلطان | Mihrimah | Daughter of Süleyman (d. 1578)
+level: 4
+Akşemseddin | آق شمس الدين | Akshamsaddin; Aq Shams al-Din | Scholar and Sufi, teacher of Mehmed II (d. 1459)
+Molla Gürani | ملا الكوراني | Ahmad al-Kurani; Molla Gurani | Teacher of Mehmed II (d. 1488)
+Çandarlı Halil Pasha | جاندارلي خليل باشا | Candarli Halil | Grand vizier at the conquest of Constantinople (d. 1453)
+Kemal Reis | كمال رئيس | Kemal Reis | Admiral (d. 1511)
+Matrakçı Nasuh | مطراقجي نصوح | Matrakci Nasuh | Mathematician and miniaturist (d. c. 1564)
+Taqi al-Din ibn Ma'ruf | تقي الدين الراصد | Taqi al-Din | Astronomer of the Istanbul observatory (d. 1585)
+'Ali Qushji | علي القوشجي | Ali Kuscu; Ali Qushchi | Astronomer (d. 1474)
+Lala Mustafa Pasha | لالا مصطفى باشا | Lala Mustafa | Conqueror of Cyprus (d. 1580)
+level: 5
+Gazi Osman Pasha | الغازي عثمان باشا | Osman Nuri Pasha | Defender of Plevna (d. 1900)
+Ahmed Cevdet Pasha | أحمد جودت باشا | Cevdet Pasha | Led the drafting of the Mecelle (d. 1895)
+Midhat Pasha | مدحت باشا | Midhat | Reforming grand vizier (d. 1883)
+Mustafa Reşid Pasha | مصطفى رشيد باشا | Reshid Pasha | Architect of the Tanzimat reforms (d. 1858)
+Namık Kemal | نامق كمال | Namik Kemal | Writer (d. 1888)
+Enver Pasha | أنور باشا | Enver | Minister of War in the First World War (d. 1922)
+Talat Pasha | طلعت باشا | Talaat Pasha | Grand vizier (d. 1921)
+level: 6
+Fuzuli | فضولي | Fuzuli | Poet (d. 1556)
+Baki | باقي | Baki | Poet (d. 1600)
+Nedim | نديم | Nedim | Poet of the Tulip Era (d. 1730)
+Nevşehirli Damat Ibrahim Pasha | الداماد إبراهيم باشا | Damat Ibrahim | Grand vizier of the Tulip Era (d. 1730)
+Hafız Osman | الحافظ عثمان | Hafiz Osman | Calligrapher (d. 1698)
+Şeyh Hamdullah | الشيخ حمد الله | Sheikh Hamdullah | Calligrapher (d. 1520)
+near:
+Süleyman the Magnificent | An Ottoman sultan. | Suleiman; Kanuni
+Mehmed the Conqueror | An Ottoman sultan. | Mehmed II; Fatih
+Mustafa Kemal Atatürk | Founder of the Turkish Republic, which followed the Ottoman state. | Ataturk
+
+=== history-egypt-rulers
+prompt: Name a Fatimid caliph, an Ayyubid sultan or a Mamluk sultan
+ar: اذكر خليفة فاطميًا أو سلطانًا أيوبيًا أو سلطانًا مملوكيًا
+difficulty: hard
+source: Al-Maqrizi, Itti'az al-Hunafa' and al-Suluk; Ibn Taghribirdi, al-Nujum al-Zahirah; C. E. Bosworth, The New Islamic Dynasties
+answers:
+level: 1
+Salah al-Din | صلاح الدين | Saladin; Salahuddin; Salah al-Din al-Ayyubi | Founder of the Ayyubid state (r. 1171–1193)
+Baybars | الظاهر بيبرس | Al-Zahir Baybars; Baibars | Mamluk sultan (r. 1260–1277)
+Qutuz | قطز | Saif al-Din Qutuz | Mamluk sultan who won at 'Ayn Jalut (1260)
+level: 2
+Shajar al-Durr | شجر الدر | Shajarat al-Durr | Ruled Egypt for three months in 1250
+Al-Mu'izz li-Din Allah | المعز لدين الله | Al-Mu'izz | Fatimid caliph who took Egypt and founded Cairo (969)
+Al-Hakim bi-Amr Allah | الحاكم بأمر الله | Al-Hakim | Fatimid caliph (r. 996–1021)
+Qalawun | قلاوون | Al-Mansur Qalawun; Qalawoon | Mamluk sultan (r. 1279–1290)
+level: 3
+Al-Kamil | الكامل محمد | Al-Malik al-Kamil | Ayyubid sultan (r. 1218–1238)
+Al-'Adil I | العادل أبو بكر | Al-'Adil Sayf al-Din; Saphadin | Ayyubid sultan, Salah al-Din's brother (r. 1200–1218)
+Al-Nasir Muhammad | الناصر محمد بن قلاوون | Al-Nasir Muhammad ibn Qalawun | Mamluk sultan who ruled three times
+Qaytbay | قايتباي | Al-Ashraf Qaytbay; Qaitbay | Mamluk sultan (r. 1468–1496)
+Al-Mustansir | المستنصر بالله | Al-Mustansir | Fatimid caliph with the longest reign (1036–1094)
+Al-Ashraf Khalil | الأشرف خليل | Khalil ibn Qalawun | Mamluk sultan who took Acre (1291)
+level: 4
+Al-Salih Ayyub | الصالح أيوب | Al-Salih Najm al-Din Ayyub | Ayyubid sultan (r. 1240–1249)
+Al-Mahdi 'Ubaydullah | المهدي عبيد الله | Al-Mahdi | First Fatimid caliph (r. 909–934)
+Barquq | برقوق | Al-Zahir Barquq | First Circassian Mamluk sultan
+Qansuh al-Ghawri | قانصوه الغوري | Al-Ghawri | Mamluk sultan killed at Marj Dabiq (1516)
+Tumanbay | طومان باي | Tuman Bay | The last Mamluk sultan (1517)
+Aybak | المعز أيبك | 'Izz al-Din Aybak | The first Mamluk sultan (r. 1250–1257)
+Barsbay | الأشرف برسباي | Barsbay | Mamluk sultan (r. 1422–1438)
+level: 5
+Al-'Aziz bi-Allah | العزيز بالله | Al-'Aziz (Fatimid) | Fatimid caliph (r. 975–996)
+Al-Qa'im bi-Amr Allah | القائم بأمر الله الفاطمي | Al-Qa'im | Fatimid caliph (r. 934–946)
+Al-Mansur bi-Allah | المنصور بالله الفاطمي | Al-Mansur (Fatimid) | Fatimid caliph (r. 946–953)
+Al-Zahir li-I'zaz Din Allah | الظاهر لإعزاز دين الله | Al-Zahir (Fatimid) | Fatimid caliph (r. 1021–1036)
+Al-Musta'li | المستعلي بالله | Al-Mustali | Fatimid caliph (r. 1094–1101)
+Al-Amir bi-Ahkam Allah | الآمر بأحكام الله | Al-Amir | Fatimid caliph (r. 1101–1130)
+Al-Hafiz | الحافظ لدين الله | Al-Hafiz li-Din Allah | Fatimid caliph (r. 1130–1149)
+Al-Zafir | الظافر بأعداء الله | Al-Zafir | Fatimid caliph (r. 1149–1154)
+Al-Fa'iz | الفائز بنصر الله | Al-Faiz | Fatimid caliph (r. 1154–1160)
+level: 6
+Al-'Adid | العاضد لدين الله | Al-Adid | The last Fatimid caliph (r. 1160–1171)
+Al-'Aziz 'Uthman | العزيز عثمان | Al-Aziz Uthman | Ayyubid sultan, Salah al-Din's son (r. 1193–1198)
+Al-Mansur Muhammad ibn al-'Aziz | المنصور محمد بن العزيز | Al-Mansur Muhammad | Ayyubid sultan as a boy (r. 1198–1200)
+Al-'Adil II | العادل الثاني | Al-'Adil Abu Bakr II | Ayyubid sultan (r. 1238–1240)
+Turanshah | المعظم توران شاه | Al-Mu'azzam Turanshah | The last Ayyubid sultan of Egypt (1249–1250)
+Faraj ibn Barquq | فرج بن برقوق | Al-Nasir Faraj | Mamluk sultan (r. 1399–1412)
+Al-Mu'ayyad Shaykh | المؤيد شيخ | Shaykh al-Mahmudi | Mamluk sultan (r. 1412–1421)
+Jaqmaq | الظاهر جقمق | Chakmak | Mamluk sultan (r. 1438–1453)
+near:
+Muhammad 'Ali Pasha | Ruled Egypt from 1805 for the Ottomans, long after the Mamluk sultanate. | Muhammad Ali
+Ahmad ibn Tulun | Founder of the Tulunid state (868–905), before the Fatimids. | Ibn Tulun
+
+=== history-institutions
+prompt: Name an office or institution of the classical Islamic state or society
+ar: اذكر منصبًا أو مؤسسة من مؤسسات الدولة أو المجتمع في الحضارة الإسلامية
+difficulty: medium
+source: Al-Mawardi, al-Ahkam al-Sultaniyyah; al-Qalqashandi, Subh al-A'sha; Encyclopaedia of Islam
+answers:
+level: 1
+Caliph (khalifah) | الخليفة | Khalifah; Khalifa; Caliphate |
+Sultan | السلطان | Sultanate |
+Qadi | القاضي | Judge; Kadi |
+Wazir | الوزير | Vizier; Vizir |
+level: 2
+Madrasah | المدرسة | Madrasa; School |
+Waqf | الوقف | Endowment; Awqaf |
+Bayt al-mal | بيت المال | Treasury; Public treasury |
+Mufti | المفتي | Mufti |
+Amir | الأمير | Emir; Commander |
+Jizyah | الجزية | Jizya; Poll tax |
+Bimaristan | البيمارستان | Hospital; Maristan |
+Diwan | الديوان | Divan; Government office | 'Umar's register of soldiers and stipends began the system
+level: 3
+Shaykh al-Islam | شيخ الإسلام | Seyhulislam | The chief mufti of the Ottoman state
+Grand vizier | الصدر الأعظم | Sadrazam; Sadr-i A'zam |
+Janissaries | الإنكشارية | Janissary; Yeniçeri | The Ottoman standing infantry
+Wali (governor) | الوالي | Governor; Wali |
+Muhtasib | المحتسب | Hisbah; Market inspector | Oversaw markets and public morals
+Kharaj | الخراج | Land tax |
+Qadi al-qudat | قاضي القضاة | Chief judge | First held by Abu Yusuf
+Bayt al-Hikmah | بيت الحكمة | House of Wisdom | The Abbasid library and translation centre in Baghdad
+level: 4
+Barid | البريد | Postal service | The state's post and intelligence service
+Shurtah | الشرطة | Police; Shurta |
+Mazalim | المظالم | Court of grievances | Hearing complaints against officials
+Hajib | الحاجب | Chamberlain |
+Katib | الكاتب | Secretary; Scribe |
+Ribat | الرباط | Frontier fort | A fortified post on the frontier
+Khan | الخان | Caravanserai; Funduq | An inn for traders
+Kuttab | الكتاب | Maktab; Primary school | Where children learned the Qur'an and writing
+Khanqah | الخانقاه | Zawiyah; Tekke | A lodge for Sufis
+level: 5
+Iqta' | الإقطاع | Iqta; Land grant | Land revenue granted for service
+Atabeg | الأتابك | Atabak | Guardian-regent of a Seljuk prince
+Mamluk | المماليك | Mamluks; Military slaves | Soldiers of slave origin
+Devshirme | الدوشرمة | Devsirme | The Ottoman levy of boys for state service
+Timar | التيمار | Timar | An Ottoman land grant for cavalry service
+Millet | الملة | Millet system | The Ottoman self-governing religious communities
+level: 6
+Naqib al-ashraf | نقيب الأشراف | Naqib | Head of the descendants of the Prophet ﷺ
+Dar al-'Adl | دار العدل | House of Justice | Nur al-Din's hall for hearing grievances
+Dar al-darb | دار الضرب | Mint | Where coins were struck
+Qadi 'askar | قاضي العسكر | Kazasker | Chief military judge
+'Ushr | العشر | Ushr; Tithe | A tenth of produce
+near:
+Parliament | A modern institution. | Majlis
+
+=== history-cities-founded
+prompt: Name a city founded by Muslims
+ar: اذكر مدينة أسسها المسلمون
+difficulty: medium
+source: Yaqut al-Hamawi, Mu'jam al-Buldan; al-Baladhuri, Futuh al-Buldan; Encyclopaedia of Islam. Dates CE.
+answers:
+level: 1
+Baghdad | بغداد | Madinat al-Salam | Founded by the Abbasid caliph al-Mansur (762)
+Cairo | القاهرة | Al-Qahirah | Founded by the Fatimids (969)
+level: 2
+Kufah | الكوفة | Kufa | Founded as a garrison city (638)
+Basrah | البصرة | Basra | Founded as a garrison city (636)
+Fustat | الفسطاط | Al-Fustat | Founded by 'Amr ibn al-'As (641)
+Kairouan | القيروان | Qayrawan | Founded by 'Uqbah ibn Nafi' (670)
+Samarra | سامراء | Surra man ra'a | Founded by the caliph al-Mu'tasim (836)
+Fez | فاس | Fes | Founded by the Idrisids (789)
+Marrakesh | مراكش | Marrakech | Founded by the Almoravids (c. 1070)
+level: 3
+Wasit | واسط | Wasit | Founded by al-Hajjaj (c. 702)
+Ramla | الرملة | Ramlah | Founded by Sulayman ibn 'Abd al-Malik (c. 716)
+Mahdia | المهدية | Mahdiya | Founded by the Fatimid al-Mahdi (916)
+Madinat al-Zahra' | مدينة الزهراء | Medina Azahara | Palace-city of 'Abd al-Rahman III near Córdoba (936)
+Rabat | الرباط | Ribat al-Fath | Built up as a city by the Almohads (12th century)
+Algiers | الجزائر | Al-Jaza'ir | Founded by Buluggin ibn Ziri on old ruins (c. 950)
+Madrid | مجريط | Mayrit; Majrit | Began as the fortress of Mayrit built by Muhammad I of Córdoba (c. 865)
+Murcia | مرسية | Mursiya | Founded under 'Abd al-Rahman II (c. 825)
+Almería | المرية | Al-Mariyya | Made a city by 'Abd al-Rahman III (955)
+level: 4
+Fatehpur Sikri | فتحبور سيكري | Fatehpur | Founded by Akbar (1571)
+Ahmedabad | أحمد آباد | Ahmadabad | Founded by Ahmad Shah I of Gujarat (1411)
+Hyderabad | حيدر آباد | Haidarabad | Founded by Muhammad Quli Qutb Shah (1591)
+Shahjahanabad | شاه جهان آباد | Old Delhi | Built by Shah Jahan (1639–1648)
+Sokoto | سوكوتو | Sokoto | Founded by Muhammad Bello (1809)
+Oran | وهران | Wahran | Founded by Andalusi sailors (902)
+level: 5
+Mansoura (Egypt) | المنصورة | Al-Mansurah | Founded by the Ayyubid al-Kamil (1219)
+Mansura in Sindh | منصورة السند | Mansurah of Sindh; Al-Mansura of Sind | Capital of Muslim Sindh (8th century)
+Sijilmasa | سجلماسة | Sijilmassa | Founded as a Saharan trading city (757)
+Tahert | تاهرت | Tiaret | Capital founded by the Rustamids (761)
+Raqqada | رقادة | Raqqada | Palace city of the Aghlabids (876)
+Al-Mansuriyya | المنصورية | Sabra al-Mansuriyya | Founded by the Fatimid al-Mansur (948)
+level: 6
+Al-Qata'i' | القطائع | Al-Qatai | Founded by Ahmad ibn Tulun beside Fustat (870)
+Al-Hashimiyyah | الهاشمية | Hashimiya | The first Abbasid capital
+Meknes | مكناس | Miknas | Grew from a settlement of the Miknasa Berbers (10th century)
+Calatayud | قلعة أيوب | Qal'at Ayyub | Named after Ayyub ibn Habib al-Lakhmi (8th century)
+near:
+Makkah | Far older than Islam. | Mecca
+Damascus | One of the oldest cities in the world, conquered by the Muslims in 634. | Dimashq
+Jerusalem | An ancient city, conquered by the Muslims in 637. | Al-Quds
+
+=== history-crusades-figures
+prompt: Name a figure from the era of the Crusades, on either side
+ar: اذكر شخصية من عصر الحروب الصليبية من أي طرف
+difficulty: medium
+source: Ibn al-Athir, al-Kamil; Abu Shamah, Kitab al-Rawdatayn; Steven Runciman, A History of the Crusades
+answers:
+level: 1
+Salah al-Din | صلاح الدين | Saladin; Salahuddin | Retook Jerusalem in 1187
+Richard the Lionheart | ريتشارد قلب الأسد | Richard I; Richard Coeur de Lion | Led the Third Crusade
+level: 2
+Nur al-Din Zangi | نور الدين زنكي | Nur al-Din; Nureddin | Ruler of Syria (d. 1174)
+Baybars | الظاهر بيبرس | Baibars | Mamluk sultan who took many Crusader fortresses
+'Imad al-Din Zangi | عماد الدين زنكي | Zengi; Zangi | Took Edessa in 1144
+Godfrey of Bouillon | جودفري دي بويون | Godfrey | A leader of the First Crusade
+Pope Urban II | البابا أوربان الثاني | Urban II | Called the First Crusade (1095)
+Shirkuh | أسد الدين شيركوه | Asad al-Din Shirkuh | Salah al-Din's uncle
+level: 3
+Baldwin IV | بلدوين الرابع | The Leper King | King of Jerusalem (d. 1185)
+Reynald of Châtillon | أرناط | Arnat; Reynald | Executed after Hattin (1187)
+Guy of Lusignan | غي دي لوزينيان | Guy | King of Jerusalem, captured at Hattin
+Balian of Ibelin | باليان | Balian | Surrendered Jerusalem to Salah al-Din
+Qalawun | قلاوون | Al-Mansur Qalawun | Mamluk sultan who took Tripoli (1289)
+Al-Ashraf Khalil | الأشرف خليل | Khalil ibn Qalawun | Took Acre (1291)
+Louis IX | لويس التاسع | Saint Louis | Captured in Egypt after al-Mansurah (1250)
+Frederick Barbarossa | فريدريك بربروسا | Frederick I | Drowned on the Third Crusade (1190)
+Philip II Augustus | فيليب أوغسطس | Philip II | King of France on the Third Crusade
+level: 4
+Al-Kamil | الكامل | Al-Malik al-Kamil | Ayyubid sultan who handed Jerusalem to Frederick II by treaty
+Frederick II | فريدريك الثاني | Frederick II Hohenstaufen | Gained Jerusalem by treaty (1229)
+Al-'Adil | العادل | Saphadin; Al-Malik al-'Adil | Salah al-Din's brother
+Usamah ibn Munqidh | أسامة بن منقذ | Usama ibn Munqidh | Warrior and memoirist (d. 1188)
+Al-Qadi al-Fadil | القاضي الفاضل | Qadi Fadil | Salah al-Din's chief minister
+'Imad al-Din al-Isfahani | عماد الدين الأصفهاني | Imad al-Din | Salah al-Din's secretary and chronicler
+Baha' al-Din ibn Shaddad | بهاء الدين بن شداد | Ibn Shaddad | Salah al-Din's judge and biographer
+Kilij Arslan I | قلج أرسلان الأول | Qilij Arslan | Seljuk sultan who faced the First Crusade
+Bohemond | بوهيموند | Bohemond of Taranto | Took Antioch (1098)
+Qutuz | قطز | Saif al-Din Qutuz | Defeated the Mongols at 'Ayn Jalut (1260)
+Shajar al-Durr | شجر الدر | Shajarat al-Durr | Kept the army together during Louis IX's invasion
+level: 5
+Tancred | تانكرد | Tancred | A leader of the First Crusade
+Raymond of Toulouse | ريموند التولوزي | Raymond IV; Raymond of Saint-Gilles | A leader of the First Crusade
+Baldwin I | بلدوين الأول | Baldwin of Boulogne | First Count of Edessa and King of Jerusalem
+Raymond III of Tripoli | ريموند الثالث | Raymond of Tripoli | Count of Tripoli at Hattin
+Conrad of Montferrat | كونراد دي مونفيرات | Conrad | Defended Tyre (1187)
+Peter the Hermit | بطرس الناسك | Peter the Hermit | Preached the People's Crusade
+Bernard of Clairvaux | برنار دي كليرفو | Saint Bernard | Preached the Second Crusade
+Mawdud of Mosul | مودود | Mawdud | Led campaigns against the Crusaders (d. 1113)
+level: 6
+Ilghazi | إيلغازي | Il-Ghazi | Won at the Field of Blood (1119)
+Tughtakin | طغتكين | Toghtekin | Atabeg of Damascus (d. 1128)
+Al-Afdal Shahanshah | الأفضل شاهنشاه | Al-Afdal | Fatimid vizier when Jerusalem fell (1099)
+Turanshah | توران شاه | Al-Mu'azzam Turanshah | Ayyubid sultan who defeated Louis IX
+near:
+Hulagu Khan | The Mongol who sacked Baghdad (1258); a Mongol, not a Crusader. | Hulagu
+Tariq ibn Ziyad | Led the conquest of al-Andalus in 711, long before the Crusades. | Tariq
+
+=== history-travellers
+prompt: Name a Muslim traveller or geographer
+ar: اذكر رحالة أو جغرافيًا مسلمًا
+difficulty: hard
+source: S. Maqbul Ahmad, A History of Arab-Islamic Geography; Encyclopaedia of Islam. Years are death years CE.
+answers:
+level: 1
+Ibn Battutah | ابن بطوطة | Ibn Battuta | Travelled for nearly thirty years (d. c. 1369)
+Al-Idrisi | الإدريسي | Al-Sharif al-Idrisi | Made a world map for Roger II of Sicily (d. c. 1165)
+level: 2
+Ibn Jubayr | ابن جبير | Ibn Jubair | Pilgrim and travel writer (d. 1217)
+Ibn Fadlan | ابن فضلان | Ahmad ibn Fadlan | Envoy to the Volga Bulgars (fl. 921)
+Yaqut al-Hamawi | ياقوت الحموي | Yaqut | Author of Mu'jam al-Buldan (d. 1229)
+Al-Mas'udi | المسعودي | Masudi | Historian and traveller (d. 956)
+Al-Muqaddasi | المقدسي | Al-Maqdisi | Author of Ahsan al-Taqasim (d. c. 991)
+level: 3
+Ibn Hawqal | ابن حوقل | Ibn Hauqal | Author of Surat al-Ard (d. after 978)
+Al-Istakhri | الإصطخري | Istakhri | Author of al-Masalik wa al-Mamalik (d. 10th century)
+Ibn Khurradadhbih | ابن خرداذبه | Ibn Khordadbeh | Author of al-Masalik wa al-Mamalik (d. c. 912)
+Al-Biruni | البيروني | Biruni | Wrote on India (d. c. 1048)
+Ibn Majid | ابن ماجد | Ahmad ibn Majid | Navigator of the Indian Ocean (d. c. 1500)
+Piri Reis | بيري رئيس | Piri | Ottoman admiral and mapmaker (d. 1553)
+Evliya Çelebi | أوليا جلبي | Evliya Celebi | Ottoman traveller (d. c. 1682)
+Zheng He | تشنغ خه | Cheng Ho | Chinese Muslim admiral of great voyages (d. 1433)
+level: 4
+Nasir Khusraw | ناصر خسرو | Nasir-i Khusraw | Persian traveller and poet (d. c. 1088)
+Al-Bakri | البكري | Abu 'Ubayd al-Bakri | Andalusi geographer (d. 1094)
+Leo Africanus | الحسن الوزان | Al-Hasan al-Wazzan | Described Africa (d. c. 1550)
+Abu al-Fida' | أبو الفداء | Abulfeda | Author of Taqwim al-Buldan (d. 1331)
+Al-Qazwini | القزويني | Zakariyya al-Qazwini | Author of 'Aja'ib al-Makhluqat (d. 1283)
+Ibn Rustah | ابن رسته | Ibn Rusta | Author of al-A'laq al-Nafisah (fl. 10th century)
+Al-Ya'qubi | اليعقوبي | Yaqubi | Author of Kitab al-Buldan (d. c. 897)
+Ibn al-Faqih | ابن الفقيه | Ibn al-Faqih al-Hamadhani | Author of Kitab al-Buldan (fl. 903)
+Ibn Khaldun | ابن خلدون | Ibn Khaldoun | Travelled across North Africa, al-Andalus and Egypt (d. 1406)
+level: 5
+Qudamah ibn Ja'far | قدامة بن جعفر | Qudama | Wrote on the land tax and the provinces (d. c. 948)
+Sulayman al-Tajir | سليمان التاجر | Sulayman the Merchant | Described the sea route to China (fl. 851)
+Buzurg ibn Shahriyar | بزرك بن شهريار | Buzurg | Author of 'Aja'ib al-Hind (fl. 10th century)
+Ibn Sa'id al-Maghribi | ابن سعيد المغربي | Ibn Said | Andalusi geographer (d. 1286)
+Al-'Abdari | العبدري | Al-Abdari | Moroccan travel writer (fl. 1289)
+Al-Tijani | التجاني | Al-Tijani | Tunisian travel writer (fl. 1306)
+Abu Hamid al-Gharnati | أبو حامد الغرناطي | Al-Gharnati | Andalusi traveller to Eastern Europe (d. 1170)
+level: 6
+Ibn Rushayd | ابن رشيد | Ibn Rushayd al-Sabti | Traveller and hadith scholar (d. 1321)
+Al-'Ayyashi | العياشي | Abu Salim al-Ayyashi | Moroccan pilgrim-traveller (d. 1679)
+Katip Çelebi | كاتب جلبي | Hajji Khalifah | Author of the Cihannüma (d. 1657)
+Sidi 'Ali Reis | سيدي علي رئيس | Seydi Ali Reis | Ottoman admiral who wrote of his journey home overland (d. 1563)
+'Ali al-Harawi | علي الهروي | Al-Harawi | Author of a guide to pilgrimage sites (d. 1215)
+near:
+Marco Polo | A Venetian, not a Muslim traveller. | Polo

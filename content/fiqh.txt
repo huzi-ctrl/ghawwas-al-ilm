@@ -1,0 +1,667 @@
+# Ghawwas al-Ilm question bank: Fiqh (الفقه)
+# Format: see content/README.md
+
+=== fiqh-madhhabs
+prompt: Name a school of Islamic law or theology, past or present
+ar: اذكر مذهبًا فقهيًا أو عقديًا، قديمًا أو حديثًا
+difficulty: easy
+source: Al-Shahrastani, al-Milal wa al-Nihal; Ibn al-Nadim, al-Fihrist; histories of the legal schools
+stopwords: madhhab, madhab, mazhab, madhhabs, school, of, fiqh, the, law, مذهب, المذهب
+answers:
+level: 1
+Hanafi | الحنفي | Hanafiyyah; Hanafite; Abu Hanifah; Abu Hanifa |  | Founded on Abu Hanifah (d. 150 AH); recognised in the Amman Message
+Maliki | المالكي | Malikiyyah; Malikite; Malik ibn Anas; Imam Malik |  | Malik ibn Anas (d. 179 AH); recognised in the Amman Message
+@shafii Shafi'i | الشافعي | Shafii; Shafiee; Shafei; Shafite; Shafiyyah; Al-Shafi'i |  | Al-Shafi'i (d. 204 AH); recognised in the Amman Message
+Hanbali | الحنبلي | Hanbalite; Hanabilah; Ahmad ibn Hanbal; Imam Ahmad |  | Ahmad ibn Hanbal (d. 241 AH); recognised in the Amman Message
+level: 2
+@jafari Ja'fari | الجعفري | Jafari; Jaafari; Ja'fariyyah; Imami; Ja'far al-Sadiq |  | Ja'far al-Sadiq (d. 148 AH); recognised in the Amman Message
+Ash'ari | الأشعرية | Ash'ariyyah; Asharite; Ash'arism; Ashari | The theological school of Abu al-Hasan al-Ash'ari (d. 324)
+Zahiri | الظاهري | Dhahiri; Zaheri; Zahiriyyah; Dawud al-Zahiri |  | Dawud al-Zahiri (d. 270 AH); recognised in the Amman Message
+Maturidi | الماتريدية | Maturidiyyah; Maturidite; Maturidism | The theological school of Abu Mansur al-Maturidi (d. 333)
+Mu'tazili | المعتزلة | Mu'tazilah; Mutazila; Mu'tazilite | The rationalist theological school traced to Wasil ibn 'Ata' (d. 131)
+Athari | الأثرية | Athariyyah; Ahl al-Athar; Atharism | The creed of the people of hadith, as held by Ahmad ibn Hanbal
+level: 3
+Zaydi | الزيدي | Zaidi; Zaydiyyah; Zayd ibn Ali |  | Zayd ibn 'Ali (d. 122 AH); recognised in the Amman Message
+Ibadi | الإباضي | Ibadhi; Ibadiyyah; Abadi |  | Jabir ibn Zayd and 'Abdullah ibn Ibad; recognised in the Amman Message
+Khawarij | الخوارج | Kharijites; Khariji; Kharijite | Broke with 'Ali after the arbitration at Siffin
+Isma'ili | الإسماعيلية | Isma'iliyyah; Ismaili; Seveners | A Shi'i branch; its law is set out in al-Qadi al-Nu'man's Da'a'im al-Islam
+Murji'ah | المرجئة | Murjia; Murjites; Irja' | Held that sins do not take away faith, deferring judgement to Allah
+Jahmiyyah | الجهمية | Jahmi; Jahmites | Followers of Jahm ibn Safwan (d. 128)
+Qadariyyah | القدرية | Qadari; Qadarites | Denied divine decree over human acts
+level: 4
+@awzai Awza'i | الأوزاعي | Awzai; Auzai; Al-Awza'i |  | Extinct school of al-Awza'i (d. 157 AH), once followed in Syria and al-Andalus
+Ahl al-Ra'y | أهل الرأي | School of opinion; People of opinion; Ashab al-Ra'y | The Kufan method associated with Abu Hanifah
+Ahl al-Hadith | أهل الحديث | People of hadith; Ashab al-Hadith | The method of the Hijaz and the traditionists
+Jabriyyah | الجبرية | Jabri; Jabrites; Mujbirah | Held that humans have no real choice in their acts
+Thawri | الثوري | Sufyan al-Thawri; Al-Thawri; Sawri |  | Extinct school of Sufyan al-Thawri (d. 161 AH)
+level: 5
+Karramiyyah | الكرامية | Karrami; Karramites | Followers of Muhammad ibn Karram (d. 255)
+Kullabiyyah | الكلابية | Kullabi; Ibn Kullab | Followers of 'Abdullah ibn Sa'id ibn Kullab (d. c. 240)
+Laythi | الليثي | Layth; Laith; Layth ibn Sa'd; Al-Layth ibn Sa'd |  | Extinct school of al-Layth ibn Sa'd (d. 175 AH), Egypt
+Jariri | الجريري | Jaririyyah; Ibn Jarir al-Tabari; Tabari |  | Extinct school of Ibn Jarir al-Tabari (d. 310 AH)
+level: 6
+Azariqah | الأزارقة | Azraqis; Azariqa | The most extreme Kharijite faction, followers of Nafi' ibn al-Azraq
+Najdat | النجدات | Najdiyyah; Najdites | A Kharijite faction, followers of Najdah ibn 'Amir
+Sufriyyah | الصفرية | Sufri; Sufrites | A Kharijite faction
+Abu Thawr's school | مذهب أبي ثور | Abu Thawr | The school of Ibrahim ibn Khalid Abu Thawr (d. 240), followed for a time in Azerbaijan and Armenia
+near:
+Salafi | A modern movement; its creed is usually called Athari. | Salafiyyah; Salafism
+Sufi | Sufism is a path of spirituality followed within the schools, not a school of law or creed. | Sufism; Tasawwuf
+Deobandi | A modern Hanafi reform movement from India, not a separate school. | Deoband
+Barelvi | A modern Hanafi movement from India, not a separate school. | Barelwi
+
+=== fiqh-voluntary-prayers
+prompt: Name a prayer (salah): one of the five daily prayers or any other
+ar: اذكر صلاة: إحدى الصلوات الخمس أو غيرها
+difficulty: easy
+source: Books of fiqh on voluntary and occasional prayers.
+stopwords: salat, salah, salaat, namaz, prayer, prayers, of, the, for
+answers:
+level: 1
+Fajr | الفجر | Fajar; Subh; Al-Subh; Dawn prayer; Morning prayer | One of the five daily prayers
+Dhuhr | الظهر | Zuhr; Duhr; Zohar; Noon prayer; Midday prayer | One of the five daily prayers
+'Asr | العصر | Asr; Asar; Afternoon prayer; The middle prayer; Al-Salah al-Wusta | One of the five; many identify it as "the middle prayer" (2:238)
+Maghrib | المغرب | Magrib; Sunset prayer | One of the five daily prayers
+'Isha' | العشاء | Isha; Esha; Late evening prayer; 'Atamah | One of the five daily prayers
+level: 2
+@jumuah-friday-prayer Jumu'ah (Friday prayer) | الجمعة | Jumuah; Jummah; Juma; Friday
+Tarawih | التراويح | Taraweeh; Taravih
+'Eid prayer | صلاة العيد | Eid; Eid al-Fitr; Eid al-Adha
+@janazah-funeral-prayer Janazah (funeral prayer) | الجنازة | Janaza; Janazah; Funeral
+Witr | الوتر | Witir; Vitr
+@tahajjud-night-prayer Tahajjud (night prayer) | التهجد | Tahajjud; Qiyam al-Layl; Qiyam; Night prayer
+Duha | الضحى | Dhuha; Chasht; Forenoon
+level: 3
+Istikharah | الاستخارة | Istikhara
+Sunnah rawatib | السنن الرواتب | Rawatib; Sunnah prayers; Sunnah muakkadah
+Tahiyyat al-Masjid | تحية المسجد | Tahiyatul Masjid; Greeting the mosque
+@istisqa-prayer-for-rain Istisqa' (prayer for rain) | الاستسقاء | Istisqa; Rain
+@eclipse-prayer-kusuf Eclipse prayer (kusuf) | الكسوف | Kusuf; Khusuf; Eclipse
+@salat-al-khawf-fear-prayer Salat al-Khawf (fear prayer) | صلاة الخوف | Khawf; Fear
+level: 4
+Ishraq | الإشراق | Ishraaq
+@salat-al-tawbah-repentance Salat al-Tawbah (repentance) | صلاة التوبة | Tawbah; Repentance
+@salat-al-hajah-prayer-of-need Salat al-Hajah (prayer of need) | صلاة الحاجة | Hajah; Hajat; Need | Its hadith is weak according to many scholars.
+Salat al-Tasbih | صلاة التسبيح | Tasbih; Tasbeeh | The authenticity of its hadith is disputed.
+@two-rakahs-after-tawaf Two rak'ahs after tawaf | ركعتا الطواف | Tawaf prayer
+level: 5
+Prayer between the adhan and iqamah | الصلاة بين الأذان والإقامة | Between adhan and iqamah; Two rak'ahs before Maghrib | "Between every two calls there is a prayer" | Al-Bukhari 624
+Awwabin | الأوابين | Awwabeen
+Sunnah of wudu' | سنة الوضوء | Shukr al-Wudu; Tahiyyat al-Wudu
+Two rak'ahs of ihram | ركعتا الإحرام | Salat al-Ihram; Ihram prayer | Recommended by most schools before entering ihram; some scholars held there is no special prayer for it
+level: 6
+Prayer on returning from a journey | صلاة القدوم من السفر | Salat al-Qudum; Two rak'ahs on return from travel | On returning, the Prophet ﷺ went first to the mosque and prayed two rak'ahs | Al-Bukhari 3088
+Funeral prayer in absentia | صلاة الغائب | Salat al-Ghaib; Ghaib
+? Wedding-night prayer | صلاة الزفاف | Two rak'ahs on the wedding night; Salat al-Zifaf | Reported from Companions such as Ibn Mas'ud, not from the Prophet ﷺ himself; check the reports | Ibn Abi Shaybah, al-Musannaf
+near:
+Sajdat al-shukr | The prostration of thanks is a single prostration, not a prayer. | Sujud al-shukr; Prostration of thanks
+Sujud al-sahw | The prostration of forgetfulness is part of a prayer, not a prayer of its own. | Sajdah sahw; Prostration of forgetfulness
+Sajdat al-tilawah | The prostration of recitation is a single prostration, not a prayer. | Sujud al-tilawah; Prostration of recitation
+
+=== fiqh-hajj-rites
+prompt: Name a rite, day or term of Hajj or 'Umrah
+ar: اذكر منسكًا أو يومًا أو مصطلحًا من مناسك الحج أو العمرة
+difficulty: easy
+source: Qur'an 2:196–203; Sahih Muslim 1218 (the hadith of Jabir on the Prophet's Hajj).
+stopwords: the, a, at, of, to, doing, performing
+answers:
+level: 1
+Tawaf | الطواف | Circumambulation |  |  | circumambulation; circling
+Standing at 'Arafah | الوقوف بعرفة | Arafah; Arafat; Wuquf |  |  | arafah; arafat; wuquf
+Ihram | الإحرام |  |  |  | ihram
+@sai-between-safa-and-marwah Sa'i between Safa and Marwah | السعي | Sai; Sa'ee |  |  | sai; saee; safa; marwah; marwa
+Stoning the Jamarat | رمي الجمرات | Rami; Stoning the devil; Jamarat |  |  | stoning; jamarat; jamarah; rami; pelting; devil
+level: 2
+The sacrifice | الهدي | Sacrifice; Qurbani; Hady; Udhiyah |  |  | sacrifice; qurbani; hady; udhiyah; slaughter
+Shaving or trimming the hair | الحلق أو التقصير | Halq; Taqsir; Shaving the head |  |  | shaving; shave; halq; taqsir; trim; trimming; haircut; hair
+Day of 'Arafah | يوم عرفة | Yawm 'Arafah; Arafah day; 9th of Dhul-Hijjah | The 9th of Dhul-Hijjah, the day of standing
+Staying at Muzdalifah | المبيت بمزدلفة | Muzdalifah |  |  | muzdalifah; muzdalifa
+The talbiyah | التلبية | Talbiyah; Labbayk |  |  | talbiyah; talbiya; labbayk; labbaik
+Staying at Mina | المبيت بمنى | Mina |  |  | mina
+Day of Sacrifice (Yawm al-Nahr) | يوم النحر | Yawm al-Nahr; Day of Nahr; 10th of Dhul-Hijjah; 'Eid day | The 10th of Dhul-Hijjah
+level: 3
+Tawaf al-Ifadah | طواف الإفاضة | Ifadah; Tawaf al-Ziyarah
+Tawaf al-Wada' | طواف الوداع | Farewell tawaf; Wada
+Drinking Zamzam | شرب زمزم | Zamzam |  |  | zamzam
+Kissing the Black Stone | تقبيل الحجر الأسود | Black Stone; Hajar al-Aswad |  |  | black+stone; kiss; kissing
+Miqat | الميقات | Mawaqit; Meeqat; Station of ihram | The boundary at which ihram must be entered
+Tamattu' | التمتع | Hajj al-Tamattu'; Tamattu | 'Umrah first, then Hajj, with a break from ihram between
+Tawaf al-Qudum | طواف القدوم | Arrival tawaf; Qudum
+Praying behind Maqam Ibrahim | الصلاة خلف المقام | Maqam Ibrahim |  |  | maqam
+level: 4
+Days of Tashriq | أيام التشريق | Ayyam al-Tashriq; Tashreeq | The 11th to 13th of Dhul-Hijjah
+Day of Tarwiyah | يوم التروية | Yawm al-Tarwiyah; Tarwiyah; 8th of Dhul-Hijjah | The 8th, when pilgrims go out to Mina
+Qiran | القران | Hajj al-Qiran; Qiraan | 'Umrah and Hajj joined in one ihram
+Ifrad | الإفراد | Hajj al-Ifrad; Ifraad | Hajj on its own
+@raml-brisk-walking-in-tawaf Raml (brisk walking in tawaf) | الرمل | Raml |  |  | raml
+@idtiba-baring-the-right-shoulder Idtiba' (baring the right shoulder) | الاضطباع | Idtiba |  |  | idtiba; shoulder
+Izar and rida' (ihram garments) | الإزار والرداء | Ihram garments; Ihram clothes; Izar; Rida' | The two unstitched sheets a man wears in ihram
+level: 5
+Fidyah | الفدية | Fidya; Ransom | Compensation for breaking a prohibition of ihram
+Dam (penalty sacrifice) | الدم | Dam; Penalty sacrifice | A sacrifice owed for leaving an obligatory act of Hajj
+Tahallul | التحلل | Tahallul awwal; Leaving ihram; First release | Coming out of ihram, in two stages
+@standing-at-al-mashar-al-haram Standing at al-Mash'ar al-Haram | الوقوف بالمشعر الحرام | Mashar al-Haram |  |  | mashar
+Taking a bath before ihram | الاغتسال للإحرام | Ghusl |  |  | ghusl; bath; ghusl+ihram; bath+ihram
+Istilam | الاستلام | Touching the Black Stone; Touching the Yemeni Corner | Touching (or gesturing towards) the corners of the Ka'bah
+level: 6
+Nafr | النفر | Al-Nafr al-Awwal; Al-Nafr al-Thani; Departure from Mina | Leaving Mina on the 12th or the 13th
+Ihsar | الإحصار | Ihsaar; Being prevented; Muhsar | Being prevented from completing the rites, as at al-Hudaybiyyah
+Combining prayers at 'Arafah and Muzdalifah | الجمع بعرفة ومزدلفة | Jam'; Combining Dhuhr and 'Asr at 'Arafah; Combining Maghrib and 'Isha' at Muzdalifah |
+Taqlid and ish'ar of the hady | التقليد والإشعار | Taqlid; Ish'ar; Garlanding the sacrificial animals; Marking the hady | Garlanding and marking the animals brought for sacrifice
+Yawm al-Qarr | يوم القر | Day of Staying; Yawm al-Qar | The 11th of Dhul-Hijjah, when pilgrims stay at Mina | Abu Dawud 1765
+=== fiqh-rulings
+prompt: Name a category of ruling or a technical term of usul al-fiqh
+ar: اذكر حكمًا شرعيًا أو مصطلحًا من مصطلحات أصول الفقه
+difficulty: medium
+source: Works of usul al-fiqh, e.g. al-Ghazali, al-Mustasfa; Ibn Qudamah, Rawdat al-Nazir; al-Shawkani, Irshad al-Fuhul
+stopwords: the, a, ruling, category
+answers:
+level: 1
+Halal | حلال | Permissible; Lawful; Allowed | Lawful.
+Haram | حرام | Forbidden; Prohibited; Muharram | Forbidden.
+Fard | فرض | Obligatory; Farz; Compulsory | Obligatory.
+Wajib | واجب | Waajib | Obligatory; for Hanafis, a step below fard.
+Sunnah | سنة | Sunnah | A recommended practice of the Prophet ﷺ.
+level: 2
+Makruh | مكروه | Disliked; Makrooh | Disliked.
+Mubah | مباح | Neutral; Indifferent | Neither rewarded nor punished.
+Mustahabb | مستحب | Recommended; Nafl; Mustahab | Recommended.
+Qiyas | القياس | Analogy; Kiyas | Analogical reasoning, counted as the fourth source of law
+Ijma' | الإجماع | Ijma; Consensus | The agreement of the mujtahids of an age
+Ijtihad | الاجتهاد | Ijtihaad; Independent reasoning |
+Mandub | مندوب | Mandoob | Recommended.
+level: 3
+Fard 'ayn | فرض عين | Fard ayn; Individual obligation | An obligation on every individual.
+Fard kifayah | فرض كفاية | Kifayah; Communal obligation | An obligation discharged when some of the community fulfil it.
+Batil | باطل | Void; Invalid; Baatil | Void.
+@sahih-valid Sahih (valid) | صحيح | Valid | Valid and effective.
+Taqlid | التقليد | Taqleed; Following a madhhab | Following a qualified scholar's view without knowing its evidence
+Naskh | النسخ | Abrogation; Nasikh and mansukh | One ruling replacing an earlier one
+Fasid | فاسد | Defective; Irregular | Defective; distinct from void in the Hanafi school.
+@sunnah-muakkadah Sunnah mu'akkadah | سنة مؤكدة | Muakkadah; Emphasised sunnah | An emphasised sunnah.
+Makruh tahrimi | مكروه تحريمي | Tahrimi | Disliked to the point of near-prohibition (Hanafi).
+Makruh tanzihi | مكروه تنزيهي | Tanzihi | Mildly disliked (Hanafi).
+level: 4
+Maqasid al-shari'ah | مقاصد الشريعة | Maqasid; Objectives of the Shari'ah; Higher objectives | Preserving religion, life, intellect, lineage and property
+'Urf | العرف | Urf; Custom | Custom as a consideration in rulings
+Maslahah mursalah | المصلحة المرسلة | Maslaha; Public interest; Istislah | A benefit neither endorsed nor rejected by a specific text
+Istihsan | الاستحسان | Juristic preference | Departing from a strict analogy for a stronger reason
+Rukhsah | رخصة | Concession; Rukhsa | A concession granted because of hardship.
+'Azimah | عزيمة | Azimah; Azima | The original ruling, as opposed to a concession.
+@mushtabih-doubtful Mushtabih (doubtful) | مشتبه | Shubuhat; Doubtful; Mushtabihat | Doubtful matters between the clearly lawful and forbidden.
+'Illah | العلة | Illa; Ratio legis; Effective cause | The cause on which an analogy turns
+Istishab | الاستصحاب | Presumption of continuity | Presuming that what was true remains so until shown otherwise
+Sadd al-dhara'i' | سد الذرائع | Blocking the means; Sadd al-dharai | Forbidding a permitted means that leads to harm
+level: 5
+@shart-condition Shart (condition) | شرط | Shart; Condition | A declaratory ruling: a precondition.
+@sabab-cause Sabab (cause) | سبب | Sabab; Cause | A declaratory ruling: the cause that triggers a ruling.
+@mani-impediment Mani' (impediment) | مانع | Mani; Impediment | A declaratory ruling: what prevents a ruling taking effect.
+'Amm (general) | العام | Amm; General term | A word that covers all it applies to
+Khass (specific) | الخاص | Khas; Specific term | A word for something particular
+Mutlaq (unrestricted) | المطلق | Mutlaq; Unqualified |
+Muqayyad (restricted) | المقيد | Muqayyad; Qualified |
+level: 6
+Nass (explicit text) | النص | Nass; Explicit text | A text that admits only one meaning
+Zahir (apparent meaning) | الظاهر | Zahir; Apparent meaning | The meaning that comes first to mind, though another is possible
+Mujmal (unexplained) | المجمل | Mujmal; Ambiguous; Summary | A text whose meaning needs explaining elsewhere
+Mafhum al-mukhalafah | مفهوم المخالفة | Contrary implication; Dalil al-khitab | Inferring the opposite ruling for what is left unmentioned
+Qat'i (definitive) | القطعي | Qati; Definitive | Certain in its transmission or meaning
+Zanni (probable) | الظني | Zanni; Speculative; Probable | Probable rather than certain
+=== fiqh-legal-maxims
+prompt: Name a well-known legal maxim (qa'idah fiqhiyyah)
+ar: اذكر قاعدة فقهية مشهورة
+difficulty: hard
+source: Al-Suyuti and Ibn Nujaym, al-Ashbah wa al-Naza'ir; Majallat al-Ahkam al-'Adliyyah (the opening maxims)
+stopwords: the, a
+answers:
+level: 1
+Matters are judged by their purposes | الأمور بمقاصدها | Al-umur bi-maqasidiha; Actions are by intentions |  |  | intention; intentions; purpose; purposes; maqasid; maqasidiha; umur; objectives
+Harm must be removed | الضرر يزال | Al-darar yuzal; No harm |  |  | harm; darar; damage
+Hardship brings ease | المشقة تجلب التيسير | Al-mashaqqah tajlib al-taysir |  |  | hardship; ease; mashaqqah; taysir; difficulty
+level: 2
+Certainty is not removed by doubt | اليقين لا يزول بالشك | Al-yaqin la yazulu bil-shakk |  |  | certainty; doubt; yaqin; shakk
+Custom is authoritative | العادة محكمة | Al-adah muhakkamah |  |  | custom; customs; urf; adah; habit
+Necessity makes the forbidden permissible | الضرورات تبيح المحظورات | Al-darurat tubih al-mahzurat; Necessities permit prohibitions |  | Majallah, art. 21 | necessit+forbid; necessit+permi; necessit+prohibit; darura+mahzur; darurat
+No harm and no returning harm | لا ضرر ولا ضرار | La darar wa la dirar; No harm and no harming | Also a hadith (Ibn Majah 2341) | Majallah, art. 19 | no+harm; harm+reciproc; harm+harming; darar+dirar
+level: 3
+Necessity is measured by its extent | الضرورة تقدر بقدرها | Al-darurah tuqaddar bi-qadariha |  | Majallat al-Ahkam al-'Adliyyah | necessit+measur; necessit+extent; necessit+limit; necessit+amount; darura+qadar
+Averting harm comes before bringing benefit | درء المفاسد أولى من جلب المصالح | Dar' al-mafasid awla min jalb al-masalih; Preventing harm over gaining benefit |  | Majallah, art. 30 | harm+benefit; mafasid+masalih; evil+benefit; harm+before+good
+The greater harm is removed by the lesser | الضرر الأشد يزال بالضرر الأخف | Lesser of two evils; The lesser harm |  | Majallah, art. 27 | lesser+harm; lesser+evil; greater+harm; two+evils
+Harm is not removed by its like | الضرر لا يزال بمثله | Al-darar la yuzal bi-mithlih |  | Majallah, art. 25 | harm+like; harm+equal; harm+same; darar+mithl
+Private harm is borne to prevent public harm | يتحمل الضرر الخاص لدفع الضرر العام | Private harm for the public good |  | Majallah, art. 26 | private+harm; public+harm; individual+harm; general+harm
+Need is treated like necessity | الحاجة تنزل منزلة الضرورة | Al-hajah tanzil manzilat al-darurah |  | Majallat al-Ahkam al-'Adliyyah | need+necessit; hajah+darura
+When a matter becomes narrow, it widens | الأمر إذا ضاق اتسع | Idha daqa al-amr ittasa'a |  | Majallat al-Ahkam al-'Adliyyah | narrow+widen; narrow+wide; tight+wide; daqa+ittasa
+level: 4
+The default is that things remain as they were | الأصل بقاء ما كان على ما كان | Al-asl baqa' ma kana 'ala ma kan |  | Majallah, art. 5 | remain+were; remain+as+was; asl+baqa; stays+as+was
+The default is freedom from liability | الأصل براءة الذمة | Al-asl bara'at al-dhimmah; Presumption of innocence |  | Majallah, art. 8 | freedom+liabil; free+liabil; free+obligat; innocen; baraah; bara'ah
+The default in things is permissibility | الأصل في الأشياء الإباحة | Al-asl fil-ashya' al-ibahah |  | Al-Suyuti, al-Ashbah wa al-Naza'ir | things+permiss; default+permiss; asl+ibahah; everything+permi; originally+permi
+The default in acts of worship is restriction | الأصل في العبادات التوقيف | Al-asl fil-'ibadat al-tawqif; Worship needs evidence | Stressed by Ibn Taymiyyah and Ibn al-Qayyim | Ibn Taymiyyah, Majmu' al-Fatawa | worship+restrict; worship+evidence; worship+forbid; worship+prohibit; ibadat+tawqif
+There is no room for ijtihad where there is a text | لا مساغ للاجتهاد في مورد النص | La ijtihad ma'a al-nass; No reasoning against a clear text |  | Majallah, art. 14 | ijtihad+text; ijtihad+nass; reasoning+text
+Ijtihad is not overturned by its like | الاجتهاد لا ينقض بمثله | Al-ijtihad la yunqad bil-ijtihad |  | Majallat al-Ahkam al-'Adliyyah | ijtihad+overturn; ijtihad+cancel; ijtihad+revers; ijtihad+like
+Proof is on the claimant and the oath on the one who denies | البينة على المدعي واليمين على من أنكر | Burden of proof is on the claimant; Al-bayyinah 'ala al-mudda'i | From a hadith (al-Bayhaqi) | Majallah, art. 76 | proof+claim; proof+oath; evidence+claim; burden+proof; bayyinah
+Profit follows liability | الخراج بالضمان | Al-kharaj bil-daman; Gain goes with liability | From a hadith (Abu Dawud 3508) | Majallah, art. 85 | profit+liab; kharaj+daman; gain+liab; yield+liab; benefit+liab
+level: 5
+Loss goes with gain | الغرم بالغنم | Al-ghurm bil-ghunm; No gain without risk |  | Majallah, art. 87 | loss+gain; ghurm+ghunm; risk+reward; risk+gain
+The appendage follows | التابع تابع | Al-tabi' tabi'; The follower follows |  | Majallah, art. 47 | appendage+follow; accessory+follow; follower+follow; tabi+tabi
+Giving words meaning is better than ignoring them | إعمال الكلام أولى من إهماله | I'mal al-kalam awla min ihmalih |  | Majallah, art. 60 | words+meaning; words+ignor; speech+meaning; kalam+ihmal
+What custom knows is like what is stipulated | المعروف عرفًا كالمشروط شرطًا | Al-ma'ruf 'urfan kal-mashrut shartan |  | Majallat al-Ahkam al-'Adliyyah | custom+stipulat; custom+condition; urf+shart; customary+condition
+Prescribed punishments are averted by doubts | الحدود تدرأ بالشبهات | Al-hudud tudra' bil-shubuhat; Doubt averts hudud | Based on reports from the Companions | Al-Suyuti, al-Ashbah wa al-Naza'ir | hudud+doubt; punish+doubt; shubuh; doubt+avert
+What is forbidden to take is forbidden to give | ما حرم أخذه حرم إعطاؤه | Ma hurrima akhdhuh hurrima i'ta'uh |  | Majallat al-Ahkam al-'Adliyyah | forbid+take+give; take+give; akhdh+ita
+What an obligation cannot be done without is itself obligatory | ما لا يتم الواجب إلا به فهو واجب | Ma la yatimm al-wajib illa bihi fa-huwa wajib; The means to an obligation | A principle of usul al-fiqh | Works of usul al-fiqh | means+obligat; needed+obligat; wajib+illa; without+obligat
+Whoever hastens a thing before its time is punished by losing it | من استعجل الشيء قبل أوانه عوقب بحرمانه | Man ista'jala al-shay' qabla awanih | e.g. an heir who kills to inherit is denied the inheritance | Majallah, art. 99 | hasten+lose; hasten+depriv; hasten+before; rush+depriv; istajala
+level: 6
+What has lapsed does not return | الساقط لا يعود | Al-saqit la ya'ud |  | Majallat al-Ahkam al-'Adliyyah | lapse+return; dropped+return; saqit
+Lawful permission rules out liability | الجواز الشرعي ينافي الضمان | Al-jawaz al-shar'i yunafi al-daman |  | Majallat al-Ahkam al-'Adliyyah | permission+liab; lawful+liab; jawaz+daman
+No statement is attributed to one who is silent | لا ينسب إلى ساكت قول | La yunsab ila sakit qawl; Silence is not speech |  | Majallah, art. 67 | silent+statement; silence+speech; sakit+qawl; silent+attribut
+The ruler's acts over his people depend on their welfare | التصرف على الرعية منوط بالمصلحة | Tasarruf al-imam manut bil-maslahah |  | Majallah, art. 58 | ruler+welfare; ruler+interest; imam+maslahah; authority+welfare; ruler+benefit
+In contracts, intentions and meanings count, not words and forms | العبرة في العقود للمقاصد والمعاني لا للألفاظ والمباني | Al-'ibrah fil-'uqud lil-maqasid wal-ma'ani |  | Majallat al-Ahkam al-'Adliyyah | contract+intent; contract+meaning; contract+word; uqud+maqasid
+When the preventer and the requirer conflict, the preventer prevails | إذا تعارض المانع والمقتضي يقدم المانع | Idha ta'arada al-mani' wal-muqtadi |  | Majallat al-Ahkam al-'Adliyyah | prevent+requir; mani+muqtadi; preventer+prevail; obstacle+prevail
+What is established by certainty is lifted only by certainty | ما ثبت بيقين لا يرتفع إلا بيقين | Ma thabata bi-yaqin la yartafi' illa bi-yaqin | A corollary of "certainty is not removed by doubt" | Al-Suyuti, al-Ashbah wa al-Naza'ir | establish+certain; lifted+certain; thabata+yaqin; only+certain
+near:
+Innocent until proven guilty | A modern legal principle; the nearest fiqh maxim is "the default is freedom from liability". | Presumed innocent
+
+=== fiqh-conditions-of-salah
+prompt: Name a condition, pillar or obligatory act of the prayer (salah)
+ar: اذكر شرطًا أو ركنًا أو واجبًا من شروط الصلاة وأركانها وواجباتها
+difficulty: medium
+source: The Hanbali count: al-Hajjawi, Zad al-Mustaqni', with al-Buhuti's al-Rawd al-Murbi' (9 conditions, 14 pillars, 8 obligatory acts). Other schools classify some of these differently.
+stopwords: the, a, being, having
+answers:
+level: 1
+@wudu-purification Wudu' (purification) | الطهارة | Wudu; Wudhu; Ablution; Purity; Taharah |  |  | wudu; wudhu; ablution; purity; purification; taharah; tahara
+Facing the qiblah | استقبال القبلة | Qiblah; Facing Makkah |  |  | qiblah; qibla; kaaba; facing
+Reciting al-Fatihah | قراءة الفاتحة | Fatihah; Reciting Fatiha; Surah al-Fatihah | A pillar
+Bowing (ruku') | الركوع | Ruku; Rukoo; Bowing | A pillar
+Prostrating on the seven parts (sujud) | السجود على الأعضاء السبعة | Sujud; Sajdah; Prostration; Prostrating | A pillar
+level: 2
+The prayer time having begun | دخول الوقت | Time; Waqt |  |  | time; waqt
+Covering the 'awrah | ستر العورة | Awrah; Covering |  |  | awrah; awra; covering; cover; dressed
+@intention-niyyah Intention (niyyah) | النية | Niyyah; Niyya; Intention | Some schools count it as a pillar rather than a condition. |  | intention; niyyah; niyya; niyah
+The opening takbir | تكبيرة الإحرام | Takbirat al-ihram; Opening takbir; Takbir al-tahrimah | A pillar
+Standing, for one able to | القيام مع القدرة | Qiyam; Standing | A pillar of obligatory prayers
+The taslim | التسليم | Taslim; Tasleem; Salam; Saying the salam | A pillar
+level: 3
+A clean place | طهارة المكان | Clean place |  |  | place; ground; location
+Clean clothes and body | طهارة الثوب والبدن | Clean clothes |  |  | clothes; clothing; body
+The final tashahhud | التشهد الأخير | Final tashahhud; Last tashahhud; Tahiyyat | A pillar
+Being Muslim | الإسلام | Islam |  |  | muslim; islam
+Tranquillity in each position (tuma'ninah) | الطمأنينة | Tuma'ninah; Tumaninah; Stillness; Calmness | A pillar
+Sitting between the two prostrations | الجلوس بين السجدتين | Jalsah; Sitting between sajdahs | A pillar
+Sanity | العقل | Sane; Sound mind |  |  | sanity; sane; mind; aql
+Rising from bowing | الرفع من الركوع والاعتدال | I'tidal; Rising from ruku; Standing up from ruku | A pillar
+level: 4
+Freedom from major impurity | الطهارة من الحدث الأكبر | Ghusl; Janabah |  |  | ghusl; janabah; major+impurity; menstruation; hayd
+The transitional takbirs | تكبيرات الانتقال | Takbirat al-intiqal; Takbir between positions | An obligatory act (wajib)
+The first tashahhud | التشهد الأول | First tashahhud; Middle tashahhud | An obligatory act (wajib)
+Following the set order | الترتيب | Tartib; Order; Sequence | A pillar
+@discernment-tamyiz Discernment (tamyiz) | التمييز | Tamyiz; Discernment | Puberty makes prayer obligatory; validity needs only discernment. |  | tamyiz; discernment; maturity; puberty; age
+Rising from prostration | الرفع من السجود | Rising from sujud | A pillar
+level: 5
+Sitting for the final tashahhud | الجلوس للتشهد الأخير | Final sitting; Al-qa'dah al-akhirah | A pillar
+Prayer upon the Prophet ﷺ in the final tashahhud | الصلاة على النبي ﷺ في التشهد الأخير | Salawat; Durood; Al-Salat al-Ibrahimiyyah | A pillar for the Hanbalis and Shafi'is
+Saying "Sami'a Allahu liman hamidah" | قول سمع الله لمن حمده | Tasmi'; Sami Allahu liman hamidah | An obligatory act (wajib)
+Saying "Rabbana wa laka al-hamd" | قول ربنا ولك الحمد | Tahmid; Rabbana lakal hamd | An obligatory act (wajib)
+Saying "Subhana rabbiya al-'azim" in bowing | قول سبحان ربي العظيم في الركوع | Subhana rabbiyal azim; Tasbih in ruku | An obligatory act (wajib)
+level: 6
+Saying "Subhana rabbiya al-a'la" in prostration | قول سبحان ربي الأعلى في السجود | Subhana rabbiyal a'la; Tasbih in sujud | An obligatory act (wajib)
+Saying "Rabbi ighfir li" between the prostrations | قول رب اغفر لي بين السجدتين | Rabbighfirli; Rabbi ghfir li | An obligatory act (wajib)
+Sitting for the first tashahhud | الجلوس للتشهد الأول | First sitting; Al-qa'dah al-ula | An obligatory act (wajib)
+near:
+Khushu' | Khushu' (humble attention) is the soul of the prayer, but the schools do not count it as a condition or pillar. | Khushoo; Concentration; Humility
+
+=== fiqh-chapters
+prompt: Name a chapter (kitab) found in the books of fiqh
+ar: اذكر كتابًا (بابًا كبيرًا) من كتب الفقه
+difficulty: medium
+source: The arrangement of standard fiqh manuals, e.g. Ibn Qudamah, al-Mughni; al-Nawawi, Minhaj al-Talibin
+stopwords: kitab, bab, chapter, of, the, al
+answers:
+level: 1
+Taharah | الطهارة | Purification; Tahara |
+Salah | الصلاة | Prayer; Salat |
+Zakah | الزكاة | Zakat; Almsgiving |
+Sawm | الصيام | Siyam; Fasting |
+Hajj | الحج | Pilgrimage |
+level: 2
+Nikah | النكاح | Marriage |
+Talaq | الطلاق | Divorce |
+Buyu' | البيوع | Sales; Trade; Bay' |
+Jana'iz | الجنائز | Funerals; Janazah |
+Jihad | الجهاد | Jihad |
+Fara'id | الفرائض | Inheritance; Mawarith |
+Hudud | الحدود | Prescribed punishments |
+level: 3
+I'tikaf | الاعتكاف | Itikaf; Retreat |
+Riba | الربا | Usury; Interest |
+Waqf | الوقف | Endowments |
+Wasaya | الوصايا | Bequests; Wills |
+Jinayat | الجنايات | Crimes; Injuries |
+Diyat | الديات | Blood money |
+Ayman | الأيمان | Oaths |
+Nudhur | النذور | Vows |
+At'imah | الأطعمة | Foods |
+Ashribah | الأشربة | Drinks |
+level: 4
+Sayd wa al-dhaba'ih | الصيد والذبائح | Hunting and slaughter |
+Udhiyah | الأضحية | Sacrifice; Qurbani |
+Qada' | القضاء | Judgeship |
+Shahadat | الشهادات | Testimony; Witnesses |
+Ijarah | الإجارة | Hire; Leasing |
+Rahn | الرهن | Pledge; Collateral |
+Sharikah | الشركة | Partnership |
+Wakalah | الوكالة | Agency |
+Hibah | الهبة | Gifts |
+Luqatah | اللقطة | Lost property; Luqta |
+Khul' | الخلع | Khula |
+'Iddah | العدة | Waiting period; Iddah |
+Rada' | الرضاع | Suckling; Breastfeeding |
+level: 5
+Ghasb | الغصب | Usurpation |
+Shuf'ah | الشفعة | Pre-emption |
+Sulh | الصلح | Settlement |
+Hawalah | الحوالة | Transfer of debt |
+Kafalah | الكفالة | Guarantee; Daman |
+Iqrar | الإقرار | Admission; Confession |
+'Ariyah | العارية | Loan of use; Ariya |
+Wadi'ah | الوديعة | Deposits; Wadia |
+Musaqah | المساقاة | Irrigation partnership |
+level: 6
+Salam | السلم | Forward sale |
+Nafaqat | النفقات | Maintenance; Nafaqah |
+'Itq | العتق | Manumission |
+Hadanah | الحضانة | Custody |
+=== fiqh-taharah
+prompt: Name a term from the fiqh of purification (taharah)
+ar: اذكر مصطلحًا من أحكام الطهارة
+difficulty: medium
+source: Standard fiqh manuals, e.g. Ibn Qudamah, al-Mughni; al-Nawawi, al-Majmu'; Ibn Rushd, Bidayat al-Mujtahid (Kitab al-Taharah)
+answers:
+level: 1
+Wudu' | الوضوء | Wudu; Wuzu; Ablution |
+Ghusl | الغسل | Ritual bath; Full ablution |
+Tayammum | التيمم | Dry ablution | Purifying with clean earth when water cannot be used
+level: 2
+Najasah | النجاسة | Najasa; Impurity |
+Janabah | الجنابة | Janaba; Major impurity |
+Hayd | الحيض | Menstruation; Haid |
+Istinja' | الاستنجاء | Istinja | Cleaning oneself with water after relieving oneself
+Hadath | الحدث | Minor impurity; Hadath asghar | The state that requires wudu' or ghusl
+Siwak | السواك | Miswak; Tooth stick |
+Mash 'ala al-khuffayn | المسح على الخفين | Wiping over socks; Khuffayn | Wiping over leather socks
+level: 3
+Nifas | النفاس | Post-natal bleeding |
+Istihadah | الاستحاضة | Istihada; Irregular bleeding |
+Nawaqid al-wudu' | نواقض الوضوء | Nullifiers of wudu; Things that break wudu |
+Ma' mutlaq | الماء المطلق | Pure water; Tahur water | Water that purifies
+Istijmar | الاستجمار | Cleaning with stones |
+Sunan al-fitrah | سنن الفطرة | Fitrah; Natural practices | Such as trimming the moustache and clipping the nails
+Khitan | الختان | Circumcision |
+Madhy | المذي | Madhi; Pre-seminal fluid |
+Niyyah | النية | Intention |
+level: 4
+Mani | المني | Semen |
+Wady | الودي | Wadi |
+Mash 'ala al-jabirah | المسح على الجبيرة | Wiping over a splint; Jabirah |
+Ma' musta'mal | الماء المستعمل | Used water |
+Qullatayn | القلتان | Two qullahs | The quantity of water that is not easily made impure
+Muwalat | الموالاة | Continuity | Washing the parts without long gaps
+Tartib | الترتيب | Order | Washing the parts in their order
+Ghusl al-Jumu'ah | غسل الجمعة | Friday bath |
+level: 5
+Tasmiyah | التسمية | Saying Bismillah; Basmalah before wudu |
+Mash al-ra's | مسح الرأس | Wiping the head |
+Takhlil | التخليل | Running fingers through the beard; Between the fingers and toes |
+Dibagh | الدباغ | Tanning; Dabbagh | Tanning purifies the hide of a dead animal
+Su'r | السؤر | Leftover water | The water left after an animal or person drinks
+level: 6
+Nadh | النضح | Sprinkling | Sprinkling water on an infant boy's urine
+Istibra' | الاستبراء | Clearing; Istibra | Making sure no urine remains
+Ma' najis | الماء النجس | Impure water |
+=== fiqh-zakat
+prompt: Name a term from the fiqh of zakat, including its recipients
+ar: اذكر مصطلحًا من أحكام الزكاة، ومنها مصارفها
+difficulty: hard
+source: Al-Tawbah 9:60 (the eight recipients); Abu 'Ubayd, Kitab al-Amwal; Yusuf al-Qaradawi, Fiqh al-Zakah
+answers:
+level: 1
+Nisab | النصاب | Nisaab | The minimum wealth on which zakat is due
+Zakat al-Fitr | زكاة الفطر | Fitrana; Sadaqat al-Fitr | Given before the 'Eid prayer
+Hawl | الحول | Lunar year | A full year of holding the wealth
+Sadaqah | الصدقة | Sadaqa; Charity |
+level: 2
+Fuqara' | الفقراء | The poor | A recipient (9:60)
+Masakin | المساكين | The needy | A recipient (9:60)
+Fi sabil Allah | في سبيل الله | In the way of Allah | A recipient (9:60)
+Ibn al-sabil | ابن السبيل | The wayfarer; The traveller | A recipient (9:60)
+Al-'amilun 'alayha | العاملون عليها | Zakat collectors; Amilin | A recipient (9:60)
+Al-mu'allafah qulubuhum | المؤلفة قلوبهم | Those whose hearts are reconciled | A recipient (9:60)
+Fi al-riqab | في الرقاب | Freeing slaves; Captives | A recipient (9:60)
+Al-gharimun | الغارمون | Debtors; Gharimin | A recipient (9:60)
+level: 3
+'Ushr | العشر | Ushr; A tenth | On crops watered by rain
+Nisf al-'ushr | نصف العشر | A twentieth; Half the tenth | On crops watered by effort
+Rikaz | الركاز | Buried treasure | A fifth is due on it
+Ma'dan | المعدن | Minerals; Mines |
+'Urud al-tijarah | عروض التجارة | Trade goods; Merchandise |
+Zakat al-an'am | زكاة الأنعام | Livestock zakat | On camels, cattle and sheep
+Zakat al-zuru' wa al-thimar | زكاة الزروع والثمار | Zakat on crops |
+Zakat al-naqdayn | زكاة النقدين | Zakat on gold and silver |
+level: 4
+Sa' | الصاع | Saa | The measure for zakat al-fitr
+Wasq | الوسق | Awsuq | A measure of grain; the nisab of crops is five awsuq
+Mithqal | المثقال | Mithqal | The weight of a dinar
+Dinar | الدينار | Gold dinar | Twenty dinars of gold reach the nisab
+Dirham | الدرهم | Silver dirham | Two hundred dirhams of silver reach the nisab
+Bint makhad | بنت مخاض | Bint Makhad | A she-camel in her second year
+Bint labun | بنت لبون | Bint Labun | A she-camel in her third year
+Khums | الخمس | A fifth | Due on buried treasure and spoils
+level: 5
+Hiqqah | الحقة | Hiqqa | A she-camel in her fourth year
+Jadh'ah | الجذعة | Jadha | A she-camel in her fifth year
+Tabi' | التبيع | Tabi | A calf in its second year
+Musinnah | المسنة | Musinna | A cow in her third year
+Waqas | الوقص | Awqas | The range between two levels on which nothing more is due
+level: 6
+Khirs | الخرص | Estimation | Estimating a crop of dates or grapes before harvest
+Khultah | الخلطة | Mixing of herds | Herds kept together counted as one
+Ta'jil al-zakah | تعجيل الزكاة | Paying zakat early |
+near:
+Jizyah | A tax on non-Muslim subjects, not zakat. | Jizya
+Kharaj | A land tax, separate from zakat. | Land tax
+
+=== fiqh-sawm
+prompt: Name a term or a kind of fast from the fiqh of fasting (sawm)
+ar: اذكر مصطلحًا أو نوعًا من الصيام في أحكام الصوم
+difficulty: medium
+source: Standard fiqh manuals (Kitab al-Siyam); al-Bukhari and Muslim (Kitab al-Sawm)
+answers:
+level: 1
+Ramadan | رمضان | Ramazan | The month of obligatory fasting
+Suhur | السحور | Sehri; Suhoor | The pre-dawn meal
+Iftar | الإفطار | Breaking the fast |
+Laylat al-Qadr | ليلة القدر | Night of Power; Lailatul Qadr |
+level: 2
+Tarawih | التراويح | Taraweeh |
+Zakat al-Fitr | زكاة الفطر | Fitrana |
+'Ashura' | عاشوراء | Ashura | The tenth of Muharram
+Fast of 'Arafah | صيام يوم عرفة | Arafah fast; Day of Arafah | Expiates two years
+Six days of Shawwal | ست من شوال | Shawwal fasts |
+I'tikaf | الاعتكاف | Itikaf |
+level: 3
+Qada' | القضاء | Making up; Qadha | Making up missed fasts
+Fidyah | الفدية | Fidya | Feeding a poor person for each day, for one unable to fast
+Kaffarah | الكفارة | Kaffara; Expiation | For deliberately breaking a Ramadan fast
+Niyyah | النية | Intention | Made at night for an obligatory fast
+Ru'yat al-hilal | رؤية الهلال | Moon sighting; Sighting the crescent |
+Mondays and Thursdays | صيام الاثنين والخميس | Monday and Thursday |
+Ayyam al-bid | الأيام البيض | White days; 13th, 14th and 15th |
+level: 4
+Fast of Dawud | صيام داود | Fasting every other day |
+Yawm al-shakk | يوم الشك | Day of doubt | The thirtieth of Sha'ban when the moon is unclear
+Imsak | الإمساك | Imsaak | Stopping food and drink at dawn
+Mufattirat | المفطرات | Things that break the fast; Fast breakers |
+Wisal | الوصال | Continuous fasting | Fasting without breaking at night, forbidden for the community
+Sawm al-dahr | صوم الدهر | Perpetual fasting |
+level: 5
+Fasting in Muharram | صيام المحرم | Muharram fast | "The best fasting after Ramadan"
+Fasting in Sha'ban | صيام شعبان | Shaban fast |
+The 'Eid days | يوما العيد | Eid days | When fasting is forbidden
+Days of Tashriq | أيام التشريق | Tashreeq | When fasting is forbidden
+Rukhsat al-musafir | رخصة المسافر | Traveller's exemption |
+The sick person's exemption | رخصة المريض | Illness exemption |
+level: 6
+Sawm al-nadhr | صوم النذر | Vowed fast |
+Sawm al-tatawwu' | صوم التطوع | Voluntary fast; Nafl fast |
+Fasting the first ten of Dhul-Hijjah | صيام عشر ذي الحجة | Ten days of Dhul Hijjah |
+=== fiqh-family-law
+prompt: Name a term from Islamic family law
+ar: اذكر مصطلحًا من أحكام الأسرة في الفقه الإسلامي
+difficulty: medium
+source: Standard fiqh manuals (Kitab al-Nikah, al-Talaq); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh
+answers:
+level: 1
+Nikah | النكاح | Marriage; Nikkah |
+Mahr | المهر | Dowry; Sadaq | The bride's due from the groom
+Talaq | الطلاق | Divorce |
+level: 2
+Wali | الولي | Guardian | The bride's guardian in marriage
+Khul' | الخلع | Khula | Divorce at the wife's request, for a return
+'Iddah | العدة | Iddah; Waiting period |
+Walimah | الوليمة | Wedding feast |
+Mahram | المحرم | Mahram | A relative one may never marry
+Nafaqah | النفقة | Maintenance |
+Hadanah | الحضانة | Custody |
+level: 3
+Khitbah | الخطبة | Engagement; Proposal |
+Kafa'ah | الكفاءة | Compatibility; Kafaah | Suitability between spouses
+Ijab and qabul | الإيجاب والقبول | Offer and acceptance |
+Witnesses to the marriage | شاهدا النكاح | Two witnesses |
+Talaq raj'i | الطلاق الرجعي | Revocable divorce |
+Talaq ba'in | الطلاق البائن | Irrevocable divorce |
+Ruju' | الرجعة | Taking back; Raj'ah | Resuming a marriage during the 'iddah
+level: 4
+Faskh | الفسخ | Annulment |
+Li'an | اللعان | Mutual cursing | Oaths when a husband accuses his wife without witnesses
+Zihar | الظهار | Zihar | Likening one's wife to one's mother
+Ila' | الإيلاء | Ila | An oath to abstain from one's wife
+Rada'ah | الرضاعة | Milk kinship; Suckling |
+Nushuz | النشوز | Nushuz | One spouse's ill-treatment or desertion of the other
+Hakaman | الحكمان | Two arbiters | One from each family (4:35)
+Tafwid al-talaq | تفويض الطلاق | Delegated divorce | Giving the wife the right to divorce herself
+Nikah al-mut'ah | نكاح المتعة | Mut'ah; Temporary marriage | Forbidden by Sunni law
+level: 5
+Mut'at al-talaq | متعة الطلاق | Divorce gift | A gift to the divorced wife
+Ihdad | الإحداد | Mourning | A widow's mourning
+Nasab | النسب | Lineage; Paternity |
+Wilayah | الولاية | Guardianship |
+Talaq al-sunnah | طلاق السنة | Sunni divorce | Divorce as the Sunnah prescribes
+Talaq al-bid'ah | طلاق البدعة | Innovated divorce | Divorce against the Sunnah, such as during menstruation
+Ta'addud al-zawjat | تعدد الزوجات | Polygyny; Multiple wives |
+level: 6
+Tabanni | التبني | Adoption | Abolished as a legal tie of lineage (33:4-5)
+Nikah al-shighar | نكاح الشغار | Shighar | Exchange marriage without mahr, forbidden
+Nikah al-tahlil | نكاح التحليل | Tahlil; Halala | A sham marriage to permit remarriage, forbidden
+Istibra' | الاستبراء | Istibra | Waiting to establish that a woman is not pregnant
+=== fiqh-contracts
+prompt: Name a contract, transaction or prohibition in Islamic commercial law (mu'amalat)
+ar: اذكر عقدًا أو معاملة أو محظورًا في فقه المعاملات المالية
+difficulty: hard
+source: Standard fiqh manuals (Kitab al-Buyu'); AAOIFI Shari'ah Standards; Majallat al-Ahkam al-'Adliyyah
+answers:
+level: 1
+Riba | الربا | Interest; Usury |
+Murabahah | المرابحة | Murabaha; Cost-plus sale |
+Mudarabah | المضاربة | Mudaraba; Profit-sharing |
+level: 2
+Musharakah | المشاركة | Musharaka; Partnership |
+Ijarah | الإجارة | Ijara; Leasing; Hire |
+Bay' | البيع | Sale; Bai | The contract of sale
+Gharar | الغرر | Excessive uncertainty |
+Maysir | الميسر | Gambling; Qimar |
+Salam | السلم | Forward sale; Bay' al-salam | Paid now, delivered later
+Istisna' | الاستصناع | Istisna; Manufacturing contract |
+level: 3
+Qard hasan | القرض الحسن | Benevolent loan; Qard | An interest-free loan
+Waqf | الوقف | Endowment |
+Takaful | التكافل | Islamic insurance |
+Sukuk | الصكوك | Islamic bonds |
+Rahn | الرهن | Pledge; Collateral |
+Kafalah | الكفالة | Guarantee |
+Hawalah | الحوالة | Transfer of debt; Hawala |
+Wakalah | الوكالة | Agency |
+Wadi'ah | الوديعة | Deposit; Safekeeping |
+Hibah | الهبة | Gift |
+level: 4
+'Ariyah | العارية | Loan of use |
+Sulh | الصلح | Settlement |
+Ji'alah | الجعالة | Reward for a task |
+Muzara'ah | المزارعة | Sharecropping |
+Musaqah | المساقاة | Orchard partnership |
+Sarf | الصرف | Currency exchange |
+Tawarruq | التورق | Monetisation |
+Bay' al-'inah | بيع العينة | Inah; Sale and buy-back | Widely held to be a device for interest
+level: 5
+Bay' al-'urbun | بيع العربون | Earnest money; Deposit sale |
+Najsh | النجش | Fake bidding | Bidding only to raise the price
+Ihtikar | الاحتكار | Hoarding |
+Shuf'ah | الشفعة | Pre-emption |
+Iqalah | الإقالة | Rescission | Mutual cancellation of a sale
+Khiyar al-majlis | خيار المجلس | Option of the session |
+Khiyar al-shart | خيار الشرط | Option by stipulation |
+level: 6
+Khiyar al-'ayb | خيار العيب | Option for defect |
+Bay' al-dayn bil-dayn | بيع الدين بالدين | Sale of debt for debt | Forbidden
+Bay'atan fi bay'ah | بيعتان في بيعة | Two sales in one |  Forbidden
+Tawliyah | التولية | Sale at cost |
+Musawamah | المساومة | Bargaining sale | Sale at a negotiated price
+=== fiqh-inheritance
+prompt: Name an heir, share or term in the Islamic law of inheritance (fara'id)
+ar: اذكر وارثًا أو فرضًا أو مصطلحًا من علم الفرائض
+difficulty: hard
+source: Al-Nisa' 4:11-12, 176; al-Rahbi, al-Rahbiyyah; Ibn Qudamah, al-Mughni (Kitab al-Fara'id)
+stopwords: the, al
+answers:
+level: 1
+Husband | الزوج | Zawj | Half, or a quarter if there are children
+Wife | الزوجة | Zawjah | A quarter, or an eighth if there are children
+Son | الابن | Ibn | A residuary
+Daughter | البنت | Bint | Half alone; two-thirds for two or more
+Father | الأب | Ab |
+Mother | الأم | Umm | A third or a sixth
+level: 2
+Wasiyyah | الوصية | Will; Bequest | Allowed up to a third, not to an heir
+Tarikah | التركة | Estate | What the deceased leaves
+Ashab al-furud | أصحاب الفروض | Sharers | Heirs with fixed shares
+'Asabah | العصبة | Asabah; Residuaries | Heirs who take what remains
+level: 3
+Half (al-nisf) | النصف | Half; Nisf | A fixed share
+Quarter (al-rub') | الربع | Quarter; Rub' | A fixed share
+Eighth (al-thumun) | الثمن | Eighth; Thumun | The wife's share when there are children
+Two-thirds (al-thuluthan) | الثلثان | Two thirds; Thuluthan | A fixed share
+Third (al-thulth) | الثلث | Third; Thulth | A fixed share
+Sixth (al-sudus) | السدس | Sixth; Sudus | A fixed share
+level: 4
+Grandfather | الجد | Jadd |
+Grandmother | الجدة | Jaddah | A sixth
+Full brother | الأخ الشقيق | Akh shaqiq |
+Full sister | الأخت الشقيقة | Ukht shaqiqah |
+Paternal half-brother | الأخ لأب | Akh li-ab |
+Paternal half-sister | الأخت لأب | Ukht li-ab |
+Uterine siblings | الإخوة لأم | Akh li-umm; Maternal half-siblings | Share a third equally
+Son's son | ابن الابن | Grandson |
+Son's daughter | بنت الابن | Granddaughter |
+Paternal uncle | العم | 'Amm |
+Killing as a bar | القتل | Killing the deceased | A killer does not inherit
+Difference of religion | اختلاف الدين | Different religion | A Muslim and a non-Muslim do not inherit from each other
+level: 5
+Dhawu al-arham | ذوو الأرحام | Distant kindred | Relatives who are neither sharers nor residuaries
+Hajb | الحجب | Exclusion | One heir excluding another
+'Awl | العول | Awl; Proportional reduction | When the shares add up to more than the whole
+Radd | الرد | Return | Returning a surplus to the sharers
+Kalalah | الكلالة | Kalala | One who leaves neither parent nor child (4:176)
+level: 6
+Al-'Umariyyatan | العمريتان | The two 'Umari cases | The mother's third of the remainder
+Al-Mushtarakah | المشتركة | Al-Himariyyah; The shared case |
+Al-Akdariyyah | الأكدرية | Akdariyya | The case of the grandfather and the sister
+Al-Minbariyyah | المنبرية | Minbariyya | The case 'Ali answered from the minbar
+Mawla al-'itq | مولى العتاق | The manumitter; Wala' | The one who freed the deceased

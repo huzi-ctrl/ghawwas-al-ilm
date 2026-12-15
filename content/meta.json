@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "status": "draft",
+  "reviewNotice": "Seed content drafted with AI assistance. Every question, answer, tier and source must be checked by a qualified human reviewer before release.",
+  "categories": [
+    {
+      "id": "quran",
+      "name": "Qur'an",
+      "nameAr": "القرآن"
+    },
+    {
+      "id": "hadith",
+      "name": "Hadith",
+      "nameAr": "الحديث"
+    },
+    {
+      "id": "sahabah",
+      "name": "Sahabah",
+      "nameAr": "الصحابة"
+    },
+    {
+      "id": "prophets",
+      "name": "Prophets & Sirah",
+      "nameAr": "الأنبياء والسيرة"
+    },
+    {
+      "id": "scholars",
+      "name": "Scholars",
+      "nameAr": "العلماء"
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "nameAr": "الكتب"
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "nameAr": "التاريخ"
+    },
+    {
+      "id": "fiqh",
+      "name": "Fiqh",
+      "nameAr": "الفقه"
+    },
+    {
+      "id": "arabic",
+      "name": "Arabic",
+      "nameAr": "العربية"
+    },
+    {
+      "id": "geography",
+      "name": "Places",
+      "nameAr": "الأماكن"
+    }
+  ]
+}

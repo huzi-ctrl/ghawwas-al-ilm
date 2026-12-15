@@ -1,0 +1,1156 @@
+# Ghawwas al-Ilm question bank: Arabic (العربية)
+# Format: see content/README.md
+
+=== arabic-letters
+prompt: Name a letter of the Arabic alphabet, or a sign written with the letters such as a vowel mark
+ar: اذكر حرفًا من حروف الهجاء أو علامة تُكتب مع الحروف كالحركات
+difficulty: easy
+source: The 28 letters of the hija'i order; hamzah is also accepted.
+note: Letter names are short and collide easily, so only exact spellings and listed variants are accepted.
+stopwords: letter, harf, the, حرف
+strict: yes
+answers:
+level: 1
+@letter-01 Alif | ا | Alef; Aleph; Aleef; ألف |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-02 Ba' | ب | Ba; Baa; Bā'; باء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-03 Ta' | ت | Ta; Taa; Tā'; تاء |  | The Arabic alphabet (28 letters, plus hamzah)
+level: 2
+@letter-04 Tha' | ث | Tha; Thaa; Thā'; ثاء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-05 Jim | ج | Jeem; Geem; Gim; جيم |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-08 Dal | د | Daal; Dāl; دال |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-10 Ra' | ر | Ra; Raa; Rā'; راء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-12 Sin | س | Seen; Sīn; سين |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-13 Shin | ش | Sheen; Shīn; شين |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-22 Kaf | ك | Kaaf; Kāf; كاف |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-23 Lam | ل | Laam; Lām; لام |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-24 Mim | م | Meem; Mīm; ميم |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-25 Nun | ن | Noon; Nūn; نون |  | The Arabic alphabet (28 letters, plus hamzah)
+level: 3
+@letter-06 Ḥa' | ح | Ḥā'; Hha; 7a; حاء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-07 Kha' | خ | Kha; Khaa; Khā'; 5a; خاء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-09 Dhal | ذ | Dhaal; Thal; Zal; Dhāl; ذال |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-11 Zay | ز | Zai; Zain; Zayn; Zaa; Za; Zāy; زاي |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-18 'Ayn | ع | Ayn; Ain; Ayin; Eyn; 'Ain; 3ayn; 3ain; عين |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-20 Fa' | ف | Fa; Faa; Fā'; فاء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-21 Qaf | ق | Qaaf; Qāf; قاف |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-26 Ha' | ه | Ha; Haa; Hā'; Heh; هاء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-27 Waw | و | Wow; Wau; Wāw; Vav; واو |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-28 Ya' | ي | Ya; Yaa; Yā'; Yeh; ياء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-14 Ṣad | ص | Sad; Saad; Swad; Ṣād; 9ad; صاد |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-15 Ḍad | ض | Dad; Daad; Dhad; Dhaad; Ḍād; Duad; ضاد |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-16 Ṭa' | ط | Ṭā'; Tah; Toa; Tta; 6a; طاء |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-19 Ghayn | غ | Ghain; Ghein; Ghayin; غين |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-29 Hamzah | ء | Hamza; Hamzeh; همزة |  | The Arabic alphabet (28 letters, plus hamzah)
+@letter-17 Ẓa' | ظ | Ẓā'; Dha; Dhaa; Zah; Zoa; Zza; ظاء |  | The Arabic alphabet (28 letters, plus hamzah)
+level: 4
+Fathah | فتحة | Fatha; Fat-ha; Fathatun; Zabar | The short "a" mark
+Dammah | ضمة | Damma; Dhamma; Zammah; Pesh | The short "u" mark
+Kasrah | كسرة | Kasra; Zer | The short "i" mark
+Sukun | سكون | Sukoon; Sukuun; Jazm | Marks a letter with no vowel
+Shaddah | شدة | Shadda; Tashdid; Tashdeed | Doubles a letter
+Tanwin | تنوين | Tanween; Nunation | The doubled vowel marks, read with a final n
+level: 5
+Maddah | مدة | Madda; Madd sign | The wavy mark over a lengthened alif (آ)
+Waslah | وصلة | Wasla; Wasl sign | The mark over a connecting alif in the mushaf (ٱ)
+Ta' marbutah | تاء مربوطة | Ta marbuta; Taa marbuta; Ta marbutah; Round ta | The "tied" ta at the end of words (ة)
+Alif maqsurah | ألف مقصورة | Alif maqsura; Alif maqsoora; Alif layyinah | A final alif written like ya without dots (ى)
+level: 6
+Lam-alif | لام ألف | Lam alif; Laam alif; Lamalif | The joined letters لا, recited as one letter in the traditional alphabet
+Dagger alif | ألف خنجرية | Small alif; Superscript alif; Alif khanjariyyah; Khanjariyyah | The small upright alif in words like هٰذا
+=== arabic-english-loanwords
+prompt: Name an English word that comes from Arabic
+ar: اذكر كلمة إنجليزية أصلها عربي
+difficulty: medium
+source: Etymologies as given in standard English dictionaries; some words reached English through Spanish, Italian, French or Turkish.
+stopwords: the, a, an
+answers:
+level: 1
+Algebra |  |  | From Arabic al-jabr, 'restoration' — from al-Khwarizmi's treatise. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Coffee |  |  | From Arabic qahwah, via Turkish kahve. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Alcohol |  |  | From Arabic al-kuhl, a fine powder (kohl). | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sugar |  |  | From Arabic sukkar. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Algorithm |  |  | From Arabic from the name of al-Khwarizmi. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+level: 2
+Zero |  |  | From Arabic sifr, 'empty', via Italian. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Cotton |  |  | From Arabic qutn. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Giraffe |  |  | From Arabic zarafah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sofa |  |  | From Arabic suffah, a raised bench. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Safari |  |  | From Arabic safar, 'journey', via Swahili. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Lemon |  |  | From Arabic laymun. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Hummus |  | Houmous; Humus | From Arabic hummus, 'chickpeas'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Falafel |  | Felafel | From Arabic falafil. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Halal |  |  | From Arabic halal, 'permitted'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sultan |  |  | From Arabic sultan, 'authority'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sheikh |  | Shaykh; Sheik | From Arabic shaykh, 'elder'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Mosque |  |  | From Arabic masjid, via Spanish and French. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Imam |  |  | From Arabic imam, 'leader'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Hijab |  | Hejab | From Arabic hijab, 'covering'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+level: 3
+Magazine |  |  | From Arabic makhazin, 'storehouses'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Alchemy |  |  | From Arabic al-kimiya'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Gazelle |  |  | From Arabic ghazal. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Ghoul |  |  | From Arabic ghul. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Genie |  | Jinni; Djinn | From Arabic jinni (French génie). | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Kebab |  | Kabob; Kebap | From Arabic kabab. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Orange |  |  | From Arabic naranj, from Persian. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Candy |  |  | From Arabic qandi, from qand 'cane sugar'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Cipher |  | Cypher | From Arabic sifr. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Minaret |  |  | From Arabic manarah, 'lighthouse'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Caliph |  | Calif | From Arabic khalifah, 'successor'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Emir |  | Amir | From Arabic amir, 'commander'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Fatwa |  |  | From Arabic fatwa, 'legal opinion'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Harem |  | Harim | From Arabic harim, 'forbidden place'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Henna |  |  | From Arabic hinna'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Tahini |  | Tahina | From Arabic tahina. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Assassin |  |  | From Arabic hashishiyyin. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Monsoon |  |  | From Arabic mawsim, 'season'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Mattress |  |  | From Arabic matrah, 'place where something is thrown'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Syrup |  |  | From Arabic sharab, 'drink'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+level: 4
+Saffron |  |  | From Arabic za'faran. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Spinach |  |  | From Arabic isbanakh, from Persian. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Jasmine |  | Jasmin | From Arabic yasamin, from Persian. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Admiral |  |  | From Arabic amir al-, 'commander of the'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Alkali |  |  | From Arabic al-qali, 'ashes of saltwort'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Elixir |  |  | From Arabic al-iksir. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sherbet |  | Sorbet | From Arabic sharbah, via Turkish. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Tariff |  |  | From Arabic ta'rif, 'notification'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Arsenal |  |  | From Arabic dar al-sina'ah, 'house of manufacture'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Zenith |  |  | From Arabic samt (al-ra's), 'path (over the head)'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Nadir |  |  | From Arabic nazir, 'opposite'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Amber |  |  | From Arabic 'anbar. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Camphor |  |  | From Arabic kafur. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Kohl |  |  | From Arabic kuhl. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Vizier |  | Vizir; Wazir | From Arabic wazir. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Muezzin |  | Muazzin | From Arabic mu'adhdhin. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Mufti |  |  | From Arabic mufti. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Hookah |  | Huqqa | From Arabic huqqah, via Urdu. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+level: 5
+Lime |  |  | From Arabic limah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Apricot |  |  | From Arabic al-barquq. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Artichoke |  |  | From Arabic al-kharshuf. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Crimson |  |  | From Arabic qirmizi. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Tamarind |  |  | From Arabic tamr hindi, 'Indian date'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Carat |  |  | From Arabic qirat. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Jar |  |  | From Arabic jarrah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Carafe |  |  | From Arabic gharrafah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Hashish |  |  | From Arabic hashish, 'dry herb'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Mummy |  | Mumia | From Arabic mumiya', from Persian mum 'wax'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sumac |  | Sumach | From Arabic summaq. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Tabbouleh |  | Tabouli; Tabbouli | From Arabic tabbulah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Azimuth |  |  | From Arabic al-sumut, 'the directions'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Alcove |  |  | From Arabic al-qubbah, 'the vault'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Calibre |  | Caliber | From Arabic qalib, 'mould'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Lute |  |  | From Arabic al-'ud. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+level: 6
+Talc |  |  | From Arabic talq. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Loofah |  | Luffa | From Arabic lufah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Mohair |  |  | From Arabic mukhayyar, 'choice cloth'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Muslin |  |  | From Arabic from Mawsil (Mosul). | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Jerboa |  |  | From Arabic yarbu'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Gerbil |  |  | From Arabic from yarbu' (jerboa). | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Fennec |  | Fennec fox | From Arabic fanak. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Ream |  |  | From Arabic rizmah, 'bundle'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Natron |  |  | From Arabic natrun. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sash |  |  | From Arabic shash, 'muslin'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Sequin |  |  | From Arabic sikkah, 'coin die', via Italian zecchino. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Tare |  |  | From Arabic tarhah, 'what is thrown away'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Alembic |  |  | From Arabic al-anbiq. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Saluki |  | Saluki dog | From Arabic saluqi. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+near:
+Safari park | Just 'safari' will do.
+Check / checkmate | From Persian shah mat; usually traced to Persian rather than Arabic. | Check; Checkmate; Chess
+Hazard | Sometimes linked to Arabic al-zahr, but the etymology is uncertain.
+
+=== arabic-grammar-terms
+prompt: Name a term from Arabic grammar (nahw or sarf)
+ar: اذكر مصطلحًا من مصطلحات النحو أو الصرف
+difficulty: medium
+source: Standard terms of Arabic grammar, as in al-Ajurrumiyyah and Alfiyyat Ibn Malik.
+stopwords: the, a, case
+answers:
+level: 1
+@ism-noun Ism (noun) | اسم | Ism; Noun
+@fil-verb Fi'l (verb) | فعل | Fil; Fi'l; Verb
+@harf-particle Harf (particle) | حرف | Harf; Particle
+level: 2
+Fathah | فتحة | Fatha
+Dammah | ضمة | Damma
+Kasrah | كسرة | Kasra
+Sukun | سكون | Sukoon
+Mubtada' | مبتدأ | Mubtada; Subject
+Khabar | خبر | Predicate
+@fail Fa'il | فاعل | Fail; Faa'il; Doer
+@maful-bihi Maf'ul bihi | مفعول به | Mafool bihi; Object; Direct object; Maf'ul
+@irab I'rab | إعراب | Irab; Parsing
+Idafah | إضافة | Idafa; Mudaf; Mudaf ilayhi; Possessive construction
+@nat-sifah Na't (sifah) | نعت | Nat; Sifah; Adjective
+level: 3
+@fil-madi Fi'l madi | فعل ماض | Madi; Past tense
+@fil-mudari Fi'l mudari' | فعل مضارع | Mudari; Present tense
+@fil-amr Fi'l amr | فعل أمر | Amr; Imperative
+Tanwin | تنوين | Tanween; Nunation
+Shaddah | شدة | Shadda
+Marfu' | مرفوع | Marfu; Nominative
+Mansub | منصوب | Accusative
+Majrur | مجرور | Genitive
+Harf jarr | حرف جر | Preposition; Huruf al-jarr
+Majzum | مجزوم | Jussive
+Hal | حال | Circumstantial
+Tamyiz | تمييز | Specification
+Badal | بدل | Apposition
+Tawkid | توكيد | Taukid; Emphasis
+'Atf | عطف | Atf; Conjunction
+Munada | منادى | Vocative
+@zarf-maful-fihi Zarf (maf'ul fihi) | ظرف | Zarf; Mafool fihi; Adverb
+level: 4
+@murab Mu'rab | معرب | Murab; Declinable
+Mabni | مبني | Indeclinable
+Jumlah ismiyyah | جملة اسمية | Nominal sentence
+@jumlah-filiyyah Jumlah fi'liyyah | جملة فعلية | Verbal sentence
+Kana wa akhawatuha | كان وأخواتها | Kana and its sisters
+Inna wa akhawatuha | إن وأخواتها | Inna and its sisters
+Damir | ضمير | Pronoun; Dhamir
+Raf' | رفع | Raf
+Nasb | نصب
+Jarr | جر | Jar
+Jazm | جزم
+@maful-mutlaq Maf'ul mutlaq | مفعول مطلق | Absolute object
+@maful-li-ajlih Maf'ul li-ajlih | مفعول لأجله | Mafool liajlihi; Object of purpose
+@maful-maahu Maf'ul ma'ahu | مفعول معه | Object of accompaniment
+level: 5
+Mamnu' min al-sarf | ممنوع من الصرف | Diptote; Mamnu min al-sarf
+@ism-al-fail Ism al-fa'il | اسم الفاعل | Active participle
+@ism-al-maful Ism al-maf'ul | اسم المفعول | Passive participle
+Masdar | مصدر | Verbal noun
+@naib-al-fail Na'ib al-fa'il | نائب الفاعل | Deputy subject
+Istithna' | استثناء | Istithna; Exception; Mustathna
+Ism mawsul | اسم موصول | Relative pronoun
+Ism al-isharah | اسم الإشارة | Demonstrative
+Sifah mushabbahah | صفة مشبهة
+Ism al-tafdil | اسم التفضيل | Elative; Comparative
+level: 6
+Ism al-alah | اسم الآلة | Noun of instrument
+Ism al-makan | اسم المكان | Noun of place
+@ism-al-fil Ism al-fi'l | اسم الفعل
+Ishtighal | اشتغال
+Tanazu' | تنازع | Tanazu
+Tarkhim | ترخيم
+Nudbah | ندبة
+Ighra' | إغراء | Ighra
+Tahdhir | تحذير
+=== arabic-numbers
+prompt: Say a number in Arabic: a counting number, an ordinal or a fraction
+ar: اذكر عددًا بالعربية: عددًا أصليًا أو ترتيبيًا أو كسرًا
+difficulty: easy
+source: Arabic cardinal numbers.
+answers:
+level: 1
+@wahid-1 Wahid (1) | واحد | Wahid; Wahed; Wahad; Wahida; Ahad; ١
+@ithnan-2 Ithnan (2) | اثنان | Ithnan; Ithnayn; Ithnain; Itnen; Etnen; Ethnan; Athnan; Ithnaan; اثنين; ٢
+@thalathah-3 Thalathah (3) | ثلاثة | Thalatha; Thalath; Talata; Tlata; Thalaatha; ثلاث; ٣
+@arbaah-4 Arba'ah (4) | أربعة | Arbaa; Arba; Arba'a; Arbah; Arbaah; أربع; ٤
+@khamsah-5 Khamsah (5) | خمسة | Khamsa; Khamse; Khams; خمس; ٥
+level: 2
+@asharah-10 'Asharah (10) | عشرة | Ashara; Ashra; Ashr; Asharah; عشر; ١٠
+@sittah-6 Sittah (6) | ستة | Sitta; Sitte; Sitteh; Sit; ست; ٦
+@sabah-7 Sab'ah (7) | سبعة | Saba; Sabaa; Sab'a; Sabah; Sab; سبع; ٧
+@thamaniyah-8 Thamaniyah (8) | ثمانية | Thamaniya; Thamanya; Thamani; Tamanya; Thamaan; Thamania; ثمان; ثماني; ٨
+@tisah-9 Tis'ah (9) | تسعة | Tisa; Tis'a; Tesa; Tis; Tisah; تسع; ٩
+Sifr (0) | صفر | Sifir; Sefr | Zero; the word gave English "cipher"
+level: 3
+Ahada 'ashar (11) | أحد عشر | Ahada ashar; Ahad ashar; Hdaashar; Hidashar | Eleven
+Ithna 'ashar (12) | اثنا عشر | Ithna ashar; Ithnay ashar; Itnashar; Itnash | Twelve
+'Ishrun (20) | عشرون | Ishrun; Ishreen; Ishrin; Ishroon | Twenty
+Thalathun (30) | ثلاثون | Thalathun; Thalatheen; Thalathin; Talatin | Thirty
+Arba'un (40) | أربعون | Arbaun; Arba'in; Arbaeen; Arbain | Forty
+Khamsun (50) | خمسون | Khamsun; Khamseen; Khamsin | Fifty
+Sittun (60) | ستون | Sittun; Sitteen; Sittin | Sixty
+Sab'un (70) | سبعون | Sabun; Sab'in; Sabeen; Sabin | Seventy
+Thamanun (80) | ثمانون | Thamanun; Thamaneen; Thamanin; Tamanin | Eighty
+Tis'un (90) | تسعون | Tisun; Tis'in; Tiseen; Tisin | Ninety
+Mi'ah (100) | مئة | Mia; Miya; Mi'a; Ma'ah; Miah; Mi'at | A hundred
+Alf (1,000) | ألف | Alf | A thousand
+Milyun (1,000,000) | مليون | Milyun; Malyun; Milyoon; Milyon | A million
+level: 4
+Awwal (first) | أول | Awwal; Awal; Ula; Al-Awwal | The ordinal "first"
+Thani (second) | ثاني | Thani; Thaani; Thaniyah | The ordinal "second"
+Thalith (third) | ثالث | Thalith; Thaalith; Talit | The ordinal "third"
+Rabi' (fourth) | رابع | Rabi; Raabi' | The ordinal "fourth"
+Khamis (fifth) | خامس | Khamis; Khaamis | The ordinal "fifth"
+'Ashir (tenth) | عاشر | Ashir; Aashir | The ordinal "tenth"
+level: 5
+Nisf (half) | نصف | Nisf; Nusf; Nuss | A half
+Thulth (a third) | ثلث | Thulth; Thuluth; Tult | One third
+Rub' (a quarter) | ربع | Rub; Rubu'; Rubu | One quarter
+Khums (a fifth) | خمس | Khums; Khumus | One fifth
+level: 6
+Sudus (a sixth) | سدس | Suds; Sudus | One sixth
+Thumun (an eighth) | ثمن | Thumn; Thumun | One eighth
+'Ushr (a tenth) | عشر | Ushr; Ushur | One tenth
+near:
+One | Say it in Arabic.
+Two | Say it in Arabic.
+Three | Say it in Arabic.
+Four | Say it in Arabic.
+Five | Say it in Arabic.
+Six | Say it in Arabic.
+Seven | Say it in Arabic.
+Eight | Say it in Arabic.
+Nine | Say it in Arabic.
+Ten | Say it in Arabic.
+
+=== arabic-family
+prompt: Name a family member, relative or family word in Arabic
+ar: اذكر قريبًا أو صلة قرابة بالعربية
+difficulty: easy
+source: Arabic kinship terms (colloquial forms accepted).
+answers:
+level: 1
+@umm-mother Umm (mother) | أم | Umm; Um; Walidah; Waalida; Mama
+@ab-father Ab (father) | أب | Ab; Abu; Walid; Waalid; Baba
+@akh-brother Akh (brother) | أخ | Akh; Akhi; Akhoo
+@ukht-sister Ukht (sister) | أخت | Ukht; Ukhti; Okht
+@ibn-son Ibn (son) | ابن | Ibn; Walad; Ibni
+@bint-daughter Bint (daughter) | بنت | Bint; Ibnah; Binti
+level: 2
+@jadd-grandfather Jadd (grandfather) | جد | Jadd; Jad; Jiddo; Jaddi
+@jaddah-grandmother Jaddah (grandmother) | جدة | Jaddah; Jadda; Teta; Sitti
+@zawj-husband Zawj (husband) | زوج | Zawj; Zouj
+@zawjah-wife Zawjah (wife) | زوجة | Zawjah; Zawja; Zawjati
+level: 3
+@amm-paternal-uncle 'Amm (paternal uncle) | عم | Amm; Ammi; Ammo
+@ammah-paternal-aunt 'Ammah (paternal aunt) | عمة | Ammah; Amma; Amto
+@khal-maternal-uncle Khal (maternal uncle) | خال | Khal; Khaal; Khalo
+@khalah-maternal-aunt Khalah (maternal aunt) | خالة | Khalah; Khala; Khalto
+@hafid-grandson Hafid (grandson) | حفيد | Hafid; Hafeed
+@hafidah-granddaughter Hafidah (granddaughter) | حفيدة | Hafidah; Hafeeda
+Usrah (family) | أسرة | Usra; Usrah | Family, household
+level: 4
+@ibn-al-amm-cousin Ibn al-'amm (cousin) | ابن العم | Ibn al-Amm; Cousin
+@hamu-father-in-law Hamu (father-in-law) | حمو | Hamu; Hamw
+@sihr-in-law Sihr (in-law) | صهر | Sihr; Sahr
+Walidan (parents) | والدان | Walidayn; Walidain; Waalidayn | The two parents
+Sibt (daughter's son) | سبط | Sibt | A grandson through a daughter, as al-Hasan and al-Husayn were to the Prophet ﷺ
+Hamah (mother-in-law) | حماة | Hamat; Hama; Hamaat | A spouse's mother
+Kannah (daughter-in-law) | كنة | Kanna; Kinnah | A son's wife
+Rabib (stepson) | ربيب | Rabeeb | A wife's son by another husband
+level: 5
+Rabibah (stepdaughter) | ربيبة | Rabeebah; Rabibah | Named in the Qur'an (4:23)
+Shaqiq (full brother) | شقيق | Shaqeeq | A brother by both parents
+Taw'am (twin) | توأم | Tawam; Tau'am; Tawaam | Twin
+Ibn al-akh (brother's son) | ابن الأخ | Ibn akh; Ibnul akh | Nephew through a brother
+Ibn al-ukht (sister's son) | ابن الأخت | Ibn ukht; Ibnul ukht | Nephew through a sister
+Bint al-'amm (cousin) | بنت العم | Bint amm; Bint ammi | A paternal uncle's daughter
+level: 6
+Akh min al-rada'ah (milk brother) | أخ من الرضاعة | Milk brother; Akh rada'ah; Akh bil-rada'ah | Nursed by the same woman
+Murdi'ah (wet nurse) | مرضعة | Murdia; Murdi'a; Umm rada'ah; Milk mother | As Halimah was to the Prophet ﷺ
+Shaqiqah (full sister) | شقيقة | Shaqeeqah | A sister by both parents
+Ibn al-khal (maternal cousin) | ابن الخال | Ibn khal; Ibnul khal | A maternal uncle's son
+near:
+Mother | Say it in Arabic.
+Father | Say it in Arabic.
+Brother | Say it in Arabic.
+Sister | Say it in Arabic.
+Son | Say it in Arabic.
+Daughter | Say it in Arabic.
+Uncle | Say it in Arabic.
+Aunt | Say it in Arabic.
+Grandmother | Say it in Arabic.
+Grandfather | Say it in Arabic.
+
+=== arabic-islamic-phrases
+prompt: Name a common Islamic phrase in Arabic
+ar: اذكر عبارة إسلامية شائعة بالعربية
+difficulty: easy
+source: Everyday phrases of dhikr, greeting and prayer.
+answers:
+level: 1
+Bismillah | بسم الله | Bismillah; Bismillahir Rahmanir Rahim; In the name of Allah
+Alhamdulillah | الحمد لله | Al-hamdu lillah; Hamdulillah; Praise be to Allah
+As-salamu 'alaykum | السلام عليكم | Assalamu alaikum; Salam alaykum; Salam; Salaam; Peace be upon you
+In sha' Allah | إن شاء الله | Inshallah; Insha Allah; God willing
+Allahu akbar | الله أكبر | Allah hu akbar; Takbir; God is great
+Subhan Allah | سبحان الله | Subhanallah; Glory be to Allah
+Ma sha' Allah | ما شاء الله | Mashallah; Masha Allah
+Astaghfirullah | أستغفر الله | Astaghfirullah
+Amin | آمين | Ameen; Aameen; Amen
+level: 2
+Jazak Allahu khayran | جزاك الله خيرًا | Jazakallah; Jazakallah khair; Jazakallahu khairan; Jazakumullah khayran
+La ilaha illa Allah | لا إله إلا الله | La ilaha illallah; Tahlil; Shahada
+@inna-lillahi-wa-inna-ilayhi-rajiun Inna lillahi wa inna ilayhi raji'un | إنا لله وإنا إليه راجعون | Inna lillahi; Innalillahi wa inna ilaihi rajiun
+Barak Allahu fik | بارك الله فيك | Barakallahu feek; Barakallah
+Wa 'alaykum al-salam | وعليكم السلام | Walaikum assalam; Wa alaikum salam
+Yarhamuk Allah | يرحمك الله | Yarhamukallah | Said to someone who sneezes and praises Allah.
+La hawla wa la quwwata illa billah | لا حول ولا قوة إلا بالله | La hawla wala quwwata illa billah; Hawqalah
+Ramadan Mubarak | رمضان مبارك | Ramadan Kareem; Ramadan Karim
+'Eid Mubarak | عيد مبارك | Eid Mubarak
+@allahu-alam Allahu a'lam | الله أعلم | Allahu alam; Allah knows best
+level: 3
+Subhan Allahi wa bihamdihi | سبحان الله وبحمده | Subhanallahi wa bihamdihi
+@hasbunallahu-wa-nima-al-wakil Hasbunallahu wa ni'ma al-wakil | حسبنا الله ونعم الوكيل | Hasbunallah; Hasbiyallah; Hasbunallahu wa nimal wakeel
+@audhu-billahi-min-al-shaytan-al-rajim A'udhu billahi min al-shaytan al-rajim | أعوذ بالله من الشيطان الرجيم | Audhu billah; Auzubillah; Ta'awwudh
+Tawakkaltu 'ala Allah | توكلت على الله | Tawakkaltu alallah
+Sallallahu 'alayhi wa sallam | صلى الله عليه وسلم | Sallallahu alaihi wasallam; Salallahu alayhi wasalam; SAW
+Radiyallahu 'anhu | رضي الله عنه | Radiallahu anhu; Radiyallahu anha
+Tabarak Allah | تبارك الله | Tabarakallah
+level: 4
+Fi amanillah | في أمان الله | Fi amanillah
+Allahumma salli 'ala Muhammad | اللهم صل على محمد | Allahumma salli ala Muhammad
+Hayya 'ala al-salah | حي على الصلاة | Hayya alas salah
+Qad qamat al-salah | قد قامت الصلاة | Qad qamatis salah
+Taqabbal Allahu minna wa minkum | تقبل الله منا ومنكم | Taqabbalallahu minna wa minkum | The traditional Eid greeting.
+level: 6
+Sami' Allahu liman hamidah | سمع الله لمن حمده | Samiallahu liman hamidah
+Rabbana wa laka al-hamd | ربنا ولك الحمد | Rabbana lakal hamd
+=== arabic-animals
+prompt: Name an animal in Arabic
+ar: اذكر حيوانًا بالعربية
+difficulty: easy
+source: Arabic animal names.
+answers:
+level: 1
+@qitt-cat Qitt (cat) | قط | Qitt; Qittah; Qutta; Bisse; قطة
+@kalb-dog Kalb (dog) | كلب | Kalb
+@asad-lion Asad (lion) | أسد | Asad
+@jamal-camel Jamal (camel) | جمل | Jamal; Ibil; Naqah; ناقة
+@hisan-horse Hisan (horse) | حصان | Hisan; Hisaan; Faras; فرس
+level: 2
+@fil-elephant Fil (elephant) | فيل | Fil; Feel
+@samak-fish Samak (fish) | سمك | Samak; Samakah; سمكة
+@tayr-bird Tayr (bird) | طير | Tayr; Tair; Usfur; عصفور
+@baqarah-cow Baqarah (cow) | بقرة | Baqarah; Baqara
+@arnab-rabbit Arnab (rabbit) | أرنب | Arnab
+@ghazal-gazelle Ghazal (gazelle) | غزال | Ghazal
+@dhib-wolf Dhi'b (wolf) | ذئب | Dhib; Dheeb; Zeeb
+@thalab-fox Tha'lab (fox) | ثعلب | Thalab; Thaalab
+@dajajah-chicken Dajajah (chicken) | دجاجة | Dajaj; Dajajah
+@hamamah-dove Hamamah (dove) | حمامة | Hamam; Hamama
+level: 3
+@himar-donkey Himar (donkey) | حمار | Himar; Hmar
+@nimr-tiger Nimr (tiger) | نمر | Nimr; Namir
+@qird-monkey Qird (monkey) | قرد | Qird
+@kharuf-sheep Kharuf (sheep) | خروف | Kharuf; Kharoof
+@maz-goat Ma'z (goat) | ماعز | Maiz; Ma'iz; Anz; عنزة
+@namlah-ant Namlah (ant) | نملة | Naml; Namla
+@nahlah-bee Nahlah (bee) | نحلة | Nahl; Nahla
+@hayyah-snake Hayyah (snake) | حية | Hayya; Thuban; ثعبان
+@dubb-bear Dubb (bear) | دب | Dubb; Dub
+@far-mouse Fa'r (mouse) | فأر | Far; Faar
+@timsah-crocodile Timsah (crocodile) | تمساح | Timsah; Timsaah
+@sulahfah-turtle Sulahfah (turtle) | سلحفاة | Sulahfa; Sulahfat
+level: 4
+@nasr-eagle Nasr (eagle) | نسر | Nasr; Uqab; عقاب
+@saqr-falcon Saqr (falcon) | صقر | Saqr; Saqar
+@ghurab-crow Ghurab (crow) | غراب | Ghurab
+@dik-rooster Dik (rooster) | ديك | Dik; Deek
+@bumah-owl Bumah (owl) | بومة | Bumah; Boomah
+@zarafah-giraffe Zarafah (giraffe) | زرافة | Zarafa
+@ankabut-spider 'Ankabut (spider) | عنكبوت | Ankabut
+@hut-whale Hut (whale) | حوت | Hut; Hoot
+@dalfin-dolphin Dalfin (dolphin) | دلفين | Dulfin; Dolfin
+@qirsh-shark Qirsh (shark) | قرش | Qirsh; Qarsh
+@farashah-butterfly Farashah (butterfly) | فراشة | Farasha
+level: 5
+@khinzir-pig Khinzir (pig) | خنزير | Khinzir
+@khuffash-bat Khuffash (bat) | خفاش | Khuffash; Watwat
+@hudhud-hoopoe Hudhud (hoopoe) | هدهد | Hudhud
+@jaradah-locust Jaradah (locust) | جرادة | Jarad
+@aqrab-scorpion 'Aqrab (scorpion) | عقرب | Aqrab
+@sinjab-squirrel Sinjab (squirrel) | سنجاب | Sinjab
+@taus-peacock Ta'us (peacock) | طاووس | Tawus; Taus
+@babgha-parrot Babgha' (parrot) | ببغاء | Babgha; Babbagha
+level: 6
+@akhtabut-octopus Akhtabut (octopus) | أخطبوط | Akhtabut
+@qunfudh-hedgehog Qunfudh (hedgehog) | قنفذ | Qunfudh; Qunfuz
+@hirba-chameleon Hirba' (chameleon) | حرباء | Hirba
+@nawras-seagull Nawras (seagull) | نورس | Nawras
+@burghuth-flea Burghuth (flea) | برغوث | Barghuth
+@dabb-lizard Dabb (lizard) | ضب | Dabb
+near:
+Cat | Say it in Arabic.
+Dog | Say it in Arabic.
+Lion | Say it in Arabic.
+Camel | Say it in Arabic.
+Horse | Say it in Arabic.
+Elephant | Say it in Arabic.
+Fish | Say it in Arabic.
+Bird | Say it in Arabic.
+Cow | Say it in Arabic.
+Rabbit | Say it in Arabic.
+
+=== arabic-grammarians
+prompt: Name a grammarian or lexicographer of Arabic
+ar: اذكر نحويًا أو لغويًا من علماء العربية
+difficulty: hard
+source: Al-Suyuti, Bughyat al-Wu'at; al-Qifti, Inbah al-Ruwat. Years are death years AH.
+answers:
+level: 1
+Sibawayh | سيبويه | Sibawayhi; Sibawaih | Author of al-Kitab (d. c. 180)
+Al-Khalil ibn Ahmad | الخليل بن أحمد الفراهيدي | Al-Khalil; Al-Farahidi | Founder of prosody and author of Kitab al-'Ayn (d. c. 170)
+level: 2
+Abu al-Aswad al-Du'ali | أبو الأسود الدؤلي | Abul Aswad | Said to have founded grammar (d. 69)
+Al-Kisa'i | الكسائي | Kisai | Founder of Kufan grammar (d. 189)
+Ibn Malik | ابن مالك | Ibn Malik | Author of the Alfiyyah (d. 672)
+Ibn Hisham al-Ansari | ابن هشام الأنصاري | Ibn Hisham | Author of Mughni al-Labib (d. 761)
+Ibn Jinni | ابن جني | Ibn Jinni | Author of al-Khasa'is (d. 392)
+Ibn Manzur | ابن منظور | Ibn Manzoor | Author of Lisan al-'Arab (d. 711)
+level: 3
+Al-Farra' | الفراء | Farra | Kufan grammarian (d. 207)
+Al-Mubarrad | المبرد | Mubarrad | Basran grammarian (d. 285)
+Ibn Ajurrum | ابن آجروم | Ibn Ajurrum | Author of al-Ajurrumiyyah (d. 723)
+Al-Zamakhshari | الزمخشري | Zamakhshari | Author of al-Mufassal (d. 538)
+Al-Fayruzabadi | الفيروزآبادي | Firuzabadi | Author of al-Qamus al-Muhit (d. 817)
+Al-Jawhari | الجوهري | Jawhari | Author of al-Sihah (d. c. 393)
+Ibn 'Aqil | ابن عقيل | Ibn Aqil | Commentator on the Alfiyyah (d. 769)
+Al-Asma'i | الأصمعي | Asmai | Collector of poetry and language (d. 216)
+level: 4
+Tha'lab | ثعلب | Thalab | Kufan grammarian (d. 291)
+Al-Akhfash al-Awsat | الأخفش الأوسط | Al-Akhfash | Basran grammarian (d. 215)
+Al-Zajjaj | الزجاج | Zajjaj | (d. 311)
+Al-Zajjaji | الزجاجي | Zajjaji | Author of al-Jumal (d. 337)
+Ibn al-Sarraj | ابن السراج | Ibn Sarraj | Author of al-Usul fi al-Nahw (d. 316)
+Abu 'Ali al-Farisi | أبو علي الفارسي | Al-Farisi | Author of al-Idah (d. 377)
+Al-Sirafi | السيرافي | Sirafi | Commentator on Sibawayh (d. 368)
+Al-Rummani | الرماني | Rummani | (d. 384)
+Ibn Durayd | ابن دريد | Ibn Duraid | Author of al-Jamharah (d. 321)
+level: 5
+Al-Azhari | الأزهري | Abu Mansur al-Azhari | Author of Tahdhib al-Lughah (d. 370)
+Ibn Faris | ابن فارس | Ibn Faris | Author of Maqayis al-Lughah (d. 395)
+Ibn Sidah | ابن سيده | Ibn Sida | Author of al-Muhkam (d. 458)
+Ibn Ya'ish | ابن يعيش | Ibn Yaish | Commentator on al-Mufassal (d. 643)
+Ibn al-Hajib | ابن الحاجب | Ibn Hajib | Author of al-Kafiyah (d. 646)
+Al-Ushmuni | الأشموني | Ushmuni | Commentator on the Alfiyyah (d. c. 900)
+Ibn Mu'ti | ابن معط | Ibn Muti | Author of the first Alfiyyah (d. 628)
+Murtada al-Zabidi | مرتضى الزبيدي | Al-Zabidi | Author of Taj al-'Arus (d. 1205)
+Abu 'Ubaydah | أبو عبيدة معمر بن المثنى | Ma'mar ibn al-Muthanna | (d. 209)
+level: 6
+Abu Zayd al-Ansari | أبو زيد الأنصاري | Abu Zayd | (d. 215)
+Yunus ibn Habib | يونس بن حبيب | Yunus | Teacher of Sibawayh (d. 182)
+'Isa ibn 'Umar al-Thaqafi | عيسى بن عمر الثقفي | Isa ibn Umar | (d. 149)
+Abu 'Amr ibn al-'Ala' | أبو عمرو بن العلاء | Abu Amr | Grammarian and Qur'an reader (d. 154)
+Qutrub | قطرب | Qutrub | (d. 206)
+Abu al-Barakat al-Anbari | أبو البركات الأنباري | Al-Anbari | Author of al-Insaf (d. 577)
+Ibn al-Sikkit | ابن السكيت | Ibn Sikkit | Author of Islah al-Mantiq (d. 244)
+Ibn 'Usfur | ابن عصفور | Ibn Usfur | Andalusi grammarian (d. 669)
+Ibn Khalawayh | ابن خالويه | Ibn Khalawayh | (d. 370)
+=== arabic-dictionaries
+prompt: Name a dictionary of the Arabic language, classical or modern
+ar: اذكر معجمًا من معاجم اللغة العربية، قديمًا أو حديثًا
+difficulty: hard
+source: Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+stopwords: al, mujam
+answers:
+level: 1
+Lisan al-'Arab | لسان العرب | Lisan al-Arab | By Ibn Manzur (d. 711)
+Al-Qamus al-Muhit | القاموس المحيط | Qamus | By al-Fayruzabadi (d. 817)
+Hans Wehr | معجم هانز فير | Hans Wehr Dictionary | Arabic–English dictionary of modern Arabic
+level: 2
+Taj al-'Arus | تاج العروس | Taj al-Arus | By Murtada al-Zabidi (d. 1205)
+Kitab al-'Ayn | كتاب العين | Al-Ayn | By al-Khalil ibn Ahmad (d. c. 170), the first Arabic dictionary
+Al-Mu'jam al-Wasit | المعجم الوسيط | Mujam Wasit | By the Arabic Language Academy of Cairo
+Lane's Lexicon | معجم لين | Arabic-English Lexicon; Lane | By Edward William Lane
+Mukhtar al-Sihah | مختار الصحاح | Mukhtar | By al-Razi (d. after 666)
+Al-Munjid | المنجد | Munjid | By Louis Ma'luf
+level: 3
+Al-Sihah | الصحاح | Taj al-Lughah wa Sihah al-'Arabiyyah | By al-Jawhari (d. c. 393)
+Maqayis al-Lughah | مقاييس اللغة | Maqayis | By Ibn Faris (d. 395)
+Asas al-Balaghah | أساس البلاغة | Asas | By al-Zamakhshari (d. 538)
+Al-Misbah al-Munir | المصباح المنير | Misbah | By al-Fayyumi (d. c. 770)
+Mufradat Alfaz al-Qur'an | مفردات ألفاظ القرآن | Al-Mufradat | By al-Raghib al-Isfahani (d. c. 502)
+Al-Nihayah fi Gharib al-Hadith | النهاية في غريب الحديث | Al-Nihayah | By Ibn al-Athir (d. 606)
+Al-Mu'jam al-Mufahras li-Alfaz al-Qur'an | المعجم المفهرس لألفاظ القرآن | Al-Mu'jam al-Mufahras | A concordance of the Qur'an, by Muhammad Fu'ad 'Abd al-Baqi
+level: 4
+Tahdhib al-Lughah | تهذيب اللغة | Tahdhib | By al-Azhari (d. 370)
+Jamharat al-Lughah | جمهرة اللغة | Al-Jamharah | By Ibn Durayd (d. 321)
+Al-Muhkam | المحكم والمحيط الأعظم | Muhkam | By Ibn Sidah (d. 458)
+Al-Mukhassas | المخصص | Mukhassas | By Ibn Sidah (d. 458), arranged by subject
+Gharib al-Hadith of Abu 'Ubayd | غريب الحديث لأبي عبيد | Abu Ubayd's Gharib | By Abu 'Ubayd al-Qasim ibn Sallam (d. 224)
+Al-Fa'iq | الفائق في غريب الحديث | Faiq | By al-Zamakhshari (d. 538)
+Fiqh al-Lughah | فقه اللغة | Fiqh al-Lugha | By al-Tha'alibi (d. 429)
+Al-Mujmal | مجمل اللغة | Mujmal | By Ibn Faris (d. 395)
+Al-Kulliyyat | الكليات | Kulliyyat | By Abu al-Baqa' al-Kafawi (d. 1094)
+Al-Ta'rifat | التعريفات | Tarifat | Definitions of terms, by al-Sharif al-Jurjani (d. 816)
+Muhit al-Muhit | محيط المحيط | Al-Bustani's dictionary | By Butrus al-Bustani
+Al-Furuq al-Lughawiyyah | الفروق اللغوية |  | By Abu Hilal al-'Askari (d. c. 395), on near-synonyms | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+level: 5
+Al-Mu'arrab | المعرب | Muarrab | Words borrowed into Arabic, by al-Jawaliqi (d. 540)
+Al-Bari' | البارع | Bari | By Abu 'Ali al-Qali (d. 356)
+Al-'Ubab | العباب | Ubab | By al-Saghani (d. 650)
+Diwan al-Adab | ديوان الأدب | Diwan | By Ishaq ibn Ibrahim al-Farabi (d. 350)
+Al-Mughrib | المغرب في ترتيب المعرب | Mughrib | Legal vocabulary, by al-Mutarrizi (d. 610)
+Kashshaf Istilahat al-Funun | كشاف اصطلاحات الفنون | Kashshaf al-Istilahat | By al-Tahanawi (d. after 1158)
+Aqrab al-Mawarid | أقرب الموارد | Aqrab | By Sa'id al-Shartuni
+Islah al-Mantiq | إصلاح المنطق | Islah | By Ibn al-Sikkit (d. 244)
+Shifa' al-Ghalil | شفاء الغليل فيما في كلام العرب من الدخيل | Shifa al-Ghalil of al-Khafaji | Loanwords, by Shihab al-Din al-Khafaji (d. 1069)
+Al-Gharib al-Musannaf | الغريب المصنف |  | By Abu 'Ubayd al-Qasim ibn Sallam (d. 224) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Kitab al-Jim | الجيم |  | By Abu 'Amr al-Shaybani (d. 206) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Muhit fi al-Lughah | المحيط في اللغة |  | By al-Sahib ibn 'Abbad (d. 385) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Mafatih al-'Ulum | مفاتيح العلوم |  | By Abu 'Abdullah al-Khwarizmi (d. 387) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Gharib al-Hadith of Ibn Qutaybah | غريب الحديث لابن قتيبة |  | By Ibn Qutaybah (d. 276) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Gharib al-Hadith of al-Harbi | غريب الحديث لإبراهيم الحربي |  | By Ibrahim al-Harbi (d. 285) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Gharib al-Hadith of al-Khattabi | غريب الحديث للخطابي |  | By al-Khattabi (d. 388) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Gharib al-Hadith of Ibn al-Jawzi | غريب الحديث لابن الجوزي |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Gharibayn | الغريبين في القرآن والحديث |  | By Abu 'Ubayd al-Harawi (d. 401) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Mashariq al-Anwar 'ala Sihah al-Athar | مشارق الأنوار على صحاح الآثار |  | By al-Qadi 'Iyad (d. 544) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Fasih | الفصيح |  | By Tha'lab (d. 291) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Kitab al-Addad of Ibn al-Anbari | الأضداد لابن الأنباري |  | By Abu Bakr Ibn al-Anbari (d. 328), on words with opposite meanings | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Kitab al-Alfaz of Ibn al-Sikkit | كتاب الألفاظ لابن السكيت |  | By Ibn al-Sikkit (d. 244) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Mu'jam al-Sawab al-Lughawi | معجم الصواب اللغوي |  | By Ahmad Mukhtar 'Umar (d. 1424) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+level: 6
+Al-Majmu' al-Mughith | المجموع المغيث في غريبي القرآن والحديث |  | By Abu Musa al-Madini (d. 581) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Zahir fi Ma'ani Kalimat al-Nas | الزاهر في معاني كلمات الناس |  | By Abu Bakr Ibn al-Anbari (d. 328) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Zahir fi Gharib Alfaz al-Shafi'i | الزاهر في غريب ألفاظ الشافعي |  | By Abu Mansur al-Azhari (d. 370) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Kitab al-Af'al of Ibn al-Qutiyyah | كتاب الأفعال لابن القوطية |  | By Ibn al-Qutiyyah (d. 367) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Tahrir Alfaz al-Tanbih | تحرير ألفاظ التنبيه |  | By al-Nawawi (d. 676) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Hudud al-Aniqah | الحدود الأنيقة والتعريفات الدقيقة |  | By Zakariyya al-Ansari (d. 926) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Anis al-Fuqaha' | أنيس الفقهاء |  | By Qasim al-Qunawi (d. 978) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Dustur al-'Ulama' | دستور العلماء |  | By 'Abd al-Nabi al-Ahmadnagari (12th century AH) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Jasus 'ala al-Qamus | الجاسوس على القاموس |  | By Ahmad Faris al-Shidyaq (d. 1299) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Mutakhayyar al-Alfaz | متخير الألفاظ |  | By Ibn Faris (d. 395) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Kifayat al-Mutahaffiz | كفاية المتحفظ |  | By Ibn al-Ajdabi (d. c. 470) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Taqwim al-Lisan | تقويم اللسان |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Tashih al-Tashif wa Tahrir al-Tahrif | تصحيح التصحيف وتحرير التحريف |  | By Salah al-Din al-Safadi (d. 764) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Mu'jam Maqalid al-'Ulum | معجم مقاليد العلوم |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Talkhis fi Ma'rifat Asma' al-Ashya' | التلخيص في معرفة أسماء الأشياء |  | By Abu Hilal al-'Askari (d. after 395) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Muntakhab min Gharib Kalam al-'Arab | المنتخب من غريب كلام العرب |  | By Kura' al-Naml (d. after 309) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Taqfiyah fi al-Lughah | التقفية في اللغة |  | By al-Bandaniji (d. 284) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Tafsir Gharib ma fi al-Sahihayn | تفسير غريب ما في الصحيحين |  | By al-Humaydi (d. 488) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Tuhfat al-Arib bima fi al-Qur'an min al-Gharib | تحفة الأريب بما في القرآن من الغريب |  | By Abu Hayyan al-Andalusi (d. 745) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+=== arabic-grammar-books
+prompt: Name a book of Arabic grammar or morphology (nahw or sarf)
+ar: اذكر كتابًا في النحو أو الصرف
+difficulty: hard
+source: Hajji Khalifah, Kashf al-Zunun; al-Suyuti, Bughyat al-Wu'at
+stopwords: al
+answers:
+level: 1
+Al-Kitab of Sibawayh | الكتاب لسيبويه | Al-Kitab; Kitab Sibawayh | The foundational book of grammar
+Al-Ajurrumiyyah | الآجرومية | Ajurrumiyya | By Ibn Ajurrum
+Alfiyyat Ibn Malik | ألفية ابن مالك | Alfiyyah | By Ibn Malik
+level: 2
+Sharh Ibn 'Aqil | شرح ابن عقيل | Ibn Aqil | On the Alfiyyah
+Qatr al-Nada | قطر الندى | Qatr | By Ibn Hisham
+Mughni al-Labib | مغني اللبيب | Mughni | By Ibn Hisham
+Jami' al-Durus al-'Arabiyyah | جامع الدروس العربية | Jami al-Durus | By Mustafa al-Ghalayini
+Al-Nahw al-Wadih | النحو الواضح | Nahw Wadih | By 'Ali al-Jarim and Mustafa Amin
+Durus al-Lughah al-'Arabiyyah | دروس اللغة العربية | Madinah books; Madinah Arabic | By V. 'Abd al-Rahim, taught at the Islamic University of Madinah
+level: 3
+Shudhur al-Dhahab | شذور الذهب | Shudhur | By Ibn Hisham
+Awdah al-Masalik | أوضح المسالك | Awdah | By Ibn Hisham, on the Alfiyyah
+Al-Khasa'is | الخصائص | Khasais | By Ibn Jinni
+Al-Kafiyah | الكافية | Kafiya | By Ibn al-Hajib
+Al-Shafiyah | الشافية | Shafiya | Morphology, by Ibn al-Hajib
+Mulhat al-I'rab | ملحة الإعراب | Mulha | By al-Hariri
+Lamiyyat al-Af'al | لامية الأفعال | Lamiyya | Morphology, by Ibn Malik
+Al-Kawakib al-Durriyyah | الكواكب الدرية | Kawakib | On the Mutammimah of al-Ajurrumiyyah
+Mutammimat al-Ajurrumiyyah | متممة الآجرومية | Mutammimah | By al-Hattab
+Shadha al-'Arf | شذا العرف في فن الصرف | Shadha al-Arf | Morphology, by al-Hamalawi
+Al-Nahw al-Wafi | النحو الوافي | Nahw Wafi | By 'Abbas Hasan
+level: 4
+Al-Muqtadab | المقتضب | Muqtadab | By al-Mubarrad
+Al-Usul fi al-Nahw | الأصول في النحو | Usul | By Ibn al-Sarraj
+Al-Mufassal | المفصل | Mufassal | By al-Zamakhshari
+Sharh al-Mufassal | شرح المفصل | Sharh Ibn Ya'ish | By Ibn Ya'ish
+Sharh al-Radi | شرح الرضي على الكافية | Al-Radi | By Radi al-Din al-Astarabadi
+Al-Insaf fi Masa'il al-Khilaf | الإنصاف في مسائل الخلاف | Al-Insaf | By Abu al-Barakat al-Anbari
+Asrar al-'Arabiyyah | أسرار العربية | Asrar | By Abu al-Barakat al-Anbari
+Tashil al-Fawa'id | تسهيل الفوائد | Tashil | By Ibn Malik
+Hama' al-Hawami' | همع الهوامع | Hama | By al-Suyuti
+Sharh al-Ushmuni | شرح الأشموني | Al-Ushmuni | On the Alfiyyah
+Al-Jumal | الجمل في النحو | Jumal | By al-Zajjaji
+Hashiyat al-Sabban | حاشية الصبان على شرح الأشموني |  | By Muhammad ibn 'Ali al-Sabban (d. 1206) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Sharh al-Tasrih 'ala al-Tawdih | شرح التصريح على التوضيح | Al-Tasrih | By Khalid al-Azhari (d. 905) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Qawa'id al-I'rab | قواعد الإعراب | Al-I'rab 'an Qawa'id al-I'rab | By Ibn Hisham (d. 761) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Luma' fi al-'Arabiyyah | اللمع في العربية |  | By Ibn Jinni (d. 392) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Sharh Ibn al-Nazim | شرح ابن الناظم على ألفية ابن مالك |  | By Badr al-Din, son of Ibn Malik (d. 686) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Jana al-Dani fi Huruf al-Ma'ani | الجنى الداني في حروف المعاني |  | By Ibn Umm Qasim al-Muradi (d. 749) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Nahw Mir | نحو مير |  | By al-Sayyid al-Sharif al-Jurjani (d. 816) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+level: 5
+Al-Idah | الإيضاح | Idah | By Abu 'Ali al-Farisi
+Al-Muqarrab | المقرب | Muqarrab | By Ibn 'Usfur
+Al-Mumti' fi al-Tasrif | الممتع في التصريف | Mumti | Morphology, by Ibn 'Usfur
+Al-Tasrif al-Muluki | التصريف الملوكي | Tasrif | Morphology, by Ibn Jinni
+Irtishaf al-Darab | ارتشاف الضرب من لسان العرب |  | By Abu Hayyan al-Andalusi (d. 745) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Sharh Kitab Sibawayh of al-Sirafi | شرح كتاب سيبويه للسيرافي |  | By Abu Sa'id al-Sirafi (d. 368) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Lamhah fi Sharh al-Mulhah | اللمحة في شرح الملحة |  | By Ibn al-Sa'igh (d. 720) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Iqtirah fi Usul al-Nahw | الاقتراح في أصول النحو |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Muqaddimah al-Jazuliyyah | المقدمة الجزولية في النحو |  | By al-Juzuli (d. 607) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Lubab fi 'Ilal al-Bina' wa al-I'rab | اللباب في علل البناء والإعراب |  | By Abu al-Baqa' al-'Ukbari (d. 616) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Nata'ij al-Fikr fi al-Nahw | نتائج الفكر في النحو |  | By al-Suhayli (d. 581) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Radd 'ala al-Nuhat | الرد على النحاة |  | By Ibn Mada' al-Qurtubi (d. 592) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Munsif | المنصف |  | By Ibn Jinni (d. 392), on al-Mazini's Tasrif | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Maqasid al-Shafiyah | المقاصد الشافية في شرح الخلاصة الكافية |  | By Abu Ishaq al-Shatibi (d. 790), on the Alfiyyah | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Sharh al-Makudi | شرح المكودي على الألفية |  | By 'Abd al-Rahman al-Makudi (d. 807) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Tatbiq al-Nahwi | التطبيق النحوي |  | By 'Abduh al-Rajihi | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+level: 6
+Al-Jumal fi al-Nahw of al-Khalil | الجمل في النحو المنسوب للخليل |  | Attributed to al-Khalil ibn Ahmad (d. 170) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Intisar li-Sibawayh 'ala al-Mubarrad | الانتصار لسيبويه على المبرد |  | By Ibn Wallad (d. 332) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Idah fi 'Ilal al-Nahw | الإيضاح في علل النحو |  | By al-Zajjaji (d. 337) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Kitab al-Lamat | اللامات |  | By al-Zajjaji (d. 337) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Laysa fi Kalam al-'Arab | ليس في كلام العرب |  | By Ibn Khalawayh (d. 370) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Takmilah of al-Farisi | التكملة لأبي علي الفارسي |  | By Abu 'Ali al-Farisi (d. 377) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Masa'il al-Halabiyyat | المسائل الحلبيات |  | By Abu 'Ali al-Farisi (d. 377) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+'Ilal al-Nahw | علل النحو |  | By Ibn al-Warraq (d. 381) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Ma'ani al-Huruf | معاني الحروف |  | By al-Rummani (d. 384) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Sharh al-Muqaddimah al-Muhsibah | شرح المقدمة المحسبة |  | By Ibn Babshadh (d. 469) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Miftah fi al-Sarf | المفتاح في الصرف |  | By 'Abd al-Qahir al-Jurjani (d. 471) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Badi' fi 'Ilm al-'Arabiyyah | البديع في علم العربية |  | By Majd al-Din Ibn al-Athir (d. 606) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Tabyin 'an Madhahib al-Nahwiyyin | التبيين عن مذاهب النحويين البصريين والكوفيين |  | By Abu al-Baqa' al-'Ukbari (d. 616) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Takhmir | التخمير |  | By Sadr al-Afadil al-Khwarizmi (d. 617), on al-Mufassal | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Amali Ibn al-Hajib | أمالي ابن الحاجب |  | By Ibn al-Hajib (d. 646) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Kunnash | الكناش في فني النحو والصرف |  | By Abu al-Fida' (d. 732) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Tadhyil wa al-Takmil | التذييل والتكميل في شرح كتاب التسهيل |  | By Abu Hayyan al-Andalusi (d. 745) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Tawdih al-Maqasid wa al-Masalik | توضيح المقاصد والمسالك |  | By Ibn Umm Qasim al-Muradi (d. 749) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Musa'id 'ala Tashil al-Fawa'id | المساعد على تسهيل الفوائد |  | By Ibn 'Aqil (d. 769) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Tamhid al-Qawa'id | تمهيد القواعد بشرح تسهيل الفوائد |  | By Nazir al-Jaysh (d. 778) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Ta'liq al-Fara'id | تعليق الفرائد على تسهيل الفوائد |  | By Badr al-Din al-Damamini (d. 827) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Mawsil al-Tullab ila Qawa'id al-I'rab | موصل الطلاب إلى قواعد الإعراب |  | By Khalid al-Azhari (d. 905) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Fath al-Aqfal wa Hall al-Ishkal | فتح الأقفال وحل الإشكال |  | By Bahraq al-Yamani (d. 930) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Dalil al-Talibin li-Kalam al-Nahwiyyin | دليل الطالبين لكلام النحويين |  | By Mar'i al-Karmi (d. 1033) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Sharh Abyat Mughni al-Labib | شرح أبيات مغني اللبيب |  | By 'Abd al-Qadir al-Baghdadi (d. 1093) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Nahw al-Musaffa | النحو المصفى |  | By Muhammad 'Id | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+near:
+Lisan al-'Arab | A dictionary, not a grammar. | Lisan
+
+=== arabic-balaghah
+prompt: Name a term from Arabic rhetoric (balaghah)
+ar: اذكر مصطلحًا من مصطلحات البلاغة العربية
+difficulty: hard
+source: Al-Khatib al-Qazwini, Talkhis al-Miftah; Ahmad al-Hashimi, Jawahir al-Balaghah
+answers:
+level: 1
+Tashbih | التشبيه | Simile |
+Isti'arah | الاستعارة | Istiara; Metaphor |
+Kinayah | الكناية | Kinaya; Metonymy |
+level: 2
+Majaz | المجاز | Figurative language |
+Jinas | الجناس | Jinas; Paronomasia |
+Tibaq | الطباق | Tibaq; Antithesis |
+Saj' | السجع | Saj; Rhymed prose |
+Ma'ani | علم المعاني | Ilm al-Ma'ani | The science of meanings
+Bayan | علم البيان | Ilm al-Bayan | The science of figurative expression
+Badi' | علم البديع | Ilm al-Badi | The science of embellishment
+level: 3
+Fasahah | الفصاحة | Fasaha; Eloquence |
+Balaghah | البلاغة | Balagha; Rhetoric |
+Haqiqah | الحقيقة | Literal meaning |
+Majaz mursal | المجاز المرسل | Unrestricted metonymy |
+Majaz 'aqli | المجاز العقلي | Rational trope |
+Muqabalah | المقابلة | Parallel contrast |
+Tawriyah | التورية | Double entendre; Tawriya |
+Iltifat | الالتفات | Iltifat; Shift of person |
+level: 4
+Ijaz | الإيجاز | Brevity |
+Itnab | الإطناب | Elaboration; Prolixity |
+Musawat | المساواة | Equivalence |
+Qasr | القصر | Restriction |
+Al-fasl wa al-wasl | الفصل والوصل | Disjunction and conjunction |
+Taqdim wa ta'khir | التقديم والتأخير | Fronting and postponement |
+Hadhf | الحذف | Ellipsis |
+Khabar | الخبر | Declarative |
+Insha' | الإنشاء | Non-declarative speech |
+level: 5
+Istifham | الاستفهام | Interrogative |
+Tamanni | التمني | Wishing |
+Nida' | النداء | Vocative |
+Mubalaghah | المبالغة | Hyperbole |
+Husn al-ta'lil | حسن التعليل | Fanciful aetiology |
+Radd al-'ajuz 'ala al-sadr | رد العجز على الصدر | Epanadiplosis |
+Iqtibas | الاقتباس | Quotation from the Qur'an or hadith |
+level: 6
+Tadmin | التضمين | Inclusion of a line by another poet |
+Tajahul al-'arif | تجاهل العارف | Feigned ignorance |
+Al-laff wa al-nashr | اللف والنشر | Involution and evolution |
+Ta'kid al-madh bima yushbih al-dhamm | تأكيد المدح بما يشبه الذم | Praise in the form of blame |
+Tashbih baligh | التشبيه البليغ | Eloquent simile | A simile without its particle or point of likeness
+Isti'arah tamthiliyyah | الاستعارة التمثيلية | Allegory |
+=== arabic-prosody
+prompt: Name a metre of classical Arabic poetry or a term of prosody ('arud)
+ar: اذكر بحرًا من بحور الشعر العربي أو مصطلحًا من علم العروض
+difficulty: hard
+source: Al-Khalil ibn Ahmad's system as set out in al-Khatib al-Tabrizi, al-Kafi fi al-'Arud wa al-Qawafi
+answers:
+level: 1
+Al-Tawil | الطويل | Tawil | A metre
+Al-Kamil | الكامل | Kamil | A metre
+Qasidah | القصيدة | Qasida; Ode |
+level: 2
+Al-Basit | البسيط | Basit | A metre
+Al-Wafir | الوافر | Wafir | A metre
+Al-Rajaz | الرجز | Rajaz | A metre
+Al-Khafif | الخفيف | Khafif | A metre
+Al-Ramal | الرمل | Ramal | A metre
+Al-Mutaqarib | المتقارب | Mutaqarib | A metre
+Qafiyah | القافية | Qafiya; Rhyme |
+Bayt | البيت | Line; Verse |
+level: 3
+Al-Sari' | السريع | Sari | A metre
+Al-Madid | المديد | Madid | A metre
+Al-Hazaj | الهزج | Hazaj | A metre
+Al-Munsarih | المنسرح | Munsarih | A metre
+Al-Mudari' | المضارع | Mudari | A metre
+Al-Muqtadab | المقتضب | Muqtadab | A metre
+Al-Mujtathth | المجتث | Mujtath | A metre
+Al-Mutadarak | المتدارك | Mutadarak; Al-Khabab | The sixteenth metre, added by al-Akhfash
+'Arud | العروض | Arud; Prosody | The science of metre, founded by al-Khalil; also the last foot of the first half-line
+level: 4
+Rawi | الروي | Rawi | The rhyme letter
+Shatr | الشطر | Hemistich; Half-line |
+Sadr | الصدر | First half-line |
+'Ajuz | العجز | Second half-line |
+Darb | الضرب | Darb | The last foot of the second half-line
+Taf'ilah | التفعيلة | Foot; Taf'ila | A metrical foot such as fa'ulun
+level: 5
+Zihaf | الزحاف | Zihaf | A permitted change in a foot
+'Illah | العلة | Illa | A fixed change at the end of a line
+Watad | الوتد | Peg | A unit of three letters
+Sabab | السبب | Cord | A unit of two letters
+Taqti' | التقطيع | Scansion |
+Qit'ah | القطعة | Qita; Short poem |
+level: 6
+Urjuzah | الأرجوزة | Urjuza | A poem in rajaz
+Muwashshah | الموشح | Muwashshah | A strophic Andalusi form
+Zajal | الزجل | Zajal | A strophic form in colloquial Arabic
+Nathr | النثر | Prose |
+=== arabic-poets
+prompt: Name a poet who wrote in Arabic
+ar: اذكر شاعرًا نظم بالعربية
+difficulty: medium
+source: Ibn Qutaybah, al-Shi'r wa al-Shu'ara'; Abu al-Faraj al-Isfahani, Kitab al-Aghani; standard literary histories
+answers:
+level: 1
+Al-Mutanabbi | المتنبي | Mutanabbi | Abbasid poet (d. 965 CE)
+Imru' al-Qays | امرؤ القيس | Imru al-Qais | Pre-Islamic poet of the Mu'allaqat
+Hassan ibn Thabit | حسان بن ثابت | Hassan | The Prophet's poet
+Al-Khansa' | الخنساء | Khansa | Poet of elegies, who became a Companion
+level: 2
+Ahmad Shawqi | أحمد شوقي | Shawqi; Prince of Poets | Egyptian poet (d. 1932 CE)
+Abu Nuwas | أبو نواس | Abu Nawas | Abbasid poet (d. c. 814 CE)
+'Antarah ibn Shaddad | عنترة بن شداد | Antarah; Antar | Pre-Islamic poet of the Mu'allaqat
+Zuhayr ibn Abi Sulma | زهير بن أبي سلمى | Zuhayr | Pre-Islamic poet of the Mu'allaqat
+Ka'b ibn Zuhayr | كعب بن زهير | Ka'b | Author of "Banat Su'ad", recited before the Prophet ﷺ
+Labid ibn Rabi'ah | لبيد بن ربيعة | Labid | Mu'allaqat poet who became a Companion
+Al-Busiri | البوصيري | Busiri | Author of al-Burdah
+Mahmud Darwish | محمود درويش | Darwish | Palestinian poet (d. 2008 CE)
+Nizar Qabbani | نزار قباني | Qabbani | Syrian poet (d. 1998 CE)
+level: 3
+Abu al-'Ala' al-Ma'arri | أبو العلاء المعري | Al-Maarri | Poet and thinker (d. 1057 CE)
+Jarir | جرير | Jarir | Umayyad poet
+Al-Farazdaq | الفرزدق | Farazdaq | Umayyad poet
+Al-Akhtal | الأخطل | Akhtal | Umayyad poet
+Tarafah ibn al-'Abd | طرفة بن العبد | Tarafa | Pre-Islamic poet of the Mu'allaqat
+'Amr ibn Kulthum | عمرو بن كلثوم | Amr ibn Kulthum | Pre-Islamic poet of the Mu'allaqat
+Al-Harith ibn Hillizah | الحارث بن حلزة | Harith ibn Hilliza | Pre-Islamic poet of the Mu'allaqat
+Al-Nabighah al-Dhubyani | النابغة الذبياني | Nabigha | Pre-Islamic poet
+Al-A'sha | الأعشى | Al-Asha | Pre-Islamic poet
+Majnun Layla | مجنون ليلى | Qays ibn al-Mulawwah; Majnun | Umayyad love poet
+level: 4
+Al-Shanfara | الشنفرى | Shanfara | Pre-Islamic outlaw poet of the Lamiyyat al-'Arab
+'Urwah ibn al-Ward | عروة بن الورد | Urwah | Pre-Islamic outlaw poet
+Ta'abbata Sharran | تأبط شرا | Taabbata Sharran | Pre-Islamic outlaw poet
+Al-Hutay'ah | الحطيئة | Hutaya | Poet of the early Islamic era
+Jamil Buthaynah | جميل بثينة | Jamil | Umayyad love poet
+'Umar ibn Abi Rabi'ah | عمر بن أبي ربيعة | Umar ibn Abi Rabia | Umayyad love poet
+Dhu al-Rummah | ذو الرمة | Dhul Rumma | Umayyad poet
+Bashshar ibn Burd | بشار بن برد | Bashshar | Abbasid poet
+level: 5
+Abu al-'Atahiyah | أبو العتاهية | Abul Atahiya | Abbasid poet of asceticism
+Abu Tammam | أبو تمام | Abu Tammam | Abbasid poet and compiler of al-Hamasah
+Al-Buhturi | البحتري | Buhturi | Abbasid poet
+Ibn al-Rumi | ابن الرومي | Ibn Rumi | Abbasid poet
+Ibn al-Mu'tazz | ابن المعتز | Ibn Mutazz | Abbasid poet and caliph for a day
+Abu Firas al-Hamdani | أبو فراس الحمداني | Abu Firas | Hamdanid poet and prince
+Al-Sharif al-Radi | الشريف الرضي | Sharif Radi | Poet and compiler of Nahj al-Balaghah
+level: 6
+Ibn Zaydun | ابن زيدون | Ibn Zaidun | Andalusi poet
+Ibn al-Farid | ابن الفارض | Ibn Farid | Sufi poet of Cairo
+Hafiz Ibrahim | حافظ إبراهيم | Hafez Ibrahim | Egyptian poet, "Poet of the Nile"
+Muhammad Mahdi al-Jawahiri | محمد مهدي الجواهري | Al-Jawahiri | Iraqi poet (d. 1997 CE)
+Badr Shakir al-Sayyab | بدر شاكر السياب | Al-Sayyab | Iraqi pioneer of free verse (d. 1964 CE)
+Abu al-Qasim al-Shabbi | أبو القاسم الشابي | Al-Shabbi | Tunisian poet (d. 1934 CE)
+near:
+Rumi | Wrote mainly in Persian. | Jalal al-Din Rumi
+Hafez | Wrote in Persian. | Hafiz of Shiraz
+
+=== arabic-calligraphy
+prompt: Name a style of Arabic script or a famous calligrapher
+ar: اذكر نوعًا من أنواع الخط العربي أو خطاطًا مشهورًا
+difficulty: hard
+source: Sheila Blair, Islamic Calligraphy; al-Qalqashandi, Subh al-A'sha (on the scripts)
+stopwords: khatt, script, al
+answers:
+level: 1
+Kufic | الخط الكوفي | Kufi | Angular early script
+Naskh | النسخ | Naskhi | The everyday book hand
+Thuluth | الثلث | Thulth; Sulus | A large monumental script
+level: 2
+Diwani | الديواني | Diwani | The Ottoman chancery script
+Ruq'ah | الرقعة | Ruqa; Ruqaa | The everyday handwriting of the Arab world
+Nasta'liq | النستعليق | Nastaliq | The Persian hanging script
+Maghribi | المغربي | Maghrebi | The script of North Africa
+level: 3
+Muhaqqaq | المحقق | Muhaqqaq | One of the six classical scripts
+Rayhani | الريحاني | Rayhan | One of the six classical scripts
+Tawqi' | التوقيع | Tawqi | One of the six classical scripts
+Riqa' | الرقاع | Riqa' (classical) | One of the six classical scripts
+Ta'liq | التعليق | Taliq | A Persian hanging script
+Shikasta | الشكسته | Shikaste | A broken Persian cursive
+Diwani Jali | الديواني الجلي | Jali Diwani | An ornamental form of Diwani
+Hijazi | الحجازي | Hijazi | The earliest Qur'anic script
+level: 4
+Ma'il | المائل | Mail | An early slanting Hijazi script
+Mashq | المشق | Mashq | An early elongated script
+Square Kufic | الكوفي المربع | Kufi murabba'; Bannai | Kufic built on a grid
+Ghubar | الغبار | Ghubari | A tiny script for pigeon post and miniature Qur'ans
+Sini | الخط الصيني | Chinese Arabic script | Arabic as written in China
+Bihari | البهاري | Bihari | A script of medieval India
+Sudani | السوداني | Sudani | A script of West Africa
+Tughra | الطغراء | Tughra | The Ottoman sultan's calligraphic monogram
+Ibn Muqlah | ابن مقلة | Ibn Muqla | Systematised the proportions of the scripts (d. 940 CE)
+Ibn al-Bawwab | ابن البواب | Ibn Bawwab | Calligrapher of Baghdad (d. 1022 CE)
+level: 5
+Yaqut al-Musta'simi | ياقوت المستعصمي | Yaqut | Calligrapher of the last Abbasid caliph (d. 1298 CE)
+Şeyh Hamdullah | الشيخ حمد الله | Sheikh Hamdullah | Ottoman calligrapher (d. 1520 CE)
+Hafız Osman | الحافظ عثمان | Hafiz Osman | Ottoman calligrapher (d. 1698 CE)
+Mustafa Rakım | مصطفى راقم | Mustafa Raqim | Ottoman calligrapher (d. 1826 CE)
+Kazasker Mustafa İzzet | قاضي عسكر مصطفى عزت | Mustafa Izzet | Wrote the great roundels of Hagia Sophia (d. 1876 CE)
+Hamid Aytaç | حامد الآمدي | Hamid al-Amidi | Turkish calligrapher (d. 1982 CE)
+level: 6
+Hashim Muhammad al-Baghdadi | هاشم محمد البغدادي | Hashim al-Baghdadi | Iraqi calligrapher (d. 1973 CE)
+Mir 'Ali Tabrizi | مير علي التبريزي | Mir Ali | Credited with shaping Nasta'liq (fl. 14th century)
+Mir 'Imad | مير عماد الحسني | Mir Emad | Master of Nasta'liq (d. 1615 CE)
+Ahmed Karahisari | أحمد قره حصاري | Karahisari | Ottoman calligrapher (d. 1556 CE)
+Sami Efendi | سامي أفندي | Sami | Ottoman calligrapher (d. 1912 CE)
+Muhammad Shawqi | محمد شوقي | Mehmed Şevki | Ottoman calligrapher (d. 1887 CE)
+=== arabic-body-parts
+prompt: Name a part of the body in Arabic
+ar: اذكر عضوًا من أعضاء الجسم بالعربية
+difficulty: easy
+source: Standard Arabic dictionaries (e.g. al-Mu'jam al-Wasit); Ibn Sidah, al-Mukhassas (book on the human body)
+answers:
+level: 1
+Ra's | رأس | Ras; Raas | Head
+Yad | يد | Yad | Hand
+'Ayn | عين | Ayn; Ain | Eye
+Qalb | قلب | Qalb | Heart
+Wajh | وجه | Wajh | Face
+level: 2
+Udhun | أذن | Udhn; Uzun | Ear
+Anf | أنف | Anf | Nose
+Fam | فم | Fam | Mouth
+Lisan | لسان | Lisaan | Tongue
+Rijl | رجل | Rijl | Leg, foot
+Sha'r | شعر | Shaar; Sha'ar | Hair
+Sinn | سن | Sin | Tooth
+Isba' | إصبع | Isba; Usbu' | Finger
+level: 3
+Batn | بطن | Batn | Belly
+Sadr | صدر | Sadr | Chest
+Zahr | ظهر | Dhahr | Back
+Dam | دم | Dam | Blood
+'Azm | عظم | Azm; Adhm | Bone
+Jild | جلد | Jild | Skin
+Shafah | شفة | Shafa | Lip
+Kaff | كف | Kaf | Palm of the hand
+Qadam | قدم | Qadam | Foot
+level: 4
+Rukbah | ركبة | Rukba | Knee
+Katif | كتف | Katf | Shoulder
+'Unuq | عنق | Unuq | Neck
+Raqabah | رقبة | Raqaba | Neck, nape
+Lihyah | لحية | Lihya | Beard
+Hajib | حاجب | Hajib | Eyebrow
+Jabin | جبين | Jabeen | Forehead
+Khadd | خد | Khad | Cheek
+level: 5
+Dhaqn | ذقن | Dhaqan; Zaqn | Chin
+Kabid | كبد | Kabid | Liver
+Ri'ah | رئة | Ria | Lung
+Kulyah | كلية | Kilya; Kulya | Kidney
+Mi'dah | معدة | Midah; Ma'idah | Stomach
+Dhira' | ذراع | Dhira; Ziraa | Forearm, arm
+Mirfaq | مرفق | Mirfaq | Elbow
+level: 6
+Saq | ساق | Saaq | Shin
+Fakhidh | فخذ | Fakhdh | Thigh
+Ka'b | كعب | Kab | Ankle, heel
+Zufr | ظفر | Dhufr | Nail
+Dimagh | دماغ | Dimagh | Brain
+near:
+Hand | Say it in Arabic: yad. |
+Head | Say it in Arabic: ra's. |
+Eye | Say it in Arabic: 'ayn. |
+Heart | Say it in Arabic: qalb. |
+
+=== arabic-food
+prompt: Name a food or drink in Arabic
+ar: اذكر طعامًا أو شرابًا بالعربية
+difficulty: easy
+source: Standard Arabic dictionaries (e.g. al-Mu'jam al-Wasit); Hans Wehr, A Dictionary of Modern Written Arabic
+answers:
+level: 1
+Ma' | ماء | Maa; Mai | Water
+Khubz | خبز | Khubz; Khobz | Bread
+Tamr | تمر | Tamar | Dates
+'Asal | عسل | Asal | Honey
+Halib | حليب | Haleeb | Milk
+level: 2
+Lahm | لحم | Lahm | Meat
+Ruzz | رز | Ruz; Aruzz | Rice
+Shay | شاي | Shai; Chai | Tea
+Qahwah | قهوة | Qahwa; Gahwa | Coffee
+Dajaj | دجاج | Dajaj | Chicken
+Samak | سمك | Samak | Fish
+Bayd | بيض | Baid | Eggs
+Jubn | جبن | Jubna | Cheese
+Hummus | حمص | Hummus | Chickpeas
+Ful | فول | Fool | Fava beans
+level: 3
+Laban | لبن | Laban | Yoghurt, buttermilk (or milk)
+Zayt | زيت | Zait | Oil
+Zaytun | زيتون | Zaitoon | Olives
+Milh | ملح | Milh | Salt
+Sukkar | سكر | Sukkar | Sugar
+Tuffah | تفاح | Tuffah | Apples
+Burtuqal | برتقال | Burtuqal | Oranges
+Mawz | موز | Mauz | Bananas
+'Inab | عنب | Inab | Grapes
+Tin | تين | Teen | Figs
+level: 4
+Rumman | رمان | Rumman | Pomegranate
+Battikh | بطيخ | Batikh | Watermelon
+Tamatim | طماطم | Banadura; Tamatem | Tomatoes
+Basal | بصل | Basal | Onions
+Thum | ثوم | Thoom | Garlic
+Khiyar | خيار | Khiyar | Cucumber
+Jazar | جزر | Jazar | Carrots
+Batatis | بطاطس | Batata | Potatoes
+level: 5
+'Adas | عدس | Adas | Lentils
+Zubdah | زبدة | Zubda | Butter
+Shurbah | شوربة | Shorba | Soup
+level: 6
+Tharid | ثريد | Thareed | Bread soaked in broth, the Prophet's favourite dish
+'Asir | عصير | Aseer | Juice
+Kabsah | كبسة | Kabsa | Spiced rice with meat
+Mansaf | منسف | Mansaf | Lamb and rice with dried yoghurt
+near:
+Bread | Say it in Arabic: khubz. |
+Water | Say it in Arabic: ma'. |
+Milk | Say it in Arabic: halib. |
+
+=== arabic-sea-and-pearling
+prompt: Name a word of the sea, ships or pearl diving in Arabic (Gulf words count)
+ar: اذكر كلمة عربية من كلمات البحر والسفن والغوص على اللؤلؤ (وتُقبل كلمات الخليج)
+difficulty: hard
+source: Classical dictionaries for the general words; for the Gulf pearling words, Robert Carter, Sea of Pearls (2012), and published oral histories of the pearl divers
+answers:
+level: 1
+Bahr | بحر | Bahar | Sea
+Lu'lu' | لؤلؤ | Lulu; Lu'lu'ah | Pearl
+Safinah | سفينة | Safina | Ship
+level: 2
+Mawj | موج | Mawja; Amwaj | Waves
+Shati' | شاطئ | Shati; Shatt | Shore, beach
+Jazirah | جزيرة | Jazira | Island
+Marjan | مرجان | Marjan | Coral
+Sadaf | صدف | Sadaf | Shell, mother-of-pearl
+Ghawwas | غواص | Ghawas; Ghais | Diver
+level: 3
+Ghaws | الغوص | Ghous; Ghouse | Diving, and the pearling season
+Sahil | ساحل | Sahel | Coast
+Mina' | ميناء | Mina; Marfa' | Port, harbour
+Mallah | ملاح | Mallah | Sailor
+Bahhar | بحار | Bahhar | Seaman
+Markab | مركب | Markab | Vessel
+Qarib | قارب | Qareeb | Boat
+level: 4
+Shira' | شراع | Shira | Sail
+Mirsah | مرساة | Mirsat; Anchor | Anchor
+Mijdaf | مجداف | Mijdaf | Oar
+Dafah | دفة | Daffa | Rudder
+Rubban | ربان | Rubban | Captain (standard Arabic)
+Durr | در | Durrah | Large pearls
+Mahar | محار | Mahara; Mahhar | Pearl oysters
+Madd and jazr | المد والجزر | Madd; Jazr; Tide | High and low tide
+level: 5
+Nukhadha | نوخذة | Nakhoda; Nokhada; Nakhuda | Captain of a pearling or trading boat (Gulf)
+Saib | سيب | Seeb; Siyub | The crewman who hauls the diver up (Gulf)
+Tawwash | طواش | Tawash | Pearl merchant (Gulf)
+Dana | دانة | Danah | A large, perfect pearl (Gulf)
+Fattam | فطام | Fatam | The diver's nose clip (Gulf)
+Nahham | نهام | Naham | The singer who leads the crew's songs (Gulf)
+Fijiri | فجري | Fjiri | The pearl divers' songs (Bahrain and Kuwait)
+Sanbuk | سنبوك | Sambuk; Sambuq | A kind of dhow
+level: 6
+Bum | بوم | Boom | A large dhow
+Baghlah | بغلة | Baghla | A large ocean-going dhow
+Jalbut | جالبوت | Jalibut; Jolly boat | A kind of dhow
+Hayrat | هيرات | Hayr | Pearl oyster beds (Gulf)
+Al-Qaffal | القفال | Qafal | The fleet's return at the season's end (Gulf)
+? Dayyin | ديين | Diyin; Deyin | The diver's basket for oysters (Gulf); check the spelling
+? Hajar | حجر الغوص | Diving stone | The stone weight that takes the diver down (Gulf); check the term
+? Al-Dashsha | الدشة | Dasha | The fleet's departure at the season's start (Gulf); check the term
+=== arabic-time-words
+prompt: Name a word for a time in Arabic: a time of day, a day, a month or a season
+ar: اذكر كلمة عربية تدل على وقت: وقت من اليوم أو يوم أو شهر أو فصل
+difficulty: medium
+source: Standard Arabic dictionaries (e.g. al-Mu'jam al-Wasit); the Hijri calendar
+answers:
+level: 1
+Yawm | يوم | Yaum | Day
+Layl | ليل | Lail; Laylah | Night
+Ramadan | رمضان | Ramazan | The ninth month
+Jumu'ah | الجمعة | Jumuah; Jum'ah | Friday
+Fajr | فجر | Fajar | Dawn
+level: 2
+Sabah | صباح | Sabah | Morning
+Masa' | مساء | Masa | Evening
+Shahr | شهر | Shahr | Month
+Sanah | سنة | Sana | Year
+Usbu' | أسبوع | Usbu; Usboo | Week
+Sa'ah | ساعة | Saa | Hour
+Muharram | محرم | Muharram | The first month
+Nahar | نهار | Nahar | Daytime
+Zuhr | ظهر | Dhuhr | Noon
+'Asr | عصر | Asr | Afternoon
+Maghrib | مغرب | Magrib | Sunset
+'Isha' | عشاء | Isha | Nightfall
+level: 3
+Sabt | السبت | Sabt | Saturday
+Ahad | الأحد | Ahad | Sunday
+Ithnayn | الاثنين | Ithnain; Itnayn | Monday
+Thulatha' | الثلاثاء | Thulatha | Tuesday
+Arbi'a' | الأربعاء | Arbia; Arba'a | Wednesday
+Khamis | الخميس | Khamees | Thursday
+Shawwal | شوال | Shawal | The tenth month
+Rajab | رجب | Rajab | The seventh month
+Sha'ban | شعبان | Shaban | The eighth month
+Safar | صفر | Safar | The second month
+Dhu al-Hijjah | ذو الحجة | Dhul Hijjah; Zul Hijja | The twelfth month
+Dhu al-Qa'dah | ذو القعدة | Dhul Qadah; Zul Qada | The eleventh month
+Rabi' al-Awwal | ربيع الأول | Rabi ul Awwal | The third month
+Rabi' al-Akhir | ربيع الآخر | Rabi al-Thani; Rabi us Sani | The fourth month
+Jumada al-Ula | جمادى الأولى | Jumada al-Awwal | The fifth month
+Jumada al-Akhirah | جمادى الآخرة | Jumada al-Thani | The sixth month
+Ams | أمس | Ams | Yesterday
+Ghadan | غدا | Ghadan; Bukra | Tomorrow
+level: 4
+Duha | ضحى | Zuha | Forenoon
+Sahar | سحر | Sahar | Before dawn
+Shafaq | شفق | Shafaq | Twilight
+Ghasaq | غسق | Ghasaq | Dusk, darkness
+Sayf | الصيف | Saif | Summer
+Shita' | الشتاء | Shita | Winter
+level: 5
+Daqiqah | دقيقة | Daqiqa | Minute
+Thaniyah | ثانية | Thaniya | Second
+Qarn | قرن | Qarn | Century
+Rabi' | الربيع | Rabee | Spring
+Kharif | الخريف | Khareef | Autumn
+level: 6
+'Am | عام | Aam | Year
+near:
+Monday | Say it in Arabic: al-ithnayn. |
+Morning | Say it in Arabic: sabah. |

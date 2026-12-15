@@ -1,0 +1,279 @@
+import { answerRarity } from "./rarity";
+import { describe, expect, it } from "vitest";
+import {
+  ANSWER_MS,
+  gameReducer,
+  initialGameState,
+  isDiving,
+  PREVIEW_MS,
+  timeLeft,
+  totalDepth,
+  totalPoints,
+  type GameAction,
+  type GameState,
+} from "./game";
+import { getQuestion, type Question } from "./questions";
+import { validateAnswer } from "./validation";
+
+const ids = [
+  "prophets-named-in-quran",
+  "quran-surahs",
+  "fiqh-madhhabs",
+  "history-ghazawat",
+  "sahabah-ten-promised",
+  "arabic-letters",
+  "geography-quran-places",
+];
+const questions = ids.map((id) => getQuestion(id) as Question);
+
+function run(state: GameState, ...actions: GameAction[]): GameState {
+  return actions.reduce(gameReducer, state);
+}
+
+const T0 = 1_000_000;
+
+function startedAt(t = T0) {
+  return run(initialGameState, { type: "start", questions, now: t });
+}
+
+describe("dive state machine", () => {
+  it("previews for three seconds, then opens a 25-second answer window", () => {
+    let s = startedAt();
+    expect(s.phase).toBe("preview");
+    expect(timeLeft(s)).toBe(PREVIEW_MS);
+
+    s = run(s, { type: "tick", now: T0 + PREVIEW_MS - 1 });
+    expect(s.phase).toBe("preview");
+    expect(timeLeft(s)).toBe(1);
+
+    s = run(s, { type: "tick", now: T0 + PREVIEW_MS + 40 });
+    expect(s.phase).toBe("answering");
+    // The window is anchored to the scheduled end of the preview, not to the late tick.
+    expect(s.phaseEndsAt).toBe(T0 + PREVIEW_MS + ANSWER_MS);
+  });
+
+  it("ignores answers during the preview", () => {
+    const s = run(startedAt(), { type: "submit", input: "Musa", now: T0 + 500 });
+    expect(s.phase).toBe("preview");
+    expect(s.results).toHaveLength(0);
+  });
+
+  it("scores an accepted answer and records what was typed", () => {
+    const s = run(
+      startedAt(),
+      { type: "tick", now: T0 + PREVIEW_MS },
+      { type: "submit", input: "  Dhul-Kifl ", now: T0 + PREVIEW_MS + 4_200 }
+    );
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0]).toMatchObject({
+      questionId: "prophets-named-in-quran",
+      input: "Dhul-Kifl",
+      outcome: "accepted",
+      answerId: "dhul-kifl",
+      grade: "shaykhAlIslam",
+      points: 100,
+      elapsedMs: 4_200,
+    });
+    expect(totalPoints(s)).toBe(100);
+    expect(totalDepth(s)).toBe(1000);
+  });
+
+  it("allows only one answer per question", () => {
+    const s = run(
+      startedAt(),
+      { type: "tick", now: T0 + PREVIEW_MS },
+      { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 1000 },
+      { type: "submit", input: "Musa", now: T0 + PREVIEW_MS + 2000 }
+    );
+    expect(s.results).toHaveLength(1);
+    expect(s.results[0]).toMatchObject({ outcome: "rejected", points: 0 });
+    expect(s.results[0].nearMiss?.text).toBe("Luqman");
+  });
+
+  it("ignores a blank submission and keeps the timer running", () => {
+    const s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "submit", input: " ", now: T0 + 5000 });
+    expect(s.phase).toBe("answering");
+  });
+
+  it("times out with no points when the window closes", () => {
+    const s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS });
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0]).toMatchObject({ outcome: "timeout", input: null, points: 0 });
+  });
+
+  it("treats a submission after the deadline as a timeout", () => {
+    const s = run(
+      startedAt(),
+      { type: "tick", now: T0 + PREVIEW_MS },
+      { type: "submit", input: "Musa", now: T0 + PREVIEW_MS + ANSWER_MS + 1 }
+    );
+    expect(s.results[0].outcome).toBe("timeout");
+  });
+
+  it("skips straight to a timeout if the tab slept through preview and answer window", () => {
+    const s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS + 10_000 });
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0].outcome).toBe("timeout");
+  });
+
+  it("plays seven rounds to the finish", () => {
+    const answers = ["Musa", "Al-Mujadilah", "Zahiri", "Buwat", "Sa'id ibn Zayd", "ض", "Majma al-Bahrayn"];
+    let s = startedAt();
+    let t = T0;
+    for (const answer of answers) {
+      t += PREVIEW_MS;
+      s = run(s, { type: "tick", now: t });
+      expect(s.phase).toBe("answering");
+      t += 2_000;
+      s = run(s, { type: "submit", input: answer, now: t });
+      expect(s.phase).toBe("reveal");
+      t += 3_000;
+      s = run(s, { type: "next", now: t });
+    }
+    expect(s.phase).toBe("finished");
+    // Each answer scores its own grade in the bank.
+    const expected = answers.map((answer, i) => {
+      const r = validateAnswer(questions[i], answer);
+      return r.status === "accepted" ? r.points : 0;
+    });
+    expect(expected.every((p) => p > 0)).toBe(true);
+    expect(s.results.map((r) => r.points)).toEqual(expected);
+    expect(totalPoints(s)).toBe(expected.reduce((a, b) => a + b, 0));
+    expect(totalDepth(s)).toBe(totalPoints(s) * 10);
+  });
+
+  it("resets to idle", () => {
+    expect(run(startedAt(), { type: "reset" })).toEqual(initialGameState);
+  });
+});
+
+describe("daily and practice dives", () => {
+  it("starts a practice dive unless told it is a numbered daily dive", () => {
+    expect(startedAt()).toMatchObject({ mode: "practice", diveNumber: null });
+    const daily = run(initialGameState, { type: "start", questions, now: T0, mode: "daily", diveNumber: 4 });
+    expect(daily).toMatchObject({ mode: "daily", diveNumber: 4, phase: "preview" });
+  });
+
+  it("restores a saved dive exactly, and its clock carries on from the saved deadline", () => {
+    const saved = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "submit", input: "Musa", now: T0 + PREVIEW_MS + 1000 });
+    const restored = run(initialGameState, { type: "restore", state: saved });
+    expect(restored).toEqual(saved);
+    const resumed = run(restored, { type: "next", now: T0 + 60_000 }, { type: "tick", now: T0 + 60_000 + PREVIEW_MS + ANSWER_MS });
+    expect(resumed.results[1].outcome).toBe("timeout");
+  });
+
+  it("knows when a dive is under way", () => {
+    expect(isDiving(initialGameState)).toBe(false);
+    expect(isDiving(startedAt())).toBe(true);
+  });
+});
+
+describe("answers that are not on the list", () => {
+  const answering = (checkAvailable: boolean) =>
+    run(initialGameState, { type: "start", questions, now: T0, checkAvailable }, { type: "tick", now: T0 + PREVIEW_MS });
+  const at = (ms: number) => T0 + PREVIEW_MS + ms;
+  const check = (verdict: "ai_accepted" | "ai_rejected" | "pending", reason: string | null = null) => ({
+    verdict,
+    reason,
+    sources: [{ title: "Source", url: "https://example.org" }],
+    ref: "row-1",
+  });
+
+  it("without an answer checker, keeps the answer for review and lets the player try again", () => {
+    let s = run(answering(false), { type: "submit", input: "Yuzarsif", now: at(2_000) });
+    expect(s.phase).toBe("answering");
+    expect(s.results).toHaveLength(0);
+    expect(s.pendingInput).toBe("Yuzarsif");
+    expect(s.notice?.input).toBe("Yuzarsif");
+    // A second answer that is on the list still scores.
+    s = run(s, { type: "submit", input: "Musa", now: at(4_000) });
+    expect(s.results[0]).toMatchObject({ outcome: "accepted", points: 10 });
+  });
+
+  it("marks an unchecked answer as awaiting review, never as wrong, when breath runs out", () => {
+    const s = run(answering(false), { type: "submit", input: "Yuzarsif", now: at(2_000) }, { type: "tick", now: at(ANSWER_MS) });
+    expect(s.results[0]).toMatchObject({ outcome: "pending", input: "Yuzarsif", points: 0, check: { verdict: "pending" } });
+  });
+
+  it("lets the player keep an unchecked answer and move on", () => {
+    const s = run(answering(false), { type: "submit", input: "Yuzarsif", now: at(2_000) }, { type: "keepPending", now: at(3_000) });
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0]).toMatchObject({ outcome: "pending", input: "Yuzarsif" });
+  });
+
+  it("can skip a question", () => {
+    const s = run(answering(false), { type: "skip", now: at(1_000) });
+    expect(s.results[0]).toMatchObject({ outcome: "skipped", points: 0, input: null });
+  });
+
+  it("pauses the breath timer while the answer checker works", () => {
+    const s = run(answering(true), { type: "submit", input: "Yuzarsif", now: at(5_000) });
+    expect(s.phase).toBe("checking");
+    expect(s.checking).toMatchObject({ input: "Yuzarsif", remainingMs: ANSWER_MS - 5_000 });
+    expect(timeLeft(s)).toBe(ANSWER_MS - 5_000);
+    // Ticks do not run the clock down while checking.
+    expect(run(s, { type: "tick", now: at(ANSWER_MS + 60_000) }).phase).toBe("checking");
+  });
+
+  it("scores an answer the checker accepts by the level it was given when accepted", () => {
+    const prophets = questions[0];
+    const answer = {
+      id: "archive-1",
+      text: "Yuzarsif",
+      textAr: null,
+      level: 6 as const,
+      aliases: [],
+      source: null,
+      note: null,
+      archive: { status: "ai_accepted" as const, sources: [], reason: "test" },
+    };
+    const question = { ...prophets, answers: [...prophets.answers, answer] };
+    const s = run(
+      answering(true),
+      { type: "submit", input: "Yuzarsif", now: at(5_000) },
+      { type: "checkResult", now: at(9_000), result: { kind: "accepted", answer, question, check: check("ai_accepted") } }
+    );
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0]).toMatchObject({
+      outcome: "accepted",
+      answerId: "archive-1",
+      answerText: "Yuzarsif",
+      grade: "shaykhAlIslam",
+      points: 100,
+      method: "archive",
+      elapsedMs: 5_000,
+      check: { verdict: "ai_accepted" },
+    });
+    // The question now knows the answer, so it is recognised without another check.
+    expect(s.questions[0].answers.some((a) => a.id === "archive-1")).toBe(true);
+  });
+
+  it("ends the round on an answer the checker rejects, with its reason", () => {
+    const s = run(
+      answering(true),
+      { type: "submit", input: "Imam Ahmad", now: at(5_000) },
+      { type: "checkResult", now: at(8_000), result: { kind: "rejected", check: check("ai_rejected", "A jurist, not a prophet.") } }
+    );
+    expect(s.results[0]).toMatchObject({ outcome: "rejected", points: 0, check: { verdict: "ai_rejected", reason: "A jurist, not a prophet." } });
+  });
+
+  it("returns to answering with the breath that was left when the checker cannot decide", () => {
+    const s = run(
+      answering(true),
+      { type: "submit", input: "Yuzarsif", now: at(5_000) },
+      { type: "checkResult", now: at(30_000), result: { kind: "unverified", check: check("pending", "Could not reach the checker.") } }
+    );
+    expect(s.phase).toBe("answering");
+    expect(s.phaseEndsAt).toBe(at(30_000) + ANSWER_MS - 5_000);
+    expect(s.notice).toEqual({ input: "Yuzarsif", reason: "Could not reach the checker." });
+    expect(s.pendingInput).toBe("Yuzarsif");
+  });
+
+  it("scores an answer by its fixed level, however often players give it", () => {
+    const prophets = questions[0];
+    const musa = prophets.answers.find((a) => a.text === "Musa")!;
+    const s = run(answering(false), { type: "submit", input: "Musa", now: at(1_000) });
+    expect(s.results[0].grade).toBe(answerRarity(prophets, musa.id).grade);
+    expect(s.results[0].points).toBe(answerRarity(prophets, musa.id).points);
+  });
+});

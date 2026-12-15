@@ -1,0 +1,121 @@
+import { beforeEach, describe, expect, it } from "vitest";
+import { getQuestion } from "./questions";
+import { apiHealth, checkAnswerRemotely, configureApi, loadArchive, sendQueuedAnswers, withArchiveAnswers, type ArchiveAnswerDto } from "./remote";
+import { loadReviewQueue } from "./storage";
+import { validateAnswer } from "./validation";
+
+const memory = new Map<string, string>();
+globalThis.localStorage = {
+  getItem: (k: string) => memory.get(k) ?? null,
+  setItem: (k: string, v: string) => void memory.set(k, v),
+  removeItem: (k: string) => void memory.delete(k),
+  clear: () => memory.clear(),
+  key: (i: number) => [...memory.keys()][i] ?? null,
+  get length() {
+    return memory.size;
+  },
+} as Storage;
+
+type Handler = (path: string, init: RequestInit) => Response | Promise<Response>;
+let requests: { path: string; body: unknown }[] = [];
+
+function serve(handler: Handler) {
+  requests = [];
+  configureApi({
+    base: "/api",
+    fetch: (async (url: string, init: RequestInit = {}) => {
+      const path = String(url).replace(/^\/api/, "");
+      requests.push({ path, body: init.body ? JSON.parse(String(init.body)) : undefined });
+      return handler(path, init);
+    }) as unknown as typeof fetch,
+  });
+}
+
+const ok = (body: unknown) => new Response(JSON.stringify(body), { status: 200, headers: { "content-type": "application/json" } });
+const fiqh = getQuestion("books-fiqh")!;
+const reciters = getQuestion("quran-reciters")!;
+const dto: ArchiveAnswerDto = {
+  id: "arc-7",
+  text: "Kifayat al-Nabih",
+  textAr: "كفاية النبيه",
+  aliases: ["Kifayat al-Nabih fi Sharh al-Tanbih"],
+  level: 5,
+  status: "ai_accepted",
+  reason: "A Shafi'i commentary on al-Tanbih.",
+  sources: [{ title: "Catalogue", url: "https://example.org/k" }, { title: "Bad", url: "javascript:alert(1)" }],
+};
+
+beforeEach(() => memory.clear());
+
+describe("the game without its API", () => {
+  it("knows there is no API when the site has none, or it is unreachable", async () => {
+    serve(() => new Response("<html>Not found</html>", { status: 404, headers: { "content-type": "text/html" } }));
+    expect(await apiHealth()).toBeNull();
+    serve(() => {
+      throw new TypeError("Failed to fetch");
+    });
+    expect(await apiHealth()).toBeNull();
+    serve(() => ok({ ok: true, checker: true, database: true }));
+    expect(await apiHealth()).toEqual({ checker: true, database: true });
+  });
+
+  it("keeps an answer for review on this device when the checker cannot be reached", async () => {
+    serve(() => {
+      throw new TypeError("Network down");
+    });
+    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Nabih");
+    expect(outcome).toMatchObject({ kind: "unverified", check: { verdict: "unavailable" } });
+    expect(loadReviewQueue().map((q) => q.input)).toEqual(["Kifayat al-Nabih"]);
+    // Later, when the API answers again, the saved answers are sent and the queue empties.
+    serve(() => ok({ status: "pending", reason: "Saved for a reviewer to check." }));
+    expect(await sendQueuedAnswers()).toBe(1);
+    expect(loadReviewQueue()).toEqual([]);
+    expect(requests[0]).toEqual({ path: "/check", body: { questionId: "books-fiqh", answer: "Kifayat al-Nabih" } });
+  });
+
+  it("treats a server error as unreachable, not as a wrong answer", async () => {
+    serve(() => new Response("{}", { status: 500, headers: { "content-type": "application/json" } }));
+    expect((await checkAnswerRemotely(fiqh, "x y z")).kind).toBe("unverified");
+  });
+});
+
+describe("the answer checker's replies", () => {
+  it("turns an accepted answer into a scorable answer added to the question, with safe sources only", async () => {
+    serve(() => ok({ status: "accepted", answer: dto, verdict: "ai_accepted", cached: false }));
+    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Nabih");
+    expect(outcome.kind).toBe("accepted");
+    if (outcome.kind !== "accepted") return;
+    expect(outcome.answer).toMatchObject({ id: "arc-7", text: "Kifayat al-Nabih", level: 5, archive: { status: "ai_accepted" } });
+    expect(outcome.check.sources).toEqual([{ title: "Catalogue", url: "https://example.org/k" }]);
+    // The question now accepts it, and its other spellings, without asking again.
+    expect(validateAnswer(outcome.question, "كفاية النبيه")).toMatchObject({ status: "accepted", answer: { id: "arc-7" } });
+    expect(validateAnswer(outcome.question, "kifayat al nabih fi sharh al tanbih")).toMatchObject({ status: "accepted" });
+  });
+
+  it("scores another spelling of a listed answer as that answer", async () => {
+    serve(() => ok({ status: "listed", answerId: "warsh", reason: "Another way of writing Warsh." }));
+    const outcome = await checkAnswerRemotely(reciters, "Uthman al-Misri");
+    expect(outcome).toMatchObject({ kind: "accepted", answer: { id: "warsh" }, check: { verdict: "ai_accepted" } });
+  });
+
+  it("passes on rejections and answers awaiting review", async () => {
+    serve(() => ok({ status: "rejected", reason: "Not a reciter.", verdict: "ai_rejected", sources: [] }));
+    expect(await checkAnswerRemotely(reciters, "Imam Ahmad")).toMatchObject({ kind: "rejected", check: { verdict: "ai_rejected", reason: "Not a reciter." } });
+    serve(() => ok({ status: "pending", reason: "No source found." }));
+    expect(await checkAnswerRemotely(reciters, "Someone")).toMatchObject({ kind: "unverified", check: { verdict: "pending", reason: "No source found." } });
+    expect(loadReviewQueue()).toEqual([]); // the server already has it
+  });
+});
+
+describe("answers accepted since the bank was written", () => {
+  it("adds them to a dive's questions, keeping the level each was given", async () => {
+    serve(() => ok({ day: "2026-12-14", questions: { "books-fiqh": { answers: [dto] } } }));
+    const loaded = await loadArchive([fiqh, reciters]);
+    expect(loaded?.map((q) => q.id)).toEqual(["books-fiqh"]);
+    const added = loaded![0].answers.at(-1)!;
+    expect(added.id).toBe("arc-7");
+    expect(added.level).toBe(dto.level);
+    expect(withArchiveAnswers(loaded![0], [dto])).toBe(loaded![0]);
+  });
+});
+

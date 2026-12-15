@@ -1,0 +1,310 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { parseCategoryFile, readBank, serializeBank } from "../../scripts/bank/format.mjs";
+import { dailyQuestions } from "./daily";
+import {
+  CATEGORIES,
+  deeperAnswers,
+  getQuestion,
+  pickGameQuestions,
+  QUESTION_BANK,
+  QUESTIONS,
+  seededRandom,
+  type Question,
+} from "./questions";
+import { answerRarity, isLevel, questionRarity } from "./rarity";
+import { QUESTIONS_PER_GAME } from "./scoring";
+import { canonicalKey, indexQuestion, keywordGroups, tokenize, validateAnswer } from "./validation";
+
+describe("question bank integrity", () => {
+  it("covers all ten categories", () => {
+    expect(CATEGORIES.map((c) => c.id)).toEqual([
+      "quran", "hadith", "sahabah", "prophets", "scholars", "books", "history", "fiqh", "arabic", "geography",
+    ]);
+    for (const c of CATEGORIES) {
+      expect(QUESTIONS.some((q) => q.category === c.id), c.id).toBe(true);
+      expect(c.nameAr).toMatch(/[؀-ۿ]/);
+    }
+  });
+
+  it("has enough distinct categories for a seven-question dive", () => {
+    expect(new Set(QUESTIONS.map((q) => q.category)).size).toBeGreaterThanOrEqual(QUESTIONS_PER_GAME);
+  });
+
+  it("gives every question unique ids, familiarity levels, sources and a review status", () => {
+    expect(new Set(QUESTIONS.map((q) => q.id)).size).toBe(QUESTIONS.length);
+    for (const q of QUESTIONS) {
+      expect(q.prompt.length, q.id).toBeGreaterThan(10);
+      expect(["draft", "reviewed", "published"]).toContain(q.status);
+      expect(new Set(q.answers.map((a) => a.id)).size, q.id).toBe(q.answers.length);
+      for (const a of q.answers) {
+        expect(isLevel(a.level), `${q.id}/${a.id}`).toBe(true);
+        expect(a.source, `${q.id}/${a.id} needs a source`).toBeTruthy();
+      }
+      expect(q.answers.some((a) => a.level === 1), `${q.id} needs a best-known answer`).toBe(true);
+      expect(q.answers.some((a) => questionRarity(q).get(a.id)?.grade === "shaykhAlIslam"), `${q.id} needs a rarest answer`).toBe(true);
+    }
+    expect(QUESTION_BANK.status).toBe("draft");
+  });
+
+  it("accepts every answer's own name and aliases as that answer (or an equally common one)", () => {
+    for (const q of QUESTIONS) {
+      for (const a of q.answers) {
+        for (const form of [a.text, a.textAr, ...a.aliases]) {
+          if (!form) continue;
+          const r = validateAnswer(q, form);
+          expect(r.status, `${q.id}: "${form}"`).toBe("accepted");
+          if (r.status === "accepted" && r.answer.id !== a.id) {
+            // A shared spelling may resolve to another answer, but never to a rarer one.
+            expect(r.points, `${q.id}: "${form}" → ${r.answer.text}`).toBeLessThanOrEqual(answerRarity(q, a.id).points);
+          }
+        }
+      }
+    }
+  });
+
+  it("only shares spellings between answers deliberately", () => {
+    // Shared on purpose; the more common answer wins.
+    const allowed = new Set([
+      "arabic-letters:ta", "arabic-letters:za", "arabic-letters:ha", // ت/ط, ز/ظ, ح/ه typed without dots
+      "arabic-sun-letters:ta", "arabic-sun-letters:za",
+      "scholars-shafii:ibnhajar", // al-'Asqalani and al-Haytami
+      "history-abbasid-caliphs:rashid", // Harun al-Rashid and al-Rashid billah
+      "arabic-numbers:خمس", "arabic-numbers:عشر", // unvowelled: five or a fifth, ten or a tenth
+    ]);
+    for (const q of QUESTIONS) {
+      const index = indexQuestion(q);
+      const owners = new Map<string, Set<string>>();
+      const keysOf = new Map<string, string[]>();
+      for (const e of index.answers) {
+        const set = owners.get(e.canonical) ?? new Set();
+        set.add(e.target.id);
+        owners.set(e.canonical, set);
+        keysOf.set(e.target.id, [...(keysOf.get(e.target.id) ?? []), e.canonical]);
+      }
+      for (const [key, ids] of owners) {
+        if (ids.size < 2 || allowed.has(`${q.id}:${key}`)) continue;
+        // A regnal name typed without its number ("Murad") belongs to every Murad.
+        const regnal = [...ids].every((id) => keysOf.get(id)!.some((k) => k.startsWith(key) && /^\d+$/.test(k.slice(key.length))));
+        expect(regnal, `${q.id}: "${key}" → ${[...ids]}`).toBe(true);
+      }
+    }
+  });
+
+  it("rejects every near-miss spelling, unless an answer is spelt the same way", () => {
+    for (const q of QUESTIONS) {
+      const stop = indexQuestion(q).stopwords;
+      const answerKeys = new Set(indexQuestion(q).answers.map((e) => e.canonical));
+      for (const n of q.nearMisses) {
+        for (const form of [n.text, ...n.aliases]) {
+          // "Za" is both ز (accepted) and ظ (a near miss): the answer wins.
+          if (answerKeys.has(canonicalKey(tokenize(form, stop)))) continue;
+          const r = validateAnswer(q, form);
+          expect(r.status, `${q.id}: near-miss "${form}"`).toBe("rejected");
+        }
+      }
+    }
+  });
+
+  it("gives every keyword group at least one word to match", () => {
+    for (const q of QUESTIONS) {
+      for (const item of [...q.answers, ...q.nearMisses]) {
+        for (const group of item.keywords ?? []) {
+          expect(keywordGroups([group]), `${q.id}: ${group.join(" ")}`).toHaveLength(1);
+        }
+      }
+    }
+  });
+});
+
+describe("the expanded bank", () => {
+  const root = new URL("../../", import.meta.url);
+  const read = (path: string) => readFileSync(new URL(path, root), "utf8");
+
+  it("gives every question in play at least 30 distinct answers", () => {
+    for (const q of QUESTIONS) {
+      expect(q.answers.length, q.id).toBeGreaterThanOrEqual(30);
+      // Distinct answers, not spellings: aliases live inside an answer and are not counted.
+      expect(new Set(q.answers.map((a) => a.text.toLowerCase())).size, q.id).toBe(q.answers.length);
+    }
+    const total = QUESTIONS.reduce((n, q) => n + q.answers.length, 0);
+    expect(total / QUESTIONS.length).toBeGreaterThanOrEqual(30);
+  });
+
+  it("asks every question once, in English and Arabic, with a source", () => {
+    expect(new Set(QUESTIONS.map((q) => q.prompt.toLowerCase())).size).toBe(QUESTIONS.length);
+    for (const q of QUESTIONS) {
+      expect(q.promptAr, q.id).toMatch(/[؀-ۿ]/);
+      expect(q.source, q.id).toBeTruthy();
+      expect(["easy", "medium", "hard"], q.id).toContain(q.difficulty);
+    }
+  });
+
+  it("marks nothing as verified: every question is a draft and doubtful answers are flagged", () => {
+    for (const q of QUESTION_BANK.questions) {
+      expect(q.status, q.id).toBe("draft");
+      for (const a of q.answers) {
+        expect([undefined, "flagged"], `${q.id}/${a.id}`).toContain(a.review);
+        if (a.review) expect(a.note, `${q.id}/${a.id}: a flagged answer says what to check`).toBeTruthy();
+      }
+    }
+    const flagged = QUESTIONS.flatMap((q) => q.answers.filter((a) => a.review));
+    expect(flagged.length).toBeGreaterThan(0);
+  });
+
+  it("keeps retired questions out of play but still able to show old dives", () => {
+    const retired = QUESTION_BANK.questions.filter((q) => q.retired);
+    expect(retired.length).toBeGreaterThan(0);
+    expect(QUESTIONS.some((q) => q.retired)).toBe(false);
+    for (const q of retired) expect(getQuestion(q.id), q.id).toBe(q);
+    const retiredIds = new Set(retired.map((q) => q.id));
+    for (let n = 1; n <= 120; n++) {
+      for (const q of dailyQuestions(n)) expect(retiredIds.has(q.id), `dive ${n}: ${q.id}`).toBe(false);
+    }
+  });
+
+  it("is built from the content files (npm run bank)", () => {
+    const { bank, errors } = readBank(
+      (f: string) => read(`content/${f}`),
+      (f: string) => JSON.parse(read(`content/${f}`))
+    );
+    expect(errors).toEqual([]);
+    expect(serializeBank(bank)).toBe(read("src/data/questions.json"));
+  });
+
+  it("gives every answer of every question a level fixed in the content files", () => {
+    const { bank, unjudged } = readBank(
+      (f: string) => read(`content/${f}`),
+      (f: string) => JSON.parse(read(`content/${f}`))
+    );
+    expect(unjudged).toEqual([]);
+    for (const q of bank.questions as Question[]) {
+      if (q.retired) continue;
+      const levels = new Set(q.answers.map((a) => a.level));
+      expect(levels.has(1), `${q.id} has no Layman answer`).toBe(true);
+      expect(levels.has(5) || levels.has(6), `${q.id} has nothing rarer than Mufti`).toBe(true);
+    }
+  });
+
+  it("refuses a content file that repeats an answer", () => {
+    const text = [
+      "=== test-question",
+      "prompt: Name a test answer",
+      "ar: اذكر",
+      "difficulty: easy",
+      "source: Test",
+      "answers:",
+      "Alpha | ألف | A",
+      "Alpha | ألف | A again",
+    ].join("\n");
+    const { errors } = parseCategoryFile(text, "quran", "test.txt");
+    expect(errors.join("\n")).toMatch(/duplicate answer id/);
+  });
+
+  it("accepts Arabic script, transliterations, kunyas, nisbahs and other names", () => {
+    const answerOf = (id: string, input: string) => {
+      const r = validateAnswer(getQuestion(id)!, input);
+      return r.status === "accepted" ? r.answer.text : r.status;
+    };
+    for (const input of ["الرحمن", "Ar-Rahman", "Al-Rahman", "rahman"]) {
+      expect(answerOf("quran-names-of-allah", input), input).toBe("Al-Rahman");
+    }
+    expect(answerOf("sahabah-named-abdullah", "Abu Musa")).toBe("Abu Musa al-Ash'ari");
+    expect(answerOf("sahabah-named-abdullah", "Abdullah ibn Qays")).toBe("Abu Musa al-Ash'ari");
+    expect(answerOf("scholars-persia-central-asia", "Imam al-Haramayn")).toBe("Al-Juwayni");
+    expect(answerOf("scholars-ibn-names", "Avicenna")).toBe("Ibn Sina");
+    expect(answerOf("arabic-time-words", "الجمعة")).toBe("Jumu'ah");
+    expect(answerOf("history-cities-founded", "Mayrit")).toBe("Madrid");
+    // A description is enough where the answer is a saying.
+    expect(answerOf("hadith-nawawi-forty", "actions are judged by their intentions")).toBe("Actions are by intentions");
+    expect(answerOf("fiqh-legal-maxims", "necessity permits what is forbidden")).toBe("Necessity makes the forbidden permissible");
+  });
+
+  it("explains a near miss instead of scoring it", () => {
+    const r = validateAnswer(getQuestion("quran-makki-surahs")!, "Al-Baqarah");
+    expect(r.status).toBe("rejected");
+    if (r.status === "rejected") expect(r.nearMiss?.note).toMatch(/Madani/);
+    expect(validateAnswer(getQuestion("quran-makki-surahs")!, "Ya-Sin")).toMatchObject({ status: "accepted" });
+  });
+});
+
+describe("pickGameQuestions", () => {
+  it("picks seven questions from seven different categories", () => {
+    for (let seed = 1; seed <= 50; seed++) {
+      const picked = pickGameQuestions(QUESTIONS, { random: seededRandom(seed) });
+      expect(picked).toHaveLength(7);
+      expect(new Set(picked.map((q) => q.id)).size).toBe(7);
+      expect(new Set(picked.map((q) => q.category)).size).toBe(7);
+    }
+  });
+
+  it("is repeatable with a seed", () => {
+    const a = pickGameQuestions(QUESTIONS, { random: seededRandom(42) }).map((q) => q.id);
+    const b = pickGameQuestions(QUESTIONS, { random: seededRandom(42) }).map((q) => q.id);
+    expect(a).toEqual(b);
+  });
+
+  it("avoids the previous dive's questions when it can", () => {
+    const first = pickGameQuestions(QUESTIONS, { random: seededRandom(7) });
+    const second = pickGameQuestions(QUESTIONS, { random: seededRandom(8), avoid: first.map((q) => q.id) });
+    expect(second.filter((q) => first.includes(q))).toHaveLength(0);
+  });
+
+  it("fills from repeated categories when the pool is small", () => {
+    const pool = QUESTIONS.filter((q) => q.category === "quran" || q.category === "history");
+    const picked = pickGameQuestions(pool, { random: seededRandom(3), count: 4 });
+    expect(picked).toHaveLength(4);
+  });
+});
+
+describe("deeperAnswers", () => {
+  it("suggests rarer answers, rarest first, one per grade", () => {
+    const prophets = getQuestion("prophets-named-in-quran")!;
+    const deeper = deeperAnswers(prophets, "alim");
+    expect(deeper.map((a) => questionRarity(prophets).get(a.id)?.grade)).toEqual(["shaykhAlIslam", "muftiAmm", "mufti"]);
+    expect(deeperAnswers(prophets, "shaykhAlIslam")).toEqual([]);
+    expect(deeperAnswers(prophets, null)).toHaveLength(3);
+  });
+});
+
+describe("answers borrowed from other questions (include lines)", () => {
+  const accepts = (id: string, input: string) => {
+    const r = validateAnswer(getQuestion(id)!, input);
+    return r.status === "accepted" ? r.answer.text : r.status;
+  };
+
+  it("recognises the canonical readers and their transmitters as famous reciters", () => {
+    expect(accepts("quran-reciters", "Nafi' al-Madani")).toBe("Nafi'");
+    expect(accepts("quran-reciters", "Nafi al Madani")).toBe("Nafi'");
+    expect(accepts("quran-reciters", "نافع")).toBe("Nafi'");
+    expect(accepts("quran-reciters", "Warsh")).toBe("Warsh");
+    expect(accepts("quran-reciters", "Hafs 'an 'Asim")).toBe("Hafs");
+    expect(accepts("quran-reciters", "Ibn al-Jazari")).toBe("Ibn al-Jazari");
+    // Modern reciters still count.
+    expect(accepts("quran-reciters", "Abdul Basit")).toBe("'Abd al-Basit 'Abd al-Samad");
+    // The non-canonical readers were left out on purpose.
+    expect(accepts("quran-reciters", "Hasan al-Basri")).toBe("rejected");
+  });
+
+  it("accepts books from all four schools as fiqh books", () => {
+    expect(accepts("books-fiqh", "Tuhfat al-Fuqaha")).toBe("Tuhfat al-Fuqaha'");
+    expect(accepts("books-fiqh", "Mukhtasar al-Khiraqi")).toBe("Mukhtasar al-Khiraqi");
+    expect(accepts("books-fiqh", "Al-Mi'yar al-Mu'rib")).toBe("Al-Mi'yar al-Mu'rib");
+    expect(accepts("books-fiqh", "Kifayat al-Akhyar")).toBe("Kifayat al-Akhyar");
+    expect(accepts("books-fiqh", "الإنصاف")).toBe("Al-Insaf");
+    // Each school's own question keeps other schools' books out.
+    expect(accepts("books-hanafi", "Al-Mughni")).toBe("rejected");
+    expect(accepts("books-maliki", "Al-Muwatta")).toBe("Al-Muwatta'");
+  });
+
+  it("makes borrowed answers rare in the question that borrows them, and marks where they came from", () => {
+    for (const q of QUESTIONS) {
+      for (const a of q.answers.filter((x) => x.from)) {
+        expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
+        expect(getQuestion(a.from!)?.answers.some((s) => s.id === a.id), `${q.id}/${a.id} from ${a.from}`).toBe(true);
+      }
+    }
+    const reciters = getQuestion("quran-reciters")!;
+    expect(reciters.answers.filter((a) => a.from === "quran-qurra")).toHaveLength(28);
+  });
+});

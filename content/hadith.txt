@@ -1,0 +1,628 @@
+# Ghawwas al-Ilm question bank: Hadith (الحديث)
+# Format: see content/README.md
+
+=== hadith-collections
+prompt: Name a hadith collection
+ar: اذكر كتابًا من كتب الحديث
+difficulty: medium
+source: Compiler and death date (AH) given for each collection.
+note: Primary collections and well-known hadith anthologies are both accepted.
+stopwords: book, kitab, collection, imam, of
+answers:
+level: 1
+Sahih al-Bukhari | صحيح البخاري | Bukhari; Bukhaari; Sahih Bukhari; Al-Jami al-Sahih |  | Compiled by al-Bukhari (d. 256 AH)
+Sahih Muslim | صحيح مسلم | Muslim; Saheeh Muslim |  | Compiled by Muslim ibn al-Hajjaj (d. 261 AH)
+Riyad as-Salihin | رياض الصالحين | Riyadh us Saliheen; Riyad al-Salihin; Riyadus Salihin; Riyaad as-Saaliheen; Gardens of the Righteous |  | Anthology compiled by al-Nawawi (d. 676 AH)
+@al-arbain-an-nawawiyyah Al-Arba'in an-Nawawiyyah | الأربعون النووية | Forty Hadith; 40 Hadith; Nawawi's Forty; Nawawi Forty; Forty Hadith of Nawawi; Arbaeen Nawawi; Arbain Nawawi; Nawawi |  | Compiled by al-Nawawi (d. 676 AH)
+level: 2
+Sunan Abi Dawud | سنن أبي داود | Abu Dawud; Abu Dawood; Abu Daud; Sunan Abu Dawud; Sunan Abu Dawood |  | Compiled by Abu Dawud al-Sijistani (d. 275 AH)
+Jami' at-Tirmidhi | جامع الترمذي | Tirmidhi; Tirmizi; Sunan at-Tirmidhi; Jami Tirmidhi |  | Compiled by al-Tirmidhi (d. 279 AH)
+@sunan-an-nasai Sunan an-Nasa'i | سنن النسائي | Nasai; Nasa'i; Sunan Nasai; Al-Mujtaba; Al-Sunan al-Sughra |  | Compiled by al-Nasa'i (d. 303 AH)
+Sunan Ibn Majah | سنن ابن ماجه | Ibn Majah; Ibn Maja; Ibn Maajah |  | Compiled by Ibn Majah (d. 273 AH)
+Muwatta Malik | موطأ مالك | Muwatta; Al-Muwatta; Muwatta Imam Malik; Muwatta of Malik |  | Compiled by Malik ibn Anas (d. 179 AH)
+Musnad Ahmad | مسند أحمد | Musnad Imam Ahmad; Musnad Ahmad ibn Hanbal; Musnad |  | Compiled by Ahmad ibn Hanbal (d. 241 AH)
+Bulugh al-Maram | بلوغ المرام | Bulugh ul Maram; Buloogh al-Maraam |  | Compiled by Ibn Hajar al-'Asqalani (d. 852 AH)
+level: 3
+Mishkat al-Masabih | مشكاة المصابيح | Mishkat; Mishkaat; Mishkat ul Masabih |  | Compiled by al-Khatib al-Tabrizi (8th century AH)
+Sunan ad-Darimi | سنن الدارمي | Darimi; Musnad ad-Darimi |  | Compiled by al-Darimi (d. 255 AH)
+Sahih Ibn Hibban | صحيح ابن حبان | Ibn Hibban |  | Compiled by Ibn Hibban (d. 354 AH)
+Sahih Ibn Khuzaymah | صحيح ابن خزيمة | Ibn Khuzaymah; Ibn Khuzaima |  | Compiled by Ibn Khuzaymah (d. 311 AH)
+Al-Mustadrak | المستدرك على الصحيحين | Mustadrak; Mustadrak al-Hakim; Al-Hakim |  | Compiled by al-Hakim al-Naysaburi (d. 405 AH)
+Al-Adab al-Mufrad | الأدب المفرد | Adab al-Mufrad; Adab ul Mufrad |  | Compiled by al-Bukhari (d. 256 AH)
+Al-Sunan al-Kubra of al-Bayhaqi | السنن الكبرى للبيهقي | Sunan al-Bayhaqi; Bayhaqi; Baihaqi; Sunan al-Kubra al-Bayhaqi |  | Compiled by al-Bayhaqi (d. 458 AH)
+'Umdat al-Ahkam | عمدة الأحكام | Umdat al-Ahkam; Umdatul Ahkam |  | Compiled by 'Abd al-Ghani al-Maqdisi (d. 600 AH)
+@al-shamail-al-muhammadiyyah Al-Shama'il al-Muhammadiyyah | الشمائل المحمدية | Shamail; Shama'il; Shamail Tirmidhi; Shama'il al-Tirmidhi |  | Compiled by al-Tirmidhi (d. 279 AH)
+Al-Targhib wa al-Tarhib | الترغيب والترهيب | Targhib wa Tarhib; At-Targheeb wat-Tarheeb |  | Compiled by al-Mundhiri (d. 656 AH)
+level: 4
+Sunan ad-Daraqutni | سنن الدارقطني | Daraqutni; Daraqutni Sunan |  | Compiled by al-Daraqutni (d. 385 AH)
+Musannaf 'Abd al-Razzaq | مصنف عبد الرزاق | Musannaf Abdur Razzaq; Musannaf Abd ar-Razzaq; Abd al-Razzaq |  | Compiled by 'Abd al-Razzaq al-San'ani (d. 211 AH)
+Musannaf Ibn Abi Shaybah | مصنف ابن أبي شيبة | Ibn Abi Shaybah; Ibn Abi Shaiba |  | Compiled by Ibn Abi Shaybah (d. 235 AH)
+@al-mujam-al-kabir Al-Mu'jam al-Kabir | المعجم الكبير | Mujam al-Kabir; Tabarani; Mu'jam al-Tabarani |  | Compiled by al-Tabarani (d. 360 AH)
+@shuab-al-iman Shu'ab al-Iman | شعب الإيمان | Shuab al-Iman; Shu'ab ul Iman |  | Compiled by al-Bayhaqi (d. 458 AH)
+@majma-al-zawaid Majma' al-Zawa'id | مجمع الزوائد | Majma al-Zawaid; Majma uz Zawaid |  | Compiled by Nur al-Din al-Haythami (d. 807 AH)
+@sharh-maani-al-athar Sharh Ma'ani al-Athar | شرح معاني الآثار | Sharh Maani al-Athar; Tahawi |  | Compiled by al-Tahawi (d. 321 AH)
+Kanz al-'Ummal | كنز العمال | Kanz ul Ummal; Kanz al-Ummal |  | Compiled by al-Muttaqi al-Hindi (d. 975 AH)
+Al-Jami' al-Saghir | الجامع الصغير | Jami al-Saghir; Al-Jami as-Saghir |  | Compiled by al-Suyuti (d. 911 AH)
+Al-Mu'jam al-Awsat | المعجم الأوسط |  | By al-Tabarani (d. 360) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Mu'jam al-Saghir | المعجم الصغير | Al-Rawd al-Dani | By al-Tabarani (d. 360) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Musnad al-Shafi'i | مسند الشافعي |  | Al-Shafi'i's narrations (d. 204), gathered by later scholars | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Sunan al-Kubra of al-Nasa'i | السنن الكبرى للنسائي |  | By al-Nasa'i (d. 303) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Sahifat Hammam ibn Munabbih | صحيفة همام بن منبه |  | Hammam ibn Munabbih (d. 131), from Abu Hurayrah | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+level: 5
+Musnad al-Humaydi | مسند الحميدي | Humaydi; Musnad Humaidi |  | Compiled by al-Humaydi (d. 219 AH)
+Musnad Abi Dawud al-Tayalisi | مسند أبي داود الطيالسي | Tayalisi; Musnad al-Tayalisi |  | Compiled by Abu Dawud al-Tayalisi (d. 204 AH)
+@musnad-abi-yala Musnad Abi Ya'la | مسند أبي يعلى | Musnad Abu Yala; Abu Ya'la al-Mawsili |  | Compiled by Abu Ya'la al-Mawsili (d. 307 AH)
+Musnad al-Bazzar | مسند البزار | Bazzar; Al-Bahr al-Zakhkhar |  | Compiled by al-Bazzar (d. 292 AH)
+@sunan-said-ibn-mansur Sunan Sa'id ibn Mansur | سنن سعيد بن منصور | Said ibn Mansur; Sunan Said bin Mansur |  | Compiled by Sa'id ibn Mansur (d. 227 AH)
+Al-Muntaqa of Ibn al-Jarud | المنتقى لابن الجارود | Ibn al-Jarud; Muntaqa Ibn Jarud |  | Compiled by Ibn al-Jarud (d. 307 AH)
+Mustakhraj Abi 'Awanah | مستخرج أبي عوانة | Abu Awanah; Sahih Abi Awanah; Musnad Abi Awanah |  | Compiled by Abu 'Awanah (d. 316 AH)
+Musnad Ishaq ibn Rahawayh | مسند إسحاق بن راهويه |  | By Ishaq ibn Rahawayh (d. 238) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Athar of Abu Yusuf | الآثار لأبي يوسف |  | By Abu Yusuf (d. 182) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Athar of Muhammad ibn al-Hasan | الآثار لمحمد بن الحسن |  | By Muhammad ibn al-Hasan al-Shaybani (d. 189) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Fada'il al-Sahabah of Ahmad | فضائل الصحابة لأحمد بن حنبل |  | By Ahmad ibn Hanbal (d. 241) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Ahad wa al-Mathani | الآحاد والمثاني |  | By Ibn Abi 'Asim (d. 287) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Fitan of Nu'aym ibn Hammad | الفتن لنعيم بن حماد |  | By Nu'aym ibn Hammad (d. 228) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Amwal of Abu 'Ubayd | الأموال لأبي عبيد |  | By Abu 'Ubayd al-Qasim ibn Sallam (d. 224) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Musnad Ibn al-Ja'd | مسند ابن الجعد |  | By 'Ali ibn al-Ja'd (d. 230) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Muntakhab min Musnad 'Abd ibn Humayd | المنتخب من مسند عبد بن حميد | Musnad 'Abd ibn Humayd | By 'Abd ibn Humayd (d. 249) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Musnad al-Harith | مسند الحارث | Bughyat al-Bahith | By al-Harith ibn Abi Usamah (d. 282), known through al-Haythami's Bughyat al-Bahith | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Musnad al-Shamiyyin | مسند الشاميين |  | By al-Tabarani (d. 360) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Musnad Abi Hanifah | مسند أبي حنيفة |  | Abu Hanifah's narrations, in Abu Nu'aym's recension (d. 430) and others | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Tibb al-Nabawi of Abu Nu'aym | الطب النبوي لأبي نعيم |  | By Abu Nu'aym al-Isbahani (d. 430) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+'Amal al-Yawm wa al-Laylah of al-Nasa'i | عمل اليوم والليلة للنسائي |  | By al-Nasa'i (d. 303) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Makarim al-Akhlaq of al-Khara'iti | مكارم الأخلاق للخرائطي |  | By al-Khara'iti (d. 327) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Jami' of Ibn Wahb | الجامع لابن وهب |  | By 'Abdullah ibn Wahb (d. 197) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Musnad Ibn al-Mubarak | مسند ابن المبارك |  | By 'Abdullah ibn al-Mubarak (d. 181) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Ta'zim Qadr al-Salah | تعظيم قدر الصلاة |  | By Muhammad ibn Nasr al-Marwazi (d. 294) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+level: 6
+Majma' al-Bahrayn fi Zawa'id al-Mu'jamayn | مجمع البحرين في زوائد المعجمين |  | By Nur al-Din al-Haythami (d. 807) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Musnad al-Mustakhraj 'ala Sahih Muslim | المسند المستخرج على صحيح مسلم | Mustakhraj Abi Nu'aym | By Abu Nu'aym al-Isbahani (d. 430) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Tawhid of Ibn Mandah | التوحيد لابن منده |  | By Ibn Mandah (d. 395) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Iman of Ibn Mandah | الإيمان لابن منده |  | By Ibn Mandah (d. 395) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Musnad al-Shashi | مسند الشاشي |  | By al-Haytham ibn Kulayb al-Shashi (d. 335) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Jihad of Ibn al-Mubarak | الجهاد لابن المبارك |  | By 'Abdullah ibn al-Mubarak (d. 181) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-Kharaj of Yahya ibn Adam | الخراج ليحيى بن آدم |  | By Yahya ibn Adam (d. 203) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Sunan al-Ma'thurah | السنن المأثورة للشافعي |  | Al-Shafi'i's narrations (d. 204), transmitted by al-Muzani | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Sunan al-Athram | سنن الأثرم |  | By Abu Bakr al-Athram (d. 273) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Mashyakhat Ibn Tahman | مشيخة ابن طهمان |  | By Ibrahim ibn Tahman (d. 168) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Makarim al-Akhlaq of Ibn Abi al-Dunya | مكارم الأخلاق لابن أبي الدنيا |  | By Ibn Abi al-Dunya (d. 281) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Muhasabat al-Nafs | محاسبة النفس |  | By Ibn Abi al-Dunya (d. 281) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Qasr al-Amal | قصر الأمل |  | By Ibn Abi al-Dunya (d. 281) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Mukhtasar Qiyam al-Layl | مختصر قيام الليل |  | By Muhammad ibn Nasr al-Marwazi (d. 294), abridged by al-Maqrizi | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Kitab al-'Azamah | العظمة |  | By Abu al-Shaykh al-Isbahani (d. 369) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Afrad of al-Daraqutni | الأفراد للدارقطني |  | By al-Daraqutni (d. 385) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Mukhallisiyyat | المخلصيات |  | By Abu Tahir al-Mukhallis (d. 393) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Arba'un of al-Ajurri | الأربعون حديثا للآجري |  | By al-Ajurri (d. 360) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+near:
+Sahih Sittah | The Six Books (al-Kutub al-Sittah) is a group of collections. Name one of them. | Kutub al-Sittah; Six Books; Sihah Sittah
+Fiqh al-Sunnah | A fiqh manual by Sayyid Sabiq, not a hadith collection. | Fiqh us Sunnah
+
+=== hadith-terms
+prompt: Name a term used to classify or grade a hadith
+ar: اذكر مصطلحًا من مصطلحات الحديث
+difficulty: hard
+source: Definitions follow Ibn al-Salah's Muqaddimah and Ibn Hajar's Nukhbat al-Fikar.
+stopwords: hadith, hadeeth, ahadith, narration, report
+answers:
+level: 1
+Sahih | صحيح | Saheeh; Sahiih; Authentic; Sound | Connected chain of upright, precise narrators, free of irregularity and hidden defect. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@daif Da'if | ضعيف | Daif; Daeef; Da'eef; Dhaeef; Dhaif; Zaeef; Zaif; Weak | Falls short of the conditions of a hasan hadith. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Hasan | حسن | Hassan; Good; Fair | Like sahih, but with a narrator of lesser precision. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mawdu' | موضوع | Mawdu; Mawdoo; Maudu; Mawduu; Fabricated; Forged; Fake | Fabricated and falsely attributed to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+level: 2
+Mutawatir | متواتر | Mutawaatir; Mass-transmitted; Mass transmitted; Recurrent | Narrated by so many at every level that collusion on a lie is inconceivable. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Ahad | آحاد | Aahaad; Solitary; Khabar al-Wahid | Any report short of mutawatir. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Marfu' | مرفوع | Marfu; Marfoo; Raised | Attributed to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mawquf | موقوف | Mauquf; Mawqoof; Stopped | Attributed to a Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Qudsi | قدسي | Hadith Qudsi; Sacred hadith; Divine hadith; Qudsee | Words the Prophet ﷺ attributes to Allah, outside the Qur'an. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mursal | مرسل | Hurried | A Successor attributes it directly to the Prophet ﷺ, omitting the Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+level: 3
+Munqati' | منقطع | Munqati; Broken | A chain broken at one or more points (not consecutively). | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mashhur | مشهور | Mashhoor; Well-known; Famous | Three or more narrators at every level, short of mutawatir. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Gharib | غريب | Ghareeb; Strange; Rare; Fard | A single narrator at some level of the chain. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Munkar | منكر | Denounced; Rejected | A weak narrator contradicting reliable ones. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Matruk | متروك | Matrook; Abandoned | Narrated by someone accused of lying. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Musnad | مسند | Supported | A marfu' hadith with an apparently connected chain. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Muttasil | متصل | Connected; Mawsul | A connected chain, whether marfu' or mawquf. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@mudal Mu'dal | معضل | Mudal; Mu'dal | Two or more consecutive narrators missing. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@muallaq Mu'allaq | معلق | Muallaq; Suspended | Narrators omitted at the start of the chain, on the compiler's side. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mudallas | مدلس | Tadlis; Concealed | A narrator conceals a gap, implying he heard what he did not. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+level: 4
+Shadhdh | شاذ | Shadh; Shaadh; Shaz; Anomalous; Irregular | A reliable narrator contradicting more reliable narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Maqtu' | مقطوع | Maqtu; Maqtoo; Severed | Attributed to a Successor or later. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+'Aziz | عزيز | Aziz; Azeez | No fewer than two narrators at every level. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mudtarib | مضطرب | Mudtareb; Shaky; Inconsistent | Narrated in conflicting ways of equal strength. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@muallal Mu'allal | معلل | Muallal; Ma'lul; Malul; Defective | Has a hidden defect beneath an apparently sound chain. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mudraj | مدرج | Interpolated; Inserted | A narrator's words inserted into the chain or text. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Maqlub | مقلوب | Maqloob; Reversed; Inverted | Something in the chain or text swapped or reversed. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Hasan li-ghayrihi | حسن لغيره | Hasan lighayrihi; Hasan li ghairihi | A weak hadith raised to hasan by supporting routes. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Sahih li-ghayrihi | صحيح لغيره | Sahih lighayrihi; Sahih li ghairihi | A hasan hadith raised to sahih by supporting routes. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+level: 5
+@muanan Mu'an'an | معنعن | Muanan; Mu'anan | Narrated with 'an (from) between narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@muannan Mu'annan | مؤنن | Muannan | Narrated with anna (that) between narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Musahhaf | مصحف | Musahaf | A change in the dots of letters in the chain or text. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Muharraf | محرف | Muharaf | A change in the vowels or form of letters. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Musalsal | مسلسل | Musalsil; Chained | Every narrator shares a feature in how it was passed on. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mudabbaj | مدبج | Mudabaj | Two peers narrate from one another. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mahfuz | محفوظ | Mahfooz; Preserved | The stronger narration set against a shadhdh one. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+level: 6
+@maruf Ma'ruf | معروف | Maruf; Maroof | The reliable narration set against a munkar one. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mutabi' | متابع | Mutabi; Mutaba'ah; Corroborating chain | A corroborating chain through the same Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Shahid | شاهد | Shaahid; Witness | A supporting narration through a different Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mursal khafi | مرسل خفي | Mursal khafiy; Hidden mursal | Narrating from a contemporary one never met, as if heard. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@isnad-ali-high-chain Isnad 'ali (high chain) | عالٍ | High chain; Ali chain; Isnad aali; Ali isnad; عالي | A chain with fewer narrators to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@isnad-nazil-low-chain Isnad nazil (low chain) | نازل | Nazil; Naazil; Low chain | A chain with more narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+near:
+Isnad | The chain of narrators itself, not a grade. | Sanad; Chain
+Matn | The text of a hadith, not a grade. | Text
+
+=== hadith-commentaries
+prompt: Name a famous commentary (sharh) on a hadith collection
+ar: اذكر شرحًا مشهورًا لكتاب من كتب الحديث
+difficulty: hard
+source: Each commentary with its author and the collection it explains.
+stopwords: sharh, commentary, the, of, on
+answers:
+level: 1
+Fath al-Bari | فتح الباري | Fathul Bari; Fath ul Bari |  | Ibn Hajar al-'Asqalani, on Sahih al-Bukhari
+@al-minhaj-sharh-sahih-muslim Al-Minhaj (Sharh Sahih Muslim) | المنهاج شرح صحيح مسلم | Sharh Sahih Muslim; Sharh Muslim; Al-Minhaj; Nawawi's commentary on Muslim |  | Al-Nawawi, on Sahih Muslim
+level: 2
+Tuhfat al-Ahwadhi | تحفة الأحوذي | Tuhfatul Ahwadhi |  | Al-Mubarakpuri, on Jami' at-Tirmidhi
+@awn-al-mabud 'Awn al-Ma'bud | عون المعبود | Awn al-Mabud; Aun ul Mabud |  | Al-'Azimabadi, on Sunan Abi Dawud
+Subul al-Salam | سبل السلام | Subul as-Salam; Subulus Salam |  | Al-San'ani, on Bulugh al-Maram
+Jami' al-'Ulum wa al-Hikam | جامع العلوم والحكم | Jami al-Ulum wal-Hikam; Jamiul Ulum wal Hikam |  | Ibn Rajab, on the Forty Hadith
+Nayl al-Awtar | نيل الأوطار | Nail al-Awtar |  | Al-Shawkani, on Muntaqa al-Akhbar
+'Umdat al-Qari | عمدة القاري | Umdat al-Qari; Umdatul Qari |  | Badr al-Din al-'Ayni, on Sahih al-Bukhari
+level: 3
+Mirqat al-Mafatih | مرقاة المفاتيح | Mirqat |  | Mulla 'Ali al-Qari, on Mishkat al-Masabih
+Irshad al-Sari | إرشاد الساري | Irshad as-Sari |  | Al-Qastallani, on Sahih al-Bukhari
+Al-Tamhid | التمهيد | Tamhid; At-Tamheed |  | Ibn 'Abd al-Barr, on the Muwatta
+@maalim-al-sunan Ma'alim al-Sunan | معالم السنن | Maalim al-Sunan |  | Al-Khattabi, on Sunan Abi Dawud
+Fayd al-Qadir | فيض القدير | Faid al-Qadir; Faydul Qadir |  | Al-Munawi, on al-Jami' al-Saghir
+Sharh Ibn Battal | شرح ابن بطال | Ibn Battal |  | Ibn Battal, on Sahih al-Bukhari
+Dalil al-Falihin | دليل الفالحين | Dalil al-Faliheen |  | Ibn 'Allan, on Riyad as-Salihin
+Fath al-Bari of Ibn Rajab | فتح الباري لابن رجب | Ibn Rajab's Fath al-Bari; Fath al-Bari Ibn Rajab | An unfinished commentary on al-Bukhari by Ibn Rajab al-Hanbali (d. 795)
+Fayd al-Bari | فيض الباري | Faid al-Bari; Faydul Bari | Anwar Shah Kashmiri's lectures on al-Bukhari
+Fath al-Mulhim | فتح الملهم | Fathul Mulhim; Takmilat Fath al-Mulhim | On Muslim, by Shabbir Ahmad 'Uthmani; completed by Muhammad Taqi 'Uthmani
+Badhl al-Majhud | بذل المجهود | Badhl al-Majhud fi Hall Abi Dawud; Bazlul Majhood | On Abu Dawud, by Khalil Ahmad Saharanpuri
+Awjaz al-Masalik | أوجز المسالك | Awjaz al-Masalik ila Muwatta' Malik | On the Muwatta', by Muhammad Zakariyya Kandhlawi
+Ihkam al-Ahkam | إحكام الأحكام شرح عمدة الأحكام | Ihkam al-Ahkam Sharh 'Umdat al-Ahkam | On 'Umdat al-Ahkam, by Ibn Daqiq al-'Id (d. 702)
+level: 4
+Al-Kawakib al-Darari | الكواكب الدراري | Kawakib al-Darari |  | Al-Kirmani, on Sahih al-Bukhari
+@ikmal-al-mulim Ikmal al-Mu'lim | إكمال المعلم | Ikmal al-Mulim |  | Al-Qadi 'Iyad, on Sahih Muslim
+@alam-al-hadith A'lam al-Hadith | أعلام الحديث | Alam al-Hadith |  | Al-Khattabi, on Sahih al-Bukhari
+Al-Istidhkar | الاستذكار | Istidhkar |  | Ibn 'Abd al-Barr, on the Muwatta
+Al-Mufhim | المفهم | Mufhim |  | Abu al-'Abbas al-Qurtubi, on Sahih Muslim
+Al-Tawdih li-Sharh al-Jami' al-Sahih | التوضيح لشرح الجامع الصحيح | Al-Tawdih; Tawdih; Ibn al-Mulaqqin's commentary | On al-Bukhari, by Ibn al-Mulaqqin (d. 804)
+Al-Mu'lim bi-Fawa'id Muslim | المعلم بفوائد مسلم | Al-Mu'lim; Mu'lim; Al-Mazari's commentary | On Muslim, by al-Mazari (d. 536)
+'Aridat al-Ahwadhi | عارضة الأحوذي | Aridat al-Ahwadhi; Aridatul Ahwazi | On al-Tirmidhi, by Abu Bakr ibn al-'Arabi (d. 543)
+Ma'arif al-Sunan | معارف السنن | Maarif al-Sunan; Maariful Sunan | On al-Tirmidhi, by Muhammad Yusuf al-Banuri
+Hashiyat al-Sindi 'ala al-Nasa'i | حاشية السندي على النسائي | Hashiyat al-Sindi; Al-Sindi's notes on al-Nasa'i | By Abu al-Hasan al-Sindi (d. 1138)
+Al-Muntaqa Sharh al-Muwatta' | المنتقى شرح الموطأ | Al-Muntaqa; Muntaqa al-Baji | On the Muwatta', by Abu al-Walid al-Baji (d. 474)
+Sharh al-Zurqani 'ala al-Muwatta' | شرح الزرقاني على الموطأ | Sharh al-Zurqani; Al-Zurqani on the Muwatta' | By Muhammad ibn 'Abd al-Baqi al-Zurqani (d. 1122)
+Jam' al-Wasa'il | جمع الوسائل في شرح الشمائل | Jam' al-Wasa'il fi Sharh al-Shama'il | On al-Tirmidhi's Shama'il, by 'Ali al-Qari (d. 1014)
+Sharh al-Arba'in of Ibn Daqiq al-'Id | شرح الأربعين النووية لابن دقيق العيد |  | By Ibn Daqiq al-'Id (d. 702) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Ta'wil Mukhtalif al-Hadith | تأويل مختلف الحديث |  | By Ibn Qutaybah (d. 276) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+level: 5
+Ikmal Ikmal al-Mu'lim | إكمال إكمال المعلم | Sharh al-Ubbi; Al-Ubbi's commentary | On Muslim, by al-Ubbi (d. 827)
+Al-Dibaj 'ala Sahih Muslim | الديباج على صحيح مسلم | Al-Dibaj; Dibaj | Al-Suyuti's short commentary on Muslim
+Zahr al-Ruba 'ala al-Mujtaba | زهر الربى على المجتبى | Zahr al-Ruba; Zahr ar-Ruba | Al-Suyuti's notes on al-Nasa'i
+Al-Kashif 'an Haqa'iq al-Sunan | الكاشف عن حقائق السنن | Sharh al-Tibi; Al-Kashif | On Mishkat al-Masabih, by al-Tibi (d. 743)
+Al-Fath al-Mubin | الفتح المبين بشرح الأربعين | Al-Fath al-Mubin bi-Sharh al-Arba'in | On al-Nawawi's Forty, by Ibn Hajar al-Haytami (d. 974)
+Tarh al-Tathrib | طرح التثريب في شرح التقريب |  | By Zayn al-Din al-'Iraqi (d. 806) and his son | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Tahdhib Sunan Abi Dawud | تهذيب سنن أبي داود | Hashiyat Ibn al-Qayyim | By Ibn al-Qayyim (d. 751) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-I'lam bi-Fawa'id 'Umdat al-Ahkam | الإعلام بفوائد عمدة الأحكام |  | By Ibn al-Mulaqqin (d. 804) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Kashf al-Mushkil min Hadith al-Sahihayn | كشف المشكل من حديث الصحيحين |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Masalik fi Sharh Muwatta' Malik | المسالك في شرح موطأ مالك |  | By Abu Bakr Ibn al-'Arabi (d. 543) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Qabas | القبس في شرح موطأ مالك بن أنس |  | By Abu Bakr Ibn al-'Arabi (d. 543) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Ikhtilaf al-Hadith | اختلاف الحديث |  | By al-Shafi'i (d. 204) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Minhat al-'Allam fi Sharh Bulugh al-Maram | منحة العلام في شرح بلوغ المرام |  | By 'Abdullah al-Fawzan | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-'Arf al-Shadhi | العرف الشذي | Al-Arf al-Shazi; Arf ash-Shadhi | Anwar Shah Kashmiri's lessons on al-Tirmidhi (d. 1933) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+level: 6
+Mushkil al-Hadith wa Bayanuh | مشكل الحديث وبيانه |  | By Ibn Furak (d. 406) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Tafsir al-Muwatta' of al-Qanazi'i | تفسير الموطأ للقنازعي |  | By al-Qanazi'i (d. 413) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Taqassi li-ma fi al-Muwatta' | التقصي لما في الموطأ |  | By Ibn 'Abd al-Barr (d. 463) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Bughyat al-Ra'id | بغية الرائد لما تضمنه حديث أم زرع من الفوائد |  | By al-Qadi 'Iyad (d. 544), on the hadith of Umm Zar' | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Ifsah 'an Ma'ani al-Sihah | الإفصاح عن معاني الصحاح |  | By Ibn Hubayrah (d. 560) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Mutali' al-Anwar 'ala Sihah al-Athar | مطالع الأنوار على صحاح الآثار |  | By Ibn Qurqul (d. 569) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Shafi fi Sharh Musnad al-Shafi'i | الشافي في شرح مسند الشافعي |  | By Majd al-Din Ibn al-Athir (d. 606) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Sharh Musnad al-Shafi'i of al-Rafi'i | شرح مسند الشافعي للرافعي |  | By 'Abd al-Karim al-Rafi'i (d. 623) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Muyassar fi Sharh Masabih al-Sunnah | الميسر في شرح مصابيح السنة |  | By Fadl Allah al-Turibishti (d. 661) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Shawahid al-Tawdih | شواهد التوضيح والتصحيح لمشكلات الجامع الصحيح |  | By Ibn Malik (d. 672) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Ijaz fi Sharh Sunan Abi Dawud | الإيجاز في شرح سنن أبي داود |  | By al-Nawawi (d. 676), unfinished | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Mutawari 'ala Abwab al-Bukhari | المتواري على أبواب البخاري |  | By Ibn al-Munayyir (d. 683) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Tuhfat al-Abrar Sharh Masabih al-Sunnah | تحفة الأبرار شرح مصابيح السنة |  | By al-Baydawi (d. 685) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Sharh al-Ilmam bi-Ahadith al-Ahkam | شرح الإلمام بأحاديث الأحكام |  | By Ibn Daqiq al-'Id (d. 702) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Ta'yin fi Sharh al-Arba'in | التعيين في شرح الأربعين |  | By Najm al-Din al-Tufi (d. 716) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-'Uddah fi Sharh al-'Umdah | العدة في شرح العمدة |  | By Ibn al-'Attar (d. 724) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Mafatih fi Sharh al-Masabih | المفاتيح في شرح المصابيح |  | By al-Muzhir al-Zaydani (d. 727) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Nafh al-Shadhi | النفح الشذي في شرح جامع الترمذي |  | By Ibn Sayyid al-Nas (d. 734) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Riyad al-Afham fi Sharh 'Umdat al-Ahkam | رياض الأفهام في شرح عمدة الأحكام |  | By Taj al-Din al-Fakihani (d. 734) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-I'lam bi-Sunnatih | الإعلام بسنته عليه السلام شرح سنن ابن ماجه |  | By 'Ala' al-Din Mughultay (d. 762) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Ikhtiyar al-Awla | اختيار الأولى في شرح حديث اختصام الملأ الأعلى |  | By Ibn Rajab (d. 795) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Masabih al-Jami' | مصابيح الجامع |  | By Badr al-Din al-Damamini (d. 827) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Mashariq al-Anwar al-Wahhajah | مشارق الأنوار الوهاجة في شرح سنن ابن ماجه |  | By Muhammad ibn 'Ali Adam al-Ithyubi | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Tawfiq al-Rabb al-Mun'im | توفيق الرب المنعم بشرح صحيح الإمام مسلم |  | By 'Abd al-'Aziz al-Rajihi | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Fath al-Qawi al-Matin | فتح القوي المتين في شرح الأربعين وتتمة الخمسين |  | By 'Abd al-Muhsin al-'Abbad | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Lami' al-Darari | لامع الدراري | Lami al-Darari; Lamiud Darari | Rashid Ahmad Gangohi's lessons on al-Bukhari, edited by Muhammad Zakariyya Kandhlawi | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Al-Kawkab al-Durri | الكوكب الدري | Al-Kawkab ad-Durri | Rashid Ahmad Gangohi's lessons on al-Tirmidhi, edited by Muhammad Zakariyya Kandhlawi | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Amani al-Ahbar | أماني الأحبار | Amani al-Ahbar fi Sharh Ma'ani al-Athar | By Muhammad Yusuf Kandhlawi (d. 1965), on al-Tahawi's Sharh Ma'ani al-Athar | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Al-Ta'liq al-Sabih | التعليق الصبيح | At-Taliq as-Sabih; Al-Ta'liq al-Sabih 'ala Mishkat al-Masabih | By Muhammad Idris Kandhlawi (d. 1974), on Mishkat al-Masabih | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+near:
+Sahih al-Bukhari | The collection itself, not a commentary on it. | Bukhari
+Riyad as-Salihin | An anthology of hadith, not a commentary. | Riyadh us Saliheen
+
+=== hadith-book-genres
+prompt: Name a genre of hadith book (how a collection is arranged or what it gathers)
+ar: اذكر نوعًا من أنواع مصنفات الحديث
+difficulty: hard
+source: Muhammad ibn Ja'far al-Kattani, al-Risalah al-Mustatrafah (a survey of the kinds of hadith books)
+stopwords: the, a, book, books, collection, kitab
+answers:
+level: 1
+Sahih | صحيح | Sahih collection | Gathers only authentic hadith.
+Sunan | سنن |  | Arranged by chapters of law.
+Musnad | مسند |  | Arranged by the Companion who narrated.
+level: 2
+Jami' | جامع | Jami | Covers every topic of the religion.
+@arbain-forty Arba'in (forty) | أربعون | Arbain; Arbaeen; Forty; Forty hadith; Arba'un | A collection of forty hadith.
+Muwatta' | موطأ | Muwatta; Muwatta'at; Al-Muwatta | Named after Malik's Muwatta': a "well-trodden" collection of hadith and rulings
+Musannaf | مصنف |  | Arranged by topic, with the sayings of Companions and Successors.
+Sharh (commentary) | شرح | Sharh; Shuruh; Commentary | A book explaining another collection
+@mujam Mu'jam | معجم | Mujam | Arranged by teachers, Companions or places.
+level: 3
+Mustadrak | مستدرك |  | Adds hadith that meet another compiler's conditions.
+Mukhtasar (abridgement) | مختصر | Mukhtasar; Abridgement; Abridgment | e.g. al-Mundhiri's abridgement of Muslim
+Rijal | رجال | Rijal books; Biographical dictionary | Biographies and grading of narrators.
+Shama'il | شمائل | Shamail; Characteristics of the Prophet | e.g. al-Tirmidhi's al-Shama'il al-Muhammadiyyah
+Targhib wa Tarhib | الترغيب والترهيب | Targhib; Al-Targhib wa al-Tarhib; Encouragement and warning | e.g. al-Mundhiri's al-Targhib wa al-Tarhib
+Ahkam (legal hadith) | أحاديث الأحكام | Ahkam; Ahadith al-Ahkam; Legal hadith | e.g. Bulugh al-Maram and 'Umdat al-Ahkam
+Mawdu'at (fabrications) | الموضوعات | Mawdu'at; Mawduat; Fabricated hadith | e.g. Ibn al-Jawzi's al-Mawdu'at
+Mustakhraj | مستخرج |  | Gives new chains for the hadith of an earlier book.
+Dala'il al-Nubuwwah | دلائل النبوة | Dalail al-Nubuwwah; Proofs of prophethood | e.g. by al-Bayhaqi and Abu Nu'aym
+level: 4
+Zuhd (asceticism) | الزهد | Zuhd; Kitab al-Zuhd; Asceticism | e.g. by Ibn al-Mubarak and Ahmad ibn Hanbal
+Juz' | جزء | Juz; Ajza; Ajza' | A small booklet on one topic or narrator.
+Atraf | أطراف |  | An index of hadith by their opening words.
+@zawaid Zawa'id | زوائد | Zawaid | Hadith found in one book but missing from others.
+Amali | أمالي |  | Hadith dictated in teaching sessions.
+'Ilal | علل | Ilal | Books on hidden defects in chains.
+Du'afa' (weak narrators) | الضعفاء | Du'afa; Duafa; Weak narrators | e.g. al-'Uqayli's al-Du'afa' al-Kabir
+Takhrij | تخريج |  | Traces hadith to their sources and grades them.
+level: 5
+Gharib al-Hadith | غريب الحديث | Gharib | Explains rare words found in hadith.
+'Amal al-Yawm wa al-Laylah | عمل اليوم والليلة | Amal al-Yawm wal-Laylah; Day and night supplications | Daily remembrances, e.g. by al-Nasa'i and Ibn al-Sunni
+Thulathiyyat | ثلاثيات | Thulathiyat; Three-link chains | Hadith with only three narrators between the compiler and the Prophet ﷺ
+'Awali | عوالي | Awali; High chains | Hadith with short ("high") chains
+Musalsalat | مسلسلات | Musalsal | Hadith whose narrators share a feature in every link
+Mashyakhah | مشيخة |  | A scholar's list of teachers and what he took from each.
+level: 6
+Mukhtalif al-Hadith | مختلف الحديث | Mukhtalif; Ta'wil Mukhtalif al-Hadith; Reconciling hadith | Reconciling hadith that seem to conflict, e.g. Ibn Qutaybah's
+Su'alat | سؤالات | Suaalat; Questions | Questions put to a critic about narrators, with his answers
+Tabaqat | طبقات | Generations | Narrators arranged by generation, e.g. Ibn Sa'd's al-Tabaqat al-Kubra
+Fawa'id | فوائد | Fawaid | A scholar's selection of rare or useful narrations
+Thabat | ثبت | Athbat; Fihrist; Barnamaj | A scholar's record of what he studied and his chains
+=== hadith-signs-of-the-hour
+prompt: Name a sign of the Hour mentioned in the hadith, major or minor
+ar: اذكر علامة من علامات الساعة الكبرى أو الصغرى
+difficulty: medium
+source: Sahih al-Bukhari and Sahih Muslim; the hadith is given with each answer. The ten major signs follow Muslim 2901 (Hudhayfah ibn Asid).
+stopwords: the, a, of
+answers:
+level: 1
+The Dajjal | الدجال | Dajjal; Antichrist; False Messiah; Masih al-Dajjal
+The return of 'Isa | نزول عيسى | Return of Jesus; Descent of Isa; Second coming of Jesus |  |  | isa; jesus; eesa
+@yajuj-and-majuj Ya'juj and Ma'juj | يأجوج ومأجوج | Gog and Magog; Yajuj Majuj |  |  | gog; magog; yajuj; majuj
+The sun rising from the west | طلوع الشمس من مغربها | Sun rises from the west; Sunrise in the west |  |  | sun; sunrise
+The Mahdi | المهدي | Mahdi; Imam Mahdi | Not among the ten in Sahih Muslim 2901, but foretold in other hadith. | Sunan Abi Dawud, Kitab al-Mahdi
+level: 2
+The Beast of the Earth | الدابة | Dabbah; Dabbat al-Ard; The Beast |  |  | beast; dabbah; dabba
+Barefoot shepherds competing in tall buildings | تطاول الحفاة العراة رعاء الشاء في البنيان | Tall buildings; Competing in tall buildings; Barefoot shepherds |  | Muslim 8 (hadith of Jibril) | tall+building; build+tall; barefoot+shepherd; shepherd+build; skyscraper; tall+tower
+The Smoke | الدخان | Smoke; Dukhan |  |  | smoke; dukhan
+The slave woman giving birth to her mistress | أن تلد الأمة ربتها | Slave gives birth to her mistress; Slave woman gives birth to her master |  | Muslim 8 (hadith of Jibril) | slave+mistress; slave+master; slave+birth; amah+rabb
+Knowledge taken away and ignorance spreading | رفع العلم وظهور الجهل | Knowledge taken away; Ignorance spreading; Loss of knowledge; Death of scholars |  | Bukhari 80-81 | knowledge+taken; knowledge+lifted; knowledge+lost; knowledge+disappear; ignorance; scholars+die
+level: 3
+Zina becoming widespread | ظهور الزنا | Fornication spreading; Adultery spreading; Zina |  | Bukhari 81 | zina; fornication; adultery
+Earthquakes increasing | كثرة الزلازل | Earthquakes; Many earthquakes |  | Bukhari 1036 | earthquake
+Much killing (al-harj) | كثرة الهرج | Harj; Killing; Much killing; Murder increasing |  | Bukhari 1036 | killing; harj; murder; bloodshed
+Time passing quickly | تقارب الزمان | Taqarub al-zaman; Time speeding up; Time contracting |  | Bukhari 1036 | time+quick; time+fast; time+short; time+pass; time+speed; time+contract
+Loss of trust (amanah) | تضييع الأمانة | Amanah lost; Trust lost; Betrayal of trust | "When trust is lost, await the Hour." | Bukhari 59 | trust+lost; amanah; trust+betray; trustworth
+Wine drunk openly | شرب الخمر | Drinking wine; Alcohol spreading; Wine |  | Bukhari 81 | wine; alcohol; khamr; intoxicant
+Women outnumbering men | كثرة النساء وقلة الرجال | More women than men; Fifty women to one man |  | Bukhari 81 | women+outnumber; more+women; fifty+women; few+men
+level: 4
+The fire that drives people to their gathering | نار تحشر الناس | The fire; Fire from Yemen; Great fire |  |  | fire
+The Euphrates uncovering a mountain of gold | انحسار الفرات عن جبل من ذهب | Euphrates gold; Mountain of gold; Euphrates drying up |  | Bukhari 7119; Muslim 2894 | euphrates; mountain+gold; furat
+Thirty liars claiming prophethood | خروج ثلاثين كذابًا | Thirty dajjals; False prophets; Thirty liars |  | Bukhari 3609 | thirty+liar; thirty+dajjal; false+prophet; claim+prophet
+A landslide in the east | خسف بالمشرق | Landslides; Three landslides; Khasf |  |  | landslide+east; sinking+east; khasf+east
+A landslide in the west | خسف بالمغرب |  |  |  | landslide+west; sinking+west; khasf+west
+A landslide in Arabia | خسف بجزيرة العرب |  |  |  | landslide+arabia; sinking+arabia; khasf+arabia; landslide+arabian
+Muslims fighting the Jews, the stones and trees speaking | قتال اليهود | Stone and tree speaking; Gharqad tree; Fighting the Jews |  | Bukhari 2926; Muslim 2922 | jews; gharqad; stone+tree; tree+speak; stone+speak
+level: 5
+The death of the Prophet ﷺ | موت النبي ﷺ | Death of the Prophet; Passing of the Prophet | The first of six signs in the hadith of 'Awf ibn Malik | Bukhari 3176 | death+prophet; prophet+die; prophet+pass
+The sending of the Prophet ﷺ | بعثة النبي ﷺ | The Prophet's mission; Coming of the Prophet; Prophethood of Muhammad | "I and the Hour have been sent like these two." | Bukhari 6504 | prophet+sent; sending+prophet; coming+prophet; bithah; bi'thah
+The conquest of Jerusalem | فتح بيت المقدس | Conquest of Jerusalem; Bayt al-Maqdis conquered |  | Bukhari 3176 | jerusalem; bayt+maqdis; quds
+Abundant wealth | استفاضة المال | Abundance of wealth; Wealth overflowing; Nobody to accept charity |  | Bukhari 3176; Bukhari 1036 | wealth; money+plenty; abundance; charity+refuse; nobody+charity
+A fire in the Hijaz | نار تخرج من أرض الحجاز | Fire in the Hijaz; Fire lighting up the necks of camels in Busra | Many link it to the volcanic eruption near Madinah in 654 AH | Bukhari 7118; Muslim 2902 | fire+hijaz; fire+busra; fire+madinah; fire+camel
+A plague like the murrain of sheep | موتان كقعاص الغنم | Plague; Plague of 'Amwas; Murrain | Often linked to the plague of 'Amwas (18 AH) | Bukhari 3176 | plague; amwas; murrain; pestilence; epidemic
+level: 6
+Fighting the Turks | قتال الترك | Turks; Small eyes and flat noses |  | Bukhari 2928 | turk
+Arabia turning green with meadows and rivers | عود جزيرة العرب مروجًا وأنهارًا | Arabia becoming green; Arabian desert turning green; Meadows and rivers in Arabia |  | Muslim 157 | arabia+green; desert+green; meadows; arabia+river; green+arabia
+Competing over mosques | التباهي في المساجد | Boasting about mosques; Decorated mosques; Competing in building mosques |  | Abu Dawud 449; Ibn Majah 739 | mosque+compet; mosque+boast; mosque+decorat; masjid+boast
+The man from Qahtan | خروج رجل من قحطان | Qahtani; The Qahtani; Man of Qahtan | A man from Qahtan who drives people with his staff | Bukhari 3517 | qahtan
+The Romans becoming most numerous | الروم أكثر الناس | Romans the majority; Rome most numerous |  | Muslim 2898 | romans+most; romans+majority; rome+numerous; romans+numerous
+near:
+The blowing of the Trumpet | That is the Hour itself, not a sign before it. | Trumpet; Sur; Blowing of the trumpet; The horn
+The Day of Judgement | That is the Hour itself, not one of its signs. | Qiyamah; Day of Resurrection; Judgement Day
+
+=== hadith-jarh-wa-tadil
+prompt: Name a term used to praise or criticise a hadith narrator (al-jarh wa al-ta'dil)
+ar: اذكر لفظًا من ألفاظ الجرح والتعديل
+difficulty: hard
+source: Ibn Abi Hatim, al-Jarh wa al-Ta'dil (introduction on the levels); Ibn Hajar, Taqrib al-Tahdhib (introduction: the twelve levels); al-Sakhawi, Fath al-Mughith
+answers:
+level: 1
+Thiqah | ثقة | Thiqa; Trustworthy; Reliable | Praise
+Da'if | ضعيف | Daif; Weak | Criticism
+Kadhdhab | كذاب | Kazzab; Liar | Among the gravest criticisms
+level: 2
+Hafiz | حافظ | Hafidh; Memoriser | Praise
+Saduq | صدوق | Sadooq; Truthful | Praise, below thiqah
+Matruk | متروك | Matrook; Abandoned | Criticism
+Majhul | مجهول | Majhool; Unknown | Criticism: the narrator is unknown
+Thabt | ثبت | Firm | Praise
+Hujjah | حجة | Proof | Praise
+level: 3
+Imam | إمام | Leader | Praise
+Mutqin | متقن | Precise | Praise
+'Adl | عدل | Adl; Upright | Praise of character
+Dabit | ضابط | Accurate | Praise of memory
+Wadda' | وضاع | Fabricator | Among the gravest criticisms
+Munkar al-hadith | منكر الحديث | Munkar | Criticism
+Mudallis | مدلس | Concealer | Hides a defect in his chain
+Mukhtalit | مختلط | Confused | His memory deteriorated late in life
+level: 4
+La ba'sa bihi | لا بأس به | No harm in him | Praise, a middle level
+Layyin al-hadith | لين الحديث | Layyin; Soft | Mild criticism
+Sayyi' al-hifz | سيئ الحفظ | Poor memory | Criticism
+Muttaham bil-kadhib | متهم بالكذب | Accused of lying | Grave criticism
+Laysa bil-qawi | ليس بالقوي | Not strong | Mild criticism
+Majhul al-hal | مجهول الحال | Of unknown condition; Mastur | Criticism
+Maqbul | مقبول | Acceptable | Ibn Hajar's sixth level, acceptable when supported
+Salih al-hadith | صالح الحديث | Salih | Mild praise
+level: 5
+Mahalluhu al-sidq | محله الصدق | His place is truthfulness | Praise, a middle level
+Shaykh | شيخ | A shaykh | A low level of acceptability
+Thiqah thiqah | ثقة ثقة | Repeated praise | Praise at the highest level
+Amir al-mu'minin fil-hadith | أمير المؤمنين في الحديث | Commander of the Faithful in hadith | The highest title, given to such as Shu'bah and al-Bukhari
+Awthaq al-nas | أوثق الناس | Most trustworthy of people | Praise at the highest level
+Fihi nazar | فيه نظر | Questionable | Al-Bukhari's phrase for serious doubt
+Sakatu 'anhu | سكتوا عنه | They were silent about him | Al-Bukhari's phrase for a discarded narrator
+Laysa bi-shay' | ليس بشيء | Worthless | Criticism
+level: 6
+Wahin | واه | Wahi; Very weak | Criticism
+Saqit | ساقط | Fallen | Grave criticism
+Dhahib al-hadith | ذاهب الحديث | His hadith are gone | Grave criticism
+Yasriq al-hadith | يسرق الحديث | Steals hadith | Grave criticism
+Saduq yahim | صدوق يهم | Truthful but errs | Ibn Hajar's fifth level
+Yu'tabaru bihi | يعتبر به | Considered for support | Usable only as corroboration
+Mudtarib al-hadith | مضطرب الحديث | Inconsistent | Criticism
+near:
+Sahih | A grade for a hadith, not a term for a narrator. | Saheeh
+Hasan | A grade for a hadith, not a term for a narrator. | Hassan
+
+=== hadith-women-narrators
+prompt: Name a woman narrator found in the books of hadith (a female Companion or a later narrator)
+ar: اذكر امرأة يروي عنها أصحاب كتب الحديث (صحابية أو راوية بعدهن)
+difficulty: medium
+source: Ibn Hajar, al-Isabah and Tahdhib al-Tahdhib (narrators of the six books); al-Dhahabi, Siyar A'lam al-Nubala'. Death years AH.
+stopwords: umm al-mu'minin, sayyidah
+answers:
+level: 1
+'A'ishah | عائشة | Aisha; Ayesha; Aishah bint Abi Bakr | Narrated over two thousand hadith
+Umm Salamah | أم سلمة | Umm Salama; Hind bint Abi Umayyah |
+level: 2
+Hafsah | حفصة | Hafsa bint 'Umar |
+Fatimah al-Zahra' | فاطمة الزهراء | Fatimah bint Muhammad; Fatima | Narrated a small number of hadith
+Asma' bint Abi Bakr | أسماء بنت أبي بكر | Asma bint Abu Bakr; Dhat al-Nitaqayn |
+Maymunah | ميمونة | Maimuna bint al-Harith |
+Umm Habibah | أم حبيبة | Ramlah bint Abi Sufyan |
+level: 3
+Umm Sulaym | أم سليم | Umm Sulaim | Mother of Anas ibn Malik
+Asma' bint 'Umays | أسماء بنت عميس | Asma bint Umays |
+Zaynab bint Jahsh | زينب بنت جحش | Zainab bint Jahsh |
+Safiyyah bint Huyayy | صفية بنت حيي | Safiyya |
+Juwayriyah | جويرية بنت الحارث | Juwayriya bint al-Harith |
+Umm 'Atiyyah | أم عطية | Nusaybah bint al-Harith | Narrated the washing of the Prophet's daughter
+Umm Hani' | أم هانئ | Umm Hani; Fakhitah bint Abi Talib |
+Fatimah bint Qays | فاطمة بنت قيس | Fatima bint Qais | Narrated the hadith of al-Jassasah
+level: 4
+Umm al-Fadl | أم الفضل | Lubabah bint al-Harith | Wife of al-'Abbas
+Umm Ayman | أم أيمن | Barakah | The Prophet's nurse
+Al-Rubayyi' bint Mu'awwidh | الربيع بنت معوذ | Rubayyi; Rubayyi bint Muawwidh |
+Asma' bint Yazid | أسماء بنت يزيد | Asma bint Yazid | Called the spokeswoman of women
+Zaynab bint Abi Salamah | زينب بنت أبي سلمة | Zainab bint Abi Salama | The Prophet's stepdaughter
+Umm Kulthum bint 'Uqbah | أم كلثوم بنت عقبة | Umm Kulthum bint Uqbah |
+Busrah bint Safwan | بسرة بنت صفوان | Busra | Narrated the hadith on wudu' after touching the private part
+Umm Qays bint Mihsan | أم قيس بنت محصن | Umm Qais |
+Al-Shifa' bint 'Abdullah | الشفاء بنت عبد الله | Shifa | She taught women to write
+Khawlah bint Hakim | خولة بنت حكيم | Khawla bint Hakim |
+Umm al-Darda' al-Sughra | أم الدرداء الصغرى | Umm al-Darda; Hujaymah | Taught in Damascus (d. c. 81)
+Subay'ah al-Aslamiyyah | سبيعة الأسلمية | Subaya al-Aslamiyya; Subayah | Narrated the 'iddah of the pregnant widow
+Hamnah bint Jahsh | حمنة بنت جحش | Hamna bint Jahsh | Narrated the hadith on prolonged bleeding (istihadah)
+level: 5
+Umm Waraqah | أم ورقة | Umm Waraqa |
+'Amrah bint 'Abd al-Rahman | عمرة بنت عبد الرحمن | Amra bint Abd al-Rahman | 'A'ishah's student (d. 98)
+Hafsah bint Sirin | حفصة بنت سيرين | Hafsa bint Sirin | (d. c. 100)
+Mu'adhah al-'Adawiyyah | معاذة العدوية | Muadha al-Adawiyya | Of Basra (d. 83)
+'A'ishah bint Talhah | عائشة بنت طلحة | Aisha bint Talha |
+Fatimah bint al-Mundhir | فاطمة بنت المنذر | Fatima bint al-Mundhir | Granddaughter of Asma' bint Abi Bakr
+Furay'ah bint Malik | الفريعة بنت مالك | Furaya bint Malik; Furay'a | Sister of Abu Sa'id al-Khudri; the widow's 'iddah at home
+'A'ishah bint Sa'd | عائشة بنت سعد | Aisha bint Sa'd ibn Abi Waqqas | Daughter of Sa'd ibn Abi Waqqas
+level: 6
+Safiyyah bint Shaybah | صفية بنت شيبة | Safiyya bint Shayba |
+Umm Hisham bint Harithah | أم هشام بنت حارثة | Umm Hisham bint Haritha | Learned Surah Qaf from the Prophet's Friday sermons
+Khansa' bint Khidham | خنساء بنت خذام | Khansa bint Khidam | Married off without her consent; the Prophet annulled it
+near:
+Karimah al-Marwaziyyah | She taught Sahih al-Bukhari centuries later (d. 463); the compilers do not narrate from her. | Karima al-Marwaziyya
+Shuhdah al-Katibah | She taught hadith in Baghdad centuries later (d. 574); the compilers do not narrate from her. | Shuhdah bint al-Ibari
+Sitt al-Wuzara' | She taught Sahih al-Bukhari centuries later (d. 716); the compilers do not narrate from her. | Wazirah bint 'Umar
+Zaynab bint al-Kamal | She taught hadith in Damascus centuries later (d. 740); the compilers do not narrate from her. | Zainab bint al-Kamal
+'A'ishah bint 'Abd al-Hadi | She taught hadith centuries later (d. 816), Ibn Hajar among her students; the compilers do not narrate from her. | Aisha bint Abd al-Hadi
+Rabi'ah al-'Adawiyyah | Famous for her devotion, not known for narrating hadith. | Rabia al-Adawiyya; Rabia Basri
+
+=== hadith-named
+prompt: Name a hadith known by its own name (like "the hadith of Jibril")
+ar: اذكر حديثًا اشتهر باسم خاص (مثل حديث جبريل)
+difficulty: hard
+source: The collection is given with each answer.
+stopwords: hadith, hadeeth, of, the
+answers:
+level: 1
+Hadith Jibril | حديث جبريل | Jibril; Gabriel; Hadith of Gabriel | Jibril asks about islam, iman and ihsan | Muslim 8 | jibril; gabriel; ihsan
+Hadith al-niyyah | حديث النية | Actions are by intentions; Innamal a'malu bin-niyyat; Intentions | The first hadith of al-Bukhari | Al-Bukhari 1 | intention; niyyah; niyyat
+level: 2
+Hadith al-Ifk | حديث الإفك | The slander; Ifk | The slander against 'A'ishah | Al-Bukhari 4750 | slander; ifk
+Hadith al-Isra' wa al-Mi'raj | حديث الإسراء والمعراج | Isra; Mi'raj; Night Journey; Ascension |  | Al-Bukhari 3887; Muslim 162 | isra; miraj; night+journey; ascension
+Hadith al-Shafa'ah | حديث الشفاعة | Intercession; Shafa'ah | The great intercession on the Day of Judgement | Al-Bukhari 4712; Muslim 194 | intercession; shafaah
+Hadith Ghadir Khumm | حديث غدير خم | Ghadir Khumm; Ghadir | Spoken at the pool of Khumm after the Farewell Pilgrimage | Muslim 2408; al-Tirmidhi 3713 | ghadir
+Hadith al-Thaqalayn | حديث الثقلين | Thaqalayn; The two weighty things | The Book of Allah and the Prophet's family | Muslim 2408 | thaqalayn; two+weighty
+level: 3
+Hadith al-Kisa' | حديث الكساء | The cloak; Kisa | The Prophet's family under his cloak | Muslim 2424 | cloak; kisa
+Hadith Umm Zar' | حديث أم زرع | Umm Zar; Eleven women | Eleven women describe their husbands | Al-Bukhari 5189 | umm+zar; eleven+women
+Hadith Ka'b ibn Malik | حديث كعب بن مالك | The three who stayed behind; Ka'b ibn Malik | His account of staying behind from Tabuk | Al-Bukhari 4418 | kab+malik; three+stayed; stayed+behind
+Hadith al-Bitaqah | حديث البطاقة | The card; Bitaqah | The card bearing the testimony of faith | Al-Tirmidhi 2639 | card; bitaqah
+Hadith al-Nuzul | حديث النزول | Descent; Nuzul | Allah's descent in the last third of the night | Al-Bukhari 1145 | descent; nuzul; last+third
+Hadith al-Jariyah | حديث الجارية | The slave girl; Where is Allah | "Where is Allah?" | Muslim 537 | jariyah; slave+girl; where+allah
+Hadith al-Iftiraq | حديث الافتراق | Seventy-three sects; Iftiraq | The community will split into seventy-three sects | Abu Dawud 4596 | sects; seventy+three; iftiraq
+Hadith al-Tajdid | حديث التجديد | The renewer; Mujaddid | A renewer every hundred years | Abu Dawud 4291 | renew; mujaddid; tajdid
+level: 4
+Hadith al-Wali | حديث الولي | Whoever shows enmity to an ally of Mine | A hadith qudsi | Al-Bukhari 6502 | enmity+ally; wali; declare+war
+Hadith Hiraql | حديث هرقل | Heraclius; Hiraql | Heraclius questions Abu Sufyan | Al-Bukhari 7 | heraclius; hiraql
+Hadith al-Ghar | حديث الغار | The three in the cave; The cave | Three men trapped in a cave | Al-Bukhari 2272 | three+cave; cave+rock; ghar
+Hadith al-Abras wa al-Aqra' wa al-A'ma | حديث الأبرص والأقرع والأعمى | The leper, the bald man and the blind man |  | Al-Bukhari 3464 | leper; bald+blind
+Hadith Jurayj | حديث جريج | Jurayj; Juraij | The monk Jurayj | Al-Bukhari 3436 | jurayj; juraij; monk
+Hadith qatil al-mi'ah | حديث قاتل المئة | The man who killed a hundred | His repentance was accepted | Al-Bukhari 3470 | killed+hundred; ninety+nine; hundred+people
+Hadith al-Jassasah | حديث الجساسة | Jassasah; Tamim al-Dari's story | Tamim al-Dari's meeting with the Dajjal on an island | Muslim 2942 | jassasah; tamim+dari; island
+Hadith Abu Dharr "O My servants" | حديث أبي ذر: يا عبادي | O My servants; Ya 'ibadi | A hadith qudsi: "I have forbidden injustice for Myself" | Muslim 2577 | my+servants; ya+ibadi; injustice+myself
+level: 5
+Hadith shu'ab al-iman | حديث شعب الإيمان | Branches of faith; Shu'ab al-iman | Faith has seventy-odd branches | Muslim 35 | branches+faith; seventy+branches; shuab
+Hadith al-ahruf al-sab'ah | حديث الأحرف السبعة | Seven ahruf; Seven modes | The Qur'an revealed in seven modes | Al-Bukhari 4992 | seven+ahruf; seven+modes; ahruf
+Hadith al-sab'ah | حديث السبعة الذين يظلهم الله | The seven shaded; Seven under the shade | Seven whom Allah shades on the Day of Judgement | Al-Bukhari 660 | seven+shade; shade+throne
+Hadith al-qullatayn | حديث القلتين | Two qullahs; Qullatayn | On water reaching two qullahs | Abu Dawud 63 | qullah; qullatayn
+Hadith al-musi' salatahu | حديث المسيء صلاته | The man who prayed badly; Musi' salatahu | The Prophet ﷺ teaches him to pray | Al-Bukhari 757 | prayed+badly; musi; pray+again
+Hadith Ibn 'Abbas "Be mindful of Allah" | حديث ابن عباس: احفظ الله | Ihfaz Allah; O boy, I will teach you words | "Be mindful of Allah and He will protect you" | Al-Tirmidhi 2516 | ihfaz; mindful; protect+you; young+boy
+Hadith al-'Irbad | حديث العرباض | Irbad ibn Sariyah; Hold to my Sunnah | "Hold to my Sunnah and the Sunnah of the rightly guided caliphs" | Abu Dawud 4607 | irbad; molar; rightly+guided
+level: 6
+Hadith Mu'adh | حديث معاذ | Mu'adh to Yemen; By what will you judge | Mu'adh asked how he would judge in Yemen; many critics grade it weak | Abu Dawud 3592 | muadh+yemen; how+judge
+Hadith Umm Ma'bad | حديث أم معبد | Umm Ma'bad | Her description of the Prophet ﷺ during the Hijrah | Al-Hakim, al-Mustadrak | umm+mabad
+Hadith Bi'r Buda'ah | حديث بئر بضاعة | Bi'r Buda'ah; Water is pure | "Water is pure; nothing makes it impure" | Abu Dawud 66 | budaah; buda'ah
+Hadith al-'Asharah al-Mubashsharun | حديث العشرة المبشرين | The ten promised Paradise | The ten named as people of Paradise | Al-Tirmidhi 3747 | ten+paradise; ten+promised
+Hadith Islam Salman | حديث إسلام سلمان | Salman's conversion; Salman al-Farisi's story | His own account of his search for the truth | Ahmad, al-Musnad 23737 | salman
+Hadith "Convey from me" | حديث بلغوا عني | Ballighu 'anni; Convey even one verse | "Convey from me, even one verse" | Al-Bukhari 3461 | convey; ballighu; one+verse
+=== hadith-transmission-terms
+prompt: Name a term for how hadith are received, passed on or recorded
+ar: اذكر مصطلحًا من مصطلحات تحمل الحديث وأدائه وتدوينه
+difficulty: hard
+source: Ibn al-Salah, Muqaddimah (on the ways of receiving hadith); al-Khatib al-Baghdadi, al-Kifayah; al-Suyuti, Tadrib al-Rawi
+stopwords: the
+answers:
+level: 1
+Isnad | إسناد | Chain; Chain of narrators |
+Matn | متن | Text |
+Sanad | سند |  | Another word for the chain of narrators
+level: 2
+Riwayah | رواية | Transmission; Narration |
+Rawi | راو | Narrator |
+Sama' | السماع | Sama; Hearing | Hearing the teacher read; the strongest way of receiving
+'Ard | العرض | Ard; Qira'ah 'ala al-shaykh; Reading to the teacher | The student reads, the teacher listens
+Ijazah | الإجازة | Ijaza; Licence; Permission | Permission to transmit
+Muhaddith | المحدث | Hadith scholar |
+level: 3
+Munawalah | المناولة | Munawala; Handing over | The teacher hands over his book
+Mukatabah | المكاتبة | Mukataba; Correspondence | Transmitting by letter
+I'lam | الإعلام | Ilam; Notification | Telling a student that a book is one's own narration
+Wasiyyah | الوصية | Bequest | Bequeathing one's books to a student
+Wijadah | الوجادة | Wijada; Finding | Finding a text in someone's handwriting
+Haddathana | حدثنا | Haddathana; Haddathani | "He narrated to us"
+Akhbarana | أخبرنا | Akhbarana; Akhbarani | "He informed us"
+Anba'ana | أنبأنا | Anbaana | "He told us", often used for ijazah
+Sami'tu | سمعت | Samitu; I heard | "I heard"
+Talib al-hadith | طالب الحديث | Student of hadith |
+level: 4
+'An'anah | العنعنة | Ananah; 'An | Narrating with "from" ('an)
+Imla' | الإملاء | Imla; Dictation | Dictating hadith in a gathering
+Mustamli | المستملي | Repeater | The one who relayed the dictation to the crowd
+Rihlah fi talab al-hadith | الرحلة في طلب الحديث | Rihlah; Travelling for hadith |
+'Uluw al-isnad | علو الإسناد | High chain; 'Uluw | A chain with few links
+Nuzul al-isnad | نزول الإسناد | Low chain | A chain with many links
+Tahammul | التحمل | Receiving | Receiving hadith from a teacher
+Ada' | الأداء | Ada; Delivery | Passing hadith on
+level: 5
+Dirayah | الدراية | Understanding | Study of the sense and soundness of reports
+Mudhakarah | المذاكرة | Revision | Revising hadith with fellow students
+Kitabat al-hadith | كتابة الحديث | Writing hadith | Writing hadith down
+Tadwin | التدوين | Recording | The official recording ordered by 'Umar ibn 'Abd al-'Aziz
+Tabaqat al-sama' | طبقات السماع | Audition certificates; Sama' notes | Notes recording who heard a book
+Majlis al-imla' | مجلس الإملاء | Dictation session |
+level: 6
+Musalsal | المسلسل | Chain with a shared feature | Every narrator repeats the same act or words
+Mushafahah | المشافهة | Face to face | Receiving directly by word of mouth
+Musnid | المسند | Holder of chains | One who narrates hadith with their chains
+near:
+Tawatur | A grade of transmission (mass transmission), counted among the classifications of hadith. | Mutawatir
+
+=== hadith-nawawi-forty
+prompt: Name a hadith from al-Nawawi's Forty (say its well-known words or theme)
+ar: اذكر حديثًا من الأربعين النووية
+difficulty: medium
+source: Al-Nawawi, al-Arba'in al-Nawawiyyah (42 hadith); its sources are al-Bukhari, Muslim and the Sunan. The number gives the hadith's place in the Forty.
+stopwords: hadith, the, of, a, that
+answers:
+level: 1
+Actions are by intentions | إنما الأعمال بالنيات | Innamal a'malu bin-niyyat; Intentions | No. 1, from 'Umar |  | action+intention; deed+intention; niyyah; niyyat; intentions
+The hadith of Jibril | حديث جبريل | Jibril; Gabriel; Islam, iman and ihsan | No. 2, from 'Umar |  | jibril; gabriel; ihsan
+Islam is built on five | بني الإسلام على خمس | Five pillars; Built on five | No. 3, from Ibn 'Umar |  | built+five; five+pillar; pillars+islam
+level: 2
+The creation of man in the womb | إن أحدكم يجمع خلقه في بطن أمه | Forty days in the womb; The angel writes four things | No. 4, from Ibn Mas'ud |  | womb; forty+days; creation+mother; angel+four
+Whoever innovates in this affair of ours | من أحدث في أمرنا هذا ما ليس منه فهو رد | Innovation is rejected; Bid'ah rejected | No. 5, from 'A'ishah |  | innovation; innovate; bidah; ahdatha
+The halal is clear and the haram is clear | إن الحلال بين وإن الحرام بين | Halal is clear; Doubtful matters | No. 6, from al-Nu'man ibn Bashir |  | halal+clear; haram+clear; doubtful; lump+flesh
+Religion is sincere counsel | الدين النصيحة | Deen is naseehah; Nasihah | No. 7, from Tamim al-Dari |  | nasihah; naseeha; counsel; sincer
+I have been ordered to fight people | أمرت أن أقاتل الناس | Ordered to fight | No. 8, from Ibn 'Umar |  | ordered+fight; commanded+fight
+What I forbid you, avoid | ما نهيتكم عنه فاجتنبوه | Do what you are able; Too many questions | No. 9, from Abu Hurayrah |  | forbid+avoid; forbade+avoid; command+able; many+questions
+Allah is good and accepts only what is good | إن الله طيب لا يقبل إلا طيبا | Allah is pure; Allah is tayyib | No. 10, from Abu Hurayrah |  | good+accept; pure+accept; tayyib; dishevel
+level: 3
+Leave what makes you doubt | دع ما يريبك إلى ما لا يريبك | Da' ma yuribuk | No. 11, from al-Hasan ibn 'Ali |  | doubt; yuribuk
+Leaving what does not concern him | من حسن إسلام المرء تركه ما لا يعنيه | Leave what does not concern you | No. 12, from Abu Hurayrah |  | concern; yanihi; excellence+islam
+None of you believes until he loves for his brother | لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه | Love for your brother | No. 13, from Anas |  | love+brother; loves+brother; want+brother
+The blood of a Muslim is lawful only in three cases | لا يحل دم امرئ مسلم إلا بإحدى ثلاث | Blood of a Muslim | No. 14, from Ibn Mas'ud |  | blood+muslim; blood+three
+Speak good or keep silent | من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت | Speak good or be silent; Honour your guest | No. 15, from Abu Hurayrah |  | speak+good; say+good; silent; guest; neighbour
+Do not become angry | لا تغضب | La taghdab; Don't get angry | No. 16, from Abu Hurayrah |  | angry; anger; taghdab
+Allah has prescribed excellence in everything | إن الله كتب الإحسان على كل شيء | Ihsan in everything; Sharpen your blade | No. 17, from Shaddad ibn Aws |  | ihsan+everything; excellence+everything; sharpen; slaughter
+Fear Allah wherever you are | اتق الله حيثما كنت | Follow a bad deed with a good one | No. 18, from Abu Dharr and Mu'adh |  | fear+wherever; taqwa+wherever; bad+deed; wipe+out
+Be mindful of Allah and He will protect you | احفظ الله يحفظك | O boy, I will teach you some words; Ihfaz Allah | No. 19, from Ibn 'Abbas |  | mindful; ihfaz; protect+you; pens+lifted; ink+dry
+If you feel no shame, do as you wish | إذا لم تستح فاصنع ما شئت | Modesty; Haya' | No. 20, from Abu Mas'ud |  | shame; modesty; haya; hayaa
+level: 4
+Say "I believe in Allah", then be upright | قل آمنت بالله ثم استقم | Istiqamah; Be steadfast | No. 21, from Sufyan ibn 'Abdullah |  | steadfast; istiqam; upright
+If I pray the obligatory prayers, will I enter Paradise? | أرأيت إذا صليت المكتوبات | Obligations and Paradise | No. 22, from Jabir |  | obligatory+paradise; prayed+paradise; enter+paradise
+Purification is half of faith | الطهور شطر الإيمان | Cleanliness is half of faith; Alhamdulillah fills the scale | No. 23, from Abu Malik al-Ash'ari |  | half+faith; purif+half; clean+half; fills+scale
+O My servants, I have forbidden injustice for Myself | يا عبادي إني حرمت الظلم على نفسي | Injustice forbidden; Ya 'ibadi | No. 24, from Abu Dharr |  | injustice; oppression; zulm; my+servants
+The wealthy have taken the rewards | ذهب أهل الدثور بالأجور | Every tasbih is charity | No. 25, from Abu Dharr |  | wealthy+reward; dathur; tasbih+charity
+Every joint owes charity each day | كل سلامى من الناس عليه صدقة | Charity for every joint; Removing harm from the road | No. 26, from Abu Hurayrah |  | joint; sulama; remov+road; bone+charity
+Righteousness is good character | البر حسن الخلق | Birr; Sin is what wavers in the heart | No. 27, from al-Nawwas ibn Sam'an |  | righteous; birr; waver; consult+heart
+Hold to my Sunnah and that of the rightly guided caliphs | عليكم بسنتي وسنة الخلفاء الراشدين | Hadith of al-'Irbad; Bite onto it with your molars | No. 28, from al-'Irbad ibn Sariyah |  | rightly+guided; molar; irbad; sunnah+caliph
+Tell me of a deed that will take me into Paradise | أخبرني بعمل يدخلني الجنة | Hadith of Mu'adh; Restrain your tongue | No. 29, from Mu'adh ibn Jabal |  | deed+paradise; tongue; head+matter
+Allah has laid down obligations, so do not neglect them | إن الله فرض فرائض فلا تضيعوها | Limits of Allah; Silent out of mercy | No. 30, from Abu Tha'labah al-Khushani |  | obligation+neglect; limits+transgress; silent+mercy
+level: 5
+Renounce the world and Allah will love you | ازهد في الدنيا يحبك الله | Zuhd; Asceticism | No. 31, from Sahl ibn Sa'd |  | renounce; zuhd; ascetic; detach
+No harm and no returning harm | لا ضرر ولا ضرار | La darar wa la dirar | No. 32, from Abu Sa'id al-Khudri |  | harm; darar; dirar
+If people were given according to their claims | لو يعطى الناس بدعواهم | Proof on the claimant | No. 33, from Ibn 'Abbas |  | claim; proof+claimant; oath+denies
+Whoever sees an evil, let him change it with his hand | من رأى منكم منكرا فليغيره بيده | Changing evil; Hand, tongue, heart | No. 34, from Abu Sa'id al-Khudri |  | evil+hand; munkar; change+evil; weakest+faith
+Do not envy one another | لا تحاسدوا | Do not hate one another; Taqwa is here | No. 35, from Abu Hurayrah |  | envy; hate+another; taqwa+here
+Whoever relieves a believer of a hardship | من نفس عن مؤمن كربة | Relieving hardship | No. 36, from Abu Hurayrah |  | relieve; hardship; kurbah; conceal+muslim; path+knowledge
+level: 6
+Allah has written down good and bad deeds | إن الله كتب الحسنات والسيئات | Intending a good deed | No. 37, from Ibn 'Abbas |  | good+bad+deed; intend+good; ten+times; seven+hundred
+Whoever shows enmity to an ally of Mine | من عادى لي وليا فقد آذنته بالحرب | I declare war on him; Voluntary deeds | No. 38, from Abu Hurayrah |  | enmity; ally; declare+war; voluntary
+Allah has pardoned my nation for mistakes and forgetfulness | إن الله تجاوز لي عن أمتي الخطأ والنسيان | Mistakes, forgetfulness and coercion | No. 39, from Ibn 'Abbas |  | mistake; forget; coercion; coerced; compel
+Be in the world as a stranger or a traveller | كن في الدنيا كأنك غريب أو عابر سبيل | Stranger in the world | No. 40, from Ibn 'Umar |  | stranger; traveller; wayfarer
+None of you believes until his desires follow what I brought | لا يؤمن أحدكم حتى يكون هواه تبعا لما جئت به | Desires follow | No. 41, from 'Abdullah ibn 'Amr |  | desire+follow; hawa; inclination+follow
+O son of Adam, as long as you call upon Me | يا ابن آدم إنك ما دعوتني ورجوتني | An earth-full of sins | No. 42, from Anas |  | son+adam; call+upon; earth+sins; clouds

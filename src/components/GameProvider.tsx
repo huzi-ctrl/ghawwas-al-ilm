@@ -1,0 +1,466 @@
+"use client";
+
+import { DIVE_INTRO_MS } from "@/config/rules";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useReducer,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
+import { dailyQuestions } from "@/lib/daily";
+import {
+  gameReducer,
+  isDiving,
+  initialGameState,
+  timeLeft,
+  totalPoints,
+  type DiveMode,
+  type GameState,
+  type RoundResult,
+} from "@/lib/game";
+import { creditDive, EMPTY_PROGRESS, type Progress } from "@/lib/progression";
+import { getQuestion, pickGameQuestions, QUESTIONS, type Question } from "@/lib/questions";
+import { apiHealth, checkAnswerRemotely, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
+import { setSoundEnabled, sounds } from "@/lib/sound";
+import {
+  clearHistory,
+  DEFAULT_SETTINGS,
+  loadDailyProgress,
+  loadHistory,
+  loadRankProgress,
+  loadRecentQuestionIds,
+  loadSettings,
+  queueForReview,
+  recordDive,
+  saveDailyProgress,
+  saveRankProgress,
+  saveRecentQuestionIds,
+  saveSettings,
+  type DailyProgress,
+  type DiveRecord,
+  type Settings,
+} from "@/lib/storage";
+import { useTodayDiveNumber } from "./clock";
+
+// ── Saved data as external stores (read only in the browser) ──
+function localStore<T>(load: () => T, serverValue: T) {
+  let cache: T | undefined;
+  const listeners = new Set<() => void>();
+  return {
+    subscribe(listener: () => void) {
+      listeners.add(listener);
+      return () => {
+        listeners.delete(listener);
+      };
+    },
+    getSnapshot(): T {
+      if (cache === undefined) cache = load();
+      return cache;
+    },
+    getServerSnapshot(): T {
+      return serverValue;
+    },
+    set(value: T) {
+      cache = value;
+      listeners.forEach((l) => l());
+    },
+  };
+}
+
+const NO_DIVES: DiveRecord[] = [];
+const historyStore = localStore(loadHistory, NO_DIVES);
+const settingsStore = localStore(loadSettings, DEFAULT_SETTINGS);
+const rankStore = localStore(loadRankProgress, EMPTY_PROGRESS);
+
+/** What the latest finished dive added to the player's career progress. */
+export interface RankCredit {
+  diveId: string;
+  gained: number;
+  before: number;
+  after: number;
+  mode: DiveMode;
+}
+const creditStore = localStore<RankCredit | null>(() => null, null);
+
+/** A finished dive with its questions, ready for the results screen. */
+export interface ShownDive {
+  id: string;
+  mode: DiveMode;
+  diveNumber: number | null;
+  at: number;
+  questions: Question[];
+  results: RoundResult[];
+}
+
+export function diveId(dive: Pick<GameState, "mode" | "diveNumber" | "startedAt">): string {
+  return dive.mode === "daily" && dive.diveNumber !== null ? `daily-${dive.diveNumber}` : `practice-${dive.startedAt}`;
+}
+
+function shownFromRecord(record: DiveRecord | undefined): ShownDive | null {
+  if (!record?.rounds?.length) return null;
+  const questions = record.rounds.map((r) => getQuestion(r.questionId));
+  if (questions.some((q) => !q)) return null;
+  return {
+    id: record.id,
+    mode: record.mode,
+    diveNumber: record.diveNumber,
+    at: record.at,
+    questions: questions as Question[],
+    results: record.rounds,
+  };
+}
+
+/** Rebuilds an unfinished daily dive from storage, if it is today's and still consistent. */
+function restoredState(progress: DailyProgress | null, today: number, now: number): GameState | null {
+  if (!progress || progress.diveNumber !== today) return null;
+  const questions = progress.questionIds.map((id) => getQuestion(id));
+  if (questions.length === 0 || questions.some((q) => !q)) return null;
+  const answered = progress.results.length;
+  const consistent = progress.phase === "reveal" ? answered === progress.round + 1 : answered === progress.round;
+  if (!consistent || progress.round >= questions.length) return null;
+  return {
+    ...initialGameState,
+    phase: progress.phase,
+    questions: questions as Question[],
+    round: progress.round,
+    phaseEndsAt: progress.phaseEndsAt,
+    now,
+    startedAt: progress.startedAt,
+    results: progress.results,
+    mode: "daily",
+    diveNumber: progress.diveNumber,
+    pendingInput: progress.pendingInput ?? null,
+    notice: progress.pendingInput ? { input: progress.pendingInput, reason: null } : null,
+  };
+}
+
+interface GameContextValue {
+  state: GameState;
+  /** Every dive remembered on this device, oldest first. */
+  history: DiveRecord[];
+  settings: Settings;
+  /** Progress towards the career ranks. */
+  rankProgress: Progress;
+  /** What the latest finished dive added to it (this session only). */
+  lastCredit: RankCredit | null;
+  /** Today's daily dive number (0 until the page knows the date). */
+  today: number;
+  /** Today's finished daily dive, if played. */
+  todayDaily: DiveRecord | null;
+  dailyInProgress: boolean;
+  /** The dive the results screen shows. */
+  shownDive: ShownDive | null;
+  /** The site's API, once known (null: none, so answers wait for review on this device). */
+  api: Health | null;
+  startDaily: () => boolean;
+  startPractice: () => void;
+  submitAnswer: (input: string) => void;
+  keepPending: () => void;
+  skipQuestion: () => void;
+  nextQuestion: () => void;
+  leaveDive: () => void;
+  showDive: (id: string) => void;
+  updateSettings: (patch: Partial<Settings>) => void;
+  forgetHistory: () => void;
+  /** Re-reads everything saved (after importing a backup). */
+  reloadSaved: () => void;
+}
+
+const GameContext = createContext<GameContextValue | null>(null);
+
+const TICK_MS = 100;
+
+export function GameProvider({ children }: { children: React.ReactNode }) {
+  const [state, dispatch] = useReducer(gameReducer, initialGameState);
+  const history = useSyncExternalStore(historyStore.subscribe, historyStore.getSnapshot, historyStore.getServerSnapshot);
+  const settings = useSyncExternalStore(settingsStore.subscribe, settingsStore.getSnapshot, settingsStore.getServerSnapshot);
+  const rankProgress = useSyncExternalStore(rankStore.subscribe, rankStore.getSnapshot, rankStore.getServerSnapshot);
+  const lastCredit = useSyncExternalStore(creditStore.subscribe, creditStore.getSnapshot, creditStore.getServerSnapshot);
+  const today = useTodayDiveNumber();
+  const [selectedDiveId, setSelectedDiveId] = useState<string | null>(null);
+  const [api, setApi] = useState<Health | null>(null);
+
+  // Is there an API (answer checker, database)? Ask once; send answers saved while offline.
+  useEffect(() => {
+    let live = true;
+    const ask = () =>
+      apiHealth().then((health) => {
+        if (!live) return;
+        setApi(health);
+        if (health) void sendQueuedAnswers();
+      });
+    void ask();
+    window.addEventListener("online", ask);
+    return () => {
+      live = false;
+      window.removeEventListener("online", ask);
+    };
+  }, []);
+
+  // The checker becomes usable mid-dive once the API answers.
+  useEffect(() => {
+    if (api && isDiving(state) && state.checkAvailable !== api.checker) dispatch({ type: "refresh", checkAvailable: api.checker });
+  }, [api, state]);
+
+  // Drive the countdowns while a question is previewing or open.
+  const timed = state.phase === "preview" || state.phase === "answering";
+  useEffect(() => {
+    if (!timed) return;
+    const tick = () => dispatch({ type: "tick", now: Date.now() });
+    const id = window.setInterval(tick, TICK_MS);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      window.clearInterval(id);
+      document.removeEventListener("visibilitychange", tick);
+    };
+  }, [timed]);
+
+  const startedAtRef = useRef(0);
+  useEffect(() => {
+    startedAtRef.current = state.startedAt;
+  }, [state.startedAt]);
+
+  // Answers accepted since the bank was written, for the dive's questions (once per dive, if there is an API).
+  const archiveLoaded = useRef(0);
+  useEffect(() => {
+    if (!api || !isDiving(state) || archiveLoaded.current === state.startedAt) return;
+    archiveLoaded.current = state.startedAt;
+    const startedAt = state.startedAt;
+    void loadArchive(state.questions).then((loaded) => {
+      if (!loaded || startedAt !== startedAtRef.current) return;
+      dispatch({ type: "refresh", questions: loaded });
+    });
+  }, [api, state]);
+
+  // An answer that is not on the list goes to the answer checker while the breath timer waits.
+  const checkingKey = state.phase === "checking" && state.checking ? `${state.startedAt}|${state.round}|${state.checking.input}` : "";
+  useEffect(() => {
+    if (!checkingKey || !state.checking) return;
+    const controller = new AbortController();
+    const question = state.questions[state.round];
+    const input = state.checking.input;
+    void checkAnswerRemotely(question, input).then((result) => {
+      if (controller.signal.aborted) return;
+      dispatch({ type: "checkResult", result, now: Date.now() });
+    });
+    return () => controller.abort();
+    // Only a new check (a new key) starts a request.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [checkingKey]);
+
+  // Answers kept for review without a checker are queued to send once the API is reachable.
+  const queuedRef = useRef(new Set<string>());
+  useEffect(() => {
+    for (const r of state.results) {
+      if (r.outcome !== "pending" || !r.input || r.check?.verdict === "pending") continue;
+      const key = `${state.startedAt}|${r.questionId}|${r.input}`;
+      if (queuedRef.current.has(key)) continue;
+      queuedRef.current.add(key);
+      queueForReview({ questionId: r.questionId, input: r.input, at: Date.now() });
+    }
+  }, [state.results, state.startedAt]);
+
+  // Resume today's unfinished daily dive after a reload (once the date is known).
+  const restoreChecked = useRef(false);
+  useEffect(() => {
+    if (!today || restoreChecked.current) return;
+    restoreChecked.current = true;
+    const progress = loadDailyProgress();
+    const restored = restoredState(progress, today, Date.now());
+    if (restored) queueMicrotask(() => dispatch({ type: "restore", state: restored }));
+    else if (progress) saveDailyProgress(null);
+  }, [today]);
+
+  // Keep an unfinished daily dive in storage, writing only when the dive moves on.
+  const savedKey = useRef("");
+  useEffect(() => {
+    if (!restoreChecked.current || state.mode !== "daily" || state.diveNumber === null || !isDiving(state)) return;
+    const checking = state.phase === "checking" && state.checking;
+    const phase = checking ? "answering" : (state.phase as DailyProgress["phase"]);
+    const phaseEndsAt = checking ? Date.now() + state.checking!.remainingMs : state.phaseEndsAt;
+    const key = `${state.startedAt}|${phase}|${state.round}|${state.results.length}|${checking ? "c" : state.phaseEndsAt}|${state.pendingInput}`;
+    if (key === savedKey.current) return;
+    savedKey.current = key;
+    saveDailyProgress({
+      diveNumber: state.diveNumber,
+      questionIds: state.questions.map((q) => q.id),
+      phase,
+      round: state.round,
+      phaseEndsAt,
+      startedAt: state.startedAt,
+      results: state.results,
+      pendingInput: checking ? state.checking!.input : state.pendingInput,
+    });
+  }, [state]);
+
+  // Remember each finished dive once and credit the career rank.
+  const recorded = useRef(0);
+  useEffect(() => {
+    if (state.phase !== "finished" || recorded.current === state.startedAt) return;
+    recorded.current = state.startedAt;
+    const id = diveId(state);
+    const points = totalPoints(state);
+    historyStore.set(
+      recordDive({
+        id,
+        mode: state.mode,
+        diveNumber: state.diveNumber,
+        at: state.now,
+        points,
+        grades: state.results.map((r) => r.grade),
+        questionIds: state.questions.map((q) => q.id),
+        rounds: state.results,
+      })
+    );
+    if (state.mode === "daily") saveDailyProgress(null);
+    // Career progress: counted once per dive, practice at half and capped per day.
+    const before = rankStore.getSnapshot();
+    const credit = creditDive(before, { id, mode: state.mode, points, at: state.now });
+    saveRankProgress(credit.progress);
+    rankStore.set(credit.progress);
+    creditStore.set({ diveId: id, gained: credit.gained, before: before.points, after: credit.progress.points, mode: state.mode });
+  }, [state]);
+
+  // Sound cues for what just happened.
+  useEffect(() => setSoundEnabled(settings.sound), [settings.sound]);
+  const previous = useRef(state);
+  useEffect(() => {
+    const before = previous.current;
+    previous.current = state;
+    if (before === state || before.startedAt !== state.startedAt) return;
+    if (before.phase === "preview" && state.phase === "answering") sounds.go();
+    if (state.phase === "answering") {
+      const secs = Math.ceil(timeLeft(state) / 1000);
+      const was = before.phase === "answering" ? Math.ceil(timeLeft(before) / 1000) : Infinity;
+      if (secs >= 1 && secs <= 5 && secs < was) sounds.tick();
+    }
+    if (state.phase === "reveal" && before.phase !== "reveal") {
+      const r = state.results[state.round];
+      if (r?.outcome === "accepted" && r.grade) sounds.accept(r.grade);
+      else if (r?.outcome === "rejected") sounds.reject();
+      else sounds.timeout();
+    }
+    if (state.phase === "finished" && before.phase !== "finished") sounds.finish();
+  }, [state]);
+
+  const startDaily = useCallback(() => {
+    if (!today || historyStore.getSnapshot().some((d) => d.id === `daily-${today}`)) return false;
+    sounds.start();
+    setSelectedDiveId(null);
+    dispatch({
+      type: "start",
+      questions: dailyQuestions(today),
+      now: Date.now(),
+      mode: "daily",
+      diveNumber: today,
+      checkAvailable: api?.checker ?? false,
+      introMs: DIVE_INTRO_MS,
+    });
+    return true;
+  }, [today, api]);
+
+  const startPractice = useCallback(() => {
+    // Keep today's daily questions fresh, and avoid the last practice dive's.
+    const avoid = [...(today ? dailyQuestions(today).map((q) => q.id) : []), ...loadRecentQuestionIds()];
+    const questions = pickGameQuestions(QUESTIONS, { avoid });
+    saveRecentQuestionIds(questions.map((q) => q.id));
+    sounds.start();
+    setSelectedDiveId(null);
+    dispatch({ type: "start", questions, now: Date.now(), mode: "practice", checkAvailable: api?.checker ?? false, introMs: DIVE_INTRO_MS });
+  }, [today, api]);
+
+  const submitAnswer = useCallback((input: string) => {
+    sounds.prime();
+    dispatch({ type: "submit", input, now: Date.now() });
+  }, []);
+  const keepPending = useCallback(() => dispatch({ type: "keepPending", now: Date.now() }), []);
+  const skipQuestion = useCallback(() => dispatch({ type: "skip", now: Date.now() }), []);
+
+  const nextQuestion = useCallback(() => {
+    sounds.prime();
+    dispatch({ type: "next", now: Date.now() });
+  }, []);
+
+  const leaveDive = useCallback(() => dispatch({ type: "reset" }), []);
+
+  const updateSettings = useCallback((patch: Partial<Settings>) => {
+    const next = { ...settingsStore.getSnapshot(), ...patch };
+    saveSettings(next);
+    settingsStore.set(next);
+  }, []);
+
+  const forgetHistory = useCallback(() => {
+    clearHistory();
+    historyStore.set([]);
+    rankStore.set(EMPTY_PROGRESS);
+    creditStore.set(null);
+    setSelectedDiveId(null);
+    dispatch({ type: "reset" });
+  }, []);
+
+  const reloadSaved = useCallback(() => {
+    historyStore.set(loadHistory());
+    settingsStore.set(loadSettings());
+    rankStore.set(loadRankProgress());
+    creditStore.set(null);
+    setSelectedDiveId(null);
+  }, []);
+
+  const todayDaily = useMemo(() => (today ? (history.find((d) => d.id === `daily-${today}`) ?? null) : null), [history, today]);
+  const dailyInProgress = state.mode === "daily" && isDiving(state);
+
+  const shownDive = useMemo<ShownDive | null>(() => {
+    const selected = selectedDiveId ? shownFromRecord(history.find((d) => d.id === selectedDiveId)) : null;
+    if (selected) return selected;
+    if (state.phase === "finished") {
+      return {
+        id: diveId(state),
+        mode: state.mode,
+        diveNumber: state.diveNumber,
+        at: state.now,
+        questions: state.questions,
+        results: state.results,
+      };
+    }
+    return shownFromRecord(todayDaily ?? undefined) ?? shownFromRecord([...history].reverse().find((d) => d.rounds));
+  }, [selectedDiveId, history, state, todayDaily]);
+
+  const value = useMemo(
+    () => ({
+      state,
+      history,
+      settings,
+      rankProgress,
+      lastCredit,
+      today,
+      todayDaily,
+      dailyInProgress,
+      shownDive,
+      api,
+      startDaily,
+      startPractice,
+      submitAnswer,
+      keepPending,
+      skipQuestion,
+      nextQuestion,
+      leaveDive,
+      showDive: setSelectedDiveId,
+      updateSettings,
+      forgetHistory,
+      reloadSaved,
+    }),
+    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, submitAnswer, keepPending, skipQuestion, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+  );
+  return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
+}
+
+export function useGame(): GameContextValue {
+  const ctx = useContext(GameContext);
+  if (!ctx) throw new Error("useGame must be used inside <GameProvider>");
+  return ctx;
+}
