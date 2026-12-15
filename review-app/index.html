@@ -39,6 +39,16 @@
   .lock input { min-width: 0; flex: 1 1 220px; }
   .bad-text { color: var(--bad); min-height: 1.5em; margin-top: 8px; }
   .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .pick { display: flex; gap: 10px; align-items: center; }
+  .pick input { width: 20px; height: 20px; accent-color: var(--gold); }
+  .bulk { position: sticky; top: 0; z-index: 1; width: min(100% - 24px, 980px); margin: 0 auto; padding: 8px 10px; background: #0b1838; box-shadow: 0 2px 0 var(--edge); }
+  .filters input[type="search"] { flex: 1 1 220px; }
+  .filters select { flex: 1 1 280px; max-width: 100%; }
+  details { margin: 10px 0; }
+  summary { cursor: pointer; color: var(--soft); }
+  table { border-collapse: collapse; margin-top: 8px; font-size: 13px; }
+  th, td { padding: 4px 10px; text-align: right; border-bottom: 1px solid var(--edge); }
+  th:first-child, td:first-child { text-align: left; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 </head>
@@ -68,10 +78,39 @@
     <button type="button" class="ghost" data-status="reviewer_rejected">Rejected</button>
     <button type="button" class="ghost" data-status="alias">Other spellings</button>
   </div>
-  <div class="row"><button type="button" class="ghost" id="export">Download reviewed answers</button></div>
+  <div class="row filters">
+    <label for="question-filter" class="sr-only">Question</label>
+    <select id="question-filter"><option value="">All questions</option></select>
+    <label for="search" class="sr-only">Search answers</label>
+    <input id="search" type="search" placeholder="Search answers, names and reasons" autocomplete="off">
+  </div>
+  <div class="row">
+    <label for="reviewer" class="muted">Your name (recorded with your decisions)</label>
+    <input id="reviewer" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Aisha">
+    <button type="button" class="ghost" id="export">Download reviewed answers</button>
+  </div>
+  <details>
+    <summary>What the answer checker cost</summary>
+    <table id="costs">
+      <thead><tr><th>Day (UTC)</th><th>Checks</th><th>Searches</th><th>Tokens</th><th>Estimated cost</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p id="costs-total" class="muted"></p>
+  </details>
   <p id="status" role="status"></p>
 </header>
-<main id="list"></main>
+  <div id="bulk" class="row bulk" hidden>
+    <strong id="bulk-count"></strong>
+    <button type="button" id="bulk-verify">Verify selected</button>
+    <label for="bulk-reason" class="sr-only">Reason shown to players for a rejection</label>
+    <input id="bulk-reason" type="text" placeholder="Reason for rejecting (shown to players)">
+    <button type="button" class="bad" id="bulk-reject">Reject selected</button>
+    <button type="button" class="ghost" id="bulk-clear">Clear</button>
+  </div>
+<main>
+  <div id="list"></div>
+  <div class="row"><button type="button" class="ghost" id="more" hidden>Show more</button></div>
+</main>
 </div>
 <script src="/review/review.js" defer></script>
 </body>

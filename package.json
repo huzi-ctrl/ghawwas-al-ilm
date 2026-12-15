@@ -13,6 +13,7 @@
     "test:e2e": "playwright test",
     "build:standalone": "node scripts/build-web.mjs standalone",
     "review:export": "node scripts/export-review-sheet.mjs",
+    "review:merge": "node scripts/merge-reviewed.mjs",
     "bank": "node scripts/build-bank.mjs",
     "schedule": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/daily-schedule.mjs",
     "build:site": "npm run bank -- --check && npm run schedule -- --check && node scripts/build-web.mjs site",

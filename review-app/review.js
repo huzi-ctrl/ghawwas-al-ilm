@@ -1,5 +1,7 @@
-// The reviewers' page: lists archive answers by status and records decisions through the
-// reviewer API (/api/admin/*). The reviewer token stays in this browser tab's session storage.
+// The reviewers' page: lists archive answers by status (filtered by question or searched),
+// records decisions one at a time or in bulk through the reviewer API (/api/admin/*), and shows
+// what the answer checker has cost. The reviewer token stays in this browser tab's session
+// storage; the reviewer's name (recorded with each decision) stays in this browser.
 (() => {
   const $ = (sel) => document.querySelector(sel);
   const list = $("#list");
@@ -7,7 +9,17 @@
   const tokenInput = $("#token");
   let token = sessionStorage.getItem("ghawwas-review-token") || "";
   let current = "pending";
+  let shown = 0;
+  let total = 0;
+  const selected = new Set();
   const questions = new Map();
+  const PAGE = 50;
+  const reviewerInput = $("#reviewer");
+  const questionFilter = $("#question-filter");
+  const searchInput = $("#search");
+  reviewerInput.value = localStorage.getItem("ghawwas-reviewer") || "";
+  reviewerInput.addEventListener("change", () => localStorage.setItem("ghawwas-reviewer", reviewerInput.value.trim()));
+  const reviewer = () => reviewerInput.value.trim();
   const labels = new Map([...document.querySelectorAll("[data-status]")].map((b) => [b, b.textContent]));
 
   const say = (text) => (status.textContent = text);
@@ -42,7 +54,7 @@
 
   async function act(id, body) {
     try {
-      await api(`answers/${id}`, { method: "POST", body: JSON.stringify(body) });
+      await api(`answers/${id}`, { method: "POST", body: JSON.stringify({ ...body, reviewer: reviewer() }) });
       say("Saved.");
       await load();
     } catch (e) {
@@ -95,12 +107,23 @@
         answer.status === "pending" ? null : el("button", { type: "button", class: "ghost", onclick: () => act(answer.id, { action: "reopen", note: form.note.value }) }, "Back to awaiting review")
       )
     );
+    const pick = el("input", {
+      type: "checkbox",
+      "aria-label": `Select ${answer.input}`,
+      checked: selected.has(answer.id),
+      onchange: (e) => {
+        if (e.target.checked) selected.add(answer.id);
+        else selected.delete(answer.id);
+        updateBulk();
+      },
+    });
+    const decided = answer.reviewed_by ? ` Decided by ${answer.reviewed_by} on ${answer.reviewed_at}.` : "";
     return el(
       "article",
       { class: "entry" },
       el("p", { class: "q" }, q ? q.prompt : answer.question_id),
-      el("h2", {}, answer.input),
-      el("p", { class: "meta" }, `Given ${answer.times_submitted} time(s). Checked by ${answer.checked_by || "nobody yet"}. Last change ${answer.updated_at}.`),
+      el("div", { class: "pick" }, pick, el("h2", {}, answer.input)),
+      el("p", { class: "meta" }, `Given ${answer.times_submitted} time(s). Checked by ${answer.checked_by || "nobody yet"}. Last change ${answer.updated_at}.${decided}`),
       answer.reason ? el("p", {}, answer.reason) : null,
       answer.sources && answer.sources.length
         ? el("ul", {}, answer.sources.map((s) => el("li", {}, el("a", { href: s.url, target: "_blank", rel: "noopener noreferrer nofollow" }, s.title))))
@@ -111,7 +134,8 @@
 
   // The tab labels carry how many answers each holds; the checker's tabs show only when it has any.
   async function counts() {
-    const { archive } = await api("stats");
+    const { archive, checkerUsage } = await api("stats");
+    renderCosts(checkerUsage || []);
     labels.forEach((label, b) => {
       const n = archive[b.dataset.status] || 0;
       b.textContent = `${label} (${n})`;
@@ -120,22 +144,99 @@
     return archive;
   }
 
-  async function load() {
+  function query(offset) {
+    const params = new URLSearchParams({ status: current, limit: String(PAGE), offset: String(offset) });
+    if (questionFilter.value) params.set("question", questionFilter.value);
+    if (searchInput.value.trim()) params.set("q", searchInput.value.trim());
+    return `answers?${params}`;
+  }
+
+  /** Shows the first page of the current list, or (with more) adds the next page to it. */
+  async function load(more = false) {
     document.querySelectorAll("[data-status]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.status === current)));
+    if (!more) {
+      selected.clear();
+      shown = 0;
+    }
     try {
-      const [{ answers }, archive] = await Promise.all([api(`answers?status=${current}&limit=100`), counts()]);
-      list.replaceChildren(...(await Promise.all(answers.map(render))));
-      const total = Object.values(archive).reduce((a, b) => a + b, 0);
+      const [page, archive] = await Promise.all([api(query(shown)), more ? null : counts()]);
+      const nodes = await Promise.all(page.answers.map(render));
+      if (more) list.append(...nodes);
+      else list.replaceChildren(...nodes);
+      shown += page.answers.length;
+      total = page.total ?? shown;
+      $("#more").hidden = shown >= total;
+      const all = archive ? Object.values(archive).reduce((a, b) => a + b, 0) : 1;
       say(
-        answers.length
-          ? `${answers.length} shown.`
-          : total === 0
+        total
+          ? `${shown} of ${total} shown.`
+          : all === 0
             ? "No answers yet. When a player types an answer the game doesn't know, it appears under Awaiting review."
             : "None in this list."
       );
+      updateBulk();
     } catch (e) {
-      list.replaceChildren();
+      if (!more) list.replaceChildren();
       say(`Could not load: ${e.message}`);
+    }
+  }
+
+  // ── Bulk decisions ──
+  function updateBulk() {
+    const n = selected.size;
+    $("#bulk").hidden = n === 0;
+    $("#bulk-count").textContent = `${n} selected`;
+  }
+
+  async function bulk(action) {
+    const ids = [...selected];
+    if (!ids.length) return;
+    const what = action === "verify" ? "Verify" : "Reject";
+    if (!confirm(`${what} ${ids.length} answer(s)? Each keeps its own name, spellings and rarity.`)) return;
+    try {
+      const reason = $("#bulk-reason").value.trim();
+      const result = await api("answers/bulk", { method: "POST", body: JSON.stringify({ ids, action, reason, reviewer: reviewer() }) });
+      say(result.failed.length ? `Saved ${result.done.length}; ${result.failed.length} could not be saved.` : `Saved ${result.done.length}.`);
+      $("#bulk-reason").value = "";
+      await load();
+    } catch (e) {
+      say(`Could not save: ${e.message}`);
+    }
+  }
+
+  // ── What the answer checker cost ──
+  // Estimates from the prices on 15 December 2026 (Claude Haiku 5.5: $0.10 per million input
+  // tokens, $0.50 per million output tokens; web search $10 per 1,000 searches). The Anthropic
+  // Console's Usage page has the exact figures.
+  const PRICE = { input: 0.1 / 1e6, output: 0.5 / 1e6, search: 10 / 1000 };
+  function renderCosts(rows) {
+    const body = $("#costs tbody");
+    const money = (n) => `$${n.toFixed(n < 1 ? 3 : 2)}`;
+    let sum = 0;
+    body.replaceChildren(
+      ...rows.map((r) => {
+        const cost = r.input_tokens * PRICE.input + r.output_tokens * PRICE.output + r.searches * PRICE.search;
+        sum += cost;
+        return el("tr", {}, el("td", {}, r.day), el("td", {}, String(r.calls)), el("td", {}, String(r.searches)), el("td", {}, String(r.input_tokens + r.output_tokens)), el("td", {}, money(cost)));
+      })
+    );
+    $("#costs-total").textContent = rows.length ? `About ${money(sum)} over the last ${rows.length} day(s) with checks (an estimate).` : "The answer checker has not run yet.";
+  }
+
+  // ── Questions, for the filter ──
+  let questionsListed = false;
+  async function listQuestions() {
+    if (questionsListed) return;
+    questionsListed = true;
+    try {
+      const bank = await fetch("/questions.json").then((r) => r.json());
+      const options = bank.questions
+        .filter((q) => !q.retired)
+        .sort((a, b) => a.category.localeCompare(b.category) || a.prompt.localeCompare(b.prompt))
+        .map((q) => el("option", { value: q.id }, `${q.category}: ${q.prompt}`));
+      questionFilter.append(...options);
+    } catch {
+      questionsListed = false;
     }
   }
 
@@ -152,13 +253,14 @@
       token = "";
       sessionStorage.removeItem("ghawwas-review-token");
       show(false);
-      $("#lock-status").textContent = candidate ? "That password didn't work. Check it in REVIEW PASSWORD.txt and try again." : "";
+      $("#lock-status").textContent = candidate ? "That password didn't work. It is the ADMIN_TOKEN secret set with wrangler; check it and try again." : "";
       return;
     }
     sessionStorage.setItem("ghawwas-review-token", token);
     tokenInput.value = "";
     $("#lock-status").textContent = "";
     show(true);
+    listQuestions();
     load();
   }
 
@@ -179,6 +281,20 @@
       load();
     })
   );
+  let searchTimer = 0;
+  searchInput.addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => load(), 300);
+  });
+  questionFilter.addEventListener("change", () => load());
+  $("#more").addEventListener("click", () => load(true));
+  $("#bulk-verify").addEventListener("click", () => bulk("verify"));
+  $("#bulk-reject").addEventListener("click", () => bulk("reject"));
+  $("#bulk-clear").addEventListener("click", () => {
+    selected.clear();
+    list.querySelectorAll('input[type="checkbox"]').forEach((c) => (c.checked = false));
+    updateBulk();
+  });
   $("#export").addEventListener("click", async () => {
     try {
       const data = await api("export");
