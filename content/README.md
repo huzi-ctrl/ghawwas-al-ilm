@@ -7,6 +7,10 @@ spellings, at least 30 distinct answers per question, sources present).
 
 `npm run bank -- --check` checks without writing (the site build runs it first).
 
+**Daily dives are frozen** in `src/data/daily-schedule.json`. After retiring a question, run
+`npm run schedule`: days up to today stay exactly as they were, and later days that used the
+retired question are dealt again. `npm run check` fails until you do.
+
 - `meta.json`: bank version, review notice and the categories.
 - `<category>.txt`: the questions of one category.
 - `retired.json`: questions no longer asked. They stay in the data so the results of dives
@@ -86,7 +90,8 @@ treat the list as the only truth. On the website, an answer that is not listed g
 checker (`worker/`), which searches the web and either accepts it (with the sources it found),
 rules it out (with a reason) or, if it cannot decide, keeps it awaiting review. Its verdicts are
 marked as automatic until a reviewer confirms or overturns them on the review page (`/review/`).
-Reviewed answers can be exported there and added to these files.
+Reviewed answers can be exported there and added to these files with
+`npm run review:merge -- <exported file>`.
 
 Everything here is a draft written with AI assistance. Nothing is marked verified: a
 qualified reviewer must check every question, answer, rarity and source before release.

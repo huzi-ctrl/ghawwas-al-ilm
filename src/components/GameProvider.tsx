@@ -12,6 +12,7 @@ import {
   useState,
   useSyncExternalStore,
 } from "react";
+import { parseChallenge, type Challenge } from "@/lib/challenge";
 import { dailyQuestions } from "@/lib/daily";
 import {
   answerKey,
@@ -26,7 +27,7 @@ import {
   type RoundResult,
 } from "@/lib/game";
 import { creditDive, EMPTY_PROGRESS, type Progress } from "@/lib/progression";
-import { getQuestion, pickGameQuestions, QUESTIONS, type Question } from "@/lib/questions";
+import { getQuestion, pickGameQuestions, QUESTIONS, type CategoryId, type Question } from "@/lib/questions";
 import { apiHealth, checkAnswerRemotely, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
 import { setSoundEnabled, sounds } from "@/lib/sound";
 import {
@@ -88,6 +89,18 @@ export interface RankCredit {
   mode: DiveMode;
 }
 const creditStore = localStore<RankCredit | null>(() => null, null);
+
+/** What the challenger scored, for practice dives started from a challenge link (this visit only). */
+const challengeScores = new Map<string, number | null>();
+
+/** Questions that can be asked in a challenge (retired ones cannot). */
+const ASKABLE = new Set(QUESTIONS.map((q) => q.id));
+
+/** How a practice dive is chosen: from every category, from one, or from a friend's challenge. */
+export interface PracticeOptions {
+  category?: CategoryId;
+  challenge?: Challenge;
+}
 
 /** A finished dive with its questions, ready for the results screen. */
 export interface ShownDive {
@@ -160,7 +173,13 @@ interface GameContextValue {
   /** The site's API, once known (null: none, so answers wait for review on this device). */
   api: Health | null;
   startDaily: () => boolean;
-  startPractice: () => void;
+  startPractice: (options?: PracticeOptions) => void;
+  /** A challenge from the address the page was opened with, waiting to be accepted. */
+  pendingChallenge: Challenge | null;
+  acceptChallenge: () => void;
+  dismissChallenge: () => void;
+  /** What the challenger scored, when the shown dive was started from a challenge (undefined otherwise). */
+  shownChallengeScore: number | null | undefined;
   submitAnswer: (input: string) => void;
   keepPending: () => void;
   skipQuestion: () => void;
@@ -377,15 +396,48 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     return true;
   }, [today, api]);
 
-  const startPractice = useCallback(() => {
-    // Keep today's daily questions fresh, and avoid the last practice dive's.
-    const avoid = [...(today ? dailyQuestions(today).map((q) => q.id) : []), ...loadRecentQuestionIds()];
-    const questions = pickGameQuestions(QUESTIONS, { avoid });
-    saveRecentQuestionIds(questions.map((q) => q.id));
-    sounds.start();
-    setSelectedDiveId(null);
-    dispatch({ type: "start", questions, now: Date.now(), mode: "practice", checkAvailable: api?.checker ?? false, introMs: DIVE_INTRO_MS });
-  }, [today, api]);
+  const startPractice = useCallback(
+    (options: PracticeOptions = {}) => {
+      let questions: Question[];
+      if (options.challenge) {
+        questions = options.challenge.questionIds.map((id) => getQuestion(id)).filter((q): q is Question => !!q);
+      } else {
+        // Keep today's daily questions fresh, and avoid the last practice dive's.
+        const avoid = [...(today ? dailyQuestions(today).map((q) => q.id) : []), ...loadRecentQuestionIds()];
+        const pool = options.category ? QUESTIONS.filter((q) => q.category === options.category) : QUESTIONS;
+        questions = pickGameQuestions(pool, { avoid });
+        saveRecentQuestionIds(questions.map((q) => q.id));
+      }
+      if (questions.length === 0) return;
+      const now = Date.now();
+      if (options.challenge) challengeScores.set(`practice-${now}`, options.challenge.points);
+      sounds.start();
+      setSelectedDiveId(null);
+      dispatch({ type: "start", questions, now, mode: "practice", checkAvailable: api?.checker ?? false, introMs: DIVE_INTRO_MS });
+    },
+    [today, api]
+  );
+
+  // A challenge link (#challenge=…) opened the page or was pasted into it: offer it, and tidy
+  // the address so a reload does not offer it again.
+  const [pendingChallenge, setPendingChallenge] = useState<Challenge | null>(null);
+  useEffect(() => {
+    const read = () => {
+      const challenge = parseChallenge(window.location.hash, (id) => ASKABLE.has(id));
+      if (!window.location.hash.startsWith("#challenge=")) return;
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      setPendingChallenge(challenge);
+    };
+    read();
+    window.addEventListener("hashchange", read);
+    return () => window.removeEventListener("hashchange", read);
+  }, []);
+  const acceptChallenge = useCallback(() => {
+    if (!pendingChallenge) return;
+    startPractice({ challenge: pendingChallenge });
+    setPendingChallenge(null);
+  }, [pendingChallenge, startPractice]);
+  const dismissChallenge = useCallback(() => setPendingChallenge(null), []);
 
   const submitAnswer = useCallback((input: string) => {
     sounds.prime();
@@ -443,6 +495,8 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     return shownFromRecord(todayDaily ?? undefined) ?? shownFromRecord([...history].reverse().find((d) => d.rounds));
   }, [selectedDiveId, history, state, todayDaily]);
 
+  const shownChallengeScore = shownDive && challengeScores.has(shownDive.id) ? challengeScores.get(shownDive.id) : undefined;
+
   const value = useMemo(
     () => ({
       state,
@@ -457,6 +511,10 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       api,
       startDaily,
       startPractice,
+      pendingChallenge,
+      acceptChallenge,
+      dismissChallenge,
+      shownChallengeScore,
       submitAnswer,
       keepPending,
       skipQuestion,
@@ -467,7 +525,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       forgetHistory,
       reloadSaved,
     }),
-    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, submitAnswer, keepPending, skipQuestion, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, keepPending, skipQuestion, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
   );
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
 }

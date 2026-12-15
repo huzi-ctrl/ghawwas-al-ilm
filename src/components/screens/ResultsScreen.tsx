@@ -2,18 +2,19 @@
 
 import { useMemo } from "react";
 import { summariseDive } from "@/lib/achievements";
+import { canChallenge } from "@/lib/challenge";
 import { isDiving } from "@/lib/game";
 import { useSheets } from "../chrome/Sheets";
 import { TopBar } from "../chrome/TopBar";
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
 import { RankCreditNote, RankPlaque } from "../rank/RankParts";
-import { AnswerLog, DiveFacts, DiveLog, GradeTable, Milestones, NextDive, PearlHero, ScholarlyRankCard, ScoreChart, ShareResult } from "../results/ResultParts";
+import { AnswerLog, ChallengeFriend, ChallengeOutcome, DiveFacts, DiveLog, GradeTable, Milestones, NextDive, PearlHero, ScholarlyRankCard, ScoreChart, ShareResult } from "../results/ResultParts";
 import { SkyScene } from "../scene/Scenery";
 
 /** The diving report: back aboard the dhow, with the pearl the dive brought up. */
 export function ResultsScreen() {
-  const { shownDive: dive, history, state, dailyInProgress, startPractice, rankProgress } = useGame();
+  const { shownDive: dive, history, state, dailyInProgress, startPractice, rankProgress, today, shownChallengeScore } = useGame();
   const go = useGo();
   const openSheet = useSheets();
   const summary = useMemo(() => (dive ? summariseDive(dive.results, history, dive.id) : null), [dive, history]);
@@ -52,6 +53,7 @@ export function ResultsScreen() {
 
       <main className="sea report">
         <div className="column">
+          {shownChallengeScore !== undefined && <ChallengeOutcome points={summary.points} theirs={shownChallengeScore} />}
           <PearlHero summary={summary} />
 
           <ScholarlyRankCard summary={summary} />
@@ -74,6 +76,7 @@ export function ResultsScreen() {
 
           <div className="actions">
             <ShareResult mode={dive.mode} diveNumber={dive.diveNumber} results={dive.results} />
+            {today > 0 && canChallenge(dive, today) && <ChallengeFriend questionIds={dive.questions.map((q) => q.id)} points={summary.points} />}
             {diving ? (
               <button type="button" className="px-btn px-btn-ghost" onClick={() => go("game")}>
                 Back to your dive

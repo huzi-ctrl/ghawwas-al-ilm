@@ -15,7 +15,7 @@ import { GRADE_SPRITE } from "../pixel/sprites";
 import { QUESTION_COUNT } from "../questionCount";
 import { RankLadder } from "../rank/RankParts";
 
-export type SheetName = "menu" | "settings" | "help" | "about" | "ranks";
+export type SheetName = "menu" | "settings" | "help" | "about" | "ranks" | "privacy";
 
 const SheetContext = createContext<(name: SheetName | null) => void>(() => {});
 
@@ -155,6 +155,9 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
         </button>
         <button type="button" className="menu-item" onClick={() => openSheet("about")}>
           About the answers
+        </button>
+        <button type="button" className="menu-item" onClick={() => openSheet("privacy")}>
+          Privacy
         </button>
       </nav>
       {diving && dailyInProgress && <p className="sheet-note">Today&rsquo;s dive is still open. Finish it to start a practice dive.</p>}
@@ -401,6 +404,48 @@ function AboutSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
   );
 }
 
+/** What the game keeps and sends, in plain words. Keep it true to the code (storage.ts, remote.ts, worker/). */
+function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void }) {
+  const { api } = useGame();
+  return (
+    <Sheet open={open} onClose={onClose} title="Privacy">
+      <p className="sheet-text">
+        There are no accounts, no advertising and no tracking. Your dives, streak, rank and settings are saved in this browser
+        only. Settings has a backup you can download, and a button that deletes it all.
+      </p>
+      {api ? (
+        <>
+          <p className="sheet-text">
+            When you give an answer that is not on a question&rsquo;s list, this site keeps the text you typed and which question
+            it was for, so it can be checked and added for everyone. It is not linked to you: no name, account or address is kept
+            with it.
+          </p>
+          <p className="sheet-text">
+            {api.checker
+              ? "To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (Anthropic's Claude), which searches the web for sources. "
+              : ""}
+            To stop abuse, the site counts how many answers come from each network address in an hour, using a scrambled form of the
+            address that changes every day and is not stored in the clear. The counts are cleared out after the hour.
+          </p>
+          <p className="sheet-text">
+            If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the
+            site&rsquo;s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web
+            host does.
+          </p>
+        </>
+      ) : (
+        <p className="sheet-text">
+          This copy of the game has no server: nothing you type leaves this browser. Answers that are not on a list are kept here,
+          awaiting review.
+        </p>
+      )}
+      <p className="sheet-text">
+        A challenge link holds only the questions and your score. Whoever you send it to sees those, and nothing else.
+      </p>
+    </Sheet>
+  );
+}
+
 /** Holds the sheets and lets any screen open them. */
 export function SheetProvider({ children }: { children: React.ReactNode }) {
   const [open, setOpen] = useState<SheetName | null>(null);
@@ -413,6 +458,7 @@ export function SheetProvider({ children }: { children: React.ReactNode }) {
       <HelpSheet open={open === "help"} onClose={close} />
       <AboutSheet open={open === "about"} onClose={close} />
       <RanksSheet open={open === "ranks"} onClose={close} />
+      <PrivacySheet open={open === "privacy"} onClose={close} />
     </SheetContext.Provider>
   );
 }

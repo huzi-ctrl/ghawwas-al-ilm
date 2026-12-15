@@ -6,7 +6,8 @@ and 25 seconds of breath to answer it. The rarer your correct answer, the higher
 the deeper the diver sinks. Where the dive ends decides the one pearl you bring up.
 
 - A **daily dive**, numbered, the same seven questions for everyone that day, played once.
-- **Practice dives**, as many as you like, from all 146 questions.
+- **Practice dives**, as many as you like, from all 146 questions or from one subject.
+- **Challenge links**: send a friend a link to dive the same questions and try to beat your score.
 - Original retro pixel art: the dhow, the diver, six stages of the sea, real Gulf pearl grades.
 
 Putting it online: **[DEPLOYMENT.md](DEPLOYMENT.md)**. Writing questions: **[content/README.md](content/README.md)**.
@@ -107,11 +108,13 @@ No list holds every correct answer, so the list is not treated as the whole trut
 If the checker is not set up, cannot be reached or cannot decide, the answer is **awaiting
 review**: it scores nothing for now but is never shown as wrong, and the player can try another
 answer or keep that one. The breath timer stops while an answer is being checked. Nothing is
-marked verified unless a person verified it on the review page (`/review/`).
+marked verified unless a person verified it on the review page (`/review/`). Reviewers can filter
+by question, search, decide on many answers at once, and see what the checker has cost; each
+decision records who made it.
 
 ## Running it
 
-Requirements: Node.js 22.
+Requirements: Node.js 22.6 or later (the schedule script runs TypeScript directly).
 
 ```sh
 npm ci
@@ -126,7 +129,8 @@ key the checker is off; to try it, put `ANTHROPIC_API_KEY=…` in a file named `
 | Command | What it does |
 |---|---|
 | `npm run bank` | Builds `src/data/questions.json` from `content/` and checks it |
-| `npm run check` | Bank up to date, type check, lint, unit tests |
+| `npm run schedule` | Freezes the daily dives in `src/data/daily-schedule.json` (a year ahead; `-- --check` validates it) |
+| `npm run check` | Bank and daily schedule up to date, type check, lint, unit tests |
 | `npm test` | Unit tests (game logic, scoring, rarity, matching, storage, the API and checker) |
 | `npm run test:e2e` | Browser tests of the built website on desktop and phone screens |
 | `npm run build:site` | The website: `dist/site` |
@@ -134,6 +138,7 @@ key the checker is off; to try it, put `ANTHROPIC_API_KEY=…` in a file named `
 | `npm run deploy` | Build and deploy to Cloudflare (DEPLOYMENT.md) |
 | `npm run db:backup` | Save the live database to `backups/` |
 | `npm run review:export` | The question bank as a sheet for reviewers |
+| `npm run review:merge -- <file>` | Adds answers verified on the review page to `content/` (`--dry-run` to preview) |
 
 ## Project layout
 
@@ -150,7 +155,7 @@ src/
   standalone/main.tsx The website's entry: the same screens, switched in place (#dive, #report)
 worker/               The Cloudflare Worker: api.ts (routes), verifier.ts (the checker), migrations/
 review-app/           The reviewers' page, served at /review/
-scripts/              Bank build, website build, database backup, review export
+scripts/              Bank build, daily schedule, website build, database backup, review export and merge
 e2e/                  Playwright tests
 ```
 
@@ -161,7 +166,9 @@ There are no accounts. Dives, the career rank and settings are saved in the play
 from earlier versions of the game are converted when loaded (internal storage keys keep their
 original `islamic-krillion.` prefix for that reason). The server stores the answers typed that are not on
 the list, and rate-limit counters keyed by a salted, daily-changing hash of the network address,
-never the address itself.
+never the address itself. Errors the game hits are reported to the Worker's logs (message and page
+path only). The in-game **Privacy** sheet (Menu → Privacy) says this to players; keep it true to
+the code. A challenge link carries only question ids and a score.
 
 ## Content status
 

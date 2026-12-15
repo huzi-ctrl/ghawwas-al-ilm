@@ -1,6 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import { ANSWER_MS, isDiving, PREVIEW_MS } from "@/lib/game";
+import { CATEGORIES, type CategoryId } from "@/lib/questions";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { GRADE_STYLE } from "@/lib/labels";
 import { calculateDepth, QUESTIONS_PER_GAME } from "@/lib/scoring";
@@ -115,31 +117,82 @@ function DailyCard() {
 function PracticeCard() {
   const { state, dailyInProgress, startPractice } = useGame();
   const go = useGo();
+  const [category, setCategory] = useState<CategoryId | "">("");
   const practising = isDiving(state) && !dailyInProgress;
   return (
     <section className="panel card practice" aria-labelledby="practice-title">
       <h2 className="label" id="practice-title">
         Practice dives
       </h2>
-      <p className="card-text">As many as you like, from all {QUESTION_COUNT} questions. They count half towards your career rank.</p>
+      <p className="card-text">As many as you like, from all {QUESTION_COUNT} questions or one subject. They count half towards your career rank.</p>
       {practising ? (
         <button type="button" className="px-btn px-btn-ghost px-btn-wide" onClick={() => go("game")}>
           Continue practice dive
         </button>
       ) : (
+        <>
+          <label className="field">
+            <span className="field-label">Subject</span>
+            <select className="px-select" value={category} disabled={dailyInProgress} onChange={(e) => setCategory(e.target.value as CategoryId | "")}>
+              <option value="">Every subject (seven different ones)</option>
+              {CATEGORIES.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.name} · {c.nameAr}
+                </option>
+              ))}
+            </select>
+          </label>
+          <button
+            type="button"
+            className="px-btn px-btn-ghost px-btn-wide"
+            disabled={dailyInProgress}
+            onClick={() => {
+              startPractice(category ? { category } : {});
+              go("game");
+            }}
+          >
+            Practice dive
+          </button>
+        </>
+      )}
+      {dailyInProgress && <p className="card-note">Finish today&rsquo;s dive first.</p>}
+    </section>
+  );
+}
+
+/** A friend's challenge from the link that opened the page: their questions, their score to beat. */
+function ChallengeCard() {
+  const { state, dailyInProgress, pendingChallenge, acceptChallenge, dismissChallenge } = useGame();
+  const go = useGo();
+  if (!pendingChallenge) return null;
+  const busy = isDiving(state);
+  const n = pendingChallenge.questionIds.length;
+  return (
+    <section className="panel card challenge" aria-labelledby="challenge-title">
+      <h2 className="label" id="challenge-title">
+        A friend challenged you
+      </h2>
+      <p className="card-text">
+        Dive the same {n} {n === 1 ? "question" : "questions"} as a practice dive
+        {pendingChallenge.points !== null ? `, and try to beat their ${pendingChallenge.points} points` : ""}.
+      </p>
+      <div className="card-actions">
         <button
           type="button"
-          className="px-btn px-btn-ghost px-btn-wide"
-          disabled={dailyInProgress}
+          className="px-btn"
+          disabled={busy}
           onClick={() => {
-            startPractice();
+            acceptChallenge();
             go("game");
           }}
         >
-          Practice dive
+          Take the challenge
         </button>
-      )}
-      {dailyInProgress && <p className="card-note">Finish today&rsquo;s dive first.</p>}
+        <button type="button" className="px-btn px-btn-ghost" onClick={dismissChallenge}>
+          Not now
+        </button>
+      </div>
+      {busy && <p className="card-note">{dailyInProgress ? "Finish today’s dive first." : "Finish your practice dive first."}</p>}
     </section>
   );
 }
@@ -159,6 +212,7 @@ export function HomeScreen() {
       </SkyScene>
       <main className="sea">
         <div className="column">
+          <ChallengeCard />
           <DailyCard />
           <RankPlaque points={rankProgress.points} onExplain={() => openSheet("ranks")} />
           <PracticeCard />
@@ -181,7 +235,7 @@ export function HomeScreen() {
               ))}
             </ul>
             <p className="section-text">
-              An answer&rsquo;s grade comes from how rare it is among players. A wrong answer, or none, scores nothing. The titles are
+              An answer&rsquo;s grade comes from how rare it is, judged once for every answer: the same answer always earns the same grade. A wrong answer, or none, scores nothing. The titles are
               game labels for rarity, not qualifications.
             </p>
           </section>

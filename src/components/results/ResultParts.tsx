@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { DiveSummary } from "@/lib/achievements";
+import { challengeLink } from "@/lib/challenge";
 import { msUntilNextDive } from "@/lib/daily";
 import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
@@ -449,5 +450,41 @@ export function ShareResult({ mode, diveNumber, results }: { mode: DiveMode; div
         <textarea className="share-box" readOnly value={text} aria-label="Your result, ready to copy" rows={4} onFocus={(e) => e.currentTarget.select()} />
       )}
     </>
+  );
+}
+
+/** Copies a link a friend can open to dive the same questions and try to beat this score. */
+export function ChallengeFriend({ questionIds, points }: { questionIds: string[]; points: number }) {
+  const [copy, setCopy] = useState<CopyState>("idle");
+  const link = typeof window === "undefined" ? "" : challengeLink(window.location.origin, window.location.pathname, questionIds, points);
+  const copyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(link);
+      setCopy("copied");
+      window.setTimeout(() => setCopy("idle"), 2000);
+    } catch {
+      setCopy("manual");
+    }
+  };
+  return (
+    <>
+      <button type="button" className="px-btn px-btn-ghost" onClick={copyLink}>
+        {copy === "copied" ? "Link copied" : "Copy challenge link"}
+      </button>
+      {copy === "manual" && (
+        <textarea className="share-box" readOnly value={link} aria-label="Challenge link, ready to copy" rows={2} onFocus={(e) => e.currentTarget.select()} />
+      )}
+    </>
+  );
+}
+
+/** How this practice dive went against the friend who sent the challenge. */
+export function ChallengeOutcome({ points, theirs }: { points: number; theirs: number | null }) {
+  if (theirs === null) return <p className="challenge-result">A friend&rsquo;s challenge: you scored {points} points.</p>;
+  const verdict = points > theirs ? "You went deeper." : points < theirs ? "They went deeper this time." : "A tie, to the metre.";
+  return (
+    <p className="challenge-result">
+      Your challenger scored {theirs} points. {verdict}
+    </p>
   );
 }

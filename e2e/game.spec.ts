@@ -382,3 +382,45 @@ test("serves the site with its security headers", async ({ request }) => {
   expect(html).not.toMatch(/<script>(?!\s*<\/script>)/);
   expect(html).not.toMatch(/sk-ant-|ANTHROPIC_API_KEY/);
 });
+
+test("practises one subject at a time", async ({ page }) => {
+  await open(page);
+  await page.getByLabel("Subject").selectOption("fiqh");
+  await begin(page, "Practice dive");
+  for (;;) {
+    const question = await currentQuestion(page);
+    expect(question.category).toBe("fiqh");
+    await openAnswers(page);
+    await submit(page, answerOfLevel(question, 1).text);
+    const last = (await page.locator(".reveal-next").textContent())?.includes("Surface");
+    await next(page);
+    if (last) break;
+  }
+  await expect(page.getByRole("heading", { name: "Diving report" })).toBeVisible();
+});
+
+test("takes a friend's challenge from a link and compares the scores", async ({ page }) => {
+  const ids = QUESTIONS.filter((q) => !q.retired)
+    .slice(0, 7)
+    .map((q) => q.id);
+  await fakeApi(page);
+  await page.goto(`/#challenge=${ids.join(".")}&score=5`);
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await expect(page.getByRole("heading", { name: "A friend challenged you" })).toBeVisible();
+  // The address is tidied, so a reload does not offer the challenge again.
+  await expect(page).not.toHaveURL(/challenge/);
+  await page.getByRole("button", { name: "Take the challenge" }).click();
+  await page.clock.runFor(DIVE_INTRO_MS);
+  expect((await currentQuestion(page)).id).toBe(ids[0]);
+  await finishDive(page);
+  await expect(page.getByText("Your challenger scored 5 points. You went deeper.")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Copy challenge link" })).toBeVisible();
+});
+
+test("explains what is kept and sent", async ({ page }) => {
+  await open(page);
+  await page.getByRole("button", { name: "Menu" }).click();
+  await page.getByRole("button", { name: "Privacy" }).click();
+  await expect(page.getByRole("heading", { name: "Privacy" })).toBeVisible();
+  await expect(page.getByText(/no accounts, no advertising and no tracking/)).toBeVisible();
+});

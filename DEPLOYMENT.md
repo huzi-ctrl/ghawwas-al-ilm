@@ -255,13 +255,42 @@ npm run deploy
 
 A deploy replaces the site in a few seconds; players' saved progress is not touched (it lives in
 their browsers). If a new migration file was added in `worker/migrations/`, run
-`npm run db:migrate` before deploying.
+`npm run db:migrate` before deploying. (`0002_reviewed_by.sql` adds who made each review decision:
+run it before deploying a version that has it.)
+
+**The daily schedule.** Each day's questions are frozen in `src/data/daily-schedule.json`, so
+editing the bank never changes a scheduled dive. `npm run check` fails if a day still to come
+uses a retired question, or if fewer than 14 days are left; it warns under 60. Run
+`npm run schedule` after retiring a question and every few months to extend it, then deploy.
 
 To roll back a bad deploy: dashboard → the Worker → **Deployments**, pick the previous version,
 **Rollback** (or `npx wrangler rollback`).
 
-Reviewed answers from the review page (**Download reviewed answers**) can be added to the
-content files, so they become part of the curated list.
+Reviewed answers from the review page (**Download reviewed answers**) are added to the content
+files with `npm run review:merge -- reviewed-answers-<date>.json` (add `--dry-run` first to see
+what would change), then `npm run bank`. Each answer goes in at the rarity its reviewer gave it;
+answers already listed under any spelling are skipped.
+
+**Errors in players' browsers** are written to the Worker's logs (dashboard → the Worker →
+**Logs**, or `npx wrangler tail`), as lines with `"kind":"client-error"`: the message, the stack,
+the page's path and the browser. Nothing the player typed is included.
+
+---
+
+## 9a. Locking the review page with Cloudflare Access (recommended, free)
+
+The review page needs the reviewer token, which every reviewer shares. Cloudflare Access (part
+of Cloudflare Zero Trust, free for up to 50 users) adds a sign-in in front of it, so only people
+you name can even reach it, and each decision is recorded under their address.
+
+1. Dashboard → **Zero Trust** → **Access** → **Applications** → **Add an application** →
+   **Self-hosted**.
+2. Name it `Ghawwas review`. Add two paths on your site's address: `review/*` and `api/admin/*`.
+3. Add a policy: **Allow**, **Include → Emails**, and list each reviewer's email address.
+4. Save. Opening `/review/` now asks for a one-time code sent to the reviewer's email.
+
+The token is still needed after signing in. With Access in place, the review page records the
+signed-in address with each decision; without it, the name the reviewer types is recorded.
 
 ---
 
