@@ -14,6 +14,8 @@ import {
 } from "react";
 import { dailyQuestions } from "@/lib/daily";
 import {
+  answerKey,
+  answersToQueue,
   gameReducer,
   isDiving,
   initialGameState,
@@ -237,6 +239,11 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     });
   }, [api, state]);
 
+  // Answers that need no queueing here: the server already has them (it saved them), or they
+  // are in the device's queue (checkAnswerRemotely queues what it could not send; the effect
+  // below queues the rest).
+  const handledRef = useRef(new Set<string>());
+
   // An answer that is not on the list goes to the answer checker while the breath timer waits.
   const checkingKey = state.phase === "checking" && state.checking ? `${state.startedAt}|${state.round}|${state.checking.input}` : "";
   useEffect(() => {
@@ -244,7 +251,10 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     const controller = new AbortController();
     const question = state.questions[state.round];
     const input = state.checking.input;
+    const key = answerKey(state.startedAt, question.id, input);
     void checkAnswerRemotely(question, input).then((result) => {
+      // Whatever the reply, the answer is now either on the server or in the device's queue.
+      handledRef.current.add(key);
       if (controller.signal.aborted) return;
       dispatch({ type: "checkResult", result, now: Date.now() });
     });
@@ -253,17 +263,18 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [checkingKey]);
 
-  // Answers kept for review without a checker are queued to send once the API is reachable.
-  const queuedRef = useRef(new Set<string>());
+  // Answers kept for review without going through the checker (no checker, or no API when the
+  // dive started) are queued on this device and sent once the API is reachable.
   useEffect(() => {
-    for (const r of state.results) {
-      if (r.outcome !== "pending" || !r.input || r.check?.verdict === "pending") continue;
-      const key = `${state.startedAt}|${r.questionId}|${r.input}`;
-      if (queuedRef.current.has(key)) continue;
-      queuedRef.current.add(key);
-      queueForReview({ questionId: r.questionId, input: r.input, at: Date.now() });
+    const toQueue = answersToQueue(state.results, state.startedAt, handledRef.current);
+    for (const a of toQueue) {
+      handledRef.current.add(a.key);
+      queueForReview({ questionId: a.questionId, input: a.input, at: Date.now() });
     }
-  }, [state.results, state.startedAt]);
+    // With an API but no checker, the server saves answers for its reviewers: send them now
+    // rather than at the next page load.
+    if (toQueue.length && api) void sendQueuedAnswers();
+  }, [state.results, state.startedAt, api]);
 
   // Resume today's unfinished daily dive after a reload (once the date is known).
   const restoreChecked = useRef(false);

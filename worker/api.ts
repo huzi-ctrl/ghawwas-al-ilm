@@ -15,7 +15,7 @@
 import { NEW_ANSWER_DEFAULT_LEVEL } from "../src/config/rules";
 import type { Question } from "../src/lib/questions";
 import { isLevel } from "../src/lib/rarity";
-import { looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
+import { editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
 import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
 import type { Source, Verdict, Verifier } from "./verifier";
 
@@ -30,6 +30,8 @@ export interface Env {
   CHECKER_DAILY_LIMIT?: string;
   /** Most answer checks per player network address per hour (default 20). */
   CHECKER_PER_IP_HOURLY?: string;
+  /** Most unlisted answers one network address may send per hour, checked or not (default 60): keeps the archive and D1's daily writes from being flooded. */
+  SUBMIT_PER_IP_HOURLY?: string;
   /** "false" turns the answer checker off without removing the key. */
   CHECKER_ENABLED?: string;
   ADMIN_TOKEN?: string;
@@ -82,6 +84,8 @@ const MAX_BODY = 16_384;
 /** A pending answer is sent to the checker again at most this often, and at most this many times. */
 const RETRY_AFTER_MS = 10 * 60_000;
 const MAX_ATTEMPTS = 3;
+/** The reason an answer awaiting review carries when nothing more specific is known about it. */
+const PENDING_REASON = "Saved for a reviewer to check.";
 
 // ── Responses ──────────────────────────────────────────────────────────────────────────────
 
@@ -97,11 +101,36 @@ function json(body: unknown, status = 200, cache = "no-store"): Response {
 
 const problem = (status: number, error: string, message: string) => json({ error, message }, status);
 
-async function readJson(request: Request, limit = MAX_BODY): Promise<Record<string, unknown> | null> {
+/** The request body as text, or null once it passes `limit` bytes (read in chunks, so a large body is never buffered whole). */
+async function readText(request: Request, limit: number): Promise<string | null> {
   const declared = Number(request.headers.get("content-length") ?? 0);
   if (declared > limit) return null;
-  const text = await request.text();
-  if (text.length > limit) return null;
+  if (!request.body) return "";
+  const reader = request.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > limit) {
+      await reader.cancel().catch(() => {});
+      return null;
+    }
+    chunks.push(value);
+  }
+  const bytes = new Uint8Array(size);
+  let at = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, at);
+    at += chunk.byteLength;
+  }
+  return new TextDecoder().decode(bytes);
+}
+
+async function readJson(request: Request, limit = MAX_BODY): Promise<Record<string, unknown> | null> {
+  const text = await readText(request, limit);
+  if (text === null) return null;
   try {
     const value = JSON.parse(text);
     return value && typeof value === "object" && !Array.isArray(value) ? (value as Record<string, unknown>) : null;
@@ -236,15 +265,49 @@ function replyFor(row: ArchiveRow, cached: boolean): CheckReply {
   }
 }
 
-async function recordUsage(db: SqlDatabase, day: string, verdict: Verdict | null): Promise<void> {
-  await db
+/**
+ * Reserves one checker call for the day, if the daily limit allows it. The check and the count
+ * are one statement, so requests arriving together can never take the day past its limit.
+ */
+async function reserveCheck(db: SqlDatabase, day: string, limit: number): Promise<boolean> {
+  if (limit < 1) return false;
+  const result = await db
     .prepare(
-      `INSERT INTO checker_usage (day, calls, searches, input_tokens, output_tokens) VALUES (?, 1, ?, ?, ?)
-       ON CONFLICT (day) DO UPDATE SET calls = calls + 1, searches = searches + excluded.searches,
-         input_tokens = input_tokens + excluded.input_tokens, output_tokens = output_tokens + excluded.output_tokens`
+      `INSERT INTO checker_usage (day, calls) VALUES (?, 1)
+       ON CONFLICT (day) DO UPDATE SET calls = calls + 1 WHERE calls < ?`
     )
-    .bind(day, verdict?.usage.searches ?? 0, verdict?.usage.inputTokens ?? 0, verdict?.usage.outputTokens ?? 0)
+    .bind(day, limit)
     .run();
+  return result.meta.changes > 0;
+}
+
+/** Adds what a reserved checker call used (searches and tokens; the call itself is already counted). */
+async function recordUsage(db: SqlDatabase, day: string, verdict: Verdict): Promise<void> {
+  await db
+    .prepare("UPDATE checker_usage SET searches = searches + ?, input_tokens = input_tokens + ?, output_tokens = output_tokens + ? WHERE day = ?")
+    .bind(verdict.usage.searches, verdict.usage.inputTokens, verdict.usage.outputTokens, day)
+    .run();
+}
+
+/**
+ * Whether a player's unlisted answer may be filed as another spelling of the listed answer the
+ * checker named. The checker reads text the player wrote, so its word alone is not enough: the
+ * spelling must be close to one of the listed answer's own forms, or the checker must have found
+ * a source for it in its search. Anything else waits for a reviewer.
+ */
+function aliasIsSupported(question: Question, answer: Question["answers"][number], input: string, verdict: Verdict): boolean {
+  if (verdict.sources.length > 0) return true;
+  const stop = stopwordSet(question.stopwords);
+  const typed = looseKey(tokenize(input, stop));
+  if (!typed) return false;
+  for (const form of [answer.text, answer.textAr, ...answer.aliases]) {
+    if (!form) continue;
+    const listed = looseKey(tokenize(form, stop));
+    if (!listed) continue;
+    const allowed = Math.max(2, Math.floor(Math.max(listed.length, typed.length) / 3));
+    if (editDistance(typed, listed, allowed) <= allowed) return true;
+  }
+  return false;
 }
 
 async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Response> {
@@ -269,6 +332,16 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
   const now = deps.now();
   const stamp = now.toISOString();
 
+  // Every answer from here on is written to the archive, so each network address may send only
+  // so many an hour. A refused answer is not lost: the game keeps it on the player's device and
+  // sends it again later.
+  const caller = await callerHash(request, env, now);
+  // Tidy away rate-limit windows that have closed.
+  await db.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
+  if (!(await allow(db, `submit:${caller}`, numberSetting(env.SUBMIT_PER_IP_HOURLY, 60), 3_600_000, now.getTime()))) {
+    return problem(429, "too_many_answers", "Too many answers sent from here this hour. Try again later.");
+  }
+
   // 2. The archive: an answer seen before is answered from what was decided then.
   const existing = await findByKey(db, questionId, key);
   if (existing) {
@@ -282,12 +355,20 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
   }
 
   // 3. The answer checker, within its limits.
-  const savePending = async (reason: string, attempted: boolean): Promise<Response> => {
+  /**
+   * Keeps the answer awaiting review and tells this player why. `stored` is the reason saved on
+   * the row, which every later player who gives the same answer sees: a reason about this
+   * player's limits or a passing outage is told to them only, and the row keeps a general one.
+   * When the checker was not called, an existing row is left as it was (its retry timer too).
+   */
+  const savePending = async (reason: string, attempted: boolean, stored = PENDING_REASON): Promise<Response> => {
     if (existing) {
-      await db
-        .prepare("UPDATE archive_answers SET reason = ?, attempts = attempts + ?, updated_at = ? WHERE id = ?")
-        .bind(reason, attempted ? 1 : 0, stamp, existing.id)
-        .run();
+      if (attempted) {
+        await db
+          .prepare("UPDATE archive_answers SET reason = ?, attempts = attempts + 1, updated_at = ? WHERE id = ?")
+          .bind(stored, stamp, existing.id)
+          .run();
+      }
     } else {
       const id = await insertRow(db, {
         question_id: questionId,
@@ -298,7 +379,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
         aliases: "[]",
         alias_of: null,
         level: null,
-        reason,
+        reason: stored,
         sources: "[]",
         checked_by: null,
         attempts: attempted ? 1 : 0,
@@ -310,17 +391,13 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
     return json({ status: "pending", reason } satisfies CheckReply);
   };
 
-  if (!deps.verifier) return savePending("Saved for a reviewer to check.", false);
-  const caller = await callerHash(request, env, now);
-  // Tidy away rate-limit windows that have closed.
-  await db.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
+  if (!deps.verifier) return savePending(PENDING_REASON, false);
   const perCaller = numberSetting(env.CHECKER_PER_IP_HOURLY, 20);
   if (!(await allow(db, `check:${caller}`, perCaller, 3_600_000, now.getTime()))) {
     return savePending("Too many answers checked from here this hour: saved for a reviewer instead.", false);
   }
   const day = utcDay(now);
-  const used = await db.prepare("SELECT calls FROM checker_usage WHERE day = ?").bind(day).first<{ calls: number }>();
-  if ((used?.calls ?? 0) >= numberSetting(env.CHECKER_DAILY_LIMIT, 100)) {
+  if (!(await reserveCheck(db, day, numberSetting(env.CHECKER_DAILY_LIMIT, 100)))) {
     return savePending("The answer checker has reached today's limit: saved for a reviewer instead.", false);
   }
 
@@ -328,7 +405,6 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
   try {
     verdict = await deps.verifier.check(question, input);
   } catch {
-    await recordUsage(db, day, null);
     return savePending("The answer checker could not be reached: saved for a reviewer instead.", true);
   }
   await recordUsage(db, day, verdict);
@@ -336,6 +412,10 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
   // Another spelling of a listed answer: file the spelling, score the listed answer.
   if (verdict.sameAsListed) {
     const match = validateAnswer(question, verdict.sameAsListed);
+    if (match.status === "accepted" && !aliasIsSupported(question, match.answer, input, verdict)) {
+      const suggestion = `The checker thinks this is another way of writing ${match.answer.text}: saved for a reviewer to confirm.`;
+      return savePending(suggestion, true, suggestion);
+    }
     if (match.status === "accepted") {
       const reason = `Another way of writing ${match.answer.text}.`;
       if (existing) {
@@ -366,7 +446,10 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
     }
   }
 
-  if (verdict.verdict === "uncertain") return savePending(verdict.reason || "Could not be confirmed: saved for a reviewer.", true);
+  if (verdict.verdict === "uncertain") {
+    const reason = verdict.reason || "Could not be confirmed: saved for a reviewer.";
+    return savePending(reason, true, reason);
+  }
 
   // A correct answer may already be in the archive under its usual name.
   if (verdict.verdict === "correct" && verdict.canonical) {
@@ -513,7 +596,7 @@ async function reviewAnswer(request: Request, env: Env, deps: Deps, id: number):
   return json({ ok: true, answer: { ...updated, aliases: parseJsonArray<string>(updated!.aliases), sources: parseJsonArray<Source>(updated!.sources) } });
 }
 
-async function exportReviewed(env: Env): Promise<Response> {
+async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
   const rows = await env.DB.prepare("SELECT * FROM archive_answers WHERE status IN ('verified', 'reviewer_rejected', 'alias') ORDER BY question_id, id").all<ArchiveRow>();
   const byQuestion: Record<string, { verified: string[]; rejected: string[]; aliases: string[] }> = {};
   for (const r of rows.results) {
@@ -530,7 +613,7 @@ async function exportReviewed(env: Env): Promise<Response> {
       q.aliases.push(`${r.input} → ${r.alias_of}`);
     }
   }
-  return json({ exportedAt: new Date().toISOString(), questions: byQuestion });
+  return json({ exportedAt: deps.now().toISOString(), questions: byQuestion });
 }
 
 async function stats(env: Env): Promise<Response> {
@@ -567,7 +650,7 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
       if (path === "/api/admin/answers" && method === "GET") return await listAnswers(request, env);
       const match = /^\/api\/admin\/answers\/(\d{1,12})$/.exec(path);
       if (match && method === "POST") return await reviewAnswer(request, env, deps, Number(match[1]));
-      if (path === "/api/admin/export" && method === "GET") return await exportReviewed(env);
+      if (path === "/api/admin/export" && method === "GET") return await exportReviewed(env, deps);
       if (path === "/api/admin/stats" && method === "GET") return await stats(env);
     }
     return problem(404, "not_found", "No such API route.");

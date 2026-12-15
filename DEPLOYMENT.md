@@ -155,6 +155,7 @@ ANTHROPIC_API_KEY`.
 | `CHECKER_EFFORT` | `low` | How much effort it spends (low keeps it fast and cheap) |
 | `CHECKER_DAILY_LIMIT` | `100` | Most checks per day for the whole site: the hard cap on daily cost |
 | `CHECKER_PER_IP_HOURLY` | `20` | Most checks per hour from one network address |
+| `SUBMIT_PER_IP_HOURLY` | `60` | Most unlisted answers one network address may send per hour, checked or not (keeps the archive and D1's daily writes from being flooded; extra answers stay on the player's device and are sent later) |
 
 ---
 

@@ -1,6 +1,8 @@
 import { answerRarity } from "./rarity";
 import { describe, expect, it } from "vitest";
 import {
+  answerKey,
+  answersToQueue,
   ANSWER_MS,
   gameReducer,
   initialGameState,
@@ -275,5 +277,25 @@ describe("answers that are not on the list", () => {
     const s = run(answering(false), { type: "submit", input: "Musa", now: at(1_000) });
     expect(s.results[0].grade).toBe(answerRarity(prophets, musa.id).grade);
     expect(s.results[0].points).toBe(answerRarity(prophets, musa.id).points);
+  });
+});
+
+describe("answers awaiting review that need sending", () => {
+  it("queues an answer kept without the checker; it is marked awaiting review like any other", () => {
+    // No checker: the answer is kept, then breath runs out.
+    let s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS });
+    s = run(s, { type: "submit", input: "Yuzarsif", now: T0 + PREVIEW_MS + 1_000 }, { type: "keepPending", now: T0 + PREVIEW_MS + 2_000 });
+    expect(s.results[0]).toMatchObject({ outcome: "pending", check: { verdict: "pending" } });
+    expect(answersToQueue(s.results, s.startedAt, new Set())).toEqual([
+      { key: answerKey(s.startedAt, ids[0], "Yuzarsif"), questionId: ids[0], input: "Yuzarsif" },
+    ]);
+  });
+
+  it("skips answers the server or the device already has, and answers that are not pending", () => {
+    let s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS });
+    s = run(s, { type: "submit", input: "Yuzarsif", now: T0 + PREVIEW_MS + 1_000 }, { type: "keepPending", now: T0 + PREVIEW_MS + 2_000 });
+    expect(answersToQueue(s.results, s.startedAt, new Set([answerKey(s.startedAt, ids[0], "Yuzarsif")]))).toEqual([]);
+    const skipped = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "skip", now: T0 + PREVIEW_MS + 500 });
+    expect(answersToQueue(skipped.results, skipped.startedAt, new Set())).toEqual([]);
   });
 });

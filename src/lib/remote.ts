@@ -157,22 +157,31 @@ export async function checkAnswerRemotely(question: Question, input: string, sig
   }
 }
 
-/** Counts a finished dive's accepted answers towards rarity (best effort, once per dive). */
-/** Sends answers that were saved for review while the checker was out of reach (a few at a time). */
-export async function sendQueuedAnswers(limit = 5): Promise<number> {
-  const queue = loadReviewQueue();
+let sending: Promise<number> | null = null;
+
+/**
+ * Sends answers that were saved for review on this device (no checker, or the API was out of
+ * reach), a few at a time. Only one batch runs at once, so an answer is never sent twice.
+ */
+export function sendQueuedAnswers(limit = 5): Promise<number> {
+  sending ??= sendBatch(limit).finally(() => {
+    sending = null;
+  });
+  return sending;
+}
+
+async function sendBatch(limit: number): Promise<number> {
   let sent = 0;
-  const left = [...queue];
-  for (const item of queue.slice(0, limit)) {
+  for (const item of loadReviewQueue().slice(0, limit)) {
     const reply = await getJson<CheckReply>("/check", {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ questionId: item.questionId, answer: item.input }),
     });
     if (!reply) break;
-    left.splice(left.indexOf(item), 1);
+    // Re-read the queue: answers may have been added while this one was being sent.
+    saveReviewQueue(loadReviewQueue().filter((q) => !(q.questionId === item.questionId && q.input === item.input)));
     sent++;
   }
-  if (sent) saveReviewQueue(left);
   return sent;
 }

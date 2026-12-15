@@ -332,6 +332,29 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
   }
 }
 
+/** Identifies one answer of one dive, for keeping track of which answers have been sent for review. */
+export function answerKey(startedAt: number, questionId: string, input: string): string {
+  return `${startedAt}|${questionId}|${input}`;
+}
+
+/**
+ * The dive's answers awaiting review that still need queueing on the device: every pending
+ * answer, except those in `handled` (the server saved them, or they were queued already).
+ */
+export function answersToQueue(
+  results: readonly RoundResult[],
+  startedAt: number,
+  handled: ReadonlySet<string>
+): { key: string; questionId: string; input: string }[] {
+  const out: { key: string; questionId: string; input: string }[] = [];
+  for (const r of results) {
+    if (r.outcome !== "pending" || !r.input) continue;
+    const key = answerKey(startedAt, r.questionId, r.input);
+    if (!handled.has(key)) out.push({ key, questionId: r.questionId, input: r.input });
+  }
+  return out;
+}
+
 export function totalPoints(state: Pick<GameState, "results">): number {
   return calculateTotal(state.results.map((r) => r.points));
 }

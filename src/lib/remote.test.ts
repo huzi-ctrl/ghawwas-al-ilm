@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { getQuestion } from "./questions";
 import { apiHealth, checkAnswerRemotely, configureApi, loadArchive, sendQueuedAnswers, withArchiveAnswers, type ArchiveAnswerDto } from "./remote";
-import { loadReviewQueue } from "./storage";
+import { loadReviewQueue, queueForReview } from "./storage";
 import { validateAnswer } from "./validation";
 
 const memory = new Map<string, string>();
@@ -119,3 +119,26 @@ describe("answers accepted since the bank was written", () => {
   });
 });
 
+
+describe("answers saved on this device", () => {
+  it("sends each queued answer once, even when sending is asked for twice at the same time", async () => {
+    queueForReview({ questionId: "books-fiqh", input: "Aaa bbb", at: 1 });
+    queueForReview({ questionId: "books-fiqh", input: "Ccc ddd", at: 2 });
+    serve(async () => {
+      await new Promise((r) => setTimeout(r, 5));
+      return ok({ status: "pending", reason: "Saved for a reviewer to check." });
+    });
+    const [a, b] = await Promise.all([sendQueuedAnswers(), sendQueuedAnswers()]);
+    expect(a).toBe(2);
+    expect(b).toBe(2);
+    expect(requests.map((r) => (r.body as { answer: string }).answer)).toEqual(["Aaa bbb", "Ccc ddd"]);
+    expect(loadReviewQueue()).toEqual([]);
+  });
+
+  it("keeps an answer queued when the server says too many were sent", async () => {
+    queueForReview({ questionId: "books-fiqh", input: "Aaa bbb", at: 1 });
+    serve(() => new Response('{"error":"too_many_answers"}', { status: 429, headers: { "content-type": "application/json" } }));
+    expect(await sendQueuedAnswers()).toBe(0);
+    expect(loadReviewQueue().map((q) => q.input)).toEqual(["Aaa bbb"]);
+  });
+});

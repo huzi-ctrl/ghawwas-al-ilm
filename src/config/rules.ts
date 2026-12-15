@@ -89,4 +89,4 @@ export const PRACTICE_CAREER_DAILY_CAP = 150;
 
 // ── Answer checking (when a backend is configured) ─────────────────────────────────────────
 /** How long the game waits for the answer checker before treating the answer as awaiting review. */
-export const CHECK_TIMEOUT_MS = 20_000;
+export const CHECK_TIMEOUT_MS = 26_000;

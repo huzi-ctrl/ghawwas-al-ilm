@@ -117,3 +117,22 @@ describe("the request to Claude", () => {
     await expect(anthropicVerifier({ apiKey: "k", fetch: fakeFetch }).check(reciters, "x")).rejects.toThrow(/529/);
   });
 });
+
+describe("replies that stopped early", () => {
+  it("does not trust a verdict from a reply that ran out of tokens, paused or was declined", () => {
+    for (const stop of ["max_tokens", "pause_turn", "refusal"]) {
+      const v = readVerdict({ ...reply(good), stop_reason: stop }, "m");
+      expect(v.verdict, stop).toBe("uncertain");
+    }
+  });
+
+  it("gives the model room to think and still write its verdict", async () => {
+    let body: Record<string, unknown> = {};
+    const fakeFetch = (async (_url: string, init: RequestInit) => {
+      body = JSON.parse(String(init.body));
+      return new Response(JSON.stringify(reply(good)), { status: 200 });
+    }) as unknown as typeof fetch;
+    await anthropicVerifier({ apiKey: "k", fetch: fakeFetch }).check(reciters, "Nafi' al-Madani");
+    expect(body.max_tokens).toBeGreaterThanOrEqual(4096);
+  });
+});

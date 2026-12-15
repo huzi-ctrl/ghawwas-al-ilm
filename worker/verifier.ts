@@ -23,7 +23,7 @@ export interface Verdict {
   canonicalAr: string | null;
   aliases: string[];
   reason: string;
-  /** How likely an ordinary well-read player is to think of it: 1 (very) to 5 (specialists only). */
+  /** How likely an ordinary well-read player is to think of it: 1 (almost anyone) to 6 (specialists only). */
   familiarity: Level | null;
   sources: Source[];
   usage: { searches: number; inputTokens: number; outputTokens: number };
@@ -42,6 +42,8 @@ export interface AnthropicOptions {
   effort?: string;
   /** Searches allowed per check. */
   maxSearches?: number;
+  /** Output budget per check, thinking included (default 4,096). */
+  maxTokens?: number;
   timeoutMs?: number;
   fetch?: typeof fetch;
 }
@@ -49,6 +51,8 @@ export interface AnthropicOptions {
 export const DEFAULT_MODEL = "claude-haiku-5-5";
 export const API_URL = "https://api.anthropic.com/v1/messages";
 export const API_VERSION = "2026-10-21";
+/** How long one check may take; the game waits CHECK_TIMEOUT_MS (src/config/rules.ts), a few seconds longer. */
+export const DEFAULT_TIMEOUT_MS = 22_000;
 
 export const SYSTEM_PROMPT = `You check answers for Ghawwas al-Ilm, a quiz game about Islamic knowledge. A question has many correct answers; the game already knows some of them. A player has given an answer that the game does not know yet. Decide whether it is a correct answer to the question exactly as asked.
 
@@ -178,6 +182,11 @@ export function readVerdict(reply: ApiReply, model: string): Verdict {
     usage,
     model,
   });
+  // A reply that stopped early has no verdict to trust, even if a JSON-like fragment is in it.
+  if (reply.stop_reason === "refusal") return uncertain("The answer checker declined to judge this answer: saved for a reviewer.");
+  if (reply.stop_reason === "max_tokens" || reply.stop_reason === "pause_turn") {
+    return uncertain("The answer checker did not finish its check: saved for a reviewer.");
+  }
   const text = content
     .filter((b) => b.type === "text" && typeof b.text === "string")
     .map((b) => b.text)
@@ -230,7 +239,9 @@ export function anthropicVerifier(options: AnthropicOptions): Verifier {
     async check(question, input) {
       const body = {
         model,
-        max_tokens: 1024,
+        // Thinking (on by default for this model) and the verdict share this budget; 1,024 cut
+        // replies off before the verdict, which then counted as "uncertain" but was still paid for.
+        max_tokens: options.maxTokens ?? 4096,
         system: SYSTEM_PROMPT,
         messages: [{ role: "user", content: buildUserMessage(question, input) }],
         tools: [{ type: "web_search_20250305", name: "web_search", max_uses: options.maxSearches ?? 2 }],
@@ -244,7 +255,9 @@ export function anthropicVerifier(options: AnthropicOptions): Verifier {
           "anthropic-version": API_VERSION,
         },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(options.timeoutMs ?? 18_000),
+        // Below the game's own wait (CHECK_TIMEOUT_MS), so the worker can still save the answer
+        // for review and reply before the game gives up on it.
+        signal: AbortSignal.timeout(options.timeoutMs ?? DEFAULT_TIMEOUT_MS),
       });
       if (!response.ok) {
         const detail = await response.text().catch(() => "");

@@ -28,7 +28,8 @@
     "CHECKER_MODEL": "claude-haiku-5-5",
     "CHECKER_EFFORT": "low",
     "CHECKER_DAILY_LIMIT": "100",
-    "CHECKER_PER_IP_HOURLY": "20"
+    "CHECKER_PER_IP_HOURLY": "20",
+    "SUBMIT_PER_IP_HOURLY": "60"
   },
   "observability": { "enabled": true }
 }
