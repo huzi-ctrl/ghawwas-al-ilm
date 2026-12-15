@@ -35,14 +35,19 @@ export function configureApi(options: { base?: string; fetch?: typeof fetch }): 
   healthCheck = null;
 }
 
-async function getJson<T>(path: string, init: RequestInit = {}, timeoutMs = 6_000): Promise<T | null> {
+/** The reply's HTTP status (0 when the API could not be reached) and its JSON body, if it was a usable reply. */
+async function fetchJson<T>(path: string, init: RequestInit = {}, timeoutMs = 6_000): Promise<{ status: number; body: T | null }> {
   try {
     const response = await fetchImpl(`${apiBase}${path}`, { ...init, signal: init.signal ?? AbortSignal.timeout(timeoutMs) });
-    if (!response.ok || !(response.headers.get("content-type") ?? "").includes("application/json")) return null;
-    return (await response.json()) as T;
+    if (!response.ok || !(response.headers.get("content-type") ?? "").includes("application/json")) return { status: response.status, body: null };
+    return { status: response.status, body: (await response.json()) as T };
   } catch {
-    return null;
+    return { status: 0, body: null };
   }
+}
+
+async function getJson<T>(path: string, init: RequestInit = {}, timeoutMs = 6_000): Promise<T | null> {
+  return (await fetchJson<T>(path, init, timeoutMs)).body;
 }
 
 let healthCheck: Promise<Health | null> | null = null;
@@ -99,6 +104,13 @@ const UNREACHABLE: CheckInfo = {
   ref: null,
 };
 
+const TOO_MANY: CheckInfo = {
+  verdict: "unavailable",
+  reason: "Many answers have been sent from your network this hour, so this one is kept on your device and sent for review later.",
+  sources: [],
+  ref: null,
+};
+
 type CheckReply =
   | { status: "listed"; answerId: string; reason: string | null }
   | { status: "accepted"; answer: ArchiveAnswerDto; verdict: "ai_accepted" | "verified" }
@@ -107,7 +119,7 @@ type CheckReply =
 
 /** Sends an answer that is not on the question's list to the answer checker. */
 export async function checkAnswerRemotely(question: Question, input: string, signal?: AbortSignal): Promise<CheckOutcome> {
-  const reply = await getJson<CheckReply>(
+  const { status, body: reply } = await fetchJson<CheckReply>(
     "/check",
     {
       method: "POST",
@@ -119,7 +131,7 @@ export async function checkAnswerRemotely(question: Question, input: string, sig
   );
   if (!reply) {
     queueForReview({ questionId: question.id, input, at: Date.now() });
-    return { kind: "unverified", check: UNREACHABLE };
+    return { kind: "unverified", check: status === 429 ? TOO_MANY : UNREACHABLE };
   }
   switch (reply.status) {
     case "listed": {
@@ -185,3 +197,4 @@ async function sendBatch(limit: number): Promise<number> {
   }
   return sent;
 }
+

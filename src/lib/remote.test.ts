@@ -135,6 +135,13 @@ describe("answers saved on this device", () => {
     expect(loadReviewQueue()).toEqual([]);
   });
 
+  it("tells the player an answer refused for being one too many is kept, not lost", async () => {
+    serve(() => new Response('{"error":"too_many_answers"}', { status: 429, headers: { "content-type": "application/json" } }));
+    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Nabih");
+    expect(outcome).toMatchObject({ kind: "unverified", check: { reason: expect.stringMatching(/kept on your device/) } });
+    expect(loadReviewQueue().map((q) => q.input)).toEqual(["Kifayat al-Nabih"]);
+  });
+
   it("keeps an answer queued when the server says too many were sent", async () => {
     queueForReview({ questionId: "books-fiqh", input: "Aaa bbb", at: 1 });
     serve(() => new Response('{"error":"too_many_answers"}', { status: 429, headers: { "content-type": "application/json" } }));

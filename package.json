@@ -14,13 +14,14 @@
     "build:standalone": "node scripts/build-web.mjs standalone",
     "review:export": "node scripts/export-review-sheet.mjs",
     "bank": "node scripts/build-bank.mjs",
-    "build:site": "npm run bank -- --check && node scripts/build-web.mjs site",
+    "schedule": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/daily-schedule.mjs",
+    "build:site": "npm run bank -- --check && npm run schedule -- --check && node scripts/build-web.mjs site",
     "dev:site": "npm run build:site && wrangler dev --local",
     "deploy": "npm run build:site && wrangler deploy",
     "db:migrate": "wrangler d1 migrations apply ghawwas-al-ilm --remote",
     "db:migrate:local": "wrangler d1 migrations apply ghawwas-al-ilm --local",
     "db:backup": "node scripts/db-backup.mjs",
-    "check": "npm run bank -- --check && npm run typecheck && npm run lint && npm test"
+    "check": "npm run bank -- --check && npm run schedule -- --check && npm run typecheck && npm run lint && npm test"
   },
   "dependencies": {
     "@fontsource-variable/pixelify-sans": "^5.3.1",
@@ -45,5 +46,10 @@
     "typescript": "^5",
     "vitest": "^5.1.2",
     "wrangler": "^4.173.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261208.1": true,
+    "@parcel/watcher": false
   }
 }

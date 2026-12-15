@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { dailyQuestions, diveNumberFor, msUntilNextDive } from "./daily";
+import { DAILY_SCHEDULE, dailyQuestions, diveNumberFor, msUntilNextDive } from "./daily";
 import { CATEGORIES, QUESTIONS } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 import { dailyStreak, deeperThanShare, scoreCurve } from "./stats";
@@ -101,5 +101,26 @@ describe("personal stats", () => {
     expect(Math.max(...curve)).toBe(1);
     expect(curve.indexOf(1)).toBe(7);
     expect(scoreCurve([], 5)).toEqual([0, 0, 0, 0, 0]);
+  });
+});
+
+describe("the frozen daily schedule", () => {
+  it("serves each scheduled day exactly as frozen, whatever the bank holds now", () => {
+    expect(DAILY_SCHEDULE.dives.length).toBeGreaterThan(30);
+    for (const n of [1, 2, 30, DAILY_SCHEDULE.dives.length]) {
+      expect(dailyQuestions(n).map((q) => q.id), `dive ${n}`).toEqual(DAILY_SCHEDULE.dives[n - 1]);
+    }
+  });
+
+  it("schedules seven different categories every day", () => {
+    DAILY_SCHEDULE.dives.forEach((ids, i) => {
+      const dive = dailyQuestions(i + 1);
+      expect(new Set(dive.map((q) => q.category)).size, `dive ${i + 1}`).toBe(7);
+    });
+  });
+
+  it("deals days past the end of the schedule from the current bank", () => {
+    const beyond = DAILY_SCHEDULE.dives.length + 10;
+    expect(dailyQuestions(beyond).map((q) => q.id)).toEqual(dailyQuestions(beyond, QUESTIONS).map((q) => q.id));
   });
 });

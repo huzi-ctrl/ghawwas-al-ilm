@@ -1,7 +1,7 @@
 // Cloudflare configuration for Ghawwas al-Ilm. See DEPLOYMENT.md for the steps.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "play",
+  "name": "ghawwas-al-ilm",
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-15",
   // The game itself: static files built by `npm run build:site`.

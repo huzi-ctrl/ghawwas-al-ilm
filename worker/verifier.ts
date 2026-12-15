@@ -53,6 +53,8 @@ export const API_URL = "https://api.anthropic.com/v1/messages";
 export const API_VERSION = "2026-10-21";
 /** How long one check may take; the game waits CHECK_TIMEOUT_MS (src/config/rules.ts), a few seconds longer. */
 export const DEFAULT_TIMEOUT_MS = 22_000;
+/** How many times a paused turn (stop_reason "pause_turn") is sent back to be finished. */
+const MAX_CONTINUATIONS = 2;
 
 export const SYSTEM_PROMPT = `You check answers for Ghawwas al-Ilm, a quiz game about Islamic knowledge. A question has many correct answers; the game already knows some of them. A player has given an answer that the game does not know yet. Decide whether it is a correct answer to the question exactly as asked.
 
@@ -237,33 +239,51 @@ export function anthropicVerifier(options: AnthropicOptions): Verifier {
   const doFetch = options.fetch ?? fetch;
   return {
     async check(question, input) {
-      const body = {
-        model,
-        // Thinking (on by default for this model) and the verdict share this budget; 1,024 cut
-        // replies off before the verdict, which then counted as "uncertain" but was still paid for.
-        max_tokens: options.maxTokens ?? 4096,
-        system: SYSTEM_PROMPT,
-        messages: [{ role: "user", content: buildUserMessage(question, input) }],
-        tools: [{ type: "web_search_20250305", name: "web_search", max_uses: options.maxSearches ?? 2 }],
-        ...(options.effort ? { output_config: { effort: options.effort } } : {}),
-      };
-      const response = await doFetch(options.apiUrl || API_URL, {
-        method: "POST",
-        headers: {
-          "content-type": "application/json",
-          "x-api-key": options.apiKey,
-          "anthropic-version": API_VERSION,
-        },
-        body: JSON.stringify(body),
-        // Below the game's own wait (CHECK_TIMEOUT_MS), so the worker can still save the answer
-        // for review and reply before the game gives up on it.
-        signal: AbortSignal.timeout(options.timeoutMs ?? DEFAULT_TIMEOUT_MS),
-      });
-      if (!response.ok) {
-        const detail = await response.text().catch(() => "");
-        throw new Error(`Claude API ${response.status}: ${detail.slice(0, 200)}`);
+      const messages: { role: "user" | "assistant"; content: unknown }[] = [{ role: "user", content: buildUserMessage(question, input) }];
+      // One time limit for the whole check, continuations included. It is below the game's own
+      // wait (CHECK_TIMEOUT_MS), so the worker can still save the answer for review and reply
+      // before the game gives up on it.
+      const signal = AbortSignal.timeout(options.timeoutMs ?? DEFAULT_TIMEOUT_MS);
+      const content: Block[] = [];
+      const usage = { input_tokens: 0, output_tokens: 0, server_tool_use: { web_search_requests: 0 } };
+      let stop: string | undefined;
+      for (let round = 0; round <= MAX_CONTINUATIONS; round++) {
+        const body = {
+          model,
+          // Thinking (on by default for this model) and the verdict share this budget; 1,024 cut
+          // replies off before the verdict, which then counted as "uncertain" but was still paid for.
+          max_tokens: options.maxTokens ?? 4096,
+          system: SYSTEM_PROMPT,
+          messages,
+          tools: [{ type: "web_search_20250305", name: "web_search", max_uses: options.maxSearches ?? 2 }],
+          ...(options.effort ? { output_config: { effort: options.effort } } : {}),
+        };
+        const response = await doFetch(options.apiUrl || API_URL, {
+          method: "POST",
+          headers: {
+            "content-type": "application/json",
+            "x-api-key": options.apiKey,
+            "anthropic-version": API_VERSION,
+          },
+          body: JSON.stringify(body),
+          signal,
+        });
+        if (!response.ok) {
+          const detail = await response.text().catch(() => "");
+          throw new Error(`Claude API ${response.status}: ${detail.slice(0, 200)}`);
+        }
+        const reply = (await response.json()) as ApiReply;
+        const blocks = Array.isArray(reply.content) ? reply.content : [];
+        content.push(...blocks);
+        usage.input_tokens += reply.usage?.input_tokens ?? 0;
+        usage.output_tokens += reply.usage?.output_tokens ?? 0;
+        usage.server_tool_use.web_search_requests += reply.usage?.server_tool_use?.web_search_requests ?? 0;
+        stop = reply.stop_reason;
+        // A long search can pause the turn: send the reply back as it is and let the model go on.
+        if (stop !== "pause_turn") break;
+        messages.push({ role: "assistant", content: blocks });
       }
-      return readVerdict((await response.json()) as ApiReply, model);
+      return readVerdict({ content, stop_reason: stop, usage }, model);
     },
   };
 }

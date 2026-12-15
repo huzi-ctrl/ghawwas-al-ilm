@@ -136,3 +136,39 @@ describe("replies that stopped early", () => {
     expect(body.max_tokens).toBeGreaterThanOrEqual(4096);
   });
 });
+
+describe("a paused turn", () => {
+  it("sends the paused reply back and reads the verdict from the finished turn, adding up its use", async () => {
+    const bodies: { messages: { role: string }[] }[] = [];
+    const paused = {
+      content: [
+        { type: "server_tool_use", id: "srvtoolu_1", name: "web_search", input: { query: "Nafi" } },
+        { type: "web_search_tool_result", tool_use_id: "srvtoolu_1", content: [{ type: "web_search_result", url: "https://en.wikipedia.org/wiki/Nafi%27_al-Madani", title: "Nafi'" }] },
+      ],
+      stop_reason: "pause_turn",
+      usage: { input_tokens: 1000, output_tokens: 50, server_tool_use: { web_search_requests: 1 } },
+    };
+    const finished = { ...reply(good), content: [{ type: "text", text: JSON.stringify(good) }] };
+    const fakeFetch = (async (_url: string, init: RequestInit) => {
+      bodies.push(JSON.parse(String(init.body)));
+      return new Response(JSON.stringify(bodies.length === 1 ? paused : finished), { status: 200 });
+    }) as unknown as typeof fetch;
+    const v = await anthropicVerifier({ apiKey: "k", fetch: fakeFetch }).check(reciters, "Nafi' al-Madani");
+    expect(bodies).toHaveLength(2);
+    expect(bodies[1].messages.map((m) => m.role)).toEqual(["user", "assistant"]);
+    // The source came from the first, paused part of the turn, and still counts.
+    expect(v).toMatchObject({ verdict: "correct", sources: [{ url: "https://en.wikipedia.org/wiki/Nafi%27_al-Madani" }] });
+    expect(v.usage).toEqual({ searches: 2, inputTokens: 3100, outputTokens: 200 });
+  });
+
+  it("stops after a few continuations and leaves the answer for review", async () => {
+    let calls = 0;
+    const fakeFetch = (async () => {
+      calls++;
+      return new Response(JSON.stringify({ content: [], stop_reason: "pause_turn", usage: {} }), { status: 200 });
+    }) as unknown as typeof fetch;
+    const v = await anthropicVerifier({ apiKey: "k", fetch: fakeFetch }).check(reciters, "x");
+    expect(calls).toBe(3);
+    expect(v.verdict).toBe("uncertain");
+  });
+});
