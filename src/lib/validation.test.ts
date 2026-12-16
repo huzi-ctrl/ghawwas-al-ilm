@@ -364,6 +364,13 @@ describe("found in play, 16 December 2026", () => {
     expect(accepted("quran-day-of-judgement", "Yawmul Qiyamah")).toBe("Yawm al-Qiyamah");
   });
 
+  it("keeps Bukrah (early morning) apart from Ghadan (tomorrow)", () => {
+    expect(accepted("arabic-time-words", "Bukrah")).toBe("Bukrah");
+    expect(accepted("arabic-time-words", "bukra")).toBe("Bukrah");
+    expect(accepted("arabic-time-words", "Ghadan")).toBe("Ghadan");
+    expect(accepted("arabic-time-words", "subh")).toBe("Subh");
+  });
+
   it("explains that several books are called al-Maghazi, and accepts them by author", () => {
     const r = validateAnswer(q("books-sirah"), "Maghazi");
     expect(r.status === "rejected" && r.nearMiss?.text).toBe("Al-Maghazi");
