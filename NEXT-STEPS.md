@@ -55,7 +55,7 @@ design). The git history shows each step: the project as received, then the fixe
 | Cloudflare | account set up; Worker `ghawwas-al-ilm`, D1 database `ghawwas-al-ilm` | Invite as Super Administrator (step 3) |
 | Anthropic Console | optional, not created yet | Invite as Admin (step 5) |
 
-**Live site:** https://ghawwas-al-ilm.ghawwas.workers.dev (review page: `/review/`, health:
+**Live site:** https://ghawwas-al-ilm.co.uk (and www.) once Cloudflare activates the domain; until then https://ghawwas-al-ilm.ghawwas.workers.dev, which keeps working (review page: `/review/`, health:
 `/api/health`). Deployed 16 December 2026; the answer checker is off until an API key is added.
 
 ## Still to do, in order
@@ -94,7 +94,7 @@ Steps 2–3 take a few minutes and cost nothing.
 7. **A contact for privacy requests**: the Privacy sheet names none, because none was given. Add
    an email address or page (`src/components/chrome/Sheets.tsx`).
 
-8. **Domain** (optional, costs money; DEPLOYMENT.md §8).
+8. **Domain:** `ghawwas-al-ilm.co.uk` is bought, added to Cloudflare and attached to the Worker (`routes` in `wrangler.jsonc`, with `www.`). The .uk registry already lists Cloudflare's nameservers; Cloudflare activates the zone once public DNS catches up (hours, at most about 48). To hurry it: dashboard → the domain → **Overview** → **Check nameservers now**. Then open https://ghawwas-al-ilm.co.uk/api/health.
 
 ## For the original author, on their computer
 

@@ -4,6 +4,13 @@
   "name": "ghawwas-al-ilm",
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-15",
+  // The site's own domain (DEPLOYMENT.md §8). Cloudflare creates the DNS records and the
+  // certificate on deploy; the workers.dev address keeps working too.
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "ghawwas-al-ilm.co.uk", "custom_domain": true },
+    { "pattern": "www.ghawwas-al-ilm.co.uk", "custom_domain": true }
+  ],
   // The game itself: static files built by `npm run build:site`.
   "assets": {
     "directory": "./dist/site",

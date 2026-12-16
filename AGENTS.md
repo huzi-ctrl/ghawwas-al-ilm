@@ -26,7 +26,7 @@ sent (commit `bbe4351`), including the database migration to run before the next
 `NEXT-STEPS.md` (status, accounts, open items), `README.md`, `DEPLOYMENT.md` (hosting) and
 `content/README.md` (the question files).
 
-**Live:** https://ghawwas-al-ilm.ghawwas.workers.dev (Cloudflare Worker `ghawwas-al-ilm`, D1
+**Live:** https://ghawwas-al-ilm.co.uk and https://ghawwas-al-ilm.ghawwas.workers.dev (Cloudflare Worker `ghawwas-al-ilm`, D1
 database `ghawwas-al-ilm`). `npm run deploy` updates it; check `/api/health` afterwards.
 
 ## Who works on this
