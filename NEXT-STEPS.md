@@ -50,21 +50,16 @@ design). The git history shows each step: the project as received, then the fixe
 
 | Service | Account | Second owner's access |
 |---|---|---|
-| GitHub | private repository `lrnr2drvr-cpu/ghawwas-al-ilm` | Invite as collaborator (step 2) |
+| GitHub | private repository `huzi-ctrl/ghawwas-al-ilm` | Invite as collaborator (step 2) |
 | Cloudflare | not created yet | Invite as Super Administrator (step 3) |
 | Anthropic Console | optional, not created yet | Invite as Admin (step 5) |
 
 ## Still to do, in order
 
-Steps 1–3 take about 20 minutes and cost nothing.
+Steps 2–3 take about 20 minutes and cost nothing.
 
-1. **Upload the code to GitHub.** The private repository exists but is empty: GitHub refused the
-   push because this computer's GitHub sign-in may not add CI workflow files. In a terminal:
-   ```sh
-   gh auth refresh -h github.com -s workflow   # approve "workflow" in the browser that opens
-   git push -u origin main                       # run inside the ghawwas-al-ilm folder
-   ```
-   Then open the repository's **Actions** tab: the "CI" run should turn green in about 5 minutes.
+1. **Upload the code to GitHub.** Done: `huzi-ctrl/ghawwas-al-ilm` (private). The repository's
+   **Actions** tab shows the CI runs.
 
 2. **Give the second owner GitHub access.** On github.com: the repository → **Settings** →
    **Collaborators** → **Add people** → type their email address → **Add**. They accept the
@@ -112,7 +107,7 @@ Steps 1–3 take about 20 minutes and cost nothing.
 3. Sign in and get the code:
    ```sh
    gh auth login                                  # GitHub.com, HTTPS, log in with a browser
-   gh repo clone lrnr2drvr-cpu/ghawwas-al-ilm
+   gh repo clone huzi-ctrl/ghawwas-al-ilm
    cd ghawwas-al-ilm
    npm ci
    npm run check
