@@ -4,6 +4,7 @@
 
 import type { Question } from "../src/lib/questions";
 import { handleApi, type Env } from "./api";
+import { forwardEmail, type IncomingEmail } from "./mail";
 import { anthropicVerifier } from "./verifier";
 
 interface AssetsBinding {
@@ -12,6 +13,8 @@ interface AssetsBinding {
 
 interface WorkerEnv extends Env {
   ASSETS: AssetsBinding;
+  /** Comma-separated addresses that mail to the site's own addresses is forwarded to (secret). */
+  MAIL_FORWARD_TO?: string;
 }
 
 // Parsed questions are kept between requests on the same worker instance.
@@ -43,6 +46,11 @@ const worker = {
           })
         : null,
     });
+  },
+
+  // Mail to privacy@ (Email Routing → "Send to a Worker"), forwarded to MAIL_FORWARD_TO.
+  async email(message: IncomingEmail, env: WorkerEnv): Promise<void> {
+    await forwardEmail(message, env.MAIL_FORWARD_TO);
   },
 };
 

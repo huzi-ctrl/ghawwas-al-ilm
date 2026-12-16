@@ -405,6 +405,9 @@ function AboutSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
 }
 
 /** What the game keeps and sends, in plain words. Keep it true to the code (storage.ts, remote.ts, worker/). */
+/** Forwarded by the Worker to the site's owners (worker/mail.ts, MAIL_FORWARD_TO). */
+const PRIVACY_CONTACT = "privacy@ghawwas-al-ilm.co.uk";
+
 function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { api } = useGame();
   return (
@@ -431,6 +434,10 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
             If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the
             site&rsquo;s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web
             host does.
+          </p>
+          <p className="sheet-text">
+            Questions, or want an answer you typed removed? Write to{" "}
+            <a href={`mailto:${PRIVACY_CONTACT}`}>{PRIVACY_CONTACT}</a> and say which question and what you typed.
           </p>
         </>
       ) : (

@@ -71,4 +71,7 @@ detail.
 - Code is on GitHub: `huzi-ctrl/ghawwas-al-ilm` (private).
 - Live on Cloudflare (D1 database created, migrations 0001–0002 applied, reviewer token and salt set). The answer checker is off (no API key).
 - Live at https://ghawwas-al-ilm.co.uk (and `www.`), attached to the Worker as custom domains. The workers.dev address and preview URLs are off (`workers_dev: false`), so the domain is the only address.
+- `www.` permanently redirects to `ghawwas-al-ilm.co.uk` (Cloudflare Redirect Rule, keeps path and query).
+- `privacy@ghawwas-al-ilm.co.uk`: Email Routing → the Worker's new `email()` handler (`worker/mail.ts`), forwarded to the
+  `MAIL_FORWARD_TO` secret. The Privacy sheet now names it.
 - CI actions moved to v5 (GitHub retired Node 20 for actions).

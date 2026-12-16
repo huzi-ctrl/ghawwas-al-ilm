@@ -51,6 +51,7 @@ When you finish a change that the other person should know about, add a line to
 | Daily dives | `src/data/daily-schedule.json` (frozen), `src/lib/daily.ts`, `scripts/daily-schedule.mjs` | Never hand-edit past days. `npm run schedule` re-deals only future days that use retired questions and extends the year. |
 | Question bank | `content/*.txt` → `npm run bank` → `src/data/questions.json` | Edit the text files, never the JSON. Answers carry a rarity level 1–6. |
 | API | `worker/index.ts`, `worker/api.ts`, `worker/db.ts` | Cloudflare Worker; only `/api/*` runs code. D1 database `ghawwas-al-ilm`. |
+| Site email | `worker/mail.ts` | Mail to privacy@ghawwas-al-ilm.co.uk reaches the Worker's `email()` handler (Email Routing rule "Send to a Worker") and is forwarded to the addresses in the `MAIL_FORWARD_TO` secret. |
 | Answer checker | `worker/verifier.ts` | Claude Messages API by raw `fetch` (model `claude-haiku-5-5`, web search). Optional: off without `ANTHROPIC_API_KEY`. Costs money per check. |
 | Database schema | `worker/migrations/*.sql` | Add a new numbered file; never edit an applied one. Tests apply all of them. |
 | Review page | `review-app/` (served at `/review/`) | Reviewers verify or reject unlisted answers. Needs `ADMIN_TOKEN`; Cloudflare Access recommended. |
@@ -74,7 +75,7 @@ never commit it.
 
 ## Rules
 
-- **Secrets** (`ADMIN_TOKEN`, `HASH_SALT`, `ANTHROPIC_API_KEY`) live only in Cloudflare
+- **Secrets** (`ADMIN_TOKEN`, `HASH_SALT`, `ANTHROPIC_API_KEY`, `MAIL_FORWARD_TO`) live only in Cloudflare
   (`npx wrangler secret put NAME`) and in `.dev.vars` locally. Never write them into code, docs,
   commits or chat.
 - **Spending money** (Anthropic credits, a domain, paid Cloudflare plans) is the owners' decision:

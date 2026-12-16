@@ -56,7 +56,7 @@ design). The git history shows each step: the project as received, then the fixe
 | Cloudflare | account set up; Worker `ghawwas-al-ilm`, D1 database `ghawwas-al-ilm` | Invite as Super Administrator (step 3) |
 | Anthropic Console | optional, not created yet | Invite as Admin (step 5) |
 
-**Live site:** https://ghawwas-al-ilm.co.uk (also www.). Review page: https://ghawwas-al-ilm.co.uk/review/ · health:
+**Live site:** https://ghawwas-al-ilm.co.uk (www. redirects there). Review page: https://ghawwas-al-ilm.co.uk/review/ · health:
 https://ghawwas-al-ilm.co.uk/api/health. The workers.dev address is switched off. The answer checker is off until
 an API key is added.
 
@@ -83,8 +83,10 @@ Steps 2–3 take a few minutes and cost nothing.
    2. Invite the original author: dashboard → **Manage Account** → **Members** → **Invite** → their
       email → role **Super Administrator - All Privileges** → **Invite**.
 
-4. **Lock the review page** with Cloudflare Access (DEPLOYMENT.md §9a, free). List both owners'
-   and every reviewer's email addresses in the policy.
+4. **Lock the review page** with Cloudflare Access (DEPLOYMENT.md §9a, free). Waiting on one step: Cloudflare asks
+   for a payment method before it switches on the $0 Zero Trust Free plan (dashboard → **Zero Trust** → Free plan).
+   After that, add an Access application for `ghawwas-al-ilm.co.uk/review` and `/api/admin`, allowing both owners'
+   email addresses.
 
 5. **The answer checker (optional, costs money).** At platform.claude.com: add credits (from $5),
    set a monthly spend limit, create an API key, then `npx wrangler secret put ANTHROPIC_API_KEY`
@@ -93,8 +95,10 @@ Steps 2–3 take a few minutes and cost nothing.
 
 6. **Content review** by qualified reviewers, including the 20 answers flagged `?`.
 
-7. **A contact for privacy requests**: the Privacy sheet names none, because none was given. Add
-   an email address or page (`src/components/chrome/Sheets.tsx`).
+7. **Privacy contact:** done. `privacy@ghawwas-al-ilm.co.uk` is in the Privacy sheet. Cloudflare Email Routing sends it
+   to the Worker, which forwards it to every address in the `MAIL_FORWARD_TO` secret (both owners). Each address must be
+   verified once under Email Routing → Destination addresses (the original author's is waiting for him to click
+   Cloudflare's verification email).
 
 8. **Domain:** done. `ghawwas-al-ilm.co.uk` (and `www.`) is on Cloudflare and serves the game.
 

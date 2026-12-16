@@ -151,6 +151,15 @@ To switch the checker off later without deleting the key, set `"CHECKER_ENABLED"
 `vars` in `wrangler.jsonc` and deploy again. To remove the key: `npx wrangler secret delete
 ANTHROPIC_API_KEY`.
 
+**Site email forwarding** (optional): mail to an address on the domain, such as
+`privacy@ghawwas-al-ilm.co.uk`, can reach several people. In Email Routing, verify each person's
+address under **Destination addresses**, add a routing rule for the address with the action
+**Send to a Worker** → `ghawwas-al-ilm`, then list the people, comma-separated:
+
+```sh
+npx wrangler secret put MAIL_FORWARD_TO     # e.g. one@example.com,two@example.com
+```
+
 **Settings that are not secret** are in `wrangler.jsonc` under `vars`:
 
 | Setting | Default | Meaning |

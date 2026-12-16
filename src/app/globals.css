@@ -460,6 +460,7 @@ button { font: inherit; color: inherit; }
 .sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .sheet-title { margin: 0; color: var(--gold); font: 700 24px/1 var(--font-label); text-transform: uppercase; }
 .sheet-text, .sheet-note { margin: 0; }
+.sheet-text a { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
 .sheet-note { color: var(--ink-soft); font-size: 14px; }
 .sheet-section { display: grid; gap: 10px; padding-top: 16px; border-top: 2px dashed rgb(255 255 255 / 0.14); }
 .sheet-section > .px-btn { justify-self: start; }
