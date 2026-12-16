@@ -402,3 +402,16 @@ describe("errors from players' browsers", () => {
 });
 
 vi.setConfig({ testTimeout: 10_000 });
+
+describe("the daily dive, by the server's clock", () => {
+  const at = (iso: string): Deps => ({ ...deps(), now: () => new Date(iso) });
+  it("serves today's dive and dives that have opened, never tomorrow's", async () => {
+    const today = await call("GET", "/api/today", undefined, { deps: at("2026-12-16T13:00:00Z") });
+    expect(today.status).toBe(200);
+    expect(today.body).toMatchObject({ dive: 3, date: "2026-12-16", nextAt: "2026-12-17T00:00:00.000Z" });
+    expect(today.body.questionIds).toHaveLength(7);
+    expect((await call("GET", "/api/dives/2", undefined, { deps: at("2026-12-16T13:00:00Z") })).body).toMatchObject({ dive: 2 });
+    expect((await call("GET", "/api/dives/3", undefined, { deps: at("2026-12-16T13:00:00Z") })).status).toBe(200);
+    expect((await call("GET", "/api/dives/4", undefined, { deps: at("2026-12-16T13:00:00Z") })).status).toBe(404);
+  });
+});

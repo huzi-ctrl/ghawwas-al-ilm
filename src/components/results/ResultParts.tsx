@@ -15,7 +15,7 @@ import { shareText } from "@/lib/share";
 import { deeperThanShare, scoreCurve } from "@/lib/stats";
 import type { DiveRecord } from "@/lib/storage";
 import { TITLES } from "@/lib/titles";
-import { useNow, useTodayDiveNumber } from "../clock";
+import { useNow, useToday } from "../clock";
 import { SourceLinks, TitleText } from "../game/DiveParts";
 import { PlatformShare } from "../PlatformShare";
 import { Sprite, SpriteGroup, spriteSize } from "../pixel/PixelArt";
@@ -409,12 +409,13 @@ function twoDigits(n: number): string {
   return String(n).padStart(2, "0");
 }
 
-/** Time left until tomorrow's dive opens at local midnight. */
+/** Time left until tomorrow's dive opens (midnight UK time, by the server's clock). */
 export function NextDive() {
   const now = useNow();
-  const today = useTodayDiveNumber();
+  const todayInfo = useToday();
+  const today = todayInfo.dive;
   if (!now || !today) return null;
-  const s = Math.floor(msUntilNextDive(new Date(now)) / 1000);
+  const s = Math.floor(msUntilNextDive(todayInfo, now) / 1000);
   return (
     <p className="next-dive">
       Dive #{today + 1} opens in{" "}

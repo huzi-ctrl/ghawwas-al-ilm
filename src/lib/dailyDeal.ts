@@ -64,15 +64,62 @@ export function dealDailyQuestions<Q extends { id: string; category: string }>(d
   return seededShuffle(picked, `islamic-krillion/dive/${n}`);
 }
 
-/** Days since 1 January 1970 by the local calendar (unaffected by daylight saving). */
-function localDay(date: Date): number {
-  return Math.round(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86_400_000);
+// ── The day ────────────────────────────────────────────────────────────────────────────────
+// A new dive opens at midnight UK time (Europe/London), the same moment for every player. The
+// website takes the day from its server (worker/daily.ts), never from the player's clock;
+// only the offline copy of the game, which has no server, works it out from the device.
+
+/** The time zone whose midnight starts each dive. */
+export const DIVE_TIME_ZONE = "Europe/London";
+
+const londonFormat = new Intl.DateTimeFormat("en-GB", {
+  timeZone: DIVE_TIME_ZONE,
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hourCycle: "h23",
+});
+
+/** The wall-clock reading in London at an instant. */
+function londonWall(ms: number): { y: number; m: number; d: number; h: number; min: number; s: number } {
+  const parts: Record<string, number> = {};
+  for (const p of londonFormat.formatToParts(new Date(ms))) if (p.type !== "literal") parts[p.type] = Number(p.value);
+  return { y: parts.year, m: parts.month, d: parts.day, h: parts.hour, min: parts.minute, s: parts.second };
 }
 
-/** Dive #1 is 14 December 2026, by the player's local calendar. */
+/** Days since 1 January 1970 by the London calendar. */
+function londonDay(ms: number): number {
+  const w = londonWall(ms);
+  return Math.round(Date.UTC(w.y, w.m - 1, w.d) / 86_400_000);
+}
+
+/** Dive #1 is 14 December 2026, UK time. */
 const EPOCH_DAY = Date.UTC(2026, 11, 14) / 86_400_000;
 
-/** The daily dive number for a date, counting from 1. Dates before the first dive give 1. */
+/** The daily dive number at an instant, counting from 1. Instants before the first dive give 1. */
+export function diveNumberAt(ms: number): number {
+  return Math.max(1, londonDay(ms) - EPOCH_DAY + 1);
+}
+
+/** The daily dive number for a date (see diveNumberAt). */
 export function diveNumberFor(date: Date): number {
-  return Math.max(1, localDay(date) - EPOCH_DAY + 1);
+  return diveNumberAt(date.getTime());
+}
+
+/** The London calendar date (YYYY-MM-DD) of dive n. */
+export function diveDate(n: number): string {
+  return new Date((EPOCH_DAY + n - 1) * 86_400_000).toISOString().slice(0, 10);
+}
+
+/** When the next dive opens: the next midnight in London, as milliseconds since 1970. */
+export function nextDiveAt(ms: number): number {
+  const w = londonWall(ms);
+  const guess = Date.UTC(w.y, w.m - 1, w.d + 1);
+  // London is UTC or UTC+1; the clocks never change at midnight, so one correction is exact.
+  const g = londonWall(guess);
+  const offset = Date.UTC(g.y, g.m - 1, g.d, g.h, g.min, g.s) - guess;
+  return guess - offset;
 }

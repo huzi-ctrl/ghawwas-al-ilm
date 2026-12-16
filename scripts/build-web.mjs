@@ -49,7 +49,7 @@ const js = await build({
   write: false,
   logLevel: "warning",
   plugins: [bankFromGlobal],
-  define: { "process.env.NODE_ENV": '"production"', "process.env.STANDALONE": '"1"' },
+  define: { "process.env.NODE_ENV": '"production"', "process.env.STANDALONE": '"1"', "process.env.GHAWWAS_BUILD": JSON.stringify(mode) },
 });
 
 const cssFile = join(outDir, "tmp-styles.css");

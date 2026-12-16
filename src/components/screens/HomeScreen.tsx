@@ -12,7 +12,7 @@ import { TITLES } from "@/lib/titles";
 import { Logo } from "../brand/Logo";
 import { useSheets } from "../chrome/Sheets";
 import { TopBar } from "../chrome/TopBar";
-import { useNow } from "../clock";
+import { diveDate } from "@/lib/dailyDeal";
 import { TitleText } from "../game/DiveParts";
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
@@ -67,11 +67,10 @@ function BeginDescent() {
 
 function DailyCard() {
   const { state, today, todayDaily, dailyInProgress, history } = useGame();
-  const now = useNow();
   const streak = today ? dailyStreak(history, today) : 0;
   return (
     <section className="panel card daily" aria-labelledby="daily-title">
-      <p className="label daily-date">{now > 0 ? `Today, ${DATE_FORMAT.format(new Date(now))}` : "Today"}</p>
+      <p className="label daily-date">{today ? `Today, ${DATE_FORMAT.format(new Date(`${diveDate(today)}T12:00:00Z`))}` : "Today"}</p>
       {!today ? (
         <p className="card-text">Finding today&rsquo;s dive…</p>
       ) : (

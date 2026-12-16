@@ -1,41 +1,47 @@
-// The daily dive: one numbered set of seven questions per calendar day, the same for every
-// player.
+// The daily dive: one numbered set of seven questions per day, the same for every player.
 //
-// Each day's questions are frozen in src/data/daily-schedule.json (written by
-// `npm run schedule`), so editing the question bank never changes a dive that is already
-// scheduled. Days past the end of the schedule are dealt from the current bank with the same
-// rules (dailyDeal.ts) until the schedule is extended.
+// On the website the server says which dive is open and what its questions are
+// (GET /api/today, worker/daily.ts): the days still to come are frozen in
+// src/data/daily-schedule.json, which only the server reads, so they never reach the browser
+// and a changed device clock can't open them early. The offline copy of the game has no
+// server: it works the day out from the device clock and deals the questions itself.
 
-import schedule from "@/data/daily-schedule.json";
-import { dealDailyQuestions, diveNumberFor } from "./dailyDeal";
+import { dealDailyQuestions, diveNumberAt, nextDiveAt } from "./dailyDeal";
 import { getQuestion, QUESTIONS, type Question } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 
-export { diveNumberFor };
+export { diveNumberAt, diveNumberFor, nextDiveAt } from "./dailyDeal";
 
-/** The frozen schedule: `dives[n - 1]` holds the question ids of dive n. */
-export interface DailySchedule {
-  generatedAt: string;
-  dives: string[][];
+/** Today's dive, as the game knows it. */
+export interface TodayInfo {
+  /** The dive number; 0 while not known yet. */
+  dive: number;
+  /** Its question ids from the server, or null when the game deals them itself (offline copy). */
+  questionIds: string[] | null;
+  /** When the next dive opens (ms since 1970, by the server's clock). */
+  nextAt: number;
+  /** Server clock minus device clock, in ms: add it to Date.now() for the server's time. */
+  offsetMs: number;
+  source: "server" | "device" | "unknown";
 }
 
-export const DAILY_SCHEDULE = schedule as DailySchedule;
+export const UNKNOWN_TODAY: TodayInfo = { dive: 0, questionIds: null, nextAt: 0, offsetMs: 0, source: "unknown" };
 
-/** Milliseconds until the next dive opens at local midnight. */
-export function msUntilNextDive(date: Date): number {
-  const midnight = new Date(date.getFullYear(), date.getMonth(), date.getDate() + 1);
-  return Math.max(0, midnight.getTime() - date.getTime());
+/** Today from the device clock, for the copy of the game that has no server. */
+export function todayFromDevice(nowMs: number): TodayInfo {
+  return { dive: diveNumberAt(nowMs), questionIds: null, nextAt: nextDiveAt(nowMs), offsetMs: 0, source: "device" };
 }
 
-/**
- * The questions of daily dive `diveNumber`, in the order they are asked: from the frozen
- * schedule when it covers that day, otherwise dealt from `pool` (the current bank).
- */
-export function dailyQuestions(diveNumber: number, pool?: readonly Question[], count = QUESTIONS_PER_GAME): Question[] {
-  if (!pool) {
-    const ids = DAILY_SCHEDULE.dives[Math.max(1, Math.floor(diveNumber)) - 1];
-    const frozen = ids?.map((id) => getQuestion(id));
-    if (frozen && frozen.length > 0 && frozen.every((q) => q)) return frozen as Question[];
+/** Milliseconds until the next dive opens. */
+export function msUntilNextDive(today: TodayInfo, deviceNowMs: number): number {
+  return Math.max(0, today.nextAt - (deviceNowMs + today.offsetMs));
+}
+
+/** The questions of a dive: the server's ids when given, otherwise dealt from the bank. */
+export function dailyQuestions(dive: number, questionIds?: readonly string[] | null, count = QUESTIONS_PER_GAME): Question[] {
+  if (questionIds) {
+    const found = questionIds.map((id) => getQuestion(id)).filter((q): q is Question => !!q);
+    if (found.length > 0) return found;
   }
-  return dealDailyQuestions(diveNumber, pool ?? QUESTIONS, count);
+  return dealDailyQuestions(dive, QUESTIONS, count);
 }

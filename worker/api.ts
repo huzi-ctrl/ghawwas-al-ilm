@@ -2,6 +2,8 @@
 // Workers with a D1 database; the tests run it on Node with SQLite.
 //
 //   GET  /api/health                 is the answer checker configured, is the database there
+//   GET  /api/today                  today's daily dive, by the server's clock (worker/daily.ts)
+//   GET  /api/dives/<n>              a daily dive that has already opened (the archive)
 //   POST /api/check                  check an answer that is not on a question's list
 //   GET  /api/answers?q=id,id        answers accepted since the bank was written, for some questions
 //   POST /api/client-error           an error the game hit in a player's browser (logged only)
@@ -19,6 +21,7 @@ import type { Question } from "../src/lib/questions";
 import { isLevel } from "../src/lib/rarity";
 import { editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
 import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
+import { pastDive, today } from "./daily";
 import type { Source, Verdict, Verifier } from "./verifier";
 
 export interface Env {
@@ -773,6 +776,17 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
         database = false;
       }
       return json({ ok: true, checker: deps.verifier !== null, database, review: !!env.ADMIN_TOKEN });
+    }
+    if (path === "/api/today" && method === "GET") {
+      const dive = today(deps.now());
+      if (!dive) return problem(503, "schedule_ended", "Today's dive is not scheduled yet.");
+      return json(dive);
+    }
+    const diveMatch = /^\/api\/dives\/(\d{1,5})$/.exec(path);
+    if (diveMatch && method === "GET") {
+      const dive = pastDive(Number(diveMatch[1]), deps.now());
+      if (!dive) return problem(404, "not_found", "That dive has not opened yet.");
+      return json(dive, 200, "public, max-age=3600");
     }
     if (path === "/api/check" && method === "POST") return await checkAnswer(request, env, deps);
     if (path === "/api/answers" && method === "GET") return await answersFor(request, env, deps);

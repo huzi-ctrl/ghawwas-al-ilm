@@ -48,7 +48,7 @@ When you finish a change that the other person should know about, add a line to
 | The game (website) | `src/standalone/main.tsx`, `src/components/`, `src/lib/` | Single page, hash routes `#dive` and `#report`. Built by `scripts/build-web.mjs` (esbuild) into `dist/site`. `src/app/` holds Next.js routes used only for development (`npm run dev`). |
 | Game rules | `src/lib/game.ts` (pure reducer), `src/config/rules.ts` | State machine; keep it pure and tested. |
 | Saved progress | `src/lib/storage.ts` | Players' browsers only (localStorage). No accounts. |
-| Daily dives | `src/data/daily-schedule.json` (frozen), `src/lib/daily.ts`, `scripts/daily-schedule.mjs` | Never hand-edit past days. `npm run schedule` re-deals only future days that use retired questions and extends the year. |
+| Daily dives | `src/data/daily-schedule.json` (frozen, read only by the server), `worker/daily.ts` (`/api/today`, `/api/dives/<n>`), `src/lib/daily.ts`, `scripts/daily-schedule.mjs` | Days turn at midnight UK time, by the server's clock; never ship the schedule to the browser. Never hand-edit past days. `npm run schedule` re-deals only future days that use retired questions and extends the year. |
 | Question bank | `content/*.txt` → `npm run bank` → `src/data/questions.json` | Edit the text files, never the JSON. Answers carry a rarity level 1–6. |
 | API | `worker/index.ts`, `worker/api.ts`, `worker/db.ts` | Cloudflare Worker; only `/api/*` runs code. D1 database `ghawwas-al-ilm`. |
 | Site email | `worker/mail.ts` | Mail to privacy@ghawwas-al-ilm.co.uk reaches the Worker's `email()` handler (Email Routing rule "Send to a Worker") and is forwarded to the addresses in the `MAIL_FORWARD_TO` secret. |

@@ -4,7 +4,7 @@
 // in the browser) sees 0, meaning "not known yet", so pages prerender without a date.
 
 import { useSyncExternalStore } from "react";
-import { diveNumberFor } from "@/lib/daily";
+import { UNKNOWN_TODAY, type TodayInfo } from "@/lib/daily";
 
 function intervalStore(periodMs: number, read: () => number) {
   let value = 0;
@@ -44,14 +44,37 @@ function intervalStore(periodMs: number, read: () => number) {
 }
 
 const secondStore = intervalStore(1000, () => Math.floor(Date.now() / 1000) * 1000);
-const dayStore = intervalStore(1000, () => diveNumberFor(new Date()));
+
+// Today's dive: set by GameProvider from the server (GET /api/today), or from the device
+// clock in the copy of the game that has no server. Unknown (dive 0) until then.
+let todayValue: TodayInfo = UNKNOWN_TODAY;
+const todayListeners = new Set<() => void>();
+const todayStore = {
+  subscribe(listener: () => void) {
+    todayListeners.add(listener);
+    return () => todayListeners.delete(listener);
+  },
+  getSnapshot: () => todayValue,
+  getServerSnapshot: () => UNKNOWN_TODAY,
+};
+
+export function setToday(next: TodayInfo): void {
+  if (next.dive === todayValue.dive && next.nextAt === todayValue.nextAt && next.source === todayValue.source) return;
+  todayValue = next;
+  todayListeners.forEach((l) => l());
+}
 
 /** The current time, updated every second (0 before the page has hydrated). */
 export function useNow(): number {
   return useSyncExternalStore(secondStore.subscribe, secondStore.getSnapshot, secondStore.getServerSnapshot);
 }
 
-/** Today's daily dive number by the local calendar (0 before the page has hydrated). */
+/** Today's dive as the game knows it (dive 0 until the server, or the device, has said). */
+export function useToday(): TodayInfo {
+  return useSyncExternalStore(todayStore.subscribe, todayStore.getSnapshot, todayStore.getServerSnapshot);
+}
+
+/** Today's daily dive number (0 until known). */
 export function useTodayDiveNumber(): number {
-  return useSyncExternalStore(dayStore.subscribe, dayStore.getSnapshot, dayStore.getServerSnapshot);
+  return useToday().dive;
 }

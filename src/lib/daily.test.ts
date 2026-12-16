@@ -1,47 +1,68 @@
 import { describe, expect, it } from "vitest";
-import { DAILY_SCHEDULE, dailyQuestions, diveNumberFor, msUntilNextDive } from "./daily";
+import { dailyQuestions, diveNumberAt, msUntilNextDive, nextDiveAt, todayFromDevice } from "./daily";
+import { dealDailyQuestions } from "./dailyDeal";
 import { CATEGORIES, QUESTIONS } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 import { dailyStreak, deeperThanShare, scoreCurve } from "./stats";
 
-describe("dive numbers", () => {
-  it("counts from Dive #1 on 14 December 2026, by the local calendar", () => {
-    expect(diveNumberFor(new Date(2026, 11, 14, 0, 0, 1))).toBe(1);
-    expect(diveNumberFor(new Date(2026, 11, 14, 23, 59, 59))).toBe(1);
-    expect(diveNumberFor(new Date(2026, 11, 15, 0, 0, 0))).toBe(2);
-    expect(diveNumberFor(new Date(2027, 0, 1, 12))).toBe(19);
-    expect(diveNumberFor(new Date(2027, 11, 14, 12))).toBe(366);
+const at = (...a: [number, number, number, number?, number?, number?]) => Date.UTC(...a);
+
+describe("dive numbers, by UK time", () => {
+  it("counts from Dive #1 on 14 December 2026", () => {
+    expect(diveNumberAt(at(2026, 11, 14, 0, 0, 1))).toBe(1);
+    expect(diveNumberAt(at(2026, 11, 14, 23, 59, 59))).toBe(1);
+    expect(diveNumberAt(at(2026, 11, 15, 0, 0, 0))).toBe(2);
+    expect(diveNumberAt(at(2027, 0, 1, 12))).toBe(19);
+    expect(diveNumberAt(at(2027, 11, 14, 12))).toBe(366);
   });
 
   it("never goes below 1 for a clock set in the past", () => {
-    expect(diveNumberFor(new Date(2020, 0, 1))).toBe(1);
+    expect(diveNumberAt(at(2020, 0, 1))).toBe(1);
   });
 
-  it("counts calendar days across daylight-saving changes", () => {
-    // The spring and autumn changes in Europe and North America fall in March and October/November.
-    const days = (a: Date, b: Date) => diveNumberFor(b) - diveNumberFor(a);
-    expect(days(new Date(2027, 2, 13, 12), new Date(2027, 2, 15, 12))).toBe(2);
-    expect(days(new Date(2027, 9, 30, 12), new Date(2027, 10, 1, 12))).toBe(2);
+  it("follows British Summer Time: the day turns at 23:00 UTC in summer", () => {
+    expect(diveNumberAt(at(2027, 5, 1, 22, 59))).toBe(170); // 23:59 on 1 June in London
+    expect(diveNumberAt(at(2027, 5, 1, 23, 0))).toBe(171); // midnight, 2 June
   });
 
-  it("opens the next dive at local midnight", () => {
-    expect(msUntilNextDive(new Date(2026, 11, 14, 23, 0, 0))).toBe(3_600_000);
-    expect(msUntilNextDive(new Date(2026, 11, 14, 0, 0, 0))).toBe(86_400_000);
+  it("opens the next dive at midnight in London, across the clock changes", () => {
+    expect(nextDiveAt(at(2026, 11, 14, 23, 0))).toBe(at(2026, 11, 15));
+    expect(nextDiveAt(at(2027, 5, 1, 12))).toBe(at(2027, 5, 1, 23)); // summer: midnight BST
+    expect(nextDiveAt(at(2027, 2, 27, 12))).toBe(at(2027, 2, 28)); // clocks go forward on 28 March
+    expect(nextDiveAt(at(2027, 2, 28, 12))).toBe(at(2027, 2, 28, 23));
+    expect(nextDiveAt(at(2027, 9, 30, 12))).toBe(at(2027, 9, 30, 23)); // clocks go back on 31 October
+    expect(nextDiveAt(at(2027, 9, 31, 12))).toBe(at(2027, 10, 1));
+  });
+
+  it("counts down with the server's clock, not the device's", () => {
+    const today = { dive: 1, questionIds: null, nextAt: at(2026, 11, 15), offsetMs: 0, source: "server" as const };
+    expect(msUntilNextDive(today, at(2026, 11, 14, 23))).toBe(3_600_000);
+    // The device runs an hour fast: the server's clock still says an hour to go.
+    expect(msUntilNextDive({ ...today, offsetMs: -3_600_000 }, at(2026, 11, 15, 0))).toBe(3_600_000);
+    expect(msUntilNextDive(today, at(2026, 11, 16))).toBe(0);
+  });
+
+  it("works the day out from the device only for the copy of the game with no server", () => {
+    expect(todayFromDevice(at(2026, 11, 15, 9))).toMatchObject({ dive: 2, questionIds: null, source: "device" });
   });
 });
 
 describe("dailyQuestions", () => {
-  it("is the same seven questions for everyone on a given day", () => {
+  it("uses the server's questions, in its order", () => {
+    const ids = [QUESTIONS[3].id, QUESTIONS[0].id, QUESTIONS[9].id];
+    expect(dailyQuestions(5, ids).map((q) => q.id)).toEqual(ids);
+  });
+
+  it("deals the same seven questions for everyone on a given day when there is no server", () => {
     const a = dailyQuestions(12).map((q) => q.id);
-    const b = dailyQuestions(12).map((q) => q.id);
-    expect(a).toEqual(b);
+    expect(dailyQuestions(12).map((q) => q.id)).toEqual(a);
     expect(a).toHaveLength(7);
     expect(dailyQuestions(13).map((q) => q.id)).not.toEqual(a);
   });
 
   it("does not depend on the order of the bank", () => {
     const reversed = [...QUESTIONS].reverse();
-    expect(dailyQuestions(40, reversed).map((q) => q.id)).toEqual(dailyQuestions(40).map((q) => q.id));
+    expect(dealDailyQuestions(40, reversed, 7).map((q) => q.id)).toEqual(dealDailyQuestions(40, QUESTIONS, 7).map((q) => q.id));
   });
 
   it("covers seven different categories every day", () => {
@@ -68,7 +89,6 @@ describe("dailyQuestions", () => {
   it("brings every category round equally often", () => {
     const counts = new Map<string, number>();
     for (let n = 1; n <= 90; n++) for (const q of dailyQuestions(n)) counts.set(q.category, (counts.get(q.category) ?? 0) + 1);
-    // 90 dives of seven questions, shared evenly by the categories.
     expect(counts.size).toBe(CATEGORIES.length);
     expect(new Set(counts.values())).toEqual(new Set([(90 * QUESTIONS_PER_GAME) / CATEGORIES.length]));
   });
@@ -101,26 +121,5 @@ describe("personal stats", () => {
     expect(Math.max(...curve)).toBe(1);
     expect(curve.indexOf(1)).toBe(7);
     expect(scoreCurve([], 5)).toEqual([0, 0, 0, 0, 0]);
-  });
-});
-
-describe("the frozen daily schedule", () => {
-  it("serves each scheduled day exactly as frozen, whatever the bank holds now", () => {
-    expect(DAILY_SCHEDULE.dives.length).toBeGreaterThan(30);
-    for (const n of [1, 2, 30, DAILY_SCHEDULE.dives.length]) {
-      expect(dailyQuestions(n).map((q) => q.id), `dive ${n}`).toEqual(DAILY_SCHEDULE.dives[n - 1]);
-    }
-  });
-
-  it("schedules seven different categories every day", () => {
-    DAILY_SCHEDULE.dives.forEach((ids, i) => {
-      const dive = dailyQuestions(i + 1);
-      expect(new Set(dive.map((q) => q.category)).size, `dive ${i + 1}`).toBe(7);
-    });
-  });
-
-  it("deals days past the end of the schedule from the current bank", () => {
-    const beyond = DAILY_SCHEDULE.dives.length + 10;
-    expect(dailyQuestions(beyond).map((q) => q.id)).toEqual(dailyQuestions(beyond, QUESTIONS).map((q) => q.id));
   });
 });

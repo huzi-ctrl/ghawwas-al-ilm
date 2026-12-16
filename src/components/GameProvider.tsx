@@ -13,7 +13,7 @@ import {
   useSyncExternalStore,
 } from "react";
 import { parseChallenge, type Challenge } from "@/lib/challenge";
-import { dailyQuestions } from "@/lib/daily";
+import { dailyQuestions, todayFromDevice } from "@/lib/daily";
 import {
   answerKey,
   answersToQueue,
@@ -28,7 +28,7 @@ import {
 } from "@/lib/game";
 import { creditDive, EMPTY_PROGRESS, type Progress } from "@/lib/progression";
 import { getQuestion, pickGameQuestions, QUESTIONS, type CategoryId, type Question } from "@/lib/questions";
-import { apiHealth, checkAnswerRemotely, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
+import { apiHealth, checkAnswerRemotely, fetchToday, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
 import { setSoundEnabled, sounds } from "@/lib/sound";
 import {
   clearHistory,
@@ -48,7 +48,7 @@ import {
   type DiveRecord,
   type Settings,
 } from "@/lib/storage";
-import { useTodayDiveNumber } from "./clock";
+import { setToday, useToday } from "./clock";
 
 // ── Saved data as external stores (read only in the browser) ──
 function localStore<T>(load: () => T, serverValue: T) {
@@ -199,13 +199,17 @@ const GameContext = createContext<GameContextValue | null>(null);
 
 const TICK_MS = 100;
 
+/** The website takes the day from its server only; the offline copy and local development may use the device clock. */
+const SERVER_DAY = process.env.GHAWWAS_BUILD === "site";
+
 export function GameProvider({ children }: { children: React.ReactNode }) {
   const [state, dispatch] = useReducer(gameReducer, initialGameState);
   const history = useSyncExternalStore(historyStore.subscribe, historyStore.getSnapshot, historyStore.getServerSnapshot);
   const settings = useSyncExternalStore(settingsStore.subscribe, settingsStore.getSnapshot, settingsStore.getServerSnapshot);
   const rankProgress = useSyncExternalStore(rankStore.subscribe, rankStore.getSnapshot, rankStore.getServerSnapshot);
   const lastCredit = useSyncExternalStore(creditStore.subscribe, creditStore.getSnapshot, creditStore.getServerSnapshot);
-  const today = useTodayDiveNumber();
+  const todayInfo = useToday();
+  const today = todayInfo.dive;
   const [selectedDiveId, setSelectedDiveId] = useState<string | null>(null);
   const [api, setApi] = useState<Health | null>(null);
 
@@ -225,6 +229,46 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     return () => {
       live = false;
       window.removeEventListener("online", ask);
+    };
+  }, []);
+
+  // Which dive is open today. The website asks its server, so a changed device clock can't
+  // open tomorrow's dive; the copy of the game without a server uses the device clock.
+  useEffect(() => {
+    let live = true;
+    let retry: ReturnType<typeof setTimeout> | null = null;
+    let rollover: ReturnType<typeof setTimeout> | null = null;
+    const load = async () => {
+      const health = await apiHealth();
+      if (!live) return;
+      if (!health && !SERVER_DAY) {
+        const t = todayFromDevice(Date.now());
+        setToday(t);
+        rollover = setTimeout(load, Math.max(1_000, t.nextAt - Date.now() + 500));
+        return;
+      }
+      const reply = health || SERVER_DAY ? await fetchToday() : null;
+      if (!live) return;
+      if (!reply) {
+        retry = setTimeout(load, 20_000);
+        return;
+      }
+      const offsetMs = Date.parse(reply.now) - Date.now();
+      const nextAt = Date.parse(reply.nextAt);
+      setToday({ dive: reply.dive, questionIds: reply.questionIds, nextAt, offsetMs, source: "server" });
+      // Ask again just after midnight (UK time) for the next dive.
+      rollover = setTimeout(load, Math.min(2 ** 31 - 1, Math.max(1_000, nextAt - (Date.now() + offsetMs) + 1_500)));
+    };
+    void load();
+    const again = () => {
+      if (document.visibilityState === "visible") void load();
+    };
+    document.addEventListener("visibilitychange", again);
+    return () => {
+      live = false;
+      if (retry) clearTimeout(retry);
+      if (rollover) clearTimeout(rollover);
+      document.removeEventListener("visibilitychange", again);
     };
   }, []);
 
@@ -389,7 +433,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     setSelectedDiveId(null);
     dispatch({
       type: "start",
-      questions: dailyQuestions(today),
+      questions: dailyQuestions(today, todayInfo.questionIds),
       now: Date.now(),
       mode: "daily",
       diveNumber: today,
@@ -397,7 +441,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       introMs: DIVE_INTRO_MS,
     });
     return true;
-  }, [today, api]);
+  }, [today, todayInfo.questionIds, api]);
 
   const startPractice = useCallback(
     (options: PracticeOptions = {}) => {
@@ -406,7 +450,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         questions = options.challenge.questionIds.map((id) => getQuestion(id)).filter((q): q is Question => !!q);
       } else {
         // Keep today's daily questions fresh, and avoid the last practice dive's.
-        const avoid = [...(today ? dailyQuestions(today).map((q) => q.id) : []), ...loadRecentQuestionIds()];
+        const avoid = [...(today ? dailyQuestions(today, todayInfo.questionIds).map((q) => q.id) : []), ...loadRecentQuestionIds()];
         const pool = options.category ? QUESTIONS.filter((q) => q.category === options.category) : QUESTIONS;
         questions = pickGameQuestions(pool, { avoid });
         saveRecentQuestionIds(questions.map((q) => q.id));
@@ -418,7 +462,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       setSelectedDiveId(null);
       dispatch({ type: "start", questions, now, mode: "practice", checkAvailable: api?.checker ?? false, introMs: DIVE_INTRO_MS });
     },
-    [today, api]
+    [today, todayInfo.questionIds, api]
   );
 
   // A challenge link (#challenge=…) opened the page or was pasted into it: offer it, and tidy

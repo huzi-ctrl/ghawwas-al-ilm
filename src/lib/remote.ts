@@ -50,6 +50,27 @@ async function getJson<T>(path: string, init: RequestInit = {}, timeoutMs = 6_00
   return (await fetchJson<T>(path, init, timeoutMs)).body;
 }
 
+/** Today's dive from the server's clock (GET /api/today). */
+export interface TodayReply {
+  dive: number;
+  date: string;
+  questionIds: string[];
+  nextAt: string;
+  now: string;
+}
+
+/** Asks the server which dive is open; null if it could not be reached. */
+export async function fetchToday(): Promise<TodayReply | null> {
+  const t = await getJson<TodayReply>("/today", { cache: "no-store" });
+  return t && Number.isInteger(t.dive) && Array.isArray(t.questionIds) && typeof t.nextAt === "string" ? t : null;
+}
+
+/** A dive that has already opened (GET /api/dives/<n>); null if not (yet) available. */
+export async function fetchPastDive(n: number): Promise<{ dive: number; date: string; questionIds: string[] } | null> {
+  const d = await getJson<{ dive: number; date: string; questionIds: string[] }>(`/dives/${n}`);
+  return d && d.dive === n && Array.isArray(d.questionIds) ? d : null;
+}
+
 let healthCheck: Promise<Health | null> | null = null;
 
 /** Whether this site has the API, its answer checker and its database (asked once per page load). */

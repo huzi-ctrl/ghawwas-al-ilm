@@ -1,4 +1,9 @@
 import type { Page, Route } from "@playwright/test";
+import schedule from "../src/data/daily-schedule.json";
+import { diveDate, nextDiveAt } from "../src/lib/dailyDeal";
+
+/** The tests' server clock: 9 a.m. on 14 December 2026, the day of Dive #1 (as the page's clock). */
+export const SERVER_NOW = new Date(2026, 11, 14, 9, 0, 0);
 
 /** What the page's /api calls get back in a test. */
 export interface FakeApi {
@@ -6,6 +11,8 @@ export interface FakeApi {
   checker: boolean;
   /** The reply to POST /api/check, or "offline" to fail the request as if the network dropped. */
   check?: (body: { questionId: string; answer: string }) => unknown | "offline";
+  /** Today's dive number on the fake server (default 1). */
+  today?: number;
   /** Every request the page sent to /api/check and /api/record. */
   sent: { path: string; body: unknown }[];
 }
@@ -22,6 +29,23 @@ export async function fakeApi(page: Page, options: Partial<Omit<FakeApi, "sent">
     const body = route.request().postDataJSON?.() ?? null;
     if (path === "/api/health") return json(route, { ok: true, checker: api.checker, database: true, review: false });
     if (path === "/api/answers") return json(route, { day: "2026-12-14", questions: {} });
+    if (path === "/api/today") {
+      const dive = api.today ?? 1;
+      const now = SERVER_NOW.getTime() + (dive - 1) * 86_400_000;
+      return json(route, {
+        dive,
+        date: diveDate(dive),
+        questionIds: schedule.dives[dive - 1],
+        nextAt: new Date(nextDiveAt(now)).toISOString(),
+        now: new Date(now).toISOString(),
+      });
+    }
+    const past = /^\/api\/dives\/(\d+)$/.exec(path);
+    if (past) {
+      const n = Number(past[1]);
+      if (n < 1 || n > (api.today ?? 1)) return json(route, { error: "not_found" }, 404);
+      return json(route, { dive: n, date: diveDate(n), questionIds: schedule.dives[n - 1] });
+    }
     if (path === "/api/record") {
       api.sent.push({ path, body });
       return json(route, { ok: true, counted: 0 });

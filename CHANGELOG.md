@@ -4,6 +4,19 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 16 December 2026: the day comes from the server
+
+- The website asks `GET /api/today` which dive is open (worker/daily.ts). Days turn at midnight
+  UK time (Europe/London, BST in summer), the same moment for everyone. A changed device clock
+  can't open tomorrow's dive, and the frozen schedule (`src/data/daily-schedule.json`) is read
+  only by the server, so the dives to come are no longer in the game's code (the bundle shrank
+  from 420 KB to 371 KB). `GET /api/dives/<n>` returns a dive that has opened (for the archive).
+- The offline copy of the game (`build:standalone`) has no server: it uses the device clock and
+  deals the questions itself, as before. The website build is marked `GHAWWAS_BUILD=site`.
+- Content: Istiwa' and Zawal added to the Arabic time words (flagged `?`); the lengths of time in
+  that question (Daqiqah, Thaniyah, Qarn) and 'Am's level are flagged: the prompt asks for "a
+  time of day, a day, a month or a season" (owners to decide).
+
 ## 16 December 2026: "Did you mean …?"
 
 - When an answer isn't on the list but lines up word by word with one listed name of two or more words
