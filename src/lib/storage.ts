@@ -35,6 +35,8 @@ export interface DiveRecord {
   /** One entry per question: the answer's grade, or null when it scored nothing. */
   grades: (GradeId | null)[];
   questionIds?: string[];
+  /** A practice dive replaying this past daily dive (the archive). */
+  replayOf?: number;
   /** Full answers, kept for recent dives so their results can be shown again. */
   rounds?: RoundResult[];
 }
@@ -156,6 +158,7 @@ function savedDive(v: unknown): DiveRecord | null {
     points: v.points,
     grades,
     ...(Array.isArray(v.questionIds) ? { questionIds: v.questionIds.filter((id): id is string => typeof id === "string") } : {}),
+    ...(Number.isInteger(v.replayOf) && (v.replayOf as number) > 0 ? { replayOf: v.replayOf as number } : {}),
     ...(rounds ? { rounds } : {}),
   };
 }

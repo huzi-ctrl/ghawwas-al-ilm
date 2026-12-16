@@ -1280,3 +1280,25 @@ button { font: inherit; color: inherit; }
 }
 
 .chart-basis { display: block; margin-top: 2px; color: var(--ink-faint); font-size: 13px; }
+.archive-list { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.archive-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  background: rgb(102 240 255 / 0.06);
+  box-shadow: inset 3px 0 0 var(--cyan);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.archive-item:hover:not(:disabled), .archive-item:focus-visible { background: rgb(102 240 255 / 0.14); outline: none; }
+.archive-item:disabled { opacity: 0.5; cursor: default; }
+.archive-number { font: 700 15px var(--font-label); letter-spacing: 0.04em; }
+.archive-date { color: var(--ink-soft); font-size: 14px; }
+.archive-score { color: var(--gold); font: 600 14px var(--font-label); }

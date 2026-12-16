@@ -28,7 +28,7 @@ import {
 } from "@/lib/game";
 import { creditDive, EMPTY_PROGRESS, type Progress } from "@/lib/progression";
 import { getQuestion, pickGameQuestions, QUESTIONS, type CategoryId, type Question } from "@/lib/questions";
-import { apiHealth, checkAnswerRemotely, fetchToday, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
+import { apiHealth, checkAnswerRemotely, fetchPastDive, fetchToday, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
 import { setSoundEnabled, sounds } from "@/lib/sound";
 import {
   clearHistory,
@@ -100,6 +100,8 @@ const ASKABLE = new Set(QUESTIONS.map((q) => q.id));
 export interface PracticeOptions {
   category?: CategoryId;
   challenge?: Challenge;
+  /** Replay a past daily dive from the archive: its number and questions. */
+  replay?: { dive: number; questionIds: string[] };
 }
 
 /** A finished dive with its questions, ready for the results screen. */
@@ -107,6 +109,8 @@ export interface ShownDive {
   id: string;
   mode: DiveMode;
   diveNumber: number | null;
+  /** A practice dive replaying this past daily dive. */
+  replayOf?: number | null;
   at: number;
   questions: Question[];
   results: RoundResult[];
@@ -124,6 +128,7 @@ function shownFromRecord(record: DiveRecord | undefined): ShownDive | null {
     id: record.id,
     mode: record.mode,
     diveNumber: record.diveNumber,
+    replayOf: record.replayOf ?? null,
     at: record.at,
     questions: questions as Question[],
     results: record.rounds,
@@ -174,6 +179,8 @@ interface GameContextValue {
   api: Health | null;
   startDaily: () => boolean;
   startPractice: (options?: PracticeOptions) => void;
+  /** Replays a past daily dive (the archive): asks the server for its questions. False if it can't. */
+  startReplay: (dive: number) => Promise<boolean>;
   /** A challenge from the address the page was opened with, waiting to be accepted. */
   pendingChallenge: Challenge | null;
   acceptChallenge: () => void;
@@ -393,6 +400,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         points,
         grades: state.results.map((r) => r.grade),
         questionIds: state.questions.map((q) => q.id),
+        ...(state.replayOf ? { replayOf: state.replayOf } : {}),
         rounds: state.results,
       })
     );
@@ -446,7 +454,9 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const startPractice = useCallback(
     (options: PracticeOptions = {}) => {
       let questions: Question[];
-      if (options.challenge) {
+      if (options.replay) {
+        questions = dailyQuestions(options.replay.dive, options.replay.questionIds);
+      } else if (options.challenge) {
         questions = options.challenge.questionIds.map((id) => getQuestion(id)).filter((q): q is Question => !!q);
       } else {
         // Keep today's daily questions fresh, and avoid the last practice dive's.
@@ -460,7 +470,15 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       if (options.challenge) challengeScores.set(`practice-${now}`, options.challenge.points);
       sounds.start();
       setSelectedDiveId(null);
-      dispatch({ type: "start", questions, now, mode: "practice", checkAvailable: api?.checker ?? false, introMs: DIVE_INTRO_MS });
+      dispatch({
+        type: "start",
+        questions,
+        now,
+        mode: "practice",
+        replayOf: options.replay?.dive ?? null,
+        checkAvailable: api?.checker ?? false,
+        introMs: DIVE_INTRO_MS,
+      });
     },
     [today, todayInfo.questionIds, api]
   );
@@ -484,6 +502,21 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     startPractice({ challenge: pendingChallenge });
     setPendingChallenge(null);
   }, [pendingChallenge, startPractice]);
+  const startReplay = useCallback(
+    async (dive: number) => {
+      if (!today || dive < 1 || dive >= today) return false;
+      let questionIds: string[] | null = null;
+      if (api || SERVER_DAY) {
+        const past = await fetchPastDive(dive);
+        if (!past) return false;
+        questionIds = past.questionIds;
+      }
+      startPractice({ replay: { dive, questionIds: questionIds ?? dailyQuestions(dive).map((q) => q.id) } });
+      return true;
+    },
+    [today, api, startPractice]
+  );
+
   const dismissChallenge = useCallback(() => setPendingChallenge(null), []);
 
   const submitAnswer = useCallback((input: string) => {
@@ -539,6 +572,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         id: diveId(state),
         mode: state.mode,
         diveNumber: state.diveNumber,
+        replayOf: state.replayOf ?? null,
         at: state.now,
         questions: state.questions,
         results: state.results,
@@ -563,6 +597,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       api,
       startDaily,
       startPractice,
+      startReplay,
       pendingChallenge,
       acceptChallenge,
       dismissChallenge,
@@ -579,7 +614,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       forgetHistory,
       reloadSaved,
     }),
-    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
   );
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
 }

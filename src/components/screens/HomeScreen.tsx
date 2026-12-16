@@ -113,6 +113,59 @@ function DailyCard() {
   );
 }
 
+/** Every daily dive before today, newest first: replay one as a practice dive. */
+function ArchiveCard() {
+  const { today, history, state, dailyInProgress, startReplay } = useGame();
+  const go = useGo();
+  const [showAll, setShowAll] = useState(false);
+  const [failed, setFailed] = useState<number | null>(null);
+  if (today < 2) return null;
+  const dives = Array.from({ length: today - 1 }, (_, i) => today - 1 - i);
+  const shown = showAll ? dives : dives.slice(0, 7);
+  const busy = isDiving(state);
+  return (
+    <section className="panel card archive" aria-labelledby="archive-title">
+      <h2 className="label" id="archive-title">
+        Past dives
+      </h2>
+      <p className="card-text">Every daily dive so far. A replay is a practice dive: it doesn&rsquo;t change your streak.</p>
+      <ul className="archive-list">
+        {shown.map((n) => {
+          const daily = history.find((d) => d.id === `daily-${n}`);
+          const best = Math.max(-1, ...history.filter((d) => d.replayOf === n).map((d) => d.points));
+          return (
+            <li key={n}>
+              <button
+                type="button"
+                className="archive-item"
+                disabled={busy || dailyInProgress}
+                onClick={async () => {
+                  setFailed(null);
+                  if (await startReplay(n)) go("game");
+                  else setFailed(n);
+                }}
+              >
+                <span className="archive-number">Dive #{n}</span>
+                <span className="archive-date">{DATE_FORMAT.format(new Date(`${diveDate(n)}T12:00:00Z`))}</span>
+                <span className="archive-score">
+                  {daily ? `${daily.points} pts` : best >= 0 ? `Replay best ${best}` : "Not played"}
+                </span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      {dives.length > shown.length && (
+        <button type="button" className="px-btn px-btn-ghost px-btn-wide" onClick={() => setShowAll(true)}>
+          Show all {dives.length}
+        </button>
+      )}
+      {failed !== null && <p className="card-note">Dive #{failed} couldn&rsquo;t be loaded. Check your connection and try again.</p>}
+      {(busy || dailyInProgress) && <p className="card-note">Finish the dive you&rsquo;re on first.</p>}
+    </section>
+  );
+}
+
 function PracticeCard() {
   const { state, dailyInProgress, startPractice } = useGame();
   const go = useGo();
@@ -215,6 +268,7 @@ export function HomeScreen() {
           <DailyCard />
           <RankPlaque points={rankProgress.points} onExplain={() => openSheet("ranks")} />
           <PracticeCard />
+          <ArchiveCard />
 
           <section className="section" aria-labelledby="grades-title">
             <h2 className="label" id="grades-title">

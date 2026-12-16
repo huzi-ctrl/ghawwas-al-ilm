@@ -126,7 +126,7 @@ export function GameScreen() {
       />
       {!keyboard && (
         <TopBar>
-          <span className="topbar-label">{state.mode === "daily" ? `Dive #${state.diveNumber}` : "Practice dive"}</span>
+          <span className="topbar-label">{state.mode === "daily" ? `Dive #${state.diveNumber}` : state.replayOf ? `Dive #${state.replayOf} replay` : "Practice dive"}</span>
         </TopBar>
       )}
       <main className="dive" data-compact={keyboard || undefined} data-phase={intro > 0 ? "intro" : state.phase}>

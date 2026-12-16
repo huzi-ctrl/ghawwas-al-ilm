@@ -4,7 +4,8 @@ import { DIVE_INTRO_MS } from "../src/config/rules";
 import { gradePoints } from "../src/lib/grades";
 import type { Question } from "../src/lib/questions";
 import { validateAnswer } from "../src/lib/validation";
-import { fakeApi } from "./api";
+import { fakeApi, SERVER_NOW } from "./api";
+import schedule from "../src/data/daily-schedule.json";
 
 const QUESTIONS = bank.questions as unknown as Question[];
 
@@ -452,4 +453,19 @@ test("compares a finished daily dive with everyone, and counts it once", async (
   await page.reload();
   await page.clock.runFor(1_000);
   expect(api.sent.filter((s) => s.path === "/api/dives/1/score")).toHaveLength(1);
+});
+
+test("replays a past daily dive from the archive, without touching the streak", async ({ page }) => {
+  const dayThree = SERVER_NOW.getTime() + 2 * 86_400_000; // the day of Dive #3
+  await page.clock.setSystemTime(new Date(dayThree));
+  await fakeApi(page, { today: 3 });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(dayThree + 2_000));
+  await expect(page.getByRole("heading", { name: "Past dives" })).toBeVisible();
+  const items = page.locator(".archive-item .archive-number");
+  await expect(items).toHaveText(["Dive #2", "Dive #1"]);
+  await page.locator(".archive-item", { hasText: "Dive #2" }).click();
+  await page.clock.runFor(DIVE_INTRO_MS);
+  await expect(page.locator(".topbar-label")).toHaveText("Dive #2 replay");
+  expect((await currentQuestion(page)).id).toBe(schedule.dives[1][0]);
 });

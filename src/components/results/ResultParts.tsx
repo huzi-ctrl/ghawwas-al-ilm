@@ -273,21 +273,21 @@ export function ScoreChart({ history, diveId, points }: { history: DiveRecord[];
  * A daily dive against everyone who dived it: the real spread once enough have finished,
  * an estimate from the dive's questions before that. Counts this dive once, anonymously.
  */
-export function CrowdChart({ diveNumber, questions, points, online }: { diveNumber: number; questions: Question[]; points: number; online: boolean }) {
+export function CrowdChart({ diveNumber, questions, points, online, count }: { diveNumber: number; questions: Question[]; points: number; online: boolean; count: boolean }) {
   const todayInfo = useToday();
   const [real, setReal] = useState<DiveScores | null>(null);
   useEffect(() => {
     if (!online) return;
     let live = true;
     // Count it only on the day (or just after midnight): replays of old dives are not counted.
-    const send = todayInfo.dive > 0 && diveNumber >= todayInfo.dive - 1;
+    const send = count && todayInfo.dive > 0 && diveNumber >= todayInfo.dive - 1;
     void shareDiveScore(diveNumber, points, send).then((s) => {
       if (live) setReal(s);
     });
     return () => {
       live = false;
     };
-  }, [diveNumber, points, online, todayInfo.dive]);
+  }, [diveNumber, points, online, count, todayInfo.dive]);
   const c = compareWithCrowd(questions, points, real);
   const isToday = diveNumber === todayInfo.dive;
   const who = isToday ? "divers today" : `divers on Dive #${diveNumber}`;

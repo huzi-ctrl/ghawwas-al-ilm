@@ -15,6 +15,8 @@ import { SkyScene } from "../scene/Scenery";
 /** The diving report: back aboard the dhow, with the pearl the dive brought up. */
 export function ResultsScreen() {
   const { shownDive: dive, history, state, dailyInProgress, startPractice, rankProgress, today, shownChallengeScore, api } = useGame();
+  // Daily dives, and replays of them, are compared with everyone who dived that day.
+  const crowdDive = dive ? (dive.mode === "daily" ? dive.diveNumber : (dive.replayOf ?? null)) : null;
   const go = useGo();
   const openSheet = useSheets();
   const summary = useMemo(() => (dive ? summariseDive(dive.results, history, dive.id) : null), [dive, history]);
@@ -45,7 +47,7 @@ export function ResultsScreen() {
       <TopBar />
       <SkyScene className="sky-results" diverAboard>
         <h1 className="res-label">Diving report</h1>
-        <p className="res-sub">{dive.mode === "daily" ? `Dive #${dive.diveNumber}` : "Practice dive"}</p>
+        <p className="res-sub">{dive.mode === "daily" ? `Dive #${dive.diveNumber}` : dive.replayOf ? `Dive #${dive.replayOf} replay` : "Practice dive"}</p>
         <p className="res-total">
           <span className="res-points">{summary.points}</span> points, <span className="res-depth">{summary.depth.toLocaleString("en-GB")} m</span> down
         </p>
@@ -121,12 +123,12 @@ export function ResultsScreen() {
             <AnswerLog questions={dive.questions} results={dive.results} />
           </section>
 
-          {dive.mode === "daily" && dive.diveNumber !== null && (
+          {(crowdDive ?? 0) > 0 && (
             <section className="panel card" aria-labelledby="crowd-title">
               <h2 className="label" id="crowd-title">
-                Everyone on Dive #{dive.diveNumber}
+                Everyone on Dive #{crowdDive}
               </h2>
-              <CrowdChart diveNumber={dive.diveNumber} questions={dive.questions} points={summary.points} online={api !== null} />
+              <CrowdChart diveNumber={crowdDive!} questions={dive.questions} points={summary.points} online={api !== null} count={dive.mode === "daily"} />
             </section>
           )}
 

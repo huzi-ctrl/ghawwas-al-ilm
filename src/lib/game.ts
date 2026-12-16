@@ -86,6 +86,8 @@ export interface GameState {
   mode: DiveMode;
   /** The daily dive's number, or null for practice. */
   diveNumber: number | null;
+  /** For a practice dive replaying a past daily dive from the archive: that dive's number. */
+  replayOf?: number | null;
   /** Whether unknown answers can be sent to the answer checker. */
   checkAvailable: boolean;
   checking: Checking | null;
@@ -107,6 +109,8 @@ export type GameAction =
       now: number;
       mode?: DiveMode;
       diveNumber?: number | null;
+      /** A practice dive that replays this past daily dive (the archive). */
+      replayOf?: number | null;
       checkAvailable?: boolean;
       /** Time aboard before the first question shows (the dive's opening scene). */
       introMs?: number;
@@ -194,6 +198,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         startedAt: action.now,
         mode: action.mode ?? "practice",
         diveNumber: action.mode === "daily" ? (action.diveNumber ?? null) : null,
+        replayOf: action.mode === "daily" ? null : (action.replayOf ?? null),
         checkAvailable: action.checkAvailable ?? false,
       };
     }
