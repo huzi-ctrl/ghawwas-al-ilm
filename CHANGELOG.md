@@ -69,3 +69,5 @@ detail.
 
 - `AGENTS.md`, `CLAUDE.md`, `npm run setup:cloudflare`, accounts and steps in `NEXT-STEPS.md`.
 - Code is on GitHub: `huzi-ctrl/ghawwas-al-ilm` (private).
+- Live on Cloudflare: https://ghawwas-al-ilm.ghawwas.workers.dev (D1 database created, migrations 0001–0002 applied, reviewer token and salt set). The answer checker is off (no API key).
+- CI actions moved to v5 (GitHub retired Node 20 for actions).

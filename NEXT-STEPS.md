@@ -52,12 +52,15 @@ design). The git history shows each step: the project as received, then the fixe
 | Service | Account | Original author's access |
 |---|---|---|
 | GitHub | private repository `huzi-ctrl/ghawwas-al-ilm` | Invite as collaborator (step 2) |
-| Cloudflare | not created yet | Invite as Super Administrator (step 3) |
+| Cloudflare | account set up; Worker `ghawwas-al-ilm`, D1 database `ghawwas-al-ilm` | Invite as Super Administrator (step 3) |
 | Anthropic Console | optional, not created yet | Invite as Admin (step 5) |
+
+**Live site:** https://ghawwas-al-ilm.ghawwas.workers.dev (review page: `/review/`, health:
+`/api/health`). Deployed 16 December 2026; the answer checker is off until an API key is added.
 
 ## Still to do, in order
 
-Steps 2–3 take about 20 minutes and cost nothing.
+Steps 2–3 take a few minutes and cost nothing.
 
 1. **Upload the code to GitHub.** Done: `huzi-ctrl/ghawwas-al-ilm` (private). The repository's
    **Actions** tab shows the CI runs.
@@ -70,21 +73,13 @@ Steps 2–3 take about 20 minutes and cost nothing.
    (**Settings** → **Danger Zone** → **Transfer**), and invite them to the organization as
    **Owner**.
 
-3. **Cloudflare (hosting and database).**
-   1. Create a free account at dash.cloudflare.com (if you have none).
+3. **Cloudflare (hosting and database).** Set up and deployed: database created, tables applied
+   (migrations 0001 and 0002), reviewer token and salt set, workers.dev subdomain `ghawwas`.
+   Left for you:
+   1. Save the **reviewer token** in a password manager and share it with the original author
+      privately (not by plain email). Lost it? `npx wrangler secret put ADMIN_TOKEN` sets a new one.
    2. Invite the original author: dashboard → **Manage Account** → **Members** → **Invite** → their
       email → role **Super Administrator - All Privileges** → **Invite**.
-   3. Either of you, inside the project folder:
-      ```sh
-      npm ci
-      npx wrangler login          # sign in to Cloudflare in the browser
-      npm run setup:cloudflare    # database, tables, secrets, first deploy
-      ```
-      It prints the site's address and the **reviewer token** once: save the token in a password
-      manager and share it with the original author privately (not by plain email).
-   4. Commit the database id it wrote into `wrangler.jsonc` and push.
-   5. Open `<address>/api/health`: expect `"database":true,"review":true` (`"checker":false` until
-      step 5).
 
 4. **Lock the review page** with Cloudflare Access (DEPLOYMENT.md §9a, free). List both owners'
    and every reviewer's email addresses in the policy.
