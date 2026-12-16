@@ -1060,6 +1060,9 @@ button { font: inherit; color: inherit; }
   font-size: 14px;
 }
 .answer-notice p { margin: 0; }
+.answer-suggest strong { color: var(--gold); font-weight: 700; overflow-wrap: anywhere; }
+.suggest-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.suggest-actions .px-btn { min-height: 44px; }
 .checking { display: flex; align-items: center; gap: 14px; min-height: 108px; }
 .checking p { margin: 0; color: var(--ink); }
 .checking-shell { flex: none; animation: open-shell 1.2s steps(2) infinite; }

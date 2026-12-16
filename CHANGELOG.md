@@ -4,6 +4,16 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 16 December 2026: "Did you mean …?"
+
+- When an answer isn't on the list but lines up word by word with one listed name of two or more words
+  (each word a small typo, link words like ibn/bint optional), the game asks "Did you mean …?". Yes counts
+  that answer (method `suggested`); no carries on as before (kept for review, or sent to the checker).
+  The breath timer keeps running while the player decides. `suggestAnswer` in `src/lib/validation.ts`.
+- Deliberately strict: never across different people who share most of a name ('Abdullah ibn Zayd is not
+  'Abdullah ibn Mas'ud). Measured on the bank: 0 wrong suggestions in 134,220 tries of other questions'
+  answers; about 300 live answers get a suggestion for a typical misspelling.
+
 ## Things to know before you change anything
 
 - **Database:** new migration `worker/migrations/0002_reviewed_by.sql`. Run `npm run db:migrate`

@@ -1,7 +1,7 @@
 import { rarityOf } from "./rarity";
 import { describe, expect, it } from "vitest";
 import { getQuestion, type Question } from "./questions";
-import { editDistance, validateAnswer } from "./validation";
+import { editDistance, suggestAnswer, validateAnswer } from "./validation";
 
 function q(id: string): Question {
   const question = getQuestion(id);
@@ -313,5 +313,46 @@ describe("fuller forms and honorifics", () => {
     notPerson("sahabah-badr", "'Abd Allah ibn 'Umar ibn al-Khattab", "'Umar ibn al-Khattab");
     // Book questions are not matched by parts of names at all.
     notPerson("hadith-collections", "Sharh Sahih Muslim", "Sahih Muslim");
+  });
+});
+
+describe("did you mean", () => {
+  /** The suggestion for an answer that matching alone rejects, or null. */
+  function suggested(questionId: string, input: string): string | null {
+    const question = q(questionId);
+    const r = validateAnswer(question, input);
+    expect(r.status === "rejected" && r.nearMiss === null, `${input} should not match on its own`).toBe(true);
+    return suggestAnswer(question, input)?.text ?? null;
+  }
+
+  it("suggests the name a player probably meant, word by word", () => {
+    expect(suggested("sahabah-ten-promised", "Umar Khatab")).toBe("'Umar ibn al-Khattab");
+    expect(suggested("sahabah-ten-promised", "Uthmaan Afan")).toBe("'Uthman ibn 'Affan");
+    expect(suggested("sahabah-ten-promised", "Abdurahman Auff")).toBe("'Abd al-Rahman ibn 'Awf");
+    expect(suggested("sahabah-ten-promised", "Saad Waqas")).toBe("Sa'd ibn Abi Waqqas");
+    expect(suggested("sahabah-named-abdullah", "Abdullah Masood")).toBe("'Abdullah ibn Mas'ud");
+    expect(suggested("hadith-women-narrators", "Zaynab Jahsh")).toBe("Zaynab bint Jahsh");
+    expect(suggested("hadith-collections", "Sahih Hibban")).toBe("Sahih Ibn Hibban");
+  });
+
+  it("never offers a different person who shares most of the name", () => {
+    expect(suggested("sahabah-badr", "'Abdullah ibn Zayd")).toBe(null);
+    expect(suggested("sahabah-martyrs", "'Uthman ibn Maz'un")).toBe(null);
+    expect(suggested("sahabah-first-muslims", "Abu Bakrah")).toBe(null);
+    expect(suggested("sahabah-martyrs", "Abu Hurayrah")).toBe(null);
+    expect(suggested("prophets-named-in-quran", "Mahmood")).toBe(null);
+  });
+
+  it("stays quiet for single words and unrelated text", () => {
+    expect(suggested("quran-surahs", "Locust")).toBe(null);
+    expect(suggested("sahabah-ten-promised", "random words here")).toBe(null);
+  });
+
+  it("does not offer a known wrong answer", () => {
+    const question = q("sahabah-ten-promised");
+    for (const n of question.nearMisses) {
+      const s = suggestAnswer(question, n.text);
+      if (s) expect(question.answers).toContain(s);
+    }
   });
 });

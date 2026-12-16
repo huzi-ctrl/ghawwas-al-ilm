@@ -299,3 +299,55 @@ describe("answers awaiting review that need sending", () => {
     expect(answersToQueue(skipped.results, skipped.startedAt, new Set())).toEqual([]);
   });
 });
+
+describe("did you mean", () => {
+  const tenPromised = questions.indexOf(getQuestion("sahabah-ten-promised") as Question);
+  /** A dive whose current question is the ten promised Paradise, answering. */
+  function atTenPromised(checkAvailable = false): GameState {
+    const s = run(initialGameState, { type: "start", questions, now: T0, checkAvailable });
+    return { ...s, round: tenPromised, phase: "answering", phaseEndsAt: T0 + ANSWER_MS, now: T0 };
+  }
+
+  it("asks before counting a misspelt name, with the breath still running", () => {
+    const s = run(atTenPromised(), { type: "submit", input: "Umar Khatab", now: T0 + 1000 });
+    expect(s.phase).toBe("answering");
+    expect(s.notice?.suggestion?.text).toBe("'Umar ibn al-Khattab");
+    expect(s.phaseEndsAt).toBe(T0 + ANSWER_MS);
+    expect(s.results).toHaveLength(0);
+  });
+
+  it("counts the suggested answer when the player says yes", () => {
+    const s = run(atTenPromised(), { type: "submit", input: "Umar Khatab", now: T0 + 1000 }, { type: "acceptSuggestion", now: T0 + 2000 });
+    const r = s.results.at(-1)!;
+    expect(s.phase).toBe("reveal");
+    expect(r.outcome).toBe("accepted");
+    expect(r.method).toBe("suggested");
+    expect(r.input).toBe("Umar Khatab");
+    const answer = questions[tenPromised].answers.find((a) => a.text === "'Umar ibn al-Khattab")!;
+    expect(r.answerId).toBe(answer.id);
+    expect(r.points).toBe(answerRarity(questions[tenPromised], answer.id).points);
+  });
+
+  it("keeps the answer as typed when the player says no", () => {
+    let s = run(atTenPromised(), { type: "submit", input: "Umar Khatab", now: T0 + 1000 }, { type: "declineSuggestion", now: T0 + 2000 });
+    expect(s.phase).toBe("answering");
+    expect(s.notice).toMatchObject({ input: "Umar Khatab", reason: null });
+    expect(s.notice?.suggestion ?? null).toBe(null);
+    expect(s.pendingInput).toBe("Umar Khatab");
+    // With the checker on, "no" sends it to be checked instead.
+    s = run(atTenPromised(true), { type: "submit", input: "Umar Khatab", now: T0 + 1000 }, { type: "declineSuggestion", now: T0 + 2000 });
+    expect(s.phase).toBe("checking");
+    expect(s.checking?.input).toBe("Umar Khatab");
+  });
+
+  it("keeps the typed answer for review if breath runs out while deciding", () => {
+    const s = run(atTenPromised(), { type: "submit", input: "Umar Khatab", now: T0 + 1000 }, { type: "tick", now: T0 + ANSWER_MS + 1 });
+    expect(s.results.at(-1)).toMatchObject({ outcome: "pending", input: "Umar Khatab" });
+  });
+
+  it("ignores yes and no when nothing was suggested", () => {
+    const s = atTenPromised();
+    expect(run(s, { type: "acceptSuggestion", now: T0 + 10 })).toBe(s);
+    expect(run(s, { type: "declineSuggestion", now: T0 + 10 })).toBe(s);
+  });
+});

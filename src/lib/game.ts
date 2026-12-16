@@ -14,7 +14,7 @@ import type { GradeId } from "./grades";
 import type { Answer, NearMiss, Question } from "./questions";
 import { answerRarity } from "./rarity";
 import { calculateDepth, calculateTotal } from "./scoring";
-import { validateAnswer, type MatchMethod } from "./validation";
+import { suggestAnswer, validateAnswer, type MatchMethod } from "./validation";
 
 export const PREVIEW_MS = READ_SECONDS * 1000;
 export const ANSWER_MS = ANSWER_SECONDS * 1000;
@@ -67,6 +67,8 @@ export interface Checking {
 export interface Notice {
   input: string;
   reason: string | null;
+  /** A listed answer the input is probably a misspelling of: "Did you mean …?" */
+  suggestion?: { answerId: string; text: string } | null;
 }
 
 export interface GameState {
@@ -111,7 +113,11 @@ export type GameAction =
     }
   | { type: "restore"; state: GameState }
   | { type: "tick"; now: number }
-  | { type: "submit"; input: string; now: number }
+  | { type: "submit"; input: string; now: number; /** Skip "Did you mean …?" (the player said no). */ noSuggest?: boolean }
+  /** The player confirmed "Did you mean …?": the suggested answer counts. */
+  | { type: "acceptSuggestion"; now: number }
+  /** The player said no to "Did you mean …?": their own answer goes on as typed. */
+  | { type: "declineSuggestion"; now: number }
   | { type: "checkResult"; result: CheckOutcome; now: number }
   | { type: "keepPending"; now: number }
   | { type: "skip"; now: number }
@@ -240,7 +246,18 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (verdict.nearMiss) {
         return finishRound(state, { ...emptyResult(question, "rejected", input, elapsedMs), nearMiss: verdict.nearMiss }, now);
       }
-      // Not on the list and not a known near miss: check it, or keep it for review.
+      // Not on the list and not a known near miss. If it looks like a misspelling of one
+      // listed answer, ask first; the breath keeps running while the player decides.
+      const suggestion = action.noSuggest ? null : suggestAnswer(question, input);
+      if (suggestion) {
+        return {
+          ...state,
+          now,
+          pendingInput: input,
+          notice: { input, reason: null, suggestion: { answerId: suggestion.id, text: suggestion.text } },
+        };
+      }
+      // Otherwise check it, or keep it for review.
       if (state.checkAvailable) {
         return {
           ...state,
@@ -289,6 +306,36 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         pendingInput: input,
         notice: { input, reason: result.check.reason },
       };
+    }
+
+    case "acceptSuggestion": {
+      const suggestion = state.notice?.suggestion;
+      if (state.phase !== "answering" || state.phaseEndsAt === null || !suggestion || !state.notice) return state;
+      const question = state.questions[state.round];
+      const { now } = action;
+      if (now >= state.phaseEndsAt) return finishRound(state, outOfBreath(state, question), now);
+      const answer = question.answers.find((a) => a.id === suggestion.answerId);
+      if (!answer) return state;
+      const rarity = answerRarity(question, answer.id);
+      return finishRound(
+        state,
+        {
+          ...emptyResult(question, "accepted", state.notice.input, elapsedSince(state, now)),
+          answerId: answer.id,
+          grade: rarity.grade,
+          points: rarity.points,
+          method: "suggested",
+        },
+        now
+      );
+    }
+
+    case "declineSuggestion": {
+      if (state.phase !== "answering" || !state.notice?.suggestion) return state;
+      return gameReducer(
+        { ...state, pendingInput: null, notice: null },
+        { type: "submit", input: state.notice.input, now: action.now, noSuggest: true }
+      );
     }
 
     case "keepPending": {

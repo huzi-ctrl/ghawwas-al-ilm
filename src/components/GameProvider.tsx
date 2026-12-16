@@ -181,6 +181,9 @@ interface GameContextValue {
   /** What the challenger scored, when the shown dive was started from a challenge (undefined otherwise). */
   shownChallengeScore: number | null | undefined;
   submitAnswer: (input: string) => void;
+  /** "Did you mean …?": yes (the suggested answer counts) or no (the answer goes on as typed). */
+  acceptSuggestion: () => void;
+  declineSuggestion: () => void;
   keepPending: () => void;
   skipQuestion: () => void;
   nextQuestion: () => void;
@@ -443,6 +446,11 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     sounds.prime();
     dispatch({ type: "submit", input, now: Date.now() });
   }, []);
+  const acceptSuggestion = useCallback(() => {
+    sounds.prime();
+    dispatch({ type: "acceptSuggestion", now: Date.now() });
+  }, []);
+  const declineSuggestion = useCallback(() => dispatch({ type: "declineSuggestion", now: Date.now() }), []);
   const keepPending = useCallback(() => dispatch({ type: "keepPending", now: Date.now() }), []);
   const skipQuestion = useCallback(() => dispatch({ type: "skip", now: Date.now() }), []);
 
@@ -516,6 +524,8 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       dismissChallenge,
       shownChallengeScore,
       submitAnswer,
+      acceptSuggestion,
+      declineSuggestion,
       keepPending,
       skipQuestion,
       nextQuestion,
@@ -525,7 +535,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       forgetHistory,
       reloadSaved,
     }),
-    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, keepPending, skipQuestion, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
   );
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
 }

@@ -17,7 +17,8 @@ import type { Answer, NearMiss, Question } from "./questions";
 import type { GradeId } from "./grades";
 import { answerRarity } from "./rarity";
 
-export type MatchMethod = "exact" | "spelling" | "keyword" | "close" | "fuller" | "name";
+/** "suggested": the player confirmed a "Did you mean …?" suggestion (suggestAnswer). */
+export type MatchMethod = "exact" | "spelling" | "keyword" | "close" | "fuller" | "name" | "suggested";
 
 export type ValidationResult =
   | { status: "accepted"; answer: Answer; grade: GradeId; points: number; method: MatchMethod }
@@ -630,4 +631,79 @@ export function validateAnswer(question: Question, input: string): ValidationRes
     }
   }
   return { status: "rejected", nearMiss: null };
+}
+
+/** Link words a player may leave out of a name ("Umar Khatab" for 'Umar ibn al-Khattab). */
+const LINK_WORDS = new Set(["ibn", "bint", "ابن", "بن", "بنت"]);
+/** Words a player may leave out when they are not the first word ("Sa'd Waqqas" for Sa'd ibn Abi Waqqas). */
+const OPTIONAL_INNER = new Set(["abu", "abi"]);
+
+/** Typos allowed in one word of a "Did you mean …?" suggestion. */
+function wordEdits(word: string): number {
+  // Short words get none: Abu Bakrah is not Abu Bakr, nor Hurayrah Hudhayfah.
+  if (word.length <= 4) return 0;
+  if (word.length <= 8) return 1;
+  return 2;
+}
+
+/**
+ * Typos spread over the words of a name, word by word and in order: each typed word is a
+ * small misspelling of the listed word in its place, and every word of the listed name is
+ * there except link words (ibn, bint) and an inner abu. Null if they don't line up.
+ * Word by word, because people share most of a name: 'Abdullah ibn Zayd is not
+ * 'Abdullah ibn Mas'ud, though the two differ in only a few letters.
+ */
+function wordwiseEdits(typed: readonly string[], listed: readonly string[]): number | null {
+  const a = typed.filter((w) => !LINK_WORDS.has(w));
+  const b = listed.filter((w) => !LINK_WORDS.has(w));
+  if (b.length < 2 || a.length < 2) return null;
+  let i = 0;
+  let total = 0;
+  for (let j = 0; j < b.length; j++) {
+    const max = wordEdits(b[j]);
+    const d = i < a.length ? editDistance(a[i], b[j], max) : Infinity;
+    if (d <= max && (d === 0 || a[i][0] === b[j][0])) {
+      total += d;
+      i++;
+    } else if (j > 0 && OPTIONAL_INNER.has(b[j])) {
+      continue;
+    } else {
+      return null;
+    }
+  }
+  return i === a.length ? total : null;
+}
+
+/**
+ * For an answer that validateAnswer rejected with no near miss: the one listed answer it is
+ * probably a misspelling of, too far off to accept without asking ("Did you mean …?").
+ * Only for names of two or more words, matched word by word (wordwiseEdits). Null when
+ * nothing lines up, when two answers (or an answer and a known wrong answer) line up equally
+ * well, and on questions with strict spelling.
+ */
+export function suggestAnswer(question: Question, input: string): Answer | null {
+  const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
+  if (!text || question.strictSpelling) return null;
+  const index = indexQuestion(question);
+  const typed = tokenize(text, index.stopwords).map(withoutGluedArticle).map(foldToken);
+  if (typed.length < 2) return null;
+  let best = Infinity;
+  let bestTarget: Answer | NearMiss | null = null;
+  let tied = false;
+  for (const entries of [index.answers, index.nearMisses] as Entry<Answer | NearMiss>[][]) {
+    for (const e of entries) {
+      const d = wordwiseEdits(typed, e.tokens.map(foldToken));
+      if (d === null) continue;
+      if (d < best) {
+        best = d;
+        bestTarget = e.target;
+        tied = false;
+      } else if (d === best && e.target !== bestTarget) {
+        tied = true;
+      }
+    }
+  }
+  if (!bestTarget || tied) return null;
+  // A known wrong answer lines up best: say nothing rather than suggest it.
+  return question.answers.includes(bestTarget as Answer) ? (bestTarget as Answer) : null;
 }

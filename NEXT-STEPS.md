@@ -35,6 +35,7 @@ design). The git history shows each step: the project as received, then the fixe
 
 **Features**
 - Practice by subject (home screen → Practice dives → Subject).
+- "Did you mean …?" for misspelt names of two or more words (the player confirms; never across different people).
 - Challenge links: "Copy challenge link" on a report; the friend gets a card on the home screen
   and the report compares scores. Today's daily dive cannot be sent as a challenge.
 - Already in the game before this work: the daily streak, and "answers that would have counted"

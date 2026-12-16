@@ -424,3 +424,19 @@ test("explains what is kept and sent", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Privacy" })).toBeVisible();
   await expect(page.getByText(/no accounts, no advertising and no tracking/)).toBeVisible();
 });
+
+test("asks 'Did you mean …?' for a misspelt name, and counts it on yes", async ({ page }) => {
+  await fakeApi(page);
+  await page.goto("/#challenge=sahabah-named-abdullah&score=0");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await page.getByRole("button", { name: "Take the challenge" }).click();
+  await page.clock.runFor(DIVE_INTRO_MS);
+  expect((await currentQuestion(page)).id).toBe("sahabah-named-abdullah");
+  await openAnswers(page);
+  await submit(page, "Abdullah Masood");
+  await expect(page.locator(".answer-suggest")).toContainText("Did you mean 'Abdullah ibn Mas'ud?");
+  await page.getByRole("button", { name: "Yes, that one" }).click();
+  await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "accepted");
+  await expect(page.locator(".reveal")).toContainText("Abdullah Masood");
+  await expect(page.locator(".reveal")).toContainText("and said you meant this.");
+});

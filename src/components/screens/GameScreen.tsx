@@ -64,7 +64,7 @@ function useStageEntered(state: GameState): Stage | null {
 }
 
 export function GameScreen() {
-  const { state, settings, api, submitAnswer, nextQuestion, skipQuestion } = useGame();
+  const { state, settings, api, submitAnswer, acceptSuggestion, declineSuggestion, nextQuestion, skipQuestion } = useGame();
   const go = useGo();
   const keyboard = useKeyboardOpen();
   const entered = useStageEntered(state);
@@ -169,6 +169,8 @@ export function GameScreen() {
                   onSubmit={submitAnswer}
                   onSkip={skipQuestion}
                   notice={state.notice}
+                  onAcceptSuggestion={acceptSuggestion}
+                  onDeclineSuggestion={declineSuggestion}
                 online={api !== null}
                 />
               </>

@@ -186,6 +186,8 @@ export function AnswerBox({
   onSubmit,
   onSkip,
   notice,
+  onAcceptSuggestion,
+  onDeclineSuggestion,
   online = true,
 }: {
   disabled: boolean;
@@ -193,6 +195,9 @@ export function AnswerBox({
   /** Skips the question, or keeps the answer awaiting review if there is one. */
   onSkip: () => void;
   notice: Notice | null;
+  /** "Did you mean …?" answered yes / no. */
+  onAcceptSuggestion?: () => void;
+  onDeclineSuggestion?: () => void;
   /** Whether this copy of the game has its server, where answers are kept for review. */
   online?: boolean;
 }) {
@@ -243,7 +248,22 @@ export function AnswerBox({
           </button>
         </div>
       </form>
-      {notice && (
+      {notice?.suggestion ? (
+        <div className="answer-notice answer-suggest" role="status">
+          <p>
+            <q dir="auto">{notice.input}</q> isn&rsquo;t on our list. Did you mean{" "}
+            <strong dir="auto">{notice.suggestion.text}</strong>?
+          </p>
+          <div className="suggest-actions">
+            <button type="button" className="px-btn" disabled={disabled} onClick={onAcceptSuggestion}>
+              Yes, that one
+            </button>
+            <button type="button" className="px-btn px-btn-ghost" disabled={disabled} onClick={onDeclineSuggestion}>
+              No, I meant what I typed
+            </button>
+          </div>
+        </div>
+      ) : notice && (
         <div className="answer-notice" role="status">
           <p>
             <q dir="auto">{notice.input}</q> isn&rsquo;t on our list yet.{" "}
@@ -377,7 +397,9 @@ export function Reveal({
             You typed <q dir="auto">{result.input}</q>
             {result.method === "close"
               ? ", a close spelling."
-              : result.method === "keyword"
+              : result.method === "suggested"
+                ? ", and said you meant this."
+                : result.method === "keyword"
                 ? ", which describes it."
                 : result.method === "fuller"
                   ? ", a fuller form of the name."
