@@ -41,6 +41,7 @@ design). The git history shows each step: the project as received, then the fixe
   after each question and in the report.
 
 **For the original author and coding agents**
+- `SETUP-WITH-CLAUDE.md`: a prompt to paste into Claude Code that sets the project up on a new computer.
 - `CHANGELOG.md`: everything changed since the original code, for catching up.
 - `AGENTS.md` (read by `CLAUDE.md`): how the project fits together, the commands, and the rules
   (secrets, spending, deploying, religious accuracy).
@@ -55,8 +56,9 @@ design). The git history shows each step: the project as received, then the fixe
 | Cloudflare | account set up; Worker `ghawwas-al-ilm`, D1 database `ghawwas-al-ilm` | Invite as Super Administrator (step 3) |
 | Anthropic Console | optional, not created yet | Invite as Admin (step 5) |
 
-**Live site:** https://ghawwas-al-ilm.co.uk (and www.) once Cloudflare activates the domain; until then https://ghawwas-al-ilm.ghawwas.workers.dev, which keeps working (review page: `/review/`, health:
-`/api/health`). Deployed 16 December 2026; the answer checker is off until an API key is added.
+**Live site:** https://ghawwas-al-ilm.co.uk (also www.). Review page: https://ghawwas-al-ilm.co.uk/review/ · health:
+https://ghawwas-al-ilm.co.uk/api/health. The workers.dev address is switched off. The answer checker is off until
+an API key is added.
 
 ## Still to do, in order
 
@@ -74,7 +76,7 @@ Steps 2–3 take a few minutes and cost nothing.
    **Owner**.
 
 3. **Cloudflare (hosting and database).** Set up and deployed: database created, tables applied
-   (migrations 0001 and 0002), reviewer token and salt set, workers.dev subdomain `ghawwas`.
+   (migrations 0001 and 0002), reviewer token and salt set.
    Left for you:
    1. Save the **reviewer token** in a password manager and share it with the original author
       privately (not by plain email). Lost it? `npx wrangler secret put ADMIN_TOKEN` sets a new one.
@@ -94,7 +96,7 @@ Steps 2–3 take a few minutes and cost nothing.
 7. **A contact for privacy requests**: the Privacy sheet names none, because none was given. Add
    an email address or page (`src/components/chrome/Sheets.tsx`).
 
-8. **Domain:** `ghawwas-al-ilm.co.uk` is bought, added to Cloudflare and attached to the Worker (`routes` in `wrangler.jsonc`, with `www.`). The .uk registry already lists Cloudflare's nameservers; Cloudflare activates the zone once public DNS catches up (hours, at most about 48). To hurry it: dashboard → the domain → **Overview** → **Check nameservers now**. Then open https://ghawwas-al-ilm.co.uk/api/health.
+8. **Domain:** done. `ghawwas-al-ilm.co.uk` (and `www.`) is on Cloudflare and serves the game.
 
 ## For the original author, on their computer
 

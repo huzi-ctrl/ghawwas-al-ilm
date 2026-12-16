@@ -69,6 +69,6 @@ detail.
 
 - `AGENTS.md`, `CLAUDE.md`, `npm run setup:cloudflare`, accounts and steps in `NEXT-STEPS.md`.
 - Code is on GitHub: `huzi-ctrl/ghawwas-al-ilm` (private).
-- Live on Cloudflare: https://ghawwas-al-ilm.ghawwas.workers.dev (D1 database created, migrations 0001–0002 applied, reviewer token and salt set). The answer checker is off (no API key).
-- Domain `ghawwas-al-ilm.co.uk` (and `www.`) attached to the Worker as custom domains; `workers_dev` kept on explicitly.
+- Live on Cloudflare (D1 database created, migrations 0001–0002 applied, reviewer token and salt set). The answer checker is off (no API key).
+- Live at https://ghawwas-al-ilm.co.uk (and `www.`), attached to the Worker as custom domains. The workers.dev address and preview URLs are off (`workers_dev: false`), so the domain is the only address.
 - CI actions moved to v5 (GitHub retired Node 20 for actions).

@@ -5,8 +5,10 @@
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-15",
   // The site's own domain (DEPLOYMENT.md §8). Cloudflare creates the DNS records and the
-  // certificate on deploy; the workers.dev address keeps working too.
-  "workers_dev": true,
+  // certificate on deploy.
+  // Only the domain serves the game; the workers.dev address is off.
+  "workers_dev": false,
+  "preview_urls": false,
   "routes": [
     { "pattern": "ghawwas-al-ilm.co.uk", "custom_domain": true },
     { "pattern": "www.ghawwas-al-ilm.co.uk", "custom_domain": true }
