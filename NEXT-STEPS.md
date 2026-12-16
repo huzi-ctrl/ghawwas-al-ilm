@@ -40,7 +40,8 @@ design). The git history shows each step: the project as received, then the fixe
 - Already in the game before this work: the daily streak, and "answers that would have counted"
   after each question and in the report.
 
-**For a second developer and coding agents**
+**For the original author and coding agents**
+- `CHANGELOG.md`: everything changed since the original code, for catching up.
 - `AGENTS.md` (read by `CLAUDE.md`): how the project fits together, the commands, and the rules
   (secrets, spending, deploying, religious accuracy).
 - `npm run setup:cloudflare`: the whole first Cloudflare setup in one command (database, its id
@@ -48,7 +49,7 @@ design). The git history shows each step: the project as received, then the fixe
 
 ## Accounts and access
 
-| Service | Account | Second owner's access |
+| Service | Account | Original author's access |
 |---|---|---|
 | GitHub | private repository `huzi-ctrl/ghawwas-al-ilm` | Invite as collaborator (step 2) |
 | Cloudflare | not created yet | Invite as Super Administrator (step 3) |
@@ -61,7 +62,7 @@ Steps 2–3 take about 20 minutes and cost nothing.
 1. **Upload the code to GitHub.** Done: `huzi-ctrl/ghawwas-al-ilm` (private). The repository's
    **Actions** tab shows the CI runs.
 
-2. **Give the second owner GitHub access.** On github.com: the repository → **Settings** →
+2. **Give the original author GitHub access.** On github.com: the repository → **Settings** →
    **Collaborators** → **Add people** → type their email address → **Add**. They accept the
    email invitation. A collaborator can read, push, branch and merge, but cannot change repository
    settings or delete it. For identical rights, create a free organization (github.com →
@@ -71,7 +72,7 @@ Steps 2–3 take about 20 minutes and cost nothing.
 
 3. **Cloudflare (hosting and database).**
    1. Create a free account at dash.cloudflare.com (if you have none).
-   2. Invite the second owner: dashboard → **Manage Account** → **Members** → **Invite** → their
+   2. Invite the original author: dashboard → **Manage Account** → **Members** → **Invite** → their
       email → role **Super Administrator - All Privileges** → **Invite**.
    3. Either of you, inside the project folder:
       ```sh
@@ -80,7 +81,7 @@ Steps 2–3 take about 20 minutes and cost nothing.
       npm run setup:cloudflare    # database, tables, secrets, first deploy
       ```
       It prints the site's address and the **reviewer token** once: save the token in a password
-      manager and share it with the second owner privately (not by plain email).
+      manager and share it with the original author privately (not by plain email).
    4. Commit the database id it wrote into `wrangler.jsonc` and push.
    5. Open `<address>/api/health`: expect `"database":true,"review":true` (`"checker":false` until
       step 5).
@@ -100,7 +101,7 @@ Steps 2–3 take about 20 minutes and cost nothing.
 
 8. **Domain** (optional, costs money; DEPLOYMENT.md §8).
 
-## For the second owner, on their computer
+## For the original author, on their computer
 
 1. Accept the GitHub (and Cloudflare, Anthropic) invitations from the emails.
 2. Install Node.js 22 (nodejs.org, LTS), Git, the GitHub CLI (cli.github.com) and Claude Code.

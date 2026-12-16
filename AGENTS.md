@@ -19,15 +19,24 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 # Ghawwas al-Ilm: guide for coding agents
 
 A daily diving game of Islamic knowledge. Players get seven questions a day and give answers
-with many correct options; rarer correct answers dive deeper. Read `README.md` first, then this.
-`DEPLOYMENT.md` covers hosting, `NEXT-STEPS.md` what is done and still open, and
-`content/README.md` the question files.
+with many correct options; rarer correct answers dive deeper.
+
+**Start here:** read `CHANGELOG.md`. It lists everything changed since the original code was
+sent (commit `bbe4351`), including the database migration to run before the next deploy. Then
+`NEXT-STEPS.md` (status, accounts, open items), `README.md`, `DEPLOYMENT.md` (hosting) and
+`content/README.md` (the question files).
 
 ## Who works on this
 
-Two people own this project with equal rights, and either may ask you for any change: code,
-content, configuration, deployment. Treat both as the owner. Their accounts (GitHub, Cloudflare,
-Anthropic Console) are listed in `NEXT-STEPS.md` under "Accounts and access", never here.
+The game's original author wrote it and sent the code; a collaborator set up the GitHub
+repository, the CI and the hosting steps, fixed the review findings and added features (all in
+`CHANGELOG.md`). Both now work on the same repository with full rights, and either may ask you
+for any change: code, content, configuration, deployment. Pull before you start
+(`git pull`), work on a branch, and open a pull request so the other sees the change. Accounts
+are listed in `NEXT-STEPS.md` under "Accounts and access", never here.
+
+When you finish a change that the other person should know about, add a line to
+`CHANGELOG.md` under a dated heading at the top.
 
 ## How it fits together
 

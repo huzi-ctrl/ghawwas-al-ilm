@@ -1,0 +1,71 @@
+# Changelog
+
+Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchanged as commit
+`bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
+detail.
+
+## Things to know before you change anything
+
+- **Database:** new migration `worker/migrations/0002_reviewed_by.sql`. Run `npm run db:migrate`
+  before deploying this version to a database that already exists.
+- **Worker name** is now `ghawwas-al-ilm` (was `play`), matching DEPLOYMENT.md. A Worker already
+  deployed as `play` is not renamed: deploying makes a new Worker, and the old one can be deleted.
+- **New setting** in `wrangler.jsonc`: `SUBMIT_PER_IP_HOURLY` (default 60).
+- **Daily dives are frozen** in `src/data/daily-schedule.json`. `src/lib/daily.ts` reads it
+  instead of dealing questions on the fly. After retiring a question, or every few months, run
+  `npm run schedule`; `npm run check` fails if a coming day uses a retired question.
+- **Node 22.6 or newer** (the schedule script uses Node's TypeScript stripping).
+- **New files for agents and setup:** `AGENTS.md` (`CLAUDE.md` loads it), this changelog,
+  `NEXT-STEPS.md` (status and open items), `npm run setup:cloudflare`.
+- **Tests:** 205 unit tests and extended browser tests. CI runs everything on every push
+  (`.github/workflows/ci.yml`).
+
+## Fixes (`bd6ad0f`)
+
+- **Review queue:** answers kept without the checker never reached reviewers. They are now
+  queued on the device (`answersToQueue` in `src/lib/game.ts`, `GameProvider.tsx`) and sent when
+  the API is up. Sending is single-flight (`sendQueuedAnswers` in `src/lib/remote.ts`).
+- **Archive flooding:** per-address hourly limit on unlisted answers before anything is written
+  (`worker/api.ts`, 429 `too_many_answers`). The game keeps the answer and says it will be sent later.
+- **Checker daily cap** is now reserved atomically (`reserveCheck`), so parallel requests cannot
+  overshoot it.
+- **Checker replies** (`worker/verifier.ts`): `max_tokens` 4096 (thinking counts against it),
+  `refusal`/`max_tokens`/`pause_turn` read as "uncertain", paused turns continued up to twice,
+  timeouts 22 s on the Worker and 26 s in the game.
+- Limit and outage messages are no longer stored as an answer's verdict for everyone.
+- "Another way of writing a listed answer" needs a close spelling or a source, otherwise it waits
+  for a reviewer.
+- Request body size capped while reading; the export timestamp comes from the injected clock.
+
+## Loose ends (`6bdd97a`, `3aaef8f`)
+
+- Worker renamed; frozen daily schedule (`scripts/daily-schedule.mjs`, `src/lib/dailyDeal.ts`).
+- Home screen copy no longer says rarity depends on how players answer.
+- `.gitattributes` (LF line endings); npm `allowScripts` for esbuild and workerd.
+- GitHub Actions CI.
+
+## Reviewer tools (`63f55e4`, `a5d3a6d`)
+
+- API: filter answers by question and text search, paging (`total`, `offset`), bulk verify/reject
+  (`POST /api/admin/answers/bulk`, up to 50), decisions record the reviewer (`reviewed_by`;
+  Cloudflare Access email or the typed name), stats over 30 days, export includes the verified
+  entries.
+- Review page (`review-app/`): question filter, search, reviewer name, checkboxes with a bulk bar,
+  "Show more", a checker cost table.
+- `npm run review:merge -- <export.json> [--dry-run]` adds verified answers to `content/*.txt` at
+  their rarity.
+- Errors in players' browsers are reported to `POST /api/client-error` and written to the
+  Worker's logs (message, stack, path; nothing typed; rate-limited).
+
+## Features (`65de4bf`)
+
+- **Practice by subject:** a Subject select on the Practice card.
+- **Challenge links** (`src/lib/challenge.ts`): a report can copy a link carrying the question ids
+  and the score; the friend sees a challenge card, and their report compares scores. Today's
+  daily dive cannot be shared.
+- **Privacy sheet** in the menu, describing what is stored and sent.
+
+## Handover (`141c939`, `2ee071d`)
+
+- `AGENTS.md`, `CLAUDE.md`, `npm run setup:cloudflare`, accounts and steps in `NEXT-STEPS.md`.
+- Code is on GitHub: `huzi-ctrl/ghawwas-al-ilm` (private).
