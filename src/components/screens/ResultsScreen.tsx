@@ -9,12 +9,12 @@ import { TopBar } from "../chrome/TopBar";
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
 import { RankCreditNote, RankPlaque } from "../rank/RankParts";
-import { AnswerLog, ChallengeFriend, ChallengeOutcome, DiveFacts, DiveLog, GradeTable, Milestones, NextDive, PearlHero, ScholarlyRankCard, ScoreChart, ShareResult } from "../results/ResultParts";
+import { AnswerLog, ChallengeFriend, ChallengeOutcome, DiveFacts, DiveLog, GradeTable, Milestones, NextDive, PearlHero, ScholarlyRankCard, ScoreChart, ShareResult, CrowdChart } from "../results/ResultParts";
 import { SkyScene } from "../scene/Scenery";
 
 /** The diving report: back aboard the dhow, with the pearl the dive brought up. */
 export function ResultsScreen() {
-  const { shownDive: dive, history, state, dailyInProgress, startPractice, rankProgress, today, shownChallengeScore } = useGame();
+  const { shownDive: dive, history, state, dailyInProgress, startPractice, rankProgress, today, shownChallengeScore, api } = useGame();
   const go = useGo();
   const openSheet = useSheets();
   const summary = useMemo(() => (dive ? summariseDive(dive.results, history, dive.id) : null), [dive, history]);
@@ -120,6 +120,15 @@ export function ResultsScreen() {
             </h2>
             <AnswerLog questions={dive.questions} results={dive.results} />
           </section>
+
+          {dive.mode === "daily" && dive.diveNumber !== null && (
+            <section className="panel card" aria-labelledby="crowd-title">
+              <h2 className="label" id="crowd-title">
+                Everyone on Dive #{dive.diveNumber}
+              </h2>
+              <CrowdChart diveNumber={dive.diveNumber} questions={dive.questions} points={summary.points} online={api !== null} />
+            </section>
+          )}
 
           <section className="panel card" aria-labelledby="chart-title">
             <h2 className="label" id="chart-title">

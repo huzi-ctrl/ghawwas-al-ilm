@@ -4,6 +4,8 @@
 //   GET  /api/health                 is the answer checker configured, is the database there
 //   GET  /api/today                  today's daily dive, by the server's clock (worker/daily.ts)
 //   GET  /api/dives/<n>              a daily dive that has already opened (the archive)
+//   POST /api/dives/<n>/score        count a finished daily dive's total (anonymous; worker/scores.ts)
+//   GET  /api/dives/<n>/scores       how many players finished that dive with each total
 //   POST /api/check                  check an answer that is not on a question's list
 //   GET  /api/answers?q=id,id        answers accepted since the bank was written, for some questions
 //   POST /api/client-error           an error the game hit in a player's browser (logged only)
@@ -22,6 +24,8 @@ import { isLevel } from "../src/lib/rarity";
 import { editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
 import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
 import { pastDive, today } from "./daily";
+import { recordScore, scoresFor, validPoints } from "./scores";
+import { diveNumberAt } from "../src/lib/dailyDeal";
 import type { Source, Verdict, Verifier } from "./verifier";
 
 export interface Env {
@@ -760,6 +764,31 @@ async function clientError(request: Request, env: Env, deps: Deps): Promise<Resp
   return json({ ok: true, logged: true });
 }
 
+// ── Daily dive scores ──────────────────────────────────────────────────────────────────────
+
+/** Scores per dive a network address may send in a day: a household may share one address. */
+const SCORES_PER_CALLER_PER_DIVE = 6;
+
+async function diveScores(request: Request, env: Env, deps: Deps, dive: number, expected: "GET" | "POST", method: string): Promise<Response> {
+  if (method !== expected) return problem(405, "method_not_allowed", "Wrong method for this route.");
+  const now = deps.now();
+  const today = diveNumberAt(now.getTime());
+  if (!Number.isInteger(dive) || dive < 1 || dive > today) return problem(404, "not_found", "That dive has not opened yet.");
+  if (method === "GET") return json(await scoresFor(env.DB, dive), 200, "public, max-age=60");
+
+  // Only today's dive, or yesterday's for a dive finished just after midnight.
+  if (dive < today - 1) return problem(409, "dive_closed", "Scores are only counted on the day of the dive.");
+  const body = await readJson(request);
+  if (!body || !validPoints(body.points)) return problem(400, "bad_request", "points must be a dive total: 0 to 700 in steps of 5.");
+  const caller = await callerHash(request, env, now);
+  await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
+  if (!(await allow(env.DB, `score:${dive}:${caller}`, SCORES_PER_CALLER_PER_DIVE, 86_400_000, now.getTime()))) {
+    return problem(429, "too_many_scores", "Too many scores sent from here for this dive.");
+  }
+  await recordScore(env.DB, dive, body.points);
+  return json({ ok: true, ...(await scoresFor(env.DB, dive)) });
+}
+
 // ── Routing ────────────────────────────────────────────────────────────────────────────────
 
 export async function handleApi(request: Request, env: Env, deps: Deps): Promise<Response> {
@@ -788,6 +817,8 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
       if (!dive) return problem(404, "not_found", "That dive has not opened yet.");
       return json(dive, 200, "public, max-age=3600");
     }
+    const scoreMatch = /^\/api\/dives\/(\d{1,5})\/(score|scores)$/.exec(path);
+    if (scoreMatch) return await diveScores(request, env, deps, Number(scoreMatch[1]), scoreMatch[2] === "score" ? "POST" : "GET", method);
     if (path === "/api/check" && method === "POST") return await checkAnswer(request, env, deps);
     if (path === "/api/answers" && method === "GET") return await answersFor(request, env, deps);
     if (path === "/api/client-error" && method === "POST") return await clientError(request, env, deps);

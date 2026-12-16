@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { DiveSummary } from "@/lib/achievements";
 import { challengeLink } from "@/lib/challenge";
+import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS } from "@/lib/crowd";
 import { msUntilNextDive } from "@/lib/daily";
 import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
@@ -11,6 +12,7 @@ import { deeperAnswers, getAnswer, getCategory, type Question } from "@/lib/ques
 import { questionRarity } from "@/lib/rarity";
 import { formatAverage, MAX_SCORE } from "@/lib/scoring";
 import { formatMetres, nextPearl, pearlMinPoints, STAGE_PEARLS, STAGES } from "@/lib/sea";
+import { shareDiveScore, type DiveScores } from "@/lib/remote";
 import { shareText } from "@/lib/share";
 import { deeperThanShare, scoreCurve } from "@/lib/stats";
 import type { DiveRecord } from "@/lib/storage";
@@ -211,19 +213,15 @@ export function Milestones({ summary }: { summary: DiveSummary }) {
 
 const COLUMNS = 35;
 
-/** The spread of the player's own dive scores on this device, with this dive marked. */
-export function ScoreChart({ history, diveId, points }: { history: DiveRecord[]; diveId: string; points: number }) {
-  const scores = [...history.filter((d) => d.id !== diveId).map((d) => d.points), points];
-  const curve = scoreCurve(scores, COLUMNS);
+/** A spread of dive totals (bars scaled so the tallest is 1) with this dive's total marked. */
+function ChartFigure({ curve, points, ariaLabel, caption }: { curve: number[]; points: number; ariaLabel: string; caption: React.ReactNode }) {
   const W = COLUMNS * 10;
   const base = 84;
   const youX = (points / MAX_SCORE) * (W - 10) + 5;
-  const compare = deeperThanShare(history.some((d) => d.id === diveId) ? history : [...history, { id: diveId, points }], { id: diveId, points });
   const bands = STAGES.map((s, i) => ({ pearl: STAGE_PEARLS[s.id].id, from: pearlMinPoints(s), to: (STAGES[i + 1] ? pearlMinPoints(STAGES[i + 1]) : MAX_SCORE + 1) - 1 }));
-
   return (
     <figure className="chart">
-      <svg viewBox={`0 0 ${W} 112`} className="chart-svg" role="img" aria-label={`Your score of ${points} on a scale of 0 to ${MAX_SCORE}, against your other dives on this device`}>
+      <svg viewBox={`0 0 ${W} 112`} className="chart-svg" role="img" aria-label={ariaLabel}>
         {curve.map((v, i) => {
           const h = Math.round(v * 30) * 2;
           return h > 0 ? <rect key={i} x={i * 10 + 1} y={base - h} width={8} height={h} className="chart-bar" /> : null;
@@ -246,14 +244,69 @@ export function ScoreChart({ history, diveId, points }: { history: DiveRecord[];
           YOU
         </text>
       </svg>
-      <figcaption className="chart-caption">
-        {compare === null
+      <figcaption className="chart-caption">{caption}</figcaption>
+    </figure>
+  );
+}
+
+/** The spread of the player's own dive scores on this device, with this dive marked. */
+export function ScoreChart({ history, diveId, points }: { history: DiveRecord[]; diveId: string; points: number }) {
+  const scores = [...history.filter((d) => d.id !== diveId).map((d) => d.points), points];
+  const compare = deeperThanShare(history.some((d) => d.id === diveId) ? history : [...history, { id: diveId, points }], { id: diveId, points });
+  return (
+    <ChartFigure
+      curve={scoreCurve(scores, COLUMNS)}
+      points={points}
+      ariaLabel={`Your score of ${points} on a scale of 0 to ${MAX_SCORE}, against your other dives on this device`}
+      caption={
+        compare === null
           ? "Your first dive on this device. Each dive you finish adds to this chart."
           : compare.percent === 0
             ? `Not deeper than any of your other ${compare.others} ${compare.others === 1 ? "dive" : "dives"} on this device yet.`
-            : `Deeper than ${compare.percent}% of your other ${compare.others} ${compare.others === 1 ? "dive" : "dives"} on this device.`}
-      </figcaption>
-    </figure>
+            : `Deeper than ${compare.percent}% of your other ${compare.others} ${compare.others === 1 ? "dive" : "dives"} on this device.`
+      }
+    />
+  );
+}
+
+/**
+ * A daily dive against everyone who dived it: the real spread once enough have finished,
+ * an estimate from the dive's questions before that. Counts this dive once, anonymously.
+ */
+export function CrowdChart({ diveNumber, questions, points, online }: { diveNumber: number; questions: Question[]; points: number; online: boolean }) {
+  const todayInfo = useToday();
+  const [real, setReal] = useState<DiveScores | null>(null);
+  useEffect(() => {
+    if (!online) return;
+    let live = true;
+    // Count it only on the day (or just after midnight): replays of old dives are not counted.
+    const send = todayInfo.dive > 0 && diveNumber >= todayInfo.dive - 1;
+    void shareDiveScore(diveNumber, points, send).then((s) => {
+      if (live) setReal(s);
+    });
+    return () => {
+      live = false;
+    };
+  }, [diveNumber, points, online, todayInfo.dive]);
+  const c = compareWithCrowd(questions, points, real);
+  const isToday = diveNumber === todayInfo.dive;
+  const who = isToday ? "divers today" : `divers on Dive #${diveNumber}`;
+  return (
+    <ChartFigure
+      curve={columnsOf(c.dist, COLUMNS)}
+      points={points}
+      ariaLabel={`Your score of ${points} against everyone's scores on Dive #${diveNumber}`}
+      caption={
+        <>
+          {c.percent === 0 ? `Not deeper than other ${who} yet.` : `Deeper than ${c.percent}% of ${who}.`}{" "}
+          <span className="chart-basis">
+            {c.basis === "real"
+              ? `From ${c.plays.toLocaleString("en-GB")} finished dives.`
+              : `Estimated from this dive's questions until ${MIN_REAL_PLAYS} divers have finished${c.plays > 0 ? ` (${c.plays} so far)` : ""}.`}
+          </span>
+        </>
+      }
+    />
   );
 }
 

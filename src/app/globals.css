@@ -1278,3 +1278,5 @@ button { font: inherit; color: inherit; }
 @media (max-width: 1099px) {
   .stage-banner { top: 184px; transform: translateX(-50%); }
 }
+
+.chart-basis { display: block; margin-top: 2px; color: var(--ink-faint); font-size: 13px; }

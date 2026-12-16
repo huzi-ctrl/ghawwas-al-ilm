@@ -4,6 +4,17 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 16 December 2026: "Deeper than X% of divers"
+
+- Finished daily dives are counted anonymously: `dive_scores` (migration 0003) holds only
+  dive number, points total and a count. `POST /api/dives/<n>/score` (today's or yesterday's
+  dive; 6 per address per dive per day) and `GET /api/dives/<n>/scores` (worker/scores.ts).
+  The browser sends each daily dive once (`ghawwas.scores-sent.v1` in localStorage).
+- Results of a daily dive show "Everyone on Dive #n": the real spread once 30 divers have
+  finished (`MIN_REAL_PLAYS`), before that an exact estimate from the dive's own answer levels
+  (src/lib/crowd.ts: 25% miss rate, players pulled towards the best-known answers).
+- Privacy sheet says so.
+
 ## 16 December 2026: the day comes from the server
 
 - The website asks `GET /api/today` which dive is open (worker/daily.ts). Days turn at midnight

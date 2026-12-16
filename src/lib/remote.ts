@@ -71,6 +71,50 @@ export async function fetchPastDive(n: number): Promise<{ dive: number; date: st
   return d && d.dive === n && Array.isArray(d.questionIds) ? d : null;
 }
 
+/** How many players finished a daily dive with each total (GET/POST /api/dives/<n>/score[s]). */
+export interface DiveScores {
+  dive: number;
+  plays: number;
+  histogram: [number, number][];
+}
+
+const SENT_KEY = "ghawwas.scores-sent.v1";
+
+function sentDives(): number[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(SENT_KEY) ?? "[]");
+    return Array.isArray(v) ? v.filter((n) => Number.isInteger(n)) : [];
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Counts this player's finished daily dive once (anonymously: the dive and the total only), and
+ * returns everyone's scores for it. Later calls, or a dive already sent, only fetch the scores.
+ */
+export async function shareDiveScore(dive: number, points: number, send: boolean): Promise<DiveScores | null> {
+  const already = sentDives().includes(dive);
+  if (send && !already) {
+    const { status, body } = await fetchJson<DiveScores & { ok: boolean }>(`/dives/${dive}/score`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ points }),
+    });
+    // Counted (or refused for good): don't send it again from this browser.
+    if (status === 200 || status === 400 || status === 409 || status === 429) {
+      try {
+        localStorage.setItem(SENT_KEY, JSON.stringify([...sentDives(), dive].slice(-60)));
+      } catch {
+        // Storage full or blocked: at worst the score is sent again next time.
+      }
+    }
+    if (body && Array.isArray(body.histogram)) return body;
+  }
+  const scores = await getJson<DiveScores>(`/dives/${dive}/scores`);
+  return scores && Array.isArray(scores.histogram) ? scores : null;
+}
+
 let healthCheck: Promise<Health | null> | null = null;
 
 /** Whether this site has the API, its answer checker and its database (asked once per page load). */

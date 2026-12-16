@@ -431,6 +431,10 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
             address that changes every day and is not stored in the clear. The counts are cleared out after the hour.
           </p>
           <p className="sheet-text">
+            When you finish a daily dive, its number and your total (for example &ldquo;Dive #3, 145 points&rdquo;) are added to an
+            anonymous tally, so the game can tell you how deep you went compared with everyone. Nothing else is sent with it.
+          </p>
+          <p className="sheet-text">
             If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the
             site&rsquo;s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web
             host does.

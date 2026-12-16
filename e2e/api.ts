@@ -40,6 +40,10 @@ export async function fakeApi(page: Page, options: Partial<Omit<FakeApi, "sent">
         now: new Date(now).toISOString(),
       });
     }
+    if (/^\/api\/dives\/\d+\/scores?$/.test(path)) {
+      if (route.request().method() === "POST") api.sent.push({ path, body });
+      return json(route, { dive: api.today ?? 1, plays: 0, histogram: [] });
+    }
     const past = /^\/api\/dives\/(\d+)$/.exec(path);
     if (past) {
       const n = Number(past[1]);

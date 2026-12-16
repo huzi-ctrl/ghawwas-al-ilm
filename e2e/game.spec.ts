@@ -440,3 +440,16 @@ test("asks 'Did you mean …?' for a misspelt name, and counts it on yes", async
   await expect(page.locator(".reveal")).toContainText("Abdullah Masood");
   await expect(page.locator(".reveal")).toContainText("and said you meant this.");
 });
+
+test("compares a finished daily dive with everyone, and counts it once", async ({ page }) => {
+  const api = await open(page);
+  await begin(page);
+  await finishDive(page);
+  await expect(page.getByRole("heading", { name: "Everyone on Dive #1" })).toBeVisible();
+  await expect(page.locator(".chart-caption").first()).toContainText(/Deeper than \d+% of divers today|Not deeper than other divers today yet/);
+  await expect(page.locator(".chart-basis")).toContainText("Estimated from this dive's questions");
+  await expect.poll(() => api.sent.filter((s) => s.path === "/api/dives/1/score").length).toBe(1);
+  await page.reload();
+  await page.clock.runFor(1_000);
+  expect(api.sent.filter((s) => s.path === "/api/dives/1/score")).toHaveLength(1);
+});

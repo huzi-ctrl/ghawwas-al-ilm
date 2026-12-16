@@ -415,3 +415,34 @@ describe("the daily dive, by the server's clock", () => {
     expect((await call("GET", "/api/dives/4", undefined, { deps: at("2026-12-16T13:00:00Z") })).status).toBe(404);
   });
 });
+
+describe("daily dive scores", () => {
+  const at = (iso: string): Deps => ({ ...deps(), now: () => new Date(iso) });
+  const noon = at("2026-12-16T12:00:00Z"); // dive 3
+
+  it("counts finished daily dives anonymously and returns the spread", async () => {
+    expect((await call("POST", "/api/dives/3/score", { points: 120 }, { deps: noon })).status).toBe(200);
+    await call("POST", "/api/dives/3/score", { points: 120 }, { deps: noon, ip: "198.51.100.1" });
+    const r = await call("POST", "/api/dives/3/score", { points: 85 }, { deps: noon, ip: "198.51.100.2" });
+    expect(r.body).toMatchObject({ dive: 3, plays: 3, histogram: [[85, 1], [120, 2]] });
+    expect((await call("GET", "/api/dives/3/scores", undefined, { deps: noon })).body).toMatchObject({ plays: 3 });
+  });
+
+  it("refuses totals the game can't produce, and dives not open or long closed", async () => {
+    for (const points of [-5, 703, 701, 12.5, "100", null]) {
+      expect((await call("POST", "/api/dives/3/score", { points }, { deps: noon })).status, String(points)).toBe(400);
+    }
+    expect((await call("POST", "/api/dives/4/score", { points: 50 }, { deps: noon })).status).toBe(404);
+    expect((await call("GET", "/api/dives/4/scores", undefined, { deps: noon })).status).toBe(404);
+    expect((await call("POST", "/api/dives/2/score", { points: 50 }, { deps: noon })).status).toBe(200); // yesterday's
+    expect((await call("POST", "/api/dives/1/score", { points: 50 }, { deps: noon })).status).toBe(409);
+    expect((await call("GET", "/api/dives/3/score", undefined, { deps: noon })).status).toBe(405);
+  });
+
+  it("limits how many scores one address can send for a dive", async () => {
+    const codes = [];
+    for (let i = 0; i < 8; i++) codes.push((await call("POST", "/api/dives/3/score", { points: 5 }, { deps: noon, ip: "192.0.2.9" })).status);
+    expect(codes.filter((c) => c === 200)).toHaveLength(6);
+    expect(codes.at(-1)).toBe(429);
+  });
+});
