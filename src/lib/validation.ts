@@ -100,13 +100,23 @@ interface Word {
   articled: boolean;
 }
 
+/** First words of a construct ("Yawm al-…") that players often join to the article: "Yawmul Fasl". */
+const CONSTRUCT_HEADS = new Set(["yawm", "bayt", "ahl", "dar", "umm", "laylat", "surat", "sahih", "jami", "kitab", "nur", "ruh", "shahr", "ayat"]);
+
+/** "yawmul" → "yawm", "ul": the article written joined to the word before it. */
+function splitJoinedArticle(raw: string, stopwords: Set<string>): string[] {
+  const m = raw.match(/^([a-z]{3,})(ul|il)$/);
+  if (!m || !(CONSTRUCT_HEADS.has(m[1]) || stopwords.has(m[1]))) return [raw];
+  return [m[1], "al"];
+}
+
 /** tokenize(), keeping for each token whether it carried the article. */
 function tokenizeWords(input: string, stopwords: Set<string> = new Set()): Word[] {
   const base = baseNormalize(input.slice(0, MAX_ANSWER_LENGTH * 2));
   if (!base) return [];
   const words: Word[] = [];
   let afterArticle = false;
-  for (const raw of base.split(" ")) {
+  for (const raw of base.split(" ").flatMap((t) => splitJoinedArticle(t, stopwords))) {
     const token = arabicToken(raw);
     const articled = afterArticle || (token !== raw && raw.startsWith("ال"));
     afterArticle = ARTICLES.has(token);

@@ -356,3 +356,18 @@ describe("did you mean", () => {
     }
   });
 });
+
+describe("found in play, 16 December 2026", () => {
+  it("splits the article joined to the word before it: Yawmul Fasl", () => {
+    expect(accepted("quran-day-of-judgement", "Yawmul Fasl")).toBe("Yawm al-Fasl");
+    expect(accepted("quran-day-of-judgement", "Yawm Ul Fasl")).toBe("Yawm al-Fasl");
+    expect(accepted("quran-day-of-judgement", "Yawmul Qiyamah")).toBe("Yawm al-Qiyamah");
+  });
+
+  it("explains that several books are called al-Maghazi, and accepts them by author", () => {
+    const r = validateAnswer(q("books-sirah"), "Maghazi");
+    expect(r.status === "rejected" && r.nearMiss?.text).toBe("Al-Maghazi");
+    expect(accepted("books-sirah", "Maghazi Waqidi")).toBe("Al-Maghazi of al-Waqidi");
+    expect(accepted("books-sirah", "Maghazi of Ibn Ishaq")).toBe("Sirat Ibn Ishaq");
+  });
+});

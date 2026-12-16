@@ -239,7 +239,7 @@ export function AnswerBox({
           enterKeyHint="send"
           dir="auto"
         />
-        <div className="answer-actions">
+        <div className={notice ? "answer-actions has-notice" : "answer-actions"}>
           <button type="submit" className="px-btn answer-submit" disabled={disabled || !value.trim()}>
             Answer
           </button>

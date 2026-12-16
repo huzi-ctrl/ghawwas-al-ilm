@@ -1049,6 +1049,9 @@ button { font: inherit; color: inherit; }
 .answer-input:focus-visible { outline: none; box-shadow: inset 0 0 0 3px var(--gold); }
 .answer-input:disabled { opacity: 0.55; }
 .answer-actions { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+/* With "Keep this answer" the two buttons share the row, so neither label is cut off. */
+.answer-actions.has-notice { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.answer-actions.has-notice .px-btn { padding-inline: 10px; white-space: normal; line-height: 1.15; }
 .answer-submit { min-height: 50px; }
 .answer-skip { min-height: 50px; min-width: 96px; }
 .answer-notice {
@@ -1104,7 +1107,8 @@ button { font: inherit; color: inherit; }
 }
 .reveal-more > summary::marker { color: var(--cyan); }
 .reveal-more[open] > summary { margin-bottom: 2px; }
-@media (max-width: 420px) { .reveal-next { justify-self: stretch; } }
+/* On phones the floating button comes before "More about this answer", so it never covers it. */
+@media (max-width: 420px) { .reveal-next { justify-self: stretch; order: 1; } .reveal-more { order: 2; } }
 .sources { display: grid; gap: 4px; margin: 0; padding: 0 0 0 18px; font-size: 14px; }
 .sources a { color: var(--cyan); overflow-wrap: anywhere; }
 
