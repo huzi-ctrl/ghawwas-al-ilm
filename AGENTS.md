@@ -15,3 +15,63 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+# Ghawwas al-Ilm: guide for coding agents
+
+A daily diving game of Islamic knowledge. Players get seven questions a day and give answers
+with many correct options; rarer correct answers dive deeper. Read `README.md` first, then this.
+`DEPLOYMENT.md` covers hosting, `NEXT-STEPS.md` what is done and still open, and
+`content/README.md` the question files.
+
+## Who works on this
+
+Two people own this project with equal rights, and either may ask you for any change: code,
+content, configuration, deployment. Treat both as the owner. Their accounts (GitHub, Cloudflare,
+Anthropic Console) are listed in `NEXT-STEPS.md` under "Accounts and access", never here.
+
+## How it fits together
+
+| Part | Where | Notes |
+|---|---|---|
+| The game (website) | `src/standalone/main.tsx`, `src/components/`, `src/lib/` | Single page, hash routes `#dive` and `#report`. Built by `scripts/build-web.mjs` (esbuild) into `dist/site`. `src/app/` holds Next.js routes used only for development (`npm run dev`). |
+| Game rules | `src/lib/game.ts` (pure reducer), `src/config/rules.ts` | State machine; keep it pure and tested. |
+| Saved progress | `src/lib/storage.ts` | Players' browsers only (localStorage). No accounts. |
+| Daily dives | `src/data/daily-schedule.json` (frozen), `src/lib/daily.ts`, `scripts/daily-schedule.mjs` | Never hand-edit past days. `npm run schedule` re-deals only future days that use retired questions and extends the year. |
+| Question bank | `content/*.txt` → `npm run bank` → `src/data/questions.json` | Edit the text files, never the JSON. Answers carry a rarity level 1–6. |
+| API | `worker/index.ts`, `worker/api.ts`, `worker/db.ts` | Cloudflare Worker; only `/api/*` runs code. D1 database `ghawwas-al-ilm`. |
+| Answer checker | `worker/verifier.ts` | Claude Messages API by raw `fetch` (model `claude-haiku-5-5`, web search). Optional: off without `ANTHROPIC_API_KEY`. Costs money per check. |
+| Database schema | `worker/migrations/*.sql` | Add a new numbered file; never edit an applied one. Tests apply all of them. |
+| Review page | `review-app/` (served at `/review/`) | Reviewers verify or reject unlisted answers. Needs `ADMIN_TOKEN`; Cloudflare Access recommended. |
+| Reviewed answers back into content | `npm run review:merge -- <export.json>` | Then `npm run bank`. |
+
+## Commands
+
+```sh
+npm ci                     # install (Node 22.6 or newer)
+npm run check              # bank, schedule, types, lint, unit tests: must pass before any commit
+npm run test:e2e           # browser tests (npx playwright install chromium once)
+npm run dev:site           # build and run the real site + Worker locally (wrangler dev --local)
+npm run db:migrate:local   # tables for the local database
+npm run setup:cloudflare   # first-time Cloudflare setup (after npx wrangler login)
+npm run deploy             # build and deploy to Cloudflare
+npm run db:migrate         # apply new migrations to the live database (before deploying them)
+```
+
+For local review-page testing put `ADMIN_TOKEN=<any 16+ chars>` in `.dev.vars` (gitignored);
+never commit it.
+
+## Rules
+
+- **Secrets** (`ADMIN_TOKEN`, `HASH_SALT`, `ANTHROPIC_API_KEY`) live only in Cloudflare
+  (`npx wrangler secret put NAME`) and in `.dev.vars` locally. Never write them into code, docs,
+  commits or chat.
+- **Spending money** (Anthropic credits, a domain, paid Cloudflare plans) is the owners' decision:
+  ask first, every time.
+- **Deploying** changes the public site: run `npm run check` first, and say what will change.
+  Run `npm run db:migrate` before deploying code that needs a new migration.
+- **Religious content**: answers, rarities and sources must be accurate. Do not invent sources or
+  answers; mark anything uncertain for a qualified reviewer (`?` in the content files) instead.
+- Keep `src/lib/game.ts` pure, add tests next to what you change (`*.test.ts`), and keep the
+  privacy sheet (`src/components/chrome/Sheets.tsx`) true to what the code stores and sends.
+- Commit to a branch and open a pull request on GitHub; CI (`.github/workflows/ci.yml`) runs the
+  checks and browser tests. Do not push to `main` directly unless an owner asks.

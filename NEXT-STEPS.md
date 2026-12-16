@@ -1,6 +1,6 @@
 # Ghawwas al-Ilm: where things stand
 
-Updated 15 December 2026. `npm run check` passes (question bank, daily schedule, types, lint,
+Updated 16 December 2026. `npm run check` passes (question bank, daily schedule, types, lint,
 205 unit tests) and the browser tests pass on desktop and phone sizes (29 tests, 1 skipped by
 design). The git history shows each step: the project as received, then the fixes and features.
 
@@ -40,18 +40,88 @@ design). The git history shows each step: the project as received, then the fixe
 - Already in the game before this work: the daily streak, and "answers that would have counted"
   after each question and in the report.
 
-## Still to do (needs you, or a decision)
+**For a second developer and coding agents**
+- `AGENTS.md` (read by `CLAUDE.md`): how the project fits together, the commands, and the rules
+  (secrets, spending, deploying, religious accuracy).
+- `npm run setup:cloudflare`: the whole first Cloudflare setup in one command (database, its id
+  in `wrangler.jsonc`, tables, reviewer token and salt, first deploy). Safe to run again.
 
-1. **Cloudflare and secrets** (DEPLOYMENT.md §3–5): `npx wrangler login`, create the D1 database,
-   put its id in `wrangler.jsonc`, `npm run db:migrate`, set `ADMIN_TOKEN` and `HASH_SALT`.
-   Optionally `ANTHROPIC_API_KEY` with a Console spend limit (costs money).
-2. **GitHub**: create a private repository and push this one (`git remote add origin …`,
-   `git push -u origin main`); CI starts on the first push.
-3. **Content review** by qualified reviewers, including the 20 answers flagged `?`.
-4. **Cloudflare Access** in front of `/review/` and `/api/admin/*` (DEPLOYMENT.md §9a).
-5. **A contact for privacy requests**: the Privacy sheet doesn't name one, because none was given.
-   Add an email address or page once you have one.
-6. **Domain** (optional, costs money; DEPLOYMENT.md §8).
+## Accounts and access
+
+| Service | Account | Second owner's access |
+|---|---|---|
+| GitHub | private repository `lrnr2drvr-cpu/ghawwas-al-ilm` | Invite as collaborator (step 2) |
+| Cloudflare | not created yet | Invite as Super Administrator (step 3) |
+| Anthropic Console | optional, not created yet | Invite as Admin (step 5) |
+
+## Still to do, in order
+
+Steps 1–3 take about 20 minutes and cost nothing.
+
+1. **Upload the code to GitHub.** The private repository exists but is empty: GitHub refused the
+   push because this computer's GitHub sign-in may not add CI workflow files. In a terminal:
+   ```sh
+   gh auth refresh -h github.com -s workflow   # approve "workflow" in the browser that opens
+   git push -u origin main                       # run inside the ghawwas-al-ilm folder
+   ```
+   Then open the repository's **Actions** tab: the "CI" run should turn green in about 5 minutes.
+
+2. **Give the second owner GitHub access.** On github.com: the repository → **Settings** →
+   **Collaborators** → **Add people** → type their email address → **Add**. They accept the
+   email invitation. A collaborator can read, push, branch and merge, but cannot change repository
+   settings or delete it. For identical rights, create a free organization (github.com →
+   your picture → **Your organizations** → **New organization** → Free), move the repository there
+   (**Settings** → **Danger Zone** → **Transfer**), and invite them to the organization as
+   **Owner**.
+
+3. **Cloudflare (hosting and database).**
+   1. Create a free account at dash.cloudflare.com (if you have none).
+   2. Invite the second owner: dashboard → **Manage Account** → **Members** → **Invite** → their
+      email → role **Super Administrator - All Privileges** → **Invite**.
+   3. Either of you, inside the project folder:
+      ```sh
+      npm ci
+      npx wrangler login          # sign in to Cloudflare in the browser
+      npm run setup:cloudflare    # database, tables, secrets, first deploy
+      ```
+      It prints the site's address and the **reviewer token** once: save the token in a password
+      manager and share it with the second owner privately (not by plain email).
+   4. Commit the database id it wrote into `wrangler.jsonc` and push.
+   5. Open `<address>/api/health`: expect `"database":true,"review":true` (`"checker":false` until
+      step 5).
+
+4. **Lock the review page** with Cloudflare Access (DEPLOYMENT.md §9a, free). List both owners'
+   and every reviewer's email addresses in the policy.
+
+5. **The answer checker (optional, costs money).** At platform.claude.com: add credits (from $5),
+   set a monthly spend limit, create an API key, then `npx wrangler secret put ANTHROPIC_API_KEY`
+   and `npm run deploy`. To share the Console: **Settings** → **Members** → **Invite** → role
+   **Admin**. Without the checker, unlisted answers wait for a reviewer instead.
+
+6. **Content review** by qualified reviewers, including the 20 answers flagged `?`.
+
+7. **A contact for privacy requests**: the Privacy sheet names none, because none was given. Add
+   an email address or page (`src/components/chrome/Sheets.tsx`).
+
+8. **Domain** (optional, costs money; DEPLOYMENT.md §8).
+
+## For the second owner, on their computer
+
+1. Accept the GitHub (and Cloudflare, Anthropic) invitations from the emails.
+2. Install Node.js 22 (nodejs.org, LTS), Git, the GitHub CLI (cli.github.com) and Claude Code.
+3. Sign in and get the code:
+   ```sh
+   gh auth login                                  # GitHub.com, HTTPS, log in with a browser
+   gh repo clone lrnr2drvr-cpu/ghawwas-al-ilm
+   cd ghawwas-al-ilm
+   npm ci
+   npm run check
+   npx wrangler login                             # once the Cloudflare invitation is accepted
+   ```
+4. Start Claude Code in that folder (`claude`). It reads `CLAUDE.md`, which loads `AGENTS.md`, so
+   Claude knows the project, its commands and its rules. With `gh` and `wrangler` signed in,
+   Claude can open pull requests, deploy and manage the database on their behalf (and asks first
+   before anything that spends money).
 
 ## Known limits, left as they are
 

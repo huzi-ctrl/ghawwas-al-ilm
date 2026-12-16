@@ -76,6 +76,10 @@ npx wrangler login     # opens a browser: sign in to Cloudflare and allow Wrangl
 `wrangler` is Cloudflare's command-line tool. It is installed with the project, so you always
 run it as `npx wrangler …`.
 
+**Shortcut:** `npm run setup:cloudflare` does steps 4, 5 (reviewer token and salt, not the API
+key) and 6 in one go, and prints the reviewer token once. It is safe to run again. The steps
+below are what it does, for doing them by hand.
+
 ---
 
 ## 4. Create the database

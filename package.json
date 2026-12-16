@@ -19,6 +19,7 @@
     "build:site": "npm run bank -- --check && npm run schedule -- --check && node scripts/build-web.mjs site",
     "dev:site": "npm run build:site && wrangler dev --local",
     "deploy": "npm run build:site && wrangler deploy",
+    "setup:cloudflare": "node scripts/setup-cloudflare.mjs",
     "db:migrate": "wrangler d1 migrations apply ghawwas-al-ilm --remote",
     "db:migrate:local": "wrangler d1 migrations apply ghawwas-al-ilm --local",
     "db:backup": "node scripts/db-backup.mjs",
