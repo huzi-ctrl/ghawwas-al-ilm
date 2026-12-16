@@ -83,10 +83,11 @@ Steps 2–3 take a few minutes and cost nothing.
    2. Invite the original author: dashboard → **Manage Account** → **Members** → **Invite** → their
       email → role **Super Administrator - All Privileges** → **Invite**.
 
-4. **Lock the review page** with Cloudflare Access (DEPLOYMENT.md §9a, free). Waiting on one step: Cloudflare asks
-   for a payment method before it switches on the $0 Zero Trust Free plan (dashboard → **Zero Trust** → Free plan).
-   After that, add an Access application for `ghawwas-al-ilm.co.uk/review` and `/api/admin`, allowing both owners'
-   email addresses.
+4. **Lock the review page:** done. Cloudflare Access application "Ghawwas review page" (Zero Trust Free plan)
+   guards `ghawwas-al-ilm.co.uk/review` and `/api/admin`. Only the policy "Ghawwas owners" (both owners' email
+   addresses) gets in, by a one-time code sent to that address; sign-ins last 24 hours. The reviewer token is still
+   needed after signing in. To add a reviewer: Zero Trust → Access controls → Policies → Ghawwas owners → add
+   their email.
 
 5. **The answer checker (optional, costs money).** At platform.claude.com: add credits (from $5),
    set a monthly spend limit, create an API key, then `npx wrangler secret put ANTHROPIC_API_KEY`

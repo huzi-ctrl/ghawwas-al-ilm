@@ -74,4 +74,6 @@ detail.
 - `www.` permanently redirects to `ghawwas-al-ilm.co.uk` (Cloudflare Redirect Rule, keeps path and query).
 - `privacy@ghawwas-al-ilm.co.uk`: Email Routing → the Worker's new `email()` handler (`worker/mail.ts`), forwarded to the
   `MAIL_FORWARD_TO` secret. The Privacy sheet now names it.
+- Review page and admin API locked with Cloudflare Access (one-time email code, both owners only). Decisions are now
+  recorded under the signed-in address.
 - CI actions moved to v5 (GitHub retired Node 20 for actions).
