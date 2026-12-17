@@ -51,6 +51,10 @@ detail.
   the breath announcement for screen readers says 10 and 5 seconds only at those moments;
   points are given to screen readers without the count-up; progress squares have labels and a
   miss is a red cross (Layman's grey looked like a miss).
+- **Gemini busy (503)**: free-tier calls are turned away when Google is busy ("high demand").
+  The checker now tries the model again once after 0.7 s, then `GEMINI_FALLBACK_MODEL`
+  (gemini-3.1-flash-lite) once, within the same time limit; only then is the answer saved for
+  review.
 - **Checker limits widened** now that checks are free: 60 per address an hour (was 20), 500 a
   day (was 100), 120 unlisted answers per address an hour (was 60).
 - Not changed, for the owners: "Taj" (Taj Mahal) and "Ibn Kathir" for "a tafsir by its title"

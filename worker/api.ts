@@ -37,6 +37,8 @@ export interface Env {
   CHECKER_PROVIDER?: string;
   /** The Gemini model (default gemini-3.5-flash-lite). CHECKER_MODEL is the Claude model. */
   GEMINI_MODEL?: string;
+  /** Tried when GEMINI_MODEL is busy (default gemini-3.1-flash-lite; "" for none). */
+  GEMINI_FALLBACK_MODEL?: string;
   /** "true" lets Gemini use Google Search (needs the paid tier for Gemini 3 and newer). Claude always searches. */
   CHECKER_SEARCH?: string;
   /** Optional: send Gemini calls through a gateway instead of generativelanguage.googleapis.com. */

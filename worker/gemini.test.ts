@@ -87,9 +87,26 @@ describe("calling Gemini", () => {
     expect(second.tools).toEqual([{ google_search: {} }]);
   });
 
-  it("throws on an API error, so the answer is saved for review", async () => {
-    const fakeFetch = (async () => new Response("quota", { status: 429 })) as unknown as typeof fetch;
-    await expect(geminiVerifier({ apiKey: "k", fetch: fakeFetch }).check(reciters, "x")).rejects.toThrow(/429/);
+  it("tries a busy model again, then the fallback model, then gives up so the answer is saved for review", async () => {
+    const urls: string[] = [];
+    const busy = (async (url: string) => {
+      urls.push(url);
+      return new Response("high demand", { status: 503 });
+    }) as unknown as typeof fetch;
+    await expect(geminiVerifier({ apiKey: "k", fetch: busy, retryDelayMs: 0 }).check(reciters, "x")).rejects.toThrow(/503/);
+    expect(urls.map((u) => u.match(/models\/([^:]+)/)![1])).toEqual(["gemini-3.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]);
+
+    let calls = 0;
+    const busyThenFine = (async () => (++calls === 1 ? new Response("busy", { status: 503 }) : new Response(JSON.stringify(reply(good)), { status: 200 }))) as unknown as typeof fetch;
+    const v = await geminiVerifier({ apiKey: "k", fetch: busyThenFine, retryDelayMs: 0 }).check(reciters, "Nafi");
+    expect(v.verdict).toBe("correct");
+    expect(calls).toBe(2);
+
+    // A refusal that is not about load is not retried.
+    let bad = 0;
+    const forbidden = (async () => (bad++, new Response("bad key", { status: 403 }))) as unknown as typeof fetch;
+    await expect(geminiVerifier({ apiKey: "k", fetch: forbidden, retryDelayMs: 0 }).check(reciters, "x")).rejects.toThrow(/403/);
+    expect(bad).toBe(1);
   });
 });
 

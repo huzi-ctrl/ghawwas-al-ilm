@@ -13,16 +13,24 @@ import { buildUserMessage, clip, extractJson, systemPrompt, uncertainVerdict, ve
 export interface GeminiOptions {
   apiKey: string;
   model?: string;
+  /** Tried after the main model is busy twice; "" for none. */
+  fallbackModel?: string;
   /** Let the model use Google Search (paid tier for Gemini 3 and newer). */
   search?: boolean;
   /** The API's base address; change it only to route calls through a gateway (or a test server). */
   apiUrl?: string;
   maxTokens?: number;
   timeoutMs?: number;
+  /** Pause before trying a busy model again (default 700 ms). */
+  retryDelayMs?: number;
   fetch?: typeof fetch;
 }
 
 export const GEMINI_DEFAULT_MODEL = "gemini-3.5-flash-lite";
+/** Tried when the main model is busy (free-tier requests are turned away with 503 at busy times). */
+export const GEMINI_FALLBACK_MODEL = "gemini-3.1-flash-lite";
+/** Replies worth trying again: busy (503), rate limited (429) or a passing server error. */
+const RETRYABLE = new Set([429, 500, 503]);
 export const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta";
 const DEFAULT_TIMEOUT_MS = 22_000;
 /** Most reply text searched for the verdict's JSON object. */
@@ -102,18 +110,32 @@ export function geminiVerifier(options: GeminiOptions): Verifier {
           ...(search ? {} : { responseMimeType: "application/json" }),
         },
       };
-      const response = await doFetch(`${base}/models/${encodeURIComponent(model)}:generateContent`, {
-        method: "POST",
-        headers: { "content-type": "application/json", "x-goog-api-key": options.apiKey },
-        body: JSON.stringify(body),
-        // Below the game's own wait (CHECK_TIMEOUT_MS), so the answer can still be saved for review.
-        signal: AbortSignal.timeout(options.timeoutMs ?? DEFAULT_TIMEOUT_MS),
-      });
-      if (!response.ok) {
+      // One time limit for every try, below the game's own wait (CHECK_TIMEOUT_MS), so the
+      // answer can still be saved for review. A busy model is tried again once after a pause,
+      // then the fallback model once.
+      const signal = AbortSignal.timeout(options.timeoutMs ?? DEFAULT_TIMEOUT_MS);
+      const fallback = options.fallbackModel ?? GEMINI_FALLBACK_MODEL;
+      const tries = [model, model, ...(fallback && fallback !== model ? [fallback] : [])];
+      let response: Response | null = null;
+      let used = model;
+      for (let i = 0; i < tries.length; i++) {
+        used = tries[i];
+        if (i > 0) await new Promise((ok) => setTimeout(ok, options.retryDelayMs ?? 700));
+        response = await doFetch(`${base}/models/${encodeURIComponent(used)}:generateContent`, {
+          method: "POST",
+          headers: { "content-type": "application/json", "x-goog-api-key": options.apiKey },
+          body: JSON.stringify(body),
+          signal,
+        });
+        if (response.ok || !RETRYABLE.has(response.status) || i === tries.length - 1) break;
         const detail = await response.text().catch(() => "");
-        throw new Error(`Gemini API ${response.status}: ${detail.slice(0, 200)}`);
+        console.warn(`Gemini ${used} ${response.status}, trying again: ${detail.slice(0, 120)}`);
       }
-      const raw = await response.text();
+      if (!response!.ok) {
+        const detail = await response!.text().catch(() => "");
+        throw new Error(`Gemini API ${response!.status} (${used}): ${detail.slice(0, 200)}`);
+      }
+      const raw = await response!.text();
       const started = Date.now();
       let reply: GeminiReply = {};
       try {
@@ -121,7 +143,7 @@ export function geminiVerifier(options: GeminiOptions): Verifier {
       } catch {
         // an unreadable reply is treated like an empty one: the answer waits for review
       }
-      const verdict = readGeminiVerdict(reply, model, search);
+      const verdict = readGeminiVerdict(reply, used, search);
       const c = reply.candidates?.[0];
       console.log(
         JSON.stringify({

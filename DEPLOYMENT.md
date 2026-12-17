@@ -185,6 +185,7 @@ npx wrangler secret put MAIL_FORWARD_TO     # e.g. one@example.com,two@example.c
 | Setting | Default | Meaning |
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | The Gemini model that checks answers (with `GEMINI_API_KEY`) |
+| `GEMINI_FALLBACK_MODEL` | `gemini-3.1-flash-lite` | Tried when the main model is busy (503); empty for none |
 | `CHECKER_SEARCH` | `false` | `true` lets Gemini search Google (paid tier only for Gemini 3+) |
 | `CHECKER_PROVIDER` | (unset) | `gemini` or `anthropic`, when both keys are set; Gemini wins otherwise |
 | `CHECKER_MODEL` | `claude-haiku-5-5` | The Claude model that checks answers (with `ANTHROPIC_API_KEY`) |

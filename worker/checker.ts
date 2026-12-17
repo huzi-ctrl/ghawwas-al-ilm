@@ -13,6 +13,7 @@ export function chooseVerifier(env: Env): Verifier | null {
     return geminiVerifier({
       apiKey: env.GEMINI_API_KEY,
       model: env.GEMINI_MODEL || undefined,
+      fallbackModel: env.GEMINI_FALLBACK_MODEL,
       search: env.CHECKER_SEARCH === "true",
       apiUrl: env.GEMINI_API_URL || undefined,
     });
