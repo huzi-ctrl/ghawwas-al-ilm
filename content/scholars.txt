@@ -7,7 +7,6 @@ ar: اذكر عالمًا حنبليًّا
 difficulty: hard
 source: Death dates in AH. Tiers for Ibn Taymiyyah, Ibn Qudamah, Ibn Rajab, al-Mardawi and Ibn 'Aqil follow the plan's illustrative example.
 stopwords: imam, shaykh, sheikh, shaikh, islam, allamah, hafiz, mufti, hanbali, rahimahullah, الإمام, الشيخ, شيخ, العلامة, الحنبلي, allama, hazrat, hadrat
-signature: 'Abd al-Rahman al-Sa'di
 answers:
 level: 1
 Ibn Taymiyyah | ابن تيمية | Ibn Taimiyya; Ibn Taymiya; Taymiyyah; Taqi al-Din Ibn Taymiyyah |  | d. 728 AH
@@ -63,7 +62,6 @@ ar: اذكر عالمًا ألّف تفسيرًا مشهورًا للقرآن
 difficulty: medium
 source: Each scholar's best-known tafsir and death date.
 stopwords: imam, shaykh, sheikh, allamah, hafiz, tafsir, tafseer, of, maulana, mawlana, الإمام, الشيخ, شيخ, العلامة, تفسير, allama, hazrat, hadrat
-signature: Ibn 'Atiyyah
 answers:
 level: 1
 Ibn Kathir | ابن كثير | Ibn Katheer; Tafsir al-Qur'an al-'Azim |  | Tafsir al-Qur'an al-'Azim; d. 774 AH
@@ -122,7 +120,6 @@ ar: اذكر عالمًا من علماء الحديث
 difficulty: medium
 source: Scholars renowned for collecting, criticising or teaching hadith.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
-signature: Al-Bayhaqi
 answers:
 level: 1
 Al-Bukhari | البخاري | Bukhari; Imam Bukhari; Muhammad ibn Ismail al-Bukhari
@@ -200,7 +197,6 @@ ar: اذكر عالمًا شافعيًّا
 difficulty: hard
 source: Scholars of the Shafi'i school.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
-signature: Al-Juwayni (Imam al-Haramayn)
 answers:
 level: 1
 @al-shafii Al-Shafi'i | الشافعي | Imam Shafi'i; Shafii; Muhammad ibn Idris al-Shafi'i | Founder of the school.
@@ -266,7 +262,6 @@ ar: اذكر عالمًا حنفيًّا
 difficulty: hard
 source: Scholars of the Hanafi school.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, hanafi, al-hanafi, allama, hazrat, hadrat
-signature: Abu Mansur al-Maturidi
 answers:
 level: 1
 Abu Hanifah | أبو حنيفة | Abu Hanifa; Imam Abu Hanifa; Nu'man ibn Thabit | Founder of the school.
@@ -338,7 +333,6 @@ ar: اذكر عالمًا مالكيًّا
 difficulty: hard
 source: Scholars of the Maliki school.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, maliki, al-maliki, allama, hazrat, hadrat
-signature: Al-Qarafi
 answers:
 level: 1
 Malik ibn Anas | مالك بن أنس | Imam Malik; Malik | Founder of the school.
@@ -397,7 +391,6 @@ ar: اذكر عالمًا اشتهر بكتاب في العقيدة
 difficulty: hard
 source: Each scholar with the creed work they are known for.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
-signature: Al-Sanusi
 answers:
 level: 1
 Ibn Taymiyyah | ابن تيمية | Ibn Taimiyya; Al-Aqidah al-Wasitiyyah; Wasitiyyah | Al-'Aqidah al-Wasitiyyah.
@@ -441,7 +434,6 @@ ar: اذكر عَلَمًا من أعلام التصوف
 difficulty: medium
 source: Figures prominent in the history of tasawwuf.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, sayyidi, sidi, khwaja, hazrat, mawlana, allama, hadrat
-signature: Al-Junayd al-Baghdadi
 answers:
 level: 1
 Jalal al-Din Rumi | جلال الدين الرومي | Rumi; Mawlana Rumi
@@ -501,7 +493,6 @@ ar: اذكر عالمًا من التابعين
 difficulty: hard
 source: Ibn Sa'd, al-Tabaqat al-Kubra; al-Dhahabi, Siyar A'lam al-Nubala'.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
-signature: Kharijah ibn Zayd ibn Thabit
 answers:
 level: 1
 Al-Hasan al-Basri | الحسن البصري | Hasan Basri
@@ -565,7 +556,6 @@ ar: اذكر عالمًا أو مفكرًا مسلمًا بارزًا توفي �
 difficulty: medium
 source: Khayr al-Din al-Zirikli, al-A'lam; standard biographies. Years are death years CE.
 stopwords: shaykh, sheikh, imam, allamah, mawlana, mufti, allama, hazrat, hadrat, العلامة
-signature: Muhammad Zakariyya Kandhlawi
 answers:
 level: 1
 Muhammad Iqbal | محمد إقبال | Allama Iqbal; Iqbal | Philosopher and poet (d. 1938)
@@ -632,7 +622,6 @@ ar: اذكر عالمًا من علماء شبه القارة الهندية
 difficulty: medium
 source: 'Abd al-Hayy al-Hasani, Nuzhat al-Khawatir; standard biographies. Years are death years CE.
 stopwords: shaykh, imam, mawlana, mufti, allamah, shah, hazrat, allama, hadrat, العلامة
-signature: Anwar Shah Kashmiri
 answers:
 level: 1
 Shah Waliullah Dehlawi | شاه ولي الله الدهلوي | Shah Waliullah; Shah Wali Allah | Author of Hujjat Allah al-Balighah (d. 1762)
@@ -698,7 +687,6 @@ prompt: Name a scholar, scientist or poet of al-Andalus
 ar: اذكر عالمًا أو شاعرًا من الأندلس
 difficulty: medium
 source: Al-Maqqari, Nafh al-Tib; Ibn Bashkuwal, al-Silah; al-Dhahabi, Siyar A'lam al-Nubala'. Years are death years AH.
-signature: Ibn Juzayy
 answers:
 level: 1
 Ibn Rushd | ابن رشد الحفيد | Averroes; Ibn Rushd al-Hafid | Philosopher and judge (d. 595)
@@ -751,7 +739,6 @@ ar: اذكر عالمًا من المغرب العربي أو غرب أفريق�
 difficulty: hard
 source: Ahmad Baba, Nayl al-Ibtihaj; al-Dhahabi, Siyar; John Hunwick, Arabic Literature of Africa. Years are death years CE.
 stopwords: shaykh, sidi, imam, qadi
-signature: 'Abd al-Salam ibn Mashish
 answers:
 level: 1
 Ibn Khaldun | ابن خلدون | Ibn Khaldoun | Historian, born in Tunis (d. 1406)
@@ -803,7 +790,6 @@ ar: اذكر عالمًا من فارس أو خراسان أو بلاد ما و�
 difficulty: medium
 source: Al-Sam'ani, al-Ansab; al-Dhahabi, Siyar A'lam al-Nubala'. Years are death years AH.
 stopwords: imam, al
-signature: Al-Sharif al-Jurjani
 answers:
 level: 1
 Al-Bukhari | البخاري | Imam Bukhari; Muhammad ibn Isma'il al-Bukhari | Of Bukhara (d. 256)
@@ -858,7 +844,6 @@ ar: اذكر عالمًا عاش ودرّس في مصر أو الشام
 difficulty: medium
 source: Al-Suyuti, Husn al-Muhadarah (Egypt); Ibn 'Asakir, Tarikh Dimashq and al-Dhahabi, Siyar (al-Sham). Years are death years AH.
 stopwords: imam, al, shaykh
-signature: Al-Sakhawi
 answers:
 level: 1
 Ibn Taymiyyah | ابن تيمية | Ibn Taymiya; Shaykh al-Islam Ibn Taymiyyah | Of Damascus (d. 728)
@@ -923,7 +908,6 @@ prompt: Name a Muslim historian or biographer of the classical era
 ar: اذكر مؤرخًا مسلمًا أو مؤلفًا في التراجم من العصور الكلاسيكية
 difficulty: hard
 source: Franz Rosenthal, A History of Muslim Historiography; al-Sakhawi, al-I'lan bil-Tawbikh. Years are death years AH.
-signature: Al-Sakhawi
 answers:
 level: 1
 Al-Tabari | الطبري | Ibn Jarir al-Tabari | Tarikh al-Rusul wa al-Muluk (d. 310)
@@ -976,7 +960,6 @@ prompt: Name a scholar commonly known as "Ibn …" (like Ibn Kathir)
 ar: اذكر عالمًا اشتهر بلقب "ابن …" (مثل ابن كثير)
 difficulty: easy
 source: Al-Dhahabi, Siyar A'lam al-Nubala'; Ibn Khallikan, Wafayat al-A'yan; al-Zirikli, al-A'lam. Years are death years AH.
-signature: Ibn Abi Shaybah
 answers:
 level: 1
 Ibn Taymiyyah | ابن تيمية | Ibn Taymiya | Jurist and theologian (d. 728)
@@ -1034,7 +1017,6 @@ prompt: Name a student of one of the four imams (Abu Hanifah, Malik, al-Shafi'i 
 ar: اذكر تلميذًا لأحد الأئمة الأربعة
 difficulty: hard
 source: Al-Dhahabi, Siyar A'lam al-Nubala'; Ibn Abi al-Wafa', al-Jawahir al-Mudiyyah; al-Qadi 'Iyad, Tartib al-Madarik; al-Subki, Tabaqat al-Shafi'iyyah; Ibn Abi Ya'la, Tabaqat al-Hanabilah. Years are death years AH.
-signature: Salih ibn Ahmad
 answers:
 level: 1
 Abu Yusuf | أبو يوسف | Qadi Abu Yusuf; Ya'qub ibn Ibrahim | Abu Hanifah's student and Harun al-Rashid's chief judge (d. 182)

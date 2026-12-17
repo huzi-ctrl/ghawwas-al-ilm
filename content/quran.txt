@@ -8,7 +8,6 @@ difficulty: easy
 source: The 114 surahs in mushaf order; English renderings follow common translations.
 note: Tiers estimate how often players name each surah; recalibrate from real submissions.
 stopwords: surah, surat, sura, soorah, surahs, chapter, سورة
-signature: Ad-Duha
 answers:
 level: 1
 @surah-1 Al-Fatihah | الفاتحة | Fatiha; Fatihah; Faatiha; The Opening; Opening; Umm al-Kitab; Umm al-Quran; Sab al-Mathani |  | Surah 1
@@ -136,7 +135,6 @@ ar: اذكر حيوانًا ورد ذكره في القرآن
 difficulty: medium
 source: Verse references are given for each accepted animal.
 stopwords: a, an
-signature: Hoopoe
 answers:
 level: 1
 Cow | بقرة | Cows; Heifer; Baqarah; Cattle |  | Qur'an 2:67
@@ -187,7 +185,6 @@ ar: اذكر سورة عدد آياتها أقل من عشرين آية
 difficulty: medium
 source: Verse counts follow the Kufan count used in the Hafs mushaf.
 stopwords: surah, surat, sura, soorah, chapter, سورة
-signature: At-Tin
 answers:
 level: 1
 @surah-103 Al-'Asr | العصر | Asr; Asar; Time; The Time; The Declining Day; The Afternoon; Afternoon; The Epoch | The shortest surahs, with Al-Kawthar and An-Nasr. | Surah 103: 3 verses
@@ -252,7 +249,6 @@ ar: اذكر سورة من جزء عمّ
 difficulty: easy
 source: Juz' 'Amma runs from An-Naba' (78) to An-Nas (114).
 stopwords: surah, surat, sura, soorah, chapter, سورة
-signature: 'Abasa
 answers:
 level: 1
 @surah-112 Al-Ikhlas | الإخلاص | Ikhlas; Ikhlaas; Sincerity; The Sincerity; Purity of Faith; The Purity; Qul Huwallahu Ahad; Tawhid; The Unity; Monotheism |  | Surah 112
@@ -382,7 +378,6 @@ ar: اذكر نباتًا أو طعامًا أو شرابًا ذُكر في ال
 difficulty: medium
 source: Verse references for each plant.
 stopwords: a, an, tree, trees, seed, seeds, of, fruit, plant, plants
-signature: Ginger
 answers:
 level: 1
 @dates-date-palm Dates (date palm) | نخل | Dates; Date; Date palm; Palm; Palm tree; Nakhl; Rutab; Tamr; تمر; رطب |  | Qur'an 55:68; 19:25
@@ -442,7 +437,6 @@ ar: اذكر قومًا أو جماعة ذكرهم القرآن
 difficulty: medium
 source: The Qur'an; the verse is given with each answer.
 stopwords: people, peoples, of, qawm, tribe
-signature: People of the Cave
 answers:
 level: 1
 Children of Israel | بنو إسرائيل | Bani Isra'il; Banu Israil; Bani Israel; Israelites |  | Al-Baqarah 2:40
@@ -501,7 +495,6 @@ ar: اذكر أحد القراء العشرة أو أحد رواتهم
 difficulty: hard
 source: Ibn al-Jazari, al-Nashr fi al-Qira'at al-'Ashr; the four further readers as in al-Banna', Ithaf Fudala' al-Bashar. Death years AH.
 stopwords: imam, qari, reader, reading, riwayah, الإمام, القارئ, المقرئ
-signature: Shu'bah
 answers:
 level: 1
 Hafs | حفص | Hafs ibn Sulayman; Hafs 'an 'Asim | Transmitter of 'Asim; the reading followed by most Muslims today (d. 180)
@@ -551,7 +544,6 @@ prompt: Name a term from the sciences of the Qur'an ('ulum al-Qur'an)
 ar: اذكر مصطلحًا من مصطلحات علوم القرآن
 difficulty: hard
 source: Al-Zarkashi, al-Burhan fi 'Ulum al-Qur'an; al-Suyuti, al-Itqan fi 'Ulum al-Qur'an
-signature: Tafsir bil-ma'thur
 answers:
 level: 1
 Tafsir | تفسير | Exegesis; Commentary | Explaining the meanings of the Qur'an
@@ -607,7 +599,6 @@ prompt: Name a rule or term of tajwid, the art of reciting the Qur'an
 ar: اذكر حكمًا أو مصطلحًا من أحكام التجويد
 difficulty: hard
 source: Sulayman al-Jamzuri, Tuhfat al-Atfal; Ibn al-Jazari, al-Muqaddimah al-Jazariyyah
-signature: Idgham shafawi
 answers:
 level: 1
 Idgham | الإدغام | Idghaam; Merging |
@@ -664,7 +655,6 @@ prompt: Name one of the names or descriptions the Qur'an gives itself
 ar: اذكر اسمًا من أسماء القرآن أو وصفًا من أوصافه
 difficulty: hard
 source: Al-Suyuti, al-Itqan (chapter on the names of the Qur'an); al-Zarkashi, al-Burhan; the verse is given with each answer
-signature: Habl Allah
 answers:
 level: 1
 Al-Qur'an | القرآن | Quran; Koran; The Recitation |  | Al-Baqarah 2:185
@@ -722,7 +712,6 @@ prompt: Name a place, feature or being of Paradise or Hell named in the Qur'an
 ar: اذكر اسمًا أو وصفًا للجنة أو النار أو مما فيهما ذكره القرآن
 difficulty: medium
 source: The Qur'an; the verse is given with each answer
-signature: Dar al-Khuld
 answers:
 level: 1
 Jannah | الجنة | Paradise; Heaven; Jannat; The Garden |  | Al-Baqarah 2:25
@@ -780,7 +769,6 @@ ar: اذكر اسمًا من أسماء يوم القيامة أو وصفًا ل
 difficulty: hard
 source: The Qur'an; the verse is given with each answer. Al-Qurtubi, al-Tadhkirah, gathers these names.
 stopwords: day, the, yawm, of
-signature: Yawm al-Hasrah
 answers:
 level: 1
 Yawm al-Qiyamah | يوم القيامة | Day of Resurrection; Qiyamah; Qiyamat |  | Al-Qiyamah 75:1
@@ -833,7 +821,6 @@ source: Published recordings and biographies of the reciters (years are death ye
 note: The canonical readers of the early centuries and their transmitters count as well as modern reciters.
 stopwords: shaykh, sheikh, shaikh, qari, imam, الشيخ, الإمام, القارئ, المقرئ
 include: quran-qurra -al-hasan-al-basri -ibn-muhaysin -al-yazidi -al-a-mash
-signature: Muhammad Siddiq al-Minshawi
 answers:
 level: 1
 Mishary Rashid al-'Afasy | مشاري راشد العفاسي | Mishary Alafasy; Alafasy; Afasy; Mishary | Kuwaiti reciter
@@ -891,7 +878,6 @@ ar: اذكر اسمًا من أسماء الله الحسنى
 difficulty: easy
 source: The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted
 note: Names that share one transliteration (al-Majid and al-Majid, al-Wali and al-Wali) count as one answer here.
-signature: Al-Qawi
 answers:
 level: 1
 Allah | الله | Allaah | The proper name of God
@@ -1020,7 +1006,6 @@ ar: اذكر سورة مكية
 difficulty: medium
 source: The Makki and Madani headings of the Madinah mushaf (King Fahd Complex); the classification of a few surahs is disputed among scholars.
 stopwords: surah, surat, sura, soorah, surahs, chapter, سورة
-signature: Al-An'am
 answers:
 level: 1
 @surah-1 Al-Fatihah | الفاتحة | Fatiha; Fatihah; Faatiha; The Opening; Opening; Umm al-Kitab; Umm al-Quran; Sab al-Mathani |  | Surah 1

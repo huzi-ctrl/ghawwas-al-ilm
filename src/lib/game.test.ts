@@ -38,17 +38,6 @@ function startedAt(t = T0) {
   return run(initialGameState, { type: "start", questions, now: t });
 }
 
-describe("signature answers", () => {
-  it("marks a round that found the question's signature answer, and only that answer", () => {
-    const musa = questions[0].answers.find((a) => a.text === "Musa")!;
-    const withSignature = [{ ...questions[0], signature: musa.id }, ...questions.slice(1)];
-    const at = T0 + PREVIEW_MS;
-    const start = run(initialGameState, { type: "start", questions: withSignature, now: T0 }, { type: "tick", now: at });
-    expect(run(start, { type: "submit", input: "Musa", now: at + 1000 }).results[0]).toMatchObject({ outcome: "accepted", signature: true });
-    expect(run(start, { type: "submit", input: "Isa", now: at + 1000 }).results[0].signature).toBeUndefined();
-  });
-});
-
 describe("dive state machine", () => {
   it("previews for three seconds, then opens a 25-second answer window", () => {
     let s = startedAt();

@@ -461,11 +461,7 @@ export function Reveal({
   const note = full?.note && full.note !== check?.reason ? full.note : null;
   const source = full?.source && !full.archive ? full.source : null;
   const flagged = full?.review === "flagged";
-  // The signature answer: celebrated when found, and shown with the answers that would have
-  // counted when not (unless the player found it).
-  const signature = question.signature ? getAnswer(question, question.signature) : undefined;
-  const showSignature = !!signature && !result.signature;
-  const hasMore = !!(note || source || flagged || examples.length || showSignature);
+  const hasMore = !!(note || source || flagged || examples.length);
 
   return (
     <div className="reveal" data-grade={result.grade ?? undefined} data-outcome={result.outcome}>
@@ -480,11 +476,6 @@ export function Reveal({
         {answer && (
           <p className="reveal-answer">
             <AnswerName answer={answer} speak />
-          </p>
-        )}
-        {result.signature && (
-          <p className="reveal-signature">
-            <span aria-hidden>✨</span> The signature answer! Each question has one answer picked by hand, and you found it.
           </p>
         )}
         {result.grade && (
@@ -535,11 +526,6 @@ export function Reveal({
             {note && <p className="reveal-small">{note}</p>}
             {source && <p className="reveal-source">Source: {source}</p>}
             {flagged && <p className="reveal-small reveal-flag">This answer is marked for a reviewer to check before it is relied on.</p>}
-            {showSignature && (
-              <p className="reveal-small reveal-signature-hint">
-                <span aria-hidden>✨</span> This question&rsquo;s signature answer: <AnswerName answer={signature!} speak />
-              </p>
-            )}
             {examples.length > 0 && (
               <div className="reveal-examples">
                 <p className="reveal-small">

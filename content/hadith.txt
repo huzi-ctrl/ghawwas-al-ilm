@@ -8,7 +8,6 @@ difficulty: medium
 source: Compiler and death date (AH) given for each collection.
 note: Primary collections and well-known hadith anthologies are both accepted.
 stopwords: book, kitab, collection, imam, of
-signature: Al-Mu'jam al-Awsat
 answers:
 level: 1
 Sahih al-Bukhari | صحيح البخاري | Bukhari; Bukhaari; Sahih Bukhari; Al-Jami al-Sahih |  | Compiled by al-Bukhari (d. 256 AH)
@@ -104,7 +103,6 @@ ar: اذكر مصطلحًا من مصطلحات الحديث
 difficulty: hard
 source: Definitions follow Ibn al-Salah's Muqaddimah and Ibn Hajar's Nukhbat al-Fikar.
 stopwords: hadith, hadeeth, ahadith, narration, report
-signature: Shadhdh
 answers:
 level: 1
 Sahih | صحيح | Saheeh; Sahiih; Authentic; Sound | Connected chain of upright, precise narrators, free of irregularity and hidden defect. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
@@ -164,7 +162,6 @@ ar: اذكر شرحًا مشهورًا لكتاب من كتب الحديث
 difficulty: hard
 source: Each commentary with its author and the collection it explains.
 stopwords: sharh, commentary, the, of, on
-signature: Al-Tawdih li-Sharh al-Jami' al-Sahih
 answers:
 level: 1
 Fath al-Bari | فتح الباري | Fathul Bari; Fath ul Bari |  | Ibn Hajar al-'Asqalani, on Sahih al-Bukhari
@@ -262,7 +259,6 @@ ar: اذكر نوعًا من أنواع مصنفات الحديث
 difficulty: hard
 source: Muhammad ibn Ja'far al-Kattani, al-Risalah al-Mustatrafah (a survey of the kinds of hadith books)
 stopwords: the, a, book, books, collection, kitab
-signature: Zuhd (asceticism)
 answers:
 level: 1
 Sahih | صحيح | Sahih collection | Gathers only authentic hadith.
@@ -313,7 +309,6 @@ ar: اذكر علامة من علامات الساعة الكبرى أو الص�
 difficulty: medium
 source: Sahih al-Bukhari and Sahih Muslim; the hadith is given with each answer. The ten major signs follow Muslim 2901 (Hudhayfah ibn Asid).
 stopwords: the, a, of
-signature: Loss of trust (amanah)
 answers:
 level: 1
 The Dajjal | الدجال | Dajjal; Antichrist; False Messiah; Masih al-Dajjal
@@ -365,7 +360,6 @@ prompt: Name a term used to praise or criticise a hadith narrator (al-jarh wa al
 ar: اذكر لفظًا من ألفاظ الجرح والتعديل
 difficulty: hard
 source: Ibn Abi Hatim, al-Jarh wa al-Ta'dil (introduction on the levels); Ibn Hajar, Taqrib al-Tahdhib (introduction: the twelve levels); al-Sakhawi, Fath al-Mughith
-signature: La ba'sa bihi
 answers:
 level: 1
 Thiqah | ثقة | Thiqa; Trustworthy; Reliable | Praise
@@ -423,7 +417,6 @@ ar: اذكر امرأة يروي عنها أصحاب كتب الحديث (صحا
 difficulty: medium
 source: Ibn Hajar, al-Isabah and Tahdhib al-Tahdhib (narrators of the six books); al-Dhahabi, Siyar A'lam al-Nubala'. Death years AH.
 stopwords: umm al-mu'minin, sayyidah
-signature: Umm al-Fadl
 answers:
 level: 1
 'A'ishah | عائشة | Aisha; Ayesha; Aishah bint Abi Bakr | Narrated over two thousand hadith
@@ -484,7 +477,6 @@ ar: اذكر حديثًا اشتهر باسم خاص (مثل حديث جبريل
 difficulty: hard
 source: The collection is given with each answer.
 stopwords: hadith, hadeeth, of, the
-signature: Hadith al-Wali
 answers:
 level: 1
 Hadith Jibril | حديث جبريل | Jibril; Gabriel; Hadith of Gabriel | Jibril asks about islam, iman and ihsan | Muslim 8 | jibril; gabriel; ihsan
@@ -534,7 +526,6 @@ ar: اذكر مصطلحًا من مصطلحات تحمل الحديث وأدائ
 difficulty: hard
 source: Ibn al-Salah, Muqaddimah (on the ways of receiving hadith); al-Khatib al-Baghdadi, al-Kifayah; al-Suyuti, Tadrib al-Rawi
 stopwords: the
-signature: 'An'anah
 answers:
 level: 1
 Isnad | إسناد | Chain; Chain of narrators |
@@ -587,7 +578,6 @@ ar: اذكر حديثًا من الأربعين النووية
 difficulty: medium
 source: Al-Nawawi, al-Arba'in al-Nawawiyyah (42 hadith); its sources are al-Bukhari, Muslim and the Sunan. The number gives the hadith's place in the Forty.
 stopwords: hadith, the, of, a, that
-signature: Say "I believe in Allah", then be upright
 answers:
 level: 1
 Actions are by intentions | إنما الأعمال بالنيات | Innamal a'malu bin-niyyat; Intentions | No. 1, from 'Umar |  | action+intention; deed+intention; niyyah; niyyat; intentions

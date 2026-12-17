@@ -7,7 +7,6 @@ ar: اذكر صحابيًّا اسمه عبد الله
 difficulty: medium
 source: Ibn Hajar, al-Isabah; Ibn al-Salah, Muqaddimah (on the four 'Abadilah).
 stopwords: sayyiduna, hazrat
-signature: 'Abdullah ibn 'Amr ibn Haram
 answers:
 level: 1
 @abdullah-ibn-masud 'Abdullah ibn Mas'ud | عبد الله بن مسعود | Ibn Masud; Ibn Mas'ood; Abdullah bin Masud; Ibn Umm Abd
@@ -63,7 +62,6 @@ ar: اذكر صحابيًّا شهد غزوة بدر
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah (the list of those present at Badr).
 stopwords: sayyiduna, hazrat
-signature: Muhammad ibn Maslamah
 answers:
 level: 1
 'Ali ibn Abi Talib | علي بن أبي طالب | Ali; Ali bin Abi Talib
@@ -123,7 +121,6 @@ ar: اذكر صحابيًّا اشتهر بكنيته
 difficulty: easy
 source: Ibn Hajar, al-Isabah (the section on kunyas).
 stopwords: sayyiduna, hazrat, sayyidah
-signature: Abu Talhah
 answers:
 level: 1
 Abu Bakr | أبو بكر | Abu Bakar
@@ -182,7 +179,6 @@ ar: اذكر صحابية
 difficulty: easy
 source: Ibn Hajar, al-Isabah (the book of women).
 stopwords: sayyidah, sayyida, hazrat
-signature: Rufaydah al-Aslamiyyah
 answers:
 level: 1
 Khadijah bint Khuwaylid | خديجة | Khadija; Khadijah
@@ -249,7 +245,6 @@ ar: اذكر صحابيًّا هاجر إلى الحبشة
 difficulty: hard
 source: Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia).
 stopwords: sayyiduna, sayyidah, hazrat
-signature: Sahlah bint Suhayl
 answers:
 level: 1
 @jafar-ibn-abi-talib Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar; Jafar ibn Abi Talib; Ja'far al-Tayyar | Spoke for the emigrants before the Najashi.
@@ -307,7 +302,6 @@ ar: اذكر صحابيًّا من الأنصار
 difficulty: medium
 source: Ibn Hajar, al-Isabah; Ibn Sa'd, al-Tabaqat al-Kubra.
 stopwords: sayyiduna, hazrat, al-ansari, ansari
-signature: Abu Dujanah
 answers:
 level: 1
 @sad-ibn-muadh Sa'd ibn Mu'adh | سعد بن معاذ | Saad ibn Muadh
@@ -373,7 +367,6 @@ prompt: Name someone who served the Prophet ﷺ: a scribe, servant, freedman or 
 ar: اذكر أحدًا خدم النبي ﷺ: كاتبًا أو خادمًا أو مولى أو رسولًا أو حارسًا أو مؤذنًا
 difficulty: hard
 source: Ibn al-Qayyim, Zad al-Ma'ad (the sections on his scribes, servants, freedmen, envoys, guards and muezzins); Ibn Sa'd, al-Tabaqat al-Kubra
-signature: Abu Mahdhurah
 answers:
 level: 1
 Zayd ibn Thabit | زيد بن ثابت | Zaid ibn Thabit | A scribe of the revelation
@@ -430,7 +423,6 @@ prompt: Name a Companion who served as a governor
 ar: اذكر صحابيًا تولى الإمارة على بلد
 difficulty: hard
 source: Khalifah ibn Khayyat, Tarikh (the governors under the Prophet ﷺ and each caliph); al-Tabari, Tarikh al-Rusul wa al-Muluk
-signature: Al-'Ala' ibn al-Hadrami
 answers:
 level: 1
 Mu'awiyah ibn Abi Sufyan | معاوية بن أبي سفيان | Muawiyah | Governor of Syria under 'Umar and 'Uthman
@@ -485,7 +477,6 @@ prompt: Name a Companion who was killed in battle or martyred
 ar: اذكر صحابيًا استشهد أو قُتل في معركة
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah (the lists of the fallen at each battle); Ibn Hajar, al-Isabah
-signature: Haram ibn Milhan
 answers:
 level: 1
 Hamzah ibn 'Abd al-Muttalib | حمزة بن عبد المطلب | Hamzah; Hamza | Fell at Uhud
@@ -543,7 +534,6 @@ prompt: Name one of the first Muslims, who accepted Islam in Makkah before 'Umar
 ar: اذكر أحد السابقين الأولين الذين أسلموا بمكة قبل إسلام عمر
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah (the list of the first to accept Islam); Ibn Sa'd, al-Tabaqat al-Kubra
-signature: Al-Arqam ibn Abi al-Arqam
 answers:
 level: 1
 Khadijah | خديجة | Khadija bint Khuwaylid | The first to believe
@@ -599,7 +589,6 @@ ar: اذكر لقبًا اشتهر به أحد الصحابة
 difficulty: hard
 source: Ibn Hajar, al-Isabah; al-Dhahabi, Siyar A'lam al-Nubala'; the hadith behind each title
 stopwords: the
-signature: Sayyid al-Qurra'
 answers:
 level: 1
 Al-Siddiq | الصديق | Siddiq; Siddique; The Truthful | Abu Bakr

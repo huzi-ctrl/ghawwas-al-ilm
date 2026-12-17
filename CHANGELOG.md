@@ -25,6 +25,17 @@ detail.
 - `/api/health` says which service checks answers and whether it searches; the privacy sheet
   names it, and for Gemini says that Google may use what it is sent.
 
+## 17 December 2026: licences; signature answers removed
+
+- **Licences**: code under MIT (`LICENSE`), the question bank under CC BY-NC-SA 4.0
+  (`content/LICENSE.md`): `content/`, `src/data/questions.json`, `src/data/daily-schedule.json`.
+- **Deploys need approval**: the deploy workflow runs in the GitHub "production" environment,
+  which needs the repository owner's approval and only runs from `main`; the Cloudflare token is an
+  environment secret, out of reach of any other workflow or branch.
+- **Signature answers removed** (owners' decision: the Shaykh al-Islam grade already rewards the
+  rarest answers). The `signature:` lines, the parser support, the reveal and share-line parts and
+  their tests are gone; old saved dives that carried the mark simply ignore it.
+
 ## 17 December 2026: repository public, main protected
 
 - The GitHub repository is now public. `main` requires a pull request with one approving review

@@ -189,3 +189,9 @@ bank is called verified. `npm run review:export` produces the sheet for that rev
 The gameplay idea (many right answers, rarer answers score more and sink deeper) is inspired by
 rare-answer trivia games such as Krillion. The name, artwork, questions and code are this
 project's own; nothing of another game's code or assets is used.
+
+## Licence
+
+The code is under the MIT licence and the question bank (`content/` and the files built from it)
+under CC BY-NC-SA 4.0: free to share and adapt for non-commercial use, with credit, under the
+same licence. See `LICENSE` and `content/LICENSE.md`.

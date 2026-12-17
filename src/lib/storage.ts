@@ -125,7 +125,6 @@ export function savedRound(v: unknown): RoundResult | null {
     nearMiss: isObject(v.nearMiss) ? (v.nearMiss as unknown as RoundResult["nearMiss"]) : null,
     elapsedMs: typeof v.elapsedMs === "number" ? v.elapsedMs : null,
     check: savedCheck(v.check),
-    ...(v.signature === true ? { signature: true } : {}),
   };
 }
 

@@ -7,7 +7,6 @@ ar: اذكر مكانًا على الأرض ورد اسمه في القرآن
 difficulty: medium
 source: Verse references for each place.
 stopwords: mount, mountain, city, of, the, valley
-signature: Al-Hijr
 answers:
 level: 1
 Makkah | مكة | Mecca; Makka; Mekka; Umm al-Qura; Al-Balad al-Amin |  | Qur'an 48:24; 42:7; 95:3
@@ -59,7 +58,6 @@ ar: اذكر مدينة كانت عاصمة لخلافة أو سلطنة أو د
 difficulty: hard
 source: Encyclopaedia of Islam; C. E. Bosworth, The New Islamic Dynasties
 stopwords: city, of, the
-signature: Konya
 answers:
 level: 1
 Madinah | المدينة | Medina; Madina; Yathrib |  | Rashidun capital, 632–656
@@ -122,7 +120,6 @@ ar: اذكر مسجدًا مشهورًا
 difficulty: easy
 source: Famous mosques of the Muslim world.
 stopwords: mosque, masjid, masjed, cami, camii, the, of, grand, great, مسجد, جامع
-signature: Great Mosque of Córdoba
 answers:
 level: 1
 Masjid al-Haram | المسجد الحرام | Haram; Grand Mosque of Makkah; Sacred Mosque; Haram Sharif
@@ -194,7 +191,6 @@ ar: اذكر دولة عضوًا في منظمة التعاون الإسلامي
 difficulty: medium
 source: The 57 member states of the OIC.
 stopwords: the, republic, of, kingdom, state
-signature: Suriname
 answers:
 level: 1
 Saudi Arabia | السعودية | KSA; Saudi |  | OIC member state
@@ -274,7 +270,6 @@ ar: اذكر مكانًا أو معلمًا من مشاعر الحج والعم�
 difficulty: easy
 source: The sites of Hajj and 'Umrah.
 stopwords: the, mount, jabal, valley, wadi, of
-signature: Masjid Quba'
 answers:
 level: 1
 Makkah | مكة | Mecca; Makka
@@ -326,7 +321,6 @@ ar: اذكر مدينة من مدن الأندلس
 difficulty: medium
 source: Cities under Muslim rule in the Iberian Peninsula, with their Arabic names.
 stopwords: city, the, of
-signature: Madrid (Majrit)
 answers:
 level: 1
 @cordoba-qurtubah Córdoba (Qurtubah) | قرطبة | Cordoba; Cordova; Qurtuba
@@ -381,7 +375,6 @@ ar: اذكر جامعة أو مدرسة إسلامية مشهورة
 difficulty: medium
 source: Historic and modern centres of Islamic learning.
 stopwords: the, of, university, madrasa, madrasah, college, جامعة, مدرسة
-signature: Nadwat al-'Ulama'
 answers:
 level: 1
 Al-Azhar | الأزهر | Azhar; Al-Azhar University
@@ -428,7 +421,6 @@ ar: اذكر بلدًا نُسب إليه عالم مشهور (مثل بخارى
 difficulty: hard
 source: Scholars' nisbahs and the places they come from.
 stopwords: the, city, of
-signature: Ascalon ('Asqalan)
 answers:
 level: 1
 Bukhara | بخارى | Bukhara |  | Gives the name of Al-Bukhari
@@ -496,7 +488,6 @@ ar: اذكر مدينة تاريخية في العراق
 difficulty: medium
 source: Cities and ancient sites of Iraq.
 stopwords: city, the, of
-signature: Tikrit
 answers:
 level: 1
 Baghdad | بغداد | Bagdad
@@ -553,7 +544,6 @@ ar: اذكر مدينة من مدن بلاد الشام
 difficulty: medium
 source: Yaqut al-Hamawi, Mu'jam al-Buldan; modern atlases
 stopwords: city, al
-signature: Irbid
 answers:
 level: 1
 Damascus | دمشق | Dimashq; Sham | Syria
@@ -614,7 +604,6 @@ ar: اذكر مدينة من مدن مصر أو شمال أفريقيا
 difficulty: medium
 source: Yaqut al-Hamawi, Mu'jam al-Buldan; modern atlases
 stopwords: city, al
-signature: Port Said
 answers:
 level: 1
 Cairo | القاهرة | Al-Qahirah | Egypt
@@ -675,7 +664,6 @@ ar: اذكر مدينة من مدن إيران أو أفغانستان أو آس
 difficulty: medium
 source: Yaqut al-Hamawi, Mu'jam al-Buldan; modern atlases
 stopwords: city, al
-signature: Kashan
 answers:
 level: 1
 Tehran | طهران | Teheran | Iran
@@ -733,7 +721,6 @@ ar: اذكر مدينة أو بلدة من مدن جزيرة العرب
 difficulty: medium
 source: Yaqut al-Hamawi, Mu'jam al-Buldan; modern atlases
 stopwords: city, al
-signature: Al-'Ula
 answers:
 level: 1
 Makkah | مكة | Mecca | Saudi Arabia
@@ -794,7 +781,6 @@ ar: اذكر مدينة في أفريقيا جنوب الصحراء ذات تا�
 difficulty: hard
 source: Nehemia Levtzion and Randall Pouwels, The History of Islam in Africa; modern atlases
 stopwords: city, al
-signature: Maiduguri
 answers:
 level: 1
 Timbuktu | تمبكتو | Tombouctou; Timbuktoo | Mali
@@ -847,7 +833,6 @@ ar: اذكر مدينة في تركيا أو البلقان ذات تراث عث
 difficulty: medium
 source: Encyclopaedia of Islam; Machiel Kiel, studies of Ottoman architecture in the Balkans
 stopwords: city
-signature: Malatya
 answers:
 level: 1
 Istanbul | إسطنبول | Constantinople; Islambol | Turkey
@@ -900,7 +885,6 @@ ar: اذكر مدينة في شبه القارة الهندية ذات تراث 
 difficulty: medium
 source: Encyclopaedia of Islam; modern atlases
 stopwords: city
-signature: Gulbarga
 answers:
 level: 1
 Delhi | دلهي | Dehli; Dilli | India
@@ -956,7 +940,6 @@ ar: اذكر مدينة أو منطقة في جنوب شرق آسيا أو شر�
 difficulty: hard
 source: Encyclopaedia of Islam; modern atlases
 stopwords: city
-signature: Ternate
 answers:
 level: 1
 Jakarta | جاكرتا | Batavia | Indonesia
@@ -1007,7 +990,6 @@ ar: اذكر بحرًا أو خليجًا أو مضيقًا أو نهرًا أو
 difficulty: medium
 source: Yaqut al-Hamawi, Mu'jam al-Buldan; modern atlases
 stopwords: the, river, lake
-signature: Niger
 answers:
 level: 1
 Nile | النيل | Nil | Egypt and Sudan
@@ -1066,7 +1048,6 @@ ar: اذكر معلمًا إسلاميًا مشهورًا ليس مسجدًا
 difficulty: medium
 source: Robert Hillenbrand, Islamic Architecture; UNESCO World Heritage listings
 stopwords: the, of
-signature: Shalimar Gardens
 answers:
 level: 1
 Taj Mahal | تاج محل | Taj | Agra, a mausoleum

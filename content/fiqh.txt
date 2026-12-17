@@ -7,7 +7,6 @@ ar: اذكر مذهبًا فقهيًا أو عقديًا، قديمًا أو ح�
 difficulty: easy
 source: Al-Shahrastani, al-Milal wa al-Nihal; Ibn al-Nadim, al-Fihrist; histories of the legal schools
 stopwords: madhhab, madhab, mazhab, madhhabs, school, of, fiqh, the, law, مذهب, المذهب
-signature: Ahl al-Ra'y
 answers:
 level: 1
 Hanafi | الحنفي | Hanafiyyah; Hanafite; Abu Hanifah; Abu Hanifa |  | Founded on Abu Hanifah (d. 150 AH); recognised in the Amman Message
@@ -57,7 +56,6 @@ ar: اذكر صلاة: إحدى الصلوات الخمس أو غيرها
 difficulty: easy
 source: Books of fiqh on voluntary and occasional prayers.
 stopwords: salat, salah, salaat, namaz, prayer, prayers, of, the, for, صلاة, الصلاة
-signature: Istisqa' (prayer for rain)
 answers:
 level: 1
 Fajr | الفجر | Fajar; Subh; Al-Subh; Dawn prayer; Morning prayer | One of the five daily prayers
@@ -106,7 +104,6 @@ ar: اذكر منسكًا أو يومًا أو مصطلحًا من مناسك ا
 difficulty: easy
 source: Qur'an 2:196–203; Sahih Muslim 1218 (the hadith of Jabir on the Prophet's Hajj).
 stopwords: the, a, at, of, to, doing, performing
-signature: Days of Tashriq
 answers:
 level: 1
 Tawaf | الطواف | Circumambulation |  |  | circumambulation; circling
@@ -158,7 +155,6 @@ ar: اذكر حكمًا شرعيًا أو مصطلحًا من مصطلحات أ�
 difficulty: medium
 source: Works of usul al-fiqh, e.g. al-Ghazali, al-Mustasfa; Ibn Qudamah, Rawdat al-Nazir; al-Shawkani, Irshad al-Fuhul
 stopwords: the, a, ruling, category
-signature: Maqasid al-shari'ah
 answers:
 level: 1
 Halal | حلال | Permissible; Lawful; Allowed | Lawful.
@@ -217,7 +213,6 @@ ar: اذكر قاعدة فقهية مشهورة
 difficulty: hard
 source: Al-Suyuti and Ibn Nujaym, al-Ashbah wa al-Naza'ir; Majallat al-Ahkam al-'Adliyyah (the opening maxims)
 stopwords: the, a
-signature: The default in acts of worship is restriction
 answers:
 level: 1
 Matters are judged by their purposes | الأمور بمقاصدها | Al-umur bi-maqasidiha; Actions are by intentions |  |  | intention; intentions; purpose; purposes; maqasid; maqasidiha; umur; objectives
@@ -271,7 +266,6 @@ ar: اذكر شرطًا أو ركنًا أو واجبًا من شروط الصل
 difficulty: medium
 source: The Hanbali count: al-Hajjawi, Zad al-Mustaqni', with al-Buhuti's al-Rawd al-Murbi' (9 conditions, 14 pillars, 8 obligatory acts). Other schools classify some of these differently.
 stopwords: the, a, being, having
-signature: The transitional takbirs
 answers:
 level: 1
 @wudu-purification Wudu' (purification) | الطهارة | Wudu; Wudhu; Ablution; Purity; Taharah |  |  | wudu; wudhu; ablution; purity; purification; taharah; tahara
@@ -321,7 +315,6 @@ ar: اذكر كتابًا (بابًا كبيرًا) من كتب الفقه
 difficulty: medium
 source: The arrangement of standard fiqh manuals, e.g. Ibn Qudamah, al-Mughni; al-Nawawi, Minhaj al-Talibin
 stopwords: kitab, bab, chapter, of, the, al
-signature: I'tikaf
 answers:
 level: 1
 Taharah | الطهارة | Purification; Tahara |
@@ -382,7 +375,6 @@ prompt: Name a term from the fiqh of purification (taharah)
 ar: اذكر مصطلحًا من أحكام الطهارة
 difficulty: medium
 source: Standard fiqh manuals, e.g. Ibn Qudamah, al-Mughni; al-Nawawi, al-Majmu'; Ibn Rushd, Bidayat al-Mujtahid (Kitab al-Taharah)
-signature: Qullatayn
 answers:
 level: 1
 Wudu' | الوضوء | Wudu; Wuzu; Ablution |
@@ -430,7 +422,6 @@ prompt: Name a term from the fiqh of zakat, including its recipients
 ar: اذكر مصطلحًا من أحكام الزكاة، ومنها مصارفها
 difficulty: hard
 source: Al-Tawbah 9:60 (the eight recipients); Abu 'Ubayd, Kitab al-Amwal; Yusuf al-Qaradawi, Fiqh al-Zakah
-signature: Sa'
 answers:
 level: 1
 Nisab | النصاب | Nisaab | The minimum wealth on which zakat is due
@@ -483,7 +474,6 @@ prompt: Name a term or a kind of fast from the fiqh of fasting (sawm)
 ar: اذكر مصطلحًا أو نوعًا من الصيام في أحكام الصوم
 difficulty: medium
 source: Standard fiqh manuals (Kitab al-Siyam); al-Bukhari and Muslim (Kitab al-Sawm)
-signature: Yawm al-shakk
 answers:
 level: 1
 Ramadan | رمضان | Ramazan | The month of obligatory fasting
@@ -528,7 +518,6 @@ prompt: Name a term from Islamic family law
 ar: اذكر مصطلحًا من أحكام الأسرة في الفقه الإسلامي
 difficulty: medium
 source: Standard fiqh manuals (Kitab al-Nikah, al-Talaq); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh
-signature: Hadanah
 answers:
 level: 1
 Nikah | النكاح | Marriage; Nikkah |
@@ -578,7 +567,6 @@ prompt: Name a contract, transaction or prohibition in Islamic commercial law (m
 ar: اذكر عقدًا أو معاملة أو محظورًا في فقه المعاملات المالية
 difficulty: hard
 source: Standard fiqh manuals (Kitab al-Buyu'); AAOIFI Shari'ah Standards; Majallat al-Ahkam al-'Adliyyah
-signature: Salam
 answers:
 level: 1
 Riba | الربا | Interest; Usury |
@@ -632,7 +620,6 @@ ar: اذكر وارثًا أو فرضًا أو مصطلحًا من علم الف
 difficulty: hard
 source: Al-Nisa' 4:11-12, 176; al-Rahbi, al-Rahbiyyah; Ibn Qudamah, al-Mughni (Kitab al-Fara'id)
 stopwords: the, al
-signature: Grandmother
 answers:
 level: 1
 Husband | الزوج | Zawj | Half, or a quarter if there are children

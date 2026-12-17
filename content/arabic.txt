@@ -9,7 +9,6 @@ source: The 28 letters of the hija'i order; hamzah is also accepted.
 note: Letter names are short and collide easily, so only exact spellings and listed variants are accepted.
 stopwords: letter, harf, the, حرف
 strict: yes
-signature: Fathah
 answers:
 level: 1
 @letter-01 Alif | ا | Alef; Aleph; Aleef; ألف |  | The Arabic alphabet (28 letters, plus hamzah)
@@ -64,7 +63,6 @@ ar: اذكر كلمة إنجليزية أصلها عربي
 difficulty: medium
 source: Etymologies as given in standard English dictionaries; some words reached English through Spanish, Italian, French or Turkish.
 stopwords: the, a, an
-signature: Saffron
 answers:
 level: 1
 Algebra |  |  | From Arabic al-jabr, 'restoration' — from al-Khwarizmi's treatise. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
@@ -170,7 +168,6 @@ ar: اذكر مصطلحًا من مصطلحات النحو أو الصرف
 difficulty: medium
 source: Standard terms of Arabic grammar, as in al-Ajurrumiyyah and Alfiyyat Ibn Malik.
 stopwords: the, a, case
-signature: Fi'l madi
 answers:
 level: 1
 @ism-noun Ism (noun) | اسم | Ism; Noun
@@ -247,7 +244,6 @@ prompt: Say a number in Arabic: a counting number, an ordinal or a fraction
 ar: اذكر عددًا بالعربية: عددًا أصليًا أو ترتيبيًا أو كسرًا
 difficulty: easy
 source: Arabic cardinal numbers.
-signature: Awwal (first)
 answers:
 level: 1
 @wahid-1 Wahid (1) | واحد | Wahid; Wahed; Wahad; Wahida; Ahad; ١
@@ -309,7 +305,6 @@ prompt: Name a family member, relative or family word in Arabic
 ar: اذكر قريبًا أو صلة قرابة بالعربية
 difficulty: easy
 source: Arabic kinship terms (colloquial forms accepted).
-signature: Walidan (parents)
 answers:
 level: 1
 @umm-mother Umm (mother) | أم | Umm; Um; Walidah; Waalida; Mama
@@ -369,7 +364,6 @@ prompt: Name a common Islamic phrase in Arabic
 ar: اذكر عبارة إسلامية شائعة بالعربية
 difficulty: easy
 source: Everyday phrases of dhikr, greeting and prayer.
-signature: Taqabbal Allahu minna wa minkum
 answers:
 level: 1
 Bismillah | بسم الله | Bismillah; Bismillahir Rahmanir Rahim; In the name of Allah
@@ -414,7 +408,6 @@ prompt: Name an animal in Arabic
 ar: اذكر حيوانًا بالعربية
 difficulty: easy
 source: Arabic animal names.
-signature: Himar (donkey)
 answers:
 level: 1
 @qitt-cat Qitt (cat) | قط | Qitt; Qittah; Qutta; Bisse; قطة
@@ -491,7 +484,6 @@ prompt: Name a grammarian or lexicographer of Arabic
 ar: اذكر نحويًا أو لغويًا من علماء العربية
 difficulty: hard
 source: Al-Suyuti, Bughyat al-Wu'at; al-Qifti, Inbah al-Ruwat. Years are death years AH.
-signature: Tha'lab
 answers:
 level: 1
 Sibawayh | سيبويه | Sibawayhi; Sibawaih | Author of al-Kitab (d. c. 180)
@@ -548,7 +540,6 @@ ar: اذكر معجمًا من معاجم اللغة العربية، قديمً
 difficulty: hard
 source: Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
 stopwords: al, mujam
-signature: Tahdhib al-Lughah
 answers:
 level: 1
 Lisan al-'Arab | لسان العرب | Lisan al-Arab | By Ibn Manzur (d. 711)
@@ -632,7 +623,6 @@ ar: اذكر كتابًا في النحو أو الصرف
 difficulty: hard
 source: Hajji Khalifah, Kashf al-Zunun; al-Suyuti, Bughyat al-Wu'at
 stopwords: al
-signature: Al-Muqtadab
 answers:
 level: 1
 Al-Kitab of Sibawayh | الكتاب لسيبويه | Al-Kitab; Kitab Sibawayh | The foundational book of grammar
@@ -728,7 +718,6 @@ prompt: Name a term from Arabic rhetoric (balaghah)
 ar: اذكر مصطلحًا من مصطلحات البلاغة العربية
 difficulty: hard
 source: Al-Khatib al-Qazwini, Talkhis al-Miftah; Ahmad al-Hashimi, Jawahir al-Balaghah
-signature: Fasahah
 answers:
 level: 1
 Tashbih | التشبيه | Simile |
@@ -781,7 +770,6 @@ prompt: Name a metre of classical Arabic poetry or a term of prosody ('arud)
 ar: اذكر بحرًا من بحور الشعر العربي أو مصطلحًا من علم العروض
 difficulty: hard
 source: Al-Khalil ibn Ahmad's system as set out in al-Khatib al-Tabrizi, al-Kafi fi al-'Arud wa al-Qawafi
-signature: Rawi
 answers:
 level: 1
 Al-Tawil | الطويل | Tawil | A metre
@@ -830,7 +818,6 @@ prompt: Name a poet who wrote in Arabic
 ar: اذكر شاعرًا نظم بالعربية
 difficulty: medium
 source: Ibn Qutaybah, al-Shi'r wa al-Shu'ara'; Abu al-Faraj al-Isfahani, Kitab al-Aghani; standard literary histories
-signature: Ka'b ibn Zuhayr
 answers:
 level: 1
 Al-Mutanabbi | المتنبي | Mutanabbi | Abbasid poet (d. 965 CE)
@@ -892,7 +879,6 @@ ar: اذكر نوعًا من أنواع الخط العربي أو خطاطًا 
 difficulty: hard
 source: Sheila Blair, Islamic Calligraphy; al-Qalqashandi, Subh al-A'sha (on the scripts)
 stopwords: khatt, script, al
-signature: Ma'il
 answers:
 level: 1
 Kufic | الخط الكوفي | Kufi | Angular early script
@@ -942,7 +928,6 @@ prompt: Name a part of the body in Arabic
 ar: اذكر عضوًا من أعضاء الجسم بالعربية
 difficulty: easy
 source: Standard Arabic dictionaries (e.g. al-Mu'jam al-Wasit); Ibn Sidah, al-Mukhassas (book on the human body)
-signature: Rukbah
 answers:
 level: 1
 Ra's | رأس | Ras; Raas | Head
@@ -1003,7 +988,6 @@ prompt: Name a food or drink in Arabic
 ar: اذكر طعامًا أو شرابًا بالعربية
 difficulty: easy
 source: Standard Arabic dictionaries (e.g. al-Mu'jam al-Wasit); Hans Wehr, A Dictionary of Modern Written Arabic
-signature: Rumman
 answers:
 level: 1
 Ma' | ماء | Maa; Mai | Water
@@ -1062,7 +1046,6 @@ prompt: Name a word of the sea, ships or pearl diving in Arabic (Gulf words coun
 ar: اذكر كلمة عربية من كلمات البحر والسفن والغوص على اللؤلؤ (وتُقبل كلمات الخليج)
 difficulty: hard
 source: Classical dictionaries for the general words; for the Gulf pearling words, Robert Carter, Sea of Pearls (2012), and published oral histories of the pearl divers
-signature: Ghawwas
 answers:
 level: 1
 Bahr | بحر | Bahar | Sea
@@ -1115,7 +1098,6 @@ prompt: Name a word for a time in Arabic: a time of day, a day, a month or a sea
 ar: اذكر كلمة عربية تدل على وقت: وقت من اليوم أو يوم أو شهر أو فصل
 difficulty: medium
 source: Standard Arabic dictionaries (e.g. al-Mu'jam al-Wasit); the Hijri calendar
-signature: Duha
 answers:
 level: 1
 Yawm | يوم | Yaum | Day

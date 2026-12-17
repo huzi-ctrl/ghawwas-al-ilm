@@ -38,7 +38,8 @@ for any change: code, content, configuration, deployment. Pull before you start
 (`git pull`), work on a branch, and open a pull request so the other sees the change.
 **The repository is public** (since 17 December 2026) and `main` is protected: changes arrive by pull
 request, CI's `check` must pass and one approving review is needed (the repository admin is
-exempt). Merging to `main` deploys the site automatically (`.github/workflows/deploy.yml`).
+exempt). Merging to `main` starts a deploy (`.github/workflows/deploy.yml`) that waits for the
+repository owner's approval in the "production" environment. Do not deploy from your own machine.
 Being public, never commit secrets, `.dev.vars` or anyone's personal details. Accounts
 are listed in `NEXT-STEPS.md` under "Accounts and access", never here.
 

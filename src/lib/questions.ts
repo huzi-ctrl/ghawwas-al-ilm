@@ -83,13 +83,6 @@ export interface Question {
   nearMisses: NearMiss[];
   /** No longer asked, but kept so results of earlier dives still show. */
   retired?: boolean;
-  /** The signature answer's id: one answer picked by hand, celebrated when a player finds it. */
-  signature?: string;
-}
-
-/** Whether this round found the question's signature answer. */
-export function foundSignature(question: Pick<Question, "signature">, answerId: string | null | undefined): boolean {
-  return !!question.signature && !!answerId && question.signature === answerId;
 }
 
 export interface QuestionBank {
