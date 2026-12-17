@@ -32,7 +32,7 @@ const good = {
 describe("reading the checker's reply", () => {
   it("reads a bare JSON reply directly, and gives up quickly on a runaway reply full of braces", () => {
     expect(extractJson('  {"verdict": "correct"}  ')).toEqual({ verdict: "correct" });
-    const runaway = '{"a": ' + "{".repeat(20_000) + "}";
+    const runaway = '{"a": ' + '{"b": '.repeat(20_000) + "}";
     const started = performance.now();
     expect(extractJson(runaway)).toBeNull();
     expect(performance.now() - started).toBeLessThan(200);
