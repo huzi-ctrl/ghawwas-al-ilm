@@ -46,6 +46,7 @@ detail.
 - **Auto-deploy from GitHub** (`.github/workflows/deploy.yml`): on every push to main, checks,
   migrations, deploy, health check. Skips until the repository secrets CLOUDFLARE_API_TOKEN and
   CLOUDFLARE_ACCOUNT_ID are set.
+- "Taaghut" (At-Taghut) allowed by the owners for the named-in-the-Qur'an question (level 3).
 - "Al-Nawawi" (and "Sharh al-Nawawi", "Imam Nawawi") now counts as his Sharh Sahih Muslim for the
   hadith-commentaries question, as agreed for Ibn Kathir.
 
