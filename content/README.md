@@ -30,6 +30,8 @@ strict: yes                        optional: exact spellings only (letter names)
 category: books                    optional: overrides the file's category
 include: books-hanafi, quran-qurra -al-yazidi
                                    optional: also accept another question's answers
+signature: sahih-al-bukhari        optional: the signature answer (an answer id or its exact
+                                   text), celebrated when a player finds it
 answers:
 Sahih al-Bukhari | صحيح البخاري | Bukhari; Sahih Bukhari | note | source | keywords
 ? Al-Mufhim | المفهم | Mufhim | Check the attribution | Abu al-'Abbas al-Qurtubi

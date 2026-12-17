@@ -1339,3 +1339,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .underway-actions .px-btn-wide { flex: 1 1 200px; }
 .answer-count { margin: 4px 0 0; color: var(--ink-faint); font: 13px var(--font-label); text-align: right; }
 .answer-count[data-full] { color: var(--coral); }
+
+/* The signature answer: one hand-picked answer per question. */
+.reveal-signature { margin: 6px 0 0; padding: 6px 10px; background: rgb(255 211 92 / 0.12); box-shadow: inset 3px 0 0 var(--gold); color: var(--gold); font-weight: 600; }
+.reveal-signature-hint { color: var(--gold); }

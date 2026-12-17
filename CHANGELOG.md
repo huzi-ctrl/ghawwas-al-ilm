@@ -25,6 +25,24 @@ detail.
 - `/api/health` says which service checks answers and whether it searches; the privacy sheet
   names it, and for Gemini says that Google may use what it is sent.
 
+## 17 December 2026: rarity check, signature answers, reviewed answers merged
+
+- **Rarity check** (`npm run rarity:check`, `scripts/rarity-check.mjs`, logic in
+  `src/lib/rarityCheck.ts`): looks each answer up on English Wikipedia (search plus 60-day page
+  views, one call per answer, cached in `.cache/`), ranks a question's answers by views, maps them
+  onto the question's own mix of levels and reports answers two or more levels off, in
+  `reports/rarity-<date>.md`. A title must share most distinctive words with the answer, so a
+  search that lands elsewhere is ignored. `--live` also places the answers the checker accepted
+  or reviewers verified (read from D1). Advisory only: nothing is changed.
+- **Signature answers**: `signature: <answer id or exact text>` in a question block (the build
+  refuses one that is not an answer). Finding it shows "The signature answer!" in the reveal, a ✨
+  in the share line (`RoundResult.signature`); otherwise the reveal names it with the answers that
+  would have counted. No question has one yet: the owners pick them.
+- **Reviewed answers merged into the content files**: 11 answers verified on 17 December (reciters,
+  tajwid, inheritance, Arabic words, books) are now curated answers (`npm run review:merge`).
+- The reveal for an answer the checker accepted now says "by the AI answer checker" (it no longer
+  claims a web search, which the free Gemini tier does not do).
+
 ## 17 December 2026: fixes from the bug hunt (16 December)
 
 - **Arabic text**: Arabic now uses Readex Pro (drawn for Arabic reading) instead of the Reem

@@ -186,6 +186,17 @@ describe("the expanded bank", () => {
     }
   });
 
+  it("reads a signature answer by text or id, and refuses one that is not an answer", () => {
+    const file = (signature: string) =>
+      ["=== test-question", "prompt: Name a test answer", "ar: اذكر", "difficulty: easy", "source: Test", `signature: ${signature}`, "answers:", "level: 1", "Alpha | ألف | A", "level: 4", "Beta | باء | B"].join("\n");
+    const byText = parseCategoryFile(file("Beta"), "quran", "test.txt");
+    expect(byText.errors).toEqual([]);
+    const beta = byText.questions[0].answers.find((a: { text: string }) => a.text === "Beta")!;
+    expect((byText.questions[0] as { signature?: string }).signature).toBe(beta.id);
+    expect((parseCategoryFile(file(beta.id), "quran", "test.txt").questions[0] as { signature?: string }).signature).toBe(beta.id);
+    expect(parseCategoryFile(file("Gamma"), "quran", "test.txt").errors.join("\n")).toMatch(/signature "Gamma" is not one of its answers/);
+  });
+
   it("refuses a content file that repeats an answer", () => {
     const text = [
       "=== test-question",

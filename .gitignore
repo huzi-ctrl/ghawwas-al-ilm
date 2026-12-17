@@ -52,3 +52,6 @@ next-env.d.ts
 
 # Database backups (they hold the answers players typed)
 backups/
+
+# rarity check lookups (npm run rarity:check)
+/.cache/

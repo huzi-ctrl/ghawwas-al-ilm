@@ -11,7 +11,7 @@
 
 import { MAX_UNLISTED_TRIES, ANSWER_SECONDS, READ_SECONDS } from "../config/rules";
 import type { GradeId } from "./grades";
-import type { Answer, NearMiss, Question } from "./questions";
+import { foundSignature, type Answer, type NearMiss, type Question } from "./questions";
 import { answerRarity } from "./rarity";
 import { calculateDepth, calculateTotal } from "./scoring";
 import { suggestAnswer, validateAnswer, type MatchMethod } from "./validation";
@@ -54,6 +54,8 @@ export interface RoundResult {
   /** Milliseconds from the start of the answer window to submission. */
   elapsedMs: number | null;
   check?: CheckInfo | null;
+  /** The accepted answer is the question's signature answer (Question.signature). */
+  signature?: boolean;
 }
 
 /** An answer being checked: the breath timer is paused with this much left. */
@@ -185,12 +187,14 @@ function outOfBreath(state: GameState, question: Question): RoundResult {
 }
 
 function finishRound(state: GameState, result: RoundResult, now: number): GameState {
+  const question = state.questions[state.round];
+  const signature = result.outcome === "accepted" && !!question && foundSignature(question, result.answerId);
   return {
     ...state,
     phase: "reveal",
     phaseEndsAt: null,
     now,
-    results: [...state.results, result],
+    results: [...state.results, signature ? { ...result, signature: true } : result],
     checking: null,
     pendingInput: null,
     notice: null,

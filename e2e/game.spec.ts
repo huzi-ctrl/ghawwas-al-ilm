@@ -249,7 +249,7 @@ test("checks an answer that is not on the list with the answer checker", async (
   await submit(page, "Zzyzx Qwerty");
   const reveal = page.locator(".reveal");
   await expect(reveal).toHaveAttribute("data-outcome", "accepted");
-  await expect(reveal.locator(".reveal-check")).toContainText("Checked automatically with a web search (AI). A person will still review it.");
+  await expect(reveal.locator(".reveal-check")).toContainText("Checked automatically by the AI answer checker. A person will still review it.");
   await expect(reveal.getByRole("link", { name: "A test source" })).toHaveAttribute("href", "https://example.org/source");
   expect(api.sent.filter((r) => r.path === "/api/check")).toHaveLength(1);
 });

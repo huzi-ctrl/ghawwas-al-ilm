@@ -50,7 +50,7 @@ const list = (s, sep) =>
 
 const keywords = (s) => list(s, ";").map((group) => list(group, "+"));
 
-const HEADER_KEYS = new Set(["category", "prompt", "ar", "difficulty", "source", "note", "stopwords", "strict", "include"]);
+const HEADER_KEYS = new Set(["category", "prompt", "ar", "difficulty", "source", "note", "stopwords", "strict", "include", "signature"]);
 
 /** Parses one category file into question objects; `unjudged` lists questions without level lines. */
 export function parseCategoryFile(text, category, file = `${category}.txt`) {
@@ -155,6 +155,13 @@ export function parseCategoryFile(text, category, file = `${category}.txt`) {
       nearMisses,
     };
     if (h.include) out.include = h.include;
+    // The signature answer: one answer picked by hand, celebrated when found. Named by id or
+    // exact text; it must be one of the question's own answers.
+    if (h.signature) {
+      const pick = answers.find((a) => a.id === h.signature || a.text === h.signature);
+      if (pick) out.signature = pick.id;
+      else errors.push(`${file}: ${q.id}: signature "${h.signature}" is not one of its answers`);
+    }
     return out;
   });
   return { questions: out, errors, unjudged };

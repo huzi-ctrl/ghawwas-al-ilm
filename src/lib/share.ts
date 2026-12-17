@@ -13,7 +13,7 @@ export function shareText(dive: { mode: DiveMode; diveNumber: number | null; res
       ? `Ghawwas al-Ilm غوّاص العلم, Dive #${dive.diveNumber}`
       : "Ghawwas al-Ilm غوّاص العلم, practice dive";
   const trail = dive.results
-    .map((r) => (r.grade ? GRADE_STYLE[r.grade].emoji : r.outcome === "pending" ? "❔" : "✖️"))
+    .map((r) => (r.signature ? "✨" : r.grade ? GRADE_STYLE[r.grade].emoji : r.outcome === "pending" ? "❔" : "✖️"))
     .join(" ");
   const pearl = pearlFor(depth, points);
   const scholarly = scholarlyRank(dive.results.map((r) => (r.outcome === "accepted" ? r.grade : null)));
@@ -25,5 +25,6 @@ export function shareText(dive: { mode: DiveMode; diveNumber: number | null; res
       ? `Scholarly rank: ${TITLES[scholarly.rank].label} (average grade ${formatAverage(scholarly.average)} of 6).`
       : "No scholarly rank: none of my answers scored.",
     trail,
+    ...(dive.results.some((r) => r.signature) ? ["✨ = a signature answer, the one hand-picked answer to its question."] : []),
   ].join("\n");
 }
