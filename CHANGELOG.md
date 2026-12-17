@@ -25,6 +25,12 @@ detail.
 - `/api/health` says which service checks answers and whether it searches; the privacy sheet
   names it, and for Gemini says that Google may use what it is sent.
 
+## 17 December 2026: repository public, main protected
+
+- The GitHub repository is now public. `main` requires a pull request with one approving review
+  and a passing CI `check` (admin exempt); force pushes and deletion are blocked. Merging deploys
+  the site (deploy workflow, now with its Cloudflare secrets set).
+
 ## 17 December 2026 (evening): signatures picked, streak saver, Arabic audio, summary email
 
 - **Signature answers picked** for all 146 live questions (`signature:` lines in content/*.txt):
