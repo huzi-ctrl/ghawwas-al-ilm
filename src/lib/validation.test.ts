@@ -378,3 +378,25 @@ describe("found in play, 16 December 2026", () => {
     expect(accepted("books-sirah", "Maghazi of Ibn Ishaq")).toBe("Sirat Ibn Ishaq");
   });
 });
+
+describe("found in play, 17 December 2026 (bug hunt)", () => {
+  it("reads a name after the article as a name, even one that looks like an article: 'Amr ibn al-'As", () => {
+    for (const typed of ["Amr bin al-Aas", "Amr ibn al-Aas", "Amr bin al Aas", "Amr ibn Aas", "Amr bin al-As"]) {
+      expect(accepted("history-commanders", typed), typed).toBe("'Amr ibn al-'As");
+      expect(accepted("sahabah-governors", typed), typed).toBe("'Amr ibn al-'As");
+    }
+  });
+
+  it("accepts Muhammed bin Maslamah, a veteran of Badr", () => {
+    expect(accepted("sahabah-badr", "Muhammed bin Maslamah")).toBe("Muhammad ibn Maslamah");
+  });
+
+  it("drops the Arabic word for prayer as it drops 'Salat': صلاة الاستسقاء", () => {
+    expect(accepted("fiqh-voluntary-prayers", "صلاة الاستسقاء")).toBe("Istisqa' (prayer for rain)");
+  });
+
+  it("does not settle the ambiguous 'Tahdhib' on one of the Tahdhib books", () => {
+    expect(accepted("books-rijal", "Tahdhib")).toBeNull();
+    expect(accepted("books-rijal", "Tahdhib al-Tahdhib")).toBe("Tahdhib al-Tahdhib");
+  });
+});

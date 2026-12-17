@@ -114,16 +114,19 @@ function splitJoinedArticle(raw: string, stopwords: Set<string>): string[] {
 function tokenizeWords(input: string, stopwords: Set<string> = new Set()): Word[] {
   const base = baseNormalize(input.slice(0, MAX_ANSWER_LENGTH * 2));
   if (!base) return [];
-  const words: Word[] = [];
+  const words: (Word & { article: boolean })[] = [];
   let afterArticle = false;
   for (const raw of base.split(" ").flatMap((t) => splitJoinedArticle(t, stopwords))) {
     const token = arabicToken(raw);
     const articled = afterArticle || (token !== raw && raw.startsWith("ال"));
-    afterArticle = ARTICLES.has(token);
-    if (token && !GLOBAL_STOPWORDS.has(token) && !stopwords.has(token)) words.push({ token, articled });
+    // A word right after an article is the word itself, even when it looks like one:
+    // "al-'As" is the name 'As, not two articles.
+    const article: boolean = ARTICLES.has(token) && !afterArticle;
+    afterArticle = article;
+    if (token && !GLOBAL_STOPWORDS.has(token) && !stopwords.has(token)) words.push({ token, articled, article });
   }
   // A name that is only an article-like word ("'Ad", the people of Hud) keeps it.
-  const meaningful = words.some((w) => !ARTICLES.has(w.token)) ? words.filter((w) => !ARTICLES.has(w.token)) : words;
+  const meaningful = (words.some((w) => !w.article) ? words.filter((w) => !w.article) : words).map(({ token, articled }) => ({ token, articled }));
   const kept = meaningful.map((w, i) => ({ ...w, token: (i > 0 && NUMERALS[w.token]) || TOKEN_EQUIVALENTS[w.token] || w.token }));
 
   const merged: Word[] = [];

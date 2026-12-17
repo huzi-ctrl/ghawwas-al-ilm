@@ -135,9 +135,17 @@ function shownFromRecord(record: DiveRecord | undefined): ShownDive | null {
   };
 }
 
-/** Rebuilds an unfinished daily dive from storage, if it is today's and still consistent. */
+/** A practice dive older than this is not resumed after a reload. */
+const PRACTICE_RESUME_MS = 6 * 3_600_000;
+
+/**
+ * Rebuilds an unfinished dive from storage: today's daily dive, or a practice dive started in
+ * the last few hours, if it is still consistent. The breath kept running while the page was away.
+ */
 function restoredState(progress: DailyProgress | null, today: number, now: number): GameState | null {
-  if (!progress || progress.diveNumber !== today) return null;
+  if (!progress) return null;
+  const practice = progress.mode === "practice";
+  if (practice ? now - progress.startedAt > PRACTICE_RESUME_MS : progress.diveNumber !== today) return null;
   const questions = progress.questionIds.map((id) => getQuestion(id));
   if (questions.length === 0 || questions.some((q) => !q)) return null;
   const answered = progress.results.length;
@@ -152,8 +160,10 @@ function restoredState(progress: DailyProgress | null, today: number, now: numbe
     now,
     startedAt: progress.startedAt,
     results: progress.results,
-    mode: "daily",
-    diveNumber: progress.diveNumber,
+    mode: practice ? "practice" : "daily",
+    diveNumber: practice ? null : progress.diveNumber,
+    replayOf: practice ? (progress.replayOf ?? null) : null,
+    unlistedTries: progress.unlistedTries ?? 0,
     pendingInput: progress.pendingInput ?? null,
     notice: progress.pendingInput ? { input: progress.pendingInput, reason: null } : null,
   };
@@ -351,7 +361,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     if (toQueue.length && api) void sendQueuedAnswers();
   }, [state.results, state.startedAt, api]);
 
-  // Resume today's unfinished daily dive after a reload (once the date is known).
+  // Resume an unfinished dive after a reload (once the date is known).
   const restoreChecked = useRef(false);
   useEffect(() => {
     if (!today || restoreChecked.current) return;
@@ -362,18 +372,21 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     else if (progress) saveDailyProgress(null);
   }, [today]);
 
-  // Keep an unfinished daily dive in storage, writing only when the dive moves on.
+  // Keep an unfinished dive in storage, writing only when the dive moves on.
   const savedKey = useRef("");
   useEffect(() => {
-    if (!restoreChecked.current || state.mode !== "daily" || state.diveNumber === null || !isDiving(state)) return;
+    if (!restoreChecked.current || !isDiving(state) || (state.mode === "daily" && state.diveNumber === null)) return;
     const checking = state.phase === "checking" && state.checking;
     const phase = checking ? "answering" : (state.phase as DailyProgress["phase"]);
     const phaseEndsAt = checking ? Date.now() + state.checking!.remainingMs : state.phaseEndsAt;
-    const key = `${state.startedAt}|${phase}|${state.round}|${state.results.length}|${checking ? "c" : state.phaseEndsAt}|${state.pendingInput}`;
+    const key = `${state.startedAt}|${phase}|${state.round}|${state.results.length}|${checking ? "c" : state.phaseEndsAt}|${state.pendingInput}|${state.unlistedTries ?? 0}`;
     if (key === savedKey.current) return;
     savedKey.current = key;
     saveDailyProgress({
-      diveNumber: state.diveNumber,
+      mode: state.mode,
+      replayOf: state.replayOf ?? null,
+      unlistedTries: state.unlistedTries ?? 0,
+      diveNumber: state.diveNumber ?? 0,
       questionIds: state.questions.map((q) => q.id),
       phase,
       round: state.round,
@@ -404,7 +417,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         rounds: state.results,
       })
     );
-    if (state.mode === "daily") saveDailyProgress(null);
+    saveDailyProgress(null);
     // Career progress: counted once per dive, practice at half and capped per day.
     const before = rankStore.getSnapshot();
     const credit = creditDive(before, { id, mode: state.mode, points, at: state.now });
@@ -536,7 +549,10 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     dispatch({ type: "next", now: Date.now() });
   }, []);
 
-  const leaveDive = useCallback(() => dispatch({ type: "reset" }), []);
+  const leaveDive = useCallback(() => {
+    saveDailyProgress(null);
+    dispatch({ type: "reset" });
+  }, []);
 
   const updateSettings = useCallback((patch: Partial<Settings>) => {
     const next = { ...settingsStore.getSnapshot(), ...patch };

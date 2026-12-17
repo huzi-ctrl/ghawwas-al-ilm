@@ -9,7 +9,7 @@
 // answer is saved for review and the player may keep it or try another while breath lasts:
 // an unchecked answer is never counted as wrong.
 
-import { ANSWER_SECONDS, READ_SECONDS } from "../config/rules";
+import { MAX_UNLISTED_TRIES, ANSWER_SECONDS, READ_SECONDS } from "../config/rules";
 import type { GradeId } from "./grades";
 import type { Answer, NearMiss, Question } from "./questions";
 import { answerRarity } from "./rarity";
@@ -69,6 +69,15 @@ export interface Notice {
   reason: string | null;
   /** A listed answer the input is probably a misspelling of: "Did you mean …?" */
   suggestion?: { answerId: string; text: string } | null;
+  /** The answer was wrong (a known near miss, or the checker rejected it): try another. */
+  wrong?: boolean;
+}
+
+/** The latest wrong answer to the current question, shown if the breath runs out after it. */
+export interface WrongTry {
+  input: string;
+  nearMiss?: NearMiss;
+  check?: CheckInfo | null;
 }
 
 export interface GameState {
@@ -94,6 +103,9 @@ export interface GameState {
   /** This round's latest answer awaiting review, kept if breath runs out. */
   pendingInput: string | null;
   notice: Notice | null;
+  /** Tries not accepted for the current question: wrong or not on the list (see MAX_UNLISTED_TRIES). */
+  unlistedTries?: number;
+  lastWrong?: WrongTry | null;
 }
 
 /** What the answer checker decided, as the provider reports it. */
@@ -164,7 +176,11 @@ const AWAITING_REVIEW: CheckInfo = { verdict: "pending", reason: null, sources: 
 
 /** Breath ran out: the answer awaiting review if there is one, otherwise no answer. */
 function outOfBreath(state: GameState, question: Question): RoundResult {
-  if (!state.pendingInput) return emptyResult(question, "timeout");
+  if (!state.pendingInput) {
+    const wrong = state.lastWrong;
+    if (wrong) return { ...emptyResult(question, "rejected", wrong.input), nearMiss: wrong.nearMiss ?? null, check: wrong.check };
+    return emptyResult(question, "timeout");
+  }
   return { ...emptyResult(question, "pending", state.pendingInput), check: AWAITING_REVIEW };
 }
 
@@ -178,7 +194,24 @@ function finishRound(state: GameState, result: RoundResult, now: number): GameSt
     checking: null,
     pendingInput: null,
     notice: null,
+    unlistedTries: 0,
+    lastWrong: null,
   };
+}
+
+/** A wrong answer: try again while breath and tries remain, otherwise the question ends with it. */
+function wrongTry(state: GameState, question: Question, wrong: WrongTry, reason: string | null, elapsedMs: number, now: number): GameState {
+  const unlistedTries = (state.unlistedTries ?? 0) + 1;
+  if (unlistedTries >= MAX_UNLISTED_TRIES) {
+    return finishRound(state, { ...emptyResult(question, "rejected", wrong.input, elapsedMs), nearMiss: wrong.nearMiss ?? null, check: wrong.check }, now);
+  }
+  return { ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason, wrong: true } };
+}
+
+/** The question ends with this answer kept for review: the last unlisted try it takes. */
+function keptForReview(state: GameState, input: string, now: number): GameState {
+  const question = state.questions[state.round];
+  return finishRound(state, { ...emptyResult(question, "pending", input, elapsedSince(state, now)), check: AWAITING_REVIEW }, now);
 }
 
 function elapsedSince(state: GameState, now: number): number {
@@ -249,7 +282,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         );
       }
       if (verdict.nearMiss) {
-        return finishRound(state, { ...emptyResult(question, "rejected", input, elapsedMs), nearMiss: verdict.nearMiss }, now);
+        return wrongTry(state, question, { input, nearMiss: verdict.nearMiss }, verdict.nearMiss.note, elapsedMs, now);
       }
       // Not on the list and not a known near miss. If it looks like a misspelling of one
       // listed answer, ask first; the breath keeps running while the player decides.
@@ -262,7 +295,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           notice: { input, reason: null, suggestion: { answerId: suggestion.id, text: suggestion.text } },
         };
       }
-      // Otherwise check it, or keep it for review.
+      // Otherwise check it, or keep it for review. Only so many unlisted answers per question.
+      const unlistedTries = (state.unlistedTries ?? 0) + 1;
       if (state.checkAvailable) {
         return {
           ...state,
@@ -271,9 +305,11 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           checking: { input, remainingMs: state.phaseEndsAt - now, elapsedMs },
           phaseEndsAt: null,
           notice: null,
+          unlistedTries,
         };
       }
-      return { ...state, now, pendingInput: input, notice: { input, reason: null } };
+      if (unlistedTries >= MAX_UNLISTED_TRIES) return keptForReview(state, input, now);
+      return { ...state, now, pendingInput: input, notice: { input, reason: null }, unlistedTries };
     }
 
     case "checkResult": {
@@ -299,9 +335,21 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         );
       }
       if (result.kind === "rejected") {
-        return finishRound(state, { ...emptyResult(question, "rejected", input, elapsedMs), check: result.check }, now);
+        // Wrong: back to answering with the breath that was left, while tries remain.
+        return wrongTry(
+          { ...state, phase: "answering", phaseEndsAt: now + remainingMs, checking: null },
+          question,
+          { input, check: result.check },
+          result.check.reason,
+          elapsedMs,
+          now
+        );
       }
-      // Could not decide: back to answering with the breath that was left.
+      // Could not decide: back to answering with the breath that was left, unless that was the
+      // last unlisted answer the question takes.
+      if ((state.unlistedTries ?? 0) >= MAX_UNLISTED_TRIES) {
+        return keptForReview({ ...state, phase: "answering", phaseEndsAt: now + remainingMs, checking: null }, input, now);
+      }
       return {
         ...state,
         phase: "answering",
@@ -357,6 +405,15 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (state.phase !== "answering") return state;
       const question = state.questions[state.round];
       if (state.pendingInput) return gameReducer(state, { type: "keepPending", now: action.now });
+      // Moving on after a wrong answer: the question ends with it, and its explanation.
+      const wrong = state.lastWrong;
+      if (wrong) {
+        return finishRound(
+          state,
+          { ...emptyResult(question, "rejected", wrong.input, elapsedSince(state, action.now)), nearMiss: wrong.nearMiss ?? null, check: wrong.check },
+          action.now
+        );
+      }
       return finishRound(state, emptyResult(question, "skipped", null, elapsedSince(state, action.now)), action.now);
     }
 

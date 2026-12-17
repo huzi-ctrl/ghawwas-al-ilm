@@ -42,7 +42,14 @@ export interface DiveRecord {
 }
 
 /** A daily dive that was started but not finished, so a reload can resume it. */
+/** An unfinished dive, daily or practice, kept so a reload resumes it. */
 export interface DailyProgress {
+  /** "practice" for a practice dive (diveNumber is then 0); daily when absent. */
+  mode?: "daily" | "practice";
+  /** A practice dive replaying this past daily dive. */
+  replayOf?: number | null;
+  /** Tries not accepted for the current question. */
+  unlistedTries?: number;
   diveNumber: number;
   questionIds: string[];
   phase: "preview" | "answering" | "reveal";
@@ -237,6 +244,9 @@ export function loadDailyProgress(): DailyProgress | null {
     startedAt: v.startedAt,
     results: results as RoundResult[],
     pendingInput: typeof v.pendingInput === "string" ? v.pendingInput : null,
+    mode: v.mode === "practice" ? "practice" : "daily",
+    replayOf: typeof v.replayOf === "number" && Number.isInteger(v.replayOf) && v.replayOf > 0 ? v.replayOf : null,
+    unlistedTries: typeof v.unlistedTries === "number" && v.unlistedTries >= 0 ? Math.floor(v.unlistedTries) : 0,
   };
 }
 

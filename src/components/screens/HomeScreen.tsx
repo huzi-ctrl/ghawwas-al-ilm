@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ANSWER_MS, isDiving, PREVIEW_MS } from "@/lib/game";
+import { ANSWER_MS, isDiving, PREVIEW_MS, timeLeft } from "@/lib/game";
 import { CATEGORIES, type CategoryId } from "@/lib/questions";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { GRADE_STYLE } from "@/lib/labels";
@@ -249,6 +249,39 @@ function ChallengeCard() {
   );
 }
 
+/**
+ * Shown on the home screen while a dive is under way (after the back button, say): the breath
+ * does not stop for the home screen, so say so and offer the way back, or out of a practice dive.
+ */
+function DiveUnderway() {
+  const { state, dailyInProgress, leaveDive } = useGame();
+  const go = useGo();
+  if (!isDiving(state)) return null;
+  const seconds = Math.ceil(timeLeft(state) / 1000);
+  const timed = state.phase === "answering" || state.phase === "preview";
+  return (
+    <section className="panel card underway" role="status" aria-labelledby="underway-title">
+      <h2 className="label" id="underway-title">
+        {dailyInProgress ? "Today's dive is under way" : "Your practice dive is under way"}
+      </h2>
+      <p className="card-text">
+        Question {state.round + 1} of {state.questions.length}.{" "}
+        {timed ? `Your breath is still running: ${seconds} ${seconds === 1 ? "second" : "seconds"} left.` : "Your breath is paused."}
+      </p>
+      <div className="underway-actions">
+        <button type="button" className="px-btn px-btn-wide" onClick={() => go("game")}>
+          Back to the dive
+        </button>
+        {!dailyInProgress && (
+          <button type="button" className="px-btn px-btn-ghost" onClick={leaveDive}>
+            Leave it
+          </button>
+        )}
+      </div>
+    </section>
+  );
+}
+
 export function HomeScreen() {
   const openSheet = useSheets();
   const { rankProgress } = useGame();
@@ -264,6 +297,7 @@ export function HomeScreen() {
       </SkyScene>
       <main className="sea">
         <div className="column">
+          <DiveUnderway />
           <ChallengeCard />
           <DailyCard />
           <RankPlaque points={rankProgress.points} onExplain={() => openSheet("ranks")} />

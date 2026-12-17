@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
+import { MAX_UNLISTED_TRIES } from "@/config/rules";
 import { isDiving } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { calculateDepth, MAX_SCORE, QUESTIONS_PER_GAME } from "@/lib/scoring";
@@ -338,8 +339,10 @@ function HelpSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
           up to {MAX_SCORE} points in a dive.
         </li>
         <li>
-          An answer we don&rsquo;t have on our list is checked against sources when the site has an answer checker, and the breath timer
-          waits. If it can&rsquo;t be checked, it is kept for a person to review and is not counted as wrong; you may try another.
+          A wrong answer tells you why, and you may try again while your breath lasts. An answer we don&rsquo;t have on our list is
+          checked when the site has an answer checker, and your breath is paused only while it is being checked. If it can&rsquo;t be
+          checked, it is kept for a person to review and is not counted as wrong. Each question takes {MAX_UNLISTED_TRIES} tries that
+          aren&rsquo;t accepted; the last one ends the question.
         </li>
         <li>Your total decides how deep you go and the pearl you surface with. Your scholarly rank is the average grade of your answers that scored.</li>
       </ol>

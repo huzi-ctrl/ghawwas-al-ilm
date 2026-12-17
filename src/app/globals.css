@@ -6,10 +6,14 @@
    white for pearls, and one colour per title (shared by answer grades, dive ranks and
    career ranks). Corners are stepped, not rounded. */
 @theme {
-  --font-label: "Silkscreen", "Pixelify Sans Variable", ui-monospace, monospace;
-  --font-pixel: "Pixelify Sans Variable", "Pixelify Sans", ui-monospace, monospace;
+  /* The pixel fonts have no Arabic letters: Arabic in them falls back to Readex Pro. */
+  --font-label: "Silkscreen", "Pixelify Sans Variable", "Readex Pro Variable", ui-monospace, monospace;
+  --font-pixel: "Pixelify Sans Variable", "Pixelify Sans", "Readex Pro Variable", ui-monospace, monospace;
   --font-read: "Readex Pro Variable", "Readex Pro", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-arabic: "Reem Kufi Variable", "Reem Kufi", "Readex Pro Variable", "Readex Pro", sans-serif;
+  /* Arabic reading text: Readex Pro was drawn for Arabic and Latin together, with proper spacing
+     and vowel marks. Reem Kufi is a display face, kept for short titles only. */
+  --font-arabic: "Readex Pro Variable", "Readex Pro", "Segoe UI", "Noto Naskh Arabic", sans-serif;
+  --font-arabic-display: "Reem Kufi Variable", "Reem Kufi", "Readex Pro Variable", "Readex Pro", sans-serif;
 }
 
 :root {
@@ -81,6 +85,15 @@ body {
 button { font: inherit; color: inherit; }
 
 [lang="ar"] { font-family: var(--font-arabic); }
+/* Arabic letters join: any letter spacing (inherited from the pixel labels) breaks the joins,
+   and upper-casing or pixel fonts do nothing useful to it. Typed text may be Arabic too. */
+[lang="ar"], [dir="rtl"], bdi, .answer-input {
+  letter-spacing: normal !important;
+  word-spacing: normal;
+  text-transform: none;
+}
+bdi:lang(ar), bdi { unicode-bidi: isolate; }
+.logo-ar, .plaque-title, .plaque-next-title, .rankup-title, .rank-step-title, .report-rank-ar { font-family: var(--font-arabic-display); }
 
 /* ── Buttons ── */
 .px-btn {
@@ -581,7 +594,7 @@ button { font: inherit; color: inherit; }
   background: repeating-linear-gradient(90deg, var(--rank) 0 6px, color-mix(in srgb, var(--rank) 65%, black) 6px 8px);
 }
 .plaque-next { margin: 8px 0 0; color: var(--ink-soft); font-size: 14px; }
-.plaque-next-title { color: var(--ink); font-family: var(--font-arabic); font-weight: 600; }
+.plaque-next-title { color: var(--ink); font-family: var(--font-arabic-display); font-weight: 600; }
 .plaque-help { justify-self: start; margin-top: 6px; }
 .plaque[data-compact] { padding: 0; background: none; box-shadow: none; clip-path: none; }
 .plaque[data-compact] .plaque-title { font-size: 26px; }
@@ -928,6 +941,7 @@ button { font: inherit; color: inherit; }
   box-shadow: inset 0 0 0 2px var(--grade);
   color: var(--grade);
   font: 600 15px/1.2 var(--font-pixel);
+  overflow-wrap: anywhere;
   animation: fade-in 0.3s steps(3) both;
 }
 .world-sinking-m { color: var(--cyan); font: 12px var(--font-label); }
@@ -978,7 +992,14 @@ button { font: inherit; color: inherit; }
 .hud-pip { width: 16px; height: 16px; background: rgb(255 255 255 / 0.06); box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.28); }
 .hud-pip[data-status="current"] { box-shadow: inset 0 0 0 2px var(--gold); background: rgb(255 211 92 / 0.18); }
 .hud-pip[data-status="scored"] { background: var(--grade); box-shadow: inset -2px -2px 0 rgb(0 0 0 / 0.3); }
-.hud-pip[data-status="missed"] { background: #4b5873; box-shadow: inset -2px -2px 0 rgb(0 0 0 / 0.3); }
+/* A miss is a cross, not a colour: the lightest grade (Layman) is grey too. */
+.hud-pip[data-status="missed"] {
+  background:
+    linear-gradient(45deg, transparent 44%, var(--coral) 44% 56%, transparent 56%),
+    linear-gradient(-45deg, transparent 44%, var(--coral) 44% 56%, transparent 56%),
+    rgb(255 255 255 / 0.04);
+  box-shadow: inset 0 0 0 2px rgb(255 111 111 / 0.5);
+}
 .hud-pip[data-status="pending"] { background: repeating-linear-gradient(45deg, #8aa0c0 0 3px, #4b5873 3px 6px); }
 .hud-stage {
   grid-column: 1 / -1;
@@ -1063,6 +1084,7 @@ button { font: inherit; color: inherit; }
   font-size: 14px;
 }
 .answer-notice p { margin: 0; }
+.answer-wrong { border-left-color: var(--coral, #ff7a7a); }
 .answer-suggest strong { color: var(--gold); font-weight: 700; overflow-wrap: anywhere; }
 .suggest-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .suggest-actions .px-btn { min-height: 44px; }
@@ -1239,6 +1261,14 @@ button { font: inherit; color: inherit; }
 .plaque-en { margin: -8px 0 8px; color: var(--ink-soft); font: 600 15px/1.2 var(--font-pixel); }
 .rank-step { grid-template-columns: 44px auto 1fr auto; }
 .rank-step-en { color: var(--ink-soft); font: 500 14px var(--font-pixel); }
+/* On a phone the English name goes under the Arabic title, so it never runs into the points. */
+@media (max-width: 520px) {
+  .rank-step { grid-template-columns: 44px 1fr auto; row-gap: 0; }
+  .rank-step > :first-child { grid-row: span 2; }
+  .rank-step-title { grid-column: 2; }
+  .rank-step-en { grid-column: 2; grid-row: 2; overflow-wrap: anywhere; }
+  .rank-step-points { grid-column: 3; grid-row: 1 / span 2; white-space: nowrap; }
+}
 .file-btn { cursor: pointer; }
 
 @keyframes swim-left { to { transform: translate(calc(-50% - 60px), -50%); } }
@@ -1271,7 +1301,7 @@ button { font: inherit; color: inherit; }
    metres (the answer itself is in the card); a new stage is announced in the open water on the left. */
 @media (min-width: 1100px) {
   .world .world-sinking { left: auto; right: calc(100% + 10px); }
-  .world .world-sinking > [dir="auto"] { display: none; }
+  .world .world-sinking > .world-sinking-text { display: none; }
   .stage-banner { left: 24px; top: 20dvh; width: calc(50% - 400px); min-width: 200px; transform: none; }
 }
 /* Narrower screens: the banner sits in the band of sea under the HUD, over the diver, not the answer. */
@@ -1302,3 +1332,10 @@ button { font: inherit; color: inherit; }
 .archive-number { font: 700 15px var(--font-label); letter-spacing: 0.04em; }
 .archive-date { color: var(--ink-soft); font-size: 14px; }
 .archive-score { color: var(--gold); font: 600 14px var(--font-label); }
+
+/* A dive under way, shown on the home screen. */
+.underway { box-shadow: inset 0 0 0 2px var(--gold); }
+.underway-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.underway-actions .px-btn-wide { flex: 1 1 200px; }
+.answer-count { margin: 4px 0 0; color: var(--ink-faint); font: 13px var(--font-label); text-align: right; }
+.answer-count[data-full] { color: var(--coral); }

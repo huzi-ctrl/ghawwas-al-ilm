@@ -25,6 +25,39 @@ detail.
 - `/api/health` says which service checks answers and whether it searches; the privacy sheet
   names it, and for Gemini says that Google may use what it is sent.
 
+## 17 December 2026: fixes from the bug hunt (16 December)
+
+- **Arabic text**: Arabic now uses Readex Pro (drawn for Arabic reading) instead of the Reem
+  Kufi display face, which ran words together and misplaced vowel marks; Reem Kufi is kept for
+  short titles. Letter spacing is never applied to Arabic, and the pixel fonts fall back to
+  Readex Pro for Arabic letters. Typed answers are quoted as “<bdi>…</bdi>” (`Typed` in
+  DiveParts), so Arabic no longer flips the quotation marks (”المغرب“).
+- **Matching**: a word right after an article is a word, even when it looks like one, so
+  "al-'As" keeps 'As: "Amr bin al-Aas" is accepted (and a bare "Amr ibn" no longer equals him).
+  Muhammad ibn Maslamah added to Badr; صلاة is a stopword for the voluntary-prayers question
+  (صلاة الاستسقاء); the "Tahdhib" and "Tadhhib" short aliases are gone (they settled an
+  ambiguous "Tahdhib" on one book).
+- **Wrong answers can be retried** while breath remains: a near miss or a checker rejection
+  shows its reason and leaves the box open. Each question takes `MAX_UNLISTED_TRIES` (3) tries
+  that are not accepted; the third ends it (wrong: not accepted; unlisted: kept for review).
+  Skip after a wrong answer ends the question with that answer and its explanation. How to play
+  says so, and that the breath pauses only while the checker is checking.
+- **Resume**: practice and replay dives are saved like daily ones and resume after a reload
+  (for 6 hours). The home screen shows "Your dive is under way" with the breath left and Back
+  to the dive / Leave it, so the back button no longer leaves a dive running out of sight.
+- **Double Enter**: "Dive on" takes a press only 0.7 s after the verdict appears.
+- **Long answers**: a character counter from 65 of 80 characters; the sinking label wraps.
+- **Display**: rank names stack under the Arabic titles on phones (no overlap with points);
+  the breath announcement for screen readers says 10 and 5 seconds only at those moments;
+  points are given to screen readers without the count-up; progress squares have labels and a
+  miss is a red cross (Layman's grey looked like a miss).
+- **Checker limits widened** now that checks are free: 60 per address an hour (was 20), 500 a
+  day (was 100), 120 unlisted answers per address an hour (was 60).
+- Not changed, for the owners: "Taj" (Taj Mahal) and "Ibn Kathir" for "a tafsir by its title"
+  are deliberate aliases; the tester's rarity regrades (Minhaj al-Talibin, al-Husary,
+  al-Wasitiyyah up; Safar, ginger down; al-Layth ibn Sa'd, Tuhfat al-Ahwadhi up) wait for the
+  rarity check, because the game promises a rarity never changes once set.
+
 ## 17 December 2026: past dives
 
 - The home screen lists past daily dives (`ArchiveCard`, newest first, seven then "Show all") with

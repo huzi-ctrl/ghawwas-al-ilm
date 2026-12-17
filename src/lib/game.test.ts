@@ -80,15 +80,46 @@ describe("dive state machine", () => {
     expect(totalDepth(s)).toBe(1000);
   });
 
-  it("allows only one answer per question", () => {
+  it("lets a wrong answer be retried while breath remains, and scores the right one", () => {
+    let s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 1000 });
+    expect(s.phase).toBe("answering");
+    expect(s.results).toHaveLength(0);
+    expect(s.notice).toMatchObject({ input: "Luqman", wrong: true });
+    expect(s.notice?.reason).toBeTruthy();
+    s = run(s, { type: "submit", input: "Musa", now: T0 + PREVIEW_MS + 2000 });
+    expect(s.results).toHaveLength(1);
+    expect(s.results[0]).toMatchObject({ outcome: "accepted", input: "Musa" });
+    // Accepted: further answers to the same question do nothing.
+    expect(run(s, { type: "submit", input: "Isa", now: T0 + PREVIEW_MS + 3000 }).results).toHaveLength(1);
+  });
+
+  it("ends the question with the wrong answer and its explanation when the player moves on", () => {
+    const s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 1000 }, { type: "skip", now: T0 + PREVIEW_MS + 2000 });
+    expect(s.results[0]).toMatchObject({ outcome: "rejected", input: "Luqman" });
+    expect(s.results[0].nearMiss?.text).toBe("Luqman");
+  });
+
+  it("ends the question on the third try that is not accepted", () => {
     const s = run(
       startedAt(),
       { type: "tick", now: T0 + PREVIEW_MS },
       { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 1000 },
-      { type: "submit", input: "Musa", now: T0 + PREVIEW_MS + 2000 }
+      { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 2000 },
+      { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 3000 }
     );
     expect(s.results).toHaveLength(1);
-    expect(s.results[0]).toMatchObject({ outcome: "rejected", points: 0 });
+    expect(s.results[0]).toMatchObject({ outcome: "rejected", points: 0, input: "Luqman" });
+    expect(s.results[0].nearMiss?.text).toBe("Luqman");
+  });
+
+  it("shows the last wrong answer, not a blank, when breath runs out after it", () => {
+    const s = run(
+      startedAt(),
+      { type: "tick", now: T0 + PREVIEW_MS },
+      { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 1000 },
+      { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS }
+    );
+    expect(s.results[0]).toMatchObject({ outcome: "rejected", input: "Luqman" });
     expect(s.results[0].nearMiss?.text).toBe("Luqman");
   });
 
@@ -250,13 +281,29 @@ describe("answers that are not on the list", () => {
     expect(s.questions[0].answers.some((a) => a.id === "archive-1")).toBe(true);
   });
 
-  it("ends the round on an answer the checker rejects, with its reason", () => {
-    const s = run(
+  it("lets the player try again after the checker rejects an answer, with the breath that was left", () => {
+    let s = run(
       answering(true),
       { type: "submit", input: "Imam Ahmad", now: at(5_000) },
       { type: "checkResult", now: at(8_000), result: { kind: "rejected", check: check("ai_rejected", "A jurist, not a prophet.") } }
     );
+    expect(s.phase).toBe("answering");
+    expect(s.notice).toMatchObject({ input: "Imam Ahmad", reason: "A jurist, not a prophet.", wrong: true });
+    // The breath was paused while checking: 20 s were left, so it ends 20 s after the verdict.
+    expect(s.phaseEndsAt).toBe(at(8_000) + ANSWER_MS - 5_000);
+    s = run(s, { type: "tick", now: s.phaseEndsAt! });
     expect(s.results[0]).toMatchObject({ outcome: "rejected", points: 0, check: { verdict: "ai_rejected", reason: "A jurist, not a prophet." } });
+  });
+
+  it("without a checker, keeps the third unlisted answer for review and ends the question", () => {
+    const s = run(
+      answering(false),
+      { type: "submit", input: "Yuzarsif", now: at(1_000) },
+      { type: "submit", input: "Zorblax", now: at(2_000) },
+      { type: "submit", input: "Quibbet", now: at(3_000) }
+    );
+    expect(s.results).toHaveLength(1);
+    expect(s.results[0]).toMatchObject({ outcome: "pending", input: "Quibbet", check: { verdict: "pending" } });
   });
 
   it("returns to answering with the breath that was left when the checker cannot decide", () => {

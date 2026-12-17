@@ -14,6 +14,13 @@ export const ANSWER_SECONDS = 25;
 /** The start of each dive, before the first question shows: the diver steps off the dhow and goes over the side. */
 export const DIVE_INTRO_MS = 1800;
 
+/**
+ * Tries one question takes that are not accepted: wrong answers, and answers not on its list.
+ * While breath remains a player may try again; the last try ends the question (a wrong one as
+ * not accepted, an unlisted one kept for review), so the breath cannot be spent spraying guesses.
+ */
+export const MAX_UNLISTED_TRIES = 3;
+
 // ── Answer grades ──────────────────────────────────────────────────────────────────────────
 // Every accepted answer gets one of six grades from how rare it is. The titles are game
 // labels, not scholarly qualifications (see src/lib/titles.ts for the exact wording).

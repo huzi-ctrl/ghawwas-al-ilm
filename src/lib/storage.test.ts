@@ -98,7 +98,10 @@ describe("daily progress and settings", () => {
   it("saves, loads and clears an unfinished daily dive", () => {
     const progress = { diveNumber: 2, questionIds: ["quran-surahs"], phase: "reveal" as const, round: 0, phaseEndsAt: null, startedAt: 1, results: [round] };
     saveDailyProgress(progress);
-    expect(loadDailyProgress()).toEqual({ ...progress, pendingInput: null });
+    // Saved before practice dives were kept too: read as a daily dive.
+    expect(loadDailyProgress()).toEqual({ ...progress, pendingInput: null, mode: "daily", replayOf: null, unlistedTries: 0 });
+    saveDailyProgress({ ...progress, mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
+    expect(loadDailyProgress()).toMatchObject({ mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
     saveDailyProgress(null);
     expect(loadDailyProgress()).toBeNull();
     localStorage.setItem("islamic-krillion.daily-progress.v1", JSON.stringify({ ...progress, phase: "finished" }));

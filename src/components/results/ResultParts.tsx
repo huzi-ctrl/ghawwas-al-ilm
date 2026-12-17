@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { Typed } from "@/components/game/DiveParts";
 import type { DiveSummary } from "@/lib/achievements";
 import { challengeLink } from "@/lib/challenge";
 import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS } from "@/lib/crowd";
@@ -394,7 +395,7 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
                 <span className="log-category">{getCategory(question.category).name}</span> {question.prompt}
               </p>
               <p className="log-answer" dir="auto">
-                {answer || r.answerText ? label : r.input ? <q>{label}</q> : label}
+                {answer || r.answerText ? label : r.input ? <Typed text={label} /> : label}
               </p>
               <p className="log-status">
                 {r.grade && (
@@ -409,7 +410,7 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
                 <summary>Details</summary>
                 {r.input && (
                   <p>
-                    You typed <q dir="auto">{r.input}</q>.
+                    You typed <Typed text={r.input} />.
                   </p>
                 )}
                 {answer?.textAr && (

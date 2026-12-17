@@ -73,7 +73,20 @@ export function DiveHud({ state, compact = false }: { state: GameState; compact?
           {state.questions.map((q, i) => {
             const r = state.results[i];
             const status = r ? (r.grade ? "scored" : r.outcome === "pending" ? "pending" : "missed") : i === state.round ? "current" : "ahead";
-            return <li key={q.id} className="hud-pip" data-status={status} data-grade={r?.grade ?? undefined} />;
+            const label = r
+              ? r.grade
+                ? `${TITLES[r.grade].label}, ${r.points} points`
+                : r.outcome === "pending"
+                  ? "kept for review"
+                  : "no points"
+              : i === state.round
+                ? "now"
+                : "to come";
+            return (
+              <li key={q.id} className="hud-pip" data-status={status} data-grade={r?.grade ?? undefined} title={`Question ${i + 1}: ${label}`}>
+                <span className="sr-only">{`Question ${i + 1}: ${label}`}</span>
+              </li>
+            );
           })}
         </ol>
         <p className="hud-q">
@@ -82,9 +95,10 @@ export function DiveHud({ state, compact = false }: { state: GameState; compact?
       </div>
       <p className="hud-box hud-score">
         <span className="hud-cap">Points</span>
-        <span className="hud-num" data-testid="points">
+        <span className="hud-num" data-testid="points" aria-hidden>
           {points}
         </span>
+        <span className="sr-only">{totalPoints(state)} points</span>
       </p>
       {!compact && (
         <div className="hud-stage" data-stage={stage.id}>
@@ -159,7 +173,8 @@ const BREATH_SEGMENTS = 25;
 export function BreathMeter({ msLeft, paused = false }: { msLeft: number; paused?: boolean }) {
   const secs = Math.ceil(msLeft / 1000);
   const lit = Math.ceil((msLeft / ANSWER_MS) * BREATH_SEGMENTS);
-  const announce = paused ? "" : secs <= 5 ? "5 seconds left" : secs <= 10 ? "10 seconds left" : "";
+  // Spoken once, at 10 and at 5 seconds; never left saying a number the timer has passed.
+  const announce = paused ? "" : secs === 10 || secs === 5 ? `${secs} seconds left` : "";
   return (
     <div className="breath" data-low={(!paused && secs <= 5) || undefined} data-paused={paused || undefined}>
       <span className="breath-label" aria-hidden>
@@ -238,20 +253,26 @@ export function AnswerBox({
           spellCheck={false}
           enterKeyHint="send"
           dir="auto"
+          aria-describedby={value.length >= MAX_ANSWER_LENGTH - 15 ? "answer-count" : undefined}
         />
+        {value.length >= MAX_ANSWER_LENGTH - 15 && (
+          <p id="answer-count" className="answer-count" data-full={value.length >= MAX_ANSWER_LENGTH || undefined}>
+            {value.length} / {MAX_ANSWER_LENGTH} characters
+          </p>
+        )}
         <div className={notice ? "answer-actions has-notice" : "answer-actions"}>
           <button type="submit" className="px-btn answer-submit" disabled={disabled || !value.trim()}>
             Answer
           </button>
           <button type="button" className="px-btn px-btn-ghost answer-skip" disabled={disabled} onClick={onSkip}>
-            {notice ? "Keep this answer" : "Skip"}
+            {notice && !notice.wrong ? "Keep this answer" : "Skip"}
           </button>
         </div>
       </form>
       {notice?.suggestion ? (
         <div className="answer-notice answer-suggest" role="status">
           <p>
-            <q dir="auto">{notice.input}</q> isn&rsquo;t on our list. Did you mean{" "}
+            <Typed text={notice.input} /> isn&rsquo;t on our list. Did you mean{" "}
             <strong dir="auto">{notice.suggestion.text}</strong>?
           </p>
           <div className="suggest-actions">
@@ -263,10 +284,17 @@ export function AnswerBox({
             </button>
           </div>
         </div>
+      ) : notice?.wrong ? (
+        <div className="answer-notice answer-wrong" role="status">
+          <p>
+            <Typed text={notice.input} /> isn&rsquo;t right.{notice.reason ? <> {notice.reason}</> : null} Try another answer while you still have
+            breath.
+          </p>
+        </div>
       ) : notice && (
         <div className="answer-notice" role="status">
           <p>
-            <q dir="auto">{notice.input}</q> isn&rsquo;t on our list yet.{" "}
+            <Typed text={notice.input} /> isn&rsquo;t on our list yet.{" "}
             {notice.reason ??
               (online
                 ? "It is saved for a reviewer to check, so it won't count as wrong."
@@ -279,13 +307,28 @@ export function AnswerBox({
   );
 }
 
+/**
+ * What the player typed, in quotation marks that stay put: the text is isolated with <bdi>, so
+ * Arabic inside an English sentence reads right to left without flipping the quotes around it.
+ */
+export function Typed({ text }: { text: string }) {
+  return (
+    <span className="typed">
+      &ldquo;<bdi>{text}</bdi>&rdquo;
+    </span>
+  );
+}
+
+/** How long the verdict is shown before "Dive on" takes a press. */
+export const REVEAL_GUARD_MS = 700;
+
 /** An answer that is not on the list, being checked: the breath timer waits. */
 export function Checking({ input }: { input: string }) {
   return (
     <div className="checking" role="status" aria-live="polite">
       <Sprite name="oyster" scale={3} className="checking-shell" />
       <p>
-        Checking <q dir="auto">{input}</q> with the answer checker. Your breath is paused.
+        Checking <Typed text={input} /> with the answer checker. Your breath is paused.
       </p>
     </div>
   );
@@ -357,7 +400,16 @@ export function Reveal({
   online?: boolean;
 }) {
   const next = useRef<HTMLButtonElement>(null);
-  useEffect(() => next.current?.focus({ preventScroll: true }), []);
+  // Focus "Dive on" only after a moment, and ignore it until then: a second press of Enter
+  // (meant for the answer box) would otherwise skip straight past the verdict.
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setReady(true);
+      next.current?.focus({ preventScroll: true });
+    }, REVEAL_GUARD_MS);
+    return () => window.clearTimeout(timer);
+  }, []);
   const answer = getAnswer(question, result.answerId) ?? (result.answerText ? { text: result.answerText, textAr: null } : undefined);
   const full = getAnswer(question, result.answerId);
   const metres = calculateDepth(result.points);
@@ -394,7 +446,7 @@ export function Reveal({
         )}
         {result.input && (result.outcome !== "accepted" || (answer && answer.text !== result.input)) && (
           <p className="reveal-small">
-            You typed <q dir="auto">{result.input}</q>
+            You typed <Typed text={result.input} />
             {result.method === "close"
               ? ", a close spelling."
               : result.method === "suggested"
@@ -454,7 +506,7 @@ export function Reveal({
             )}
           </details>
         )}
-        <button ref={next} type="button" className="px-btn reveal-next" onClick={onNext}>
+        <button ref={next} type="button" className="px-btn reveal-next" onClick={() => ready && onNext()} aria-disabled={!ready}>
           {isLast ? "Surface with your pearl" : "Dive on"}
         </button>
       </div>

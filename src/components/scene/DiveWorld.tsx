@@ -208,7 +208,7 @@ export function DiveWorld({ view, depth, showGrades, sinking, moving, splash }: 
         </span>
         {sinking && view === "dive" && (
           <span className="world-sinking" data-grade={sinking.grade ?? undefined}>
-            <span dir="auto">“{sinking.label}”</span>
+            <span className="world-sinking-text">&ldquo;<bdi>{sinking.label}</bdi>&rdquo;</span>
             {sinking.metres > 0 && <span className="world-sinking-m">▼ {formatMetres(sinking.metres)}</span>}
           </span>
         )}

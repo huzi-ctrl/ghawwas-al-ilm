@@ -45,8 +45,12 @@ async function submit(page: Page, text: string) {
   await page.getByRole("button", { name: "Answer", exact: true }).click();
 }
 
+/** "Dive on" takes a press only after a short guard (a second Enter must not skip the verdict). */
 async function next(page: Page) {
-  await page.locator(".reveal-next").click();
+  const button = page.locator(".reveal-next");
+  if ((await button.getAttribute("aria-disabled")) === "true") await page.clock.runFor(800).catch(() => undefined);
+  await expect(button).toHaveAttribute("aria-disabled", "false");
+  await button.click();
 }
 
 /** Answers every remaining question with a well-known answer and surfaces. */
@@ -207,7 +211,11 @@ test("explains a near miss instead of just rejecting it", async ({ page }) => {
     await openAnswers(page);
     const near = question.nearMisses[0];
     if (near) {
+      // A wrong answer says why and leaves the breath to try again; moving on keeps the explanation.
       await submit(page, near.text);
+      await expect(page.locator(".answer-wrong")).toContainText(near.note);
+      await expect(page.locator("#answer-input")).toBeEnabled();
+      await page.getByRole("button", { name: "Skip" }).click();
       await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "rejected");
       await expect(page.locator(".reveal-nearmiss")).toHaveText(near.note);
       return;
@@ -254,6 +262,8 @@ test("shows the checker's reason when it rules an answer out", async ({ page }) 
   await begin(page);
   await openAnswers(page);
   await submit(page, "Zzyzx Qwerty");
+  await expect(page.locator(".answer-wrong")).toContainText("A novel, not a book of fiqh.");
+  await page.getByRole("button", { name: "Skip" }).click();
   const reveal = page.locator(".reveal");
   await expect(reveal).toHaveAttribute("data-outcome", "rejected");
   await expect(reveal.locator(".reveal-check")).toContainText("A person will review it, so this may change.");
