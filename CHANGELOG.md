@@ -57,8 +57,8 @@ detail.
   review.
 - **Checker limits widened** now that checks are free: 60 per address an hour (was 20), 500 a
   day (was 100), 120 unlisted answers per address an hour (was 60).
-- Not changed, for the owners: "Taj" (Taj Mahal) and "Ibn Kathir" for "a tafsir by its title"
-  are deliberate aliases; the tester's rarity regrades (Minhaj al-Talibin, al-Husary,
+- Not changed, agreed by the owners on 17 December: "Taj" (Taj Mahal) and "Ibn Kathir" for "a tafsir
+  by its title" are deliberate aliases; the tester's rarity regrades (Minhaj al-Talibin, al-Husary,
   al-Wasitiyyah up; Safar, ginger down; al-Layth ibn Sa'd, Tuhfat al-Ahwadhi up) wait for the
   rarity check, because the game promises a rarity never changes once set.
 
