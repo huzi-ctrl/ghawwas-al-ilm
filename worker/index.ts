@@ -4,8 +4,10 @@
 
 import type { Question } from "../src/lib/questions";
 import { handleApi, type Env } from "./api";
-import { forwardEmail, type IncomingEmail } from "./mail";
+import { forwardAddresses, forwardEmail, type IncomingEmail } from "./mail";
 import { chooseVerifier } from "./checker";
+import { buildMime, formatSummary, gatherSummary } from "./summary";
+import { diveNumberAt } from "../src/lib/dailyDeal";
 
 interface AssetsBinding {
   fetch(request: Request): Promise<Response>;
@@ -15,6 +17,29 @@ interface WorkerEnv extends Env {
   ASSETS: AssetsBinding;
   /** Comma-separated addresses that mail to the site's own addresses is forwarded to (secret). */
   MAIL_FORWARD_TO?: string;
+  /** Email Routing's send_email binding, for the owners' daily summary. */
+  MAILER?: { send(message: unknown): Promise<void> };
+  /** "off" stops the daily summary email. */
+  SUMMARY_EMAIL?: string;
+}
+
+/** The owners' daily summary (worker/summary.ts), to every address in MAIL_FORWARD_TO. */
+async function sendDailySummary(env: WorkerEnv, now: Date): Promise<void> {
+  if (env.SUMMARY_EMAIL === "off" || !env.MAILER) return;
+  const to = forwardAddresses(env.MAIL_FORWARD_TO);
+  if (!to.length) return;
+  const { EmailMessage } = await import("cloudflare:email");
+  const summary = await gatherSummary(env.DB, now, diveNumberAt(now.getTime()));
+  const { subject, text } = formatSummary(summary);
+  const from = "summary@ghawwas-al-ilm.co.uk";
+  for (const address of to) {
+    try {
+      const raw = buildMime(from, address, subject, text, now, crypto.randomUUID());
+      await env.MAILER.send(new EmailMessage(from, address, raw));
+    } catch (error) {
+      console.error("daily summary not sent:", error instanceof Error ? error.message : String(error));
+    }
+  }
 }
 
 // Parsed questions are kept between requests on the same worker instance.
@@ -38,6 +63,11 @@ const worker = {
       loadQuestion: (id) => loadQuestion(env, url.origin, id),
       verifier: chooseVerifier(env),
     });
+  },
+
+  // Each evening (wrangler.jsonc "triggers"): the owners' daily summary email.
+  async scheduled(_event: unknown, env: WorkerEnv): Promise<void> {
+    await sendDailySummary(env, new Date());
   },
 
   // Mail to privacy@ (Email Routing → "Send to a Worker"), forwarded to MAIL_FORWARD_TO.

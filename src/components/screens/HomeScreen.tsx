@@ -7,7 +7,7 @@ import { GRADES, gradePoints } from "@/lib/grades";
 import { GRADE_STYLE } from "@/lib/labels";
 import { calculateDepth, QUESTIONS_PER_GAME } from "@/lib/scoring";
 import { formatMetres, STAGE_PEARLS, STAGES } from "@/lib/sea";
-import { dailyStreak } from "@/lib/stats";
+import { dailyStreakInfo, STREAK_SAVER_DIVES } from "@/lib/stats";
 import { TITLES } from "@/lib/titles";
 import { Logo } from "../brand/Logo";
 import { useSheets } from "../chrome/Sheets";
@@ -68,7 +68,7 @@ function BeginDescent() {
 
 function DailyCard() {
   const { state, today, todayDaily, dailyInProgress, history } = useGame();
-  const streak = today ? dailyStreak(history, today) : 0;
+  const { days: streak, saved } = today ? dailyStreakInfo(history, today) : { days: 0, saved: [] as number[] };
   return (
     <section className="panel card daily" aria-labelledby="daily-title">
       <p className="label daily-date">{today ? `Today, ${DATE_FORMAT.format(new Date(`${diveDate(today)}T12:00:00Z`))}` : "Today"}</p>
@@ -106,6 +106,12 @@ function DailyCard() {
           {streak > 0 && (
             <p className="streak">
               Streak: {streak} {streak === 1 ? "day" : "days"}
+              {saved.length > 0 && (
+                <span className="streak-saved">
+                  {" "}
+                  (streak saver used for Dive #{saved[0]}: one missed day in {STREAK_SAVER_DIVES} is forgiven)
+                </span>
+              )}
             </p>
           )}
         </>

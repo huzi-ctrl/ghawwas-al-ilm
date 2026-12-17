@@ -25,6 +25,30 @@ detail.
 - `/api/health` says which service checks answers and whether it searches; the privacy sheet
   names it, and for Gemini says that Google may use what it is sent.
 
+## 17 December 2026 (evening): signatures picked, streak saver, Arabic audio, summary email
+
+- **Signature answers picked** for all 146 live questions (`signature:` lines in content/*.txt):
+  mostly a level-4 answer with an interesting note, with hand-picked overrides (Ghawwas for the
+  pearling words, the hoopoe, Muhammad ibn Maslamah at Badr, Istisqa', Yawm al-Hasrah, Suriname),
+  avoiding contested or living figures and the Prophet's opponents. Change any freely.
+- **Rarity grading with Gemini** (`npm run rarity:grade`, `scripts/rarity-grade.mjs`): one request
+  per question asking for a 1–6 grade per answer (bank content only), cached in `.cache/`, report
+  in `reports/rarity-ai-<date>.md` (not committed). Needs GEMINI_API_KEY in `.dev.vars`.
+- **Streak saver**: one missed day is forgiven if no other was in the 30 dives after it; two in a
+  row end the streak (`dailyStreakInfo` in src/lib/stats.ts); the home screen says when it was used.
+- **Week's best diver** on every group board (most points over the last 7 daily dives).
+- **Hear it in Arabic**: a 🔊 button by a revealed answer's Arabic name, using the device's own
+  Arabic voice (Web Speech; shown only when the device has one; nothing is sent).
+- **Owners' daily summary email** (`worker/summary.ts`, `scheduled()` in worker/index.ts, cron
+  20:00 UTC, `send_email` binding MAILER): plays, checks, new answers, what waits for review,
+  group activity; counts only. To MAIL_FORWARD_TO (verified Email Routing addresses), from
+  summary@ghawwas-al-ilm.co.uk. `"SUMMARY_EMAIL": "off"` in vars stops it.
+- **Auto-deploy from GitHub** (`.github/workflows/deploy.yml`): on every push to main, checks,
+  migrations, deploy, health check. Skips until the repository secrets CLOUDFLARE_API_TOKEN and
+  CLOUDFLARE_ACCOUNT_ID are set.
+- "Al-Nawawi" (and "Sharh al-Nawawi", "Imam Nawawi") now counts as his Sharh Sahih Muslim for the
+  hadith-commentaries question, as agreed for Ibn Kathir.
+
 ## 17 December 2026: friends' groups
 
 - **Dive with friends** (home screen card, `src/components/friends/Friends.tsx`): make a private

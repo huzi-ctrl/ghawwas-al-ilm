@@ -7,6 +7,7 @@ ar: اذكر غزوة أو سرية في حياة النبي ﷺ
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah; Ibn Sa'd, al-Tabaqat al-Kubra (the ghazawat and the saraya)
 stopwords: battle, ghazwah, ghazwa, ghazwat, ghazvah, expedition, invasion, raid, siege, campaign, of, day, yawm, treaty, banu, bani, bany, غزوة, معركة, بني, بنو
+signature: Usamah's expedition
 answers:
 level: 1
 Badr | بدر | Badr al-Kubra; Great Badr |  | 2 AH; Ibn Hisham, al-Sirah
@@ -66,6 +67,7 @@ ar: اذكر شخصًا أو ملَكًا أو جنيًّا أو صنمًا سُ
 difficulty: medium
 source: Names as they appear in the Qur'an.
 stopwords: the
+signature: Mika'il
 answers:
 level: 1
 Maryam | مريم | Mary; Mariam; Maryam bint Imran |  | Qur'an 19:16; 66:12
@@ -145,6 +147,7 @@ ar: اذكر حدثًا من أحداث السيرة النبوية
 difficulty: easy
 source: Ibn Hisham, al-Sirah al-Nabawiyyah; Ibn Sa'd, al-Tabaqat al-Kubra.
 stopwords: the, of, a, an, to, event, battle
+signature: The Year of Sorrow
 answers:
 level: 1
 @his-birth-the-year-of-the-elephant His birth (the Year of the Elephant) | مولده | Birth; Mawlid; Year of the Elephant |  |  | birth; born; mawlid; elephant
@@ -193,6 +196,7 @@ prompt: Name a member of the Prophet's ﷺ family (wife, child, grandchild, pare
 ar: اذكر أحدًا من آل النبي ﷺ: زوجة أو ولدًا أو حفيدًا أو والدًا أو عمًا أو عمة أو صهرًا، أو إحدى مرضعاته
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah; Ibn Sa'd, al-Tabaqat al-Kubra; Ibn al-Qayyim, Zad al-Ma'ad (his wives, children, uncles and aunts)
+signature: Zaynab
 answers:
 level: 1
 Khadijah | خديجة | Khadija bint Khuwaylid | His first wife
@@ -253,6 +257,7 @@ prompt: Name one of the names or titles of the Prophet Muhammad ﷺ
 ar: اذكر اسمًا من أسماء النبي محمد ﷺ أو لقبًا من ألقابه
 difficulty: medium
 source: Al-Bukhari 3532 and Muslim 2354-2355 (his names); the Qur'an; al-Qadi 'Iyad, al-Shifa (chapter on his names)
+signature: Al-Sadiq al-Masduq
 answers:
 level: 1
 Muhammad | محمد | Mohammed; Mohammad |  | Al 'Imran 3:144
@@ -306,6 +311,7 @@ ar: اذكر معجزة من معجزات الأنبياء في القرآن أ�
 difficulty: medium
 source: The Qur'an and authentic hadith; the reference is given with each answer
 stopwords: the, a, of, miracle
+signature: The table spread from heaven
 answers:
 level: 1
 The Qur'an | القرآن | Quran; Koran | The lasting miracle of Muhammad ﷺ | Al-Isra' 17:88 | quran
@@ -352,6 +358,7 @@ prompt: Name a place connected with the life of the Prophet ﷺ
 ar: اذكر مكانًا يرتبط بسيرة النبي ﷺ
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah; Yaqut al-Hamawi, Mu'jam al-Buldan
+signature: The lands of Banu Sa'd
 answers:
 level: 1
 Makkah | مكة | Mecca; Makka | His birthplace
@@ -406,6 +413,7 @@ prompt: Name someone who opposed the Prophet ﷺ in his lifetime (some later bec
 ar: اذكر أحدًا عادى النبي ﷺ في حياته (وقد أسلم بعضهم لاحقًا)
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah; Ibn Hajar, al-Isabah (for those who later accepted Islam)
+signature: Abu Sufyan
 answers:
 level: 1
 Abu Jahl | أبو جهل | 'Amr ibn Hisham; Abu al-Hakam | Killed at Badr
@@ -456,6 +464,7 @@ ar: اذكر قصة من قصص القرآن
 difficulty: medium
 source: The Qur'an; the passage is given with each answer. Ibn Kathir, Qisas al-Anbiya'.
 stopwords: the, story, of, a, and
+signature: Sulayman and the Queen of Sheba
 answers:
 level: 1
 Yusuf and his brothers | يوسف وإخوته | Joseph; Story of Yusuf; The well |  | Surat Yusuf (12) | yusuf; joseph; brothers+well
@@ -510,6 +519,7 @@ difficulty: medium
 source: Al-Nawawi, al-Adhkar; Sa'id al-Qahtani, Hisn al-Muslim. The hadith is given with each answer.
 stopwords: the, a, du'a, dua, dhikr, when, for, on
 category: hadith
+signature: Visiting the sick
 answers:
 level: 1
 Before eating | قبل الطعام | Bismillah before eating; Before a meal | "Say Bismillah" | Al-Bukhari 5376 | before+eat; before+meal; start+eat
@@ -566,6 +576,7 @@ ar: اذكر حاكمًا من حكام المغرب أو الأندلس من غ
 difficulty: hard
 source: Ibn Khaldun, Kitab al-'Ibar; Ibn 'Idhari, al-Bayan al-Mughrib; C. E. Bosworth, The New Islamic Dynasties
 category: history
+signature: Ibrahim ibn al-Aghlab
 answers:
 level: 1
 Yusuf ibn Tashfin | يوسف بن تاشفين | Ibn Tashfin | Almoravid ruler who won at al-Zallaqah (1086)

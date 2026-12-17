@@ -7,6 +7,7 @@ ar: اذكر كتابًا إسلاميًّا مشهورًا غير القرآن 
 difficulty: medium
 source: Each book with its author.
 stopwords: kitab, the, book, of
+signature: Al-Mabsut
 answers:
 level: 1
 Ihya' 'Ulum al-Din | إحياء علوم الدين | Ihya; Ihya Ulum al-Din; Revival of the Religious Sciences |  | Al-Ghazali
@@ -96,6 +97,7 @@ ar: اذكر كتابًا في تفسير القرآن باسمه
 difficulty: medium
 source: Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 stopwords: tafsir, al, kitab
+signature: Al-Muharrar al-Wajiz
 answers:
 level: 1
 Tafsir Ibn Kathir | تفسير ابن كثير | Tafsir al-Qur'an al-'Azim; Ibn Kathir | By Ibn Kathir (d. 774)
@@ -230,6 +232,7 @@ source: Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Y
 note: Books from all four Sunni schools count; the schools' own questions list many more.
 stopwords: kitab, al
 include: books-hanafi, books-maliki, books-shafii, books-hanbali
+signature: Al-Bahr al-Ra'iq
 answers:
 level: 1
 Al-Muwatta' | الموطأ | Muwatta; Muwatta Malik | By Malik (d. 179), both hadith and fiqh
@@ -340,6 +343,7 @@ ar: اذكر كتابًا في أصول الفقه
 difficulty: hard
 source: Hajji Khalifah, Kashf al-Zunun; histories of usul al-fiqh. Years are the authors' death years AH.
 stopwords: kitab, al
+signature: Minhaj al-Wusul
 answers:
 level: 1
 Al-Risalah of al-Shafi'i | الرسالة للشافعي | Al-Risalah; Risalah | The first book of usul, by al-Shafi'i (d. 204)
@@ -457,6 +461,7 @@ ar: اذكر كتابًا مشهورًا في العقيدة
 difficulty: hard
 source: Hajji Khalifah, Kashf al-Zunun; histories of kalam and of the creed of the people of hadith. Years are the authors' death years AH.
 stopwords: kitab, al
+signature: Dar' Ta'arud al-'Aql wa al-Naql
 answers:
 level: 1
 Al-'Aqidah al-Tahawiyyah | العقيدة الطحاوية | Tahawiyyah; Aqidah Tahawiyya | By al-Tahawi (d. 321)
@@ -565,6 +570,7 @@ ar: اذكر كتابًا في سيرة النبي ﷺ أو مغازيه أو ش
 difficulty: medium
 source: Hajji Khalifah, Kashf al-Zunun; histories of sirah writing. Years are the authors' death years AH.
 stopwords: kitab, al
+signature: Al-Rawd al-Unuf
 answers:
 level: 1
 Sirat Ibn Hisham | سيرة ابن هشام | Ibn Hisham; Al-Sirah al-Nabawiyyah of Ibn Hisham | By Ibn Hisham (d. 218), from Ibn Ishaq
@@ -653,6 +659,7 @@ ar: اذكر كتابًا مشهورًا في التاريخ أو التراجم
 difficulty: hard
 source: Franz Rosenthal, A History of Muslim Historiography; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 stopwords: kitab, al, tarikh
+signature: Al-Isti'ab
 answers:
 level: 1
 Tarikh al-Tabari | تاريخ الطبري | Tarikh al-Rusul wa al-Muluk; History of the Prophets and Kings | By al-Tabari (d. 310)
@@ -773,6 +780,7 @@ ar: اذكر كتابًا في رجال الحديث وتراجمهم وأحوا
 difficulty: hard
 source: Al-Kattani, al-Risalah al-Mustatrafah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 stopwords: kitab, al
+signature: Al-Majruhin
 answers:
 level: 1
 Mizan al-I'tidal | ميزان الاعتدال | Mizan | By al-Dhahabi (d. 748)
@@ -855,6 +863,7 @@ ar: اذكر كتابًا مشهورًا في الرقائق أو السلوك �
 difficulty: medium
 source: Hajji Khalifah, Kashf al-Zunun; histories of Sufism and of the literature of zuhd. Years are the authors' death years AH.
 stopwords: kitab, al
+signature: Qut al-Qulub
 answers:
 level: 1
 Ihya' 'Ulum al-Din | إحياء علوم الدين | Ihya; Revival of the Religious Sciences | By al-Ghazali (d. 505)
@@ -957,6 +966,7 @@ ar: اذكر متنًا أو منظومة تعليمية يحفظها طلاب �
 difficulty: hard
 source: The traditional curricula of the madrasas (e.g. al-Azhar, the Mauritanian mahadir, the Deobandi Dars-i Nizami); Hajji Khalifah, Kashf al-Zunun
 stopwords: matn, al, manzumah, nazm
+signature: Dalil al-Talib
 answers:
 level: 1
 Al-Ajurrumiyyah | الآجرومية | Ajurrumiyya | Grammar, by Ibn Ajurrum
@@ -1014,6 +1024,7 @@ ar: اذكر كتابًا من كتب أبي حامد الغزالي
 difficulty: hard
 source: 'Abd al-Rahman Badawi, Mu'allafat al-Ghazali; Maurice Bouyges, Essai de chronologie des œuvres d'al-Ghazali. Attributions marked for checking are disputed.
 stopwords: kitab, al
+signature: Ayyuha al-Walad
 answers:
 level: 1
 Ihya' 'Ulum al-Din | إحياء علوم الدين | Ihya; Revival of the Religious Sciences | His great work on religious life
@@ -1071,6 +1082,7 @@ ar: اذكر كتابًا لابن تيمية أو لتلميذه ابن الق�
 difficulty: hard
 source: Ibn Rushayyiq, Asma' Mu'allafat Ibn Taymiyyah; Bakr Abu Zayd, Ibn Qayyim al-Jawziyyah: Hayatuh wa Atharuh
 stopwords: kitab, al
+signature: Al-Istiqamah
 answers:
 level: 1
 Majmu' al-Fatawa | مجموع الفتاوى | Majmoo al-Fatawa | Ibn Taymiyyah's collected works, gathered by Ibn Qasim
@@ -1190,6 +1202,7 @@ ar: اذكر كتابًا من كتب جلال الدين السيوطي
 difficulty: hard
 source: Al-Suyuti's own list in Husn al-Muhadarah and al-Tahadduth bi-Ni'mat Allah; Hajji Khalifah, Kashf al-Zunun
 stopwords: kitab, al
+signature: Tanwir al-Hawalik
 answers:
 level: 1
 Tafsir al-Jalalayn | تفسير الجلالين | Jalalayn | Completed from Jalal al-Din al-Mahalli's start
@@ -1285,6 +1298,7 @@ ar: اذكر كتابًا من كتب الفقه الحنفي
 difficulty: hard
 source: Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 stopwords: kitab, al, of
+signature: Al-Nahr al-Fa'iq
 answers:
 level: 1
 Al-Hidayah | الهداية | Hidaya; Al-Hidayah fi Sharh Bidayat al-Mubtadi | By Burhan al-Din al-Marghinani (d. 593)
@@ -1457,6 +1471,7 @@ ar: اذكر كتابًا من كتب الفقه المالكي
 difficulty: hard
 source: Ibn Farhun, al-Dibaj al-Mudhahhab; Makhluf, Shajarat al-Nur al-Zakiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 stopwords: kitab, al, of
+signature: Al-Talqin
 answers:
 level: 1
 Al-Muwatta' | الموطأ | Muwatta; Muwatta Malik | By Imam Malik (d. 179), both hadith and fiqh
@@ -1578,6 +1593,7 @@ ar: اذكر كتابًا من كتب الفقه الشافعي
 difficulty: hard
 source: Ibn Qadi Shuhbah, Tabaqat al-Shafi'iyyah; Taj al-Din al-Subki, Tabaqat al-Shafi'iyyah al-Kubra; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 stopwords: kitab, al, of
+signature: Nihayat al-Matlab
 answers:
 level: 1
 Al-Umm | الأم | Kitab al-Umm | By al-Shafi'i (d. 204)
@@ -1702,6 +1718,7 @@ ar: اذكر كتابًا من كتب الفقه الحنبلي
 difficulty: hard
 source: Ibn Abi Ya'la, Tabaqat al-Hanabilah; Ibn Rajab, Dhayl Tabaqat al-Hanabilah; Bakr Abu Zayd, al-Madkhal al-Mufassal li-Madhhab al-Imam Ahmad. Years are the authors' death years AH.
 stopwords: kitab, al, of
+signature: Sharh Muntaha al-Iradat
 answers:
 level: 1
 Al-Mughni | المغني | Al-Mughni of Ibn Qudamah | By Ibn Qudamah (d. 620)

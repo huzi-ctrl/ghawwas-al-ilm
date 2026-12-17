@@ -3,7 +3,7 @@ import { dailyQuestions, diveNumberAt, msUntilNextDive, nextDiveAt, todayFromDev
 import { dealDailyQuestions } from "./dailyDeal";
 import { CATEGORIES, QUESTIONS } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
-import { dailyStreak, deeperThanShare, scoreCurve } from "./stats";
+import { dailyStreak, dailyStreakInfo, deeperThanShare, scoreCurve } from "./stats";
 
 const at = (...a: [number, number, number, number?, number?, number?]) => Date.UTC(...a);
 
@@ -112,8 +112,21 @@ describe("personal stats", () => {
     const history = [dive("d1", 1, "daily", 1), dive("d2", 1, "daily", 2), dive("d3", 1, "daily", 3), dive("p", 1)];
     expect(dailyStreak(history, 3)).toBe(3);
     expect(dailyStreak(history, 4)).toBe(3);
-    expect(dailyStreak(history, 5)).toBe(0);
+    // Missing yesterday (dive 4) is forgiven by the streak saver; two missed days are not.
+    expect(dailyStreak(history, 5)).toBe(3);
+    expect(dailyStreak(history, 6)).toBe(0);
     expect(dailyStreak([], 1)).toBe(0);
+  });
+
+  it("forgives one missed day in 30 dives, and never two in a row", () => {
+    const daily = (...dives: number[]) => dives.map((n) => dive(`d${n}`, 1, "daily", n));
+    // Dives 1–10 except 5: one day saved.
+    expect(dailyStreakInfo(daily(1, 2, 3, 4, 6, 7, 8, 9, 10), 10)).toEqual({ days: 9, saved: [5] });
+    // A second miss within 30 dives ends the streak there.
+    expect(dailyStreakInfo(daily(1, 2, 4, 5, 6, 8, 9, 10), 10)).toEqual({ days: 6, saved: [7] });
+    // Misses 30 dives apart are both forgiven.
+    const long = Array.from({ length: 70 }, (_, i) => i + 1).filter((n) => n !== 20 && n !== 50);
+    expect(dailyStreakInfo(daily(...long), 70)).toEqual({ days: 68, saved: [50, 20] });
   });
 
   it("draws a curve that peaks at 1 near the scores", () => {

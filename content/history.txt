@@ -7,6 +7,7 @@ ar: اذكر دولة أو خلافة أو سلطنة إسلامية
 difficulty: medium
 source: Dates are approximate ruling periods (CE).
 stopwords: dynasty, dynasties, empire, caliphate, khilafah, khilafat, sultanate, sultanates, kingdom, state, emirate, house, of, period, rule, era, caliphs, sultans, the, الدولة, دولة, سلطنة, إمبراطورية, خلافة, الخلافة
+signature: Caliphate of Córdoba
 answers:
 level: 1
 Ottoman | العثمانية | Ottomans; Ottoman Empire; Osmanli; Uthmani; Uthmaniyya |  | c. 1299–1922
@@ -102,6 +103,7 @@ ar: اذكر خليفة أو أميرًا من بني أمية في دمشق أ�
 difficulty: hard
 source: Al-Tabari, Tarikh al-Rusul wa al-Muluk (Damascus); al-Maqqari, Nafh al-Tib, and Ibn 'Idhari, al-Bayan al-Mughrib (Córdoba)
 stopwords: caliph, khalifah, khalifa, amir, muminin, the
+signature: Al-Hakam II (al-Mustansir)
 answers:
 level: 1
 @muawiyah-i Mu'awiyah I | معاوية بن أبي سفيان | Muawiyah; Muawiya; Mu'awiya; Muawiyah ibn Abi Sufyan; Muawiya bin Abi Sufyan; Muawiyah 1 |  | Reigned 661–680 CE
@@ -151,6 +153,7 @@ ar: اذكر عالمًا أو طبيبًا أو فيلسوفًا أو رحال�
 difficulty: medium
 source: Figures of the scientific and intellectual history of the Islamic world.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
+signature: Al-Zahrawi (Albucasis)
 answers:
 level: 1
 @ibn-sina-avicenna Ibn Sina (Avicenna) | ابن سينا | Ibn Sina; Avicenna
@@ -226,6 +229,7 @@ ar: اذكر خليفة عباسيًّا
 difficulty: hard
 source: The 37 Abbasid caliphs of Baghdad, 750–1258 CE.
 stopwords: caliph, khalifah, khalifa, the
+signature: Al-Musta'sim
 answers:
 level: 1
 Harun al-Rashid | هارون الرشيد | Harun; Haroon al-Rasheed; Al-Rashid; Rashid |  | Reigned 786–809 CE
@@ -280,6 +284,7 @@ ar: اذكر معركة وقعت بعد وفاة النبي ﷺ
 difficulty: medium
 source: Dates are CE.
 stopwords: battle, of, the, siege, conquest, day, yawm, maraka, معركة
+signature: Talas
 answers:
 level: 1
 Yarmuk | اليرموك | Yarmouk |  | 636 CE
@@ -351,6 +356,7 @@ ar: اذكر سلطانًا أو إمبراطورًا أو نوابًا مسلم
 difficulty: hard
 source: Standard histories of the Delhi Sultanate, the Mughal empire and the regional sultanates (e.g. The Cambridge History of India; Encyclopaedia of Islam)
 stopwords: emperor, the, great
+signature: Siraj ud-Daulah
 answers:
 level: 1
 Akbar | أكبر | Akbar the Great; Akbar I |  | Reigned 1556–1605
@@ -415,6 +421,7 @@ ar: اذكر سلطانًا عثمانيًّا
 difficulty: medium
 source: The 36 Ottoman sultans, c. 1299–1922.
 stopwords: sultan, the, khan, han
+signature: Murad I
 answers:
 level: 1
 Mehmed II | محمد الفاتح | Mehmet II; Mehmed the Conqueror; Fatih; Muhammad al-Fatih; Muhammad II; Mehmed; Mehmet; Muhammad |  | Reigned 1444–1446, 1451–1481
@@ -471,6 +478,7 @@ ar: اذكر قائدًا عسكريًّا مسلمًا مشهورًا
 difficulty: medium
 source: Commanders of Muslim armies through history.
 stopwords: general, commander, sultan, the
+signature: Musa ibn Nusayr
 answers:
 level: 1
 Khalid ibn al-Walid | خالد بن الوليد | Khalid; Khalid bin Walid; Sayf Allah
@@ -527,6 +535,7 @@ ar: اذكر شخصية عثمانية مشهورة لم تكن سلطانًا
 difficulty: hard
 source: Encyclopaedia of Islam; Caroline Finkel, Osman's Dream. Years are death years CE.
 stopwords: pasha, pasa, efendi, reis
+signature: Akşemseddin
 answers:
 level: 1
 Mimar Sinan | معمار سنان | Sinan; Architect Sinan | Chief architect of the empire (d. 1588)
@@ -583,6 +592,7 @@ prompt: Name a Fatimid caliph, an Ayyubid sultan or a Mamluk sultan
 ar: اذكر خليفة فاطميًا أو سلطانًا أيوبيًا أو سلطانًا مملوكيًا
 difficulty: hard
 source: Al-Maqrizi, Itti'az al-Hunafa' and al-Suluk; Ibn Taghribirdi, al-Nujum al-Zahirah; C. E. Bosworth, The New Islamic Dynasties
+signature: Al-Salih Ayyub
 answers:
 level: 1
 Salah al-Din | صلاح الدين | Saladin; Salahuddin; Salah al-Din al-Ayyubi | Founder of the Ayyubid state (r. 1171–1193)
@@ -636,6 +646,7 @@ prompt: Name an office or institution of the classical Islamic state or society
 ar: اذكر منصبًا أو مؤسسة من مؤسسات الدولة أو المجتمع في الحضارة الإسلامية
 difficulty: medium
 source: Al-Mawardi, al-Ahkam al-Sultaniyyah; al-Qalqashandi, Subh al-A'sha; Encyclopaedia of Islam
+signature: Barid
 answers:
 level: 1
 Caliph (khalifah) | الخليفة | Khalifah; Khalifa; Caliphate |
@@ -691,6 +702,7 @@ prompt: Name a city founded by Muslims
 ar: اذكر مدينة أسسها المسلمون
 difficulty: medium
 source: Yaqut al-Hamawi, Mu'jam al-Buldan; al-Baladhuri, Futuh al-Buldan; Encyclopaedia of Islam. Dates CE.
+signature: Fatehpur Sikri
 answers:
 level: 1
 Baghdad | بغداد | Madinat al-Salam | Founded by the Abbasid caliph al-Mansur (762)
@@ -742,6 +754,7 @@ prompt: Name a figure from the era of the Crusades, on either side
 ar: اذكر شخصية من عصر الحروب الصليبية من أي طرف
 difficulty: medium
 source: Ibn al-Athir, al-Kamil; Abu Shamah, Kitab al-Rawdatayn; Steven Runciman, A History of the Crusades
+signature: Al-Kamil
 answers:
 level: 1
 Salah al-Din | صلاح الدين | Saladin; Salahuddin | Retook Jerusalem in 1187
@@ -798,6 +811,7 @@ prompt: Name a Muslim traveller or geographer
 ar: اذكر رحالة أو جغرافيًا مسلمًا
 difficulty: hard
 source: S. Maqbul Ahmad, A History of Arab-Islamic Geography; Encyclopaedia of Islam. Years are death years CE.
+signature: Nasir Khusraw
 answers:
 level: 1
 Ibn Battutah | ابن بطوطة | Ibn Battuta | Travelled for nearly thirty years (d. c. 1369)

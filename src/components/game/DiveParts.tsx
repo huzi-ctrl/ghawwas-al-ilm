@@ -334,7 +334,45 @@ export function Checking({ input }: { input: string }) {
   );
 }
 
-function AnswerName({ answer }: { answer: Pick<Answer, "text" | "textAr"> }) {
+/** An Arabic voice on this device, if it has one (voices load after the page, so it is watched). */
+function useArabicVoice(): SpeechSynthesisVoice | null {
+  const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(null);
+  useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const pick = () => setVoice(window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith("ar")) ?? null);
+    pick();
+    window.speechSynthesis.addEventListener("voiceschanged", pick);
+    return () => window.speechSynthesis.removeEventListener("voiceschanged", pick);
+  }, []);
+  return voice;
+}
+
+/** Says an answer's Arabic name with the device's own Arabic voice (nothing is sent anywhere). */
+function SayArabic({ text }: { text: string }) {
+  const voice = useArabicVoice();
+  if (!voice) return null;
+  return (
+    <button
+      type="button"
+      className="say-ar"
+      aria-label={`Hear "${text}" in Arabic`}
+      title="Hear it in Arabic"
+      onClick={() => {
+        const speech = window.speechSynthesis;
+        speech.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.voice = voice;
+        utterance.lang = voice.lang;
+        utterance.rate = 0.85;
+        speech.speak(utterance);
+      }}
+    >
+      <span aria-hidden>🔊</span>
+    </button>
+  );
+}
+
+function AnswerName({ answer, speak = false }: { answer: Pick<Answer, "text" | "textAr">; speak?: boolean }) {
   return (
     <>
       <span dir="auto">{answer.text}</span>
@@ -343,6 +381,7 @@ function AnswerName({ answer }: { answer: Pick<Answer, "text" | "textAr"> }) {
           {answer.textAr}
         </span>
       )}
+      {speak && answer.textAr && <SayArabic text={answer.textAr} />}
     </>
   );
 }
@@ -440,7 +479,7 @@ export function Reveal({
         </p>
         {answer && (
           <p className="reveal-answer">
-            <AnswerName answer={answer} />
+            <AnswerName answer={answer} speak />
           </p>
         )}
         {result.signature && (
@@ -498,7 +537,7 @@ export function Reveal({
             {flagged && <p className="reveal-small reveal-flag">This answer is marked for a reviewer to check before it is relied on.</p>}
             {showSignature && (
               <p className="reveal-small reveal-signature-hint">
-                <span aria-hidden>✨</span> This question&rsquo;s signature answer: <AnswerName answer={signature!} />
+                <span aria-hidden>✨</span> This question&rsquo;s signature answer: <AnswerName answer={signature!} speak />
               </p>
             )}
             {examples.length > 0 && (

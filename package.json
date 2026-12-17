@@ -24,7 +24,8 @@
     "db:migrate:local": "wrangler d1 migrations apply ghawwas-al-ilm --local",
     "db:backup": "node scripts/db-backup.mjs",
     "check": "npm run bank -- --check && npm run schedule -- --check && npm run typecheck && npm run lint && npm test",
-    "rarity:check": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --disable-warning=ExperimentalWarning scripts/rarity-check.mjs"
+    "rarity:check": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --disable-warning=ExperimentalWarning scripts/rarity-check.mjs",
+    "rarity:grade": "node scripts/rarity-grade.mjs"
   },
   "dependencies": {
     "@fontsource-variable/pixelify-sans": "^5.3.1",

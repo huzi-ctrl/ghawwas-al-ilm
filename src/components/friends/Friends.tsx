@@ -31,24 +31,39 @@ function takeInviteCode(): string {
   return codeFrom(code);
 }
 
+/** The member with the most points over the last 7 daily dives (ties share it), or null. */
+export function weeksBest(board: Board): { names: string[]; week: number } | null {
+  const top = Math.max(0, ...board.members.map((m) => m.week));
+  if (top === 0) return null;
+  return { names: board.members.filter((m) => m.week === top).map((m) => m.nickname), week: top };
+}
+
 function BoardTable({ board }: { board: Board }) {
   if (!board.members.length) return null;
+  const best = weeksBest(board);
   return (
-    <ol className="board">
-      {board.members.map((m, i) => (
-        <li key={m.nickname} className="board-row" data-you={m.you || undefined}>
-          <span className="board-place">{m.points === null ? "–" : i + 1}</span>
-          <span className="board-name">
-            <bdi>{m.nickname}</bdi>
-            {m.you && <span className="board-you"> (you)</span>}
-          </span>
-          <span className="board-points">{m.points === null ? "not yet" : `${m.points} pts`}</span>
-          <span className="board-week" title={`Last 7 daily dives`}>
-            week {m.week}
-          </span>
-        </li>
-      ))}
-    </ol>
+    <>
+      {best && (
+        <p className="board-best">
+          <span aria-hidden>🏅</span> Best diver this week: <bdi>{best.names.join(" & ")}</bdi>, {best.week} points over the last 7 dives
+        </p>
+      )}
+      <ol className="board">
+        {board.members.map((m, i) => (
+          <li key={m.nickname} className="board-row" data-you={m.you || undefined}>
+            <span className="board-place">{m.points === null ? "–" : i + 1}</span>
+            <span className="board-name">
+              <bdi>{m.nickname}</bdi>
+              {m.you && <span className="board-you"> (you)</span>}
+            </span>
+            <span className="board-points">{m.points === null ? "not yet" : `${m.points} pts`}</span>
+            <span className="board-week" title={`Last 7 daily dives`}>
+              week {m.week}
+            </span>
+          </li>
+        ))}
+      </ol>
+    </>
   );
 }
 
@@ -178,7 +193,14 @@ export function FriendsCard() {
           {mode === "make" ? (
             <label className="field">
               <span className="field-label">Group name</span>
-              <input className="px-input" value={name} maxLength={GROUP_NAME_MAX} onChange={(e) => setName(e.target.value)} placeholder="Family, class, masjid…" dir="auto" />
+              <input
+                className="px-input"
+                value={name}
+                maxLength={GROUP_NAME_MAX}
+                onChange={(e) => setName(e.target.value)}
+                placeholder="Family, class, masjid…"
+                dir="auto"
+              />
             </label>
           ) : (
             <label className="field">
@@ -234,7 +256,7 @@ export function FriendsBoards({ dive, points, send }: { dive: number; points: nu
       const rest = await Promise.all(
         loadGroups()
           .filter((g) => !posted.some((b) => b.code === g.code))
-          .map((g) => fetchBoard(g, dive))
+          .map((g) => fetchBoard(g, dive)),
       );
       if (live) setBoards([...posted, ...rest.filter((b): b is Board => b !== null)]);
     })();
