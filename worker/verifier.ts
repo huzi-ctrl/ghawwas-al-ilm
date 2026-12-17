@@ -168,9 +168,19 @@ export function searchedUrls(content: Block[]): Map<string, string> {
 
 /** The last JSON object in the model's text. */
 export function extractJson(text: string): Record<string, unknown> | null {
+  // A reply that is only the object (Gemini's JSON mode) is read in one go.
+  try {
+    const whole = JSON.parse(text.trim());
+    if (whole && typeof whole === "object" && !Array.isArray(whole)) return whole as Record<string, unknown>;
+  } catch {
+    // not a bare object: look for the last one in the text
+  }
   const end = text.lastIndexOf("}");
   if (end < 0) return null;
-  for (let start = text.lastIndexOf("{", end); start >= 0; start = text.lastIndexOf("{", start - 1)) {
+  // Only the last few openings are tried: a runaway reply full of braces must not cost seconds of CPU
+  // (the Worker is stopped past its CPU limit, as happened on 17 December 2026).
+  let tries = 0;
+  for (let start = text.lastIndexOf("{", end); start >= 0 && tries++ < 40; start = text.lastIndexOf("{", start - 1)) {
     try {
       const value = JSON.parse(text.slice(start, end + 1));
       if (value && typeof value === "object" && !Array.isArray(value)) return value as Record<string, unknown>;

@@ -457,7 +457,9 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
   let verdict: Verdict;
   try {
     verdict = await deps.verifier.check(question, input);
-  } catch {
+  } catch (error) {
+    // The provider's own message (status and the start of its reply), for Workers Logs.
+    console.error("answer checker failed:", error instanceof Error ? error.message : String(error));
     return savePending("The answer checker could not be reached: saved for a reviewer instead.", true);
   }
   await recordUsage(db, day, verdict);

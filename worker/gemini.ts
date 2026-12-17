@@ -25,6 +25,8 @@ export interface GeminiOptions {
 export const GEMINI_DEFAULT_MODEL = "gemini-3.5-flash-lite";
 export const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta";
 const DEFAULT_TIMEOUT_MS = 22_000;
+/** Most reply text searched for the verdict's JSON object. */
+const MAX_TEXT = 8_000;
 
 interface Part {
   text?: string;
@@ -76,7 +78,8 @@ export function readGeminiVerdict(reply: GeminiReply, model: string, search: boo
       if (sources.length >= 3) break;
     }
   }
-  return verdictFromJson(extractJson(text), sources, usage, model, search);
+  // A verdict is a few hundred characters; a runaway reply is not searched in full.
+  return verdictFromJson(extractJson(text.length > MAX_TEXT ? text.slice(0, MAX_TEXT) : text), sources, usage, model, search);
 }
 
 /** A verifier that calls the Gemini API, with or without Google Search. */
@@ -94,7 +97,7 @@ export function geminiVerifier(options: GeminiOptions): Verifier {
         contents: [{ role: "user", parts: [{ text: buildUserMessage(question, input) }] }],
         ...(search ? { tools: [{ google_search: {} }] } : {}),
         generationConfig: {
-          maxOutputTokens: options.maxTokens ?? 4096,
+          maxOutputTokens: options.maxTokens ?? 1024,
           // Without tools the reply can be held to JSON; with search the prompt asks for it instead.
           ...(search ? {} : { responseMimeType: "application/json" }),
         },
@@ -110,7 +113,28 @@ export function geminiVerifier(options: GeminiOptions): Verifier {
         const detail = await response.text().catch(() => "");
         throw new Error(`Gemini API ${response.status}: ${detail.slice(0, 200)}`);
       }
-      return readGeminiVerdict((await response.json()) as GeminiReply, model, search);
+      const raw = await response.text();
+      const started = Date.now();
+      let reply: GeminiReply = {};
+      try {
+        reply = JSON.parse(raw) as GeminiReply;
+      } catch {
+        // an unreadable reply is treated like an empty one: the answer waits for review
+      }
+      const verdict = readGeminiVerdict(reply, model, search);
+      const c = reply.candidates?.[0];
+      console.log(
+        JSON.stringify({
+          checker: "gemini",
+          bytes: raw.length,
+          finish: c?.finishReason ?? null,
+          parts: c?.content?.parts?.length ?? 0,
+          tokens: reply.usageMetadata ?? null,
+          verdict: verdict.verdict,
+          readMs: Date.now() - started,
+        })
+      );
+      return verdict;
     },
   };
 }

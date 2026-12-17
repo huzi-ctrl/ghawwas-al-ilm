@@ -18,6 +18,10 @@ detail.
   or without a web source keeps its points but is flagged; the review page lists flagged answers
   first and the tabs count them. Any review decision clears the flag. Answers left for review
   keep the checker's name for them, its 1–6 grade (pre-filled as the rarity) and its confidence.
+- Live since 17 December with a Gemini free-tier key. Two early checks hit the Worker's CPU limit
+  (error 1102) while reading Gemini's reply; the reply budget is now 1,024 tokens, a bare JSON
+  reply is parsed directly, and `extractJson` tries at most 40 openings. Each Gemini check logs
+  its reply size, finish reason and tokens (Workers Logs); checker errors are logged too.
 - `/api/health` says which service checks answers and whether it searches; the privacy sheet
   names it, and for Gemini says that Google may use what it is sent.
 

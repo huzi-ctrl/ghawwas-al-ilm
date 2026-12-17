@@ -30,6 +30,14 @@ const good = {
 };
 
 describe("reading the checker's reply", () => {
+  it("reads a bare JSON reply directly, and gives up quickly on a runaway reply full of braces", () => {
+    expect(extractJson('  {"verdict": "correct"}  ')).toEqual({ verdict: "correct" });
+    const runaway = '{"a": ' + "{".repeat(20_000) + "}";
+    const started = performance.now();
+    expect(extractJson(runaway)).toBeNull();
+    expect(performance.now() - started).toBeLessThan(200);
+  });
+
   it("keeps a correct verdict with a source from its own search", () => {
     const v = readVerdict(reply(good), "claude-haiku-5-5");
     expect(v).toMatchObject({ verdict: "correct", canonical: "Nafi' al-Madani", canonicalAr: "نافع المدني", familiarity: 4, model: "claude-haiku-5-5" });
