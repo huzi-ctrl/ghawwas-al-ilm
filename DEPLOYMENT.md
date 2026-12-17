@@ -147,6 +147,26 @@ npx wrangler secret put HASH_SALT
 npx wrangler secret put ANTHROPIC_API_KEY
 ```
 
+**Or use Google's Gemini instead** (free tier available). At https://aistudio.google.com, sign in
+with a Google account, choose **Get API key** → **Create API key**, then:
+
+```sh
+npx wrangler secret put GEMINI_API_KEY
+```
+
+With a Gemini key set, the checker uses Gemini (`CHECKER_PROVIDER` picks when both keys are set).
+On the **free tier** Gemini cannot search the web (Gemini 3 and newer), so it judges from what it
+knows: only answers it is sure of are accepted, and the rest wait for a reviewer. Google may use
+free-tier requests (the question and the typed answer, nothing about the player) to improve its
+products; the privacy sheet says so. On the **paid tier** (turn on billing in AI Studio) requests
+are not used that way, and `"CHECKER_SEARCH": "true"` lets it search Google: 5,000 searches a
+month are free, then about $14 per 1,000 (prices as of December 2026; check the pricing page).
+
+Whichever checker is used, it grades every answer from 1 (almost anyone) to 6 (specialists only).
+An answer it accepts at grade 5–6, or without being fully sure, or without a web source, still
+scores, but is **flagged**: the review page lists it first with the reason. An answer it is unsure
+of waits for review with the checker's name and grade filled in.
+
 To switch the checker off later without deleting the key, set `"CHECKER_ENABLED": "false"` under
 `vars` in `wrangler.jsonc` and deploy again. To remove the key: `npx wrangler secret delete
 ANTHROPIC_API_KEY`.
@@ -164,7 +184,10 @@ npx wrangler secret put MAIL_FORWARD_TO     # e.g. one@example.com,two@example.c
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `CHECKER_MODEL` | `claude-haiku-5-5` | The Claude model that checks answers |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | The Gemini model that checks answers (with `GEMINI_API_KEY`) |
+| `CHECKER_SEARCH` | `false` | `true` lets Gemini search Google (paid tier only for Gemini 3+) |
+| `CHECKER_PROVIDER` | (unset) | `gemini` or `anthropic`, when both keys are set; Gemini wins otherwise |
+| `CHECKER_MODEL` | `claude-haiku-5-5` | The Claude model that checks answers (with `ANTHROPIC_API_KEY`) |
 | `CHECKER_EFFORT` | `low` | How much effort it spends (low keeps it fast and cheap) |
 | `CHECKER_DAILY_LIMIT` | `100` | Most checks per day for the whole site: the hard cap on daily cost |
 | `CHECKER_PER_IP_HOURLY` | `20` | Most checks per hour from one network address |

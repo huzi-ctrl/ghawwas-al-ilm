@@ -383,7 +383,9 @@ function AboutSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
       <p className="sheet-text">
         No list can hold every right answer. When you give one we don&rsquo;t have,{" "}
         {api?.checker
-          ? "an automatic answer checker (an AI that searches the web) looks for reliable sources and decides provisionally. Its verdicts are labelled as such, and a person reviews them before they are relied on."
+          ? api.checkerSearches === false
+            ? "an automatic answer checker (an AI) judges it provisionally from what it knows. It accepts an answer only when it is sure; anything it is unsure of, and any answer it rates as known only to specialists, goes to a person to review."
+            : "an automatic answer checker (an AI that searches the web) looks for reliable sources and decides provisionally. Its verdicts are labelled as such, and a person reviews them before they are relied on."
           : "it is kept for a person to review. On sites with an answer checker, an AI searches for sources and decides provisionally first."}{" "}
         A missing answer is never marked wrong for that alone.
       </p>
@@ -425,7 +427,7 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
           </p>
           <p className="sheet-text">
             {api.checker
-              ? "To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (Anthropic's Claude), which searches the web for sources. "
+              ? `To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (${api.checkerService || "an AI provider"})${api.checkerSearches === false ? "" : ", which searches the web for sources"}.${api.checkerService === "Google's Gemini" ? " Google may keep what it is sent and use it to improve its products, so do not type anything personal as an answer." : ""} `
               : ""}
             To stop abuse, the site counts how many answers come from each network address in an hour, using a scrambled form of the
             address that changes every day and is not stored in the clear. The counts are cleared out after the hour.

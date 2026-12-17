@@ -56,7 +56,7 @@ describe("the game without its API", () => {
     });
     expect(await apiHealth()).toBeNull();
     serve(() => ok({ ok: true, checker: true, database: true }));
-    expect(await apiHealth()).toEqual({ checker: true, database: true });
+    expect(await apiHealth()).toEqual({ checker: true, database: true, checkerService: null, checkerSearches: null });
   });
 
   it("keeps an answer for review on this device when the checker cannot be reached", async () => {

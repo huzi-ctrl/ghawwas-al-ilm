@@ -52,7 +52,7 @@ When you finish a change that the other person should know about, add a line to
 | Question bank | `content/*.txt` → `npm run bank` → `src/data/questions.json` | Edit the text files, never the JSON. Answers carry a rarity level 1–6. |
 | API | `worker/index.ts`, `worker/api.ts`, `worker/db.ts` | Cloudflare Worker; only `/api/*` runs code. D1 database `ghawwas-al-ilm`. |
 | Site email | `worker/mail.ts` | Mail to privacy@ghawwas-al-ilm.co.uk reaches the Worker's `email()` handler (Email Routing rule "Send to a Worker") and is forwarded to the addresses in the `MAIL_FORWARD_TO` secret. |
-| Answer checker | `worker/verifier.ts` | Claude Messages API by raw `fetch` (model `claude-haiku-5-5`, web search). Optional: off without `ANTHROPIC_API_KEY`. Costs money per check. |
+| Answer checker | `worker/checker.ts` picks `worker/gemini.ts` or `worker/verifier.ts` | Gemini (`GEMINI_API_KEY`, model `gemini-3.5-flash-lite`, Google Search only if `CHECKER_SEARCH` is `true`) or Claude (`ANTHROPIC_API_KEY`, `claude-haiku-5-5`, web search), by raw `fetch`. Off without a key. Grades answers 1–6; unsure answers wait for review, and specialist-level or unsourced acceptances are flagged (`flagged`, migration 0004). |
 | Database schema | `worker/migrations/*.sql` | Add a new numbered file; never edit an applied one. Tests apply all of them. |
 | Review page | `review-app/` (served at `/review/`) | Reviewers verify or reject unlisted answers. Needs `ADMIN_TOKEN`; Cloudflare Access recommended. |
 | Reviewed answers back into content | `npm run review:merge -- <export.json>` | Then `npm run bank`. |
@@ -75,7 +75,7 @@ never commit it.
 
 ## Rules
 
-- **Secrets** (`ADMIN_TOKEN`, `HASH_SALT`, `ANTHROPIC_API_KEY`, `MAIL_FORWARD_TO`) live only in Cloudflare
+- **Secrets** (`ADMIN_TOKEN`, `HASH_SALT`, `GEMINI_API_KEY`, `ANTHROPIC_API_KEY`, `MAIL_FORWARD_TO`) live only in Cloudflare
   (`npx wrangler secret put NAME`) and in `.dev.vars` locally. Never write them into code, docs,
   commits or chat.
 - **Spending money** (Anthropic credits, a domain, paid Cloudflare plans) is the owners' decision:

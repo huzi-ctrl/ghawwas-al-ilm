@@ -123,7 +123,7 @@ npm run dev:site       # the website as deployed, with its API and a local datab
 ```
 
 For `dev:site`, create the local database once with `npm run db:migrate:local`. Without an API
-key the checker is off; to try it, put `ANTHROPIC_API_KEY=…` in a file named `.dev.vars`
+key the checker is off; to try it, put `GEMINI_API_KEY=…` (or `ANTHROPIC_API_KEY=…`) in a file named `.dev.vars`
 (never commit it).
 
 | Command | What it does |

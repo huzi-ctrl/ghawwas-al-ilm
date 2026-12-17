@@ -26,11 +26,21 @@ import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
 import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
 import { diveNumberAt } from "../src/lib/dailyDeal";
-import type { Source, Verdict, Verifier } from "./verifier";
+import { REVIEW_FROM_LEVEL, type Source, type Verdict, type Verifier } from "./verifier";
 
 export interface Env {
   DB: SqlDatabase;
   ANTHROPIC_API_KEY?: string;
+  /** Google Gemini API key (secret). With it, the checker uses Gemini unless CHECKER_PROVIDER says "anthropic". */
+  GEMINI_API_KEY?: string;
+  /** "gemini" or "anthropic": which checker to use when both keys are set (default gemini). */
+  CHECKER_PROVIDER?: string;
+  /** The Gemini model (default gemini-3.5-flash-lite). CHECKER_MODEL is the Claude model. */
+  GEMINI_MODEL?: string;
+  /** "true" lets Gemini use Google Search (needs the paid tier for Gemini 3 and newer). Claude always searches. */
+  CHECKER_SEARCH?: string;
+  /** Optional: send Gemini calls through a gateway instead of generativelanguage.googleapis.com. */
+  GEMINI_API_URL?: string;
   CHECKER_MODEL?: string;
   CHECKER_EFFORT?: string;
   /** Optional: send checker calls through a gateway (for example Cloudflare AI Gateway) instead of api.anthropic.com. */
@@ -87,6 +97,9 @@ interface ArchiveRow {
   reviewed_at: string | null;
   reviewed_by: string | null;
   reviewer_note: string | null;
+  /** 1 when the checker accepted it but wants a person to confirm it (see flag_reason). */
+  flagged: number;
+  flag_reason: string | null;
 }
 
 const QUESTION_ID = /^[a-z0-9-]{1,80}$/;
@@ -228,7 +241,7 @@ async function addKeys(db: SqlDatabase, question: Question, answerId: number, te
   );
 }
 
-async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_submitted" | "reviewed_at" | "reviewed_by" | "reviewer_note">): Promise<number> {
+async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_submitted" | "reviewed_at" | "reviewed_by" | "reviewer_note" | "flagged" | "flag_reason">): Promise<number> {
   const result = await db
     .prepare(
       `INSERT INTO archive_answers (question_id, input, status, canonical, canonical_ar, aliases, alias_of, level, reason, sources, checked_by, attempts, created_at, updated_at)
@@ -292,6 +305,27 @@ async function reserveCheck(db: SqlDatabase, day: string, limit: number): Promis
 }
 
 /** Adds what a reserved checker call used (searches and tokens; the call itself is already counted). */
+/** The checker's grade and confidence, for the reviewer. */
+function checkerNote(verdict: Verdict): string | null {
+  const parts = [
+    verdict.familiarity ? `checker's difficulty grade ${verdict.familiarity} of 6` : null,
+    verdict.confidence ? `confidence ${verdict.confidence}` : null,
+  ].filter(Boolean);
+  return parts.length ? parts.join(", ") : null;
+}
+
+/**
+ * Why an answer the checker accepted should still be confirmed by a person, or null. Players
+ * get its points meanwhile; the review page lists flagged answers first.
+ */
+export function reviewFlag(verdict: Verdict): string | null {
+  const reasons: string[] = [];
+  if (verdict.familiarity !== null && verdict.familiarity >= REVIEW_FROM_LEVEL) reasons.push(`rated ${verdict.familiarity} of 6 (specialist level)`);
+  if (verdict.confidence !== "high") reasons.push(`checker confidence ${verdict.confidence ?? "not given"}`);
+  if (!verdict.sources.length) reasons.push("no web source");
+  return reasons.length ? `Please confirm: ${reasons.join("; ")}. (${checkerNote(verdict) ?? "no grade"})` : null;
+}
+
 async function recordUsage(db: SqlDatabase, day: string, verdict: Verdict): Promise<void> {
   await db
     .prepare("UPDATE checker_usage SET searches = searches + ?, input_tokens = input_tokens + ?, output_tokens = output_tokens + ? WHERE day = ?")
@@ -371,12 +405,20 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
    * player's limits or a passing outage is told to them only, and the row keeps a general one.
    * When the checker was not called, an existing row is left as it was (its retry timer too).
    */
-  const savePending = async (reason: string, attempted: boolean, stored = PENDING_REASON): Promise<Response> => {
+  const savePending = async (reason: string, attempted: boolean, stored = PENDING_REASON, guess?: Verdict): Promise<Response> => {
+    // What the checker made of it, if anything, is kept for the reviewer: its name for the
+    // answer, its difficulty grade and who checked it.
+    const canonical = guess?.canonical ?? null;
+    const level = guess?.familiarity ?? null;
+    const checkedBy = guess?.model ?? null;
+    const note = guess ? checkerNote(guess) : null;
     if (existing) {
       if (attempted) {
         await db
-          .prepare("UPDATE archive_answers SET reason = ?, attempts = attempts + 1, updated_at = ? WHERE id = ?")
-          .bind(stored, stamp, existing.id)
+          .prepare(
+            "UPDATE archive_answers SET reason = ?, canonical = COALESCE(?, canonical), level = COALESCE(?, level), checked_by = COALESCE(?, checked_by), flag_reason = COALESCE(?, flag_reason), attempts = attempts + 1, updated_at = ? WHERE id = ?"
+          )
+          .bind(stored, canonical, level, checkedBy, note, stamp, existing.id)
           .run();
       }
     } else {
@@ -384,18 +426,19 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
         question_id: questionId,
         input,
         status: "pending",
-        canonical: null,
+        canonical,
         canonical_ar: null,
         aliases: "[]",
         alias_of: null,
-        level: null,
+        level,
         reason: stored,
         sources: "[]",
-        checked_by: null,
+        checked_by: checkedBy,
         attempts: attempted ? 1 : 0,
         created_at: stamp,
         updated_at: stamp,
       });
+      if (note) await db.prepare("UPDATE archive_answers SET flag_reason = ? WHERE id = ?").bind(note, id).run();
       await addKeys(db, question, id, [input]);
     }
     return json({ status: "pending", reason } satisfies CheckReply);
@@ -424,7 +467,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
     const match = validateAnswer(question, verdict.sameAsListed);
     if (match.status === "accepted" && !aliasIsSupported(question, match.answer, input, verdict)) {
       const suggestion = `The checker thinks this is another way of writing ${match.answer.text}: saved for a reviewer to confirm.`;
-      return savePending(suggestion, true, suggestion);
+      return savePending(suggestion, true, suggestion, verdict);
     }
     if (match.status === "accepted") {
       const reason = `Another way of writing ${match.answer.text}.`;
@@ -458,7 +501,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
 
   if (verdict.verdict === "uncertain") {
     const reason = verdict.reason || "Could not be confirmed: saved for a reviewer.";
-    return savePending(reason, true, reason);
+    return savePending(reason, true, reason, verdict);
   }
 
   // A correct answer may already be in the archive under its usual name.
@@ -503,6 +546,11 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
     });
   }
   await addKeys(db, question, id, status === "ai_accepted" ? [input, fields.canonical, fields.canonical_ar, ...verdict.aliases] : [input]);
+  const flag = status === "ai_accepted" ? reviewFlag(verdict) : null;
+  await db
+    .prepare("UPDATE archive_answers SET flagged = ?, flag_reason = ? WHERE id = ?")
+    .bind(flag ? 1 : 0, flag ?? checkerNote(verdict), id)
+    .run();
   const row = await db.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
   return json(replyFor(row!, false));
 }
@@ -566,6 +614,7 @@ async function listAnswers(request: Request, env: Env): Promise<Response> {
     where.push("question_id = ?");
     values.push(questionId);
   }
+  if (url.searchParams.get("flagged") === "1") where.push("flagged = 1");
   const search = cleanInput(url.searchParams.get("q"));
   if (search) {
     where.push("(LOWER(input) LIKE ? ESCAPE '\\' OR LOWER(COALESCE(canonical, '')) LIKE ? ESCAPE '\\' OR LOWER(COALESCE(reason, '')) LIKE ? ESCAPE '\\')");
@@ -574,7 +623,7 @@ async function listAnswers(request: Request, env: Env): Promise<Response> {
   }
   const clause = where.join(" AND ");
   const [rows, total] = await Promise.all([
-    env.DB.prepare(`SELECT * FROM archive_answers WHERE ${clause} ORDER BY times_submitted DESC, id LIMIT ? OFFSET ?`)
+    env.DB.prepare(`SELECT * FROM archive_answers WHERE ${clause} ORDER BY flagged DESC, times_submitted DESC, id LIMIT ? OFFSET ?`)
       .bind(...values, limit, offset)
       .all<ArchiveRow>(),
     env.DB.prepare(`SELECT COUNT(*) AS n FROM archive_answers WHERE ${clause}`)
@@ -612,7 +661,7 @@ async function applyReview(env: Env, deps: Deps, id: number, body: Record<string
     const canonicalAr = typeof body?.canonicalAr === "string" ? cleanInput(body.canonicalAr) || null : row.canonical_ar;
     const aliases = Array.isArray(body?.aliases) ? (body!.aliases as unknown[]).map(cleanInput).filter(Boolean).slice(0, 12) : parseJsonArray<string>(row.aliases);
     await env.DB.prepare(
-      "UPDATE archive_answers SET status = 'verified', canonical = ?, canonical_ar = ?, aliases = ?, level = ?, alias_of = NULL, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+      "UPDATE archive_answers SET status = 'verified', canonical = ?, canonical_ar = ?, aliases = ?, level = ?, alias_of = NULL, flagged = 0, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
     )
       .bind(canonical, canonicalAr, JSON.stringify(aliases), level, stamp, reviewer, note, stamp, id)
       .run();
@@ -623,7 +672,7 @@ async function applyReview(env: Env, deps: Deps, id: number, body: Record<string
     const earlier = row.status === "ai_rejected" || row.status === "reviewer_rejected" ? row.reason : "";
     const reason = cleanInput(body?.reason) || earlier || "Not a correct answer to this question.";
     await env.DB.prepare(
-      "UPDATE archive_answers SET status = 'reviewer_rejected', reason = ?, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+      "UPDATE archive_answers SET status = 'reviewer_rejected', reason = ?, flagged = 0, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
     )
       .bind(reason, stamp, reviewer, note, stamp, id)
       .run();
@@ -632,7 +681,7 @@ async function applyReview(env: Env, deps: Deps, id: number, body: Record<string
     const target = question.answers.find((a) => a.id === aliasOf);
     if (!target) return { ok: false, status: 400, error: "bad_request", message: "aliasOf must be the id of one of the question's listed answers." };
     await env.DB.prepare(
-      "UPDATE archive_answers SET status = 'alias', alias_of = ?, canonical = ?, reason = ?, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+      "UPDATE archive_answers SET status = 'alias', alias_of = ?, canonical = ?, reason = ?, flagged = 0, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
     )
       .bind(target.id, target.text, `Another way of writing ${target.text}.`, stamp, reviewer, note, stamp, id)
       .run();
@@ -718,11 +767,16 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
 }
 
 async function stats(env: Env): Promise<Response> {
-  const [byStatus, usage] = await Promise.all([
+  const [byStatus, usage, flagged] = await Promise.all([
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers GROUP BY status").all<{ status: string; n: number }>(),
     env.DB.prepare("SELECT * FROM checker_usage ORDER BY day DESC LIMIT 30").all(),
+    env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers WHERE flagged = 1 GROUP BY status").all<{ status: string; n: number }>(),
   ]);
-  return json({ archive: Object.fromEntries(byStatus.results.map((r) => [r.status, Number(r.n)])), checkerUsage: usage.results });
+  return json({
+    archive: Object.fromEntries(byStatus.results.map((r) => [r.status, Number(r.n)])),
+    flagged: Object.fromEntries(flagged.results.map((r) => [r.status, Number(r.n)])),
+    checkerUsage: usage.results,
+  });
 }
 
 // ── Errors from players' browsers ──────────────────────────────────────────────────────────
@@ -804,7 +858,14 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
       } catch {
         database = false;
       }
-      return json({ ok: true, checker: deps.verifier !== null, database, review: !!env.ADMIN_TOKEN });
+      return json({
+        ok: true,
+        checker: deps.verifier !== null,
+        checkerService: deps.verifier?.service ?? null,
+        checkerSearches: deps.verifier?.searches ?? null,
+        database,
+        review: !!env.ADMIN_TOKEN,
+      });
     }
     if (path === "/api/today" && method === "GET") {
       const dive = today(deps.now());

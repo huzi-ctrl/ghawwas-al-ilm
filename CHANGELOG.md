@@ -4,6 +4,29 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 17 December 2026: Gemini answer checker, review flags and difficulty grades
+
+- The answer checker can now use Google's Gemini (`worker/gemini.ts`, generateContent by raw
+  `fetch`) as well as Claude. `worker/checker.ts` picks: Gemini when `GEMINI_API_KEY` is set,
+  unless `CHECKER_PROVIDER` is `anthropic`. New vars `GEMINI_MODEL` (gemini-3.5-flash-lite) and
+  `CHECKER_SEARCH` (false: the free tier has no Google Search for Gemini 3+). No key is set yet,
+  so the live site still has no checker.
+- Both checkers now report a confidence. Without web search only a "high" confidence
+  "correct" is accepted; a "low" one is never accepted. Sources for Gemini come from its own
+  grounding results only.
+- Migration 0004 adds `flagged` and `flag_reason`. An accepted answer graded 5–6, not fully sure
+  or without a web source keeps its points but is flagged; the review page lists flagged answers
+  first and the tabs count them. Any review decision clears the flag. Answers left for review
+  keep the checker's name for them, its 1–6 grade (pre-filled as the rarity) and its confidence.
+- `/api/health` says which service checks answers and whether it searches; the privacy sheet
+  names it, and for Gemini says that Google may use what it is sent.
+
+## 17 December 2026: past dives
+
+- The home screen lists past daily dives (`ArchiveCard`, newest first, seven then "Show all") with
+  your best score on each. Replaying one fetches it from `/api/dives/<n>` and plays it as practice
+  (`replayOf` on the dive record): it never touches the streak or the daily score tally.
+
 ## 16 December 2026: "Deeper than X% of divers"
 
 - Finished daily dives are counted anonymously: `dive_scores` (migration 0003) holds only

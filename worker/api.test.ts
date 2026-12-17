@@ -29,6 +29,7 @@ function verdict(v: Partial<Verdict>): Verdict {
     aliases: [],
     reason: "",
     familiarity: 4,
+    confidence: "high",
     sources: [{ title: "A source", url: "https://example.org/book" }],
     usage: { searches: 1, inputTokens: 900, outputTokens: 120 },
     model: "claude-haiku-5-5",
@@ -72,7 +73,7 @@ const check = (questionId: string, answer: string, options: Parameters<typeof ca
 
 describe("health", () => {
   it("says whether the checker and the database are there", async () => {
-    expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, database: true, review: true });
+    expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, checkerService: null, checkerSearches: null, database: true, review: true });
     expect((await call("GET", "/api/health", undefined, { deps: deps(fakeVerifier(verdict({})))})).body.checker).toBe(true);
   });
 });
@@ -126,6 +127,28 @@ describe("checking an answer", () => {
     expect(v.calls).toBe(1);
     // Usage is logged for cost control.
     expect(db.raw.prepare("SELECT calls, searches FROM checker_usage").get()).toEqual({ calls: 1, searches: 1 });
+  });
+
+  it("flags a specialist-level acceptance for a person, lists it first, and clears the flag on review", async () => {
+    const v = fakeVerifier(verdict({ canonical: "Rahmat al-Ummah", familiarity: 6 }), verdict({ canonical: "Al-Hidayah", familiarity: 2 }));
+    await check("books-fiqh", "Rahmat al-Ummah", { deps: deps(v) });
+    await check("books-fiqh", "Some Common Book", { deps: deps(v) });
+    const listed = await call("GET", "/api/admin/answers?status=ai_accepted", undefined, { token: ADMIN });
+    const [first, second] = listed.body.answers;
+    expect(first).toMatchObject({ input: "Rahmat al-Ummah", flagged: 1, level: 6 });
+    expect(first.flag_reason).toMatch(/specialist level/);
+    expect(second).toMatchObject({ flagged: 0 });
+    expect((await call("GET", "/api/admin/stats", undefined, { token: ADMIN })).body.flagged).toEqual({ ai_accepted: 1 });
+    await call("POST", `/api/admin/answers/${first.id}`, { action: "verify", level: 6 }, { token: ADMIN });
+    expect(db.raw.prepare("SELECT flagged FROM archive_answers WHERE id = ?").get(first.id)).toEqual({ flagged: 0 });
+  });
+
+  it("keeps the checker's name and difficulty grade on an answer it left for review", async () => {
+    const v = fakeVerifier(verdict({ verdict: "uncertain", canonical: "Rahmat al-Ummah", familiarity: 5, confidence: "medium", reason: "Not sure." }));
+    expect((await check("books-fiqh", "Rahmat al-Ummah", { deps: deps(v) })).body.status).toBe("pending");
+    const [row] = (await call("GET", "/api/admin/answers?status=pending", undefined, { token: ADMIN })).body.answers;
+    expect(row).toMatchObject({ canonical: "Rahmat al-Ummah", level: 5, checked_by: "claude-haiku-5-5" });
+    expect(row.flag_reason).toMatch(/grade 5 of 6, confidence medium/);
   });
 
   it("rejects what the checker rejects, with its reason, and remembers it", async () => {

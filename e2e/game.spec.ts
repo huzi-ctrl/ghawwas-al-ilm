@@ -465,6 +465,8 @@ test("replays a past daily dive from the archive, without touching the streak", 
   const items = page.locator(".archive-item .archive-number");
   await expect(items).toHaveText(["Dive #2", "Dive #1"]);
   await page.locator(".archive-item", { hasText: "Dive #2" }).click();
+  // The replay starts once the past dive has been fetched; only then does its intro run.
+  await expect(page.locator(".topbar-label")).toHaveText("Dive #2 replay");
   await page.clock.runFor(DIVE_INTRO_MS);
   await expect(page.locator(".topbar-label")).toHaveText("Dive #2 replay");
   expect((await currentQuestion(page)).id).toBe(schedule.dives[1][0]);

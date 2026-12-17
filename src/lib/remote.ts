@@ -23,6 +23,10 @@ export interface ArchiveAnswerDto {
 export interface Health {
   checker: boolean;
   database: boolean;
+  /** Who runs the answer checker (for example "Google's Gemini"), when there is one. */
+  checkerService?: string | null;
+  /** Whether the checker searches the web. */
+  checkerSearches?: boolean | null;
 }
 
 let apiBase = "/api";
@@ -120,7 +124,14 @@ let healthCheck: Promise<Health | null> | null = null;
 /** Whether this site has the API, its answer checker and its database (asked once per page load). */
 export function apiHealth(): Promise<Health | null> {
   healthCheck ??= getJson<Health & { ok: boolean }>("/health", {}, 4_000).then((h) =>
-    h && h.ok ? { checker: !!h.checker, database: !!h.database } : null
+    h && h.ok
+      ? {
+          checker: !!h.checker,
+          database: !!h.database,
+          checkerService: typeof h.checkerService === "string" ? h.checkerService.slice(0, 60) : null,
+          checkerSearches: typeof h.checkerSearches === "boolean" ? h.checkerSearches : null,
+        }
+      : null
   );
   return healthCheck;
 }

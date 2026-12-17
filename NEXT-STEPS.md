@@ -90,7 +90,9 @@ Steps 2–3 take a few minutes and cost nothing.
    needed after signing in. To add a reviewer: Zero Trust → Access controls → Policies → Ghawwas owners → add
    their email.
 
-5. **The answer checker (optional, costs money).** At platform.claude.com: add credits (from $5),
+5. **The answer checker (optional).** Cheapest: Google's Gemini. At aistudio.google.com create an API key, then
+   `npx wrangler secret put GEMINI_API_KEY` (free tier: no web search, Google may use the requests; paid tier: set
+   `"CHECKER_SEARCH": "true"` in `wrangler.jsonc` and deploy). See DEPLOYMENT.md. Or Claude: at platform.claude.com: add credits (from $5),
    set a monthly spend limit, create an API key, then `npx wrangler secret put ANTHROPIC_API_KEY`
    and `npm run deploy`. To share the Console: **Settings** → **Members** → **Invite** → role
    **Admin**. Without the checker, unlisted answers wait for a reviewer instead.

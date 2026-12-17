@@ -31,9 +31,13 @@
       "migrations_dir": "worker/migrations"
     }
   ],
-  // Settings that are not secret. Secrets (ANTHROPIC_API_KEY, ADMIN_TOKEN, HASH_SALT) are set
+  // Settings that are not secret. Secrets (GEMINI_API_KEY or ANTHROPIC_API_KEY, ADMIN_TOKEN, HASH_SALT) are set
   // with `npx wrangler secret put NAME` and never go in this file.
   "vars": {
+    // The answer checker uses Gemini when GEMINI_API_KEY is set, else Claude when ANTHROPIC_API_KEY is.
+    "GEMINI_MODEL": "gemini-3.5-flash-lite",
+    // "true" lets Gemini search Google (paid tier only for Gemini 3+); off, it judges from what it knows.
+    "CHECKER_SEARCH": "false",
     "CHECKER_MODEL": "claude-haiku-5-5",
     "CHECKER_EFFORT": "low",
     "CHECKER_DAILY_LIMIT": "100",

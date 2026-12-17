@@ -123,6 +123,8 @@
       { class: "entry" },
       el("p", { class: "q" }, q ? q.prompt : answer.question_id),
       el("div", { class: "pick" }, pick, el("h2", {}, answer.input)),
+      answer.flagged ? el("p", { class: "flag" }, `⚑ ${answer.flag_reason || "Flagged by the checker for a person to confirm."}`) : null,
+      !answer.flagged && answer.flag_reason ? el("p", { class: "meta" }, `The checker's view: ${answer.flag_reason}.`) : null,
       el("p", { class: "meta" }, `Given ${answer.times_submitted} time(s). Checked by ${answer.checked_by || "nobody yet"}. Last change ${answer.updated_at}.${decided}`),
       answer.reason ? el("p", {}, answer.reason) : null,
       answer.sources && answer.sources.length
@@ -134,11 +136,12 @@
 
   // The tab labels carry how many answers each holds; the checker's tabs show only when it has any.
   async function counts() {
-    const { archive, checkerUsage } = await api("stats");
+    const { archive, flagged = {}, checkerUsage } = await api("stats");
     renderCosts(checkerUsage || []);
     labels.forEach((label, b) => {
       const n = archive[b.dataset.status] || 0;
-      b.textContent = `${label} (${n})`;
+      const f = flagged[b.dataset.status] || 0;
+      b.textContent = f ? `${label} (${n}, ${f} flagged)` : `${label} (${n})`;
       if (b.hasAttribute("data-checker")) b.hidden = n === 0;
     });
     return archive;

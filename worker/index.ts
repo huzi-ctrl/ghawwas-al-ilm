@@ -1,11 +1,11 @@
 // Cloudflare Worker for Ghawwas al-Ilm: serves the game's static files and answers /api/*.
-// Configuration is in wrangler.jsonc; secrets (ANTHROPIC_API_KEY, ADMIN_TOKEN, HASH_SALT)
+// Configuration is in wrangler.jsonc; secrets (GEMINI_API_KEY or ANTHROPIC_API_KEY, ADMIN_TOKEN, HASH_SALT)
 // are set with `npx wrangler secret put …` and never appear in the game's code.
 
 import type { Question } from "../src/lib/questions";
 import { handleApi, type Env } from "./api";
 import { forwardEmail, type IncomingEmail } from "./mail";
-import { anthropicVerifier } from "./verifier";
+import { chooseVerifier } from "./checker";
 
 interface AssetsBinding {
   fetch(request: Request): Promise<Response>;
@@ -33,18 +33,10 @@ const worker = {
   async fetch(request: Request, env: WorkerEnv): Promise<Response> {
     const url = new URL(request.url);
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
-    const checkerOn = !!env.ANTHROPIC_API_KEY && env.CHECKER_ENABLED !== "false";
     return handleApi(request, env, {
       now: () => new Date(),
       loadQuestion: (id) => loadQuestion(env, url.origin, id),
-      verifier: checkerOn
-        ? anthropicVerifier({
-            apiKey: env.ANTHROPIC_API_KEY!,
-            apiUrl: env.CHECKER_API_URL || undefined,
-            model: env.CHECKER_MODEL,
-            effort: env.CHECKER_EFFORT || undefined,
-          })
-        : null,
+      verifier: chooseVerifier(env),
     });
   },
 
