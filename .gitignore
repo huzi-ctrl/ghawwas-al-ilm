@@ -55,3 +55,6 @@ backups/
 
 # rarity check lookups (npm run rarity:check)
 /.cache/
+
+# rarity check reports (regenerate with npm run rarity:check)
+/reports/

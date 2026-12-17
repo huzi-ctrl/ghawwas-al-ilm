@@ -16,6 +16,7 @@ import { diveDate } from "@/lib/dailyDeal";
 import { TitleText } from "../game/DiveParts";
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
+import { FriendsCard } from "../friends/Friends";
 import { Sprite } from "../pixel/PixelArt";
 import { GRADE_SPRITE } from "../pixel/sprites";
 import { QUESTION_COUNT } from "../questionCount";
@@ -301,6 +302,7 @@ export function HomeScreen() {
           <ChallengeCard />
           <DailyCard />
           <RankPlaque points={rankProgress.points} onExplain={() => openSheet("ranks")} />
+          <FriendsCard />
           <PracticeCard />
           <ArchiveCard />
 

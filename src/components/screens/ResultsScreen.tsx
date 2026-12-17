@@ -11,6 +11,7 @@ import { useGo } from "../Nav";
 import { RankCreditNote, RankPlaque } from "../rank/RankParts";
 import { AnswerLog, ChallengeFriend, ChallengeOutcome, DiveFacts, DiveLog, GradeTable, Milestones, NextDive, PearlHero, ScholarlyRankCard, ScoreChart, ShareResult, CrowdChart } from "../results/ResultParts";
 import { SkyScene } from "../scene/Scenery";
+import { FriendsBoards } from "../friends/Friends";
 
 /** The diving report: back aboard the dhow, with the pearl the dive brought up. */
 export function ResultsScreen() {
@@ -130,6 +131,9 @@ export function ResultsScreen() {
               </h2>
               <CrowdChart diveNumber={crowdDive!} questions={dive.questions} points={summary.points} online={api !== null} count={dive.mode === "daily"} />
             </section>
+          )}
+          {api !== null && dive.mode === "daily" && dive.diveNumber !== null && (
+            <FriendsBoards dive={dive.diveNumber} points={summary.points} send={dive.diveNumber >= today - 1} />
           )}
 
           <section className="panel card" aria-labelledby="chart-title">

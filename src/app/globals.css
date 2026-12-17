@@ -320,7 +320,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .streak { margin: 0; font: 16px var(--font-label); color: var(--gold); }
 .field { display: grid; gap: 6px; }
 .field-label { font: 13px var(--font-label); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
-.px-select {
+.px-select, .px-input {
   width: 100%;
   min-height: 44px;
   padding: 8px 10px;
@@ -331,7 +331,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   clip-path: var(--notch-sm);
   box-shadow: inset 0 0 0 3px var(--panel-edge);
 }
-.px-select:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.px-select:focus-visible, .px-input:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
 .px-select:disabled { color: var(--ink-faint); }
 .card-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .challenge { box-shadow: inset 0 0 0 3px var(--gold-deep); }
@@ -1343,3 +1343,21 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 /* The signature answer: one hand-picked answer per question. */
 .reveal-signature { margin: 6px 0 0; padding: 6px 10px; background: rgb(255 211 92 / 0.12); box-shadow: inset 3px 0 0 var(--gold); color: var(--gold); font-weight: 600; }
 .reveal-signature-hint { color: var(--gold); }
+
+/* Friends' groups */
+.friends .group { display: grid; gap: 8px; padding: 10px 0; border-top: 1px solid rgb(255 255 255 / 0.08); }
+.friends .group:first-of-type { border-top: 0; }
+.group-head { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.group-code { color: var(--ink-faint); font: 13px var(--font-label); letter-spacing: 0.06em; }
+.group-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.group-form { display: grid; gap: 10px; }
+.group-error { color: var(--coral); }
+.board { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.board-row { display: grid; grid-template-columns: 24px 1fr auto auto; gap: 10px; align-items: baseline; padding: 4px 8px; background: rgb(255 255 255 / 0.04); }
+.board-row[data-you] { box-shadow: inset 3px 0 0 var(--gold); }
+.board-place { color: var(--gold); font: 700 14px var(--font-label); }
+.board-name { overflow-wrap: anywhere; }
+.board-you { color: var(--ink-faint); }
+.board-points { color: var(--cyan); font: 14px var(--font-label); white-space: nowrap; }
+.board-week { color: var(--ink-faint); font: 12px var(--font-label); white-space: nowrap; }
+@media (max-width: 420px) { .board-week { display: none; } }

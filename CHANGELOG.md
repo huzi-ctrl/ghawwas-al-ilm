@@ -25,6 +25,19 @@ detail.
 - `/api/health` says which service checks answers and whether it searches; the privacy sheet
   names it, and for Gemini says that Google may use what it is sent.
 
+## 17 December 2026: friends' groups
+
+- **Dive with friends** (home screen card, `src/components/friends/Friends.tsx`): make a private
+  group or join one with an 8-character code or an invite link (`/?group=CODE`), with a nickname.
+  Each finished daily dive posts its total to every group once (`src/lib/groups.ts`); the results
+  screen shows "Your groups on Dive #n" (today's points and the last 7 dives).
+- Server: `worker/groups.ts`, routes under `/api/groups` in `worker/api.ts`, migration 0005
+  (`groups`, `group_members`, `group_scores`). No accounts: a member's secret stays on their device
+  (stored as a SHA-256), only daily dives count (today's or yesterday's), the first total per dive
+  counts, scores older than 60 dives are deleted, leaving deletes the member's nickname and
+  scores, and an empty group is deleted. Limits: 5 groups made per address a day, 20 joins an
+  hour, 50 members a group, 10 groups a device. The privacy sheet says all this.
+
 ## 17 December 2026: rarity check, signature answers, reviewed answers merged
 
 - **Rarity check** (`npm run rarity:check`, `scripts/rarity-check.mjs`, logic in
@@ -34,6 +47,11 @@ detail.
   `reports/rarity-<date>.md`. A title must share most distinctive words with the answer, so a
   search that lands elsewhere is ignored. `--live` also places the answers the checker accepted
   or reviewers verified (read from D1). Advisory only: nothing is changed.
+  **First full run (17 December): too noisy to act on.** 941 of 3,577 answers with an article came
+  out two or more levels off, mostly because searches land on the wrong article ("Lion" the
+  animal, "Al-Mani'" on Mani the prophet, "Maryam" on the given name) and because English fame is
+  not quiz recall. The report is not committed. Next step proposed: grade each question's answers
+  1 to 6 with Gemini (free tier, one call per question) and compare that with the bank instead.
 - **Signature answers**: `signature: <answer id or exact text>` in a question block (the build
   refuses one that is not an answer). Finding it shows "The signature answer!" in the reveal, a ✨
   in the share line (`RoundResult.signature`); otherwise the reveal names it with the answers that

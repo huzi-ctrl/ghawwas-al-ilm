@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { getQuestion } from "../src/lib/questions";
 import { archiveKey, cleanInput, handleApi, type Deps, type Env } from "./api";
 import { testDatabase } from "./test/sqlite-d1";
+import { diveNumberAt } from "../src/lib/dailyDeal";
 import type { Verdict, Verifier } from "./verifier";
 
 const NOON = new Date("2026-12-14T12:00:00Z");
@@ -467,5 +468,66 @@ describe("daily dive scores", () => {
     for (let i = 0; i < 8; i++) codes.push((await call("POST", "/api/dives/3/score", { points: 5 }, { deps: noon, ip: "192.0.2.9" })).status);
     expect(codes.filter((c) => c === 200)).toHaveLength(6);
     expect(codes.at(-1)).toBe(429);
+  });
+});
+
+describe("friends' groups", () => {
+  const todayDive = () => diveNumberAt(now.getTime());
+
+  it("makes a group, lets friends join with the code, and keeps a board of daily totals", async () => {
+    const made = await call("POST", "/api/groups", { name: "Family", nickname: "Huzaifa" });
+    expect(made.status).toBe(201);
+    expect(made.body.code).toMatch(/^[A-HJ-NP-Z2-9]{8}$/);
+    expect(made.body.secret).toMatch(/^[0-9a-f]{48}$/);
+    const { code } = made.body;
+
+    // The code works however it is typed.
+    const lower = code.toLowerCase().replace(/(....)/, "$1-");
+    const friend = await call("POST", `/api/groups/${lower}/join`, { nickname: "Muhammad" }, { ip: "198.51.100.2" });
+    expect(friend.status).toBe(201);
+    expect((await call("POST", `/api/groups/${code}/join`, { nickname: "muhammad" }, { ip: "198.51.100.3" })).body.error).toBe("nickname_taken");
+
+    const dive = todayDive();
+    const scored = await call("POST", `/api/groups/${code}/score`, { secret: made.body.secret, dive, points: 145 });
+    expect(scored.body.members).toEqual([
+      { nickname: "Huzaifa", points: 145, week: 145, you: true },
+      { nickname: "Muhammad", points: null, week: 0 },
+    ]);
+    // The first total for a dive counts; a second one is ignored.
+    await call("POST", `/api/groups/${code}/score`, { secret: made.body.secret, dive, points: 700 });
+    await call("POST", `/api/groups/${code}/score`, { secret: friend.body.secret, dive, points: 200 });
+    const board = await call("GET", `/api/groups/${code}?dive=${dive}`);
+    expect(board.body).toMatchObject({ name: "Family", dive, members: [{ nickname: "Muhammad", points: 200 }, { nickname: "Huzaifa", points: 145 }] });
+    expect(board.body.members.some((m: any) => m.you)).toBe(false);
+  });
+
+  it("only takes a member's score for today's or yesterday's dive, with their secret", async () => {
+    const { code, secret } = (await call("POST", "/api/groups", { name: "Class", nickname: "A" })).body;
+    const dive = todayDive();
+    expect((await call("POST", `/api/groups/${code}/score`, { secret: "0".repeat(48), dive, points: 50 })).status).toBe(403);
+    expect((await call("POST", `/api/groups/${code}/score`, { secret, dive: dive + 1, points: 50 })).status).toBe(404);
+    if (dive > 2) expect((await call("POST", `/api/groups/${code}/score`, { secret, dive: dive - 2, points: 50 })).status).toBe(409);
+    expect((await call("POST", `/api/groups/${code}/score`, { secret, dive, points: 51 })).status).toBe(400);
+  });
+
+  it("forgets a member who leaves, and the group when its last member leaves", async () => {
+    const made = (await call("POST", "/api/groups", { name: "Two", nickname: "A" })).body;
+    const b = (await call("POST", `/api/groups/${made.code}/join`, { nickname: "B" })).body;
+    await call("POST", `/api/groups/${made.code}/score`, { secret: b.secret, dive: todayDive(), points: 25 });
+    await call("POST", `/api/groups/${made.code}/leave`, { secret: b.secret });
+    expect((await call("GET", `/api/groups/${made.code}`)).body.members.map((m: any) => m.nickname)).toEqual(["A"]);
+    expect(db.raw.prepare("SELECT COUNT(*) AS n FROM group_scores").get()).toEqual({ n: 0 });
+    await call("POST", `/api/groups/${made.code}/leave`, { secret: made.secret });
+    expect((await call("GET", `/api/groups/${made.code}`)).status).toBe(404);
+  });
+
+  it("refuses bad input and limits how many groups one address makes", async () => {
+    expect((await call("POST", "/api/groups", { name: " ", nickname: "A" })).status).toBe(400);
+    expect((await call("GET", "/api/groups/NOPE")).status).toBe(404);
+    // Markup in a nickname is not kept.
+    const made = (await call("POST", "/api/groups", { name: "<b>Mine</b>", nickname: "<i>Me</i>" }, { ip: "192.0.2.9" })).body;
+    expect(made.name).not.toMatch(/[<>]/);
+    for (let i = 0; i < 4; i++) await call("POST", "/api/groups", { name: `G${i}`, nickname: "A" }, { ip: "192.0.2.9" });
+    expect((await call("POST", "/api/groups", { name: "One too many", nickname: "A" }, { ip: "192.0.2.9" })).status).toBe(429);
   });
 });

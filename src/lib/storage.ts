@@ -16,9 +16,11 @@ const PROGRESS_KEY = "islamic-krillion.daily-progress.v1";
 const SETTINGS_KEY = "islamic-krillion.settings.v1";
 const RANK_PROGRESS_KEY = "islamic-krillion.progress.v1";
 const REVIEW_QUEUE_KEY = "islamic-krillion.review-queue.v1";
+/** The friends' groups this player is in (src/lib/groups.ts). */
+export const GROUPS_KEY = "ghawwas.groups.v1";
 
 /** Every key this game writes (for exporting and importing a player's saved progress). */
-export const SAVE_KEYS = [HISTORY_KEY, LEGACY_BEST_KEY, RECENT_KEY, PROGRESS_KEY, SETTINGS_KEY, RANK_PROGRESS_KEY, REVIEW_QUEUE_KEY] as const;
+export const SAVE_KEYS = [HISTORY_KEY, LEGACY_BEST_KEY, RECENT_KEY, PROGRESS_KEY, SETTINGS_KEY, RANK_PROGRESS_KEY, REVIEW_QUEUE_KEY, GROUPS_KEY] as const;
 
 /** Dives kept for the score chart, and how many of the latest keep their full answers. */
 const HISTORY_LIMIT = 365;

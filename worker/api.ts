@@ -14,6 +14,7 @@
 //   POST /api/admin/answers/bulk     (reviewer) verify or reject several answers at once
 //   GET  /api/admin/export           (reviewer) reviewed answers, ready to add to the content files
 //   GET  /api/admin/stats            (reviewer) archive and checker usage totals
+//   /api/groups…                     friends' groups and their boards (worker/groups.ts)
 //
 // Nothing here identifies a player: rate limits use a salted hash of the network address that
 // changes every day. How players answer is not counted: rarity is fixed (src/lib/rarity.ts).
@@ -25,6 +26,7 @@ import { editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, valid
 import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
 import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
+import { boardFor, cleanName, CODE_PATTERN, createGroup, findGroup, isMember, joinGroup, leaveGroup, normaliseCode, recordGroupScore } from "./groups";
 import { diveNumberAt } from "../src/lib/dailyDeal";
 import { REVIEW_FROM_LEVEL, type Source, type Verdict, type Verifier } from "./verifier";
 
@@ -847,6 +849,88 @@ async function diveScores(request: Request, env: Env, deps: Deps, dive: number, 
   return json({ ok: true, ...(await scoresFor(env.DB, dive)) });
 }
 
+// ── Friends' groups (worker/groups.ts) ──────────────────────────────────────────────────────
+
+const GROUPS_MADE_PER_CALLER_PER_DAY = 5;
+const GROUP_JOINS_PER_CALLER_PER_HOUR = 20;
+const NICKNAME_MAX = 20;
+const GROUP_NAME_MAX = 30;
+
+async function groupsApi(request: Request, env: Env, deps: Deps, path: string, method: string): Promise<Response> {
+  const now = deps.now();
+  const stamp = now.toISOString();
+  const todayDive = diveNumberAt(now.getTime());
+  const db = env.DB;
+
+  if (path === "/api/groups") {
+    if (method !== "POST") return problem(405, "method_not_allowed", "Wrong method for this route.");
+    const body = await readJson(request, 2048);
+    const name = cleanName(body?.name, GROUP_NAME_MAX);
+    const nickname = cleanName(body?.nickname, NICKNAME_MAX);
+    if (!name || !nickname) return problem(400, "bad_request", "A group name and your nickname are needed.");
+    const caller = await callerHash(request, env, now);
+    await db.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
+    if (!(await allow(db, `group-make:${caller}`, GROUPS_MADE_PER_CALLER_PER_DAY, 86_400_000, now.getTime()))) {
+      return problem(429, "too_many_groups", "Too many groups made from here today.");
+    }
+    const code = await createGroup(db, name, stamp);
+    const joined = await joinGroup(db, code, nickname, stamp);
+    if (!joined.ok) return problem(500, "server_error", "Could not join the new group.");
+    return json({ code, name, nickname, secret: joined.secret }, 201);
+  }
+
+  const match = /^\/api\/groups\/([^/]+)(?:\/(join|score|leave))?$/.exec(path);
+  if (!match) return problem(404, "not_found", "No such API route.");
+  const code = normaliseCode(decodeURIComponent(match[1]));
+  if (!CODE_PATTERN.test(code)) return problem(404, "no_group", "There is no group with that code.");
+  const group = await findGroup(db, code);
+  if (!group) return problem(404, "no_group", "There is no group with that code.");
+  const action = match[2];
+
+  if (!action) {
+    if (method !== "GET") return problem(405, "method_not_allowed", "Wrong method for this route.");
+    const url = new URL(request.url);
+    const asked = Number(url.searchParams.get("dive") ?? todayDive);
+    const dive = Number.isInteger(asked) && asked >= 1 && asked <= todayDive ? asked : todayDive;
+    // The asking member is marked with "you" when they send their secret in a header.
+    const viewer = await isMember(db, code, request.headers.get("x-group-secret"));
+    return json(await boardFor(db, group, dive, viewer));
+  }
+  if (method !== "POST") return problem(405, "method_not_allowed", "Wrong method for this route.");
+  const body = await readJson(request, 2048);
+
+  if (action === "join") {
+    const nickname = cleanName(body?.nickname, NICKNAME_MAX);
+    if (!nickname) return problem(400, "bad_request", "Choose a nickname.");
+    const caller = await callerHash(request, env, now);
+    await db.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
+    if (!(await allow(db, `group-join:${caller}`, GROUP_JOINS_PER_CALLER_PER_HOUR, 3_600_000, now.getTime()))) {
+      return problem(429, "too_many_joins", "Too many groups joined from here this hour.");
+    }
+    const joined = await joinGroup(db, code, nickname, stamp);
+    if (!joined.ok) {
+      return joined.reason === "full"
+        ? problem(409, "group_full", "That group is full.")
+        : problem(409, "nickname_taken", "Someone in that group already has that nickname.");
+    }
+    return json({ code, name: group.name, nickname, secret: joined.secret }, 201);
+  }
+
+  const key = await isMember(db, code, body?.secret);
+  if (!key) return problem(403, "not_a_member", "You are not in this group (or it was left on another device).");
+  if (action === "leave") {
+    await leaveGroup(db, code, key);
+    return json({ ok: true });
+  }
+  // action === "score": today's daily dive, or yesterday's just after midnight.
+  const dive = Number(body?.dive);
+  if (!Number.isInteger(dive) || dive > todayDive) return problem(404, "not_found", "That dive has not opened yet.");
+  if (dive < todayDive - 1) return problem(409, "dive_closed", "Scores are only counted on the day of the dive.");
+  if (!validPoints(body?.points)) return problem(400, "bad_request", "points must be a dive total: 0 to 700 in steps of 5.");
+  await recordGroupScore(db, code, key, dive, body!.points as number);
+  return json(await boardFor(db, group, dive, key));
+}
+
 // ── Routing ────────────────────────────────────────────────────────────────────────────────
 
 export async function handleApi(request: Request, env: Env, deps: Deps): Promise<Response> {
@@ -884,6 +968,7 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
     }
     const scoreMatch = /^\/api\/dives\/(\d{1,5})\/(score|scores)$/.exec(path);
     if (scoreMatch) return await diveScores(request, env, deps, Number(scoreMatch[1]), scoreMatch[2] === "score" ? "POST" : "GET", method);
+    if (path === "/api/groups" || path.startsWith("/api/groups/")) return await groupsApi(request, env, deps, path, method);
     if (path === "/api/check" && method === "POST") return await checkAnswer(request, env, deps);
     if (path === "/api/answers" && method === "GET") return await answersFor(request, env, deps);
     if (path === "/api/client-error" && method === "POST") return await clientError(request, env, deps);

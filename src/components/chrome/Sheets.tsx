@@ -436,6 +436,12 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
             address that changes every day and is not stored in the clear. The counts are cleared out after the hour.
           </p>
           <p className="sheet-text">
+            If you make or join a group to dive with friends, the site keeps the group&rsquo;s name, the nickname you choose and
+            your daily dive totals (dive number and points, for the last 60 dives). Everyone with the group&rsquo;s code can see
+            them. Your device keeps a private key that proves you are in the group; the site stores only a scrambled form of it.
+            Leaving a group deletes your nickname and totals from it, and a group with nobody left is deleted.
+          </p>
+          <p className="sheet-text">
             When you finish a daily dive, its number and your total (for example &ldquo;Dive #3, 145 points&rdquo;) are added to an
             anonymous tally, so the game can tell you how deep you went compared with everyone. Nothing else is sent with it.
           </p>
