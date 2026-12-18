@@ -298,8 +298,14 @@ test("resumes today's dive after a reload", async ({ page }) => {
   expect((await currentQuestion(page)).id).toBe(second.id);
   await expect(page.locator(".hud-pip[data-status='scored']")).toHaveCount(1);
 
-  // The back button returns to the boat, where the dive can be continued.
+  // The back button asks first while the breath runs; staying keeps the dive as it was.
   await page.goBack();
+  await expect(page.getByRole("dialog", { name: "Leave the dive?" })).toBeVisible();
+  await page.getByRole("button", { name: "Stay and dive" }).click();
+  await expect(page.locator(".qcard-count")).toHaveText("2/7");
+  // Leaving skips that question and returns to the boat, where the dive can be continued.
+  await page.goBack();
+  await page.getByRole("button", { name: "Skip it and leave" }).click();
   await expect(page.getByRole("button", { name: /Continue today/ })).toBeVisible();
   await expect(page.getByRole("button", { name: "Practice dive" })).toBeDisabled();
 });
