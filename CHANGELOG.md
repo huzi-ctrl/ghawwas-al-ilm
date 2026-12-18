@@ -4,6 +4,25 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: fixes from the 17 December retest
+
+- **The breath holds while you read why an answer wasn't accepted**: 5 seconds (`NOTICE_HOLD_MS`
+  in `src/lib/game.ts`), or until you start typing again. The meter shows "Paused" meanwhile.
+- **Every wrong answer uses one try.** An answer the checker rejected used to count twice (once
+  when sent, once when rejected), so two such answers could end a question while a known near
+  miss counted once. Now each wrong answer counts once, checked or not.
+- **Back during a question asks first** ("Leave the dive?"): stay, or leave. Leaving a practice
+  dive ends it; leaving the daily dive skips the question, and the dive carries on later. The
+  breath is not paused by leaving, so a question cannot be looked up elsewhere.
+- **Double Enter** no longer skips the verdict: "Dive on" waits 1.2 s (was 0.7 s) and ignores a
+  held-down Enter.
+- **Phones**: the Answer button takes one tap (pressing it no longer closes the keyboard first);
+  the answer bubble sits left of the diver and the depth notes right of it, so they don't overlap;
+  the report's moon no longer touches the title; Arabic rank names have room above the English.
+- **Easier reading**: questions, answers, notices and the diver's log use Readex Pro instead of the
+  pixel font; titles and labels stay pixel.
+- Grades: Ginger (plants in the Qur'an) 3 → 2; Mahmud Khalil al-Husari (reciters) 1 → 2.
+
 ## 18 December 2026: manual review only for answers the checker is unsure of
 
 The owners want the site to run by itself, with a person needed for 5% of answers or fewer. Since

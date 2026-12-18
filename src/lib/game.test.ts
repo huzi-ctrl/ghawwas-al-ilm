@@ -7,6 +7,7 @@ import {
   gameReducer,
   initialGameState,
   isDiving,
+  NOTICE_HOLD_MS,
   PREVIEW_MS,
   timeLeft,
   totalDepth,
@@ -117,7 +118,8 @@ describe("dive state machine", () => {
       startedAt(),
       { type: "tick", now: T0 + PREVIEW_MS },
       { type: "submit", input: "Luqman", now: T0 + PREVIEW_MS + 1000 },
-      { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS }
+      // The breath held while the player read why it was wrong.
+      { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS + NOTICE_HOLD_MS }
     );
     expect(s.results[0]).toMatchObject({ outcome: "rejected", input: "Luqman" });
     expect(s.results[0].nearMiss?.text).toBe("Luqman");
@@ -234,6 +236,12 @@ describe("answers that are not on the list", () => {
     expect(s.results[0]).toMatchObject({ outcome: "pending", input: "Yuzarsif" });
   });
 
+  it("can skip a question that is still being read (leaving a daily dive by the back button)", () => {
+    const s = run(startedAt(), { type: "skip", now: T0 + 1_000 });
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0]).toMatchObject({ outcome: "skipped", points: 0 });
+  });
+
   it("can skip a question", () => {
     const s = run(answering(false), { type: "skip", now: at(1_000) });
     expect(s.results[0]).toMatchObject({ outcome: "skipped", points: 0, input: null });
@@ -281,6 +289,34 @@ describe("answers that are not on the list", () => {
     expect(s.questions[0].answers.some((a) => a.id === "archive-1")).toBe(true);
   });
 
+  it("holds the breath while a wrong answer's notice is read, until the player types or the hold ends", () => {
+    let s = run(answering(true), { type: "submit", input: "Imam Ahmad", now: at(5_000) });
+    s = run(s, { type: "checkResult", now: at(8_000), result: { kind: "rejected", check: check("ai_rejected", "A jurist, not a prophet.") } });
+    const left = timeLeft({ ...s, now: at(8_000) });
+    // Reading the notice costs nothing.
+    s = run(s, { type: "tick", now: at(8_000) + NOTICE_HOLD_MS - 1 });
+    expect(timeLeft(s)).toBe(left);
+    // Typing again ends the hold: the breath runs on from where it was.
+    s = run(s, { type: "resume", now: at(10_000) });
+    s = run(s, { type: "tick", now: at(11_000) });
+    expect(timeLeft(s)).toBe(left - 1_000);
+  });
+
+  it("counts every wrong answer as one try, whether a known near miss or rejected by the checker", () => {
+    // Two answers the checker rejects leave the third try: the question goes on.
+    let s = run(answering(true), { type: "submit", input: "Imam Ahmad", now: at(1_000) });
+    s = run(s, { type: "checkResult", now: at(2_000), result: { kind: "rejected", check: check("ai_rejected", "No.") } });
+    s = run(s, { type: "submit", input: "Imam Malik", now: at(3_000) });
+    s = run(s, { type: "checkResult", now: at(4_000), result: { kind: "rejected", check: check("ai_rejected", "No.") } });
+    expect(s.phase).toBe("answering");
+    expect(s.unlistedTries).toBe(2);
+    // The third ends it.
+    s = run(s, { type: "submit", input: "Imam Shafi", now: at(5_000) });
+    s = run(s, { type: "checkResult", now: at(6_000), result: { kind: "rejected", check: check("ai_rejected", "No.") } });
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0]).toMatchObject({ outcome: "rejected", input: "Imam Shafi" });
+  });
+
   it("lets the player try again after the checker rejects an answer, with the breath that was left", () => {
     let s = run(
       answering(true),
@@ -289,8 +325,9 @@ describe("answers that are not on the list", () => {
     );
     expect(s.phase).toBe("answering");
     expect(s.notice).toMatchObject({ input: "Imam Ahmad", reason: "A jurist, not a prophet.", wrong: true });
-    // The breath was paused while checking: 20 s were left, so it ends 20 s after the verdict.
-    expect(s.phaseEndsAt).toBe(at(8_000) + ANSWER_MS - 5_000);
+    // The breath was paused while checking: 20 s were left, so it ends 20 s after the verdict,
+    // plus the time the notice holds it.
+    expect(s.phaseEndsAt).toBe(at(8_000) + NOTICE_HOLD_MS + ANSWER_MS - 5_000);
     s = run(s, { type: "tick", now: s.phaseEndsAt! });
     expect(s.results[0]).toMatchObject({ outcome: "rejected", points: 0, check: { verdict: "ai_rejected", reason: "A jurist, not a prophet." } });
   });
@@ -313,7 +350,7 @@ describe("answers that are not on the list", () => {
       { type: "checkResult", now: at(30_000), result: { kind: "unverified", check: check("pending", "Could not reach the checker.") } }
     );
     expect(s.phase).toBe("answering");
-    expect(s.phaseEndsAt).toBe(at(30_000) + ANSWER_MS - 5_000);
+    expect(s.phaseEndsAt).toBe(at(30_000) + NOTICE_HOLD_MS + ANSWER_MS - 5_000);
     expect(s.notice).toEqual({ input: "Yuzarsif", reason: "Could not reach the checker." });
     expect(s.pendingInput).toBe("Yuzarsif");
   });

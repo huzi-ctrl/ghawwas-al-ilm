@@ -200,6 +200,7 @@ export function AnswerBox({
   disabled,
   onSubmit,
   onSkip,
+  onType,
   notice,
   onAcceptSuggestion,
   onDeclineSuggestion,
@@ -209,6 +210,8 @@ export function AnswerBox({
   onSubmit: (answer: string) => void;
   /** Skips the question, or keeps the answer awaiting review if there is one. */
   onSkip: () => void;
+  /** The player typed: ends a breath held while a notice is read. */
+  onType?: () => void;
   notice: Notice | null;
   /** "Did you mean …?" answered yes / no. */
   onAcceptSuggestion?: () => void;
@@ -238,7 +241,10 @@ export function AnswerBox({
           id="answer-input"
           className="answer-input"
           value={value}
-          onChange={(e) => setValue(e.target.value)}
+          onChange={(e) => {
+            setValue(e.target.value);
+            onType?.();
+          }}
           onFocus={(e) => {
             // Once the on-screen keyboard has opened, keep the answer box and its buttons in view.
             const field = e.currentTarget;
@@ -261,7 +267,9 @@ export function AnswerBox({
           </p>
         )}
         <div className={notice ? "answer-actions has-notice" : "answer-actions"}>
-          <button type="submit" className="px-btn answer-submit" disabled={disabled || !value.trim()}>
+          {/* Pressing the button must not take focus from the answer box: on a phone that closes the
+              keyboard, the page jumps, and the tap lands beside the button (it took two taps). */}
+          <button type="submit" className="px-btn answer-submit" disabled={disabled || !value.trim()} onPointerDown={(e) => e.preventDefault()}>
             Answer
           </button>
           <button type="button" className="px-btn px-btn-ghost answer-skip" disabled={disabled} onClick={onSkip}>
@@ -320,7 +328,7 @@ export function Typed({ text }: { text: string }) {
 }
 
 /** How long the verdict is shown before "Dive on" takes a press. */
-export const REVEAL_GUARD_MS = 700;
+export const REVEAL_GUARD_MS = 1200;
 
 /** An answer that is not on the list, being checked: the breath timer waits. */
 export function Checking({ input }: { input: string }) {
@@ -545,7 +553,17 @@ export function Reveal({
             )}
           </details>
         )}
-        <button ref={next} type="button" className="px-btn reveal-next" onClick={() => ready && onNext()} aria-disabled={!ready}>
+        <button
+          ref={next}
+          type="button"
+          className="px-btn reveal-next"
+          onClick={() => ready && onNext()}
+          // A held-down Enter (key repeat) never moves on: the player has to press it afresh.
+          onKeyDown={(e) => {
+            if ((e.key === "Enter" || e.key === " ") && (e.repeat || !ready)) e.preventDefault();
+          }}
+          aria-disabled={!ready}
+        >
           {isLast ? "Surface with your pearl" : "Dive on"}
         </button>
       </div>

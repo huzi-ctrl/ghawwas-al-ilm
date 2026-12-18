@@ -340,9 +340,10 @@ function HelpSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
         </li>
         <li>
           A wrong answer tells you why, and you may try again while your breath lasts. An answer we don&rsquo;t have on our list is
-          checked when the site has an answer checker, and your breath is paused only while it is being checked. If it can&rsquo;t be
+          checked when the site has an answer checker, and your breath is paused while it is being checked, and for a few seconds
+          while you read why an answer wasn&rsquo;t accepted (until you start typing again). If it can&rsquo;t be
           checked, it is kept for a person to review and is not counted as wrong. Each question takes {MAX_UNLISTED_TRIES} tries that
-          aren&rsquo;t accepted; the last one ends the question.
+          aren&rsquo;t accepted, whether wrong or checked; the last one ends the question. Pressing back during a question asks before you leave.
         </li>
         <li>Your total decides how deep you go and the pearl you surface with. Your scholarly rank is the average grade of your answers that scored.</li>
       </ol>
