@@ -4,6 +4,25 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: manual review only for answers the checker is unsure of
+
+The owners want the site to run by itself, with a person needed for 5% of answers or fewer. Since
+the Gemini checker started, about 16% of unlisted answers had waited for review, mostly for
+reasons that say nothing about the answer:
+
+- **Hourly rechecks.** An answer that waits only because of a glitch (the checker could not be
+  reached, replied with nothing usable, or a limit was reached) is asked about again every hour
+  (`recheckPending` in `worker/api.ts`, run by `scheduled()` on the new `17 * * * *` trigger), up to
+  three tries in all. Only an answer still undecided after that waits for a person.
+- **Sure spellings are filed.** When the checker is sure an answer is another way of writing a
+  listed one and the two share a real word ("Salahuddeen Ayyubi" for Salah al-Din, "Abu Sufyan ibn
+  Harb" for Abu Sufyan), it is filed as that answer without review. Every such spelling had been
+  confirmed by the owners. A long answer that merely contains a listed name is still held back,
+  so a player cannot talk the checker into crediting a listed answer.
+- **Verdicts read leniently**: "Correct", "wrong" and the like count, so fewer replies are unusable.
+
+What reaches the review page now is what the checker itself was unsure of.
+
 ## 18 December 2026: answers the checker accepts are final
 
 - They are no longer flagged for review (the owners' decision). What would have flagged one is

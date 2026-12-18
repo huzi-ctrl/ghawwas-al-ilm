@@ -44,8 +44,9 @@
     "CHECKER_PER_IP_HOURLY": "60",
     "SUBMIT_PER_IP_HOURLY": "120"
   },
-  // The owners' daily summary email (worker/summary.ts), each evening at 20:00 UTC.
-  "triggers": { "crons": ["0 20 * * *"] },
+  // Hourly: answers waiting only because of a checker glitch are checked again. 20:00 UTC: that, then
+  // the owners' daily summary email (worker/index.ts tells them apart by the cron string).
+  "triggers": { "crons": ["17 * * * *", "0 20 * * *"] },
   // Sends only to verified Email Routing destination addresses (the ones in MAIL_FORWARD_TO).
   "send_email": [{ "name": "MAILER" }],
   "observability": { "enabled": true }

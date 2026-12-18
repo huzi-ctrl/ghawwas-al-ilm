@@ -199,6 +199,22 @@ interface ApiReply {
 
 type Usage = Verdict["usage"];
 
+const VERDICT_WORDS: Record<string, "correct" | "incorrect" | "uncertain"> = {
+  correct: "correct",
+  right: "correct",
+  yes: "correct",
+  valid: "correct",
+  accepted: "correct",
+  incorrect: "incorrect",
+  wrong: "incorrect",
+  no: "incorrect",
+  invalid: "incorrect",
+  rejected: "incorrect",
+  uncertain: "uncertain",
+  unsure: "uncertain",
+  unknown: "uncertain",
+};
+
 /** A verdict that leaves the answer for a person to review. */
 export function uncertainVerdict(reason: string, usage: Usage, model: string): Verdict {
   return {
@@ -225,7 +241,9 @@ export function uncertainVerdict(reason: string, usage: Usage, model: string): V
 export function verdictFromJson(raw: Record<string, unknown> | null, sources: Source[], usage: Usage, model: string, search: boolean): Verdict {
   const uncertain = (reason: string) => uncertainVerdict(reason, usage, model);
   if (!raw) return uncertain("The answer checker gave no usable verdict.");
-  const verdict = raw.verdict === "correct" || raw.verdict === "incorrect" || raw.verdict === "uncertain" ? raw.verdict : null;
+  // Read leniently: "Correct", "wrong" and the like are what the checker meant.
+  const said = typeof raw.verdict === "string" ? raw.verdict.trim().toLowerCase() : "";
+  const verdict = VERDICT_WORDS[said] ?? null;
   if (!verdict) return uncertain("The answer checker gave no usable verdict.");
   const aliases = (Array.isArray(raw.aliases) ? raw.aliases : [])
     .map((a) => clip(a, 80))

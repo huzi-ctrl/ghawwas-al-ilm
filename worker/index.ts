@@ -3,7 +3,7 @@
 // are set with `npx wrangler secret put …` and never appear in the game's code.
 
 import type { Question } from "../src/lib/questions";
-import { handleApi, type Env } from "./api";
+import { handleApi, recheckPending, type Env } from "./api";
 import { forwardAddresses, forwardEmail, type IncomingEmail } from "./mail";
 import { chooseVerifier } from "./checker";
 import { buildMime, formatSummary, gatherSummary } from "./summary";
@@ -42,6 +42,9 @@ async function sendDailySummary(env: WorkerEnv, now: Date): Promise<void> {
   }
 }
 
+/** The evening trigger in wrangler.jsonc; the other trigger is hourly rechecks only. */
+const SUMMARY_CRON = "0 20 * * *";
+
 // Parsed questions are kept between requests on the same worker instance.
 const questionCache = new Map<string, Question | null>();
 
@@ -65,9 +68,17 @@ const worker = {
     });
   },
 
-  // Each evening (wrangler.jsonc "triggers"): the owners' daily summary email.
-  async scheduled(_event: unknown, env: WorkerEnv): Promise<void> {
-    await sendDailySummary(env, new Date());
+  // wrangler.jsonc "triggers": every hour, answers that wait only because of a checker glitch are
+  // checked again; each evening the owners' daily summary email follows that hour's rechecks.
+  async scheduled(event: { cron?: string }, env: WorkerEnv): Promise<void> {
+    const origin = "https://ghawwas-al-ilm.co.uk";
+    const result = await recheckPending(env, {
+      now: () => new Date(),
+      loadQuestion: (id) => loadQuestion(env, origin, id),
+      verifier: chooseVerifier(env),
+    });
+    if (result.checked) console.log(JSON.stringify({ recheck: result }));
+    if (event.cron === SUMMARY_CRON) await sendDailySummary(env, new Date());
   },
 
   // Mail to privacy@ (Email Routing → "Send to a Worker"), forwarded to MAIL_FORWARD_TO.
