@@ -169,7 +169,8 @@ summary email, with a note where one is worth a second look (grade 5–6, not fu
 source); a reviewer can still change any of them from the review page's "Accepted" tab. Accepted
 answers stay in the database; they are copied into the content files only when an owner asks
 (`npm run review:merge`). An answer the checker is unsure of waits for review with its name and
-grade filled in.
+grade filled in. One that waits only because of a glitch (no reply, an unusable reply, a limit)
+is checked again every hour, up to three tries, before it is left for a person.
 
 To switch the checker off later without deleting the key, set `"CHECKER_ENABLED": "false"` under
 `vars` in `wrangler.jsonc` and deploy again. To remove the key: `npx wrangler secret delete

@@ -42,6 +42,12 @@ describe("reading Gemini's reply", () => {
     expect(unsure).toMatchObject({ verdict: "uncertain", canonical: "Nafi' al-Madani", familiarity: 6, confidence: "medium" });
   });
 
+  it("reads a verdict written in other words or capitals", () => {
+    expect(readGeminiVerdict(reply({ ...good, verdict: "Correct" }), "m", false).verdict).toBe("correct");
+    expect(readGeminiVerdict(reply({ ...good, verdict: " WRONG " }), "m", false).verdict).toBe("incorrect");
+    expect(readGeminiVerdict(reply({ ...good, verdict: "maybe" }), "m", false).reason).toBe("The answer checker gave no usable verdict.");
+  });
+
   it("with search, takes sources only from its own grounding results", () => {
     const v = readGeminiVerdict(reply({ ...good, sources: [{ title: "Made up", url: "https://invented.example" }] }, grounded), "m", true);
     expect(v.verdict).toBe("correct");
