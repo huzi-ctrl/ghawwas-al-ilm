@@ -319,8 +319,8 @@ function checkerNote(verdict: Verdict): string | null {
 }
 
 /**
- * Why an answer the checker accepted should still be confirmed by a person, or null. Players
- * get its points meanwhile; the review page lists flagged answers first.
+ * What about an answer the checker accepted would be worth a second look, or null. Kept as a
+ * note on the answer; accepted answers are no longer flagged for review.
  */
 export function reviewFlag(verdict: Verdict): string | null {
   const reasons: string[] = [];
@@ -552,10 +552,12 @@ async function checkAnswer(request: Request, env: Env, deps: Deps): Promise<Resp
     });
   }
   await addKeys(db, question, id, status === "ai_accepted" ? [input, fields.canonical, fields.canonical_ar, ...verdict.aliases] : [input]);
-  const flag = status === "ai_accepted" ? reviewFlag(verdict) : null;
+  // The owners' decision (18 December 2026): an accepted answer is final and is not flagged for
+  // review. What would have made it worth a second look is kept in flag_reason, as a log.
+  const note = status === "ai_accepted" ? reviewFlag(verdict) : null;
   await db
-    .prepare("UPDATE archive_answers SET flagged = ?, flag_reason = ? WHERE id = ?")
-    .bind(flag ? 1 : 0, flag ?? checkerNote(verdict), id)
+    .prepare("UPDATE archive_answers SET flagged = 0, flag_reason = ? WHERE id = ?")
+    .bind(note ?? checkerNote(verdict), id)
     .run();
   const row = await db.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
   return json(replyFor(row!, false));

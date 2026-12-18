@@ -4,6 +4,13 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: answers the checker accepts are final
+
+- They are no longer flagged for review (the owners' decision). What would have flagged one is
+  kept on it as a note. The nightly summary email now lists every answer accepted that day, with
+  that note, as the log. The review page holds only answers the checker could not decide.
+  Accepted answers stay in the database and are merged into `content/` only when an owner asks.
+
 ## 18 December 2026: rarity regrades
 
 - 817 answers in 123 questions change level, the owners' decision after the Gemini rarity

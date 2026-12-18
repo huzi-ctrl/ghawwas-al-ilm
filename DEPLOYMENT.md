@@ -163,9 +163,13 @@ are not used that way, and `"CHECKER_SEARCH": "true"` lets it search Google: 5,0
 month are free, then about $14 per 1,000 (prices as of December 2026; check the pricing page).
 
 Whichever checker is used, it grades every answer from 1 (almost anyone) to 6 (specialists only).
-An answer it accepts at grade 5–6, or without being fully sure, or without a web source, still
-scores, but is **flagged**: the review page lists it first with the reason. An answer it is unsure
-of waits for review with the checker's name and grade filled in.
+An answer it accepts is final: it scores straight away for everyone and is not reviewed (the
+owners' decision, 18 December 2026). The answers accepted each day are listed in the nightly
+summary email, with a note where one is worth a second look (grade 5–6, not fully sure, or no web
+source); a reviewer can still change any of them from the review page's "Accepted" tab. Accepted
+answers stay in the database; they are copied into the content files only when an owner asks
+(`npm run review:merge`). An answer the checker is unsure of waits for review with its name and
+grade filled in.
 
 To switch the checker off later without deleting the key, set `"CHECKER_ENABLED": "false"` under
 `vars` in `wrangler.jsonc` and deploy again. To remove the key: `npx wrangler secret delete
