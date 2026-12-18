@@ -48,7 +48,7 @@ async function submit(page: Page, text: string) {
 /** "Dive on" takes a press only after a short guard (a second Enter must not skip the verdict). */
 async function next(page: Page) {
   const button = page.locator(".reveal-next");
-  if ((await button.getAttribute("aria-disabled")) === "true") await page.clock.runFor(800).catch(() => undefined);
+  if ((await button.getAttribute("aria-disabled")) === "true") await page.clock.runFor(1_300).catch(() => undefined);
   await expect(button).toHaveAttribute("aria-disabled", "false");
   await button.click();
 }
