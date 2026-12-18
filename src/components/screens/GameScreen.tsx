@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { DIVE_INTRO_MS } from "@/config/rules";
-import { currentQuestion, introLeft, timeLeft, totalDepth, type GameState } from "@/lib/game";
+import { breathHeld, currentQuestion, introLeft, timeLeft, totalDepth, type GameState } from "@/lib/game";
 import { calculateDepth } from "@/lib/scoring";
 import { stagesEntered, type Stage } from "@/lib/sea";
 import { TITLES } from "@/lib/titles";
@@ -63,9 +63,37 @@ function useStageEntered(state: GameState): Stage | null {
   return entered && entered.key === key && revealing ? entered.stage : null;
 }
 
+/**
+ * While the breath runs, the back button asks first instead of leaving the dive behind with its
+ * breath still running: one extra history entry (same address) catches it. Returns whether the
+ * "Leave the dive?" question is showing, and a way to close it.
+ */
+function useBackGuard(active: boolean): [boolean, () => void] {
+  const [asking, setAsking] = useState(false);
+  useEffect(() => {
+    if (!active) return;
+    if (!(window.history.state as { diveGuard?: boolean } | null)?.diveGuard) {
+      window.history.pushState({ diveGuard: true }, "", window.location.href);
+    }
+    const back = () => {
+      // The back button took the guard entry away: put it back and ask.
+      window.history.pushState({ diveGuard: true }, "", window.location.href);
+      setAsking(true);
+    };
+    window.addEventListener("popstate", back);
+    return () => window.removeEventListener("popstate", back);
+  }, [active]);
+  // Once the breath stops (the question ended), there is nothing to ask about.
+  return [asking && active, () => setAsking(false)];
+}
+
 export function GameScreen() {
-  const { state, settings, api, submitAnswer, acceptSuggestion, declineSuggestion, nextQuestion, skipQuestion } = useGame();
+  const { state, settings, api, submitAnswer, acceptSuggestion, declineSuggestion, nextQuestion, skipQuestion, resumeBreath, leaveDive, dailyInProgress } =
+    useGame();
   const go = useGo();
+  // (While an answer is being checked the breath is stopped, so leaving costs nothing then.)
+  const timed = state.phase === "preview" || state.phase === "answering";
+  const [asking, stay] = useBackGuard(timed);
   const keyboard = useKeyboardOpen();
   const entered = useStageEntered(state);
   // A dive opens aboard the dhow; halfway through the opening the diver goes over the side,
@@ -129,6 +157,37 @@ export function GameScreen() {
           <span className="topbar-label">{state.mode === "daily" ? `Dive #${state.diveNumber}` : state.replayOf ? `Dive #${state.replayOf} replay` : "Practice dive"}</span>
         </TopBar>
       )}
+      {asking && (
+        <div className="leave-ask" role="dialog" aria-modal="true" aria-labelledby="leave-ask-title">
+          <section className="panel card">
+            <h2 className="label" id="leave-ask-title">
+              Leave the dive?
+            </h2>
+            <p className="card-text">
+              {dailyInProgress
+                ? "Your breath keeps running while you are away, so this question will be skipped. You can carry on with the next one later today."
+                : "Your breath keeps running while you are away, so leaving ends this practice dive."}
+            </p>
+            <div className="underway-actions">
+              <button type="button" className="px-btn px-btn-wide" autoFocus onClick={stay}>
+                Stay and dive
+              </button>
+              <button
+                type="button"
+                className="px-btn px-btn-ghost"
+                onClick={() => {
+                  stay();
+                  if (dailyInProgress) skipQuestion();
+                  else leaveDive();
+                  go("home");
+                }}
+              >
+                {dailyInProgress ? "Skip it and leave" : "Leave the dive"}
+              </button>
+            </div>
+          </section>
+        </div>
+      )}
       <main className="dive" data-compact={keyboard || undefined} data-phase={intro > 0 ? "intro" : state.phase}>
         <DiveHud state={state} compact={keyboard} />
         {intro > 0 ? (
@@ -161,13 +220,14 @@ export function GameScreen() {
               </>
             ) : (
               <>
-                {state.phase === "preview" ? <ReadCountdown msLeft={timeLeft(state)} /> : <BreathMeter msLeft={timeLeft(state)} />}
+                {state.phase === "preview" ? <ReadCountdown msLeft={timeLeft(state)} /> : <BreathMeter msLeft={timeLeft(state)} paused={breathHeld(state)} />}
                 {/* A new notice (an answer kept for review) gives a fresh, empty box for another try. */}
                 <AnswerBox
                   key={state.notice?.input ?? ""}
                   disabled={state.phase !== "answering"}
                   onSubmit={submitAnswer}
                   onSkip={skipQuestion}
+                  onType={resumeBreath}
                   notice={state.notice}
                   onAcceptSuggestion={acceptSuggestion}
                   onDeclineSuggestion={declineSuggestion}

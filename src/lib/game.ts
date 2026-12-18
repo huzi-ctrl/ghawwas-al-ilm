@@ -18,6 +18,11 @@ import { suggestAnswer, validateAnswer, type MatchMethod } from "./validation";
 
 export const PREVIEW_MS = READ_SECONDS * 1000;
 export const ANSWER_MS = ANSWER_SECONDS * 1000;
+/**
+ * After a wrong or uncheckable answer, the breath holds this long so the player can read why,
+ * or until they start typing again (a "resume" action), whichever comes first.
+ */
+export const NOTICE_HOLD_MS = 5000;
 
 export type Phase = "idle" | "preview" | "answering" | "checking" | "reveal" | "finished";
 /** The numbered daily dive (the same seven questions for everyone) or an unlimited practice dive. */
@@ -106,6 +111,8 @@ export interface GameState {
   /** Tries not accepted for the current question: wrong or not on the list (see MAX_UNLISTED_TRIES). */
   unlistedTries?: number;
   lastWrong?: WrongTry | null;
+  /** The breath is held until then while the player reads a notice (NOTICE_HOLD_MS). */
+  heldUntil?: number | null;
 }
 
 /** What the answer checker decided, as the provider reports it. */
@@ -136,6 +143,8 @@ export type GameAction =
   | { type: "declineSuggestion"; now: number }
   | { type: "checkResult"; result: CheckOutcome; now: number }
   | { type: "keepPending"; now: number }
+  /** The player started typing again: a held breath runs on. */
+  | { type: "resume"; now: number }
   | { type: "skip"; now: number }
   | { type: "next"; now: number }
   /** Answers accepted since the bank was written arrived for some questions (replaces those questions). */
@@ -196,7 +205,22 @@ function finishRound(state: GameState, result: RoundResult, now: number): GameSt
     notice: null,
     unlistedTries: 0,
     lastWrong: null,
+    heldUntil: null,
   };
+}
+
+/** Holds the breath while a notice is read: it runs on at heldUntil, or when the player types. */
+function holdBreath(state: GameState, now: number): GameState {
+  if (state.phaseEndsAt === null) return state;
+  const left = Math.max(0, state.phaseEndsAt - Math.max(now, state.heldUntil ?? 0));
+  return { ...state, heldUntil: now + NOTICE_HOLD_MS, phaseEndsAt: now + NOTICE_HOLD_MS + left };
+}
+
+/** Ends a hold early (the player is typing again), keeping the breath that was left. */
+function releaseBreath(state: GameState, now: number): GameState {
+  if (!state.heldUntil || state.phaseEndsAt === null) return state;
+  if (now >= state.heldUntil) return { ...state, heldUntil: null };
+  return { ...state, phaseEndsAt: state.phaseEndsAt - (state.heldUntil - now), heldUntil: null, now };
 }
 
 /** A wrong answer: try again while breath and tries remain, otherwise the question ends with it. */
@@ -205,7 +229,7 @@ function wrongTry(state: GameState, question: Question, wrong: WrongTry, reason:
   if (unlistedTries >= MAX_UNLISTED_TRIES) {
     return finishRound(state, { ...emptyResult(question, "rejected", wrong.input, elapsedMs), nearMiss: wrong.nearMiss ?? null, check: wrong.check }, now);
   }
-  return { ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason, wrong: true } };
+  return holdBreath({ ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason, wrong: true } }, now);
 }
 
 /** The question ends with this answer kept for review: the last unlisted try it takes. */
@@ -254,8 +278,13 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       return state;
     }
 
+    case "resume":
+      return state.phase === "answering" ? releaseBreath(state, action.now) : state;
+
     case "submit": {
-      if (state.phase !== "answering" || state.phaseEndsAt === null) return state;
+      if (state.phase !== "answering") return state;
+      state = releaseBreath(state, action.now);
+      if (state.phaseEndsAt === null) return state;
       const question = state.questions[state.round];
       const { now } = action;
       if (now >= state.phaseEndsAt) return finishRound(state, outOfBreath(state, question), now);
@@ -335,9 +364,11 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         );
       }
       if (result.kind === "rejected") {
-        // Wrong: back to answering with the breath that was left, while tries remain.
+        // Wrong: back to answering with the breath that was left, while tries remain. The try was
+        // counted when the answer went to the checker, so it is not counted again here: every
+        // wrong answer, known near miss or checked, uses up one try.
         return wrongTry(
-          { ...state, phase: "answering", phaseEndsAt: now + remainingMs, checking: null },
+          { ...state, phase: "answering", phaseEndsAt: now + remainingMs, checking: null, unlistedTries: Math.max(0, (state.unlistedTries ?? 0) - 1) },
           question,
           { input, check: result.check },
           result.check.reason,
@@ -350,15 +381,18 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if ((state.unlistedTries ?? 0) >= MAX_UNLISTED_TRIES) {
         return keptForReview({ ...state, phase: "answering", phaseEndsAt: now + remainingMs, checking: null }, input, now);
       }
-      return {
-        ...state,
-        phase: "answering",
-        phaseEndsAt: now + remainingMs,
-        now,
-        checking: null,
-        pendingInput: input,
-        notice: { input, reason: result.check.reason },
-      };
+      return holdBreath(
+        {
+          ...state,
+          phase: "answering",
+          phaseEndsAt: now + remainingMs,
+          now,
+          checking: null,
+          pendingInput: input,
+          notice: { input, reason: result.check.reason },
+        },
+        now
+      );
     }
 
     case "acceptSuggestion": {
@@ -402,6 +436,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     }
 
     case "skip": {
+      // A question still being read can be skipped too (leaving a daily dive by the back button).
+      if (state.phase === "preview") return finishRound(state, emptyResult(state.questions[state.round], "skipped", null, 0), action.now);
       if (state.phase !== "answering") return state;
       const question = state.questions[state.round];
       if (state.pendingInput) return gameReducer(state, { type: "keepPending", now: action.now });
@@ -479,6 +515,7 @@ export function currentQuestion(state: GameState): Question | undefined {
 /** Milliseconds left in the current timed phase (0 when untimed; the paused breath while checking). */
 export function timeLeft(state: GameState): number {
   if (state.phase === "checking" && state.checking) return state.checking.remainingMs;
+  if (state.heldUntil && state.phaseEndsAt !== null && state.now < state.heldUntil) return Math.max(0, state.phaseEndsAt - state.heldUntil);
   return state.phaseEndsAt === null ? 0 : Math.max(0, state.phaseEndsAt - state.now);
 }
 
@@ -486,6 +523,11 @@ export function timeLeft(state: GameState): number {
 export function introLeft(state: GameState): number {
   if (state.phase !== "preview" || state.round !== 0 || state.phaseEndsAt === null) return 0;
   return Math.max(0, state.phaseEndsAt - state.now - PREVIEW_MS);
+}
+
+/** Whether the breath is held while the player reads a notice. */
+export function breathHeld(state: GameState): boolean {
+  return state.phase === "answering" && !!state.heldUntil && state.now < state.heldUntil;
 }
 
 /** True while a dive is under way (a question is showing, open, being checked or revealed). */
