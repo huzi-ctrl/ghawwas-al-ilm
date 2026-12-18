@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { DIVE_INTRO_MS } from "@/config/rules";
-import { breathHeld, currentQuestion, introLeft, timeLeft, totalDepth, type GameState } from "@/lib/game";
+import { answerMs, breathHeld, currentQuestion, introLeft, previewMs, timeLeft, totalDepth, type GameState } from "@/lib/game";
 import { calculateDepth } from "@/lib/scoring";
 import { stagesEntered, type Stage } from "@/lib/sea";
 import { StageName, useT } from "@/i18n";
@@ -161,7 +161,16 @@ export function GameScreen() {
       />
       {!keyboard && (
         <TopBar>
-          <span className="topbar-label">{state.mode === "daily" ? t.diveNumber(state.diveNumber) : state.replayOf ? t.replayNumber(state.replayOf) : t.practiceDive}</span>
+          <span className="topbar-label">
+            {state.mode === "daily"
+              ? state.easy
+                ? t.easyDiveNumber(state.diveNumber)
+                : t.diveNumber(state.diveNumber)
+              : state.replayOf
+                ? t.replayNumber(state.replayOf)
+                : t.practiceDive}
+            {state.mode !== "daily" && state.easy ? ` · ${t.easyTag}` : ""}
+          </span>
         </TopBar>
       )}
       {asking && (
@@ -221,12 +230,16 @@ export function GameScreen() {
               />
             ) : state.phase === "checking" && state.checking ? (
               <>
-                <BreathMeter msLeft={timeLeft(state)} paused />
+                <BreathMeter msLeft={timeLeft(state)} paused totalMs={answerMs(state)} />
                 <Checking input={state.checking.input} />
               </>
             ) : (
               <>
-                {state.phase === "preview" ? <ReadCountdown msLeft={timeLeft(state)} /> : <BreathMeter msLeft={timeLeft(state)} paused={breathHeld(state)} />}
+                {state.phase === "preview" ? (
+                  <ReadCountdown msLeft={timeLeft(state)} readMs={previewMs(state)} />
+                ) : (
+                  <BreathMeter msLeft={timeLeft(state)} paused={breathHeld(state)} totalMs={answerMs(state)} />
+                )}
                 {/* A new notice (an answer kept for review) gives a fresh, empty box for another try. */}
                 <AnswerBox
                   key={state.notice?.input ?? ""}

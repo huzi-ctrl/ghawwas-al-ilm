@@ -23,9 +23,14 @@ export const STREAK_SAVER_DIVES = 30;
  * daily dives completed, where one missed day is forgiven if no other was in the 30 dives
  * after it. Two missed days in a row always end it, and a forgiven day does not add to it.
  */
-export function dailyStreakInfo(history: readonly Pick<DiveRecord, "mode" | "diveNumber">[], today: number): { days: number; saved: number[] } {
+export function dailyStreakInfo(
+  history: readonly Pick<DiveRecord, "mode" | "diveNumber" | "easy">[],
+  today: number,
+  easy = false
+): { days: number; saved: number[] } {
+  // Easy-mode daily dives keep a streak of their own.
   const done = new Set(
-    history.filter((d) => d.mode === "daily" && d.diveNumber !== null).map((d) => d.diveNumber as number)
+    history.filter((d) => d.mode === "daily" && d.diveNumber !== null && !!d.easy === easy).map((d) => d.diveNumber as number)
   );
   let n = done.has(today) ? today : today - 1;
   let days = 0;
@@ -48,8 +53,8 @@ export function dailyStreakInfo(history: readonly Pick<DiveRecord, "mode" | "div
 }
 
 /** The daily streak in days (see dailyStreakInfo). */
-export function dailyStreak(history: readonly Pick<DiveRecord, "mode" | "diveNumber">[], today: number): number {
-  return dailyStreakInfo(history, today).days;
+export function dailyStreak(history: readonly Pick<DiveRecord, "mode" | "diveNumber" | "easy">[], today: number, easy = false): number {
+  return dailyStreakInfo(history, today, easy).days;
 }
 
 /**

@@ -10,6 +10,7 @@
 // an unchecked answer is never counted as wrong.
 
 import { MAX_UNLISTED_TRIES, ANSWER_SECONDS, READ_SECONDS } from "../config/rules";
+import { EASY_ANSWER_SECONDS, EASY_READ_SECONDS } from "./easy";
 import type { GradeId } from "./grades";
 import type { Answer, NearMiss, Question } from "./questions";
 import { answerRarity } from "./rarity";
@@ -18,6 +19,18 @@ import { suggestAnswer, validateAnswer, type MatchMethod } from "./validation";
 
 export const PREVIEW_MS = READ_SECONDS * 1000;
 export const ANSWER_MS = ANSWER_SECONDS * 1000;
+export const EASY_PREVIEW_MS = EASY_READ_SECONDS * 1000;
+export const EASY_ANSWER_MS = EASY_ANSWER_SECONDS * 1000;
+
+/** Time to read a question in this dive (longer in easy mode). */
+export function previewMs(state: Pick<GameState, "easy">): number {
+  return state.easy ? EASY_PREVIEW_MS : PREVIEW_MS;
+}
+
+/** Breath to answer a question in this dive (longer in easy mode). */
+export function answerMs(state: Pick<GameState, "easy">): number {
+  return state.easy ? EASY_ANSWER_MS : ANSWER_MS;
+}
 /**
  * After a wrong or uncheckable answer, the breath holds this long so the player can read why,
  * or until they start typing again (a "resume" action), whichever comes first.
@@ -133,6 +146,8 @@ export interface GameState {
   draft?: string;
   /** Reload time given back to the breath so far, for this question (see RELOAD_GRACE_MS). */
   reloadGrace?: { round: number; usedMs: number } | null;
+  /** An easy-mode dive: easy questions, longer breath, results kept apart (src/lib/easy.ts). */
+  easy?: boolean;
 }
 
 /** What the answer checker decided, as the provider reports it. */
@@ -153,6 +168,8 @@ export type GameAction =
       checkAvailable?: boolean;
       /** Time aboard before the first question shows (the dive's opening scene). */
       introMs?: number;
+      /** An easy-mode dive (longer breath; the caller picks the easy questions). */
+      easy?: boolean;
     }
   | { type: "restore"; state: GameState }
   | { type: "tick"; now: number }
@@ -289,7 +306,7 @@ function keptForReview(state: GameState, input: string, now: number): GameState 
 }
 
 function elapsedSince(state: GameState, now: number): number {
-  return state.phaseEndsAt === null ? 0 : now - (state.phaseEndsAt - ANSWER_MS);
+  return state.phaseEndsAt === null ? 0 : now - (state.phaseEndsAt - answerMs(state));
 }
 
 export function gameReducer(state: GameState, action: GameAction): GameState {
@@ -300,7 +317,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         ...initialGameState,
         phase: "preview",
         questions: action.questions,
-        phaseEndsAt: action.now + Math.max(0, action.introMs ?? 0) + PREVIEW_MS,
+        phaseEndsAt: action.now + Math.max(0, action.introMs ?? 0) + (action.easy ? EASY_PREVIEW_MS : PREVIEW_MS),
+        easy: action.easy ?? false,
         now: action.now,
         startedAt: action.now,
         mode: action.mode ?? "practice",
@@ -320,7 +338,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       }
       if (state.phase === "preview") {
         // Anchor the answer window to the scheduled end of the preview, not the tick time.
-        const answeringEnds = state.phaseEndsAt + ANSWER_MS;
+        const answeringEnds = state.phaseEndsAt + answerMs(state);
         if (now < answeringEnds) return { ...state, phase: "answering", phaseEndsAt: answeringEnds, now };
         return finishRound(state, emptyResult(state.questions[state.round], "timeout"), now);
       }
@@ -530,7 +548,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (nextRound >= state.questions.length) {
         return { ...state, phase: "finished", phaseEndsAt: null, now: action.now };
       }
-      return { ...state, phase: "preview", round: nextRound, phaseEndsAt: action.now + PREVIEW_MS, now: action.now };
+      return { ...state, phase: "preview", round: nextRound, phaseEndsAt: action.now + previewMs(state), now: action.now };
     }
 
     case "refresh": {
@@ -593,7 +611,7 @@ export function timeLeft(state: GameState): number {
 /** Milliseconds of the opening scene still to run: the diver is going over the side and the first question is not shown yet. */
 export function introLeft(state: GameState): number {
   if (state.phase !== "preview" || state.round !== 0 || state.phaseEndsAt === null) return 0;
-  return Math.max(0, state.phaseEndsAt - state.now - PREVIEW_MS);
+  return Math.max(0, state.phaseEndsAt - state.now - previewMs(state));
 }
 
 /** Whether the breath is held while the player reads a notice. */

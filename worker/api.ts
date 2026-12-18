@@ -919,7 +919,11 @@ async function diveScores(request: Request, env: Env, deps: Deps, dive: number, 
   const now = deps.now();
   const today = diveNumberAt(now.getTime());
   if (!Number.isInteger(dive) || dive < 1 || dive > today) return problem(404, "not_found", "That dive has not opened yet.");
-  if (method === "GET") return json(await scoresFor(env.DB, dive), 200, "public, max-age=60");
+  // Easy-mode dives (?easy=1) are counted apart, under the dive's number made negative.
+  const easy = new URL(request.url).searchParams.get("easy") === "1";
+  const key = easy ? -dive : dive;
+  const reply = async () => ({ ...(await scoresFor(env.DB, key)), dive });
+  if (method === "GET") return json(await reply(), 200, "public, max-age=60");
 
   // Only today's dive, or yesterday's for a dive finished just after midnight.
   if (dive < today - 1) return problem(409, "dive_closed", "Scores are only counted on the day of the dive.");
@@ -927,11 +931,11 @@ async function diveScores(request: Request, env: Env, deps: Deps, dive: number, 
   if (!body || !validPoints(body.points)) return problem(400, "bad_request", "points must be a dive total: 0 to 700 in steps of 5.");
   const caller = await callerHash(request, env, now);
   await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
-  if (!(await allow(env.DB, `score:${dive}:${caller}`, SCORES_PER_CALLER_PER_DIVE, 86_400_000, now.getTime()))) {
+  if (!(await allow(env.DB, `score:${key}:${caller}`, SCORES_PER_CALLER_PER_DIVE, 86_400_000, now.getTime()))) {
     return problem(429, "too_many_scores", "Too many scores sent from here for this dive.");
   }
-  await recordScore(env.DB, dive, body.points);
-  return json({ ok: true, ...(await scoresFor(env.DB, dive)) });
+  await recordScore(env.DB, key, body.points);
+  return json({ ok: true, ...(await reply()) });
 }
 
 // ── Friends' groups (worker/groups.ts) ──────────────────────────────────────────────────────

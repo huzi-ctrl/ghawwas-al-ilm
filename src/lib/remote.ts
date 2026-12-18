@@ -78,6 +78,8 @@ export interface TodayReply {
   dive: number;
   date: string;
   questionIds: string[];
+  /** The easy-mode dive of the day (absent from servers older than easy mode). */
+  easyQuestionIds?: string[];
   nextAt: string;
   now: string;
 }
@@ -89,8 +91,8 @@ export async function fetchToday(): Promise<TodayReply | null> {
 }
 
 /** A dive that has already opened (GET /api/dives/<n>); null if not (yet) available. */
-export async function fetchPastDive(n: number): Promise<{ dive: number; date: string; questionIds: string[] } | null> {
-  const d = await getJson<{ dive: number; date: string; questionIds: string[] }>(`/dives/${n}`);
+export async function fetchPastDive(n: number): Promise<{ dive: number; date: string; questionIds: string[]; easyQuestionIds?: string[] } | null> {
+  const d = await getJson<{ dive: number; date: string; questionIds: string[]; easyQuestionIds?: string[] }>(`/dives/${n}`);
   return d && d.dive === n && Array.isArray(d.questionIds) ? d : null;
 }
 
@@ -103,6 +105,7 @@ export interface DiveScores {
 
 const SENT_KEY = "ghawwas.scores-sent.v1";
 
+/** Easy-mode dives are remembered as sent under their number made negative. */
 function sentDives(): number[] {
   try {
     const v = JSON.parse(localStorage.getItem(SENT_KEY) ?? "[]");
@@ -116,10 +119,12 @@ function sentDives(): number[] {
  * Counts this player's finished daily dive once (anonymously: the dive and the total only), and
  * returns everyone's scores for it. Later calls, or a dive already sent, only fetch the scores.
  */
-export async function shareDiveScore(dive: number, points: number, send: boolean): Promise<DiveScores | null> {
-  const already = sentDives().includes(dive);
+export async function shareDiveScore(dive: number, points: number, send: boolean, easy = false): Promise<DiveScores | null> {
+  const sentKey = easy ? -dive : dive;
+  const query = easy ? "?easy=1" : "";
+  const already = sentDives().includes(sentKey);
   if (send && !already) {
-    const { status, body } = await fetchJson<DiveScores & { ok: boolean }>(`/dives/${dive}/score`, {
+    const { status, body } = await fetchJson<DiveScores & { ok: boolean }>(`/dives/${dive}/score${query}`, {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ points }),
@@ -127,14 +132,14 @@ export async function shareDiveScore(dive: number, points: number, send: boolean
     // Counted (or refused for good): don't send it again from this browser.
     if (status === 200 || status === 400 || status === 409 || status === 429) {
       try {
-        localStorage.setItem(SENT_KEY, JSON.stringify([...sentDives(), dive].slice(-60)));
+        localStorage.setItem(SENT_KEY, JSON.stringify([...sentDives(), sentKey].slice(-60)));
       } catch {
         // Storage full or blocked: at worst the score is sent again next time.
       }
     }
     if (body && Array.isArray(body.histogram)) return body;
   }
-  const scores = await getJson<DiveScores>(`/dives/${dive}/scores`);
+  const scores = await getJson<DiveScores>(`/dives/${dive}/scores${query}`);
   return scores && Array.isArray(scores.histogram) ? scores : null;
 }
 

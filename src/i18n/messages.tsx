@@ -68,6 +68,12 @@ export const en = {
   screenLinesHint: "Faint lines across the screen, like an old monitor.",
   arabicPrompts: "Arabic prompts",
   arabicPromptsHint: "Show each question in Arabic under the English.",
+  easyMode: "Easy mode",
+  easyModeHint: (read: number, answer: number) =>
+    `For newcomers: the daily dive and practice ask only questions with many well-known answers, with ${read} seconds to read and ${answer} of breath. Easy dives have their own daily dive, streak and comparison, and count half towards your rank. It takes effect from your next dive.`,
+  easyDiveNumber: (n: number | null) => `Easy dive #${n}`,
+  easyTag: "Easy",
+  shareEasy: " (easy mode)",
   yourDivesHere: "Your dives on this device",
   nothingSaved: "Nothing saved yet. Your dives stay in this browser; there is no account.",
   divesSaved: (n: number) => `${n} ${n === 1 ? "dive" : "dives"} saved in this browser. There is no account.`,
@@ -471,7 +477,7 @@ export const en = {
   privacyGroups:
     "If you make or join a group to dive with friends, the site keeps the group’s name, the nickname you choose and your daily dive totals (dive number and points, for the last 60 dives). Everyone with the group’s code can see them. Your device keeps a private key that proves you are in the group; the site stores only a scrambled form of it. Leaving a group deletes your nickname and totals from it, and a group with nobody left is deleted.",
   privacyTally:
-    "When you finish a daily dive, its number and your total (for example “Dive #3, 145 points”) are added to an anonymous tally, so the game can tell you how deep you went compared with everyone. Nothing else is sent with it.",
+    "When you finish a daily dive, its number and your total (for example “Dive #3, 145 points”) are added to an anonymous tally, so the game can tell you how deep you went compared with everyone. An easy-mode dive is marked as such and counted apart. Nothing else is sent with it.",
   privacyErrors:
     "If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the site’s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web host does.",
   privacyContact: (link: ReactNode): ReactNode => (
@@ -582,6 +588,12 @@ export const ar: Messages = {
   screenLinesHint: "خطوط خفيفة عبر الشاشة، كشاشات العرض القديمة.",
   arabicPrompts: "نص السؤال بالعربية",
   arabicPromptsHint: "إظهار كل سؤال بالعربية تحت نصه الإنجليزي.",
+  easyMode: "الوضع السهل",
+  easyModeHint: (read: number, answer: number) =>
+    `للمبتدئين: لا تسأل الغوصة اليومية والتدريب إلا أسئلة لها إجابات مشهورة كثيرة، مع ${read} ثوانٍ للقراءة و${answer} ثانية من النَّفَس. وللغوصات السهلة غوصتها اليومية وسلسلتها ومقارنتها الخاصة، وتُحتسب بنصف النقاط في رتبتك. ويسري ذلك من غوصتك التالية.`,
+  easyDiveNumber: (n: number | null) => `الغوصة السهلة رقم ${n}`,
+  easyTag: "سهلة",
+  shareEasy: " (الوضع السهل)",
   yourDivesHere: "غوصاتك على هذا الجهاز",
   nothingSaved: "لم يُحفظ شيء بعد. تبقى غوصاتك في هذا المتصفح، ولا يوجد حساب.",
   divesSaved: (n: number) => `${arCount(n, "غوصة واحدة محفوظة", "غوصتان محفوظتان", "غوصات محفوظة", "غوصة محفوظة")} في هذا المتصفح. لا يوجد حساب.`,
@@ -990,7 +1002,7 @@ export const ar: Messages = {
   privacyGroups:
     "إن أنشأتَ مجموعة للغوص مع أصدقائك أو انضممتَ إليها، يحتفظ الموقع باسم المجموعة وباللقب الذي تختاره وبمجاميع غوصاتك اليومية (رقم الغوصة والنقاط، لآخر 60 غوصة). ويراها كل من لديه رمز المجموعة. ويحتفظ جهازك بمفتاح خاص يثبت أنك في المجموعة، ولا يخزّن الموقع منه إلا صيغة مشوَّشة. ومغادرتك المجموعة تحذف لقبك ومجاميعك منها، والمجموعة التي لا يبقى فيها أحد تُحذف.",
   privacyTally:
-    "حين تُكمل غوصة يومية، يُضاف رقمها ومجموعك (مثلًا «الغوصة رقم 3، 145 نقطة») إلى إحصاء مجهول الهوية، لتخبرك اللعبة بعمق غوصك مقارنةً بالجميع. ولا يُرسل معه شيء آخر.",
+    "حين تُكمل غوصة يومية، يُضاف رقمها ومجموعك (مثلًا «الغوصة رقم 3، 145 نقطة») إلى إحصاء مجهول الهوية، لتخبرك اللعبة بعمق غوصك مقارنةً بالجميع. والغوصة في الوضع السهل تُعلَّم بذلك وتُحصى وحدها. ولا يُرسل معه شيء آخر.",
   privacyErrors:
     "إن واجهت اللعبة خطأً، فقد ترسل رسالة الخطأ والصفحة التي وقع فيها (لا ما كتبتَه أبدًا) إلى سجلات الموقع، وتُحفظ بضعة أيام. والموقع مستضاف لدى Cloudflare، وهي تتعامل مع الطلبات كما يفعل أيّ مستضيف للمواقع.",
   privacyContact: (link: ReactNode): ReactNode => (

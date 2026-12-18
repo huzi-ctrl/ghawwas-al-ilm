@@ -102,6 +102,9 @@ describe("daily progress and settings", () => {
     expect(loadDailyProgress()).toEqual({ ...progress, pendingInput: null, mode: "daily", replayOf: null, unlistedTries: 0 });
     saveDailyProgress({ ...progress, mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
     expect(loadDailyProgress()).toMatchObject({ mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
+    // What a reload needs to give its time back, and easy mode, survive the round trip.
+    saveDailyProgress({ ...progress, leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
+    expect(loadDailyProgress()).toMatchObject({ leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
     saveDailyProgress(null);
     expect(loadDailyProgress()).toBeNull();
     localStorage.setItem("islamic-krillion.daily-progress.v1", JSON.stringify({ ...progress, phase: "finished" }));
@@ -109,14 +112,14 @@ describe("daily progress and settings", () => {
   });
 
   it("falls back to the defaults for missing or damaged settings", () => {
-    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null });
-    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ar" });
-    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar" });
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
+    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
+    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
     localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud", language: "fr" }));
-    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null });
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
     // Settings saved before the language choice existed load with no language chosen yet.
     localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: false, scanlines: true, arabic: true }));
-    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: true, language: null });
+    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: true, language: null, easy: false });
   });
 });
 
@@ -135,7 +138,7 @@ describe("answers awaiting review and backups", () => {
 
   it("exports everything saved and imports it back after the device is cleared", () => {
     recordDive(dive(30));
-    saveSettings({ sound: false, scanlines: false, arabic: true, language: "ar" });
+    saveSettings({ sound: false, scanlines: false, arabic: true, language: "ar", easy: false });
     const backup = JSON.parse(JSON.stringify(exportSave(new Date(0))));
     expect(backup).toMatchObject({ game: "ghawwas-al-ilm", version: 1, exportedAt: "1970-01-01T00:00:00.000Z" });
     memory.clear();

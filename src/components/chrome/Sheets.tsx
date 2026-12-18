@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
 import { MAX_UNLISTED_TRIES } from "@/config/rules";
 import { LanguagePicker, useT } from "@/i18n";
+import { EASY_ANSWER_SECONDS, EASY_READ_SECONDS } from "@/lib/easy";
 import { isDiving } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { calculateDepth, MAX_SCORE, QUESTIONS_PER_GAME } from "@/lib/scoring";
@@ -293,6 +294,12 @@ function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }
         hint={t.arabicPromptsHint}
         on={settings.arabic}
         onChange={(on) => updateSettings({ arabic: on })}
+      />
+      <Toggle
+        label={t.easyMode}
+        hint={t.easyModeHint(EASY_READ_SECONDS, EASY_ANSWER_SECONDS)}
+        on={settings.easy}
+        onChange={(on) => updateSettings({ easy: on })}
       />
       <div className="sheet-section">
         <p className="toggle-label">{t.yourDivesHere}</p>

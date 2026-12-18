@@ -7,6 +7,7 @@
 // server: it works the day out from the device clock and deals the questions itself.
 
 import { dealDailyQuestions, diveNumberAt, nextDiveAt } from "./dailyDeal";
+import { isEasyQuestion } from "./easy";
 import { getQuestion, QUESTIONS, type Question } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 
@@ -18,6 +19,8 @@ export interface TodayInfo {
   dive: number;
   /** Its question ids from the server, or null when the game deals them itself (offline copy). */
   questionIds: string[] | null;
+  /** The easy-mode dive's question ids from the server, or null (dealt by the game itself). */
+  easyQuestionIds?: string[] | null;
   /** When the next dive opens (ms since 1970, by the server's clock). */
   nextAt: number;
   /** Server clock minus device clock, in ms: add it to Date.now() for the server's time. */
@@ -38,10 +41,13 @@ export function msUntilNextDive(today: TodayInfo, deviceNowMs: number): number {
 }
 
 /** The questions of a dive: the server's ids when given, otherwise dealt from the bank. */
-export function dailyQuestions(dive: number, questionIds?: readonly string[] | null, count = QUESTIONS_PER_GAME): Question[] {
-  if (questionIds) {
+export function dailyQuestions(dive: number, questionIds?: readonly string[] | null, count = QUESTIONS_PER_GAME, easy = false): Question[] {
+  if (questionIds && questionIds.length > 0) {
     const found = questionIds.map((id) => getQuestion(id)).filter((q): q is Question => !!q);
     if (found.length > 0) return found;
   }
-  return dealDailyQuestions(dive, QUESTIONS, count);
+  return dealDailyQuestions(dive, easy ? EASY_QUESTIONS : QUESTIONS, count);
 }
+
+/** The questions easy mode asks (src/lib/easy.ts). */
+export const EASY_QUESTIONS: Question[] = QUESTIONS.filter(isEasyQuestion);

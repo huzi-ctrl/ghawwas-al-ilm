@@ -14,7 +14,9 @@ import {
   useSyncExternalStore,
 } from "react";
 import { parseChallenge, type Challenge } from "@/lib/challenge";
-import { dailyQuestions, todayFromDevice } from "@/lib/daily";
+import { dailyQuestions, EASY_QUESTIONS, todayFromDevice } from "@/lib/daily";
+import { dailyDiveId } from "@/lib/easy";
+import { QUESTIONS_PER_GAME } from "@/lib/scoring";
 import {
   answerKey,
   answersToQueue,
@@ -117,10 +119,12 @@ export interface ShownDive {
   at: number;
   questions: Question[];
   results: RoundResult[];
+  /** An easy-mode dive: compared with easy dives only, and not posted to friends' boards. */
+  easy?: boolean;
 }
 
-export function diveId(dive: Pick<GameState, "mode" | "diveNumber" | "startedAt">): string {
-  return dive.mode === "daily" && dive.diveNumber !== null ? `daily-${dive.diveNumber}` : `practice-${dive.startedAt}`;
+export function diveId(dive: Pick<GameState, "mode" | "diveNumber" | "startedAt" | "easy">): string {
+  return dive.mode === "daily" && dive.diveNumber !== null ? dailyDiveId(dive.diveNumber, !!dive.easy) : `practice-${dive.startedAt}`;
 }
 
 function shownFromRecord(record: DiveRecord | undefined): ShownDive | null {
@@ -135,6 +139,7 @@ function shownFromRecord(record: DiveRecord | undefined): ShownDive | null {
     at: record.at,
     questions: questions as Question[],
     results: record.rounds,
+    easy: record.easy ?? false,
   };
 }
 
@@ -171,6 +176,7 @@ function restoredState(progress: DailyProgress | null, today: number, now: numbe
     diveNumber: practice ? null : progress.diveNumber,
     replayOf: practice ? (progress.replayOf ?? null) : null,
     unlistedTries: progress.unlistedTries ?? 0,
+    easy: progress.easy ?? false,
     pendingInput: progress.pendingInput ?? null,
     notice: progress.pendingInput ? { input: progress.pendingInput, reason: null } : null,
   };
@@ -291,7 +297,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       }
       const offsetMs = Date.parse(reply.now) - Date.now();
       const nextAt = Date.parse(reply.nextAt);
-      setToday({ dive: reply.dive, questionIds: reply.questionIds, nextAt, offsetMs, source: "server" });
+      setToday({ dive: reply.dive, questionIds: reply.questionIds, easyQuestionIds: reply.easyQuestionIds ?? null, nextAt, offsetMs, source: "server" });
       // Ask again just after midnight (UK time) for the next dive.
       rollover = setTimeout(load, Math.min(2 ** 31 - 1, Math.max(1_000, nextAt - (Date.now() + offsetMs) + 1_500)));
     };
@@ -414,6 +420,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       results: state.results,
       pendingInput: checking ? state.checking!.input : state.pendingInput,
       ...(state.reloadGrace ? { graceRound: state.reloadGrace.round, graceUsedMs: state.reloadGrace.usedMs } : {}),
+      ...(state.easy ? { easy: true } : {}),
     });
   }, [state]);
 
@@ -444,13 +451,14 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         grades: state.results.map((r) => r.grade),
         questionIds: state.questions.map((q) => q.id),
         ...(state.replayOf ? { replayOf: state.replayOf } : {}),
+        ...(state.easy ? { easy: true } : {}),
         rounds: state.results,
       })
     );
     saveDailyProgress(null);
-    // Career progress: counted once per dive, practice at half and capped per day.
+    // Career progress: counted once per dive, practice and easy dives at half and capped per day.
     const before = rankStore.getSnapshot();
-    const credit = creditDive(before, { id, mode: state.mode, points, at: state.now });
+    const credit = creditDive(before, { id, mode: state.easy ? "practice" : state.mode, points, at: state.now });
     saveRankProgress(credit.progress);
     rankStore.set(credit.progress);
     creditStore.set({ diveId: id, gained: credit.gained, before: before.points, after: credit.progress.points, mode: state.mode });
@@ -478,21 +486,25 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     if (state.phase === "finished" && before.phase !== "finished") sounds.finish();
   }, [state]);
 
+  // Easy mode (Settings) switches the daily dive and practice to their easy versions; a dive
+  // already under way keeps the mode it started in.
+  const easy = settings.easy;
   const startDaily = useCallback(() => {
-    if (!today || historyStore.getSnapshot().some((d) => d.id === `daily-${today}`)) return false;
+    if (!today || historyStore.getSnapshot().some((d) => d.id === dailyDiveId(today, easy))) return false;
     sounds.start();
     setSelectedDiveId(null);
     dispatch({
       type: "start",
-      questions: dailyQuestions(today, todayInfo.questionIds),
+      questions: dailyQuestions(today, easy ? todayInfo.easyQuestionIds : todayInfo.questionIds, QUESTIONS_PER_GAME, easy),
       now: Date.now(),
       mode: "daily",
       diveNumber: today,
       checkAvailable: api?.checker ?? false,
       introMs: DIVE_INTRO_MS,
+      easy,
     });
     return true;
-  }, [today, todayInfo.questionIds, api]);
+  }, [today, todayInfo.questionIds, todayInfo.easyQuestionIds, api, easy]);
 
   const startPractice = useCallback(
     (options: PracticeOptions = {}) => {
@@ -503,8 +515,10 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         questions = options.challenge.questionIds.map((id) => getQuestion(id)).filter((q): q is Question => !!q);
       } else {
         // Keep today's daily questions fresh, and avoid the last practice dive's.
-        const avoid = [...(today ? dailyQuestions(today, todayInfo.questionIds).map((q) => q.id) : []), ...loadRecentQuestionIds()];
-        const pool = options.category ? QUESTIONS.filter((q) => q.category === options.category) : QUESTIONS;
+        const todays = today ? dailyQuestions(today, easy ? todayInfo.easyQuestionIds : todayInfo.questionIds, QUESTIONS_PER_GAME, easy) : [];
+        const avoid = [...todays.map((q) => q.id), ...loadRecentQuestionIds()];
+        const all = easy ? EASY_QUESTIONS : QUESTIONS;
+        const pool = options.category ? all.filter((q) => q.category === options.category) : all;
         questions = pickGameQuestions(pool, { avoid });
         saveRecentQuestionIds(questions.map((q) => q.id));
       }
@@ -521,9 +535,10 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         replayOf: options.replay?.dive ?? null,
         checkAvailable: api?.checker ?? false,
         introMs: DIVE_INTRO_MS,
+        easy,
       });
     },
-    [today, todayInfo.questionIds, api]
+    [today, todayInfo.questionIds, todayInfo.easyQuestionIds, api, easy]
   );
 
   // A challenge link (#challenge=…) opened the page or was pasted into it: offer it, and tidy
@@ -552,12 +567,12 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       if (api || SERVER_DAY) {
         const past = await fetchPastDive(dive);
         if (!past) return false;
-        questionIds = past.questionIds;
+        questionIds = easy && past.easyQuestionIds?.length ? past.easyQuestionIds : past.questionIds;
       }
-      startPractice({ replay: { dive, questionIds: questionIds ?? dailyQuestions(dive).map((q) => q.id) } });
+      startPractice({ replay: { dive, questionIds: questionIds ?? dailyQuestions(dive, null, QUESTIONS_PER_GAME, easy).map((q) => q.id) } });
       return true;
     },
-    [today, api, startPractice]
+    [today, api, startPractice, easy]
   );
 
   const dismissChallenge = useCallback(() => setPendingChallenge(null), []);
@@ -610,7 +625,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     setSelectedDiveId(null);
   }, []);
 
-  const todayDaily = useMemo(() => (today ? (history.find((d) => d.id === `daily-${today}`) ?? null) : null), [history, today]);
+  const todayDaily = useMemo(() => (today ? (history.find((d) => d.id === dailyDiveId(today, easy)) ?? null) : null), [history, today, easy]);
   const dailyInProgress = state.mode === "daily" && isDiving(state);
 
   const shownDive = useMemo<ShownDive | null>(() => {
@@ -625,6 +640,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         at: state.now,
         questions: state.questions,
         results: state.results,
+        easy: state.easy ?? false,
       };
     }
     return shownFromRecord(todayDaily ?? undefined) ?? shownFromRecord([...history].reverse().find((d) => d.rounds));

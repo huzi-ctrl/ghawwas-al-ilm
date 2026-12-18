@@ -7,6 +7,7 @@ import { GRADES, gradePoints } from "@/lib/grades";
 import { calculateDepth, QUESTIONS_PER_GAME } from "@/lib/scoring";
 import { STAGE_PEARLS, STAGES } from "@/lib/sea";
 import { dailyStreakInfo, STREAK_SAVER_DIVES } from "@/lib/stats";
+import { dailyDiveId, EASY_ANSWER_SECONDS, EASY_READ_SECONDS } from "@/lib/easy";
 import { pearlText, useT } from "@/i18n";
 import { Logo } from "../brand/Logo";
 import { useSheets } from "../chrome/Sheets";
@@ -67,9 +68,10 @@ function BeginDescent() {
 }
 
 function DailyCard() {
-  const { state, today, todayDaily, dailyInProgress, history } = useGame();
+  const { state, today, todayDaily, dailyInProgress, history, settings } = useGame();
   const t = useT();
-  const { days: streak, saved } = today ? dailyStreakInfo(history, today) : { days: 0, saved: [] as number[] };
+  const easy = settings.easy;
+  const { days: streak, saved } = today ? dailyStreakInfo(history, today, easy) : { days: 0, saved: [] as number[] };
   return (
     <section className="panel card daily" aria-labelledby="daily-title">
       <p className="label daily-date">{today ? t.todayDate(new Intl.DateTimeFormat(t.locale, DATE_OPTIONS).format(new Date(`${diveDate(today)}T12:00:00Z`))) : t.today}</p>
@@ -78,7 +80,7 @@ function DailyCard() {
       ) : (
         <>
           <h2 className="daily-number" id="daily-title">
-            {t.diveNumber(today)}
+            {easy ? t.easyDiveNumber(today) : t.diveNumber(today)}
           </h2>
           {dailyInProgress ? (
             <p className="card-text">{t.dailyOnQuestion(state.round + 1, state.questions.length)}</p>
@@ -93,7 +95,11 @@ function DailyCard() {
               <NextDive />
             </>
           ) : (
-            <p className="card-text">{t.dailyIntro(QUESTIONS_PER_GAME, Math.round(PREVIEW_MS / 1000), Math.round(ANSWER_MS / 1000))}</p>
+            <p className="card-text">
+              {easy
+                ? t.dailyIntro(QUESTIONS_PER_GAME, EASY_READ_SECONDS, EASY_ANSWER_SECONDS)
+                : t.dailyIntro(QUESTIONS_PER_GAME, Math.round(PREVIEW_MS / 1000), Math.round(ANSWER_MS / 1000))}
+            </p>
           )}
           {isDiving(state) && !dailyInProgress && <p className="card-note">{t.finishPracticeFirst}</p>}
           {streak > 0 && (
@@ -110,7 +116,7 @@ function DailyCard() {
 
 /** Every daily dive before today, newest first: replay one as a practice dive. */
 function ArchiveCard() {
-  const { today, history, state, dailyInProgress, startReplay } = useGame();
+  const { today, history, state, dailyInProgress, startReplay, settings } = useGame();
   const go = useGo();
   const t = useT();
   const [showAll, setShowAll] = useState(false);
@@ -127,7 +133,7 @@ function ArchiveCard() {
       <p className="card-text">{t.pastDivesText}</p>
       <ul className="archive-list">
         {shown.map((n) => {
-          const daily = history.find((d) => d.id === `daily-${n}`);
+          const daily = history.find((d) => d.id === dailyDiveId(n, settings.easy));
           const best = Math.max(-1, ...history.filter((d) => d.replayOf === n).map((d) => d.points));
           return (
             <li key={n}>

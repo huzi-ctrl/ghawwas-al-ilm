@@ -54,6 +54,7 @@ When you finish a change that the other person should know about, add a line to
 | Game rules | `src/lib/game.ts` (pure reducer), `src/config/rules.ts` | State machine; keep it pure and tested. |
 | Saved progress | `src/lib/storage.ts` | Players' browsers only (localStorage). No accounts. |
 | Daily dives | `src/data/daily-schedule.json` (frozen, read only by the server), `worker/daily.ts` (`/api/today`, `/api/dives/<n>`), `src/lib/daily.ts`, `scripts/daily-schedule.mjs` | Days turn at midnight UK time, by the server's clock; never ship the schedule to the browser. Never hand-edit past days. `npm run schedule` re-deals only future days that use retired questions and extends the year. |
+| Easy mode | `src/lib/easy.ts`, `settings.easy`, the `easy` list in `src/data/daily-schedule.json` | One switch in Settings: easy questions by rule, its own daily dive, 5 s to read and 40 s of breath, results kept apart (`easy-<n>`, own streak, `?easy=1` scores, half rank points, not on friends' boards). |
 | Question bank | `content/*.txt` → `npm run bank` → `src/data/questions.json` | Edit the text files, never the JSON. Answers carry a rarity level 1–6. |
 | API | `worker/index.ts`, `worker/api.ts`, `worker/db.ts` | Cloudflare Worker; only `/api/*` runs code. D1 database `ghawwas-al-ilm`. |
 | Friends' groups | `worker/groups.ts`, `src/lib/groups.ts`, `src/components/friends/Friends.tsx` | Private leaderboards of daily dive totals, joined by code; no accounts (a device secret, stored hashed). |

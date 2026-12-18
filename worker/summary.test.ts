@@ -20,6 +20,7 @@ describe("the owners' daily summary", () => {
       day: "2026-12-17",
       dive: 4,
       plays: 5,
+      easyPlays: 0,
       checks: 12,
       newAnswers: { accepted: 1, rejected: 1, pending: 0 },
       waiting: { pending: 1 },

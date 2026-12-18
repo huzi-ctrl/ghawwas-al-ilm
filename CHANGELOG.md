@@ -4,6 +4,25 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: easy mode
+
+- **Easy mode**, one switch in Settings (`settings.easy`, `src/lib/easy.ts`), for newcomers. With it
+  on, the daily dive and practice switch to their easy versions:
+  - Easy questions only, chosen by rule (`isEasyQuestion`): at least 10 answers graded Layman or
+    Student of Knowledge, and never the specialist subjects (`EASY_EXCLUDED`: hadith, usul, tajwid
+    and Qur'an-science terms, Arabic grammar, rhetoric and prosody, rijal and matn books). 81
+    questions today, in every subject; new ones join when they qualify.
+  - Its own daily dive: `npm run schedule` now also freezes an `easy` list in
+    `src/data/daily-schedule.json`, and `/api/today` and `/api/dives/<n>` return `easyQuestionIds`.
+  - 5 seconds to read and 40 of breath (normal: 3 and 25). Scoring is unchanged.
+  - Kept apart: easy daily dives are stored as `easy-<n>`, have their own streak and their own
+    everyone-comparison (`?easy=1`; counted in `dive_scores` under the dive number made negative),
+    count half towards rank like practice, are not posted to friends' boards, and are marked
+    "Easy" in the dive title and share text. The nightly email counts them apart.
+  - Switching takes effect from the next dive; a dive under way keeps its mode.
+- Fix: a reload's time given back to the breath (18 December) did not work, because reading the
+  saved dive dropped the time the page was left. It is kept now, with a test.
+
 ## 18 December 2026: the last four retest bugs
 
 - **Phones: the answer bubble is one row** (the answer, cut short with "…", and the metres side by
