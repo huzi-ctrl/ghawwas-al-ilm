@@ -10,6 +10,9 @@ detail.
   it, so this may change" (English and Arabic), the results list says "checked automatically"
   without "awaiting review", and About the answers says only answers the checker cannot decide
   go to a person. "Saved for a reviewer" stays where it is true: answers that are awaiting review.
+- Phones: the answer bubble beside the diver shows one line of the answer (ending in "…"; the card
+  shows it in full) and sits a little higher, so its second row, the metres, no longer slips
+  behind the question card (retest, 18 December 2026).
 
 ## 18 December 2026: English / العربية, small iPhones
 
