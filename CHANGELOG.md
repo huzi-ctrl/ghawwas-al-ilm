@@ -4,6 +4,18 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: the last four retest bugs
+
+- **Phones: the answer bubble is one row** (the answer, cut short with "…", and the metres side by
+  side) at the diver's head, so nothing reaches the question card; checked at 360, 390 and 430 px.
+- **A reload gives its time back to the breath** (`reloadCredit`, `src/lib/game.ts`): the page notes
+  when it is left, and the restored dive adds that time back, at most 5 s per question in all
+  (`RELOAD_GRACE_MS`), so reloading cannot buy time to think.
+- **English and Arabic answer names have a real space between them**, not only a margin: copied
+  text and screen readers no longer run them together ("Bismillah بسم الله").
+- **The backup message follows the language**: it is kept as words to say, so switching language
+  after a download or restore shows it in the new language.
+
 ## 18 December 2026: no promise of a review that won't happen
 
 - The checker's verdicts are final, so the notes under them no longer say "a person will review

@@ -61,6 +61,11 @@ export interface DailyProgress {
   results: RoundResult[];
   /** An answer of the current round awaiting review, if any. */
   pendingInput?: string | null;
+  /** When the page was left (pagehide): the reload's time is given back, up to RELOAD_GRACE_MS a question. */
+  leftAt?: number;
+  /** The question whose reload time has been given back so far, and how much. */
+  graceRound?: number;
+  graceUsedMs?: number;
 }
 
 export interface Settings {

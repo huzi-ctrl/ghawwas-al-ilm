@@ -383,6 +383,7 @@ function AnswerName({ answer, speak = false }: { answer: Pick<Answer, "text" | "
           {answer.textAr}
         </span>
         {say}
+        {/* A real space, not only a margin: copied text and screen readers keep the two names apart. */}{" "}
         <span className="ar-inline" dir="auto">
           {answer.text}
         </span>
@@ -392,6 +393,7 @@ function AnswerName({ answer, speak = false }: { answer: Pick<Answer, "text" | "
   return (
     <>
       <span dir="auto">{answer.text}</span>
+      {answer.textAr && " "}
       {answer.textAr && (
         <span className="ar-inline" lang="ar" dir="rtl">
           {answer.textAr}

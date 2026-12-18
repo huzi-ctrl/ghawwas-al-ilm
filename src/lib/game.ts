@@ -23,6 +23,20 @@ export const ANSWER_MS = ANSWER_SECONDS * 1000;
  * or until they start typing again (a "resume" action), whichever comes first.
  */
 export const NOTICE_HOLD_MS = 5000;
+/**
+ * A reload's time is given back to the breath (retest, 18 December 2026), but at most this much
+ * per question in all, so reloading cannot buy time to think.
+ */
+export const RELOAD_GRACE_MS = 5000;
+/**
+ * How much of a reload's time goes back to the breath: the time the page was away, but no more than
+ * RELOAD_GRACE_MS for one question in all (`usedMs` were given back to this question before).
+ */
+export function reloadCredit(saved: { phase: string; phaseEndsAt: number | null; leftAt?: number }, usedMs: number, now: number): number {
+  const running = (saved.phase === "answering" || saved.phase === "preview") && saved.phaseEndsAt !== null && saved.leftAt !== undefined;
+  return running ? Math.max(0, Math.min(now - saved.leftAt!, RELOAD_GRACE_MS - usedMs)) : 0;
+}
+
 /** The longest the breath stays paused behind "Leave the dive?" (the question is hidden meanwhile). */
 export const LEAVE_HOLD_MS = 10 * 60_000;
 
@@ -117,6 +131,8 @@ export interface GameState {
   heldUntil?: number | null;
   /** What is in the answer box, not yet sent: checked if the breath runs out first. */
   draft?: string;
+  /** Reload time given back to the breath so far, for this question (see RELOAD_GRACE_MS). */
+  reloadGrace?: { round: number; usedMs: number } | null;
 }
 
 /** What the answer checker decided, as the provider reports it. */

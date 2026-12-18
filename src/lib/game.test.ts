@@ -8,6 +8,8 @@ import {
   initialGameState,
   isDiving,
   NOTICE_HOLD_MS,
+  RELOAD_GRACE_MS,
+  reloadCredit,
   PREVIEW_MS,
   timeLeft,
   totalDepth,
@@ -261,6 +263,16 @@ describe("answers that are not on the list", () => {
     const s = run(startedAt(), { type: "skip", now: T0 + 1_000 });
     expect(s.phase).toBe("reveal");
     expect(s.results[0]).toMatchObject({ outcome: "skipped", points: 0 });
+  });
+
+  it("gives a reload's time back to the breath, but no more than RELOAD_GRACE_MS a question", () => {
+    const saved = { phase: "answering", phaseEndsAt: 50_000, leftAt: 10_000 };
+    expect(reloadCredit(saved, 0, 14_000)).toBe(4_000); // a 4 s reload: all of it back
+    expect(reloadCredit(saved, 0, 30_000)).toBe(RELOAD_GRACE_MS); // a long absence: capped
+    expect(reloadCredit(saved, 4_000, 14_000)).toBe(RELOAD_GRACE_MS - 4_000); // reloading again: only what is left
+    expect(reloadCredit(saved, RELOAD_GRACE_MS, 14_000)).toBe(0);
+    expect(reloadCredit({ ...saved, phase: "reveal" }, 0, 14_000)).toBe(0); // no breath running
+    expect(reloadCredit({ phase: "answering", phaseEndsAt: 50_000 }, 0, 14_000)).toBe(0); // page not left
   });
 
   it("can skip a question", () => {
