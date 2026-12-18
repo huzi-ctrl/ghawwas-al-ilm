@@ -8,6 +8,7 @@ import { GRADES, gradePoints } from "@/lib/grades";
 import { calculateDepth, MAX_SCORE, QUESTIONS_PER_GAME } from "@/lib/scoring";
 import { sounds } from "@/lib/sound";
 import { exportSave, importSave } from "@/lib/storage";
+import type { Messages } from "@/i18n/messages";
 import { TitleText } from "../game/DiveParts";
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
@@ -193,7 +194,9 @@ function Toggle({ label, hint, on, onChange }: { label: string; hint: string; on
 function Backup() {
   const { reloadSaved } = useGame();
   const t = useT();
-  const [message, setMessage] = useState<string | null>(null);
+  // The message is kept as words to say, not said ones, so it follows a change of language.
+  const [message, setMessageWords] = useState<((t: Messages) => string) | null>(null);
+  const setMessage = (say: (t: Messages) => string) => setMessageWords(() => say);
   const download = async () => {
     const filename = `ghawwas-al-ilm-backup-${new Date().toISOString().slice(0, 10)}.json`;
     const data = JSON.stringify(exportSave(), null, 1);
@@ -204,10 +207,10 @@ function Backup() {
       if (downloads) {
         try {
           await downloads.save({ filename, data });
-          setMessage(t.backupSaved);
+          setMessage((t) => t.backupSaved);
         } catch (error) {
           const code = (error as { code?: string } | null)?.code;
-          setMessage(code === "declined" ? t.backupNotSaved : t.backupCantSave);
+          setMessage((t) => (code === "declined" ? t.backupNotSaved : t.backupCantSave));
         }
         return;
       }
@@ -218,7 +221,7 @@ function Backup() {
     a.download = filename;
     a.click();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    setMessage(t.backupDownloaded);
+    setMessage((t) => t.backupDownloaded);
   };
   const restore = async (file: File | undefined) => {
     if (!file) return;
@@ -226,12 +229,15 @@ function Backup() {
       const result = importSave(JSON.parse(await file.text()));
       if (result.ok) {
         reloadSaved();
-        setMessage(t.restored(result.dives));
+        setMessage((t) => t.restored(result.dives));
       } else {
-        setMessage(t.backupErrors[result.code]);
+        {
+          const code = result.code;
+          setMessage((t) => t.backupErrors[code]);
+        }
       }
     } catch {
-      setMessage(t.backupUnreadable);
+      setMessage((t) => t.backupUnreadable);
     }
   };
   return (
@@ -249,7 +255,7 @@ function Backup() {
       </div>
       {message && (
         <p className="toggle-hint" role="status">
-          {message}
+          {message(t)}
         </p>
       )}
     </div>

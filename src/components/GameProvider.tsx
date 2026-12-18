@@ -21,6 +21,7 @@ import {
   gameReducer,
   isDiving,
   initialGameState,
+  reloadCredit,
   timeLeft,
   totalPoints,
   type DiveMode,
@@ -153,12 +154,16 @@ function restoredState(progress: DailyProgress | null, today: number, now: numbe
   const answered = progress.results.length;
   const consistent = progress.phase === "reveal" ? answered === progress.round + 1 : answered === progress.round;
   if (!consistent || progress.round >= questions.length) return null;
+  // The time the reload took is given back to a running breath, up to RELOAD_GRACE_MS a question.
+  const used = progress.graceRound === progress.round ? (progress.graceUsedMs ?? 0) : 0;
+  const credit = reloadCredit(progress, used, now);
   return {
     ...initialGameState,
     phase: progress.phase,
     questions: questions as Question[],
     round: progress.round,
-    phaseEndsAt: progress.phaseEndsAt,
+    phaseEndsAt: progress.phaseEndsAt === null ? null : progress.phaseEndsAt + credit,
+    reloadGrace: { round: progress.round, usedMs: used + credit },
     now,
     startedAt: progress.startedAt,
     results: progress.results,
@@ -408,8 +413,19 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       startedAt: state.startedAt,
       results: state.results,
       pendingInput: checking ? state.checking!.input : state.pendingInput,
+      ...(state.reloadGrace ? { graceRound: state.reloadGrace.round, graceUsedMs: state.reloadGrace.usedMs } : {}),
     });
   }, [state]);
+
+  // Note when the page is left, so a reload's time can be given back to the breath (restoredState).
+  useEffect(() => {
+    const left = () => {
+      const progress = loadDailyProgress();
+      if (progress) saveDailyProgress({ ...progress, leftAt: Date.now() });
+    };
+    window.addEventListener("pagehide", left);
+    return () => window.removeEventListener("pagehide", left);
+  }, []);
 
   // Remember each finished dive once and credit the career rank.
   const recorded = useRef(0);
