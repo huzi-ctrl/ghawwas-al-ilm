@@ -450,14 +450,15 @@ export function Reveal({
   online?: boolean;
 }) {
   const next = useRef<HTMLButtonElement>(null);
-  // Focus "Dive on" only after a moment, and ignore it until then: a second press of Enter
-  // (meant for the answer box) would otherwise skip straight past the verdict.
+  // "Dive on" takes a press only after a moment, and is never focused for the player: an Enter
+  // meant for the answer box, however late, must not skip the verdict (retests, 17 and 18
+  // December 2026). The verdict itself takes focus, so a screen reader reads it; Tab reaches
+  // "Dive on".
   const [ready, setReady] = useState(false);
+  const verdict = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const timer = window.setTimeout(() => {
-      setReady(true);
-      next.current?.focus({ preventScroll: true });
-    }, REVEAL_GUARD_MS);
+    verdict.current?.focus({ preventScroll: true });
+    const timer = window.setTimeout(() => setReady(true), REVEAL_GUARD_MS);
     return () => window.clearTimeout(timer);
   }, []);
   const answer = getAnswer(question, result.answerId) ?? (result.answerText ? { text: result.answerText, textAr: null } : undefined);
@@ -475,7 +476,7 @@ export function Reveal({
   const hasMore = !!(note || source || flagged || examples.length);
 
   return (
-    <div className="reveal" data-grade={result.grade ?? undefined} data-outcome={result.outcome}>
+    <div className="reveal" data-grade={result.grade ?? undefined} data-outcome={result.outcome} ref={verdict} tabIndex={-1}>
       <div className="reveal-text" role="status">
         <p className="reveal-heading">
           <span className="reveal-grade">

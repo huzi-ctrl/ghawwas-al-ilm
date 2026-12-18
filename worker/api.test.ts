@@ -380,6 +380,8 @@ describe("limits and abuse", () => {
       ["prophets-opponents", "Abu Sufyan Ibn Harb", "Abu Sufyan", "abu-sufyan"],
       ["history-ottoman-figures", "Ibn Kamal Pahsha", "Kemalpaşazade (Ibn Kemal)", "kemalpasazade"],
       ["fiqh-madhhabs", "المذهبي المالكي", "Maliki", "maliki"],
+      // A long full name with every word of the listed one (retest, 18 December 2026).
+      ["history-travellers", "Muhammad ibn Abdullah ibn Battuta al-Tanji al-Lawati", "Ibn Battutah", "ibn-battutah"],
     ];
     for (const [questionId, input, listed, id] of cases) {
       const v = fakeVerifier(verdict({ sameAsListed: listed, sources: [], confidence: "high" }));

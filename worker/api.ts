@@ -346,7 +346,8 @@ export function reviewFlag(verdict: Verdict): string | null {
 }
 
 /**
- * Asks the checker again about answers waiting only because of a glitch (GLITCH_REASONS), oldest
+ * Asks the checker again about answers waiting only because of a glitch (GLITCH_REASONS), or
+ * because a spelling it named was held back (the rule for those was eased on 18 December 2026), oldest
  * first, each at most MAX_ATTEMPTS times in all. Run by the Worker's scheduled() handler every
  * hour; answers still waiting after their last try are left for a person.
  */
@@ -355,7 +356,7 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
   const due = new Date(deps.now().getTime() - RETRY_AFTER_MS).toISOString();
   const marks = GLITCH_REASONS.map(() => "?").join(", ");
   const rows = await env.DB.prepare(
-    `SELECT id, question_id, input FROM archive_answers WHERE status = 'pending' AND attempts < ? AND updated_at <= ? AND reason IN (${marks}) ORDER BY updated_at LIMIT ?`
+    `SELECT id, question_id, input FROM archive_answers WHERE status = 'pending' AND attempts < ? AND updated_at <= ? AND (reason IN (${marks}) OR reason LIKE 'The checker thinks this is another way of writing %') ORDER BY updated_at LIMIT ?`
   )
     .bind(MAX_ATTEMPTS, due, ...GLITCH_REASONS, limit)
     .all<{ id: number; question_id: string; input: string }>();
@@ -403,6 +404,12 @@ function sharesAWord(answer: Question["answers"][number], input: string, stop: S
   if (!typed.length) return false;
   for (const form of [answer.text, answer.textAr, ...answer.aliases]) {
     if (!form) continue;
+    // A full name that contains every word of a listed name of two words or more is that answer,
+    // however long ("Muhammad ibn Abdullah ibn Battuta al-Tanji" for Ibn Battuta). A one-word name
+    // inside a long answer is not enough: "say warsh please" stays with a person.
+    const all = tokenize(input, stop).map((t) => looseKey([t]));
+    const listedWords = tokenize(form, stop).map((t) => looseKey([t]));
+    if (listedWords.length >= 2 && listedWords.every((w) => all.some((t) => t === w || (w.length >= 4 && editDistance(t, w, 1) <= 1)))) return true;
     if (typedCount > tokenize(form, stop).length + 2) continue;
     for (const listed of words(form)) {
       for (const word of typed) {

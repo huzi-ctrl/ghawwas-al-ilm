@@ -166,8 +166,23 @@ export function searchedUrls(content: Block[]): Map<string, string> {
   return urls;
 }
 
+/**
+ * Removes broken \u escapes (a \u not followed by four hex digits), which a model sometimes
+ * writes inside an Arabic name (seen 18 December 2026: "\u06descriptor") and which make the whole
+ * reply unreadable. Only the broken escape is lost.
+ */
+export function repairEscapes(text: string): string {
+  return text.replace(/\\u(?![0-9a-fA-F]{4})/g, "");
+}
+
 /** The last JSON object in the model's text. */
 export function extractJson(text: string): Record<string, unknown> | null {
+  const found = findJson(text);
+  if (found || !/\\u(?![0-9a-fA-F]{4})/.test(text)) return found;
+  return findJson(repairEscapes(text));
+}
+
+function findJson(text: string): Record<string, unknown> | null {
   // A reply that is only the object (Gemini's JSON mode) is read in one go.
   try {
     const whole = JSON.parse(text.trim());

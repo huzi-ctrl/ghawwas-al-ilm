@@ -42,6 +42,12 @@ describe("reading Gemini's reply", () => {
     expect(unsure).toMatchObject({ verdict: "uncertain", canonical: "Nafi' al-Madani", familiarity: 6, confidence: "medium" });
   });
 
+  it("reads a reply with a broken \\u escape in an Arabic name, losing only that escape", () => {
+    const text = '{"verdict": "correct", "canonical": "Kitab al-Zuhd", "canonical_ar": "\\u0643\\u06descriptor", "confidence": "high", "familiarity": 3, "reason": "A classic.", "aliases": [], "same_as_listed": null, "sources": []}';
+    const v = readGeminiVerdict({ candidates: [{ content: { parts: [{ text }] }, finishReason: "STOP" }] }, "m", false);
+    expect(v).toMatchObject({ verdict: "correct", canonical: "Kitab al-Zuhd" });
+  });
+
   it("reads a verdict written in other words or capitals", () => {
     expect(readGeminiVerdict(reply({ ...good, verdict: "Correct" }), "m", false).verdict).toBe("correct");
     expect(readGeminiVerdict(reply({ ...good, verdict: " WRONG " }), "m", false).verdict).toBe("incorrect");
