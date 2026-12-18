@@ -4,7 +4,21 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
-## 18 December 2026: rarity regrades
+## 18 December 2026: answers the checker accepts are final
+
+- They are no longer flagged for review (the owners' decision). What would have flagged one is
+  kept on it as a note. The nightly summary email now lists every answer accepted that day, with
+  that note, as the log. The review page holds only answers the checker could not decide.
+  Accepted answers stay in the database and are merged into `content/` only when an owner asks.
+
+## 18 December 2026: rarity regrades and owners' content decisions
+
+- arabic-time-words: lengths of time (Sanah, Usbu', Sa'ah, Daqiqah, Thaniyah, Qarn, Dahr, 'Am) are
+  no longer answers; they are near misses that explain why. Ghasaq is the level 6 answer; the four
+  seasons are level 3; Istiwa' and Zawal are confirmed at level 5.
+- arabic-islamic-phrases: Sami' Allahu liman hamidah moves to level 3; Subbuhun quddus (Sahih
+  Muslim 487) is added at level 6.
+- books-rijal: Siyar A'lam al-Nubala' is added at level 1; Mizan al-I'tidal moves to level 2.
 
 - 817 answers in 123 questions change level, the owners' decision after the Gemini rarity
   report (`npm run rarity:grade`). The report flagged 866 answers whose level and Gemini's grade

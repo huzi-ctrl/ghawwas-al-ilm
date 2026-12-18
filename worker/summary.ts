@@ -1,7 +1,8 @@
 // The owners' daily summary email: what happened on the site today, sent each evening by the
 // Worker's scheduled() handler (worker/index.ts) through Cloudflare Email Routing's send_email
 // binding, to the addresses in MAIL_FORWARD_TO (each must be a verified destination address).
-// It holds counts only: nothing about any player.
+// It holds counts and the answers the checker accepted that day (its log, since accepted answers
+// are final without review): nothing about any player.
 
 import { utcDay, type SqlDatabase } from "./db";
 
@@ -11,9 +12,14 @@ export interface DailySummary {
   plays: number;
   checks: number;
   newAnswers: { accepted: number; rejected: number; pending: number };
-  waiting: { pending: number; flagged: number };
+  waiting: { pending: number };
+  /** Answers the checker accepted today, oldest first (at most ACCEPTED_LIST). */
+  acceptedToday: { question: string; answer: string; level: number | null; note: string | null }[];
   groups: { total: number; activeToday: number };
 }
+
+/** How many of the day's accepted answers the email lists. */
+export const ACCEPTED_LIST = 100;
 
 export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): Promise<DailySummary> {
   const day = utcDay(now);
@@ -26,7 +32,12 @@ export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): P
     .all<{ status: string; n: number }>();
   const count = (statuses: string[]) => created.results.filter((r) => statuses.includes(r.status)).reduce((s, r) => s + Number(r.n), 0);
   const pending = await first<{ n: number }>("SELECT COUNT(*) AS n FROM archive_answers WHERE status = 'pending'");
-  const flagged = await first<{ n: number }>("SELECT COUNT(*) AS n FROM archive_answers WHERE flagged = 1");
+  const accepted = await db
+    .prepare(
+      "SELECT question_id, COALESCE(canonical, input) AS answer, level, flag_reason FROM archive_answers WHERE status = 'ai_accepted' AND substr(created_at, 1, 10) = ? ORDER BY id LIMIT ?"
+    )
+    .bind(day, ACCEPTED_LIST)
+    .all<{ question_id: string; answer: string; level: number | null; flag_reason: string | null }>();
   const groups = await first<{ n: number }>("SELECT COUNT(*) AS n FROM groups");
   const active = await first<{ n: number }>("SELECT COUNT(DISTINCT group_code) AS n FROM group_scores WHERE dive = ?", dive);
   return {
@@ -35,13 +46,14 @@ export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): P
     plays: Number(plays?.n ?? 0),
     checks: Number(usage?.calls ?? 0),
     newAnswers: { accepted: count(["ai_accepted", "verified", "alias"]), rejected: count(["ai_rejected", "reviewer_rejected"]), pending: count(["pending"]) },
-    waiting: { pending: Number(pending?.n ?? 0), flagged: Number(flagged?.n ?? 0) },
+    waiting: { pending: Number(pending?.n ?? 0) },
+    acceptedToday: accepted.results.map((r) => ({ question: r.question_id, answer: r.answer, level: r.level === null ? null : Number(r.level), note: r.flag_reason })),
     groups: { total: Number(groups?.n ?? 0), activeToday: Number(active?.n ?? 0) },
   };
 }
 
 export function formatSummary(s: DailySummary, site = "https://ghawwas-al-ilm.co.uk"): { subject: string; text: string } {
-  const toReview = s.waiting.pending + s.waiting.flagged;
+  const toReview = s.waiting.pending;
   const subject = `Ghawwas al-Ilm, Dive #${s.dive}: ${s.plays} ${s.plays === 1 ? "diver" : "divers"}${toReview ? `, ${toReview} to review` : ""}`;
   const text = [
     `Ghawwas al-Ilm, ${s.day} (Dive #${s.dive})`,
@@ -50,12 +62,20 @@ export function formatSummary(s: DailySummary, site = "https://ghawwas-al-ilm.co
     `Answers checked by the answer checker: ${s.checks}`,
     `New unlisted answers: ${s.newAnswers.accepted} accepted, ${s.newAnswers.rejected} rejected, ${s.newAnswers.pending} left for review`,
     "",
-    `Waiting on the review page: ${s.waiting.pending} awaiting review, ${s.waiting.flagged} flagged acceptances`,
+    `Waiting on the review page: ${s.waiting.pending} the checker could not decide`,
     toReview ? `Review them at ${site}/review/` : "Nothing waiting.",
     "",
+    ...(s.acceptedToday.length
+      ? [
+          "Accepted today by the answer checker (final, no review needed):",
+          ...s.acceptedToday.map((a) => `- ${a.question}: ${a.answer}${a.level ? ` (level ${a.level})` : ""}${a.note ? `. ${a.note}` : ""}`),
+          ...(s.newAnswers.accepted > s.acceptedToday.length ? [`(and more: ${s.acceptedToday.length} shown)`] : []),
+          "",
+        ]
+      : []),
     `Friends' groups: ${s.groups.total} in all, ${s.groups.activeToday} with a score today`,
     "",
-    "Sent once a day by the site. Counts only: nothing about any player. To stop it, set SUMMARY_EMAIL to \"off\" in wrangler.jsonc and deploy.",
+    "Sent once a day by the site. Counts and accepted answers only: nothing about any player. To stop it, set SUMMARY_EMAIL to \"off\" in wrangler.jsonc and deploy.",
   ].join("\n");
   return { subject, text };
 }

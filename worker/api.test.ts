@@ -130,18 +130,16 @@ describe("checking an answer", () => {
     expect(db.raw.prepare("SELECT calls, searches FROM checker_usage").get()).toEqual({ calls: 1, searches: 1 });
   });
 
-  it("flags a specialist-level acceptance for a person, lists it first, and clears the flag on review", async () => {
+  it("never flags an acceptance for review, but keeps what would be worth a second look as a note", async () => {
     const v = fakeVerifier(verdict({ canonical: "Rahmat al-Ummah", familiarity: 6 }), verdict({ canonical: "Al-Hidayah", familiarity: 2 }));
     await check("books-fiqh", "Rahmat al-Ummah", { deps: deps(v) });
     await check("books-fiqh", "Some Common Book", { deps: deps(v) });
     const listed = await call("GET", "/api/admin/answers?status=ai_accepted", undefined, { token: ADMIN });
-    const [first, second] = listed.body.answers;
-    expect(first).toMatchObject({ input: "Rahmat al-Ummah", flagged: 1, level: 6 });
-    expect(first.flag_reason).toMatch(/specialist level/);
-    expect(second).toMatchObject({ flagged: 0 });
-    expect((await call("GET", "/api/admin/stats", undefined, { token: ADMIN })).body.flagged).toEqual({ ai_accepted: 1 });
-    await call("POST", `/api/admin/answers/${first.id}`, { action: "verify", level: 6 }, { token: ADMIN });
-    expect(db.raw.prepare("SELECT flagged FROM archive_answers WHERE id = ?").get(first.id)).toEqual({ flagged: 0 });
+    const specialist = listed.body.answers.find((a: { input: string }) => a.input === "Rahmat al-Ummah");
+    expect(specialist).toMatchObject({ flagged: 0, level: 6 });
+    expect(specialist.flag_reason).toMatch(/specialist level/);
+    expect(listed.body.answers.every((a: { flagged: number }) => a.flagged === 0)).toBe(true);
+    expect((await call("GET", "/api/admin/stats", undefined, { token: ADMIN })).body.flagged).toEqual({});
   });
 
   it("keeps the checker's name and difficulty grade on an answer it left for review", async () => {
