@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
 import { MAX_UNLISTED_TRIES } from "@/config/rules";
 import { LanguagePicker, useT } from "@/i18n";
+import { EASY_ANSWER_SECONDS, EASY_READ_SECONDS } from "@/lib/easy";
 import { isDiving } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { calculateDepth, MAX_SCORE, QUESTIONS_PER_GAME } from "@/lib/scoring";
@@ -134,6 +135,9 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
           })}
         >
           {t.practiceDive}
+        </button>
+        <button type="button" className="menu-item" disabled={diving} onClick={then(() => go("room"))}>
+          {t.room.menu}
         </button>
         {diving && !dailyInProgress && (
           <button
@@ -294,6 +298,12 @@ function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }
         on={settings.arabic}
         onChange={(on) => updateSettings({ arabic: on })}
       />
+      <Toggle
+        label={t.easyMode}
+        hint={t.easyModeHint(EASY_READ_SECONDS, EASY_ANSWER_SECONDS)}
+        on={settings.easy}
+        onChange={(on) => updateSettings({ easy: on })}
+      />
       <div className="sheet-section">
         <p className="toggle-label">{t.yourDivesHere}</p>
         <p className="toggle-hint">{history.length === 0 ? t.nothingSaved : t.divesSaved(history.length)}</p>
@@ -399,6 +409,7 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
             {t.privacyAbuse}
           </p>
           <p className="sheet-text">{t.privacyGroups}</p>
+          <p className="sheet-text">{t.privacyStrings}</p>
           <p className="sheet-text">{t.privacyTally}</p>
           <p className="sheet-text">{t.privacyErrors}</p>
           <p className="sheet-text">{t.privacyContact(<a href={`mailto:${PRIVACY_CONTACT}`}>{PRIVACY_CONTACT}</a>)}</p>

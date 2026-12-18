@@ -10,12 +10,15 @@ import { CrtOverlay } from "@/components/scene/Scenery";
 import { GameScreen } from "@/components/screens/GameScreen";
 import { HomeScreen } from "@/components/screens/HomeScreen";
 import { ResultsScreen } from "@/components/screens/ResultsScreen";
+import { RoomScreen } from "@/components/screens/RoomScreen";
 import { DocumentLanguage, LanguageGate } from "@/i18n";
 
-const HASHES: Record<Screen, string> = { home: "", game: "#dive", results: "#report" };
+const HASHES: Record<Screen, string> = { home: "", game: "#dive", results: "#report", room: "#room" };
 
 function screenFromHash(): Screen {
   const hash = window.location.hash;
+  // A live room: #room, or #room/ABCD for a room's link.
+  if (hash === HASHES.room || hash.startsWith("#room/")) return "room";
   return hash === HASHES.game ? "game" : hash === HASHES.results ? "results" : "home";
 }
 
@@ -33,7 +36,7 @@ function App() {
     setScreen(next);
     window.scrollTo(0, 0);
     const hash = HASHES[next];
-    if (window.location.hash !== hash) {
+    if (window.location.hash !== hash && !(next === "room" && window.location.hash.startsWith("#room/"))) {
       // A new history entry, so the back button returns to the previous screen.
       history.pushState(null, "", hash || window.location.pathname + window.location.search);
     }
@@ -45,6 +48,7 @@ function App() {
           {screen === "home" && <HomeScreen />}
           {screen === "game" && <GameScreen />}
           {screen === "results" && <ResultsScreen />}
+          {screen === "room" && <RoomScreen />}
           <CrtOverlay />
           <DocumentLanguage />
           <LanguageGate />

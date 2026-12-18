@@ -10,6 +10,8 @@ export interface DailySummary {
   day: string;
   dive: number;
   plays: number;
+  /** Easy-mode daily dives finished (counted apart, under the negative dive number). */
+  easyPlays: number;
   checks: number;
   newAnswers: { accepted: number; rejected: number; pending: number };
   waiting: { pending: number };
@@ -25,6 +27,7 @@ export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): P
   const day = utcDay(now);
   const first = async <T>(sql: string, ...values: unknown[]) => (await db.prepare(sql).bind(...values).first<T>()) ?? null;
   const plays = await first<{ n: number }>("SELECT COALESCE(SUM(plays), 0) AS n FROM dive_scores WHERE dive = ?", dive);
+  const easyPlays = await first<{ n: number }>("SELECT COALESCE(SUM(plays), 0) AS n FROM dive_scores WHERE dive = ?", -dive);
   const usage = await first<{ calls: number }>("SELECT calls FROM checker_usage WHERE day = ?", day);
   const created = await db
     .prepare("SELECT status, COUNT(*) AS n FROM archive_answers WHERE substr(created_at, 1, 10) = ? GROUP BY status")
@@ -44,6 +47,7 @@ export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): P
     day,
     dive,
     plays: Number(plays?.n ?? 0),
+    easyPlays: Number(easyPlays?.n ?? 0),
     checks: Number(usage?.calls ?? 0),
     newAnswers: { accepted: count(["ai_accepted", "verified", "alias"]), rejected: count(["ai_rejected", "reviewer_rejected"]), pending: count(["pending"]) },
     waiting: { pending: Number(pending?.n ?? 0) },
@@ -58,7 +62,7 @@ export function formatSummary(s: DailySummary, site = "https://ghawwas-al-ilm.co
   const text = [
     `Ghawwas al-Ilm, ${s.day} (Dive #${s.dive})`,
     "",
-    `Daily dives finished today: ${s.plays}`,
+    `Daily dives finished today: ${s.plays}${s.easyPlays ? `, and ${s.easyPlays} in easy mode` : ""}`,
     `Answers checked by the answer checker: ${s.checks}`,
     `New unlisted answers: ${s.newAnswers.accepted} accepted, ${s.newAnswers.rejected} rejected, ${s.newAnswers.pending} left for review`,
     "",

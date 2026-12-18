@@ -41,6 +41,8 @@ export interface DiveRecord {
   replayOf?: number;
   /** Full answers, kept for recent dives so their results can be shown again. */
   rounds?: RoundResult[];
+  /** An easy-mode dive: kept apart from normal play (own streak; half rank points). */
+  easy?: boolean;
 }
 
 /** A daily dive that was started but not finished, so a reload can resume it. */
@@ -66,6 +68,8 @@ export interface DailyProgress {
   /** The question whose reload time has been given back so far, and how much. */
   graceRound?: number;
   graceUsedMs?: number;
+  /** An easy-mode dive (src/lib/easy.ts). */
+  easy?: boolean;
 }
 
 export interface Settings {
@@ -74,9 +78,11 @@ export interface Settings {
   arabic: boolean;
   /** The interface language; null until the player has chosen (they are asked once). */
   language: "en" | "ar" | null;
+  /** Easy mode (src/lib/easy.ts): the daily dive and practice switch to their easy versions. */
+  easy: boolean;
 }
 
-export const DEFAULT_SETTINGS: Settings = { sound: true, scanlines: true, arabic: true, language: null };
+export const DEFAULT_SETTINGS: Settings = { sound: true, scanlines: true, arabic: true, language: null, easy: false };
 
 function read<T>(key: string, fallback: T): T {
   try {
@@ -176,6 +182,7 @@ function savedDive(v: unknown): DiveRecord | null {
     ...(Array.isArray(v.questionIds) ? { questionIds: v.questionIds.filter((id): id is string => typeof id === "string") } : {}),
     ...(Number.isInteger(v.replayOf) && (v.replayOf as number) > 0 ? { replayOf: v.replayOf as number } : {}),
     ...(rounds ? { rounds } : {}),
+    ...(v.easy === true ? { easy: true } : {}),
   };
 }
 
@@ -256,6 +263,11 @@ export function loadDailyProgress(): DailyProgress | null {
     mode: v.mode === "practice" ? "practice" : "daily",
     replayOf: typeof v.replayOf === "number" && Number.isInteger(v.replayOf) && v.replayOf > 0 ? v.replayOf : null,
     unlistedTries: typeof v.unlistedTries === "number" && v.unlistedTries >= 0 ? Math.floor(v.unlistedTries) : 0,
+    // Kept so a reload gives its time back to the breath (they were dropped here at first).
+    ...(typeof v.leftAt === "number" && Number.isFinite(v.leftAt) ? { leftAt: v.leftAt } : {}),
+    ...(typeof v.graceRound === "number" && Number.isFinite(v.graceRound) ? { graceRound: v.graceRound } : {}),
+    ...(typeof v.graceUsedMs === "number" && Number.isFinite(v.graceUsedMs) ? { graceUsedMs: v.graceUsedMs } : {}),
+    ...(v.easy === true ? { easy: true } : {}),
   };
 }
 
@@ -271,6 +283,7 @@ export function loadSettings(): Settings {
     scanlines: typeof v.scanlines === "boolean" ? v.scanlines : DEFAULT_SETTINGS.scanlines,
     arabic: typeof v.arabic === "boolean" ? v.arabic : DEFAULT_SETTINGS.arabic,
     language: v.language === "en" || v.language === "ar" ? v.language : DEFAULT_SETTINGS.language,
+    easy: typeof v.easy === "boolean" ? v.easy : DEFAULT_SETTINGS.easy,
   };
 }
 

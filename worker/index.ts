@@ -88,3 +88,6 @@ const worker = {
 };
 
 export default worker;
+
+// Live multiplayer rooms (one Durable Object per room code; binding ROOMS in wrangler.jsonc).
+export { DiveRoom } from "./room";

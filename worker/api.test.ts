@@ -488,6 +488,9 @@ describe("the daily dive, by the server's clock", () => {
     expect(today.status).toBe(200);
     expect(today.body).toMatchObject({ dive: 3, date: "2026-12-16", nextAt: "2026-12-17T00:00:00.000Z" });
     expect(today.body.questionIds).toHaveLength(7);
+    // The easy-mode dive of the same day comes with it.
+    expect(today.body.easyQuestionIds).toHaveLength(7);
+    expect(today.body.easyQuestionIds).not.toEqual(today.body.questionIds);
     expect((await call("GET", "/api/dives/2", undefined, { deps: at("2026-12-16T13:00:00Z") })).body).toMatchObject({ dive: 2 });
     expect((await call("GET", "/api/dives/3", undefined, { deps: at("2026-12-16T13:00:00Z") })).status).toBe(200);
     expect((await call("GET", "/api/dives/4", undefined, { deps: at("2026-12-16T13:00:00Z") })).status).toBe(404);
@@ -504,6 +507,14 @@ describe("daily dive scores", () => {
     const r = await call("POST", "/api/dives/3/score", { points: 85 }, { deps: noon, ip: "198.51.100.2" });
     expect(r.body).toMatchObject({ dive: 3, plays: 3, histogram: [[85, 1], [120, 2]] });
     expect((await call("GET", "/api/dives/3/scores", undefined, { deps: noon })).body).toMatchObject({ plays: 3 });
+  });
+
+  it("counts easy-mode dives apart from normal ones", async () => {
+    await call("POST", "/api/dives/3/score", { points: 120 }, { deps: noon });
+    const easy = await call("POST", "/api/dives/3/score?easy=1", { points: 300 }, { deps: noon, ip: "198.51.100.9" });
+    expect(easy.body).toMatchObject({ dive: 3, plays: 1, histogram: [[300, 1]] });
+    expect((await call("GET", "/api/dives/3/scores", undefined, { deps: noon })).body).toMatchObject({ plays: 1, histogram: [[120, 1]] });
+    expect((await call("GET", "/api/dives/3/scores?easy=1", undefined, { deps: noon })).body).toMatchObject({ dive: 3, plays: 1, histogram: [[300, 1]] });
   });
 
   it("refuses totals the game can't produce, and dives not open or long closed", async () => {

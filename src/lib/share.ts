@@ -5,10 +5,10 @@ import { MESSAGES, type Messages } from "../i18n/messages";
 import { pearlFor } from "./sea";
 
 /** Plain-text summary of a dive for pasting into a chat, in the interface language. */
-export function shareText(dive: { mode: DiveMode; diveNumber: number | null; results: readonly RoundResult[] }, t: Messages = MESSAGES.en): string {
+export function shareText(dive: { mode: DiveMode; diveNumber: number | null; results: readonly RoundResult[]; easy?: boolean }, t: Messages = MESSAGES.en): string {
   const points = calculateTotal(dive.results.map((r) => r.points));
   const depth = calculateDepth(points);
-  const title = dive.mode === "daily" && dive.diveNumber !== null ? t.shareTitleDaily(dive.diveNumber) : t.shareTitlePractice;
+  const title = (dive.mode === "daily" && dive.diveNumber !== null ? t.shareTitleDaily(dive.diveNumber) : t.shareTitlePractice) + (dive.easy ? t.shareEasy : "");
   const trail = dive.results
     .map((r) => (r.grade ? GRADE_STYLE[r.grade].emoji : r.outcome === "pending" ? "❔" : "✖️"))
     .join(" ");

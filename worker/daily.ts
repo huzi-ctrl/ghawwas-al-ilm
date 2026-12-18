@@ -10,6 +10,8 @@ import { diveDate, diveNumberAt, nextDiveAt } from "../src/lib/dailyDeal";
 interface DailySchedule {
   generatedAt: string;
   dives: string[][];
+  /** The easy-mode daily dives (src/lib/easy.ts), day by day like `dives`. */
+  easy?: string[][];
 }
 
 const SCHEDULE = schedule as DailySchedule;
@@ -19,6 +21,8 @@ export interface DiveDto {
   /** The London calendar date of the dive, YYYY-MM-DD. */
   date: string;
   questionIds: string[];
+  /** The easy-mode dive of the same day. */
+  easyQuestionIds: string[];
 }
 
 export interface TodayDto extends DiveDto {
@@ -31,7 +35,8 @@ export interface TodayDto extends DiveDto {
 /** Dive n from the frozen schedule, or null past its end. */
 export function scheduledDive(n: number): DiveDto | null {
   const ids = SCHEDULE.dives[n - 1];
-  return ids && ids.length > 0 ? { dive: n, date: diveDate(n), questionIds: ids } : null;
+  const easy = SCHEDULE.easy?.[n - 1] ?? [];
+  return ids && ids.length > 0 ? { dive: n, date: diveDate(n), questionIds: ids, easyQuestionIds: easy } : null;
 }
 
 export function today(now: Date): TodayDto | null {

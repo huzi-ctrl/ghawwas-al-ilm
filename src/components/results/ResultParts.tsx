@@ -284,7 +284,22 @@ export function ScoreChart({ history, diveId, points }: { history: DiveRecord[];
  * A daily dive against everyone who dived it: the real spread once enough have finished,
  * an estimate from the dive's questions before that. Counts this dive once, anonymously.
  */
-export function CrowdChart({ diveNumber, questions, points, online, count }: { diveNumber: number; questions: Question[]; points: number; online: boolean; count: boolean }) {
+export function CrowdChart({
+  diveNumber,
+  questions,
+  points,
+  online,
+  count,
+  easy = false,
+}: {
+  diveNumber: number;
+  questions: Question[];
+  points: number;
+  online: boolean;
+  count: boolean;
+  /** Compare with easy-mode dives (counted apart) instead of normal ones. */
+  easy?: boolean;
+}) {
   const todayInfo = useToday();
   const t = useT();
   const [real, setReal] = useState<DiveScores | null>(null);
@@ -293,13 +308,13 @@ export function CrowdChart({ diveNumber, questions, points, online, count }: { d
     let live = true;
     // Count it only on the day (or just after midnight): replays of old dives are not counted.
     const send = count && todayInfo.dive > 0 && diveNumber >= todayInfo.dive - 1;
-    void shareDiveScore(diveNumber, points, send).then((s) => {
+    void shareDiveScore(diveNumber, points, send, easy).then((s) => {
       if (live) setReal(s);
     });
     return () => {
       live = false;
     };
-  }, [diveNumber, points, online, count, todayInfo.dive]);
+  }, [diveNumber, points, online, count, todayInfo.dive, easy]);
   const c = compareWithCrowd(questions, points, real);
   const isToday = diveNumber === todayInfo.dive;
   return (
@@ -494,10 +509,10 @@ export function NextDive() {
 type CopyState = "idle" | "copied" | "manual";
 
 /** Copies a short text summary (with a fallback box to copy by hand). */
-export function ShareResult({ mode, diveNumber, results }: { mode: DiveMode; diveNumber: number | null; results: RoundResult[] }) {
+export function ShareResult({ mode, diveNumber, results, easy = false }: { mode: DiveMode; diveNumber: number | null; results: RoundResult[]; easy?: boolean }) {
   const [copy, setCopy] = useState<CopyState>("idle");
   const t = useT();
-  const text = shareText({ mode, diveNumber, results }, t);
+  const text = shareText({ mode, diveNumber, results, easy }, t);
   const copyResult = async () => {
     try {
       await navigator.clipboard.writeText(text);

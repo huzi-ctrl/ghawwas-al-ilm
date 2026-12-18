@@ -156,13 +156,13 @@ export function QuestionCard({
 }
 
 /** The three seconds to read the question. */
-export function ReadCountdown({ msLeft }: { msLeft: number }) {
+export function ReadCountdown({ msLeft, readMs = PREVIEW_MS }: { msLeft: number; readMs?: number }) {
   const secs = Math.max(1, Math.ceil(msLeft / 1000));
   const t = useT();
   return (
     <div className="readout" role="status">
       <PixelNumber value={secs} className="readout-digit" label={t.opensInAria(secs)} />
-      <p className="readout-text">{t.readQuestion(Math.round(PREVIEW_MS / 1000))}</p>
+      <p className="readout-text">{t.readQuestion(Math.round(readMs / 1000))}</p>
     </div>
   );
 }
@@ -170,9 +170,9 @@ export function ReadCountdown({ msLeft }: { msLeft: number }) {
 const BREATH_SEGMENTS = 25;
 
 /** Breath left to answer: 25 segments, one per second. Paused while an answer is being checked. */
-export function BreathMeter({ msLeft, paused = false }: { msLeft: number; paused?: boolean }) {
+export function BreathMeter({ msLeft, paused = false, totalMs = ANSWER_MS }: { msLeft: number; paused?: boolean; totalMs?: number }) {
   const secs = Math.ceil(msLeft / 1000);
-  const lit = Math.ceil((msLeft / ANSWER_MS) * BREATH_SEGMENTS);
+  const lit = Math.ceil((msLeft / totalMs) * BREATH_SEGMENTS);
   const t = useT();
   // Spoken once, at 10 and at 5 seconds; never left saying a number the timer has passed.
   const announce = paused ? "" : secs === 10 || secs === 5 ? t.secondsLeft(secs) : "";

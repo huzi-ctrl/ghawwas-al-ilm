@@ -78,7 +78,7 @@ export function ResultsScreen() {
           </section>
 
           <div className="actions">
-            <ShareResult mode={dive.mode} diveNumber={dive.diveNumber} results={dive.results} />
+            <ShareResult mode={dive.mode} diveNumber={dive.diveNumber} results={dive.results} easy={dive.easy ?? false} />
             {today > 0 && canChallenge(dive, today) && <ChallengeFriend questionIds={dive.questions.map((q) => q.id)} points={summary.points} />}
             {diving ? (
               <button type="button" className="px-btn px-btn-ghost" onClick={() => go("game")}>
@@ -129,10 +129,18 @@ export function ResultsScreen() {
               <h2 className="label" id="crowd-title">
                 {t.everyoneOnDive(crowdDive!)}
               </h2>
-              <CrowdChart diveNumber={crowdDive!} questions={dive.questions} points={summary.points} online={api !== null} count={dive.mode === "daily"} />
+              <CrowdChart
+                diveNumber={crowdDive!}
+                questions={dive.questions}
+                points={summary.points}
+                online={api !== null}
+                count={dive.mode === "daily"}
+                easy={dive.easy ?? false}
+              />
             </section>
           )}
-          {api !== null && dive.mode === "daily" && dive.diveNumber !== null && (
+          {/* Friends' boards compare normal daily dives; easy dives are kept off them. */}
+          {api !== null && dive.mode === "daily" && dive.diveNumber !== null && !dive.easy && (
             <FriendsBoards dive={dive.diveNumber} points={summary.points} send={dive.diveNumber >= today - 1} />
           )}
 

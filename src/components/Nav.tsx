@@ -2,10 +2,10 @@
 
 import { createContext, useContext } from "react";
 
-/** The game's three screens. In Next.js each is a route; the standalone build swaps them in place. */
-export type Screen = "home" | "game" | "results";
+/** The game's screens. In Next.js each is a route; the standalone build swaps them in place. */
+export type Screen = "home" | "game" | "results" | "room";
 
-export const SCREEN_PATHS: Record<Screen, string> = { home: "/", game: "/game", results: "/results" };
+export const SCREEN_PATHS: Record<Screen, string> = { home: "/", game: "/game", results: "/results", room: "/room" };
 
 const NavContext = createContext<(screen: Screen) => void>(() => {});
 
