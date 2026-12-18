@@ -1477,3 +1477,15 @@ q, [dir="auto"] { unicode-bidi: plaintext; }
 .room-feed li[data-kind="breathBack"] { color: var(--gold); }
 .room-feed li[data-kind="newQuestion"] { color: var(--cyan); text-align: center; }
 .room-final { margin: 8px 0 12px; padding-inline-start: 22px; font: 16px/1.6 var(--font-read); }
+.room-typing { margin: 8px 0 0; padding: 8px 10px; min-height: 2.6em; background: rgb(255 255 255 / 0.06); box-shadow: inset 3px 0 0 var(--cyan); font: 18px/1.4 var(--font-read); }
+.room-typing-label { color: var(--ink-soft); font-size: 14px; }
+.room-typing-text { color: var(--ink); font-weight: 600; }
+.room-typing-caret { display: inline-block; width: 2px; height: 1.1em; margin-inline-start: 2px; vertical-align: -0.15em; background: var(--cyan); animation: caret-blink 1s steps(1) infinite; }
+@keyframes caret-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .room-typing-caret { animation: none; } }
+/* String of Pearls, easy to find: a second button under the day's dive, and a card strung with pearls. */
+.hero-cta { gap: 12px; }
+.hero-live { display: inline-flex; align-items: center; gap: 10px; background: rgb(3 10 30 / 0.78); color: var(--nacre); box-shadow: inset 0 0 0 2px var(--nacre); }
+.hero-live-pearl { flex: none; }
+.live-card { box-shadow: inset 0 0 0 2px var(--nacre); }
+.live-string { display: flex; justify-content: center; align-items: center; gap: 6px; margin: 0 0 6px; padding-bottom: 6px; background: linear-gradient(transparent calc(50% - 1px), rgb(255 255 255 / 0.35) calc(50% - 1px), rgb(255 255 255 / 0.35) calc(50% + 1px), transparent calc(50% + 1px)); }

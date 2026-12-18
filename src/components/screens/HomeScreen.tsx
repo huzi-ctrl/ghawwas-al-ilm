@@ -281,6 +281,20 @@ function DiveUnderway() {
   );
 }
 
+/** String of Pearls, under the day's dive at the top of the boat: the way in to live play. */
+function LiveHeroButton() {
+  const { state, api } = useGame();
+  const go = useGo();
+  const t = useT();
+  if (!api) return null;
+  return (
+    <button type="button" className="px-btn hero-live" disabled={isDiving(state)} onClick={() => go("room")}>
+      <Sprite name="pearlWhite" scale={2} className="hero-live-pearl" />
+      {t.room.menu}
+    </button>
+  );
+}
+
 /** Live multiplayer: play the same question in turns with friends, in a private room. */
 function LiveRoomCard() {
   const { state, api } = useGame();
@@ -288,7 +302,12 @@ function LiveRoomCard() {
   const t = useT();
   if (!api) return null;
   return (
-    <section className="panel card" aria-labelledby="live-title">
+    <section className="panel card live-card" aria-labelledby="live-title">
+      <p className="live-string" aria-hidden>
+        {(["pearlWhite", "pearlRose", "pearlGolden", "pearlWhite", "pearlDana", "pearlRose", "pearlWhite"] as const).map((p, i) => (
+          <Sprite key={i} name={p} scale={2} />
+        ))}
+      </p>
       <h2 className="label" id="live-title">
         {t.room.title}
       </h2>
@@ -312,6 +331,7 @@ export function HomeScreen() {
         <p className="tagline">{t.tagline}</p>
         <div className="hero-cta">
           <BeginDescent />
+          <LiveHeroButton />
         </div>
       </SkyScene>
       <main className="sea">
@@ -319,9 +339,9 @@ export function HomeScreen() {
           <DiveUnderway />
           <ChallengeCard />
           <DailyCard />
+          <LiveRoomCard />
           <RankPlaque points={rankProgress.points} onExplain={() => openSheet("ranks")} />
           <FriendsCard />
-          <LiveRoomCard />
           <PracticeCard />
           <ArchiveCard />
 
