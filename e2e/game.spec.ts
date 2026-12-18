@@ -249,7 +249,7 @@ test("checks an answer that is not on the list with the answer checker", async (
   await submit(page, "Zzyzx Qwerty");
   const reveal = page.locator(".reveal");
   await expect(reveal).toHaveAttribute("data-outcome", "accepted");
-  await expect(reveal.locator(".reveal-check")).toContainText("Checked automatically by the AI answer checker. A person will still review it.");
+  await expect(reveal.locator(".reveal-check")).toContainText("Checked automatically by the AI answer checker.");
   await expect(reveal.getByRole("link", { name: "A test source" })).toHaveAttribute("href", "https://example.org/source");
   expect(api.sent.filter((r) => r.path === "/api/check")).toHaveLength(1);
 });
@@ -266,7 +266,7 @@ test("shows the checker's reason when it rules an answer out", async ({ page }) 
   await page.getByRole("button", { name: "Skip" }).click();
   const reveal = page.locator(".reveal");
   await expect(reveal).toHaveAttribute("data-outcome", "rejected");
-  await expect(reveal.locator(".reveal-check")).toContainText("A person will review it, so this may change.");
+  await expect(reveal.locator(".reveal-check")).toContainText("Ruled out by the automatic checker (AI).");
   await expect(reveal.locator(".reveal-check")).toContainText("A novel, not a book of fiqh.");
 });
 
