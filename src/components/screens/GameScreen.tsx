@@ -88,7 +88,7 @@ function useBackGuard(active: boolean): [boolean, () => void] {
 }
 
 export function GameScreen() {
-  const { state, settings, api, submitAnswer, acceptSuggestion, declineSuggestion, nextQuestion, skipQuestion, resumeBreath, leaveDive, dailyInProgress } =
+  const { state, settings, api, submitAnswer, acceptSuggestion, declineSuggestion, nextQuestion, skipQuestion, typeAnswer, leaveDive, dailyInProgress } =
     useGame();
   const go = useGo();
   // (While an answer is being checked the breath is stopped, so leaving costs nothing then.)
@@ -227,7 +227,8 @@ export function GameScreen() {
                   disabled={state.phase !== "answering"}
                   onSubmit={submitAnswer}
                   onSkip={skipQuestion}
-                  onType={resumeBreath}
+                  onType={typeAnswer}
+                  initial={state.draft ?? ""}
                   notice={state.notice}
                   onAcceptSuggestion={acceptSuggestion}
                   onDeclineSuggestion={declineSuggestion}

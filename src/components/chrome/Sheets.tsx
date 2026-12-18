@@ -343,7 +343,7 @@ function HelpSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
           checked when the site has an answer checker, and your breath is paused while it is being checked, and for a few seconds
           while you read why an answer wasn&rsquo;t accepted (until you start typing again). If it can&rsquo;t be
           checked, it is kept for a person to review and is not counted as wrong. Each question takes {MAX_UNLISTED_TRIES} tries that
-          aren&rsquo;t accepted, whether wrong or checked; the last one ends the question. Pressing back during a question asks before you leave.
+          aren&rsquo;t accepted, whether wrong or checked; the last one ends the question. If your breath runs out with an answer typed but not sent, it is checked as if you had sent it. Pressing back during a question asks before you leave.
         </li>
         <li>Your total decides how deep you go and the pearl you surface with. Your scholarly rank is the average grade of your answers that scored.</li>
       </ol>

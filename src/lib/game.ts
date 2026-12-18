@@ -113,6 +113,8 @@ export interface GameState {
   lastWrong?: WrongTry | null;
   /** The breath is held until then while the player reads a notice (NOTICE_HOLD_MS). */
   heldUntil?: number | null;
+  /** What is in the answer box, not yet sent: checked if the breath runs out first. */
+  draft?: string;
 }
 
 /** What the answer checker decided, as the provider reports it. */
@@ -145,6 +147,8 @@ export type GameAction =
   | { type: "keepPending"; now: number }
   /** The player started typing again: a held breath runs on. */
   | { type: "resume"; now: number }
+  /** The answer box changed (also ends a held breath). */
+  | { type: "draft"; input: string; now: number }
   | { type: "skip"; now: number }
   | { type: "next"; now: number }
   /** Answers accepted since the bank was written arrived for some questions (replaces those questions). */
@@ -206,7 +210,26 @@ function finishRound(state: GameState, result: RoundResult, now: number): GameSt
     unlistedTries: 0,
     lastWrong: null,
     heldUntil: null,
+    draft: "",
   };
+}
+
+/**
+ * The breath ran out. An answer still in the box, never sent, is taken as if sent at the last
+ * moment (players asked for this, 18 December 2026): it scores if right, ends the question as
+ * wrong with its reason if wrong, and goes to the answer checker if unknown. Otherwise the
+ * question ends with what was there (an answer awaiting review, the last wrong one, or nothing).
+ */
+function timeUp(state: GameState, now: number, typed = state.draft ?? ""): GameState {
+  const question = state.questions[state.round];
+  const input = typed.trim();
+  const fresh = input && state.phaseEndsAt !== null && input !== state.pendingInput && input !== state.lastWrong?.input;
+  if (!fresh) return finishRound(state, outOfBreath(state, question), now);
+  const sent = gameReducer({ ...state, draft: "", heldUntil: null }, { type: "submit", input, now: state.phaseEndsAt! - 1, noSuggest: true });
+  if (sent.phase === "reveal") return { ...sent, now };
+  // Unknown: the checker decides it; no breath is left to try another.
+  if (sent.phase === "checking" && sent.checking) return { ...sent, now, checking: { ...sent.checking, remainingMs: 0 } };
+  return finishRound(sent, outOfBreath(sent, question), now);
 }
 
 /** Holds the breath while a notice is read: it runs on at heldUntil, or when the player types. */
@@ -274,12 +297,16 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         if (now < answeringEnds) return { ...state, phase: "answering", phaseEndsAt: answeringEnds, now };
         return finishRound(state, emptyResult(state.questions[state.round], "timeout"), now);
       }
-      if (state.phase === "answering") return finishRound(state, outOfBreath(state, state.questions[state.round]), now);
+      if (state.phase === "answering") return timeUp(state, now);
       return state;
     }
 
     case "resume":
       return state.phase === "answering" ? releaseBreath(state, action.now) : state;
+
+    case "draft":
+      if (state.phase !== "answering") return state;
+      return { ...releaseBreath(state, action.now), draft: action.input.slice(0, 200) };
 
     case "submit": {
       if (state.phase !== "answering") return state;
@@ -287,7 +314,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (state.phaseEndsAt === null) return state;
       const question = state.questions[state.round];
       const { now } = action;
-      if (now >= state.phaseEndsAt) return finishRound(state, outOfBreath(state, question), now);
+      // Sent a moment too late: treated like an answer left in the box.
+      if (now >= state.phaseEndsAt) return timeUp(state, now, action.input);
+      state = { ...state, draft: "" };
 
       const verdict = validateAnswer(question, action.input);
       if (verdict.status === "empty") return state;
@@ -331,7 +360,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           ...state,
           phase: "checking",
           now,
-          checking: { input, remainingMs: state.phaseEndsAt - now, elapsedMs },
+          checking: { input, remainingMs: state.phaseEndsAt! - now, elapsedMs },
           phaseEndsAt: null,
           notice: null,
           unlistedTries,
@@ -360,6 +389,21 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
             method: result.answer.archive ? "archive" : "spelling",
             check: result.check,
           },
+          now
+        );
+      }
+      // Sent as the breath ran out (timeUp): nothing is left to try again with.
+      if (remainingMs <= 0 && result.kind === "rejected") {
+        return finishRound(
+          { ...state, checking: null },
+          { ...emptyResult(question, "rejected", input, elapsedMs), check: result.check },
+          now
+        );
+      }
+      if (remainingMs <= 0) {
+        return finishRound(
+          { ...state, checking: null },
+          { ...emptyResult(question, "pending", input, elapsedMs), check: result.check.verdict === "pending" ? result.check : AWAITING_REVIEW },
           now
         );
       }

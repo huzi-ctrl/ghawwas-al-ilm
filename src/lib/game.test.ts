@@ -136,12 +136,30 @@ describe("dive state machine", () => {
     expect(s.results[0]).toMatchObject({ outcome: "timeout", input: null, points: 0 });
   });
 
-  it("treats a submission after the deadline as a timeout", () => {
+  it("takes an answer sent a moment after the breath ran out as one left in the box", () => {
     const s = run(
       startedAt(),
       { type: "tick", now: T0 + PREVIEW_MS },
       { type: "submit", input: "Musa", now: T0 + PREVIEW_MS + ANSWER_MS + 1 }
     );
+    expect(s.results[0]).toMatchObject({ outcome: "accepted", input: "Musa" });
+  });
+
+  it("checks an answer left in the box, unsent, when the breath runs out", () => {
+    // Right: it scores.
+    let s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "draft", input: "Musa", now: T0 + PREVIEW_MS + 5_000 });
+    s = run(s, { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS });
+    expect(s.phase).toBe("reveal");
+    expect(s.results[0]).toMatchObject({ outcome: "accepted", input: "Musa" });
+    expect(s.results[0].points).toBeGreaterThan(0);
+    // A known wrong answer: the question ends with its explanation.
+    s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "draft", input: "Luqman", now: T0 + PREVIEW_MS + 5_000 });
+    s = run(s, { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS });
+    expect(s.results[0]).toMatchObject({ outcome: "rejected", input: "Luqman" });
+    expect(s.results[0].nearMiss?.text).toBe("Luqman");
+    // An empty box is still a timeout.
+    s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "draft", input: "  ", now: T0 + PREVIEW_MS + 5_000 });
+    s = run(s, { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS });
     expect(s.results[0].outcome).toBe("timeout");
   });
 
@@ -315,6 +333,21 @@ describe("answers that are not on the list", () => {
     s = run(s, { type: "checkResult", now: at(6_000), result: { kind: "rejected", check: check("ai_rejected", "No.") } });
     expect(s.phase).toBe("reveal");
     expect(s.results[0]).toMatchObject({ outcome: "rejected", input: "Imam Shafi" });
+  });
+
+  it("sends an unknown answer left in the box to the checker, and ends the question with its verdict", () => {
+    const base = answering(true);
+    let s = run(base, { type: "draft", input: "Yuzarsif", now: at(10_000) });
+    s = run(s, { type: "tick", now: base.phaseEndsAt! });
+    expect(s.phase).toBe("checking");
+    expect(s.checking).toMatchObject({ input: "Yuzarsif", remainingMs: 0 });
+    // Wrong: no breath is left to try another, so the question ends.
+    const wrong = run(s, { type: "checkResult", now: base.phaseEndsAt! + 2_000, result: { kind: "rejected", check: check("ai_rejected", "Not a prophet.") } });
+    expect(wrong.phase).toBe("reveal");
+    expect(wrong.results[0]).toMatchObject({ outcome: "rejected", input: "Yuzarsif", check: { reason: "Not a prophet." } });
+    // Undecided: kept for review.
+    const unsure = run(s, { type: "checkResult", now: base.phaseEndsAt! + 2_000, result: { kind: "unverified", check: check("pending", "Could not tell.") } });
+    expect(unsure.results[0]).toMatchObject({ outcome: "pending", input: "Yuzarsif" });
   });
 
   it("lets the player try again after the checker rejects an answer, with the breath that was left", () => {
