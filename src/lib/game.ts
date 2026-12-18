@@ -23,6 +23,8 @@ export const ANSWER_MS = ANSWER_SECONDS * 1000;
  * or until they start typing again (a "resume" action), whichever comes first.
  */
 export const NOTICE_HOLD_MS = 5000;
+/** The longest the breath stays paused behind "Leave the dive?" (the question is hidden meanwhile). */
+export const LEAVE_HOLD_MS = 10 * 60_000;
 
 export type Phase = "idle" | "preview" | "answering" | "checking" | "reveal" | "finished";
 /** The numbered daily dive (the same seven questions for everyone) or an unlimited practice dive. */
@@ -149,6 +151,8 @@ export type GameAction =
   | { type: "resume"; now: number }
   /** The answer box changed (also ends a held breath). */
   | { type: "draft"; input: string; now: number }
+  /** "Leave the dive?" is showing: the breath pauses (the question is hidden) until "resume". */
+  | { type: "pause"; now: number }
   | { type: "skip"; now: number }
   | { type: "next"; now: number }
   /** Answers accepted since the bank was written arrived for some questions (replaces those questions). */
@@ -214,29 +218,36 @@ function finishRound(state: GameState, result: RoundResult, now: number): GameSt
   };
 }
 
+/** Text shorter than this, left in the box, is taken as still being typed: not judged at all. */
+export const MIN_DRAFT_LETTERS = 3;
+
 /**
  * The breath ran out. An answer still in the box, never sent, is taken as if sent at the last
- * moment (players asked for this, 18 December 2026): it scores if right, ends the question as
- * wrong with its reason if wrong, and goes to the answer checker if unknown. Otherwise the
- * question ends with what was there (an answer awaiting review, the last wrong one, or nothing).
+ * moment (players asked for this, 18 December 2026), but it can only help: it scores if right,
+ * goes to the answer checker if unknown, and if wrong the question simply ends out of breath, as
+ * it would have (the player may still have been typing). Text of under MIN_DRAFT_LETTERS letters
+ * is not judged. Otherwise the question ends with what was there (an answer awaiting review, the
+ * last wrong one, or nothing).
  */
 function timeUp(state: GameState, now: number, typed = state.draft ?? ""): GameState {
   const question = state.questions[state.round];
   const input = typed.trim();
-  const fresh = input && state.phaseEndsAt !== null && input !== state.pendingInput && input !== state.lastWrong?.input;
+  const letters = [...input.replace(/[\s\p{P}]/gu, "")].length;
+  const fresh = letters >= MIN_DRAFT_LETTERS && state.phaseEndsAt !== null && input !== state.pendingInput && input !== state.lastWrong?.input;
   if (!fresh) return finishRound(state, outOfBreath(state, question), now);
   const sent = gameReducer({ ...state, draft: "", heldUntil: null }, { type: "submit", input, now: state.phaseEndsAt! - 1, noSuggest: true });
-  if (sent.phase === "reveal") return { ...sent, now };
+  if (sent.phase === "reveal" && sent.results[state.round]?.outcome === "accepted") return { ...sent, now };
   // Unknown: the checker decides it; no breath is left to try another.
   if (sent.phase === "checking" && sent.checking) return { ...sent, now, checking: { ...sent.checking, remainingMs: 0 } };
-  return finishRound(sent, outOfBreath(sent, question), now);
+  // Wrong (or anything else): as if it had not been typed.
+  return finishRound(state, outOfBreath(state, question), now);
 }
 
 /** Holds the breath while a notice is read: it runs on at heldUntil, or when the player types. */
-function holdBreath(state: GameState, now: number): GameState {
+function holdBreath(state: GameState, now: number, ms = NOTICE_HOLD_MS): GameState {
   if (state.phaseEndsAt === null) return state;
   const left = Math.max(0, state.phaseEndsAt - Math.max(now, state.heldUntil ?? 0));
-  return { ...state, heldUntil: now + NOTICE_HOLD_MS, phaseEndsAt: now + NOTICE_HOLD_MS + left };
+  return { ...state, now, heldUntil: now + ms, phaseEndsAt: now + ms + left };
 }
 
 /** Ends a hold early (the player is typing again), keeping the breath that was left. */
@@ -302,7 +313,10 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     }
 
     case "resume":
-      return state.phase === "answering" ? releaseBreath(state, action.now) : state;
+      return state.phase === "answering" || state.phase === "preview" ? releaseBreath(state, action.now) : state;
+
+    case "pause":
+      return state.phase === "answering" || state.phase === "preview" ? holdBreath(state, action.now, LEAVE_HOLD_MS) : state;
 
     case "draft":
       if (state.phase !== "answering") return state;
@@ -392,13 +406,10 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           now
         );
       }
-      // Sent as the breath ran out (timeUp): nothing is left to try again with.
+      // Sent as the breath ran out (timeUp): nothing is left to try again with. A wrong answer the
+      // player may still have been typing counts as running out of breath, nothing worse.
       if (remainingMs <= 0 && result.kind === "rejected") {
-        return finishRound(
-          { ...state, checking: null },
-          { ...emptyResult(question, "rejected", input, elapsedMs), check: result.check },
-          now
-        );
+        return finishRound({ ...state, checking: null, phaseEndsAt: null }, outOfBreath(state, question), now);
       }
       if (remainingMs <= 0) {
         return finishRound(
@@ -571,7 +582,7 @@ export function introLeft(state: GameState): number {
 
 /** Whether the breath is held while the player reads a notice. */
 export function breathHeld(state: GameState): boolean {
-  return state.phase === "answering" && !!state.heldUntil && state.now < state.heldUntil;
+  return (state.phase === "answering" || state.phase === "preview") && !!state.heldUntil && state.now < state.heldUntil;
 }
 
 /** True while a dive is under way (a question is showing, open, being checked or revealed). */

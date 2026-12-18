@@ -4,6 +4,27 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: fixes from the second retest
+
+- **"Leave the dive?" pauses the breath** and hides the question behind a solid panel, until you
+  stay (the breath runs on) or leave. It belongs to one question and never carries over to the
+  next.
+- **"Dive on" is no longer focused for you**, so no Enter, however late, skips a verdict; the
+  verdict takes focus instead (for screen readers), and Tab reaches "Dive on".
+- **An answer left in the box at the end can only help**: right, it scores; unknown, it is
+  checked; wrong, the question ends out of breath as before, not as a wrong answer. Fewer than
+  three letters is not judged at all ("Ik").
+- **Gemini's replies with a broken character code** (seen: "\u06descriptor" in an Arabic name) are
+  read instead of being left for review (`repairEscapes`, `worker/verifier.ts`).
+- **A long full name** containing every word of a listed name of two words or more is that
+  answer ("Muhammad ibn Abdullah ibn Battuta al-Tanji al-Lawati" for Ibn Battuta). Answers held
+  back under the old rule are asked about again by the hourly recheck.
+- Phones: the dive's title has a dark plate, so the boat never runs through it; the answer bubble
+  is at most two lines.
+- Grades: Baybars (Mamluk sultans) 1 → 2; al-Hujurat 5 → 3 and as-Saff 6 → 4 (surahs under 20
+  verses); Tashil (tajwid) 5 → 4; Istishab 5 → 4. Minhaj al-Talibin stays Scholar for "a book of
+  Shafi'i fiqh", where it is among the best known.
+
 ## 18 December 2026: the last content checks settled
 
 - The 18 answers marked `?` are settled and the marks cleared. They were checked against the early

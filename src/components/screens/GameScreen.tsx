@@ -65,11 +65,12 @@ function useStageEntered(state: GameState): Stage | null {
 
 /**
  * While the breath runs, the back button asks first instead of leaving the dive behind with its
- * breath still running: one extra history entry (same address) catches it. Returns whether the
- * "Leave the dive?" question is showing, and a way to close it.
+ * breath still running: one extra history entry (same address) catches it, and the breath pauses
+ * while the question is hidden behind "Leave the dive?". Returns whether that is showing, and a
+ * way to close it. It belongs to one question: it never carries over to the next.
  */
-function useBackGuard(active: boolean): [boolean, () => void] {
-  const [asking, setAsking] = useState(false);
+function useBackGuard(active: boolean, round: number, onAsk: () => void): [boolean, () => void] {
+  const [askedIn, setAskedIn] = useState<number | null>(null);
   useEffect(() => {
     if (!active) return;
     if (!(window.history.state as { diveGuard?: boolean } | null)?.diveGuard) {
@@ -78,22 +79,26 @@ function useBackGuard(active: boolean): [boolean, () => void] {
     const back = () => {
       // The back button took the guard entry away: put it back and ask.
       window.history.pushState({ diveGuard: true }, "", window.location.href);
-      setAsking(true);
+      onAsk();
+      setAskedIn(round);
     };
     window.addEventListener("popstate", back);
     return () => window.removeEventListener("popstate", back);
-  }, [active]);
-  // Once the breath stops (the question ended), there is nothing to ask about.
-  return [asking && active, () => setAsking(false)];
+  }, [active, round, onAsk]);
+  return [askedIn === round && active, () => setAskedIn(null)];
 }
 
 export function GameScreen() {
-  const { state, settings, api, submitAnswer, acceptSuggestion, declineSuggestion, nextQuestion, skipQuestion, typeAnswer, leaveDive, dailyInProgress } =
+  const { state, settings, api, submitAnswer, acceptSuggestion, declineSuggestion, nextQuestion, skipQuestion, typeAnswer, pauseBreath, resumeBreath, leaveDive, dailyInProgress } =
     useGame();
   const go = useGo();
   // (While an answer is being checked the breath is stopped, so leaving costs nothing then.)
   const timed = state.phase === "preview" || state.phase === "answering";
-  const [asking, stay] = useBackGuard(timed);
+  const [asking, close] = useBackGuard(timed, state.round, pauseBreath);
+  const stay = () => {
+    close();
+    resumeBreath();
+  };
   const keyboard = useKeyboardOpen();
   const entered = useStageEntered(state);
   // A dive opens aboard the dhow; halfway through the opening the diver goes over the side,
@@ -165,8 +170,8 @@ export function GameScreen() {
             </h2>
             <p className="card-text">
               {dailyInProgress
-                ? "Your breath keeps running while you are away, so this question will be skipped. You can carry on with the next one later today."
-                : "Your breath keeps running while you are away, so leaving ends this practice dive."}
+                ? "Your breath is paused and the question hidden while you decide. Leaving skips this question; you can carry on with the next one later today."
+                : "Your breath is paused and the question hidden while you decide. Leaving ends this practice dive."}
             </p>
             <div className="underway-actions">
               <button type="button" className="px-btn px-btn-wide" autoFocus onClick={stay}>
@@ -176,7 +181,8 @@ export function GameScreen() {
                 type="button"
                 className="px-btn px-btn-ghost"
                 onClick={() => {
-                  stay();
+                  close();
+                  resumeBreath();
                   if (dailyInProgress) skipQuestion();
                   else leaveDive();
                   go("home");

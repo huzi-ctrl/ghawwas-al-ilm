@@ -204,6 +204,9 @@ interface GameContextValue {
   keepPending: () => void;
   /** The answer box changed: kept so an unsent answer is checked when breath runs out, and a held breath runs on. */
   typeAnswer: (input: string) => void;
+  /** "Leave the dive?" is showing: the breath pauses (and the question is hidden) until resumed. */
+  pauseBreath: () => void;
+  resumeBreath: () => void;
   skipQuestion: () => void;
   nextQuestion: () => void;
   leaveDive: () => void;
@@ -546,6 +549,8 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const keepPending = useCallback(() => dispatch({ type: "keepPending", now: Date.now() }), []);
   const skipQuestion = useCallback(() => dispatch({ type: "skip", now: Date.now() }), []);
   const typeAnswer = useCallback((input: string) => dispatch({ type: "draft", input, now: Date.now() }), []);
+  const pauseBreath = useCallback(() => dispatch({ type: "pause", now: Date.now() }), []);
+  const resumeBreath = useCallback(() => dispatch({ type: "resume", now: Date.now() }), []);
 
   const nextQuestion = useCallback(() => {
     sounds.prime();
@@ -627,6 +632,8 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       keepPending,
       skipQuestion,
       typeAnswer,
+      pauseBreath,
+      resumeBreath,
       nextQuestion,
       leaveDive,
       showDive: setSelectedDiveId,
@@ -634,7 +641,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       forgetHistory,
       reloadSaved,
     }),
-    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, pauseBreath, resumeBreath, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
   );
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
 }

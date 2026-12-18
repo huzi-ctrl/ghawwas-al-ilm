@@ -152,11 +152,14 @@ describe("dive state machine", () => {
     expect(s.phase).toBe("reveal");
     expect(s.results[0]).toMatchObject({ outcome: "accepted", input: "Musa" });
     expect(s.results[0].points).toBeGreaterThan(0);
-    // A known wrong answer: the question ends with its explanation.
+    // Wrong (the player may still have been typing): no worse than running out of breath.
     s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "draft", input: "Luqman", now: T0 + PREVIEW_MS + 5_000 });
     s = run(s, { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS });
-    expect(s.results[0]).toMatchObject({ outcome: "rejected", input: "Luqman" });
-    expect(s.results[0].nearMiss?.text).toBe("Luqman");
+    expect(s.results[0].outcome).toBe("timeout");
+    // Two letters is still being typed: not judged ("Ik", retest 18 December 2026).
+    s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "draft", input: "Ik", now: T0 + PREVIEW_MS + 5_000 });
+    s = run(s, { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS });
+    expect(s.results[0].outcome).toBe("timeout");
     // An empty box is still a timeout.
     s = run(startedAt(), { type: "tick", now: T0 + PREVIEW_MS }, { type: "draft", input: "  ", now: T0 + PREVIEW_MS + 5_000 });
     s = run(s, { type: "tick", now: T0 + PREVIEW_MS + ANSWER_MS });
@@ -320,6 +323,16 @@ describe("answers that are not on the list", () => {
     expect(timeLeft(s)).toBe(left - 1_000);
   });
 
+  it("pauses the breath behind 'Leave the dive?' and runs it on from where it was", () => {
+    let s = run(answering(false), { type: "pause", now: at(5_000) });
+    const left = timeLeft(s);
+    s = run(s, { type: "tick", now: at(65_000) });
+    expect(s.phase).toBe("answering");
+    expect(timeLeft(s)).toBe(left);
+    s = run(s, { type: "resume", now: at(65_000) }, { type: "tick", now: at(66_000) });
+    expect(timeLeft(s)).toBe(left - 1_000);
+  });
+
   it("counts every wrong answer as one try, whether a known near miss or rejected by the checker", () => {
     // Two answers the checker rejects leave the third try: the question goes on.
     let s = run(answering(true), { type: "submit", input: "Imam Ahmad", now: at(1_000) });
@@ -341,10 +354,10 @@ describe("answers that are not on the list", () => {
     s = run(s, { type: "tick", now: base.phaseEndsAt! });
     expect(s.phase).toBe("checking");
     expect(s.checking).toMatchObject({ input: "Yuzarsif", remainingMs: 0 });
-    // Wrong: no breath is left to try another, so the question ends.
+    // Wrong: no breath is left to try another, so the question ends out of breath.
     const wrong = run(s, { type: "checkResult", now: base.phaseEndsAt! + 2_000, result: { kind: "rejected", check: check("ai_rejected", "Not a prophet.") } });
     expect(wrong.phase).toBe("reveal");
-    expect(wrong.results[0]).toMatchObject({ outcome: "rejected", input: "Yuzarsif", check: { reason: "Not a prophet." } });
+    expect(wrong.results[0].outcome).toBe("timeout");
     // Undecided: kept for review.
     const unsure = run(s, { type: "checkResult", now: base.phaseEndsAt! + 2_000, result: { kind: "unverified", check: check("pending", "Could not tell.") } });
     expect(unsure.results[0]).toMatchObject({ outcome: "pending", input: "Yuzarsif" });

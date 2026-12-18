@@ -174,7 +174,11 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   box-sizing: border-box;
 }
 .topbar-title { flex: 1; text-align: center; }
+/* The scene scrolls behind the bar: the title sits on its own dark plate so the boat's sail and
+   rope never run through it (retest, 18 December 2026). */
 .topbar-label {
+  padding: 5px 8px 4px;
+  background: rgb(3 10 30 / 0.78);
   font: 16px/1 var(--font-label);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -945,6 +949,16 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   animation: fade-in 0.3s steps(3) both;
 }
 .world-sinking-m { color: var(--cyan); font: 12px var(--font-label); }
+/* A long or Arabic answer stays a short bubble (two lines at most) instead of running behind the
+   question card; the card shows it in full (retest, 18 December 2026). */
+.world-sinking-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-family: var(--font-read);
+  line-height: 1.35;
+}
 .world-pressure {
   position: absolute;
   left: 12px;
@@ -1342,7 +1356,8 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .underway-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .underway-actions .px-btn-wide { flex: 1 1 200px; }
 /* "Leave the dive?" when the back button is pressed while the breath runs. */
-.leave-ask { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 16px; background: rgb(4 12 24 / 0.72); }
+.reveal:focus { outline: none; }
+.leave-ask { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 16px; background: rgb(4 12 24); }
 .leave-ask .card { max-width: 420px; width: 100%; }
 .answer-count { margin: 4px 0 0; color: var(--ink-faint); font: 13px var(--font-label); text-align: right; }
 .answer-count[data-full] { color: var(--coral); }
