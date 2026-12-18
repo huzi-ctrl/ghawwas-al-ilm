@@ -1318,9 +1318,10 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.6em; }
   .dive { padding-bottom: 32px; }
 }
 @media (min-width: 1100px) { .world { --label-fade: 120px; } }
-/* Short phones (an iPhone SE shows about 550 px): the sinking answer label would sit under the stage bar,
-   half hidden; the answer is in the card anyway. */
-@media (max-width: 1099px) and (max-height: 700px) {
+/* Bug fix, short phones only (an iPhone SE shows about 553 px, where the band of sea is gone): the
+   answer's bubble beside the diver sat half under the stage bar. The answer is in the card, so the
+   bubble is left out there; taller phones keep it on the left of the diver. */
+@media (max-width: 1099px) and (max-height: 640px) {
   .world-sinking { display: none; }
 }
 

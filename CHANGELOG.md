@@ -10,8 +10,9 @@ detail.
   the visible screen to shrink by 150 px while the answer box has focus, instead of "shorter than
   560 px", which an iPhone SE (about 375 × 553 in Safari) met with no keyboard open. The Arabic
   question stays on the card while answering, with the keyboard open (16 px) and on the reveal
-  (it was hidden there on phones). On short phones the sinking answer label beside the diver is
-  hidden (it sat half under the stage bar; the card shows the answer).
+  (it was hidden there on phones). Bug fix: on phones 640 px tall or less the answer's bubble beside
+  the diver is hidden; it sat half under the stage bar there (seen on an iPhone SE), and the card
+  shows the answer. Taller phones keep the bubble left of the diver as the 17 December retest set it.
 - **English / العربية interface** (`src/i18n/`): a first-visit choice (`LanguageGate`, saved as
   `settings.language`; players who already have saved settings are asked once too), a picker in
   Settings, and every button, menu, sheet (privacy included, with a note that the English text
