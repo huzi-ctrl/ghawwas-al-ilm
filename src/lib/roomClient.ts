@@ -56,6 +56,9 @@ export async function makeRoom(easy: boolean): Promise<{ code: string } | { erro
 
 export type RoomStatus = "connecting" | "open" | "reconnecting" | "gone";
 
+/** How often what is being typed is sent to the others, at most. */
+export const TYPING_EVERY_MS = 150;
+
 /** A live connection to room `code` as `name`. */
 export function useRoom(code: string | null, name: string) {
   const [view, setView] = useState<RoomView | null>(null);
@@ -64,6 +67,8 @@ export function useRoom(code: string | null, name: string) {
   const [status, setStatus] = useState<RoomStatus>("connecting");
   /** Server clock minus device clock, in ms. */
   const [offsetMs, setOffsetMs] = useState(0);
+  /** What the diver whose turn it is has typed so far (live, as they type). */
+  const [typing, setTyping] = useState<{ playerId: string; text: string } | null>(null);
   const socket = useRef<WebSocket | null>(null);
 
   useEffect(() => {
@@ -82,13 +87,17 @@ export function useRoom(code: string | null, name: string) {
         ws.send(JSON.stringify({ type: "hello", key: roomKey(), name }));
       };
       ws.onmessage = (event) => {
-        let message: { type?: string; room?: RoomView; error?: string; easy?: boolean; now?: number };
+        let message: { type?: string; room?: RoomView; error?: string; easy?: boolean; now?: number; playerId?: string; text?: string };
         try {
           message = JSON.parse(String(event.data));
         } catch {
           return;
         }
-        if (message.type === "state" && message.room) {
+        if (message.type === "typing" && typeof message.playerId === "string") {
+          setTyping({ playerId: message.playerId, text: String(message.text ?? "") });
+        } else if (message.type === "state" && message.room) {
+          // A move ends what was being typed (the answer was sent, or the turn passed).
+          setTyping(null);
           setView(message.room);
           setEasy(message.easy === true);
           if (typeof message.now === "number") setOffsetMs(message.now - Date.now());
@@ -118,9 +127,25 @@ export function useRoom(code: string | null, name: string) {
     };
   }, [code, name]);
 
-  const send = useCallback((message: { type: "start" } | { type: "rematch" } | { type: "answer"; text: string }) => {
+  const send = useCallback((message: { type: "start" } | { type: "rematch" } | { type: "answer"; text: string } | { type: "typing"; text: string }) => {
     if (socket.current?.readyState === WebSocket.OPEN) socket.current.send(JSON.stringify(message));
   }, []);
 
-  return { view, easy, error, status, offsetMs, send };
+  // What this player types on their turn goes to the others at most every TYPING_EVERY_MS, and
+  // always once more when they pause, so the others see the latest text.
+  const typingTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const typingLast = useRef(0);
+  const sendTyping = useCallback(
+    (text: string) => {
+      if (typingTimer.current) clearTimeout(typingTimer.current);
+      const wait = Math.max(0, TYPING_EVERY_MS - (Date.now() - typingLast.current));
+      typingTimer.current = setTimeout(() => {
+        typingLast.current = Date.now();
+        send({ type: "typing", text });
+      }, wait);
+    },
+    [send]
+  );
+
+  return { view, easy, error, status, offsetMs, typing, send, sendTyping };
 }

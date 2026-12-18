@@ -6,7 +6,9 @@
 // the breath (once a turn) for at most ROOM_CHECK_CAP_MS, within the rooms' daily share of checks.
 //
 // Messages from a player:   {type:"hello", key, name}   {type:"start"}   {type:"answer", text}   {type:"rematch"}
-// Messages to a player:     {type:"state", room}        {type:"error", error}
+//                           {type:"typing", text}       (what the player whose turn it is has typed so far)
+// Messages to a player:     {type:"state", room}        {type:"error", error}   {type:"typing", playerId, text}
+// Typing is passed straight on to the others and never stored.
 // `key` is a random secret kept on the player's device; their id in the room is a hash of it, so
 // seeing someone's id does not let you take their seat.
 
@@ -155,6 +157,16 @@ export class DiveRoom extends DurableObject<RoomEnv> {
       return this.save(started.state);
     }
     if (message.type === "rematch") return this.save(rematch(this.room!, playerId));
+    if (message.type === "typing" && typeof message.text === "string") {
+      // Only the diver whose turn it is, while the game is on; passed on, never stored.
+      const room = this.room!;
+      if (room.phase !== "playing" || room.turnId !== playerId) return;
+      const typing = JSON.stringify({ type: "typing", playerId, text: message.text.slice(0, 80) });
+      for (const other of this.ctx.getWebSockets()) {
+        if (other !== socket && (other.deserializeAttachment() as Attachment | null)?.playerId !== playerId) other.send(typing);
+      }
+      return;
+    }
     if (message.type === "answer" && typeof message.text === "string") {
       const question = await this.question(this.room!.questionId);
       if (!question) return fail("no_question");

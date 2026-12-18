@@ -123,7 +123,7 @@ function useNow(offsetMs: number): number {
 function RoomLive({ code, name }: { code: string; name: string }) {
   const t = useT();
   const go = useGo();
-  const { view, easy, error, status, offsetMs, send } = useRoom(code, name);
+  const { view, easy, error, status, offsetMs, typing, send, sendTyping } = useRoom(code, name);
   const now = useNow(offsetMs);
   const [copied, setCopied] = useState(false);
   const leave = () => {
@@ -163,7 +163,15 @@ function RoomLive({ code, name }: { code: string; name: string }) {
       </section>
       {view && <Players view={view} />}
       {view?.phase === "lobby" && <Lobby view={view} onStart={() => send({ type: "start" })} />}
-      {view?.phase === "playing" && <Playing view={view} now={now} onAnswer={(text) => send({ type: "answer", text })} />}
+      {view?.phase === "playing" && (
+        <Playing
+          view={view}
+          now={now}
+          typing={typing && typing.playerId === view.turnId ? typing.text : ""}
+          onType={sendTyping}
+          onAnswer={(text) => send({ type: "answer", text })}
+        />
+      )}
       {view?.phase === "finished" && <Finished view={view} onRematch={() => send({ type: "rematch" })} />}
       {view && view.feed.length > 0 && <Feed view={view} />}
     </>
@@ -210,7 +218,20 @@ function Lobby({ view, onStart }: { view: RoomView; onStart: () => void }) {
   );
 }
 
-function Playing({ view, now, onAnswer }: { view: RoomView; now: number; onAnswer: (text: string) => void }) {
+function Playing({
+  view,
+  now,
+  typing,
+  onType,
+  onAnswer,
+}: {
+  view: RoomView;
+  now: number;
+  /** What the diver whose turn it is has typed so far (another player's turn only). */
+  typing: string;
+  onType: (text: string) => void;
+  onAnswer: (text: string) => void;
+}) {
   const t = useT();
   const { settings } = useGame();
   const [text, setText] = useState("");
@@ -243,6 +264,16 @@ function Playing({ view, now, onAnswer }: { view: RoomView; now: number; onAnswe
         {view.checking ? t.room.checking : mine ? t.room.yourTurn : t.room.theirTurn(turnName)}
       </p>
       <BreathMeter msLeft={msLeft} totalMs={view.turnMs} paused={!!view.checking} />
+      {/* Another diver's turn: their answer appears here as they type it. */}
+      {!mine && !view.checking && (
+        <p className="room-typing" aria-live="off">
+          <span className="room-typing-label">{t.room.typing(turnName)}</span>{" "}
+          <bdi className="room-typing-text" dir="auto">
+            {typing}
+          </bdi>
+          <span className="room-typing-caret" aria-hidden />
+        </p>
+      )}
       <form className="answer" onSubmit={submit}>
         <input
           className="answer-input"
@@ -250,7 +281,10 @@ function Playing({ view, now, onAnswer }: { view: RoomView; now: number; onAnswe
           maxLength={80}
           disabled={!mine}
           placeholder={mine ? t.room.answerPlaceholder : t.room.notYourTurn}
-          onChange={(e) => setText(e.target.value)}
+          onChange={(e) => {
+            setText(e.target.value);
+            if (mine) onType(e.target.value);
+          }}
           autoComplete="off"
           autoCorrect="off"
           spellCheck={false}

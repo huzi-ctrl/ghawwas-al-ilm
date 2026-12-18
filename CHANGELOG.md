@@ -4,6 +4,15 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: String of Pearls, live typing and easier to find
+
+- **Live typing**: while it is another diver's turn, their answer shows under the breath meter as
+  they type it ("Bilal is typing: Tafsi…"). What the turn's diver types is sent at most every
+  150 ms (and once more when they pause) and passed straight on to the others by the room; it is
+  never stored, and only the diver whose turn it is can send it.
+- **Easier to find**: a "String of Pearls with friends" button under "Begin descent" at the top of
+  the boat, and the String of Pearls card, strung with pearls, moved up to just under today's dive.
+
 ## 18 December 2026: String of Pearls, live multiplayer
 
 - **String of Pearls (عِقد اللؤلؤ)**, the live game for friends, from the feasibility report. In a
