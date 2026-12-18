@@ -206,7 +206,7 @@ export function GameScreen() {
             question={question}
             round={state.round}
             total={total}
-            arabic={settings.arabic && !keyboard}
+            arabic={settings.arabic}
           >
             {result ? (
               <Reveal

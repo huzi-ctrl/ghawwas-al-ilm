@@ -487,3 +487,94 @@ test("replays a past daily dive from the archive, without touching the streak", 
   await expect(page.locator(".topbar-label")).toHaveText("Dive #2 replay");
   expect((await currentQuestion(page)).id).toBe(schedule.dives[1][0]);
 });
+
+// ── Wrong answers keep the question open; small iPhones keep the Arabic question ──
+
+/** A Companion called 'Abdullah first, so a test can give the known wrong answer 'Abdullah ibn Ubayy. */
+const ABDULLAH = ["sahabah-named-abdullah", ...QUESTIONS.filter((q) => q.id !== "sahabah-named-abdullah" && !(q as { retired?: boolean }).retired).slice(0, 6).map((q) => q.id)];
+
+test("five wrong answers in a row each get their reason, the box stays usable, the breath is unchanged, and a right answer then scores", async ({ page }) => {
+  await open(page, { todayQuestionIds: ABDULLAH });
+  await begin(page);
+  await openAnswers(page);
+  const question = await currentQuestion(page);
+  expect(question.id).toBe("sahabah-named-abdullah");
+  const tries = ["Abdullah Ibn Ubayy", "Ibn Salul", "Ibn Ubayy", "Abdullah ibn Ubayy ibn Salul", "Abdullah Ibn Ubayy"];
+  const breathBefore = Number((await page.getByRole("timer").textContent())?.replace(/\D/g, ""));
+  for (const typed of tries) {
+    await submit(page, typed);
+    await expect(page.locator(".answer-wrong")).toContainText("hypocrites");
+    await expect(page.locator(".reveal")).toHaveCount(0);
+    await expect(page.locator("#answer-input")).toBeEnabled();
+  }
+  // No time was taken away or added: the breath shows what the clock says.
+  expect(Number((await page.getByRole("timer").textContent())?.replace(/\D/g, ""))).toBe(breathBefore);
+  await page.clock.runFor(5_000);
+  expect(Number((await page.getByRole("timer").textContent())?.replace(/\D/g, ""))).toBe(breathBefore - 5);
+  const right = answerOfLevel(question, 1);
+  await submit(page, right.text);
+  await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "accepted");
+});
+
+test("after wrong answers, the question still ends when the breath runs out, with the reason and the Arabic question", async ({ page }) => {
+  await open(page, { todayQuestionIds: ABDULLAH });
+  await begin(page);
+  await openAnswers(page);
+  await submit(page, "Abdullah Ibn Ubayy");
+  await submit(page, "Ibn Salul");
+  await submit(page, "Abdullah Ibn Ubayy");
+  await expect(page.locator(".reveal")).toHaveCount(0);
+  await page.clock.runFor(26_000);
+  await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "rejected");
+  await expect(page.locator(".reveal-nearmiss")).toContainText("hypocrites");
+  await expect(page.locator(".qcard-prompt-ar")).toBeVisible();
+});
+
+test("on a small iPhone (no keyboard open), the menu, the header and the Arabic question all stay", async ({ page }) => {
+  // An iPhone SE in Safari shows about 375 × 553: shorter than the old "keyboard open" mark of 560.
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  await page.locator("#answer-input").focus();
+  await page.clock.runFor(1_000);
+  await expect(page.locator(".dive")).not.toHaveAttribute("data-compact", "true");
+  await expect(page.locator(".topbar")).toBeVisible();
+  const question = await currentQuestion(page);
+  if (question.promptAr) await expect(page.locator(".qcard-prompt-ar")).toBeVisible();
+});
+
+test("on a small iPhone with the keyboard open, the English and Arabic question and the answer box are on screen", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  const question = await currentQuestion(page);
+  await page.locator("#answer-input").focus();
+  // The keyboard leaves about 300 px of an iPhone SE's screen.
+  await page.setViewportSize({ width: 375, height: 300 });
+  await expect(page.locator(".dive")).toHaveAttribute("data-compact", "true");
+  const targets = [page.locator("#question-prompt"), page.locator("#answer-input")];
+  if (question.promptAr) targets.push(page.locator(".qcard-prompt-ar"));
+  for (const target of targets) {
+    const box = await target.boundingBox();
+    expect(box, "on screen").not.toBeNull();
+    expect(box!.y).toBeGreaterThanOrEqual(0);
+    expect(box!.y + box!.height).toBeLessThanOrEqual(300);
+  }
+  if (question.promptAr) {
+    const size = await page.locator(".qcard-prompt-ar").evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+    expect(size, "Arabic kept readable").toBeGreaterThanOrEqual(16);
+  }
+});
+
+test("keeps the Arabic question on the reveal on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  const question = await currentQuestion(page);
+  await submit(page, answerOfLevel(question, 1).text);
+  await expect(page.locator(".reveal")).toBeVisible();
+  if (question.promptAr) await expect(page.locator(".qcard-prompt-ar")).toBeVisible();
+});

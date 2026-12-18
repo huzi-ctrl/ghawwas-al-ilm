@@ -13,6 +13,8 @@ export interface FakeApi {
   check?: (body: { questionId: string; answer: string }) => unknown | "offline";
   /** Today's dive number on the fake server (default 1). */
   today?: number;
+  /** Today's questions, in place of the frozen schedule's (to play a chosen question). */
+  todayQuestionIds?: string[];
   /** Every request the page sent to /api/check and /api/record. */
   sent: { path: string; body: unknown }[];
 }
@@ -35,7 +37,7 @@ export async function fakeApi(page: Page, options: Partial<Omit<FakeApi, "sent">
       return json(route, {
         dive,
         date: diveDate(dive),
-        questionIds: schedule.dives[dive - 1],
+        questionIds: api.todayQuestionIds ?? schedule.dives[dive - 1],
         nextAt: new Date(nextDiveAt(now)).toISOString(),
         now: new Date(now).toISOString(),
       });

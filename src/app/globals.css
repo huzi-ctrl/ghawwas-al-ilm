@@ -1190,6 +1190,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .dive[data-compact] .qcard { gap: 10px; padding: 12px 12px 14px; }
 .dive[data-compact] .qcard-meta { display: none; }
 .dive[data-compact] .qcard-prompt { font-size: 20px; }
+.dive[data-compact] .qcard-prompt-ar { margin-top: -6px; font-size: 16px; line-height: 1.4; }
 .dive[data-compact] .breath { min-height: 20px; }
 
 .notice { justify-items: start; margin-top: 20vh; }
@@ -1309,11 +1310,16 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   .dive > .qcard { margin-top: var(--band); }
   .dive[data-compact] > .qcard { margin-top: 0; }
   .dive[data-phase="reveal"] .qcard-prompt { font-size: 19px; }
-  .dive[data-phase="reveal"] .qcard-prompt-ar { display: none; }
+  .dive[data-phase="reveal"] .qcard-prompt-ar { font-size: 17px; line-height: 1.45; }
   .dive[data-phase="reveal"] .divelog-tip { display: none; }
   .dive { padding-bottom: 32px; }
 }
 @media (min-width: 1100px) { .world { --label-fade: 120px; } }
+/* Short phones (an iPhone SE shows about 550 px): the sinking answer label would sit under the stage bar,
+   half hidden; the answer is in the card anyway. */
+@media (max-width: 1099px) and (max-height: 700px) {
+  .world-sinking { display: none; }
+}
 
 /* Wide screens: the sea beside the question card. Beside the diver there is room only for the
    metres (the answer itself is in the card); a new stage is announced in the open water on the left. */
