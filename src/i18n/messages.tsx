@@ -218,8 +218,8 @@ export const en = {
   pendingOffline: "It isn’t on our list, and this copy of the game can’t check it. It is not counted as wrong.",
   verdictVerified: "Not on the curated list, but confirmed by a reviewer.",
   verdictReviewerRejected: "A reviewer has ruled this answer out.",
-  verdictAiAccepted: "Checked automatically by the AI answer checker. A person will still review it.",
-  verdictAiRejected: "Ruled out by the automatic checker (AI). A person will review it, so this may change.",
+  verdictAiAccepted: "Checked automatically by the AI answer checker.",
+  verdictAiRejected: "Ruled out by the automatic checker (AI).",
   moreAboutAnswer: "More about this answer",
   answersThatWouldHaveCounted: "Answers that would have counted",
   source: (s: string): ReactNode => (
@@ -293,7 +293,7 @@ export const en = {
   diveLogItem: (i: number, title: string | null, metres: string) => (title ? `${i}: ${title}, ${metres}` : `${i}: no points`),
   logMetres: (m: number) => (m === 0 ? "0 m" : m === 1000 ? "1 km" : `${m} m`),
   awaitingNotWrong: "Awaiting review: not counted as wrong",
-  checkedAuto: " (checked automatically, awaiting review)",
+  checkedAuto: " (checked automatically)",
   noAnswer: "No answer",
   details: "Details",
   youTypedPlain: (typed: ReactNode): ReactNode => (
@@ -367,9 +367,9 @@ export const en = {
   about2: (checker: "none" | "search" | "noSearch") =>
     `No list can hold every right answer. When you give one we don’t have, ${
       checker === "noSearch"
-        ? "an automatic answer checker (an AI) judges it provisionally from what it knows. It accepts an answer only when it is sure; anything it is unsure of, and any answer it rates as known only to specialists, goes to a person to review."
+        ? "an automatic answer checker (an AI) judges it from what it knows. It accepts an answer only when it is sure, and its verdict stands; only an answer it cannot decide goes to a person to review."
         : checker === "search"
-          ? "an automatic answer checker (an AI that searches the web) looks for reliable sources and decides provisionally. Its verdicts are labelled as such, and a person reviews them before they are relied on."
+          ? "an automatic answer checker (an AI that searches the web) looks for reliable sources and decides. Its verdicts are labelled as such and stand; only an answer it cannot decide goes to a person to review."
           : "it is kept for a person to review. On sites with an answer checker, an AI searches for sources and decides provisionally first."
     } A missing answer is never marked wrong for that alone.`,
   about3:
@@ -734,8 +734,8 @@ export const ar: Messages = {
   pendingOffline: "ليست في قائمتنا، ولا تستطيع هذه النسخة من اللعبة فحصها. لا تُعدّ خاطئة.",
   verdictVerified: "ليست في القائمة المعتمدة، لكن أكّدها مراجِع.",
   verdictReviewerRejected: "استبعد مراجِعٌ هذه الإجابة.",
-  verdictAiAccepted: "فُحصت آليًّا بأداة فحص الإجابات (ذكاء اصطناعي). وسيراجعها شخص مع ذلك.",
-  verdictAiRejected: "استبعدتها أداة الفحص الآلي (ذكاء اصطناعي). سيراجعها شخص، فقد يتغيّر هذا.",
+  verdictAiAccepted: "فُحصت آليًّا بأداة فحص الإجابات (ذكاء اصطناعي).",
+  verdictAiRejected: "استبعدتها أداة الفحص الآلي (ذكاء اصطناعي).",
   moreAboutAnswer: "المزيد عن هذه الإجابة",
   answersThatWouldHaveCounted: "إجابات كانت ستُحتسب",
   source: (s: string): ReactNode => (
@@ -811,7 +811,7 @@ export const ar: Messages = {
   diveLogItem: (i: number, title: string | null, metres: string) => (title ? `${i}: ${title}، ${metres}` : `${i}: بلا نقاط`),
   logMetres: (m: number) => (m === 0 ? "0 م" : m === 1000 ? "1 كم" : `${m} م`),
   awaitingNotWrong: "بانتظار المراجعة: لا تُعدّ خاطئة",
-  checkedAuto: " (فُحصت آليًّا، وهي بانتظار المراجعة)",
+  checkedAuto: " (فُحصت آليًّا)",
   noAnswer: "لا إجابة",
   details: "التفاصيل",
   youTypedPlain: (typed: ReactNode): ReactNode => (
@@ -881,9 +881,9 @@ export const ar: Messages = {
   about2: (checker: "none" | "search" | "noSearch") =>
     `لا تتسع قائمة لكل إجابة صحيحة. فإذا أعطيتَ إجابة ليست عندنا، ${
       checker === "noSearch"
-        ? "تحكم عليها أداة فحص آلية (ذكاء اصطناعي) حكمًا مبدئيًّا بحسب ما تعرفه. ولا تقبل إجابة إلا إذا كانت متأكدة منها؛ وكل ما لم تتأكد منه، وكل إجابة تراها لا يعرفها إلا المتخصصون، يُحال إلى شخص ليراجعه."
+        ? "تحكم عليها أداة فحص آلية (ذكاء اصطناعي) بحسب ما تعرفه. ولا تقبل إجابة إلا إذا كانت متأكدة منها، وحكمها نافذ؛ ولا يُحال إلى شخص ليراجعه إلا ما لم تستطع الحكم فيه."
         : checker === "search"
-          ? "تبحث أداة فحص آلية (ذكاء اصطناعي يبحث في الإنترنت) عن مصادر موثوقة وتحكم حكمًا مبدئيًّا. وتُوسم أحكامها بذلك، ويراجعها شخص قبل الاعتماد عليها."
+          ? "تبحث أداة فحص آلية (ذكاء اصطناعي يبحث في الإنترنت) عن مصادر موثوقة وتحكم. وتُوسم أحكامها بذلك وهي نافذة؛ ولا يُحال إلى شخص ليراجعه إلا ما لم تستطع الحكم فيه."
           : "حُفظت ليراجعها شخص. وفي المواقع التي فيها أداة فحص، يبحث ذكاء اصطناعي عن المصادر ويحكم حكمًا مبدئيًّا أولًا."
     } ولا تُعدّ الإجابة خاطئة لمجرد أنها ليست في القائمة.`,
   about3:

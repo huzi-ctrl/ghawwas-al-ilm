@@ -1308,7 +1308,10 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.6em; }
   .world-grade { display: none; }
   /* The depth notes keep to the right of the diver, and the answer's bubble goes on the left,
      in open water, so neither covers the other (retest, 17 December 2026). */
-  .world .world-sinking { left: auto; right: calc(100% + 10px); max-width: calc(50vw - 40px); }
+  .world .world-sinking { left: auto; right: calc(100% + 10px); top: -4px; max-width: calc(50vw - 40px); }
+  /* One line of answer at most (it ends in "…"; the card below shows it in full), so the bubble's
+     second row, the metres, never reaches the question card (retest, 18 December 2026). */
+  .world .world-sinking-text { -webkit-line-clamp: 1; line-clamp: 1; word-break: break-all; }
   .world-marker { max-width: calc(50% - 76px); }
   .dive > .qcard { margin-top: var(--band); }
   .dive[data-compact] > .qcard { margin-top: 0; }

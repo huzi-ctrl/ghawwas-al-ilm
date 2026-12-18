@@ -68,7 +68,7 @@ describe("interface text", () => {
 
   it("words the English help exactly as the game has always said it (one sample of each sheet)", () => {
     expect(en.rule4(3)).toContain("Each question takes 3 tries that aren’t accepted, whether wrong or checked; the last one ends the question.");
-    expect(en.about2("noSearch")).toContain("judges it provisionally from what it knows");
+    expect(en.about2("noSearch")).toContain("judges it from what it knows. It accepts an answer only when it is sure, and its verdict stands");
     expect(en.privacyChecker("Google's Gemini", false, true)).toBe(
       "To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (Google's Gemini). Google may keep what it is sent and use it to improve its products, so do not type anything personal as an answer."
     );
