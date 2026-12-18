@@ -109,11 +109,14 @@ describe("daily progress and settings", () => {
   });
 
   it("falls back to the defaults for missing or damaged settings", () => {
-    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true });
-    saveSettings({ sound: false, scanlines: true, arabic: false });
-    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false });
-    localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud" }));
-    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true });
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null });
+    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ar" });
+    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar" });
+    localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud", language: "fr" }));
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null });
+    // Settings saved before the language choice existed load with no language chosen yet.
+    localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: false, scanlines: true, arabic: true }));
+    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: true, language: null });
   });
 });
 
@@ -132,7 +135,7 @@ describe("answers awaiting review and backups", () => {
 
   it("exports everything saved and imports it back after the device is cleared", () => {
     recordDive(dive(30));
-    saveSettings({ sound: false, scanlines: false, arabic: true });
+    saveSettings({ sound: false, scanlines: false, arabic: true, language: "ar" });
     const backup = JSON.parse(JSON.stringify(exportSave(new Date(0))));
     expect(backup).toMatchObject({ game: "ghawwas-al-ilm", version: 1, exportedAt: "1970-01-01T00:00:00.000Z" });
     memory.clear();
@@ -140,6 +143,7 @@ describe("answers awaiting review and backups", () => {
     expect(importSave(backup)).toEqual({ ok: true, dives: 1 });
     expect(loadHistory().map((d) => d.id)).toEqual(["practice-30"]);
     expect(loadSettings().sound).toBe(false);
+    expect(loadSettings().language).toBe("ar");
   });
 
   it("refuses files that are not a backup of this game", () => {

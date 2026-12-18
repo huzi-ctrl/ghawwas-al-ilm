@@ -67,9 +67,11 @@ export interface Settings {
   sound: boolean;
   scanlines: boolean;
   arabic: boolean;
+  /** The interface language; null until the player has chosen (they are asked once). */
+  language: "en" | "ar" | null;
 }
 
-export const DEFAULT_SETTINGS: Settings = { sound: true, scanlines: true, arabic: true };
+export const DEFAULT_SETTINGS: Settings = { sound: true, scanlines: true, arabic: true, language: null };
 
 function read<T>(key: string, fallback: T): T {
   try {
@@ -263,6 +265,7 @@ export function loadSettings(): Settings {
     sound: typeof v.sound === "boolean" ? v.sound : DEFAULT_SETTINGS.sound,
     scanlines: typeof v.scanlines === "boolean" ? v.scanlines : DEFAULT_SETTINGS.scanlines,
     arabic: typeof v.arabic === "boolean" ? v.arabic : DEFAULT_SETTINGS.arabic,
+    language: v.language === "en" || v.language === "ar" ? v.language : DEFAULT_SETTINGS.language,
   };
 }
 
@@ -336,17 +339,17 @@ export function exportSave(now = new Date()): SaveFile {
  * Restores a backup made by exportSave, replacing what is saved now. Only the game's own keys
  * are written, and each dive is checked as it would be when loaded.
  */
-export function importSave(file: unknown): { ok: true; dives: number } | { ok: false; error: string } {
+export function importSave(file: unknown): { ok: true; dives: number } | { ok: false; code: "not_backup" | "bad_dives" | "bad_rank"; error: string } {
   if (!isObject(file) || file.game !== "ghawwas-al-ilm" || file.version !== 1 || !isObject(file.data)) {
-    return { ok: false, error: "This file is not a Ghawwas al-Ilm backup." };
+    return { ok: false, code: "not_backup", error: "This file is not a Ghawwas al-Ilm backup." };
   }
   const data = file.data;
   const history = data[HISTORY_KEY];
   if (history !== undefined && (!Array.isArray(history) || history.some((d) => savedDive(d) === null))) {
-    return { ok: false, error: "The dives in this backup could not be read." };
+    return { ok: false, code: "bad_dives", error: "The dives in this backup could not be read." };
   }
   if (data[RANK_PROGRESS_KEY] !== undefined && !isProgress(data[RANK_PROGRESS_KEY])) {
-    return { ok: false, error: "The rank progress in this backup could not be read." };
+    return { ok: false, code: "bad_rank", error: "The rank progress in this backup could not be read." };
   }
   for (const key of SAVE_KEYS) write(key, key in data ? data[key] : null);
   return { ok: true, dives: Array.isArray(history) ? history.length : 0 };

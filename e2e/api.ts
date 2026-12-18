@@ -15,6 +15,8 @@ export interface FakeApi {
   today?: number;
   /** Today's questions, in place of the frozen schedule's (to play a chosen question). */
   todayQuestionIds?: string[];
+  /** The interface language already chosen (default "en"); null for a first visit, which asks. */
+  language?: "en" | "ar" | null;
   /** Every request the page sent to /api/check and /api/record. */
   sent: { path: string; body: unknown }[];
 }
@@ -22,9 +24,26 @@ export interface FakeApi {
 const json = (route: Route, body: unknown, status = 200) =>
   route.fulfill({ status, contentType: "application/json", body: JSON.stringify(body) });
 
+/** Saves an interface language before the page loads, as if the player had chosen it on an earlier visit. */
+export async function presetLanguage(page: Page, language: "en" | "ar" | null): Promise<void> {
+  if (language === null) return;
+  await page.addInitScript((lang) => {
+    const key = "islamic-krillion.settings.v1";
+    let saved: Record<string, unknown> = {};
+    try {
+      saved = JSON.parse(localStorage.getItem(key) ?? "{}") ?? {};
+    } catch {
+      saved = {};
+    }
+    // Only the first load: a test that changes the language and reloads keeps its own choice.
+    if (!("language" in saved)) localStorage.setItem(key, JSON.stringify({ ...saved, language: lang }));
+  }, language);
+}
+
 /** Answers the game's API calls in the browser, so tests do not depend on a checker or a database. */
 export async function fakeApi(page: Page, options: Partial<Omit<FakeApi, "sent">> = {}): Promise<FakeApi> {
   const api: FakeApi = { checker: false, sent: [], ...options };
+  await presetLanguage(page, options.language === undefined ? "en" : options.language);
   await page.route("**/api/**", async (route) => {
     const url = new URL(route.request().url());
     const path = url.pathname;

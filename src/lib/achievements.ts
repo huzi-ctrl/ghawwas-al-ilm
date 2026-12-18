@@ -8,6 +8,8 @@ import type { DiveRecord } from "./storage";
 
 export interface Achievement {
   id: string;
+  /** The count the achievement is about, where it has one (the interface words it in either language). */
+  n: number;
   title: string;
   detail: string;
 }
@@ -74,32 +76,33 @@ export function summariseDive(results: readonly RoundResult[], history: readonly
   const achievements: Achievement[] = [];
   const rare = grades.mufti.count + grades.muftiAmm.count + grades.shaykhAlIslam.count;
   if (correct === results.length && results.length > 0) {
-    achievements.push({ id: "full-catch", title: "A full catch", detail: `All ${results.length} answers were correct.` });
+    achievements.push({ id: "full-catch", n: results.length, title: "A full catch", detail: `All ${results.length} answers were correct.` });
   }
   if (correct >= 5 && grades.layman.count + grades.talib.count === 0) {
-    achievements.push({ id: "no-easy-answers", title: "No easy answers", detail: "Every correct answer was of Scholar grade or rarer." });
+    achievements.push({ id: "no-easy-answers", n: correct, title: "No easy answers", detail: "Every correct answer was of Scholar grade or rarer." });
   }
   if (rare >= 3) {
-    achievements.push({ id: "three-rare", title: "Deep knowledge", detail: `${rare} answers of Mufti grade or rarer.` });
+    achievements.push({ id: "three-rare", n: rare, title: "Deep knowledge", detail: `${rare} answers of Mufti grade or rarer.` });
   }
   if (grades.shaykhAlIslam.count >= 2) {
-    achievements.push({ id: "two-shaykh", title: "Back to the depths", detail: `${grades.shaykhAlIslam.count} Shaykh al-Islam answers in one dive.` });
+    achievements.push({ id: "two-shaykh", n: grades.shaykhAlIslam.count, title: "Back to the depths", detail: `${grades.shaykhAlIslam.count} Shaykh al-Islam answers in one dive.` });
   } else if (grades.shaykhAlIslam.count === 1) {
-    achievements.push({ id: "one-shaykh", title: "A Shaykh al-Islam answer", detail: "One answer almost nobody gives." });
+    achievements.push({ id: "one-shaykh", n: 1, title: "A Shaykh al-Islam answer", detail: "One answer almost nobody gives." });
   }
   if (fromArchive > 0) {
     achievements.push({
       id: "archive",
+      n: fromArchive,
       title: "Beyond the list",
       detail: `${fromArchive} correct ${fromArchive === 1 ? "answer was" : "answers were"} not on the curated list.`,
     });
   }
   const before = history.filter((d) => d.id !== diveId);
   if (before.length > 0 && points > Math.max(...before.map((d) => d.points))) {
-    achievements.push({ id: "deepest", title: "Your deepest dive yet", detail: `Deeper than all ${before.length} of your earlier dives on this device.` });
+    achievements.push({ id: "deepest", n: before.length, title: "Your deepest dive yet", detail: `Deeper than all ${before.length} of your earlier dives on this device.` });
   }
   if (pearl.id === "durrah") {
-    achievements.push({ id: "legendary", title: "The legendary pearl", detail: "You reached the Shoreless Sea and brought up Durrat al-ʿIlm." });
+    achievements.push({ id: "legendary", n: 1, title: "The legendary pearl", detail: "You reached the Shoreless Sea and brought up Durrat al-ʿIlm." });
   }
 
   return {

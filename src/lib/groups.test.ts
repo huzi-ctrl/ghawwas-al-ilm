@@ -40,7 +40,7 @@ describe("friends' groups on this device", () => {
     expect((await joinGroup("bbbb-bbbb", "Me")).ok).toBe(true);
     expect(loadGroups()[0]).toMatchObject({ code: "BBBBBBBB", name: "Family", sent: [] });
     configureApi({ fetch: (async () => reply(409, { error: "nickname_taken", message: "Someone in that group already has that nickname." })) as typeof fetch });
-    expect(await joinGroup("CCCCCCCC", "Me")).toEqual({ ok: false, message: "Someone in that group already has that nickname." });
+    expect(await joinGroup("CCCCCCCC", "Me")).toEqual({ ok: false, message: "Someone in that group already has that nickname.", code: "nickname_taken" });
   });
 
   it("posts a daily total to each group once, and forgets a group the server no longer has", async () => {

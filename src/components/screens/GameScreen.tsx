@@ -5,7 +5,7 @@ import { DIVE_INTRO_MS } from "@/config/rules";
 import { breathHeld, currentQuestion, introLeft, timeLeft, totalDepth, type GameState } from "@/lib/game";
 import { calculateDepth } from "@/lib/scoring";
 import { stagesEntered, type Stage } from "@/lib/sea";
-import { TITLES } from "@/lib/titles";
+import { StageName, useT } from "@/i18n";
 import { TopBar } from "../chrome/TopBar";
 import { AnswerBox, BreathMeter, Checking, DiveHud, DiverLog, QuestionCard, ReadCountdown, Reveal } from "../game/DiveParts";
 import { useGame } from "../GameProvider";
@@ -30,14 +30,15 @@ function Notice({ title, children }: { title: string; children: React.ReactNode 
 
 /** A short banner when the diver passes into a new stage of the sea. */
 function StageBanner({ stage }: { stage: Stage | null }) {
+  const t = useT();
   if (!stage) return null;
   return (
     <div className="stage-banner" role="status" key={stage.id}>
-      <p className="stage-banner-kicker">You reach</p>
+      <p className="stage-banner-kicker">{t.youReach}</p>
       <p className="stage-banner-name">
-        {stage.name} <span lang="ar">{stage.nameAr}</span>
+        <StageName stage={stage} />
       </p>
-      <p className="stage-banner-line">{stage.line}</p>
+      <p className="stage-banner-line">{t.stageLines[stage.id]}</p>
     </div>
   );
 }
@@ -99,6 +100,7 @@ export function GameScreen() {
     close();
     resumeBreath();
   };
+  const t = useT();
   const keyboard = useKeyboardOpen();
   const entered = useStageEntered(state);
   // A dive opens aboard the dhow; halfway through the opening the diver goes over the side,
@@ -109,9 +111,9 @@ export function GameScreen() {
 
   if (state.phase === "idle") {
     return (
-      <Notice title="No dive under way">
+      <Notice title={t.noDiveUnderWay}>
         <button type="button" className="px-btn" onClick={() => go("home")}>
-          Back to the boat
+          {t.backToBoat}
         </button>
       </Notice>
     );
@@ -119,12 +121,12 @@ export function GameScreen() {
 
   if (state.phase === "finished") {
     return (
-      <Notice title="This dive is over">
+      <Notice title={t.diveIsOver}>
         <button type="button" className="px-btn" onClick={() => go("results")}>
-          See your diving report
+          {t.seeYourReport}
         </button>
         <button type="button" className="px-btn px-btn-ghost" onClick={() => go("home")}>
-          Back to the boat
+          {t.backToBoat}
         </button>
       </Notice>
     );
@@ -159,23 +161,21 @@ export function GameScreen() {
       />
       {!keyboard && (
         <TopBar>
-          <span className="topbar-label">{state.mode === "daily" ? `Dive #${state.diveNumber}` : state.replayOf ? `Dive #${state.replayOf} replay` : "Practice dive"}</span>
+          <span className="topbar-label">{state.mode === "daily" ? t.diveNumber(state.diveNumber) : state.replayOf ? t.replayNumber(state.replayOf) : t.practiceDive}</span>
         </TopBar>
       )}
       {asking && (
         <div className="leave-ask" role="dialog" aria-modal="true" aria-labelledby="leave-ask-title">
           <section className="panel card">
             <h2 className="label" id="leave-ask-title">
-              Leave the dive?
+              {t.leaveAskTitle}
             </h2>
             <p className="card-text">
-              {dailyInProgress
-                ? "Your breath is paused and the question hidden while you decide. Leaving skips this question; you can carry on with the next one later today."
-                : "Your breath is paused and the question hidden while you decide. Leaving ends this practice dive."}
+              {dailyInProgress ? t.leaveAskDaily : t.leaveAskPractice}
             </p>
             <div className="underway-actions">
               <button type="button" className="px-btn px-btn-wide" autoFocus onClick={stay}>
-                Stay and dive
+                {t.stayAndDive}
               </button>
               <button
                 type="button"
@@ -188,7 +188,7 @@ export function GameScreen() {
                   go("home");
                 }}
               >
-                {dailyInProgress ? "Skip it and leave" : "Leave the dive"}
+                {dailyInProgress ? t.skipAndLeave : t.leaveTheDive}
               </button>
             </div>
           </section>
@@ -198,7 +198,7 @@ export function GameScreen() {
         <DiveHud state={state} compact={keyboard} />
         {intro > 0 ? (
           <p className="dive-intro" role="status">
-            {aboard ? "Aboard the dhow" : "Over the side!"}
+            {aboard ? t.aboard : t.overTheSide}
           </p>
         ) : (
           <QuestionCard
@@ -249,7 +249,7 @@ export function GameScreen() {
         )}
         {result?.grade && (
           <p className="sr-only" role="status">
-            {TITLES[result.grade].label} answer, {result.points} points.
+            {t.srResult(t.titles[result.grade], result.points)}
           </p>
         )}
       </main>

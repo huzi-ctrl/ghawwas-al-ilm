@@ -1,5 +1,6 @@
 "use client";
 
+import { LanguageContext } from "@/i18n/context";
 import { DIVE_INTRO_MS } from "@/config/rules";
 import {
   createContext,
@@ -76,6 +77,7 @@ function localStore<T>(load: () => T, serverValue: T) {
 }
 
 const NO_DIVES: DiveRecord[] = [];
+const noSubscribe = () => () => {};
 const historyStore = localStore(loadHistory, NO_DIVES);
 const settingsStore = localStore(loadSettings, DEFAULT_SETTINGS);
 const rankStore = localStore(loadRankProgress, EMPTY_PROGRESS);
@@ -174,6 +176,8 @@ interface GameContextValue {
   /** Every dive remembered on this device, oldest first. */
   history: DiveRecord[];
   settings: Settings;
+  /** True once the saved settings have been read in this browser (false during server rendering). */
+  settingsLoaded: boolean;
   /** Progress towards the career ranks. */
   rankProgress: Progress;
   /** What the latest finished dive added to it (this session only). */
@@ -228,6 +232,11 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const [state, dispatch] = useReducer(gameReducer, initialGameState);
   const history = useSyncExternalStore(historyStore.subscribe, historyStore.getSnapshot, historyStore.getServerSnapshot);
   const settings = useSyncExternalStore(settingsStore.subscribe, settingsStore.getSnapshot, settingsStore.getServerSnapshot);
+  const settingsLoaded = useSyncExternalStore(
+    noSubscribe,
+    () => true,
+    () => false
+  );
   const rankProgress = useSyncExternalStore(rankStore.subscribe, rankStore.getSnapshot, rankStore.getServerSnapshot);
   const lastCredit = useSyncExternalStore(creditStore.subscribe, creditStore.getSnapshot, creditStore.getServerSnapshot);
   const todayInfo = useToday();
@@ -612,6 +621,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       state,
       history,
       settings,
+      settingsLoaded,
       rankProgress,
       lastCredit,
       today,
@@ -641,9 +651,13 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       forgetHistory,
       reloadSaved,
     }),
-    [state, history, settings, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, pauseBreath, resumeBreath, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+    [state, history, settings, settingsLoaded, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, pauseBreath, resumeBreath, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
   );
-  return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
+  return (
+    <GameContext.Provider value={value}>
+      <LanguageContext.Provider value={settings.language ?? "en"}>{children}</LanguageContext.Provider>
+    </GameContext.Provider>
+  );
 }
 
 export function useGame(): GameContextValue {

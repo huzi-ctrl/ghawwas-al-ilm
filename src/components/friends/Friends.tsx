@@ -18,6 +18,7 @@ import {
   type Board,
   type Membership,
 } from "@/lib/groups";
+import { useT } from "@/i18n";
 import { useGame } from "../GameProvider";
 
 /** A ?group=CODE invite in the address, taken once and removed from it. */
@@ -39,13 +40,14 @@ export function weeksBest(board: Board): { names: string[]; week: number } | nul
 }
 
 function BoardTable({ board }: { board: Board }) {
+  const t = useT();
   if (!board.members.length) return null;
   const best = weeksBest(board);
   return (
     <>
       {best && (
         <p className="board-best">
-          <span aria-hidden>🏅</span> Best diver this week: <bdi>{best.names.join(" & ")}</bdi>, {best.week} points over the last 7 dives
+          <span aria-hidden>🏅</span> {t.weeksBest(<bdi>{best.names.join(" & ")}</bdi>, best.week)}
         </p>
       )}
       <ol className="board">
@@ -54,11 +56,11 @@ function BoardTable({ board }: { board: Board }) {
             <span className="board-place">{m.points === null ? "–" : i + 1}</span>
             <span className="board-name">
               <bdi>{m.nickname}</bdi>
-              {m.you && <span className="board-you"> (you)</span>}
+              {m.you && <span className="board-you"> {t.boardYou}</span>}
             </span>
-            <span className="board-points">{m.points === null ? "not yet" : `${m.points} pts`}</span>
-            <span className="board-week" title={`Last 7 daily dives`}>
-              week {m.week}
+            <span className="board-points">{m.points === null ? t.notYet : t.pts(m.points)}</span>
+            <span className="board-week" title={t.last7Dives}>
+              {t.weekPoints(m.week)}
             </span>
           </li>
         ))}
@@ -71,6 +73,7 @@ function GroupCard({ membership, today, onLeft }: { membership: Membership; toda
   const [board, setBoard] = useState<Board | null>(null);
   const [copied, setCopied] = useState(false);
   const [leaving, setLeaving] = useState(false);
+  const t = useT();
   useEffect(() => {
     let live = true;
     if (today > 0) void fetchBoard(membership, today).then((b) => live && setBoard(b));
@@ -93,25 +96,25 @@ function GroupCard({ membership, today, onLeft }: { membership: Membership; toda
         <strong>
           <bdi>{membership.name}</bdi>
         </strong>{" "}
-        <span className="group-code">code {membership.code}</span>
+        <span className="group-code">{t.groupCode(membership.code)}</span>
       </p>
-      {board ? <BoardTable board={board} /> : <p className="card-note">Loading today&rsquo;s board…</p>}
+      {board ? <BoardTable board={board} /> : <p className="card-note">{t.loadingBoard}</p>}
       <div className="group-actions">
         <button type="button" className="px-btn px-btn-ghost" onClick={copy}>
-          {copied ? "Link copied" : "Copy invite link"}
+          {copied ? t.linkCopied : t.copyInviteLink}
         </button>
         <button
           type="button"
           className="px-btn px-btn-ghost"
           disabled={leaving}
           onClick={async () => {
-            if (!window.confirm(`Leave ${membership.name}? Your nickname and scores in it are deleted.`)) return;
+            if (!window.confirm(t.leaveGroupConfirm(membership.name))) return;
             setLeaving(true);
             if (await leaveGroup(membership)) onLeft();
             setLeaving(false);
           }}
         >
-          Leave
+          {t.leave}
         </button>
       </div>
     </div>
@@ -128,6 +131,7 @@ export function FriendsCard() {
   const [nickname, setNickname] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const t = useT();
 
   useEffect(() => {
     // Read once on arrival: this device's groups, and an invite link's code.
@@ -150,7 +154,7 @@ export function FriendsCard() {
     const result = mode === "make" ? await makeGroup(name.trim(), nickname.trim()) : await joinGroup(code, nickname.trim());
     setBusy(false);
     if (!result.ok) {
-      setError(result.message);
+      setError((result.code && t.groupErrors[result.code]) || (t.lang === "en" ? result.message : t.groupErrors.other));
       return;
     }
     setMode("none");
@@ -163,11 +167,9 @@ export function FriendsCard() {
   return (
     <section className="panel card friends" aria-labelledby="friends-title">
       <h2 className="label" id="friends-title">
-        Dive with friends
+        {t.diveWithFriends}
       </h2>
-      {groups.length === 0 && mode === "none" && (
-        <p className="card-text">Race friends or family on the daily dive: make a private group and send its link, or join one with a code.</p>
-      )}
+      {groups.length === 0 && mode === "none" && <p className="card-text">{t.friendsIntro}</p>}
       {groups.map((g) => (
         <GroupCard key={g.code} membership={g} today={today} onLeft={refresh} />
       ))}
@@ -175,10 +177,10 @@ export function FriendsCard() {
         groups.length < MAX_GROUPS && (
           <div className="group-actions">
             <button type="button" className="px-btn px-btn-ghost" onClick={() => setMode("make")}>
-              Make a group
+              {t.makeAGroup}
             </button>
             <button type="button" className="px-btn px-btn-ghost" onClick={() => setMode("join")}>
-              Join with a code
+              {t.joinWithCode}
             </button>
           </div>
         )
@@ -192,24 +194,24 @@ export function FriendsCard() {
         >
           {mode === "make" ? (
             <label className="field">
-              <span className="field-label">Group name</span>
+              <span className="field-label">{t.groupName}</span>
               <input
                 className="px-input"
                 value={name}
                 maxLength={GROUP_NAME_MAX}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="Family, class, masjid…"
+                placeholder={t.groupNamePlaceholder}
                 dir="auto"
               />
             </label>
           ) : (
             <label className="field">
-              <span className="field-label">Invite code or link</span>
+              <span className="field-label">{t.inviteCodeOrLink}</span>
               <input className="px-input" value={code} onChange={(e) => setCode(e.target.value)} placeholder="ABCD2345" autoCapitalize="characters" />
             </label>
           )}
           <label className="field">
-            <span className="field-label">Your nickname in the group</span>
+            <span className="field-label">{t.yourNickname}</span>
             <input className="px-input" value={nickname} maxLength={NICKNAME_MAX} onChange={(e) => setNickname(e.target.value)} dir="auto" />
           </label>
           {error && (
@@ -219,7 +221,7 @@ export function FriendsCard() {
           )}
           <div className="group-actions">
             <button type="submit" className="px-btn" disabled={!canSubmit}>
-              {mode === "make" ? "Make the group" : "Join"}
+              {mode === "make" ? t.makeTheGroup : t.join}
             </button>
             <button
               type="button"
@@ -229,14 +231,12 @@ export function FriendsCard() {
                 setError(null);
               }}
             >
-              Cancel
+              {t.cancel}
             </button>
           </div>
         </form>
       )}
-      <p className="card-note">
-        Only daily dives count. Your nickname and daily totals are seen by everyone with the group&rsquo;s code; leaving deletes them.
-      </p>
+      <p className="card-note">{t.friendsNote}</p>
     </section>
   );
 }
@@ -244,6 +244,7 @@ export function FriendsCard() {
 /** After a daily dive: posts its total to your groups (once each) and shows their boards. */
 export function FriendsBoards({ dive, points, send }: { dive: number; points: number; send: boolean }) {
   const [boards, setBoards] = useState<Board[] | null>(null);
+  const t = useT();
   useEffect(() => {
     let live = true;
     const groups = loadGroups();
@@ -268,7 +269,7 @@ export function FriendsBoards({ dive, points, send }: { dive: number; points: nu
   return (
     <section className="panel card friends" aria-labelledby="friends-boards-title">
       <h2 className="label" id="friends-boards-title">
-        Your groups on Dive #{dive}
+        {t.yourGroupsOn(dive)}
       </h2>
       {boards.map((b) => (
         <div key={b.code} className="group">

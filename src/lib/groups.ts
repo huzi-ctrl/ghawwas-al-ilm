@@ -72,11 +72,12 @@ export function inviteLink(code: string, origin = globalThis.location?.origin ??
 }
 
 type Joined = { code: string; name: string; nickname: string; secret: string };
-export type GroupResult = { ok: true; membership: Membership } | { ok: false; message: string };
+/** `code` is the server's error code ("offline" when it could not be reached), for a message in the player's language. */
+export type GroupResult = { ok: true; membership: Membership } | { ok: false; message: string; code: string | null };
 
-function failure(status: number, message: string | null): { ok: false; message: string } {
-  if (status === 0) return { ok: false, message: "Couldn't reach the server. Check your connection and try again." };
-  return { ok: false, message: message ?? "That didn't work. Try again later." };
+function failure(status: number, message: string | null, code: string | null = null): { ok: false; message: string; code: string | null } {
+  if (status === 0) return { ok: false, message: "Couldn't reach the server. Check your connection and try again.", code: "offline" };
+  return { ok: false, message: message ?? "That didn't work. Try again later.", code };
 }
 
 function remember(joined: Joined): Membership {
@@ -86,21 +87,21 @@ function remember(joined: Joined): Membership {
 }
 
 export async function makeGroup(name: string, nickname: string): Promise<GroupResult> {
-  const { status, body, message } = await callApi<Joined>("/groups", {
+  const { status, body, message, error } = await callApi<Joined>("/groups", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ name, nickname }),
   });
-  return body ? { ok: true, membership: remember(body) } : failure(status, message);
+  return body ? { ok: true, membership: remember(body) } : failure(status, message, error ?? null);
 }
 
 export async function joinGroup(code: string, nickname: string): Promise<GroupResult> {
-  const { status, body, message } = await callApi<Joined>(`/groups/${encodeURIComponent(codeFrom(code))}/join`, {
+  const { status, body, message, error } = await callApi<Joined>(`/groups/${encodeURIComponent(codeFrom(code))}/join`, {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ nickname }),
   });
-  return body ? { ok: true, membership: remember(body) } : failure(status, message);
+  return body ? { ok: true, membership: remember(body) } : failure(status, message, error ?? null);
 }
 
 /** Leaves on the server, then forgets the group here (also when the server has already forgotten it). */

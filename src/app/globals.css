@@ -423,7 +423,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   clip-path: var(--notch);
   box-shadow: inset 4px 0 0 var(--grade), inset 0 0 0 2px var(--panel-edge);
 }
-.log-num { grid-area: num; padding-left: 6px; color: var(--ink-faint); font: 16px/1.4 var(--font-label); }
+.log-num { grid-area: num; padding-inline-start: 6px; color: var(--ink-faint); font: 16px/1.4 var(--font-label); }
 .log-main { grid-area: main; }
 .log-art { grid-area: art; justify-self: end; align-self: start; }
 .log-points { grid-area: points; justify-self: end; color: var(--grade); font: 700 20px/1 var(--font-label); }
@@ -488,7 +488,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   padding: 14px 16px;
   border: 0;
   background: rgb(255 255 255 / 0.05);
-  text-align: left;
+  text-align: start;
   font: 600 19px/1.1 var(--font-pixel);
   cursor: pointer;
   clip-path: var(--notch-sm);
@@ -538,7 +538,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .confirm { display: grid; gap: 10px; }
 .confirm-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
-.rules { display: grid; gap: 10px; margin: 0; padding-left: 22px; }
+.rules { display: grid; gap: 10px; margin: 0; padding-inline-start: 22px; }
 .rules li::marker { color: var(--gold); font-family: var(--font-label); }
 
 .platform-share { display: inline-flex; }
@@ -587,7 +587,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   margin: 6px 0 10px;
   color: var(--rank);
   font: 700 32px/1.45 var(--font-arabic);
-  text-align: left;
+  text-align: start;
   text-shadow: 2px 2px 0 rgb(0 0 0 / 0.55);
 }
 .plaque-bar { height: 12px; background: rgb(255 255 255 / 0.08); box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.18); }
@@ -616,7 +616,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 }
 .rank-step[data-state="current"] { background: color-mix(in srgb, var(--rank) 14%, transparent); box-shadow: inset 4px 0 0 var(--rank), inset 0 0 0 2px var(--rank); }
 .rank-step[data-state="ahead"] { opacity: 0.72; }
-.rank-step-title { color: var(--rank); font: 700 22px/1.5 var(--font-arabic); text-align: left; }
+.rank-step-title { color: var(--rank); font: 700 22px/1.5 var(--font-arabic); text-align: start; }
 .rank-step-points { color: var(--gold); font: 14px var(--font-label); }
 .rank-disclaimer { padding: 10px 12px; background: rgb(255 211 92 / 0.08); box-shadow: inset 3px 0 0 var(--gold); }
 .rankup {
@@ -698,8 +698,8 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .grades-name { font: 600 18px/1.2 var(--font-pixel); color: var(--grade); }
 .grades-name [lang="ar"] { font-size: 20px; }
 .grades-desc { display: block; margin-top: 2px; color: var(--ink-soft); font: 400 13px/1.25 var(--font-read); }
-.grades-points { font: 16px var(--font-label); color: var(--gold); text-align: right; }
-.grades-depth { font: 16px var(--font-label); color: var(--cyan); text-align: right; min-width: 7ch; }
+.grades-points { font: 16px var(--font-label); color: var(--gold); text-align: end; }
+.grades-depth { font: 16px var(--font-label); color: var(--cyan); text-align: end; min-width: 7ch; }
 .grades-compact .grades-row { grid-template-columns: 36px 1fr auto auto; padding: 6px 10px; }
 .grades-compact .grades-name { font-size: 16px; }
 .grades-compact .grades-points, .grades-compact .grades-depth { font-size: 14px; }
@@ -722,7 +722,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .stages-depth { color: var(--cyan); font: 14px var(--font-label); }
 .stages-name { font: 600 16px/1.3 var(--font-pixel); }
 .stages-ar { display: block; color: var(--ink-soft); font-size: 17px; line-height: 1.4; }
-.stages-pearl { color: var(--nacre); font: 600 15px/1.2 var(--font-pixel); text-align: right; }
+.stages-pearl { color: var(--nacre); font: 600 15px/1.2 var(--font-pixel); text-align: end; }
 .stages-legend { display: block; margin-top: 3px; color: var(--ink-soft); font: 11px/1.2 var(--font-label); }
 .stages-pearl:not([data-real]) { color: var(--gold); }
 
@@ -1026,10 +1026,10 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   font: 12px/1.2 var(--font-label);
 }
 .hud-stage-name { color: var(--nacre); }
-.hud-stage-name [lang="ar"] { margin-left: 4px; font-size: 14px; color: var(--ink-soft); }
+.hud-stage-name [lang="ar"] { margin-inline-start: 4px; font-size: 14px; color: var(--ink-soft); }
 .hud-stage-bar { height: 8px; background: rgb(255 255 255 / 0.1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.2); }
 .hud-stage-bar > span { display: block; height: 100%; background: var(--cyan); }
-.hud-stage-next { color: var(--ink-soft); text-align: right; }
+.hud-stage-next { color: var(--ink-soft); text-align: end; }
 @media (max-width: 480px) {
   .hud-stage { grid-template-columns: 1fr auto; }
   .hud-stage-bar { grid-column: 1 / -1; grid-row: 2; }
@@ -1058,7 +1058,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .breath { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; min-height: 28px; }
 .breath-label, .breath-secs { font: 14px/1 var(--font-label); }
 .breath-label { color: var(--ink-soft); min-width: 6ch; }
-.breath-secs { min-width: 3ch; text-align: right; color: var(--cyan); }
+.breath-secs { min-width: 3ch; text-align: end; color: var(--cyan); }
 .breath-bar { display: grid; grid-template-columns: repeat(25, 1fr); gap: 2px; height: 16px; }
 .breath-seg { background: rgb(255 255 255 / 0.09); }
 .breath-seg[data-lit] { background: var(--cyan); box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.2); }
@@ -1116,7 +1116,10 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .reveal-points { color: var(--gold); font: 700 24px/1 var(--font-label); }
 .reveal[data-outcome]:not([data-outcome="accepted"]) .reveal-points { color: var(--ink-faint); }
 .reveal-answer { margin: 0; font: 600 22px/1.3 var(--font-read); overflow-wrap: anywhere; }
-.ar-inline { display: inline-block; margin-left: 0.6em; color: var(--ink-soft); font-size: 0.9em; }
+.ar-inline { display: inline-block; margin-inline-start: 0.6em; color: var(--ink-soft); font-size: 0.9em; }
+/* In the Arabic interface the second name is the English one, which sets its own left-to-right
+   direction: the gap goes on its right, towards the Arabic name before it. */
+html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.6em; }
 .reveal-small { margin: 0; color: var(--ink-soft); font-size: 15px; }
 .reveal-nearmiss, .reveal-pending { color: var(--ink); }
 .reveal-check { display: grid; gap: 6px; padding: 8px 10px; background: rgb(102 240 255 / 0.06); box-shadow: inset 3px 0 0 var(--cyan); }
@@ -1124,7 +1127,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .reveal-flag { color: var(--gold); }
 .reveal-examples ul { display: grid; gap: 4px; margin: 6px 0 0; padding: 0; list-style: none; }
 .reveal-examples li { font: 500 16px/1.4 var(--font-read); }
-.reveal-example-grade { margin-left: 0.5em; color: var(--grade); font: 13px var(--font-label); }
+.reveal-example-grade { margin-inline-start: 0.5em; color: var(--grade); font: 13px var(--font-label); }
 .reveal-next {
   position: sticky;
   bottom: max(12px, env(safe-area-inset-bottom));
@@ -1239,22 +1242,22 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .rank-scale-name [lang="ar"] { font-size: 13px; }
 .rank-scale-min { color: var(--ink-soft); font: 11px var(--font-label); }
 @media (min-width: 640px) { .rank-scale { grid-template-columns: repeat(6, 1fr); } }
-.pearl-scale { margin-top: 10px; text-align: left; }
+.pearl-scale { margin-top: 10px; text-align: start; }
 .pearl-scale li { --grade: var(--nacre); }
 .pearl-scale li[data-pearl="durrah"] { --grade: var(--gold); }
 .pearl-hero-next { margin: 12px 0 0; }
 .fine { margin: 0; color: var(--ink-faint); font-size: 13px; }
 
 .grade-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-.grade-table th, .grade-table td { padding: 7px 6px; text-align: right; border-bottom: 1px dashed rgb(255 255 255 / 0.14); }
+.grade-table th, .grade-table td { padding: 7px 6px; text-align: end; border-bottom: 1px dashed rgb(255 255 255 / 0.14); }
 .grade-table thead th { color: var(--ink-soft); font: 12px var(--font-label); }
-.grade-table th:first-child { text-align: left; }
+.grade-table th:first-child { text-align: start; }
 .grade-table tbody th { color: var(--grade); font: 600 16px/1.2 var(--font-pixel); }
 .grade-table tbody th [lang="ar"] { font-size: 18px; }
 .grade-table tbody td { font: 16px var(--font-label); }
 .grade-table tbody tr[data-empty] { opacity: 0.55; }
-.grade-table-emblem { vertical-align: middle; margin-right: 8px; }
-.grade-table-each { color: var(--ink-faint); font: 400 12px var(--font-read); margin-left: 4px; }
+.grade-table-emblem { vertical-align: middle; margin-inline-end: 8px; }
+.grade-table-each { color: var(--ink-faint); font: 400 12px var(--font-read); margin-inline-start: 4px; }
 .grade-table tfoot th, .grade-table tfoot td { color: var(--gold); font: 700 16px var(--font-label); border-bottom: 0; }
 
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 0; }
@@ -1271,7 +1274,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .stages-run-depth { font: 13px var(--font-label); color: var(--cyan); }
 .achievements { display: grid; gap: 6px; margin: 4px 0 0; padding: 0; list-style: none; }
 .achievements li { padding: 8px 12px 8px 34px; background: rgb(255 211 92 / 0.08); position: relative; font-size: 15px; }
-.achievements li::before { content: "۞"; position: absolute; left: 10px; top: 7px; color: var(--gold); }
+.achievements li::before { content: "۞"; position: absolute; inset-inline-start: 10px; top: 7px; color: var(--gold); }
 .achievement-title { color: var(--gold); font: 600 16px var(--font-pixel); }
 
 .plaque-en { margin: 2px 0 8px; color: var(--ink-soft); font: 600 15px/1.2 var(--font-pixel); }
@@ -1391,3 +1394,47 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .say-ar { margin-left: 6px; padding: 2px 6px; border: 0; background: rgb(255 255 255 / 0.08); color: var(--ink); cursor: pointer; font-size: 14px; line-height: 1.4; vertical-align: middle; }
 .say-ar:hover { background: rgb(255 255 255 / 0.16); }
 .say-ar:focus-visible { outline: 2px solid var(--gold); }
+
+/* ── Arabic interface (html[dir="rtl"]) ──
+   Panels, menus and text read right to left; the pictures (sky, sea, the dive's water column)
+   keep their own left-to-right layout. Arabic letters must join, so no letter spacing, and the
+   pixel fonts (Latin only) fall back to an Arabic face. */
+.switch { direction: ltr; }
+.world, .sky-art { direction: ltr; }
+:lang(ar) { letter-spacing: 0 !important; text-transform: none !important; }
+html[lang="ar"] {
+  --font-label: "Silkscreen", "Readex Pro Variable", "Readex Pro", ui-monospace, monospace;
+  --font-pixel: "Pixelify Sans Variable", "Pixelify Sans", "Readex Pro Variable", "Readex Pro", ui-monospace, monospace;
+}
+html[lang="ar"] .label,
+html[lang="ar"] .hud-cap,
+html[lang="ar"] .breath-label,
+html[lang="ar"] .qcard-meta,
+html[lang="ar"] .plaque-label { font-weight: 600; font-size: 15px; }
+html[lang="ar"] .px-btn,
+html[lang="ar"] .menu-item { font-weight: 600; letter-spacing: 0; }
+html[dir="rtl"] .world-labels,
+html[dir="rtl"] .world-pressure { direction: rtl; }
+/* Mixed text: an English or Arabic run inside the other keeps its own direction. */
+q, [dir="auto"] { unicode-bidi: plaintext; }
+
+/* ── First visit: choose a language ── */
+.lang-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(8 6 30 / 0.88);
+}
+.lang-gate-box { width: min(420px, 100%); display: grid; gap: 14px; padding: 22px 20px; text-align: center; }
+.lang-gate-title { display: grid; gap: 6px; margin: 0; color: var(--gold); font: 700 20px/1.3 var(--font-pixel); }
+.lang-gate-title [lang="ar"] { font: 700 24px/1.4 var(--font-read); }
+.lang-gate-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.lang-choice { min-height: 56px; font-size: 18px; }
+.lang-choice[lang="ar"] { font: 700 21px/1.2 var(--font-read); }
+.lang-gate-hint { margin: 0; color: var(--ink-soft); font: 14px/1.5 var(--font-read); }
+.lang-picker { display: flex; gap: 10px; flex-wrap: wrap; }
+.lang-pick[aria-checked="true"] { box-shadow: inset 0 0 0 2px var(--gold); color: var(--gold); }
+.lang-pick[lang="ar"] { font-family: var(--font-read); font-size: 17px; }

@@ -9,8 +9,8 @@ import { memo, useMemo, type CSSProperties } from "react";
 import { DEPTH_MARKERS, pressureAt } from "@/data/tips";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { calculateDepth, MAX_DEPTH } from "@/lib/scoring";
-import { formatMetres, STAGES, stageFor } from "@/lib/sea";
-import { TITLES } from "@/lib/titles";
+import { STAGES, stageFor } from "@/lib/sea";
+import { markerText, StageName, useT, type Messages } from "@/i18n";
 import { seededRandom } from "@/lib/questions";
 import { Sprite } from "../pixel/PixelArt";
 import type { SpriteName } from "../pixel/sprites";
@@ -88,21 +88,24 @@ const LIFE = placeLife();
 const TICKS = Array.from({ length: Math.floor(MAX_DEPTH / 100) + 1 }, (_, i) => i * 100);
 
 /** Stage boundaries, real-depth markers and the ruler: drawn once, in a layer that fades out under the HUD. */
-const SeaLabels = memo(function SeaLabels() {
+const SeaLabels = memo(function SeaLabels({ t }: { t: Messages }) {
   return (
     <>
       {STAGES.slice(1).map((s) => (
         <div key={s.id} className="world-stage-line" style={{ top: s.from * PX_PER_METRE }} data-stage={s.id}>
           <span className="world-stage-name">
-            <span className="world-stage-depth">{formatMetres(s.from)}</span> {s.name} <span lang="ar">{s.nameAr}</span>
+            <span className="world-stage-depth">{t.metres(s.from)}</span> <StageName stage={s} />
           </span>
         </div>
       ))}
-      {DEPTH_MARKERS.map((m) => (
-        <p key={m.metres} className="world-marker" style={{ top: m.metres * PX_PER_METRE }} title={m.text}>
-          <span className="world-marker-depth">{formatMetres(m.metres)}</span> {m.label}
-        </p>
-      ))}
+      {DEPTH_MARKERS.map((m) => {
+        const { label, text } = markerText(t, m);
+        return (
+          <p key={m.metres} className="world-marker" style={{ top: m.metres * PX_PER_METRE }} title={text}>
+            <span className="world-marker-depth">{t.metres(m.metres)}</span> {label}
+          </p>
+        );
+      })}
       <div className="world-ruler" aria-hidden>
         {TICKS.map((m) => (
           <span key={m} className="world-tick" data-major={m % 500 === 0 || undefined} style={{ top: m * PX_PER_METRE }}>
@@ -149,6 +152,7 @@ export interface DiveWorldProps {
 
 export function DiveWorld({ view, depth, showGrades, sinking, moving, splash }: DiveWorldProps) {
   const dhow = useDhow();
+  const t = useT();
   const camera = view === "boat" ? -220 : depth;
   const stage = stageFor(depth);
   const style = {
@@ -161,10 +165,10 @@ export function DiveWorld({ view, depth, showGrades, sinking, moving, splash }: 
     () =>
       GRADES.map((g) => ({
         id: g,
-        label: TITLES[g].label,
+        label: t.titles[g],
         metres: calculateDepth(gradePoints(g)),
       })),
-    []
+    [t]
   );
 
   return (
@@ -189,14 +193,14 @@ export function DiveWorld({ view, depth, showGrades, sinking, moving, splash }: 
           gradeLines.map((g) => (
             <div key={g.id} className="world-grade" data-grade={g.id} style={{ top: (depth + g.metres) * PX_PER_METRE }}>
               <span className="world-grade-label">
-                <span>{g.label}</span> +{formatMetres(g.metres)}
+                <span>{g.label}</span> <bdi dir="ltr">+{t.metres(g.metres)}</bdi>
               </span>
             </div>
           ))}
       </div>
       <div className="world-labels">
         <div className="world-track">
-          <SeaLabels />
+          <SeaLabels t={t} />
         </div>
       </div>
       <div className="world-diver" data-moving={moving || undefined} data-jump={splash || undefined} data-view={view}>
@@ -209,11 +213,11 @@ export function DiveWorld({ view, depth, showGrades, sinking, moving, splash }: 
         {sinking && view === "dive" && (
           <span className="world-sinking" data-grade={sinking.grade ?? undefined}>
             <span className="world-sinking-text">&ldquo;<bdi>{sinking.label}</bdi>&rdquo;</span>
-            {sinking.metres > 0 && <span className="world-sinking-m">▼ {formatMetres(sinking.metres)}</span>}
+            {sinking.metres > 0 && <span className="world-sinking-m">▼ {t.metres(sinking.metres)}</span>}
           </span>
         )}
       </div>
-      <p className="world-pressure">Pressure {pressureAt(depth).toLocaleString("en-GB")}× the surface</p>
+      <p className="world-pressure">{t.pressure(pressureAt(depth))}</p>
     </div>
   );
 }
