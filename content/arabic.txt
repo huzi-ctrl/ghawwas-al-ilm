@@ -395,6 +395,7 @@ Sallallahu 'alayhi wa sallam | صلى الله عليه وسلم | Sallallahu al
 Radiyallahu 'anhu | رضي الله عنه | Radiallahu anhu; Radiyallahu anha
 Tabarak Allah | تبارك الله | Tabarakallah
 Rabbana wa laka al-hamd | ربنا ولك الحمد | Rabbana lakal hamd
+Sami' Allahu liman hamidah | سمع الله لمن حمده | Samiallahu liman hamidah
 level: 4
 Fi amanillah | في أمان الله | Fi amanillah
 Allahumma salli 'ala Muhammad | اللهم صل على محمد | Allahumma salli ala Muhammad
@@ -402,7 +403,7 @@ Hayya 'ala al-salah | حي على الصلاة | Hayya alas salah
 Qad qamat al-salah | قد قامت الصلاة | Qad qamatis salah
 Taqabbal Allahu minna wa minkum | تقبل الله منا ومنكم | Taqabbalallahu minna wa minkum | The traditional Eid greeting.
 level: 6
-Sami' Allahu liman hamidah | سمع الله لمن حمده | Samiallahu liman hamidah
+Subbuhun quddus | سبوح قدوس | Subbuhun quddusun; Subbuh quddus; Subbuhun quddusun rabbul mala'ikati war-ruh | Said in ruku' and sujud: "Subbuhun quddusun, rabb al-mala'ikati wa al-ruh" | Sahih Muslim 487
 === arabic-animals
 prompt: Name an animal in Arabic
 ar: اذكر حيوانًا بالعربية
@@ -1109,9 +1110,6 @@ Sabah | صباح | Sabah | Morning
 Subh | صبح | Subuh; Sobh | Daybreak, early morning
 Masa' | مساء | Masa | Evening
 Shahr | شهر | Shahr | Month
-Sanah | سنة | Sana | Year
-Usbu' | أسبوع | Usbu; Usboo | Week
-Sa'ah | ساعة | Saa | Hour
 Muharram | محرم | Muharram | The first month
 Nahar | نهار | Nahar | Daytime
 Zuhr | ظهر | Dhuhr | Noon
@@ -1138,26 +1136,29 @@ Jumada al-Akhirah | جمادى الآخرة | Jumada al-Thani | The sixth month
 Ams | أمس | Ams | Yesterday
 Ghadan | غدا | Ghadan | Tomorrow
 Mawsim | موسم | Mosem | Mawsim is an Arabic word meaning a season or time of a festival. Verified by Claude (for the owners).
+Sayf | الصيف | Saif | Summer
+Shita' | الشتاء | Shita | Winter
+Rabi' | الربيع | Rabee | Spring
+Kharif | الخريف | Khareef | Autumn
 level: 4
 Duha | ضحى | Zuha | Forenoon
 Bukrah | بكرة | Bukra; Bukratan | Early morning, as in the Qur'an's "bukratan wa asila" (in spoken Arabic also "tomorrow")
 Asil | أصيل | Aseel; Asilan; Asal | Late afternoon, as in the Qur'an's "bukratan wa asila"
 Sahar | سحر | Sahar | Before dawn
 Shafaq | شفق | Shafaq | Twilight
-Ghasaq | غسق | Ghasaq | Dusk, darkness
-Sayf | الصيف | Saif | Summer
-Shita' | الشتاء | Shita | Winter
 level: 5
-? Istiwa' | استواء | Istiwa; Waqt al-Istiwa | Midday, when the sun is at its highest (a prayer-times term). Added from a player's answer; check the level
-? Zawal | زوال | Zawal; Zawaal | The sun passing its highest point (a prayer-times term). Added with Istiwa'; check the level
-? Daqiqah | دقيقة | Daqiqa | Minute. A length of time, which the prompt does not name (it asks for a time of day, a day, a month or a season): widen the prompt or drop the lengths; level also looks too rare
-? Thaniyah | ثانية | Thaniya | Second. A length of time: see Daqiqah
-? Qarn | قرن | Qarn | Century. A length of time: see Daqiqah
-? Dahr | دهر | Al-Dahr; Dahar | Time, an age (and the name of Surah 76). Added from a player's answer: like the lengths of time, the prompt does not name it; see Daqiqah
-Rabi' | الربيع | Rabee | Spring
-Kharif | الخريف | Khareef | Autumn
+Istiwa' | استواء | Istiwa; Waqt al-Istiwa | Midday, when the sun is at its highest (a prayer-times term)
+Zawal | زوال | Zawal; Zawaal | The sun passing its highest point (a prayer-times term)
 level: 6
-? 'Am | عام | Aam | Year. A common word for 'year': level 6 looks far too rare
+Ghasaq | غسق | Ghasaq | Dusk, darkness
 near:
+Sanah (year) | A length of time; this question asks for a time of day, a day, a month or a season. | Sana; Sanah
+Usbu' (week) | A length of time; this question asks for a time of day, a day, a month or a season. | Usbu; Usboo; Usbu'
+Sa'ah (hour) | A length of time; this question asks for a time of day, a day, a month or a season. | Saa; Sa'ah; Saah
+Daqiqah (minute) | A length of time; this question asks for a time of day, a day, a month or a season. | Daqiqa; Daqiqah
+Thaniyah (second) | A length of time; this question asks for a time of day, a day, a month or a season. | Thaniya; Thaniyah
+Qarn (century) | A length of time; this question asks for a time of day, a day, a month or a season. | Qarn
+Dahr (an age) | A length of time; this question asks for a time of day, a day, a month or a season. | Dahr; Al-Dahr; Dahar
+'Am (year) | A length of time; this question asks for a time of day, a day, a month or a season. | Aam; Am; 'Am
 Monday | Say it in Arabic: al-ithnayn. |
 Morning | Say it in Arabic: sabah. |
