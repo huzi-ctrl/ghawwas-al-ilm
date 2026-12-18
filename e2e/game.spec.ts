@@ -488,7 +488,7 @@ test("replays a past daily dive from the archive, without touching the streak", 
   expect((await currentQuestion(page)).id).toBe(schedule.dives[1][0]);
 });
 
-// ── Wrong answers keep the question open; small iPhones keep the Arabic question ──
+// ── A wrong answer keeps the question open; small iPhones keep the Arabic question ──
 
 /** A Companion called 'Abdullah first, so a test can give the known wrong answer 'Abdullah ibn Ubayy. */
 const ABDULLAH = ["sahabah-named-abdullah", ...QUESTIONS.filter((q) => q.id !== "sahabah-named-abdullah" && !(q as { retired?: boolean }).retired).slice(0, 6).map((q) => q.id)];
