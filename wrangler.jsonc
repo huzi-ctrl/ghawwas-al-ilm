@@ -44,6 +44,10 @@
     "CHECKER_PER_IP_HOURLY": "60",
     "SUBMIT_PER_IP_HOURLY": "120"
   },
+  // Live multiplayer rooms (worker/room.ts): one Durable Object per room code. SQLite-backed, as
+  // the Workers free plan requires.
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "DiveRoom" }] },
+  "migrations": [{ "tag": "rooms-v1", "new_sqlite_classes": ["DiveRoom"] }],
   // Hourly: answers waiting only because of a checker glitch are checked again. 20:00 UTC: that, then
   // the owners' daily summary email (worker/index.ts tells them apart by the cron string).
   "triggers": { "crons": ["17 * * * *", "0 20 * * *"] },

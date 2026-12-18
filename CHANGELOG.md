@@ -4,6 +4,28 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: String of Pearls, live multiplayer
+
+- **String of Pearls (عِقد اللؤلؤ)**, the live game for friends, from the feasibility report. In a
+  private room ("string") of 2–10 divers, players take turns threading pearls (different right
+  answers to the same question) under one shared breath. Run out on your turn and you lose a
+  breath (2 to start, 3 at most); the last diver with breath left wins. Answers score their
+  rarity; a Shaykh al-Islam answer gives a breath back. The question changes after every diver
+  still in has had 3 turns on it.
+- **Live checks**: an answer not on the list is checked as in a dive (past verdicts at once). The
+  first unknown answer of a turn pauses the breath, for 6 seconds at most; later ones on the same
+  turn are checked with the breath running. Rooms have their own daily share of checks
+  (`ROOM_CHECKS_DAILY`, default 200) within `CHECKER_DAILY_LIMIT`.
+- **Easy strings**: easy questions only (the easy schedule) and 25 seconds a turn instead of 15;
+  both kinds can be started from the room screen, the player's own mode first.
+- How it runs: the rules are pure and tested (`src/lib/room.ts`); each room is a SQLite-backed
+  Durable Object (`worker/room.ts`, binding `ROOMS`, migration `rooms-v1` in `wrangler.jsonc`),
+  with hibernating WebSockets and an alarm for each turn; `POST /api/rooms` makes a room (4-letter
+  code) and `/api/rooms/<code>/live` is its WebSocket. A player's seat is a hash of a random key
+  kept on their device. A room is forgotten an hour after everyone has left. Screen:
+  `src/components/screens/RoomScreen.tsx` (`#room`, `#room/<code>` links), a home card and a menu
+  item; the privacy sheet says what a game keeps.
+
 ## 18 December 2026: easy mode
 
 - **Easy mode**, one switch in Settings (`settings.easy`, `src/lib/easy.ts`), for newcomers. With it

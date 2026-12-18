@@ -281,6 +281,25 @@ function DiveUnderway() {
   );
 }
 
+/** Live multiplayer: play the same question in turns with friends, in a private room. */
+function LiveRoomCard() {
+  const { state, api } = useGame();
+  const go = useGo();
+  const t = useT();
+  if (!api) return null;
+  return (
+    <section className="panel card" aria-labelledby="live-title">
+      <h2 className="label" id="live-title">
+        {t.room.title}
+      </h2>
+      <p className="card-text">{t.room.intro}</p>
+      <button type="button" className="px-btn px-btn-wide" disabled={isDiving(state)} onClick={() => go("room")}>
+        {t.room.menu}
+      </button>
+    </section>
+  );
+}
+
 export function HomeScreen() {
   const openSheet = useSheets();
   const { rankProgress } = useGame();
@@ -302,6 +321,7 @@ export function HomeScreen() {
           <DailyCard />
           <RankPlaque points={rankProgress.points} onExplain={() => openSheet("ranks")} />
           <FriendsCard />
+          <LiveRoomCard />
           <PracticeCard />
           <ArchiveCard />
 

@@ -136,6 +136,9 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
         >
           {t.practiceDive}
         </button>
+        <button type="button" className="menu-item" disabled={diving} onClick={then(() => go("room"))}>
+          {t.room.menu}
+        </button>
         {diving && !dailyInProgress && (
           <button
             type="button"
@@ -406,6 +409,7 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
             {t.privacyAbuse}
           </p>
           <p className="sheet-text">{t.privacyGroups}</p>
+          <p className="sheet-text">{t.privacyStrings}</p>
           <p className="sheet-text">{t.privacyTally}</p>
           <p className="sheet-text">{t.privacyErrors}</p>
           <p className="sheet-text">{t.privacyContact(<a href={`mailto:${PRIVACY_CONTACT}`}>{PRIVACY_CONTACT}</a>)}</p>

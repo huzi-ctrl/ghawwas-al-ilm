@@ -59,6 +59,10 @@ export interface Env {
   CHECKER_ENABLED?: string;
   ADMIN_TOKEN?: string;
   HASH_SALT?: string;
+  /** Live multiplayer rooms (worker/room.ts), one Durable Object per room code. */
+  ROOMS?: { idFromName(name: string): unknown; get(id: unknown): { fetch(request: Request): Promise<Response> } };
+  /** Most fresh answer checks live rooms may use per UTC day (default 200), within CHECKER_DAILY_LIMIT. */
+  ROOM_CHECKS_DAILY?: string;
 }
 
 export interface Deps {
@@ -239,7 +243,7 @@ function toDto(row: ArchiveRow): ArchiveAnswerDto {
 
 // ── Answer checking ────────────────────────────────────────────────────────────────────────
 
-type CheckReply =
+export type CheckReply =
   | { status: "listed"; answerId: string; reason: string | null }
   | { status: "accepted"; answer: ArchiveAnswerDto; verdict: "ai_accepted" | "verified"; cached: boolean }
   | { status: "rejected"; reason: string; verdict: "ai_rejected" | "reviewer_rejected" | "near_miss"; sources: Source[]; cached: boolean }
@@ -377,6 +381,19 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
   return { checked: rows.results.length, decided };
 }
 
+/**
+ * An answer given in a live room (worker/room.ts), checked as in a dive: the list, then the
+ * archive of earlier verdicts (instant), then the answer checker within the rooms' daily share.
+ */
+export async function roomCheck(env: Env, deps: Deps, questionId: string, input: string): Promise<CheckReply> {
+  const request = new Request("https://internal/api/check", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ questionId, answer: input }),
+  });
+  return (await (await checkAnswer(request, env, deps, true, true)).json()) as CheckReply;
+}
+
 async function recordUsage(db: SqlDatabase, day: string, verdict: Verdict): Promise<void> {
   await db
     .prepare("UPDATE checker_usage SET searches = searches + ?, input_tokens = input_tokens + ?, output_tokens = output_tokens + ? WHERE day = ?")
@@ -440,7 +457,7 @@ function aliasIsSupported(question: Question, answer: Question["answers"][number
   return false;
 }
 
-async function checkAnswer(request: Request, env: Env, deps: Deps, internal = false): Promise<Response> {
+async function checkAnswer(request: Request, env: Env, deps: Deps, internal = false, room = false): Promise<Response> {
   const body = await readJson(request, 4096);
   if (!body) return problem(400, "bad_request", "Send JSON: {\"questionId\": \"…\", \"answer\": \"…\"}.");
   const questionId = typeof body.questionId === "string" ? body.questionId : "";
@@ -537,6 +554,11 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     return savePending("Too many answers checked from here this hour: saved for a reviewer instead.", false);
   }
   const day = utcDay(now);
+  // Live rooms have their own share of the day's checks, so a busy evening of rooms can't leave
+  // solo divers without the checker.
+  if (room && !(await reserveCheck(db, `rooms:${day}`, numberSetting(env.ROOM_CHECKS_DAILY, 200)))) {
+    return savePending("The answer checker has reached today's limit: saved for a reviewer instead.", false);
+  }
   if (!(await reserveCheck(db, day, numberSetting(env.CHECKER_DAILY_LIMIT, 100)))) {
     return savePending("The answer checker has reached today's limit: saved for a reviewer instead.", false);
   }
@@ -940,6 +962,53 @@ async function diveScores(request: Request, env: Env, deps: Deps, dive: number, 
 
 // ── Friends' groups (worker/groups.ts) ──────────────────────────────────────────────────────
 
+// ── Live rooms (worker/room.ts) ────────────────────────────────────────────────────────────
+
+const ROOMS_MADE_PER_CALLER_PER_HOUR = 10;
+/** Room codes: four letters, without the easily confused I and O. */
+const ROOM_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ";
+export const ROOM_CODE = /^[A-HJ-NP-Z]{4}$/;
+
+export function newRoomCode(random: () => number = Math.random): string {
+  return Array.from({ length: 4 }, () => ROOM_LETTERS[Math.floor(random() * ROOM_LETTERS.length)]).join("");
+}
+
+/**
+ * POST /api/rooms { easy? }     makes a private room and returns its code
+ * GET  /api/rooms/<code>/live   the room's WebSocket (handled by the room's Durable Object)
+ */
+async function roomsApi(request: Request, env: Env, deps: Deps, path: string, method: string): Promise<Response> {
+  if (!env.ROOMS) return problem(404, "not_found", "Live rooms are not set up on this site.");
+  const rooms = env.ROOMS;
+  if (path === "/api/rooms") {
+    if (method !== "POST") return problem(405, "method_not_allowed", "Wrong method for this route.");
+    const body = await readJson(request, 512);
+    const now = deps.now();
+    const caller = await callerHash(request, env, now);
+    await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
+    if (!(await allow(env.DB, `room-make:${caller}`, ROOMS_MADE_PER_CALLER_PER_HOUR, 3_600_000, now.getTime()))) {
+      return problem(429, "too_many_rooms", "Too many rooms made from here this hour.");
+    }
+    // A fresh code: the room says whether it is already in use.
+    for (let i = 0; i < 6; i++) {
+      const code = newRoomCode();
+      const reply = await rooms.get(rooms.idFromName(code)).fetch(
+        new Request(`https://room/${code}/open`, { method: "POST", body: JSON.stringify({ code, easy: body?.easy === true }) })
+      );
+      if (reply.ok) return json({ code });
+    }
+    return problem(503, "no_code", "Could not find a free room code. Try again.");
+  }
+  const live = /^\/api\/rooms\/([A-Za-z]{4})\/live$/.exec(path);
+  if (live && method === "GET") {
+    const code = live[1].toUpperCase();
+    if (!ROOM_CODE.test(code)) return problem(404, "no_room", "There is no room with that code.");
+    if (request.headers.get("upgrade")?.toLowerCase() !== "websocket") return problem(426, "upgrade_required", "Connect with a WebSocket.");
+    return rooms.get(rooms.idFromName(code)).fetch(request);
+  }
+  return problem(404, "not_found", "No such route.");
+}
+
 const GROUPS_MADE_PER_CALLER_PER_DAY = 5;
 const GROUP_JOINS_PER_CALLER_PER_HOUR = 20;
 const NICKNAME_MAX = 20;
@@ -1058,6 +1127,7 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
     const scoreMatch = /^\/api\/dives\/(\d{1,5})\/(score|scores)$/.exec(path);
     if (scoreMatch) return await diveScores(request, env, deps, Number(scoreMatch[1]), scoreMatch[2] === "score" ? "POST" : "GET", method);
     if (path === "/api/groups" || path.startsWith("/api/groups/")) return await groupsApi(request, env, deps, path, method);
+    if (path === "/api/rooms" || path.startsWith("/api/rooms/")) return await roomsApi(request, env, deps, path, method);
     if (path === "/api/check" && method === "POST") return await checkAnswer(request, env, deps);
     if (path === "/api/answers" && method === "GET") return await answersFor(request, env, deps);
     if (path === "/api/client-error" && method === "POST") return await clientError(request, env, deps);
