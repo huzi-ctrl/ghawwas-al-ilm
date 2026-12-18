@@ -1,17 +1,14 @@
 import type { DiveMode, RoundResult } from "./game";
 import { GRADE_STYLE } from "./labels";
 import { calculateDepth, calculateTotal, formatAverage, MAX_SCORE, scholarlyRank } from "./scoring";
-import { formatMetres, pearlFor } from "./sea";
-import { TITLES } from "./titles";
+import { MESSAGES, type Messages } from "../i18n/messages";
+import { pearlFor } from "./sea";
 
-/** Plain-text summary of a dive for pasting into a chat. */
-export function shareText(dive: { mode: DiveMode; diveNumber: number | null; results: readonly RoundResult[] }): string {
+/** Plain-text summary of a dive for pasting into a chat, in the interface language. */
+export function shareText(dive: { mode: DiveMode; diveNumber: number | null; results: readonly RoundResult[] }, t: Messages = MESSAGES.en): string {
   const points = calculateTotal(dive.results.map((r) => r.points));
   const depth = calculateDepth(points);
-  const title =
-    dive.mode === "daily" && dive.diveNumber !== null
-      ? `Ghawwas al-Ilm غوّاص العلم, Dive #${dive.diveNumber}`
-      : "Ghawwas al-Ilm غوّاص العلم, practice dive";
+  const title = dive.mode === "daily" && dive.diveNumber !== null ? t.shareTitleDaily(dive.diveNumber) : t.shareTitlePractice;
   const trail = dive.results
     .map((r) => (r.grade ? GRADE_STYLE[r.grade].emoji : r.outcome === "pending" ? "❔" : "✖️"))
     .join(" ");
@@ -19,11 +16,9 @@ export function shareText(dive: { mode: DiveMode; diveNumber: number | null; res
   const scholarly = scholarlyRank(dive.results.map((r) => (r.outcome === "accepted" ? r.grade : null)));
   return [
     title,
-    `I dived ${formatMetres(depth)}: ${points} of ${MAX_SCORE} points.`,
-    pearl.id === "empty" ? "I came up with an empty shell." : `I brought up a ${pearl.name} pearl${pearl.real ? "" : " (a legendary pearl)"}.`,
-    scholarly.rank && scholarly.average !== null
-      ? `Scholarly rank: ${TITLES[scholarly.rank].label} (average grade ${formatAverage(scholarly.average)} of 6).`
-      : "No scholarly rank: none of my answers scored.",
+    t.shareDived(t.metres(depth), points, MAX_SCORE),
+    pearl.id === "empty" ? t.shareEmpty : t.sharePearl(t.lang === "ar" ? pearl.nameAr : pearl.name, pearl.real),
+    scholarly.rank && scholarly.average !== null ? t.shareRank(t.titles[scholarly.rank], formatAverage(scholarly.average)) : t.shareNoRank,
     trail,
   ].join("\n");
 }

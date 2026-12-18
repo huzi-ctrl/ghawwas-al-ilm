@@ -2,10 +2,10 @@
 
 import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
 import { MAX_UNLISTED_TRIES } from "@/config/rules";
+import { LanguagePicker, useT } from "@/i18n";
 import { isDiving } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { calculateDepth, MAX_SCORE, QUESTIONS_PER_GAME } from "@/lib/scoring";
-import { formatMetres } from "@/lib/sea";
 import { sounds } from "@/lib/sound";
 import { exportSave, importSave } from "@/lib/storage";
 import { TitleText } from "../game/DiveParts";
@@ -41,6 +41,7 @@ function Sheet({
   const ref = useRef<HTMLDialogElement>(null);
   const shouldBeOpen = useRef(open);
   const titleId = useId();
+  const t = useT();
   useEffect(() => {
     shouldBeOpen.current = open;
     const dialog = ref.current;
@@ -68,7 +69,7 @@ function Sheet({
           <h2 id={titleId} className="sheet-title">
             {title}
           </h2>
-          <button type="button" className="sq-btn" aria-label="Close" onClick={onClose}>
+          <button type="button" className="sq-btn" aria-label={t.close} onClick={onClose}>
             <Sprite name="iconClose" scale={2} />
           </button>
         </header>
@@ -81,6 +82,7 @@ function Sheet({
 function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () => void; openSheet: (s: SheetName) => void }) {
   const { state, today, todayDaily, dailyInProgress, startDaily, startPractice, leaveDive, showDive } = useGame();
   const go = useGo();
+  const t = useT();
   const diving = isDiving(state);
   const then = (fn: () => void) => () => {
     sounds.click();
@@ -89,14 +91,14 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
   };
 
   return (
-    <Sheet open={open} onClose={onClose} title="Menu" side="left">
-      <nav className="menu" aria-label="Game">
+    <Sheet open={open} onClose={onClose} title={t.menu} side="left">
+      <nav className="menu" aria-label={t.gameNav}>
         <button type="button" className="menu-item" onClick={then(() => go("home"))}>
-          Home
+          {t.home}
         </button>
         {diving ? (
           <button type="button" className="menu-item" onClick={then(() => go("game"))}>
-            Back to your dive
+            {t.backToYourDive}
           </button>
         ) : todayDaily ? (
           <button
@@ -107,7 +109,7 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
               go("results");
             })}
           >
-            Today&rsquo;s results
+            {t.todaysResults}
           </button>
         ) : (
           <button
@@ -118,7 +120,7 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
               if (startDaily()) go("game");
             })}
           >
-            {today ? `Start dive #${today}` : "Today’s dive"}
+            {today ? t.startDive(today) : t.todaysDive}
           </button>
         )}
         <button
@@ -130,7 +132,7 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
             go("game");
           })}
         >
-          Practice dive
+          {t.practiceDive}
         </button>
         {diving && !dailyInProgress && (
           <button
@@ -141,33 +143,34 @@ function MenuSheet({ open, onClose, openSheet }: { open: boolean; onClose: () =>
               go("home");
             })}
           >
-            Leave this practice dive
+            {t.leavePractice}
           </button>
         )}
         <hr className="menu-rule" />
         <button type="button" className="menu-item" onClick={() => openSheet("help")}>
-          How to play
+          {t.howToPlay}
         </button>
         <button type="button" className="menu-item" onClick={() => openSheet("ranks")}>
-          Ranks and grades
+          {t.ranksAndGrades}
         </button>
         <button type="button" className="menu-item" onClick={() => openSheet("settings")}>
-          Settings
+          {t.settings}
         </button>
         <button type="button" className="menu-item" onClick={() => openSheet("about")}>
-          About the answers
+          {t.aboutTheAnswers}
         </button>
         <button type="button" className="menu-item" onClick={() => openSheet("privacy")}>
-          Privacy
+          {t.privacy}
         </button>
       </nav>
-      {diving && dailyInProgress && <p className="sheet-note">Today&rsquo;s dive is still open. Finish it to start a practice dive.</p>}
+      {diving && dailyInProgress && <p className="sheet-note">{t.dailyStillOpen}</p>}
     </Sheet>
   );
 }
 
 function Toggle({ label, hint, on, onChange }: { label: string; hint: string; on: boolean; onChange: (on: boolean) => void }) {
   const id = useId();
+  const t = useT();
   return (
     <div className="toggle">
       <div>
@@ -179,7 +182,7 @@ function Toggle({ label, hint, on, onChange }: { label: string; hint: string; on
       <button type="button" role="switch" aria-checked={on} aria-labelledby={id} className="switch" onClick={() => onChange(!on)}>
         <span className="switch-knob" />
         <span className="switch-text" aria-hidden>
-          {on ? "On" : "Off"}
+          {on ? t.on : t.off}
         </span>
       </button>
     </div>
@@ -189,6 +192,7 @@ function Toggle({ label, hint, on, onChange }: { label: string; hint: string; on
 /** Download everything saved as a file, or restore it from one (progress lives only in this browser). */
 function Backup() {
   const { reloadSaved } = useGame();
+  const t = useT();
   const [message, setMessage] = useState<string | null>(null);
   const download = async () => {
     const filename = `ghawwas-al-ilm-backup-${new Date().toISOString().slice(0, 10)}.json`;
@@ -200,10 +204,10 @@ function Backup() {
       if (downloads) {
         try {
           await downloads.save({ filename, data });
-          setMessage("Backup saved. Keep the file somewhere safe.");
+          setMessage(t.backupSaved);
         } catch (error) {
           const code = (error as { code?: string } | null)?.code;
-          setMessage(code === "declined" ? "The backup was not saved." : "This view can't save files. Open the game in a browser to download a backup.");
+          setMessage(code === "declined" ? t.backupNotSaved : t.backupCantSave);
         }
         return;
       }
@@ -214,7 +218,7 @@ function Backup() {
     a.download = filename;
     a.click();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    setMessage("Backup downloaded. Keep the file somewhere safe.");
+    setMessage(t.backupDownloaded);
   };
   const restore = async (file: File | undefined) => {
     if (!file) return;
@@ -222,24 +226,24 @@ function Backup() {
       const result = importSave(JSON.parse(await file.text()));
       if (result.ok) {
         reloadSaved();
-        setMessage(`Restored ${result.dives} ${result.dives === 1 ? "dive" : "dives"} from the backup.`);
+        setMessage(t.restored(result.dives));
       } else {
-        setMessage(result.error);
+        setMessage(t.backupErrors[result.code]);
       }
     } catch {
-      setMessage("That file could not be read as a backup.");
+      setMessage(t.backupUnreadable);
     }
   };
   return (
     <div className="sheet-section">
-      <p className="toggle-label">Back up your progress</p>
-      <p className="toggle-hint">Your dives and rank live only in this browser. Download a backup to move them to another device or browser.</p>
+      <p className="toggle-label">{t.backupTitle}</p>
+      <p className="toggle-hint">{t.backupHint}</p>
       <div className="confirm-actions">
         <button type="button" className="px-btn px-btn-ghost" onClick={() => void download()}>
-          Download backup
+          {t.downloadBackup}
         </button>
         <label className="px-btn px-btn-ghost file-btn">
-          Restore from a file
+          {t.restoreFromFile}
           <input type="file" accept="application/json,.json" className="sr-only" onChange={(e) => void restore(e.target.files?.[0])} />
         </label>
       </div>
@@ -255,15 +259,17 @@ function Backup() {
 function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { settings, updateSettings, history, forgetHistory } = useGame();
   const [confirming, setConfirming] = useState(false);
+  const t = useT();
   const close = () => {
     setConfirming(false);
     onClose();
   };
   return (
-    <Sheet open={open} onClose={close} title="Settings">
+    <Sheet open={open} onClose={close} title={t.settings}>
+      <LanguagePicker />
       <Toggle
-        label="Sound effects"
-        hint="Short 8-bit sounds for the countdown and your answers."
+        label={t.soundEffects}
+        hint={t.soundHint}
         on={settings.sound}
         onChange={(on) => {
           updateSettings({ sound: on });
@@ -271,30 +277,24 @@ function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }
         }}
       />
       <Toggle
-        label="Screen lines"
-        hint="Faint lines across the screen, like an old monitor."
+        label={t.screenLines}
+        hint={t.screenLinesHint}
         on={settings.scanlines}
         onChange={(on) => updateSettings({ scanlines: on })}
       />
       <Toggle
-        label="Arabic prompts"
-        hint="Show each question in Arabic under the English."
+        label={t.arabicPrompts}
+        hint={t.arabicPromptsHint}
         on={settings.arabic}
         onChange={(on) => updateSettings({ arabic: on })}
       />
       <div className="sheet-section">
-        <p className="toggle-label">Your dives on this device</p>
-        <p className="toggle-hint">
-          {history.length === 0
-            ? "Nothing saved yet. Your dives stay in this browser; there is no account."
-            : `${history.length} ${history.length === 1 ? "dive" : "dives"} saved in this browser. There is no account.`}
-        </p>
+        <p className="toggle-label">{t.yourDivesHere}</p>
+        <p className="toggle-hint">{history.length === 0 ? t.nothingSaved : t.divesSaved(history.length)}</p>
         {history.length > 0 &&
           (confirming ? (
             <div className="confirm">
-              <p className="toggle-hint">
-                Delete all {history.length} dives, today&rsquo;s result, your streak and your rank progress?
-              </p>
+              <p className="toggle-hint">{t.deleteConfirm(history.length)}</p>
               <div className="confirm-actions">
                 <button
                   type="button"
@@ -304,16 +304,16 @@ function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }
                     setConfirming(false);
                   }}
                 >
-                  Delete my dives
+                  {t.deleteMyDives}
                 </button>
                 <button type="button" className="px-btn px-btn-ghost" onClick={() => setConfirming(false)}>
-                  Keep them
+                  {t.keepThem}
                 </button>
               </div>
             </div>
           ) : (
             <button type="button" className="px-btn px-btn-ghost" onClick={() => setConfirming(true)}>
-              Delete my dives
+              {t.deleteMyDives}
             </button>
           ))}
       </div>
@@ -323,29 +323,15 @@ function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }
 }
 
 function HelpSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
+  const t = useT();
   return (
-    <Sheet open={open} onClose={onClose} title="How to play">
+    <Sheet open={open} onClose={onClose} title={t.howToPlay}>
       <ol className="rules">
-        <li>
-          You start aboard the dhow. Each dive has {QUESTIONS_PER_GAME} questions, each with many right answers: 3 seconds to read,
-          then 25 seconds of breath to type one answer. You can skip a question.
-        </li>
-        <li>
-          Type in English, in transliteration or in Arabic script: <em>Uthman</em>, <em>&lsquo;Uthmān</em> and <span lang="ar">عثمان</span>{" "}
-          all count, and small typos are forgiven.
-        </li>
-        <li>
-          A right answer gets a grade from how rare it is, and the grade decides its points and how far you sink: 10 metres a point,
-          up to {MAX_SCORE} points in a dive.
-        </li>
-        <li>
-          A wrong answer tells you why, and you may try again while your breath lasts. An answer we don&rsquo;t have on our list is
-          checked when the site has an answer checker, and your breath is paused while it is being checked, and for a few seconds
-          while you read why an answer wasn&rsquo;t accepted (until you start typing again). If it can&rsquo;t be
-          checked, it is kept for a person to review and is not counted as wrong. Each question takes {MAX_UNLISTED_TRIES} tries that
-          aren&rsquo;t accepted, whether wrong or checked; the last one ends the question. If your breath runs out with an answer typed but not sent, it is checked as if you had sent it. Pressing back during a question asks before you leave.
-        </li>
-        <li>Your total decides how deep you go and the pearl you surface with. Your scholarly rank is the average grade of your answers that scored.</li>
+        <li>{t.rule1(QUESTIONS_PER_GAME)}</li>
+        <li>{t.rule2}</li>
+        <li>{t.rule3(MAX_SCORE)}</li>
+        <li>{t.rule4(MAX_UNLISTED_TRIES)}</li>
+        <li>{t.rule5}</li>
       </ol>
       <ul className="grades grades-compact">
         {GRADES.map((g) => (
@@ -354,23 +340,21 @@ function HelpSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
             <span className="grades-name">
               <TitleText id={g} />
             </span>
-            <span className="grades-points">{gradePoints(g)} pts</span>
-            <span className="grades-depth">{formatMetres(calculateDepth(gradePoints(g)))}</span>
+            <span className="grades-points">{t.pts(gradePoints(g))}</span>
+            <span className="grades-depth">{t.metres(calculateDepth(gradePoints(g)))}</span>
           </li>
         ))}
       </ul>
-      <p className="sheet-note">
-        Today&rsquo;s dive is the same {QUESTIONS_PER_GAME} questions for everyone and can be played once; a new one opens at midnight.
-        Practice dives are unlimited and draw from all {QUESTION_COUNT} questions.
-      </p>
+      <p className="sheet-note">{t.helpNote(QUESTIONS_PER_GAME, QUESTION_COUNT)}</p>
     </Sheet>
   );
 }
 
 function RanksSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { rankProgress } = useGame();
+  const t = useT();
   return (
-    <Sheet open={open} onClose={onClose} title="Ranks and grades">
+    <Sheet open={open} onClose={onClose} title={t.ranksAndGrades}>
       <RankLadder points={rankProgress.points} />
     </Sheet>
   );
@@ -378,34 +362,15 @@ function RanksSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
 
 function AboutSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { api } = useGame();
+  const t = useT();
   return (
-    <Sheet open={open} onClose={onClose} title="About the answers">
-      <p className="sheet-text">
-        All {QUESTION_COUNT} questions are drafts. Every accepted answer carries a source (a verse, a hadith number, a book or a date),
-        and none should be treated as settled until qualified scholars have reviewed them.
-      </p>
-      <p className="sheet-text">
-        No list can hold every right answer. When you give one we don&rsquo;t have,{" "}
-        {api?.checker
-          ? api.checkerSearches === false
-            ? "an automatic answer checker (an AI) judges it provisionally from what it knows. It accepts an answer only when it is sure; anything it is unsure of, and any answer it rates as known only to specialists, goes to a person to review."
-            : "an automatic answer checker (an AI that searches the web) looks for reliable sources and decides provisionally. Its verdicts are labelled as such, and a person reviews them before they are relied on."
-          : "it is kept for a person to review. On sites with an answer checker, an AI searches for sources and decides provisionally first."}{" "}
-        A missing answer is never marked wrong for that alone.
-      </p>
-      <p className="sheet-text">
-        How rare each answer is was judged once, when it was added, and it never changes: the same answer is always worth the
-        same points, whoever gives it and however often it is given. An answer accepted later, by the answer checker or a
-        reviewer, is given its rarity once, when it is accepted.
-      </p>
-      <p className="sheet-text">
-        The titles Layman, Student of Knowledge, Scholar, Mufti, Grand Mufti and Shaykh al-Islam are game labels for how rare an answer
-        is and how far you have come. They are not religious qualifications or scholarly credentials.
-      </p>
-      <p className="sheet-text">
-        The pearls are real grades from the Gulf pearl trade, except Durrat al-ʿIlm, a legendary pearl invented for the game. The
-        rare-answer format is inspired by daily diving word games; the artwork, questions and code here are original.
-      </p>
+    <Sheet open={open} onClose={onClose} title={t.aboutTheAnswers}>
+      <p className="sheet-text">{t.about1(QUESTION_COUNT)}</p>
+      <p className="sheet-text">{t.about2(api?.checker ? (api.checkerSearches === false ? "noSearch" : "search") : "none")}</p>
+      <p className="sheet-text">{t.about3}</p>
+      <p className="sheet-text">{t.about4}</p>
+      <p className="sheet-text">{t.about5}</p>
+      <p className="sheet-text">{t.about6}</p>
     </Sheet>
   );
 }
@@ -416,55 +381,27 @@ const PRIVACY_CONTACT = "privacy@ghawwas-al-ilm.co.uk";
 
 function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { api } = useGame();
+  const t = useT();
   return (
-    <Sheet open={open} onClose={onClose} title="Privacy">
-      <p className="sheet-text">
-        There are no accounts, no advertising and no tracking. Your dives, streak, rank and settings are saved in this browser
-        only. Settings has a backup you can download, and a button that deletes it all.
-      </p>
+    <Sheet open={open} onClose={onClose} title={t.privacy}>
+      <p className="sheet-text">{t.privacyIntro}</p>
       {api ? (
         <>
+          <p className="sheet-text">{t.privacyKept}</p>
           <p className="sheet-text">
-            When you give an answer that is not on a question&rsquo;s list, this site keeps the text you typed and which question
-            it was for, so it can be checked and added for everyone. It is not linked to you: no name, account or address is kept
-            with it.
+            {api.checker ? t.privacyChecker(api.checkerService || null, api.checkerSearches !== false, api.checkerService === "Google's Gemini") + " " : ""}
+            {t.privacyAbuse}
           </p>
-          <p className="sheet-text">
-            {api.checker
-              ? `To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (${api.checkerService || "an AI provider"})${api.checkerSearches === false ? "" : ", which searches the web for sources"}.${api.checkerService === "Google's Gemini" ? " Google may keep what it is sent and use it to improve its products, so do not type anything personal as an answer." : ""} `
-              : ""}
-            To stop abuse, the site counts how many answers come from each network address in an hour, using a scrambled form of the
-            address that changes every day and is not stored in the clear. The counts are cleared out after the hour.
-          </p>
-          <p className="sheet-text">
-            If you make or join a group to dive with friends, the site keeps the group&rsquo;s name, the nickname you choose and
-            your daily dive totals (dive number and points, for the last 60 dives). Everyone with the group&rsquo;s code can see
-            them. Your device keeps a private key that proves you are in the group; the site stores only a scrambled form of it.
-            Leaving a group deletes your nickname and totals from it, and a group with nobody left is deleted.
-          </p>
-          <p className="sheet-text">
-            When you finish a daily dive, its number and your total (for example &ldquo;Dive #3, 145 points&rdquo;) are added to an
-            anonymous tally, so the game can tell you how deep you went compared with everyone. Nothing else is sent with it.
-          </p>
-          <p className="sheet-text">
-            If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the
-            site&rsquo;s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web
-            host does.
-          </p>
-          <p className="sheet-text">
-            Questions, or want an answer you typed removed? Write to{" "}
-            <a href={`mailto:${PRIVACY_CONTACT}`}>{PRIVACY_CONTACT}</a> and say which question and what you typed.
-          </p>
+          <p className="sheet-text">{t.privacyGroups}</p>
+          <p className="sheet-text">{t.privacyTally}</p>
+          <p className="sheet-text">{t.privacyErrors}</p>
+          <p className="sheet-text">{t.privacyContact(<a href={`mailto:${PRIVACY_CONTACT}`}>{PRIVACY_CONTACT}</a>)}</p>
         </>
       ) : (
-        <p className="sheet-text">
-          This copy of the game has no server: nothing you type leaves this browser. Answers that are not on a list are kept here,
-          awaiting review.
-        </p>
+        <p className="sheet-text">{t.privacyOffline}</p>
       )}
-      <p className="sheet-text">
-        A challenge link holds only the questions and your score. Whoever you send it to sees those, and nothing else.
-      </p>
+      <p className="sheet-text">{t.privacyChallenge}</p>
+      {t.lang !== "en" && <p className="sheet-note">{t.privacyEnglishPrevails}</p>}
     </Sheet>
   );
 }

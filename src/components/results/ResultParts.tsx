@@ -8,21 +8,23 @@ import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS } from "@/lib/crowd";
 import { msUntilNextDive } from "@/lib/daily";
 import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
-import { GRADE_STYLE } from "@/lib/labels";
-import { deeperAnswers, getAnswer, getCategory, type Question } from "@/lib/questions";
+import { categoryName, pearlText, StageName, stageText, useT } from "@/i18n";
+import { MESSAGES } from "@/i18n/messages";
+import { deeperAnswers, getAnswer, type Question } from "@/lib/questions";
 import { questionRarity } from "@/lib/rarity";
 import { formatAverage, MAX_SCORE } from "@/lib/scoring";
-import { formatMetres, nextPearl, pearlMinPoints, STAGE_PEARLS, STAGES } from "@/lib/sea";
+import { nextPearl, pearlMinPoints, STAGE_PEARLS, STAGES } from "@/lib/sea";
 import { shareDiveScore, type DiveScores } from "@/lib/remote";
 import { shareText } from "@/lib/share";
 import { deeperThanShare, scoreCurve } from "@/lib/stats";
 import type { DiveRecord } from "@/lib/storage";
-import { TITLES } from "@/lib/titles";
 import { useNow, useToday } from "../clock";
 import { SourceLinks, TitleText } from "../game/DiveParts";
 import { PlatformShare } from "../PlatformShare";
 import { Sprite, SpriteGroup, spriteSize } from "../pixel/PixelArt";
 import { GRADE_SPRITE, type SpriteName } from "../pixel/sprites";
+
+const MESSAGES_AR_TITLES = MESSAGES.ar.titles;
 
 const HERO_SPRITE: Record<string, SpriteName> = {
   empty: "shell",
@@ -38,39 +40,48 @@ const HERO_SPRITE: Record<string, SpriteName> = {
 export function PearlHero({ summary }: { summary: DiveSummary }) {
   const { pearl, stage, depth, points } = summary;
   const next = nextPearl(points);
+  const t = useT();
   return (
     <section className="pearl-hero" data-pearl={pearl.id} aria-labelledby="pearl-name">
       <div className="pearl-hero-art">
         <Sprite name={HERO_SPRITE[pearl.id]} scale={pearl.id === "empty" ? 7 : 8} className="pearl-hero-sprite" />
       </div>
-      <p className="pearl-hero-kicker">{pearl.id === "empty" ? "You surfaced with" : "You brought up"}</p>
+      <p className="pearl-hero-kicker">{pearl.id === "empty" ? t.surfacedWith : t.broughtUp}</p>
       <h2 className="pearl-hero-name" id="pearl-name">
-        {pearl.name} <span lang="ar">{pearl.nameAr}</span>
+        <StageName stage={pearl} />
       </h2>
       <p className="pearl-hero-tags">
         <span className="pearl-tag" data-kind={pearl.real ? "real" : "legend"}>
-          {pearl.real ? (pearl.id === "empty" ? "No pearl" : "A real Gulf pearl grade") : "Legendary: fictional, found only in this game"}
+          {pearl.real ? (pearl.id === "empty" ? t.noPearl : t.realPearlGrade) : t.legendaryTag}
         </span>
-        {pearl.id !== "empty" && <span className="pearl-tag">{pearl.rarity}</span>}
+        {pearl.id !== "empty" && <span className="pearl-tag">{t.pearlRarity[pearl.id]}</span>}
       </p>
-      <p className="pearl-hero-text">{pearl.description}</p>
+      <p className="pearl-hero-text">{t.pearlDescriptions[pearl.id]}</p>
       {pearl.id !== "empty" && (
         <p className="pearl-hero-where">
-          Found at {formatMetres(depth)}, in {stage.name} <span lang="ar">({stage.nameAr})</span>.
+          {t.foundAt(
+            t.metres(depth),
+            t.lang === "ar" ? (
+              <span lang="ar">{stage.nameAr}</span>
+            ) : (
+              <>
+                {stage.name} <span lang="ar">({stage.nameAr})</span>
+              </>
+            )
+          )}
         </p>
       )}
-      <p className="pearl-hero-source">{pearl.real ? `Source: ${pearl.source}` : pearl.source}</p>
+      <p className="pearl-hero-source">{pearl.real ? t.source(pearl.source) : pearl.source}</p>
       <p className="card-text pearl-hero-next">
-        Your score of {points} decided the pearl.{" "}
-        {next ? `${next.needed} more ${next.needed === 1 ? "point" : "points"} would have brought up ${next.pearl.name}.` : "No pearl is rarer."}
+        {t.scoreDecided(points)} {next ? t.morePointsFor(next.needed, pearlText(t, next.pearl)) : t.noPearlRarer}
       </p>
-      <ol className="rank-scale pearl-scale" aria-label="Pearls by total points">
+      <ol className="rank-scale pearl-scale" aria-label={t.pearlsByPoints}>
         {STAGES.map((s) => {
           const p = STAGE_PEARLS[s.id];
           return (
             <li key={s.id} data-pearl={p.id} data-current={p.id === pearl.id || undefined}>
-              <span className="rank-scale-name">{p.name}</span>
-              <span className="rank-scale-min">{pearlMinPoints(s) === 0 ? "1+" : `${pearlMinPoints(s)}+`}</span>
+              <span className="rank-scale-name">{pearlText(t, p)}</span>
+              <span className="rank-scale-min" dir="ltr">{pearlMinPoints(s) === 0 ? "1+" : `${pearlMinPoints(s)}+`}</span>
             </li>
           );
         })}
@@ -82,10 +93,11 @@ export function PearlHero({ summary }: { summary: DiveSummary }) {
 /** The scholarly rank: the average grade of the answers that scored, and the six titles it is read against. */
 export function ScholarlyRankCard({ summary }: { summary: DiveSummary }) {
   const { rank, average, counted } = summary.scholarly;
+  const t = useT();
   return (
     <section className="panel card report-score" aria-labelledby="score-title">
       <h2 className="label" id="score-title">
-        Your scholarly rank
+        {t.scholarlyTitle}
       </h2>
       {rank && average !== null ? (
         <>
@@ -93,20 +105,19 @@ export function ScholarlyRankCard({ summary }: { summary: DiveSummary }) {
             <Sprite name={GRADE_SPRITE[rank]} scale={3} className="report-rank-emblem" />
             <span className="report-rank-title">
               <TitleText id={rank} />
-              <span className="report-rank-ar" lang="ar">
-                {TITLES[rank].ar}
-              </span>
+              {t.lang === "en" && (
+                <span className="report-rank-ar" lang="ar">
+                  {MESSAGES_AR_TITLES[rank]}
+                </span>
+              )}
             </span>
           </p>
-          <p className="card-text">
-            Your {counted === 1 ? "answer that scored was" : `${counted} answers that scored averaged`} grade {formatAverage(average)} of 6, nearest to{" "}
-            {TITLES[rank].label}.
-          </p>
+          <p className="card-text">{t.scholarlyAverage(counted, formatAverage(average), t.titles[rank])}</p>
         </>
       ) : (
-        <p className="card-text">None of your answers scored this dive, so there is no scholarly rank to give.</p>
+        <p className="card-text">{t.scholarlyNone}</p>
       )}
-      <ol className="rank-scale" aria-label="Scholarly ranks by average grade">
+      <ol className="rank-scale" aria-label={t.scholarlyScaleAria}>
         {GRADES.map((g, i) => (
           <li key={g} data-grade={g} data-current={g === rank || undefined}>
             <span className="rank-scale-name">
@@ -116,24 +127,22 @@ export function ScholarlyRankCard({ summary }: { summary: DiveSummary }) {
           </li>
         ))}
       </ol>
-      <p className="fine">
-        Each answer that scored counts by its grade, from 1 for Layman to 6 for Shaykh al-Islam; misses and answers awaiting review are left out. The
-        average is rounded to the nearest title, halves up. Titles are game labels, not qualifications.
-      </p>
+      <p className="fine">{t.scholarlyFine}</p>
     </section>
   );
 }
 
 /** Answers and points in each of the six grades. */
 export function GradeTable({ summary }: { summary: DiveSummary }) {
+  const t = useT();
   return (
     <table className="grade-table">
-      <caption className="sr-only">Answers and points by grade</caption>
+      <caption className="sr-only">{t.gradeTableCaption}</caption>
       <thead>
         <tr>
-          <th scope="col">Grade</th>
-          <th scope="col">Answers</th>
-          <th scope="col">Points</th>
+          <th scope="col">{t.grade}</th>
+          <th scope="col">{t.answers}</th>
+          <th scope="col">{t.points}</th>
         </tr>
       </thead>
       <tbody>
@@ -141,7 +150,7 @@ export function GradeTable({ summary }: { summary: DiveSummary }) {
           <tr key={g} data-grade={g} data-empty={summary.grades[g].count === 0 || undefined}>
             <th scope="row">
               <Sprite name={GRADE_SPRITE[g]} scale={2} className="grade-table-emblem" />
-              <TitleText id={g} /> <span className="grade-table-each">{gradePoints(g)} each</span>
+              <TitleText id={g} /> <span className="grade-table-each">{t.each(gradePoints(g))}</span>
             </th>
             <td>{summary.grades[g].count}</td>
             <td>{summary.grades[g].points}</td>
@@ -150,7 +159,7 @@ export function GradeTable({ summary }: { summary: DiveSummary }) {
       </tbody>
       <tfoot>
         <tr>
-          <th scope="row">Total</th>
+          <th scope="row">{t.total}</th>
           <td>{summary.correct}</td>
           <td>{summary.points}</td>
         </tr>
@@ -161,13 +170,14 @@ export function GradeTable({ summary }: { summary: DiveSummary }) {
 
 /** Counts from the dive: answers given, correct, unique, awaiting review; and the depth reached. */
 export function DiveFacts({ summary }: { summary: DiveSummary }) {
+  const t = useT();
   const facts: [string, string][] = [
-    ["Answers submitted", String(summary.submitted)],
-    ["Correct answers", String(summary.correct)],
-    ["Unique valid answers", `${summary.uniqueValid}`],
-    ["Awaiting review", String(summary.pending)],
-    ["Depth reached", formatMetres(summary.depth)],
-    ["Deepest stage", summary.stage.name],
+    [t.factSubmitted, String(summary.submitted)],
+    [t.factCorrect, String(summary.correct)],
+    [t.factUnique, `${summary.uniqueValid}`],
+    [t.factPending, String(summary.pending)],
+    [t.factDepth, t.metres(summary.depth)],
+    [t.factStage, stageText(t, summary.stage)],
   ];
   return (
     <dl className="facts">
@@ -183,29 +193,33 @@ export function DiveFacts({ summary }: { summary: DiveSummary }) {
 
 /** The stages passed on the way down, and the dive's achievements. */
 export function Milestones({ summary }: { summary: DiveSummary }) {
+  const t = useT();
   return (
     <>
-      <ol className="stages-run" aria-label="Stages of the sea">
+      <ol className="stages-run" aria-label={t.stagesOfSea}>
         {STAGES.map((s) => {
           const reached = summary.depth >= s.from;
           return (
             <li key={s.id} data-reached={reached || undefined} data-deepest={s.id === summary.stage.id || undefined}>
-              <span className="stages-run-name">{s.name}</span>
+              {t.lang === "en" && <span className="stages-run-name">{s.name}</span>}
               <span className="stages-run-ar" lang="ar">
                 {s.nameAr}
               </span>
-              <span className="stages-run-depth">{formatMetres(s.from)}</span>
+              <span className="stages-run-depth">{t.metres(s.from)}</span>
             </li>
           );
         })}
       </ol>
       {summary.achievements.length > 0 && (
         <ul className="achievements">
-          {summary.achievements.map((a) => (
-            <li key={a.id}>
-              <span className="achievement-title">{a.title}</span> {a.detail}
-            </li>
-          ))}
+          {summary.achievements.map((a) => {
+            const [title, detail] = t.achievements[a.id]?.(a.n) ?? [a.title, a.detail];
+            return (
+              <li key={a.id}>
+                <span className="achievement-title">{title}</span> {detail}
+              </li>
+            );
+          })}
         </ul>
       )}
     </>
@@ -216,6 +230,7 @@ const COLUMNS = 35;
 
 /** A spread of dive totals (bars scaled so the tallest is 1) with this dive's total marked. */
 function ChartFigure({ curve, points, ariaLabel, caption }: { curve: number[]; points: number; ariaLabel: string; caption: React.ReactNode }) {
+  const t = useT();
   const W = COLUMNS * 10;
   const base = 84;
   const youX = (points / MAX_SCORE) * (W - 10) + 5;
@@ -242,7 +257,7 @@ function ChartFigure({ curve, points, ariaLabel, caption }: { curve: number[]; p
         </text>
         <rect x={Math.round(youX) - 1} y={8} width={3} height={base - 8} className="chart-you" />
         <text x={Math.min(Math.max(youX, 14), W - 14)} y={6} className="chart-you-label" textAnchor="middle">
-          YOU
+          {t.you}
         </text>
       </svg>
       <figcaption className="chart-caption">{caption}</figcaption>
@@ -252,20 +267,15 @@ function ChartFigure({ curve, points, ariaLabel, caption }: { curve: number[]; p
 
 /** The spread of the player's own dive scores on this device, with this dive marked. */
 export function ScoreChart({ history, diveId, points }: { history: DiveRecord[]; diveId: string; points: number }) {
+  const t = useT();
   const scores = [...history.filter((d) => d.id !== diveId).map((d) => d.points), points];
   const compare = deeperThanShare(history.some((d) => d.id === diveId) ? history : [...history, { id: diveId, points }], { id: diveId, points });
   return (
     <ChartFigure
       curve={scoreCurve(scores, COLUMNS)}
       points={points}
-      ariaLabel={`Your score of ${points} on a scale of 0 to ${MAX_SCORE}, against your other dives on this device`}
-      caption={
-        compare === null
-          ? "Your first dive on this device. Each dive you finish adds to this chart."
-          : compare.percent === 0
-            ? `Not deeper than any of your other ${compare.others} ${compare.others === 1 ? "dive" : "dives"} on this device yet.`
-            : `Deeper than ${compare.percent}% of your other ${compare.others} ${compare.others === 1 ? "dive" : "dives"} on this device.`
-      }
+      ariaLabel={t.chartAria(points, MAX_SCORE)}
+      caption={compare === null ? t.chartFirst : compare.percent === 0 ? t.chartNotDeeper(compare.others) : t.chartDeeper(compare.percent, compare.others)}
     />
   );
 }
@@ -276,6 +286,7 @@ export function ScoreChart({ history, diveId, points }: { history: DiveRecord[];
  */
 export function CrowdChart({ diveNumber, questions, points, online, count }: { diveNumber: number; questions: Question[]; points: number; online: boolean; count: boolean }) {
   const todayInfo = useToday();
+  const t = useT();
   const [real, setReal] = useState<DiveScores | null>(null);
   useEffect(() => {
     if (!online) return;
@@ -291,20 +302,15 @@ export function CrowdChart({ diveNumber, questions, points, online, count }: { d
   }, [diveNumber, points, online, count, todayInfo.dive]);
   const c = compareWithCrowd(questions, points, real);
   const isToday = diveNumber === todayInfo.dive;
-  const who = isToday ? "divers today" : `divers on Dive #${diveNumber}`;
   return (
     <ChartFigure
       curve={columnsOf(c.dist, COLUMNS)}
       points={points}
-      ariaLabel={`Your score of ${points} against everyone's scores on Dive #${diveNumber}`}
+      ariaLabel={t.crowdAria(points, diveNumber)}
       caption={
         <>
-          {c.percent === 0 ? `Not deeper than other ${who} yet.` : `Deeper than ${c.percent}% of ${who}.`}{" "}
-          <span className="chart-basis">
-            {c.basis === "real"
-              ? `From ${c.plays.toLocaleString("en-GB")} finished dives.`
-              : `Estimated from this dive's questions until ${MIN_REAL_PLAYS} divers have finished${c.plays > 0 ? ` (${c.plays} so far)` : ""}.`}
-          </span>
+          {c.percent === 0 ? t.crowdNotDeeper(isToday, diveNumber) : t.crowdDeeper(c.percent, isToday, diveNumber)}{" "}
+          <span className="chart-basis">{c.basis === "real" ? t.crowdFromReal(c.plays) : t.crowdEstimated(MIN_REAL_PLAYS, c.plays)}</span>
         </>
       }
     />
@@ -322,11 +328,12 @@ export function DiveLog({ results }: { results: RoundResult[] }) {
   const W = results.length * LOG_COL + ruler;
   const H = LOG_TOP + LOG_DEPTH + 30;
   const y = (metres: number) => LOG_TOP + (metres / 1000) * LOG_DEPTH;
-  const summary = results.map((r, i) => `${i + 1}: ${r.grade ? `${TITLES[r.grade].label}, ${formatMetres(r.points * 10)}` : "no points"}`).join("; ");
+  const t = useT();
+  const summary = results.map((r, i) => t.diveLogItem(i + 1, r.grade ? t.titles[r.grade] : null, t.metres(r.points * 10))).join("; ");
 
   return (
     <figure className="divelog">
-      <svg viewBox={`0 0 ${W} ${H}`} className="divelog-svg" role="img" aria-label={`How far each answer took you. ${summary}.`}>
+      <svg viewBox={`0 0 ${W} ${H}`} className="divelog-svg" role="img" aria-label={t.diveLogAria(summary)}>
         {[0, 250, 500, 750, 1000].map((m) => (
           <g key={m}>
             {Array.from({ length: Math.floor((W - ruler) / 8) }, (_, i) => (
@@ -334,7 +341,7 @@ export function DiveLog({ results }: { results: RoundResult[] }) {
             ))}
             <rect x={W - ruler + 4} y={y(m)} width={8} height={1.5} className="divelog-tick" />
             <text x={W - 2} y={y(m) + 3.5} className="divelog-label" textAnchor="end">
-              {m === 0 ? "0 m" : m === 1000 ? "1 km" : `${m} m`}
+              {t.logMetres(m)}
             </text>
           </g>
         ))}
@@ -362,29 +369,30 @@ export function DiveLog({ results }: { results: RoundResult[] }) {
   );
 }
 
-function statusLine(r: RoundResult): string {
-  if (r.grade) return GRADE_STYLE[r.grade].description;
+function statusLine(r: RoundResult, t: ReturnType<typeof useT>): string {
+  if (r.grade) return t.gradeDescriptions[r.grade];
   switch (r.outcome) {
     case "pending":
-      return "Awaiting review: not counted as wrong";
+      return t.awaitingNotWrong;
     case "skipped":
-      return "Skipped";
+      return t.skipped;
     case "timeout":
-      return "Out of breath";
+      return t.outOfBreath;
     default:
-      return "Not accepted";
+      return t.notAccepted;
   }
 }
 
 /** The seven answers in order, each opening up to its source and rarer alternatives. */
 export function AnswerLog({ questions, results }: { questions: Question[]; results: RoundResult[] }) {
+  const t = useT();
   return (
     <ol className="log">
       {results.map((r, i) => {
         const question = questions[i];
         const answer = getAnswer(question, r.answerId);
         const rarer = deeperAnswers(question, r.grade, 2);
-        const label = answer ? answer.text : r.answerText ? r.answerText : r.input ? r.input : "No answer";
+        const label = answer ? (t.lang === "ar" && answer.textAr ? answer.textAr : answer.text) : r.answerText ? r.answerText : r.input ? r.input : t.noAnswer;
         return (
           <li key={question.id} className="log-row" data-grade={r.grade ?? undefined} data-outcome={r.outcome}>
             <span className="log-num" aria-hidden>
@@ -392,7 +400,8 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
             </span>
             <div className="log-main">
               <p className="log-prompt">
-                <span className="log-category">{getCategory(question.category).name}</span> {question.prompt}
+                <span className="log-category">{categoryName(t, question.category)}</span>{" "}
+                <span dir="auto">{t.lang === "ar" && question.promptAr ? question.promptAr : question.prompt}</span>
               </p>
               <p className="log-answer" dir="auto">
                 {answer || r.answerText ? label : r.input ? <Typed text={label} /> : label}
@@ -403,35 +412,36 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
                     <TitleText id={r.grade} />.
                   </span>
                 )}{" "}
-                {statusLine(r)}
-                {r.check && (r.check.verdict === "ai_accepted" || r.check.verdict === "ai_rejected") && " (checked automatically, awaiting review)"}
+                {statusLine(r, t)}
+                {r.check && (r.check.verdict === "ai_accepted" || r.check.verdict === "ai_rejected") && t.checkedAuto}
               </p>
               <details className="log-more">
-                <summary>Details</summary>
-                {r.input && (
-                  <p>
-                    You typed <Typed text={r.input} />.
+                <summary>{t.details}</summary>
+                {r.input && <p>{t.youTypedPlain(<Typed text={r.input} />)}</p>}
+                {t.lang === "ar" && question.promptAr && (
+                  <p dir="ltr" lang="en">
+                    {question.prompt}
                   </p>
                 )}
                 {answer?.textAr && (
-                  <p lang="ar" dir="rtl" className="ar-line">
-                    {answer.textAr}
+                  <p lang={t.lang === "ar" ? "en" : "ar"} dir={t.lang === "ar" ? "ltr" : "rtl"} className="ar-line">
+                    {t.lang === "ar" ? answer.text : answer.textAr}
                   </p>
                 )}
                 {r.nearMiss && <p>{r.nearMiss.note}</p>}
                 {r.check?.reason && <p>{r.check.reason}</p>}
                 {r.check && <SourceLinks sources={r.check.sources} />}
                 {answer?.note && answer.note !== r.check?.reason && <p>{answer.note}</p>}
-                {answer?.source && !answer.archive && <p className="log-source">Source: {answer.source}</p>}
+                {answer?.source && !answer.archive && <p className="log-source">{t.source(answer.source)}</p>}
                 {rarer.length > 0 && (
                   <p>
-                    {r.grade ? "Rarer answers: " : "Answers that counted include "}
+                    {r.grade ? t.rarerAnswers : t.answersCountedInclude}
                     {rarer.map((a, j) => {
                       const g = questionRarity(question).get(a.id)?.grade;
                       return (
                         <span key={a.id}>
-                          {j > 0 && ", "}
-                          <span dir="auto">{a.text}</span>
+                          {j > 0 && (t.lang === "ar" ? "، " : ", ")}
+                          <span dir="auto">{t.lang === "ar" && a.textAr ? a.textAr : a.text}</span>
                           {g && (
                             <>
                               {" "}
@@ -449,7 +459,7 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
             <span className="log-art" aria-hidden>
               <Sprite name={r.grade ? GRADE_SPRITE[r.grade] : r.outcome === "pending" ? "oyster" : "miss"} scale={2} />
             </span>
-            <span className="log-points" aria-label={`${r.points} points`}>
+            <span className="log-points" dir="ltr" aria-label={t.pointsAria(r.points)}>
               +{r.points}
             </span>
           </li>
@@ -468,12 +478,13 @@ export function NextDive() {
   const now = useNow();
   const todayInfo = useToday();
   const today = todayInfo.dive;
+  const t = useT();
   if (!now || !today) return null;
   const s = Math.floor(msUntilNextDive(todayInfo, now) / 1000);
   return (
     <p className="next-dive">
-      Dive #{today + 1} opens in{" "}
-      <span className="next-dive-time">
+      {t.nextDiveOpens(today + 1)}{" "}
+      <span className="next-dive-time" dir="ltr">
         {twoDigits(Math.floor(s / 3600))}:{twoDigits(Math.floor((s % 3600) / 60))}:{twoDigits(s % 60)}
       </span>
     </p>
@@ -485,7 +496,8 @@ type CopyState = "idle" | "copied" | "manual";
 /** Copies a short text summary (with a fallback box to copy by hand). */
 export function ShareResult({ mode, diveNumber, results }: { mode: DiveMode; diveNumber: number | null; results: RoundResult[] }) {
   const [copy, setCopy] = useState<CopyState>("idle");
-  const text = shareText({ mode, diveNumber, results });
+  const t = useT();
+  const text = shareText({ mode, diveNumber, results }, t);
   const copyResult = async () => {
     try {
       await navigator.clipboard.writeText(text);
@@ -498,11 +510,11 @@ export function ShareResult({ mode, diveNumber, results }: { mode: DiveMode; div
   return (
     <>
       <button type="button" className="px-btn" onClick={copyResult}>
-        <Sprite name="iconShare" scale={2} /> {copy === "copied" ? "Copied" : "Copy result"}
+        <Sprite name="iconShare" scale={2} /> {copy === "copied" ? t.copied : t.copyResult}
       </button>
       <PlatformShare />
       {copy === "manual" && (
-        <textarea className="share-box" readOnly value={text} aria-label="Your result, ready to copy" rows={4} onFocus={(e) => e.currentTarget.select()} />
+        <textarea className="share-box" readOnly value={text} aria-label={t.resultReadyAria} rows={4} onFocus={(e) => e.currentTarget.select()} />
       )}
     </>
   );
@@ -511,6 +523,7 @@ export function ShareResult({ mode, diveNumber, results }: { mode: DiveMode; div
 /** Copies a link a friend can open to dive the same questions and try to beat this score. */
 export function ChallengeFriend({ questionIds, points }: { questionIds: string[]; points: number }) {
   const [copy, setCopy] = useState<CopyState>("idle");
+  const t = useT();
   const link = typeof window === "undefined" ? "" : challengeLink(window.location.origin, window.location.pathname, questionIds, points);
   const copyLink = async () => {
     try {
@@ -524,10 +537,10 @@ export function ChallengeFriend({ questionIds, points }: { questionIds: string[]
   return (
     <>
       <button type="button" className="px-btn px-btn-ghost" onClick={copyLink}>
-        {copy === "copied" ? "Link copied" : "Copy challenge link"}
+        {copy === "copied" ? t.linkCopied : t.copyChallengeLink}
       </button>
       {copy === "manual" && (
-        <textarea className="share-box" readOnly value={link} aria-label="Challenge link, ready to copy" rows={2} onFocus={(e) => e.currentTarget.select()} />
+        <textarea className="share-box" readOnly value={link} aria-label={t.challengeLinkAria} rows={2} onFocus={(e) => e.currentTarget.select()} />
       )}
     </>
   );
@@ -535,11 +548,12 @@ export function ChallengeFriend({ questionIds, points }: { questionIds: string[]
 
 /** How this practice dive went against the friend who sent the challenge. */
 export function ChallengeOutcome({ points, theirs }: { points: number; theirs: number | null }) {
-  if (theirs === null) return <p className="challenge-result">A friend&rsquo;s challenge: you scored {points} points.</p>;
-  const verdict = points > theirs ? "You went deeper." : points < theirs ? "They went deeper this time." : "A tie, to the metre.";
+  const t = useT();
+  if (theirs === null) return <p className="challenge-result">{t.challengeScored(points)}</p>;
+  const verdict = points > theirs ? t.youWentDeeper : points < theirs ? t.theyWentDeeper : t.aTie;
   return (
     <p className="challenge-result">
-      Your challenger scored {theirs} points. {verdict}
+      {t.challengerScored(theirs)} {verdict}
     </p>
   );
 }

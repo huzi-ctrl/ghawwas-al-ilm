@@ -51,14 +51,19 @@ async function fetchJson<T>(path: string, init: RequestInit = {}, timeoutMs = 6_
 }
 
 /** Like fetchJson, but an error reply's message is kept too (for showing to the player). */
-export async function callApi<T>(path: string, init: RequestInit = {}, timeoutMs = 6_000): Promise<{ status: number; body: T | null; message: string | null }> {
+export async function callApi<T>(
+  path: string,
+  init: RequestInit = {},
+  timeoutMs = 6_000
+): Promise<{ status: number; body: T | null; message: string | null; error?: string | null }> {
   try {
     const response = await fetchImpl(`${apiBase}${path}`, { ...init, signal: init.signal ?? AbortSignal.timeout(timeoutMs) });
     const isJson = (response.headers.get("content-type") ?? "").includes("application/json");
     const data = isJson ? ((await response.json()) as unknown) : null;
     if (response.ok) return { status: response.status, body: data as T, message: null };
-    const message = data && typeof data === "object" && typeof (data as { message?: unknown }).message === "string" ? (data as { message: string }).message : null;
-    return { status: response.status, body: null, message };
+    const field = (name: string) => (data && typeof data === "object" && typeof (data as Record<string, unknown>)[name] === "string" ? ((data as Record<string, string>)[name]) : null);
+    // `error` is the server's code for what went wrong (so the game can say it in the player's language).
+    return { status: response.status, body: null, message: field("message"), error: field("error") };
   } catch {
     return { status: 0, body: null, message: null };
   }

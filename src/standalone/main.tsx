@@ -10,6 +10,7 @@ import { CrtOverlay } from "@/components/scene/Scenery";
 import { GameScreen } from "@/components/screens/GameScreen";
 import { HomeScreen } from "@/components/screens/HomeScreen";
 import { ResultsScreen } from "@/components/screens/ResultsScreen";
+import { DocumentLanguage, LanguageGate } from "@/i18n";
 
 const HASHES: Record<Screen, string> = { home: "", game: "#dive", results: "#report" };
 
@@ -45,6 +46,8 @@ function App() {
           {screen === "game" && <GameScreen />}
           {screen === "results" && <ResultsScreen />}
           <CrtOverlay />
+          <DocumentLanguage />
+          <LanguageGate />
         </SheetProvider>
       </NavProvider>
     </GameProvider>

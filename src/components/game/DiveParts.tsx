@@ -4,19 +4,18 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { tipFor } from "@/data/tips";
 import { ANSWER_MS, PREVIEW_MS, totalPoints, type GameState, type Notice, type RoundResult } from "@/lib/game";
 import { gradePoints, type GradeId } from "@/lib/grades";
-import { GRADE_STYLE } from "@/lib/labels";
-import { commonestAnswer, deeperAnswers, getAnswer, getCategory, type Answer, type Question } from "@/lib/questions";
+import { commonestAnswer, deeperAnswers, getAnswer, type Answer, type Question } from "@/lib/questions";
 import { questionRarity } from "@/lib/rarity";
 import { calculateDepth } from "@/lib/scoring";
-import { formatMetres, stageProgress } from "@/lib/sea";
-import { TITLES } from "@/lib/titles";
+import { stageProgress } from "@/lib/sea";
+import { categoryName, StageName, stageText, tipText, useT } from "@/i18n";
 import { MAX_ANSWER_LENGTH } from "@/lib/validation";
 import { PixelNumber, Sprite } from "../pixel/PixelArt";
 import { GRADE_SPRITE } from "../pixel/sprites";
 
 /** A title as written in the interface. */
 export function TitleText({ id }: { id: GradeId }) {
-  return <>{TITLES[id].label}</>;
+  return <>{useT().titles[id]}</>;
 }
 
 /** True while a media query matches (false on the server and before hydration). */
@@ -60,62 +59,61 @@ export function DiveHud({ state, compact = false }: { state: GameState; compact?
   const points = useCountUp(totalPoints(state));
   const depth = calculateDepth(points);
   const { stage, next, fraction } = stageProgress(depth);
+  const t = useT();
   return (
     <div className="hud" data-compact={compact || undefined}>
       <p className="hud-box hud-depth">
-        <span className="hud-cap">Depth</span>
+        <span className="hud-cap">{t.depth}</span>
         <span className="hud-num" data-testid="depth">
-          {formatMetres(depth)}
+          {t.metres(depth)}
         </span>
       </p>
       <div className="hud-mid">
-        <ol className="hud-pips" aria-label={`Question ${state.round + 1} of ${state.questions.length}`}>
+        <ol className="hud-pips" aria-label={t.questionOf(state.round + 1, state.questions.length)}>
           {state.questions.map((q, i) => {
             const r = state.results[i];
             const status = r ? (r.grade ? "scored" : r.outcome === "pending" ? "pending" : "missed") : i === state.round ? "current" : "ahead";
             const label = r
               ? r.grade
-                ? `${TITLES[r.grade].label}, ${r.points} points`
+                ? t.pipScored(t.titles[r.grade], r.points)
                 : r.outcome === "pending"
-                  ? "kept for review"
-                  : "no points"
+                  ? t.pipPending
+                  : t.noPointsLower
               : i === state.round
-                ? "now"
-                : "to come";
+                ? t.pipNow
+                : t.pipToCome;
             return (
-              <li key={q.id} className="hud-pip" data-status={status} data-grade={r?.grade ?? undefined} title={`Question ${i + 1}: ${label}`}>
-                <span className="sr-only">{`Question ${i + 1}: ${label}`}</span>
+              <li key={q.id} className="hud-pip" data-status={status} data-grade={r?.grade ?? undefined} title={t.pipLabel(i + 1, label)}>
+                <span className="sr-only">{t.pipLabel(i + 1, label)}</span>
               </li>
             );
           })}
         </ol>
-        <p className="hud-q">
-          Question {state.round + 1} of {state.questions.length}
-        </p>
+        <p className="hud-q">{t.questionOf(state.round + 1, state.questions.length)}</p>
       </div>
       <p className="hud-box hud-score">
-        <span className="hud-cap">Points</span>
+        <span className="hud-cap">{t.points}</span>
         <span className="hud-num" data-testid="points" aria-hidden>
           {points}
         </span>
-        <span className="sr-only">{totalPoints(state)} points</span>
+        <span className="sr-only">{t.pointsAria(totalPoints(state))}</span>
       </p>
       {!compact && (
         <div className="hud-stage" data-stage={stage.id}>
           <span className="hud-stage-name">
-            {stage.name} <span lang="ar">{stage.nameAr}</span>
+            <StageName stage={stage} />
           </span>
           <span
             className="hud-stage-bar"
             role="progressbar"
-            aria-label="Progress to the next stage"
+            aria-label={t.progressNextStage}
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={Math.round(fraction * 100)}
           >
             <span style={{ width: `${fraction * 100}%` }} />
           </span>
-          <span className="hud-stage-next">{next ? `${formatMetres(next.from - depth)} to ${next.name}` : "The deepest stage of all"}</span>
+          <span className="hud-stage-next">{next ? t.toNextStage(t.metres(next.from - depth), stageText(t, next)) : t.deepestStage}</span>
         </div>
       )}
     </div>
@@ -135,15 +133,16 @@ export function QuestionCard({
   arabic: boolean;
   children: React.ReactNode;
 }) {
+  const t = useT();
   return (
     <article className="qcard" aria-labelledby="question-prompt">
       <p className="qcard-meta">
-        <span className="qcard-category">{getCategory(question.category).name}</span>
+        <span className="qcard-category">{categoryName(t, question.category)}</span>
         <span className="qcard-count">
           {round + 1}/{total}
         </span>
       </p>
-      <h1 id="question-prompt" className="qcard-prompt">
+      <h1 id="question-prompt" className="qcard-prompt" lang="en" dir="ltr">
         {question.prompt}
       </h1>
       {arabic && question.promptAr && (
@@ -159,10 +158,11 @@ export function QuestionCard({
 /** The three seconds to read the question. */
 export function ReadCountdown({ msLeft }: { msLeft: number }) {
   const secs = Math.max(1, Math.ceil(msLeft / 1000));
+  const t = useT();
   return (
     <div className="readout" role="status">
-      <PixelNumber value={secs} className="readout-digit" label={`Answer box opens in ${secs}`} />
-      <p className="readout-text">Read the question. The answer box opens in {Math.round(PREVIEW_MS / 1000)} seconds.</p>
+      <PixelNumber value={secs} className="readout-digit" label={t.opensInAria(secs)} />
+      <p className="readout-text">{t.readQuestion(Math.round(PREVIEW_MS / 1000))}</p>
     </div>
   );
 }
@@ -173,20 +173,21 @@ const BREATH_SEGMENTS = 25;
 export function BreathMeter({ msLeft, paused = false }: { msLeft: number; paused?: boolean }) {
   const secs = Math.ceil(msLeft / 1000);
   const lit = Math.ceil((msLeft / ANSWER_MS) * BREATH_SEGMENTS);
+  const t = useT();
   // Spoken once, at 10 and at 5 seconds; never left saying a number the timer has passed.
-  const announce = paused ? "" : secs === 10 || secs === 5 ? `${secs} seconds left` : "";
+  const announce = paused ? "" : secs === 10 || secs === 5 ? t.secondsLeft(secs) : "";
   return (
     <div className="breath" data-low={(!paused && secs <= 5) || undefined} data-paused={paused || undefined}>
       <span className="breath-label" aria-hidden>
-        {paused ? "Paused" : "Breath"}
+        {paused ? t.paused : t.breath}
       </span>
       <span className="breath-bar" aria-hidden>
         {Array.from({ length: BREATH_SEGMENTS }, (_, i) => (
           <span key={i} className="breath-seg" data-lit={i < lit || undefined} />
         ))}
       </span>
-      <span className="breath-secs" role="timer" aria-label={`${secs} seconds of breath left`}>
-        {secs}s
+      <span className="breath-secs" role="timer" aria-label={t.breathLeftAria(secs)}>
+        {t.secs(secs)}
       </span>
       <span className="sr-only" aria-live="polite">
         {announce}
@@ -227,6 +228,7 @@ export function AnswerBox({
   useEffect(() => {
     if (!disabled) input.current?.focus({ preventScroll: true });
   }, [disabled]);
+  const t = useT();
   return (
     <>
       <form
@@ -237,7 +239,7 @@ export function AnswerBox({
         }}
       >
         <label htmlFor="answer-input" className="sr-only">
-          Your answer
+          {t.yourAnswer}
         </label>
         <input
           ref={input}
@@ -255,7 +257,7 @@ export function AnswerBox({
           }}
           disabled={disabled}
           maxLength={MAX_ANSWER_LENGTH}
-          placeholder={disabled ? "Get ready…" : notice ? "Try another answer" : "Type your answer"}
+          placeholder={disabled ? t.getReady : notice ? t.tryDifferentPlaceholder : t.typeYourAnswer}
           autoComplete="off"
           autoCorrect="off"
           autoCapitalize="words"
@@ -266,52 +268,39 @@ export function AnswerBox({
         />
         {value.length >= MAX_ANSWER_LENGTH - 15 && (
           <p id="answer-count" className="answer-count" data-full={value.length >= MAX_ANSWER_LENGTH || undefined}>
-            {value.length} / {MAX_ANSWER_LENGTH} characters
+            {t.answerCount(value.length, MAX_ANSWER_LENGTH)}
           </p>
         )}
         <div className={notice ? "answer-actions has-notice" : "answer-actions"}>
           {/* Pressing the button must not take focus from the answer box: on a phone that closes the
               keyboard, the page jumps, and the tap lands beside the button (it took two taps). */}
           <button type="submit" className="px-btn answer-submit" disabled={disabled || !value.trim()} onPointerDown={(e) => e.preventDefault()}>
-            Answer
+            {t.answer}
           </button>
           <button type="button" className="px-btn px-btn-ghost answer-skip" disabled={disabled} onClick={onSkip}>
-            {notice && !notice.wrong ? "Keep this answer" : "Skip"}
+            {notice && !notice.wrong ? t.keepThisAnswer : t.skip}
           </button>
         </div>
       </form>
       {notice?.suggestion ? (
         <div className="answer-notice answer-suggest" role="status">
-          <p>
-            <Typed text={notice.input} /> isn&rsquo;t on our list. Did you mean{" "}
-            <strong dir="auto">{notice.suggestion.text}</strong>?
-          </p>
+          <p>{t.suggestNotice(<Typed text={notice.input} />, <strong dir="auto">{notice.suggestion.text}</strong>)}</p>
           <div className="suggest-actions">
             <button type="button" className="px-btn" disabled={disabled} onClick={onAcceptSuggestion}>
-              Yes, that one
+              {t.suggestYes}
             </button>
             <button type="button" className="px-btn px-btn-ghost" disabled={disabled} onClick={onDeclineSuggestion}>
-              No, I meant what I typed
+              {t.suggestNo}
             </button>
           </div>
         </div>
       ) : notice?.wrong ? (
         <div className="answer-notice answer-wrong" role="status">
-          <p>
-            <Typed text={notice.input} /> isn&rsquo;t right.{notice.reason ? <> {notice.reason}</> : null} Try another answer while you still have
-            breath.
-          </p>
+          <p>{t.wrongNotice(<Typed text={notice.input} />, notice.reason)}</p>
         </div>
       ) : notice && (
         <div className="answer-notice" role="status">
-          <p>
-            <Typed text={notice.input} /> isn&rsquo;t on our list yet.{" "}
-            {notice.reason ??
-              (online
-                ? "It is saved for a reviewer to check, so it won't count as wrong."
-                : "This copy of the game can't check it, so it won't count as wrong.")}{" "}
-            Try another answer, or keep this one.
-          </p>
+          <p>{t.notOnListNotice(<Typed text={notice.input} />, notice.reason, online)}</p>
         </div>
       )}
     </>
@@ -335,12 +324,11 @@ export const REVEAL_GUARD_MS = 1200;
 
 /** An answer that is not on the list, being checked: the breath timer waits. */
 export function Checking({ input }: { input: string }) {
+  const t = useT();
   return (
     <div className="checking" role="status" aria-live="polite">
       <Sprite name="oyster" scale={3} className="checking-shell" />
-      <p>
-        Checking <Typed text={input} /> with the answer checker. Your breath is paused.
-      </p>
+      <p>{t.checking(<Typed text={input} />)}</p>
     </div>
   );
 }
@@ -361,13 +349,14 @@ function useArabicVoice(): SpeechSynthesisVoice | null {
 /** Says an answer's Arabic name with the device's own Arabic voice (nothing is sent anywhere). */
 function SayArabic({ text }: { text: string }) {
   const voice = useArabicVoice();
+  const t = useT();
   if (!voice) return null;
   return (
     <button
       type="button"
       className="say-ar"
-      aria-label={`Hear "${text}" in Arabic`}
-      title="Hear it in Arabic"
+      aria-label={t.hearArabicAria(text)}
+      title={t.hearArabicTitle}
       onClick={() => {
         const speech = window.speechSynthesis;
         speech.cancel();
@@ -384,6 +373,22 @@ function SayArabic({ text }: { text: string }) {
 }
 
 function AnswerName({ answer, speak = false }: { answer: Pick<Answer, "text" | "textAr">; speak?: boolean }) {
+  const t = useT();
+  const say = speak && answer.textAr ? <SayArabic text={answer.textAr} /> : null;
+  // Both forms, in the reading order of the interface.
+  if (t.lang === "ar" && answer.textAr) {
+    return (
+      <>
+        <span lang="ar" dir="rtl">
+          {answer.textAr}
+        </span>
+        {say}
+        <span className="ar-inline" dir="auto">
+          {answer.text}
+        </span>
+      </>
+    );
+  }
   return (
     <>
       <span dir="auto">{answer.text}</span>
@@ -392,7 +397,7 @@ function AnswerName({ answer, speak = false }: { answer: Pick<Answer, "text" | "
           {answer.textAr}
         </span>
       )}
-      {speak && answer.textAr && <SayArabic text={answer.textAr} />}
+      {say}
     </>
   );
 }
@@ -420,17 +425,17 @@ export function SourceLinks({ sources }: { sources: { title: string; url: string
   );
 }
 
-function outcomeHeading(result: RoundResult): React.ReactNode {
+function outcomeHeading(result: RoundResult, t: ReturnType<typeof useT>): React.ReactNode {
   if (result.outcome === "accepted" && result.grade) return <TitleText id={result.grade} />;
   switch (result.outcome) {
     case "pending":
-      return "Awaiting review";
+      return t.awaitingReview;
     case "skipped":
-      return "Skipped";
+      return t.skipped;
     case "timeout":
-      return "Out of breath";
+      return t.outOfBreath;
     default:
-      return "Not accepted";
+      return t.notAccepted;
   }
 }
 
@@ -450,6 +455,7 @@ export function Reveal({
   online?: boolean;
 }) {
   const next = useRef<HTMLButtonElement>(null);
+  const t = useT();
   // "Dive on" takes a press only after a moment, and is never focused for the player: an Enter
   // meant for the answer box, however late, must not skip the verdict (retests, 17 and 18
   // December 2026). The verdict itself takes focus, so a screen reader reads it; Tab reaches
@@ -481,9 +487,9 @@ export function Reveal({
         <p className="reveal-heading">
           <span className="reveal-grade">
             {result.grade && <Sprite name={GRADE_SPRITE[result.grade]} scale={2} className="reveal-emblem" />}
-            {outcomeHeading(result)}
+            {outcomeHeading(result, t)}
           </span>
-          <span className="reveal-points">+{result.points}</span>
+          <span className="reveal-points" dir="ltr">+{result.points}</span>
         </p>
         {answer && (
           <p className="reveal-answer">
@@ -491,29 +497,14 @@ export function Reveal({
           </p>
         )}
         {result.grade && (
-          <p className="reveal-small">
-            {GRADE_STYLE[result.grade].description}: {gradePoints(result.grade)} points, sinking {formatMetres(metres)}.
-          </p>
+          <p className="reveal-small">{t.gradeLine(t.gradeDescriptions[result.grade], gradePoints(result.grade), t.metres(metres))}</p>
         )}
         {result.input && (result.outcome !== "accepted" || (answer && answer.text !== result.input)) && (
-          <p className="reveal-small">
-            You typed <Typed text={result.input} />
-            {result.method === "close"
-              ? ", a close spelling."
-              : result.method === "suggested"
-                ? ", and said you meant this."
-                : result.method === "keyword"
-                ? ", which describes it."
-                : result.method === "fuller"
-                  ? ", a fuller form of the name."
-                  : "."}
-          </p>
+          <p className="reveal-small">{t.youTyped(<Typed text={result.input} />, result.method)}</p>
         )}
         {result.outcome === "pending" && (
           <p className="reveal-small reveal-pending">
-            {online
-              ? "It isn’t on our list and could not be checked yet, so it is saved for a reviewer. It is not counted as wrong."
-              : "It isn’t on our list, and this copy of the game can’t check it. It is not counted as wrong."}
+            {online ? t.pendingOnline : t.pendingOffline}
           </p>
         )}
         {result.nearMiss && <p className="reveal-small reveal-nearmiss">{result.nearMiss.note}</p>}
@@ -521,12 +512,12 @@ export function Reveal({
           <div className="reveal-check" data-verdict={check!.verdict}>
             <p className="reveal-small">
               {check!.verdict === "verified"
-                ? "Not on the curated list, but confirmed by a reviewer."
+                ? t.verdictVerified
                 : check!.verdict === "reviewer_rejected"
-                  ? "A reviewer has ruled this answer out."
+                  ? t.verdictReviewerRejected
                   : check!.verdict === "ai_accepted"
-                    ? "Checked automatically by the AI answer checker. A person will still review it."
-                    : "Ruled out by the automatic checker (AI). A person will review it, so this may change."}
+                    ? t.verdictAiAccepted
+                    : t.verdictAiRejected}
               {check!.reason ? ` ${check!.reason}` : ""}
             </p>
             <SourceLinks sources={check!.sources} />
@@ -534,14 +525,14 @@ export function Reveal({
         )}
         {hasMore && (
           <details className="reveal-more" open={wide}>
-            <summary>{result.outcome === "accepted" ? "More about this answer" : "Answers that would have counted"}</summary>
+            <summary>{result.outcome === "accepted" ? t.moreAboutAnswer : t.answersThatWouldHaveCounted}</summary>
             {note && <p className="reveal-small">{note}</p>}
-            {source && <p className="reveal-source">Source: {source}</p>}
-            {flagged && <p className="reveal-small reveal-flag">This answer is marked for a reviewer to check before it is relied on.</p>}
+            {source && <p className="reveal-source">{t.source(source)}</p>}
+            {flagged && <p className="reveal-small reveal-flag">{t.flaggedAnswer}</p>}
             {examples.length > 0 && (
               <div className="reveal-examples">
                 <p className="reveal-small">
-                  {result.grade ? "Rarer answers that would have taken you deeper:" : "Answers that would have counted:"}
+                  {result.grade ? t.rarerDeeper : t.wouldHaveCountedColon}
                 </p>
                 <ul>
                   {examples.map((a) => {
@@ -568,7 +559,7 @@ export function Reveal({
           }}
           aria-disabled={!ready}
         >
-          {isLast ? "Surface with your pearl" : "Dive on"}
+          {isLast ? t.surfaceWithPearl : t.diveOn}
         </button>
       </div>
     </div>
@@ -578,13 +569,14 @@ export function Reveal({
 /** A line from the diver's log: pearling history, the sea, or a tip. */
 export function DiverLog({ seed, round }: { seed: number; round: number }) {
   const tip = tipFor(seed, round);
+  const t = useT();
   return (
-    <aside className="divelog-tip" aria-label="From the diver's log">
+    <aside className="divelog-tip" aria-label={t.fromDiversLog}>
       <p>
         <span className="divelog-tip-mark" aria-hidden>
           ۞
         </span>{" "}
-        {tip.text}
+        {tipText(t, tip)}
       </p>
       {tip.source && <p className="divelog-tip-source">{tip.source}</p>}
     </aside>

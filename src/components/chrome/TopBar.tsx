@@ -1,5 +1,6 @@
 "use client";
 
+import { useT } from "@/i18n";
 import { sounds } from "@/lib/sound";
 import { useGame } from "../GameProvider";
 import { Sprite } from "../pixel/PixelArt";
@@ -9,9 +10,10 @@ import { useSheets } from "./Sheets";
 export function TopBar({ children }: { children?: React.ReactNode }) {
   const openSheet = useSheets();
   const { settings, updateSettings } = useGame();
+  const t = useT();
   return (
     <header className="topbar">
-      <button type="button" className="sq-btn" aria-label="Menu" onClick={() => openSheet("menu")}>
+      <button type="button" className="sq-btn" aria-label={t.menu} onClick={() => openSheet("menu")}>
         <Sprite name="iconMenu" scale={2} />
       </button>
       <div className="topbar-title">{children}</div>
@@ -19,7 +21,7 @@ export function TopBar({ children }: { children?: React.ReactNode }) {
         <button
           type="button"
           className="sq-btn"
-          aria-label="Sound effects"
+          aria-label={t.soundEffects}
           aria-pressed={settings.sound}
           onClick={() => {
             const on = !settings.sound;
@@ -29,7 +31,7 @@ export function TopBar({ children }: { children?: React.ReactNode }) {
         >
           <Sprite name={settings.sound ? "iconSoundOn" : "iconSoundOff"} scale={2} />
         </button>
-        <button type="button" className="sq-btn" aria-label="Settings" onClick={() => openSheet("settings")}>
+        <button type="button" className="sq-btn" aria-label={t.settings} onClick={() => openSheet("settings")}>
           <Sprite name="iconGear" scale={2} />
         </button>
       </div>

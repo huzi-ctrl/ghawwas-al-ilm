@@ -4,6 +4,27 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: English / العربية, small iPhones
+
+- **Small iPhones** (`src/components/useKeyboard.ts`): the compact "keyboard open" layout now needs
+  the visible screen to shrink by 150 px while the answer box has focus, instead of "shorter than
+  560 px", which an iPhone SE (about 375 × 553 in Safari) met with no keyboard open. The Arabic
+  question stays on the card while answering, with the keyboard open (16 px) and on the reveal
+  (it was hidden there on phones). Bug fix: on phones 640 px tall or less the answer's bubble beside
+  the diver is hidden; it sat half under the stage bar there (seen on an iPhone SE), and the card
+  shows the answer. Taller phones keep the bubble left of the diver as the 17 December retest set it.
+- **English / العربية interface** (`src/i18n/`): a first-visit choice (`LanguageGate`, saved as
+  `settings.language`; players who already have saved settings are asked once too), a picker in
+  Settings, and every button, menu, sheet (privacy included, with a note that the English text
+  prevails), notice and report line in both languages (`messages.tsx`; TypeScript and
+  `messages.test.ts` keep the two in step). Arabic sets `<html lang="ar" dir="rtl">`. The
+  questions, answers, validation, scoring, rarity, ranks and timer are untouched: questions show
+  in English and Arabic whichever is chosen, answers count in either language with the same
+  points. Near-miss notes, checker reasons and sources are still English only. Friends' group
+  errors now carry the server's code (`GroupResult.code`) so they can be said in Arabic.
+- English text is unchanged apart from the language picker and one sentence in About the
+  answers (checked by rendering every screen and sheet before and after).
+
 ## 18 December 2026: fixes from the second retest
 
 - **"Leave the dive?" pauses the breath** and hides the question behind a solid panel, until you

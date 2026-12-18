@@ -76,11 +76,11 @@ test.beforeEach(async ({ page }) => {
 });
 
 /** Opens the site with the API faked; time stands still until a test moves it. */
-async function open(page: Page, api: Parameters<typeof fakeApi>[1] = {}) {
+async function open(page: Page, api: Parameters<typeof fakeApi>[1] = {}, button: RegExp = /Begin descent/) {
   const fake = await fakeApi(page, api);
   await page.goto("/");
   await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
-  await expect(page.getByRole("button", { name: /Begin descent/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: button })).toBeVisible();
   return fake;
 }
 
@@ -486,4 +486,185 @@ test("replays a past daily dive from the archive, without touching the streak", 
   await page.clock.runFor(DIVE_INTRO_MS);
   await expect(page.locator(".topbar-label")).toHaveText("Dive #2 replay");
   expect((await currentQuestion(page)).id).toBe(schedule.dives[1][0]);
+});
+
+// ── A wrong answer keeps the question open; small iPhones keep the Arabic question ──
+
+/** A Companion called 'Abdullah first, so a test can give the known wrong answer 'Abdullah ibn Ubayy. */
+const ABDULLAH = ["sahabah-named-abdullah", ...QUESTIONS.filter((q) => q.id !== "sahabah-named-abdullah" && !(q as { retired?: boolean }).retired).slice(0, 6).map((q) => q.id)];
+
+test("after a wrong answer, the question still ends when the breath runs out, with the reason and the Arabic question", async ({ page }) => {
+  await open(page, { todayQuestionIds: ABDULLAH });
+  await begin(page);
+  await openAnswers(page);
+  await submit(page, "Abdullah Ibn Ubayy");
+  await expect(page.locator(".reveal")).toHaveCount(0);
+  // 25 s of breath, plus the 5 s held to read the notice.
+  await page.clock.runFor(35_000);
+  await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "rejected");
+  await expect(page.locator(".reveal-nearmiss")).toContainText("hypocrites");
+  await expect(page.locator(".qcard-prompt-ar")).toBeVisible();
+});
+
+test("on a small iPhone (no keyboard open), the menu, the header and the Arabic question all stay", async ({ page }) => {
+  // An iPhone SE in Safari shows about 375 × 553: shorter than the old "keyboard open" mark of 560.
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  await page.locator("#answer-input").focus();
+  await page.clock.runFor(1_000);
+  await expect(page.locator(".dive")).not.toHaveAttribute("data-compact", "true");
+  await expect(page.locator(".topbar")).toBeVisible();
+  const question = await currentQuestion(page);
+  if (question.promptAr) await expect(page.locator(".qcard-prompt-ar")).toBeVisible();
+});
+
+test("on a small iPhone with the keyboard open, the English and Arabic question and the answer box are on screen", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  const question = await currentQuestion(page);
+  await page.locator("#answer-input").focus();
+  // The keyboard leaves about 300 px of an iPhone SE's screen.
+  await page.setViewportSize({ width: 375, height: 300 });
+  await expect(page.locator(".dive")).toHaveAttribute("data-compact", "true");
+  const targets = [page.locator("#question-prompt"), page.locator("#answer-input")];
+  if (question.promptAr) targets.push(page.locator(".qcard-prompt-ar"));
+  for (const target of targets) {
+    const box = await target.boundingBox();
+    expect(box, "on screen").not.toBeNull();
+    expect(box!.y).toBeGreaterThanOrEqual(0);
+    expect(box!.y + box!.height).toBeLessThanOrEqual(300);
+  }
+  if (question.promptAr) {
+    const size = await page.locator(".qcard-prompt-ar").evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+    expect(size, "Arabic kept readable").toBeGreaterThanOrEqual(16);
+  }
+});
+
+test("keeps the Arabic question on the reveal on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  const question = await currentQuestion(page);
+  await submit(page, answerOfLevel(question, 1).text);
+  await expect(page.locator(".reveal")).toBeVisible();
+  if (question.promptAr) await expect(page.locator(".qcard-prompt-ar")).toBeVisible();
+});
+
+// ── English / العربية ──
+
+test("asks for a language on the first visit, and Arabic turns the interface right to left with the questions still in both languages", async ({ page }) => {
+  await fakeApi(page, { language: null });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  const gate = page.getByRole("dialog", { name: /Choose your language/ });
+  await expect(gate).toBeVisible();
+  await gate.getByRole("button", { name: "العربية" }).click();
+  await expect(gate).toHaveCount(0);
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect(page.locator("html")).toHaveAttribute("lang", "ar");
+  await expect(page.getByRole("heading", { name: "الغوصة رقم 1" })).toBeVisible();
+  await begin(page, /ابدأ الغوص/);
+  const question = await currentQuestion(page);
+  // The question is the same and still bilingual.
+  await expect(page.locator("#question-prompt")).toHaveText(question.prompt);
+  if (question.promptAr) await expect(page.locator(".qcard-prompt-ar")).toHaveText(question.promptAr);
+  await openAnswers(page);
+  await expect(page.getByRole("button", { name: "أجب", exact: true })).toBeVisible();
+  // An English answer still counts, with the same points as in English.
+  const right = answerOfLevel(question, 1);
+  await page.locator("#answer-input").fill(right.text);
+  await page.getByRole("button", { name: "أجب", exact: true }).click();
+  await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "accepted");
+  await expect(page.locator(".reveal-points")).toHaveText(`+${right.points}`);
+  await expect(page.getByRole("button", { name: /واصل الغوص/ })).toBeVisible();
+  // The choice is remembered: no question on reload, still Arabic.
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect(page.getByRole("dialog", { name: /Choose your language/ })).toHaveCount(0);
+});
+
+test("English on the first visit: the interface stays as it was, left to right", async ({ page }) => {
+  await fakeApi(page, { language: null });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  await expect(page.getByRole("button", { name: /Begin descent/ })).toBeVisible();
+  await noSidewaysScroll(page);
+});
+
+test("a wrong answer in Arabic mode gets Arabic feedback and the question stays open", async ({ page }) => {
+  await open(page, { language: "ar", todayQuestionIds: ABDULLAH }, /ابدأ الغوص/);
+  await begin(page, /ابدأ الغوص/);
+  await openAnswers(page);
+  // Two tries: the third of a question's 3 tries would end it.
+  for (let i = 0; i < 2; i++) {
+    await page.locator("#answer-input").fill("Abdullah Ibn Ubayy");
+    await page.getByRole("button", { name: "أجب", exact: true }).click();
+    await expect(page.locator(".answer-wrong")).toContainText("غير مقبولة");
+    await expect(page.locator(".answer-wrong")).toContainText("hypocrites");
+    await expect(page.locator(".reveal")).toHaveCount(0);
+    await expect(page.locator("#answer-input")).toBeEnabled();
+  }
+});
+
+test("an Arabic answer counts in English mode, with the same points", async ({ page }) => {
+  await open(page);
+  await begin(page);
+  const question = await currentQuestion(page);
+  const right = answerOfLevel(question, 1);
+  test.skip(!right.textAr, "this question's best-known answer has no Arabic form");
+  await openAnswers(page);
+  await submit(page, right.textAr!);
+  await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "accepted");
+  await expect(page.locator(".reveal-points")).toHaveText(`+${right.points}`);
+});
+
+test("changing the language in the middle of a dive keeps the question, the breath and the points", async ({ page }) => {
+  await open(page);
+  await begin(page);
+  const question = await currentQuestion(page);
+  await openAnswers(page);
+  await submit(page, answerOfLevel(question, 1).text);
+  await expect(page.locator(".reveal")).toBeVisible();
+  const points = await page.getByTestId("points").textContent();
+  await expect(page.locator(".hud-q")).toHaveText("Question 1 of 7");
+  await page.getByRole("button", { name: "Settings" }).click();
+  await page.getByRole("radio", { name: "العربية" }).click();
+  await page.getByRole("button", { name: "إغلاق" }).click();
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect(page.getByTestId("points")).toHaveText(points!);
+  await expect(page.locator(".hud-q")).toHaveText("السؤال 1 من 7");
+  await page.getByRole("button", { name: "الإعدادات" }).click();
+  await page.getByRole("radio", { name: "English" }).click();
+  await page.getByRole("button", { name: "Close" }).click();
+  await expect(page.locator(".hud-q")).toHaveText("Question 1 of 7");
+  await expect(page.getByTestId("points")).toHaveText(points!);
+  await next(page);
+  await expect(page.locator(".hud-q")).toHaveText("Question 2 of 7");
+});
+
+test("the Arabic interface fits a small iPhone: no sideways scrolling on the boat, in the dive and in the report", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page, { language: "ar" }, /ابدأ الغوص/);
+  await noSidewaysScroll(page);
+  await begin(page, /ابدأ الغوص/);
+  await noSidewaysScroll(page);
+  for (;;) {
+    const question = await currentQuestion(page);
+    await openAnswers(page);
+    await page.locator("#answer-input").fill(answerOfLevel(question, 1).text);
+    await page.getByRole("button", { name: "أجب", exact: true }).click();
+    const last = (await page.locator(".reveal-next").textContent())?.includes("اصعد");
+    await next(page);
+    if (last) break;
+  }
+  await expect(page.getByRole("heading", { name: "تقرير الغوص" })).toBeVisible();
+  await noSidewaysScroll(page);
 });

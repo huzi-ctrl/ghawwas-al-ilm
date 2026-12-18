@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import { summariseDive } from "@/lib/achievements";
 import { canChallenge } from "@/lib/challenge";
+import { useT } from "@/i18n";
 import { isDiving } from "@/lib/game";
 import { useSheets } from "../chrome/Sheets";
 import { TopBar } from "../chrome/TopBar";
@@ -20,6 +21,7 @@ export function ResultsScreen() {
   const crowdDive = dive ? (dive.mode === "daily" ? dive.diveNumber : (dive.replayOf ?? null)) : null;
   const go = useGo();
   const openSheet = useSheets();
+  const t = useT();
   const summary = useMemo(() => (dive ? summariseDive(dive.results, history, dive.id) : null), [dive, history]);
 
   if (!dive || !summary) {
@@ -27,13 +29,13 @@ export function ResultsScreen() {
       <>
         <TopBar />
         <SkyScene className="sky-results" diverAboard>
-          <p className="res-label">No dive to report yet</p>
-          <p className="tagline">Finish a dive and its report will appear here.</p>
+          <p className="res-label">{t.noReportYet}</p>
+          <p className="tagline">{t.finishToReport}</p>
         </SkyScene>
         <main className="sea">
           <div className="column">
             <button type="button" className="px-btn px-btn-wide" onClick={() => go("home")}>
-              Back to the boat
+              {t.backToBoat}
             </button>
           </div>
         </main>
@@ -47,11 +49,9 @@ export function ResultsScreen() {
     <>
       <TopBar />
       <SkyScene className="sky-results" diverAboard>
-        <h1 className="res-label">Diving report</h1>
-        <p className="res-sub">{dive.mode === "daily" ? `Dive #${dive.diveNumber}` : dive.replayOf ? `Dive #${dive.replayOf} replay` : "Practice dive"}</p>
-        <p className="res-total">
-          <span className="res-points">{summary.points}</span> points, <span className="res-depth">{summary.depth.toLocaleString("en-GB")} m</span> down
-        </p>
+        <h1 className="res-label">{t.divingReport}</h1>
+        <p className="res-sub">{dive.mode === "daily" ? t.diveNumber(dive.diveNumber) : dive.replayOf ? t.replayNumber(dive.replayOf) : t.practiceDive}</p>
+        <p className="res-total">{t.reportTotal(summary.points, summary.depth)}</p>
       </SkyScene>
 
       <main className="sea report">
@@ -63,16 +63,16 @@ export function ResultsScreen() {
 
           <section className="panel card" aria-labelledby="grades-title">
             <h2 className="label" id="grades-title">
-              Your answers by grade
+              {t.yourAnswersByGrade}
             </h2>
             <GradeTable summary={summary} />
             <DiveFacts summary={summary} />
-            <p className="fine">Unique valid answers are correct answers you had not given in your earlier dives on this device.</p>
+            <p className="fine">{t.uniqueNote}</p>
           </section>
 
           <section className="section" aria-labelledby="stages-title">
             <h2 className="label" id="stages-title">
-              Milestones
+              {t.milestones}
             </h2>
             <Milestones summary={summary} />
           </section>
@@ -82,7 +82,7 @@ export function ResultsScreen() {
             {today > 0 && canChallenge(dive, today) && <ChallengeFriend questionIds={dive.questions.map((q) => q.id)} points={summary.points} />}
             {diving ? (
               <button type="button" className="px-btn px-btn-ghost" onClick={() => go("game")}>
-                Back to your dive
+                {t.backToYourDive}
               </button>
             ) : (
               <button
@@ -94,17 +94,17 @@ export function ResultsScreen() {
                   go("game");
                 }}
               >
-                Dive again (practice)
+                {t.diveAgain}
               </button>
             )}
             <button type="button" className="px-btn px-btn-ghost" onClick={() => go("home")}>
-              Back to the boat
+              {t.backToBoat}
             </button>
           </div>
 
           <section className="panel card rank-card" aria-labelledby="career-title">
             <h2 className="label" id="career-title">
-              Your career rank
+              {t.yourCareerRank}
             </h2>
             <RankCreditNote diveId={dive.id} />
             <RankPlaque points={rankProgress.points} compact onExplain={() => openSheet("ranks")} />
@@ -112,14 +112,14 @@ export function ResultsScreen() {
 
           <section className="section" aria-labelledby="log-title">
             <h2 className="label" id="log-title">
-              How far each answer took you
+              {t.howFarEach}
             </h2>
             <DiveLog results={dive.results} />
           </section>
 
           <section className="section" aria-labelledby="answers-title">
             <h2 className="label" id="answers-title">
-              Your answers
+              {t.yourAnswers}
             </h2>
             <AnswerLog questions={dive.questions} results={dive.results} />
           </section>
@@ -127,7 +127,7 @@ export function ResultsScreen() {
           {(crowdDive ?? 0) > 0 && (
             <section className="panel card" aria-labelledby="crowd-title">
               <h2 className="label" id="crowd-title">
-                Everyone on Dive #{crowdDive}
+                {t.everyoneOnDive(crowdDive!)}
               </h2>
               <CrowdChart diveNumber={crowdDive!} questions={dive.questions} points={summary.points} online={api !== null} count={dive.mode === "daily"} />
             </section>
@@ -138,7 +138,7 @@ export function ResultsScreen() {
 
           <section className="panel card" aria-labelledby="chart-title">
             <h2 className="label" id="chart-title">
-              Your dives on this device
+              {t.yourDivesHere}
             </h2>
             <ScoreChart history={history} diveId={dive.id} points={summary.points} />
           </section>
