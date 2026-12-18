@@ -78,6 +78,7 @@ Qarun | قارون | Qaroon; Korah |  | Qur'an 28:76
 Haman | هامان | Hamaan |  | Qur'an 28:6
 Dhul-Qarnayn | ذو القرنين | Dhul Qarnain; Zulqarnain; Dhu al-Qarnayn |  | Qur'an 18:83
 Abu Lahab | أبو لهب |  |  | Qur'an 111:1
+@mikail Mika'il | ميكائيل | Mikail; Michael; Mikal | An angel. | Qur'an 2:98
 level: 3
 Al-Lat | اللات | Lat; Allat | An idol of the pagan Arabs | Al-Najm 53:19
 Al-'Uzza | العزى | Uzza; Al-Uzza | An idol of the pagan Arabs | Al-Najm 53:19
@@ -90,7 +91,6 @@ Azar | آزر | Aazar | Named as Ibrahim's father. | Qur'an 6:74
 At-Taghut | الطاغوت | Taghut; Taaghut; Al-Taghut | Named in the Qur'an (2:256, 4:51, 4:60) as what is worshipped besides Allah; some mufassirun say it named an idol. Verified by the owners (17 December).
 level: 4
 'Imran | عمران | Imran |  | Qur'an 3:35; 66:12
-@mikail Mika'il | ميكائيل | Mikail; Michael; Mikal | An angel. | Qur'an 2:98
 Harut and Marut | هاروت وماروت | Harut; Marut | Angels. | Qur'an 2:102
 Malik | مالك | Keeper of Hell | The angel who keeps Hell. | Qur'an 43:77
 As-Samiri | السامري | Samiri; The Samaritan |  | Qur'an 20:85
@@ -169,6 +169,10 @@ Marriage to Khadijah | زواجه من خديجة | Marrying Khadijah |  |  | kh
 The Battle of the Trench | غزوة الخندق | Khandaq; Trench; Ahzab |  |  | trench; khandaq; ahzab
 The death of the Prophet ﷺ | وفاته ﷺ | Wafat; His death; Passing |  |  | death; passing; wafat; died
 The splitting of the moon | انشقاق القمر | Splitting the moon |  |  | moon
+The brotherhood of the Muhajirun and Ansar | المؤاخاة | Muakhat; Brotherhood |  |  | brotherhood; muakhah; muakhat
+@the-incident-of-the-slander-al-ifk The incident of the slander (al-ifk) | حادثة الإفك | Ifk |  |  | ifk; slander
+The Expedition of Tabuk | غزوة تبوك | Tabuk |  |  | tabuk
+The Battle of Hunayn | غزوة حنين | Hunayn |  |  | hunayn; hunain
 level: 4
 The opening of his chest | شق الصدر | Shaqq al-Sadr; Opening of the chest |  |  | chest; shaqq
 @placing-the-black-stone-at-the-rebuilding-of-the-kabah Placing the Black Stone at the rebuilding of the Ka'bah | وضع الحجر الأسود | Black Stone; Rebuilding the Kaaba |  |  | black+stone; rebuilding; rebuild
@@ -177,18 +181,14 @@ Meeting the monk Bahira | لقاء بحيرى | Bahira |  |  | bahira; monk
 The first public call from Mount Safa | دعوة الصفا | Mount Safa; Call from Safa |  |  | safa
 The change of the qiblah | تحويل القبلة | Change of qibla |  |  | qiblah; qibla
 @building-masjid-quba-and-the-prophets-mosque Building Masjid Quba' and the Prophet's Mosque | بناء المسجد | Masjid Quba; Building the mosque |  |  | quba; building+mosque; masjid+nabawi
+The Year of Delegations | عام الوفود | Am al-Wufud; Delegations |  |  | delegations; wufud
 level: 5
-The brotherhood of the Muhajirun and Ansar | المؤاخاة | Muakhat; Brotherhood |  |  | brotherhood; muakhah; muakhat
 The Constitution of Madinah | صحيفة المدينة | Charter of Madinah; Medina Constitution |  |  | constitution; charter; sahifah
 Letters to the kings | الرسائل إلى الملوك | Letters to Heraclius; Letters to rulers |  |  | letter; letters; heraclius; kisra; chosroes
-@the-incident-of-the-slander-al-ifk The incident of the slander (al-ifk) | حادثة الإفك | Ifk |  |  | ifk; slander
 The Pledge of Ridwan | بيعة الرضوان | Bayat al-Ridwan; Pledge under the tree |  |  | ridwan; pledge+tree
-The Expedition of Tabuk | غزوة تبوك | Tabuk |  |  | tabuk
-level: 6
-The Year of Delegations | عام الوفود | Am al-Wufud; Delegations |  |  | delegations; wufud
-The Mubahalah with the Christians of Najran | المباهلة | Mubahala; Najran |  |  | mubahalah; mubahala; najran
-The Battle of Hunayn | غزوة حنين | Hunayn |  |  | hunayn; hunain
 Ghadir Khumm | غدير خم | Ghadir |  |  | ghadir
+level: 6
+The Mubahalah with the Christians of Najran | المباهلة | Mubahala; Najran |  |  | mubahalah; mubahala; najran
 === prophets-family
 prompt: Name a member of the Prophet's ﷺ family (wife, child, grandchild, parent, uncle, aunt or son-in-law) or one of his nurses
 ar: اذكر أحدًا من آل النبي ﷺ: زوجة أو ولدًا أو حفيدًا أو والدًا أو عمًا أو عمة أو صهرًا، أو إحدى مرضعاته
@@ -222,20 +222,20 @@ Umm Habibah | أم حبيبة | Ramlah bint Abi Sufyan | His wife
 Zaynab bint Khuzaymah | زينب بنت خزيمة | Umm al-Masakin | His wife
 Mariyah al-Qibtiyyah | مارية القبطية | Maria the Copt | Mother of his son Ibrahim
 Halimah al-Sa'diyyah | حليمة السعدية | Halima | His wet nurse among Banu Sa'd
-level: 4
 Zaynab | زينب بنت محمد | Zainab bint Muhammad | His eldest daughter
 Ruqayyah | رقية | Ruqayya | His daughter
 Umm Kulthum | أم كلثوم | Umm Kulthum bint Muhammad | His daughter
+'Uthman ibn 'Affan | عثمان بن عفان | Uthman | Married his daughters Ruqayyah and Umm Kulthum
+level: 4
 Al-Qasim | القاسم | Qasim | His first son, who died in infancy
 'Abdullah ibn Muhammad | عبد الله بن محمد | Al-Tayyib; Al-Tahir | His son, who died in infancy
 Ibrahim | إبراهيم بن محمد | Ibrahim ibn Muhammad | His son by Mariyah, who died as a baby
-'Uthman ibn 'Affan | عثمان بن عفان | Uthman | Married his daughters Ruqayyah and Umm Kulthum
 Abu al-'As ibn al-Rabi' | أبو العاص بن الربيع | Abul As | Husband of his daughter Zaynab
 Umm Ayman | أم أيمن | Barakah | His nurse and carer
-level: 5
 Thuwaybah | ثويبة | Thuwaiba | Nursed him in his first days
-Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب | Safiyya bint Abd al-Muttalib | His aunt, mother of al-Zubayr
 Zaynab bint 'Ali | زينب بنت علي | Zainab bint Ali | His granddaughter
+level: 5
+Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب | Safiyya bint Abd al-Muttalib | His aunt, mother of al-Zubayr
 Umm Kulthum bint 'Ali | أم كلثوم بنت علي | Umm Kulthum bint Ali | His granddaughter
 Umamah bint Abi al-'As | أمامة بنت أبي العاص | Umama | His granddaughter, whom he carried in prayer
 Al-Harith ibn 'Abd al-Muttalib | الحارث بن عبد المطلب | Harith | His eldest uncle
@@ -278,6 +278,8 @@ Al-Nadhir | النذير | The Warner |  | Al-Ahzab 33:45
 Al-Siraj al-Munir | السراج المنير | The Illuminating Lamp |  | Al-Ahzab 33:46
 Al-Shahid | الشاهد | The Witness |  | Al-Ahzab 33:45
 Al-Mubashshir | المبشر | Giver of good news |  | Al-Ahzab 33:45
+? Taha | طه | Ta Ha | Some count it among his names; many hold it is one of the disjointed letters | Ta-Ha 20:1
+? Yasin | يس | Ya Sin; Yaseen | Some count it among his names; many hold it is one of the disjointed letters | Ya-Sin 36:1
 level: 4
 Al-Da'i ila Allah | الداعي إلى الله | The Caller to Allah |  | Al-Ahzab 33:46
 Al-Muzzammil | المزمل | The Enwrapped |  | Al-Muzzammil 73:1
@@ -286,18 +288,16 @@ Al-Muddaththir | المدثر | The Cloaked |  | Al-Muddaththir 74:1
 Sayyid walad Adam | سيد ولد آدم | Master of the children of Adam |  | Muslim 2278
 Al-Sadiq al-Masduq | الصادق المصدوق | The truthful and believed | So Ibn Mas'ud described him | Al-Bukhari 3208
 Nabi al-Rahmah | نبي الرحمة | Prophet of mercy |  | Muslim 2355
-? Taha | طه | Ta Ha | Some count it among his names; many hold it is one of the disjointed letters | Ta-Ha 20:1
-? Yasin | يس | Ya Sin; Yaseen | Some count it among his names; many hold it is one of the disjointed letters | Ya-Sin 36:1
+Sahib al-Maqam al-Mahmud | صاحب المقام المحمود | The praised station; Al-Maqam al-Mahmud |  | Al-Isra' 17:79
+Al-Shafi' | الشفيع | The Intercessor | The first to intercede on the Day of Judgement | Muslim 2278
+Al-Mujtaba | المجتبى | The Selected |
 level: 5
 Nabi al-Tawbah | نبي التوبة | Prophet of repentance |  | Muslim 2355
 Al-Muqaffi | المقفي | The one who came last |  | Muslim 2355
 Nabi al-Malhamah | نبي الملحمة | Prophet of the great battles |  | Ahmad, al-Musnad
 Al-Ra'uf al-Rahim | رءوف رحيم | Kind and merciful |  | Al-Tawbah 9:128
-Sahib al-Maqam al-Mahmud | صاحب المقام المحمود | The praised station; Al-Maqam al-Mahmud |  | Al-Isra' 17:79
-Al-Shafi' | الشفيع | The Intercessor | The first to intercede on the Day of Judgement | Muslim 2278
 level: 6
 Al-Mukhtar | المختار | The Chosen One |
-Al-Mujtaba | المجتبى | The Selected |
 near:
 Isa | 'Isa (Jesus) is another prophet, who foretold "Ahmad". | 'Isa; Jesus
 
@@ -331,21 +331,21 @@ Sulayman understanding birds and ants | منطق الطير | Language of birds;
 Sulayman's command of the wind | تسخير الريح | The wind | Sulayman | Saba' 34:12 | wind
 The ark of Nuh | سفينة نوح | Noah's ark; The ship | Nuh | Hud 11:37-44 | ark; ship+nuh
 Birds made from clay | الطير من الطين | Clay birds | 'Isa | Al 'Imran 3:49 | clay+bird
+The jinn working for Sulayman | تسخير الجن | Jinn serving Sulayman | Sulayman | Saba' 34:12-13 | jinn
 level: 4
 The table spread from heaven | المائدة | Al-Ma'idah; The table | 'Isa | Al-Ma'idah 5:112-115 | table; maidah
 Yusuf's shirt restoring Ya'qub's sight | قميص يوسف | The shirt; Ya'qub's sight restored | Yusuf | Yusuf 12:93-96 | shirt; sight+restor; eyesight
 Food multiplying | تكثير الطعام | Blessed food; Feeding many from little | Muhammad ﷺ, as at al-Khandaq | Al-Bukhari 4101 | food+multipl; food+increase; feed+many
 Iron made soft for Dawud | إلانة الحديد | Softening iron | Dawud | Saba' 34:10 | iron
 Mountains and birds glorifying with Dawud | تسبيح الجبال والطير | Mountains praising | Dawud | Saba' 34:10 | mountain+prais; mountain+glorif; mountain+echo
-The jinn working for Sulayman | تسخير الجن | Jinn serving Sulayman | Sulayman | Saba' 34:12-13 | jinn
-level: 5
 The throne of Bilqis brought in an instant | عرش بلقيس | Throne of the Queen of Sheba | Sulayman | Al-Naml 27:40 | throne+bilqis; throne+queen; throne+sheba
 The plagues sent on Pharaoh's people | الطوفان والجراد والقمل والضفادع والدم | Flood, locusts, lice, frogs and blood; The nine signs | Musa | Al-A'raf 7:133 | locust; frog; lice; blood; nine+signs
+The healing spring of Ayyub | عين أيوب | Spring of healing | Ayyub | Sad 38:42 | spring+ayyub; strike+foot; ayyub+heal
+Interpreting dreams | تأويل الرؤى | Dream interpretation | Yusuf | Yusuf 12:6, 43-49 | dream
+level: 5
 Four birds brought back to life | الطير الأربعة | Four birds | Ibrahim | Al-Baqarah 2:260 | four+bird; birds+life
 A son in old age | الولد على الكبر | Yahya born to Zakariyya | Zakariyya, and Ibrahim before him | Maryam 19:7-9 | son+old; old+age; barren
-The healing spring of Ayyub | عين أيوب | Spring of healing | Ayyub | Sad 38:42 | spring+ayyub; strike+foot; ayyub+heal
 level: 6
-Interpreting dreams | تأويل الرؤى | Dream interpretation | Yusuf | Yusuf 12:6, 43-49 | dream
 Trees moving at his command | الشجر يطيعه | Trees obeying | Muhammad ﷺ | Muslim 3012 | tree+move; tree+obey; tree+walk
 'Ali's eye healed at Khaybar | شفاء عين علي | Healing with saliva | Muhammad ﷺ | Al-Bukhari 3701 | eye+ali; saliva; khaybar+eye
 === prophets-sirah-places
@@ -358,19 +358,19 @@ level: 1
 Makkah | مكة | Mecca; Makka | His birthplace
 Madinah | المدينة | Medina; Madina; Yathrib | The city of the Hijrah, where he is buried
 Cave of Hira' | غار حراء | Hira; Jabal al-Nur | Where the first revelation came
-Cave of Thawr | غار ثور | Thawr; Jabal Thawr | Where he hid with Abu Bakr during the Hijrah
-Ta'if | الطائف | Taif | Where he was driven out in the tenth year of prophethood
 The Ka'bah | الكعبة | Kaaba; Ka'ba | He set the Black Stone in place when it was rebuilt
 level: 2
+Cave of Thawr | غار ثور | Thawr; Jabal Thawr | Where he hid with Abu Bakr during the Hijrah
+Ta'if | الطائف | Taif | Where he was driven out in the tenth year of prophethood
 Badr | بدر | Badr | The first great battle
 Uhud | أحد | Mount Uhud | The battle of 3 AH
 Quba' | قباء | Quba; Masjid Quba | The first mosque, built on arrival in Madinah
 Jerusalem | بيت المقدس | Al-Quds; Al-Aqsa; Bayt al-Maqdis | Reached on the Night Journey
 Khaybar | خيبر | Khaibar | Conquered in 7 AH
-Hunayn | حنين | Hunain | The battle after the conquest of Makkah
 Tabuk | تبوك | Tabouk | His last expedition
 The Prophet's Mosque | المسجد النبوي | Masjid al-Nabawi | Built by him in Madinah
 level: 3
+Hunayn | حنين | Hunain | The battle after the conquest of Makkah
 Al-Hudaybiyyah | الحديبية | Hudaybiya | Where the treaty was made in 6 AH
 Shi'b Abi Talib | شعب أبي طالب | Shib Abi Talib | Where the clan was boycotted
 Dar al-Arqam | دار الأرقم | House of al-Arqam | The early Muslims' meeting place
@@ -378,27 +378,27 @@ Al-'Aqabah | العقبة | Aqaba; Aqabah | Where the Ansar pledged allegiance
 Mount Safa | الصفا | Safa | Where he made his first public call
 'Arafah | عرفة | Arafat | Where he gave the Farewell Sermon
 Al-Khandaq | الخندق | The Trench | Dug to defend Madinah in 5 AH
-Al-Abwa' | الأبواء | Abwa | Where his mother died
 Busra | بصرى | Bosra; Busra al-Sham | Reached on a trading journey, where the monk Bahira saw him
 Mina | منى | Mina |
 Muzdalifah | مزدلفة | Muzdalifa |
 Al-Baqi' | البقيع | Baqi; Jannat al-Baqi | The cemetery of Madinah, which he visited
 level: 4
+Al-Abwa' | الأبواء | Abwa | Where his mother died
 The lands of Banu Sa'd | بادية بني سعد | Banu Sa'd | Where he spent his early childhood with Halimah
 Al-Ji'ranah | الجعرانة | Jirana | Where he entered ihram for 'Umrah after Hunayn
 Ghadir Khumm | غدير خم | Ghadir | Where he stopped on the way back from the Farewell Pilgrimage
 Masjid al-Qiblatayn | مسجد القبلتين | Mosque of the two qiblahs | Linked to the change of the qiblah
+Dhu al-Hulayfah | ذو الحليفة | Dhul Hulayfah; Abyar Ali | Where he entered ihram for the Farewell Pilgrimage
 level: 5
 Thaniyyat al-Wada' | ثنية الوداع | Thaniyyat al-Wida | A pass on the edge of Madinah
 'Ukaz | عكاظ | Ukaz | A market where he called the tribes to Islam
 Dhu al-Majaz | ذو المجاز | Dhul Majaz | A market where he called the tribes to Islam
 Mount Sal' | جبل سلع | Sal | Where he camped during al-Khandaq
 Wadi al-Qura | وادي القرى | Wadi al-Qura | Taken in 7 AH
-level: 6
 Fadak | فدك | Fadak | An oasis that came to him in 7 AH
 Dumat al-Jandal | دومة الجندل | Dumat | Reached by an expedition in 5 AH
+level: 6
 Al-Ma'la (al-Hajun) | المعلاة | Jannat al-Mu'alla; Al-Hajun | The Makkan cemetery where Khadijah is buried
-Dhu al-Hulayfah | ذو الحليفة | Dhul Hulayfah; Abyar Ali | Where he entered ihram for the Farewell Pilgrimage
 near:
 Karbala | Where al-Husayn was killed, in 61 AH, long after the Prophet ﷺ. | Kerbala
 
@@ -441,8 +441,8 @@ Tulayhah al-Asadi | طليحة الأسدي | Tulayhah | Claimed prophethood; la
 Abu 'Amir al-Rahib | أبو عامر الراهب | Abu Amir al-Fasiq | Father of Hanzalah; fought against the Muslims at Uhud
 Abu Rafi' Sallam ibn Abi al-Huqayq | أبو رافع سلام بن أبي الحقيق | Abu Rafi'; Ibn Abi al-Huqayq | A leader at Khaybar
 'Amr ibn 'Abd Wudd | عمرو بن عبد ود | Amr ibn Abd Wudd | Killed by 'Ali at al-Khandaq
-level: 6
 Marhab | مرحب | Marhab | Champion of Khaybar
+level: 6
 Malik ibn 'Awf | مالك بن عوف النصري | Malik ibn Awf | Led Hawazin at Hunayn; later accepted Islam
 Durayd ibn al-Simmah | دريد بن الصمة | Durayd | The old warrior-poet killed at Hunayn
 Khusraw Parviz | كسرى أبرويز | Kisra; Chosroes II | Tore up the Prophet's letter
@@ -472,6 +472,7 @@ Musa and al-Khidr | موسى والخضر | Khidr; The boat, the boy and the wal
 Habil and Qabil | ابنا آدم | Cain and Abel; The two sons of Adam |  | Al-Ma'idah 5:27-31 | cain; abel; habil; qabil; two+sons
 The People of the Elephant | أصحاب الفيل | Abrahah's army |  | Al-Fil 105 | elephant; abrahah
 The sacrifice of Ibrahim's son | الذبيح | The sacrifice of Isma'il; Ibrahim's dream |  | Al-Saffat 37:99-111 | sacrifice+son; ram; dream+ibrahim
+Musa and Pharaoh's magicians | موسى والسحرة | The magicians |  | Al-A'raf 7:113-126 | magician; sorcerer
 level: 3
 Sulayman and the Queen of Sheba | سليمان وبلقيس | Bilqis; The hoopoe |  | Al-Naml 27:20-44 | hoopoe; hudhud; sheba; bilqis; queen
 Salih and the she-camel | صالح والناقة | Thamud's camel |  | Hud 11:61-68 | salih; camel; thamud
@@ -482,28 +483,27 @@ Dhul-Qarnayn | ذو القرنين | Dhul Qarnain; The barrier against Ya'juj an
 Qarun | قارون | Korah; Qarun's treasure |  | Al-Qasas 28:76-82 | qarun; korah
 Talut and Jalut | طالوت وجالوت | Saul and Goliath; Dawud and Jalut |  | Al-Baqarah 2:246-251 | talut; jalut; goliath; saul
 Sulayman and the ant | سليمان والنملة | The ant |  | Al-Naml 27:17-19 | ant
-level: 4
 Hud and 'Ad | هود وعاد | The people of 'Ad |  | Hud 11:50-60 | hud; aad
+level: 4
 Shu'ayb and Madyan | شعيب ومدين | Short measures |  | Hud 11:84-95 | shuayb; madyan; measure
 Ayyub's patience | أيوب | Job |  | Sad 38:41-44 | ayyub; job; patience
-Musa and Pharaoh's magicians | موسى والسحرة | The magicians |  | Al-A'raf 7:113-126 | magician; sorcerer
 Zakariyya and the birth of Yahya | زكريا ويحيى | Zakariyya's prayer |  | Maryam 19:2-15 | zakariyya; yahya; zechariah
 Luqman's advice to his son | وصية لقمان | Luqman |  | Luqman 31:12-19 | luqman
 The owner of the two gardens | صاحب الجنتين | Two gardens |  | Al-Kahf 18:32-44 | two+gardens
 The People of the Ditch | أصحاب الأخدود | The trench |  | Al-Buruj 85:4-10 | ditch; trench; ukhdud
-level: 5
 The Sabbath-breakers | أصحاب السبت | Turned into apes |  | Al-A'raf 7:163-166 | sabbath; apes
 Ibrahim's guests | ضيف إبراهيم | The angels visit Ibrahim |  | Al-Dhariyat 51:24-37 | guests+ibrahim; calf+angels; ibrahim+guests
+The town in Ya-Sin | أصحاب القرية | The messengers to the town; The man from the far end of the city |  | Ya-Sin 36:13-29 | messengers+town; far+end; man+city
+The man raised after a hundred years | الذي مر على قرية | The ruined town and the donkey; 'Uzayr |  | Al-Baqarah 2:259 | hundred+years; ruined+town; donkey
+Ibrahim and the four birds | إبراهيم والطير | Four birds |  | Al-Baqarah 2:260 | four+birds
+Harut and Marut | هاروت وماروت | The angels at Babylon |  | Al-Baqarah 2:102 | harut; marut; babylon
+level: 5
 Dawud and the two litigants | داود والخصمان | The ninety-nine ewes |  | Sad 38:21-26 | litigant; ewe; ninety+nine
 The table spread from heaven | المائدة | The disciples' table |  | Al-Ma'idah 5:112-115 | table
 The owners of the orchard | أصحاب الجنة (القلم) | Owners of the garden who denied the poor |  | Al-Qalam 68:17-33 | orchard; garden+poor
-The town in Ya-Sin | أصحاب القرية | The messengers to the town; The man from the far end of the city |  | Ya-Sin 36:13-29 | messengers+town; far+end; man+city
+Saba' and the burst dam | سبأ وسيل العرم | The flood of 'Arim |  | Saba' 34:15-19 | saba+dam; burst+dam; arim
 level: 6
 The believer of Pharaoh's family | مؤمن آل فرعون | The believing man |  | Ghafir 40:28-45 | believer+pharaoh; believing+man
-The man raised after a hundred years | الذي مر على قرية | The ruined town and the donkey; 'Uzayr |  | Al-Baqarah 2:259 | hundred+years; ruined+town; donkey
-Ibrahim and the four birds | إبراهيم والطير | Four birds |  | Al-Baqarah 2:260 | four+birds
-Saba' and the burst dam | سبأ وسيل العرم | The flood of 'Arim |  | Saba' 34:15-19 | saba+dam; burst+dam; arim
-Harut and Marut | هاروت وماروت | The angels at Babylon |  | Al-Baqarah 2:102 | harut; marut; babylon
 === hadith-dua-occasions
 prompt: Name an occasion for which the Sunnah teaches a du'a' or dhikr (like entering the mosque)
 ar: اذكر مناسبة علمتنا السنة فيها دعاء أو ذكرًا (مثل دخول المسجد)
@@ -537,6 +537,7 @@ Seeing the new moon | رؤية الهلال | New crescent | | Al-Tirmidhi 3451 
 Breaking the fast | الإفطار | Iftar | "Dhahaba al-zama'u wabtallat al-'uruq" | Abu Dawud 2357 | iftar; break+fast
 Laylat al-Qadr | ليلة القدر | Night of Power | "Allahumma innaka 'afuwwun tuhibbu al-'afwa fa'fu 'anni" | Al-Tirmidhi 3513 | qadr; night+power
 Istikharah | الاستخارة | Seeking guidance; Making a decision | | Al-Bukhari 1162 | istikhar; decision; guidance
+Between the two prostrations | بين السجدتين | Sitting between sajdahs | "Rabbighfir li" | Abu Dawud 850 | between+prostration; between+sajdah
 level: 4
 Distress and anxiety | الهم والحزن | Worry; Grief | | Al-Bukhari 6369 | distress; anxi; worry; grief; sad
 Visiting the sick | عيادة المريض | Visiting a sick person | "La ba's, tahurun in sha' Allah" | Al-Bukhari 3616 | sick; ill
@@ -546,18 +547,17 @@ A calamity | المصيبة | Misfortune; Loss | "Inna lillahi wa inna ilayhi ra
 Anger | الغضب | Becoming angry | "A'udhu billahi min al-shaytan al-rajim" | Al-Bukhari 3282 | anger; angry
 Congratulating the newly married | التهنئة بالزواج | Wedding; Marriage | "Barakallahu laka wa baraka 'alayka" | Abu Dawud 2130 | marri; wedding; newlywed
 Fear of an enemy | الخوف من العدو | Facing an enemy | | Abu Dawud 1537 | enemy; fear
+Wearing new clothes | لبس الثوب الجديد | New clothes | | Abu Dawud 4020 | clothes; dress
 level: 5
 Stopping at a place | نزول المنزل | Arriving at a place | "A'udhu bi-kalimatillahi al-tammati min sharri ma khalaq" | Muslim 2708 | stopping; arriv+place; camp
 Strong wind | الريح | Wind | | Muslim 899 | wind
 Thunder | الرعد | Hearing thunder | Reported from 'Abdullah ibn al-Zubayr | Malik, al-Muwatta' | thunder
 Hearing a rooster or a donkey | صياح الديك ونهيق الحمار | Rooster crowing; Donkey braying | | Al-Bukhari 3303 | rooster; donkey; cock
 Seeing someone afflicted | رؤية المبتلى | Seeing a person in trial | | Al-Tirmidhi 3432 | afflict; trial
+Debt | الدين | Being in debt | "Allahumma ikfini bi-halalika 'an haramik" | Al-Tirmidhi 3563 | debt
+? Entering the market | دخول السوق | Going to the market | Its hadith is graded weak by many | Al-Tirmidhi 3428 | market; bazaar
 level: 6
 Slaughtering an animal | الذبح | Slaughter | "Bismillah, Allahu akbar" | Al-Bukhari 5565 | slaughter; sacrific
-Between the two prostrations | بين السجدتين | Sitting between sajdahs | "Rabbighfir li" | Abu Dawud 850 | between+prostration; between+sajdah
-Debt | الدين | Being in debt | "Allahumma ikfini bi-halalika 'an haramik" | Al-Tirmidhi 3563 | debt
-Wearing new clothes | لبس الثوب الجديد | New clothes | | Abu Dawud 4020 | clothes; dress
-? Entering the market | دخول السوق | Going to the market | Its hadith is graded weak by many | Al-Tirmidhi 3428 | market; bazaar
 near:
 Birthday | No supplication for birthdays is taught in the Sunnah. | Birthdays
 
@@ -574,28 +574,28 @@ Muhammad XII (Boabdil) | أبو عبد الله الصغير | Boabdil; Abu 'Abd
 level: 2
 Al-Mansur ibn Abi 'Amir | المنصور بن أبي عامر | Almanzor | Chamberlain and real ruler of al-Andalus (976–1002)
 Ya'qub al-Mansur | يعقوب المنصور الموحدي | Abu Yusuf Ya'qub al-Mansur | Almohad caliph who won at Alarcos (1195)
-'Abd al-Mu'min | عبد المؤمن بن علي | Abd al-Mumin | The first Almohad caliph
 Ibn Tumart | ابن تومرت | Al-Mahdi Ibn Tumart | Founder of the Almohad movement
-Muhammad I ibn al-Ahmar | محمد بن الأحمر | Ibn al-Ahmar | Founder of the Nasrid kingdom of Granada
 level: 3
+'Abd al-Mu'min | عبد المؤمن بن علي | Abd al-Mumin | The first Almohad caliph
+Muhammad I ibn al-Ahmar | محمد بن الأحمر | Ibn al-Ahmar | Founder of the Nasrid kingdom of Granada
 Idris I | إدريس الأول | Idris ibn 'Abdullah | Founder of the Idrisid state (789)
 Mawlay Isma'il | المولى إسماعيل | Moulay Ismail | 'Alawi sultan who built Meknes (r. 1672–1727)
 Al-Mu'tamid ibn 'Abbad | المعتمد بن عباد | Al-Mutamid | Poet and Taifa king of Seville
 Ahmad al-Mansur al-Dhahabi | أحمد المنصور الذهبي | Al-Mansur al-Sa'di | Sa'dian sultan after the Battle of the Three Kings (1578)
+Idris II | إدريس الثاني | Idris ibn Idris | Idrisid ruler who built up Fez
+level: 4
 Yusuf I | يوسف الأول | Abu al-Hajjaj Yusuf | Nasrid sultan who built much of the Alhambra
 Muhammad V of Granada | محمد الخامس الغني بالله | Al-Ghani billah | Nasrid sultan who built the Court of the Lions
 Abu 'Inan Faris | أبو عنان فارس | Abu Inan | Marinid sultan at whose court Ibn Battutah's travels were written down
-Idris II | إدريس الثاني | Idris ibn Idris | Idrisid ruler who built up Fez
-level: 4
 Ibrahim ibn al-Aghlab | إبراهيم بن الأغلب | Ibrahim I | Founder of the Aghlabid emirate (800)
 Abu Bakr ibn 'Umar | أبو بكر بن عمر اللمتوني | Abu Bakr al-Lamtuni | Almoravid leader
 'Ali ibn Yusuf | علي بن يوسف بن تاشفين | Ali ibn Yusuf | Almoravid ruler (r. 1106–1143)
-Tashfin ibn 'Ali | تاشفين بن علي | Tashfin | Almoravid ruler (r. 1143–1145)
 Abu Ya'qub Yusuf | أبو يعقوب يوسف | Abu Yaqub Yusuf | Almohad caliph, patron of Ibn Tufayl and Ibn Rushd
 Muhammad al-Nasir | محمد الناصر الموحدي | Al-Nasir | Almohad caliph defeated at Las Navas de Tolosa (1212)
-Abu al-Hasan 'Ali of Granada | أبو الحسن علي النصري | Muley Hacen | Nasrid sultan, Boabdil's father
 Abu Yusuf Ya'qub al-Marini | أبو يوسف يعقوب المريني | Abu Yusuf Yaqub ibn Abd al-Haqq | Marinid sultan who took Marrakesh (1269)
 level: 5
+Tashfin ibn 'Ali | تاشفين بن علي | Tashfin | Almoravid ruler (r. 1143–1145)
+Abu al-Hasan 'Ali of Granada | أبو الحسن علي النصري | Muley Hacen | Nasrid sultan, Boabdil's father
 Abu al-Hasan al-Marini | أبو الحسن المريني | Abu al-Hasan 'Ali ibn 'Uthman | Marinid sultan (r. 1331–1348)
 Abu Zakariyya Yahya | أبو زكريا يحيى الحفصي | Abu Zakariya | Founder of the Hafsid state of Tunis
 Al-Mustansir al-Hafsi | المستنصر الحفصي | Al-Mustansir of Tunis | Hafsid ruler when Louis IX attacked Tunis (1270)

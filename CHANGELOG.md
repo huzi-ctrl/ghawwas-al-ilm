@@ -4,6 +4,22 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: rarity regrades
+
+- 817 answers in 123 questions change level, the owners' decision after the Gemini rarity
+  report (`npm run rarity:grade`). The report flagged 866 answers whose level and Gemini's grade
+  were two or more apart; each was reviewed by hand. Most move one step toward Gemini's grade,
+  not all the way, because Gemini graded from memory. Examples: the short surahs of Juz' 'Amma
+  move from Mufti to Scholar, and specialist terms of hadith and prosody listed as common become
+  rarer.
+- 31 flagged answers are unchanged, either because they were judged right as they stand or
+  because they are left for the owners. All of arabic-time-words is unchanged while its prompt
+  question is open.
+- 18 answers that would have left a question without a Layman (level 1) or Shaykh al-Islam
+  (level 6) answer keep their old level, since every question must span the whole scale.
+- Points for these answers change from now on. Scores already saved are untouched. Replaying a
+  past daily dive scores the answers at their new levels.
+
 ## 17 December 2026: Gemini answer checker, review flags and difficulty grades
 
 - The answer checker can now use Google's Gemini (`worker/gemini.ts`, generateContent by raw

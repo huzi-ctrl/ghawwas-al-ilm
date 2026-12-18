@@ -62,7 +62,6 @@ level: 3
 @surah-32 As-Sajdah | السجدة | Sajdah; Sajda; The Prostration; Prostration |  | Surah 32
 @surah-33 Al-Ahzab | الأحزاب | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies |  | Surah 33
 @surah-48 Al-Fath | الفتح | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest |  | Surah 48
-level: 4
 @surah-62 Al-Jumu'ah | الجمعة | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation |  | Surah 62
 @surah-72 Al-Jinn | الجن | Jinn; Jin; The Jinn |  | Surah 72
 @surah-73 Al-Muzzammil | المزمل | Muzzammil; Muzammil; Muzzamil; The Enshrouded One; The Wrapped One; The Enwrapped One |  | Surah 73
@@ -78,10 +77,11 @@ level: 4
 @surah-94 Ash-Sharh | الشرح | Sharh; Inshirah; Al-Inshirah; Alam Nashrah; Alam Nashrah Laka; The Opening Up; The Expansion; The Relief; The Consolation; Solace |  | Surah 94
 @surah-95 At-Tin | التين | Tin; Teen; The Fig; The Fig Tree; Fig |  | Surah 95
 @surah-96 Al-'Alaq | العلق | Alaq; The Clot; The Clinging Clot; The Embryo; Iqra |  | Surah 96
-@surah-98 Al-Bayyinah | البينة | Bayyinah; Bayyina; Bayinah; The Clear Proof; The Clear Evidence; The Evidence; Lam Yakun |  | Surah 98
-@surah-100 Al-'Adiyat | العاديات | Adiyat; Aadiyat; The Chargers; The Coursers; The War Horses; The Charging Steeds; The Runners |  | Surah 100
 @surah-101 Al-Qari'ah | القارعة | Qariah; Qari'a; Qaria; The Calamity; The Striking Hour; The Striking Calamity; The Clatterer |  | Surah 101
 @surah-102 At-Takathur | التكاثر | Takathur; Takasur; Takaathur; Rivalry in World Increase; The Piling Up; Competition in Increase; Vying for Increase |  | Surah 102
+level: 4
+@surah-98 Al-Bayyinah | البينة | Bayyinah; Bayyina; Bayinah; The Clear Proof; The Clear Evidence; The Evidence; Lam Yakun |  | Surah 98
+@surah-100 Al-'Adiyat | العاديات | Adiyat; Aadiyat; The Chargers; The Coursers; The War Horses; The Charging Steeds; The Runners |  | Surah 100
 @surah-104 Al-Humazah | الهمزة | Humazah; Humaza; The Traducer; The Slanderer; The Backbiter; The Gossipmonger |  | Surah 104
 @surah-13 Ar-Ra'd | الرعد | Rad; Raad; The Thunder; Thunder |  | Surah 13
 @surah-23 Al-Mu'minun | المؤمنون | Muminun; Muminoon; Mu'minoon; The Believers; Believers |  | Surah 23
@@ -93,10 +93,8 @@ level: 4
 @surah-53 An-Najm | النجم | Najm; The Star; Star |  | Surah 53
 @surah-54 Al-Qamar | القمر | Qamar; Kamar; The Moon; Moon |  | Surah 54
 @surah-57 Al-Hadid | الحديد | Hadid; Hadeed; The Iron; Iron |  | Surah 57
-level: 5
 @surah-59 Al-Hashr | الحشر | Hashr; The Exile; The Gathering; The Mustering; The Banishment |  | Surah 59
 @surah-61 As-Saff | الصف | Saff; Saf; The Ranks; The Row; The Battle Array |  | Surah 61
-@surah-63 Al-Munafiqun | المنافقون | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites |  | Surah 63
 @surah-65 At-Talaq | الطلاق | Talaq; Talaaq; Divorce; The Divorce |  | Surah 65
 @surah-66 At-Tahrim | التحريم | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding |  | Surah 66
 @surah-68 Al-Qalam | القلم | Qalam; Kalam; The Pen; Pen; Nun; Nun wal Qalam |  | Surah 68
@@ -105,16 +103,17 @@ level: 5
 @surah-76 Al-Insan | الإنسان | Insan; Insaan; Ad-Dahr; Dahr; Man; The Human; Human |  | Surah 76
 @surah-79 An-Nazi'at | النازعات | Naziat; Naazi'aat; Those Who Drag Forth; Those Who Pull Out; The Snatchers |  | Surah 79
 @surah-82 Al-Infitar | الانفطار | Infitar; Infitaar; The Cleaving; The Cleaving Asunder; The Bursting Apart |  | Surah 82
-@surah-83 Al-Mutaffifin | المطففين | Mutaffifin; Mutaffifeen; Mutaffifun; Tatfif; The Defrauders; The Cheats; Those Who Give Less |  | Surah 83
 @surah-84 Al-Inshiqaq | الانشقاق | Inshiqaq; Inshiqaaq; The Splitting Open; The Sundering; The Rending Asunder |  | Surah 84
 @surah-85 Al-Buruj | البروج | Buruj; Burooj; The Constellations; The Mansions of the Stars; The Great Stars |  | Surah 85
 @surah-86 At-Tariq | الطارق | Tariq; Taariq; Tarik; The Night-Comer; The Nightcomer; The Morning Star; The Night Star |  | Surah 86
 @surah-90 Al-Balad | البلد | Balad; The City; City; The Land |  | Surah 90
+level: 5
+@surah-63 Al-Munafiqun | المنافقون | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites |  | Surah 63
+@surah-83 Al-Mutaffifin | المطففين | Mutaffifin; Mutaffifeen; Mutaffifun; Tatfif; The Defrauders; The Cheats; Those Who Give Less |  | Surah 83
 @surah-15 Al-Hijr | الحجر | Hijr; The Rocky Tract; Rocky Tract; The Stoneland |  | Surah 15
 @surah-26 Ash-Shu'ara | الشعراء | Shuara; Shuaraa; Shoara; The Poets; Poets |  | Surah 26
 @surah-34 Saba | سبأ | Saba'; Sheba |  | Surah 34
 @surah-35 Fatir | فاطر | Faatir; The Originator; Originator; Al-Mala'ikah; Malaikah; The Angels |  | Surah 35
-level: 6
 @surah-37 As-Saffat | الصافات | Saffat; Saaffaat; Those Ranged in Ranks; Those Who Set the Ranks |  | Surah 37
 @surah-40 Ghafir | غافر | Ghaafir; The Forgiver; Forgiver; Al-Mu'min; Mumin; The Believer |  | Surah 40
 @surah-41 Fussilat | فصلت | Fusilat; Fussilaat; Explained in Detail; Ha Mim Sajdah; Hamim Sajdah; Ha-Mim As-Sajdah |  | Surah 41
@@ -123,6 +122,7 @@ level: 6
 @surah-44 Ad-Dukhan | الدخان | Dukhan; Dukhaan; The Smoke; Smoke |  | Surah 44
 @surah-51 Adh-Dhariyat | الذاريات | Dhariyat; Dhaariyaat; Zariyat; Thariyat; The Winnowing Winds; The Scattering Winds; The Scatterers |  | Surah 51
 @surah-77 Al-Mursalat | المرسلات | Mursalat; Mursalaat; Those Sent Forth; The Emissaries; Those Sent |  | Surah 77
+level: 6
 @surah-45 Al-Jathiyah | الجاثية | Jathiya; Jaathiyah; The Kneeling; The Crouching; Kneeling |  | Surah 45
 @surah-46 Al-Ahqaf | الأحقاف | Ahqaf; Ahqaaf; The Wind-Curved Sandhills; The Sand Dunes; The Dunes; Sand Dunes |  | Surah 46
 @surah-58 Al-Mujadilah | المجادلة | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading |  | Surah 58
@@ -149,6 +149,7 @@ Whale / large fish | حوت | Whale; Fish; Big fish; Large fish; Hut; Hoot | The
 Birds | طير | Bird; Tayr; Ababil; Ababeel; Ababil birds |  | Qur'an 67:19; 105:3
 Pig | خنزير | Pigs; Swine; Pork; Khinzir; Hog |  | Qur'an 2:173; 5:60
 Hoopoe | هدهد | Hudhud; Hud-hud; Hoopoe bird |  | Qur'an 27:20
+Calf | عجل | Golden calf; Ijl; Calves |  | Qur'an 2:51; 11:69
 level: 3
 Snake | حية | Snakes; Serpent; Hayyah; Thuban; Thu'ban; ثعبان |  | Qur'an 20:20; 7:107
 Horse | خيل | Horses; Khayl; Khail; Steed; Steeds |  | Qur'an 16:8; 3:14
@@ -158,20 +159,19 @@ Wolf | ذئب | Wolves; Dhib; Dhi'b; Zeeb |  | Qur'an 12:13-17
 Raven / crow | غراب | Raven; Crow; Ghurab; Ghuraab |  | Qur'an 5:31
 Sheep | ضأن | Ewe; Ewes; Ghanam; Da'n; Naja; نعجة; غنم |  | Qur'an 6:143; 20:18; 38:23
 level: 4
-Calf | عجل | Golden calf; Ijl; Calves |  | Qur'an 2:51; 11:69
 Mule | بغال | Mules; Bighal; Baghl |  | Qur'an 16:8
 Fly | ذباب | Flies; Housefly; Dhubab; Zubab |  | Qur'an 22:73
 Mosquito / gnat | بعوضة | Mosquito; Mosquitoes; Gnat; Gnats; Baudah; Ba'udah |  | Qur'an 2:26
 Locust | جراد | Locusts; Jarad |  | Qur'an 7:133; 54:7
 Frog | ضفادع | Frogs; Dafadi; Difda |  | Qur'an 7:133
-level: 5
 Goat | معز | Goats; Maz; Ma'z |  | Qur'an 6:143
+level: 5
 Lice | قمل | Louse; Qummal; Vermin |  | Qur'an 7:133
 Quail | سلوى | Quails; Salwa |  | Qur'an 2:57; 7:160; 20:80
 Moth | فراش | Moths; Butterfly; Butterflies; Farash |  | Qur'an 101:4
+Termite / woodworm | دابة الأرض | Termite; Termites; Woodworm; Dabbat al-Ard | The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm. | Qur'an 34:14
 level: 6
 Lion | قسورة | Lions; Qaswarah; Qaswara | Many exegetes read qaswarah as 'lion'; others understand it as hunters or archers. | Qur'an 74:51
-Termite / woodworm | دابة الأرض | Termite; Termites; Woodworm; Dabbat al-Ard | The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm. | Qur'an 34:14
 near:
 Cat | Cats appear in hadith (e.g. the hadith of the woman and the cat), not in the Qur'an. | Cats; Kitten
 Ram | Qur'an 37:107 speaks of 'a great sacrifice' without naming the animal. | Sheep ram
@@ -476,14 +476,14 @@ People of Ibrahim | قوم إبراهيم | Qawm Ibrahim; People of Abraham |  |
 Companions of the Right | أصحاب اليمين | Ashab al-Yamin; Ashab al-Maymanah; People of the right hand |  | Al-Waqi'ah 56:8, 27
 Companions of the Left | أصحاب الشمال | Ashab al-Shimal; Ashab al-Mash'amah; People of the left hand |  | Al-Waqi'ah 56:9, 41
 The Foremost | السابقون | Al-Sabiqun; Sabiqun; Those foremost |  | Al-Waqi'ah 56:10
+People of the Heights | أصحاب الأعراف | Ashab al-A'raf; People of al-A'raf; Companions of the Heights |  | Al-A'raf 7:46
 level: 5
 The Tribes (al-Asbat) | الأسباط | Asbat; Al-Asbat; Twelve tribes | The tribes descended from Ya'qub | Al-Baqarah 2:136
 People of Tubba' | قوم تبع | Qawm Tubba'; Tubba; People of Tubba |  | Al-Dukhan 44:37; Qaf 50:14
-People of the Heights | أصحاب الأعراف | Ashab al-A'raf; People of al-A'raf; Companions of the Heights |  | Al-A'raf 7:46
-level: 6
-People of al-Rass | أصحاب الرس | Ashab al-Rass; Companions of the Well; People of the Rass |  | Al-Furqan 25:38; Qaf 50:12
 Owners of the orchard | أصحاب البستان | Owners of the garden; Owners of the orchard in Surah al-Qalam | The owners who meant to keep the harvest from the poor | Al-Qalam 68:17
 People of the town in Ya-Sin | أصحاب القرية | Ashab al-Qaryah; Companions of the town; People of the town |  | Ya-Sin 36:13
+level: 6
+People of al-Rass | أصحاب الرس | Ashab al-Rass; Companions of the Well; People of the Rass |  | Al-Furqan 25:38; Qaf 50:12
 near:
 Qarun | Qarun was one man, not a people (Al-Qasas 28:76). | Korah
 Arabs | The Qur'an names the Bedouins (al-A'rab), not the Arabs as a people. | Al-Arab; Arab
@@ -581,8 +581,8 @@ Gharib al-Qur'an | غريب القرآن | Rare words of the Qur'an |
 Munasabat | المناسبات | Munasabah; Coherence | The links between verses and surahs
 Amthal al-Qur'an | أمثال القرآن | Parables of the Qur'an |
 Aqsam al-Qur'an | أقسام القرآن | Oaths of the Qur'an |
-level: 5
 Qasas al-Qur'an | قصص القرآن | Stories of the Qur'an |
+level: 5
 Fawatih al-suwar | فواتح السور | Openings of the surahs |
 I'rab al-Qur'an | إعراب القرآن | Grammatical analysis of the Qur'an |
 Mutawatir reading | القراءة المتواترة | Mutawatir; Mass-transmitted reading | A reading transmitted by so many that error is ruled out
@@ -641,9 +641,9 @@ Hams | الهمس | Whisper | A quality of letters said with escaping breath
 Jahr | الجهر | Audibility |
 Isti'la' | الاستعلاء | Isti'la; Elevation |
 Istifal | الاستفال | Lowering |
-level: 6
 Itbaq | الإطباق | Adhesion |
 Safir | الصفير | Whistling | The quality of sad, zay and sin
+level: 6
 Tafashshi | التفشي | Spreading | The quality of shin
 Istitalah | الاستطالة | Elongation of dad | The quality of dad
 Takrir | التكرير | Repetition; Trill | The quality of ra'
@@ -666,20 +666,20 @@ Al-Huda | الهدى | Guidance; Huda |  | Al-Baqarah 2:2
 Al-Nur | النور | The Light |  | Al-Nisa' 4:174
 Al-Shifa' | الشفاء | Healing; Shifa |  | Yunus 10:57; Al-Isra' 17:82
 Al-Rahmah | الرحمة | Mercy |  | Yunus 10:57
-Al-Tanzil | التنزيل | The Revelation sent down |  | Al-Shu'ara' 26:192
+Kalam Allah | كلام الله | Kalamullah; The Speech of Allah; The Word of Allah |  | Al-Tawbah 9:6
 level: 3
+Al-Tanzil | التنزيل | The Revelation sent down |  | Al-Shu'ara' 26:192
 Al-Karim | الكريم | The Noble |  | Al-Waqi'ah 56:77
 Al-Majid | المجيد | The Glorious |  | Qaf 50:1; Al-Buruj 85:21
 Al-Mubin | المبين | The Clear |  | Al-Ma'idah 5:15
 Al-'Aziz | العزيز | The Mighty |  | Fussilat 41:41
 Al-Hakim | الحكيم | The Wise |  | Ya-Sin 36:2
 Al-Mubarak | المبارك | The Blessed |  | Al-An'am 6:92; Sad 38:29
-Kalam Allah | كلام الله | Kalamullah; The Speech of Allah; The Word of Allah |  | Al-Tawbah 9:6
 Al-Haqq | الحق | The Truth |  | Al-Isra' 17:105
-Al-Burhan | البرهان | The Proof |  | Al-Nisa' 4:174
-Al-Bayan | البيان | The Declaration |  | Al 'Imran 3:138
 Al-Wahy | الوحي | Revelation |  | Al-Anbiya' 21:45
 level: 4
+Al-Burhan | البرهان | The Proof |  | Al-Nisa' 4:174
+Al-Bayan | البيان | The Declaration |  | Al 'Imran 3:138
 Al-Maw'izah | الموعظة | The Admonition; Mau'izah |  | Yunus 10:57
 Habl Allah | حبل الله | The rope of Allah | Explained as the Qur'an by Ibn Mas'ud | Al 'Imran 3:103
 Al-Ruh | الروح | The Spirit | "We have revealed to you a spirit of Our command" | Al-Shura 42:52
@@ -697,11 +697,11 @@ Al-Hikmah | الحكمة | Wisdom |  | Al-Qamar 54:5
 Al-Hukm | الحكم | The Judgement | "a judgement in Arabic" | Al-Ra'd 13:37
 Al-Qawl al-Fasl | القول الفصل | The decisive word |  | Al-Tariq 86:13
 Al-Naba' al-'Azim | النبأ العظيم | The Great News |  | Sad 38:67
+Al-'Arabi | العربي | The Arabic Qur'an |  | Yusuf 12:2
 level: 6
 Al-Sidq | الصدق | The truth brought | "he who brought the truth" | Al-Zumar 39:33
 Al-'Ajab | العجب | The Wondrous | Named so by the jinn: "a wondrous Qur'an" | Al-Jinn 72:1
 Al-Bushra | البشرى | Glad tidings |  | Al-Nahl 16:89
-Al-'Arabi | العربي | The Arabic Qur'an |  | Yusuf 12:2
 near:
 Al-Mushaf | A name for a written copy, used by the Companions, not a name the Qur'an gives itself. | Mushaf
 Al-Tawrah | The scripture given to Musa. | Torah; Tawrat
@@ -739,6 +739,8 @@ Jannat al-Ma'wa | جنة المأوى | Al-Ma'wa |  | Al-Najm 53:15
 The seven gates of Hell | أبواب جهنم السبعة | Seven gates |  | Al-Hijr 15:44
 The gates of Paradise | أبواب الجنة | Eight gates | The Qur'an mentions its gates; the hadith give their number as eight | Al-Zumar 39:73
 Rivers of milk, honey, wine and water | أنهار الجنة | Rivers of Paradise |  | Muhammad 47:15
+Sidrat al-Muntaha | سدرة المنتهى | The Lote Tree of the Boundary | Beside it is the Garden of Refuge | Al-Najm 53:14-15
+Al-A'raf | الأعراف | The Heights | Between Paradise and Hell | Al-A'raf 7:46
 level: 4
 Dar al-Salam | دار السلام | Abode of Peace |  | Yunus 10:25
 Jannat al-Na'im | جنات النعيم | Gardens of Bliss; Na'im |  | Luqman 31:8
@@ -746,8 +748,6 @@ Dar al-Muqamah | دار المقامة | Abode of Permanence |  | Fatir 35:35
 Dar al-Khuld | دار الخلد | Abode of Eternity | Used of Hell in 41:28 | Fussilat 41:28
 'Illiyyin | عليين | Illiyyun; Illiyin |  | Al-Mutaffifin 83:18-19
 Sijjin | سجين | Sijeen |  | Al-Mutaffifin 83:7-8
-Sidrat al-Muntaha | سدرة المنتهى | The Lote Tree of the Boundary | Beside it is the Garden of Refuge | Al-Najm 53:14-15
-Al-A'raf | الأعراف | The Heights | Between Paradise and Hell | Al-A'raf 7:46
 level: 5
 Ghislin | غسلين | Ghisleen | A food of Hell | Al-Haqqah 69:36
 Hamim | الحميم | Hameem; Boiling water | A drink of Hell | Muhammad 47:15
@@ -846,30 +846,30 @@ Hani al-Rifa'i | هاني الرفاعي | Hani Rifai |
 Ibrahim al-Akhdar | إبراهيم الأخضر |  | A Saudi reciter, formerly an imam of the Prophet's Mosque in Madinah. Verified by Claude (for the owners).
 Raad al-Kurdi | رعد الكردي | Raad Muhammad Al Kurdi; رعد محمد الكردي | Raad al-Kurdi is a well-known contemporary Quran reciter popular for his melodious voice and online recordings. Verified by Claude (for the owners).
 Abdul Rahman al-Ossi | عبد الرحمن العوسي | Abdulrahman al-Awsi; Abdul Rahman al-Awsi; Abdurrahman al-Ossi; Abdulrahman Al Ossi | Abdul Rahman al-Ossi is a well-known contemporary reciter famous for his emotional recitation style. Verified by Claude (for the owners).
-level: 4
 Idris Abkar | إدريس أبكر | Idrees Abkar |
 Khalid al-Jalil | خالد الجليل | Khaled al-Jalil |
-'Abdullah Basfar | عبد الله بصفر | Abdullah Basfar |
 Muhammad Jibril | محمد جبريل | Mohamed Gebril | Egyptian reciter
 Salah Bukhatir | صلاح بوخاطر | Salah Bukhatir | Emirati reciter
-Bandar Baleela | بندر بليلة | Bandar Balila | Imam at the Masjid al-Haram
-Salah al-Budayr | صلاح البدير | Salah al-Budair | Imam at the Prophet's Mosque
 'Ali al-Hudhayfi | علي الحذيفي | Ali al-Huthaify; Hudhaifi | Imam at the Prophet's Mosque
 'Abdullah al-Juhani | عبد الله الجهني | Abdullah Juhany | Imam at the Masjid al-Haram
+level: 4
+'Abdullah Basfar | عبد الله بصفر | Abdullah Basfar |
+Bandar Baleela | بندر بليلة | Bandar Balila | Imam at the Masjid al-Haram
+Salah al-Budayr | صلاح البدير | Salah al-Budair | Imam at the Prophet's Mosque
 Abdulwadud Haneef | عبد الودود حنيف | Abdul Wadud Haneef; Abdulwadood Haneef | Abdulwadud Haneef is a well-known contemporary Saudi Qur'an reciter and former imam. Verified by Claude (for the owners).
-level: 5
 Muhammad al-Luhaydan | محمد اللحيدان | Muhammad al-Luhaidan |
 Mahmud 'Ali al-Banna | محمود علي البنا | Mahmoud Ali al-Banna | Egyptian reciter (d. 1985)
-Muhammad Mahmud al-Tablawi | محمد محمود الطبلاوي | Tablawi; Mohamed el-Tablawy | Egyptian reciter (d. 2020)
-Abu al-'Aynayn Shu'aysha' | أبو العينين شعيشع | Abul Ainain Shuaisha | Egyptian reciter (d. 2011)
-Ahmad Na'ina | أحمد نعينع | Ahmed Naina | Egyptian reciter
 Khalifa al-Tunaiji | خليفة الطنيجي | Khalifa Altunaiji | Emirati reciter
 'Abd al-Bari al-Thubayti | عبد الباري الثبيتي | Abdulbari ath-Thubaity | Imam at the Prophet's Mosque
-level: 6
 Mansur al-Salimi | منصور السالمي | Mansour al-Salimi |
 'Abd al-Rashid Sufi | عبد الرشيد صوفي | Abdul Rashid Sufi | Somali reciter known for recording several readings
 Nourin Mohamed Siddig | نورين محمد صديق | Noreen Mohammad Siddiq | Sudanese reciter of the reading of al-Duri (d. 2020)
 Hazza al-Balushi | هزاع البلوشي | Hazza al-Balushi | Emirati reciter
+level: 5
+Muhammad Mahmud al-Tablawi | محمد محمود الطبلاوي | Tablawi; Mohamed el-Tablawy | Egyptian reciter (d. 2020)
+Abu al-'Aynayn Shu'aysha' | أبو العينين شعيشع | Abul Ainain Shuaisha | Egyptian reciter (d. 2011)
+Ahmad Na'ina | أحمد نعينع | Ahmed Naina | Egyptian reciter
+level: 6
 Ibn al-Jazari | ابن الجزري | Shams al-Din Ibn al-Jazari; Muhammad ibn Muhammad al-Jazari | Master of the ten readings and author of al-Nashr and the Jazariyyah (d. 833 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 Al-Shatibi | الشاطبي | Imam al-Shatibi; Al-Qasim ibn Firruh al-Shatibi | Master reciter of al-Andalus and Cairo, author of the Shatibiyyah on the seven readings (d. 590 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 === quran-names-of-allah
@@ -963,6 +963,11 @@ Al-Basit | الباسط | Basit; Baasit | The Extender
 Al-Khafid | الخافض | Khafid | The Abaser
 Al-Rafi' | الرافع | Rafi; Raafi' | The Exalter
 Al-Mu'izz | المعز | Muizz; Mu'izz | The Bestower of Honour
+Al-Mawla | المولى | Mawla; Maula | The Patron (Al-Anfal 8:40)
+Al-Nasir | النصير | Nasir; Naseer | The Helper (Al-Anfal 8:40)
+Al-Qarib | القريب | Qarib; Qareeb | The Near (Al-Baqarah 2:186)
+Al-Jamil | الجميل | Jamil; Jameel | The Beautiful (Muslim 91)
+Al-Shafi | الشافي | Shafi | The Healer (al-Bukhari 5675)
 level: 5
 Al-Mudhill | المذل | Mudhill; Muzill | The Humiliator
 Al-Ba'ith | الباعث | Baith; Ba'ith | The Resurrector
@@ -983,22 +988,17 @@ Al-Mughni | المغني | Mughni | The Enricher
 Al-Mani' | المانع | Mani; Maani' | The Preventer
 Al-Darr | الضار | Darr; Daarr | The Distresser
 Al-Nafi' | النافع | Nafi; Naafi' | The Benefactor
-level: 6
 Al-Ilah | الإله | Ilah; Ilaah | The God (from the Qur'an)
-Al-Akram | الأكرم | Akram | The Most Generous (Al-'Alaq 96:3)
-Al-Mawla | المولى | Mawla; Maula | The Patron (Al-Anfal 8:40)
-Al-Nasir | النصير | Nasir; Naseer | The Helper (Al-Anfal 8:40)
 Al-Qahir | القاهر | Qahir | The Irresistible (Al-An'am 6:18)
 Al-Muhit | المحيط | Muhit; Muheet | The Encompassing (Fussilat 41:54)
-Al-Qarib | القريب | Qarib; Qareeb | The Near (Al-Baqarah 2:186)
-Al-Fatir | الفاطر | Fatir | The Originator of the heavens (Fatir 35:1)
 Al-Khallaq | الخلاق | Khallaq | The Supreme Creator (Al-Hijr 15:86)
-Al-Mubin | المبين | Mubin; Mubeen | The Manifest Truth (Al-Nur 24:25)
 Al-Witr | الوتر | Witr | The Odd, the One (al-Bukhari 6410)
-Al-Jamil | الجميل | Jamil; Jameel | The Beautiful (Muslim 91)
 Al-Tayyib | الطيب | Tayyib | The Good, the Pure (Muslim 1015)
+level: 6
+Al-Akram | الأكرم | Akram | The Most Generous (Al-'Alaq 96:3)
+Al-Fatir | الفاطر | Fatir | The Originator of the heavens (Fatir 35:1)
+Al-Mubin | المبين | Mubin; Mubeen | The Manifest Truth (Al-Nur 24:25)
 Al-Rafiq | الرفيق | Rafiq; Rafeeq | The Gentle (al-Bukhari 6927)
-Al-Shafi | الشافي | Shafi | The Healer (al-Bukhari 5675)
 Al-Mannan | المنان | Mannan | The Bestower of Favours (Abu Dawud 1495)
 === quran-makki-surahs
 prompt: Name a Makki surah (revealed before the Hijrah)
@@ -1030,6 +1030,7 @@ level: 2
 @surah-108 Al-Kawthar | الكوثر | Kawthar; Kauthar; Kausar; Kawsar; Kowsar; Abundance; The Abundance; Plenty |  | Surah 108
 @surah-109 Al-Kafirun | الكافرون | Kafirun; Kafiroon; Kaafiroon; Kafiruun; The Disbelievers; Disbelievers; The Unbelievers |  | Surah 109
 @surah-111 Al-Masad | المسد | Masad; Al-Lahab; Lahab; Abu Lahab; Tabbat; Tabbat Yada; The Palm Fibre; The Palm Fiber; Palm Fibre; The Flame |  | Surah 111
+@surah-96 Al-'Alaq | العلق | Alaq; The Clot; The Clinging Clot; The Embryo; Iqra |  | Surah 96
 level: 3
 @surah-6 Al-An'am | الأنعام | Anam; Anaam; The Cattle; Cattle; Livestock |  | Surah 6
 @surah-7 Al-A'raf | الأعراف | Araf; Aaraf; The Heights; Heights |  | Surah 7
@@ -1059,7 +1060,6 @@ level: 4
 @surah-92 Al-Layl | الليل | Layl; Lail; The Night; Night |  | Surah 92
 @surah-94 Ash-Sharh | الشرح | Sharh; Inshirah; Al-Inshirah; Alam Nashrah; Alam Nashrah Laka; The Opening Up; The Expansion; The Relief; The Consolation; Solace |  | Surah 94
 @surah-95 At-Tin | التين | Tin; Teen; The Fig; The Fig Tree; Fig |  | Surah 95
-@surah-96 Al-'Alaq | العلق | Alaq; The Clot; The Clinging Clot; The Embryo; Iqra |  | Surah 96
 @surah-100 Al-'Adiyat | العاديات | Adiyat; Aadiyat; The Chargers; The Coursers; The War Horses; The Charging Steeds; The Runners |  | Surah 100
 @surah-101 Al-Qari'ah | القارعة | Qariah; Qari'a; Qaria; The Calamity; The Striking Hour; The Striking Calamity; The Clatterer |  | Surah 101
 @surah-102 At-Takathur | التكاثر | Takathur; Takasur; Takaathur; Rivalry in World Increase; The Piling Up; Competition in Increase; Vying for Increase |  | Surah 102
