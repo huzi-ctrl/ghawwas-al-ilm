@@ -58,7 +58,17 @@ jobs:
         run: npm run db:migrate
       - name: Deploy
         if: steps.secrets.outputs.ready == 'true'
-        run: npm run deploy
+        run: |
+          npm run build:site
+          # A page opened before this deploy still asks for the live version's stylesheet and
+          # script (their names change with every build). Upload those too, so such a page keeps
+          # its styling until it is next loaded, instead of showing unstyled (18 December 2026).
+          for f in $(curl -fsS https://ghawwas-al-ilm.co.uk/ | grep -o 'assets/app\.[0-9a-f]*\.\(css\|js\)' | sort -u); do
+            if [ ! -f "dist/site/$f" ]; then
+              curl -fsS -o "dist/site/$f" "https://ghawwas-al-ilm.co.uk/$f" && echo "kept $f" || echo "could not keep $f"
+            fi
+          done
+          npx wrangler deploy
       - name: Health check
         if: steps.secrets.outputs.ready == 'true'
         run: |

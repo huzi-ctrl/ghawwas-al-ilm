@@ -4,6 +4,13 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: pages left open survive a deploy
+
+- A page opened before a deploy asks for that version's stylesheet and script, whose names change
+  with every build; after the deploy they were gone, and the page showed unstyled (seen on a
+  phone). The deploy now uploads the live version's two files alongside the new ones
+  (`.github/workflows/deploy.yml`), so an open page keeps working until it is next loaded.
+
 ## 18 December 2026: fixes from the 17 December retest
 
 - **The breath holds while you read why an answer wasn't accepted**: 5 seconds (`NOTICE_HOLD_MS`
