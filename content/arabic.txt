@@ -805,7 +805,6 @@ Muwashshah | الموشح | Muwashshah | A strophic Andalusi form
 Zajal | الزجل | Zajal | A strophic form in colloquial Arabic
 level: 5
 Al-Mudari' | المضارع | Mudari | A metre
-Al-Muqtadab | المقتضب | Muqtadab | A metre
 Al-Mujtathth | المجتث | Mujtath | A metre
 Zihaf | الزحاف | Zihaf | A permitted change in a foot
 'Illah | العلة | Illa | A fixed change at the end of a line
@@ -813,7 +812,10 @@ Watad | الوتد | Peg | A unit of three letters
 Sabab | السبب | Cord | A unit of two letters
 Urjuzah | الأرجوزة | Urjuza | A poem in rajaz
 level: 6
-Nathr | النثر | Prose |
+Al-Muqtadab | المقتضب | Muqtadab | A metre
+near:
+Nathr | Nathr is prose, the opposite of verse: it has no metre, so it is not a term of prosody. | Prose; النثر
+
 === arabic-poets
 prompt: Name a poet who wrote in Arabic
 ar: اذكر شاعرًا نظم بالعربية
@@ -892,12 +894,12 @@ Nasta'liq | النستعليق | Nastaliq | The Persian hanging script
 Maghribi | المغربي | Maghrebi | The script of North Africa
 level: 3
 Muhaqqaq | المحقق | Muhaqqaq | One of the six classical scripts
-Riqa' | الرقاع | Riqa' (classical) | One of the six classical scripts
 Ta'liq | التعليق | Taliq | A Persian hanging script
 Diwani Jali | الديواني الجلي | Jali Diwani | An ornamental form of Diwani
 Hijazi | الحجازي | Hijazi | The earliest Qur'anic script
 Tughra | الطغراء | Tughra | The Ottoman sultan's calligraphic monogram
 level: 4
+Riqa' | الرقاع | Riqa' (classical) | One of the six classical scripts
 Rayhani | الريحاني | Rayhan | One of the six classical scripts
 Tawqi' | التوقيع | Tawqi | One of the six classical scripts
 Shikasta | الشكسته | Shikaste | A broken Persian cursive
@@ -1090,9 +1092,9 @@ Baghlah | بغلة | Baghla | A large ocean-going dhow
 Jalbut | جالبوت | Jalibut; Jolly boat | A kind of dhow
 Hayrat | هيرات | Hayr | Pearl oyster beds (Gulf)
 Al-Qaffal | القفال | Qafal | The fleet's return at the season's end (Gulf)
-? Dayyin | ديين | Diyin; Deyin | The diver's basket for oysters (Gulf); check the spelling
-? Hajar | حجر الغوص | Diving stone | The stone weight that takes the diver down (Gulf); check the term
-? Al-Dashsha | الدشة | Dasha | The fleet's departure at the season's start (Gulf); check the term
+Dayyin | ديين | Diyin; Deyin | The diver's basket for oysters (Gulf)
+Hajar | حجر الغوص | Diving stone | The stone weight that takes the diver down (Gulf)
+Al-Dashsha | الدشة | Dasha | The fleet's departure at the season's start (Gulf)
 === arabic-time-words
 prompt: Name a word for a time in Arabic: a time of day, a day, a month or a season
 ar: اذكر كلمة عربية تدل على وقت: وقت من اليوم أو يوم أو شهر أو فصل

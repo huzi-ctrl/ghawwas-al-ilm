@@ -4,6 +4,19 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: the last content checks settled
+
+- The 18 answers marked `?` are settled and the marks cleared. They were checked against the early
+  sirah, the catalogues and Gulf pearling usage. The emigrants to Abyssinia Hisham ibn al-'As,
+  Umaymah bint Khalaf (also Umaynah, now accepted) and 'Ayyash ibn Abi Rabi'ah are in Ibn Ishaq's
+  list. The book attributions and dates are right. Al-Ghazali's doubtful works, Taha and Yasin, the
+  market du'a and the wedding-night prayer stay, with notes saying they are disputed. The pearling
+  terms are right.
+- Held-back regrades decided: Shurahbil ibn Hasanah (Abyssinia) 6 → 5, Ibn 'Abbas (governors)
+  5 → 4, Riqa' (calligraphy) 3 → 4. The rest stay as they were.
+- arabic-prosody: Nathr (prose) is no longer an answer but a near miss that says why. Al-Muqtadab
+  takes its place at level 6.
+
 ## 18 December 2026: an answer typed but not sent is checked when the breath runs out
 
 - The game keeps what is in the answer box (`draft`, `src/lib/game.ts`). When the breath runs out,

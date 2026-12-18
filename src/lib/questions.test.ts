@@ -140,7 +140,7 @@ describe("the expanded bank", () => {
     }
   });
 
-  it("marks nothing as verified: every question is a draft and doubtful answers are flagged", () => {
+  it("marks nothing as verified: every question is a draft, and any flagged answer says what to check", () => {
     for (const q of QUESTION_BANK.questions) {
       expect(q.status, q.id).toBe("draft");
       for (const a of q.answers) {
@@ -148,8 +148,7 @@ describe("the expanded bank", () => {
         if (a.review) expect(a.note, `${q.id}/${a.id}: a flagged answer says what to check`).toBeTruthy();
       }
     }
-    const flagged = QUESTIONS.flatMap((q) => q.answers.filter((a) => a.review));
-    expect(flagged.length).toBeGreaterThan(0);
+    // (Every flag was settled by the owners on 18 December 2026; new doubts are flagged with "?".)
   });
 
   it("keeps retired questions out of play but still able to show old dives", () => {
