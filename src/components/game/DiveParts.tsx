@@ -201,6 +201,7 @@ export function AnswerBox({
   onSubmit,
   onSkip,
   onType,
+  initial = "",
   notice,
   onAcceptSuggestion,
   onDeclineSuggestion,
@@ -210,8 +211,10 @@ export function AnswerBox({
   onSubmit: (answer: string) => void;
   /** Skips the question, or keeps the answer awaiting review if there is one. */
   onSkip: () => void;
-  /** The player typed: ends a breath held while a notice is read. */
-  onType?: () => void;
+  /** The player typed (the box's new text): kept in case the breath runs out before it is sent. */
+  onType?: (value: string) => void;
+  /** Text already typed (after a reload), so the box shows what would be checked. */
+  initial?: string;
   notice: Notice | null;
   /** "Did you mean …?" answered yes / no. */
   onAcceptSuggestion?: () => void;
@@ -219,7 +222,7 @@ export function AnswerBox({
   /** Whether this copy of the game has its server, where answers are kept for review. */
   online?: boolean;
 }) {
-  const [value, setValue] = useState("");
+  const [value, setValue] = useState(initial);
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => {
     if (!disabled) input.current?.focus({ preventScroll: true });
@@ -243,7 +246,7 @@ export function AnswerBox({
           value={value}
           onChange={(e) => {
             setValue(e.target.value);
-            onType?.();
+            onType?.(e.target.value);
           }}
           onFocus={(e) => {
             // Once the on-screen keyboard has opened, keep the answer box and its buttons in view.

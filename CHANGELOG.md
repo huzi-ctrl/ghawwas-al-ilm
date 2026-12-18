@@ -4,6 +4,14 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 18 December 2026: an answer typed but not sent is checked when the breath runs out
+
+- The game keeps what is in the answer box (`draft`, `src/lib/game.ts`). When the breath runs out,
+  an answer left there is taken as if sent at the last moment: it scores if right, ends the
+  question with its explanation if wrong, and goes to the answer checker if unknown (with no
+  breath left, the checker's verdict ends the question). An empty box is still "out of breath".
+  An answer sent a moment too late is treated the same way. The rules sheet says so.
+
 ## 18 December 2026: pages left open survive a deploy
 
 - A page opened before a deploy asks for that version's stylesheet and script, whose names change
