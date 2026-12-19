@@ -1,14 +1,18 @@
-// A live multiplayer room (String of Pearls, src/lib/room.ts): one Durable Object per room code.
+// A live multiplayer room (Halaqa, src/lib/room.ts): one Durable Object per room code.
 //
 // It keeps the room's state, talks to each player over a WebSocket (hibernating between messages,
-// so an idle room costs nothing), runs the turn's breath with an alarm, and asks the answer
-// checker about answers that are not on the list: past verdicts answer at once; a fresh check holds
-// the breath (once a turn) for at most ROOM_CHECK_CAP_MS, within the rooms' daily share of checks.
+// so an idle room costs nothing), runs each question's time and the reveal after it with an alarm,
+// and asks the answer checker about answers that are not on the list: past verdicts answer at
+// once; a fresh check may finish up to ROOM_CHECK_CAP_MS after the question's time is up, within
+// the rooms' daily share of checks.
 //
-// Messages from a player:   {type:"hello", key, name}   {type:"start"}   {type:"answer", text}   {type:"rematch"}
-//                           {type:"typing", text}       (what the player whose turn it is has typed so far)
-// Messages to a player:     {type:"state", room}        {type:"error", error}   {type:"typing", playerId, text}
-// Typing is passed straight on to the others and never stored.
+// Messages from a player:   {type:"hello", key, name}   {type:"settings", settings}   {type:"start"}
+//                           {type:"answer", text}       {type:"next"}   {type:"rematch"}
+//                           {type:"typing"}             (the player is typing: no text is sent)
+// Messages to a player:     {type:"state", room}        {type:"error", error}   {type:"typing", playerId}
+// Typing is passed straight on to the others and never stored; what is typed never leaves the
+// player's device until they send it, and other players' answers are shown only once the question
+// is over (viewFor).
 // `key` is a random secret kept on the player's device; their id in the room is a hash of it, so
 // seeing someone's id does not let you take their seat.
 
@@ -19,16 +23,19 @@ import type { Question } from "../src/lib/questions";
 import {
   checked,
   cleanName,
+  configure,
+  defaultSettings,
   disconnect,
   join,
   newRoom,
+  next,
+  nextWake,
   rematch,
   ROOM_CHECK_CAP_MS,
-  ROOM_EASY_TURN_MS,
-  ROOM_TURN_MS,
+  ROOM_QUESTION_COUNTS,
   start,
   submit,
-  timeout,
+  tick,
   viewFor,
   type CheckVerdict,
   type RoomState,
@@ -42,8 +49,8 @@ interface RoomEnv extends Env {
 
 /** A room nobody has been in for this long is forgotten. */
 const IDLE_MS = 60 * 60_000;
-/** Questions dealt for one game (the game rarely gets through them all). */
-const DECK_SIZE = 20;
+/** Questions dealt for one game: as many as the longest game asks. */
+const DECK_SIZE = Math.max(...ROOM_QUESTION_COUNTS);
 
 interface Attachment {
   playerId?: string;
@@ -72,14 +79,14 @@ function dealDeck(easy: boolean): string[] {
 
 export class DiveRoom extends DurableObject<RoomEnv> {
   private room: RoomState | null = null;
-  private easy = false;
   private loaded = false;
   private readonly questions = new Map<string, Question | null>();
 
   private async load(): Promise<RoomState | null> {
     if (!this.loaded) {
       this.room = (await this.ctx.storage.get<RoomState>("room")) ?? null;
-      this.easy = (await this.ctx.storage.get<boolean>("easy")) ?? false;
+      // A room saved by the earlier game (String of Pearls) has no settings: start it afresh.
+      if (this.room && !this.room.settings) this.room = null;
       this.loaded = true;
     }
     return this.room;
@@ -98,12 +105,11 @@ export class DiveRoom extends DurableObject<RoomEnv> {
   private async save(next: RoomState): Promise<void> {
     this.room = next;
     await this.ctx.storage.put("room", next);
-    if (next.phase === "playing" && next.turnEndsAt !== null) await this.ctx.storage.setAlarm(next.turnEndsAt);
-    else await this.ctx.storage.setAlarm(Date.now() + IDLE_MS);
+    await this.ctx.storage.setAlarm(nextWake(next) ?? Date.now() + IDLE_MS);
     for (const socket of this.ctx.getWebSockets()) {
       const { playerId } = (socket.deserializeAttachment() as Attachment | null) ?? {};
       // `now` lets each player count the breath down by the server's clock, not their own.
-      if (playerId) socket.send(JSON.stringify({ type: "state", room: viewFor(next, playerId), easy: this.easy, now: Date.now() }));
+      if (playerId) socket.send(JSON.stringify({ type: "state", room: viewFor(next, playerId), now: Date.now() }));
     }
   }
 
@@ -113,10 +119,8 @@ export class DiveRoom extends DurableObject<RoomEnv> {
       // A new room under a fresh code; refused if the code is taken.
       if (await this.load()) return new Response("taken", { status: 409 });
       const body = (await request.json().catch(() => null)) as { code?: string; easy?: boolean } | null;
-      this.easy = body?.easy === true;
-      this.room = newRoom(String(body?.code ?? ""), this.easy ? ROOM_EASY_TURN_MS : ROOM_TURN_MS);
+      this.room = newRoom(String(body?.code ?? ""), defaultSettings(body?.easy === true));
       await this.ctx.storage.put("room", this.room);
-      await this.ctx.storage.put("easy", this.easy);
       await this.ctx.storage.setAlarm(Date.now() + IDLE_MS);
       return new Response("ok");
     }
@@ -130,7 +134,7 @@ export class DiveRoom extends DurableObject<RoomEnv> {
   async webSocketMessage(socket: RoomSocket, raw: string | ArrayBuffer): Promise<void> {
     const room = await this.load();
     if (!room || typeof raw !== "string" || raw.length > 2_000) return;
-    let message: { type?: string; key?: unknown; name?: unknown; text?: unknown };
+    let message: { type?: string; key?: unknown; name?: unknown; text?: unknown; settings?: unknown };
     try {
       message = JSON.parse(raw);
     } catch {
@@ -151,17 +155,23 @@ export class DiveRoom extends DurableObject<RoomEnv> {
     if (!playerId) return fail("say_hello");
     const now = Date.now();
 
+    if (message.type === "settings") {
+      const set = configure(this.room!, playerId, message.settings);
+      if (set.error) return fail(set.error);
+      return this.save(set.state);
+    }
     if (message.type === "start") {
-      const started = start(this.room!, playerId, dealDeck(this.easy), now);
+      const started = start(this.room!, playerId, dealDeck(this.room!.settings.easy), now);
       if (started.error) return fail(started.error);
       return this.save(started.state);
     }
+    if (message.type === "next") return this.save(next(this.room!, playerId, now));
     if (message.type === "rematch") return this.save(rematch(this.room!, playerId));
-    if (message.type === "typing" && typeof message.text === "string") {
-      // Only the diver whose turn it is, while the game is on; passed on, never stored.
+    if (message.type === "typing") {
+      // Only that the player is typing, while a question is open; passed on, never stored.
       const room = this.room!;
-      if (room.phase !== "playing" || room.turnId !== playerId) return;
-      const typing = JSON.stringify({ type: "typing", playerId, text: message.text.slice(0, 80) });
+      if (room.phase !== "question" || room.entries[playerId]?.status !== "thinking") return;
+      const typing = JSON.stringify({ type: "typing", playerId });
       for (const other of this.ctx.getWebSockets()) {
         if (other !== socket && (other.deserializeAttachment() as Attachment | null)?.playerId !== playerId) other.send(typing);
       }
@@ -172,10 +182,10 @@ export class DiveRoom extends DurableObject<RoomEnv> {
       if (!question) return fail("no_question");
       const outcome = submit(this.room!, playerId, message.text, question, now);
       if (outcome.kind === "ignored") return;
-      if (outcome.kind === "done") return this.save(outcome.state);
-      if (outcome.paused) await this.save(outcome.state);
-      const verdict = await this.check(question, message.text.trim().slice(0, 80));
-      return this.save(checked(this.room!, playerId, message.text.trim().slice(0, 80), verdict, outcome.paused, Date.now()));
+      await this.save(outcome.state);
+      if (outcome.kind === "done") return;
+      const verdict = await this.check(question, outcome.text);
+      return this.save(checked(this.room!, playerId, outcome.text, verdict, Date.now()));
     }
   }
 
@@ -205,14 +215,16 @@ export class DiveRoom extends DurableObject<RoomEnv> {
     await this.webSocketClose(socket);
   }
 
-  /** A turn's breath ran out, or the room has been idle long enough to forget. */
+  /** A question's or a reveal's time is up, or the room has been idle long enough to forget. */
   async alarm(): Promise<void> {
     const room = await this.load();
     if (!room) return;
     const now = Date.now();
-    if (room.phase === "playing" && room.turnEndsAt !== null && now >= room.turnEndsAt) return this.save(timeout(room, now));
-    if (room.phase === "playing" && room.turnEndsAt !== null) {
-      await this.ctx.storage.setAlarm(room.turnEndsAt);
+    const wake = nextWake(room);
+    if (wake !== null) {
+      const moved = tick(room, now);
+      if (moved !== room) return this.save(moved);
+      await this.ctx.storage.setAlarm(Math.max(wake, now + 50));
       return;
     }
     if (this.ctx.getWebSockets().length === 0) {

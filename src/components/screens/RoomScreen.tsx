@@ -1,14 +1,15 @@
 "use client";
 
-// Live multiplayer, String of Pearls (src/lib/room.ts): make or join a private room, wait in its
-// lobby, then take turns naming answers under one shared breath. The room itself runs on the
-// server (worker/room.ts); this screen shows it and sends the player's moves.
+// Live multiplayer, Halaqa (src/lib/room.ts): make or join a private room, choose the settings in
+// its lobby, then answer the same questions as everyone else at the same time. After each question
+// everyone's answers are shown; after the last, the totals. The room itself runs on the server
+// (worker/room.ts); this screen shows it and sends the player's moves.
 
 import { useEffect, useState, type FormEvent } from "react";
 import { useT } from "@/i18n";
 import { getQuestion } from "@/lib/questions";
-import { ROOM_MIN_PLAYERS, type FeedItem, type RoomView } from "@/lib/room";
-import { cleanRoomCode, makeRoom, saveRoomName, savedRoomName, useRoom } from "@/lib/roomClient";
+import { ROOM_MIN_PLAYERS, ROOM_QUESTION_COUNTS, ROOM_SECONDS, ROOM_TRIES, type RoomSettings, type RoomView } from "@/lib/room";
+import { cleanRoomCode, makeRoom, saveRoomName, savedRoomName, TYPING_SHOWS_MS, useRoom } from "@/lib/roomClient";
 import { TopBar } from "../chrome/TopBar";
 import { BreathMeter } from "../game/DiveParts";
 import { useGame } from "../GameProvider";
@@ -52,10 +53,11 @@ function RoomEntry({ code, onEnter }: { code: string | null; onEnter: (code: str
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const cleanName = name.replace(/\s+/g, " ").trim().slice(0, 20);
-  const make = async (easy: boolean) => {
+  const make = async () => {
     if (!cleanName) return setError("no_name");
     setBusy(true);
-    const made = await makeRoom(easy);
+    // The player's own mode is the room's first setting; the host can change it in the lobby.
+    const made = await makeRoom(settings.easy);
     setBusy(false);
     if ("code" in made) onEnter(made.code, cleanName);
     else setError(made.error);
@@ -77,15 +79,9 @@ function RoomEntry({ code, onEnter }: { code: string | null; onEnter: (code: str
         <span className="toggle-label">{t.room.yourName}</span>
         <input className="answer-input" value={name} maxLength={20} placeholder={t.room.namePlaceholder} onChange={(e) => setName(e.target.value)} dir="auto" />
       </label>
-      {/* Both kinds of room; the player's own mode first. */}
-      <div className="underway-actions">
-        {[settings.easy, !settings.easy].map((easy, i) => (
-          <button key={String(easy)} type="button" className={i === 0 ? "px-btn px-btn-wide" : "px-btn px-btn-ghost"} disabled={busy} onClick={() => make(easy)}>
-            {easy ? t.room.makeEasy : t.room.make}
-          </button>
-        ))}
-      </div>
-      <p className="fine">{t.room.easyNote}</p>
+      <button type="button" className="px-btn px-btn-wide" disabled={busy} onClick={make}>
+        {t.room.make}
+      </button>
       <form className="room-join" onSubmit={join}>
         <label className="room-field">
           <span className="toggle-label">{t.room.codeLabel}</span>
@@ -123,7 +119,7 @@ function useNow(offsetMs: number): number {
 function RoomLive({ code, name }: { code: string; name: string }) {
   const t = useT();
   const go = useGo();
-  const { view, easy, error, status, offsetMs, typing, send, sendTyping } = useRoom(code, name);
+  const { view, error, status, offsetMs, typing, send, sendTyping } = useRoom(code, name);
   const now = useNow(offsetMs);
   const [copied, setCopied] = useState(false);
   const leave = () => {
@@ -139,13 +135,17 @@ function RoomLive({ code, name }: { code: string; name: string }) {
       // The code is on screen to read out instead.
     }
   };
+  // Who else is typing now (typing signals are timed by this device's clock).
+  const typingNow = Object.entries(typing)
+    .filter(([, at]) => now - offsetMs - at < TYPING_SHOWS_MS)
+    .map(([id]) => id);
   return (
     <>
       <section className="panel card room-head" aria-labelledby="room-code">
         <h1 className="notice-title" id="room-code">
           {t.room.roomCode(code)}
         </h1>
-        {easy && <p className="card-note">{t.room.easyRoom}</p>}
+        {view && view.phase !== "lobby" && <p className="card-note">{t.room.settingsSummary(view.settings.questions, view.settings.seconds, view.settings.easy)}</p>}
         <div className="underway-actions">
           <button type="button" className="px-btn px-btn-ghost" onClick={copyLink}>
             {copied ? t.room.linkCopied : t.room.copyLink}
@@ -161,51 +161,119 @@ function RoomLive({ code, name }: { code: string; name: string }) {
           </p>
         )}
       </section>
-      {view && <Players view={view} />}
-      {view?.phase === "lobby" && <Lobby view={view} onStart={() => send({ type: "start" })} />}
-      {view?.phase === "playing" && (
-        <Playing
-          view={view}
-          now={now}
-          typing={typing && typing.playerId === view.turnId ? typing.text : ""}
-          onType={sendTyping}
-          onAnswer={(text) => send({ type: "answer", text })}
-        />
+      {view?.phase === "lobby" && (
+        <Lobby view={view} onSettings={(settings) => send({ type: "settings", settings })} onStart={() => send({ type: "start" })} />
       )}
+      {view?.phase === "question" && <Asking key={view.round} view={view} now={now} onType={sendTyping} onAnswer={(text) => send({ type: "answer", text })} />}
+      {view?.phase === "reveal" && <Reveal view={view} now={now} onNext={() => send({ type: "next" })} />}
       {view?.phase === "finished" && <Finished view={view} onRematch={() => send({ type: "rematch" })} />}
-      {view && view.feed.length > 0 && <Feed view={view} />}
+      {view && view.phase !== "finished" && <Players view={view} typing={typingNow} />}
     </>
   );
 }
 
-function Players({ view }: { view: RoomView }) {
+function Players({ view, typing }: { view: RoomView; typing: string[] }) {
   const t = useT();
+  const asking = view.phase === "question";
   return (
     <section className="panel card" aria-label={t.room.finalScores}>
       <ul className="room-players">
-        {view.players.map((p) => (
-          <li key={p.id} data-turn={view.turnId === p.id || undefined} data-out={p.out || undefined}>
-            <span className="room-player-name" dir="auto">
-              {p.name}
-            </span>
-            {p.id === view.you && <span className="room-tag"> {t.room.you}</span>}
-            {p.id === view.hostId && <span className="room-tag"> · {t.room.host}</span>}
-            {!p.connected && <span className="room-tag"> · {t.room.away}</span>}
-            <span className="room-player-stats">
-              {p.out ? t.room.out : t.room.breaths(p.lives)} · {t.room.points(p.points)}
-            </span>
-          </li>
-        ))}
+        {view.players.map((p) => {
+          const state = !asking ? null : view.done.includes(p.id) ? "done" : typing.includes(p.id) ? "typing" : "thinking";
+          return (
+            <li key={p.id} data-state={state ?? undefined}>
+              <span className="room-player-name" dir="auto">
+                {p.name}
+              </span>
+              {p.id === view.you && <span className="room-tag"> {t.room.you}</span>}
+              {p.id === view.hostId && <span className="room-tag"> · {t.room.host}</span>}
+              {!p.connected && <span className="room-tag"> · {t.room.away}</span>}
+              <span className="room-player-stats">
+                {state && (
+                  <span className="room-player-state">
+                    {state === "done" ? `✓ ${t.room.statusDone}` : state === "typing" ? `✎ ${t.room.statusTyping}` : t.room.statusThinking}
+                    {" · "}
+                  </span>
+                )}
+                {t.room.points(p.points)}
+              </span>
+            </li>
+          );
+        })}
       </ul>
     </section>
   );
 }
 
-function Lobby({ view, onStart }: { view: RoomView; onStart: () => void }) {
+/** One row of choices: the host can pick; everyone else sees what was picked. */
+function Choices<V extends number | boolean>({
+  label,
+  options,
+  value,
+  canPick,
+  onPick,
+}: {
+  label: string;
+  options: { value: V; label: string }[];
+  value: V;
+  canPick: boolean;
+  onPick: (value: V) => void;
+}) {
+  return (
+    <fieldset className="room-choices">
+      <legend className="toggle-label">{label}</legend>
+      <div className="room-choice-row">
+        {options.map((o) => (
+          <button
+            key={String(o.value)}
+            type="button"
+            className="px-btn room-choice"
+            aria-pressed={o.value === value}
+            disabled={!canPick && o.value !== value}
+            onClick={() => canPick && o.value !== value && onPick(o.value)}
+          >
+            {o.label}
+          </button>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
+function Lobby({ view, onSettings, onStart }: { view: RoomView; onSettings: (s: Partial<RoomSettings>) => void; onStart: () => void }) {
   const t = useT();
   const host = view.hostId === view.you;
+  const s = view.settings;
   return (
-    <section className="panel card">
+    <section className="panel card room-lobby" aria-labelledby="room-settings">
+      <h2 className="label" id="room-settings">
+        {t.room.settingsTitle}
+      </h2>
+      <Choices
+        label={t.room.questionsSetting}
+        options={ROOM_QUESTION_COUNTS.map((n) => ({ value: n as number, label: String(n) }))}
+        value={s.questions}
+        canPick={host}
+        onPick={(questions) => onSettings({ questions })}
+      />
+      <Choices
+        label={t.room.secondsSetting}
+        options={ROOM_SECONDS.map((n) => ({ value: n as number, label: t.room.seconds(n) }))}
+        value={s.seconds}
+        canPick={host}
+        onPick={(seconds) => onSettings({ seconds })}
+      />
+      <Choices
+        label={t.room.kindSetting}
+        options={[
+          { value: false, label: t.room.allQuestions },
+          { value: true, label: t.room.easyQuestions },
+        ]}
+        value={s.easy}
+        canPick={host}
+        onPick={(easy) => onSettings({ easy })}
+      />
+      {!host && <p className="card-note">{t.room.onlyHostSettings}</p>}
       <p className="card-text">{t.room.lobbyText(view.players.length, ROOM_MIN_PLAYERS)}</p>
       {host ? (
         <button type="button" className="px-btn px-btn-wide" disabled={view.players.length < ROOM_MIN_PLAYERS} onClick={onStart}>
@@ -218,104 +286,154 @@ function Lobby({ view, onStart }: { view: RoomView; onStart: () => void }) {
   );
 }
 
-function Playing({
-  view,
-  now,
-  typing,
-  onType,
-  onAnswer,
-}: {
-  view: RoomView;
-  now: number;
-  /** What the diver whose turn it is has typed so far (another player's turn only). */
-  typing: string;
-  onType: (text: string) => void;
-  onAnswer: (text: string) => void;
-}) {
-  const t = useT();
+function QuestionText({ id }: { id: string | null }) {
   const { settings } = useGame();
+  const question = id ? getQuestion(id) : undefined;
+  if (!question) return null;
+  return (
+    <>
+      <p className="qcard-prompt" dir="auto">
+        {question.prompt}
+      </p>
+      {settings.arabic && question.promptAr && (
+        <p className="qcard-prompt-ar" lang="ar" dir="rtl">
+          {question.promptAr}
+        </p>
+      )}
+    </>
+  );
+}
+
+function Asking({ view, now, onType, onAnswer }: { view: RoomView; now: number; onType: () => void; onAnswer: (text: string) => void }) {
+  const t = useT();
   const [text, setText] = useState("");
-  const question = view.questionId ? getQuestion(view.questionId) : undefined;
-  const mine = view.turnId === view.you;
-  const turnName = view.players.find((p) => p.id === view.turnId)?.name ?? "";
-  const msLeft = view.turnEndsAt !== null ? Math.max(0, view.turnEndsAt - now) : (view.pausedLeft ?? 0);
-  const canAnswer = mine && !view.checking && msLeft > 0;
+  const mine = view.mine;
+  const msLeft = view.endsAt !== null ? Math.max(0, view.endsAt - now) : 0;
+  const canAnswer = !!mine && mine.status === "thinking" && !mine.checking && msLeft > 0;
   const submit = (event: FormEvent) => {
     event.preventDefault();
     if (!canAnswer || !text.trim()) return;
     onAnswer(text);
     setText("");
   };
+  const lastWrong = mine?.wrong.at(-1);
   return (
     <section className="panel card qcard" aria-live="polite">
-      {question && (
-        <>
-          <p className="qcard-prompt" dir="auto">
-            {question.prompt}
-          </p>
-          {settings.arabic && question.promptAr && (
-            <p className="qcard-prompt-ar" lang="ar" dir="rtl">
-              {question.promptAr}
-            </p>
-          )}
-        </>
+      <p className="label">{t.room.questionOf(view.round, view.totalRounds)}</p>
+      <QuestionText id={view.questionId} />
+      <BreathMeter msLeft={msLeft} totalMs={view.settings.seconds * 1000} />
+      {mine?.status === "right" && mine.answer ? (
+        <p className="answer-notice answer-right" role="status" dir="auto">
+          {t.room.youAnswered(mine.answer.text, t.room.gradePoints(t.titles[mine.answer.grade], mine.answer.points))}
+        </p>
+      ) : mine?.status === "out" ? (
+        <p className="answer-notice answer-wrong" role="status">
+          {t.room.outOfTries}
+        </p>
+      ) : msLeft <= 0 && !mine?.checking ? (
+        <p className="answer-notice" role="status">
+          {t.room.timeUp}
+        </p>
+      ) : (
+        <form className="answer" onSubmit={submit}>
+          <input
+            className="answer-input"
+            value={text}
+            maxLength={80}
+            disabled={!canAnswer}
+            placeholder={t.room.answerPlaceholder}
+            onChange={(e) => {
+              setText(e.target.value);
+              onType();
+            }}
+            autoComplete="off"
+            autoCorrect="off"
+            spellCheck={false}
+            enterKeyHint="send"
+            dir="auto"
+            aria-label={t.room.answerPlaceholder}
+          />
+          <div className="answer-actions">
+            <button type="submit" className="px-btn answer-submit" disabled={!canAnswer || !text.trim()} onPointerDown={(e) => e.preventDefault()}>
+              {t.room.send}
+            </button>
+          </div>
+        </form>
       )}
-      <p className="room-turn" data-mine={mine || undefined}>
-        {view.checking ? t.room.checking : mine ? t.room.yourTurn : t.room.theirTurn(turnName)}
-      </p>
-      <BreathMeter msLeft={msLeft} totalMs={view.turnMs} paused={!!view.checking} />
-      {/* Another diver's turn: their answer appears here as they type it. */}
-      {!mine && !view.checking && (
-        <p className="room-typing" aria-live="off">
-          <span className="room-typing-label">{t.room.typing(turnName)}</span>{" "}
-          <bdi className="room-typing-text" dir="auto">
-            {typing}
-          </bdi>
-          <span className="room-typing-caret" aria-hidden />
+      {mine?.checking && <p className="card-note">{t.room.checking}</p>}
+      {mine?.status === "thinking" && lastWrong && (
+        <p className="answer-notice answer-wrong" role="alert" dir="auto">
+          {lastWrong.tooSlow ? t.room.tooSlow(lastWrong.text) : t.room.wrongTry(lastWrong.text, lastWrong.reason)} {t.room.triesLeft(ROOM_TRIES - mine.wrong.length)}
         </p>
       )}
-      <form className="answer" onSubmit={submit}>
-        <input
-          className="answer-input"
-          value={text}
-          maxLength={80}
-          disabled={!mine}
-          placeholder={mine ? t.room.answerPlaceholder : t.room.notYourTurn}
-          onChange={(e) => {
-            setText(e.target.value);
-            if (mine) onType(e.target.value);
-          }}
-          autoComplete="off"
-          autoCorrect="off"
-          spellCheck={false}
-          enterKeyHint="send"
-          dir="auto"
-          aria-label={t.room.answerPlaceholder}
-        />
-        <div className="answer-actions">
-          <button type="submit" className="px-btn answer-submit" disabled={!canAnswer || !text.trim()} onPointerDown={(e) => e.preventDefault()}>
-            {t.room.send}
-          </button>
-        </div>
-      </form>
-      <p className="fine">{t.room.questionsLeft(view.questionsLeft)}</p>
+    </section>
+  );
+}
+
+function Reveal({ view, now, onNext }: { view: RoomView; now: number; onNext: () => void }) {
+  const t = useT();
+  const round = view.rounds.at(-1);
+  if (!round) return null;
+  const last = view.round >= view.totalRounds;
+  const name = (id: string) => view.players.find((p) => p.id === id)?.name ?? "?";
+  const sorted = [...round.results].sort((a, b) => (a.place ?? 99) - (b.place ?? 99) || b.points - a.points);
+  const secs = view.endsAt !== null ? Math.max(0, Math.ceil((view.endsAt - now) / 1000)) : 0;
+  return (
+    <section className="panel card qcard" aria-labelledby="room-reveal">
+      <h2 className="label" id="room-reveal">
+        {t.room.revealTitle(view.round)}
+      </h2>
+      <QuestionText id={round.questionId} />
+      <ul className="room-results">
+        {sorted.map((r) => (
+          <li key={r.playerId} data-right={r.text ? true : undefined} data-you={r.playerId === view.you || undefined}>
+            <span className="room-player-name" dir="auto">
+              {name(r.playerId)}
+            </span>
+            <bdi className="room-result-answer" dir="auto">
+              {r.text ?? t.room.noAnswer}
+            </bdi>
+            {r.grade && (
+              <span className="room-result-points">
+                {t.room.gradePoints(t.titles[r.grade], r.points)}
+                {r.bonus > 0 && <span className="room-result-bonus"> · {t.room.speedBonus(r.bonus)}</span>}
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+      <p className="card-note">{t.room.nextIn(secs, last)}</p>
+      {view.hostId === view.you && (
+        <button type="button" className="px-btn px-btn-wide" onClick={onNext}>
+          {t.room.nextNow(last)}
+        </button>
+      )}
     </section>
   );
 }
 
 function Finished({ view, onRematch }: { view: RoomView; onRematch: () => void }) {
   const t = useT();
-  const winner = view.players.find((p) => p.id === view.winnerId);
-  const ranked = [...view.players].sort((a, b) => Number(a.out) - Number(b.out) || b.points - a.points);
+  const winners = view.players.filter((p) => view.winnerIds.includes(p.id));
+  const ranked = [...view.players].sort((a, b) => b.points - a.points);
+  const title =
+    winners.length > 1
+      ? t.room.tie(winners.map((p) => p.name).join(", "))
+      : winners[0]?.id === view.you
+        ? t.room.youWin
+        : winners[0]
+          ? t.room.winner(winners[0].name)
+          : t.room.finalScores;
   return (
     <section className="panel card" aria-labelledby="room-winner">
       <h2 className="notice-title" id="room-winner">
-        {view.winnerId === view.you ? t.room.youWin : winner ? t.room.winner(winner.name) : t.room.finalScores}
+        {title}
       </h2>
       <ol className="room-final">
         {ranked.map((p) => (
-          <li key={p.id} dir="auto">
-            {p.name} · {t.room.points(p.points)}
+          <li key={p.id} dir="auto" data-win={view.winnerIds.includes(p.id) || undefined}>
+            {p.name}
+            {p.id === view.you && ` ${t.room.you}`} · {t.room.points(p.points)}
           </li>
         ))}
       </ol>
@@ -326,43 +444,6 @@ function Finished({ view, onRematch }: { view: RoomView; onRematch: () => void }
       ) : (
         <p className="card-note">{t.room.hostStarts}</p>
       )}
-    </section>
-  );
-}
-
-function Feed({ view }: { view: RoomView }) {
-  const t = useT();
-  const name = (id: string) => view.players.find((p) => p.id === id)?.name ?? "?";
-  const line = (item: FeedItem): string => {
-    switch (item.kind) {
-      case "accepted":
-        return t.room.accepted(name(item.playerId), item.text, t.room.gradePoints(t.titles[item.grade], item.points));
-      case "rejected":
-        return t.room.rejected(name(item.playerId), item.text, item.reason);
-      case "repeat":
-        return t.room.repeat(name(item.playerId), item.text);
-      case "timeout":
-        return t.room.timeout(name(item.playerId), item.livesLeft);
-      case "breathBack":
-        return t.room.breathBack(name(item.playerId));
-      case "checkTooSlow":
-        return t.room.tooSlow(name(item.playerId), item.text);
-      case "newQuestion":
-        return `— ${t.room.newQuestion} —`;
-    }
-  };
-  return (
-    <section className="panel card">
-      <ul className="room-feed">
-        {[...view.feed]
-          .reverse()
-          .slice(0, 10)
-          .map((item, i) => (
-            <li key={view.feed.length - i} data-kind={item.kind} dir="auto">
-              {line(item)}
-            </li>
-          ))}
-      </ul>
     </section>
   );
 }

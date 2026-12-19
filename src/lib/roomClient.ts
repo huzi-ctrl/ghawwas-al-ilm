@@ -3,7 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { callApi } from "./remote";
-import type { RoomView } from "./room";
+import type { RoomSettings, RoomView } from "./room";
 
 const KEY_STORE = "ghawwas.room-key.v1";
 const NAME_STORE = "ghawwas.room-name.v1";
@@ -56,20 +56,22 @@ export async function makeRoom(easy: boolean): Promise<{ code: string } | { erro
 
 export type RoomStatus = "connecting" | "open" | "reconnecting" | "gone";
 
-/** How often what is being typed is sent to the others, at most. */
-export const TYPING_EVERY_MS = 150;
+/** How often "I'm typing" is sent to the others, at most. */
+export const TYPING_EVERY_MS = 1_000;
+/** How long another player shows as typing after their last signal. */
+export const TYPING_SHOWS_MS = 2_500;
 
 /** A live connection to room `code` as `name`. */
 export function useRoom(code: string | null, name: string) {
   const [view, setView] = useState<RoomView | null>(null);
-  const [easy, setEasy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [status, setStatus] = useState<RoomStatus>("connecting");
   /** Server clock minus device clock, in ms. */
   const [offsetMs, setOffsetMs] = useState(0);
-  /** What the diver whose turn it is has typed so far (live, as they type). */
-  const [typing, setTyping] = useState<{ playerId: string; text: string } | null>(null);
+  /** When each other player last signalled that they were typing (device clock). */
+  const [typing, setTyping] = useState<Record<string, number>>({});
   const socket = useRef<WebSocket | null>(null);
+  const lastStage = useRef("");
 
   useEffect(() => {
     if (!code || !name) return;
@@ -87,19 +89,21 @@ export function useRoom(code: string | null, name: string) {
         ws.send(JSON.stringify({ type: "hello", key: roomKey(), name }));
       };
       ws.onmessage = (event) => {
-        let message: { type?: string; room?: RoomView; error?: string; easy?: boolean; now?: number; playerId?: string; text?: string };
+        let message: { type?: string; room?: RoomView; error?: string; now?: number; playerId?: string };
         try {
           message = JSON.parse(String(event.data));
         } catch {
           return;
         }
         if (message.type === "typing" && typeof message.playerId === "string") {
-          setTyping({ playerId: message.playerId, text: String(message.text ?? "") });
+          const id = message.playerId;
+          setTyping((t) => ({ ...t, [id]: Date.now() }));
         } else if (message.type === "state" && message.room) {
-          // A move ends what was being typed (the answer was sent, or the turn passed).
-          setTyping(null);
+          // A new question (or its end) clears who was typing.
+          const stage = `${message.room.phase}:${message.room.round}`;
+          if (stage !== lastStage.current) setTyping({});
+          lastStage.current = stage;
           setView(message.room);
-          setEasy(message.easy === true);
           if (typeof message.now === "number") setOffsetMs(message.now - Date.now());
           setError(null);
         } else if (message.type === "error" && message.error) {
@@ -127,25 +131,25 @@ export function useRoom(code: string | null, name: string) {
     };
   }, [code, name]);
 
-  const send = useCallback((message: { type: "start" } | { type: "rematch" } | { type: "answer"; text: string } | { type: "typing"; text: string }) => {
+  const send = useCallback((
+    message:
+      | { type: "start" }
+      | { type: "next" }
+      | { type: "rematch" }
+      | { type: "settings"; settings: Partial<RoomSettings> }
+      | { type: "answer"; text: string }
+      | { type: "typing" }
+  ) => {
     if (socket.current?.readyState === WebSocket.OPEN) socket.current.send(JSON.stringify(message));
   }, []);
 
-  // What this player types on their turn goes to the others at most every TYPING_EVERY_MS, and
-  // always once more when they pause, so the others see the latest text.
-  const typingTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Only that this player is typing goes to the others (never the text), at most every TYPING_EVERY_MS.
   const typingLast = useRef(0);
-  const sendTyping = useCallback(
-    (text: string) => {
-      if (typingTimer.current) clearTimeout(typingTimer.current);
-      const wait = Math.max(0, TYPING_EVERY_MS - (Date.now() - typingLast.current));
-      typingTimer.current = setTimeout(() => {
-        typingLast.current = Date.now();
-        send({ type: "typing", text });
-      }, wait);
-    },
-    [send]
-  );
+  const sendTyping = useCallback(() => {
+    if (Date.now() - typingLast.current < TYPING_EVERY_MS) return;
+    typingLast.current = Date.now();
+    send({ type: "typing" });
+  }, [send]);
 
-  return { view, easy, error, status, offsetMs, typing, send, sendTyping };
+  return { view, error, status, offsetMs, typing, send, sendTyping };
 }

@@ -1463,26 +1463,31 @@ q, [dir="auto"] { unicode-bidi: plaintext; }
 .room-code-input { text-transform: uppercase; letter-spacing: 0.15em; }
 .room-players { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .room-players li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 6px 8px; background: rgb(255 255 255 / 0.04); }
-.room-players li[data-turn] { box-shadow: inset 3px 0 0 var(--gold); background: rgb(255 211 92 / 0.1); }
-.room-players li[data-out] { opacity: 0.55; }
+.room-players li[data-state="done"] { box-shadow: inset 3px 0 0 var(--gold); }
+.room-players li[data-state="typing"] { box-shadow: inset 3px 0 0 var(--cyan); }
 .room-player-name { font: 600 16px/1.3 var(--font-read); }
 .room-tag { color: var(--ink-soft); font-size: 13px; }
 .room-player-stats { margin-inline-start: auto; color: var(--cyan); font: 14px/1.3 var(--font-read); }
-.room-turn { margin: 8px 0 4px; font: 600 17px/1.4 var(--font-read); color: var(--ink-soft); }
-.room-turn[data-mine] { color: var(--gold); }
-.room-feed { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; font: 15px/1.45 var(--font-read); }
-.room-feed li[data-kind="accepted"] { color: var(--ink); }
-.room-feed li[data-kind="rejected"], .room-feed li[data-kind="repeat"], .room-feed li[data-kind="checkTooSlow"] { color: var(--ink-soft); }
-.room-feed li[data-kind="timeout"] { color: var(--coral, #ff7a7a); }
-.room-feed li[data-kind="breathBack"] { color: var(--gold); }
-.room-feed li[data-kind="newQuestion"] { color: var(--cyan); text-align: center; }
+.room-player-state { color: var(--ink-soft); }
+.room-players li[data-state="done"] .room-player-state { color: var(--gold); }
+.room-players li[data-state="typing"] .room-player-state { color: var(--cyan); }
 .room-final { margin: 8px 0 12px; padding-inline-start: 22px; font: 16px/1.6 var(--font-read); }
-.room-typing { margin: 8px 0 0; padding: 8px 10px; min-height: 2.6em; background: rgb(255 255 255 / 0.06); box-shadow: inset 3px 0 0 var(--cyan); font: 18px/1.4 var(--font-read); }
-.room-typing-label { color: var(--ink-soft); font-size: 14px; }
-.room-typing-text { color: var(--ink); font-weight: 600; }
-.room-typing-caret { display: inline-block; width: 2px; height: 1.1em; margin-inline-start: 2px; vertical-align: -0.15em; background: var(--cyan); animation: caret-blink 1s steps(1) infinite; }
-@keyframes caret-blink { 50% { opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .room-typing-caret { animation: none; } }
+.room-final li[data-win] { color: var(--gold); font-weight: 600; }
+.room-lobby { display: grid; gap: 12px; }
+.room-choices { margin: 0; padding: 0; border: 0; display: grid; gap: 6px; }
+.room-choice-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.room-choice { min-width: 64px; }
+.room-choice[aria-pressed="false"] { background: rgb(255 255 255 / 0.06); color: var(--ink); box-shadow: none; }
+.room-choice[aria-pressed="true"] { box-shadow: inset 0 0 0 3px var(--gold); }
+.room-choice:disabled { opacity: 0.4; }
+.room-choice[aria-pressed="true"]:disabled { opacity: 1; }
+.room-results { display: grid; gap: 6px; margin: 10px 0; padding: 0; list-style: none; font: 15px/1.45 var(--font-read); }
+.room-results li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 6px 8px; background: rgb(255 255 255 / 0.04); color: var(--ink-soft); }
+.room-results li[data-right] { color: var(--ink); }
+.room-results li[data-you] { box-shadow: inset 3px 0 0 var(--cyan); }
+.room-result-answer { font-weight: 600; }
+.room-result-points { margin-inline-start: auto; color: var(--cyan); }
+.room-result-bonus { color: var(--gold); }
 /* String of Pearls, easy to find: a second button under the day's dive, and a card strung with pearls. */
 .hero-cta { gap: 12px; }
 .hero-live { display: inline-flex; align-items: center; gap: 10px; background: rgb(3 10 30 / 0.78); color: var(--nacre); box-shadow: inset 0 0 0 2px var(--nacre); }

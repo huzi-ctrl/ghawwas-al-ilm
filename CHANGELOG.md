@@ -4,6 +4,24 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 19 December 2026: Halaqa replaces String of Pearls
+
+- **Halaqa (الحلقة)**, the live game for friends, rebuilt and renamed (String of Pearls is gone).
+  No more turns or lives: everyone in the room gets the same question **at the same time** and
+  answers in private, with 3 tries (`ROOM_TRIES`). A right answer scores its rarity as in a dive,
+  and the three quickest right answers (by when they were sent) get a **speed bonus** of +15, +10
+  and +5 (`SPEED_BONUS`). When everyone has answered, or the time is up, everyone's answers are
+  shown for 8 seconds (the host can move on sooner); after the last question the highest total
+  wins (ties are shared).
+- **Settings in the lobby**, chosen by the host: 5, 10 or 15 questions; 20, 30, 45 or 60 seconds
+  a question; all questions or easy ones only. A new room starts from the maker's own mode.
+- Others' answers stay hidden until the question is over; the players list shows only who is
+  typing and who has answered (the text you type is no longer sent to anyone).
+- A live check may land up to 6 s after the question's time is up; later, it counts as a try.
+- Files: `src/lib/room.ts` (rules, rewritten, with tests), `worker/room.ts`,
+  `src/lib/roomClient.ts`, `src/components/screens/RoomScreen.tsx`, the room strings and the
+  privacy text. Rooms saved by the old game are dropped (they were forgotten within the hour anyway).
+
 ## 19 December 2026: the dive stays in view when the iPhone keyboard opens
 
 - **Bug fix** (`useSettleWhileKeyboardOpen`, `src/components/useKeyboard.ts`): on an iPhone, opening the
