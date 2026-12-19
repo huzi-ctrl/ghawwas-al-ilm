@@ -4,6 +4,14 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 19 December 2026: al-Qa'nabi added to the hadith scholars
+
+- **Content fix** (`content/scholars.txt`, question `scholars-muhaddithun`): the automatic checker had accepted
+  "Al Qanabi" as a new answer and wrote the Arabic as القَنابِي. The name is القعنبي (al-Qa'nabi, 'Abdullah
+  ibn Maslamah, Malik's student, d. 221). He is now a listed answer (level 5, already in the bank for
+  the students of the imams) and the spellings Al Qanabi, Al-Qanabi and Qanabi match him. An answer the
+  checker already stored in the live database stays there until it is rejected or merged on the review page.
+
 ## 19 December 2026: the dive stays in view when the iPhone keyboard opens
 
 - **Bug fix** (`useSettleWhileKeyboardOpen`, `src/components/useKeyboard.ts`): on an iPhone, opening the
