@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Typed } from "@/components/game/DiveParts";
 import type { DiveSummary } from "@/lib/achievements";
 import { challengeLink } from "@/lib/challenge";
-import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS } from "@/lib/crowd";
+import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS, placeAmong } from "@/lib/crowd";
 import { msUntilNextDive } from "@/lib/daily";
 import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
@@ -317,6 +317,8 @@ export function CrowdChart({
   }, [diveNumber, points, online, count, todayInfo.dive, easy]);
   const c = compareWithCrowd(questions, points, real);
   const isToday = diveNumber === todayInfo.dive;
+  // Your place among everyone, once the real scores are shown (no names: only the counts).
+  const place = c.basis === "real" && real ? placeAmong(real.histogram, points) : null;
   return (
     <ChartFigure
       curve={columnsOf(c.dist, COLUMNS)}
@@ -324,6 +326,7 @@ export function CrowdChart({
       ariaLabel={t.crowdAria(points, diveNumber)}
       caption={
         <>
+          {place && <strong className="chart-place">{t.crowdPlace(place.place, place.of, isToday, diveNumber)} </strong>}
           {c.percent === 0 ? t.crowdNotDeeper(isToday, diveNumber) : t.crowdDeeper(c.percent, isToday, diveNumber)}{" "}
           <span className="chart-basis">{c.basis === "real" ? t.crowdFromReal(c.plays) : t.crowdEstimated(MIN_REAL_PLAYS, c.plays)}</span>
         </>

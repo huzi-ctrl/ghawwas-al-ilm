@@ -471,6 +471,18 @@ test("compares a finished daily dive with everyone, and counts it once", async (
   expect(api.sent.filter((s) => s.path === "/api/dives/1/score")).toHaveLength(1);
 });
 
+test("shows your place among everyone once enough have dived, and offers a friends' group", async ({ page }) => {
+  // 40 divers scored nothing and one reached the bottom; this player's dive is not counted yet.
+  await open(page, { histogram: [[0, 40], [700, 1]] });
+  await begin(page);
+  await finishDive(page);
+  await expect(page.locator(".chart-place")).toHaveText("You’re #2 of 42 divers today.");
+  await expect(page.locator(".chart-basis")).toContainText("From 41 finished dives.");
+  // No group on this device yet: the results offer one.
+  await expect(page.getByRole("heading", { name: "Dive with friends" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Make a group" })).toBeVisible();
+});
+
 test("replays a past daily dive from the archive, without touching the streak", async ({ page }) => {
   const dayThree = SERVER_NOW.getTime() + 2 * 86_400_000; // the day of Dive #3
   await page.clock.setSystemTime(new Date(dayThree));

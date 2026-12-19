@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { columnsOf, compareWithCrowd, deeperThanPercent, MIN_REAL_PLAYS, MISS_RATE, realDistribution, simulatedDistribution } from "./crowd";
+import { columnsOf, compareWithCrowd, deeperThanPercent, MIN_REAL_PLAYS, MISS_RATE, placeAmong, realDistribution, simulatedDistribution } from "./crowd";
 import { getQuestion, type Question } from "./questions";
 
 const questions = ["prophets-named-in-quran", "quran-surahs", "fiqh-madhhabs", "history-ghazawat", "sahabah-ten-promised", "arabic-letters", "geography-quran-places"].map(
@@ -49,5 +49,18 @@ describe("comparing with everyone", () => {
     const cols = columnsOf(simulatedDistribution(questions), 35);
     expect(cols).toHaveLength(35);
     expect(Math.max(...cols)).toBe(1);
+  });
+});
+
+describe("your place among everyone", () => {
+  const h: [number, number][] = [[100, 4], [200, 3], [300, 1]];
+  it("counts who scored more; a tie shares the place", () => {
+    expect(placeAmong(h, 300)).toEqual({ place: 1, of: 8 });
+    expect(placeAmong(h, 200)).toEqual({ place: 2, of: 8 });
+    expect(placeAmong(h, 100)).toEqual({ place: 5, of: 8 });
+  });
+  it("adds you to the count when your own dive is not among them yet", () => {
+    expect(placeAmong(h, 250)).toEqual({ place: 2, of: 9 });
+    expect(placeAmong([], 50)).toEqual({ place: 1, of: 1 });
   });
 });

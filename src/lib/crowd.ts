@@ -93,6 +93,17 @@ export function compareWithCrowd(
   return { percent: deeperThanPercent(dist, points), basis, plays, dist };
 }
 
+/**
+ * A total's place among everyone's: 1 + how many scored more (a tie shares the place), out of
+ * all who finished. The player counts once even if their own dive has not been counted yet.
+ */
+export function placeAmong(histogram: readonly (readonly [number, number])[], points: number): { place: number; of: number } {
+  const place = 1 + histogram.reduce((sum, [p, n]) => (p > points ? sum + n : sum), 0);
+  const plays = histogram.reduce((sum, [, n]) => sum + n, 0);
+  const counted = histogram.some(([p, n]) => p === points && n > 0);
+  return { place, of: plays + (counted ? 0 : 1) };
+}
+
 /** A distribution resampled to `columns` bars, scaled so the tallest is 1 (for the chart). */
 export function columnsOf(dist: Distribution, columns: number): number[] {
   const out = new Array<number>(columns).fill(0);

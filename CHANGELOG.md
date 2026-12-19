@@ -4,6 +4,15 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 19 December 2026: your place on the daily dive; friends' groups offered on the results
+
+- Once a daily dive shows the real spread, the results also say "You're #n of m divers today"
+  (`placeAmong`, `src/lib/crowd.ts`): worked out in the browser from the anonymous counts, so no
+  names and nothing new stored or sent. Ties share a place; your own dive counts once.
+- A daily dive's results, for a player with no friends' group yet, show the "Dive with friends"
+  card (make a group or join with a code). Joining there posts that dive's total to the group
+  and shows its board (`FriendsCard`'s `onJoined`, `FriendsBoards`).
+
 ## 19 December 2026: Halaqa replaces String of Pearls
 
 - **Halaqa (الحلقة)**, the live game for friends, rebuilt and renamed (String of Pearls is gone).

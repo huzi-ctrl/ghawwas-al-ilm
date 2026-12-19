@@ -121,8 +121,13 @@ function GroupCard({ membership, today, onLeft }: { membership: Membership; toda
   );
 }
 
-/** The home screen's card: your groups and today's boards, or a way to make or join one. */
-export function FriendsCard() {
+/**
+ * The home screen's card: your groups and today's boards, or a way to make or join one.
+ * On a daily dive's results (`onJoined` set) it is offered only to players without a group,
+ * and tells the results to post this dive's total to the new group.
+ */
+export function FriendsCard({ onJoined }: { onJoined?: () => void } = {}) {
+  const onResults = onJoined !== undefined;
   const { today, api } = useGame();
   const [groups, setGroups] = useState<Membership[]>([]);
   const [mode, setMode] = useState<"none" | "make" | "join">("none");
@@ -134,8 +139,8 @@ export function FriendsCard() {
   const t = useT();
 
   useEffect(() => {
-    // Read once on arrival: this device's groups, and an invite link's code.
-    const invited = takeInviteCode();
+    // Read once on arrival: this device's groups, and an invite link's code (home screen only).
+    const invited = onResults ? null : takeInviteCode();
     queueMicrotask(() => {
       setGroups(loadGroups());
       if (invited) {
@@ -144,7 +149,7 @@ export function FriendsCard() {
         document.getElementById("friends-title")?.scrollIntoView({ block: "start", behavior: "smooth" });
       }
     });
-  }, []);
+  }, [onResults]);
   const refresh = useCallback(() => setGroups(loadGroups()), []);
 
   if (!api) return null;
@@ -161,6 +166,7 @@ export function FriendsCard() {
     setName("");
     setCode("");
     refresh();
+    onJoined?.();
   };
   const canSubmit = !busy && nickname.trim() !== "" && (mode === "make" ? name.trim() !== "" : codeFrom(code).length === 8);
 
@@ -244,6 +250,8 @@ export function FriendsCard() {
 /** After a daily dive: posts its total to your groups (once each) and shows their boards. */
 export function FriendsBoards({ dive, points, send }: { dive: number; points: number; send: boolean }) {
   const [boards, setBoards] = useState<Board[] | null>(null);
+  // Bumped when a group is made or joined from here, so this dive's total is posted to it.
+  const [joined, setJoined] = useState(0);
   const t = useT();
   useEffect(() => {
     let live = true;
@@ -264,8 +272,10 @@ export function FriendsBoards({ dive, points, send }: { dive: number; points: nu
     return () => {
       live = false;
     };
-  }, [dive, points, send]);
-  if (!boards || boards.length === 0) return null;
+  }, [dive, points, send, joined]);
+  if (!boards) return null;
+  // No group yet: offer one here, where comparing with friends matters most.
+  if (boards.length === 0) return <FriendsCard onJoined={() => setJoined((n) => n + 1)} />;
   return (
     <section className="panel card friends" aria-labelledby="friends-boards-title">
       <h2 className="label" id="friends-boards-title">
