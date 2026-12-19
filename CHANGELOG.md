@@ -4,6 +4,16 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 19 December 2026: the dive stays in view when the iPhone keyboard opens
+
+- **Bug fix** (`useSettleWhileKeyboardOpen`, `src/components/useKeyboard.ts`): on an iPhone, opening the
+  keyboard sometimes left the question and the top of the card above the screen, with empty sea
+  down to the keyboard. Safari scrolls the page to the answer box for the layout it had before
+  the dive folds up for the keyboard; after folding, that scroll is too far. Now, when the screen
+  folds up and for about a second after, the page is put back with the top of the dive at the top
+  of what can be seen (or, if the dive is too tall, the answer buttons just above the keyboard).
+  Tested in an emulated phone browser (a scroll like Safari's, then the check); not yet on a real iPhone.
+
 ## 18 December 2026: String of Pearls, live typing and easier to find
 
 - **Live typing**: while it is another diver's turn, their answer shows under the breath meter as

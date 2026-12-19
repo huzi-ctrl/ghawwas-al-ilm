@@ -544,6 +544,30 @@ test("on a small iPhone with the keyboard open, the English and Arabic question 
   }
 });
 
+for (const scrolled of [180, 420, 10_000]) {
+  test(`on a small iPhone, when Safari scrolls the page as the keyboard opens (${scrolled} px), the dive settles back with the question and the answer box in view`, async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 553 });
+    await open(page);
+    await begin(page);
+    await openAnswers(page);
+    await page.locator("#answer-input").focus();
+    // iOS keeps the page's height but shows only the part above the keyboard, and scrolls the page
+    // itself to bring the box into view, measured for the layout before it folds up. Chromium cannot
+    // keep the height, so the test shrinks the window and scrolls the way Safari does.
+    await page.setViewportSize({ width: 375, height: 300 });
+    // Safari's own scroll comes as the keyboard finishes sliding in, after the screen has folded up.
+    await page.clock.runFor(450);
+    await page.evaluate((y) => window.scrollTo(0, y), scrolled);
+    await page.clock.runFor(1_000);
+    await expect(page.locator(".dive")).toHaveAttribute("data-compact", "true");
+    for (const target of [page.locator("#question-prompt"), page.locator("#answer-input"), page.locator(".answer-submit")]) {
+      const box = (await target.boundingBox())!;
+      expect(box.y, "not above the screen").toBeGreaterThanOrEqual(0);
+      expect(box.y + box.height, "not under the keyboard").toBeLessThanOrEqual(300);
+    }
+  });
+}
+
 test("keeps the Arabic question on the reveal on a phone", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 553 });
   await open(page);

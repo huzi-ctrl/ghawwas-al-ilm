@@ -11,7 +11,7 @@ import { AnswerBox, BreathMeter, Checking, DiveHud, DiverLog, QuestionCard, Read
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
 import { DiveWorld } from "../scene/DiveWorld";
-import { useKeyboardOpen } from "../useKeyboard";
+import { useKeyboardOpen, useSettleWhileKeyboardOpen } from "../useKeyboard";
 
 function Notice({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -102,6 +102,7 @@ export function GameScreen() {
   };
   const t = useT();
   const keyboard = useKeyboardOpen();
+  useSettleWhileKeyboardOpen(keyboard);
   const entered = useStageEntered(state);
   // A dive opens aboard the dhow; halfway through the opening the diver goes over the side,
   // and the first question shows once they are in the water.

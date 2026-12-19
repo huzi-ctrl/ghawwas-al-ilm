@@ -57,3 +57,65 @@ export function useKeyboardOpen(): boolean {
   }, []);
   return open;
 }
+
+/** Room kept between the answer buttons and the keyboard. */
+const KEYBOARD_GAP_PX = 8;
+
+/**
+ * Where the page should be scrolled to with the keyboard open: the top of `top` at the top of the
+ * visible part of the screen, unless that would leave the bottom of `bottom` under the keyboard;
+ * then as little lower as keeps it in view. Pure, for tests: all numbers in page coordinates.
+ */
+export function settledScroll(topY: number, bottomY: number, visibleHeight: number): number {
+  const keepBottom = bottomY + KEYBOARD_GAP_PX - visibleHeight;
+  return Math.max(0, topY, keepBottom);
+}
+
+/**
+ * Keeps the folded-up dive screen in view while the keyboard is open.
+ *
+ * iOS Safari does not shrink the page for its keyboard: it scrolls the page to bring the answer box
+ * above it, measured for the layout as it was when the box got focus. The dive then folds up (the
+ * header and the band of sea go), and the scroll it was given is now too far: the question and the
+ * top of the card sit above the screen, and open sea fills the gap down to the keyboard (seen on an
+ * iPhone SE, 19 December 2026). So, each time the screen folds up and for a moment after (Safari's
+ * own scroll comes while the keyboard slides in), the page is put back with the top of the dive at
+ * the top of what can be seen, or, if the dive is too tall for that, the answer buttons just above
+ * the keyboard.
+ */
+export function useSettleWhileKeyboardOpen(open: boolean): void {
+  useEffect(() => {
+    if (!open) return;
+    const vv = window.visualViewport;
+    const settle = () => {
+      const dive = document.querySelector<HTMLElement>(".dive");
+      const actions = document.querySelector<HTMLElement>(".answer-actions") ?? document.querySelector<HTMLElement>(".answer-input");
+      if (!dive || !actions) return;
+      // Page coordinates of what can be seen (the visual viewport) and of the two edges.
+      const seenTop = vv ? vv.pageTop : window.scrollY;
+      const seenHeight = vv ? vv.height : window.innerHeight;
+      const topY = dive.getBoundingClientRect().top + window.scrollY;
+      const bottomY = actions.getBoundingClientRect().bottom + window.scrollY;
+      const target = settledScroll(topY, bottomY, seenHeight);
+      if (Math.abs(seenTop - target) < 2) return;
+      // window.scrollTo moves the page; on iOS what can be seen may sit lower in it (vv.offsetTop).
+      window.scrollTo({ top: target - (vv ? vv.offsetTop : 0), behavior: "auto" });
+    };
+    const frame = window.requestAnimationFrame(settle);
+    const timers = [120, 360, 700, 1100].map((ms) => window.setTimeout(settle, ms));
+    // While the keyboard is open, a change of the visible part (Safari's bars, the suggestions row)
+    // settles it again, a moment later.
+    let soon = 0;
+    const later = () => {
+      window.clearTimeout(soon);
+      soon = window.setTimeout(settle, 150);
+    };
+    vv?.addEventListener("resize", later);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      timers.forEach((id) => window.clearTimeout(id));
+      window.clearTimeout(soon);
+      vv?.removeEventListener("resize", later);
+    };
+  }, [open]);
+}
