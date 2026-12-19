@@ -32,7 +32,7 @@ function takeInviteCode(): string {
   return codeFrom(code);
 }
 
-/** The member with the most points over the last 7 daily dives (ties share it), or null. */
+/** The member with the most points in the daily dives since Monday (ties share it), or null. */
 export function weeksBest(board: Board): { names: string[]; week: number } | null {
   const top = Math.max(0, ...board.members.map((m) => m.week));
   if (top === 0) return null;
@@ -59,7 +59,7 @@ function BoardTable({ board }: { board: Board }) {
               {m.you && <span className="board-you"> {t.boardYou}</span>}
             </span>
             <span className="board-points">{m.points === null ? t.notYet : t.pts(m.points)}</span>
-            <span className="board-week" title={t.last7Dives}>
+            <span className="board-week" title={t.weekSinceMonday}>
               {t.weekPoints(m.week)}
             </span>
           </li>

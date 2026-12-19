@@ -575,6 +575,18 @@ describe("friends' groups", () => {
     expect((await call("POST", `/api/groups/${code}/score`, { secret, dive, points: 51 })).status).toBe(400);
   });
 
+  it("counts the week's total from Monday", async () => {
+    now = new Date("2026-12-23T12:00:00Z"); // Wednesday: Dive #10; Monday was Dive #8
+    const made = (await call("POST", "/api/groups", { name: "Week", nickname: "A" })).body;
+    const { member_key } = db.raw.prepare("SELECT member_key FROM group_members WHERE group_code = ?").get(made.code) as { member_key: string };
+    const add = db.raw.prepare("INSERT INTO group_scores (group_code, member_key, dive, points) VALUES (?, ?, ?, ?)");
+    for (const [dive, points] of [[5, 5], [7, 70], [8, 100], [10, 300]]) add.run(made.code, member_key, dive, points);
+    const week = async (dive: number) => (await call("GET", `/api/groups/${made.code}?dive=${dive}`)).body.members[0].week;
+    expect(await week(10)).toBe(400); // Monday's and today's, not last week's
+    expect(await week(8)).toBe(100); // Monday starts a new week
+    expect(await week(7)).toBe(75); // Sunday closes the week that began on Dive #1
+  });
+
   it("forgets a member who leaves, and the group when its last member leaves", async () => {
     const made = (await call("POST", "/api/groups", { name: "Two", nickname: "A" })).body;
     const b = (await call("POST", `/api/groups/${made.code}/join`, { nickname: "B" })).body;
