@@ -1,108 +1,146 @@
-// Live multiplayer, String of Pearls (عِقد اللؤلؤ): divers take turns threading pearls (right
-// answers) onto one shared string, a hot-potato game for a private room of 2–10 divers.
+// Live multiplayer, Halaqa (الحلقة, the study circle): a private room of 2–10 divers who all answer
+// the same questions at the same time.
 //
-// Everyone gets the same question. Players take turns, each naming a different right answer under
-// one shared breath meter; if the breath runs out on your turn you lose a breath (a life). The last
-// diver with breath left wins. Answers score their rarity as in a dive, and a Shaykh al-Islam
-// answer gives a breath back. The question changes after every diver still in has had a few turns.
+// The host picks the settings in the lobby: how many questions (5, 10 or 15), how long each one
+// lasts, and whether to ask easy questions. Then each question is put to everyone at once. Each
+// diver answers in private and has ROOM_TRIES tries at a right answer. A right answer scores its
+// rarity as in a dive, and the first right answers, by when they were sent, get a speed bonus
+// (SPEED_BONUS: first, second, third). When the time is up, or everyone has answered, all the
+// answers are shown; after the last question the totals decide the winner.
 //
 // This module is the room's rules only, pure and tested. The room itself (worker/room.ts, a
-// Durable Object) holds the state, talks to the players over WebSockets, runs the timer, and asks
-// the answer checker about answers that are not on the list (pausing the breath while it waits).
+// Durable Object) holds the state, talks to the players over WebSockets, runs the timers, and asks
+// the answer checker about answers that are not on the list.
 
+import { MAX_UNLISTED_TRIES } from "../config/rules";
+import type { GradeId } from "./grades";
 import type { Answer, Question } from "./questions";
 import { rarityOf } from "./rarity";
 import { validateAnswer } from "./validation";
-import type { GradeId } from "./grades";
 
 export const ROOM_MIN_PLAYERS = 2;
 export const ROOM_MAX_PLAYERS = 10;
-export const ROOM_START_LIVES = 2;
-export const ROOM_MAX_LIVES = 3;
-/** Breath for one turn; longer in an easy room (easy mode, src/lib/easy.ts). */
-export const ROOM_TURN_MS = 15_000;
-export const ROOM_EASY_TURN_MS = 25_000;
-/** Each diver still in has this many turns on one question before the next question. */
-export const ROOM_TURNS_PER_DIVER = 3;
-/** The longest a live check may hold the breath; past it the answer does not count this time. */
+/** How many questions a game can have. */
+export const ROOM_QUESTION_COUNTS = [5, 10, 15] as const;
+/** How many seconds each question can last. */
+export const ROOM_SECONDS = [20, 30, 45, 60] as const;
+/** Wrong answers a diver may give on one question before they are out of tries for it. */
+export const ROOM_TRIES = MAX_UNLISTED_TRIES;
+/** Bonus points for the first, second and third right answers on a question. */
+export const SPEED_BONUS = [15, 10, 5] as const;
+/** How long everyone's answers are shown before the next question. */
+export const ROOM_REVEAL_MS = 8_000;
+/** How long past the end of a question a live check may still count. */
 export const ROOM_CHECK_CAP_MS = 6_000;
-export const ROOM_FEED_LENGTH = 30;
 export const NAME_MAX = 20;
+
+export interface RoomSettings {
+  questions: number;
+  seconds: number;
+  easy: boolean;
+}
+
+export function defaultSettings(easy = false): RoomSettings {
+  return { questions: 10, seconds: easy ? 45 : 30, easy };
+}
+
+/** Settings as sent by a player, made safe: anything not offered falls back to the current value. */
+export function cleanSettings(raw: unknown, current: RoomSettings): RoomSettings {
+  const r = (raw ?? {}) as Partial<Record<keyof RoomSettings, unknown>>;
+  const pick = <T extends number>(value: unknown, allowed: readonly T[], fallback: number) =>
+    allowed.includes(value as T) ? (value as number) : fallback;
+  return {
+    questions: pick(r.questions, ROOM_QUESTION_COUNTS, current.questions),
+    seconds: pick(r.seconds, ROOM_SECONDS, current.seconds),
+    easy: typeof r.easy === "boolean" ? r.easy : current.easy,
+  };
+}
 
 export interface RoomPlayer {
   id: string;
   name: string;
-  lives: number;
   points: number;
   connected: boolean;
-  /** Out of breath for good. */
-  out: boolean;
 }
 
-export type FeedItem =
-  | { kind: "accepted"; playerId: string; text: string; grade: GradeId; points: number; checked: boolean }
-  | { kind: "rejected"; playerId: string; text: string; reason: string }
-  | { kind: "repeat"; playerId: string; text: string }
-  | { kind: "timeout"; playerId: string; livesLeft: number }
-  | { kind: "breathBack"; playerId: string }
-  | { kind: "newQuestion"; questionId: string }
-  | { kind: "checkTooSlow"; playerId: string; text: string };
+/** A wrong try, seen only by the diver who made it. */
+export interface WrongTry {
+  text: string;
+  reason: string;
+  /** The checker could not answer in time. */
+  tooSlow?: boolean;
+}
+
+/** One diver's answering on the current question. */
+export interface Entry {
+  playerId: string;
+  status: "thinking" | "right" | "out";
+  /** Wrong tries so far. */
+  wrong: WrongTry[];
+  /** The answer being checked, and when it was sent. */
+  checking: { text: string; sentAt: number } | null;
+  /** The right answer, once given. */
+  answer: { text: string; grade: GradeId; points: number; checked: boolean; sentAt: number } | null;
+}
+
+/** One diver's result on a question, as everyone sees it once the question is over. */
+export interface Result {
+  playerId: string;
+  text: string | null;
+  grade: GradeId | null;
+  points: number;
+  bonus: number;
+  /** 1 for the first right answer, 2 for the second, …; null if not right. */
+  place: number | null;
+  checked: boolean;
+}
+
+export interface Round {
+  questionId: string;
+  results: Result[];
+}
 
 export interface RoomState {
   code: string;
-  phase: "lobby" | "playing" | "finished";
+  phase: "lobby" | "question" | "reveal" | "finished";
   hostId: string | null;
   players: RoomPlayer[];
-  /** Question ids in the order they will be asked (dealt at the start). */
+  settings: RoomSettings;
+  /** Question ids still to come (dealt at the start). */
   deck: string[];
+  /** The current question's number, from 1; 0 in the lobby. */
+  round: number;
   questionId: string | null;
-  /** Answer ids already given for the current question. */
-  used: string[];
-  /** Turns taken on the current question. */
-  questionTurns: number;
-  /** Whose turn it is (a player id). */
-  turnId: string | null;
-  /** When the current turn's breath runs out; null while paused for a check. */
-  turnEndsAt: number | null;
-  /** Breath left on the turn while paused for a check. */
-  pausedLeft: number | null;
-  /** The answer being checked, while the breath is paused for it. */
-  checking: { playerId: string; text: string; startedAt: number } | null;
-  /** Whether this turn's one paused check has been used. */
-  checkedThisTurn: boolean;
-  feed: FeedItem[];
-  winnerId: string | null;
-  /** Breath for one turn in this room (ROOM_TURN_MS, or ROOM_EASY_TURN_MS in an easy room). */
-  turnMs: number;
+  /** When the question (or the reveal) ends. */
+  endsAt: number | null;
+  /** Each diver's answering on the current question, by player id. */
+  entries: Record<string, Entry>;
+  /** Questions already over, with everyone's results. */
+  rounds: Round[];
+  winnerIds: string[];
   /** Changes on every move, so clients and the server can tell states apart. */
   version: number;
 }
 
-export function newRoom(code: string, turnMs = ROOM_TURN_MS): RoomState {
+export function newRoom(code: string, settings: RoomSettings = defaultSettings()): RoomState {
   return {
-    turnMs,
     code,
     phase: "lobby",
     hostId: null,
     players: [],
+    settings,
     deck: [],
+    round: 0,
     questionId: null,
-    used: [],
-    questionTurns: 0,
-    turnId: null,
-    turnEndsAt: null,
-    pausedLeft: null,
-    checking: null,
-    checkedThisTurn: false,
-    feed: [],
-    winnerId: null,
+    endsAt: null,
+    entries: {},
+    rounds: [],
+    winnerIds: [],
     version: 0,
   };
 }
 
 const bump = (s: RoomState, patch: Partial<RoomState>): RoomState => ({ ...s, ...patch, version: s.version + 1 });
-const feed = (s: RoomState, item: FeedItem): FeedItem[] => [...s.feed, item].slice(-ROOM_FEED_LENGTH);
-export const alive = (s: Pick<RoomState, "players">): RoomPlayer[] => s.players.filter((p) => !p.out);
 
 /** A nickname as shown in the room: trimmed, single spaces, at most NAME_MAX characters. */
 export function cleanName(name: unknown): string {
@@ -122,133 +160,195 @@ export function join(s: RoomState, id: string, name: string): { state: RoomState
   // Two players may not share a name: the second gets a number.
   let unique = name;
   for (let n = 2; s.players.some((p) => p.name.toLowerCase() === unique.toLowerCase()); n++) unique = `${name.slice(0, NAME_MAX - 3)} ${n}`;
-  const player: RoomPlayer = { id, name: unique, lives: ROOM_START_LIVES, points: 0, connected: true, out: false };
+  const player: RoomPlayer = { id, name: unique, points: 0, connected: true };
   return { state: bump(s, { players: [...s.players, player], hostId: s.hostId ?? id }) };
 }
 
-/** A player's connection dropped (they may come back) or they left the lobby for good. */
+/** A player's connection dropped (they may come back during a game) or they left the lobby. */
 export function disconnect(s: RoomState, id: string, now: number): RoomState {
   if (s.phase === "lobby") {
     const players = s.players.filter((p) => p.id !== id);
     return bump(s, { players, hostId: s.hostId === id ? (players[0]?.id ?? null) : s.hostId });
   }
-  // During a game a diver who drops out keeps their seat (they may come back); while away, their
-  // turns run out like anyone's.
-  void now;
   const players = s.players.map((p) => (p.id === id ? { ...p, connected: false } : p));
   const hostId = s.hostId === id ? (players.find((p) => p.connected)?.id ?? s.hostId) : s.hostId;
-  return bump(s, { players, hostId });
+  // Whoever is left may all have answered already.
+  return maybeReveal(bump(s, { players, hostId }), now);
 }
 
-/** The host starts the game with a dealt deck of question ids. */
-export function start(s: RoomState, byId: string, deck: string[], now: number): { state: RoomState; error?: "not_host" | "too_few" | "started" } {
+/** The host changes the game's settings, in the lobby. */
+export function configure(s: RoomState, byId: string, raw: unknown): { state: RoomState; error?: "not_host" | "started" } {
+  if (s.phase !== "lobby") return { state: s, error: "started" };
+  if (byId !== s.hostId) return { state: s, error: "not_host" };
+  return { state: bump(s, { settings: cleanSettings(raw, s.settings) }) };
+}
+
+const freshEntries = (players: RoomPlayer[]): Record<string, Entry> =>
+  Object.fromEntries(players.map((p) => [p.id, { playerId: p.id, status: "thinking", wrong: [], checking: null, answer: null } satisfies Entry]));
+
+/** The host starts the game with a dealt deck of question ids (at least settings.questions of them). */
+export function start(s: RoomState, byId: string, deck: string[], now: number): { state: RoomState; error?: "not_host" | "too_few" | "started" | "no_questions" } {
   if (s.phase !== "lobby") return { state: s, error: "started" };
   if (byId !== s.hostId) return { state: s, error: "not_host" };
   if (s.players.length < ROOM_MIN_PLAYERS) return { state: s, error: "too_few" };
-  const [first, ...rest] = deck;
-  const state = bump(s, {
-    phase: "playing",
-    deck: rest,
-    questionId: first,
-    used: [],
-    questionTurns: 0,
-    turnId: s.players[0].id,
-    turnEndsAt: now + s.turnMs,
-    pausedLeft: null,
-    checking: null,
-    checkedThisTurn: false,
-    feed: [{ kind: "newQuestion", questionId: first }],
-    winnerId: null,
-    players: s.players.map((p) => ({ ...p, lives: ROOM_START_LIVES, points: 0, out: false })),
-  });
-  return { state };
+  const dealt = deck.slice(0, s.settings.questions);
+  if (dealt.length === 0) return { state: s, error: "no_questions" };
+  const players = s.players.map((p) => ({ ...p, points: 0 }));
+  const [first, ...rest] = dealt;
+  return {
+    state: bump(s, {
+      phase: "question",
+      players,
+      deck: rest,
+      round: 1,
+      questionId: first,
+      endsAt: now + s.settings.seconds * 1000,
+      entries: freshEntries(players),
+      rounds: [],
+      winnerIds: [],
+    }),
+  };
 }
 
-/** The next diver still in, after `id`. */
-function nextAlive(s: RoomState, id: string): string | null {
-  const ring = s.players;
-  const at = ring.findIndex((p) => p.id === id);
-  for (let i = 1; i <= ring.length; i++) {
-    const p = ring[(at + i) % ring.length];
-    if (!p.out) return p.id;
-  }
-  return null;
-}
+/** How many questions the game has in all. */
+export const totalRounds = (s: Pick<RoomState, "round" | "deck" | "phase">): number => (s.phase === "lobby" ? 0 : s.round + s.deck.length);
 
-/** Ends the game if one diver or none is left; otherwise unchanged. */
-function maybeEnd(s: RoomState, now: number): RoomState {
-  if (s.phase !== "playing") return s;
-  const left = alive(s);
-  if (left.length > 1) return s;
-  const winnerId = left[0]?.id ?? [...s.players].sort((a, b) => b.points - a.points)[0]?.id ?? null;
-  void now;
-  return bump(s, { phase: "finished", turnId: null, turnEndsAt: null, pausedLeft: null, checking: null, winnerId });
-}
-
-/** Passes the turn on: a new question when everyone still in has had their turns on this one. */
-function passTurn(s: RoomState, now: number): RoomState {
-  const ended = maybeEnd(s, now);
-  if (ended.phase !== "playing") return ended;
-  const questionTurns = s.questionTurns + 1;
-  let patch: Partial<RoomState> = {};
-  if (questionTurns >= alive(s).length * ROOM_TURNS_PER_DIVER && s.deck.length > 0) {
-    const [next, ...rest] = s.deck;
-    patch = { questionId: next, deck: rest, used: [], questionTurns: 0, feed: feed(s, { kind: "newQuestion", questionId: next }) };
-  } else {
-    patch = { questionTurns };
-  }
-  return bump(s, {
-    ...patch,
-    turnId: s.turnId ? nextAlive(s, s.turnId) : null,
-    turnEndsAt: now + s.turnMs,
-    pausedLeft: null,
-    checking: null,
-    checkedThisTurn: false,
+/** Everyone still connected has a right answer, or is out of tries, and no check is waiting. */
+function everyoneDone(s: RoomState): boolean {
+  const here = s.players.filter((p) => p.connected);
+  if (here.length === 0) return false;
+  return here.every((p) => {
+    const e = s.entries[p.id];
+    return !e || (e.status !== "thinking" && !e.checking);
   });
 }
 
-/** Scores an accepted answer: points by rarity, a breath back for a Shaykh al-Islam answer. */
-function scored(s: RoomState, playerId: string, answer: Pick<Answer, "id" | "text" | "level">, checked: boolean, now: number): RoomState {
-  const { grade, points } = rarityOf(answer);
-  let items = feed(s, { kind: "accepted", playerId, text: answer.text, grade, points, checked });
+/** Results for the current question, with the speed bonus by when right answers were sent. */
+export function resultsOf(s: RoomState): Result[] {
+  const right = Object.values(s.entries)
+    .filter((e) => e.answer)
+    .sort((a, b) => a.answer!.sentAt - b.answer!.sentAt);
+  return s.players.map((p) => {
+    const e = s.entries[p.id];
+    const place = e?.answer ? right.indexOf(e) + 1 : null;
+    const bonus = place ? (SPEED_BONUS[place - 1] ?? 0) : 0;
+    return {
+      playerId: p.id,
+      text: e?.answer?.text ?? null,
+      grade: e?.answer?.grade ?? null,
+      points: e?.answer?.points ?? 0,
+      bonus,
+      place,
+      checked: e?.answer?.checked ?? false,
+    };
+  });
+}
+
+/** The question is over: everyone's results are scored and shown. */
+function reveal(s: RoomState, now: number): RoomState {
+  const results = resultsOf(s);
   const players = s.players.map((p) => {
-    if (p.id !== playerId) return p;
-    const back = grade === "shaykhAlIslam" && p.lives < ROOM_MAX_LIVES;
-    if (back) items = [...items, { kind: "breathBack" as const, playerId }].slice(-ROOM_FEED_LENGTH);
-    return { ...p, points: p.points + points, lives: back ? p.lives + 1 : p.lives };
+    const r = results.find((x) => x.playerId === p.id);
+    return r ? { ...p, points: p.points + r.points + r.bonus } : p;
   });
-  return passTurn({ ...s, players, used: [...s.used, answer.id], feed: items }, now);
+  return bump(s, {
+    phase: "reveal",
+    players,
+    rounds: [...s.rounds, { questionId: s.questionId!, results }],
+    endsAt: now + ROOM_REVEAL_MS,
+  });
+}
+
+function maybeReveal(s: RoomState, now: number): RoomState {
+  return s.phase === "question" && everyoneDone(s) ? reveal(s, now) : s;
+}
+
+/** After the reveal: the next question, or the end of the game. */
+function advance(s: RoomState, now: number): RoomState {
+  if (s.deck.length === 0) {
+    const top = Math.max(...s.players.map((p) => p.points));
+    return bump(s, {
+      phase: "finished",
+      endsAt: null,
+      entries: {},
+      winnerIds: s.players.filter((p) => p.points === top && top > 0).map((p) => p.id),
+    });
+  }
+  const [next, ...rest] = s.deck;
+  return bump(s, {
+    phase: "question",
+    deck: rest,
+    round: s.round + 1,
+    questionId: next,
+    endsAt: now + s.settings.seconds * 1000,
+    entries: freshEntries(s.players),
+  });
+}
+
+/** The host moves on from the answers to the next question without waiting. */
+export function next(s: RoomState, byId: string, now: number): RoomState {
+  if (s.phase !== "reveal" || byId !== s.hostId) return s;
+  return advance(s, now);
+}
+
+/**
+ * Time passing: a question whose time is up is revealed (waiting up to ROOM_CHECK_CAP_MS for
+ * checks still out), and a reveal whose time is up moves on.
+ */
+export function tick(s: RoomState, now: number): RoomState {
+  if (s.endsAt === null || now < s.endsAt) return s;
+  if (s.phase === "reveal") return advance(s, now);
+  if (s.phase !== "question") return s;
+  const waiting = Object.values(s.entries).some((e) => e.checking);
+  if (waiting && now < s.endsAt + ROOM_CHECK_CAP_MS) return s;
+  // Checks still out now do not count.
+  const entries = Object.fromEntries(
+    Object.entries(s.entries).map(([id, e]) => [id, e.checking ? { ...e, checking: null, wrong: [...e.wrong, { text: e.checking.text, reason: "", tooSlow: true }] } : e])
+  );
+  return reveal({ ...s, entries }, now);
+}
+
+/** When the room next needs tick(): the end of the question (or the check grace), or of the reveal. */
+export function nextWake(s: RoomState): number | null {
+  if (s.endsAt === null) return null;
+  if (s.phase === "reveal") return s.endsAt;
+  if (s.phase !== "question") return null;
+  const waiting = Object.values(s.entries).some((e) => e.checking);
+  return waiting ? s.endsAt + ROOM_CHECK_CAP_MS : s.endsAt;
+}
+
+function rightAnswer(s: RoomState, playerId: string, answer: Pick<Answer, "text" | "level">, checked: boolean, sentAt: number, now: number): RoomState {
+  const { grade, points } = rarityOf(answer);
+  const e = s.entries[playerId];
+  const entries = { ...s.entries, [playerId]: { ...e, status: "right" as const, checking: null, answer: { text: answer.text, grade, points, checked, sentAt } } };
+  return maybeReveal(bump(s, { entries }), now);
+}
+
+function wrongTry(s: RoomState, playerId: string, attempt: WrongTry, now: number): RoomState {
+  const e = s.entries[playerId];
+  const wrong = [...e.wrong, attempt];
+  const entries = { ...s.entries, [playerId]: { ...e, checking: null, wrong, status: wrong.length >= ROOM_TRIES ? ("out" as const) : e.status } };
+  return maybeReveal(bump(s, { entries }), now);
 }
 
 export type SubmitOutcome =
   | { kind: "ignored" }
   | { kind: "done"; state: RoomState }
-  /** Not on the list: the room asks the checker. `paused` says whether the breath is held meanwhile. */
-  | { kind: "check"; state: RoomState; paused: boolean };
+  /** Not on the list: the room asks the checker and calls checked() with its verdict. */
+  | { kind: "check"; state: RoomState; text: string };
 
-/** A player's answer on their turn. */
+/** A player's answer to the current question. */
 export function submit(s: RoomState, playerId: string, text: string, question: Question, now: number): SubmitOutcome {
-  if (s.phase !== "playing" || s.turnId !== playerId || s.checking || s.turnEndsAt === null || now >= s.turnEndsAt) return { kind: "ignored" };
+  const e = s.entries[playerId];
+  if (s.phase !== "question" || !e || e.status !== "thinking" || e.checking || s.endsAt === null || now >= s.endsAt) return { kind: "ignored" };
   const input = text.trim().slice(0, 80);
   if (!input) return { kind: "ignored" };
   const verdict = validateAnswer(question, input);
-  if (verdict.status === "accepted") {
-    if (s.used.includes(verdict.answer.id)) return { kind: "done", state: bump(s, { feed: feed(s, { kind: "repeat", playerId, text: verdict.answer.text }) }) };
-    return { kind: "done", state: scored(s, playerId, verdict.answer, false, now) };
-  }
-  if (verdict.status === "rejected" && verdict.nearMiss) {
-    return { kind: "done", state: bump(s, { feed: feed(s, { kind: "rejected", playerId, text: input, reason: verdict.nearMiss.note }) }) };
-  }
+  if (verdict.status === "accepted") return { kind: "done", state: rightAnswer(s, playerId, verdict.answer, false, now, now) };
   if (verdict.status === "empty") return { kind: "ignored" };
-  // Unknown: the first such answer on a turn holds the breath while it is checked; later ones don't.
-  if (!s.checkedThisTurn) {
-    return {
-      kind: "check",
-      paused: true,
-      state: bump(s, { checking: { playerId, text: input, startedAt: now }, pausedLeft: s.turnEndsAt - now, turnEndsAt: null, checkedThisTurn: true }),
-    };
-  }
-  return { kind: "check", paused: false, state: s };
+  if (verdict.status === "rejected" && verdict.nearMiss) return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: verdict.nearMiss.note }, now) };
+  const entries = { ...s.entries, [playerId]: { ...e, checking: { text: input, sentAt: now } } };
+  return { kind: "check", text: input, state: bump(s, { entries }) };
 }
 
 export type CheckVerdict =
@@ -257,44 +357,62 @@ export type CheckVerdict =
   /** The checker could not decide, or took longer than ROOM_CHECK_CAP_MS. */
   | { kind: "unknown"; tooSlow: boolean };
 
-/**
- * The checker's verdict on an answer `playerId` gave as `text`. `paused` is what submit said: a
- * paused check resumes the breath; an unpaused one only counts if it is still that player's turn.
- */
-export function checked(s: RoomState, playerId: string, text: string, verdict: CheckVerdict, paused: boolean, now: number): RoomState {
-  if (s.phase !== "playing" || s.turnId !== playerId) return s;
-  if (paused && s.checking?.text !== text) return s;
-  // Resume the breath where it was (a paused check) or leave it running (an unpaused one).
-  const resumed: RoomState = paused ? { ...s, checking: null, turnEndsAt: now + (s.pausedLeft ?? 0), pausedLeft: null } : s;
-  if (!paused && (resumed.turnEndsAt === null || now >= resumed.turnEndsAt)) return s;
-  if (verdict.kind === "accepted") {
-    if (resumed.used.includes(verdict.answer.id)) return bump(resumed, { feed: feed(resumed, { kind: "repeat", playerId, text: verdict.answer.text }) });
-    return scored(resumed, playerId, verdict.answer, true, now);
-  }
-  if (verdict.kind === "rejected") return bump(resumed, { feed: feed(resumed, { kind: "rejected", playerId, text, reason: verdict.reason }) });
-  return bump(resumed, { feed: feed(resumed, verdict.tooSlow ? { kind: "checkTooSlow", playerId, text } : { kind: "rejected", playerId, text, reason: "" }) });
+/** The checker's verdict on the answer `playerId` sent as `text`. */
+export function checked(s: RoomState, playerId: string, text: string, verdict: CheckVerdict, now: number): RoomState {
+  const e = s.entries[playerId];
+  if (s.phase !== "question" || !e?.checking || e.checking.text !== text) return s;
+  if (verdict.kind === "accepted") return rightAnswer(s, playerId, verdict.answer, true, e.checking.sentAt, now);
+  if (verdict.kind === "rejected") return wrongTry(s, playerId, { text, reason: verdict.reason }, now);
+  return wrongTry(s, playerId, { text, reason: "", tooSlow: verdict.tooSlow }, now);
 }
 
-/** The breath ran out on the current turn: that diver loses a breath, and the turn passes. */
-export function timeout(s: RoomState, now: number): RoomState {
-  if (s.phase !== "playing" || s.turnEndsAt === null || now < s.turnEndsAt || !s.turnId) return s;
-  const id = s.turnId;
-  const players = s.players.map((p) => (p.id === id ? { ...p, lives: p.lives - 1, out: p.lives - 1 <= 0 } : p));
-  const livesLeft = players.find((p) => p.id === id)?.lives ?? 0;
-  return passTurn({ ...s, players, feed: feed(s, { kind: "timeout", playerId: id, livesLeft }) }, now);
-}
-
-/** The host starts another game in the same room, keeping its players. */
+/** The host starts another game in the same room, with the same settings and players. */
 export function rematch(s: RoomState, byId: string): RoomState {
   if (s.phase !== "finished" || byId !== s.hostId) return s;
-  const players = s.players.filter((p) => p.connected).map((p) => ({ ...p, lives: ROOM_START_LIVES, points: 0, out: false }));
-  return bump(newRoom(s.code, s.turnMs), { players, hostId: s.hostId });
+  const players = s.players.filter((p) => p.connected).map((p) => ({ ...p, points: 0 }));
+  return bump(newRoom(s.code, s.settings), { players, hostId: s.hostId });
 }
 
-/** What a player sees: everything but the questions still to come. */
-export type RoomView = Omit<RoomState, "deck"> & { questionsLeft: number; you: string };
+/**
+ * What a player sees: no questions still to come, and while a question is open only their own
+ * answering; of the others, only who has finished.
+ */
+export interface RoomView {
+  code: string;
+  phase: RoomState["phase"];
+  hostId: string | null;
+  players: RoomPlayer[];
+  settings: RoomSettings;
+  round: number;
+  totalRounds: number;
+  questionId: string | null;
+  endsAt: number | null;
+  /** This player's answering on the open question. */
+  mine: Entry | null;
+  /** Players who have finished the open question (a right answer, or out of tries). */
+  done: string[];
+  rounds: Round[];
+  winnerIds: string[];
+  version: number;
+  you: string;
+}
 
 export function viewFor(s: RoomState, playerId: string): RoomView {
-  const { deck, ...rest } = s;
-  return { ...rest, questionsLeft: deck.length, you: playerId };
+  return {
+    code: s.code,
+    phase: s.phase,
+    hostId: s.hostId,
+    players: s.players,
+    settings: s.settings,
+    round: s.round,
+    totalRounds: totalRounds(s),
+    questionId: s.questionId,
+    endsAt: s.endsAt,
+    mine: s.phase === "question" ? (s.entries[playerId] ?? null) : null,
+    done: s.phase === "question" ? Object.values(s.entries).filter((e) => e.status !== "thinking" && !e.checking).map((e) => e.playerId) : [],
+    rounds: s.rounds,
+    winnerIds: s.winnerIds,
+    version: s.version,
+    you: playerId,
+  };
 }

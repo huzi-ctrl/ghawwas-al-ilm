@@ -281,7 +281,7 @@ function DiveUnderway() {
   );
 }
 
-/** String of Pearls, under the day's dive at the top of the boat: the way in to live play. */
+/** Halaqa, under the day's dive at the top of the boat: the way in to live play. */
 function LiveHeroButton() {
   const { state, api } = useGame();
   const go = useGo();
@@ -295,7 +295,7 @@ function LiveHeroButton() {
   );
 }
 
-/** Live multiplayer: play the same question in turns with friends, in a private room. */
+/** Live multiplayer (Halaqa): the same questions for everyone at once, in a private room. */
 function LiveRoomCard() {
   const { state, api } = useGame();
   const go = useGo();
