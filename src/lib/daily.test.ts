@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { dailyQuestions, diveNumberAt, msUntilNextDive, nextDiveAt, todayFromDevice } from "./daily";
-import { dealDailyQuestions } from "./dailyDeal";
+import { dealDailyQuestions, weekStartDive } from "./dailyDeal";
 import { CATEGORIES, QUESTIONS } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 import { dailyStreak, dailyStreakInfo, deeperThanShare, scoreCurve } from "./stats";
@@ -134,5 +134,14 @@ describe("personal stats", () => {
     expect(Math.max(...curve)).toBe(1);
     expect(curve.indexOf(1)).toBe(7);
     expect(scoreCurve([], 5)).toEqual([0, 0, 0, 0, 0]);
+  });
+});
+
+describe("weeks run Monday to Sunday", () => {
+  it("finds the Monday dive of a dive's week", () => {
+    // Dive #1 is Monday 14 December 2026.
+    expect([1, 2, 7].map(weekStartDive)).toEqual([1, 1, 1]);
+    expect([8, 10, 14].map(weekStartDive)).toEqual([8, 8, 8]);
+    expect(weekStartDive(15)).toBe(15);
   });
 });

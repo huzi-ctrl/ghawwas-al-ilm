@@ -10,6 +10,7 @@
 // their device, stored here only as a hash) lets them post their score or leave. Only daily
 // dives count, one total per member per dive, and scores older than KEEP_DIVES dives go.
 
+import { weekStartDive } from "../src/lib/dailyDeal";
 import type { SqlDatabase } from "./db";
 
 /** Letters and digits that cannot be mistaken for one another (no 0/O, 1/I/L). */
@@ -18,8 +19,6 @@ export const CODE_LENGTH = 8;
 export const MAX_MEMBERS = 50;
 /** Scores older than this many dives are deleted. */
 export const KEEP_DIVES = 60;
-/** Dives counted in the "this week" totals. */
-export const WEEK_DIVES = 7;
 
 export const CODE_PATTERN = new RegExp(`^[${CODE_ALPHABET}]{${CODE_LENGTH}}$`);
 
@@ -124,7 +123,7 @@ export interface BoardRow {
   nickname: string;
   /** This dive's total, or null if they have not finished it. */
   points: number | null;
-  /** Totals over the last WEEK_DIVES dives up to this one. */
+  /** Total over this week's dives (from Monday, weekStartDive) up to this one. */
   week: number;
   /** Whether this row is the member asking. */
   you?: boolean;
@@ -143,12 +142,12 @@ export async function boardFor(db: SqlDatabase, group: GroupRow, dive: number, v
     .prepare(
       `SELECT m.member_key AS key, m.nickname AS nickname,
               MAX(CASE WHEN s.dive = ? THEN s.points END) AS points,
-              COALESCE(SUM(CASE WHEN s.dive > ? AND s.dive <= ? THEN s.points END), 0) AS week
+              COALESCE(SUM(CASE WHEN s.dive >= ? AND s.dive <= ? THEN s.points END), 0) AS week
          FROM group_members m LEFT JOIN group_scores s ON s.group_code = m.group_code AND s.member_key = m.member_key
         WHERE m.group_code = ?
         GROUP BY m.member_key, m.nickname`
     )
-    .bind(dive, dive - WEEK_DIVES, dive, group.code)
+    .bind(dive, weekStartDive(dive), dive, group.code)
     .all<{ key: string; nickname: string; points: number | null; week: number }>();
   const members = rows.results
     .map((r) => ({

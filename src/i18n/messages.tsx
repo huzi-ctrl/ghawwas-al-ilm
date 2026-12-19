@@ -520,12 +520,12 @@ export const en = {
   yourGroupsOn: (n: number) => `Your groups on Dive #${n}`,
   weeksBest: (names: ReactNode, week: number): ReactNode => (
     <>
-      Best diver this week: {names}, {week} points over the last 7 dives
+      Best diver this week: {names}, {week} points since Monday
     </>
   ),
   boardYou: "(you)",
   notYet: "not yet",
-  last7Dives: "Last 7 daily dives",
+  weekSinceMonday: "Daily dives since Monday",
   weekPoints: (n: number) => `week ${n}`,
   groupCode: (code: string) => `code ${code}`,
   loadingBoard: "Loading today’s board…",
@@ -1111,12 +1111,12 @@ export const ar: Messages = {
   yourGroupsOn: (n: number) => `مجموعاتك في الغوصة رقم ${n}`,
   weeksBest: (names: ReactNode, week: number): ReactNode => (
     <>
-      أفضل غوّاص هذا الأسبوع: {names}، {arCount(week, "نقطة واحدة", "نقطتان", "نقاط", "نقطة")} في آخر 7 غوصات
+      أفضل غوّاص هذا الأسبوع: {names}، {arCount(week, "نقطة واحدة", "نقطتان", "نقاط", "نقطة")} منذ يوم الاثنين
     </>
   ),
   boardYou: "(أنت)",
   notYet: "لم يغُص بعد",
-  last7Dives: "آخر 7 غوصات يومية",
+  weekSinceMonday: "الغوصات اليومية منذ يوم الاثنين",
   weekPoints: (n: number) => `الأسبوع ${num(n)}`,
   groupCode: (code: string) => `الرمز ${code}`,
   loadingBoard: "جارٍ تحميل لوحة اليوم…",

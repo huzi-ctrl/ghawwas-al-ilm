@@ -114,6 +114,15 @@ export function diveDate(n: number): string {
   return new Date((EPOCH_DAY + n - 1) * 86_400_000).toISOString().slice(0, 10);
 }
 
+/**
+ * The first dive of the week (Monday to Sunday, by the dive's London date) that holds dive n.
+ * Dive 1 is the earliest, so the first week can be short.
+ */
+export function weekStartDive(n: number): number {
+  const weekday = new Date((EPOCH_DAY + n - 1) * 86_400_000).getUTCDay(); // 0 = Sunday
+  return Math.max(1, n - ((weekday + 6) % 7));
+}
+
 /** When the next dive opens: the next midnight in London, as milliseconds since 1970. */
 export function nextDiveAt(ms: number): number {
   const w = londonWall(ms);

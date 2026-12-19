@@ -11,7 +11,7 @@ import type { Question } from "./questions";
 import { MAX_SCORE } from "./scoring";
 
 /** Real scores needed before they replace the estimate. */
-export const MIN_REAL_PLAYS = 30;
+export const MIN_REAL_PLAYS = 20;
 
 /** Points come in steps of 5, so a distribution has one slot per possible total. */
 const STEP = 5;
