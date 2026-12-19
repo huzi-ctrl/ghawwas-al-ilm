@@ -4,6 +4,15 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 19 December 2026: real daily spread from 10 divers; group weeks start on Monday
+
+- **Changes the 16 December entry** ("Deeper than X% of divers"), at the request of the other
+  owner: the real spread of a daily dive now replaces the estimate once **10** divers have finished,
+  not 30 (`MIN_REAL_PLAYS`, `src/lib/crowd.ts`). With so few divers the chart is rougher.
+- Friends' group boards: "this week" is now the daily dives **since Monday** (UK date of the dive,
+  `weekStartDive` in `src/lib/dailyDeal.ts`), not the last 7 dives; `WEEK_DIVES` is gone. The
+  week's best diver and the column's tooltip say "since Monday".
+
 ## 19 December 2026: al-Qa'nabi added to the hadith scholars
 
 - **Content fix** (`content/scholars.txt`, question `scholars-muhaddithun`): the automatic checker had accepted

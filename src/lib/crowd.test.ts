@@ -33,10 +33,10 @@ describe("comparing with everyone", () => {
   it("uses the estimate until enough divers have finished, then the real scores", () => {
     const few = { plays: 3, histogram: [[100, 3]] as [number, number][] };
     expect(compareWithCrowd(questions, 150, few)).toMatchObject({ basis: "estimated", plays: 3 });
-    const many = { plays: MIN_REAL_PLAYS, histogram: [[100, MIN_REAL_PLAYS - 10], [200, 10]] as [number, number][] };
+    const many = { plays: MIN_REAL_PLAYS, histogram: [[100, MIN_REAL_PLAYS / 2], [200, MIN_REAL_PLAYS / 2]] as [number, number][] };
     const c = compareWithCrowd(questions, 150, many);
     expect(c.basis).toBe("real");
-    expect(c.percent).toBe(67); // 20 of 30 finished shallower than 150
+    expect(c.percent).toBe(50); // 5 of 10 finished shallower than 150
     expect(compareWithCrowd(questions, 150, null).basis).toBe("estimated");
   });
 
