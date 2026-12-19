@@ -76,7 +76,7 @@ export const en = {
   room: {
     title: "Halaqa: dive together, live",
     intro:
-      "Sit your friends in a halaqa, a circle of 2 to 10. Everyone gets the same question at the same time and answers in private, with three tries. Rarer right answers score more, and the three quickest right answers earn a speed bonus (+15, +10, +5). After the last question, the highest total wins. Each halaqa is private: share its code with friends.",
+      "Sit your friends in a halaqa, a circle of 2 to 10. Everyone gets the same question at the same time and answers in private, with three tries. Rarer correct answers score more, and the three quickest correct answers earn a speed bonus (+15, +10, +5). After the last question, the highest total wins. Each halaqa is private: share its code with friends.",
     menu: "Halaqa with friends",
     yourName: "Your name in the game",
     namePlaceholder: "Amina, Bilal…",
