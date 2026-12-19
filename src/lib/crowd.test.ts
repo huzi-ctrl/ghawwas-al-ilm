@@ -36,7 +36,7 @@ describe("comparing with everyone", () => {
     const many = { plays: MIN_REAL_PLAYS, histogram: [[100, MIN_REAL_PLAYS / 2], [200, MIN_REAL_PLAYS / 2]] as [number, number][] };
     const c = compareWithCrowd(questions, 150, many);
     expect(c.basis).toBe("real");
-    expect(c.percent).toBe(50); // 5 of 10 finished shallower than 150
+    expect(c.percent).toBe(50); // half of them finished shallower than 150
     expect(compareWithCrowd(questions, 150, null).basis).toBe("estimated");
   });
 
