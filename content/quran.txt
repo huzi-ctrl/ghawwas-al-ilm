@@ -820,7 +820,7 @@ difficulty: medium
 source: Published recordings and biographies of the reciters (years are death years CE); for the canonical readers and their transmitters, Ibn al-Jazari, al-Nashr fi al-Qira'at al-'Ashr (death years AH).
 note: The canonical readers of the early centuries and their transmitters count as well as modern reciters.
 stopwords: shaykh, sheikh, shaikh, qari, imam, الشيخ, الإمام, القارئ, المقرئ
-include: quran-qurra -al-hasan-al-basri -ibn-muhaysin -al-yazidi -al-a-mash
+include: quran-qurra=4 -al-hasan-al-basri -ibn-muhaysin -al-yazidi -al-a-mash
 answers:
 level: 1
 Mishary Rashid al-'Afasy | مشاري راشد العفاسي | Mishary Alafasy; Alafasy; Afasy; Mishary | Kuwaiti reciter
@@ -869,7 +869,12 @@ level: 5
 Muhammad Mahmud al-Tablawi | محمد محمود الطبلاوي | Tablawi; Mohamed el-Tablawy | Egyptian reciter (d. 2020)
 Abu al-'Aynayn Shu'aysha' | أبو العينين شعيشع | Abul Ainain Shuaisha | Egyptian reciter (d. 2011)
 Ahmad Na'ina | أحمد نعينع | Ahmed Naina | Egyptian reciter
+Al-Hasan al-Basri | الحسن البصري | Hasan Basri | One of the four further, non-canonical (shadhdh) readers (d. 110)
+Ibn Muhaysin | ابن محيصن | Muhammad ibn Muhaysin | One of the four further, non-canonical (shadhdh) readers, of Makkah (d. 123)
+Al-Yazidi | يحيى اليزيدي | Yahya al-Yazidi | One of the four further, non-canonical (shadhdh) readers (d. 202)
+Al-A'mash | الأعمش | Sulayman al-A'mash | One of the four further, non-canonical (shadhdh) readers, of Kufa (d. 148)
 level: 6
+? Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad bin Hanbal; Ibn Hanbal | Imam of the Hanbali school; to check: whether he had a reading of the Qur'an of his own.
 Ibn al-Jazari | ابن الجزري | Shams al-Din Ibn al-Jazari; Muhammad ibn Muhammad al-Jazari | Master of the ten readings and author of al-Nashr and the Jazariyyah (d. 833 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 Al-Shatibi | الشاطبي | Imam al-Shatibi; Al-Qasim ibn Firruh al-Shatibi | Master reciter of al-Andalus and Cairo, author of the Shatibiyyah on the seven readings (d. 590 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 === quran-names-of-allah

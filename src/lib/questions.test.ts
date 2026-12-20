@@ -281,8 +281,17 @@ describe("answers borrowed from other questions (include lines)", () => {
     expect(accepts("quran-reciters", "Ibn al-Jazari")).toBe("Ibn al-Jazari");
     // Modern reciters still count.
     expect(accepts("quran-reciters", "Abdul Basit")).toBe("'Abd al-Basit 'Abd al-Samad");
-    // The non-canonical readers were left out on purpose.
-    expect(accepts("quran-reciters", "Hasan al-Basri")).toBe("rejected");
+    // The four non-canonical readers count too, as rarer answers (owners' choice, 20 December 2026).
+    expect(accepts("quran-reciters", "Hasan al-Basri")).toBe("Al-Hasan al-Basri");
+    expect(accepts("quran-reciters", "Ibn Muhaysin")).toBe("Ibn Muhaysin");
+    expect(accepts("quran-reciters", "Imam Ahmad ibn Hanbal")).toBe("Ahmad ibn Hanbal");
+  });
+
+  it("puts the ten readers and their transmitters at level 4 among reciters, the four further readers at 5", () => {
+    const level = (text: string) => getQuestion("quran-reciters")!.answers.find((a) => a.text === text)?.level;
+    expect([level("Hafs"), level("Nafi'"), level("Ruways"), level("Khalaf al-Bazzar")]).toEqual([4, 4, 4, 4]);
+    expect([level("Al-Hasan al-Basri"), level("Ibn Muhaysin"), level("Al-Yazidi"), level("Al-A'mash")]).toEqual([5, 5, 5, 5]);
+    expect(level("Ahmad ibn Hanbal")).toBe(6);
   });
 
   it("accepts books from all four schools as fiqh books", () => {

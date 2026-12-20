@@ -189,7 +189,14 @@ export function resolveIncludes(questions, errors) {
     const taken = new Set(q.answers.flatMap(forms));
     const ids = new Set(q.answers.map((a) => a.id));
     for (const part of q.include.split(",").map((x) => x.trim()).filter(Boolean)) {
-      const [sourceId, ...rest] = part.split(/\s+/);
+      const [named, ...rest] = part.split(/\s+/);
+      // "quran-qurra=4": the included answers all sit at that level here, as the owners chose.
+      const [sourceId, fixed] = named.split("=");
+      const level = fixed === undefined ? null : Number(fixed);
+      if (level !== null && !(Number.isInteger(level) && level >= 1 && level <= 6)) {
+        errors.push(`${q.id}: include level "${fixed}" for ${sourceId} is not 1 to 6`);
+        continue;
+      }
       const skip = new Set(rest.filter((r) => r.startsWith("-")).map((r) => r.slice(1)));
       const source = byId.get(sourceId);
       if (!source) {
@@ -205,7 +212,7 @@ export function resolveIncludes(questions, errors) {
           errors.push(`${q.id}: included answer id "${a.id}" from ${sourceId} clashes with one of its own`);
           continue;
         }
-        q.answers.push({ ...a, level: Math.max(a.level, INCLUDED_MIN_LEVEL), from: sourceId });
+        q.answers.push({ ...a, level: level ?? Math.max(a.level, INCLUDED_MIN_LEVEL), from: sourceId });
         keys.forEach((k) => taken.add(k));
         ids.add(a.id);
       }
