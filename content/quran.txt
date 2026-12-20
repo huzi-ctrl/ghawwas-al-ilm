@@ -801,6 +801,10 @@ Al-Yawm al-Haqq | اليوم الحق | The True Day |  | Al-Naba' 78:39
 Al-Yawm al-Maw'ud | اليوم الموعود | The Promised Day |  | Al-Buruj 85:2
 Yawm 'Azim | يوم عظيم | A Tremendous Day |  | Al-An'am 6:15
 Yawm 'Asir | يوم عسير | A Difficult Day |  | Al-Muddaththir 74:9
+Yawm Yaqum al-Ashhad | يوم يقوم الأشهاد | The Day the witnesses stand |  | Ghafir 40:51
+Yawm Tubla al-Sara'ir | يوم تبلى السرائر | The Day secrets are put on trial; Tubla al-Sarair |  | Al-Tariq 86:9
+Yawm Yaqum al-Nas li-Rabb al-'Alamin | يوم يقوم الناس لرب العالمين | The Day mankind stands before the Lord of the worlds |  | Al-Mutaffifin 83:6
+? Yawm al-Fath | يوم الفتح | The Day of Victory; The Day of Opening | Some exegetes take it as the conquest of Makkah or Badr rather than the Day of Judgement; check | Al-Sajdah 32:29
 level: 6
 Yawm Kabir | يوم كبير | A Great Day |  | Hud 11:3
 Yawm Muhit | يوم محيط | An Encompassing Day |  | Hud 11:84
@@ -808,6 +812,8 @@ Yawm Majmu' | يوم مجموع | A Day for which people are gathered |  | Hud 1
 Yawm Mashhud | يوم مشهود | A Witnessed Day |  | Hud 11:103
 Yawm 'Abus Qamtarir | يوم عبوس قمطرير | A frowning, distressful Day |  | Al-Insan 76:10
 Yawm Thaqil | يوم ثقيل | A Heavy Day |  | Al-Insan 76:27
+Yawm la Tamliku Nafsun li-Nafsin Shay'a | يوم لا تملك نفس لنفس شيئا | The Day no soul will have power to do anything for another |  | Al-Infitar 82:19
+? Al-Yawm al-'Aqim | اليوم العقيم | The Barren Day; Yawm Aqim | Many exegetes say the Day of Resurrection; others say the day of Badr; check | Al-Hajj 22:55
 near:
 Yawm al-Jumu'ah | Friday, not a name of the Day of Judgement. | Friday; Jumu'ah
 Al-Jahim | A name of Hellfire, not of the Day itself. | Jahim; Blazing Fire; Blazes of Fire; Hellfire; Jahannam; Sa'ir; Saeer
@@ -1128,3 +1134,128 @@ Al-Insan | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; 
 Al-Mujadilah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading
 Al-Mumtahanah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined
 At-Taghabun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain
+
+=== quran-oaths
+prompt: Name something Allah swears by in the Qur'an (like "By the sun")
+ar: اذكر شيئًا أقسم الله به في القرآن (مثل: والشمس)
+difficulty: medium
+source: The verse is given with each answer (Saheeh International wording checked against the Uthmani text); Ibn al-Qayyim, al-Tibyan fi Aqsam al-Qur'an.
+stopwords: by, the, and, wa, al, oath, swear, its, it
+answers:
+level: 1
+@oath-sun The sun | الشمس | Sun; Shams; Ash-Shams; Wash-shams |  | Al-Shams 91:1
+@oath-moon The moon | القمر | Moon; Qamar; Al-Qamar; Wal-qamar |  | Al-Shams 91:2; Al-Muddaththir 74:32; Al-Inshiqaq 84:18
+@oath-time Time ('Asr) | العصر | Al-Asr; Asr; Time; The declining day; Wal-asr |  | Al-'Asr 103:1
+@oath-fig The fig | التين | Fig; Tin; At-Tin; Wat-tin; Figs |  | Al-Tin 95:1
+@oath-olive The olive | الزيتون | Olive; Zaytun; Az-Zaytun; Olives |  | Al-Tin 95:1
+@oath-dawn The dawn (al-Fajr) | الفجر | Dawn; Fajr; Al-Fajr; Wal-fajr |  | Al-Fajr 89:1
+@oath-night The night | الليل | Night; Layl; Al-Layl; Wal-layl |  | Al-Layl 92:1; Al-Shams 91:4; Al-Fajr 89:4
+@oath-day The day | النهار | Day; Nahar; An-Nahar; Wan-nahar; Daytime |  | Al-Layl 92:2; Al-Shams 91:3
+level: 2
+@oath-duha The morning brightness (al-Duha) | الضحى | Duha; Ad-Duha; Wad-duha; Forenoon; Morning light; Morning brightness |  | Al-Duha 93:1; Al-Shams 91:1
+@oath-pen The pen | القلم | Pen; Qalam; Al-Qalam; The pen and what they write |  | Al-Qalam 68:1
+@oath-sky The sky | السماء | Sky; Heaven; Sama; As-Sama; Was-sama; The heaven |  | Al-Shams 91:5; Al-Tariq 86:1; Al-Dhariyat 51:7
+@oath-earth The earth | الأرض | Earth; Ard; Al-Ard |  | Al-Shams 91:6; Al-Tariq 86:12
+@oath-soul The soul | النفس | Soul; Nafs; The soul and He who proportioned it |  | Al-Shams 91:7
+@oath-sinai Mount Sinai (Tur Sinin) | طور سينين | Tur Sinin; Mount Sinai; Sinai; Tur Seenin |  | Al-Tin 95:2
+@oath-mount The Mount (al-Tur) | الطور | At-Tur; Tur; The Mount; The mountain; Wat-tur |  | Al-Tur 52:1
+@oath-star The star when it falls (al-Najm) | النجم | Najm; An-Najm; The star; Wan-najm |  | Al-Najm 53:1
+@oath-safe-city The secure city (Makkah) | البلد الأمين | Al-Balad al-Amin; The secure city; The safe city; Makkah; Mecca |  | Al-Tin 95:3
+@oath-quran The Qur'an | القرآن | Quran; Koran; The wise Qur'an; The glorious Qur'an; Al-Qur'an al-Hakim; Al-Qur'an al-Majid |  | Ya-Sin 36:2; Qaf 50:1; Sad 38:1
+level: 3
+@oath-resurrection The Day of Resurrection | يوم القيامة | Yawm al-Qiyamah; Day of Judgement; Qiyamah; Resurrection |  | Al-Qiyamah 75:1
+@oath-lawwamah The self-reproaching soul | النفس اللوامة | Nafs al-Lawwamah; Al-Nafs al-Lawwamah; Reproaching soul; Self-reproaching soul; Lawwamah |  | Al-Qiyamah 75:2
+@oath-ten-nights The ten nights | ليال عشر | Ten nights; Layalin ashr; The ten nights of Dhul Hijjah |  | Al-Fajr 89:2
+@oath-even-odd The even and the odd | الشفع والوتر | Even and odd; Al-Shaf' wa al-Watr; Shaf and watr; The even; The odd |  | Al-Fajr 89:3
+@oath-balad This city (al-Balad) | هذا البلد | Al-Balad; This city; The city |  | Al-Balad 90:1
+@oath-adiyat The charging horses (al-'Adiyat) | العاديات | Al-Adiyat; Adiyat; The chargers; The racers; War horses; The charging horses |  | Al-'Adiyat 100:1
+@oath-dhariyat The scattering winds (al-Dhariyat) | الذاريات | Al-Dhariyat; Dhariyat; The scattering winds; Winds that scatter |  | Al-Dhariyat 51:1
+@oath-naziat Those who pull out (al-Nazi'at) | النازعات | Al-Naziat; Naziat; Those who extract; The angels who pull out souls |  | Al-Nazi'at 79:1
+@oath-saffat Those lined up in rows (al-Saffat) | الصافات | As-Saffat; Saffat; Those in ranks; The angels in rows |  | Al-Saffat 37:1
+@oath-mursalat The winds sent forth (al-Mursalat) | المرسلات | Al-Mursalat; Mursalat; Those sent forth |  | Al-Mursalat 77:1
+@oath-tariq The night-comer (al-Tariq) | الطارق | At-Tariq; Tariq; Night comer; The night visitor; The morning star |  | Al-Tariq 86:1-3
+@oath-buruj The sky with its great stars (al-Buruj) | السماء ذات البروج | Al-Buruj; Buruj; Constellations; Great stars; Towers |  | Al-Buruj 85:1
+@oath-clear-book The clear Book | الكتاب المبين | Al-Kitab al-Mubin; The clear book; The manifest book |  | Al-Zukhruf 43:2; Al-Dukhan 44:2
+level: 4
+@oath-inscribed-book A Book inscribed | كتاب مسطور | Kitab mastur; Inscribed book; A book written |  | Al-Tur 52:2
+@oath-bayt-mamur The Frequented House (al-Bayt al-Ma'mur) | البيت المعمور | Al-Bayt al-Mamur; Bayt al-Mamur; The frequented house; The much-visited house |  | Al-Tur 52:4
+@oath-raised-roof The roof raised high | السقف المرفوع | As-Saqf al-Marfu; The raised canopy; The heaven raised high; The raised roof |  | Al-Tur 52:5
+@oath-sea The swollen sea | البحر المسجور | Al-Bahr al-Masjur; The filled sea; The kindled sea; The sea |  | Al-Tur 52:6
+@oath-promised-day The Promised Day | اليوم الموعود | Al-Yawm al-Maw'ud; The promised day |  | Al-Buruj 85:2
+@oath-witness The witness and what is witnessed | شاهد ومشهود | Shahid wa mashhud; The witness; Witness and witnessed |  | Al-Buruj 85:3
+@oath-twilight The twilight glow (al-Shafaq) | الشفق | Shafaq; Ash-Shafaq; Twilight; Afterglow |  | Al-Inshiqaq 84:16
+@oath-father The father and what he fathered | والد وما ولد | Walid wa ma walad; The father and the child; Father; Begetter and begotten |  | Al-Balad 90:3
+@oath-male-female The creation of male and female | ما خلق الذكر والأنثى | Male and female; The male and the female; He who created male and female |  | Al-Layl 92:3
+@oath-khunnas The retreating stars (al-Khunnas) | الخنس | Al-Khunnas; Khunnas; The receding stars; The planets that retreat; Al-Jawari al-Kunnas |  | Al-Takwir 81:15-16
+@oath-subh The morning when it breathes | الصبح إذا تنفس | Subh; As-Subh; The morning; The dawn when it breathes |  | Al-Takwir 81:18
+level: 5
+@oath-prophet-life The life of the Prophet ﷺ | لعمرك | La'amruk; By your life; The Prophet's life; Life of Muhammad |  | Al-Hijr 15:72
+@oath-easts-wests The Lord of the easts and the wests | رب المشارق والمغارب | Lord of the easts and wests; Rabb al-Mashariq wa al-Magharib; Risings and settings |  | Al-Ma'arij 70:40
+@oath-seen-unseen What you see and what you do not see | بما تبصرون وما لا تبصرون | What you see and what you do not see; Seen and unseen |  | Al-Haqqah 69:38-39
+@oath-star-positions The positions of the stars | مواقع النجوم | Mawaqi' al-Nujum; Setting of the stars; Places of the stars |  | Al-Waqi'ah 56:75
+@oath-returning-sky The sky that returns the rain | السماء ذات الرجع | Dhat al-Raj'; The returning sky; The sky which returns rain |  | Al-Tariq 86:11
+@oath-cracking-earth The earth that splits open | الأرض ذات الصدع | Dhat al-Sad'; The earth which cracks open; The cracking earth |  | Al-Tariq 86:12
+@oath-your-lord Your Lord ("fa-wa rabbik") | فوربك | By your Lord; Fa wa rabbik; Wa rabbik; Your Lord |  | Al-Nisa' 4:65; Maryam 19:68; Al-Hijr 15:92
+level: 6
+@oath-lord-heaven-earth The Lord of the heaven and the earth | رب السماء والأرض | Lord of the heaven and the earth; Rabb al-Sama wa al-Ard |  | Al-Dhariyat 51:23
+near:
+The Ka'bah | Not sworn by in the Qur'an. | Kaaba; Kabah
+The Prophet's grave | Not sworn by in the Qur'an. | Grave of the Prophet
+
+=== quran-numbers
+prompt: Name a number mentioned in the Qur'an (a whole number or a fraction)
+ar: اذكر عددًا ورد في القرآن (عددًا صحيحًا أو كسرًا)
+difficulty: medium
+source: The verse is given with each answer (checked against the Uthmani text and the Saheeh International translation).
+note: Numbers said in words in the verse; a number only implied by adding others up does not count, except where the verse itself puts it together (309, 950).
+stopwords: number, the
+answers:
+level: 1
+@qnum-one One | واحد | 1; Wahid; Ahad; One God |  | Al-Ikhlas 112:1 (ahad); Al-Nisa' 4:171 (ilahun wahid)
+@qnum-seven Seven | سبعة | 7; Sab'; Sab'ah; Seven heavens |  | Al-Baqarah 2:29 (seven heavens); Yusuf 12:43 (seven cows)
+@qnum-two Two | اثنان | 2; Ithnan; Ithnayn |  | Al-Nahl 16:51; Al-Ma'idah 5:106
+@qnum-three Three | ثلاثة | 3; Thalathah; Thalath |  | Al-Baqarah 2:196 (three days of fasting); Maryam 19:10
+@qnum-forty Forty | أربعون | 40; Arba'un; Arbain |  | Al-Baqarah 2:51 (forty nights); Al-Ma'idah 5:26 (forty years)
+@qnum-thousand A thousand | ألف | 1000; Thousand; One thousand; Alf |  | Al-Qadr 97:3 (better than a thousand months); Al-Hajj 22:47
+level: 2
+@qnum-four Four | أربعة | 4; Arba'ah |  | Al-Baqarah 2:226 (four months); Al-Tawbah 9:2
+@qnum-six Six | ستة | 6; Sittah; Six days |  | Al-A'raf 7:54; Al-Furqan 25:59 (creation in six days)
+@qnum-ten Ten | عشرة | 10; 'Asharah; Ashara |  | Al-Baqarah 2:196; Al-An'am 6:160 (ten times the like)
+@qnum-twelve Twelve | اثنا عشر | 12; Ithna 'ashar |  | Al-Tawbah 9:36 (twelve months); Al-Ma'idah 5:12 (twelve leaders); Al-Baqarah 2:60 (twelve springs)
+@qnum-eleven Eleven | أحد عشر | 11; Ahada 'ashar |  | Yusuf 12:4 (eleven stars)
+@qnum-nineteen Nineteen | تسعة عشر | 19; Tis'ata 'ashar |  | Al-Muddaththir 74:30 (over it are nineteen)
+@qnum-half A half | نصف | Half; Nisf; One half |  | Al-Nisa' 4:11; Al-Muzzammil 73:3
+@qnum-hundred A hundred | مائة | 100; Hundred; One hundred; Mi'ah; Miah |  | Al-Baqarah 2:259 (a hundred years); Al-Nur 24:2 (a hundred lashes)
+level: 3
+@qnum-eight Eight | ثمانية | 8; Thamaniyah |  | Al-Haqqah 69:17 (eight bear the Throne); Al-Haqqah 69:7 (eight days); Al-Qasas 28:27
+@qnum-nine Nine | تسعة | 9; Tis'ah |  | Al-Isra' 17:101 (nine signs); Al-Naml 27:48 (nine men)
+@qnum-five Five | خمسة | 5; Khamsah |  | Al-Kahf 18:22
+@qnum-third A third | ثلث | Third; Thuluth; One third |  | Al-Nisa' 4:11; Al-Muzzammil 73:20
+@qnum-sixth A sixth | سدس | Sixth; Sudus; One sixth |  | Al-Nisa' 4:11
+@qnum-quarter A quarter | ربع | Quarter; Fourth; Rub'; One quarter |  | Al-Nisa' 4:12
+@qnum-eighth An eighth | ثمن | Eighth; Thumun; One eighth |  | Al-Nisa' 4:12
+@qnum-seventy Seventy | سبعون | 70; Sab'un |  | Al-Tawbah 9:80 (seventy times); Al-A'raf 7:155 (seventy men); Al-Haqqah 69:32 (seventy cubits)
+@qnum-thirty Thirty | ثلاثون | 30; Thalathun |  | Al-A'raf 7:142 (thirty nights); Al-Ahqaf 46:15 (thirty months)
+@qnum-two-thirds Two-thirds | ثلثان | Two thirds; Thuluthan |  | Al-Nisa' 4:11; Al-Muzzammil 73:20
+@qnum-fifth A fifth | خمس | Fifth; Khums; One fifth |  | Al-Anfal 8:41 (a fifth of the spoils)
+level: 4
+@qnum-twenty Twenty | عشرون | 20; 'Ishrun; Ishrun |  | Al-Anfal 8:65
+@qnum-two-hundred Two hundred | مائتان | 200; Mi'atan |  | Al-Anfal 8:65
+@qnum-sixty Sixty | ستون | 60; Sittun |  | Al-Mujadilah 58:4 (sixty poor people)
+@qnum-eighty Eighty | ثمانون | 80; Thamanun |  | Al-Nur 24:4 (eighty lashes)
+@qnum-fifty Fifty | خمسون | 50; Khamsun |  | Al-'Ankabut 29:14; Al-Ma'arij 70:4
+@qnum-ninety-nine Ninety-nine | تسع وتسعون | 99; Tis'un wa tis'un; Ninety nine |  | Sad 38:23 (ninety-nine ewes)
+@qnum-three-thousand Three thousand | ثلاثة آلاف | 3000; Thalathat alaf |  | Al 'Imran 3:124 (three thousand angels)
+@qnum-309 Three hundred and nine (309) | ثلاث مائة وتسع | 309; Three hundred and nine; Three hundred years and nine |  | Al-Kahf 18:25
+@qnum-950 Nine hundred and fifty (950) | ألف سنة إلا خمسين | 950; Nine hundred and fifty; A thousand years less fifty |  | Al-'Ankabut 29:14 (Nuh among his people)
+level: 5
+@qnum-five-thousand Five thousand | خمسة آلاف | 5000; Khamsat alaf |  | Al 'Imran 3:125 (five thousand angels)
+@qnum-fifty-thousand Fifty thousand | خمسون ألف | 50000; 50,000 |  | Al-Ma'arij 70:4 (a day of fifty thousand years)
+@qnum-hundred-thousand A hundred thousand | مائة ألف | 100000; 100,000; Hundred thousand |  | Al-Saffat 37:147 (Yunus sent to a hundred thousand or more)
+@qnum-two-thousand Two thousand | ألفان | 2000; Alfan |  | Al-Anfal 8:66
+@qnum-three-hundred Three hundred | ثلاث مائة | 300; Thalath mi'ah |  | Al-Kahf 18:25
+level: 6
+@qnum-tenth A tenth | معشار | Tenth; Mi'shar; One tenth |  | Saba' 34:45 (not a tenth of what We gave them)
+near:
+Forty-five | Not in the Qur'an.
+Thirteen | Not said as a number in the Qur'an. | 13

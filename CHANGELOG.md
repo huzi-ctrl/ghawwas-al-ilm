@@ -4,6 +4,30 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 20 December 2026: weekly content update (15 new questions, 956 answers)
+
+- **15 new questions, 911 answers** (content files only; no game code changed):
+  - Qur'an: `quran-oaths` (things Allah swears by, 50), `quran-numbers` (numbers said in the Qur'an, 40).
+    Every verse reference was checked against the Uthmani text and the Saheeh International translation.
+  - Hadith: `hadith-bukhari-books` (the 97 books of Sahih al-Bukhari, as numbered on sunnah.com).
+  - Prophets & Sirah: `prophets-possessions` (the Prophet's named swords, mounts, bows, armour… 55, from
+    Zad al-Ma'ad's chapters on his weapons, mounts and clothing), `prophets-tribes` (tribes and clans of his
+    time, 75, every name found in Ibn Hisham's Sirah).
+  - Books: `books-quran-sciences` (65), `books-hadith-sciences` (49), `books-adab` (70). Each answer names its
+    text in the OpenITI corpus (openiti.org), which mirrors al-Maktaba al-Shamela; every id was checked to exist.
+  - Fiqh: `fiqh-jinayat` (criminal law, wounds and blood money, 55; every Arabic term occurs in al-Mughni).
+  - Arabic: `arabic-professions`, `arabic-clothing`, `arabic-nature`, `arabic-house`, `arabic-character`
+    (48–66 words each; answers in Arabic, the meaning shown as a note).
+  - Places: `geography-islands` (56).
+- **Grown** (45 answers): `scholars-creed` 30 → 47, `fiqh-madhhabs` 30 → 40 (sects named by al-Shahrastani),
+  `fiqh-sawm` 32 → 40, `quran-day-of-judgement` 32 → 38, `fiqh-voluntary-prayers` 30 → 34 (and the
+  innovated Salat al-Ragha'ib as a near miss).
+- **Flagged "?" for a reviewer** (7): Yawm al-Fath and al-Yawm al-'Aqim (exegetes differ on whether they mean
+  the Day of Judgement); the donkey 'Ufayr / Ya'fur (one or two?), al-Daj and al-Jam' (from al-Tabarani's report
+  quoted in Zad al-Ma'ad); al-Mahasin wa al-Addad (attribution to al-Jahiz doubted); Mafia Island (Muslim majority?).
+- New questions are not in the frozen daily dives already scheduled; they appear in practice and Halaqa, and in
+  daily dives only when future days are dealt again.
+
 ## 19 December 2026: real daily spread from 20 divers; group weeks start on Monday
 
 - **Changes the 16 December entry** ("Deeper than X% of divers"), at the request of the other
