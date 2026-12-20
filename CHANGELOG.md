@@ -12,8 +12,9 @@ detail.
   - the four further, non-canonical readers count now, at level 5 (Grand Mufti): al-Hasan
     al-Basri, Ibn Muhaysin, al-Yazidi and al-A'mash. This changes the earlier choice to leave
     them out of this question;
-  - Imam Ahmad ibn Hanbal counts at level 6 (Shaykh al-Islam). He's flagged `?`: whether he had a
-    reading of his own is for a reviewer to check.
+  - Imam Ahmad ibn Hanbal counts at level 6 (Shaykh al-Islam): he had his own chosen reading
+    (ikhtiyar), read by his son 'Abdullah, recorded by al-Hudhali in al-Kamil fi al-Qira'at (as
+    cited by Dr Mustafa 'Alyan in a lesson on Hanbali usul al-fiqh, supplied by the owner).
 - New include syntax for this: `include: quran-qurra=4` puts every borrowed answer at that level
   (`scripts/bank/format.mjs`, `content/README.md`). Without `=n`, borrowed answers stay level 5 or
   rarer as before.
