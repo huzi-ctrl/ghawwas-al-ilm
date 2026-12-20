@@ -19,6 +19,28 @@ detail.
   (`scripts/bank/format.mjs`, `content/README.md`). Without `=n`, borrowed answers stay level 5 or
   rarer as before.
 
+## 20 December 2026: the Sufism question now asks for a scholar of tazkiyah
+
+- `scholars-sufis` (`content/scholars.txt`) now reads "Name a scholar known for tazkiyah
+  (purifying the soul)" / "اذكر عالمًا اشتهر بتزكية النفس" instead of "a scholar or figure famous
+  in the history of Sufism". Same id, answers and levels, so saved results and past dives still
+  work; the answer checker judges new answers against the new wording.
+- Six answers known more for poetry or metaphysics than for teaching tazkiyah stay (the owner's
+  choice) with notes on how scholars judged them: Ibn 'Arabi (many, Ibn Taymiyyah among them,
+  judged him a disbeliever, though others defended him), al-Hallaj (judged a heretic and executed,
+  309 AH), and Rumi, 'Attar, Yunus Emre and al-Busiri (many criticised parts of their poetry as
+  innovation).
+
+## 20 December 2026: garbled Arabic names from the checker are hidden
+
+- The checker's model sometimes slipped other scripts into an accepted answer's Arabic name
+  (seen live: "كتاب الزهد ل0 ভবিষ্যতের احمد" for Kitab al-Zuhd, Telugu letters in
+  "شرح علل الت06 అలాగే"). A name is now kept only if written wholly in Arabic script
+  (`cleanArabicName`, `src/lib/arabic.ts`): new verdicts drop a garbled one (the answer itself
+  still counts), and names already stored are hidden when sent to players and in the export.
+  The database is not changed; reviewers still see the stored name on the review page and can
+  correct it there.
+
 ## 19 December 2026: real daily spread from 20 divers; group weeks start on Monday
 
 - **Changes the 16 December entry** ("Deeper than X% of divers"), at the request of the other
