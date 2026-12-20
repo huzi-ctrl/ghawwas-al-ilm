@@ -19,6 +19,7 @@
 // Nothing here identifies a player: rate limits use a salted hash of the network address that
 // changes every day. How players answer is not counted: rarity is fixed (src/lib/rarity.ts).
 
+import { cleanArabicName } from "../src/lib/arabic";
 import { NEW_ANSWER_DEFAULT_LEVEL } from "../src/config/rules";
 import type { Question } from "../src/lib/questions";
 import { isLevel } from "../src/lib/rarity";
@@ -232,7 +233,7 @@ function toDto(row: ArchiveRow): ArchiveAnswerDto {
   return {
     id: `arc-${row.id}`,
     text: row.canonical ?? row.input,
-    textAr: row.canonical_ar,
+    textAr: cleanArabicName(row.canonical_ar), // a garbled name stored before 20 December is hidden
     aliases: parseJsonArray<string>(row.aliases).filter((a) => typeof a === "string"),
     level: isLevel(row.level) ? row.level : NEW_ANSWER_DEFAULT_LEVEL,
     status: row.status === "verified" ? "verified" : "ai_accepted",
@@ -859,11 +860,11 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
     if (r.status === "verified") {
       const aliases = parseJsonArray<string>(r.aliases);
       // A line in the content format: text | Arabic | aliases | note | source
-      q.verified.push([r.canonical ?? r.input, r.canonical_ar ?? "", aliases.join("; "), r.reason ?? "", sources.map((s) => `${s.title} <${s.url}>`).join("; ")].join(" | "));
+      q.verified.push([r.canonical ?? r.input, cleanArabicName(r.canonical_ar) ?? "", aliases.join("; "), r.reason ?? "", sources.map((s) => `${s.title} <${s.url}>`).join("; ")].join(" | "));
       q.entries.push({
         archiveId: r.id,
         text: r.canonical ?? r.input,
-        textAr: r.canonical_ar,
+        textAr: cleanArabicName(r.canonical_ar),
         aliases,
         level: isLevel(r.level) ? r.level : NEW_ANSWER_DEFAULT_LEVEL,
         reason: r.reason,

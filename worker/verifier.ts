@@ -7,6 +7,7 @@
 // checked and length-limited. Sources are kept only if they came from the web search
 // results of the same request, so the model cannot invent a reference.
 
+import { cleanArabicName } from "../src/lib/arabic";
 import type { Question } from "../src/lib/questions";
 import { isLevel, type Level } from "../src/lib/rarity";
 
@@ -269,7 +270,7 @@ export function verdictFromJson(raw: Record<string, unknown> | null, sources: So
     verdict,
     sameAsListed: clip(raw.same_as_listed, 160),
     canonical: clip(raw.canonical, 120),
-    canonicalAr: clip(raw.canonical_ar, 120),
+    canonicalAr: cleanArabicName(clip(raw.canonical_ar, 120)),
     aliases,
     reason: clip(raw.reason, 240) ?? "",
     familiarity: isLevel(raw.familiarity) ? raw.familiarity : null,
