@@ -6,6 +6,7 @@
 import { CHECK_TIMEOUT_MS, NEW_ANSWER_DEFAULT_LEVEL } from "../config/rules";
 import type { CheckInfo, CheckOutcome } from "./game";
 import type { Answer, Question } from "./questions";
+import { cleanArabicName } from "./arabic";
 import { isLevel } from "./rarity";
 import { loadReviewQueue, queueForReview, saveReviewQueue } from "./storage";
 
@@ -166,7 +167,7 @@ export function archiveAnswer(dto: ArchiveAnswerDto): Answer {
   return {
     id: dto.id,
     text: dto.text,
-    textAr: dto.textAr ?? null,
+    textAr: cleanArabicName(dto.textAr),
     level: isLevel(dto.level) ? dto.level : NEW_ANSWER_DEFAULT_LEVEL,
     aliases: Array.isArray(dto.aliases) ? dto.aliases.filter((a) => typeof a === "string") : [],
     source: sources[0]?.title ?? null,

@@ -4,6 +4,16 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 20 December 2026: garbled Arabic names from the checker are hidden
+
+- The checker's model sometimes slipped other scripts into an accepted answer's Arabic name
+  (seen live: "كتاب الزهد ل0 ভবিষ্যতের احمد" for Kitab al-Zuhd, Telugu letters in
+  "شرح علل الت06 అలాగే"). A name is now kept only if written wholly in Arabic script
+  (`cleanArabicName`, `src/lib/arabic.ts`): new verdicts drop a garbled one (the answer itself
+  still counts), and names already stored are hidden when sent to players and in the export.
+  The database is not changed; reviewers still see the stored name on the review page and can
+  correct it there.
+
 ## 19 December 2026: real daily spread from 20 divers; group weeks start on Monday
 
 - **Changes the 16 December entry** ("Deeper than X% of divers"), at the request of the other
