@@ -4,6 +4,15 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 20 December 2026: the Sufism question now asks for a scholar of tazkiyah
+
+- `scholars-sufis` (`content/scholars.txt`) now reads "Name a scholar known for tazkiyah
+  (purifying the soul)" / "اذكر عالمًا اشتهر بتزكية النفس" instead of "a scholar or figure famous
+  in the history of Sufism". Same id, answers and levels, so saved results and past dives still
+  work; the answer checker judges new answers against the new wording.
+- Six answers known more for poetry or metaphysics than for teaching tazkiyah are flagged `?`
+  for a reviewer, and still count: Rumi, Ibn 'Arabi, al-Hallaj, 'Attar, Yunus Emre, al-Busiri.
+
 ## 19 December 2026: real daily spread from 20 divers; group weeks start on Monday
 
 - **Changes the 16 December entry** ("Deeper than X% of divers"), at the request of the other
