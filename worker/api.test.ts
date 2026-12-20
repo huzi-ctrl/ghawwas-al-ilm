@@ -187,10 +187,10 @@ describe("checking an answer", () => {
   });
 
   it("rejects what the checker rejects, with its reason, and remembers it", async () => {
-    const v = fakeVerifier(verdict({ verdict: "incorrect", reason: "Imam Ahmad was a jurist and hadith scholar, not known as a reciter.", sources: [] }));
-    const r = await check("quran-reciters", "Imam Ahmad", { deps: deps(v) });
+    const v = fakeVerifier(verdict({ verdict: "incorrect", reason: "Imam al-Shafi'i was a jurist, not known as a reciter.", sources: [] }));
+    const r = await check("quran-reciters", "Imam Shafii", { deps: deps(v) });
     expect(r.body).toMatchObject({ status: "rejected", verdict: "ai_rejected", reason: expect.stringMatching(/not known as a reciter/) });
-    expect((await check("quran-reciters", "imam ahmad", { deps: deps(v) })).body).toMatchObject({ status: "rejected", cached: true });
+    expect((await check("quran-reciters", "imam shafii", { deps: deps(v) })).body).toMatchObject({ status: "rejected", cached: true });
     expect(v.calls).toBe(1);
   });
 

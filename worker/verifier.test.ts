@@ -45,6 +45,11 @@ describe("reading the checker's reply", () => {
     expect(v.usage).toEqual({ searches: 1, inputTokens: 2100, outputTokens: 150 });
   });
 
+  it("keeps the verdict but drops an Arabic name with another script's letters in it", () => {
+    const v = readVerdict(reply({ ...good, canonical_ar: "نافع ভবিষ্যতের المدني" }), "claude-haiku-5-5");
+    expect(v).toMatchObject({ verdict: "correct", canonical: "Nafi' al-Madani", canonicalAr: null });
+  });
+
   it("drops sources the search did not return, and will not accept on an invented source alone", () => {
     const invented = { ...good, sources: [{ title: "Made up", url: "https://invented.example/proof" }] };
     const v = readVerdict(reply(invented), "m");

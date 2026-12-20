@@ -28,6 +28,43 @@ detail.
 - New questions are not in the frozen daily dives already scheduled; they appear in practice and Halaqa, and in
   daily dives only when future days are dealt again.
 
+## 20 December 2026: famous reciters: the readers at level 4, the four further readers, Imam Ahmad
+
+- At the owner's request, in `quran-reciters` ("Name a famous reciter"):
+  - the ten readers and their transmitters, borrowed from `quran-qurra`, are level 4 (Mufti);
+    they were 5 or 6;
+  - the four further, non-canonical readers count now, at level 5 (Grand Mufti): al-Hasan
+    al-Basri, Ibn Muhaysin, al-Yazidi and al-A'mash. This changes the earlier choice to leave
+    them out of this question;
+  - Imam Ahmad ibn Hanbal counts at level 6 (Shaykh al-Islam): he had his own chosen reading
+    (ikhtiyar), read by his son 'Abdullah, recorded by al-Hudhali in al-Kamil fi al-Qira'at (as
+    cited by Dr Mustafa 'Alyan in a lesson on Hanbali usul al-fiqh, supplied by the owner).
+- New include syntax for this: `include: quran-qurra=4` puts every borrowed answer at that level
+  (`scripts/bank/format.mjs`, `content/README.md`). Without `=n`, borrowed answers stay level 5 or
+  rarer as before.
+
+## 20 December 2026: the Sufism question now asks for a scholar of tazkiyah
+
+- `scholars-sufis` (`content/scholars.txt`) now reads "Name a scholar known for tazkiyah
+  (purifying the soul)" / "اذكر عالمًا اشتهر بتزكية النفس" instead of "a scholar or figure famous
+  in the history of Sufism". Same id, answers and levels, so saved results and past dives still
+  work; the answer checker judges new answers against the new wording.
+- Six answers known more for poetry or metaphysics than for teaching tazkiyah stay (the owner's
+  choice) with notes on how scholars judged them: Ibn 'Arabi (many, Ibn Taymiyyah among them,
+  judged him a disbeliever, though others defended him), al-Hallaj (judged a heretic and executed,
+  309 AH), and Rumi, 'Attar, Yunus Emre and al-Busiri (many criticised parts of their poetry as
+  innovation).
+
+## 20 December 2026: garbled Arabic names from the checker are hidden
+
+- The checker's model sometimes slipped other scripts into an accepted answer's Arabic name
+  (seen live: "كتاب الزهد ل0 ভবিষ্যতের احمد" for Kitab al-Zuhd, Telugu letters in
+  "شرح علل الت06 అలాగే"). A name is now kept only if written wholly in Arabic script
+  (`cleanArabicName`, `src/lib/arabic.ts`): new verdicts drop a garbled one (the answer itself
+  still counts), and names already stored are hidden when sent to players and in the export.
+  The database is not changed; reviewers still see the stored name on the review page and can
+  correct it there.
+
 ## 19 December 2026: real daily spread from 20 divers; group weeks start on Monday
 
 - **Changes the 16 December entry** ("Deeper than X% of divers"), at the request of the other
