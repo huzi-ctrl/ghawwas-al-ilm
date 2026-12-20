@@ -627,3 +627,117 @@ Do not envy one another | لا تحاسدوا | Do not hate one another; Taqwa i
 None of you believes until his desires follow what I brought | لا يؤمن أحدكم حتى يكون هواه تبعا لما جئت به | Desires follow | No. 41, from 'Abdullah ibn 'Amr |  | desire+follow; hawa; inclination+follow
 level: 6
 Allah has written down good and bad deeds | إن الله كتب الحسنات والسيئات | Intending a good deed | No. 37, from Ibn 'Abbas |  | good+bad+deed; intend+good; ten+times; seven+hundred
+=== hadith-bukhari-books
+prompt: Name a book (kitab) of Sahih al-Bukhari, the 97 parts the collection is divided into
+ar: اذكر كتابًا من كتب صحيح البخاري (أقسامه السبعة والتسعين)
+difficulty: hard
+source: Sahih al-Bukhari as numbered on sunnah.com/bukhari (97 books); each answer gives its book number there.
+note: Book titles only, in Arabic or English; the smaller chapters (bab) inside each book are not counted.
+stopwords: kitab, book, of, the, al, كتاب
+answers:
+level: 1
+@bukhari-book-1 Bad' al-Wahy | بدء الوحي | Revelation; Beginning of Revelation; Bad al-Wahy; Badul Wahy | Book 1 of Sahih al-Bukhari | sunnah.com/bukhari/1
+@bukhari-book-2 Al-Iman | الإيمان | Belief; Faith; Iman; Eemaan | Book 2 of Sahih al-Bukhari | sunnah.com/bukhari/2
+@bukhari-book-3 Al-'Ilm | العلم | Knowledge; Ilm | Book 3 of Sahih al-Bukhari | sunnah.com/bukhari/3
+@bukhari-book-4 Al-Wudu' | الوضوء | Ablutions; Ablution; Wudu; Wudhu | Book 4 of Sahih al-Bukhari | sunnah.com/bukhari/4
+@bukhari-book-8 Al-Salah | الصلاة | Prayers; Prayer; Salat; Salah | Book 8 of Sahih al-Bukhari | sunnah.com/bukhari/8
+@bukhari-book-24 Al-Zakah | الزكاة | Zakat; Zakah; Obligatory charity | Book 24 of Sahih al-Bukhari | sunnah.com/bukhari/24
+@bukhari-book-25 Al-Hajj | الحج | Hajj; Pilgrimage | Book 25 of Sahih al-Bukhari | sunnah.com/bukhari/25
+@bukhari-book-30 Al-Sawm | الصوم | Fasting; Sawm; Siyam | Book 30 of Sahih al-Bukhari | sunnah.com/bukhari/30
+level: 2
+@bukhari-book-5 Al-Ghusl | الغسل | Bathing; Ghusl | Book 5 of Sahih al-Bukhari | sunnah.com/bukhari/5
+@bukhari-book-7 Al-Tayammum | التيمم | Tayammum; Dry ablution | Book 7 of Sahih al-Bukhari | sunnah.com/bukhari/7
+@bukhari-book-10 Al-Adhan | الأذان | Call to prayer; Adhaan; Adhan; Azan | Book 10 of Sahih al-Bukhari | sunnah.com/bukhari/10
+@bukhari-book-11 Al-Jumu'ah | الجمعة | Friday prayer; Friday; Jumuah; Jumua | Book 11 of Sahih al-Bukhari | sunnah.com/bukhari/11
+@bukhari-book-23 Al-Jana'iz | الجنائز | Funerals; Janaiz; Janazah | Book 23 of Sahih al-Bukhari | sunnah.com/bukhari/23
+@bukhari-book-34 Al-Buyu' | البيوع | Sales and trade; Sales; Buyu; Trade | Book 34 of Sahih al-Bukhari | sunnah.com/bukhari/34
+@bukhari-book-56 Al-Jihad wa al-Siyar | الجهاد والسير | Jihad; Fighting for the cause of Allah; Jihad and Siyar | Book 56 of Sahih al-Bukhari | sunnah.com/bukhari/56
+@bukhari-book-61 Al-Manaqib | المناقب | Virtues and merits; Manaqib; Merits | Book 61 of Sahih al-Bukhari | sunnah.com/bukhari/61
+@bukhari-book-64 Al-Maghazi | المغازي | Military expeditions; Maghazi; Expeditions; Battles | Book 64 of Sahih al-Bukhari | sunnah.com/bukhari/64
+@bukhari-book-65 Al-Tafsir | التفسير | Tafsir; Commentary on the Qur'an; Tafseer | Book 65 of Sahih al-Bukhari | sunnah.com/bukhari/65
+@bukhari-book-66 Fada'il al-Qur'an | فضائل القرآن | Virtues of the Qur'an; Fadail al-Quran | Book 66 of Sahih al-Bukhari | sunnah.com/bukhari/66
+@bukhari-book-67 Al-Nikah | النكاح | Marriage; Wedlock; Nikah | Book 67 of Sahih al-Bukhari | sunnah.com/bukhari/67
+@bukhari-book-68 Al-Talaq | الطلاق | Divorce; Talaq | Book 68 of Sahih al-Bukhari | sunnah.com/bukhari/68
+@bukhari-book-70 Al-At'imah | الأطعمة | Food; Meals; Foods; Atimah | Book 70 of Sahih al-Bukhari | sunnah.com/bukhari/70
+@bukhari-book-76 Al-Tibb | الطب | Medicine; Tibb | Book 76 of Sahih al-Bukhari | sunnah.com/bukhari/76
+@bukhari-book-77 Al-Libas | اللباس | Dress; Clothing; Libas | Book 77 of Sahih al-Bukhari | sunnah.com/bukhari/77
+@bukhari-book-78 Al-Adab | الأدب | Good manners; Manners; Adab | Book 78 of Sahih al-Bukhari | sunnah.com/bukhari/78
+@bukhari-book-80 Al-Da'awat | الدعوات | Invocations; Supplications; Dua; Daawat | Book 80 of Sahih al-Bukhari | sunnah.com/bukhari/80
+@bukhari-book-81 Al-Riqaq | الرقاق | To make the heart tender; Riqaq; Softening of hearts | Book 81 of Sahih al-Bukhari | sunnah.com/bukhari/81
+@bukhari-book-92 Al-Fitan | الفتن | Afflictions; Trials; Fitan; Tribulations; End of the world | Book 92 of Sahih al-Bukhari | sunnah.com/bukhari/92
+@bukhari-book-97 Al-Tawhid | التوحيد | Oneness of Allah; Tawheed; Tawhid | Book 97 of Sahih al-Bukhari | sunnah.com/bukhari/97
+level: 3
+@bukhari-book-6 Al-Hayd | الحيض | Menstrual periods; Menstruation; Hayd; Haid | Book 6 of Sahih al-Bukhari | sunnah.com/bukhari/6
+@bukhari-book-9 Mawaqit al-Salah | مواقيت الصلاة | Times of the prayers; Prayer times; Mawaqit | Book 9 of Sahih al-Bukhari | sunnah.com/bukhari/9
+@bukhari-book-13 Al-'Idayn | العيدين | The two festivals; Eids; Idayn; Eidain; Two Eids | Book 13 of Sahih al-Bukhari | sunnah.com/bukhari/13
+@bukhari-book-14 Al-Witr | الوتر | Witr; Witr prayer | Book 14 of Sahih al-Bukhari | sunnah.com/bukhari/14
+@bukhari-book-15 Al-Istisqa' | الاستسقاء | Invoking Allah for rain; Prayer for rain; Istisqa | Book 15 of Sahih al-Bukhari | sunnah.com/bukhari/15
+@bukhari-book-16 Al-Kusuf | الكسوف | Eclipses; Eclipse; Kusuf | Book 16 of Sahih al-Bukhari | sunnah.com/bukhari/16
+@bukhari-book-19 Al-Tahajjud | التهجد | Prayer at night; Tahajjud; Night prayer | Book 19 of Sahih al-Bukhari | sunnah.com/bukhari/19
+@bukhari-book-26 Al-'Umrah | العمرة | Umrah; Minor pilgrimage | Book 26 of Sahih al-Bukhari | sunnah.com/bukhari/26
+@bukhari-book-31 Salat al-Tarawih | صلاة التراويح | Taraweeh; Tarawih; Praying at night in Ramadan | Book 31 of Sahih al-Bukhari | sunnah.com/bukhari/31
+@bukhari-book-32 Fadl Laylat al-Qadr | فضل ليلة القدر | Virtues of the Night of Qadr; Laylat al-Qadr; Lailatul Qadr; Night of Decree | Book 32 of Sahih al-Bukhari | sunnah.com/bukhari/32
+@bukhari-book-33 Al-I'tikaf | الاعتكاف | Itikaf; I'tikaf; Retreat in the mosque | Book 33 of Sahih al-Bukhari | sunnah.com/bukhari/33
+@bukhari-book-49 Al-'Itq | العتق | Manumission of slaves; Itq; Freeing slaves | Book 49 of Sahih al-Bukhari | sunnah.com/bukhari/49
+@bukhari-book-51 Al-Hibah | الهبة | Gifts; Hibah; Hiba | Book 51 of Sahih al-Bukhari | sunnah.com/bukhari/51
+@bukhari-book-52 Al-Shahadat | الشهادات | Witnesses; Testimony; Shahadat | Book 52 of Sahih al-Bukhari | sunnah.com/bukhari/52
+@bukhari-book-55 Al-Wasaya | الوصايا | Wills and testaments; Wills; Wasaya; Wasiyyah | Book 55 of Sahih al-Bukhari | sunnah.com/bukhari/55
+@bukhari-book-59 Bad' al-Khalq | بدء الخلق | Beginning of creation; Creation; Bad al-Khalq | Book 59 of Sahih al-Bukhari | sunnah.com/bukhari/59
+@bukhari-book-60 Ahadith al-Anbiya' | أحاديث الأنبياء | Prophets; Stories of the prophets; Ahadith al-Anbiya | Book 60 of Sahih al-Bukhari | sunnah.com/bukhari/60
+@bukhari-book-62 Fada'il Ashab al-Nabi | فضائل أصحاب النبي | Companions of the Prophet; Virtues of the Companions; Fadail al-Sahabah | Book 62 of Sahih al-Bukhari | sunnah.com/bukhari/62
+@bukhari-book-63 Manaqib al-Ansar | مناقب الأنصار | Merits of the Ansar; Merits of the Helpers; Ansar | Book 63 of Sahih al-Bukhari | sunnah.com/bukhari/63
+@bukhari-book-69 Al-Nafaqat | النفقات | Supporting the family; Nafaqat; Maintenance; Spending on the family | Book 69 of Sahih al-Bukhari | sunnah.com/bukhari/69
+@bukhari-book-71 Al-'Aqiqah | العقيقة | Aqiqa; Aqiqah; Sacrifice on the birth of a child | Book 71 of Sahih al-Bukhari | sunnah.com/bukhari/71
+@bukhari-book-72 Al-Dhaba'ih wa al-Sayd | الذبائح والصيد | Hunting and slaughtering; Slaughtering; Dhabaih; Hunting | Book 72 of Sahih al-Bukhari | sunnah.com/bukhari/72
+@bukhari-book-73 Al-Adahi | الأضاحي | Adaahi; Sacrifices; Udhiyah; Qurbani | Book 73 of Sahih al-Bukhari | sunnah.com/bukhari/73
+@bukhari-book-74 Al-Ashribah | الأشربة | Drinks; Ashribah | Book 74 of Sahih al-Bukhari | sunnah.com/bukhari/74
+@bukhari-book-75 Al-Marda | المرضى | Patients; The sick; Marda | Book 75 of Sahih al-Bukhari | sunnah.com/bukhari/75
+@bukhari-book-79 Al-Isti'dhan | الاستئذان | Asking permission; Istidhan; Isti'dhan | Book 79 of Sahih al-Bukhari | sunnah.com/bukhari/79
+@bukhari-book-82 Al-Qadar | القدر | Divine will; Divine decree; Qadar; Predestination | Book 82 of Sahih al-Bukhari | sunnah.com/bukhari/82
+@bukhari-book-83 Al-Ayman wa al-Nudhur | الأيمان والنذور | Oaths and vows; Ayman; Nudhur | Book 83 of Sahih al-Bukhari | sunnah.com/bukhari/83
+@bukhari-book-85 Al-Fara'id | الفرائض | Laws of inheritance; Inheritance; Faraid | Book 85 of Sahih al-Bukhari | sunnah.com/bukhari/85
+@bukhari-book-86 Al-Hudud | الحدود | Limits and punishments; Hudud; Hudood | Book 86 of Sahih al-Bukhari | sunnah.com/bukhari/86
+@bukhari-book-87 Al-Diyat | الديات | Blood money; Diyat; Diyah | Book 87 of Sahih al-Bukhari | sunnah.com/bukhari/87
+@bukhari-book-93 Al-Ahkam | الأحكام | Judgments; Ahkam; Rulings | Book 93 of Sahih al-Bukhari | sunnah.com/bukhari/93
+level: 4
+@bukhari-book-12 Salat al-Khawf | صلاة الخوف | Fear prayer; Prayer of fear; Khawf | Book 12 of Sahih al-Bukhari | sunnah.com/bukhari/12
+@bukhari-book-17 Sujud al-Qur'an | سجود القرآن | Prostration during recital of Qur'an; Sujud al-Tilawah; Prostration of recitation | Book 17 of Sahih al-Bukhari | sunnah.com/bukhari/17
+@bukhari-book-18 Al-Taqsir | التقصير | Shortening the prayers; Taqsir; Qasr | Book 18 of Sahih al-Bukhari | sunnah.com/bukhari/18
+@bukhari-book-22 Al-Sahw | السهو | Forgetfulness in prayer; Sahw | Book 22 of Sahih al-Bukhari | sunnah.com/bukhari/22
+@bukhari-book-29 Fada'il al-Madinah | فضائل المدينة | Virtues of Madinah; Fadail al-Madinah | Book 29 of Sahih al-Bukhari | sunnah.com/bukhari/29
+@bukhari-book-35 Al-Salam | السلم | As-Salam; Salam; Advance sale; Salaf | Book 35 of Sahih al-Bukhari | sunnah.com/bukhari/35
+@bukhari-book-36 Al-Shuf'ah | الشفعة | Shufa; Shuf'a; Pre-emption | Book 36 of Sahih al-Bukhari | sunnah.com/bukhari/36
+@bukhari-book-37 Al-Ijarah | الإجارة | Hiring; Ijarah; Ijara | Book 37 of Sahih al-Bukhari | sunnah.com/bukhari/37
+@bukhari-book-41 Al-Muzara'ah | المزارعة | Agriculture; Muzaraah; Sharecropping | Book 41 of Sahih al-Bukhari | sunnah.com/bukhari/41
+@bukhari-book-45 Al-Luqatah | اللقطة | Lost things; Luqatah; Luqata; Lost property | Book 45 of Sahih al-Bukhari | sunnah.com/bukhari/45
+@bukhari-book-46 Al-Mazalim | المظالم | Oppressions; Mazalim; Injustices | Book 46 of Sahih al-Bukhari | sunnah.com/bukhari/46
+@bukhari-book-47 Al-Sharikah | الشركة | Partnership; Sharikah; Shirkah | Book 47 of Sahih al-Bukhari | sunnah.com/bukhari/47
+@bukhari-book-48 Al-Rahn | الرهن | Mortgaging; Rahn; Pledges | Book 48 of Sahih al-Bukhari | sunnah.com/bukhari/48
+@bukhari-book-53 Al-Sulh | الصلح | Peacemaking; Reconciliation; Sulh | Book 53 of Sahih al-Bukhari | sunnah.com/bukhari/53
+@bukhari-book-54 Al-Shurut | الشروط | Conditions; Shurut | Book 54 of Sahih al-Bukhari | sunnah.com/bukhari/54
+@bukhari-book-57 Fard al-Khumus | فرض الخمس | One-fifth of booty; Khumus; Khums | Book 57 of Sahih al-Bukhari | sunnah.com/bukhari/57
+@bukhari-book-58 Al-Jizyah wa al-Muwada'ah | الجزية والموادعة | Jizyah; Jizya; Jizyah and Mawada'ah | Book 58 of Sahih al-Bukhari | sunnah.com/bukhari/58
+@bukhari-book-91 Al-Ta'bir | التعبير | Interpretation of dreams; Dreams; Tabir; Ta'bir al-Ru'ya | Book 91 of Sahih al-Bukhari | sunnah.com/bukhari/91
+@bukhari-book-96 Al-I'tisam bi al-Kitab wa al-Sunnah | الاعتصام بالكتاب والسنة | Holding fast to the Qur'an and Sunnah; I'tisam; Itisam | Book 96 of Sahih al-Bukhari | sunnah.com/bukhari/96
+level: 5
+@bukhari-book-21 Al-'Amal fi al-Salah | العمل في الصلاة | Actions while praying; Amal fi al-Salah | Book 21 of Sahih al-Bukhari | sunnah.com/bukhari/21
+@bukhari-book-27 Al-Muhsar | المحصر | Pilgrims prevented; Muhsar | Book 27 of Sahih al-Bukhari | sunnah.com/bukhari/27
+@bukhari-book-28 Jaza' al-Sayd | جزاء الصيد | Penalty of hunting while on pilgrimage; Jaza al-Sayd | Book 28 of Sahih al-Bukhari | sunnah.com/bukhari/28
+@bukhari-book-38 Al-Hawalat | الحوالات | Hawala; Hawaala; Transfer of a debt | Book 38 of Sahih al-Bukhari | sunnah.com/bukhari/38
+@bukhari-book-39 Al-Kafalah | الكفالة | Kafalah; Kafala; Surety | Book 39 of Sahih al-Bukhari | sunnah.com/bukhari/39
+@bukhari-book-40 Al-Wakalah | الوكالة | Wakalah; Wakala; Representation; Agency | Book 40 of Sahih al-Bukhari | sunnah.com/bukhari/40
+@bukhari-book-42 Al-Musaqat | المساقاة | Distribution of water; Musaqat; Musaqah | Book 42 of Sahih al-Bukhari | sunnah.com/bukhari/42
+@bukhari-book-43 Al-Istiqrad | الاستقراض | Loans; Istiqrad; Borrowing | Book 43 of Sahih al-Bukhari | sunnah.com/bukhari/43
+@bukhari-book-44 Al-Khusumat | الخصومات | Khusoomaat; Khusumat; Disputes; Quarrels | Book 44 of Sahih al-Bukhari | sunnah.com/bukhari/44
+@bukhari-book-50 Al-Mukatab | المكاتب | Makaatib; Mukatab; Mukatabah | Book 50 of Sahih al-Bukhari | sunnah.com/bukhari/50
+@bukhari-book-84 Kaffarat al-Ayman | كفارات الأيمان | Expiation for unfulfilled oaths; Kaffarah; Kaffarat | Book 84 of Sahih al-Bukhari | sunnah.com/bukhari/84
+@bukhari-book-88 Istitabat al-Murtaddin | استتابة المرتدين | Apostates; Istitabat al-Murtaddin | Book 88 of Sahih al-Bukhari | sunnah.com/bukhari/88
+@bukhari-book-89 Al-Ikrah | الإكراه | Coercion; Ikrah | Book 89 of Sahih al-Bukhari | sunnah.com/bukhari/89
+@bukhari-book-90 Al-Hiyal | الحيل | Tricks; Hiyal; Legal stratagems | Book 90 of Sahih al-Bukhari | sunnah.com/bukhari/90
+@bukhari-book-94 Al-Tamanni | التمني | Wishes; Tamanni; Wishing | Book 94 of Sahih al-Bukhari | sunnah.com/bukhari/94
+level: 6
+@bukhari-book-20 Fadl al-Salah fi Masjid Makkah wa al-Madinah | فضل الصلاة في مسجد مكة والمدينة | Virtues of prayer at Masjid Makkah and Madinah | Book 20 of Sahih al-Bukhari | sunnah.com/bukhari/20
+@bukhari-book-95 Akhbar al-Ahad | أخبار الآحاد | Accepting information given by a truthful person; Khabar al-Wahid; Akhbar al-Aahaad | Book 95 of Sahih al-Bukhari | sunnah.com/bukhari/95
+near:
+Al-Shama'il | A separate book by al-Tirmidhi, not a book of Sahih al-Bukhari. | Shamail
+Al-Adab al-Mufrad | A separate book by al-Bukhari, not part of the Sahih. | Adab al-Mufrad
