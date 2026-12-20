@@ -8,6 +8,7 @@
 import type { ReactNode } from "react";
 import type { TitleId } from "@/config/rules";
 import type { StageId } from "@/config/rules";
+import { reasonInArabic } from "./reasons";
 
 export type Lang = "en" | "ar";
 
@@ -235,7 +236,12 @@ export const en = {
   tryDifferentPlaceholder: "Try a different answer",
   typeYourAnswer: "Type your answer",
   answer: "Answer",
-  wrongNotice: (typed: ReactNode, reason: string | null): ReactNode => (
+  /** Why an answer was or wasn't accepted, in this language (see reasonInArabic). */
+  // English shows the checker's own sentence; the Arabic version translates (see reasonInArabic).
+  reason: (...[reason]: Parameters<typeof reasonInArabic>): string | null => reason ?? null,
+  /** A near miss's note from the question files, which is written in English only. */
+  nearMissNote: (note: string): ReactNode => note,
+  wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (
     <>
       {typed} isn&rsquo;t right.{reason ? <> {reason}</> : null} Try another answer while you still have breath.
     </>
@@ -825,9 +831,19 @@ export const ar: Messages = {
   tryDifferentPlaceholder: "جرّب إجابة أخرى",
   typeYourAnswer: "اكتب إجابتك",
   answer: "أجب",
-  wrongNotice: (typed: ReactNode, reason: string | null): ReactNode => (
+  reason: reasonInArabic,
+  // The question files' near-miss notes are English only: an Arabic line, then the English hint.
+  nearMissNote: (note: string): ReactNode => (
     <>
-      {typed} غير مقبولة.{reason ? <> <span dir="ltr" lang="en">{reason}</span></> : null} <strong>جرّب إجابة أخرى ما دام في نَفَسك بقية.</strong>
+      {reasonInArabic(note, null, "nearMiss")}{" "}
+      <span dir="ltr" lang="en">
+        {note}
+      </span>
+    </>
+  ),
+  wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (
+    <>
+      {typed} غير مقبولة.{reason ? <> <span dir="auto">{reason}</span></> : null} <strong>جرّب إجابة أخرى ما دام في نَفَسك بقية.</strong>
     </>
   ),
   notOnListNotice: (typed: ReactNode, reason: string | null, online: boolean): ReactNode => (
@@ -836,7 +852,7 @@ export const ar: Messages = {
       {online ? "حُفظت ليراجعها مراجِع، فلن تُعدّ خاطئة." : "لا تستطيع هذه النسخة من اللعبة فحصها، فلن تُعدّ خاطئة."}{" "}
       {reason && !GENERIC_PENDING_REASONS.has(reason) && (
         <>
-          <span dir="ltr" lang="en">
+          <span dir="auto">
             {reason}
           </span>{" "}
         </>

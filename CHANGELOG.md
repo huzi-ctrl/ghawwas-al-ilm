@@ -4,6 +4,20 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 20 December 2026: the checker's explanations in Arabic
+
+- Players who chose Arabic now see why an answer was ruled out, or kept for review, in Arabic:
+  - the checker writes each explanation in Arabic as well (`reason_ar` in its JSON, `reasonAr` on
+    a verdict, dropped if it holds another script's letters: `cleanArabicText`);
+  - it's stored in the new column `archive_answers.reason_ar` (**migration 0006**, applied by the
+    deploy workflow's `npm run db:migrate`), so later players get it from the archive too;
+  - the game's own fixed messages ("Saved for a reviewer to check.", "The answer checker could not
+    be reached…", "Another way of writing X.") are translated in `src/i18n/reasons.ts`.
+- Anything with no Arabic (answers checked before today, a reviewer's own reason) shows a general
+  Arabic line, not English. A near miss's note from the question files (483 notes, English only)
+  keeps its hint: an Arabic line, then the English note. English players see what they saw before.
+- A reviewer who rejects with a new reason clears the stored Arabic one; an alias clears it too.
+
 ## 20 December 2026: weekly content update (15 new questions, 956 answers)
 
 - **15 new questions, 911 answers** (content files only; no game code changed):
