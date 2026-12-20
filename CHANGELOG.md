@@ -10,8 +10,11 @@ detail.
   (purifying the soul)" / "اذكر عالمًا اشتهر بتزكية النفس" instead of "a scholar or figure famous
   in the history of Sufism". Same id, answers and levels, so saved results and past dives still
   work; the answer checker judges new answers against the new wording.
-- Six answers known more for poetry or metaphysics than for teaching tazkiyah are flagged `?`
-  for a reviewer, and still count: Rumi, Ibn 'Arabi, al-Hallaj, 'Attar, Yunus Emre, al-Busiri.
+- Six answers known more for poetry or metaphysics than for teaching tazkiyah stay (the owner's
+  choice) with notes on how scholars judged them: Ibn 'Arabi (many, Ibn Taymiyyah among them,
+  judged him a disbeliever, though others defended him), al-Hallaj (judged a heretic and executed,
+  309 AH), and Rumi, 'Attar, Yunus Emre and al-Busiri (many criticised parts of their poetry as
+  innovation).
 
 ## 19 December 2026: real daily spread from 20 divers; group weeks start on Monday
 
