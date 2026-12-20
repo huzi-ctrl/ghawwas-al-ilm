@@ -4,6 +4,21 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 20 December 2026: famous reciters: the readers at level 4, the four further readers, Imam Ahmad
+
+- At the owner's request, in `quran-reciters` ("Name a famous reciter"):
+  - the ten readers and their transmitters, borrowed from `quran-qurra`, are level 4 (Mufti);
+    they were 5 or 6;
+  - the four further, non-canonical readers count now, at level 5 (Grand Mufti): al-Hasan
+    al-Basri, Ibn Muhaysin, al-Yazidi and al-A'mash. This changes the earlier choice to leave
+    them out of this question;
+  - Imam Ahmad ibn Hanbal counts at level 6 (Shaykh al-Islam): he had his own chosen reading
+    (ikhtiyar), read by his son 'Abdullah, recorded by al-Hudhali in al-Kamil fi al-Qira'at (as
+    cited by Dr Mustafa 'Alyan in a lesson on Hanbali usul al-fiqh, supplied by the owner).
+- New include syntax for this: `include: quran-qurra=4` puts every borrowed answer at that level
+  (`scripts/bank/format.mjs`, `content/README.md`). Without `=n`, borrowed answers stay level 5 or
+  rarer as before.
+
 ## 20 December 2026: the Sufism question now asks for a scholar of tazkiyah
 
 - `scholars-sufis` (`content/scholars.txt`) now reads "Name a scholar known for tazkiyah
