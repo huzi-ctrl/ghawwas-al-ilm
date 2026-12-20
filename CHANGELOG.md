@@ -4,6 +4,18 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 20 December 2026: the Sufism question now asks for a scholar of tazkiyah
+
+- `scholars-sufis` (`content/scholars.txt`) now reads "Name a scholar known for tazkiyah
+  (purifying the soul)" / "اذكر عالمًا اشتهر بتزكية النفس" instead of "a scholar or figure famous
+  in the history of Sufism". Same id, answers and levels, so saved results and past dives still
+  work; the answer checker judges new answers against the new wording.
+- Six answers known more for poetry or metaphysics than for teaching tazkiyah stay (the owner's
+  choice) with notes on how scholars judged them: Ibn 'Arabi (many, Ibn Taymiyyah among them,
+  judged him a disbeliever, though others defended him), al-Hallaj (judged a heretic and executed,
+  309 AH), and Rumi, 'Attar, Yunus Emre and al-Busiri (many criticised parts of their poetry as
+  innovation).
+
 ## 20 December 2026: garbled Arabic names from the checker are hidden
 
 - The checker's model sometimes slipped other scripts into an accepted answer's Arabic name
