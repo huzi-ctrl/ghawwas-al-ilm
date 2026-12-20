@@ -1,5 +1,6 @@
 "use client";
 
+import { reasonKind } from "@/i18n/reasons";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { tipFor } from "@/data/tips";
 import { ANSWER_MS, PREVIEW_MS, totalPoints, type GameState, type Notice, type RoundResult } from "@/lib/game";
@@ -296,11 +297,11 @@ export function AnswerBox({
         </div>
       ) : notice?.wrong ? (
         <div className="answer-notice answer-wrong" role="status">
-          <p>{t.wrongNotice(<Typed text={notice.input} />, notice.reason)}</p>
+          <p>{t.wrongNotice(<Typed text={notice.input} />, notice.nearMiss && notice.reason ? t.nearMissNote(notice.reason) : t.reason(notice.reason, notice.reasonAr, "rejected"))}</p>
         </div>
       ) : notice && (
         <div className="answer-notice" role="status">
-          <p>{t.notOnListNotice(<Typed text={notice.input} />, notice.reason, online)}</p>
+          <p>{t.notOnListNotice(<Typed text={notice.input} />, t.reason(notice.reason, notice.reasonAr, "pending"), online)}</p>
         </div>
       )}
     </>
@@ -478,7 +479,9 @@ export function Reveal({
     check &&
     (check.verdict === "ai_accepted" || check.verdict === "verified" || check.verdict === "ai_rejected" || check.verdict === "reviewer_rejected");
   const wide = useMedia("(min-width: 1100px)");
-  const note = full?.note && full.note !== check?.reason ? full.note : null;
+  // An archive answer's note is the checker's reason, so it is shown in the player's language.
+  const note = full?.note && full.note !== check?.reason ? (full.archive ? t.reason(full.note, full.archive.reasonAr, "accepted") : full.note) : null;
+  const checkReason = check ? t.reason(check.reason, check.reasonAr, reasonKind(check.verdict)) : null;
   const source = full?.source && !full.archive ? full.source : null;
   const flagged = full?.review === "flagged";
   const hasMore = !!(note || source || flagged || examples.length);
@@ -509,7 +512,7 @@ export function Reveal({
             {online ? t.pendingOnline : t.pendingOffline}
           </p>
         )}
-        {result.nearMiss && <p className="reveal-small reveal-nearmiss">{result.nearMiss.note}</p>}
+        {result.nearMiss && <p className="reveal-small reveal-nearmiss">{t.nearMissNote(result.nearMiss.note)}</p>}
         {fromChecker && (
           <div className="reveal-check" data-verdict={check!.verdict}>
             <p className="reveal-small">
@@ -520,7 +523,7 @@ export function Reveal({
                   : check!.verdict === "ai_accepted"
                     ? t.verdictAiAccepted
                     : t.verdictAiRejected}
-              {check!.reason ? ` ${check!.reason}` : ""}
+              {checkReason ? ` ${checkReason}` : ""}
             </p>
             <SourceLinks sources={check!.sources} />
           </div>

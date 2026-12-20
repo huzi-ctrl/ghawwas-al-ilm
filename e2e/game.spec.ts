@@ -270,6 +270,31 @@ test("shows the checker's reason when it rules an answer out", async ({ page }) 
   await expect(reveal.locator(".reveal-check")).toContainText("A novel, not a book of fiqh.");
 });
 
+test("shows the checker's reason in Arabic to a player who chose Arabic", async ({ page }) => {
+  await open(page, {
+    language: "ar",
+    checker: true,
+    check: (b) =>
+      b.answer === "Zzyzx Qwerty"
+        ? { status: "rejected", verdict: "ai_rejected", reason: "A novel, not a book of fiqh.", reasonAr: "هذه رواية، وليست كتابًا في الفقه.", sources: [] }
+        : { status: "rejected", verdict: "ai_rejected", reason: "An older reason with no Arabic.", sources: [] },
+  }, /ابدأ الغوص/);
+  await begin(page, /ابدأ الغوص/);
+  await openAnswers(page);
+  const send = async (text: string) => {
+    await page.locator("#answer-input").fill(text);
+    await page.getByRole("button", { name: "أجب", exact: true }).click();
+  };
+  await send("Zzyzx Qwerty");
+  await expect(page.locator(".answer-wrong")).toContainText("هذه رواية، وليست كتابًا في الفقه.");
+  await expect(page.locator(".answer-wrong")).not.toContainText("A novel");
+  // A reason the checker gave only in English is replaced by a general Arabic line.
+  await page.clock.runFor(6_000);
+  await send("Qwerty Zzyzx");
+  await expect(page.locator(".answer-wrong")).toContainText("ليست إجابة صحيحة لهذا السؤال.");
+  await expect(page.locator(".answer-wrong")).not.toContainText("older reason");
+});
+
 test("keeps an answer for review when the checker cannot be reached", async ({ page }) => {
   await open(page, { checker: true, check: () => "offline" });
   await begin(page);
@@ -644,6 +669,8 @@ test("a wrong answer in Arabic mode gets Arabic feedback and the question stays 
     await page.locator("#answer-input").fill("Abdullah Ibn Ubayy");
     await page.getByRole("button", { name: "أجب", exact: true }).click();
     await expect(page.locator(".answer-wrong")).toContainText("غير مقبولة");
+    // The near miss's note is English only in the question files: an Arabic line, then the hint.
+    await expect(page.locator(".answer-wrong")).toContainText("قريبة، لكنها ليست إجابة هذا السؤال.");
     await expect(page.locator(".answer-wrong")).toContainText("hypocrites");
     await expect(page.locator(".reveal")).toHaveCount(0);
     await expect(page.locator("#answer-input")).toBeEnabled();

@@ -13,3 +13,14 @@ export function cleanArabicName(text: string | null | undefined): string | null 
   if (!t || !ARABIC_NAME.test(t) || !ARABIC_LETTER.test(t)) return null;
   return t;
 }
+
+/**
+ * The checker's explanation in Arabic, if it is one: it must have Arabic letters, and no letters
+ * of any script but Arabic and Latin (a name or a book title may stay in Latin letters).
+ */
+export function cleanArabicText(text: string | null | undefined): string | null {
+  const t = typeof text === "string" ? text.trim() : "";
+  if (!t || !/\p{Script=Arabic}/u.test(t)) return null;
+  if (/[^\P{L}\p{Script=Arabic}\p{Script=Latin}]/u.test(t)) return null;
+  return t;
+}

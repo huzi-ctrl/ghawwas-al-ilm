@@ -53,6 +53,8 @@ export interface ArchiveInfo {
   sources: { title: string; url: string }[];
   /** Why it counts, in a sentence. */
   reason: string | null;
+  /** The same in Arabic, when the checker gave it. */
+  reasonAr?: string | null;
 }
 
 /** A plausible answer that is not accepted, with the reason shown to the player. */

@@ -68,6 +68,8 @@ export interface CheckInfo {
   verdict: "ai_accepted" | "ai_rejected" | "verified" | "reviewer_rejected" | "pending" | "unavailable";
   /** One sentence on why, shown to the player. */
   reason: string | null;
+  /** The same in Arabic, for players who chose Arabic (the checker's own; null when it gave none). */
+  reasonAr?: string | null;
   sources: { title: string; url: string }[];
   /** The archive's id for the answer, used to look up a later review. */
   ref: string | null;
@@ -101,6 +103,10 @@ export interface Checking {
 export interface Notice {
   input: string;
   reason: string | null;
+  /** The reason in Arabic, when the checker gave one. */
+  reasonAr?: string | null;
+  /** The reason is a near miss's note from the question files (written in English only). */
+  nearMiss?: boolean;
   /** A listed answer the input is probably a misspelling of: "Did you mean …?" */
   suggestion?: { answerId: string; text: string } | null;
   /** The answer was wrong (a known near miss, or the checker rejected it): try another. */
@@ -291,12 +297,12 @@ function releaseBreath(state: GameState, now: number): GameState {
 }
 
 /** A wrong answer: try again while breath and tries remain, otherwise the question ends with it. */
-function wrongTry(state: GameState, question: Question, wrong: WrongTry, reason: string | null, elapsedMs: number, now: number): GameState {
+function wrongTry(state: GameState, question: Question, wrong: WrongTry, reason: string | null, elapsedMs: number, now: number, reasonAr: string | null = null): GameState {
   const unlistedTries = (state.unlistedTries ?? 0) + 1;
   if (unlistedTries >= MAX_UNLISTED_TRIES) {
     return finishRound(state, { ...emptyResult(question, "rejected", wrong.input, elapsedMs), nearMiss: wrong.nearMiss ?? null, check: wrong.check }, now);
   }
-  return holdBreath({ ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason, wrong: true } }, now);
+  return holdBreath({ ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason, ...(reasonAr ? { reasonAr } : {}), ...(wrong.nearMiss ? { nearMiss: true } : {}), wrong: true } }, now);
 }
 
 /** The question ends with this answer kept for review: the last unlisted try it takes. */
@@ -381,7 +387,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
             points: verdict.points,
             method: verdict.answer.archive ? "archive" : verdict.method,
             check: verdict.answer.archive
-              ? { verdict: verdict.answer.archive.status, reason: verdict.answer.archive.reason, sources: verdict.answer.archive.sources, ref: null }
+              ? { verdict: verdict.answer.archive.status, reason: verdict.answer.archive.reason, reasonAr: verdict.answer.archive.reasonAr ?? null, sources: verdict.answer.archive.sources, ref: null }
               : undefined,
           },
           now
@@ -462,7 +468,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           { input, check: result.check },
           result.check.reason,
           elapsedMs,
-          now
+          now,
+          result.check.reasonAr ?? null
         );
       }
       // Could not decide: back to answering with the breath that was left, unless that was the
@@ -478,7 +485,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           now,
           checking: null,
           pendingInput: input,
-          notice: { input, reason: result.check.reason },
+          notice: { input, reason: result.check.reason, ...(result.check.reasonAr ? { reasonAr: result.check.reasonAr } : {}) },
         },
         now
       );

@@ -7,7 +7,7 @@
 // checked and length-limited. Sources are kept only if they came from the web search
 // results of the same request, so the model cannot invent a reference.
 
-import { cleanArabicName } from "../src/lib/arabic";
+import { cleanArabicName, cleanArabicText } from "../src/lib/arabic";
 import type { Question } from "../src/lib/questions";
 import { isLevel, type Level } from "../src/lib/rarity";
 
@@ -24,6 +24,8 @@ export interface Verdict {
   canonicalAr: string | null;
   aliases: string[];
   reason: string;
+  /** The same reason in Arabic, for players who chose Arabic; null when the checker gave none. */
+  reasonAr: string | null;
   /** How likely an ordinary well-read player is to think of it: 1 (almost anyone) to 6 (specialists only). */
   familiarity: Level | null;
   /** How sure the checker said it was. */
@@ -95,6 +97,7 @@ Reply with one JSON object and nothing else:
  "canonical_ar": its name in Arabic script, or null,
  "aliases": up to 6 other common spellings,
  "reason": one sentence (under 200 characters) a player will see,
+ "reason_ar": the same sentence in Arabic (Arabic script; names may stay as they are),
  "familiarity": 1 to 6,
  "confidence": "high" | "medium" | "low",
  "sources": ${search ? 'up to 3 of {"title", "url"} from your search results that support the verdict' : "[]"}}`;
@@ -240,6 +243,7 @@ export function uncertainVerdict(reason: string, usage: Usage, model: string): V
     canonicalAr: null,
     aliases: [],
     reason,
+    reasonAr: null,
     familiarity: null,
     confidence: null,
     sources: [],
@@ -273,6 +277,7 @@ export function verdictFromJson(raw: Record<string, unknown> | null, sources: So
     canonicalAr: cleanArabicName(clip(raw.canonical_ar, 120)),
     aliases,
     reason: clip(raw.reason, 240) ?? "",
+    reasonAr: cleanArabicText(clip(raw.reason_ar, 320)),
     familiarity: isLevel(raw.familiarity) ? raw.familiarity : null,
     confidence,
     sources,

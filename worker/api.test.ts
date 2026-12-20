@@ -29,6 +29,7 @@ function verdict(v: Partial<Verdict>): Verdict {
     canonicalAr: null,
     aliases: [],
     reason: "",
+    reasonAr: null,
     familiarity: 4,
     confidence: "high",
     sources: [{ title: "A source", url: "https://example.org/book" }],
@@ -192,6 +193,14 @@ describe("checking an answer", () => {
     expect(r.body).toMatchObject({ status: "rejected", verdict: "ai_rejected", reason: expect.stringMatching(/not known as a reciter/) });
     expect((await check("quran-reciters", "imam shafii", { deps: deps(v) })).body).toMatchObject({ status: "rejected", cached: true });
     expect(v.calls).toBe(1);
+  });
+
+  it("keeps the checker's reason in Arabic and gives it to later players too", async () => {
+    const v = fakeVerifier(verdict({ verdict: "incorrect", reason: "A jurist, not a reciter.", reasonAr: "فقيه، وليس من القرّاء.", sources: [] }));
+    const r = await check("quran-reciters", "Imam Shafii", { deps: deps(v) });
+    expect(r.body).toMatchObject({ status: "rejected", reason: "A jurist, not a reciter.", reasonAr: "فقيه، وليس من القرّاء." });
+    expect((await check("quran-reciters", "imam shafii", { deps: deps(v) })).body).toMatchObject({ cached: true, reasonAr: "فقيه، وليس من القرّاء." });
+    expect(db.raw.prepare("SELECT reason_ar FROM archive_answers").get()).toEqual({ reason_ar: "فقيه، وليس من القرّاء." });
   });
 
   it("files another spelling of a listed answer under that answer", async () => {

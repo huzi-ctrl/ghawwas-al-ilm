@@ -50,6 +50,12 @@ describe("reading the checker's reply", () => {
     expect(v).toMatchObject({ verdict: "correct", canonical: "Nafi' al-Madani", canonicalAr: null });
   });
 
+  it("reads the reason in Arabic, and drops one with another script's letters in it", () => {
+    expect(readVerdict(reply({ ...good, reason_ar: "أحد القرّاء السبعة، من المدينة." }), "claude-haiku-5-5")).toMatchObject({ reasonAr: "أحد القرّاء السبعة، من المدينة." });
+    expect(readVerdict(reply({ ...good, reason_ar: "أحد ভবিষ্যতের القرّاء" }), "claude-haiku-5-5")).toMatchObject({ reasonAr: null });
+    expect(readVerdict(reply(good), "claude-haiku-5-5")).toMatchObject({ reasonAr: null });
+  });
+
   it("drops sources the search did not return, and will not accept on an invented source alone", () => {
     const invented = { ...good, sources: [{ title: "Made up", url: "https://invented.example/proof" }] };
     const v = readVerdict(reply(invented), "m");
