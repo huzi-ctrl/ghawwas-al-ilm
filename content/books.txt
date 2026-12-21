@@ -2037,3 +2037,208 @@ Kitab al-Adhkiya' | كتاب الأذكياء | Al-Adhkiya | Tales of clever peo
 near:
 Diwan al-Mutanabbi | A poet's own diwan: the poets have their own question. | Diwan al-Mutanabbi
 Alf Laylah wa Laylah | The Thousand and One Nights is folk storytelling with no single author, not counted here. | One Thousand and One Nights; Arabian Nights; Alf Layla wa Layla
+
+=== books-ibn-hajar
+prompt: Name a book by Ibn Hajar al-'Asqalani
+ar: اذكر كتابًا من كتب ابن حجر العسقلاني
+difficulty: hard
+source: Al-Maktaba al-Shamela, author page 202 (Ibn Hajar al-'Asqalani, d. 852 AH); each answer names its book page there.
+note: Only al-'Asqalani (d. 852), not Ibn Hajar al-Haytami (d. 974).
+stopwords: kitab, al, the, book, كتاب
+answers:
+level: 1
+@hajar-fath Fath al-Bari | فتح الباري بشرح صحيح البخاري | Fath al-Bari bi Sharh Sahih al-Bukhari; Fathul Bari; Fath ul Bari | Commentary on Sahih al-Bukhari | shamela.ws/book/1673
+@hajar-bulugh Bulugh al-Maram | بلوغ المرام من أدلة الأحكام | Bulugh al-Maram min Adillat al-Ahkam; Bulughul Maram; Bulugh ul Maram |  | shamela.ws/book/9111
+@hajar-nukhbah Nukhbat al-Fikar | نخبة الفكر | Nukhbah; Nukhbat al-Fikr; Nukhba |  | shamela.ws/book/616
+level: 2
+@hajar-isabah Al-Isabah fi Tamyiz al-Sahabah | الإصابة في تمييز الصحابة | Isabah; Al-Isaba | Biographies of the Companions | shamela.ws/book/9767
+@hajar-tahdhib Tahdhib al-Tahdhib | تهذيب التهذيب | Tahdhib; Tahdheeb at-Tahdheeb |  | shamela.ws/book/1293
+@hajar-taqrib Taqrib al-Tahdhib | تقريب التهذيب | Taqrib; Taqreeb at-Tahdheeb |  | shamela.ws/book/8609
+@hajar-lisan Lisan al-Mizan | لسان الميزان | Lisan; Lisanul Mizan |  | shamela.ws/book/12063
+@hajar-nuzhah Nuzhat al-Nazar | نزهة النظر في توضيح نخبة الفكر | Nuzhat al-Nadhar; Nuzhah; Sharh Nukhbat al-Fikar | His own commentary on Nukhbat al-Fikar | shamela.ws/book/316
+@hajar-hady Hady al-Sari | هدي الساري مقدمة فتح الباري | Hadi al-Sari; Huda al-Sari; Muqaddimat Fath al-Bari | The introduction to Fath al-Bari | shamela.ws/book/1224
+level: 3
+@hajar-talkhis Al-Talkhis al-Habir | التلخيص الحبير | Talkhis al-Habir; Talkhees |  | shamela.ws/book/1581
+@hajar-durar Al-Durar al-Kaminah | الدرر الكامنة في أعيان المائة الثامنة | Durar al-Kaminah; Al-Durar al-Kamina | Biographies of the 8th century AH | shamela.ws/book/6674
+@hajar-inba Inba' al-Ghumr bi-Abna' al-'Umr | إنباء الغمر بأبناء العمر | Inba al-Ghumr; Inba' al-Ghumr |  | shamela.ws/book/26317
+@hajar-dirayah Al-Dirayah fi Takhrij Ahadith al-Hidayah | الدراية في تخريج أحاديث الهداية | Dirayah; Al-Diraya |  | shamela.ws/book/5908
+@hajar-tajil Ta'jil al-Manfa'ah | تعجيل المنفعة | Tajil al-Manfaah; Ta'jil al-Manfa'a |  | shamela.ws/book/1893
+@hajar-taghliq Taghliq al-Ta'liq | تغليق التعليق | Taghliq; Taghlīq al-Taʿlīq |  | shamela.ws/book/347
+@hajar-nukat-salah Al-Nukat 'ala Kitab Ibn al-Salah | النكت على كتاب ابن الصلاح | Nukat ala Ibn al-Salah; An-Nukat ala Ibn as-Salah |  | shamela.ws/book/8316
+@hajar-mudallisin Tabaqat al-Mudallisin | طبقات المدلسين | Ta'rif Ahl al-Taqdis; Tabaqat al-Mudallisin; Tarif Ahl al-Taqdis | Also called Ta'rif Ahl al-Taqdis | shamela.ws/book/1186
+@hajar-matalib Al-Matalib al-'Aliyah | المطالب العالية بزوائد المسانيد الثمانية | Matalib al-Aliyah; Al-Matalib al-Aliya |  | shamela.ws/book/22804
+@hajar-raf-isr Raf' al-Isr 'an Qudat Misr | رفع الإصر عن قضاة مصر | Raf al-Isr; Raf' al-Isr | The judges of Egypt | shamela.ws/book/12724
+level: 4
+@hajar-ithaf Ithaf al-Maharah | إتحاف المهرة بالفوائد المبتكرة من أطراف العشرة | Ithaf al-Mahara; Ithaf |  | shamela.ws/book/26324
+@hajar-qawl-musaddad Al-Qawl al-Musaddad fi al-Dhabb 'an Musnad Ahmad | القول المسدد في الذب عن مسند أحمد | Al-Qawl al-Musaddad; Qawl al-Musaddad |  | shamela.ws/book/6035
+@hajar-nataij Nata'ij al-Afkar fi Takhrij Ahadith al-Adhkar | نتائج الأفكار في تخريج أحاديث الأذكار | Nataij al-Afkar; Nata'ij al-Afkar |  | shamela.ws/book/30108
+@hajar-tabsir Tabsir al-Muntabih bi-Tahrir al-Mushtabih | تبصير المنتبه بتحرير المشتبه | Tabsir al-Muntabih; Tabseer al-Muntabih |  | shamela.ws/book/4092
+@hajar-alqab Nuzhat al-Albab fi al-Alqab | نزهة الألباب في الألقاب | Nuzhat al-Albab |  | shamela.ws/book/5809
+@hajar-ujab Al-'Ujab fi Bayan al-Asbab | العجاب في بيان الأسباب | Al-Ujab; Al-'Ujab | On the occasions of revelation | shamela.ws/book/2102
+@hajar-mujam-mufahras Al-Mu'jam al-Mufahras | المعجم المفهرس | Mujam al-Mufahras; Tajrid Asanid al-Kutub al-Mashhurah |  | shamela.ws/book/10714
+@hajar-majma-muassas Al-Majma' al-Mu'assas lil-Mu'jam al-Mufahras | المجمع المؤسس للمعجم المفهرس | Al-Majma al-Muassas; Majma' al-Mu'assas |  | shamela.ws/book/20861
+@hajar-intiqad Intiqad al-I'tirad | انتقاض الاعتراض في الرد على العيني | Intiqad al-Itirad; Intiqad al-I'tirad; Intiqad al-'Itirad | His reply to al-'Ayni's criticisms | shamela.ws/book/13771
+@hajar-khadir Al-Zahr al-Nadir fi Hal al-Khadir | الزهر النضر في حال الخضر | Al-Zahr al-Nadir; Zahr al-Nadir | On al-Khidr | shamela.ws/book/5738
+@hajar-muwafaqah Muwafaqat al-Khubr al-Khabar | موافقة الخبر الخبر في تخريج أحاديث المختصر | Muwafaqat al-Khubr al-Khabar; Muwafaqat al-Khubr |  | shamela.ws/book/18611
+@hajar-imta Al-Imta' bi al-Arba'in al-Mutabayinah al-Sama' | الإمتاع بالأربعين المتباينة السماع | Al-Imta; Al-Imta' bil-Arba'in |  | shamela.ws/book/5719
+@hajar-amali-mutlaqah Al-Amali al-Mutlaqah | الأمالي المطلقة | Amali al-Mutlaqah |  | shamela.ws/book/5702
+level: 5
+@hajar-bazzar Mukhtasar Zawa'id Musnad al-Bazzar | مختصر زوائد مسند البزار | Zawa'id al-Bazzar; Mukhtasar Zawaid al-Bazzar |  | shamela.ws/book/799
+@hajar-zahr-firdaws Zahr al-Firdaws | زهر الفردوس | Zahr al-Firdaws; Al-Ghara'ib al-Multaqatah min Musnad al-Firdaws |  | shamela.ws/book/154
+@hajar-itraf Itraf al-Musnad al-Mu'tali bi-Atraf al-Musnad al-Hanbali | إطراف المسند المعتلي بأطراف المسند الحنبلي | Itraf al-Musnad al-Mutali; Atraf al-Musnad |  | shamela.ws/book/12220
+@hajar-amali-halabiyyah Al-Amali al-Halabiyyah | الأمالي الحلبية | Amali al-Halabiyyah; Al-Amali al-Safariyyah al-Halabiyyah |  | shamela.ws/book/5729
+@hajar-ithar Al-Ithar bi-Ma'rifat Ruwat al-Athar | الإيثار بمعرفة رواة الآثار | Al-Ithar |  | shamela.ws/book/5861
+@hajar-marhamah Al-Marhamah al-Ghaythiyyah bi al-Tarjamah al-Laythiyyah | المرحمة الغيثية بالترجمة الليثية | Al-Marhamah al-Ghaythiyyah | His biography of al-Layth ibn Sa'd | shamela.ws/book/30287
+@hajar-nukat-bukhari Al-Nukat 'ala Sahih al-Bukhari | النكت على صحيح البخاري | Nukat ala Sahih al-Bukhari |  | shamela.ws/book/132963
+@hajar-silsilat Silsilat al-Dhahab | سلسلة الذهب | Silsilat al-Dhahab; The golden chain |  | shamela.ws/book/6023
+@hajar-nuzhat-samiin Nuzhat al-Sami'in fi Riwayat al-Sahabah 'an al-Tabi'in | نزهة السامعين في رواية الصحابة عن التابعين | Nuzhat al-Samiin; Nuzhat al-Sami'in |  | shamela.ws/book/6009
+@hajar-nazm-laali Nazm al-La'ali bi al-Mi'ah al-'Awali | نظم اللآلي بالمائة العوالي | Nazm al-Laali; Nazm al-La'ali |  | shamela.ws/book/12865
+@hajar-hidayat Hidayat al-Ruwat ila Takhrij Ahadith al-Masabih wa al-Mishkat | هداية الرواة | Hidayat al-Ruwat; Hidayat ar-Ruwat | Takhrij of Mishkat al-Masabih | shamela.ws/book/12115
+@hajar-awali-muslim 'Awali Muslim | عوالي مسلم | Awali Muslim |  | shamela.ws/book/26891
+level: 6
+@hajar-maryam Mu'jam al-Shaykhah Maryam | معجم الشيخة مريم | Mujam al-Shaykhah Maryam | The teachers of the hadith scholar Maryam bint Ahmad al-Adhra'i | shamela.ws/book/30255
+@hajar-tasbih Amali al-Adhkar fi Fadl Salat al-Tasbih | أمالي الأذكار في فضل صلاة التسبيح | Amali al-Adhkar |  | shamela.ws/book/29563
+@hajar-wuquf Al-Wuquf 'ala al-Mawquf | الوقوف على الموقوف | Al-Wuquf ala al-Mawquf |  | shamela.ws/book/5993
+@hajar-la-tasubbu Juz' fi Turuq Hadith "La Tasubbu Ashabi" | جزء في طرق حديث لا تسبوا أصحابي | La Tasubbu Ashabi; Turuq Hadith La Tasubbu Ashabi |  | shamela.ws/book/30733
+@hajar-asma-husna Takhrij Ahadith al-Asma' al-Husna | تخريج أحاديث الأسماء الحسنى | Takhrij Hadith al-Asma al-Husna |  | shamela.ws/book/30718
+@hajar-ushariyyah Al-Ahadith al-'Asharah al-'Ushariyyah | الأحاديث العشرة العشارية | Al-Ahadith al-Asharah al-Ushariyyah; Al-Ushariyyat |  | shamela.ws/book/21489
+near:
+Sharh Sahih Muslim | That commentary is al-Nawawi's; Ibn Hajar's great commentary is on al-Bukhari. | Sharh Muslim
+'Umdat al-Qari | Al-'Ayni's commentary on al-Bukhari, which Ibn Hajar answered. | Umdat al-Qari
+Tuhfat al-Muhtaj | By Ibn Hajar al-Haytami (d. 974), not al-'Asqalani. | Tuhfat al-Muhtaj fi Sharh al-Minhaj; Tuhfah
+Al-Fatawa al-Hadithiyyah | By Ibn Hajar al-Haytami, not al-'Asqalani. | Fatawa Hadithiyyah
+Al-Sawa'iq al-Muhriqah | By Ibn Hajar al-Haytami, not al-'Asqalani. | Sawaiq al-Muhriqah
+
+=== books-dhahabi
+prompt: Name a book by al-Dhahabi
+ar: اذكر كتابًا من كتب الإمام الذهبي
+difficulty: hard
+source: Al-Maktaba al-Shamela, author page 362 (Shams al-Din al-Dhahabi, d. 748 AH); each answer names its book page there.
+stopwords: kitab, al, the, book, كتاب
+answers:
+level: 1
+@dhahabi-siyar Siyar A'lam al-Nubala' | سير أعلام النبلاء | Siyar; Siyar Alam al-Nubala; Siyar a'lam an-nubala |  | shamela.ws/book/10906
+@dhahabi-kabair Al-Kaba'ir | الكبائر | Kabair; Major sins; The major sins |  | shamela.ws/book/6848
+@dhahabi-tarikh-islam Tarikh al-Islam | تاريخ الإسلام | Tarikh al-Islam; History of Islam |  | shamela.ws/book/35100
+level: 2
+@dhahabi-mizan Mizan al-I'tidal | ميزان الاعتدال | Mizan al-Itidal; Mizan |  | shamela.ws/book/1692
+@dhahabi-tadhkirah Tadhkirat al-Huffaz | تذكرة الحفاظ | Tadhkirat al-Huffadh; Tabaqat al-Huffaz |  | shamela.ws/book/1583
+@dhahabi-uluw Al-'Uluw lil-'Aliyy al-Ghaffar | العلو للعلي الغفار | Al-Uluw; Al-'Uluw; Kitab al-Uluw |  | shamela.ws/book/6463
+@dhahabi-kashif Al-Kashif | الكاشف في معرفة من له رواية في الكتب الستة | Kashif; Al-Kashif fi Ma'rifat man lahu Riwayah |  | shamela.ws/book/2171
+@dhahabi-talkhis-mustadrak Talkhis al-Mustadrak | تلخيص المستدرك | Talkhis; Talkhees al-Mustadrak | His abridgement of al-Hakim's al-Mustadrak, printed with it | Check in: printed in the margin of al-Hakim's al-Mustadrak (Hyderabad edition)
+level: 3
+@dhahabi-mughni Al-Mughni fi al-Du'afa' | المغني في الضعفاء | Al-Mughni fi al-Duafa; Mughni fi al-Du'afa |  | shamela.ws/book/5836
+@dhahabi-diwan Diwan al-Du'afa' | ديوان الضعفاء | Diwan al-Duafa; Diwan al-Du'afa wa al-Matrukin |  | shamela.ws/book/96955
+@dhahabi-ibar Al-'Ibar fi Khabar man Ghabar | العبر في خبر من غبر | Al-Ibar; Al-'Ibar |  | shamela.ws/book/25841
+@dhahabi-arsh Al-'Arsh | العرش | Kitab al-Arsh; Al-Arsh |  | shamela.ws/book/7350
+@dhahabi-muqizah Al-Muqizah | الموقظة | Muqizah; Al-Muqiza; Al-Mūqiẓah | A short book on hadith terms | shamela.ws/book/8195
+@dhahabi-qurra Ma'rifat al-Qurra' al-Kibar | معرفة القراء الكبار على الطبقات والأعصار | Marifat al-Qurra al-Kibar; Tabaqat al-Qurra |  | shamela.ws/book/8349
+@dhahabi-muntaqa Al-Muntaqa min Minhaj al-I'tidal | المنتقى من منهاج الاعتدال | Al-Muntaqa; Muntaqa min Minhaj al-Sunnah | His abridgement of Ibn Taymiyyah's Minhaj al-Sunnah | shamela.ws/book/6531
+@dhahabi-zaghal Zaghal al-'Ilm | زغل العلم | Zaghal al-Ilm; Bayan Zaghal al-Ilm |  | shamela.ws/book/6342
+@dhahabi-duwal Duwal al-Islam | دول الإسلام | Duwal al-Islam |  | Check in: al-Dhahabi, Duwal al-Islam (ed. Fahim Shaltut)
+level: 4
+@dhahabi-muin Al-Mu'in fi Tabaqat al-Muhaddithin | المعين في طبقات المحدثين | Al-Muin; Al-Mu'in |  | shamela.ws/book/5889
+@dhahabi-muhadhdhab Al-Muhadhdhab fi Ikhtisar al-Sunan al-Kabir | المهذب في اختصار السنن الكبير | Al-Muhadhdhab fi Ikhtisar al-Sunan | His abridgement of al-Bayhaqi's al-Sunan al-Kubra | shamela.ws/book/146127
+@dhahabi-tadhhib Tadhhib Tahdhib al-Kamal | تذهيب تهذيب الكمال في أسماء الرجال | Tadhhib; Tadhhib Tahdhib al-Kamal |  | shamela.ws/book/149213
+@dhahabi-talkhis-mawduat Talkhis Kitab al-Mawdu'at | تلخيص كتاب الموضوعات | Talkhis al-Mawduat | His abridgement of Ibn al-Jawzi's al-Mawdu'at | shamela.ws/book/6068
+@dhahabi-tanqih Tanqih al-Tahqiq | تنقيح التحقيق | Tanqih al-Tahqiq fi Ahadith al-Ta'liq |  | shamela.ws/book/22848
+@dhahabi-mujam-kabir Mu'jam al-Shuyukh al-Kabir | معجم الشيوخ الكبير | Mujam al-Shuyukh; Mu'jam al-Shuyukh | His teachers | shamela.ws/book/12531
+@dhahabi-muwaththaq Man Tukullima fihi wa Huwa Muwaththaq | من تكلم فيه وهو موثق | Man Tukullima Fihi wa Huwa Muwaththaq |  | shamela.ws/book/12095
+@dhahabi-ruwat-thiqat Al-Ruwat al-Thiqat al-Mutakallam fihim bi-ma la Yujib Raddahum | الرواة الثقات المتكلم فيهم بما لا يوجب ردهم | Al-Ruwat al-Thiqat |  | shamela.ws/book/5817
+@dhahabi-dhikr-man Dhikr Man Yu'tamad Qawluhu fi al-Jarh wa al-Ta'dil | ذكر من يعتمد قوله في الجرح والتعديل | Dhikr man Yutamad Qawluhu |  | shamela.ws/book/26112
+@dhahabi-abu-hanifah Manaqib al-Imam Abi Hanifah wa Sahibayh | مناقب الإمام أبي حنيفة وصاحبيه | Manaqib Abi Hanifah | On Abu Hanifah, Abu Yusuf and Muhammad al-Shaybani | shamela.ws/book/10461
+@dhahabi-arbain-sifat Al-Arba'in fi Sifat Rabb al-'Alamin | الأربعين في صفات رب العالمين | Al-Arbain fi Sifat Rabb al-Alamin |  | shamela.ws/book/12861
+level: 5
+@dhahabi-mukhtass Al-Mu'jam al-Mukhtass bi al-Muhaddithin | المعجم المختص بالمحدثين | Al-Mujam al-Mukhtass |  | shamela.ws/book/9869
+@dhahabi-latif Al-Mu'jam al-Latif | المعجم اللطيف | Al-Mujam al-Latif |  | shamela.ws/book/30673
+@dhahabi-muqtana Al-Muqtana fi Sard al-Kuna | المقتنى في سرد الكنى | Al-Muqtana |  | shamela.ws/book/7271
+@dhahabi-niqab Al-Muqaddimah Dhat al-Niqab fi al-Alqab | المقدمة ذات النقاب في الألقاب | Dhat al-Niqab |  | shamela.ws/book/30127
+@dhahabi-shafaah Ithbat al-Shafa'ah | إثبات الشفاعة | Ithbat al-Shafaah |  | shamela.ws/book/26890
+@dhahabi-tamassuk Al-Tamassuk bi al-Sunan wa al-Tahdhir min al-Bida' | التمسك بالسنن والتحذير من البدع | Al-Tamassuk bil-Sunan |  | shamela.ws/book/10321
+@dhahabi-jar Haqq al-Jar | حق الجار | Haqq al-Jar; The right of the neighbour |  | shamela.ws/book/11064
+@dhahabi-dhayl-diwan Dhayl Diwan al-Du'afa' | ذيل ديوان الضعفاء | Dhayl Diwan al-Duafa |  | shamela.ws/book/96956
+@dhahabi-radd-qattan Al-Radd 'ala Ibn al-Qattan | الرد على ابن القطان | Al-Radd ala Ibn al-Qattan |  | shamela.ws/book/9075
+@dhahabi-mujarrad Al-Mujarrad fi Asma' Rijal Sunan Ibn Majah | المجرد في أسماء رجال سنن ابن ماجه | Al-Mujarrad |  | shamela.ws/book/151009
+@dhahabi-dubaythi Al-Mukhtasar al-Muhtaj ilayh min Tarikh Ibn al-Dubaythi | المختصر المحتاج إليه من تاريخ ابن الدبيثي | Al-Mukhtasar al-Muhtaj ilayh |  | shamela.ws/book/718
+@dhahabi-mawduat-mustadrak Mawdu'at al-Mustadrak | موضوعات المستدرك | Mawduat al-Mustadrak |  | shamela.ws/book/30341
+level: 6
+@dhahabi-dinar Al-Dinar min Hadith al-Mashayikh al-Kibar | الدينار من حديث المشايخ الكبار | Al-Dinar |  | shamela.ws/book/5688
+@dhahabi-mustamlih Al-Mustamlih min Kitab al-Takmilah | المستملح من كتاب التكملة | Al-Mustamlih |  | shamela.ws/book/167
+@dhahabi-zahra Al-Muqaddimah al-Zahra fi Idah al-Imamah al-Kubra | المقدمة الزهرا في إيضاح الإمامة الكبرى | Al-Muqaddimah al-Zahra |  | shamela.ws/book/36949
+@dhahabi-tarjamat-muslim Tarjamat al-Imam Muslim wa Ruwat Sahihih | ترجمة الإمام مسلم ورواة صحيحه | Tarjamat al-Imam Muslim |  | shamela.ws/book/29830
+@dhahabi-man-kuntu Turuq Hadith "Man Kuntu Mawlah" | طرق حديث من كنت مولاه فعلي مولاه | Turuq Hadith Man Kuntu Mawlah; Man Kuntu Mawlahu |  | shamela.ws/book/2582
+@dhahabi-jawraqani Ahadith Mukhtarah min Mawdu'at al-Jawraqani wa Ibn al-Jawzi | أحاديث مختارة من موضوعات الجورقاني وابن الجوزي | Ahadith Mukhtarah min Mawduat al-Jawraqani |  | shamela.ws/book/6071
+near:
+Mukhtasar al-'Uluw | Al-Albani's abridgement of al-Dhahabi's al-'Uluw, not al-Dhahabi's own. | Mukhtasar al-Uluw
+Tahdhib al-Kamal | By al-Mizzi, al-Dhahabi's teacher; al-Dhahabi wrote its abridgements (Tadhhib, al-Kashif). | Tahdheeb al-Kamal
+
+=== books-ibn-al-jawzi
+prompt: Name a book by Ibn al-Jawzi
+ar: اذكر كتابًا من كتب ابن الجوزي
+difficulty: hard
+source: Al-Maktaba al-Shamela, author page 51 (Abu al-Faraj Ibn al-Jawzi, d. 597 AH); each answer names its book page there.
+note: Abu al-Faraj Ibn al-Jawzi of Baghdad (d. 597), not his grandson Sibt Ibn al-Jawzi.
+stopwords: kitab, al, the, book, كتاب
+answers:
+level: 1
+@jawzi-talbis Talbis Iblis | تلبيس إبليس | Talbees Iblees; The devil's deception; Devil's deception |  | shamela.ws/book/11302
+@jawzi-sayd Sayd al-Khatir | صيد الخاطر | Said al-Khatir; Saidul Khatir |  | shamela.ws/book/12028
+@jawzi-zad-masir Zad al-Masir fi 'Ilm al-Tafsir | زاد المسير في علم التفسير | Zad al-Masir; Zadul Masir | His tafsir | shamela.ws/book/23619
+level: 2
+@jawzi-mawduat Al-Mawdu'at | الموضوعات | Mawduat; Al-Mawduat al-Kubra | Fabricated hadith | shamela.ws/book/882
+@jawzi-sifat-safwah Sifat al-Safwah | صفة الصفوة | Sifat al-Safwa; Sifatus Safwah |  | shamela.ws/book/12031
+@jawzi-muntazam Al-Muntazam fi Tarikh al-Muluk wa al-Umam | المنتظم في تاريخ الملوك والأمم | Al-Muntazam; Muntazam | His history | shamela.ws/book/12406
+@jawzi-dhamm-hawa Dhamm al-Hawa | ذم الهوى | Dhamm al-Hawa; Censure of desire |  | shamela.ws/book/6870
+@jawzi-hamqa Akhbar al-Hamqa wa al-Mughaffalin | أخبار الحمقى والمغفلين | Akhbar al-Hamqa; Stories of fools |  | shamela.ws/book/11068
+@jawzi-adhkiya Al-Adhkiya' | الأذكياء | Akhbar al-Adhkiya; Adhkiya; The clever |  | shamela.ws/book/6938
+@jawzi-minhaj-qasidin Minhaj al-Qasidin | منهاج القاصدين | Minhaj al-Qasidin; Minhajul Qasidin | Abridged later by Ibn Qudamah al-Maqdisi (Mukhtasar Minhaj al-Qasidin) | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
+level: 3
+@jawzi-ilal Al-'Ilal al-Mutanahiyah fi al-Ahadith al-Wahiyah | العلل المتناهية في الأحاديث الواهية | Al-Ilal al-Mutanahiyah; Ilal al-Mutanahiya |  | shamela.ws/book/7351
+@jawzi-tabsirah Al-Tabsirah | التبصرة | Tabsirah; At-Tabsira | Sermons | shamela.ws/book/26351
+@jawzi-mudhish Al-Mudhish | المدهش | Mudhish; Al-Mudhish |  | shamela.ws/book/6940
+@jawzi-thabat Al-Thabat 'inda al-Mamat | الثبات عند الممات | Al-Thabat inda al-Mamat |  | shamela.ws/book/6789
+@jawzi-talqih Talqih Fuhum Ahl al-Athar | تلقيح فهوم أهل الأثر | Talqih Fuhum; Talqeeh |  | shamela.ws/book/6700
+@jawzi-manaqib-ahmad Manaqib al-Imam Ahmad | مناقب الإمام أحمد | Manaqib Ahmad; Manaqib al-Imam Ahmad ibn Hanbal |  | shamela.ws/book/13250
+@jawzi-nawasikh Nawasikh al-Qur'an | نواسخ القرآن | Nawasikh al-Quran; Nasikh al-Qur'an wa Mansukhuh |  | shamela.ws/book/2176
+@jawzi-duafa Al-Du'afa' wa al-Matrukun | الضعفاء والمتروكون | Al-Duafa wa al-Matrukin |  | shamela.ws/book/5830
+@jawzi-tahqiq Al-Tahqiq fi Ahadith al-Khilaf | التحقيق في أحاديث الخلاف | Al-Tahqiq |  | shamela.ws/book/5907
+@jawzi-kashf-mushkil Kashf al-Mushkil min Hadith al-Sahihayn | كشف المشكل من حديث الصحيحين | Kashf al-Mushkil |  | shamela.ws/book/5906
+@jawzi-daf-shubah Daf' Shubah al-Tashbih | دفع شبه التشبيه بأكف التنزيه | Daf Shubah al-Tashbih; Daf' Shubhat al-Tashbih |  | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
+@jawzi-wafa Al-Wafa bi-Ahwal al-Mustafa | الوفا بأحوال المصطفى | Al-Wafa; Al-Wafa bi Ahwal al-Mustafa | On the life of the Prophet ﷺ | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
+@jawzi-laftat Laftat al-Kabid ila Nasihat al-Walad | لفتة الكبد إلى نصيحة الولد | Laftat al-Kabid; Advice to his son | His advice to his son | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
+level: 4
+@jawzi-ziraf Akhbar al-Ziraf wa al-Mutamajinin | أخبار الظراف والمتماجنين | Akhbar al-Ziraf |  | shamela.ws/book/6952
+@jawzi-qussas Al-Qussas wa al-Mudhakkirin | القصاص والمذكرين | Al-Qussas wal-Mudhakkirin |  | shamela.ws/book/3617
+@jawzi-gharib Gharib al-Hadith | غريب الحديث | Gharib al-Hadith li-Ibn al-Jawzi |  | shamela.ws/book/2911
+@jawzi-funun Funun al-Afnan fi 'Uyun 'Ulum al-Qur'an | فنون الأفنان في عيون علوم القرآن | Funun al-Afnan |  | shamela.ws/book/1402
+@jawzi-nuzhat-ayun Nuzhat al-A'yun al-Nawazir fi 'Ilm al-Wujuh wa al-Naza'ir | نزهة الأعين النواظر في علم الوجوه والنظائر | Nuzhat al-Ayun al-Nawazir; Nuzhat al-A'yun |  | shamela.ws/book/6334
+@jawzi-bustan Bustan al-Wa'izin wa Riyad al-Sami'in | بستان الواعظين ورياض السامعين | Bustan al-Waizin; Bustan al-Wa'izin |  | shamela.ws/book/6948
+@jawzi-birr-walidayn Birr al-Walidayn | بر الوالدين | Birr al-Walidain; Kindness to parents |  | shamela.ws/book/244
+@jawzi-quds Fada'il al-Quds | فضائل القدس | Fadail al-Quds; Fada'il Bayt al-Maqdis; Tarikh Bayt al-Maqdis | On Jerusalem | shamela.ws/book/313
+@jawzi-muthir Muthir al-'Azm al-Sakin ila Ashraf al-Amakin | مثير العزم الساكن إلى أشرف الأماكن | Muthir al-Azm al-Sakin; Muthir al-Gharam al-Sakin |  | shamela.ws/book/26674
+@jawzi-tadhkirat-arib Tadhkirat al-Arib fi Tafsir al-Gharib | تذكرة الأريب في تفسير الغريب | Tadhkirat al-Arib |  | shamela.ws/book/10450
+@jawzi-taqwim Taqwim al-Lisan | تقويم اللسان | Taqwim al-Lisan | Common errors of speech | shamela.ws/book/16541
+@jawzi-habash Tanwir al-Ghabash fi Fadl al-Sudan wa al-Habash | تنوير الغبش في فضل السودان والحبش | Tanwir al-Ghabash |  | shamela.ws/book/5748
+@jawzi-umar-aziz Manaqib 'Umar ibn 'Abd al-'Aziz | مناقب عمر بن عبد العزيز | Sirat Umar ibn Abd al-Aziz; Manaqib Umar ibn Abd al-Aziz |  | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
+@jawzi-ahkam-nisa Ahkam al-Nisa' | أحكام النساء | Ahkam al-Nisa |  | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
+level: 5
+@jawzi-tanbih-naim Tanbih al-Na'im al-Ghumr 'ala Mawasim al-'Umr | تنبيه النائم الغمر على مواسم العمر | Tanbih al-Naim al-Ghumr |  | shamela.ws/book/11023
+@jawzi-hifz-umr Hifz al-'Umr | حفظ العمر | Hifz al-Umr |  | shamela.ws/book/26677
+@jawzi-tazim-futya Ta'zim al-Futya | تعظيم الفتيا | Tazim al-Futya |  | shamela.ws/book/26894
+@jawzi-hathth Al-Hathth 'ala Hifz al-'Ilm | الحث على حفظ العلم وذكر كبار الحفاظ | Al-Hathth ala Hifz al-Ilm |  | shamela.ws/book/22340
+@jawzi-jami-masanid Jami' al-Masanid | جامع المسانيد | Jami al-Masanid |  | shamela.ws/book/148271
+@jawzi-musalsalat Al-Musalsalat | المسلسلات | Kitab al-Musalsalat |  | shamela.ws/book/12131
+@jawzi-mashyakhah Mashyakhat Ibn al-Jawzi | مشيخة ابن الجوزي | Mashyakhah | His teachers | shamela.ws/book/9619
+@jawzi-tadhkirah-waz Al-Tadhkirah fi al-Wa'z | التذكرة في الوعظ | Al-Tadhkirah fi al-Waz |  | shamela.ws/book/6858
+@jawzi-yaqutah Al-Yaqutah | الياقوتة | Mawa'iz Ibn al-Jawzi; Al-Yaqutah |  | shamela.ws/book/8160
+@jawzi-birr-silah Al-Birr wa al-Silah | البر والصلة | Al-Birr wal-Silah |  | shamela.ws/book/9379
+@jawzi-musaffa Al-Musaffa bi-Akuff Ahl al-Rusukh | المصفى بأكف أهل الرسوخ من علم الناسخ والمنسوخ | Al-Musaffa |  | shamela.ws/book/8554
+level: 6
+@jawzi-amar A'mar al-A'yan | أعمار الأعيان | Amar al-Ayan |  | shamela.ws/book/22
+@jawzi-ikhbar-rusukh Ikhbar Ahl al-Rusukh fi al-Fiqh wa al-Tahdith bi-Miqdar al-Mansukh min al-Hadith | إخبار أهل الرسوخ في الفقه والتحديث بمقدار المنسوخ من الحديث | Ikhbar Ahl al-Rusukh |  | shamela.ws/book/22002
+@jawzi-ilam-alim I'lam al-'Alim ba'da Rusukhih bi-Nasikh al-Hadith wa Mansukhih | إعلام العالم بعد رسوخه بناسخ الحديث ومنسوخه | Ilam al-Alim |  | shamela.ws/book/9369
+@jawzi-mujtaba Al-Mujtaba min al-Mujtana | المجتبى من المجتنى | Al-Mujtaba |  | shamela.ws/book/122409
+? @jawzi-akhbar-nisa Akhbar al-Nisa' | أخبار النساء | Akhbar al-Nisa | Shamela lists it under Ibn al-Jawzi; its attribution has been questioned: check before confirming | shamela.ws/book/21563
+near:
+Mukhtasar Minhaj al-Qasidin | The abridgement is by Ibn Qudamah al-Maqdisi (d. 689 AH); Ibn al-Jawzi wrote Minhaj al-Qasidin itself. | Mukhtasar Minhaj al-Qasideen
+Ihya' 'Ulum al-Din | By al-Ghazali; Ibn al-Jawzi wrote Minhaj al-Qasidin as a reworking of it. | Ihya Ulum al-Din; Ihya

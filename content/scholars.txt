@@ -1085,3 +1085,252 @@ Abu Talib al-Mushkani | أبو طالب المشكاني | Abu Talib | Ahmad's s
 near:
 Ja'far al-Sadiq | A teacher of Abu Hanifah and Malik, not their student. | Jafar as-Sadiq
 Al-Bukhari | Studied with Ahmad's generation and met him, but is not counted among Ahmad's students in fiqh. | Bukhari
+
+=== scholars-iraq
+prompt: Name a scholar who lived and taught in Iraq (Baghdad, Kufa, Basra or another city of Iraq)
+ar: اذكر عالمًا عاش ودرّس في العراق (بغداد أو الكوفة أو البصرة أو غيرها)
+difficulty: medium
+source: Check in: al-Khatib al-Baghdadi, Tarikh Baghdad; al-Dhahabi, Siyar A'lam al-Nubala' (the life of each scholar). Years are death years AH.
+note: Scholars after the Companions' generation; the Companions who settled in Iraq are another matter.
+stopwords: imam, al, shaykh
+answers:
+level: 1
+Abu Hanifah | أبو حنيفة | Imam Abu Hanifa; Abu Haneefa; Al-Nu'man ibn Thabit | Of Kufa (d. 150)
+Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad bin Hanbal; Ibn Hanbal | Of Baghdad (d. 241)
+Al-Hasan al-Basri | الحسن البصري | Hasan al-Basri; Hasan Basri | Of Basra (d. 110)
+'Abd al-Qadir al-Jilani | عبد القادر الجيلاني | Abdul Qadir Jilani; Abd al-Qadir al-Gilani; Shaykh Abdul Qadir | Of Baghdad (d. 561)
+Ibn al-Jawzi | ابن الجوزي | Ibn Jawzi; Abu al-Faraj ibn al-Jawzi | Of Baghdad (d. 597)
+Al-Ghazali | الغزالي | Abu Hamid al-Ghazali; Imam Ghazali; Algazel | Taught at the Nizamiyyah of Baghdad (d. 505, at Tus)
+level: 2
+Sufyan al-Thawri | سفيان الثوري | Sufyan Thawri; Al-Thawri | Of Kufa (d. 161)
+Abu Yusuf | أبو يوسف | Qadi Abu Yusuf; Ya'qub ibn Ibrahim | Chief judge in Baghdad (d. 182)
+Muhammad ibn al-Hasan al-Shaybani | محمد بن الحسن الشيباني | Al-Shaybani; Imam Muhammad; Muhammad al-Shaybani | Of Kufa and Baghdad (d. 189)
+Al-Tabari | الطبري | Ibn Jarir al-Tabari; Ibn Jarir; Muhammad ibn Jarir | Of Baghdad (d. 310)
+Al-Khatib al-Baghdadi | الخطيب البغدادي | Khatib Baghdadi; Al-Khatib | Of Baghdad (d. 463)
+Al-Junayd | الجنيد البغدادي | Junayd al-Baghdadi; Junaid Baghdadi | Of Baghdad (d. 298)
+Muhammad ibn Sirin | محمد بن سيرين | Ibn Sirin; Ibn Seereen | Of Basra (d. 110)
+Al-Shafi'i | الشافعي | Imam Shafi'i; Muhammad ibn Idris | Taught in Baghdad on two visits before settling in Egypt (d. 204)
+Sibawayh | سيبويه | Sibawaih; Sibawayhi | Grammarian of Basra (d. 180)
+Al-Khalil ibn Ahmad | الخليل بن أحمد الفراهيدي | Al-Khalil; Al-Farahidi; Khalil ibn Ahmad al-Farahidi | Of Basra (d. 170)
+Al-Mawardi | الماوردي | Mawardi; Abu al-Hasan al-Mawardi | Of Basra and Baghdad (d. 450)
+level: 3
+Ibrahim al-Nakha'i | إبراهيم النخعي | Ibrahim Nakhai; Al-Nakha'i | Of Kufa (d. 96)
+Al-Sha'bi | الشعبي | Amir al-Sha'bi; Ash-Sha'bi | Of Kufa (d. c. 104)
+Qatadah ibn Di'amah | قتادة بن دعامة | Qatadah; Qatada al-Sadusi | Of Basra (d. 117)
+Yahya ibn Ma'in | يحيى بن معين | Ibn Ma'in; Yahya bin Main | Of Baghdad (d. 233)
+'Ali ibn al-Madini | علي بن المديني | Ibn al-Madini; Ali bin al-Madini | Of Basra (d. 234)
+Al-Daraqutni | الدارقطني | Daraqutni | Of Baghdad (d. 385)
+Al-Baqillani | الباقلاني | Abu Bakr al-Baqillani; Baqillani | Of Baghdad (d. 403)
+Abu Ya'la al-Farra' | أبو يعلى الفراء | Al-Qadi Abu Ya'la; Abu Yala | Of Baghdad (d. 458)
+Ibn 'Aqil | ابن عقيل | Ibn Aqil; Abu al-Wafa' ibn 'Aqil | Of Baghdad (d. 513)
+Abu Ishaq al-Shirazi | أبو إسحاق الشيرازي | Al-Shirazi; Abu Ishaq | Taught at the Nizamiyyah of Baghdad (d. 476)
+Al-Kisa'i | الكسائي | Kisai; Ali ibn Hamzah al-Kisa'i | Reader and grammarian of Kufa and Baghdad (d. 189)
+Al-Farra' | الفراء | Farra; Yahya ibn Ziyad al-Farra' | Grammarian of Kufa and Baghdad (d. 207)
+Al-Mubarrad | المبرد | Mubarrad | Grammarian of Basra and Baghdad (d. 285)
+Tha'lab | ثعلب | Thalab; Abu al-'Abbas Tha'lab | Grammarian of Baghdad (d. 291)
+Al-Jahiz | الجاحظ | Jahiz | Writer of Basra (d. 255)
+Ibn Qutaybah | ابن قتيبة | Ibn Qutayba; Ibn Qutaibah | Of Baghdad (d. 276)
+Ma'ruf al-Karkhi | معروف الكرخي | Maruf Karkhi | Of Baghdad (d. 200)
+Bishr al-Hafi | بشر الحافي | Bishr Hafi; Bishr ibn al-Harith | Of Baghdad (d. 227)
+Al-Harith al-Muhasibi | الحارث المحاسبي | Muhasibi; Al-Muhasibi | Of Baghdad (d. 243)
+Sari al-Saqati | السري السقطي | Sari Saqati; Al-Saqati | Of Baghdad (d. 253)
+level: 4
+Abu 'Ubayd al-Qasim ibn Sallam | أبو عبيد القاسم بن سلام | Abu Ubayd; Al-Qasim ibn Sallam | Taught in Baghdad (d. 224)
+Ibn Abi al-Dunya | ابن أبي الدنيا | Ibn Abi Dunya | Of Baghdad (d. 281)
+Ibn Mujahid | ابن مجاهد | Abu Bakr ibn Mujahid | Of Baghdad, who chose the seven readings (d. 324)
+Abu Bakr al-Khallal | أبو بكر الخلال | Al-Khallal | Of Baghdad (d. 311)
+Ibn Abi Dawud | ابن أبي داود | Abu Bakr ibn Abi Dawud | Of Baghdad (d. 316)
+Al-Ajurri | الآجري | Ajurri; Abu Bakr al-Ajurri | Of Baghdad, later Makkah (d. 360)
+Ibn Hubayrah | ابن هبيرة | Yahya ibn Hubayrah; Awn al-Din ibn Hubayrah | Scholar and vizier in Baghdad (d. 560)
+Hammad ibn Abi Sulayman | حماد بن أبي سليمان | Hammad ibn Abi Sulaiman | Of Kufa, Abu Hanifah's teacher (d. 120)
+Hammad ibn Salamah | حماد بن سلمة | Hammad bin Salama | Of Basra (d. 167)
+Hammad ibn Zayd | حماد بن زيد | Hammad bin Zaid | Of Basra (d. 179)
+Shu'bah ibn al-Hajjaj | شعبة بن الحجاج | Shubah; Shu'bah | Of Basra (d. 160)
+Waki' ibn al-Jarrah | وكيع بن الجراح | Waki; Waki' | Of Kufa (d. 197)
+Yahya ibn Sa'id al-Qattan | يحيى بن سعيد القطان | Yahya al-Qattan; Al-Qattan | Of Basra (d. 198)
+'Abd al-Rahman ibn Mahdi | عبد الرحمن بن مهدي | Ibn Mahdi; Abdur Rahman ibn Mahdi | Of Basra (d. 198)
+Ayyub al-Sakhtiyani | أيوب السختياني | Ayyub Sakhtiyani; Ayub al-Sakhtiyani | Of Basra (d. 131)
+Al-A'mash | الأعمش | Amash; Sulayman ibn Mihran | Of Kufa (d. 148)
+Ibn Abi Layla | ابن أبي ليلى | Muhammad ibn Abi Layla; Ibn Abi Laila | Judge of Kufa (d. 148)
+Shurayh al-Qadi | شريح القاضي | Shurayh; Qadi Shuraih | Judge of Kufa (d. c. 78)
+'Alqamah ibn Qays | علقمة بن قيس | Alqamah; Alqama al-Nakha'i | Of Kufa (d. 62)
+Masruq ibn al-Ajda' | مسروق بن الأجدع | Masruq | Of Kufa (d. 63)
+Abu al-Aswad al-Du'ali | أبو الأسود الدؤلي | Abu al-Aswad; Abul Aswad al-Duali | Of Basra (d. 69)
+Rabi'ah al-'Adawiyyah | رابعة العدوية | Rabia al-Adawiyya; Rabia Basri; Rabi'a | Of Basra (d. c. 180)
+level: 5
+Al-Jassas | الجصاص | Abu Bakr al-Jassas; Abu Bakr al-Razi al-Jassas | Of Baghdad (d. 370)
+Abu al-Hasan al-Karkhi | أبو الحسن الكرخي | Al-Karkhi | Hanafi of Baghdad (d. 340)
+Al-Quduri | القدوري | Quduri | Hanafi of Baghdad (d. 428)
+Abu Talib al-Makki | أبو طالب المكي | Al-Makki; Abu Talib Makki | Taught in Baghdad (d. 386)
+Ibn al-Anbari | ابن الأنباري | Abu Bakr ibn al-Anbari | Grammarian of Baghdad (d. 328)
+Al-Zajjaj | الزجاج | Zajjaj | Grammarian of Baghdad (d. 311)
+Ibn Jinni | ابن جني | Ibn Jinni; Abu al-Fath ibn Jinni | Grammarian of Mosul and Baghdad (d. 392)
+Al-Sirafi | السيرافي | Abu Sa'id al-Sirafi | Grammarian of Baghdad (d. 368)
+Abu 'Ali al-Farisi | أبو علي الفارسي | Al-Farisi | Grammarian of Baghdad (d. 377)
+Ibn Durayd | ابن دريد | Ibn Duraid | Lexicographer of Basra and Baghdad (d. 321)
+Al-Asma'i | الأصمعي | Asmai | Of Basra (d. 216)
+Abu 'Ubaydah Ma'mar ibn al-Muthanna | أبو عبيدة معمر بن المثنى | Abu Ubaydah Ma'mar; Ma'mar ibn al-Muthanna | Of Basra (d. 209)
+Ibn Shubrumah | ابن شبرمة | Ibn Shubruma | Judge of Kufa (d. 144)
+Abu Bakr al-Shibli | أبو بكر الشبلي | Al-Shibli; Shibli | Of Baghdad (d. 334)
+Abu al-Qasim al-Baghawi | أبو القاسم البغوي | Ibn Bint Mani' | Hadith scholar of Baghdad (d. 317)
+Isma'il al-Qadi | إسماعيل القاضي | Ismail ibn Ishaq al-Qadi | Maliki judge of Baghdad (d. 282)
+Al-Qadi 'Abd al-Wahhab al-Baghdadi | القاضي عبد الوهاب البغدادي | Qadi Abd al-Wahhab; Abd al-Wahhab al-Baghdadi | Maliki of Baghdad (d. 422)
+Abu Thawr | أبو ثور | Ibrahim ibn Khalid; Abu Thawr al-Kalbi | Of Baghdad (d. 240)
+Dawud al-Zahiri | داود الظاهري | Dawud ibn Ali; Dawud al-Isfahani | Founder of the Zahiri school, of Baghdad (d. 270)
+level: 6
+Ibn Surayj | ابن سريج | Abu al-'Abbas ibn Surayj | Shafi'i of Baghdad (d. 306)
+Abu Hamid al-Isfara'ini | أبو حامد الإسفراييني | Abu Hamid al-Isfarayini | Shafi'i of Baghdad (d. 406)
+Ibrahim al-Harbi | إبراهيم الحربي | Al-Harbi | Of Baghdad (d. 285)
+Ibn Battah | ابن بطة العكبري | Ibn Batta; Ibn Battah al-'Ukbari | Of 'Ukbara (d. 387)
+Ibn Hamid | ابن حامد | Al-Hasan ibn Hamid | Hanbali of Baghdad (d. 403)
+Al-Barbahari | البربهاري | Barbahari | Hanbali of Baghdad (d. 329)
+Al-Abhari | الأبهري | Abu Bakr al-Abhari | Maliki of Baghdad (d. 375)
+Ibn al-Qassar | ابن القصار | Ibn al-Qassar | Maliki judge of Baghdad (d. 397)
+near:
+'Ali ibn Abi Talib | A Companion and caliph who ruled from Kufa; this question asks for later scholars. | Ali
+'Abdullah ibn Mas'ud | A Companion who taught in Kufa; this question asks for later scholars. | Ibn Masud; Abdullah ibn Masud
+
+=== scholars-arabia
+prompt: Name a scholar who lived and taught in Arabia (Makkah, Madinah, Yemen, Najd or elsewhere in the Peninsula)
+ar: اذكر عالمًا عاش ودرّس في جزيرة العرب (مكة أو المدينة أو اليمن أو نجد أو غيرها)
+difficulty: medium
+source: Check in: al-Dhahabi, Siyar A'lam al-Nubala' (the early scholars); al-Fasi, al-'Iqd al-Thamin (Makkah); al-Shawkani, al-Badr al-Tali' (Yemen); al-Zirikli, al-A'lam (later scholars). Years are death years AH.
+note: Scholars after the Companions' generation.
+stopwords: imam, al, shaykh
+answers:
+level: 1
+Malik ibn Anas | مالك بن أنس | Imam Malik; Malik; Malik bin Anas | Of Madinah (d. 179)
+Muhammad ibn 'Abd al-Wahhab | محمد بن عبد الوهاب | Muhammad ibn Abd al-Wahhab; Ibn Abd al-Wahhab | Of Najd (d. 1206)
+Ibn Baz | ابن باز | Abd al-Aziz ibn Baz; Bin Baz | Of Riyadh (d. 1420)
+Ibn 'Uthaymin | ابن عثيمين | Ibn Uthaymeen; Muhammad ibn Salih al-Uthaymin | Of 'Unayzah (d. 1421)
+level: 2
+Sa'id ibn al-Musayyib | سعيد بن المسيب | Said ibn al-Musayyab; Ibn al-Musayyib | Of Madinah (d. 94)
+'Urwah ibn al-Zubayr | عروة بن الزبير | Urwah ibn Zubayr; Urwa | Of Madinah (d. 94)
+Al-Qasim ibn Muhammad | القاسم بن محمد | Qasim ibn Muhammad ibn Abi Bakr | Of Madinah (d. 106)
+'Ata' ibn Abi Rabah | عطاء بن أبي رباح | Ata ibn Abi Rabah; Ata' | Of Makkah (d. 114)
+Mujahid ibn Jabr | مجاهد بن جبر | Mujahid | Of Makkah (d. 104)
+Tawus ibn Kaysan | طاووس بن كيسان | Tawus; Tawoos al-Yamani | Of Yemen (d. 106)
+Ibn Shihab al-Zuhri | ابن شهاب الزهري | Al-Zuhri; Zuhri; Ibn Shihab | Of Madinah, later al-Sham (d. 124)
+Sufyan ibn 'Uyaynah | سفيان بن عيينة | Ibn Uyaynah; Sufyan ibn Uyaynah | Of Makkah (d. 198)
+'Abd al-Razzaq al-San'ani | عبد الرزاق الصنعاني | Abd al-Razzaq; Abdur Razzaq | Of San'a (d. 211)
+Al-Shawkani | الشوكاني | Muhammad al-Shawkani; Shawkani | Of San'a (d. 1250)
+'Abd al-Rahman al-Sa'di | عبد الرحمن السعدي | Al-Sa'di; Ibn Sa'di; Abdur Rahman as-Sa'di | Of 'Unayzah (d. 1376)
+Muhammad al-Amin al-Shanqiti | محمد الأمين الشنقيطي | Al-Shanqiti; Shinqiti | Taught in Madinah (d. 1393)
+level: 3
+Nafi' mawla Ibn 'Umar | نافع مولى ابن عمر | Nafi; Nafi' | Of Madinah (d. 117)
+Rabi'at al-Ra'y | ربيعة الرأي | Rabi'ah ibn Abi 'Abd al-Rahman; Rabiah al-Ray | Of Madinah, Malik's teacher (d. 136)
+'Ikrimah mawla Ibn 'Abbas | عكرمة مولى ابن عباس | Ikrimah | Of Makkah and Madinah (d. 105)
+Wahb ibn Munabbih | وهب بن منبه | Wahb ibn Munabbih | Of Yemen (d. 114)
+Ibn Jurayj | ابن جريج | Ibn Juraij | Of Makkah (d. 150)
+Ma'mar ibn Rashid | معمر بن راشد | Mamar ibn Rashid | Settled in Yemen (d. 153)
+Muhammad ibn Ishaq | محمد بن إسحاق | Ibn Ishaq | Of Madinah, author of the Sirah (d. 151)
+Ibn Hajar al-Haytami | ابن حجر الهيتمي | Al-Haytami; Ibn Hajar al-Haitami | Of Makkah (d. 974)
+Al-San'ani (Ibn al-Amir) | الصنعاني | Muhammad ibn Isma'il al-Amir al-San'ani; Ibn al-Amir; Al-Amir al-San'ani | Of San'a, author of Subul al-Salam (d. 1182)
+Muqbil ibn Hadi al-Wadi'i | مقبل بن هادي الوادعي | Muqbil al-Wadi'i; Al-Wadi'i | Of Dammaj, Yemen (d. 1422)
+Al-Fayruzabadi | الفيروزآبادي | Fayruzabadi; Firuzabadi; Majd al-Din al-Fayruzabadi | Settled in Zabid, Yemen (d. 817)
+Murtada al-Zabidi | مرتضى الزبيدي | Al-Zabidi; Murtaza Zabidi | Studied in Zabid, later in Cairo (d. 1205)
+'Abdullah ibn 'Alawi al-Haddad | عبد الله بن علوي الحداد | Imam al-Haddad; Abdullah al-Haddad | Of Tarim, Hadramawt (d. 1132)
+Al-Samhudi | السمهودي | Samhudi; Nur al-Din al-Samhudi | Historian of Madinah (d. 911)
+level: 4
+Kharijah ibn Zayd | خارجة بن زيد | Kharija ibn Zayd ibn Thabit | One of the seven jurists of Madinah (d. 99 or 100)
+'Ubaydullah ibn 'Abdullah ibn 'Utbah | عبيد الله بن عبد الله بن عتبة | Ubaydullah ibn Abdullah | One of the seven jurists of Madinah (d. 98)
+Sulayman ibn Yasar | سليمان بن يسار | Sulaiman ibn Yasar | One of the seven jurists of Madinah (d. c. 107)
+Abu Bakr ibn 'Abd al-Rahman | أبو بكر بن عبد الرحمن | Abu Bakr ibn Abd al-Rahman ibn al-Harith | One of the seven jurists of Madinah (d. 94)
+Salim ibn 'Abdullah ibn 'Umar | سالم بن عبد الله بن عمر | Salim ibn Abdullah | Of Madinah (d. 106)
+'Amr ibn Dinar | عمرو بن دينار | Amr ibn Dinar | Of Makkah (d. 126)
+Muhammad ibn al-Munkadir | محمد بن المنكدر | Ibn al-Munkadir | Of Madinah (d. 130)
+Yahya ibn Sa'id al-Ansari | يحيى بن سعيد الأنصاري | Yahya ibn Said al-Ansari | Of Madinah (d. 143)
+Zayd ibn Aslam | زيد بن أسلم | Zaid ibn Aslam | Of Madinah (d. 136)
+Abu al-Zinad | أبو الزناد | Abu al-Zinad; Abdullah ibn Dhakwan | Of Madinah (d. 130)
+Ibn Abi Dhi'b | ابن أبي ذئب | Ibn Abi Dhib | Of Madinah (d. 159)
+Al-Humaydi | الحميدي | Abu Bakr al-Humaydi; Abdullah ibn al-Zubayr al-Humaydi | Of Makkah, author of the Musnad (d. 219)
+Muslim ibn Khalid al-Zanji | مسلم بن خالد الزنجي | Muslim al-Zanji | Mufti of Makkah, al-Shafi'i's teacher (d. 179)
+Ibn al-Wazir | ابن الوزير | Muhammad ibn Ibrahim al-Wazir | Of San'a (d. 840)
+Al-Azraqi | الأزرقي | Azraqi | Historian of Makkah (3rd century AH)
+Taqi al-Din al-Fasi | تقي الدين الفاسي | Al-Fasi | Historian and judge of Makkah (d. 832)
+Ibn Farhun | ابن فرحون | Ibn Farhoon | Maliki judge of Madinah (d. 799)
+level: 5
+Ibn Abi 'Umar al-'Adani | ابن أبي عمر العدني | Ibn Abi Umar; Muhammad ibn Yahya al-Adani | Of Makkah (d. 243)
+Hisham ibn Yusuf al-San'ani | هشام بن يوسف الصنعاني | Hisham ibn Yusuf | Judge of San'a (d. 197)
+'Abd al-Malik ibn al-Majishun | عبد الملك بن الماجشون | Ibn al-Majishun; Ibn al-Majishoon | Maliki of Madinah (d. 212)
+Ibn Abi Hazim | ابن أبي حازم | Abd al-Aziz ibn Abi Hazim | Of Madinah (d. 184)
+Abu Hazim Salamah ibn Dinar | أبو حازم سلمة بن دينار | Abu Hazim al-A'raj | Of Madinah (d. c. 140)
+Al-Fakihi | الفاكهي | Fakihi | Historian of Makkah (3rd century AH)
+Ibn Fahd al-Makki | ابن فهد المكي | Ibn Fahd; Taqi al-Din ibn Fahd | Historian of Makkah (d. 871)
+Al-Muqbili | المقبلي | Salih al-Muqbili | Of Yemen, later Makkah (d. 1108)
+Bahraq | بحرق | Muhammad Bahraq; Bahraq al-Hadrami | Of Hadramawt (d. 930)
+Hamad ibn 'Atiq | حمد بن عتيق | Hamad ibn Atiq | Of Najd (d. 1301)
+level: 6
+'Abd al-Rahman ibn Hasan Al al-Shaykh | عبد الرحمن بن حسن آل الشيخ | Abd al-Rahman ibn Hasan | Of Najd, author of Fath al-Majid (d. 1285)
+Sulayman ibn 'Abdullah Al al-Shaykh | سليمان بن عبد الله آل الشيخ | Sulayman ibn Abdullah | Of Najd, author of Taysir al-'Aziz al-Hamid (d. 1233)
+? 'Abd al-Rahman ibn Ziyad al-Zabidi | عبد الرحمن بن زياد الزبيدي | Ibn Ziyad | Mufti of Zabid: check his death year (given as 975 AH) in al-'Aydarus, al-Nur al-Safir
+
+=== scholars-sciences
+prompt: Name a branch of Islamic or Arabic learning (an 'ilm, like tafsir or nahw)
+ar: اذكر علمًا من العلوم الشرعية أو العربية (مثل التفسير أو النحو)
+difficulty: medium
+source: Check in: Tashkubri Zadah, Miftah al-Sa'adah wa Misbah al-Siyadah fi Mawdu'at al-'Ulum; Hajji Khalifah, Kashf al-Zunun (both arrange the sciences by name); Ibn Khaldun, al-Muqaddimah, chapter 6.
+note: The sciences as the classical encyclopaedias of the sciences name them; general fields such as "Islamic studies" are not counted.
+stopwords: ilm, the, of, science, al, علم
+answers:
+level: 1
+Tafsir | التفسير | Tafseer; Exegesis; Qur'anic exegesis; Ilm al-Tafsir | Explaining the Qur'an
+Hadith | الحديث | Ilm al-Hadith; Hadith studies | The reports of the Prophet ﷺ
+Fiqh | الفقه | Jurisprudence; Islamic law; Ilm al-Fiqh |
+'Aqidah | العقيدة | Aqidah; Aqeedah; Creed; Tawhid; التوحيد | Creed
+Tajwid | التجويد | Tajweed | Reciting the Qur'an correctly
+Sirah | السيرة النبوية | Seerah; Sira; The Prophet's biography | The life of the Prophet ﷺ
+Nahw | النحو | Grammar; Arabic grammar; Syntax |
+level: 2
+Usul al-Fiqh | أصول الفقه | Usul; Principles of jurisprudence; Usool al-Fiqh |
+Sarf | الصرف | Morphology; Tasrif; التصريف | Word forms
+Balaghah | البلاغة | Rhetoric; Balagha |
+Mustalah al-Hadith | مصطلح الحديث | Mustalah; Hadith terminology; Usul al-Hadith; Ulum al-Hadith; علوم الحديث | The terms and methods of hadith
+'Ulum al-Qur'an | علوم القرآن | Ulum al-Quran; Sciences of the Qur'an; Uloom al-Quran |
+Qira'at | القراءات | Qiraat; Readings of the Qur'an |
+Tarikh | التاريخ | History; Tareekh |
+Tasawwuf | التصوف | Sufism; Tazkiyah; Purification of the soul; التزكية; Suluk |
+Fara'id | الفرائض | Faraid; Inheritance; Mawarith; المواريث | The shares of inheritance
+level: 3
+'Arud | العروض | Arud; Prosody; Metres of poetry | The metres of Arabic poetry
+Mantiq | المنطق | Logic |
+Kalam | علم الكلام | Ilm al-Kalam; Theology; Dialectical theology |
+Lughah | اللغة | Lexicography; Arabic language; Fiqh al-Lughah | The meanings of words
+Adab | الأدب | Literature; Arabic literature |
+Rijal | علم الرجال | Ilm al-Rijal; Narrators; Biographies of narrators |
+Al-Jarh wa al-Ta'dil | الجرح والتعديل | Jarh wa Tadil; Narrator criticism |
+Asbab al-Nuzul | أسباب النزول | Occasions of revelation; Asbab an-Nuzul |
+Al-Nasikh wa al-Mansukh | الناسخ والمنسوخ | Abrogation; Naskh; Nasikh and mansukh |
+Maqasid al-Shari'ah | مقاصد الشريعة | Maqasid; Objectives of the Shari'ah |
+Al-Qawa'id al-Fiqhiyyah | القواعد الفقهية | Legal maxims; Qawaid Fiqhiyyah |
+Al-Siyasah al-Shar'iyyah | السياسة الشرعية | Siyasa Shariyya; Islamic governance |
+Ma'ani | علم المعاني | Ilm al-Ma'ani; Maani | One of the three parts of balaghah
+Bayan | علم البيان | Ilm al-Bayan | One of the three parts of balaghah
+Badi' | علم البديع | Ilm al-Badi; Badi | One of the three parts of balaghah
+Gharib al-Hadith | غريب الحديث | Gharib; Rare words of the hadith |
+Takhrij | التخريج | Takhrij al-Hadith; Hadith referencing |
+Tabaqat | الطبقات | Biographical generations |
+Ansab | الأنساب | Genealogy; Nasab |
+level: 4
+'Ilal al-Hadith | علل الحديث | Ilal; Hidden defects of hadith |
+Mukhtalif al-Hadith | مختلف الحديث | Mukhtalif al-Hadith; Mushkil al-Hadith; Reconciling hadith |
+Al-Khilaf | الخلاف | Khilaf; Ikhtilaf; Comparative fiqh; الفقه المقارن | Differences between the schools
+Qafiyah | القافية | Qafiya; Rhyme |
+Ishtiqaq | الاشتقاق | Etymology; Derivation |
+Rasm al-Mushaf | رسم المصحف | Rasm; Uthmani script; Spelling of the mushaf |
+Al-Waqf wa al-Ibtida' | الوقف والابتداء | Waqf wa Ibtida; Pausing and starting |
+Adab al-Bahth wa al-Munazarah | آداب البحث والمناظرة | Munazarah; Debate; Jadal; الجدل |
+Al-Furuq | الفروق | Furuq; Legal distinctions |
+Al-Wujuh wa al-Naza'ir | الوجوه والنظائر | Wujuh wa Nazair; Polysemy in the Qur'an |
+Al-Mubhamat | المبهمات | Mubhamat; Unnamed people in the Qur'an |
+I'rab al-Qur'an | إعراب القرآن | Irab al-Quran; Grammatical analysis of the Qur'an |
+Miqat | علم الميقات | Ilm al-Miqat; Timekeeping | Prayer times and the qiblah
+level: 5
+'Add al-Ay | عد الآي | Add al-Ay; Counting the verses; Fawasil; الفواصل |
+Dabt al-Mushaf | ضبط المصحف | Dabt; Vowelling the mushaf |
+Al-Ashbah wa al-Naza'ir | الأشباه والنظائر | Ashbah wa Nazair |
+Takhrij al-Furu' 'ala al-Usul | تخريج الفروع على الأصول | Takhrij al-Furu |
+Al-Hisab | الحساب | Arithmetic; Hisab | Needed for inheritance
+level: 6
+'Ilm al-Wad' | علم الوضع | Ilm al-Wad; Wad' | The theory of how words were assigned meanings
+Al-Tawjih | توجيه القراءات | Tawjih al-Qira'at; Ihtijaj lil-Qira'at; الاحتجاج للقراءات | Explaining the reasons for each reading

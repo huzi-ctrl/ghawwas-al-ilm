@@ -759,3 +759,166 @@ level: 6
 Dami'ah | دامعة | Damia; Dami'a | A head wound from which blood seeps like tears
 near:
 Hisbah | The office of public morals and the market, not a term of criminal law. | Hisba; Muhtasib
+
+=== fiqh-janaiz
+prompt: Name a term from the fiqh of funerals (jana'iz): washing, shrouding, the funeral prayer, burial or mourning
+ar: اذكر مصطلحًا من فقه الجنائز: الغسل أو التكفين أو الصلاة أو الدفن أو العزاء
+difficulty: hard
+source: Ibn Qudamah, al-Mughni, Kitab al-Jana'iz (OpenITI 0620IbnQudamaMaqdisi.Mughni); Sahih al-Bukhari, Kitab al-Jana'iz. Every Arabic term below occurs in al-Mughni.
+stopwords: al, the, of, a
+answers:
+level: 1
+Salat al-Janazah | صلاة الجنازة | Funeral prayer; Janazah prayer; Salatul Janazah; Janaza | The prayer over the deceased
+Ghusl al-Mayyit | غسل الميت | Washing the deceased; Washing the body; Ghusl of the dead | Washing the body before burial
+Kafan | كفن | Shroud; Kafn; Takfin; Shrouding; تكفين | The cloth the deceased is wrapped in
+Dafn | دفن | Burial; Burying | Burying the deceased
+Qabr | قبر | Grave; Qubur; Tomb |
+Shahid | شهيد | Martyr; Shaheed; Shuhada' | One killed in battle is buried in his clothes without washing
+level: 2
+Takbirat al-Janazah | تكبيرات الجنازة | Four takbirs; Takbirs of the funeral prayer; Takbir | The funeral prayer has four takbirs
+Lahd | لحد | Lahad; Niche grave; Side niche | A niche dug in the side of the grave, the Prophet's ﷺ own grave
+Shaqq | شق | Trench grave; Shiqq | A trench dug in the middle of the grave floor
+Ta'ziyah | تعزية | Taziyah; Condolence; Condolences; Aza; عزاء | Consoling the family
+Talqin | تلقين | Talqeen; Prompting the shahadah | Prompting the dying to say la ilaha illa Allah
+Ihdad | إحداد | Hidad; Mourning; Widow's mourning | Mourning: three days, and four months and ten days for a widow
+Ziyarat al-Qubur | زيارة القبور | Visiting graves; Visiting the graves; Ziyarah |
+Istirja' | استرجاع | Istirja; Inna lillahi wa inna ilayhi raji'un; إنا لله وإنا إليه راجعون | Saying "To Allah we belong and to Him we return"
+level: 3
+Niyahah | نياحة | Wailing; Niyaha; Nawh; نوح | Wailing over the dead, forbidden
+Sidr | سدر | Lote leaves; Lote tree leaves | Added to the washing water
+Kafur | كافور | Camphor | Put in the last washing
+Hanut | حنوط | Hanoot; Embalming perfume; Perfume for the dead | Perfume put on the body and shroud
+Ittiba' al-Jana'iz | اتباع الجنائز | Following the funeral; Following the bier; Ittiba al-janazah | Walking behind the bier to the grave
+Na'sh | نعش | Bier; Nash; Coffin | The frame the body is carried on
+Salat al-Gha'ib | الصلاة على الغائب | Funeral prayer in absentia; Salat al-Ghaib; Ghaib | As the Prophet ﷺ prayed for the Negus
+Qirat | قيراط | Qirat; Two qirats; Qiraat; Reward like Mount Uhud | The reward of attending the prayer and burial
+Taghmid al-'Aynayn | تغميض العينين | Closing the eyes; Taghmid | Closing the eyes of the deceased
+Lifafah | لفافة | Lifafa; Wrapping sheet; Three sheets; لفائف | The sheets of a man's shroud
+Izar | إزار | Izaar; Waist wrapper | Part of the shroud
+Qamis al-Kafan | قميص | Qamis; Shirt of the shroud | Part of the shroud
+Khimar | خمار | Head cover; Veil | Part of a woman's shroud
+Na'y | نعي | Nai; Announcing the death; Death notice | Announcing a death
+level: 4
+Tasnim al-Qabr | تسنيم القبر | Tasnim; Mounded grave | Raising the grave like a hump
+Tastih al-Qabr | تسطيح القبر | Tastih; Flat grave | Levelling the top of the grave
+Dir' | درع | Dir; Shift | Part of a woman's shroud
+Hathw al-Turab | حثو التراب | Three handfuls of earth; Hathw; Throwing earth | Throwing three handfuls of earth into the grave
+Siqt | سقط | Miscarried foetus; Sikt; Stillborn | Whether a miscarried child is washed and prayed over
+Istihlal | استهلال | Istihlal; First cry; Newborn's cry | A newborn's cry, after which it is prayed over if it dies
+Tawjih ila al-Qiblah | توجيه إلى القبلة | Facing the qiblah; Turning to the qiblah | Laying the dying and the dead facing the qiblah
+Ritha' | رثاء | Ritha; Elegy; Marthiyah | Mourning poetry
+level: 5
+Al-Isra' bi al-Janazah | الإسراع بالجنازة | Hastening the funeral; Isra' bil-janazah | Carrying the bier quickly, as the Sunnah commands
+level: 6
+Tajsis al-Qubur | تجصيص القبور | Tajsis; Plastering graves | Plastering graves, forbidden in hadith (Sahih Muslim, Kitab al-Jana'iz)
+
+=== fiqh-measures
+prompt: Name a weight, measure or coin used in fiqh and the early Islamic state (like the sa' or the dinar)
+ar: اذكر وحدة من الأوزان أو المكاييل أو المقاييس أو النقود المستعملة في الفقه (مثل الصاع أو الدينار)
+difficulty: hard
+source: Ibn Qudamah, al-Mughni (OpenITI 0620IbnQudamaMaqdisi.Mughni), in the books of zakat, purification, travel and expiations: every Arabic term below occurs there unless another source is given. For the values: Check in: al-Mawardi, al-Ahkam al-Sultaniyyah; Walther Hinz, Islamische Masse und Gewichte.
+note: The units named in the books of fiqh; modern units are not counted.
+stopwords: al, the, a, an
+answers:
+level: 1
+Dinar | دينار | Dinaar; Gold dinar; Dananir | The gold coin; the zakat threshold is twenty mithqals of gold
+Dirham | درهم | Dirhem; Silver dirham; Darahim | The silver coin; the zakat threshold is two hundred dirhams
+Sa' | صاع | Saa; Sa; Saa' | Four mudds; zakat al-fitr is a sa' of food
+Mudd | مد | Mud; Amdad | A double handful; the Prophet ﷺ made wudu' with a mudd
+level: 2
+Mithqal | مثقال | Mithqal; Misqal; Mathaqil | The weight of a dinar
+Wasq | وسق | Wasaq; Awsuq | Sixty sa'; no zakat on crops below five wasqs
+Qirat | قيراط | Qirat; Carat | A small weight and a fraction of the dinar
+Dhira' | ذراع | Cubit; Dhira; Zira | A measure of length
+Farsakh | فرسخ | Parasang; Farsang; Farasikh | Three mils
+Mil | ميل | Mile; Arab mile; Amyal | A measure of distance
+Ratl | رطل | Ratl; Rotl; Pound; Artal | A weight; the Baghdad ratl is used for the sa' and mudd
+Fals | فلس | Fils; Copper coin; Fulus | The copper coin
+Daniq | دانق | Danaq; Daniq | A sixth of a dirham
+Habbah | حبة | Grain; Habba | The smallest weight, a grain of barley
+level: 3
+Barid | بريد | Barid; Postal stage; Burud | Four farsakhs; four barids is the distance for shortening the prayer
+Uqiyyah | أوقية | Uqiyya; Ounce; Awqiyah | Forty dirhams; five uqiyyahs of silver is the zakat threshold
+Qintar | قنطار | Qintar; Quintal; Hundredweight | A great weight, named in the Qur'an (3:14, 3:75)
+Shibr | شبر | Span; Hand span | A measure of length
+Isba' | إصبع | Finger-breadth; Finger breadth; Asabi' | A measure of length
+Qullatan | قلتان | Two qullahs; Qullatayn; Qullah; Qulla | The quantity of water that does not become impure (hadith of the two qullahs)
+Nawat | نواة | Nawat; Date-stone weight | Five dirhams (the dowry of 'Abd al-Rahman ibn 'Awf)
+Nashsh | نش | Nash; Nashsh | Twenty dirhams, half an uqiyyah
+Faraq | فرق | Faraq; Faraqa | Three sa' | Check in: Sahih al-Bukhari, Kitab al-Ghusl ('A'ishah and the Prophet ﷺ bathing from one vessel, a faraq)
+Makkuk | مكوك | Makkuk | A measure of grain
+Qafiz | قفيز | Qafiz; Qafeez | A measure of grain and of land
+Kurr | كر | Kur; Kurr | A large measure of grain | Check in: Walther Hinz, Islamische Masse und Gewichte
+Mann | من | Mann; Maund; Mana | A weight of two ratls | Check in: Walther Hinz, Islamische Masse und Gewichte
+Ba' | باع | Fathom; Ba | A measure of length (the outstretched arms) | Check in: Walther Hinz, Islamische Masse und Gewichte
+Qamah | قامة | Qama; Height of a man | A measure of length
+Jarib | جريب | Jarib; Jareeb | A measure of land (and of grain) | Check in: al-Mawardi, al-Ahkam al-Sultaniyyah, the chapter on kharaj
+level: 4
+Qasabah | قصبة | Qasaba; Rod | A measuring rod for land
+level: 5
+Sha'irah | شعيرة | Barleycorn; Shairah | A measure of length and weight, a barleycorn
+Khatwah | خطوة | Step; Pace; Khutwah | A measure of distance
+level: 6
+Ghalwah | غلوة | Ghalwa; Bowshot; Ghalwat | A bowshot; al-Layth put it at a fifth of a farsakh (quoted in al-Mughni)
+
+=== fiqh-food-slaughter
+prompt: Name a term from the fiqh of food, slaughter, hunting and sacrifice (at'imah, dhaba'ih, sayd, udhiyah)
+ar: اذكر مصطلحًا من فقه الأطعمة والذبائح والصيد والأضاحي
+difficulty: hard
+source: Ibn Qudamah, al-Mughni, the books of food, slaughter, hunting and sacrifice (OpenITI 0620IbnQudamaMaqdisi.Mughni): every Arabic term below occurs there; the animals forbidden in al-Ma'idah 5:3 are named in that verse.
+stopwords: al, the, of, a, an
+answers:
+level: 1
+Halal | حلال | Lawful; Permissible; Hallal | Lawful to eat
+Haram | حرام | Unlawful; Forbidden; Prohibited | Unlawful to eat
+Dhabihah | ذبيحة | Zabiha; Dhabiha; Zabihah; Slaughtered animal | An animal slaughtered lawfully
+Udhiyah | أضحية | Udhiya; Qurbani; Qurbani animal; Sacrifice of Eid; Adahi | The Eid al-Adha sacrifice
+Tasmiyah | التسمية | Bismillah; Saying Bismillah; Tasmiya; Saying the name of Allah | Saying "Bismillah" when slaughtering
+Khinzir | خنزير | Pork; Pig; Swine; Khanzir | Forbidden in Qur'an 5:3
+Maytah | ميتة | Carrion; Dead meat; Mayta; Dead animal | An animal that died without slaughter, forbidden in Qur'an 5:3
+Khamr | خمر | Wine; Alcohol; Intoxicants | Forbidden drink
+level: 2
+Dhabh | ذبح | Slaughter; Zabh; Slaughtering | Cutting the throat
+Nahr | نحر | Nahr; Stabbing the camel | Slaughtering a camel by a cut at the base of the neck
+'Aqiqah | عقيقة | Aqiqah; Aqiqa | The sacrifice for a newborn
+Sayd | صيد | Hunting; Hunt; Game; Said | Hunting, and the game caught
+Dam Masfuh | الدم المسفوح | Flowing blood; Blood; Dam masfuh | Forbidden in Qur'an 5:3 and 6:145
+Hady | هدي | Hadi; Hadyi; Sacrificial animal of Hajj | The animal sacrificed in Hajj
+Ta'am Ahl al-Kitab | طعام أهل الكتاب | Food of the People of the Book; Meat of Jews and Christians; Ahl al-Kitab slaughter; ذبائح أهل الكتاب | Their slaughter is lawful (Qur'an 5:5)
+Ma Uhilla li-Ghayr Allah | ما أهل لغير الله به | Dedicated to other than Allah; Slaughtered for idols | Forbidden in Qur'an 5:3
+level: 3
+Dhakah | ذكاة | Dhakat; Zakah of slaughter; Tadhkiyah; تذكية | Lawful killing that makes the meat pure
+Munkhaniqah | المنخنقة | Strangled animal; Munkhaniqa; Strangled | Forbidden in Qur'an 5:3
+Mawqudhah | الموقوذة | Beaten to death; Mawquza; Mawqudha | Forbidden in Qur'an 5:3
+Mutaraddiyah | المتردية | Killed by a fall; Mutaraddiya; Fallen animal | Forbidden in Qur'an 5:3
+Natihah | النطيحة | Gored to death; Natiha; Gored | Forbidden in Qur'an 5:3
+Ma Akala al-Sabu' | ما أكل السبع | Eaten by a beast; Killed by a wild animal; Akilat al-sabu'; أكيلة السبع | Forbidden in Qur'an 5:3 unless slaughtered in time
+Nusub | النصب | Stone altars; Sacrificed on altars; Nusub; Ansab | Forbidden in Qur'an 5:3
+Jallalah | الجلالة | Jallala; Filth-eating animal | An animal that feeds on filth
+Kalb Mu'allam | الكلب المعلم | Trained dog; Hunting dog; Kalb muallam | Its catch is lawful (Qur'an 5:4)
+Jawarih | الجوارح | Hunting animals; Birds of prey for hunting; Jawarih | Trained hunting animals (Qur'an 5:4)
+Mi'rad | المعراض | Mi'rad; Miraad; Blunt arrow | Game killed by its blunt side is not lawful
+Dhu Nab | ذو ناب | Fanged beast; Animals with fangs; Dhi nab; Fanged animals | Beasts of prey with fangs are forbidden
+Dhu Mikhlab | ذو مخلب | Taloned bird; Birds with talons; Dhi mikhlab | Birds of prey with talons are forbidden
+Hulqum | الحلقوم | Windpipe; Trachea; Hulqum | Cut in slaughter
+Mari' | المريء | Oesophagus; Esophagus; Gullet; Mari | Cut in slaughter
+Wadajan | الودجان | Jugular veins; Two jugular veins; Wadajayn; Wadaj | Cut in slaughter
+Jarad | جراد | Locusts; Locust | Lawful without slaughter
+Samak | السمك | Fish; Samak | Lawful without slaughter
+Idtirar | الاضطرار | Necessity; Dire necessity; Mudtarr; المضطر | Necessity allows what is otherwise forbidden (Qur'an 2:173)
+Sayd al-Bahr | صيد البحر | Sea game; Game of the sea; Seafood | Lawful even in ihram (Qur'an 5:96)
+Badanah | بدنة | Badana; Budn; Sacrificial camel | A camel or cow offered in sacrifice
+Ayyam al-Tashriq | أيام التشريق | Days of tashriq; Tashriq | The days of sacrifice after Eid
+level: 4
+Dhakat al-Janin | ذكاة الجنين | Slaughter of the foetus; Janin; Dhakat al-janin dhakat ummihi | "The slaughter of the foetus is the slaughter of its mother"
+Fara' | الفرع | Fara'; Farah; Firstling sacrifice | A pre-Islamic sacrifice of the firstborn, ended by the hadith "No fara' and no 'atirah"
+'Atirah | العتيرة | Atirah; Atira; Rajab sacrifice | The sacrifice of Rajab, ended by the same hadith
+Tihal | الطحال | Spleen; Tihal | With the liver, the "two bloods" made lawful
+Jadha'ah | جذعة | Jadha'a; Jadh'; Jaza'a | A young sheep, the youngest allowed for sacrifice
+Musinnah | مسنة | Musinna; Thaniyyah; ثنية | The age required for a sacrificial goat, cow or camel
+'Awra' | العوراء | One-eyed animal; Awra; One-eyed | A defect that disqualifies a sacrifice
+'Ajfa' | العجفاء | Emaciated animal; Ajfa; Emaciated | A defect that disqualifies a sacrifice
+level: 5
+Shafrah | شفرة | Blade; Knife; Shafra | "Let him sharpen his blade" (Sahih Muslim)
+level: 6
+Istiqsam bi al-Azlam | الاستقسام بالأزلام | Azlam; Divining arrows; Istiqsam; Seeking decisions by arrows | Dividing by divining arrows, named with the forbidden meats in Qur'an 5:3

@@ -97,6 +97,8 @@ As-Samiri | السامري | Samiri; The Samaritan |  | Qur'an 20:85
 level: 5
 'Uzayr | عزير | Uzair; Uzayr; Ezra |  | Qur'an 9:30
 Ba'l | بعل | Baal; Ba'al | The idol the people of Ilyas worshipped | Al-Saffat 37:125
+Al-Jibt | الجبت | Jibt; Al-Jibt | Named with al-Taghut; explained as idols, sorcery or a soothsayer | Qur'an 4:51
+Al-Zabaniyah | الزبانية | Zabaniyah; Zabaniya | The angels of punishment | Qur'an 96:18
 level: 6
 Wadd | ودّ | Wad; Wudd | An idol of the people of Nuh | Nuh 71:23
 Suwa' | سواع | Suwa; Suwaa | An idol of the people of Nuh | Nuh 71:23
@@ -778,3 +780,134 @@ level: 6
 Banu al-Dil | بنو الديل | Dil; Banu al-Du'il | Of Kinanah
 near:
 Banu Isra'il | The Children of Israel, not a tribe of the Prophet's time in Arabia. | Bani Israel; Israelites
+
+=== prophets-musa-story
+prompt: Name a person, place, thing or event from the story of Musa (Moses) in the Qur'an
+ar: اذكر شخصًا أو مكانًا أو شيئًا أو حدثًا من قصة موسى عليه السلام في القرآن
+difficulty: medium
+source: The Qur'an; the verse is given with each answer (the Arabic words were checked in the Uthmani text of each verse; Saheeh International translation).
+note: Only what the Qur'an itself tells; names given only by the commentators are not counted unless the Qur'an mentions the person.
+stopwords: the, a, an, of, his, musa, moses, musa's, moses'
+answers:
+level: 1
+@musa-firawn Fir'awn (Pharaoh) | فرعون | Pharaoh; Firaun; Firawn; Firon |  | Qur'an 20:24; 28:3
+@musa-harun Harun (Aaron) | هارون | Aaron; Harun; Haroon; His brother Harun |  | Qur'an 20:29-36
+@musa-staff The staff | العصا | Staff; Stick; Rod; Asa | It became a snake and struck the sea and the rock | Qur'an 20:18; 26:32; 26:63 | staff; stick; rod
+@musa-sea The parting of the sea | انفلاق البحر | Splitting of the sea; Parting of the Red Sea; Crossing the sea; Red Sea; The sea |  | Qur'an 26:63; 2:50 | sea+split; sea+part; red+sea; sea+cross
+@musa-calf The calf | العجل | Golden calf; Calf; Worship of the calf; Ijl |  | Qur'an 2:51; 20:88 | calf
+@musa-tur Mount Tur (Sinai) | الطور | Mount Sinai; Sinai; Tur; Mount Tur; The mountain |  | Qur'an 19:52; 28:46 | sinai; tur
+@musa-bani-israil Bani Isra'il | بنو إسرائيل | Children of Israel; Israelites; Bani Israel; Banu Israil |  | Qur'an 20:47; 26:17 | israel; israelites
+level: 2
+@musa-haman Haman | هامان | Haamaan |  | Qur'an 28:6; 28:38
+@musa-qarun Qarun (Korah) | قارون | Korah; Qaroon; Qarun |  | Qur'an 28:76-82
+@musa-magicians Pharaoh's magicians | السحرة | Magicians; Sorcerers; The magicians who believed; Sahara |  | Qur'an 7:113-126; 20:70 | magicians; sorcerers
+@musa-hand The white hand | اليد البيضاء | White hand; His hand shining white; Shining hand |  | Qur'an 20:22; 28:32 | hand+white
+@musa-tablets The tablets | الألواح | Tablets; Tablets of the law; Alwah; Torah tablets |  | Qur'an 7:145; 7:150 | tablets
+@musa-manna Manna and quails | المن والسلوى | Manna; Quails; Al-Mann wa al-Salwa |  | Qur'an 2:57; 20:80 | manna; quail; quails
+@musa-cow The cow of Bani Isra'il | البقرة | The cow; Cow; Yellow cow; Baqarah |  | Qur'an 2:67-73 | cow
+@musa-samiri Al-Samiri | السامري | Samiri; Samaritan |  | Qur'an 20:85-97
+@musa-mother Musa's mother | أم موسى | Mother; His mother; Umm Musa |  | Qur'an 28:7-13; 20:38-39 | mother
+@musa-madyan Madyan | مدين | Midian; Madian |  | Qur'an 28:22-28; 20:40
+@musa-fire The fire (the burning bush) | النار | Burning bush; Fire; The bush; The tree |  | Qur'an 20:10; 28:29-30 | fire; bush; tree
+@musa-tuwa The valley of Tuwa | طوى | Tuwa; Sacred valley; Valley of Tuwa; Taking off the sandals |  | Qur'an 20:12; 79:16 | tuwa; valley+sacred; sandals
+@musa-khidr Al-Khidr (the servant whom Allah taught) | الخضر | Khidr; Khidir; Al-Khadir; The servant of Allah | The Qur'an calls him "one of Our servants"; al-Bukhari names him al-Khidr | Qur'an 18:65-82; Sahih al-Bukhari 122 | khidr; khadir
+level: 3
+@musa-sister Musa's sister | أخت موسى | Sister; His sister |  | Qur'an 28:11-12; 20:40 | sister
+@musa-asiyah Pharaoh's wife | امرأة فرعون | Asiyah; Asiya; Wife of Pharaoh | The Qur'an does not name her; the hadith name her Asiyah | Qur'an 28:9; 66:11 | wife+pharaoh; asiya; asiyah
+@musa-springs The twelve springs | اثنتا عشرة عينا | Twelve springs; Water from the rock; Striking the rock; Springs |  | Qur'an 2:60; 7:160 | twelve+springs; rock+water; springs
+@musa-flood The flood (one of the plagues) | الطوفان | Flood; Tufan |  | Qur'an 7:133 | flood
+@musa-locusts The locusts | الجراد | Locusts; Locust |  | Qur'an 7:133 | locust; locusts
+@musa-lice The lice | القمل | Lice; Qummal; Vermin |  | Qur'an 7:133 | lice
+@musa-frogs The frogs | الضفادع | Frogs; Frog |  | Qur'an 7:133 | frog; frogs
+@musa-blood The blood | الدم | Blood; Water turned to blood |  | Qur'an 7:133 | blood
+@musa-believer The believer of Pharaoh's family | مؤمن آل فرعون | Believing man; The believer from Pharaoh's people; Mu'min Al Fir'awn |  | Qur'an 40:28-45 | believer+pharaoh; believing+man
+@musa-man-running The man who came running from the end of the city | رجل من أقصى المدينة | Man from the far end of the city; The man who warned Musa |  | Qur'an 28:20 | man+running; man+warned; far+city
+@musa-two-women The two women of Madyan | المرأتان | Two women; Two daughters; Daughters of Madyan; The woman who walked shyly |  | Qur'an 28:23-27 | two+women; daughters
+@musa-old-man The women's aged father | الشيخ الكبير | Old man; The father; Father-in-law; Old father | Many said he was the prophet Shu'ayb; others said he was another man | Qur'an 28:23-28 | old+man; father+law
+@musa-fata His young companion (Yusha') | فتاه | Yusha; Joshua; Yusha' ibn Nun; Young man; Servant boy | The Qur'an says "his young man"; al-Bukhari names him Yusha' ibn Nun | Qur'an 18:60-64; Sahih al-Bukhari 122 | yusha; joshua; young+man
+@musa-fish The fish | الحوت | Fish; Hut; The fish that escaped |  | Qur'an 18:61-63 | fish
+@musa-majma The junction of the two seas | مجمع البحرين | Junction of two seas; Majma al-Bahrayn; Meeting of the two seas |  | Qur'an 18:60 | two+seas; junction; majma
+@musa-ship The ship that al-Khidr damaged | السفينة | Ship; Boat; Hole in the boat; The boat |  | Qur'an 18:71; 18:79 | ship; boat
+@musa-boy The boy al-Khidr killed | الغلام | Boy; The boy; Ghulam |  | Qur'an 18:74; 18:80 | boy
+@musa-wall The wall al-Khidr rebuilt | الجدار | Wall; The wall; Treasure under the wall |  | Qur'an 18:77; 18:82 | wall
+@musa-egyptian The man Musa struck | الرجل الذي وكزه موسى | Killing the Egyptian; Man from Pharaoh's people; The Copt; The Egyptian |  | Qur'an 28:15 | struck+man; killed+man; egyptian; copt
+@musa-serpent The serpent (from the staff) | الحية | Snake; Serpent; Thu'ban; Huge snake |  | Qur'an 7:107; 20:20 | snake; serpent
+@musa-nine-signs The nine signs | تسع آيات | Nine signs; Nine clear signs; Nine miracles |  | Qur'an 17:101; 27:12 | nine+signs; nine+miracles
+level: 4
+@musa-seventy The seventy men | سبعون رجلا | Seventy men; 70 men; The seventy chosen |  | Qur'an 7:155 | seventy; 70
+@musa-holy-land The Holy Land | الأرض المقدسة | Holy land; Promised land; Al-Ard al-Muqaddasah |  | Qur'an 5:21 | holy+land; promised+land
+@musa-wandering The forty years of wandering | التيه | Wandering; Forty years; Tih; Wandering in the desert |  | Qur'an 5:26 | wandering; forty+years
+@musa-chest The chest on the river | التابوت | Chest; Basket; Ark; Tabut; The basket in the river |  | Qur'an 20:39; 28:7 | chest; basket; tabut
+@musa-river The river (al-yamm) | اليم | River; Nile; Yamm; Cast into the river |  | Qur'an 20:39; 28:7 | river; nile
+@musa-mountain-raised The mountain raised over them | رفع الطور | Mountain raised; Mountain lifted; Mountain over their heads |  | Qur'an 2:63; 7:171 | mountain+raised; mountain+lifted
+@musa-crumbled The mountain that crumbled to dust | دك الجبل | Crumbled mountain; Musa fainted; Musa asked to see Allah | When Musa asked to see Allah | Qur'an 7:143 | crumbled; mountain+dust; see+allah
+@musa-thunderbolt The thunderbolt | الصاعقة | Thunderbolt; Lightning; Saiqah |  | Qur'an 2:55 | thunderbolt
+@musa-ropes The magicians' ropes and staffs | حبالهم وعصيهم | Ropes; Ropes and staffs; Ropes and sticks |  | Qur'an 20:66; 26:44 | ropes
+@musa-tower Haman's tower | الصرح | Tower; Sarh; Lofty tower; Fired bricks; Baked bricks |  | Qur'an 28:38; 40:36 | tower; bricks
+@musa-body Pharaoh's body preserved | بدن فرعون | Pharaoh's body; Body of Pharaoh; Drowning of Pharaoh; Pharaoh drowned |  | Qur'an 10:90-92 | body+pharaoh; pharaoh+drowned; drowning
+level: 5
+@musa-forty-nights The forty nights | أربعون ليلة | Forty nights; 40 nights; Thirty nights and ten |  | Qur'an 2:51; 7:142 | forty+nights; 40+nights
+level: 6
+@musa-hut-forgot Forgetting the fish at the rock | الصخرة | The rock; Rock; Sakhrah |  | Qur'an 18:63 | rock
+near:
+Shu'ayb | The Qur'an does not name the father of the two women of Madyan; whether he was Shu'ayb is disputed. Answer "the old father of the two women" instead. | Shuaib; Jethro
+
+=== prophets-yusuf-story
+prompt: Name a person, place, thing or event from the story of Yusuf (Joseph) in Surat Yusuf
+ar: اذكر شخصًا أو مكانًا أو شيئًا أو حدثًا من قصة يوسف عليه السلام في سورة يوسف
+difficulty: medium
+source: Surat Yusuf (Qur'an 12); the verse is given with each answer (the Arabic words were checked in the Uthmani text of each verse; Saheeh International translation).
+note: Only what the surah itself tells; names given only by the commentators are not counted unless the surah mentions the person.
+stopwords: the, a, an, of, his, yusuf, joseph, yusuf's, joseph's
+answers:
+level: 1
+@yusuf-yaqub Ya'qub (Jacob), his father | يعقوب | Jacob; Yaqub; Yakub; His father |  | Qur'an 12:6; 12:38 | yaqub; jacob; father
+@yusuf-brothers His brothers | إخوة يوسف | Brothers; The brothers; Eleven brothers |  | Qur'an 12:7-18 | brothers
+@yusuf-well The well | الجب | Well; Jubb; Bottom of the well; Thrown in the well |  | Qur'an 12:10; 12:15 | well
+@yusuf-wolf The wolf | الذئب | Wolf; Dhi'b |  | Qur'an 12:13-17 | wolf
+@yusuf-shirt-blood The shirt with false blood | قميصه بدم كذب | Bloody shirt; Shirt with blood; False blood; The shirt |  | Qur'an 12:18 | shirt; false+blood
+@yusuf-aziz Al-'Aziz | العزيز | Aziz; The Aziz; Al-Aziz; The minister of Egypt | The official who bought him | Qur'an 12:21; 12:30 | aziz
+@yusuf-wife The wife of al-'Aziz | امرأة العزيز | Wife of al-Aziz; Zulaykha; Zulaikha; Zuleikha | The surah does not name her; Zulaykha is the name in later tradition | Qur'an 12:23-32; 12:51 | wife+aziz; zulaykha; zulaikha
+@yusuf-king The king | الملك | King; King of Egypt; Malik |  | Qur'an 12:43; 12:50 | king
+@yusuf-prison Prison | السجن | Prison; Jail; Sijn; Imprisonment |  | Qur'an 12:33-42 | prison; jail
+level: 2
+@yusuf-binyamin His brother (Binyamin) | أخوه | Binyamin; Benjamin; His full brother; Younger brother | The surah calls him "his brother"; Binyamin is the name in tradition | Qur'an 12:8; 12:69 | benjamin; binyamin
+@yusuf-caravan The caravan that found him | السيارة | Caravan; Travellers; Sayyarah |  | Qur'an 12:10; 12:19 | caravan
+@yusuf-bucket The bucket | الدلو | Bucket; Dalw |  | Qur'an 12:19 | bucket
+@yusuf-dirhams A few dirhams | دراهم معدودة | Dirhams; Sold for a few dirhams; Small price; Silver coins |  | Qur'an 12:20 | dirhams; sold; price
+@yusuf-women The women of the city | نسوة في المدينة | Women of the city; The women; The ladies; Women who cut their hands |  | Qur'an 12:30-32; 12:50 | women
+@yusuf-knives The knives | السكاكين | Knives; Knife; Cut their hands |  | Qur'an 12:31 | knife; knives; cut+hands
+@yusuf-two-prisoners The two young men in prison | الفتيان | Two prisoners; Two young men; Cellmates; Fellow prisoners |  | Qur'an 12:36-42 | two+prisoners; fellow+prisoners; cellmates
+@yusuf-fat-cows Seven fat cows | سبع بقرات سمان | Fat cows; Seven cows; The king's dream; Seven fat cows eaten by seven lean |  | Qur'an 12:43 | cows; king+dream
+@yusuf-stars Eleven stars | أحد عشر كوكبا | Eleven stars; 11 stars; Yusuf's dream; The dream |  | Qur'an 12:4 | eleven+stars; 11+stars; stars
+@yusuf-sun-moon The sun and the moon prostrating | الشمس والقمر | Sun and moon; The sun; The moon |  | Qur'an 12:4 | sun; moon
+@yusuf-cup The cup in Binyamin's bag | السقاية | Cup; Drinking cup; Siqayah |  | Qur'an 12:70 | cup
+@yusuf-witness The witness from her family | شاهد من أهلها | Witness; The witness |  | Qur'an 12:26 | witness
+@yusuf-torn The shirt torn from behind | قد من دبر | Torn shirt; Shirt torn from the back; Torn from behind |  | Qur'an 12:25-28 | torn
+@yusuf-egypt Egypt (Misr) | مصر | Egypt; Misr; Masr |  | Qur'an 12:21; 12:99 | egypt
+@yusuf-blind Ya'qub's blindness | ابيضت عيناه | Blindness; Ya'qub went blind; Eyes turned white |  | Qur'an 12:84 | blind; blindness
+@yusuf-shirt-face The shirt cast on his father's face | ألقوه على وجه أبي | Shirt on his face; Shirt restored his sight; Sight restored |  | Qur'an 12:93; 12:96 | sight; shirt+face
+@yusuf-storehouses The storehouses of the land | خزائن الأرض | Storehouses; Treasury; Granaries; In charge of the storehouses |  | Qur'an 12:55 | storehouses; treasury; granaries
+level: 3
+@yusuf-lean-cows Seven lean cows | سبع عجاف | Lean cows; Seven lean; Thin cows |  | Qur'an 12:43 | lean
+@yusuf-ears Seven green ears of corn | سبع سنبلات خضر | Ears of corn; Green ears; Seven ears; Dry ears; Spikes of grain |  | Qur'an 12:43 | ears; corn; grain
+@yusuf-wine The dream of pressing wine | أعصر خمرا | Pressing wine; Pressing grapes; Wine; The cupbearer's dream |  | Qur'an 12:36; 12:41 | wine; grapes
+@yusuf-bread The dream of bread eaten by birds | الطير تأكل منه | Bread; Birds eating bread; Bread on his head; The baker's dream |  | Qur'an 12:36; 12:41 | bread; birds
+@yusuf-measure The king's measure (suwa') | صواع الملك | Suwa; King's measure; Measuring bowl; Royal cup |  | Qur'an 12:72 | measure; suwa
+@yusuf-camel-load A camel's load | حمل بعير | Camel load; Camel's load; Reward of a camel load |  | Qur'an 12:65; 12:72 | camel
+@yusuf-throne The throne | العرش | Throne; Raised his parents on the throne |  | Qur'an 12:100 | throne
+@yusuf-eldest The eldest brother who stayed behind | كبيرهم | Eldest brother; Oldest brother; The brother who stayed in Egypt |  | Qur'an 12:80 | eldest; oldest
+@yusuf-scent Yusuf's scent | ريح يوسف | Scent; Smell of Yusuf; Fragrance |  | Qur'an 12:94 | scent; smell; fragrance
+@yusuf-seven-hard The seven hard years | سبع شداد | Seven years of famine; Famine; Hard years; Drought |  | Qur'an 12:48 | famine; drought; hard+years
+@yusuf-year-relief The year of relief | عام فيه يغاث الناس | Year of rain; Year of relief; Year of plenty |  | Qur'an 12:49 | relief; plenty
+@yusuf-merchandise Their merchandise returned in their bags | بضاعتهم | Merchandise; Returned goods; Money in their bags; Bida'ah |  | Qur'an 12:62; 12:65 | merchandise; goods
+level: 4
+@yusuf-water-drawer The caravan's water-drawer | واردهم | Water drawer; Water-carrier; Warid |  | Qur'an 12:19 | water+drawer; water+carrier
+@yusuf-badw The desert (al-badw) | البدو | Desert; Bedouin life; Badw |  | Qur'an 12:100 | desert; bedouin
+@yusuf-caravan-ir The caravan of the brothers ('ir) | العير | 'Ir; Caravan of the brothers; The caravan accused of theft |  | Qur'an 12:70; 12:94 | ir
+level: 5
+@yusuf-cushioned The banquet with couches | متكأ | Banquet; Couches; Muttaka; Cushions; A banquet for the women |  | Qur'an 12:31 | banquet; couches; cushions
+level: 6
+@yusuf-burhan The proof of his Lord | برهان ربه | Proof of his Lord; Burhan; Sign from his Lord |  | Qur'an 12:24 | proof; burhan
+near:
+Yusuf's coat of many colours | That detail is in the Bible, not in the Qur'an. | Coat of many colours; Coat of many colors
