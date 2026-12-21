@@ -165,7 +165,7 @@ describe("typos and plurals", () => {
     }
     expect(total).toBeGreaterThan(1000);
     expect(ok / total).toBeGreaterThanOrEqual(0.935);
-  });
+  }, 60_000); // walks the whole bank (over 10,000 answers): slow on CI runners
 
   it("does not let a long name spend its typos on the word that tells books apart", () => {
     // "Mukhtasar al-Karkhi" (Hanafi) is a different book from "Mukhtasar al-Far'i" (Jami' al-Ummahat).
