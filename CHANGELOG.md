@@ -37,7 +37,7 @@ detail.
   An-Nasihah Islamic Curriculum (An Nasihah Publications). The last two are English curriculum
   series with fiqh units, not single fiqh books; sources are shop listings named in the entries.
 - Rarity (owner's feedback): Al-Hadiyyah al-'Ala'iyyah and Qurrat 'Uyun al-Akhyar, both by Ibn
-  'Abidin's son 'Ala' al-Din, are not well known and moved to level 5 (they were 1 and 4).
+  'Abidin's son 'Ala' al-Din, are not well known and moved to level 4 (they were 1 and 4).
 - Shared book names ask for the author: when a bare name matches more than one book in a book
   question ("al mabsut" is al-Sarakhsi's Mabsut and Imam Muhammad's Al-Asl, also called Al-Mabsut),
   the game lists those books with their authors and asks the player to be more specific. This is
