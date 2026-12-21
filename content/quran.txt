@@ -150,6 +150,7 @@ Birds | طير | Bird; Tayr; Ababil; Ababeel; Ababil birds |  | Qur'an 67:19; 10
 Pig | خنزير | Pigs; Swine; Pork; Khinzir; Hog |  | Qur'an 2:173; 5:60
 Hoopoe | هدهد | Hudhud; Hud-hud; Hoopoe bird |  | Qur'an 27:20
 Calf | عجل | Golden calf; Ijl; Calves |  | Qur'an 2:51; 11:69
+Livestock (an'am) | أنعام | Livestock; Cattle and sheep; An'am; Grazing livestock | Camels, cattle, sheep and goats together | Qur'an 6:142; 16:5
 level: 3
 Snake | حية | Snakes; Serpent; Hayyah; Thuban; Thu'ban; ثعبان |  | Qur'an 20:20; 7:107
 Horse | خيل | Horses; Khayl; Khail; Steed; Steeds |  | Qur'an 16:8; 3:14
@@ -165,11 +166,13 @@ Mosquito / gnat | بعوضة | Mosquito; Mosquitoes; Gnat; Gnats; Baudah; Ba'uda
 Locust | جراد | Locusts; Jarad |  | Qur'an 7:133; 54:7
 Frog | ضفادع | Frogs; Dafadi; Difda |  | Qur'an 7:133
 Goat | معز | Goats; Maz; Ma'z |  | Qur'an 6:143
+Wild beasts (wuhush) | وحوش | Wild beasts; Wild animals; Wuhush | Gathered together on the Last Day | Qur'an 81:5
 level: 5
 Lice | قمل | Louse; Qummal; Vermin |  | Qur'an 7:133
 Quail | سلوى | Quails; Salwa |  | Qur'an 2:57; 7:160; 20:80
 Moth | فراش | Moths; Butterfly; Butterflies; Farash |  | Qur'an 101:4
 Termite / woodworm | دابة الأرض | Termite; Termites; Woodworm; Dabbat al-Ard | The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm. | Qur'an 34:14
+Beast of prey (sabu') | سبع | Beast of prey; Predator; Wild beast; Sabu' | "What a wild beast has eaten" is forbidden | Qur'an 5:3
 level: 6
 Lion | قسورة | Lions; Qaswarah; Qaswara | Many exegetes read qaswarah as 'lion'; others understand it as hunters or archers. | Qur'an 74:51
 near:
@@ -1264,3 +1267,201 @@ level: 6
 near:
 Forty-five | Not in the Qur'an.
 Thirteen | Not said as a number in the Qur'an. | 13
+
+=== quran-body-parts
+prompt: Name a part of the body mentioned in the Qur'an
+ar: اذكر عضوًا من أعضاء الجسم ذُكر في القرآن
+difficulty: medium
+source: The verse is given with each answer (the Arabic word was checked in the Uthmani text of each verse; Saheeh International translation).
+note: The word must occur in the Qur'an itself; the verse given is one place where it does.
+stopwords: the, a, an, his, her, human, part, of, two
+answers:
+level: 1
+@qb-hand Hand | يد | Hands; Yad; Aydi; Yadayn |  | Qur'an 5:28; 48:10
+@qb-face Face | وجه | Faces; Wajh; Wujuh |  | Qur'an 2:144; 2:112
+@qb-eye Eye | عين | Eyes; 'Ayn; Ayn; A'yun; 'Aynayn |  | Qur'an 5:45; 90:8
+@qb-heart Heart | قلب | Hearts; Qalb; Qulub |  | Qur'an 2:7; 26:89
+@qb-tongue Tongue | لسان | Tongues; Lisan; Alsinah |  | Qur'an 90:9; 75:16
+@qb-ear Ear | أذن | Ears; Udhun; Adhan |  | Qur'an 5:45; 2:19
+level: 2
+@qb-head Head | رأس | Heads; Ra's; Ras; Ru'us |  | Qur'an 5:6; 19:4; 20:94
+@qb-nose Nose | أنف | Anf |  | Qur'an 5:45
+@qb-lips Lips | شفتان | Lip; Shafah; Shafatayn |  | Qur'an 90:9
+@qb-fingers Fingers | أصابع | Finger; Asabi'; Isba' |  | Qur'an 2:19; 71:7
+@qb-foot Foot (qadam) | قدم | Feet; Qadam; Aqdam |  | Qur'an 8:11; 47:7
+@qb-leg Leg (rijl) | رجل | Legs; Rijl; Arjul |  | Qur'an 5:6
+@qb-chest Chest | صدر | Breast; Sadr; Sudur |  | Qur'an 94:1
+@qb-back Back | ظهر | Backs; Zahr; Zuhur |  | Qur'an 94:3; 9:35
+@qb-skin Skin | جلد | Skins; Jild; Julud |  | Qur'an 4:56; 41:20-21
+@qb-bone Bone | عظم | Bones; 'Azm; Izam |  | Qur'an 19:4; 23:14
+@qb-mouth Mouth | فم | Mouths; Fam; Afwah |  | Qur'an 3:167; 14:9
+@qb-tooth Tooth | سن | Teeth; Sinn |  | Qur'an 5:45 ("a tooth for a tooth")
+level: 3
+@qb-shin Shin | ساق | Shins; Saq; Shank |  | Qur'an 68:42; 27:44; 75:29
+@qb-beard Beard | لحية | Lihyah; Lihya |  | Qur'an 20:94 (Harun to Musa)
+@qb-neck Neck | عنق | Necks; 'Unuq; Unuq; A'naq; Raqabah; Riqab; رقبة |  | Qur'an 17:13; 17:29; 47:4
+@qb-belly Belly | بطن | Stomach; Batn; Butun |  | Qur'an 37:144; 22:20
+@qb-blood Blood | دم | Dam |  | Qur'an 2:173
+@qb-flesh Flesh | لحم | Lahm |  | Qur'an 23:14; 49:12
+@qb-womb Womb | رحم | Wombs; Rahim; Arham |  | Qur'an 3:6
+@qb-forehead Forehead | جبين | Foreheads; Brow; Jabin; Jibah; Jabhah; جباه |  | Qur'an 37:103; 9:35
+@qb-cheek Cheek | خد | Khadd |  | Qur'an 31:18
+@qb-palm Palm of the hand | كف | Palm; Palms; Kaff; Kaffayn |  | Qur'an 18:42; 13:14
+@qb-side Side | جنب | Sides; Janb; Junub; Flank |  | Qur'an 3:191; 9:35
+@qb-elbow Elbow | مرفق | Elbows; Mirfaq; Marafiq |  | Qur'an 5:6 (wudu')
+@qb-ankle Ankle | كعب | Ankles; Ka'b; Ka'bayn |  | Qur'an 5:6 (wudu')
+@qb-chin Chin | ذقن | Chins; Dhaqan; Adhqan |  | Qur'an 17:107; 36:8
+level: 4
+@qb-forelock Forelock | ناصية | Nasiyah; Nasiya; Front of the head |  | Qur'an 96:15-16; 11:56
+@qb-jugular Jugular vein | حبل الوريد | Jugular; Warid; Habl al-warid |  | Qur'an 50:16
+@qb-banan Fingertips (banan) | بنان | Fingertips; Finger tips; Banan |  | Qur'an 75:4; 8:12
+@qb-heel Heel | عقب | Heels; 'Aqib; Aqib; A'qab |  | Qur'an 2:143; 3:144 ("turn back on your heels")
+@qb-hulqum Throat (hulqum) | حلقوم | Throat; Hulqum; Gullet |  | Qur'an 56:83
+@qb-sulb Backbone | صلب | Spine; Loins; Sulb; Aslab |  | Qur'an 86:7; 4:23
+@qb-intestines Intestines | أمعاء | Bowels; Guts; Am'a'; Ma'y |  | Qur'an 47:15
+@qb-furuj Private parts | فرج | Private part; Furuj; Farj; Genitals |  | Qur'an 23:5; 21:91
+@qb-adud Upper arm ('adud) | عضد | Upper arm; Arm; 'Adud; Adud |  | Qur'an 28:35 ("We will strengthen your arm through your brother")
+@qb-body Body | جسد | Jasad; Badan |  | Qur'an 7:148; 38:34; 10:92 (badan)
+@qb-fuad Fu'ad (the inner heart) | فؤاد | Fuad; Fu'ad; Af'idah |  | Qur'an 28:10; 17:36
+level: 5
+@qb-taraqi Collarbones (al-taraqi) | التراقي | Collarbones; Collar bones; Taraqi; Collarbone |  | Qur'an 75:26
+@qb-watin Aorta (al-watin) | الوتين | Aorta; Watin; Artery of the heart; Life artery |  | Qur'an 69:46
+@qb-taraib Ribs (al-tara'ib) | الترائب | Ribs; Rib cage; Breastbone; Tara'ib; Taraib |  | Qur'an 86:7 ("from between the backbone and the ribs")
+@qb-hanajir Hanajir (throats) | حناجر | Hanajir; Hanjarah; Larynx |  | Qur'an 33:10; 40:18 ("hearts reached the throats")
+@qb-anamil Anamil (finger ends) | أنامل | Anamil; Unmulah; Anmulah |  | Qur'an 3:119 ("they bite their fingertips at you in rage")
+@qb-khurtum Snout (khurtum) | خرطوم | Snout; Khurtum |  | Qur'an 68:16
+@qb-hair Hair | شعر | Sha'r; Ash'ar |  | Qur'an 16:80 (the hair of livestock)
+@qb-fat Fat | شحم | Shahm; Shuhum; Suet |  | Qur'an 6:146 (the fat of cattle and sheep)
+level: 6
+@qb-jawf Jawf (the inside of the body) | جوف | Jawf; Body cavity |  | Qur'an 33:4 ("Allah has not made for a man two hearts in his interior")
+@qb-dhira Forelegs (dhira'ayn) | ذراعين | Forelegs; Forearm; Forearms; Dhira'; Dhira'ayn |  | Qur'an 18:18 (the dog of the Cave stretching its forelegs)
+near:
+Liver | Not mentioned in the Qur'an. | Kabid
+Knee | Not mentioned in the Qur'an as a part of the body. | Rukbah
+Shoulder | Not mentioned in the Qur'an. | Katif
+
+=== quran-objects
+prompt: Name a made object mentioned in the Qur'an (like the staff of Musa or the shirt of Yusuf)
+ar: اذكر شيئًا مصنوعًا ذُكر في القرآن (مثل عصا موسى أو قميص يوسف)
+difficulty: hard
+source: The verse is given with each answer (the Arabic word was checked in the Uthmani text of each verse; Saheeh International translation).
+note: Things made or used by people (or prepared in Paradise), not plants, animals or materials.
+stopwords: the, a, an, of, his, her
+answers:
+level: 1
+@qo-ship Ship (the Ark) | فلك | Ship; Ark; Boat; Fulk; Safinah; Noah's ark; سفينة |  | Qur'an 11:37; 23:27; 18:71 (safinah)
+@qo-staff Staff | عصا | Stick; Rod; 'Asa; Asa; Staff of Musa |  | Qur'an 20:18; 7:107
+@qo-shirt Shirt | قميص | Qamis; Shirt of Yusuf; Tunic |  | Qur'an 12:18; 12:93
+@qo-pen Pen | قلم | Qalam |  | Qur'an 68:1; 96:4
+@qo-scale Scale | ميزان | Scales; Balance; Mizan |  | Qur'an 55:9; 21:47
+level: 2
+@qo-tablets Tablets (of Musa) | ألواح | Tablets; Tablet; Alwah; Lawh |  | Qur'an 7:145; 7:150
+@qo-scrolls Scrolls | صحف | Scroll; Suhuf; Sahifah; Scriptures of Ibrahim and Musa |  | Qur'an 87:19; 53:36
+@qo-throne Throne (of Bilqis) | عرش | Throne; 'Arsh; Arsh; Throne of the Queen of Sheba |  | Qur'an 27:23; 27:38
+@qo-idols Idols | أصنام | Idol; Asnam; Sanam; Statues of idols |  | Qur'an 6:74; 26:71
+@qo-calf The calf (made by al-Samiri) | عجل | Golden calf; Calf; 'Ijl; Ijl |  | Qur'an 7:148; 20:88
+@qo-rope Rope | حبل | Habl; Rope of Allah; Rope of palm fibre |  | Qur'an 3:103; 111:5
+@qo-trumpet Trumpet (al-Sur) | الصور | Trumpet; Horn; Sur; Soor |  | Qur'an 6:73; 18:99
+@qo-cup Cup (ka's) | كأس | Cup; Ka's; Kas; Kaas |  | Qur'an 37:45; 76:5
+@qo-lamp Lamp | مصباح | Lamps; Misbah; Masabih |  | Qur'an 24:35; 67:5
+@qo-dirham Dirhams | دراهم | Dirham; Dirhams; Silver coins |  | Qur'an 12:20 (Yusuf sold for a few dirhams)
+@qo-dinar Dinar | دينار | Dinars; Gold coin |  | Qur'an 3:75
+level: 3
+@qo-bucket Bucket | دلو | Dalw; Pail |  | Qur'an 12:19 (lowered into Yusuf's well)
+@qo-keys Keys | مفاتح | Key; Mafatih; Mafatih of Qarun |  | Qur'an 28:76; 6:59
+@qo-chains Chains | سلاسل | Chain; Silsilah; Salasil |  | Qur'an 69:32; 76:4
+@qo-shackles Shackles | أغلال | Shackles; Iron collars; Aghlal; Ghull; Fetters |  | Qur'an 13:5; 36:8
+@qo-ink Ink | مداد | Midad |  | Qur'an 18:109
+@qo-ladder Ladder | سلم | Stairway; Sullam |  | Qur'an 6:35; 52:38
+@qo-niche Niche (mishkat) | مشكاة | Niche; Mishkat |  | Qur'an 24:35
+@qo-glass Glass (lamp-glass) | زجاجة | Glass; Zujajah |  | Qur'an 24:35
+@qo-tabut Chest (al-Tabut) | تابوت | Chest; Tabut; Ark of the Covenant; Box; Basket |  | Qur'an 2:248; 20:39 (the chest Musa was put in)
+@qo-sandals Sandals | نعلين | Sandals; Shoes; Na'l; Na'layn |  | Qur'an 20:12 ("remove your sandals")
+@qo-veil Screen (hijab) | حجاب | Screen; Partition; Curtain; Hijab |  | Qur'an 33:53; 19:17
+@qo-khimar Head-covers (khumur) | خمر | Khimar; Khumur; Head cover; Headscarf |  | Qur'an 24:31
+@qo-jilbab Outer garments (jalabib) | جلابيب | Jilbab; Jalabib; Cloak; Outer garment |  | Qur'an 33:59
+@qo-bracelets Bracelets | أساور | Bracelet; Asawir |  | Qur'an 18:31; 22:23
+@qo-couches Couches (adorned) | أرائك | Couches; Couch; Ara'ik; Arikah |  | Qur'an 18:31; 76:13
+level: 4
+@qo-suwa The king's measuring cup (suwa') | صواع | Suwa'; Suwa; King's cup; Measuring cup |  | Qur'an 12:72
+@qo-siqayah Drinking cup (siqayah) | سقاية | Siqayah; Siqaya; Drinking vessel |  | Qur'an 12:70 (put in Binyamin's bag)
+@qo-rahl Saddlebag (rahl) | رحل | Saddlebag; Saddlebags; Rahl; Rihal; Bag |  | Qur'an 12:62; 12:70
+@qo-akwab Goblets (akwab) | أكواب | Goblets; Goblet; Akwab; Kub |  | Qur'an 43:71; 76:15; 88:14
+@qo-abariq Jugs (abariq) | أباريق | Jugs; Jug; Ewers; Abariq; Ibriq |  | Qur'an 56:18
+@qo-mail Coats of mail | لبوس | Armour; Coats of mail; Chain mail; Labus; Sabighat; سابغات |  | Qur'an 21:80; 34:11 (taught to Dawud)
+@qo-tamathil Statues (tamathil) | تماثيل | Statues; Statue; Tamathil; Images |  | Qur'an 34:13; 21:52
+@qo-azlam Divining arrows (azlam) | أزلام | Divining arrows; Azlam; Arrows |  | Qur'an 5:3; 5:90
+@qo-couch-beds Raised beds (surur) | سرر | Beds; Surur; Sarir |  | Qur'an 15:47; 88:13
+@qo-cushions Cushions (namariq) | نمارق | Cushions; Pillows; Namariq |  | Qur'an 88:15
+@qo-carpets Carpets (zarabiyy) | زرابي | Carpets; Rugs; Zarabiyy; Zarabi |  | Qur'an 88:16
+@qo-tents Tents (khiyam) | خيام | Tents; Pavilions; Khiyam |  | Qur'an 55:72
+@qo-whip Whip | سوط | Sawt; Scourge |  | Qur'an 89:13
+@qo-spears Spears | رماح | Spear; Rimah; Lances |  | Qur'an 5:94
+@qo-pillars Pillars | عمد | Columns; Pillar; 'Amad; Amad |  | Qur'an 13:2; 104:9
+level: 5
+@qo-jifan Basins (jifan) | جفان | Basins; Bowls; Jifan; Jafnah |  | Qur'an 34:13 (made for Sulayman)
+@qo-qudur Cauldrons (qudur) | قدور | Cauldrons; Pots; Qudur |  | Qur'an 34:13 (made for Sulayman)
+@qo-naqur Al-Naqur (the trumpet) | الناقور | Naqur; Nakur |  | Qur'an 74:8
+@qo-qirtas Paper (qirtas) | قرطاس | Qirtas; Qaratis; Papyrus; Paper; Sheets |  | Qur'an 6:7; 6:91
+@qo-raqq Parchment (raqq) | رق | Parchment; Raqq |  | Qur'an 52:3
+@qo-sihaf Platters (sihaf) | صحاف | Platters; Plates; Sihaf; Dishes |  | Qur'an 43:71
+@qo-qalaid Garlands (qala'id) | قلائد | Garlands; Qala'id; Qalaid |  | Qur'an 5:2; 5:97 (the garlanded sacrificial animals)
+@qo-qaws Bow (qaws) | قوس | Bow; Bows; Qaws; Two bows' length |  | Qur'an 53:9 ("two bow-lengths or nearer")
+level: 6
+@qo-dusur Nails (dusur) | دسر | Nails; Dusur; Fastenings |  | Qur'an 54:13 (the Ark "of planks and nails")
+@qo-measure Measure (kayl) | كيل | Kayl; Measure; Measuring |  | Qur'an 12:59; 7:85
+near:
+Sword | The word sayf (sword) does not occur in the Qur'an. | Sayf
+Ring | Not mentioned in the Qur'an.
+Mirror | Not mentioned in the Qur'an.
+
+=== quran-materials
+prompt: Name a metal, gem, fabric or other material mentioned in the Qur'an
+ar: اذكر معدنًا أو حجرًا كريمًا أو قماشًا أو مادةً ذُكرت في القرآن
+difficulty: hard
+source: The verse is given with each answer (the Arabic word was checked in the Uthmani text of each verse; Saheeh International translation).
+note: Foods, drinks and plants are another question (quran-plants).
+stopwords: the, a, an, of
+answers:
+level: 1
+@qm-gold Gold | ذهب | Dhahab |  | Qur'an 3:14; 18:31
+@qm-silver Silver | فضة | Fiddah; Fidda |  | Qur'an 3:14; 76:15
+@qm-iron Iron | حديد | Hadid |  | Qur'an 57:25; 18:96
+@qm-clay Clay | طين | Tin; Teen |  | Qur'an 38:71; 23:12
+@qm-silk Silk | حرير | Harir |  | Qur'an 22:23; 35:33
+level: 2
+@qm-pearls Pearls | لؤلؤ | Pearl; Lu'lu'; Lulu |  | Qur'an 55:22; 52:24
+@qm-dust Dust | تراب | Earth; Soil; Turab |  | Qur'an 3:59
+@qm-stone Stone | حجارة | Stones; Rocks; Hijarah; Hajar |  | Qur'an 2:74; 105:4
+@qm-wood Wood | خشب | Timber; Khashab; Logs |  | Qur'an 63:4 ("pieces of wood propped up")
+@qm-coral Coral | مرجان | Marjan |  | Qur'an 55:22; 55:58
+@qm-copper Copper (molten) | قطر | Copper; Molten copper; Qitr |  | Qur'an 18:96; 34:12
+@qm-wool Wool | أصواف | Suf; Aswaf |  | Qur'an 16:80
+@qm-musk Musk | مسك | Misk |  | Qur'an 83:26
+level: 3
+@qm-rubies Rubies | ياقوت | Ruby; Yaqut; Yakut |  | Qur'an 55:58
+@qm-glass Glass (qawarir) | قوارير | Glass; Crystal; Qawarir; Qarurah |  | Qur'an 76:15-16; 27:44
+@qm-camphor Camphor | كافور | Kafur |  | Qur'an 76:5
+@qm-ginger Ginger | زنجبيل | Zanjabil |  | Qur'an 76:17
+@qm-salt Salt | ملح | Milh; Salty water |  | Qur'an 25:53; 35:12
+@qm-ash Ash | رماد | Ashes; Ramad |  | Qur'an 14:18
+@qm-smoke Smoke | دخان | Dukhan |  | Qur'an 44:10; 41:11
+@qm-rock Rock (sakhrah) | صخرة | Rock; Sakhrah; Boulder |  | Qur'an 18:63; 31:16
+@qm-sijjil Baked clay (sijjil) | سجيل | Baked clay; Sijjil; Stones of baked clay |  | Qur'an 105:4; 11:82
+@qm-leather Leather (hides) | جلود | Leather; Hides; Julud |  | Qur'an 16:80 (tents from the hides of livestock)
+@qm-oil Oil (duhn) | دهن | Oil; Duhn |  | Qur'an 23:20; 55:37
+level: 4
+@qm-sundus Fine silk (sundus) | سندس | Fine silk; Sundus; Green silk |  | Qur'an 18:31; 76:21
+@qm-istabraq Brocade (istabraq) | إستبرق | Brocade; Istabraq; Heavy silk |  | Qur'an 18:31; 55:54
+@qm-salsal Dry ringing clay (salsal) | صلصال | Salsal; Sounding clay; Ringing clay |  | Qur'an 15:26; 55:14
+@qm-pottery Pottery (fakhkhar) | فخار | Pottery; Fakhkhar; Clay pots |  | Qur'an 55:14 ("clay like pottery")
+@qm-awbar Camel fur (awbar) | أوبار | Fur; Camel hair; Awbar |  | Qur'an 16:80
+@qm-tar Tar (qatiran) | قطران | Tar; Pitch; Qatiran |  | Qur'an 14:50 (garments of the people of Hell)
+@qm-nuhas Molten brass (nuhas) | نحاس | Nuhas; Smoke without flame |  | Qur'an 55:35
+level: 5
+@qm-hama Black mud (hama') | حمأ | Black mud; Hama; Hama' masnun; Altered mud |  | Qur'an 15:26
+@qm-muhl Muhl (molten metal or oil dregs) | مهل | Muhl; Murky oil; Molten metal |  | Qur'an 18:29; 44:45
+@qm-sand Heaps of sand (kathib) | كثيب | Sand; Kathib; Sand dunes |  | Qur'an 73:14 ("the mountains will be a heap of sand")
+@qm-sparks Sparks | شرر | Sharar; Spark |  | Qur'an 77:32
+level: 6
+@qm-marble Smooth glass floor (sarh mumarrad) | صرح ممرد | Sarh; Mumarrad; Glass floor; Palace of glass |  | Qur'an 27:44 (Sulayman's palace floor, mistaken for water)

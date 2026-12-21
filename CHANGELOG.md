@@ -4,6 +4,37 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 21 December 2026: weekly content update (25 new questions, 1,327 answers)
+
+- **25 new questions, 1,316 answers** (content files only; no game code changed):
+  - Qur'an: `quran-body-parts` (53), `quran-objects` (made things: the staff, the shirt, the tablets…, 56),
+    `quran-materials` (metals, gems, fabrics, 36). Every verse reference was checked against the Uthmani text.
+  - Hadith: `hadith-muslim-books` (the Introduction and 56 books of Sahih Muslim, sunnah.com/muslim),
+    `hadith-muwatta-books` (the 61 books of al-Muwatta', sunnah.com/malik and the iium.edu.my translation).
+  - Sahabah: `sahabah-aqabah` (the 75 at the second pledge of al-'Aqabah, from Ibn Kathir's list in al-Bidayah),
+    `sahabah-commanders` (leaders of the saraya, 42, from Wikipedia's list of expeditions, Ibn Hisham and al-Bukhari).
+  - Prophets & Sirah: `prophets-musa-story` (54) and `prophets-yusuf-story` (43), people, places and things in the
+    Qur'anic stories, each checked in the verse given.
+  - Books: `books-ibn-hajar` (50), `books-dhahabi` (46), `books-ibn-al-jawzi` (53), from their author pages on
+    al-Maktaba al-Shamela (author/202, 362 and 51); each answer names its book page.
+  - Scholars: `scholars-iraq` (86), `scholars-arabia` (60), `scholars-sciences` (the branches of learning, 55).
+  - History: `history-viziers` (59), `history-treaties` (54).
+  - Fiqh: `fiqh-janaiz` (38), `fiqh-measures` (weights, measures and coins, 34), `fiqh-food-slaughter` (48); the
+    Arabic terms were checked in al-Mughni (OpenITI).
+  - Arabic: `arabic-camels` (40, the ages from al-Tha'alibi's Fiqh al-Lughah), `arabic-weapons` (42, checked in
+    Lisan al-'Arab), `arabic-sounds` (64, animal cries and other sounds, from Fiqh al-Lughah).
+  - Places: `geography-regions` (historic regions, 53, each with an entry in Yaqut's Mu'jam al-Buldan),
+    `geography-ports` (57).
+- **Grown** (11 answers): `quran-animals` 30 → 33 (livestock, wild beasts, beast of prey), `quran-named-people`
+  31 → 33 (al-Jibt, al-Zabaniyah), `sahabah-titles` 33 → 39 (Umm al-Mu'minin, al-'Atiq, Haydar, al-Ashajj, Hamiyy
+  al-Dabr, Dhu al-Nur). `history-umayyad-caliphs` (30) already lists every Umayyad of Damascus and Córdoba.
+- **Flagged "?" for a reviewer** (5): Abu Burdah ibn Niyar and Abu al-Mundhir Yazid ibn 'Amir (names to check in
+  Ibn Hisham's 'Aqabah list), Akhbar al-Nisa' (attribution to Ibn al-Jawzi questioned), 'Abd al-Rahman ibn Ziyad
+  al-Zabidi (death year), al-Khasibi (vizier's dates).
+- Fewer than the 30 new questions aimed for: the rest could not be sourced well enough this week.
+- New questions are not in the frozen daily dives already scheduled; they appear in practice and Halaqa, and in
+  daily dives only when future days are dealt again.
+
 ## 20 December 2026: the checker's explanations in Arabic
 
 - Players who chose Arabic now see why an answer was ruled out, or kept for review, in Arabic:
