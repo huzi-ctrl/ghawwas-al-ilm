@@ -31,9 +31,14 @@ detail.
   lost books). Primers (Nur al-Idah, Safinat al-Naja, Matn Abi Shuja') are now level 1; Radd
   al-Muhtar, al-Mughni, al-Majmu' and al-Mudawwanah level 4. The audit came from an AI research
   report built on study-guide pages (SeekersGuidance and similar), **a qualified reviewer should
-  check the levels.** The four school questions keep their own levels. To do this the bank format
+  check the levels.** The four school questions now take the same level for every book as `books-fiqh` (139 moves: the Hanafi, Maliki, Shafi'i and Hanbali book questions), so a book has one level everywhere. To do this the bank format
   gained `include: books-hanafi @nur-al-idah=1` (one included answer at its own level); documented
   in `content/README.md`. Reverses earlier gradings; flagged here.
+- Two more lost books at level 6: al-Mawaziyyah of Ibn al-Mawwaz (Maliki, in `books-maliki` and
+  `books-fiqh`) and Latif al-Qawl of al-Tabari (`books-fiqh` only; the Jariri school has no
+  question), each with three sources named in the entry. Al-Mawaziyyah is known through quotation
+  (the sources don't say outright that it is lost); a suggested "al-Mabsut of al-Tabari" and the
+  Ta'liqah of Abu Hamid al-Isfarayini were left out as unconfirmed.
 - `npm run bank` now warns when level 6 is the largest level of a question, or 30% or more of its
   answers (it still builds; the warning only points at lists to look at again).
 

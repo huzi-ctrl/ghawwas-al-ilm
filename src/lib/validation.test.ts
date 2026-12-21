@@ -126,7 +126,7 @@ describe("typos and plurals", () => {
     expect(validateAnswer(q("books-maliki"), "Asadiyya")).toMatchObject({ status: "accepted", answer: { level: 6 } });
     expect(validateAnswer(q("books-shafii"), "al hujja")).toMatchObject({ status: "accepted", answer: { level: 6 } });
     expect(validateAnswer(q("books-hanbali"), "al-Shafi fi al-fiqh")).toMatchObject({ status: "accepted", answer: { level: 6 } });
-    expect(validateAnswer(q("books-hanafi"), "Mukhtasar al-Quduri")).toMatchObject({ status: "accepted", answer: { level: 1 } });
+    expect(validateAnswer(q("books-hanafi"), "Mukhtasar al-Quduri")).toMatchObject({ status: "accepted", answer: { level: 2 } });
   });
 
   it("grades the fiqh books by curriculum and authority", () => {
