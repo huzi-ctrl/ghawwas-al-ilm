@@ -31,6 +31,13 @@ detail.
   moved from 5 to 6. `books-fiqh` follows the school lists. This reverses earlier gradings in
   this PR's own first pass; the audit is an unreviewed AI report, so a qualified reviewer should
   check it.
+- New at level 1 (owner's request), in `books-hanafi` and `books-fiqh`: Ta'leem al-Haqq (Taleemul
+  Haq, a Hanafi manual by Shabbir Ahmad E. Desai in Urdu and English, built on Kifayatullah's
+  Ta'lim al-Islam), the Safar Islamic Studies textbook series (Safar Publications) and the
+  An-Nasihah Islamic Curriculum (An Nasihah Publications). The last two are English curriculum
+  series with fiqh units, not single fiqh books; sources are shop listings named in the entries.
+- Rarity (owner's feedback): Al-Hadiyyah al-'Ala'iyyah and Qurrat 'Uyun al-Akhyar, both by Ibn
+  'Abidin's son 'Ala' al-Din, are not well known and moved to level 5 (they were 1 and 4).
 - Shared book names ask for the author: when a bare name matches more than one book in a book
   question ("al mabsut" is al-Sarakhsi's Mabsut and Imam Muhammad's Al-Asl, also called Al-Mabsut),
   the game lists those books with their authors and asks the player to be more specific. This is
