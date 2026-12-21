@@ -112,6 +112,13 @@ describe("typos and plurals", () => {
     expect(accepted("quran-surahs", "Naz")).toBe(null);
   });
 
+  it("does not let a long name spend its typos on the word that tells books apart", () => {
+    // "Mukhtasar al-Karkhi" is a different book from "Mukhtasar al-Far'i" (Jami' al-Ummahat).
+    expect(accepted("books-fiqh", "Mukhtasar Al Karkhi")).toBe(null);
+    expect(accepted("books-fiqh", "Mukhtasar al-Quduri")).toBe("Mukhtasar al-Quduri");
+    expect(accepted("books-fiqh", "Mukhtasar al-Qudori")).toBe("Mukhtasar al-Quduri");
+  });
+
   it("accepts plurals of English answers", () => {
     expect(accepted("arabic-english-loanwords", "jars")).toBe("Jar");
     expect(accepted("quran-animals", "flies")).toBe("Fly");

@@ -297,6 +297,7 @@ interface Probe {
   loose: string;
   singulars: { canonical: string; loose: string }[];
   arabic: boolean;
+  tokens: string[];
 }
 
 /** English singular stems of a word: "jars" → "jar", "whales" → "whale", "flies" → "fly". */
@@ -331,7 +332,22 @@ function makeProbe(input: string, tokens: string[]): Probe {
     loose: looseKey(tokens),
     singulars: singularsOf(tokens).map((t) => ({ canonical: canonicalKey(t), loose: looseKey(t) })),
     arabic: ARABIC.test(input),
+    tokens,
   };
+}
+
+/**
+ * Multi-word names must each be a close typo word by word: otherwise a long name could spend
+ * all its allowed edits on the one word that tells two names apart ("Mukhtasar al-Karkhi" is
+ * not "Mukhtasar al-Far'i").
+ */
+function wordsAreClose(probe: string[], entry: string[]): boolean {
+  if (probe.length !== entry.length || probe.length < 2) return true;
+  return probe.every((word, i) => {
+    const a = foldToken(word);
+    const b = foldToken(entry[i]);
+    return a === b || editDistance(a, b, allowedEdits(b)) <= allowedEdits(b);
+  });
 }
 
 /** The input as typed, then (if different) with glued articles removed. */
@@ -383,6 +399,7 @@ function closeMatches<T>(entries: Entry<T>[], probe: Probe): T[] {
     if (ARABIC.test(e.loose) !== probe.arabic) continue;
     const max = allowedEdits(e.loose);
     if (max === 0) continue;
+    if (!wordsAreClose(probe.tokens, e.tokens)) continue;
     const d = editDistance(probe.loose, e.loose, max);
     if (d > max) continue;
     if (d < best) {

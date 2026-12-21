@@ -4,6 +4,13 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 21 December 2026: close spellings are checked word by word
+
+- Bug fix: "Mukhtasar al-Karkhi" was accepted as "Jami' al-Ummahat" (a different, Maliki book)
+  because the typo allowance for a long name could all be spent on the one word that tells two
+  books apart. For names of two or more words, each word must now be a close typo of its own
+  counterpart (`wordsAreClose` in `src/lib/validation.ts`); ordinary typos still pass.
+
 ## 20 December 2026: the checker's explanations in Arabic
 
 - Players who chose Arabic now see why an answer was ruled out, or kept for review, in Arabic:
