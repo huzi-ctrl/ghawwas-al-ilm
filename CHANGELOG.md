@@ -31,6 +31,10 @@ detail.
   moved from 5 to 6. `books-fiqh` follows the school lists. This reverses earlier gradings in
   this PR's own first pass; the audit is an unreviewed AI report, so a qualified reviewer should
   check it.
+- Rarity (owner's call): al-Hidayah, its commentaries al-Binayah, Fath al-Qadir and al-'Inayah,
+  and Imam Muhammad's al-Asl (al-Mabsut), al-Jami' al-Saghir and al-Jami' al-Kabir moved from
+  level 3 to 2 in `books-hanafi` and `books-fiqh`: students meet them alongside al-Hidayah in the
+  Dar al-'Ulum curriculum. Al-Siyar and al-Sarakhsi's al-Mabsut stay at 3.
 - Rarity (owner's six-level criteria, applied book by book): 64 more fiqh books moved by the
   survival / mufti-recall / syllabus / archive tests, mostly from level 5: standard glosses and
   major commentaries to 3-4, student texts and modern study manuals to 2. The new levels are my

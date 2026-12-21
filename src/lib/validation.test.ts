@@ -176,7 +176,9 @@ describe("typos and plurals", () => {
     };
     expect(level("Nur al-Idah")).toBe(1); // a first primer, borrowed from the Hanafi list
     expect(level("Fath al-Qarib")).toBe(2);
-    expect(level("Fath al-Qadir")).toBe(3);
+    expect(level("Fath al-Qadir")).toBe(2); // taught with al-Hidayah in the Dars-i Nizami
+    expect(level("Al-Hidayah")).toBe(2);
+    expect(level("Al-Siyar al-Kabir")).toBe(3);
     expect(level("Radd al-Muhtar")).toBe(4);
     expect(level("Al-'Utbiyyah")).toBe(6);
     // Deobandi fatwa collections are known to most students in that curriculum
