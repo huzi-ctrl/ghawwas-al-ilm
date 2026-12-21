@@ -295,6 +295,10 @@ export function AnswerBox({
             </button>
           </div>
         </div>
+      ) : notice?.ambiguous ? (
+        <div className="answer-notice" role="status">
+          <p>{t.ambiguousNotice(<Typed text={notice.input} />, notice.ambiguous.join("; "))}</p>
+        </div>
       ) : notice?.wrong ? (
         <div className="answer-notice answer-wrong" role="status">
           <p>{t.wrongNotice(<Typed text={notice.input} />, notice.nearMiss && notice.reason ? t.nearMissNote(notice.reason) : t.reason(notice.reason, notice.reasonAr, "rejected"))}</p>

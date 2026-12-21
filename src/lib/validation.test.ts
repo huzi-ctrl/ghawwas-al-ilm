@@ -112,6 +112,21 @@ describe("typos and plurals", () => {
     expect(accepted("quran-surahs", "Naz")).toBe(null);
   });
 
+  it("asks for the author when a bare book name is shared, without judging it wrong", () => {
+    for (const id of ["books-fiqh", "books-hanafi"]) {
+      const r = validateAnswer(q(id), "al mabsut");
+      expect(r.status).toBe("ambiguous");
+      if (r.status === "ambiguous") expect(r.answers.map((a) => a.text).sort()).toEqual(["Al-Asl", "Al-Mabsut"]);
+    }
+  });
+
+  it("accepts the author-qualified forms of a shared book name", () => {
+    expect(accepted("books-fiqh", "Mabsut al-Sarakhsi")).toBe("Al-Mabsut");
+    expect(accepted("books-fiqh", "al mabsut al-sarakhsi")).toBe("Al-Mabsut");
+    expect(accepted("books-fiqh", "Al-Mabsut of al-Shaybani")).toBe("Al-Asl");
+    expect(accepted("books-fiqh", "Al-Asl")).toBe("Al-Asl");
+  });
+
   it("still refuses a swapped word where no answer of that name exists", () => {
     // books-maliki has no Mukhtasar al-Karkhi, so this must not fall back to Jami' al-Ummahat.
     expect(validateAnswer(q("books-maliki"), "Mukhtasar al-Karkhi").status).not.toBe("accepted");

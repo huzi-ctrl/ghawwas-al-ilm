@@ -215,14 +215,21 @@ export function resolveIncludes(questions, errors) {
       for (const id of skip) if (!source.answers.some((a) => a.id === id)) errors.push(`${q.id}: include skips "${id}", which ${sourceId} does not have`);
       for (const a of source.answers) {
         if (a.from || skip.has(a.id)) continue;
-        const keys = forms(a);
-        if (keys.some((k) => taken.has(k))) continue;
+        // Its own name (text or Arabic) already listed here: the same book, so left out.
+        const names = [a.text, a.textAr].filter(Boolean).map(plainKey).filter(Boolean);
+        if (names.some((k) => taken.has(k))) continue;
         if (ids.has(a.id)) {
           errors.push(`${q.id}: included answer id "${a.id}" from ${sourceId} clashes with one of its own`);
           continue;
         }
-        q.answers.push({ ...a, level: only.get(a.id) ?? level ?? Math.max(a.level, INCLUDED_MIN_LEVEL), from: sourceId });
-        keys.forEach((k) => taken.add(k));
+        // An alias that another answer here already uses is dropped; the answer itself stays.
+        // "+al-asl" in an include line keeps that answer's aliases even where another answer uses them,
+        // so a name two books share asks the player for the author (see "ambiguous" in validation).
+        const keepAliases = rest.some((r) => r === "+" + a.id);
+        const aliases = keepAliases ? a.aliases : a.aliases.filter((al) => { const k = plainKey(al); return !k || !taken.has(k); });
+        const copy = { ...a, aliases, level: only.get(a.id) ?? level ?? Math.max(a.level, INCLUDED_MIN_LEVEL), from: sourceId };
+        q.answers.push(copy);
+        forms(copy).forEach((k) => taken.add(k));
         ids.add(a.id);
       }
     }

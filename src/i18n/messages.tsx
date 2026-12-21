@@ -241,6 +241,11 @@ export const en = {
   reason: (...[reason]: Parameters<typeof reasonInArabic>): string | null => reason ?? null,
   /** A near miss's note from the question files, which is written in English only. */
   nearMissNote: (note: string): ReactNode => note,
+  ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
+    <>
+      {typed} could be more than one book: {books}. Be more specific about the author.
+    </>
+  ),
   wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (
     <>
       {typed} isn&rsquo;t right.{reason ? <> {reason}</> : null} Try another answer while you still have breath.
@@ -839,6 +844,11 @@ export const ar: Messages = {
       <span dir="ltr" lang="en">
         {note}
       </span>
+    </>
+  ),
+  ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
+    <>
+      {typed} قد يعني أكثر من كتاب: <span dir="auto">{books}</span>. <strong>حدّد المؤلف في إجابتك.</strong>
     </>
   ),
   wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (

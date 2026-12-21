@@ -31,6 +31,16 @@ detail.
   moved from 5 to 6. `books-fiqh` follows the school lists. This reverses earlier gradings in
   this PR's own first pass; the audit is an unreviewed AI report, so a qualified reviewer should
   check it.
+- Shared book names ask for the author: when a bare name matches more than one book in a book
+  question ("al mabsut" is al-Sarakhsi's Mabsut and Imam Muhammad's Al-Asl, also called Al-Mabsut),
+  the game lists those books with their authors and asks the player to be more specific. This is
+  not a wrong answer and uses no try (in Halaqa it does count as a wrong try). Books questions
+  only; the Ottoman sultans and letters keep their current behaviour.
+- Bank build: an included answer used to be dropped whole when one of its aliases matched a name
+  already in the question. Now only that alias is dropped and the answer stays. This restores five
+  answers to `books-fiqh` (al-Asl, al-Ashbah wa al-Naza'ir of al-Suyuti, al-Iqna' of al-Hajjawi,
+  al-Muharrar of Majd al-Din, al-Sharh al-Kabir of Ibn Abi 'Umar). `+id` in an include line keeps
+  all of an answer's aliases on purpose (used for al-Asl's "Al-Mabsut" in `books-fiqh`).
 - Rarity (owner's call): al-Hidayah, its commentaries al-Binayah, Fath al-Qadir and al-'Inayah,
   and Imam Muhammad's al-Asl (al-Mabsut), al-Jami' al-Saghir and al-Jami' al-Kabir moved from
   level 3 to 2 in `books-hanafi` and `books-fiqh`: students meet them alongside al-Hidayah in the

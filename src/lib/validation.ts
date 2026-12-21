@@ -23,6 +23,8 @@ export type MatchMethod = "exact" | "spelling" | "keyword" | "close" | "fuller" 
 export type ValidationResult =
   | { status: "accepted"; answer: Answer; grade: GradeId; points: number; method: MatchMethod }
   | { status: "rejected"; nearMiss: NearMiss | null }
+  /** A bare name that several books share: the player should add the author. Books only. */
+  | { status: "ambiguous"; answers: Answer[] }
   | { status: "empty" };
 
 export const MAX_ANSWER_LENGTH = 80;
@@ -616,6 +618,7 @@ export function validateAnswer(question: Question, input: string): ValidationRes
   for (const singular of [false, true]) {
     for (const probe of probes) {
       const exact = exactMatches(index.answers, probe, strict, singular);
+      if (exact && exact.targets.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: exact.targets };
       if (exact) return accepted(question, exact.targets, exact.method === "exact" && probe !== probes[0] ? "spelling" : exact.method);
     }
     for (const probe of probes) {
@@ -647,6 +650,7 @@ export function validateAnswer(question: Question, input: string): ValidationRes
       const probe = makeProbe(plain.map((w) => w.token).join(" "), bare);
       probe.verbatim = "";
       const exact = exactMatches(index.answers, probe, false) ?? exactMatches(index.answers, probe, false, true);
+      if (exact && exact.targets.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: exact.targets };
       if (exact) return accepted(question, exact.targets, "spelling");
       const near = exactMatches(index.nearMisses, probe, false);
       if (near) return { status: "rejected", nearMiss: near.targets[0] };

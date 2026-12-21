@@ -53,6 +53,11 @@ describe("question bank integrity", () => {
         for (const form of [a.text, a.textAr, ...a.aliases]) {
           if (!form) continue;
           const r = validateAnswer(q, form);
+          // A name shared by several books asks the player for the author (see "ambiguous").
+          if (r.status === "ambiguous") {
+            expect(r.answers.map((x) => x.id), `${q.id}: "${form}"`).toContain(a.id);
+            continue;
+          }
           expect(r.status, `${q.id}: "${form}"`).toBe("accepted");
           if (r.status === "accepted" && r.answer.id !== a.id) {
             // A shared spelling may resolve to another answer, but never to a rarer one.
@@ -71,6 +76,7 @@ describe("question bank integrity", () => {
       "scholars-shafii:ibnhajar", // al-'Asqalani and al-Haytami
       "history-abbasid-caliphs:rashid", // Harun al-Rashid and al-Rashid billah
       "arabic-numbers:خمس", "arabic-numbers:عشر", // unvowelled: five or a fifth, ten or a tenth
+      "books-hanafi:mabsut", "books-fiqh:mabsut", // al-Sarakhsi's al-Mabsut and al-Shaybani's al-Asl, called "Al-Mabsut"
       "books-fiqh:hujjah", // al-Shaybani's al-Hujjah 'ala Ahl al-Madinah and al-Shafi'i's lost al-Hujjah
     ]);
     for (const q of QUESTIONS) {
