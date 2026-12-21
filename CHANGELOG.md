@@ -17,6 +17,12 @@ detail.
 - Rarity (owner's call): the six Deobandi fatwa collections (Imdad al-Fatawa, Fatawa Rashidiyyah,
   Kifayat al-Mufti, Fatawa Dar al-'Ulum Deoband, Fatawa Mahmudiyyah, Ahsan al-Fatawa) moved from
   level 5 to 2 in `books-hanafi` and `books-fiqh`, because most students in Deobandi curricula know them.
+- Rarity (second audit, applied except for the Deobandi fatwa books above): 86 more fiqh books in
+  the four school lists regraded by how widely each is known (beginner primers to 1-2, standard
+  commentaries to 3, glosses and fatwa collections to 4); al-Jami' of al-Khallal (lost original)
+  moved from 5 to 6. `books-fiqh` follows the school lists. This reverses earlier gradings in
+  this PR's own first pass; the audit is an unreviewed AI report, so a qualified reviewer should
+  check it.
 - Rarity: too many answers sat at level 6 (Shaykh al-Islam), e.g. 236 of 506 on `books-fiqh`.
   - Fiqh book questions (`books-fiqh`, `-hanafi`, `-maliki`, `-shafii`, `-hanbali`): level 6 is now
     kept for books that **no longer exist** (known only by name or through quotations). Every book
