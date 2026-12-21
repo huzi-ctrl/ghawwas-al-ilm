@@ -48,6 +48,10 @@ detail.
   answers to `books-fiqh` (al-Asl, al-Ashbah wa al-Naza'ir of al-Suyuti, al-Iqna' of al-Hajjawi,
   al-Muharrar of Majd al-Din, al-Sharh al-Kabir of Ibn Abi 'Umar). `+id` in an include line keeps
   all of an answer's aliases on purpose (used for al-Asl's "Al-Mabsut" in `books-fiqh`).
+- Rarity (owner's feedback): three level-1 books moved to level 2 (Student of Knowledge):
+  Adab al-Mashy ila al-Salah (`books-hanbali`, and `books-fiqh` through its include), and the
+  modern handbooks Mukhtasar al-Fiqh al-Islami and al-Durus al-Muhimmah li-'Ammat al-Ummah
+  (`books-fiqh`). They are known to students of a basic syllabus, not to laymen.
 - Rarity (owner's call): al-Hidayah, its commentaries al-Binayah, Fath al-Qadir and al-'Inayah,
   and Imam Muhammad's al-Asl (al-Mabsut), al-Jami' al-Saghir and al-Jami' al-Kabir moved from
   level 3 to 2 in `books-hanafi` and `books-fiqh`: students meet them alongside al-Hidayah in the
