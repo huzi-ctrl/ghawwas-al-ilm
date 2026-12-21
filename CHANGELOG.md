@@ -14,6 +14,9 @@ detail.
   fiqh and Hanafi book questions (level 6, next to its commentary). Checked against three
   independent sources, named in the entry (Ençakar's 2017 article, Hajji Khalifah's Kashf al-Zunun,
   and an edited Hanafi text quoting it); not flagged `?`, as the owner asked for no separate review.
+- Rarity (owner's call): the six Deobandi fatwa collections (Imdad al-Fatawa, Fatawa Rashidiyyah,
+  Kifayat al-Mufti, Fatawa Dar al-'Ulum Deoband, Fatawa Mahmudiyyah, Ahsan al-Fatawa) moved from
+  level 5 to 2 in `books-hanafi` and `books-fiqh`, because most students in Deobandi curricula know them.
 - Rarity: too many answers sat at level 6 (Shaykh al-Islam), e.g. 236 of 506 on `books-fiqh`.
   - Fiqh book questions (`books-fiqh`, `-hanafi`, `-maliki`, `-shafii`, `-hanbali`): level 6 is now
     kept for books that **no longer exist** (known only by name or through quotations). Every book

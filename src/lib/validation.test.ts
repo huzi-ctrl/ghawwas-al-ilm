@@ -139,6 +139,13 @@ describe("typos and plurals", () => {
     expect(level("Fath al-Qadir")).toBe(3);
     expect(level("Radd al-Muhtar")).toBe(4);
     expect(level("Al-'Utbiyyah")).toBe(6);
+    // Deobandi fatwa collections are known to most students in that curriculum
+    expect(level("Fatawa Rashidiyyah")).toBe(2);
+    expect(level("Imdad al-Fatawa")).toBe(2);
+    expect(level("Kifayat al-Mufti")).toBe(2);
+    expect(level("Fatawa Mahmudiyyah")).toBe(2);
+    expect(level("Ahsan al-Fatawa")).toBe(2);
+    expect(level("Fatawa Dar al-'Ulum Deoband")).toBe(2);
   });
 
   it("accepts plurals of English answers", () => {
