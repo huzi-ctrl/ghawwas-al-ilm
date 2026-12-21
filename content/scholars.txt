@@ -261,7 +261,7 @@ Ibn Rushd | A Maliki scholar. | Averroes
 prompt: Name a Hanafi scholar
 ar: اذكر عالمًا حنفيًّا
 difficulty: hard
-source: Scholars of the Hanafi school.
+source: Scholars of the Hanafi school; al-Laknawi, al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya (Cairo, 1324 AH; OpenITI text of Shamela 132617). Levels: Wikipedia's List of Hanafis = 3, al-Zirikli's al-A'lam = 4, otherwise 5 (6 when Laknawi gives no death year and no works).
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, hanafi, al-hanafi, allama, hazrat, hadrat
 answers:
 level: 1
@@ -284,6 +284,16 @@ Muhammad Taqi Usmani | محمد تقي العثماني | Taqi Usmani; Mufti Taq
 Mufti Muhammad Shafi' | المفتي محمد شفيع | Mufti Shafi; Muhammad Shafi Usmani
 Ibn Nujaym | ابن نجيم | Ibn Nujaim
 Al-Quduri | القدوري | Quduri
+Al-Khassaf | الخصاف | Khassaf; Ahmad ibn 'Umar al-Khassaf; Abu Bakr al-Khassaf | d. 261 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 29; al-Zirikli, al-A'lam; Wikipedia, List of Hanafis
+Ahmad ibn Muhammad al-Ghaznawi | أحمد بن محمد الغزنوي | Jamal al-Din al-Ghaznawi | d. 593 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 40; Wikipedia, List of Hanafis
+Al-Hakim al-Samarqandi | الحكيم السمرقندي | Ishaq ibn Muhammad al-Samarqandi; Abu al-Qasim al-Hakim | d. 345 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 44; al-Zirikli, al-A'lam; Wikipedia, List of Hanafis
+'Abd Allah ibn al-Mubarak | عبد الله بن المبارك | Ibn al-Mubarak | d. 181 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 103; al-Zirikli, al-A'lam; Wikipedia, List of Hanafis
+Sadr al-Shari'a al-Asghar | صدر الشريعة الأصغر | Sadr al-Shari'ah; 'Ubayd Allah ibn Mas'ud al-Mahbubi; Sadr al-Shari'a al-Thani | d. 747 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 109; al-Zirikli, al-A'lam; Wikipedia, List of Hanafis
+Najm al-Din 'Umar al-Nasafi | نجم الدين عمر النسفي | Abu Hafs 'Umar al-Nasafi; Mufti al-Thaqalayn; 'Umar ibn Muhammad al-Nasafi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 149; Wikipedia, List of Hanafis
+Shams al-Din al-Fanari | شمس الدين الفناري | Al-Fanari; Molla Fenari; Muhammad ibn Hamzah al-Fanari | d. 834 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 166; al-Zirikli, al-A'lam; Wikipedia, List of Hanafis
+Abu al-Yusr al-Bazdawi | أبو اليسر البزدوي | Sadr al-Islam al-Bazdawi; Muhammad ibn Muhammad al-Bazdawi | d. 493 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 188; al-Zirikli, al-A'lam; Wikipedia, List of Hanafis
+Akmal al-Din al-Babarti | أكمل الدين البابرتي | Al-Babarti; Babarti; Muhammad ibn Muhammad al-Babarti | d. 686 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 195; al-Zirikli, al-A'lam; Wikipedia, List of Hanafis
+Abu Sulayman al-Juzjani | أبو سليمان الجوزجاني | Musa ibn Sulayman al-Juzjani; Al-Juzajani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 216; Wikipedia, List of Hanafis
 level: 4
 Al-Jassas | الجصاص | Jassas
 Al-Karkhi | الكرخي | Karkhi
@@ -296,6 +306,131 @@ Anwar Shah Kashmiri | أنور شاه الكشميري | Kashmiri
 Ahmad Rida Khan | أحمد رضا خان | Ahmad Raza Khan
 Al-Shurunbulali | الشرنبلالي
 Muhammad Qasim Nanotvi | محمد قاسم النانوتوي | Nanotvi
+Abu Ishaq al-Saffar | أبو إسحاق الصفار | Ibrahim ibn Isma'il al-Saffar; Al-Zahid al-Saffar | d. 534 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 7; al-Zirikli, al-A'lam
+Najm al-Din al-Tarsusi | نجم الدين الطرسوسي | Ibrahim ibn 'Ali al-Tarsusi; Al-Tarsusi | d. 758 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 10; al-Zirikli, al-A'lam
+Shihab al-Din al-'Ayntabi | شهاب الدين العينتابي | Ahmad ibn Ibrahim al-'Ayntabi | d. 767 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 13; al-Zirikli, al-A'lam
+Zahir al-Din al-Timurtashi | ظهير الدين التمرتاشي | Ahmad ibn Isma'il al-Timurtashi | d. 610 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 15; al-Zirikli, al-A'lam
+Ahmad ibn 'Uthman al-Mardini | أحمد بن عثمان المارديني | Ahmad ibn 'Uthman al-Turkmani | d. 744 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 25; al-Zirikli, al-A'lam
+Ibn al-Sa'ati | ابن الساعاتي | Muzaffar al-Din ibn al-Sa'ati; Ahmad ibn 'Ali ibn Tha'lab | d. 694 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 26; al-Zirikli, al-A'lam
+Sharaf al-Din Ahmad ibn Mansur | أحمد بن علي بن منصور | Ahmad ibn 'Ali ibn Mansur al-Dimashqi | d. 783 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 28; al-Zirikli, al-A'lam
+Al-Natifi | الناطفي | Abu al-'Abbas al-Natifi; Ahmad ibn Muhammad al-Natifi | d. 446 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 36; al-Zirikli, al-A'lam
+Al-'Attabi | العتابي | Zahid al-Din al-'Attabi; Abu Nasr al-'Attabi | d. 586 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 36; al-Zirikli, al-A'lam
+Al-Shumunni | الشمني | Taqi al-Din al-Shumunni; Ahmad ibn Muhammad al-Shumunni | d. 872 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 37; al-Zirikli, al-A'lam
+Al-Aqta' | الأقطع | Ahmad ibn Muhammad al-Aqta' | d. 474 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 40; al-Zirikli, al-A'lam
+Nur al-Din al-Sabuni | نور الدين الصابوني | Ahmad ibn Mahmud al-Sabuni | d. 580 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 42; al-Zirikli, al-A'lam
+Jamal al-Islam al-Karabisi | جمال الإسلام الكرابيسي | As'ad ibn Muhammad al-Karabisi; Abu al-Muzaffar al-Karabisi | d. 570 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 45; al-Zirikli, al-A'lam
+Isma'il ibn Hammad | إسماعيل بن حماد | Grandson of Abu Hanifah | d. 212 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 46; al-Zirikli, al-A'lam
+Al-Itqani | الإتقاني | Amir Katib al-Itqani; Qiwam al-Din al-Itqani | d. 758 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 50; al-Zirikli, al-A'lam
+Bishr al-Marisi | بشر المريسي | Bishr ibn Ghiyath al-Marisi | d. 218 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 54; al-Zirikli, al-A'lam
+Bakkar ibn Qutaybah | بكار بن قتيبة | Al-Qadi Bakkar | d. 270 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 55; al-Zirikli, al-A'lam
+Al-Mustaghfiri | المستغفري | Ja'far ibn Muhammad al-Mustaghfiri; Abu al-'Abbas al-Mustaghfiri | d. 432 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 57; al-Zirikli, al-A'lam
+Al-Sighnaqi | السغناقي | Husam al-Din al-Sighnaqi; Al-Hasan ibn 'Ali al-Sighnaqi | d. 711 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 62; al-Zirikli, al-A'lam
+Al-Saghani | الصغاني | Radi al-Din al-Saghani; Al-Hasan ibn Muhammad al-Saghani | d. 650 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 63; al-Zirikli, al-A'lam
+Hasan Chalabi | حسن جلبي | Hasan Celebi; Hasan Chalabi ibn Muhammad Shah | d. 886 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 64; al-Zirikli, al-A'lam
+Qadikhan | قاضيخان | Qadi Khan; Fakhr al-Din Qadikhan; Al-Hasan ibn Mansur al-Uzjandi | d. 592 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 64; al-Zirikli, al-A'lam
+Abu 'Ali al-Nasafi | أبو علي النسفي | Al-Husayn ibn Khidr al-Nasafi | d. 424 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 66; al-Zirikli, al-A'lam
+Al-Saymari | الصيمري | Abu 'Abd Allah al-Saymari; Al-Husayn ibn 'Ali al-Saymari | d. 436 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 67; al-Zirikli, al-A'lam
+Hafs ibn Ghiyath | حفص بن غياث | Hafs ibn Ghiyath al-Nakha'i | d. 194 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 68; al-Zirikli, al-A'lam
+Khidr Bey | خضر بيك | Khidr Bey ibn Jalal al-Din | d. 863 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 70; al-Zirikli, al-A'lam
+Sa'di Chalabi | سعدي جلبي | Sa'd Allah ibn 'Isa; Sa'di Efendi; Sadi Celebi | d. 945 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 78; al-Zirikli, al-A'lam
+Abu al-Su'ud | أبو السعود العمادي | Ebussuud; Abu al-Su'ud Efendi; Abu al-Su'ud al-'Imadi | d. 982 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 81; al-Zirikli, al-A'lam
+Abu al-'Ala' al-Istuwa'i | أبو العلاء الاستوائي | Sa'id ibn Muhammad al-Istuwa'i | d. 432 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 83; al-Zirikli, al-A'lam
+Iftikhar al-Din Tahir al-Bukhari | طاهر بن أحمد البخاري | Tahir ibn Ahmad al-Bukhari; Iftikhar al-Din al-Bukhari | d. 542 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 84; al-Zirikli, al-A'lam
+'Ali ibn Ibrahim al-Ghaznawi | عالي بن إبراهيم الغزنوي | Nasir al-Din al-Ghaznawi; Abu 'Ali al-Ghaznawi | d. 582 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 85; al-Zirikli, al-A'lam
+Abu Khazim al-Qadi | أبو خازم القاضي | 'Abd al-Hamid ibn 'Abd al-'Aziz; Abu Khazim | d. 292 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 86; al-Zirikli, al-A'lam
+Nur al-Din Jami | نور الدين الجامي | Jami; 'Abd al-Rahman Jami; 'Abd al-Rahman ibn Ahmad al-Jami | d. 898 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 86; al-Zirikli, al-A'lam
+Mu'ayyadzadah | مؤيد زاده | 'Abd al-Rahman ibn 'Ali al-Amasi; Muayyadzade | d. 922 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 89; al-Zirikli, al-A'lam
+Abu al-Mafakhir al-Kardari | أبو المفاخر الكردري | 'Abd al-Ghafur ibn Luqman al-Kardari | d. 562 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 98; al-Zirikli, al-A'lam
+'Abd al-Qadir al-Qurashi | عبد القادر القرشي | Abu Muhammad al-Qurashi; 'Abd al-Qadir ibn Muhammad al-Qurashi | d. 775 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 99; al-Zirikli, al-A'lam
+'Abd al-Karim al-Halabi | عبد الكريم الحلبي | 'Abd al-Karim ibn 'Abd al-Nur al-Halabi | d. 735 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 100; al-Zirikli, al-A'lam
+Abu Muhammad al-Nasihi | أبو محمد الناصحي | 'Abd Allah ibn al-Husayn al-Nasihi | d. 447 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 102; al-Zirikli, al-A'lam
+Al-Ustadh al-Sabadhmuni | الأستاذ السبذموني | 'Abd Allah ibn Muhammad al-Harithi; Al-Harithi al-Sabadhmuni | d. 340 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 104; al-Zirikli, al-A'lam
+Ibn Malak | ابن ملك | 'Abd al-Latif ibn 'Abd al-'Aziz ibn Malak; Ibn Malik al-Hanafi | d. 801 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 107; al-Zirikli, al-A'lam
+Abu Sa'd al-Harawi | أبو سعد الهروي | 'Abd al-Majid ibn Isma'il al-Harawi | d. 537 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 112; al-Zirikli, al-A'lam
+Abu al-Qasim ibn Burhan al-'Ukbari | ابن برهان العكبري | 'Abd al-Wahid ibn 'Ali al-'Ukbari | d. 456 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 113; al-Zirikli, al-A'lam
+Ibn Wahban | ابن وهبان | 'Abd al-Wahhab ibn Ahmad ibn Wahban; Amin al-Dawla ibn Wahban | d. 768 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 113; al-Zirikli, al-A'lam
+Fakhr al-Din 'Uthman al-Mardini | عثمان بن إبراهيم المارديني | 'Uthman ibn Ibrahim al-Turkmani | d. 731 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 115; al-Zirikli, al-A'lam
+'Ala' al-Din al-Jamali | علاء الدين الجمالي | 'Ali ibn Ahmad al-Jamali | d. 932 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 117; al-Zirikli, al-A'lam
+'Ali ibn Makki al-Razi | علي بن مكي الرازي | Husam al-Din 'Ali ibn Ahmad al-Razi | d. 598 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 118; al-Zirikli, al-A'lam
+'Ala' al-Din al-Farisi | علاء الدين الفارسي | 'Ali ibn Balban al-Farisi; Ibn Balban | d. 739 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 118; al-Zirikli, al-A'lam
+'Ali ibn al-Ja'd | علي بن الجعد | 'Ali ibn al-Ja'd al-Jawhari | d. 230 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 119; al-Zirikli, al-A'lam
+Abu al-Hasan al-Naysaburi al-Hanafi | أبو الحسن النيسابوري | 'Ali ibn al-Hasan al-Naysaburi | d. 484 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 120; al-Zirikli, al-A'lam
+Al-Sughdi | السغدي | Rukn al-Islam al-Sughdi; 'Ali ibn al-Husayn al-Sughdi | d. 461 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 121; al-Zirikli, al-A'lam
+'Ala' al-Din ibn al-Turkmani | علاء الدين بن التركماني | 'Ali ibn 'Uthman al-Mardini; Ibn al-Turkmani | d. 750 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 123; al-Zirikli, al-A'lam
+Abu al-Qasim al-Simnani | أبو القاسم السمناني | 'Ali ibn Muhammad al-Simnani | d. 499 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 123; al-Zirikli, al-A'lam
+Shaykh al-Islam al-Isbijabi | شيخ الإسلام الإسبيجابي | 'Ali ibn Muhammad al-Isbijabi; 'Ali al-Isbijabi | d. 535 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 124; al-Zirikli, al-A'lam
+'Ali ibn Muhammad al-Qarusi | علي بن محمد القاروسي |  | d. 708 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 124; al-Zirikli, al-A'lam
+Hamid al-Din al-Darir | حميد الدين الضرير | 'Ali ibn Muhammad al-Ramishi | d. 666 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 125; al-Zirikli, al-A'lam
+Al-Sayyid al-Sharif al-Jurjani | السيد الشريف الجرجاني | Al-Sharif al-Jurjani; Jurjani; 'Ali ibn Muhammad al-Jurjani | d. 816 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 125; al-Zirikli, al-A'lam
+Nur al-Din al-Hasiri | نور الدين الحاصري | 'Ali ibn Muhammad al-Hasiri | d. 749 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 137; al-Zirikli, al-A'lam
+Abu al-Qasim al-Tanukhi | أبو القاسم التنوخي | 'Ali ibn Muhammad al-Tanukhi | d. 342 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 137; al-Zirikli, al-A'lam
+'Ala' al-Din 'Ali al-Fanari | علي بن يوسف الفناري | 'Ali ibn Yusuf Bali al-Fanari | d. 903 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 139; al-Zirikli, al-A'lam
+Ibn al-'Adim | ابن العديم | Kamal al-Din ibn al-'Adim; 'Umar ibn Ahmad ibn al-'Adim | d. 660 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 147; al-Zirikli, al-A'lam
+Husam al-Din 'Umar ibn Mazah | عمر بن عبد العزيز بن مازه | Al-Sadr al-Shahid; 'Umar ibn 'Abd al-'Aziz ibn Mazah | d. 536 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 149; al-Zirikli, al-A'lam
+Jalal al-Din al-Khabbazi | جلال الدين الخبازي | Al-Khabbazi; 'Umar ibn Muhammad al-Khabbazi | d. 691 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 151; al-Zirikli, al-A'lam
+Majd al-Din al-Qasim ibn al-Husayn | القاسم بن الحسين الخوارزمي | Al-Qasim ibn al-Husayn al-Khwarizmi | d. 617 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 153; al-Zirikli, al-A'lam
+Muhyi al-Din al-Niksari | محيي الدين النكساري | Muhammad ibn Ibrahim al-Niksari | d. 901 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 155; al-Zirikli, al-A'lam
+Nasir al-Din al-Qunawi | ناصر الدين القونوي | Muhammad ibn Ahmad al-Qunawi | d. 764 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 156; al-Zirikli, al-A'lam
+Muhammad ibn Ahmad al-Mardini | محمد بن أحمد المارديني | Muhammad ibn Ahmad al-Turkmani | d. 749 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 156; al-Zirikli, al-A'lam
+Zahir al-Din al-Bukhari | ظهير الدين البخاري | Muhammad ibn Ahmad al-Bukhari al-Muhtasib | d. 619 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 156; al-Zirikli, al-A'lam
+Abu Ja'far al-Simnani | أبو جعفر السمناني | Muhammad ibn Ahmad al-Simnani | d. 444 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 159; al-Zirikli, al-A'lam
+Al-Kalabadhi | الكلاباذي | Abu Bakr al-Kalabadhi; Muhammad ibn Ishaq al-Kalabadhi | d. 380 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 161; al-Zirikli, al-A'lam
+Imamzadah al-Jawghi | إمام زاده الجوغي | Muhammad ibn Abi Bakr al-Jawghi; Imam Zadah | d. 573 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 161; al-Zirikli, al-A'lam
+Bakr Khwaharzadah | بكر خواهر زاده | Khwaharzadah; Khwaharzada; خواهر زاده; Muhammad ibn al-Husayn al-Bukhari; Bakr Khwaharzada | d. 483 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 163; al-Zirikli, al-A'lam
+Al-Kafiyaji | الكافيجي | Muhyi al-Din al-Kafiyaji; Muhammad ibn Sulayman al-Kafiyaji | d. 879 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 169; al-Zirikli, al-A'lam
+Muhammad ibn Sama'ah | محمد بن سماعة | Ibn Sama'ah | d. 233 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 170; al-Zirikli, al-A'lam
+Ibn Shuja' al-Thalji | ابن شجاع الثلجي | Muhammad ibn Shuja' al-Thalji | d. 266 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 171; al-Zirikli, al-A'lam
+Sadr al-Din al-Khilati | صدر الدين الخلاطي | Muhammad ibn 'Abbad al-Khilati | d. 652 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 172; al-Zirikli, al-A'lam
+Shams al-Din ibn al-Sa'igh | ابن الصائغ | Muhammad ibn 'Abd al-Rahman ibn al-Sa'igh; Ibn al-Sa'igh al-Hanafi | d. 776 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 175; al-Zirikli, al-A'lam
+Al-Sinjari | السنجاري | Muhammad ibn 'Abd al-Rahman al-Samarqandi | d. 721 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 175; al-Zirikli, al-A'lam
+'Ala' al-Din Muhammad ibn 'Abd al-Rahman | محمد بن عبد الرحمن البخاري |  | d. 546 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 175; al-Zirikli, al-A'lam
+Abu 'Abd Allah al-Zahid al-Bukhari | أبو عبد الله الزاهد |  | d. 546 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 176; al-Zirikli, al-A'lam
+'Ala' al-Din al-Asmandi | علاء الدين الأسمندي | Muhammad ibn 'Abd al-Rashid al-Asmandi; Abu Hamid al-Asmandi | d. 552 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 176; al-Zirikli, al-A'lam
+Muhammad ibn 'Abd Allah al-Ansari | محمد بن عبد الله الأنصاري | Al-Ansari; Muhammad ibn 'Abd Allah ibn al-Muthanna | d. 215 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 179; al-Zirikli, al-A'lam
+Abu al-Husayn al-Nasihi | أبو الحسين الناصحي | Muhammad ibn 'Abd Allah al-Nasihi | d. 484 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 179; al-Zirikli, al-A'lam
+Abu 'Abd Allah al-Damghani | أبو عبد الله الدامغاني | Muhammad ibn 'Ali al-Damghani; Al-Damghani | d. 478 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 182; al-Zirikli, al-A'lam
+Muhammad ibn Qutb al-Din al-Izniqi | محمد بن قطب الدين الإزنيقي | Qutb al-Din-zadah al-Izniqi | d. 885 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 185; al-Zirikli, al-A'lam
+Muhammad ibn Muhammad al-Sinjari | محمد بن محمد السنجاري |  | d. 749 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 186; al-Zirikli, al-A'lam
+Al-Bazzazi | البزازي | Hafiz al-Din al-Bazzazi; Ibn al-Bazzaz al-Kardari; Muhammad ibn Muhammad ibn Shihab al-Kardari | d. 827 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 187; al-Zirikli, al-A'lam
+Husam al-Din al-Akhsikathi | حسام الدين الأخسيكثي | Al-Akhsikathi; Muhammad ibn Muhammad al-Akhsikathi | d. 644 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 188; al-Zirikli, al-A'lam
+Radi al-Din al-Sarakhsi | رضي الدين السرخسي | Muhammad ibn Muhammad al-Sarakhsi; Sahib al-Muhit |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 188; al-Zirikli, al-A'lam
+? Jamal al-Din al-Aqsara'i | جمال الدين الأقسرائي | Muhammad ibn Muhammad al-Aqsara'i | d. 768 AH; Check the reading: the print has al-Ansara'i, read here as al-Aqsara'i | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 191; al-Zirikli, al-A'lam
+Burhan al-Din al-Nasafi | برهان الدين النسفي | Abu al-Fadl al-Nasafi; Al-Burhan al-Nasafi | d. 687 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 194; al-Zirikli, al-A'lam
+Rukn al-Din al-'Amidi | ركن الدين العميدي | Muhammad ibn Muhammad al-'Amidi al-Samarqandi | d. 614 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 200; al-Zirikli, al-A'lam
+Majd al-Din al-Ustrushani | مجد الدين الأستروشني | Al-Ustrushani; Muhammad ibn Mahmud al-Ustrushani | d. 632 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 200; al-Zirikli, al-A'lam
+Abu al-Mu'ayyad al-Khwarizmi | أبو المؤيد الخوارزمي | Muhammad ibn Mahmud al-Khwarizmi; Al-Khatib al-Khwarizmi | d. 655 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 200; al-Zirikli, al-A'lam
+'Ala' al-Din al-Tarjumani | علاء الدين الترجماني | Muhammad ibn Mahmud al-Tarjumani | d. 643 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201; al-Zirikli, al-A'lam
+Muhammad ibn Mustafa ibn al-Hajj Hasan | محمد بن مصطفى بن الحاج حسن |  | d. 911 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201; al-Zirikli, al-A'lam
+Fakhr al-Din Khwajah Hasan | محمد بن مصطفى بن زكريا | Muhammad ibn Mustafa al-Turki | d. 713 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201; al-Zirikli, al-A'lam
+Abu 'Abd Allah al-Jurjani | أبو عبد الله الجرجاني | Muhammad ibn Yahya al-Jurjani | d. 397 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202; al-Zirikli, al-A'lam
+Shams al-Din al-Qunawi | شمس الدين القونوي | Muhammad ibn Yusuf al-Qunawi | d. 788 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202; al-Zirikli, al-A'lam
+Shams al-Din al-Larandi | شمس الدين اللارندي | Mahmud ibn Ahmad al-Larandi | d. 720 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 205; al-Zirikli, al-A'lam
+Jamal al-Din al-Hasiri | جمال الدين الحصيري | Al-Hasiri; Mahmud ibn Ahmad al-Hasiri; Abu al-Mahamid al-Hasiri | d. 636 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 205; al-Zirikli, al-A'lam
+Burhan al-Din Mahmud ibn Mazah | برهان الدين محمود بن مازه | Mahmud ibn Ahmad ibn Mazah; Sahib al-Muhit al-Burhani | d. 616 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 205; al-Zirikli, al-A'lam
+Jamal al-Din al-Qunawi | جمال الدين القونوي | Abu al-Thana' al-Qunawi; Mahmud ibn Ahmad al-Qunawi | d. 777 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 207; al-Zirikli, al-A'lam
+'Imad al-Din Abu al-Mahamid | محمود بن أحمد بن أبي الحسن |  | d. 607 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208; al-Zirikli, al-A'lam
+'Ala' al-Din al-Harithi | علاء الدين الحارثي | Mahmud ibn 'Ubayd Allah al-Harithi al-Marwazi | d. 606 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 209; al-Zirikli, al-A'lam
+Al-Zamakhshari | الزمخشري | Zamakhshari; Jar Allah al-Zamakhshari; Mahmud ibn 'Umar al-Zamakhshari | d. 538 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 209; al-Zirikli, al-A'lam
+Abu al-Mahamid al-Lu'lu'i | أبو المحامد اللؤلؤي | Mahmud ibn Muhammad al-Lu'lu'i | d. 671 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 210; al-Zirikli, al-A'lam
+Shams al-Din al-Kalabadhi al-Fardi | شمس الدين الكلاباذي | Mahmud ibn Abi Bakr al-Kalabadhi; Al-Fardi | d. 700 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 210; al-Zirikli, al-A'lam
+Mukhtar al-Zahidi | مختار الزاهدي | Najm al-Din al-Zahidi; Al-Zahidi; Mukhtar ibn Mahmud al-Zahidi | d. 658 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 212; al-Zirikli, al-A'lam
+Mustafa ibn Yusuf al-Bursawi | مصطفى بن يوسف البرسوي | Muslih al-Din al-Bursawi; Khwajah-zadah | d. 893 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 214; al-Zirikli, al-A'lam
+Jamal al-Din al-Yazdi | جمال الدين اليزدي | Al-Mutahhar ibn al-Husayn al-Yazdi | d. 559 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 215; al-Zirikli, al-A'lam
+Abu Muhammad Mansur al-Khwarizmi | منصور بن أحمد الخوارزمي |  | d. 775 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 215; al-Zirikli, al-A'lam
+Muslih al-Din al-Tabrizi | مصلح الدين التبريزي | Musa ibn Muhammad al-Tabrizi | d. 733 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 216; al-Zirikli, al-A'lam
+Abu al-Mu'in al-Nasafi | أبو المعين النسفي | Maymun ibn Muhammad al-Nasafi; Abu al-Mu'in al-Makhuli | d. 508 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 216; al-Zirikli, al-A'lam
+Al-Mutarrizi | المطرزي | Nasir ibn 'Abd al-Sayyid al-Mutarrizi; Abu al-Fath al-Mutarrizi | d. 610 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 218; al-Zirikli, al-A'lam
+Waki' ibn al-Jarrah | وكيع بن الجراح | Waki' | d. 197 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 222; al-Zirikli, al-A'lam
+Hibat Allah al-Tarazi | هبة الله الطرازي | Hibat Allah ibn Ahmad al-Tarazi | d. 733 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 223; al-Zirikli, al-A'lam
+Hilal al-Ra'y | هلال الرأي | Hilal ibn Yahya al-Basri | d. 245 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 223; al-Zirikli, al-A'lam
+Yahya ibn Aktham | يحيى بن أكثم | Al-Qadi Yahya ibn Aktham | d. 242 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 224; al-Zirikli, al-A'lam
+Ibn Abi Za'idah | يحيى بن زكريا بن أبي زائدة | Yahya ibn Zakariyya ibn Abi Za'idah | d. 182 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 224; al-Zirikli, al-A'lam
+Ya'qub al-Nikdi | يعقوب النكدي | Ya'qub ibn Idris al-Nikdi; Qara Ya'qub | d. 833 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 226; al-Zirikli, al-A'lam
+Najm al-Din al-Khassi | نجم الدين الخاصي | Yusuf ibn Ahmad al-Khassi | d. 634 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 226; al-Zirikli, al-A'lam
+Yusuf ibn Khalid al-Samti | يوسف بن خالد السمتي |  | d. 190 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 227; al-Zirikli, al-A'lam
+Sinan Pasha | سنان باشا | Yusuf ibn Khidr Bey; Yusuf Sinan Pasha | d. 891 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 228; al-Zirikli, al-A'lam
+Jamal al-Din al-Zayla'i | جمال الدين الزيلعي | Yusuf ibn 'Abd Allah al-Zayla'i | d. 762 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 228; al-Zirikli, al-A'lam
+Al-Sakkaki | السكاكي | Siraj al-Din al-Sakkaki; Yusuf ibn Muhammad al-Sakkaki | d. 626 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 231; al-Zirikli, al-A'lam
 level: 5
 Zahid al-Kawthari | زاهد الكوثري | Al-Kawthari; Muhammad Zahid al-Kawthari; الكوثري; محمد زاهد الكوثري
 Al-Dabusi | الدبوسي
@@ -315,6 +450,235 @@ Ibrahim al-Halabi | إبراهيم الحلبي
 Ahmad al-Tahtawi | أحمد الطحطاوي | Al-Tahtawi
 Kifayatullah Dehlawi | كفاية الله الدهلوي | Mufti Kifayatullah; Kifayat Allah Dihlawi | Author of Kifayat al-Mufti (d. 1952) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Mahmud Hasan Gangohi | محمود حسن الكنكوهي | Mufti Mahmood Hasan Gangohi; Mahmood Gangohi | Fatawa Mahmudiyyah (d. 1996) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Al-Sayyid Ibrahim | السيد إبراهيم |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 9
+Radi al-Din al-Qunawi | رضي الدين القونوي | Ibrahim ibn Sulayman al-Qunawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 9
+Ibrahim ibn Rustam | إبراهيم بن رستم | Ibrahim ibn Rustam al-Marwazi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 9
+Ibrahim al-Dihistani | إبراهيم الدهستاني | Ibrahim ibn Muhammad al-Dihistani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 11
+Ibrahim ibn Yusuf al-Balkhi | إبراهيم بن يوسف البلخي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 11
+Abu al-'Abbas al-Saruji | أبو العباس السروجي | Ahmad ibn Ibrahim al-Saruji |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 13
+Ahmad ibn Abi 'Imran | أحمد بن أبي عمران | Abu Ja'far ibn Abi 'Imran |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 14
+Abu Bakr al-Juzjani | أبو بكر الجوزجاني | Ahmad ibn Ishaq al-Juzjani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 14
+Abu Nasr al-Saffar | أبو نصر الصفار | Ahmad ibn Ishaq al-Saffar |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 14
+Burhan al-Din Ahmad ibn As'ad | أحمد بن أسعد البخاري | Ahmad ibn As'ad al-Bukhari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 15
+Ibn al-Zarkashi al-Hanafi | ابن الزركشي | Ahmad ibn al-Hasan ibn al-Zarkashi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 16
+Jalal al-Din al-Razi al-Hanafi | جلال الدين الرازي | Ahmad ibn al-Hasan al-Razi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 16
+Abu Hamid al-Marwazi al-Hanafi | أبو حامد المروزي | Ahmad ibn al-Hasan al-Marwazi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 18
+Abu Hafs al-Kabir | أبو حفص الكبير | Ahmad ibn Hafs al-Bukhari; Abu Hafs al-Bukhari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 18
+Ahmad Pasha ibn Khidr Bey | أحمد باشا بن خضر بيك | Ahmad Pasha |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 21
+Taqi al-Din Ahmad ibn Abi al-'Izz | أحمد بن سليمان بن أبي العز | Ahmad ibn Sulayman ibn Wahb |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 22
+Abu Nasr al-Righadmuni | أبو نصر الريغدموني | Ahmad ibn 'Abd al-Rahman al-Righadmuni |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 23
+Qiwam al-Din Ahmad al-Bukhari | قوام الدين البخاري | Ahmad ibn 'Abd al-Rashid al-Bukhari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 24
+Taj al-Din ibn Mazah | تاج الدين بن مازه | Ahmad ibn 'Abd al-'Aziz ibn Mazah; Al-Sadr al-Sa'id |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 24
+Sadr al-Shari'a al-Akbar | صدر الشريعة الأكبر | Ahmad ibn 'Ubayd Allah al-Mahbubi; Shams al-Din al-Mahbubi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 25
+Ahmad al-Qirimi | أحمد القريمي | Ahmad ibn 'Abd Allah al-Qirimi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 25
+Ibn al-Fasih | ابن الفصيح | Ahmad ibn 'Ali al-Hamadhani; Fakhr al-Din ibn al-Fasih |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 26
+Al-Zahir al-Balkhi | الظهير البلخي | Ahmad ibn 'Ali al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 27
+Abu Bakr al-Warraq | أبو بكر الوراق | Abu Bakr al-Warraq al-Tirmidhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 27
+Al-Majd al-Nasafi | المجد النسفي | Ahmad ibn Abi Hafs al-Nasafi; Abu al-Layth al-Nasafi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 29
+Shams al-Din al-'Uqayli | شمس الدين العقيلي | Ahmad ibn Muhammad al-'Uqayli |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 30
+Abu Mansur al-Istuwa'i | أبو منصور الاستوائي | Ahmad ibn Muhammad ibn Sa'id al-Istuwa'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 34
+Abu 'Amr al-Tabari | أبو عمرو الطبري | Ahmad ibn Muhammad al-Tabari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 35
+Qadi al-Haramayn | قاضي الحرمين | Ahmad ibn Muhammad al-Naysaburi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 36
+Abu al-'Abbas al-Birti | أبو العباس البرتي | Ahmad ibn Muhammad al-Birti |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 37
+Sadr al-A'imma al-Bazdawi | صدر الأئمة البزدوي | Abu al-Ma'ali al-Bazdawi; Ahmad ibn Muhammad al-Bazdawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 39
+Abu al-Badi' al-Makhuli | أبو البديع المكحولي | Ahmad ibn Muhammad ibn Makhul |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 40
+Muwaffaq al-Din Ahmad ibn Muhammad | موفق الدين أحمد بن محمد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 41
+Humam al-Din al-Hasiri | همام الدين الحصيري | Ahmad ibn Mahmud al-Hasiri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 41
+Abu al-'Abbas al-Qunawi | أبو العباس القونوي | Ahmad ibn Mas'ud al-Qunawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 42
+Al-Khayali | الخيالي | Shams al-Din al-Khayali; Ahmad ibn Musa al-Khayali |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 43
+Ahmad ibn 'Amr al-Bajali | أحمد بن عمرو البجلي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 44
+As'ad ibn al-Naji Bey | أسعد بن الناجي بيك |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 45
+Abu Ibrahim al-Saffar | أبو إبراهيم الصفار | Isma'il ibn Ahmad al-Saffar |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 46
+Abu Muhammad Isma'il ibn al-Hasan | إسماعيل بن الحسن |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 46
+Taj al-Din Isma'il ibn Khalil | تاج الدين إسماعيل بن خليل |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 46
+Rashid al-Din al-Qurashi | رشيد الدين القرشي | Isma'il ibn 'Uthman al-Qurashi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 46
+Isma'il al-Kamari | إسماعيل الكماري | Isma'il ibn Muhammad al-Hajjaji |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 47
+? Shams al-Din al-Kurani | شمس الدين الكوراني | Isma'il al-Kurani | Check the identification: Laknawi heads this Isma'il, while the Kurani who died in 893 is usually named Ahmad ibn Isma'il | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 48
+Qara Kamal | قره كمال | Isma'il al-Qarabani; Kamal al-Din al-Qarabani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 49
+Ilyas ibn Ibrahim | إلياس بن إبراهيم |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 49
+Baha' al-Din ibn al-Nahhas | بهاء الدين بن النحاس | Ayyub ibn Abi Bakr al-Nahhas |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 52
+Badi' ibn Mansur al-Qazbini | بديع بن منصور القزبني | Fakhr al-Din al-Qazbini |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 54
+Burhan al-Islam al-Zarnuji | برهان الإسلام الزرنوجي | Al-Zarnuji; Zarnuji |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 54
+Bishr ibn al-Walid al-Kindi | بشر بن الوليد الكندي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 54
+Bishr ibn Abi al-Azhar | بشر بن أبي الأزهر | Bishr ibn Yazid al-Naysaburi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 55
+Shams al-A'imma al-Zaranjari | شمس الأئمة الزرنجري | Bakr ibn Muhammad al-Zaranjari; Al-Zaranjari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 56
+Bukayr al-Turki | بكير التركي | Najm al-Din Bukayr al-Nasiri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 56
+Jabir ibn Muhammad al-Khwarizmi | جابر بن محمد الخوارزمي | Iftikhar al-Din al-Khwarizmi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 56
+Abu Ja'far al-Ustrushani | أبو جعفر الأستروشني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 57
+Jalal al-Din al-Kurlani | جلال الدين الكرلاني | Jalal al-Din al-Khwarizmi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 58
+Habib ibn 'Umar al-Farghani | حبيب بن عمر الفرغاني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 59
+Husam al-Din al-'Aliyabadi | حسام الدين العليابادي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 59
+Husam al-Din al-Tuqani | حسام الدين التوقاني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 60
+Husam al-Din al-Hasan ibn Ahmad al-Razi | الحسن بن أحمد الرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 60
+Abu 'Abd Allah al-Za'farani | أبو عبد الله الزعفراني | Al-Hasan ibn Ahmad al-Za'farani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 60
+Hasan al-Samsuni | حسن السامسوني | Al-Hasan ibn 'Abd al-Samad al-Samsuni |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 61
+Zahir al-Din al-Kabir al-Marghinani | ظهير الدين المرغيناني | Al-Hasan ibn 'Ali al-Marghinani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 62
+Abu Thabit al-Bazdawi | أبو ثابت البزدوي | Al-Hasan ibn 'Ali al-Bazdawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 63
+Al-Hakim al-Kashni | الحاكم الكشني | Al-Hasan ibn Nasr al-Kashni |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 65
+Abu al-Hasan al-Rustughfani | أبو الحسن الرستغفني | Al-Rustughfani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 65
+Shihab al-Din al-Kafri | شهاب الدين الكفري | Al-Husayn ibn Sulayman al-Kafri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 66
+Najm al-Din al-Bari'i | نجم الدين البارعي | Al-Husayn ibn Muhammad al-Bari'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 68
+Abu Muti' al-Balkhi | أبو مطيع البلخي | Al-Hakam ibn 'Abd Allah al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 68
+Hammad al-Saffar | حماد الصفار | Hammad ibn Ibrahim al-Saffar; Qiwam al-Din al-Saffar |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 69
+Hamzah al-Qaramani | حمزة القراماني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 69
+Hamid al-Din ibn Afdal al-Din | حميد الدين بن أفضل الدين |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 69
+Khalaf ibn Ayyub | خلف بن أيوب | Khalaf ibn Ayyub al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 71
+Abu al-Saraya al-Qurashi | أبو السرايا القرشي | Khalifah ibn Sulayman al-Khwarizmi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 71
+Khayr al-Din Khalil ibn Qasim | خير الدين خليل بن قاسم |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 71
+Dawud ibn Arslan | داود بن أرسلان | Sharaf al-Din Dawud ibn Arslan |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 72
+Dawud ibn Aghlabak | داود بن أغلبك | Dawud ibn Aghlabak al-Rumi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 72
+Dawud ibn Rushayd | داود بن رشيد | Dawud ibn Rushayd al-Khwarizmi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 72
+Al-Nasir Dawud | داود بن عيسى بن أبي بكر بن أيوب | Dawud ibn 'Isa al-Ayyubi; Al-Malik al-Nasir Dawud |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 73
+Dawud ibn 'Uthman al-Rumi | داود بن عثمان الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 73
+Najm al-Din al-Malati | نجم الدين الملطي | Dawud ibn Marwan al-Malati |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 73
+Radi al-Din al-Naysaburi | رضي الدين النيسابوري | Radi al-Din Munshi al-Nazar |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 73
+Rukn al-A'imma al-Saba'i | ركن الأئمة الصباعي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 74
+Rukn al-Din al-Walijani | ركن الدين الوالجاني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 74
+Zahid Dah Bali | زاهد ده بلي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 74
+Ziyad ibn 'Abd al-Rahman | زياد بن عبد الرحمن |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 77
+Zayn al-Din al-'Ajami | زين الدين العجمي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 77
+Abu Nasr al-Ghaznawi | أبو نصر الغزنوي | Sa'd ibn 'Abd Allah al-Ghaznawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 78
+Sa'd al-Din al-Dayri | سعد الدين الديري | Sa'd ibn Muhammad al-Dayri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 78
+Sadr al-Din Sulayman ibn Wahb | صدر الدين سليمان بن وهب | Abu al-Rabi' Sulayman ibn Abi al-'Izz |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 80
+Sayyid 'Ali al-'Ajami | سيد علي العجمي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 81
+Shaddad ibn Hakim al-Balkhi | شداد بن حكم |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 83
+Sharaf al-Din al-Qirimi | شرف الدين القريمي | Sharaf al-Din ibn Kamal al-Qirimi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 83
+Sa'id ibn Muhammad al-Isbahani | صاعد بن محمد الأصبهاني | Abu al-'Ala' al-Isbahani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 83
+Tahir ibn Islam al-Khwarizmi | طاهر بن إسلام الخوارزمي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 84
+Tahir ibn Sadr al-Islam | طاهر بن صدر الإسلام |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 85
+Najm al-Din Abu Tahir al-Hafsi | أبو طاهر الحفصي | Abu Tahir ibn Muhammad al-Hafsi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 85
+'Abd al-Awwal ibn 'Ali | عبد الأول بن علي | 'Abd al-Awwal ibn Burhan al-Din |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 85
+Abu al-Faraj al-Baghdadi | أبو الفرج البغدادي | 'Abd al-Rahman ibn Shuja' al-Baghdadi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 88
+Al-Tafahni | التفهني | 'Abd al-Rahman ibn 'Ali al-Tafahni |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 88
+Abu Muhammad al-Khabzakhazi | أبو محمد الخبزاخزي | 'Abd al-Rahman ibn al-Fadl al-Khabzakhazi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 91
+Abu Khalifah al-Khwarizmi | أبو خليفة الخوارزمي | 'Abd al-'Aziz ibn 'Abd al-Sayyid al-Khwarizmi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 98
+'Abd al-'Aziz ibn 'Uthman al-Nasafi | عبد العزيز بن عثمان النسفي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 98
+'Abd al-'Aziz ibn 'Ali al-Mardini | عبد العزيز بن علي المارديني | 'Abd al-'Aziz ibn 'Ali al-Turkmani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 98
+Qadiri Chalabi | قادري جلبي | 'Abd al-Qadir Qadiri Chalabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 100
+'Abd al-Karim al-Andaqi | عبد الكريم الأندقي | 'Abd al-Karim ibn Abi Hanifah al-Andaqi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 100
+'Ala' al-Din al-Dinari | علاء الدين الديناري | 'Abd al-Karim ibn Yusuf al-Dinari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 101
+'Abd al-Karim al-Rumi | عبد الكريم الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 101
+Jamal al-Din ibn al-Turkmani | جمال الدين التركماني | 'Abd Allah ibn 'Ali al-Mardini |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 103
+Taj al-Din 'Abd Allah ibn 'Ali | تاج الدين عبد الله بن علي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 103
+Radi al-Din 'Abd Allah ibn al-Muzaffar | عبد الله بن المظفر |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 107
+Jamal al-Din al-Mahbubi | جمال الدين المحبوبي | 'Ubayd Allah ibn Ibrahim al-Mahbubi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 108
+'Abd al-Malik ibn Ibrahim al-Hamadhani | عبد الملك بن إبراهيم الهمداني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 112
+'Abd al-Wahid al-Sirami | عبد الواحد السيرامي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 113
+Abu 'Umar al-Baykandi | أبو عمر البيكندي | 'Uthman ibn 'Ali al-Baykandi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 115
+'Izz al-Din al-Kindi | عز الدين الكندي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 116
+'Isam ibn Yusuf | عصام بن يوسف | 'Isam ibn Yusuf al-Balkhi; Abu 'Ismah al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 116
+'Ala' al-Din al-Aswad | علاء الدين الأسود |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 116
+'Ali ibn Ahmad ibn 'Abd al-Wahid | علي بن أحمد بن عبد الواحد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 117
+Kamal al-Din 'Ali ibn Ahmad | كمال الدين علي بن أحمد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 117
+Abu al-Qasim al-Yazdi | أبو القاسم اليزدي | 'Ali ibn Bundar al-Yazdi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 119
+Al-Burhan al-Balkhi | البرهان البلخي | 'Ali ibn al-Hasan al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 120
+Najm al-Din al-Qahqazi | نجم الدين القحقازي | 'Ali ibn Dawud al-Qahqazi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 121
+'Ali ibn Sanjar | علي بن سنجر |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 121
+Zahir al-Din al-Kabir 'Ali al-Marghinani | علي بن عبد العزيز المرغيناني | 'Ali ibn 'Abd al-'Aziz al-Marghinani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 121
+Abu al-Hasan al-Khatibi | أبو الحسن الخطيبي | 'Ali ibn 'Abd Allah al-Khatibi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 123
+'Ali ibn Ma'bad | علي بن معبد | 'Ali ibn Ma'bad ibn Shaddad |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 138
+'Ali ibn Mawdud al-Kashani | علي بن مودود الكشاني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 138
+Nur al-Din 'Ali ibn Nasr | علي بن نصر |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 139
+'Ali al-Razi | علي الرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 144
+'Ala' al-Din al-Sirafi | علاء الدين السيرافي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 144
+Mawla 'Ali al-Tusi | علي الطوسي | 'Ala' al-Din al-Tusi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 145
+'Ala' al-Din al-'Arabi | علاء الدين العربي | 'Ali al-'Arabi al-Halabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 146
+Abu 'Ali al-Daqqaq | أبو علي الدقاق |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 146
+'Imad al-Din al-Zaranjari | عماد الدين الزرنجري | 'Umar ibn Bakr al-Zaranjari; Shams al-A'imma 'Imad al-Din |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 146
+'Imad al-Din ibn Sahib al-Hidayah | عماد الدين ابن صاحب الهداية | 'Imad al-Din ibn 'Ali al-Marghinani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 146
+Najm al-Din al-Kakhushtuwani | نجم الدين الكاخشتواني | 'Umar ibn Ahmad al-Kakhushtuwani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 147
+Siraj al-Din al-Hindi | سراج الدين الهندي | 'Umar ibn Ishaq al-Ghaznawi; Siraj al-Din al-Ghaznawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 148
+Badr al-Din al-Warsaki | بدر الدين الورسكي | 'Umar ibn 'Abd al-Karim al-Warsaki |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 149
+Abu Shuja' al-Bistami | أبو شجاع البسطامي | 'Umar ibn Muhammad al-Bistami; Diya' al-Islam al-Bistami |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 150
+Sharaf al-Din al-'Uqayli | شرف الدين العقيلي | 'Umar ibn Muhammad al-'Uqayli |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 150
+Siraj al-Din 'Umar ibn Mahmud | عمر بن محمود |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 151
+Al-Mu'azzam 'Isa | المعظم عيسى | Al-Malik al-Mu'azzam; 'Isa ibn al-'Adil al-Ayyubi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 151
+Fadl Allah ibn Muhammad ibn Ayyub | فضل الله بن محمد بن أيوب |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 153
+Al-Qasim ibn Ma'n | القاسم بن معن | Al-Qasim ibn Ma'n al-Mas'udi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 154
+Qasim Qadizadah al-Rumi | قاسم قاضي زاده |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 154
+Al-Ka'bi al-Tabari | الكعبي الطبري | Muhammad ibn Ahmad al-Ka'bi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 155
+Ibn 'Abdus al-Dallal | ابن عبدوس الدلال | Abu al-Hasan al-Dallal; Muhammad ibn Ahmad ibn 'Abdus |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 155
+Muhammad ibn Ahmad al-Kamari | محمد بن أحمد الكماري | Muhammad ibn Ahmad al-Wasiti |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 155
+Siraj al-Din Muhammad ibn Ahmad | محمد بن أحمد بن محمد بن عبد المجيد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 157
+Abu Ja'far al-Nasafi | أبو جعفر النسفي | Muhammad ibn Ahmad al-Nasafi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 157
+Al-Mayimurghi | المايمرغي | Muhammad ibn Ahmad al-Mayimurghi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 157
+Abu Ja'far al-Barkadi | أبو جعفر البركدي | Muhammad ibn Ahmad ibn Sallam al-Bukhari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 157
+'Ala' al-Din al-Samarqandi | علاء الدين السمرقندي | Muhammad ibn Ahmad al-Samarqandi; Abu Bakr al-Samarqandi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 158
+Abu 'Asim al-'Amiri | أبو عاصم العامري | Muhammad ibn Ahmad al-'Amiri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 160
+Abu Bakr al-Iskaf | أبو بكر الإسكاف | Muhammad ibn Ahmad al-Iskaf al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 160
+Muhammad ibn al-Azhar | محمد بن الأزهر |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 160
+Al-Baqarhi | الباقرحي | Muhammad ibn Ishaq al-Baqarhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 160
+Muhammad ibn Ayatlugh | محمد بن اياتلوغ |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 161
+Al-Baqqali | البقالي | Muhammad ibn Abi al-Qasim al-Khwarizmi; Al-Baqqal |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 161
+Abu Bakr al-Astarabadhi | أبو بكر الاستراباذي | Muhammad ibn Ja'far al-Astarabadhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 162
+Fakhr al-Din Muhammad ibn al-Husayn | محمد بن الحسين بن محمد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 164
+Diya' al-Din al-Bandaniji | ضياء الدين البندنجي | Muhammad ibn al-Husayn al-Bandaniji |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 166
+Al-Qalasi | القلاسي | Muhammad ibn Khuzaymah al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 168
+Abu Nasr ibn Sallam | محمد بن سلام البلخي | Muhammad ibn Sallam al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 168
+Muhammad ibn Salamah | محمد بن سلمة |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 168
+Jamal al-Din Muhammad ibn Sulayman | محمد بن سليمان بن الحسن |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 168
+Shams al-Din ibn Abi al-'Izz | محمد بن سليمان بن أبي العز |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 170
+Muhammad ibn Sahl | محمد بن سهل |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 171
+Nasir al-Din al-Kardari | ناصر الدين الكردري | Muhammad ibn Shihab al-Kardari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 172
+Al-Labbadi | اللبادي | Muhammad ibn Tahir al-Samarqandi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 172
+Abu Mansur al-Sam'ani | أبو منصور السمعاني | Muhammad ibn 'Abd al-Jabbar al-Sam'ani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 173
+Shams al-A'imma al-Kardari | شمس الأئمة الكردري | Muhammad ibn 'Abd al-Sattar al-Kardari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 176
+Muhammad ibn 'Abd al-Qadir | محمد بن عبد القادر | Father of Sayyid Muhammad Chalabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 178
+Muhammad ibn 'Abd al-Karim ibn 'Uthman | محمد بن عبد الكريم بن عثمان |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 178
+Shams al-Din al-Turkistani | شمس الدين التركستاني | Muhammad ibn 'Abd al-Karim al-Turkistani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 178
+Muhammad ibn 'Abd Allah ibn Sa'd | محمد بن عبد الله بن سعد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 178
+Majd al-A'imma al-Sarakhkati | مجد الأئمة السرخكتي | Muhammad ibn 'Abd Allah al-Sarakhkati |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 179
+Abu Ja'far al-Hinduwani | أبو جعفر الهندواني | Al-Hinduwani; Muhammad ibn 'Abd Allah al-Hinduwani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 179
+Abu 'Abd Allah al-Sa'ighi | أبو عبد الله الصائغي | Muhammad ibn 'Abd Allah al-Sa'ighi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 180
+Shams al-Din Muhammad ibn 'Uthman | محمد بن عثمان بن أبي الحسن |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 182
+Muhammad ibn 'Ali al-Fanari | محمد بن علي الفناري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 183
+Muhammad Shah Muhyi al-Din al-Fanari | محمد شاه بن علي الفناري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 183
+Husam al-Din al-Sadr | حسام الدين الصدر | Muhammad ibn 'Umar al-Sadr |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 183
+Zahir al-Din al-Nawhabadhi | ظهير الدين النوحاباذي | Muhammad ibn 'Umar al-Nawhabadhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 183
+Muhammad ibn 'Umar ibn 'Abd al-Qahir | محمد بن عمر بن عبد القاهر |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 184
+Abu Bakr al-Fadl al-Kamari | أبو بكر الفضل الكماري | Muhammad ibn al-Fadl al-Bukhari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 184
+Abu Muhammad al-Qatwani | أبو محمد القطواني | Muhammad ibn Muhammad ibn Ayyub |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 186
+Muhammad Shah al-Fanari | محمد شاه الفناري | Muhammad Shah ibn Muhammad al-Fanari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 187
+Abu Tahir al-Dabbas | أبو طاهر الدباس | Muhammad ibn Muhammad ibn Sufyan |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 187
+Abu Nasr ibn Sahl al-Naysaburi | محمد بن محمد بن سهل |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 187
+Al-Hafizi al-Bukhari | الحافظي البخاري | Muhammad ibn Muhammad ibn Mahmud al-Hafizi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 199
+Hafiz al-Din al-Kabir al-Bukhari | حافظ الدين الكبير | Muhammad ibn Muhammad ibn Nasr al-Bukhari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 199
+Badr al-Din Khwaharzadah | بدر الدين خواهر زاده | Muhammad ibn Mahmud al-Kardari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 200
+Muhammad ibn Mas'ud al-Kashshafi | محمد بن مسعود الكشافي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
+Abu Ishaq al-Nawqadi | أبو إسحاق النوقدي | Muhammad ibn Mansur al-Nawqadi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
+Abu Bakr al-Khwarizmi al-Hanafi | أبو بكر الخوارزمي | Muhammad ibn Musa al-Khwarizmi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
+Abu Bakr ibn al-Yaman al-Samarqandi | محمد بن اليمان السمرقندي | Muhammad ibn al-Yaman |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
+Muhammad ibn Yusuf al-Halabi | محمد بن يوسف الحلبي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 203
+Muhyi al-Din al-Iskilibi | محيي الدين الإسكليبي | Muhammad Muhyi al-Din al-'Imadi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 205
+Taj al-Shari'ah al-Mahbubi | تاج الشريعة المحبوبي | Taj al-Shari'a; Mahmud ibn Ahmad al-Mahbubi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 207
+Jalal al-Din al-Ustrushani | جلال الدين الأستروشني | Mahmud ibn Husayn al-Ustrushani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
+Shihab al-Din Mahmud al-Razi | محمود بن عبد القاهر الرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 209
+Jamal al-Din al-Qaysari | جمال الدين القيصري | Mahmud ibn 'Ali al-Qaysari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 209
+Mas'ud ibn al-Husayn al-Kushtani | مسعود بن الحسين الكشتاني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
+Abu al-Qasim Mas'ud al-Khwarizmi | مسعود بن محمد الخوارزمي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
+Mustafa ibn Awhad al-Din | مصطفى بن أوحد الدين |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
+Mustafa ibn Husam al-Din | مصطفى بن حسام الدين |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
+Nasir al-Din al-Samarqandi | ناصر الدين السمرقندي | Abu al-Qasim al-Samarqandi; Muhammad ibn Yusuf al-Husayni |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 219
+Mu'izz al-Din al-Khatibi | معز الدين الخطيبي | Al-Nu'man ibn al-Hasan al-Khatibi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
+Nuh ibn Abi Maryam | نوح بن أبي مريم | Abu 'Ismah Nuh al-Marwazi; Nuh al-Jami' |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
+Al-Haytham ibn 'Utbah al-Naysaburi | الهيثم بن عتبة النيسابوري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 223
+Yahya ibn Sulayman al-Rumi | يحيى بن سليمان الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 225
+Yahya ibn 'Abd Allah ibn al-Husayn | يحيى بن عبد الله بن الحسين |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 225
+Najm al-Din Yahya ibn Ruman | يحيى بن علي بن رومان |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 225
+Al-Zandawasti | الزندوستي | Yahya ibn 'Ali al-Zandawasti |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 225
+Jamal al-Din Yahya ibn Muhammad | يحيى بن محمد بن عبد الرحمن |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 225
+Ya'qub ibn Sayyid 'Ali | يعقوب بن سيد علي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 226
+Ya'qub al-Asghar al-Qaramani | يعقوب الأصغر القراماني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 226
+Yusuf ibn Ishaq ibn Muhsin | يوسف بن إسحاق |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 226
+Rashid al-Din Yusuf ibn Isma'il | يوسف بن إسماعيل |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 226
+Yusuf ibn Junayd al-Tuqani | يوسف بن جنيد التوقاني | Akhi Chalabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 226
+Yusuf ibn al-Husayn al-Halabi | يوسف بن الحسين الحلبي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 227
+Yusuf al-Kirmasti | يوسف الكرماستي | Yusuf ibn al-Husayn al-Kirmasti |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 227
+Badr al-Din Yusuf ibn 'Ata' | يوسف بن عبد الله بن عطاء |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 228
+Yusuf ibn 'Umar al-Sufi | يوسف بن عمر الصوفي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 230
+Yusuf ibn Farghali | يوسف بن فرغلي | Yusuf ibn Farghali al-Baghdadi; Sibt ibn al-Jawzi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 230
+Yusuf Bali al-Fanari | يوسف بالي الفناري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 231
+Abu 'Abd Allah Yusuf al-Jurjani | يوسف بن محمد الجرجاني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 231
 level: 6
 'Abd al-Hayy al-Laknawi | عبد الحي اللكنوي | Laknawi; Lucknawi
 Hasan ibn Ziyad | الحسن بن زياد
@@ -322,6 +686,113 @@ Hasan ibn Ziyad | الحسن بن زياد
 Al-Hakim al-Shahid | الحاكم الشهيد
 'Aziz al-Rahman 'Uthmani | عزيز الرحمن العثماني | Azizur Rahman Usmani; Mufti Azizur Rahman | First chief mufti of Darul Uloom Deoband (d. 1928) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Rashid Ahmad Ludhianvi | رشيد أحمد اللدهيانوي | Mufti Rashid Ahmad Ludhianvi | Author of Ahsan al-Fatawa (d. 2002) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Abu Ishaq al-Muhallabi | أبو إسحاق المهلبي | Ibrahim ibn Muhammad al-Muhallabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 11
+Abu Sa'id al-Barda'i | أبو سعيد البردعي | Ahmad ibn al-Husayn al-Barda'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 19
+Abu Hamid al-Balkhi | أبو حامد البلخي | Ahmad ibn Sahl al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 23
+Abu Nasr al-'Iyadi | أبو نصر العياضي | Ahmad ibn al-'Abbas al-'Iyadi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 23
+Abu Hamid al-Naysaburi al-Hanafi | أبو حامد النيسابوري | Ahmad ibn 'Abd al-Rahman al-Naysaburi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 23
+Ahmad al-Khayzakhazi | أحمد الخيزاخزي | Ahmad ibn 'Abd Allah al-Khayzakhazi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 24
+Abu al-Qasim al-Saffar | أبو القاسم الصفار | Ahmad ibn 'Isma al-Saffar |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 26
+Abu al-Nasr al-'Iraqi | أبو النصر العراقي | Ahmad ibn 'Amr al-Bukhari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 29
+Abu 'Ali al-Shashi | أبو علي الشاشي | Ahmad ibn Muhammad al-Shashi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 31
+Abu Bakr al-Tawawisi | أبو بكر الطواويسي | Ahmad ibn Muhammad al-Tawawisi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 31
+Abu Bakr al-Damghani | أبو بكر الدامغاني | Ahmad ibn Muhammad al-Damghani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 41
+Abu Nasr al-Isbijabi | أبو نصر الإسبيجابي | Ahmad ibn Mansur al-Isbijabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 42
+Ahmad ibn Musa al-Kashni | أحمد بن موسى الكشني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 42
+'Imad al-Din Ahmad ibn Yusuf | عماد الدين أحمد بن يوسف |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 43
+Ishaq al-Khatibi al-Shashi | إسحاق الشاشي | Ishaq ibn Ibrahim al-Shashi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 43
+Ishaq ibn Shith al-Saffar | إسحاق بن شيث الصفار |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 44
+Najm al-Din Ishaq ibn 'Ali | نجم الدين إسحاق بن علي | Abu Tahir Ishaq ibn 'Ali |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 44
+Isma'il al-Banari | إسماعيل البناري | Isma'il ibn 'Abd al-Sadiq |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 46
+Isma'il ibn Abi al-'Izz | إسماعيل بن أبي العز | Isma'il ibn Muhammad ibn Abi al-'Izz |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 48
+Al-Ashraf ibn Abi al-Waddah | الأشرف بن أبي الوضاح |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 49
+Ashraf al-Din ibn Najib | أشرف الدين بن نجيب | Ashraf ibn Najib |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 49
+Ilyas ibn Yahya ibn Hamzah | إلياس بن يحيى بن حمزة |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 49
+Abu Bakr ibn Hamid | أبو بكر بن حامد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 52
+Bakr ibn Muhammad al-'Ammi | بكر بن محمد العمي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 55
+Hamid ibn Muhammad al-Righadmuni | حامد بن محمد الريغدموني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 59
+Hamid ibn Mahmud al-Naysaburi | حامد بن محمود النيسابوري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 59
+Abu 'Ali al-Samarqandi | أبو علي السمرقندي | Al-Hasan ibn Dawud al-Samarqandi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 60
+Al-Hasan al-Maturidi | الحسن الماتريدي | Al-Qadi al-Hasan al-Maturidi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 65
+Husam al-Din al-Tabrizi | حسام الدين التبريزي | Al-Husayn ibn Hamid al-Tabrizi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 65
+'Imad al-Din al-Lamishi | عماد الدين اللامشي | Abu al-Qasim al-Lamishi; Al-Husayn ibn 'Ali al-Lamishi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 67
+Abu 'Abd Allah al-Basri | أبو عبد الله البصري | Al-Husayn ibn 'Ali al-Basri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 67
+Abu Hafs al-Sifkardi | أبو حفص السفكردي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 68
+Hammad ibn Abi Hanifah | حماد بن أبي حنيفة | Son of Abu Hanifah |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 69
+Al-Khattab al-Qarahisari | الخطاب القره حصاري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 70
+Khalil al-Jundari | خليل الجندري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 71
+Abu Dharr al-Bukhari | أبو ذر البخاري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 73
+'Ala' al-Din al-Hannati | علاء الدين الحناطي | Sadid ibn Muhammad al-Hannati |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 78
+Abu Talib al-Barda'i | أبو طالب البردعي | Sa'id ibn Muhammad al-Barda'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 80
+Sulayman Chalabi ibn Khalil Pasha | سليمان جلبي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 81
+Abu Sahl al-Zujaji | أبو سهل الزجاجي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 81
+Shadhan ibn Ibrahim al-Basri | شاذان بن إبراهيم |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 83
+Abu al-Ghana'im al-Baghdadi | أبو الغنائم البغدادي | Shuja' ibn al-Hasan |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 83
+Tursun al-Faqih | طورسون الفقيه |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 85
+'Abd al-Jabbar al-Khwarizmi | عبد الجبار الخوارزمي | 'Abd al-Jabbar ibn 'Abd al-Karim al-Khwarizmi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 85
+'Abd al-Halim ibn 'Ali | عبد الحليم بن علي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 86
+Burhan al-A'imma ibn Mazah | برهان الأئمة بن مازه | 'Abd al-'Aziz ibn 'Umar ibn Mazah; Burhan al-Din al-Kabir |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 98
+'Abd al-Karim ibn Musa al-Bazdawi | عبد الكريم بن موسى البزدوي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 101
+Abu 'Ali al-Razi | أبو علي الرازي | 'Abd Allah ibn Ja'far al-Razi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 102
+Shams al-Din al-Adhra'i | شمس الدين الأذرعي | 'Abd Allah ibn Muhammad al-Adhra'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 106
+'Abd al-Wahid al-Shaybani | عبد الواحد الشيباني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 113
+Abu al-Haytham al-Naysaburi | أبو الهيثم النيسابوري | 'Utbah ibn Khaythamah |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 115
+Abu 'Ismah ibn Abi al-Layth | أبو عصمة البخاري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 116
+'Ata' ibn Hamzah al-Sughdi | عطاء بن حمزة السغدي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 116
+Fakhr al-Masha'ikh al-'Imrani | فخر المشايخ العمراني | 'Ali ibn 'Abd Allah al-'Imrani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 123
+'Ali ibn Muhammad al-Wasiti | علي بن محمد الواسطي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 137
+'Ali ibn Yunus | علي بن يونس |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 140
+'Ala' al-Din al-Marwazi | علاء الدين المروزي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 144
+'Umar ibn Sahib al-Hidayah | عمر ابن صاحب الهداية | 'Umar ibn 'Ali al-Marghinani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 149
+'Umar ibn Muhayr | عمر بن مهير | Father of al-Khassaf |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 151
+Fath Allah al-Shirazi | فتح الله الشيرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 153
+Fakhr al-Din al-'Ajam | فخر الدين العجم |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 153
+Muhammad ibn Ibrahim al-Maydani | محمد بن إبراهيم الميداني | Al-Darir al-Maydani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 155
+Muhammad ibn Ahmad ibn Hamzah | محمد بن أحمد بن حمزة |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 155
+Abu Bakr al-'Iyadi | أبو بكر العياضي | Muhammad ibn Ahmad al-'Iyadi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 156
+Abu Bakr al-Qadhdhar | أبو بكر القذار | Muhammad ibn Ahmad al-Qadhdhar al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 156
+Jalal al-Din al-'Idi | جلال الدين العيدي | Muhammad ibn Ahmad al-Sa'idi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 157
+Abu Bakr al-Quduri | أبو بكر القدوري | Muhammad ibn Ahmad al-Quduri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 157
+Baha' al-Din al-Isbijabi | بهاء الدين الإسبيجابي | Abu al-Ma'ali al-Isbijabi; Muhammad ibn Ahmad al-Isbijabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 158
+Shams al-Din ibn Admaghan | محمد بن أدمغان الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 160
+Burhan al-Din al-Kasani | برهان الدين الكاساني | Muhammad ibn al-Hasan al-Kasani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 162
+Abu Bakr al-Nasafi | أبو بكر النسفي | Muhammad ibn al-Hasan al-Nasafi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 162
+Nizam al-Din al-Bari'i | نظام الدين البارعي | Muhammad ibn al-Husayn al-Bari'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 166
+Muhammad ibn Rasul | محمد بن رسول |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 168
+Muhammad al-Tabrizi | محمد بن عبد الأول التبريزي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 173
+Rukn al-Din al-Kirmani | ركن الدين الكرماني | Muhammad ibn 'Abd al-Rashid al-Kirmani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 176
+Muhammad ibn Sahib al-Hidayah | محمد ابن صاحب الهداية | Muhammad ibn 'Ali al-Marghinani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 182
+Muhammad ibn 'Ali al-Zaranjari | محمد بن علي الزرنجري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 182
+Rashid al-Din al-Naysaburi | رشيد الدين النيسابوري | Muhammad ibn 'Umar al-Naysaburi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 183
+Fakhr al-Din al-Mayimurghi | فخر الدين المايمرغي | Muhammad ibn Muhammad ibn Ilyas |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 186
+Hafiz al-Din al-Tahiri | حافظ الدين الطاهري | Abu Tahir Muhammad ibn Muhammad |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 186
+Fakhr al-Din Muhammad ibn Mahmud | محمد بن محمود فخر الدين |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
+Muhammad ibn Muqatil al-Razi | محمد بن مقاتل الرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
+Muhammad ibn Minas | محمد بن ميناس |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
+Abu al-Ma'ali al-'Amiri | أبو المعالي العامري | Muhammad ibn Nasr al-'Amiri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
+Abu 'Ali Muhammad ibn al-Walid al-Samarqandi | محمد بن الوليد السمرقندي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
+Abu al-Fath al-Qantari | أبو الفتح القنطري | Muhammad ibn Yusuf al-Qantari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
+Abu al-Fadl al-Ghaznawi al-Baghdadi | أبو الفضل الغزنوي | Muhammad ibn Yusuf al-Ghaznawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 204
+Mahmud ibn Hamid al-Naysaburi | محمود بن حامد النيسابوري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
+Abu Muhammad al-Balkhi | أبو محمد البلخي | Mahmud ibn Husayn al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
+Mahmud ibn Ramadan al-Rumi | محمود بن رمضان الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
+Taj al-Din Mahmud ibn 'Abid | محمود بن عابد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
+Shams al-A'imma al-Uzjandi | شمس الأئمة الأوزجندي | Mahmud ibn 'Abd al-'Aziz al-Uzjandi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 209
+Burhan al-Din al-Tarjumani | برهان الدين الترجماني | Mahmud al-Tarjumani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 211
+Burhan al-Din Mahmud ibn Shuja' | محمود بن شجاع الأموي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
+Muslih al-Din Mustafa ibn Ibrahim | مصطفى بن إبراهيم |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
+Mu'alla ibn Mansur | معلى بن منصور | Mu'alla ibn Mansur al-Razi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 215
+Abu Sahl Musa ibn Nasr al-Razi | موسى بن نصر الرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 216
+Maymun ibn Isma'il al-Khatib | ميمون بن إسماعيل |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 216
+Najm al-A'imma al-Bukhari | نجم الأئمة البخاري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 220
+Najm al-A'imma al-Hakimi | نجم الأئمة الحكيمي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 220
+Abu Ahmad al-'Iyadi | أبو أحمد العياضي | Nasr ibn Ahmad al-'Iyadi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 220
+Nasr al-Hafiz al-Samarqandi | نصر الحافظ السمرقندي | Abu al-Layth Nasr al-Hafiz |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
+Abu Nasr al-Dabusi | أبو نصر الدبوسي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
+Nusayr ibn Yahya al-Balkhi | نصير بن يحيى البلخي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
+Hisham ibn 'Abd Allah al-Razi | هشام بن عبد الله الرازي | Hisham al-Razi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 223
+Yahya ibn Bakhshi al-Rumi | يحيى بن بخشي الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 224
+Abu Ya'qub al-Sayyari | أبو يعقوب السياري | Yusuf ibn Mansur al-Sayyari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 233
 near:
 Al-Shafi'i | The founder of the Shafi'i school. | Shafii
 Malik ibn Anas | The founder of the Maliki school. | Imam Malik
