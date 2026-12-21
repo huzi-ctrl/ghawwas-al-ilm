@@ -602,6 +602,7 @@ Abu Turab | أبو تراب | Father of dust | 'Ali, a nickname the Prophet ﷺ 
 Al-Zahra' | الزهراء | Zahra; The Radiant | Fatimah
 Amin al-Ummah | أمين هذه الأمة | Trustee of this nation; Amin hadhihi al-ummah | Abu 'Ubaydah
 Dhat al-Nitaqayn | ذات النطاقين | She of the two belts | Asma' bint Abi Bakr
+Umm al-Mu'minin | أم المؤمنين | Mother of the Believers; Umm al-Muminin; Ummahat al-Mu'minin | Each of the Prophet's ﷺ wives (Qur'an 33:6) | Qur'an 33:6
 level: 3
 Hibr al-Ummah | حبر الأمة | Scholar of the nation | Ibn 'Abbas
 Tarjuman al-Qur'an | ترجمان القرآن | Interpreter of the Qur'an | Ibn 'Abbas
@@ -619,12 +620,17 @@ Al-Humayra' | الحميراء | Humayra | 'A'ishah
 Umm Abiha | أم أبيها | Mother of her father | Fatimah
 Hibb Rasul Allah | حب رسول الله | The Prophet's beloved; Al-Hibb ibn al-Hibb | Zayd ibn Harithah and his son Usamah
 Abu al-Masakin | أبو المساكين | Father of the poor | Ja'far ibn Abi Talib
+Al-'Atiq | العتيق | Atiq; Ateeq; The freed one | Abu Bakr: "You are Allah's freed one from the Fire" | Check in: Jami' al-Tirmidhi, Kitab al-Manaqib, the merits of Abu Bakr
+Haydar | حيدرة | Haidar; Haydarah; The lion | 'Ali, who called himself "the one my mother named Haydar" at Khaybar | Check in: Sahih Muslim, Kitab al-Jihad wa al-Siyar, the long hadith of Salamah ibn al-Akwa' (no. 1807)
 level: 5
 Umm al-Masakin | أم المساكين | Mother of the poor | Zaynab bint Khuzaymah
 Dhu al-Shahadatayn | ذو الشهادتين | Whose testimony counted as two | Khuzaymah ibn Thabit
 Khatib Rasul Allah | خطيب رسول الله | The Prophet's orator; Khatib al-Ansar | Thabit ibn Qays
 Hakim al-Ummah | حكيم الأمة | Sage of the nation | Abu al-Darda'
 Faris Rasul Allah | فارس رسول الله | The Prophet's horseman | Abu Qatadah
+Al-Ashajj | الأشج | Ashajj; Ashajj 'Abd al-Qays | Al-Mundhir ibn 'A'idh of 'Abd al-Qays, to whom the Prophet ﷺ said: "You have two qualities that Allah loves" | Check in: Sahih Muslim, Kitab al-Iman (the delegation of 'Abd al-Qays)
+Hamiyy al-Dabr | حمي الدبر | Hamiy al-Dabr; Protected by the hornets; Protected by the wasps | 'Asim ibn Thabit, whose body a swarm of hornets (al-dabr) guarded after al-Raji' (Sahih al-Bukhari 3045) | Check in: Ibn Hajar, al-Isabah, the life of the Companion named
+Dhu al-Nur | ذو النور | Dhun-Nur; The one with the light | Al-Tufayl ibn 'Amr al-Dawsi, given a light to show his people | Check in: Ibn Hajar, al-Isabah, the life of the Companion named
 level: 6
 Sahib al-Na'layn | صاحب النعلين | Keeper of the sandals | 'Abdullah ibn Mas'ud
 Dhu al-Bijadayn | ذو البجادين | Dhul Bijadayn | 'Abdullah, who came to Islam in two strips of cloth
@@ -634,3 +640,155 @@ Abu Bakr | That is the Companion: name his title instead, such as al-Siddiq. | A
 'Umar ibn al-Khattab | That is the Companion: name his title instead, such as al-Faruq. | Umar
 Khalid ibn al-Walid | That is the Companion: name his title instead, such as Sayf Allah. | Khalid
 Al-Amin | A title of the Prophet ﷺ himself, before his prophethood. | Amin; The Trustworthy
+
+=== sahabah-aqabah
+prompt: Name someone who gave the second Pledge of al-'Aqabah (the 73 men and 2 women of Madinah)
+ar: اذكر أحد من شهد بيعة العقبة الثانية (ثلاثة وسبعون رجلًا وامرأتان)
+difficulty: hard
+source: Ibn Kathir, al-Bidayah wa al-Nihayah, vol. 3, "Fasl yatadamman asma' man shahida bay'at al-'Aqabah al-thaniyah" (ar.wikisource.org), following Ibn Ishaq's list in Ibn Hisham's Sirah: 11 men of al-Aws, 62 of al-Khazraj and 2 women.
+note: The twelve chiefs (nuqaba') chosen that night are noted. Al-'Abbas ibn 'Abd al-Muttalib was present but not yet a Muslim.
+stopwords: ibn, bin, bint, the, al
+answers:
+level: 1
+@aq-saad-ubadah Sa'd ibn 'Ubadah | سعد بن عبادة | Saad ibn Ubadah; Sa'd bin Ubadah; Sad ibn Ubadah | One of the twelve chiefs (nuqaba'), of al-Khazraj
+@aq-muadh-jabal Mu'adh ibn Jabal | معاذ بن جبل | Muadh ibn Jabal; Muaz bin Jabal; Moaz ibn Jabal
+@aq-ubadah-samit 'Ubadah ibn al-Samit | عبادة بن الصامت | Ubadah ibn as-Samit; Ubada bin Samit; Ubadah ibn Samit | One of the twelve chiefs (nuqaba')
+@aq-abu-ayyub Abu Ayyub al-Ansari | أبو أيوب الأنصاري | Abu Ayyub; Khalid ibn Zayd; Abu Ayub; Eyup | The text names him Abu Ayyub Khalid ibn Zayd
+@aq-jabir Jabir ibn 'Abdullah | جابر بن عبد الله | Jabir ibn Abdullah; Jabir bin Abdullah; Jabir ibn Abd Allah
+@aq-asad-zurarah As'ad ibn Zurarah | أسعد بن زرارة | Asad ibn Zurarah; As'ad bin Zurara; Abu Umamah As'ad | One of the twelve chiefs (nuqaba')
+level: 2
+@aq-usayd Usayd ibn Hudayr | أسيد بن حضير | Usaid ibn Hudair; Usayd bin Hudayr; Usaid bin Hudhair | One of the twelve chiefs (nuqaba'), of al-Aws
+@aq-ibn-rawahah 'Abdullah ibn Rawahah | عبد الله بن رواحة | Abdullah ibn Rawaha; Ibn Rawahah | One of the twelve chiefs (nuqaba')
+@aq-kab-malik Ka'b ibn Malik | كعب بن مالك | Kab ibn Malik; Ka'b bin Malik
+@aq-bara-marur Al-Bara' ibn Ma'rur | البراء بن معرور | Bara ibn Marur; Al-Bara bin Ma'rur | One of the twelve chiefs (nuqaba')
+@aq-saad-rabi Sa'd ibn al-Rabi' | سعد بن الربيع | Saad ibn al-Rabi; Sa'd bin Rabi; Sad ibn ar-Rabi | One of the twelve chiefs (nuqaba')
+@aq-abu-talhah Abu Talhah al-Ansari | أبو طلحة زيد بن سهل | Abu Talha; Abu Talhah; Zayd ibn Sahl
+@aq-nusaybah Nusaybah bint Ka'b (Umm 'Umarah) | نسيبة بنت كعب | Umm Umarah; Umm Ammarah; Nusaybah; Nusaiba bint Kab | One of the two women
+@aq-abdullah-haram 'Abdullah ibn 'Amr ibn Haram | عبد الله بن عمرو بن حرام | Abdullah ibn Amr ibn Haram; Abu Jabir | Jabir's father; one of the twelve chiefs (nuqaba')
+@aq-abu-haytham Abu al-Haytham ibn al-Tayyihan | أبو الهيثم بن التيهان | Abul Haytham; Abu al-Haytham; Ibn al-Tayyihan; Malik ibn al-Tayyihan
+level: 3
+@aq-rafi-malik Rafi' ibn Malik | رافع بن مالك | Rafi ibn Malik; Rafi' bin Malik al-Zuraqi | One of the twelve chiefs (nuqaba')
+@aq-saad-khaythamah Sa'd ibn Khaythamah | سعد بن خيثمة | Saad ibn Khaythama; Sa'd bin Khaithamah | One of the twelve chiefs (nuqaba'), of al-Aws
+@aq-mundhir-amr Al-Mundhir ibn 'Amr | المنذر بن عمرو | Mundhir ibn Amr; Al-Mundhir bin Amr al-Sa'idi | One of the twelve chiefs (nuqaba')
+@aq-rifaah-mundhir Rifa'ah ibn 'Abd al-Mundhir | رفاعة بن عبد المنذر | Rifaah ibn Abd al-Mundhir; Abu Lubabah's brother | One of the twelve chiefs (nuqaba'), of al-Aws
+@aq-abdullah-zayd 'Abdullah ibn Zayd ibn Tha'labah | عبد الله بن زيد بن ثعلبة | Abdullah ibn Zayd; Abdullah ibn Zaid ibn Abd Rabbih; Ibn Abd Rabbih | He later saw the adhan in a dream
+@aq-muadh-jamuh Mu'adh ibn 'Amr ibn al-Jamuh | معاذ بن عمرو بن الجموح | Muadh ibn Amr ibn al-Jamuh; Muadh ibn Amr
+@aq-muadh-afra Mu'adh ibn al-Harith (ibn 'Afra') | معاذ بن الحارث | Muadh ibn al-Harith; Mu'adh ibn Afra; Muadh ibn Afra | One of the sons of 'Afra'
+@aq-muawwidh Mu'awwidh ibn 'Afra' | معوذ بن عفراء | Muawwidh ibn Afra; Mu'awwidh ibn al-Harith; Muawwidh | One of the sons of 'Afra'
+@aq-awf-afra 'Awf ibn 'Afra' | عوف بن عفراء | Awf ibn Afra; Awf ibn al-Harith | One of the sons of 'Afra'
+@aq-bashir-saad Bashir ibn Sa'd | بشير بن سعد | Bashir ibn Saad; Basheer bin Sa'd | Father of al-Nu'man ibn Bashir
+@aq-ibn-unays 'Abdullah ibn Unays | عبد الله بن أنيس | Abdullah ibn Unais; Abdullah bin Unays
+@aq-abu-masud Abu Mas'ud al-Badri ('Uqbah ibn 'Amr) | أبو مسعود عقبة بن عمرو | Abu Masud al-Ansari; Abu Mas'ud; Uqbah ibn Amr; Abu Masud al-Badri
+@aq-man-adi Ma'n ibn 'Adi | معن بن عدي | Maan ibn Adi; Ma'n bin Adi al-Balawi
+@aq-abbas-ubadah Al-'Abbas ibn 'Ubadah ibn Nadlah | العباس بن عبادة بن نضلة | Abbas ibn Ubadah; Al-Abbas ibn Ubada | He spoke to the Ansar about what the pledge meant
+@aq-ibn-jubayr 'Abdullah ibn Jubayr | عبد الله بن جبير | Abdullah ibn Jubair; Abdullah bin Jubayr | Later commander of the archers at Uhud
+@aq-kharijah Kharijah ibn Zayd | خارجة بن زيد | Kharija ibn Zayd; Kharijah bin Zaid | Abu Bakr's father-in-law
+@aq-abu-yasar Abu al-Yasar Ka'b ibn 'Amr | أبو اليسر كعب بن عمرو | Abu al-Yasar; Abul Yusr; Abu al-Yusr; Ka'b ibn Amr
+@aq-ziyad-labid Ziyad ibn Labid | زياد بن لبيد | Ziyad ibn Labeed; Ziyad bin Labid
+@aq-umarah-hazm 'Umarah ibn Hazm | عمارة بن حزم | Umarah ibn Hazm; Ammarah ibn Hazm
+level: 4
+@aq-bishr-bara Bishr ibn al-Bara' | بشر بن البراء | Bishr ibn al-Bara; Bishr bin al-Bara ibn Marur | Son of al-Bara' ibn Ma'rur
+@aq-qutbah Qutbah ibn 'Amir ibn Hadidah | قطبة بن عامر بن حديدة | Qutbah ibn Amir; Qutba bin Amir
+@aq-uwaym 'Uwaym ibn Sa'idah | عويم بن ساعدة | Uwaym ibn Saidah; Uwaim bin Sa'idah
+@aq-sahl-atik Sahl ibn 'Atik | سهل بن عتيك | Sahl ibn Atik; Sahl bin Ateek
+? @aq-abu-burdah Abu Burdah ibn Niyar | أبو بردة بن نيار | Abu Burdah; Abu Burda; Hani' ibn Niyar | Ibn Kathir's text has "Abu Burdah ibn Dinar"; Ibn Hisham names him Abu Burdah ibn Niyar: check the name in Ibn Hisham's list
+@aq-salamah-waqsh Salamah ibn Salamah ibn Waqsh | سلمة بن سلامة بن وقش | Salamah ibn Salamah; Salama bin Salama
+@aq-farwah Farwah ibn 'Amr | فروة بن عمرو | Farwah ibn Amr; Farwa bin Amr ibn Wadhafah
+@aq-umm-mani Asma' bint 'Amr (Umm Mani') | أسماء بنت عمرو | Umm Mani; Umm Mani'; Asma bint Amr | One of the two women
+@aq-jabbar-sakhr Jabbar ibn Sakhr | جبار بن صخر | Jabbar ibn Sakhr; Jabbar bin Sakhr
+@aq-khallad-suwayd Khallad ibn Suwayd | خلاد بن سويد | Khallad ibn Suwaid; Khallad bin Suwayd
+@aq-dhakwan Dhakwan ibn 'Abd Qays | ذكوان بن عبد قيس | Dhakwan ibn Abd Qays; Zakwan ibn Abd Qais
+@aq-amr-ghaziyyah 'Amr ibn Ghaziyyah | عمرو بن غزية | Amr ibn Ghaziyyah; Amr bin Ghaziya
+@aq-aws-thabit Aws ibn Thabit ibn al-Mundhir | أوس بن ثابت بن المنذر | Aws ibn Thabit; Aus bin Thabit | Brother of the poet Hassan ibn Thabit
+@aq-khadij Khadij ibn Salamah | خديج بن سلامة | Khadij ibn Salamah; Khudayj ibn Salama
+@aq-thabit-jidh Thabit ibn al-Jidh' | ثابت بن الجذع | Thabit ibn al-Jidh; Thabit bin al-Jiz
+@aq-zuhayr-rafi Zuhayr ibn Rafi' | ظهير بن رافع | Zuhayr ibn Rafi; Zuhair ibn Rafi; Zahir ibn Rafi
+@aq-qays-sasaah Qays ibn Abi Sa'sa'ah | قيس بن أبي صعصعة | Qays ibn Abi Sa'sa'a; Qais ibn Abi Sasaah
+@aq-umayr-harith 'Umayr ibn al-Harith | عمير بن الحارث | Umayr ibn al-Harith; Umair bin al-Harith
+level: 5
+@aq-yazid-thalabah Abu 'Abd al-Rahman Yazid ibn Tha'labah | أبو عبد الرحمن يزيد بن ثعلبة | Yazid ibn Thalabah; Yazid bin Tha'labah al-Balawi
+@aq-uqbah-wahb 'Uqbah ibn Wahb ibn Kaladah | عقبة بن وهب بن كلدة | Uqbah ibn Wahb; Uqba bin Wahb
+@aq-rifaah-amr Rifa'ah ibn 'Amr ibn Zayd | رفاعة بن عمرو بن زيد | Rifaah ibn Amr; Rifa'a bin Amr
+@aq-amr-harith 'Amr ibn al-Harith ibn Kindah | عمرو بن الحارث بن كندة | Amr ibn al-Harith; Amr bin al-Harith
+@aq-masud-zayd Mas'ud ibn Zayd ibn Subay' | مسعود بن زيد بن سبيع | Masud ibn Zayd; Mas'ud bin Zaid
+@aq-dahhak-harithah Al-Dahhak ibn Harithah | الضحاك بن حارثة | Dahhak ibn Harithah; Ad-Dahhak ibn Haritha
+@aq-yazid-khidham Yazid ibn Khidham | يزيد بن خذام | Yazid ibn Khidham; Yazid ibn Hizam
+@aq-tufayl-malik Al-Tufayl ibn Malik ibn Khansa' | الطفيل بن مالك بن خنساء | Tufayl ibn Malik; Tufail ibn Malik
+@aq-tufayl-numan Al-Tufayl ibn al-Nu'man | الطفيل بن النعمان | Tufayl ibn al-Numan; Tufail ibn Nu'man
+@aq-maqil-mundhir Ma'qil ibn al-Mundhir | معقل بن المنذر | Maqil ibn al-Mundhir; Ma'qil bin Mundhir
+@aq-yazid-mundhir Yazid ibn al-Mundhir | يزيد بن المنذر | Yazid ibn al-Mundhir; Yazid bin Mundhir
+@aq-sinan-sayfi Sinan ibn Sayfi | سنان بن صيفي | Sinan ibn Sayfi; Sinan bin Saifi
+@aq-sulaym-amir Sulaym ibn 'Amir ibn Hadidah | سليم بن عامر بن حديدة | Sulaym ibn Amir; Sulaim bin Amir
+@aq-sayfi-sawad Sayfi ibn Sawad | صيفي بن سواد | Sayfi ibn Sawad; Saifi bin Sawad
+@aq-thalabah-ghanamah Tha'labah ibn Ghanamah | ثعلبة بن غنمة | Thalabah ibn Ghanamah; Tha'laba bin Ghanama
+@aq-amr-ghanamah 'Amr ibn Ghanamah | عمرو بن غنمة | Amr ibn Ghanamah; Amr bin Ghanama
+@aq-abs-amir 'Abs ibn 'Amir | عبس بن عامر | Abs ibn Amir; Abs bin Amir
+@aq-khalid-amr Khalid ibn 'Amr ibn 'Adi | خالد بن عمرو بن عدي | Khalid ibn Amr; Khalid bin Amr
+@aq-khalid-qays Khalid ibn Qays ibn Malik | خالد بن قيس بن مالك | Khalid ibn Qays; Khalid bin Qais
+@aq-abbad-qays 'Abbad ibn Qays | عباد بن قيس | Abbad ibn Qays; Abbad bin Qais
+@aq-harith-qays Al-Harith ibn Qays ibn 'Amir | الحارث بن قيس بن عامر | Harith ibn Qays; Al-Harith bin Qais
+level: 6
+@aq-nuhayr Nuhayr ibn al-Haytham | نهير بن الهيثم | Nuhayr ibn al-Haytham; Nuhair bin al-Haytham
+? @aq-abu-mundhir-yazid Abu al-Mundhir Yazid ibn 'Amir | أبو المنذر يزيد بن عامر | Abu al-Mundhir Yazid; Abul Mundhir; Yazid ibn Amir | Ibn Kathir's text gives only "Abu al-Mundhir Yazid": check "ibn 'Amir ibn Hadidah" in Ibn Hisham
+near:
+Al-'Abbas ibn 'Abd al-Muttalib | He was there with the Prophet ﷺ to make sure of the terms, but was not yet a Muslim and was not one of the Ansar who gave the pledge. | Abbas ibn Abd al-Muttalib; Al-Abbas; Abbas
+Abu Bakr al-Siddiq | Not among the Ansar who pledged at al-'Aqabah. | Abu Bakr
+
+=== sahabah-commanders
+prompt: Name someone the Prophet ﷺ sent to lead an expedition (sariyyah) that he did not lead himself
+ar: اذكر من بعثه النبي ﷺ أميرًا على سرية لم يخرج فيها بنفسه
+difficulty: hard
+source: The expedition is given with each answer: Wikipedia's "List of expeditions of Muhammad" (en.wikipedia.org), which follows Ibn Sa'd and al-Waqidi; the rest from the Sirah of Ibn Hisham and Sahih al-Bukhari.
+note: Leaders of the raids (saraya) and missions the Prophet ﷺ sent out; the battles he led himself (ghazawat) are another question.
+stopwords: ibn, bin, the, al
+answers:
+level: 1
+@cmd-khalid Khalid ibn al-Walid | خالد بن الوليد | Khalid bin Walid; Khalid; Sayf Allah; Sword of Allah |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Nakhla (Jan 630), Banu Jadhimah (Jan 630), Dumat al-Jandal (630, 631), Najran (631)
+@cmd-ali 'Ali ibn Abi Talib | علي بن أبي طالب | Ali; Ali ibn Abi Talib; Ali bin Abi Talib |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Fadak (627/628), al-Fuls (630), Madhhij (631), Hamdan (632)
+@cmd-zayd Zayd ibn Harithah | زيد بن حارثة | Zaid ibn Haritha; Zayd bin Haritha; Zayd |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: al-Jumum, al-'Is, Hisma and Wadi al-Qura (627); he also led at Mu'tah (629)
+@cmd-abu-bakr Abu Bakr al-Siddiq | أبو بكر الصديق | Abu Bakr; Abu Bakar |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abu Bakr (Dec 628)
+@cmd-umar 'Umar ibn al-Khattab | عمر بن الخطاب | Umar; Omar; Umar bin Khattab |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Umar ibn al-Khattab (Dec 628)
+@cmd-hamzah Hamzah ibn 'Abd al-Muttalib | حمزة بن عبد المطلب | Hamza; Hamzah; Hamza ibn Abdul Muttalib | The first expedition sent out | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Hamza (623)
+@cmd-usamah Usamah ibn Zayd | أسامة بن زيد | Usama bin Zayd; Usamah; Osama ibn Zaid |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Usama bin Zayd (632)
+level: 2
+@cmd-jafar Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar; Ja'far al-Tayyar; Jafar ibn Abi Talib | Second in command at Mu'tah, after Zayd | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: the expedition of Mu'tah (8 AH); Sahih al-Bukhari 4261
+@cmd-ibn-rawahah 'Abdullah ibn Rawahah | عبد الله بن رواحة | Abdullah ibn Rawaha; Ibn Rawahah | Also third in command at Mu'tah | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abdullah ibn Rawaha (628)
+@cmd-amr 'Amr ibn al-'As | عمرو بن العاص | Amr ibn al-As; Amr bin Aas; Amr ibn al-Aas |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Dhat al-Salasil (Oct 629); raid of Jan 630
+@cmd-abu-ubaydah Abu 'Ubaydah ibn al-Jarrah | أبو عبيدة بن الجراح | Abu Ubaidah; Abu Ubaydah; Amir ibn al-Jarrah |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abu Ubaidah (629)
+@cmd-abd-al-rahman 'Abd al-Rahman ibn 'Awf | عبد الرحمن بن عوف | Abdur Rahman ibn Awf; Abd al-Rahman bin Awf |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition to Dumat al-Jandal (627/628)
+@cmd-saad Sa'd ibn Abi Waqqas | سعد بن أبي وقاص | Saad ibn Abi Waqqas; Sa'd bin Abi Waqas |  | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: sariyyat al-Kharrar (1 AH)
+@cmd-ibn-maslamah Muhammad ibn Maslamah | محمد بن مسلمة | Muhammad bin Maslama; Ibn Maslamah |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Muhammad ibn Maslamah (627)
+@cmd-abu-musa Abu Musa al-Ash'ari | أبو موسى الأشعري | Abu Musa; Abu Musa al-Ashari |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abu Musa al-Ash'ari (630, after Hunayn)
+level: 3
+@cmd-ibn-jahsh 'Abdullah ibn Jahsh | عبد الله بن جحش | Abdullah ibn Jahsh; Abdullah bin Jahsh |  | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: sariyyat Nakhlah (2 AH); Wikipedia lists it as the Raid on Nakhla without a leader
+@cmd-ubaydah 'Ubaydah ibn al-Harith | عبيدة بن الحارث | Ubaydah ibn al-Harith; Ubaidah bin Harith |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Ubaydah ibn al-Harith (623)
+@cmd-ukkashah 'Ukkashah ibn Mihsan | عكاشة بن محصن | Ukkasha; Ukasha bin Mihsan; Ukkashah |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Ukasha (627); 'Udhrah and Bali (630)
+@cmd-abu-qatadah Abu Qatadah al-Ansari | أبو قتادة الأنصاري | Abu Qatada; Abu Qatadah ibn Rib'i |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Khadirah and Batn Idam (629)
+@cmd-abu-salamah Abu Salamah ibn 'Abd al-Asad | أبو سلمة بن عبد الأسد | Abu Salamah; Abu Salama |  | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: sariyyat Qatan (4 AH); Wikipedia lists the Expedition of Qatan without a leader
+@cmd-ibn-unays 'Abdullah ibn Unays | عبد الله بن أنيس | Abdullah ibn Unais; Ibn Unays |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abdullah ibn Unais (625)
+@cmd-tufayl Al-Tufayl ibn 'Amr al-Dawsi | الطفيل بن عمرو الدوسي | Tufayl ibn Amr; Tufail al-Dawsi |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of al-Tufail ibn 'Amr (630, to the idol Dhu al-Kaffayn)
+@cmd-abu-sufyan Abu Sufyan ibn Harb | أبو سفيان بن حرب | Abu Sufyan; Sakhr ibn Harb | Sent with al-Mughirah to destroy al-Lat at Ta'if | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abu Sufyan ibn Harb (630)
+@cmd-bashir Bashir ibn Sa'd al-Ansari | بشير بن سعد | Bashir ibn Saad; Basheer bin Sa'd |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Fadak (628); Yemen and Jabar (628)
+@cmd-jarir Jarir ibn 'Abdullah al-Bajali | جرير بن عبد الله البجلي | Jarir ibn Abdullah; Jarir al-Bajali | Sent to destroy the idol-house Dhu al-Khalasah | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: Dhu al-Khalasah; Sahih al-Bukhari, Kitab al-Maghazi (ghazwat Dhi al-Khalasah)
+@cmd-mundhir Al-Mundhir ibn 'Amr | المنذر بن عمرو | Mundhir ibn Amr; al-Mundhir bin Amr | Led the reciters killed at Bi'r Ma'unah | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: Bi'r Ma'unah (4 AH)
+@cmd-asim 'Asim ibn Thabit | عاصم بن ثابت | Asim ibn Thabit; Asim bin Thabit | Led the party betrayed at al-Raji' | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: al-Raji' (4 AH); Sahih al-Bukhari 3045 names 'Asim ibn Thabit as their leader
+@cmd-ibn-atik 'Abdullah ibn 'Atik | عبد الله بن عتيك | Abdullah ibn Atik; Abdullah bin Ateek | Led the party sent against Abu Rafi' | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: the killing of Abu Rafi'; Sahih al-Bukhari, Kitab al-Maghazi (qatl Abi Rafi')
+@cmd-ghalib Ghalib ibn 'Abdullah al-Laythi | غالب بن عبد الله الليثي | Ghalib ibn Abdullah; Ghalib al-Laithi |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Mayfa'ah, Fadak and al-Kadid (629)
+level: 4
+@cmd-abu-amir Abu 'Amir al-Ash'ari | أبو عامر الأشعري | Abu Amir; Abu Amir al-Ashari | Killed leading the pursuit to Awtas after Hunayn | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abu Amir al-Ash'ari (630)
+@cmd-kurz Kurz ibn Jabir al-Fihri | كرز بن جابر الفهري | Kurz ibn Jabir; Kurz bin Jabir | Sent after the 'Uraniyyin | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Kurz bin Jabir (628)
+@cmd-shuja Shuja' ibn Wahb al-Asadi | شجاع بن وهب | Shuja ibn Wahb; Shuja bin Wahb |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Shuja ibn Wahb (629)
+@cmd-kab-umayr Ka'b ibn 'Umayr al-Ghifari | كعب بن عمير الغفاري | Kab ibn Umayr; Ka'b bin Umair |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Ka'b ibn 'Umair (629)
+@cmd-uyaynah 'Uyaynah ibn Hisn | عيينة بن حصن | Uyainah ibn Hisn; Uyaynah bin Hisn al-Fazari |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Uyainah bin Hisn (630, to Banu Tamim)
+@cmd-qutbah Qutbah ibn 'Amir | قطبة بن عامر | Qutbah ibn Amir; Qutba bin Amir |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Qutbah ibn Amir (630)
+@cmd-saad-zayd Sa'd ibn Zayd al-Ashhali | سعد بن زيد الأشهلي | Saad ibn Zayd; Sa'd ibn Zaid al-Ashhali | Sent to destroy the idol Manat | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Raid of Sa'd ibn Zaid al-Ashhali (630)
+@cmd-abu-hadrad Abu Hadrad al-Aslami | أبو حدرد الأسلمي | Abu Hadrad; Ibn Abi Hadrad |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Abi Hadrad al-Aslami (629)
+@cmd-alqamah 'Alqamah ibn Mujazziz | علقمة بن مجزز | Alqamah ibn Mujazziz; Alqama bin Mujazzir |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Alqammah bin Mujazziz (630)
+@cmd-dahhak Al-Dahhak ibn Sufyan al-Kilabi | الضحاك بن سفيان الكلابي | Dahhak al-Kilabi; Dahhak ibn Sufyan |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Dahhak al-Kilabi (630)
+level: 5
+@cmd-ibn-abi-awja Ibn Abi al-'Awja' al-Sulami | ابن أبي العوجاء السلمي | Ibn Abi al-Awja; Ibn Abil Awja al-Sulami |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Ibn Abi al-Awja al-Sulami (629)
+@cmd-surad Surad ibn 'Abdullah al-Azdi | صرد بن عبد الله الأزدي | Surad ibn Abdullah; Surad bin Abdullah |  | en.wikipedia.org/wiki/List_of_expeditions_of_Muhammad: Expedition of Surad ibn Abdullah (631)
+level: 6
+@cmd-malik-dukhshum Malik ibn al-Dukhshum | مالك بن الدخشم | Malik ibn al-Dukhshum; Malik bin Dukhshum | Sent with Ma'n ibn 'Adi to burn Masjid al-Dirar | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: the burning of Masjid al-Dirar after Tabuk (9 AH); Wikipedia lists the demolition without naming who did it
+near:
+Muhammad ﷺ | The Prophet ﷺ himself led the ghazawat; this question asks for the leaders he sent. | Prophet Muhammad; Muhammad; The Prophet

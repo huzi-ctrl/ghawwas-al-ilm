@@ -1545,3 +1545,197 @@ level: 6
 Mudarah | مداراة | Mudarat; Mudaraa | Tact, courtesy (praised, unlike mudahanah)
 near:
 Patience | Give the Arabic word, such as sabr. | Gratitude; Honesty; Envy
+
+=== arabic-camels
+prompt: Name a word for a camel in Arabic: by its age, its kind or its use (like naqah, a she-camel)
+ar: اذكر اسمًا من أسماء الإبل بالعربية: بحسب سنّها أو صفتها أو استعمالها (مثل الناقة)
+difficulty: hard
+source: Al-Tha'alibi, Fiqh al-Lughah, chapter "fi tartib sinn al-ba'ir" (OpenITI 0429AbuMansurThacalibi.FiqhLugha) for the ages; Ibn Manzur, Lisan al-'Arab (OpenITI 0711IbnManzurIfriqi.LisanCarab) for the rest: every word below occurs there.
+note: Answers are Arabic words; the English meaning is shown after the answer. The ages are the camel's year of life as al-Tha'alibi gives them.
+stopwords: al, ibn, bint
+answers:
+level: 1
+Jamal | جمل | Jamel; Gamal | A male camel
+Naqah | ناقة | Naqa; Naaqah | A she-camel
+Ibil | إبل | Ebil; Ibl | Camels (the collective word)
+Ba'ir | بعير | Bair; Baeer | A camel, male or female
+level: 2
+Huwar | حوار | Hawar; Huwaar | A newborn camel calf
+Fasil | فصيل | Faseel | A calf weaned from its mother, at the end of its first year
+Ibn Makhad | ابن مخاض | Bint Makhad; Ibn Makhaad; بنت مخاض | A camel in its second year (bint makhad: the zakat on 25 camels)
+Ibn Labun | ابن لبون | Bint Labun; Ibn Laboon; بنت لبون | A camel in its third year
+Hiqq | حق | Hiqqah; Hiqqa; حقة | A camel in its fourth year, old enough to carry loads
+Jadha' | جذع | Jadha'ah; Jadh'a; جذعة | A camel in its fifth year
+Rahilah | راحلة | Rahila; Raahilah | A riding camel fit for journeys
+Badanah | بدنة | Badana; Budn | A camel offered in sacrifice
+'Ishar | عشار | Ishar; 'Ishaar | Pregnant she-camels in their tenth month (Qur'an 81:4)
+level: 3
+Thaniyy | ثني | Thani; Thaniy | A camel in its sixth year, when it sheds its front teeth
+Raba' | رباع | Rabaa; Rabi' | A camel in its seventh year
+Sadis | سديس | Sadees; Sadis | A camel in its eighth year
+Bazil | بازل | Baazil; Bazel | A camel in its ninth year, when its tusk appears
+Qa'ud | قعود | Qaud; Qa'ood | A young camel first used for riding
+Bakr | بكر | Bakra; بكرة | A young camel (bakrah: a young she-camel)
+Qalus | قلوص | Qaloos; Qalus | A young she-camel
+Laqhah | لقحة | Liqhah; Laqha | A milch camel
+'Ir | عير | Eer; Ir | A caravan of camels carrying provisions (Qur'an 12:70)
+Dhawd | ذود | Dhawd; Zawd | A small herd of three to ten camels
+Fahl | فحل | Fahl | A stud camel
+Najib | نجيب | Najeeb; Najaib | A camel of noble breed, swift and strong
+Mahriyyah | مهرية | Mahri; Mahriya; Mehari | A camel of the Mahra breed, famed for speed
+Rikab | ركاب | Rikaab | Riding camels (Qur'an 59:6)
+level: 4
+Mukhlif | مخلف | Mukhlif | A camel in its tenth year
+Sulil | سليل | Saleel; Sulail | A calf at the hour of its birth
+Saqb | سقب | Saqab; Saqib | A newborn male calf
+Hijan | هجان | Hijaan | White camels of good breed
+'Is | عيس | Ees; Is | Whitish camels
+Sharif | شارف | Sharif; Sharef | An old she-camel
+Khalifah | خلفة | Khalfah; Khalifa | A pregnant she-camel
+Jimalah | جمالة | Jimala; Jimalat | Camels (as in Qur'an 77:33)
+level: 5
+'Awd | عود | Awd; Aud | An aged camel that still has some strength
+Qahr | قحر | Qahr | An old camel past its strength
+Thilb | ثلب | Thalb; Thilb | An old camel whose tusks have broken
+level: 6
+Kahkah | كحكح | Kahkah | A camel in the last stage of old age
+Majj | ماج | Maj; Majj | A very old camel that cannot hold its saliva
+near:
+Faras | A horse, not a camel. | Faras; فرس
+Himar | A donkey, not a camel. | Himar; حمار
+
+=== arabic-weapons
+prompt: Name a weapon, a piece of armour or one of the names of the sword in Arabic
+ar: اذكر سلاحًا أو قطعة من العتاد أو اسمًا من أسماء السيف بالعربية
+difficulty: hard
+source: Ibn Manzur, Lisan al-'Arab (OpenITI 0711IbnManzurIfriqi.LisanCarab): every word below occurs there. Check in: al-Tha'alibi, Fiqh al-Lughah, the chapters on weapons; Ibn Sidah, al-Mukhassas, Kitab al-Silah.
+note: Answers are Arabic words; the English meaning is shown after the answer.
+stopwords: al
+answers:
+level: 1
+Sayf | سيف | Saif; Sayf; Suyuf | Sword
+Rumh | رمح | Rumh; Rimah | Spear, lance
+Qaws | قوس | Qaus; Qaws | Bow
+Sahm | سهم | Sahm; Siham | Arrow
+Dir' | درع | Dir; Dur'; Duru' | Coat of mail, armour
+level: 2
+Turs | ترس | Turs; Tirs | Shield
+Khanjar | خنجر | Khanjar; Khinjar | Dagger
+Harbah | حربة | Harba; Hirab | Short spear, javelin
+Khudhah | خوذة | Khudha; Khoza | Helmet
+Manjaniq | منجنيق | Manjaneeq; Manjanik | Catapult, mangonel
+Nabl | نبل | Nabl; Nibal | Arrows (the collective)
+Ghimd | غمد | Ghimd; Ghamd | Sheath, scabbard
+Fa's | فأس | Fas; Fa's | Axe
+Mighfar | مغفر | Mighfar; Maghfar | Mail hood worn under the helmet
+level: 3
+Husam | حسام | Husaam; Hussam | Sword (the sharp one)
+Muhannad | مهند | Muhanad; Mohannad | Sword of Indian steel
+Sarim | صارم | Saarim; Sarem | Sword (the cutting one)
+Battar | بتار | Batar; Battaar | Sword (the severing one)
+Sinan | سنان | Sinaan | Spearhead
+Nasl | نصل | Nasl | Blade, arrowhead
+Kinanah | كنانة | Kinana | Quiver
+Ja'bah | جعبة | Jaba; Ja'ba | Quiver
+Watar | وتر | Watar | Bowstring
+Qanah | قناة | Qana; Qanat | Spear shaft, spear
+Mijann | مجن | Mijan; Mijann | Shield
+Daraqah | درقة | Daraqa; Daraqah | Leather shield
+Miqla' | مقلاع | Miqla; Miqlaa | Sling
+Dabbabah | دبابة | Dababa; Dabbaba | Siege engine (in modern Arabic, a tank)
+Lamah | لأمة | Lama; La'mah | A warrior's full armour
+Zarad | زرد | Zarad; Zard | Chain mail
+level: 4
+Mashrafi | مشرفي | Mashrafi; Mashrafiyy | Sword from the Mashārif
+'Adb | عضب | Adb; Adhb | Sword (the cutting one)
+Samsamah | صمصامة | Samsama; Samsam | Sword that does not bend
+Qirab | قراب | Qiraab; Qurab | Sheath
+Nushshab | نشاب | Nushab; Nushshaab | Arrows
+Mizraq | مزراق | Mizraaq | Light javelin
+'Anazah | عنزة | Anaza; Anazah | A short staff with a spear point, planted before the Prophet ﷺ as a sutrah
+Baydah | بيضة | Baida; Baydah | Iron helmet
+'Amud | عمود | Amud; Dabbus; دبوس | Mace
+level: 5
+Sabighah | سابغة | Sabigha; Sabighat | Full-length coat of mail (Qur'an 34:11)
+Yamani | يماني | Yamani; Yemeni sword | Sword of Yemeni make
+level: 6
+Mitrad | مطرد | Mitrad | Short spear
+
+=== arabic-sounds
+prompt: Name an Arabic word for an animal's cry or another sound (like sahil, the neighing of a horse)
+ar: اذكر لفظًا عربيًا لصوت حيوان أو صوت آخر (مثل الصهيل للفرس)
+difficulty: hard
+source: Al-Tha'alibi, Fiqh al-Lughah wa Sirr al-'Arabiyyah, the chapters on sounds (OpenITI 0429AbuMansurThacalibi.FiqhLugha): every word and meaning below is given there.
+note: Answers are Arabic words; whose sound it is is shown after the answer.
+stopwords: al
+answers:
+level: 1
+Sahil | صهيل | Saheel; Sahil | The neighing of a horse
+Nahiq | نهيق | Naheeq; Nahiq | The braying of a donkey
+Nubah | نباح | Nubah; Nubaah; Nibah | The barking of a dog
+Za'ir | زئير | Zaeer; Zair; Za'eer | The roar of a lion
+Mu'a' | مواء | Muwa; Mua; Mewa | The mewing of a cat
+Khuwar | خوار | Khuwar; Khuwaar | The lowing of a cow (Qur'an 7:148)
+'Uwa' | عواء | Uwa; Uwaa; Awa | The howling of a wolf
+level: 2
+Thugha' | ثغاء | Thugha; Thughaa | The bleating of sheep
+Rugha' | رغاء | Rugha; Rughaa | The grumbling of a camel
+Hadil | هديل | Hadeel; Hadil | The cooing of a dove
+Na'iq | نعيق | Naeeq; Naiq | The cawing of a raven
+Fahih | فحيح | Faheeh; Fahih | The hiss of a snake
+Naqiq | نقيق | Naqeeq; Naqiq | The croaking of a frog
+Kharir | خرير | Khareer; Kharir | The murmur of flowing water
+Sarir | صرير | Sareer; Sarir | The creak of a door or a pen; the chirp of locusts
+Hamhamah | حمحمة | Hamhama; Hamhamah | A horse's whinny when it wants its feed
+level: 3
+Yu'ar | يعار | Yuar; Yu'aar | The bleat of goats
+Shahij | شحيج | Shaheej; Shahij | The braying of a mule
+Dabh | ضبح | Dabh; Dabh al-khayl | The panting of a running horse (Qur'an 100:1)
+Suqa' | صقاع | Suqa; Zuqa; زقاء | The crowing of a rooster
+Naqnaqah | نقنقة | Naqnaqa; Naqnaqah | The clucking of a hen
+Saqsaqah | سقسقة | Saqsaqa | The chirping of a sparrow
+Na'ib | نعيب | Naeeb; Naib | The croak of a raven
+Hadir | هدير | Hadeer; Hadir | The rumbling of a male camel; the cooing of a pigeon
+Hanin | حنين | Haneen; Hanin | The longing cry of a she-camel for her calf
+Dubah | ضباح | Dubah; Dubaah | The bark of a fox
+Quba' | قباع | Quba; Qubaa | The grunt of a pig
+Hasis | حسيس | Hasees; Hasis | The sound of fire (Qur'an 21:102)
+Aziz | أزيز | Azeez; Aziz | The sound of a boiling pot
+Hazim | هزيم | Hazeem; Hazim | The rumble of thunder
+Hafif | حفيف | Hafeef; Hafif | The rustle of trees
+Ja'ja'ah | جعجعة | Jajaa; Ja'ja'a | The grinding of a millstone
+Safir | صفير | Safeer; Safir | The whistling cry of a vulture (al-nasr)
+level: 4
+Nabib | نبيب | Nabeeb; Nabib | The call of a billy-goat
+Thu'aj | ثؤاج | Thuaj; Thu'aaj | The bleating of ewes
+Nazib | نزيب | Nazeeb; Nazib; Bughum; بغوم | The call of a gazelle
+Daghib | ضغيب | Daghib; Dagheeb | The squeal of a hare
+Su'a' | صئي | Suai; Sui; Si'i | The squeak of a mouse or scorpion; the cry of an elephant
+Khurkhurah | خرخرة | Khurkhura; Kharkhara | The purring of a cat
+'Irar | عرار | Irar; Iraar | The call of a male ostrich
+Zimar | زمار | Zimar; Zimaar | The call of a female ostrich
+Sarsarah | صرصرة | Sarsara; Sarsarah | The cry of a falcon (al-bazi)
+Laqlaqah | لقلقة | Laqlaqa | The clatter of a stork
+Batbatah | بطبطة | Batbata | The quack of a duck
+Hudhudah | هدهدة | Hudhuda; Hadhada | The call of a hoopoe
+Qatqatah | قطقطة | Qatqata | The call of the sandgrouse
+'Azif | عزيف | Azeef; Azif | The eerie sound of the jinn
+Waswas | وسواس | Waswas; Waswaas | The tinkle of jewellery
+Tantanah | طنطنة | Tantana | The twang of strings
+Ghatit | غطيط | Ghateet; Ghatit | Snoring
+Shakhir | شخير | Shakheer; Shakhir | Snoring through the mouth
+Qarqarah | قرقرة | Qarqara | The rumble of the bowels; the gurgle of a jug
+level: 5
+Nahit | نهيت | Naheet; Nahit | A lion's growl, lower than its roar
+Wa'wa'ah | وعوعة | Wa'wa'a; Waw'ah | The howling of a wolf
+Kashish | كشيش | Kasheesh; Kashish | The rustle of a snake's skin
+Ghaqghaqah | غقغقة | Ghaqghaqa | The cry of a hawk (al-saqr)
+Saj' | سجع | Saja; Saj | The cooing of a turtle-dove (al-qumri)
+Hayqa'ah | هيقعة | Hayqa'a; Haiqaa | The clash of swords
+Sahil al-Himar | سحيل | Suhal; Sahhil | A donkey's bray at its loudest (with the letter ha', not the horse's sahil)
+Nashish | نشيش | Nasheesh; Nashish | The hiss of a boiling drink
+level: 6
+Qahqa' | قهقاع | Qahqa; Qahqaa | The "laugh" of a bear
+Hatrashah | حترشة | Hatrasha | The sound of locusts eating
+Kalhabah | كلحبة | Kalhaba | The crackle of a fire catching
+Nashnashah | نشنشة | Nashnasha | The sizzle of a frying pan

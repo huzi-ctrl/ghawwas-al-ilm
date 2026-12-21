@@ -337,16 +337,18 @@ function makeProbe(input: string, tokens: string[]): Probe {
 }
 
 /**
- * Multi-word names must each be a close typo word by word: otherwise a long name could spend
- * all its allowed edits on the one word that tells two names apart ("Mukhtasar al-Karkhi" is
- * not "Mukhtasar al-Far'i").
+ * A long name must not spend all its allowed edits on the one word that tells two names apart
+ * ("Mukhtasar al-Karkhi" is not "Mukhtasar al-Far'i"). So, word by word, a word may carry a
+ * slip (one edit, or the edits its own length allows) but may not be swapped for a different
+ * word. Ordinary slips, short words included, still pass as they did before.
  */
 function wordsAreClose(probe: string[], entry: string[]): boolean {
   if (probe.length !== entry.length || probe.length < 2) return true;
   return probe.every((word, i) => {
-    const a = foldToken(word);
-    const b = foldToken(entry[i]);
-    return a === b || editDistance(a, b, allowedEdits(b)) <= allowedEdits(b);
+    const b = entry[i];
+    if (word === b || foldToken(word) === foldToken(b)) return true;
+    const limit = Math.max(1, allowedEdits(word.length > b.length ? word : b));
+    return editDistance(word, b, limit) <= limit;
   });
 }
 
