@@ -150,6 +150,7 @@ Birds | طير | Bird; Tayr; Ababil; Ababeel; Ababil birds |  | Qur'an 67:19; 10
 Pig | خنزير | Pigs; Swine; Pork; Khinzir; Hog |  | Qur'an 2:173; 5:60
 Hoopoe | هدهد | Hudhud; Hud-hud; Hoopoe bird |  | Qur'an 27:20
 Calf | عجل | Golden calf; Ijl; Calves |  | Qur'an 2:51; 11:69
+Livestock (an'am) | أنعام | Livestock; Cattle and sheep; An'am; Grazing livestock | Camels, cattle, sheep and goats together | Qur'an 6:142; 16:5
 level: 3
 Snake | حية | Snakes; Serpent; Hayyah; Thuban; Thu'ban; ثعبان |  | Qur'an 20:20; 7:107
 Horse | خيل | Horses; Khayl; Khail; Steed; Steeds |  | Qur'an 16:8; 3:14
@@ -165,11 +166,13 @@ Mosquito / gnat | بعوضة | Mosquito; Mosquitoes; Gnat; Gnats; Baudah; Ba'uda
 Locust | جراد | Locusts; Jarad |  | Qur'an 7:133; 54:7
 Frog | ضفادع | Frogs; Dafadi; Difda |  | Qur'an 7:133
 Goat | معز | Goats; Maz; Ma'z |  | Qur'an 6:143
+Wild beasts (wuhush) | وحوش | Wild beasts; Wild animals; Wuhush | Gathered together on the Last Day | Qur'an 81:5
 level: 5
 Lice | قمل | Louse; Qummal; Vermin |  | Qur'an 7:133
 Quail | سلوى | Quails; Salwa |  | Qur'an 2:57; 7:160; 20:80
 Moth | فراش | Moths; Butterfly; Butterflies; Farash |  | Qur'an 101:4
 Termite / woodworm | دابة الأرض | Termite; Termites; Woodworm; Dabbat al-Ard | The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm. | Qur'an 34:14
+Beast of prey (sabu') | سبع | Beast of prey; Predator; Wild beast; Sabu' | "What a wild beast has eaten" is forbidden | Qur'an 5:3
 level: 6
 Lion | قسورة | Lions; Qaswarah; Qaswara | Many exegetes read qaswarah as 'lion'; others understand it as hunters or archers. | Qur'an 74:51
 near:
@@ -801,6 +804,10 @@ Al-Yawm al-Haqq | اليوم الحق | The True Day |  | Al-Naba' 78:39
 Al-Yawm al-Maw'ud | اليوم الموعود | The Promised Day |  | Al-Buruj 85:2
 Yawm 'Azim | يوم عظيم | A Tremendous Day |  | Al-An'am 6:15
 Yawm 'Asir | يوم عسير | A Difficult Day |  | Al-Muddaththir 74:9
+Yawm Yaqum al-Ashhad | يوم يقوم الأشهاد | The Day the witnesses stand |  | Ghafir 40:51
+Yawm Tubla al-Sara'ir | يوم تبلى السرائر | The Day secrets are put on trial; Tubla al-Sarair |  | Al-Tariq 86:9
+Yawm Yaqum al-Nas li-Rabb al-'Alamin | يوم يقوم الناس لرب العالمين | The Day mankind stands before the Lord of the worlds |  | Al-Mutaffifin 83:6
+? Yawm al-Fath | يوم الفتح | The Day of Victory; The Day of Opening | Some exegetes take it as the conquest of Makkah or Badr rather than the Day of Judgement; check | Al-Sajdah 32:29
 level: 6
 Yawm Kabir | يوم كبير | A Great Day |  | Hud 11:3
 Yawm Muhit | يوم محيط | An Encompassing Day |  | Hud 11:84
@@ -808,6 +815,8 @@ Yawm Majmu' | يوم مجموع | A Day for which people are gathered |  | Hud 1
 Yawm Mashhud | يوم مشهود | A Witnessed Day |  | Hud 11:103
 Yawm 'Abus Qamtarir | يوم عبوس قمطرير | A frowning, distressful Day |  | Al-Insan 76:10
 Yawm Thaqil | يوم ثقيل | A Heavy Day |  | Al-Insan 76:27
+Yawm la Tamliku Nafsun li-Nafsin Shay'a | يوم لا تملك نفس لنفس شيئا | The Day no soul will have power to do anything for another |  | Al-Infitar 82:19
+? Al-Yawm al-'Aqim | اليوم العقيم | The Barren Day; Yawm Aqim | Many exegetes say the Day of Resurrection; others say the day of Badr; check | Al-Hajj 22:55
 near:
 Yawm al-Jumu'ah | Friday, not a name of the Day of Judgement. | Friday; Jumu'ah
 Al-Jahim | A name of Hellfire, not of the Day itself. | Jahim; Blazing Fire; Blazes of Fire; Hellfire; Jahannam; Sa'ir; Saeer
@@ -820,7 +829,7 @@ difficulty: medium
 source: Published recordings and biographies of the reciters (years are death years CE); for the canonical readers and their transmitters, Ibn al-Jazari, al-Nashr fi al-Qira'at al-'Ashr (death years AH).
 note: The canonical readers of the early centuries and their transmitters count as well as modern reciters.
 stopwords: shaykh, sheikh, shaikh, qari, imam, الشيخ, الإمام, القارئ, المقرئ
-include: quran-qurra -al-hasan-al-basri -ibn-muhaysin -al-yazidi -al-a-mash
+include: quran-qurra=4 -al-hasan-al-basri -ibn-muhaysin -al-yazidi -al-a-mash
 answers:
 level: 1
 Mishary Rashid al-'Afasy | مشاري راشد العفاسي | Mishary Alafasy; Alafasy; Afasy; Mishary | Kuwaiti reciter
@@ -869,7 +878,12 @@ level: 5
 Muhammad Mahmud al-Tablawi | محمد محمود الطبلاوي | Tablawi; Mohamed el-Tablawy | Egyptian reciter (d. 2020)
 Abu al-'Aynayn Shu'aysha' | أبو العينين شعيشع | Abul Ainain Shuaisha | Egyptian reciter (d. 2011)
 Ahmad Na'ina | أحمد نعينع | Ahmed Naina | Egyptian reciter
+Al-Hasan al-Basri | الحسن البصري | Hasan Basri | One of the four further, non-canonical (shadhdh) readers (d. 110)
+Ibn Muhaysin | ابن محيصن | Muhammad ibn Muhaysin | One of the four further, non-canonical (shadhdh) readers, of Makkah (d. 123)
+Al-Yazidi | يحيى اليزيدي | Yahya al-Yazidi | One of the four further, non-canonical (shadhdh) readers (d. 202)
+Al-A'mash | الأعمش | Sulayman al-A'mash | One of the four further, non-canonical (shadhdh) readers, of Kufa (d. 148)
 level: 6
+Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad bin Hanbal; Ibn Hanbal | Imam of the Hanbali school, who had his own chosen reading (ikhtiyar), read by his son 'Abdullah and taught to his students | Al-Hudhali, al-Kamil fi al-Qira'at; as cited by Dr Mustafa 'Alyan, lesson on the Hanbali usul al-fiqh
 Ibn al-Jazari | ابن الجزري | Shams al-Din Ibn al-Jazari; Muhammad ibn Muhammad al-Jazari | Master of the ten readings and author of al-Nashr and the Jazariyyah (d. 833 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 Al-Shatibi | الشاطبي | Imam al-Shatibi; Al-Qasim ibn Firruh al-Shatibi | Master reciter of al-Andalus and Cairo, author of the Shatibiyyah on the seven readings (d. 590 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 === quran-names-of-allah
@@ -1128,3 +1142,326 @@ Al-Insan | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; 
 Al-Mujadilah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading
 Al-Mumtahanah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined
 At-Taghabun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain
+
+=== quran-oaths
+prompt: Name something Allah swears by in the Qur'an (like "By the sun")
+ar: اذكر شيئًا أقسم الله به في القرآن (مثل: والشمس)
+difficulty: medium
+source: The verse is given with each answer (Saheeh International wording checked against the Uthmani text); Ibn al-Qayyim, al-Tibyan fi Aqsam al-Qur'an.
+stopwords: by, the, and, wa, al, oath, swear, its, it
+answers:
+level: 1
+@oath-sun The sun | الشمس | Sun; Shams; Ash-Shams; Wash-shams |  | Al-Shams 91:1
+@oath-moon The moon | القمر | Moon; Qamar; Al-Qamar; Wal-qamar |  | Al-Shams 91:2; Al-Muddaththir 74:32; Al-Inshiqaq 84:18
+@oath-time Time ('Asr) | العصر | Al-Asr; Asr; Time; The declining day; Wal-asr |  | Al-'Asr 103:1
+@oath-fig The fig | التين | Fig; Tin; At-Tin; Wat-tin; Figs |  | Al-Tin 95:1
+@oath-olive The olive | الزيتون | Olive; Zaytun; Az-Zaytun; Olives |  | Al-Tin 95:1
+@oath-dawn The dawn (al-Fajr) | الفجر | Dawn; Fajr; Al-Fajr; Wal-fajr |  | Al-Fajr 89:1
+@oath-night The night | الليل | Night; Layl; Al-Layl; Wal-layl |  | Al-Layl 92:1; Al-Shams 91:4; Al-Fajr 89:4
+@oath-day The day | النهار | Day; Nahar; An-Nahar; Wan-nahar; Daytime |  | Al-Layl 92:2; Al-Shams 91:3
+level: 2
+@oath-duha The morning brightness (al-Duha) | الضحى | Duha; Ad-Duha; Wad-duha; Forenoon; Morning light; Morning brightness |  | Al-Duha 93:1; Al-Shams 91:1
+@oath-pen The pen | القلم | Pen; Qalam; Al-Qalam; The pen and what they write |  | Al-Qalam 68:1
+@oath-sky The sky | السماء | Sky; Heaven; Sama; As-Sama; Was-sama; The heaven |  | Al-Shams 91:5; Al-Tariq 86:1; Al-Dhariyat 51:7
+@oath-earth The earth | الأرض | Earth; Ard; Al-Ard |  | Al-Shams 91:6; Al-Tariq 86:12
+@oath-soul The soul | النفس | Soul; Nafs; The soul and He who proportioned it |  | Al-Shams 91:7
+@oath-sinai Mount Sinai (Tur Sinin) | طور سينين | Tur Sinin; Mount Sinai; Sinai; Tur Seenin |  | Al-Tin 95:2
+@oath-mount The Mount (al-Tur) | الطور | At-Tur; Tur; The Mount; The mountain; Wat-tur |  | Al-Tur 52:1
+@oath-star The star when it falls (al-Najm) | النجم | Najm; An-Najm; The star; Wan-najm |  | Al-Najm 53:1
+@oath-safe-city The secure city (Makkah) | البلد الأمين | Al-Balad al-Amin; The secure city; The safe city; Makkah; Mecca |  | Al-Tin 95:3
+@oath-quran The Qur'an | القرآن | Quran; Koran; The wise Qur'an; The glorious Qur'an; Al-Qur'an al-Hakim; Al-Qur'an al-Majid |  | Ya-Sin 36:2; Qaf 50:1; Sad 38:1
+level: 3
+@oath-resurrection The Day of Resurrection | يوم القيامة | Yawm al-Qiyamah; Day of Judgement; Qiyamah; Resurrection |  | Al-Qiyamah 75:1
+@oath-lawwamah The self-reproaching soul | النفس اللوامة | Nafs al-Lawwamah; Al-Nafs al-Lawwamah; Reproaching soul; Self-reproaching soul; Lawwamah |  | Al-Qiyamah 75:2
+@oath-ten-nights The ten nights | ليال عشر | Ten nights; Layalin ashr; The ten nights of Dhul Hijjah |  | Al-Fajr 89:2
+@oath-even-odd The even and the odd | الشفع والوتر | Even and odd; Al-Shaf' wa al-Watr; Shaf and watr; The even; The odd |  | Al-Fajr 89:3
+@oath-balad This city (al-Balad) | هذا البلد | Al-Balad; This city; The city |  | Al-Balad 90:1
+@oath-adiyat The charging horses (al-'Adiyat) | العاديات | Al-Adiyat; Adiyat; The chargers; The racers; War horses; The charging horses |  | Al-'Adiyat 100:1
+@oath-dhariyat The scattering winds (al-Dhariyat) | الذاريات | Al-Dhariyat; Dhariyat; The scattering winds; Winds that scatter |  | Al-Dhariyat 51:1
+@oath-naziat Those who pull out (al-Nazi'at) | النازعات | Al-Naziat; Naziat; Those who extract; The angels who pull out souls |  | Al-Nazi'at 79:1
+@oath-saffat Those lined up in rows (al-Saffat) | الصافات | As-Saffat; Saffat; Those in ranks; The angels in rows |  | Al-Saffat 37:1
+@oath-mursalat The winds sent forth (al-Mursalat) | المرسلات | Al-Mursalat; Mursalat; Those sent forth |  | Al-Mursalat 77:1
+@oath-tariq The night-comer (al-Tariq) | الطارق | At-Tariq; Tariq; Night comer; The night visitor; The morning star |  | Al-Tariq 86:1-3
+@oath-buruj The sky with its great stars (al-Buruj) | السماء ذات البروج | Al-Buruj; Buruj; Constellations; Great stars; Towers |  | Al-Buruj 85:1
+@oath-clear-book The clear Book | الكتاب المبين | Al-Kitab al-Mubin; The clear book; The manifest book |  | Al-Zukhruf 43:2; Al-Dukhan 44:2
+level: 4
+@oath-inscribed-book A Book inscribed | كتاب مسطور | Kitab mastur; Inscribed book; A book written |  | Al-Tur 52:2
+@oath-bayt-mamur The Frequented House (al-Bayt al-Ma'mur) | البيت المعمور | Al-Bayt al-Mamur; Bayt al-Mamur; The frequented house; The much-visited house |  | Al-Tur 52:4
+@oath-raised-roof The roof raised high | السقف المرفوع | As-Saqf al-Marfu; The raised canopy; The heaven raised high; The raised roof |  | Al-Tur 52:5
+@oath-sea The swollen sea | البحر المسجور | Al-Bahr al-Masjur; The filled sea; The kindled sea; The sea |  | Al-Tur 52:6
+@oath-promised-day The Promised Day | اليوم الموعود | Al-Yawm al-Maw'ud; The promised day |  | Al-Buruj 85:2
+@oath-witness The witness and what is witnessed | شاهد ومشهود | Shahid wa mashhud; The witness; Witness and witnessed |  | Al-Buruj 85:3
+@oath-twilight The twilight glow (al-Shafaq) | الشفق | Shafaq; Ash-Shafaq; Twilight; Afterglow |  | Al-Inshiqaq 84:16
+@oath-father The father and what he fathered | والد وما ولد | Walid wa ma walad; The father and the child; Father; Begetter and begotten |  | Al-Balad 90:3
+@oath-male-female The creation of male and female | ما خلق الذكر والأنثى | Male and female; The male and the female; He who created male and female |  | Al-Layl 92:3
+@oath-khunnas The retreating stars (al-Khunnas) | الخنس | Al-Khunnas; Khunnas; The receding stars; The planets that retreat; Al-Jawari al-Kunnas |  | Al-Takwir 81:15-16
+@oath-subh The morning when it breathes | الصبح إذا تنفس | Subh; As-Subh; The morning; The dawn when it breathes |  | Al-Takwir 81:18
+level: 5
+@oath-prophet-life The life of the Prophet ﷺ | لعمرك | La'amruk; By your life; The Prophet's life; Life of Muhammad |  | Al-Hijr 15:72
+@oath-easts-wests The Lord of the easts and the wests | رب المشارق والمغارب | Lord of the easts and wests; Rabb al-Mashariq wa al-Magharib; Risings and settings |  | Al-Ma'arij 70:40
+@oath-seen-unseen What you see and what you do not see | بما تبصرون وما لا تبصرون | What you see and what you do not see; Seen and unseen |  | Al-Haqqah 69:38-39
+@oath-star-positions The positions of the stars | مواقع النجوم | Mawaqi' al-Nujum; Setting of the stars; Places of the stars |  | Al-Waqi'ah 56:75
+@oath-returning-sky The sky that returns the rain | السماء ذات الرجع | Dhat al-Raj'; The returning sky; The sky which returns rain |  | Al-Tariq 86:11
+@oath-cracking-earth The earth that splits open | الأرض ذات الصدع | Dhat al-Sad'; The earth which cracks open; The cracking earth |  | Al-Tariq 86:12
+@oath-your-lord Your Lord ("fa-wa rabbik") | فوربك | By your Lord; Fa wa rabbik; Wa rabbik; Your Lord |  | Al-Nisa' 4:65; Maryam 19:68; Al-Hijr 15:92
+level: 6
+@oath-lord-heaven-earth The Lord of the heaven and the earth | رب السماء والأرض | Lord of the heaven and the earth; Rabb al-Sama wa al-Ard |  | Al-Dhariyat 51:23
+near:
+The Ka'bah | Not sworn by in the Qur'an. | Kaaba; Kabah
+The Prophet's grave | Not sworn by in the Qur'an. | Grave of the Prophet
+
+=== quran-numbers
+prompt: Name a number mentioned in the Qur'an (a whole number or a fraction)
+ar: اذكر عددًا ورد في القرآن (عددًا صحيحًا أو كسرًا)
+difficulty: medium
+source: The verse is given with each answer (checked against the Uthmani text and the Saheeh International translation).
+note: Numbers said in words in the verse; a number only implied by adding others up does not count, except where the verse itself puts it together (309, 950).
+stopwords: number, the
+answers:
+level: 1
+@qnum-one One | واحد | 1; Wahid; Ahad; One God |  | Al-Ikhlas 112:1 (ahad); Al-Nisa' 4:171 (ilahun wahid)
+@qnum-seven Seven | سبعة | 7; Sab'; Sab'ah; Seven heavens |  | Al-Baqarah 2:29 (seven heavens); Yusuf 12:43 (seven cows)
+@qnum-two Two | اثنان | 2; Ithnan; Ithnayn |  | Al-Nahl 16:51; Al-Ma'idah 5:106
+@qnum-three Three | ثلاثة | 3; Thalathah; Thalath |  | Al-Baqarah 2:196 (three days of fasting); Maryam 19:10
+@qnum-forty Forty | أربعون | 40; Arba'un; Arbain |  | Al-Baqarah 2:51 (forty nights); Al-Ma'idah 5:26 (forty years)
+@qnum-thousand A thousand | ألف | 1000; Thousand; One thousand; Alf |  | Al-Qadr 97:3 (better than a thousand months); Al-Hajj 22:47
+level: 2
+@qnum-four Four | أربعة | 4; Arba'ah |  | Al-Baqarah 2:226 (four months); Al-Tawbah 9:2
+@qnum-six Six | ستة | 6; Sittah; Six days |  | Al-A'raf 7:54; Al-Furqan 25:59 (creation in six days)
+@qnum-ten Ten | عشرة | 10; 'Asharah; Ashara |  | Al-Baqarah 2:196; Al-An'am 6:160 (ten times the like)
+@qnum-twelve Twelve | اثنا عشر | 12; Ithna 'ashar |  | Al-Tawbah 9:36 (twelve months); Al-Ma'idah 5:12 (twelve leaders); Al-Baqarah 2:60 (twelve springs)
+@qnum-eleven Eleven | أحد عشر | 11; Ahada 'ashar |  | Yusuf 12:4 (eleven stars)
+@qnum-nineteen Nineteen | تسعة عشر | 19; Tis'ata 'ashar |  | Al-Muddaththir 74:30 (over it are nineteen)
+@qnum-half A half | نصف | Half; Nisf; One half |  | Al-Nisa' 4:11; Al-Muzzammil 73:3
+@qnum-hundred A hundred | مائة | 100; Hundred; One hundred; Mi'ah; Miah |  | Al-Baqarah 2:259 (a hundred years); Al-Nur 24:2 (a hundred lashes)
+level: 3
+@qnum-eight Eight | ثمانية | 8; Thamaniyah |  | Al-Haqqah 69:17 (eight bear the Throne); Al-Haqqah 69:7 (eight days); Al-Qasas 28:27
+@qnum-nine Nine | تسعة | 9; Tis'ah |  | Al-Isra' 17:101 (nine signs); Al-Naml 27:48 (nine men)
+@qnum-five Five | خمسة | 5; Khamsah |  | Al-Kahf 18:22
+@qnum-third A third | ثلث | Third; Thuluth; One third |  | Al-Nisa' 4:11; Al-Muzzammil 73:20
+@qnum-sixth A sixth | سدس | Sixth; Sudus; One sixth |  | Al-Nisa' 4:11
+@qnum-quarter A quarter | ربع | Quarter; Fourth; Rub'; One quarter |  | Al-Nisa' 4:12
+@qnum-eighth An eighth | ثمن | Eighth; Thumun; One eighth |  | Al-Nisa' 4:12
+@qnum-seventy Seventy | سبعون | 70; Sab'un |  | Al-Tawbah 9:80 (seventy times); Al-A'raf 7:155 (seventy men); Al-Haqqah 69:32 (seventy cubits)
+@qnum-thirty Thirty | ثلاثون | 30; Thalathun |  | Al-A'raf 7:142 (thirty nights); Al-Ahqaf 46:15 (thirty months)
+@qnum-two-thirds Two-thirds | ثلثان | Two thirds; Thuluthan |  | Al-Nisa' 4:11; Al-Muzzammil 73:20
+@qnum-fifth A fifth | خمس | Fifth; Khums; One fifth |  | Al-Anfal 8:41 (a fifth of the spoils)
+level: 4
+@qnum-twenty Twenty | عشرون | 20; 'Ishrun; Ishrun |  | Al-Anfal 8:65
+@qnum-two-hundred Two hundred | مائتان | 200; Mi'atan |  | Al-Anfal 8:65
+@qnum-sixty Sixty | ستون | 60; Sittun |  | Al-Mujadilah 58:4 (sixty poor people)
+@qnum-eighty Eighty | ثمانون | 80; Thamanun |  | Al-Nur 24:4 (eighty lashes)
+@qnum-fifty Fifty | خمسون | 50; Khamsun |  | Al-'Ankabut 29:14; Al-Ma'arij 70:4
+@qnum-ninety-nine Ninety-nine | تسع وتسعون | 99; Tis'un wa tis'un; Ninety nine |  | Sad 38:23 (ninety-nine ewes)
+@qnum-three-thousand Three thousand | ثلاثة آلاف | 3000; Thalathat alaf |  | Al 'Imran 3:124 (three thousand angels)
+@qnum-309 Three hundred and nine (309) | ثلاث مائة وتسع | 309; Three hundred and nine; Three hundred years and nine |  | Al-Kahf 18:25
+@qnum-950 Nine hundred and fifty (950) | ألف سنة إلا خمسين | 950; Nine hundred and fifty; A thousand years less fifty |  | Al-'Ankabut 29:14 (Nuh among his people)
+level: 5
+@qnum-five-thousand Five thousand | خمسة آلاف | 5000; Khamsat alaf |  | Al 'Imran 3:125 (five thousand angels)
+@qnum-fifty-thousand Fifty thousand | خمسون ألف | 50000; 50,000 |  | Al-Ma'arij 70:4 (a day of fifty thousand years)
+@qnum-hundred-thousand A hundred thousand | مائة ألف | 100000; 100,000; Hundred thousand |  | Al-Saffat 37:147 (Yunus sent to a hundred thousand or more)
+@qnum-two-thousand Two thousand | ألفان | 2000; Alfan |  | Al-Anfal 8:66
+@qnum-three-hundred Three hundred | ثلاث مائة | 300; Thalath mi'ah |  | Al-Kahf 18:25
+level: 6
+@qnum-tenth A tenth | معشار | Tenth; Mi'shar; One tenth |  | Saba' 34:45 (not a tenth of what We gave them)
+near:
+Forty-five | Not in the Qur'an.
+Thirteen | Not said as a number in the Qur'an. | 13
+
+=== quran-body-parts
+prompt: Name a part of the body mentioned in the Qur'an
+ar: اذكر عضوًا من أعضاء الجسم ذُكر في القرآن
+difficulty: medium
+source: The verse is given with each answer (the Arabic word was checked in the Uthmani text of each verse; Saheeh International translation).
+note: The word must occur in the Qur'an itself; the verse given is one place where it does.
+stopwords: the, a, an, his, her, human, part, of, two
+answers:
+level: 1
+@qb-hand Hand | يد | Hands; Yad; Aydi; Yadayn |  | Qur'an 5:28; 48:10
+@qb-face Face | وجه | Faces; Wajh; Wujuh |  | Qur'an 2:144; 2:112
+@qb-eye Eye | عين | Eyes; 'Ayn; Ayn; A'yun; 'Aynayn |  | Qur'an 5:45; 90:8
+@qb-heart Heart | قلب | Hearts; Qalb; Qulub |  | Qur'an 2:7; 26:89
+@qb-tongue Tongue | لسان | Tongues; Lisan; Alsinah |  | Qur'an 90:9; 75:16
+@qb-ear Ear | أذن | Ears; Udhun; Adhan |  | Qur'an 5:45; 2:19
+level: 2
+@qb-head Head | رأس | Heads; Ra's; Ras; Ru'us |  | Qur'an 5:6; 19:4; 20:94
+@qb-nose Nose | أنف | Anf |  | Qur'an 5:45
+@qb-lips Lips | شفتان | Lip; Shafah; Shafatayn |  | Qur'an 90:9
+@qb-fingers Fingers | أصابع | Finger; Asabi'; Isba' |  | Qur'an 2:19; 71:7
+@qb-foot Foot (qadam) | قدم | Feet; Qadam; Aqdam |  | Qur'an 8:11; 47:7
+@qb-leg Leg (rijl) | رجل | Legs; Rijl; Arjul |  | Qur'an 5:6
+@qb-chest Chest | صدر | Breast; Sadr; Sudur |  | Qur'an 94:1
+@qb-back Back | ظهر | Backs; Zahr; Zuhur |  | Qur'an 94:3; 9:35
+@qb-skin Skin | جلد | Skins; Jild; Julud |  | Qur'an 4:56; 41:20-21
+@qb-bone Bone | عظم | Bones; 'Azm; Izam |  | Qur'an 19:4; 23:14
+@qb-mouth Mouth | فم | Mouths; Fam; Afwah |  | Qur'an 3:167; 14:9
+@qb-tooth Tooth | سن | Teeth; Sinn |  | Qur'an 5:45 ("a tooth for a tooth")
+level: 3
+@qb-shin Shin | ساق | Shins; Saq; Shank |  | Qur'an 68:42; 27:44; 75:29
+@qb-beard Beard | لحية | Lihyah; Lihya |  | Qur'an 20:94 (Harun to Musa)
+@qb-neck Neck | عنق | Necks; 'Unuq; Unuq; A'naq; Raqabah; Riqab; رقبة |  | Qur'an 17:13; 17:29; 47:4
+@qb-belly Belly | بطن | Stomach; Batn; Butun |  | Qur'an 37:144; 22:20
+@qb-blood Blood | دم | Dam |  | Qur'an 2:173
+@qb-flesh Flesh | لحم | Lahm |  | Qur'an 23:14; 49:12
+@qb-womb Womb | رحم | Wombs; Rahim; Arham |  | Qur'an 3:6
+@qb-forehead Forehead | جبين | Foreheads; Brow; Jabin; Jibah; Jabhah; جباه |  | Qur'an 37:103; 9:35
+@qb-cheek Cheek | خد | Khadd |  | Qur'an 31:18
+@qb-palm Palm of the hand | كف | Palm; Palms; Kaff; Kaffayn |  | Qur'an 18:42; 13:14
+@qb-side Side | جنب | Sides; Janb; Junub; Flank |  | Qur'an 3:191; 9:35
+@qb-elbow Elbow | مرفق | Elbows; Mirfaq; Marafiq |  | Qur'an 5:6 (wudu')
+@qb-ankle Ankle | كعب | Ankles; Ka'b; Ka'bayn |  | Qur'an 5:6 (wudu')
+@qb-chin Chin | ذقن | Chins; Dhaqan; Adhqan |  | Qur'an 17:107; 36:8
+level: 4
+@qb-forelock Forelock | ناصية | Nasiyah; Nasiya; Front of the head |  | Qur'an 96:15-16; 11:56
+@qb-jugular Jugular vein | حبل الوريد | Jugular; Warid; Habl al-warid |  | Qur'an 50:16
+@qb-banan Fingertips (banan) | بنان | Fingertips; Finger tips; Banan |  | Qur'an 75:4; 8:12
+@qb-heel Heel | عقب | Heels; 'Aqib; Aqib; A'qab |  | Qur'an 2:143; 3:144 ("turn back on your heels")
+@qb-hulqum Throat (hulqum) | حلقوم | Throat; Hulqum; Gullet |  | Qur'an 56:83
+@qb-sulb Backbone | صلب | Spine; Loins; Sulb; Aslab |  | Qur'an 86:7; 4:23
+@qb-intestines Intestines | أمعاء | Bowels; Guts; Am'a'; Ma'y |  | Qur'an 47:15
+@qb-furuj Private parts | فرج | Private part; Furuj; Farj; Genitals |  | Qur'an 23:5; 21:91
+@qb-adud Upper arm ('adud) | عضد | Upper arm; Arm; 'Adud; Adud |  | Qur'an 28:35 ("We will strengthen your arm through your brother")
+@qb-body Body | جسد | Jasad; Badan |  | Qur'an 7:148; 38:34; 10:92 (badan)
+@qb-fuad Fu'ad (the inner heart) | فؤاد | Fuad; Fu'ad; Af'idah |  | Qur'an 28:10; 17:36
+level: 5
+@qb-taraqi Collarbones (al-taraqi) | التراقي | Collarbones; Collar bones; Taraqi; Collarbone |  | Qur'an 75:26
+@qb-watin Aorta (al-watin) | الوتين | Aorta; Watin; Artery of the heart; Life artery |  | Qur'an 69:46
+@qb-taraib Ribs (al-tara'ib) | الترائب | Ribs; Rib cage; Breastbone; Tara'ib; Taraib |  | Qur'an 86:7 ("from between the backbone and the ribs")
+@qb-hanajir Hanajir (throats) | حناجر | Hanajir; Hanjarah; Larynx |  | Qur'an 33:10; 40:18 ("hearts reached the throats")
+@qb-anamil Anamil (finger ends) | أنامل | Anamil; Unmulah; Anmulah |  | Qur'an 3:119 ("they bite their fingertips at you in rage")
+@qb-khurtum Snout (khurtum) | خرطوم | Snout; Khurtum |  | Qur'an 68:16
+@qb-hair Hair | شعر | Sha'r; Ash'ar |  | Qur'an 16:80 (the hair of livestock)
+@qb-fat Fat | شحم | Shahm; Shuhum; Suet |  | Qur'an 6:146 (the fat of cattle and sheep)
+level: 6
+@qb-jawf Jawf (the inside of the body) | جوف | Jawf; Body cavity |  | Qur'an 33:4 ("Allah has not made for a man two hearts in his interior")
+@qb-dhira Forelegs (dhira'ayn) | ذراعين | Forelegs; Forearm; Forearms; Dhira'; Dhira'ayn |  | Qur'an 18:18 (the dog of the Cave stretching its forelegs)
+near:
+Liver | Not mentioned in the Qur'an. | Kabid
+Knee | Not mentioned in the Qur'an as a part of the body. | Rukbah
+Shoulder | Not mentioned in the Qur'an. | Katif
+
+=== quran-objects
+prompt: Name a made object mentioned in the Qur'an (like the staff of Musa or the shirt of Yusuf)
+ar: اذكر شيئًا مصنوعًا ذُكر في القرآن (مثل عصا موسى أو قميص يوسف)
+difficulty: hard
+source: The verse is given with each answer (the Arabic word was checked in the Uthmani text of each verse; Saheeh International translation).
+note: Things made or used by people (or prepared in Paradise), not plants, animals or materials.
+stopwords: the, a, an, of, his, her
+answers:
+level: 1
+@qo-ship Ship (the Ark) | فلك | Ship; Ark; Boat; Fulk; Safinah; Noah's ark; سفينة |  | Qur'an 11:37; 23:27; 18:71 (safinah)
+@qo-staff Staff | عصا | Stick; Rod; 'Asa; Asa; Staff of Musa |  | Qur'an 20:18; 7:107
+@qo-shirt Shirt | قميص | Qamis; Shirt of Yusuf; Tunic |  | Qur'an 12:18; 12:93
+@qo-pen Pen | قلم | Qalam |  | Qur'an 68:1; 96:4
+@qo-scale Scale | ميزان | Scales; Balance; Mizan |  | Qur'an 55:9; 21:47
+level: 2
+@qo-tablets Tablets (of Musa) | ألواح | Tablets; Tablet; Alwah; Lawh |  | Qur'an 7:145; 7:150
+@qo-scrolls Scrolls | صحف | Scroll; Suhuf; Sahifah; Scriptures of Ibrahim and Musa |  | Qur'an 87:19; 53:36
+@qo-throne Throne (of Bilqis) | عرش | Throne; 'Arsh; Arsh; Throne of the Queen of Sheba |  | Qur'an 27:23; 27:38
+@qo-idols Idols | أصنام | Idol; Asnam; Sanam; Statues of idols |  | Qur'an 6:74; 26:71
+@qo-calf The calf (made by al-Samiri) | عجل | Golden calf; Calf; 'Ijl; Ijl |  | Qur'an 7:148; 20:88
+@qo-rope Rope | حبل | Habl; Rope of Allah; Rope of palm fibre |  | Qur'an 3:103; 111:5
+@qo-trumpet Trumpet (al-Sur) | الصور | Trumpet; Horn; Sur; Soor |  | Qur'an 6:73; 18:99
+@qo-cup Cup (ka's) | كأس | Cup; Ka's; Kas; Kaas |  | Qur'an 37:45; 76:5
+@qo-lamp Lamp | مصباح | Lamps; Misbah; Masabih |  | Qur'an 24:35; 67:5
+@qo-dirham Dirhams | دراهم | Dirham; Dirhams; Silver coins |  | Qur'an 12:20 (Yusuf sold for a few dirhams)
+@qo-dinar Dinar | دينار | Dinars; Gold coin |  | Qur'an 3:75
+level: 3
+@qo-bucket Bucket | دلو | Dalw; Pail |  | Qur'an 12:19 (lowered into Yusuf's well)
+@qo-keys Keys | مفاتح | Key; Mafatih; Mafatih of Qarun |  | Qur'an 28:76; 6:59
+@qo-chains Chains | سلاسل | Chain; Silsilah; Salasil |  | Qur'an 69:32; 76:4
+@qo-shackles Shackles | أغلال | Shackles; Iron collars; Aghlal; Ghull; Fetters |  | Qur'an 13:5; 36:8
+@qo-ink Ink | مداد | Midad |  | Qur'an 18:109
+@qo-ladder Ladder | سلم | Stairway; Sullam |  | Qur'an 6:35; 52:38
+@qo-niche Niche (mishkat) | مشكاة | Niche; Mishkat |  | Qur'an 24:35
+@qo-glass Glass (lamp-glass) | زجاجة | Glass; Zujajah |  | Qur'an 24:35
+@qo-tabut Chest (al-Tabut) | تابوت | Chest; Tabut; Ark of the Covenant; Box; Basket |  | Qur'an 2:248; 20:39 (the chest Musa was put in)
+@qo-sandals Sandals | نعلين | Sandals; Shoes; Na'l; Na'layn |  | Qur'an 20:12 ("remove your sandals")
+@qo-veil Screen (hijab) | حجاب | Screen; Partition; Curtain; Hijab |  | Qur'an 33:53; 19:17
+@qo-khimar Head-covers (khumur) | خمر | Khimar; Khumur; Head cover; Headscarf |  | Qur'an 24:31
+@qo-jilbab Outer garments (jalabib) | جلابيب | Jilbab; Jalabib; Cloak; Outer garment |  | Qur'an 33:59
+@qo-bracelets Bracelets | أساور | Bracelet; Asawir |  | Qur'an 18:31; 22:23
+@qo-couches Couches (adorned) | أرائك | Couches; Couch; Ara'ik; Arikah |  | Qur'an 18:31; 76:13
+level: 4
+@qo-suwa The king's measuring cup (suwa') | صواع | Suwa'; Suwa; King's cup; Measuring cup |  | Qur'an 12:72
+@qo-siqayah Drinking cup (siqayah) | سقاية | Siqayah; Siqaya; Drinking vessel |  | Qur'an 12:70 (put in Binyamin's bag)
+@qo-rahl Saddlebag (rahl) | رحل | Saddlebag; Saddlebags; Rahl; Rihal; Bag |  | Qur'an 12:62; 12:70
+@qo-akwab Goblets (akwab) | أكواب | Goblets; Goblet; Akwab; Kub |  | Qur'an 43:71; 76:15; 88:14
+@qo-abariq Jugs (abariq) | أباريق | Jugs; Jug; Ewers; Abariq; Ibriq |  | Qur'an 56:18
+@qo-mail Coats of mail | لبوس | Armour; Coats of mail; Chain mail; Labus; Sabighat; سابغات |  | Qur'an 21:80; 34:11 (taught to Dawud)
+@qo-tamathil Statues (tamathil) | تماثيل | Statues; Statue; Tamathil; Images |  | Qur'an 34:13; 21:52
+@qo-azlam Divining arrows (azlam) | أزلام | Divining arrows; Azlam; Arrows |  | Qur'an 5:3; 5:90
+@qo-couch-beds Raised beds (surur) | سرر | Beds; Surur; Sarir |  | Qur'an 15:47; 88:13
+@qo-cushions Cushions (namariq) | نمارق | Cushions; Pillows; Namariq |  | Qur'an 88:15
+@qo-carpets Carpets (zarabiyy) | زرابي | Carpets; Rugs; Zarabiyy; Zarabi |  | Qur'an 88:16
+@qo-tents Tents (khiyam) | خيام | Tents; Pavilions; Khiyam |  | Qur'an 55:72
+@qo-whip Whip | سوط | Sawt; Scourge |  | Qur'an 89:13
+@qo-spears Spears | رماح | Spear; Rimah; Lances |  | Qur'an 5:94
+@qo-pillars Pillars | عمد | Columns; Pillar; 'Amad; Amad |  | Qur'an 13:2; 104:9
+level: 5
+@qo-jifan Basins (jifan) | جفان | Basins; Bowls; Jifan; Jafnah |  | Qur'an 34:13 (made for Sulayman)
+@qo-qudur Cauldrons (qudur) | قدور | Cauldrons; Pots; Qudur |  | Qur'an 34:13 (made for Sulayman)
+@qo-naqur Al-Naqur (the trumpet) | الناقور | Naqur; Nakur |  | Qur'an 74:8
+@qo-qirtas Paper (qirtas) | قرطاس | Qirtas; Qaratis; Papyrus; Paper; Sheets |  | Qur'an 6:7; 6:91
+@qo-raqq Parchment (raqq) | رق | Parchment; Raqq |  | Qur'an 52:3
+@qo-sihaf Platters (sihaf) | صحاف | Platters; Plates; Sihaf; Dishes |  | Qur'an 43:71
+@qo-qalaid Garlands (qala'id) | قلائد | Garlands; Qala'id; Qalaid |  | Qur'an 5:2; 5:97 (the garlanded sacrificial animals)
+@qo-qaws Bow (qaws) | قوس | Bow; Bows; Qaws; Two bows' length |  | Qur'an 53:9 ("two bow-lengths or nearer")
+level: 6
+@qo-dusur Nails (dusur) | دسر | Nails; Dusur; Fastenings |  | Qur'an 54:13 (the Ark "of planks and nails")
+@qo-measure Measure (kayl) | كيل | Kayl; Measure; Measuring |  | Qur'an 12:59; 7:85
+near:
+Sword | The word sayf (sword) does not occur in the Qur'an. | Sayf
+Ring | Not mentioned in the Qur'an.
+Mirror | Not mentioned in the Qur'an.
+
+=== quran-materials
+prompt: Name a metal, gem, fabric or other material mentioned in the Qur'an
+ar: اذكر معدنًا أو حجرًا كريمًا أو قماشًا أو مادةً ذُكرت في القرآن
+difficulty: hard
+source: The verse is given with each answer (the Arabic word was checked in the Uthmani text of each verse; Saheeh International translation).
+note: Foods, drinks and plants are another question (quran-plants).
+stopwords: the, a, an, of
+answers:
+level: 1
+@qm-gold Gold | ذهب | Dhahab |  | Qur'an 3:14; 18:31
+@qm-silver Silver | فضة | Fiddah; Fidda |  | Qur'an 3:14; 76:15
+@qm-iron Iron | حديد | Hadid |  | Qur'an 57:25; 18:96
+@qm-clay Clay | طين | Tin; Teen |  | Qur'an 38:71; 23:12
+@qm-silk Silk | حرير | Harir |  | Qur'an 22:23; 35:33
+level: 2
+@qm-pearls Pearls | لؤلؤ | Pearl; Lu'lu'; Lulu |  | Qur'an 55:22; 52:24
+@qm-dust Dust | تراب | Earth; Soil; Turab |  | Qur'an 3:59
+@qm-stone Stone | حجارة | Stones; Rocks; Hijarah; Hajar |  | Qur'an 2:74; 105:4
+@qm-wood Wood | خشب | Timber; Khashab; Logs |  | Qur'an 63:4 ("pieces of wood propped up")
+@qm-coral Coral | مرجان | Marjan |  | Qur'an 55:22; 55:58
+@qm-copper Copper (molten) | قطر | Copper; Molten copper; Qitr |  | Qur'an 18:96; 34:12
+@qm-wool Wool | أصواف | Suf; Aswaf |  | Qur'an 16:80
+@qm-musk Musk | مسك | Misk |  | Qur'an 83:26
+level: 3
+@qm-rubies Rubies | ياقوت | Ruby; Yaqut; Yakut |  | Qur'an 55:58
+@qm-glass Glass (qawarir) | قوارير | Glass; Crystal; Qawarir; Qarurah |  | Qur'an 76:15-16; 27:44
+@qm-camphor Camphor | كافور | Kafur |  | Qur'an 76:5
+@qm-ginger Ginger | زنجبيل | Zanjabil |  | Qur'an 76:17
+@qm-salt Salt | ملح | Milh; Salty water |  | Qur'an 25:53; 35:12
+@qm-ash Ash | رماد | Ashes; Ramad |  | Qur'an 14:18
+@qm-smoke Smoke | دخان | Dukhan |  | Qur'an 44:10; 41:11
+@qm-rock Rock (sakhrah) | صخرة | Rock; Sakhrah; Boulder |  | Qur'an 18:63; 31:16
+@qm-sijjil Baked clay (sijjil) | سجيل | Baked clay; Sijjil; Stones of baked clay |  | Qur'an 105:4; 11:82
+@qm-leather Leather (hides) | جلود | Leather; Hides; Julud |  | Qur'an 16:80 (tents from the hides of livestock)
+@qm-oil Oil (duhn) | دهن | Oil; Duhn |  | Qur'an 23:20; 55:37
+level: 4
+@qm-sundus Fine silk (sundus) | سندس | Fine silk; Sundus; Green silk |  | Qur'an 18:31; 76:21
+@qm-istabraq Brocade (istabraq) | إستبرق | Brocade; Istabraq; Heavy silk |  | Qur'an 18:31; 55:54
+@qm-salsal Dry ringing clay (salsal) | صلصال | Salsal; Sounding clay; Ringing clay |  | Qur'an 15:26; 55:14
+@qm-pottery Pottery (fakhkhar) | فخار | Pottery; Fakhkhar; Clay pots |  | Qur'an 55:14 ("clay like pottery")
+@qm-awbar Camel fur (awbar) | أوبار | Fur; Camel hair; Awbar |  | Qur'an 16:80
+@qm-tar Tar (qatiran) | قطران | Tar; Pitch; Qatiran |  | Qur'an 14:50 (garments of the people of Hell)
+@qm-nuhas Molten brass (nuhas) | نحاس | Nuhas; Smoke without flame |  | Qur'an 55:35
+level: 5
+@qm-hama Black mud (hama') | حمأ | Black mud; Hama; Hama' masnun; Altered mud |  | Qur'an 15:26
+@qm-muhl Muhl (molten metal or oil dregs) | مهل | Muhl; Murky oil; Molten metal |  | Qur'an 18:29; 44:45
+@qm-sand Heaps of sand (kathib) | كثيب | Sand; Kathib; Sand dunes |  | Qur'an 73:14 ("the mountains will be a heap of sand")
+@qm-sparks Sparks | شرر | Sharar; Spark |  | Qur'an 77:32
+level: 6
+@qm-marble Smooth glass floor (sarh mumarrad) | صرح ممرد | Sarh; Mumarrad; Glass floor; Palace of glass |  | Qur'an 27:44 (Sulayman's palace floor, mistaken for water)

@@ -17,6 +17,8 @@ export interface FakeApi {
   todayQuestionIds?: string[];
   /** The interface language already chosen (default "en"); null for a first visit, which asks. */
   language?: "en" | "ar" | null;
+  /** Everyone's totals for the daily dive: [points, plays] pairs (default none). */
+  histogram?: [number, number][];
   /** Every request the page sent to /api/check and /api/record. */
   sent: { path: string; body: unknown }[];
 }
@@ -63,7 +65,8 @@ export async function fakeApi(page: Page, options: Partial<Omit<FakeApi, "sent">
     }
     if (/^\/api\/dives\/\d+\/scores?$/.test(path)) {
       if (route.request().method() === "POST") api.sent.push({ path, body });
-      return json(route, { dive: api.today ?? 1, plays: 0, histogram: [] });
+      const histogram = api.histogram ?? [];
+      return json(route, { dive: api.today ?? 1, plays: histogram.reduce((sum, [, n]) => sum + n, 0), histogram });
     }
     const past = /^\/api\/dives\/(\d+)$/.exec(path);
     if (past) {

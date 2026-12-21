@@ -4,6 +4,138 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 21 December 2026: weekly content update (25 new questions, 1,327 answers)
+
+- **25 new questions, 1,316 answers** (content files only; no game code changed):
+  - Qur'an: `quran-body-parts` (53), `quran-objects` (made things: the staff, the shirt, the tablets…, 56),
+    `quran-materials` (metals, gems, fabrics, 36). Every verse reference was checked against the Uthmani text.
+  - Hadith: `hadith-muslim-books` (the Introduction and 56 books of Sahih Muslim, sunnah.com/muslim),
+    `hadith-muwatta-books` (the 61 books of al-Muwatta', sunnah.com/malik and the iium.edu.my translation).
+  - Sahabah: `sahabah-aqabah` (the 75 at the second pledge of al-'Aqabah, from Ibn Kathir's list in al-Bidayah),
+    `sahabah-commanders` (leaders of the saraya, 42, from Wikipedia's list of expeditions, Ibn Hisham and al-Bukhari).
+  - Prophets & Sirah: `prophets-musa-story` (54) and `prophets-yusuf-story` (43), people, places and things in the
+    Qur'anic stories, each checked in the verse given.
+  - Books: `books-ibn-hajar` (50), `books-dhahabi` (46), `books-ibn-al-jawzi` (53), from their author pages on
+    al-Maktaba al-Shamela (author/202, 362 and 51); each answer names its book page.
+  - Scholars: `scholars-iraq` (86), `scholars-arabia` (60), `scholars-sciences` (the branches of learning, 55).
+  - History: `history-viziers` (59), `history-treaties` (54).
+  - Fiqh: `fiqh-janaiz` (38), `fiqh-measures` (weights, measures and coins, 34), `fiqh-food-slaughter` (48); the
+    Arabic terms were checked in al-Mughni (OpenITI).
+  - Arabic: `arabic-camels` (40, the ages from al-Tha'alibi's Fiqh al-Lughah), `arabic-weapons` (42, checked in
+    Lisan al-'Arab), `arabic-sounds` (64, animal cries and other sounds, from Fiqh al-Lughah).
+  - Places: `geography-regions` (historic regions, 53, each with an entry in Yaqut's Mu'jam al-Buldan),
+    `geography-ports` (57).
+- **Grown** (11 answers): `quran-animals` 30 → 33 (livestock, wild beasts, beast of prey), `quran-named-people`
+  31 → 33 (al-Jibt, al-Zabaniyah), `sahabah-titles` 33 → 39 (Umm al-Mu'minin, al-'Atiq, Haydar, al-Ashajj, Hamiyy
+  al-Dabr, Dhu al-Nur). `history-umayyad-caliphs` (30) already lists every Umayyad of Damascus and Córdoba.
+- **Flagged "?" for a reviewer** (5): Abu Burdah ibn Niyar and Abu al-Mundhir Yazid ibn 'Amir (names to check in
+  Ibn Hisham's 'Aqabah list), Akhbar al-Nisa' (attribution to Ibn al-Jawzi questioned), 'Abd al-Rahman ibn Ziyad
+  al-Zabidi (death year), al-Khasibi (vizier's dates).
+- Fewer than the 30 new questions aimed for: the rest could not be sourced well enough this week.
+- New questions are not in the frozen daily dives already scheduled; they appear in practice and Halaqa, and in
+  daily dives only when future days are dealt again.
+
+## 20 December 2026: the checker's explanations in Arabic
+
+- Players who chose Arabic now see why an answer was ruled out, or kept for review, in Arabic:
+  - the checker writes each explanation in Arabic as well (`reason_ar` in its JSON, `reasonAr` on
+    a verdict, dropped if it holds another script's letters: `cleanArabicText`);
+  - it's stored in the new column `archive_answers.reason_ar` (**migration 0006**, applied by the
+    deploy workflow's `npm run db:migrate`), so later players get it from the archive too;
+  - the game's own fixed messages ("Saved for a reviewer to check.", "The answer checker could not
+    be reached…", "Another way of writing X.") are translated in `src/i18n/reasons.ts`.
+- Anything with no Arabic (answers checked before today, a reviewer's own reason) shows a general
+  Arabic line, not English. A near miss's note from the question files (483 notes, English only)
+  keeps its hint: an Arabic line, then the English note. English players see what they saw before.
+- A reviewer who rejects with a new reason clears the stored Arabic one; an alias clears it too.
+
+## 20 December 2026: weekly content update (15 new questions, 956 answers)
+
+- **15 new questions, 911 answers** (content files only; no game code changed):
+  - Qur'an: `quran-oaths` (things Allah swears by, 50), `quran-numbers` (numbers said in the Qur'an, 40).
+    Every verse reference was checked against the Uthmani text and the Saheeh International translation.
+  - Hadith: `hadith-bukhari-books` (the 97 books of Sahih al-Bukhari, as numbered on sunnah.com).
+  - Prophets & Sirah: `prophets-possessions` (the Prophet's named swords, mounts, bows, armour… 55, from
+    Zad al-Ma'ad's chapters on his weapons, mounts and clothing), `prophets-tribes` (tribes and clans of his
+    time, 75, every name found in Ibn Hisham's Sirah).
+  - Books: `books-quran-sciences` (65), `books-hadith-sciences` (49), `books-adab` (70). Each answer names its
+    text in the OpenITI corpus (openiti.org), which mirrors al-Maktaba al-Shamela; every id was checked to exist.
+  - Fiqh: `fiqh-jinayat` (criminal law, wounds and blood money, 55; every Arabic term occurs in al-Mughni).
+  - Arabic: `arabic-professions`, `arabic-clothing`, `arabic-nature`, `arabic-house`, `arabic-character`
+    (48–66 words each; answers in Arabic, the meaning shown as a note).
+  - Places: `geography-islands` (56).
+- **Grown** (45 answers): `scholars-creed` 30 → 47, `fiqh-madhhabs` 30 → 40 (sects named by al-Shahrastani),
+  `fiqh-sawm` 32 → 40, `quran-day-of-judgement` 32 → 38, `fiqh-voluntary-prayers` 30 → 34 (and the
+  innovated Salat al-Ragha'ib as a near miss).
+- **Flagged "?" for a reviewer** (7): Yawm al-Fath and al-Yawm al-'Aqim (exegetes differ on whether they mean
+  the Day of Judgement); the donkey 'Ufayr / Ya'fur (one or two?), al-Daj and al-Jam' (from al-Tabarani's report
+  quoted in Zad al-Ma'ad); al-Mahasin wa al-Addad (attribution to al-Jahiz doubted); Mafia Island (Muslim majority?).
+- New questions are not in the frozen daily dives already scheduled; they appear in practice and Halaqa, and in
+  daily dives only when future days are dealt again.
+
+## 20 December 2026: famous reciters: the readers at level 4, the four further readers, Imam Ahmad
+
+- At the owner's request, in `quran-reciters` ("Name a famous reciter"):
+  - the ten readers and their transmitters, borrowed from `quran-qurra`, are level 4 (Mufti);
+    they were 5 or 6;
+  - the four further, non-canonical readers count now, at level 5 (Grand Mufti): al-Hasan
+    al-Basri, Ibn Muhaysin, al-Yazidi and al-A'mash. This changes the earlier choice to leave
+    them out of this question;
+  - Imam Ahmad ibn Hanbal counts at level 6 (Shaykh al-Islam): he had his own chosen reading
+    (ikhtiyar), read by his son 'Abdullah, recorded by al-Hudhali in al-Kamil fi al-Qira'at (as
+    cited by Dr Mustafa 'Alyan in a lesson on Hanbali usul al-fiqh, supplied by the owner).
+- New include syntax for this: `include: quran-qurra=4` puts every borrowed answer at that level
+  (`scripts/bank/format.mjs`, `content/README.md`). Without `=n`, borrowed answers stay level 5 or
+  rarer as before.
+
+## 20 December 2026: the Sufism question now asks for a scholar of tazkiyah
+
+- `scholars-sufis` (`content/scholars.txt`) now reads "Name a scholar known for tazkiyah
+  (purifying the soul)" / "اذكر عالمًا اشتهر بتزكية النفس" instead of "a scholar or figure famous
+  in the history of Sufism". Same id, answers and levels, so saved results and past dives still
+  work; the answer checker judges new answers against the new wording.
+- Six answers known more for poetry or metaphysics than for teaching tazkiyah stay (the owner's
+  choice) with notes on how scholars judged them: Ibn 'Arabi (many, Ibn Taymiyyah among them,
+  judged him a disbeliever, though others defended him), al-Hallaj (judged a heretic and executed,
+  309 AH), and Rumi, 'Attar, Yunus Emre and al-Busiri (many criticised parts of their poetry as
+  innovation).
+
+## 20 December 2026: garbled Arabic names from the checker are hidden
+
+- The checker's model sometimes slipped other scripts into an accepted answer's Arabic name
+  (seen live: "كتاب الزهد ل0 ভবিষ্যতের احمد" for Kitab al-Zuhd, Telugu letters in
+  "شرح علل الت06 అలాగే"). A name is now kept only if written wholly in Arabic script
+  (`cleanArabicName`, `src/lib/arabic.ts`): new verdicts drop a garbled one (the answer itself
+  still counts), and names already stored are hidden when sent to players and in the export.
+  The database is not changed; reviewers still see the stored name on the review page and can
+  correct it there.
+
+## 19 December 2026: real daily spread from 20 divers; group weeks start on Monday
+
+- **Changes the 16 December entry** ("Deeper than X% of divers"), at the request of the other
+  owner: the real spread of a daily dive now replaces the estimate once **20** divers have finished,
+  not 30 (`MIN_REAL_PLAYS`, `src/lib/crowd.ts`); 20 rather than the 10 first asked for, on review.
+- Friends' group boards: "this week" is now the daily dives **since Monday** (UK date of the dive,
+  `weekStartDive` in `src/lib/dailyDeal.ts`), not the last 7 dives; `WEEK_DIVES` is gone. The
+  week's best diver and the column's tooltip say "since Monday".
+
+## 19 December 2026: al-Qa'nabi added to the hadith scholars
+
+- **Content fix** (`content/scholars.txt`, question `scholars-muhaddithun`): the automatic checker had accepted
+  "Al Qanabi" as a new answer and wrote the Arabic as القَنابِي. The name is القعنبي (al-Qa'nabi, 'Abdullah
+  ibn Maslamah, Malik's student, d. 221). He is now a listed answer (level 5, already in the bank for
+  the students of the imams) and the spellings Al Qanabi, Al-Qanabi and Qanabi match him. An answer the
+  checker already stored in the live database stays there until it is rejected or merged on the review page.
+
+## 19 December 2026: your place on the daily dive; friends' groups offered on the results
+
+- Once a daily dive shows the real spread, the results also say "You're #n of m divers today"
+  (`placeAmong`, `src/lib/crowd.ts`): worked out in the browser from the anonymous counts, so no
+  names and nothing new stored or sent. Ties share a place; your own dive counts once.
+- A daily dive's results, for a player with no friends' group yet, show the "Dive with friends"
+  card (make a group or join with a code). Joining there posts that dive's total to the group
+  and shows its board (`FriendsCard`'s `onJoined`, `FriendsBoards`).
+
 ## 19 December 2026: Halaqa replaces String of Pearls
 
 - **Halaqa (الحلقة)**, the live game for friends, rebuilt and renamed (String of Pearls is gone).

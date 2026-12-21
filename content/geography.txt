@@ -1099,3 +1099,217 @@ level: 6
 Ribat of Monastir | رباط المنستير | Ribat Monastir | Tunisia, a fortified convent
 near:
 Hagia Sophia | Long a mosque, and one again since 2020. | Ayasofya
+
+=== geography-islands
+prompt: Name an island (or island group) with a Muslim majority today or a long period of Muslim rule in the past
+ar: اذكر جزيرة (أو أرخبيلًا) أغلب سكانها مسلمون اليوم أو حكمها المسلمون زمنًا طويلًا
+difficulty: medium
+source: Check in: Encyclopaedia of Islam (2nd and 3rd eds.), the entry on each island; Pew Research Center, The Future of the Global Muslim Population (2011) for population figures
+note: Muslim rule of a few raids or a single campaign does not count; rule over years does.
+stopwords: island, islands, isle, of, the, jazirat, jazira, al
+answers:
+level: 1
+Java | جاوة | Jawa; Djawa | Indonesia; the most populous Muslim island in the world
+Sumatra | سومطرة | Sumatera | Indonesia; Aceh and the early sultanates of Samudra Pasai
+Sicily | صقلية | Siqilliyyah; Sicilia; Siqilliya | Emirate of Sicily, 9th to 11th century
+Zanzibar | زنجبار | Unguja; Zanjibar | Capital of the Busaidi sultans of Oman and Zanzibar from 1840
+Bahrain | البحرين | Bahrein; Awal | Island kingdom of the Gulf
+The Maldives | جزر المالديف | Maldives; Maldive Islands; Dhibat al-Mahal | Muslim since the 12th century; visited by Ibn Battutah
+level: 2
+Crete | كريت | Iqritish; Candia; Kriti | Emirate of Crete, c. 827–961; Ottoman from 1669
+Djerba | جربة | Jerba; Jarba | Tunisia
+Socotra | سقطرى | Suqutra; Soqotra | Yemen
+Mallorca | ميورقة | Majorca; Mayurqa | Part of al-Andalus, 903–1229
+Malta | مالطة | Maltah | Under Muslim rule c. 870–1091
+Cyprus | قبرص | Qubrus; Kibris | Ottoman, 1571–1878
+Rhodes | رودس | Rodos; Rhodos | Ottoman, 1522–1912
+Lamu | لامو | Lamu Island | Kenya; a Swahili Muslim town
+Mindanao | مينداناو | Mindanaw | The Philippines; the sultanates of Maguindanao and Lanao
+Borneo | بورنيو | Kalimantan | Brunei and the sultanates of Borneo
+Sulawesi | سولاويسي | Celebes | Indonesia; the sultanates of Gowa and Bone
+Madura | مادورا | Madoera | Indonesia
+Lombok | لومبوك | Lombok | Indonesia
+Comoros | جزر القمر | Comoro Islands; Juzur al-Qamar; Grande Comore; Ngazidja | Island state of the Indian Ocean
+level: 3
+Pemba | بمبا | Pemba Island | Tanzania
+Kilwa Kisiwani | كلوة | Kilwa | Tanzania; the medieval sultanate of Kilwa
+Mombasa Island | ممباسا | Mombasa; Manbasa | Kenya
+Ibiza | يابسة | Yabisah; Eivissa | Balearic Islands, part of al-Andalus
+Menorca | منورقة | Minorca; Manurqa | Balearic Islands, part of al-Andalus
+Sulu | سولو | Jolo; Sulu Archipelago | The Philippines; the Sultanate of Sulu
+Ternate | ترنات | Ternate | Indonesia; a Moluccan sultanate
+Tidore | تيدور | Tidore | Indonesia; a Moluccan sultanate
+Mayotte | مايوت | Maore; Mahore | French Indian Ocean island
+Anjouan | أنجوان | Nzwani; Ndzuwani | Comoros
+Moheli | موهيلي | Mwali; Mohéli | Comoros
+Hormuz | هرمز | Ormuz; Jarun | Iran; the medieval kingdom of Hormuz
+Kish | كيش | Qays; Kais; قيس | Iran
+Qeshm | قشم | Qishm; Kishm | Iran
+Failaka | فيلكا | Faylaka | Kuwait
+Tarut | تاروت | Tarout | Saudi Arabia
+Farasan | فرسان | Farasan Islands | Saudi Arabia
+Dahlak | دهلك | Dahlak Archipelago | Eritrea; seat of a medieval sultanate
+Suakin | سواكن | Sawakin | Sudan; an island port of the Ottomans
+Lakshadweep | لكشديب | Laccadives; Laccadive Islands | India; mostly Muslim
+Kerkennah | قرقنة | Kerkenna; Qarqanah | Tunisia
+Muharraq | المحرق | Muharraq Island | Bahrain
+level: 4
+Pantelleria | قوصرة | Qawsarah; Qawsara | Under Muslim rule with Sicily
+Ilha de Mocambique | جزيرة موزمبيق | Mozambique Island; Island of Mozambique | Mozambique; a Swahili Muslim port before the Portuguese
+Masirah | مصيرة | Masira | Oman
+Kamaran | كمران | Kamaran Island | Yemen
+Bangka | بانكا | Banka | Indonesia
+Langkawi | لنكاوي | Langkawi | Malaysia
+Minicoy | منيكوي | Maliku | India; Lakshadweep
+Lesbos | ليسبوس | Midilli; Mytilene | Ottoman, 1462–1912
+Chios | خيوس | Sakiz; Saqiz | Ottoman, 1566–1912
+Euboea | إيبويا | Egriboz; Negroponte | Ottoman, 1470–1830
+Abu Musa | أبو موسى | Abu Musa Island | Gulf
+level: 5
+Pate | باتي | Pate Island | Kenya; the sultanate of Pate
+? Mafia | مافيا | Mafia Island | Tanzania; check that most of its people are Muslim
+level: 6
+Abd al-Kuri | عبد الكوري | Abd al Kuri | Yemen, in the Socotra archipelago
+near:
+Sri Lanka | Muslims are a minority there and it was never under Muslim rule. | Ceylon; Serendib; Sarandib
+Madagascar | Muslims are a minority; it was not under Muslim rule. | Madagascar
+
+=== geography-regions
+prompt: Name a historic region or province of the classical Muslim world (like Khurasan or al-Hijaz)
+ar: اذكر إقليمًا أو ناحية من بلاد المسلمين في العصور الإسلامية الأولى (مثل خراسان أو الحجاز)
+difficulty: medium
+source: Yaqut al-Hamawi, Mu'jam al-Buldan (OpenITI 0626YaqutHamawi.MucjamBuldan): every name below has its entry there. Check in: al-Muqaddasi, Ahsan al-Taqasim (his fourteen regions); Guy Le Strange, The Lands of the Eastern Caliphate.
+note: Regions and provinces as the classical geographers named them, not modern states (though some share a name); where each lies today is shown.
+stopwords: al, the, bilad, land, of, region
+answers:
+level: 1
+Al-Hijaz | الحجاز | Hijaz; Hejaz | Western Arabia: Makkah, Madinah and Ta'if
+Al-Sham | الشام | Sham; Bilad al-Sham; The Levant; Greater Syria | Syria, Lebanon, Jordan and Palestine
+Al-'Iraq | العراق | Iraq; Irak; Sawad al-Iraq | Iraq
+Misr | مصر | Egypt; Masr | Egypt
+Al-Yaman | اليمن | Yemen; Yaman | Yemen
+Al-Andalus | الأندلس | Andalus; Andalusia; Muslim Spain | Spain and Portugal
+Khurasan | خراسان | Khorasan; Khurasaan | North-east Iran, Afghanistan and Turkmenistan
+level: 2
+Najd | نجد | Nejd | Central Arabia
+Tihamah | تهامة | Tihama | The Red Sea coastal plain of Arabia
+Al-Yamamah | اليمامة | Yamama; Yamamah | Central Arabia, around today's Riyadh
+'Uman | عمان | Oman; Uman | Oman
+Hadramawt | حضرموت | Hadramout; Hadhramaut | Southern Yemen
+Al-Maghrib | المغرب | Maghrib; Maghreb; The Muslim West | North-west Africa
+Ifriqiyah | إفريقية | Ifriqiya; Ifrikiya | Tunisia and the lands around it
+Ma Wara' al-Nahr | ما وراء النهر | Transoxiana; Mawarannahr; Beyond the river | Uzbekistan and its neighbours, beyond the Oxus
+Fars | فارس | Fars; Persis; Pars | South-west Iran, around Shiraz
+Al-Sind | السند | Sind; Sindh | Pakistan, the lower Indus
+Al-Habashah | الحبشة | Habasha; Abyssinia | Ethiopia and Eritrea
+Al-Bahrayn | البحرين | Bahrain; Bahrayn; Eastern Arabia | The east coast of Arabia, al-Ahsa' and the islands
+level: 3
+Khwarazm | خوارزم | Khwarezm; Khorezm; Chorasmia | The lower Oxus, Uzbekistan and Turkmenistan
+Al-Jazirah | الجزيرة | Jazira; Upper Mesopotamia; Al-Jazira al-Furatiyya | Between the upper Tigris and Euphrates
+Adharbayjan | أذربيجان | Azerbaijan; Adharbaijan; Azarbaijan | North-west Iran and the Caucasus
+Arminiyah | أرمينية | Armenia; Arminiya | Armenia
+Tabaristan | طبرستان | Tabaristan; Mazandaran | Iran's Caspian coast
+Jurjan | جرجان | Gurgan; Jurjan; Gorgan | South-east of the Caspian
+Sijistan | سجستان | Sistan; Seistan; Sijistan | Eastern Iran and south-west Afghanistan
+Kirman | كرمان | Kerman; Kirman | South-east Iran
+Khuzistan | خوزستان | Khuzestan; Al-Ahwaz; الأهواز | South-west Iran
+Barqah | برقة | Barqa; Cyrenaica | Eastern Libya
+Al-Sa'id | الصعيد | Upper Egypt; Said; Sa'id Misr | Upper Egypt
+Al-Nubah | النوبة | Nubia; Nuba | Southern Egypt and northern Sudan
+Makran | مكران | Mekran; Makran | Coast of Iran and Pakistan
+Al-Jibal | الجبال | Jibal; Media; Iraq al-Ajam | Western Iran, around Hamadan, Rayy and Isfahan
+Al-Daylam | الديلم | Daylam; Deylam | Mountains south-west of the Caspian
+Al-Thughur | الثغور | Thughur; The frontier marches | The frontier with Byzantium, in southern Turkey
+Al-Sawad | السواد | Sawad; The black land | The cultivated plain of southern Iraq
+Bilad al-Rum | بلاد الروم | Rum; Byzantium; Anatolia | Anatolia, Byzantine lands
+Al-Sus | السوس | Sus; Souss; Al-Sus al-Aqsa | Southern Morocco
+Filastin | فلسطين | Palestine; Falastin | The district of Palestine (jund Filastin)
+Al-Urdunn | الأردن | Jordan; Urdun | The district of Jordan (jund al-Urdunn), around Tiberias
+level: 4
+Al-'Awasim | العواصم | Awasim; Al-Awasim | Inner frontier zone of northern Syria
+Al-Bata'ih | البطيحة | Batiha; The marshes; Al-Bata'ih | The marshes of southern Iraq
+Al-Ghur | الغور | Ghor; Ghur | Central Afghanistan (also the Jordan valley)
+Farghanah | فرغانة | Fergana; Farghana | The Fergana valley, Uzbekistan
+Al-Shash | الشاش | Shash; Chach; Tashkent | Around today's Tashkent
+Al-Sughd | الصغد | Sogdia; Sughd; Soghd | Around Samarqand and Bukhara
+Quhistan | قوهستان | Kohistan; Quhistan | Eastern Iran
+Qumis | قومس | Qumis; Komis | Northern Iran, around Damghan
+Usrushanah | أشروسنة | Ushrusana; Osrushana | Between Samarqand and Fergana
+Kabul | كابل | Kabul; Kabulistan | Eastern Afghanistan
+level: 5
+Al-Taliqan | الطالقان | Talaqan; Taleqan | In Khurasan (Afghanistan) and in Daylam
+Al-Hawf | الحوف | Hawf | The eastern Nile delta
+level: 6
+Al-'Arud | العروض | Arud; Al-Arud | Al-Yamamah and al-Bahrayn together
+
+=== geography-ports
+prompt: Name a historic sea port of the Muslim world (before 1900)
+ar: اذكر ميناءً بحريًا تاريخيًا من موانئ بلاد المسلمين (قبل سنة ١٩٠٠)
+difficulty: medium
+source: Yaqut al-Hamawi, Mu'jam al-Buldan (OpenITI 0626YaqutHamawi.MucjamBuldan) for the ports that have an entry there; otherwise the source given with the answer.
+note: Sea ports under Muslim rule or with a large Muslim trading community before 1900; river ports are not counted.
+stopwords: al, port, of, the, bandar
+answers:
+level: 1
+Jeddah | جدة | Jidda; Jiddah; Jedda | Port of Makkah on the Red Sea
+Alexandria | الإسكندرية | Iskandariyya; Al-Iskandariyah | Egypt's Mediterranean port
+Aden | عدن | Adan | Yemen
+Basra | البصرة | Basrah; Al-Basrah | Iraq, at the head of the Gulf
+Istanbul | إسطنبول | Constantinople; Qustantiniyyah; القسطنطينية | Ottoman capital and port | Check in: Wikipedia, "Istanbul"
+Muscat | مسقط | Masqat; Maskat | Oman
+level: 2
+Tunis | تونس | Tunes | Tunisia
+Algiers | الجزائر | Al-Jaza'ir; Alger; Jazair | Algeria | Check in: Wikipedia, "Algiers"
+Tripoli | طرابلس | Tarabulus; Trablus | Libya and Lebanon both have one
+Beirut | بيروت | Bayrut; Beyrouth | Lebanon
+Acre | عكا | Akka; Akko | Palestine
+Damietta | دمياط | Dumyat; Damyat | Egypt
+Mocha | المخا | Mokha; Al-Mukha | Yemen, the coffee port | Check in: Wikipedia, "Mocha, Yemen"
+Hormuz | هرمز | Ormuz; Hurmuz | The island port at the mouth of the Gulf
+Zanzibar | زنجبار | Zanjibar; Unguja | Off East Africa
+Mombasa | ممباسا | Mombasa; Manbasa; Mumbasa | Kenya | Check in: Ibn Battuta, Rihla (his visit, 731 AH)
+Kilwa | كلوة | Kilwa Kisiwani; Kulwa | Tanzania
+Mogadishu | مقديشو | Maqdishu; Mogadiscio; Muqdisho; مقدشو | Somalia
+Izmir | إزمير | Smyrna; Izmir | Ottoman Aegean port | Check in: Wikipedia, "Izmir"
+Ceuta | سبتة | Sabtah; Sebta | Morocco's Mediterranean coast
+level: 3
+Siraf | سيراف | Siraf | The great Persian Gulf port of the 3rd–4th centuries AH
+Suhar | صحار | Sohar | Oman
+Latakia | اللاذقية | Al-Ladhiqiyyah; Lattakia | Syria
+Tyre | صور | Sur | Lebanon
+Jaffa | يافا | Yafa; Joppa | Palestine
+Ascalon | عسقلان | Asqalan; Ashkelon | Palestine
+Rosetta | رشيد | Rashid; Rosetta | Egypt
+Sousse | سوسة | Susah; Sousse | Tunisia
+Mahdiyya | المهدية | Mahdia; Al-Mahdiyyah | Tunisia, the first Fatimid capital
+Bijayah | بجاية | Bougie; Bejaia; Béjaïa | Algeria
+Salé | سلا | Sale; Sala | Morocco
+Almería | المرية | Almeria; Al-Mariyya | Al-Andalus
+Málaga | مالقة | Malaga; Malaqa | Al-Andalus
+Suakin | سواكن | Sawakin; Suakin | Sudan
+Antalya | أنطالية | Antaliya; Adalia | Seljuk and Ottoman Anatolia
+Trabzon | طرابزون | Trebizond; Tarabazun | Ottoman Black Sea port | Check in: Wikipedia, "Trabzon"
+Sinop | سينوب | Sinope; Sinub | Seljuk and Ottoman Black Sea port | Check in: Wikipedia, "Sinop, Turkey"
+Malacca | ملقا | Melaka; Malaka | The Malacca sultanate | Check in: Wikipedia, "Malacca Sultanate"
+Surat | سورت | Surat | The Mughal port of the Hajj ships | Check in: Wikipedia, "Surat"
+Calicut | قاليقوط | Kozhikode; Calicut | Malabar, with its Muslim merchants | Check in: Ibn Battuta, Rihla
+Bandar Abbas | بندر عباس | Gombroon; Bandar Abbas | Iran | Check in: Wikipedia, "Bandar Abbas"
+Malindi | مالندي | Malindi; Melinde | Kenya | Check in: Wikipedia, "Malindi"
+level: 4
+Al-Ubullah | الأبلة | Ubulla; Obolla; Apologos | The old port of Basra
+'Aydhab | عيذاب | Aydhab; Aidhab | Egypt's Red Sea pilgrim port
+Al-Qulzum | القلزم | Qulzum; Clysma | Near Suez, Egypt
+Al-Jar | الجار | Jar | The old port of Madinah
+Al-Daybul | الديبل | Daybul; Debal | Sindh, conquered by Muhammad ibn al-Qasim
+Kanbayah | كنباية | Cambay; Khambhat; Kanbaya | Gujarat
+Daniyah | دانية | Denia; Daniya | Al-Andalus
+Palermo | بلرم | Balarm; Bulirmu | Capital of Muslim Sicily | Check in: Yaqut, Mu'jam al-Buldan, "Balarm"
+Candia | الخندق | Chandax; Heraklion; Al-Khandaq | Capital of the emirate of Crete
+Kish | كيش | Qays; Kish; قيس | Island port in the Gulf
+Tarsus | طرسوس | Tarsus | The frontier port of the Abbasids
+Bushehr | بوشهر | Bushire; Bushehr | Iran | Check in: Wikipedia, "Bushehr"
+Aceh | أتشيه | Banda Aceh; Atjeh | The Aceh sultanate, "the porch of Makkah" | Check in: Wikipedia, "Aceh Sultanate"
+level: 5
+Bari | باري | Bari | Capital of the short-lived emirate of Bari (847–871) | Check in: Wikipedia, "Emirate of Bari"
+level: 6
+Al-Shu'aybah | الشعيبة | Shuaybah; Shu'aiba | The old port of Makkah, before Jeddah

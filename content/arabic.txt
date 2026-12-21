@@ -1164,3 +1164,578 @@ Dahr (an age) | A length of time; this question asks for a time of day, a day, a
 'Am (year) | A length of time; this question asks for a time of day, a day, a month or a season. | Aam; Am; 'Am
 Monday | Say it in Arabic: al-ithnayn. |
 Morning | Say it in Arabic: sabah. |
+
+=== arabic-professions
+prompt: Name a job, trade or profession in Arabic (many scholars were named after one, like al-Qaffal, "the locksmith")
+ar: اذكر مهنة أو حرفة بالعربية (وقد نُسب كثير من العلماء إلى حرفهم، كالقفّال)
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; al-Mu'jam al-Wasit; for the scholars' trade names, al-Sam'ani, al-Ansab
+note: Answers are Arabic words; the English meaning is shown after the answer.
+answers:
+level: 1
+Mu'allim | معلم | Muallim; Mualim; Mu'allimah; Muallima | Teacher
+Tabib | طبيب | Tabeeb; Tabiba; Tabibah | Doctor
+Muhandis | مهندس | Mohandes; Muhandes; Muhandisah | Engineer
+Imam | إمام | Emam | Imam, prayer leader
+Tajir | تاجر | Tajer; Taajir | Merchant
+Fallah | فلاح | Fallaah; Fellah | Farmer
+Shurti | شرطي | Shurtiy; Shurta | Policeman
+level: 2
+Najjar | نجار | Najar; Najjaar | Carpenter
+Khabbaz | خباز | Khabaz; Khabbaaz | Baker
+Khayyat | خياط | Khayat; Khayyaat | Tailor (al-Khayyat, the Mu'tazili theologian)
+Haddad | حداد | Hadad; Haddaad | Blacksmith
+Jazzar | جزار | Jazar; Jazzaar | Butcher
+Mu'adhdhin | مؤذن | Muezzin; Muadhin; Muadhdhin; Muazzin | Muezzin, who calls to prayer
+Qadi | قاض | Qaadi; Kadi; Qazi; Qadhi; القاضي | Judge
+Muhami | محام | Muhaami; Mohami; المحامي | Lawyer
+Tayyar | طيار | Tayar; Tayyaar | Pilot
+Sa'iq | سائق | Saiq; Sayiq; Sawwaq | Driver
+Jundi | جندي | Jundiy | Soldier
+Mumarrid | ممرض | Mumarrida; Mumarridah; Mumarid | Nurse
+Sayyad | صياد | Sayad; Sayyaad | Fisherman, hunter
+Ra'i | راع | Raai; Rai; الراعي | Shepherd
+Katib | كاتب | Kaatib; Kateb | Writer, scribe, clerk
+Sha'ir | شاعر | Shair; Shaa'ir | Poet
+Mudarris | مدرس | Mudaris; Mudarrisah | Teacher (in a school or madrasa)
+Mutarjim | مترجم | Mutarjem | Translator
+Hallaq | حلاق | Halaq; Hallaaq | Barber
+Tabbakh | طباخ | Tabakh; Tabbaakh | Cook
+level: 3
+Ustadh | أستاذ | Ustaz; Ostaz; Ustadha | Professor, teacher
+Sahafi | صحفي | Sahafiy; Suhufi | Journalist
+Muhasib | محاسب | Muhaasib | Accountant
+Haris | حارس | Haaris | Guard
+Banna' | بناء | Banna; Bannaa | Builder, mason
+Saydali | صيدلي | Saydaliy; Saidali | Pharmacist
+'Attar | عطار | Attar; Attaar | Perfumer, herbalist
+Sa'igh | صائغ | Saigh; Sayigh | Goldsmith, jeweller
+Khattat | خطاط | Khatat; Khattaat | Calligrapher
+Mallah | ملاح | Malah; Mallaah | Sailor
+Hammal | حمال | Hamal; Hammaal | Porter
+Qassab | قصاب | Qasab; Qassaab | Butcher (a second word for it)
+Bawwab | بواب | Bawab; Bawwaab | Doorkeeper
+Khatib | خطيب | Khateeb | Preacher of the Friday sermon
+Mufti | مفت | Mufti; المفتي | Mufti, who gives fatwas
+Wazir | وزير | Vizier; Vazir | Minister
+level: 4
+Warraq | وراق | Waraq; Warraaq | Copyist and bookseller
+Sarraf | صراف | Saraf; Sarraaf | Money-changer
+Nassaj | نساج | Nasaj; Nassaaj | Weaver
+Saqqa' | سقاء | Saqqa; Saqa | Water-carrier
+Jammal | جمال | Jamal; Jammaal | Camel driver
+Samsar | سمسار | Simsar | Broker
+Fakhkhari | فخاري | Fakhari | Potter
+Bazzaz | بزاز | Bazaz; Bazzaaz | Cloth seller (al-Bazzaz)
+Qaffal | قفال | Qafal; Qaffaal | Locksmith (al-Qaffal al-Marwazi, the Shafi'i)
+Zajjaj | زجاج | Zajaj; Zajjaaj | Glassmaker (al-Zajjaj, the grammarian)
+Sabbagh | صباغ | Sabagh; Sabbaagh | Dyer (Ibn al-Sabbagh, the Shafi'i)
+level: 5
+Jassas | جصاص | Jasas; Jassaas | Plasterer (Abu Bakr al-Jassas, the Hanafi)
+Hallaj | حلاج | Halaj; Hallaaj | Cotton-carder (al-Hallaj)
+Saffar | صفار | Safar; Saffaar | Coppersmith (al-Saffar)
+Hajjam | حجام | Hajam; Hajjaam | Cupper, who does hijamah
+Kahhal | كحال | Kahal; Kahhaal | Eye doctor
+Muhtasib | محتسب | Muhtasib | Inspector of the market
+level: 6
+Dallal | دلال | Dalal; Dallaal | Auctioneer, crier of goods for sale
+near:
+Teacher | Give the Arabic word, such as mu'allim. | Doctor; Engineer; Farmer
+Talib | A student, not a job. | Taalib; طالب
+
+=== arabic-clothing
+prompt: Name an item of clothing, a head covering or footwear in Arabic
+ar: اذكر قطعة من الملابس أو غطاء للرأس أو حذاءً بالعربية
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; al-Mu'jam al-Wasit; Ibn al-Qayyim, Zad al-Ma'ad, vol. 1, chapter on the Prophet's clothing (فصل في ملابسه, OpenITI 0751IbnQayyimJawziyya.ZadMacad)
+note: Answers are Arabic words; the English meaning is shown after the answer. Gulf and other regional words count.
+answers:
+level: 1
+Thawb | ثوب | Thobe; Thob; Tob; Thoub | Robe, garment
+Hijab | حجاب | Hejab | Headscarf, covering
+Niqab | نقاب | Niqaab; Nikab | Face veil
+'Imamah | عمامة | Imama; Imamah; Emama | Turban
+Qamis | قميص | Qamees; Kamis; Qamis | Shirt, long tunic
+Jilbab | جلباب | Jalabiya; Jallabiya; Jilbaab; Djellaba | Loose outer garment
+level: 2
+'Abayah | عباءة | Abaya; Abaa; Aba'ah; Abaaya | Cloak, abaya
+Khimar | خمار | Khimaar | Head covering
+Izar | إزار | Izaar | Lower wrap (worn in ihram)
+Rida' | رداء | Rida; Ridaa | Upper wrap, mantle (worn in ihram)
+Sirwal | سروال | Sirwaal; Sarawil; Shalwar | Trousers
+Kufiyyah | كوفية | Keffiyeh; Kufiya; Kufiyya | Headcloth
+Ghutrah | غترة | Ghutra; Ghutrah | Gulf headcloth
+'Iqal | عقال | Iqal; Agal; Egal | Cord that holds the headcloth
+Taqiyah | طاقية | Taqiyya; Taqiya; Taqiyah | Skullcap
+Na'l | نعل | Nal; Na'lan; Ni'al | Sandal
+Khuff | خف | Khuf; Khuffayn; Khuffain | Leather sock (wiped over in wudu')
+Jubbah | جبة | Jubba; Jubbeh | Long coat
+Burqu' | برقع | Burqa; Burqa'; Burka | Face covering
+Shimagh | شماغ | Shemagh; Shmagh | Red-and-white headcloth
+Bisht | بشت | Besht | Cloak worn over the thawb
+level: 3
+Qalansuwah | قلنسوة | Qalansuwa; Qalansuwah | Cap (worn under the turban)
+Hullah | حلة | Hulla; Hula | Matching wrap and mantle (a suit of two pieces)
+Burdah | بردة | Burda; Burd | Striped cloak (the Prophet's mantle)
+Mi'taf | معطف | Mitaf; Mi'taf | Coat
+Hidha' | حذاء | Hidha; Hiza | Shoe
+Jawrab | جورب | Jawrab; Jawarib; Jurab | Sock
+Tarbush | طربوش | Tarboush; Tarboosh; Fez | Fez
+Dishdashah | دشداشة | Dishdasha; Dishdash | Gulf robe
+Kandurah | كندورة | Kandura; Kandoora | Emirati robe
+Qaftan | قفطان | Kaftan; Caftan | Kaftan
+Mintaqah | منطقة | Mintaqa | Belt, girdle
+Hizam | حزام | Hizaam; Hezam | Belt
+Shal | شال | Shaal | Shawl
+Mindil | منديل | Mandil; Mendil | Kerchief, handkerchief
+Libas | لباس | Libaas | Clothing (any garment)
+level: 4
+Qaba' | قباء | Qaba; Qabaa | Front-opening coat
+Kisa' | كساء | Kisa; Kisaa | Wrap, blanket-cloak
+Mirt | مرط | Mirt | Woollen wrap
+Shamlah | شملة | Shamla | Wrap of wool
+Khamisah | خميصة | Khamisah; Khamisa | Black square cloak with markings
+Sirbal | سربال | Sirbal; Sarabil | Shirt, coat of mail (Qur'anic word)
+Mighfar | مغفر | Mighfar | Mail hood worn under the helmet
+Nitaq | نطاق | Nitaq; Nitaqayn | Waistband (Asma', "she of the two waistbands")
+level: 5
+Farruj | فروج | Farruj; Farrouj | Coat slit at the back
+Raytah | ريطة | Raytah; Rayta | Single-piece sheet-wrap
+Lifa'ah | لفافة | Lifafah; Lifafa | Wrapping sheet (also of a shroud)
+level: 6
+Mi'zar | مئزر | Mizar; Mi'zar | Waist-wrapper
+near:
+Shirt | Give the Arabic word, such as qamis. | Dress; Scarf
+Sari | Not Arabic. | Saree
+
+=== arabic-nature
+prompt: Name a word of nature or the weather in Arabic: the sky, the land, plants or the elements
+ar: اذكر كلمة عربية من كلمات الطبيعة والطقس: السماء أو الأرض أو النبات أو العناصر
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; al-Mu'jam al-Wasit
+note: Answers are Arabic words; the English meaning is shown after the answer. Words of the sea, the seasons and times of day have their own questions.
+answers:
+level: 1
+Shams | شمس | Shams; Shamsun | Sun
+Qamar | قمر | Kamar | Moon
+Sama' | سماء | Sama; Samaa | Sky
+Ard | أرض | Ardh; Ardun | Earth, land
+Matar | مطر | Matar | Rain
+Nar | نار | Naar | Fire
+Najm | نجم | Nujum; Najmah | Star
+level: 2
+Rih | ريح | Riih; Riyah; Rihah | Wind
+Sahab | سحاب | Sahaab; Sahabah | Clouds
+Jabal | جبل | Jebel; Jibal | Mountain
+Nahr | نهر | Nahar; Anhar | River
+Shajarah | شجرة | Shajara; Shajar | Tree
+Ra'd | رعد | Rad; Raad | Thunder
+Barq | برق | Bark | Lightning
+Thalj | ثلج | Thalg; Talj | Snow, ice
+Sahra' | صحراء | Sahara; Sahra | Desert
+Ward | ورد | Wardah; Warda | Rose, flowers
+Turab | تراب | Turaab | Dust, soil
+Hawa' | هواء | Hawa; Hawaa | Air
+Nur | نور | Noor | Light
+Zalam | ظلام | Dhalam; Zulmah; Zulma | Darkness
+Hajar | حجر | Hajar; Ahjar; Hijarah | Stone
+Ramal | رمل | Raml; Rimal | Sand
+Wadi | واد | Wadi; الوادي | Valley
+level: 3
+Ghaym | غيم | Ghaim; Ghuyum | Cloud, overcast
+Dabab | ضباب | Dhabab; Dabaab | Fog
+Nada | ندى | Nada | Dew
+Barad | برد | Barad | Hail
+Hilal | هلال | Hilaal | Crescent moon
+Kawkab | كوكب | Kawakib; Kokab | Planet, star
+'Ayn | عين | Ain; Uyun | Spring of water
+Bi'r | بئر | Bir; Biir | Well
+Bustan | بستان | Bostan; Bustaan | Orchard, garden
+Ghabah | غابة | Ghaba; Ghabat | Forest
+Zahrah | زهرة | Zahra; Zuhur; Azhar | Flower
+'Ushb | عشب | Ushb; A'shab | Grass
+Waraq | ورق | Waraqah; Awraq | Leaves
+Tall | تل | Tal; Tilal | Hill
+Jazirah | جزيرة | Jazira; Juzur | Island
+Sayl | سيل | Sail; Suyul | Flash flood
+Qaws quzah | قوس قزح | Qaws Qazah; Qaws Quzah | Rainbow
+Shihab | شهاب | Shuhub | Shooting star
+Kusuf | كسوف | Kusoof | Eclipse of the sun
+Khusuf | خسوف | Khusoof | Eclipse of the moon
+level: 4
+'Asifah | عاصفة | Asifa; Asifah | Storm
+Zilzal | زلزال | Zilzaal; Zalzalah | Earthquake
+Burkan | بركان | Burkaan | Volcano
+Kathib | كثيب | Kathib; Kuthban | Sand dune
+Wahah | واحة | Waha; Wahat | Oasis
+Sarab | سراب | Saraab | Mirage
+Majarrah | مجرة | Majarra | Galaxy, the Milky Way
+Shalal | شلال | Shallal | Waterfall
+Ghadir | غدير | Ghadeer | Pond, pool
+Saqi' | صقيع | Saqi | Frost
+level: 5
+Ghubar | غبار | Ghubaar | Dust in the air
+Sumum | سموم | Samum; Simoom | Hot desert wind
+Wabil | وابل | Waabil | Heavy rain (a Qur'anic word, 2:264-265)
+Hasba' | حصباء | Hasba | Pebbles
+level: 6
+Shafaq | شفق | Shafaq | Twilight glow
+near:
+Rain | Give the Arabic word, such as matar. | Sun; Moon; Snow
+
+=== arabic-house
+prompt: Name a part of a house or a thing found in a home, in Arabic
+ar: اذكر جزءًا من البيت أو شيئًا من أثاثه وأدواته بالعربية
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; al-Mu'jam al-Wasit
+note: Answers are Arabic words; the English meaning is shown after the answer.
+answers:
+level: 1
+Bayt | بيت | Bait; Beit | House, home
+Bab | باب | Baab | Door
+Kursi | كرسي | Kursiy | Chair
+Ghurfah | غرفة | Ghurfa; Ghuraf | Room
+Sarir | سرير | Sareer | Bed
+Kitab | كتاب | Kitaab | Book
+Qalam | قلم | Kalam | Pen
+level: 2
+Dar | دار | Daar | House, home
+Nafidhah | نافذة | Nafidha; Nafitha | Window
+Shubbak | شباك | Shubak; Shibbak | Window (a second word)
+Matbakh | مطبخ | Matbakh | Kitchen
+Hammam | حمام | Hamam; Hammaam | Bathroom
+Saqf | سقف | Sakf | Ceiling, roof
+Jidar | جدار | Jidaar | Wall
+Ha'it | حائط | Hait; Haet | Wall (a second word)
+Sath | سطح | Sateh | Flat roof
+Miftah | مفتاح | Muftah; Meftah | Key
+Firash | فراش | Firaash | Bedding, mattress
+Wisadah | وسادة | Wisada; Wisaada | Pillow
+Tawilah | طاولة | Tawila; Tawla | Table
+Sajjadah | سجادة | Sajjada; Sajada | Prayer mat, carpet
+Ka's | كأس | Kas; Kaas | Glass, cup
+Finjan | فنجان | Finjaan; Fenjan | Small coffee cup
+Sahn | صحن | Sahan; Suhun | Plate, dish
+Mil'aqah | ملعقة | Milaqa; Malaqa; Mil'aqa | Spoon
+Sikkin | سكين | Sikeen; Sakin | Knife
+Misbah | مصباح | Misbaah | Lamp
+Ibriq | إبريق | Ibreeq; Abareeq | Jug, ewer
+Mir'ah | مرآة | Mirah; Mira'a; Miraa | Mirror
+level: 3
+Daraj | درج | Darajah | Stairs
+Sullam | سلم | Sulam | Ladder, stairs
+Qufl | قفل | Kufl | Lock
+Ma'idah | مائدة | Maida; Maidah | Laid table (Surah al-Ma'idah)
+Sufrah | سفرة | Sufra | Cloth spread for eating
+Qidr | قدر | Kidr; Qudur | Cooking pot
+Tannur | تنور | Tanoor; Tannour | Clay oven
+Balat | بلاط | Bilat; Balaat | Floor tiles
+Hasir | حصير | Haseer | Woven mat
+Bisat | بساط | Bisaat | Rug, carpet
+Sitarah | ستارة | Sitara; Sitar | Curtain
+Fina' | فناء | Fina; Finaa | Courtyard
+Hadiqah | حديقة | Hadiqa; Hadeeqa | Garden
+Majlis | مجلس | Majles | Sitting room for guests
+Diwan | ديوان | Deewan | Sitting room, couch
+Khizanah | خزانة | Khizana; Khazana | Cupboard
+Mikhaddah | مخدة | Mikhadda; Makhadda | Cushion, pillow
+Lihaf | لحاف | Lihaaf | Quilt
+Shawkah | شوكة | Shawka | Fork
+Dallah | دلة | Dalla; Della | Arabic coffee pot
+Miknasah | مكنسة | Miknasa | Broom
+Mabkharah | مبخرة | Mabkhara; Mabkhra | Incense burner
+level: 4
+Dihliz | دهليز | Dehliz | Entrance passage, hallway
+Rawshan | روشن | Roshan; Rawshan | Projecting wooden window (mashrabiyya)
+Mashrabiyyah | مشربية | Mashrabiya; Mashrabiyya | Latticed wooden window
+Iwan | إيوان | Ivan; Liwan | Vaulted hall open on one side
+Sirdab | سرداب | Serdab | Cellar
+Musalla | مصلى | Musalla | Place of prayer in the home
+Mihbash | مهباش | Mihbash | Wooden mortar for coffee
+Jarrah | جرة | Jarra | Earthenware jar
+Kanun | كانون | Kanoon | Brazier
+Arikah | أريكة | Arika; Araik; Ara'ik | Couch (a Qur'anic word)
+level: 5
+'Atabah | عتبة | Ataba | Doorstep, threshold
+Kuwwah | كوة | Kuwwa; Kowa | Small wall opening
+Mishkat | مشكاة | Mishkaat | Niche for a lamp (Qur'an 24:35)
+Namariq | نمارق | Namraqah; Numruqah | Cushions (a Qur'anic word, 88:15)
+level: 6
+Zarabi | زرابي | Zarbiyyah; Zirbiyyah | Spread carpets (a Qur'anic word, 88:16)
+near:
+Door | Give the Arabic word, such as bab. | Window; Chair
+
+=== arabic-character
+prompt: Name a good or bad trait of character in Arabic (like sabr, patience, or kibr, arrogance)
+ar: اذكر خُلُقًا حسنًا أو سيئًا بالعربية (كالصبر والكبر)
+difficulty: medium
+source: Check in: al-Ghazali, Ihya' 'Ulum al-Din, the quarters on the destructive (al-muhlikat) and saving (al-munjiyat) qualities; Hans Wehr, A Dictionary of Modern Written Arabic
+note: Answers are Arabic words; the English meaning is shown after the answer.
+answers:
+level: 1
+Sabr | صبر | Saber; Sabar | Patience
+Shukr | شكر | Shukur | Gratitude
+Sidq | صدق | Sidk; Sidiq | Truthfulness
+Kibr | كبر | Kibar; Takabbur; تكبر | Arrogance
+Hasad | حسد | Hasad | Envy
+Kadhib | كذب | Kidhb; Kadhb; Kizb; Kazib | Lying
+Amanah | أمانة | Amana; Amaana | Trustworthiness
+level: 2
+Haya' | حياء | Haya; Hayaa | Modesty, shyness
+Tawadu' | تواضع | Tawadu; Tawaadu; Tawadhu | Humility
+Ikhlas | إخلاص | Ikhlaas | Sincerity
+Karam | كرم | Karam | Generosity
+Rahmah | رحمة | Rahma; Rahmat | Mercy
+'Adl | عدل | Adl; Adalah | Justice
+Ihsan | إحسان | Ihsaan | Excellence, doing good
+Tawakkul | توكل | Tawakul | Trust in Allah
+Zuhd | زهد | Zuhud | Detachment from the world
+Ghibah | غيبة | Ghiba; Gheebah | Backbiting
+Namimah | نميمة | Namima | Telling tales to make trouble
+Riya' | رياء | Riya; Riyaa | Showing off in worship
+Bukhl | بخل | Bukhul | Stinginess
+Ghadab | غضب | Ghadhab | Anger
+Hilm | حلم | Hilm | Forbearance
+Shaja'ah | شجاعة | Shajaa; Shajaah; Shuja'ah | Courage
+Wafa' | وفاء | Wafa; Wafaa | Loyalty, keeping promises
+'Ujb | عجب | Ujb | Self-admiration
+Nifaq | نفاق | Nifaaq | Hypocrisy
+Khiyanah | خيانة | Khiyana | Betrayal
+level: 3
+Sakha' | سخاء | Sakha; Sakhaa | Open-handedness
+Qana'ah | قناعة | Qanaa; Qanaah | Contentment
+Wara' | ورع | Wara; Waraa | Scrupulous caution
+Khushu' | خشوع | Khushu | Humble devotion
+'Iffah | عفة | Iffa; Iffah | Chastity, self-restraint
+Ithar | إيثار | Eethar; Isar | Putting others first
+Rifq | رفق | Rifk | Gentleness
+'Afw | عفو | Afw; Afu | Pardoning
+Hiqd | حقد | Hiqd; Hikd | Rancour
+Ghill | غل | Ghil | Malice
+Buhtan | بهتان | Buhtaan | Slander
+Israf | إسراف | Israaf | Extravagance
+Tabdhir | تبذير | Tabzir; Tabdheer | Squandering
+Sukhriyah | سخرية | Sukhriya; Sukhriyya | Mockery
+Ghadr | غدر | Ghadr | Treachery
+Jubn | جبن | Jubun | Cowardice
+Kasal | كسل | Kasal | Laziness
+Hirs | حرص | Hirs | Greed, eagerness
+Tama' | طمع | Tama; Tamaa | Greed
+Yaqin | يقين | Yaqeen | Certainty of faith
+Ihtiram | احترام | Ihteram | Respect
+level: 4
+Muruwwah | مروءة | Muruwwa; Muru'ah; Murua | Manliness, honour, decency
+Ghurur | غرور | Ghuroor | Self-delusion, vanity
+Fuhsh | فحش | Fuhsh; Fahsha | Obscenity of speech
+Shuhh | شح | Shuh; Shuhh | Avarice (Qur'an 59:9)
+Hubb al-dunya | حب الدنيا | Hubb ad-dunya; Love of the world | Love of this world
+Hubb al-jah | حب الجاه | Hubb al-jaah | Love of status
+Su' al-zann | سوء الظن | Suu al-zann; Su al-dhann | Thinking ill of others
+Husn al-zann | حسن الظن | Husn al-dhann | Thinking well of others
+Muraqabah | مراقبة | Muraqaba | Watchfulness over oneself
+Muhasabah | محاسبة | Muhasaba | Taking oneself to account
+Tafakkur | تفكر | Tafakur | Reflection
+Inabah | إنابة | Inaba | Turning back to Allah
+level: 5
+Sama'ah | سماحة | Samaha; Samahah | Easygoingness, tolerance
+Tawaddud | تودد | Tawadud | Showing affection
+Mudahanah | مداهنة | Mudahana | Flattery that compromises the truth
+Shamatah | شماتة | Shamata | Gloating over another's misfortune
+level: 6
+Mudarah | مداراة | Mudarat; Mudaraa | Tact, courtesy (praised, unlike mudahanah)
+near:
+Patience | Give the Arabic word, such as sabr. | Gratitude; Honesty; Envy
+
+=== arabic-camels
+prompt: Name a word for a camel in Arabic: by its age, its kind or its use (like naqah, a she-camel)
+ar: اذكر اسمًا من أسماء الإبل بالعربية: بحسب سنّها أو صفتها أو استعمالها (مثل الناقة)
+difficulty: hard
+source: Al-Tha'alibi, Fiqh al-Lughah, chapter "fi tartib sinn al-ba'ir" (OpenITI 0429AbuMansurThacalibi.FiqhLugha) for the ages; Ibn Manzur, Lisan al-'Arab (OpenITI 0711IbnManzurIfriqi.LisanCarab) for the rest: every word below occurs there.
+note: Answers are Arabic words; the English meaning is shown after the answer. The ages are the camel's year of life as al-Tha'alibi gives them.
+stopwords: al, ibn, bint
+answers:
+level: 1
+Jamal | جمل | Jamel; Gamal | A male camel
+Naqah | ناقة | Naqa; Naaqah | A she-camel
+Ibil | إبل | Ebil; Ibl | Camels (the collective word)
+Ba'ir | بعير | Bair; Baeer | A camel, male or female
+level: 2
+Huwar | حوار | Hawar; Huwaar | A newborn camel calf
+Fasil | فصيل | Faseel | A calf weaned from its mother, at the end of its first year
+Ibn Makhad | ابن مخاض | Bint Makhad; Ibn Makhaad; بنت مخاض | A camel in its second year (bint makhad: the zakat on 25 camels)
+Ibn Labun | ابن لبون | Bint Labun; Ibn Laboon; بنت لبون | A camel in its third year
+Hiqq | حق | Hiqqah; Hiqqa; حقة | A camel in its fourth year, old enough to carry loads
+Jadha' | جذع | Jadha'ah; Jadh'a; جذعة | A camel in its fifth year
+Rahilah | راحلة | Rahila; Raahilah | A riding camel fit for journeys
+Badanah | بدنة | Badana; Budn | A camel offered in sacrifice
+'Ishar | عشار | Ishar; 'Ishaar | Pregnant she-camels in their tenth month (Qur'an 81:4)
+level: 3
+Thaniyy | ثني | Thani; Thaniy | A camel in its sixth year, when it sheds its front teeth
+Raba' | رباع | Rabaa; Rabi' | A camel in its seventh year
+Sadis | سديس | Sadees; Sadis | A camel in its eighth year
+Bazil | بازل | Baazil; Bazel | A camel in its ninth year, when its tusk appears
+Qa'ud | قعود | Qaud; Qa'ood | A young camel first used for riding
+Bakr | بكر | Bakra; بكرة | A young camel (bakrah: a young she-camel)
+Qalus | قلوص | Qaloos; Qalus | A young she-camel
+Laqhah | لقحة | Liqhah; Laqha | A milch camel
+'Ir | عير | Eer; Ir | A caravan of camels carrying provisions (Qur'an 12:70)
+Dhawd | ذود | Dhawd; Zawd | A small herd of three to ten camels
+Fahl | فحل | Fahl | A stud camel
+Najib | نجيب | Najeeb; Najaib | A camel of noble breed, swift and strong
+Mahriyyah | مهرية | Mahri; Mahriya; Mehari | A camel of the Mahra breed, famed for speed
+Rikab | ركاب | Rikaab | Riding camels (Qur'an 59:6)
+level: 4
+Mukhlif | مخلف | Mukhlif | A camel in its tenth year
+Sulil | سليل | Saleel; Sulail | A calf at the hour of its birth
+Saqb | سقب | Saqab; Saqib | A newborn male calf
+Hijan | هجان | Hijaan | White camels of good breed
+'Is | عيس | Ees; Is | Whitish camels
+Sharif | شارف | Sharif; Sharef | An old she-camel
+Khalifah | خلفة | Khalfah; Khalifa | A pregnant she-camel
+Jimalah | جمالة | Jimala; Jimalat | Camels (as in Qur'an 77:33)
+level: 5
+'Awd | عود | Awd; Aud | An aged camel that still has some strength
+Qahr | قحر | Qahr | An old camel past its strength
+Thilb | ثلب | Thalb; Thilb | An old camel whose tusks have broken
+level: 6
+Kahkah | كحكح | Kahkah | A camel in the last stage of old age
+Majj | ماج | Maj; Majj | A very old camel that cannot hold its saliva
+near:
+Faras | A horse, not a camel. | Faras; فرس
+Himar | A donkey, not a camel. | Himar; حمار
+
+=== arabic-weapons
+prompt: Name a weapon, a piece of armour or one of the names of the sword in Arabic
+ar: اذكر سلاحًا أو قطعة من العتاد أو اسمًا من أسماء السيف بالعربية
+difficulty: hard
+source: Ibn Manzur, Lisan al-'Arab (OpenITI 0711IbnManzurIfriqi.LisanCarab): every word below occurs there. Check in: al-Tha'alibi, Fiqh al-Lughah, the chapters on weapons; Ibn Sidah, al-Mukhassas, Kitab al-Silah.
+note: Answers are Arabic words; the English meaning is shown after the answer.
+stopwords: al
+answers:
+level: 1
+Sayf | سيف | Saif; Sayf; Suyuf | Sword
+Rumh | رمح | Rumh; Rimah | Spear, lance
+Qaws | قوس | Qaus; Qaws | Bow
+Sahm | سهم | Sahm; Siham | Arrow
+Dir' | درع | Dir; Dur'; Duru' | Coat of mail, armour
+level: 2
+Turs | ترس | Turs; Tirs | Shield
+Khanjar | خنجر | Khanjar; Khinjar | Dagger
+Harbah | حربة | Harba; Hirab | Short spear, javelin
+Khudhah | خوذة | Khudha; Khoza | Helmet
+Manjaniq | منجنيق | Manjaneeq; Manjanik | Catapult, mangonel
+Nabl | نبل | Nabl; Nibal | Arrows (the collective)
+Ghimd | غمد | Ghimd; Ghamd | Sheath, scabbard
+Fa's | فأس | Fas; Fa's | Axe
+Mighfar | مغفر | Mighfar; Maghfar | Mail hood worn under the helmet
+level: 3
+Husam | حسام | Husaam; Hussam | Sword (the sharp one)
+Muhannad | مهند | Muhanad; Mohannad | Sword of Indian steel
+Sarim | صارم | Saarim; Sarem | Sword (the cutting one)
+Battar | بتار | Batar; Battaar | Sword (the severing one)
+Sinan | سنان | Sinaan | Spearhead
+Nasl | نصل | Nasl | Blade, arrowhead
+Kinanah | كنانة | Kinana | Quiver
+Ja'bah | جعبة | Jaba; Ja'ba | Quiver
+Watar | وتر | Watar | Bowstring
+Qanah | قناة | Qana; Qanat | Spear shaft, spear
+Mijann | مجن | Mijan; Mijann | Shield
+Daraqah | درقة | Daraqa; Daraqah | Leather shield
+Miqla' | مقلاع | Miqla; Miqlaa | Sling
+Dabbabah | دبابة | Dababa; Dabbaba | Siege engine (in modern Arabic, a tank)
+Lamah | لأمة | Lama; La'mah | A warrior's full armour
+Zarad | زرد | Zarad; Zard | Chain mail
+level: 4
+Mashrafi | مشرفي | Mashrafi; Mashrafiyy | Sword from the Mashārif
+'Adb | عضب | Adb; Adhb | Sword (the cutting one)
+Samsamah | صمصامة | Samsama; Samsam | Sword that does not bend
+Qirab | قراب | Qiraab; Qurab | Sheath
+Nushshab | نشاب | Nushab; Nushshaab | Arrows
+Mizraq | مزراق | Mizraaq | Light javelin
+'Anazah | عنزة | Anaza; Anazah | A short staff with a spear point, planted before the Prophet ﷺ as a sutrah
+Baydah | بيضة | Baida; Baydah | Iron helmet
+'Amud | عمود | Amud; Dabbus; دبوس | Mace
+level: 5
+Sabighah | سابغة | Sabigha; Sabighat | Full-length coat of mail (Qur'an 34:11)
+Yamani | يماني | Yamani; Yemeni sword | Sword of Yemeni make
+level: 6
+Mitrad | مطرد | Mitrad | Short spear
+
+=== arabic-sounds
+prompt: Name an Arabic word for an animal's cry or another sound (like sahil, the neighing of a horse)
+ar: اذكر لفظًا عربيًا لصوت حيوان أو صوت آخر (مثل الصهيل للفرس)
+difficulty: hard
+source: Al-Tha'alibi, Fiqh al-Lughah wa Sirr al-'Arabiyyah, the chapters on sounds (OpenITI 0429AbuMansurThacalibi.FiqhLugha): every word and meaning below is given there.
+note: Answers are Arabic words; whose sound it is is shown after the answer.
+stopwords: al
+answers:
+level: 1
+Sahil | صهيل | Saheel; Sahil | The neighing of a horse
+Nahiq | نهيق | Naheeq; Nahiq | The braying of a donkey
+Nubah | نباح | Nubah; Nubaah; Nibah | The barking of a dog
+Za'ir | زئير | Zaeer; Zair; Za'eer | The roar of a lion
+Mu'a' | مواء | Muwa; Mua; Mewa | The mewing of a cat
+Khuwar | خوار | Khuwar; Khuwaar | The lowing of a cow (Qur'an 7:148)
+'Uwa' | عواء | Uwa; Uwaa; Awa | The howling of a wolf
+level: 2
+Thugha' | ثغاء | Thugha; Thughaa | The bleating of sheep
+Rugha' | رغاء | Rugha; Rughaa | The grumbling of a camel
+Hadil | هديل | Hadeel; Hadil | The cooing of a dove
+Na'iq | نعيق | Naeeq; Naiq | The cawing of a raven
+Fahih | فحيح | Faheeh; Fahih | The hiss of a snake
+Naqiq | نقيق | Naqeeq; Naqiq | The croaking of a frog
+Kharir | خرير | Khareer; Kharir | The murmur of flowing water
+Sarir | صرير | Sareer; Sarir | The creak of a door or a pen; the chirp of locusts
+Hamhamah | حمحمة | Hamhama; Hamhamah | A horse's whinny when it wants its feed
+level: 3
+Yu'ar | يعار | Yuar; Yu'aar | The bleat of goats
+Shahij | شحيج | Shaheej; Shahij | The braying of a mule
+Dabh | ضبح | Dabh; Dabh al-khayl | The panting of a running horse (Qur'an 100:1)
+Suqa' | صقاع | Suqa; Zuqa; زقاء | The crowing of a rooster
+Naqnaqah | نقنقة | Naqnaqa; Naqnaqah | The clucking of a hen
+Saqsaqah | سقسقة | Saqsaqa | The chirping of a sparrow
+Na'ib | نعيب | Naeeb; Naib | The croak of a raven
+Hadir | هدير | Hadeer; Hadir | The rumbling of a male camel; the cooing of a pigeon
+Hanin | حنين | Haneen; Hanin | The longing cry of a she-camel for her calf
+Dubah | ضباح | Dubah; Dubaah | The bark of a fox
+Quba' | قباع | Quba; Qubaa | The grunt of a pig
+Hasis | حسيس | Hasees; Hasis | The sound of fire (Qur'an 21:102)
+Aziz | أزيز | Azeez; Aziz | The sound of a boiling pot
+Hazim | هزيم | Hazeem; Hazim | The rumble of thunder
+Hafif | حفيف | Hafeef; Hafif | The rustle of trees
+Ja'ja'ah | جعجعة | Jajaa; Ja'ja'a | The grinding of a millstone
+Safir | صفير | Safeer; Safir | The whistling cry of a vulture (al-nasr)
+level: 4
+Nabib | نبيب | Nabeeb; Nabib | The call of a billy-goat
+Thu'aj | ثؤاج | Thuaj; Thu'aaj | The bleating of ewes
+Nazib | نزيب | Nazeeb; Nazib; Bughum; بغوم | The call of a gazelle
+Daghib | ضغيب | Daghib; Dagheeb | The squeal of a hare
+Su'a' | صئي | Suai; Sui; Si'i | The squeak of a mouse or scorpion; the cry of an elephant
+Khurkhurah | خرخرة | Khurkhura; Kharkhara | The purring of a cat
+'Irar | عرار | Irar; Iraar | The call of a male ostrich
+Zimar | زمار | Zimar; Zimaar | The call of a female ostrich
+Sarsarah | صرصرة | Sarsara; Sarsarah | The cry of a falcon (al-bazi)
+Laqlaqah | لقلقة | Laqlaqa | The clatter of a stork
+Batbatah | بطبطة | Batbata | The quack of a duck
+Hudhudah | هدهدة | Hudhuda; Hadhada | The call of a hoopoe
+Qatqatah | قطقطة | Qatqata | The call of the sandgrouse
+'Azif | عزيف | Azeef; Azif | The eerie sound of the jinn
+Waswas | وسواس | Waswas; Waswaas | The tinkle of jewellery
+Tantanah | طنطنة | Tantana | The twang of strings
+Ghatit | غطيط | Ghateet; Ghatit | Snoring
+Shakhir | شخير | Shakheer; Shakhir | Snoring through the mouth
+Qarqarah | قرقرة | Qarqara | The rumble of the bowels; the gurgle of a jug
+level: 5
+Nahit | نهيت | Naheet; Nahit | A lion's growl, lower than its roar
+Wa'wa'ah | وعوعة | Wa'wa'a; Waw'ah | The howling of a wolf
+Kashish | كشيش | Kasheesh; Kashish | The rustle of a snake's skin
+Ghaqghaqah | غقغقة | Ghaqghaqa | The cry of a hawk (al-saqr)
+Saj' | سجع | Saja; Saj | The cooing of a turtle-dove (al-qumri)
+Hayqa'ah | هيقعة | Hayqa'a; Haiqaa | The clash of swords
+Sahil al-Himar | سحيل | Suhal; Sahhil | A donkey's bray at its loudest (with the letter ha', not the horse's sahil)
+Nashish | نشيش | Nasheesh; Nashish | The hiss of a boiling drink
+level: 6
+Qahqa' | قهقاع | Qahqa; Qahqaa | The "laugh" of a bear
+Hatrashah | حترشة | Hatrasha | The sound of locusts eating
+Kalhabah | كلحبة | Kalhaba | The crackle of a fire catching
+Nashnashah | نشنشة | Nashnasha | The sizzle of a frying pan

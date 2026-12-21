@@ -11,7 +11,7 @@ import type { Question } from "./questions";
 import { MAX_SCORE } from "./scoring";
 
 /** Real scores needed before they replace the estimate. */
-export const MIN_REAL_PLAYS = 30;
+export const MIN_REAL_PLAYS = 20;
 
 /** Points come in steps of 5, so a distribution has one slot per possible total. */
 const STEP = 5;
@@ -91,6 +91,17 @@ export function compareWithCrowd(
   const basis = plays >= MIN_REAL_PLAYS ? "real" : "estimated";
   const dist = basis === "real" ? realDistribution(real!.histogram) : simulatedDistribution(questions);
   return { percent: deeperThanPercent(dist, points), basis, plays, dist };
+}
+
+/**
+ * A total's place among everyone's: 1 + how many scored more (a tie shares the place), out of
+ * all who finished. The player counts once even if their own dive has not been counted yet.
+ */
+export function placeAmong(histogram: readonly (readonly [number, number])[], points: number): { place: number; of: number } {
+  const place = 1 + histogram.reduce((sum, [p, n]) => (p > points ? sum + n : sum), 0);
+  const plays = histogram.reduce((sum, [, n]) => sum + n, 0);
+  const counted = histogram.some(([p, n]) => p === points && n > 0);
+  return { place, of: plays + (counted ? 0 : 1) };
 }
 
 /** A distribution resampled to `columns` bars, scaled so the tallest is 1 (for the chart). */

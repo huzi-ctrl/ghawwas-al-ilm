@@ -8,6 +8,7 @@
 import type { ReactNode } from "react";
 import type { TitleId } from "@/config/rules";
 import type { StageId } from "@/config/rules";
+import { reasonInArabic } from "./reasons";
 
 export type Lang = "en" | "ar";
 
@@ -235,7 +236,12 @@ export const en = {
   tryDifferentPlaceholder: "Try a different answer",
   typeYourAnswer: "Type your answer",
   answer: "Answer",
-  wrongNotice: (typed: ReactNode, reason: string | null): ReactNode => (
+  /** Why an answer was or wasn't accepted, in this language (see reasonInArabic). */
+  // English shows the checker's own sentence; the Arabic version translates (see reasonInArabic).
+  reason: (...[reason]: Parameters<typeof reasonInArabic>): string | null => reason ?? null,
+  /** A near miss's note from the question files, which is written in English only. */
+  nearMissNote: (note: string): ReactNode => note,
+  wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (
     <>
       {typed} isn&rsquo;t right.{reason ? <> {reason}</> : null} Try another answer while you still have breath.
     </>
@@ -461,6 +467,7 @@ export const en = {
   replayNumber: (n: number) => `Dive #${n} replay`,
   everyoneOnDive: (n: number) => `Everyone on Dive #${n}`,
   crowdAria: (points: number, dive: number) => `Your score of ${points} against everyone's scores on Dive #${dive}`,
+  crowdPlace: (place: number, of: number, isToday: boolean, dive: number) => `You’re #${num(place)} of ${num(of)} ${isToday ? "divers today" : `divers on Dive #${dive}`}.`,
   crowdNotDeeper: (isToday: boolean, dive: number) => `Not deeper than other ${isToday ? "divers today" : `divers on Dive #${dive}`} yet.`,
   crowdDeeper: (percent: number, isToday: boolean, dive: number) => `Deeper than ${percent}% of ${isToday ? "divers today" : `divers on Dive #${dive}`}.`,
   crowdFromReal: (plays: number) => `From ${num(plays)} finished dives.`,
@@ -519,12 +526,12 @@ export const en = {
   yourGroupsOn: (n: number) => `Your groups on Dive #${n}`,
   weeksBest: (names: ReactNode, week: number): ReactNode => (
     <>
-      Best diver this week: {names}, {week} points over the last 7 dives
+      Best diver this week: {names}, {week} points since Monday
     </>
   ),
   boardYou: "(you)",
   notYet: "not yet",
-  last7Dives: "Last 7 daily dives",
+  weekSinceMonday: "Daily dives since Monday",
   weekPoints: (n: number) => `week ${n}`,
   groupCode: (code: string) => `code ${code}`,
   loadingBoard: "Loading today’s board…",
@@ -824,9 +831,19 @@ export const ar: Messages = {
   tryDifferentPlaceholder: "جرّب إجابة أخرى",
   typeYourAnswer: "اكتب إجابتك",
   answer: "أجب",
-  wrongNotice: (typed: ReactNode, reason: string | null): ReactNode => (
+  reason: reasonInArabic,
+  // The question files' near-miss notes are English only: an Arabic line, then the English hint.
+  nearMissNote: (note: string): ReactNode => (
     <>
-      {typed} غير مقبولة.{reason ? <> <span dir="ltr" lang="en">{reason}</span></> : null} <strong>جرّب إجابة أخرى ما دام في نَفَسك بقية.</strong>
+      {reasonInArabic(note, null, "nearMiss")}{" "}
+      <span dir="ltr" lang="en">
+        {note}
+      </span>
+    </>
+  ),
+  wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (
+    <>
+      {typed} غير مقبولة.{reason ? <> <span dir="auto">{reason}</span></> : null} <strong>جرّب إجابة أخرى ما دام في نَفَسك بقية.</strong>
     </>
   ),
   notOnListNotice: (typed: ReactNode, reason: string | null, online: boolean): ReactNode => (
@@ -835,7 +852,7 @@ export const ar: Messages = {
       {online ? "حُفظت ليراجعها مراجِع، فلن تُعدّ خاطئة." : "لا تستطيع هذه النسخة من اللعبة فحصها، فلن تُعدّ خاطئة."}{" "}
       {reason && !GENERIC_PENDING_REASONS.has(reason) && (
         <>
-          <span dir="ltr" lang="en">
+          <span dir="auto">
             {reason}
           </span>{" "}
         </>
@@ -1052,6 +1069,7 @@ export const ar: Messages = {
   replayNumber: (n: number) => `إعادة الغوصة رقم ${n}`,
   everyoneOnDive: (n: number) => `الجميع في الغوصة رقم ${n}`,
   crowdAria: (points: number, dive: number) => `نتيجتك ${points} مقارنةً بنتائج الجميع في الغوصة رقم ${dive}`,
+  crowdPlace: (place: number, of: number, isToday: boolean, dive: number) => `أنت في المركز ${num(place)} من أصل ${num(of)} ${isToday ? "اليوم" : `في الغوصة رقم ${dive}`}.`,
   crowdNotDeeper: (isToday: boolean, dive: number) => `لم تكن أعمق من ${isToday ? "غوّاصي اليوم" : `غوّاصي الغوصة رقم ${dive}`} الآخرين بعد.`,
   crowdDeeper: (percent: number, isToday: boolean, dive: number) => `أعمق من ${percent}% من ${isToday ? "غوّاصي اليوم" : `غوّاصي الغوصة رقم ${dive}`}.`,
   crowdFromReal: (plays: number) => `من ${arCount(plays, "غوصة واحدة مكتملة", "غوصتين مكتملتين", "غوصات مكتملة", "غوصة مكتملة")}.`,
@@ -1109,12 +1127,12 @@ export const ar: Messages = {
   yourGroupsOn: (n: number) => `مجموعاتك في الغوصة رقم ${n}`,
   weeksBest: (names: ReactNode, week: number): ReactNode => (
     <>
-      أفضل غوّاص هذا الأسبوع: {names}، {arCount(week, "نقطة واحدة", "نقطتان", "نقاط", "نقطة")} في آخر 7 غوصات
+      أفضل غوّاص هذا الأسبوع: {names}، {arCount(week, "نقطة واحدة", "نقطتان", "نقاط", "نقطة")} منذ يوم الاثنين
     </>
   ),
   boardYou: "(أنت)",
   notYet: "لم يغُص بعد",
-  last7Dives: "آخر 7 غوصات يومية",
+  weekSinceMonday: "الغوصات اليومية منذ يوم الاثنين",
   weekPoints: (n: number) => `الأسبوع ${num(n)}`,
   groupCode: (code: string) => `الرمز ${code}`,
   loadingBoard: "جارٍ تحميل لوحة اليوم…",

@@ -138,7 +138,7 @@ describe("choosing the checker", () => {
 
 describe("flagging accepted answers for a person", () => {
   const base: Verdict = {
-    verdict: "correct", sameAsListed: null, canonical: "X", canonicalAr: null, aliases: [], reason: "",
+    verdict: "correct", sameAsListed: null, canonical: "X", canonicalAr: null, aliases: [], reason: "", reasonAr: null,
     familiarity: 3, confidence: "high", sources: [{ title: "s", url: "https://example.org" }],
     usage: { searches: 1, inputTokens: 0, outputTokens: 0 }, model: "m",
   };

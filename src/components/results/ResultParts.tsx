@@ -1,10 +1,11 @@
 "use client";
 
+import { reasonKind } from "@/i18n/reasons";
 import { useEffect, useState } from "react";
 import { Typed } from "@/components/game/DiveParts";
 import type { DiveSummary } from "@/lib/achievements";
 import { challengeLink } from "@/lib/challenge";
-import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS } from "@/lib/crowd";
+import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS, placeAmong } from "@/lib/crowd";
 import { msUntilNextDive } from "@/lib/daily";
 import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
@@ -317,6 +318,8 @@ export function CrowdChart({
   }, [diveNumber, points, online, count, todayInfo.dive, easy]);
   const c = compareWithCrowd(questions, points, real);
   const isToday = diveNumber === todayInfo.dive;
+  // Your place among everyone, once the real scores are shown (no names: only the counts).
+  const place = c.basis === "real" && real ? placeAmong(real.histogram, points) : null;
   return (
     <ChartFigure
       curve={columnsOf(c.dist, COLUMNS)}
@@ -324,6 +327,7 @@ export function CrowdChart({
       ariaLabel={t.crowdAria(points, diveNumber)}
       caption={
         <>
+          {place && <strong className="chart-place">{t.crowdPlace(place.place, place.of, isToday, diveNumber)} </strong>}
           {c.percent === 0 ? t.crowdNotDeeper(isToday, diveNumber) : t.crowdDeeper(c.percent, isToday, diveNumber)}{" "}
           <span className="chart-basis">{c.basis === "real" ? t.crowdFromReal(c.plays) : t.crowdEstimated(MIN_REAL_PLAYS, c.plays)}</span>
         </>
@@ -408,6 +412,7 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
         const answer = getAnswer(question, r.answerId);
         const rarer = deeperAnswers(question, r.grade, 2);
         const label = answer ? (t.lang === "ar" && answer.textAr ? answer.textAr : answer.text) : r.answerText ? r.answerText : r.input ? r.input : t.noAnswer;
+        const checkReason = r.check ? t.reason(r.check.reason, r.check.reasonAr, reasonKind(r.check.verdict)) : null;
         return (
           <li key={question.id} className="log-row" data-grade={r.grade ?? undefined} data-outcome={r.outcome}>
             <span className="log-num" aria-hidden>
@@ -443,10 +448,10 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
                     {t.lang === "ar" ? answer.text : answer.textAr}
                   </p>
                 )}
-                {r.nearMiss && <p>{r.nearMiss.note}</p>}
-                {r.check?.reason && <p>{r.check.reason}</p>}
+                {r.nearMiss && <p>{t.nearMissNote(r.nearMiss.note)}</p>}
+                {checkReason && <p dir="auto">{checkReason}</p>}
                 {r.check && <SourceLinks sources={r.check.sources} />}
-                {answer?.note && answer.note !== r.check?.reason && <p>{answer.note}</p>}
+                {answer?.note && answer.note !== r.check?.reason && <p dir="auto">{answer.archive ? t.reason(answer.note, answer.archive.reasonAr, "accepted") : answer.note}</p>}
                 {answer?.source && !answer.archive && <p className="log-source">{t.source(answer.source)}</p>}
                 {rarer.length > 0 && (
                   <p>

@@ -19,6 +19,7 @@
 // Nothing here identifies a player: rate limits use a salted hash of the network address that
 // changes every day. How players answer is not counted: rarity is fixed (src/lib/rarity.ts).
 
+import { cleanArabicName, cleanArabicText } from "../src/lib/arabic";
 import { NEW_ANSWER_DEFAULT_LEVEL } from "../src/config/rules";
 import type { Question } from "../src/lib/questions";
 import { isLevel } from "../src/lib/rarity";
@@ -82,6 +83,7 @@ export interface ArchiveAnswerDto {
   level: number;
   status: "ai_accepted" | "verified";
   reason: string | null;
+  reasonAr: string | null;
   sources: Source[];
 }
 
@@ -96,6 +98,8 @@ interface ArchiveRow {
   alias_of: string | null;
   level: number | null;
   reason: string | null;
+  /** The checker's reason in Arabic (migration 0006); null when it gave none. */
+  reason_ar: string | null;
   sources: string;
   checked_by: string | null;
   attempts: number;
@@ -232,11 +236,12 @@ function toDto(row: ArchiveRow): ArchiveAnswerDto {
   return {
     id: `arc-${row.id}`,
     text: row.canonical ?? row.input,
-    textAr: row.canonical_ar,
+    textAr: cleanArabicName(row.canonical_ar), // a garbled name stored before 20 December is hidden
     aliases: parseJsonArray<string>(row.aliases).filter((a) => typeof a === "string"),
     level: isLevel(row.level) ? row.level : NEW_ANSWER_DEFAULT_LEVEL,
     status: row.status === "verified" ? "verified" : "ai_accepted",
     reason: row.reason,
+    reasonAr: cleanArabicText(row.reason_ar),
     sources: parseJsonArray<Source>(row.sources),
   };
 }
@@ -246,8 +251,8 @@ function toDto(row: ArchiveRow): ArchiveAnswerDto {
 export type CheckReply =
   | { status: "listed"; answerId: string; reason: string | null }
   | { status: "accepted"; answer: ArchiveAnswerDto; verdict: "ai_accepted" | "verified"; cached: boolean }
-  | { status: "rejected"; reason: string; verdict: "ai_rejected" | "reviewer_rejected" | "near_miss"; sources: Source[]; cached: boolean }
-  | { status: "pending"; reason: string };
+  | { status: "rejected"; reason: string; reasonAr?: string | null; verdict: "ai_rejected" | "reviewer_rejected" | "near_miss"; sources: Source[]; cached: boolean }
+  | { status: "pending"; reason: string; reasonAr?: string | null };
 
 async function findByKey(db: SqlDatabase, questionId: string, key: string): Promise<ArchiveRow | null> {
   return db
@@ -267,8 +272,8 @@ async function addKeys(db: SqlDatabase, question: Question, answerId: number, te
 async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_submitted" | "reviewed_at" | "reviewed_by" | "reviewer_note" | "flagged" | "flag_reason">): Promise<number> {
   const result = await db
     .prepare(
-      `INSERT INTO archive_answers (question_id, input, status, canonical, canonical_ar, aliases, alias_of, level, reason, sources, checked_by, attempts, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+      `INSERT INTO archive_answers (question_id, input, status, canonical, canonical_ar, aliases, alias_of, level, reason, reason_ar, sources, checked_by, attempts, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
     )
     .bind(
       row.question_id,
@@ -280,6 +285,7 @@ async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_su
       row.alias_of,
       row.level,
       row.reason,
+      row.reason_ar,
       row.sources,
       row.checked_by,
       row.attempts,
@@ -302,6 +308,7 @@ function replyFor(row: ArchiveRow, cached: boolean): CheckReply {
       return {
         status: "rejected",
         reason: row.reason ?? "Not a correct answer to this question.",
+        ...(cleanArabicText(row.reason_ar) ? { reasonAr: cleanArabicText(row.reason_ar) } : {}),
         verdict: row.status,
         sources: parseJsonArray<Source>(row.sources),
         cached,
@@ -536,6 +543,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
         alias_of: null,
         level,
         reason: stored,
+        reason_ar: null,
         sources: "[]",
         checked_by: checkedBy,
         attempts: attempted ? 1 : 0,
@@ -545,7 +553,8 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
       if (note) await db.prepare("UPDATE archive_answers SET flag_reason = ? WHERE id = ?").bind(note, id).run();
       await addKeys(db, question, id, [input]);
     }
-    return json({ status: "pending", reason } satisfies CheckReply);
+    const reasonAr = guess && reason === guess.reason ? guess.reasonAr : null;
+    return json({ status: "pending", reason, ...(reasonAr ? { reasonAr } : {}) } satisfies CheckReply);
   };
 
   if (!deps.verifier) return savePending(PENDING_REASON, false);
@@ -598,6 +607,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
           alias_of: match.answer.id,
           level: null,
           reason,
+          reason_ar: null,
           sources: "[]",
           checked_by: verdict.model,
           attempts: 1,
@@ -633,6 +643,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     aliases: JSON.stringify(verdict.aliases),
     level: verdict.verdict === "correct" ? (verdict.familiarity ?? NEW_ANSWER_DEFAULT_LEVEL) : null,
     reason: verdict.reason || (status === "ai_accepted" ? "Accepted by the answer checker." : "Not a correct answer to this question."),
+    reason_ar: verdict.reason ? verdict.reasonAr : null,
     sources: JSON.stringify(verdict.sources),
   };
   let id: number;
@@ -640,9 +651,9 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     id = existing.id;
     await db
       .prepare(
-        "UPDATE archive_answers SET status = ?, canonical = ?, canonical_ar = ?, aliases = ?, level = ?, reason = ?, sources = ?, checked_by = ?, attempts = attempts + 1, updated_at = ? WHERE id = ?"
+        "UPDATE archive_answers SET status = ?, canonical = ?, canonical_ar = ?, aliases = ?, level = ?, reason = ?, reason_ar = ?, sources = ?, checked_by = ?, attempts = attempts + 1, updated_at = ? WHERE id = ?"
       )
-      .bind(fields.status, fields.canonical, fields.canonical_ar, fields.aliases, fields.level, fields.reason, fields.sources, verdict.model, stamp, id)
+      .bind(fields.status, fields.canonical, fields.canonical_ar, fields.aliases, fields.level, fields.reason, fields.reason_ar, fields.sources, verdict.model, stamp, id)
       .run();
   } else {
     id = await insertRow(db, {
@@ -785,16 +796,16 @@ async function applyReview(env: Env, deps: Deps, id: number, body: Record<string
     const earlier = row.status === "ai_rejected" || row.status === "reviewer_rejected" ? row.reason : "";
     const reason = cleanInput(body?.reason) || earlier || "Not a correct answer to this question.";
     await env.DB.prepare(
-      "UPDATE archive_answers SET status = 'reviewer_rejected', reason = ?, flagged = 0, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+      "UPDATE archive_answers SET status = 'reviewer_rejected', reason_ar = CASE WHEN reason = ? THEN reason_ar ELSE NULL END, reason = ?, flagged = 0, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
     )
-      .bind(reason, stamp, reviewer, note, stamp, id)
+      .bind(reason, reason, stamp, reviewer, note, stamp, id)
       .run();
   } else if (action === "alias") {
     const aliasOf = typeof body?.aliasOf === "string" ? body.aliasOf : "";
     const target = question.answers.find((a) => a.id === aliasOf);
     if (!target) return { ok: false, status: 400, error: "bad_request", message: "aliasOf must be the id of one of the question's listed answers." };
     await env.DB.prepare(
-      "UPDATE archive_answers SET status = 'alias', alias_of = ?, canonical = ?, reason = ?, flagged = 0, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
+      "UPDATE archive_answers SET status = 'alias', alias_of = ?, canonical = ?, reason = ?, reason_ar = NULL, flagged = 0, reviewed_at = ?, reviewed_by = ?, reviewer_note = ?, updated_at = ? WHERE id = ?"
     )
       .bind(target.id, target.text, `Another way of writing ${target.text}.`, stamp, reviewer, note, stamp, id)
       .run();
@@ -859,11 +870,11 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
     if (r.status === "verified") {
       const aliases = parseJsonArray<string>(r.aliases);
       // A line in the content format: text | Arabic | aliases | note | source
-      q.verified.push([r.canonical ?? r.input, r.canonical_ar ?? "", aliases.join("; "), r.reason ?? "", sources.map((s) => `${s.title} <${s.url}>`).join("; ")].join(" | "));
+      q.verified.push([r.canonical ?? r.input, cleanArabicName(r.canonical_ar) ?? "", aliases.join("; "), r.reason ?? "", sources.map((s) => `${s.title} <${s.url}>`).join("; ")].join(" | "));
       q.entries.push({
         archiveId: r.id,
         text: r.canonical ?? r.input,
-        textAr: r.canonical_ar,
+        textAr: cleanArabicName(r.canonical_ar),
         aliases,
         level: isLevel(r.level) ? r.level : NEW_ANSWER_DEFAULT_LEVEL,
         reason: r.reason,
