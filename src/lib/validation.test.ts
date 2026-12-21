@@ -122,6 +122,13 @@ describe("typos and plurals", () => {
     expect(accepted("books-fiqh", "Mukhtasar al-Qudori")).toBe("Mukhtasar al-Quduri");
   });
 
+  it("keeps lost fiqh books at the rarest level", () => {
+    expect(validateAnswer(q("books-maliki"), "Asadiyya")).toMatchObject({ status: "accepted", answer: { level: 6 } });
+    expect(validateAnswer(q("books-shafii"), "al hujja")).toMatchObject({ status: "accepted", answer: { level: 6 } });
+    expect(validateAnswer(q("books-hanbali"), "al-Shafi fi al-fiqh")).toMatchObject({ status: "accepted", answer: { level: 6 } });
+    expect(validateAnswer(q("books-hanafi"), "Mukhtasar al-Quduri")).toMatchObject({ status: "accepted", answer: { level: 1 } });
+  });
+
   it("accepts plurals of English answers", () => {
     expect(accepted("arabic-english-loanwords", "jars")).toBe("Jar");
     expect(accepted("quran-animals", "flies")).toBe("Fly");

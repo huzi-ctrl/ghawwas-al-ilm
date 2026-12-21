@@ -14,14 +14,17 @@ detail.
   fiqh and Hanafi book questions (level 6, next to its commentary). Checked against three
   independent sources, named in the entry (Ençakar's 2017 article, Hajji Khalifah's Kashf al-Zunun,
   and an edited Hanafi text quoting it); not flagged `?`, as the owner asked for no separate review.
-- Rarity: too many answers sat at level 6 (Shaykh al-Islam), e.g. 236 of 506 on `books-fiqh`. Books
-  whose author is a household name in their school (al-Shaybani, al-Nawawi, Ibn Taymiyyah, Ibn
-  'Abidin and so on) moved from level 6 to 5, because people who have studied an author's works
-  will know them: 117 answers across `books-hanafi`, `-maliki`, `-shafii`, `-hanbali`,
-  `hadith-commentaries`, `books-rijal` and `arabic-grammar-books` (`books-fiqh` follows, as it
-  borrows from the schools). The author list was my judgement, not a measurement: **a reviewer should
-  check these levels.** `books-suyuti` is unchanged (every answer is by al-Suyuti).
-  This edits the levels set earlier; it is flagged here as a reversal of earlier grading.
+- Rarity: too many answers sat at level 6 (Shaykh al-Islam), e.g. 236 of 506 on `books-fiqh`.
+  - Fiqh book questions (`books-fiqh`, `-hanafi`, `-maliki`, `-shafii`, `-hanbali`): level 6 is now
+    kept for books that **no longer exist** (known only by name or through quotations). Every book
+    still in print or on Shamela/Turath moved to level 5 (154 answers). Level 6 there now holds
+    four lost books, each with three sources in its entry: Mukhtasar al-Karkhi (Hanafi), and, new,
+    al-Asadiyyah of Asad ibn al-Furat (Maliki), al-Hujjah of al-Shafi'i (his old Baghdad school) and
+    al-Shafi of Ghulam al-Khallal (Hanbali, lost apart from a fragment).
+  - Other book lists: books whose author is a household name (al-Nawawi, Ibn Taymiyyah, Ibn Rajab
+    and so on) moved from level 6 to 5 in `hadith-commentaries`, `books-rijal` and
+    `arabic-grammar-books` (35 answers). The author list was my judgement: **a reviewer should check.**
+  - Both edit levels set earlier; flagged here as a reversal of earlier grading.
 - `npm run bank` now warns when level 6 is the largest level of a question, or 30% or more of its
   answers (it still builds; the warning only points at lists to look at again).
 
