@@ -23,6 +23,11 @@ detail.
   moved from 5 to 6. `books-fiqh` follows the school lists. This reverses earlier gradings in
   this PR's own first pass; the audit is an unreviewed AI report, so a qualified reviewer should
   check it.
+- Rarity (owner's six-level criteria, applied book by book): 64 more fiqh books moved by the
+  survival / mufti-recall / syllabus / archive tests, mostly from level 5: standard glosses and
+  major commentaries to 3-4, student texts and modern study manuals to 2. The new levels are my
+  own judgement against the criteria, not a checked ranking: a qualified reviewer should look at
+  them.
 - Rarity: too many answers sat at level 6 (Shaykh al-Islam), e.g. 236 of 506 on `books-fiqh`.
   - Fiqh book questions (`books-fiqh`, `-hanafi`, `-maliki`, `-shafii`, `-hanbali`): level 6 is now
     kept for books that **no longer exist** (known only by name or through quotations). Every book
