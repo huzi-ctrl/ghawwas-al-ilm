@@ -4,6 +4,26 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 21 December 2026: Hanafi scholars from al-Laknawi's al-Fawa'id al-Bahiyya
+
+- **471 new answers to `scholars-hanafi`** (51 → 522), one for each biography in 'Abd al-Hayy
+  al-Laknawi's *al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya* (Cairo 1324 AH print; digital text
+  from OpenITI, Shamela 132617) that was not already an answer. 24 already in the question were
+  skipped; 17 entries too thin to name a person (a bare "Khalil", "Muhyi al-Din") were left out.
+  Each source line gives the page of the Cairo print. Spot-checked against a scan of the 1876
+  Lucknow lithograph the owner supplied.
+- **Levels come from outside sources only**: 3 if the scholar is on Wikipedia's *List of
+  Hanafis* (10), 4 if he has an entry in al-Zirikli's *al-A'lam* (125), otherwise 5 if Laknawi
+  gives a death year or names his works (229), 6 if he gives neither (107). Existing answers keep
+  their levels. Death years in notes are al-A'lam's; years were not taken from Laknawi's text,
+  because automatic extraction there sometimes caught another person's date.
+- Two entries are flagged `?` (an identification and a misprinted nisba). Matching to al-A'lam was
+  partly automatic and then checked by hand; **a qualified reviewer should check levels and
+  identities**, as for the fiqh-book levels below.
+- Four extant Hanafi fiqh books that Laknawi names were added to `books-hanafi` (and so
+  `books-fiqh`) at level 5: al-Khassaf's *Kitab al-Hiyal* and *Adab al-Qadi*, al-Sadr al-Shahid's
+  *Sharh Adab al-Qadi* and Ibn al-Simnani's *Rawdat al-Qudat*, each also found in OpenITI.
+
 ## 21 December 2026: close spellings are checked word by word
 
 - Bug fix: "Mukhtasar al-Karkhi" was accepted as "Jami' al-Ummahat" (a different, Maliki book)
