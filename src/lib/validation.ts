@@ -23,6 +23,8 @@ export type MatchMethod = "exact" | "spelling" | "keyword" | "close" | "fuller" 
 export type ValidationResult =
   | { status: "accepted"; answer: Answer; grade: GradeId; points: number; method: MatchMethod }
   | { status: "rejected"; nearMiss: NearMiss | null }
+  /** A bare name that several books share: the player should add the author. Books only. */
+  | { status: "ambiguous"; answers: Answer[] }
   | { status: "empty" };
 
 export const MAX_ANSWER_LENGTH = 80;
@@ -297,6 +299,7 @@ interface Probe {
   loose: string;
   singulars: { canonical: string; loose: string }[];
   arabic: boolean;
+  tokens: string[];
 }
 
 /** English singular stems of a word: "jars" → "jar", "whales" → "whale", "flies" → "fly". */
@@ -331,7 +334,24 @@ function makeProbe(input: string, tokens: string[]): Probe {
     loose: looseKey(tokens),
     singulars: singularsOf(tokens).map((t) => ({ canonical: canonicalKey(t), loose: looseKey(t) })),
     arabic: ARABIC.test(input),
+    tokens,
   };
+}
+
+/**
+ * A long name must not spend all its allowed edits on the one word that tells two names apart
+ * ("Mukhtasar al-Karkhi" is not "Mukhtasar al-Far'i"). So, word by word, a word may carry a
+ * slip (one edit, or the edits its own length allows) but may not be swapped for a different
+ * word. Ordinary slips, short words included, still pass as they did before.
+ */
+function wordsAreClose(probe: string[], entry: string[]): boolean {
+  if (probe.length !== entry.length || probe.length < 2) return true;
+  return probe.every((word, i) => {
+    const b = entry[i];
+    if (word === b || foldToken(word) === foldToken(b)) return true;
+    const limit = Math.max(1, allowedEdits(word.length > b.length ? word : b));
+    return editDistance(word, b, limit) <= limit;
+  });
 }
 
 /** The input as typed, then (if different) with glued articles removed. */
@@ -383,6 +403,7 @@ function closeMatches<T>(entries: Entry<T>[], probe: Probe): T[] {
     if (ARABIC.test(e.loose) !== probe.arabic) continue;
     const max = allowedEdits(e.loose);
     if (max === 0) continue;
+    if (!wordsAreClose(probe.tokens, e.tokens)) continue;
     const d = editDistance(probe.loose, e.loose, max);
     if (d > max) continue;
     if (d < best) {
@@ -597,6 +618,7 @@ export function validateAnswer(question: Question, input: string): ValidationRes
   for (const singular of [false, true]) {
     for (const probe of probes) {
       const exact = exactMatches(index.answers, probe, strict, singular);
+      if (exact && exact.targets.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: exact.targets };
       if (exact) return accepted(question, exact.targets, exact.method === "exact" && probe !== probes[0] ? "spelling" : exact.method);
     }
     for (const probe of probes) {
@@ -628,6 +650,7 @@ export function validateAnswer(question: Question, input: string): ValidationRes
       const probe = makeProbe(plain.map((w) => w.token).join(" "), bare);
       probe.verbatim = "";
       const exact = exactMatches(index.answers, probe, false) ?? exactMatches(index.answers, probe, false, true);
+      if (exact && exact.targets.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: exact.targets };
       if (exact) return accepted(question, exact.targets, "spelling");
       const near = exactMatches(index.nearMisses, probe, false);
       if (near) return { status: "rejected", nearMiss: near.targets[0] };

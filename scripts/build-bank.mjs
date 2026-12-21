@@ -39,3 +39,18 @@ console.log(
     `${(answers / active.length).toFixed(1)} per question, ${flagged} flagged for review, ${under.length} under 30`
 );
 if (unjudged.length) console.log(`${unjudged.length} questions still have provisional levels (no "level:" lines): ${unjudged.join(", ")}`);
+
+// Level 6 (Shaykh al-Islam) should be the thinnest level of a question. Advisory: warn when it is
+// the largest level, or at least 30% of the answers.
+const heavy = active.filter((q) => {
+  if (q.answers.length < 30) return false;
+  const counts = [1, 2, 3, 4, 5, 6].map((l) => q.answers.filter((a) => a.level === l).length);
+  return counts[5] >= 0.3 * q.answers.length || counts[5] > Math.max(...counts.slice(0, 5));
+});
+if (heavy.length) {
+  console.log(`Warning: level 6 is too large (the largest level, or 30% or more) in ${heavy.length} question(s):`);
+  for (const q of heavy) {
+    const n = q.answers.filter((a) => a.level === 6).length;
+    console.log(`  ${q.id}: ${n} of ${q.answers.length} answers`);
+  }
+}

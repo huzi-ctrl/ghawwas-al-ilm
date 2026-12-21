@@ -1,6 +1,6 @@
 import { rarityOf } from "./rarity";
 import { describe, expect, it } from "vitest";
-import { getQuestion, type Question } from "./questions";
+import { getQuestion, QUESTIONS, type Question } from "./questions";
 import { editDistance, suggestAnswer, validateAnswer } from "./validation";
 
 function q(id: string): Question {
@@ -110,6 +110,99 @@ describe("typos and plurals", () => {
     expect(accepted("prophets-named-in-quran", "Huda")).toBe(null);
     expect(accepted("quran-surahs", "Nas")).toBe("An-Nas");
     expect(accepted("quran-surahs", "Naz")).toBe(null);
+  });
+
+  it("asks for the author when a bare book name is shared, without judging it wrong", () => {
+    for (const id of ["books-fiqh", "books-hanafi"]) {
+      const r = validateAnswer(q(id), "al mabsut");
+      expect(r.status).toBe("ambiguous");
+      if (r.status === "ambiguous") expect(r.answers.map((a) => a.text).sort()).toEqual(["Al-Asl", "Al-Mabsut"]);
+    }
+  });
+
+  it("accepts the author-qualified forms of a shared book name", () => {
+    expect(accepted("books-fiqh", "Mabsut al-Sarakhsi")).toBe("Al-Mabsut");
+    expect(accepted("books-fiqh", "al mabsut al-sarakhsi")).toBe("Al-Mabsut");
+    expect(accepted("books-fiqh", "Al-Mabsut of al-Shaybani")).toBe("Al-Asl");
+    expect(accepted("books-fiqh", "Al-Asl")).toBe("Al-Asl");
+  });
+
+  it("still refuses a swapped word where no answer of that name exists", () => {
+    // books-maliki has no Mukhtasar al-Karkhi, so this must not fall back to Jami' al-Ummahat.
+    expect(validateAnswer(q("books-maliki"), "Mukhtasar al-Karkhi").status).not.toBe("accepted");
+    expect(accepted("hadith-collections", "Musnad al-Shaiyyin")).not.toBe("Musnad al-Shafi'i");
+  });
+
+  it("keeps ordinary one-letter slips in multi-word names", () => {
+    expect(accepted("quran-qurra", "Ibn Kathir al-Mkki")).toBe("Ibn Kathir al-Makki");
+    expect(accepted("quran-tajwid", "Idgham shaawi")).toBe("Idgham shafawi");
+    expect(accepted("quran-plants", "Boiing water (hamim)")).toBe("Boiling water (hamim)");
+    expect(accepted("quran-ulum-terms", "Al-ahruf al-sb'ah")).toBe("Al-ahruf al-sab'ah");
+    expect(accepted("quran-paradise-and-hell", "Jannat al-M'wa")).toBe("Jannat al-Ma'wa");
+  });
+
+  it("accepts nearly every one-letter slip across the bank", () => {
+    // For each multi-word English answer, drop one letter from the middle of its longest word.
+    // Before the word-by-word rule 5,819 of 6,195 such slips were accepted (93.9%); keep it there.
+    let total = 0;
+    let ok = 0;
+    for (const question of QUESTIONS) {
+      for (const a of question.answers) {
+        const words = a.text.split(/\s+/);
+        if (words.length < 2 || /[\u0600-\u06FF]/.test(a.text)) continue;
+        let li = 0;
+        words.forEach((w, i) => {
+          if (w.length > words[li].length) li = i;
+        });
+        const w = words[li];
+        if (w.length < 3) continue;
+        const m = Math.floor(w.length / 2);
+        words[li] = w.slice(0, m) + w.slice(m + 1);
+        total++;
+        const r = validateAnswer(question, words.join(" "));
+        if (r.status === "accepted" && r.answer.id === a.id) ok++;
+      }
+    }
+    expect(total).toBeGreaterThan(1000);
+    expect(ok / total).toBeGreaterThanOrEqual(0.935);
+  });
+
+  it("does not let a long name spend its typos on the word that tells books apart", () => {
+    // "Mukhtasar al-Karkhi" (Hanafi) is a different book from "Mukhtasar al-Far'i" (Jami' al-Ummahat).
+    expect(accepted("books-fiqh", "Mukhtasar al-Karkhy")).toBe("Mukhtasar al-Karkhi");
+    expect(accepted("books-fiqh", "Mukhtasar Al Karkhi")).not.toBe("Jami' al-Ummahat");
+    expect(accepted("books-fiqh", "Mukhtasar Al Karkhi")).toBe("Mukhtasar al-Karkhi");
+    expect(accepted("books-fiqh", "Mukhtasar al-Far'i")).toBe("Jami' al-Ummahat");
+    expect(accepted("books-fiqh", "Mukhtasar al-Quduri")).toBe("Mukhtasar al-Quduri");
+    expect(accepted("books-fiqh", "Mukhtasar al-Qudori")).toBe("Mukhtasar al-Quduri");
+  });
+
+  it("keeps lost fiqh books at the rarest level", () => {
+    expect(validateAnswer(q("books-maliki"), "Asadiyya")).toMatchObject({ status: "accepted", answer: { level: 6 } });
+    expect(validateAnswer(q("books-shafii"), "al hujja")).toMatchObject({ status: "accepted", answer: { level: 6 } });
+    expect(validateAnswer(q("books-hanbali"), "al-Shafi fi al-fiqh")).toMatchObject({ status: "accepted", answer: { level: 6 } });
+    expect(validateAnswer(q("books-hanafi"), "Mukhtasar al-Quduri")).toMatchObject({ status: "accepted", answer: { level: 1 } });
+  });
+
+  it("grades the fiqh books by curriculum and authority", () => {
+    const level = (input: string) => {
+      const r = validateAnswer(q("books-fiqh"), input);
+      return r.status === "accepted" ? r.answer.level : null;
+    };
+    expect(level("Nur al-Idah")).toBe(1); // a first primer, borrowed from the Hanafi list
+    expect(level("Fath al-Qarib")).toBe(2);
+    expect(level("Fath al-Qadir")).toBe(2); // taught with al-Hidayah in the Dars-i Nizami
+    expect(level("Al-Hidayah")).toBe(2);
+    expect(level("Al-Siyar al-Kabir")).toBe(3);
+    expect(level("Radd al-Muhtar")).toBe(4);
+    expect(level("Al-'Utbiyyah")).toBe(6);
+    // Deobandi fatwa collections are known to most students in that curriculum
+    expect(level("Fatawa Rashidiyyah")).toBe(2);
+    expect(level("Imdad al-Fatawa")).toBe(2);
+    expect(level("Kifayat al-Mufti")).toBe(2);
+    expect(level("Fatawa Mahmudiyyah")).toBe(2);
+    expect(level("Ahsan al-Fatawa")).toBe(2);
+    expect(level("Fatawa Dar al-'Ulum Deoband")).toBe(2);
   });
 
   it("accepts plurals of English answers", () => {

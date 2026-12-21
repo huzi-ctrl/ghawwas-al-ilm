@@ -111,6 +111,14 @@ export interface Notice {
   suggestion?: { answerId: string; text: string } | null;
   /** The answer was wrong (a known near miss, or the checker rejected it): try another. */
   wrong?: boolean;
+  /** Several books share this name: each with its author, so the player can say which. */
+  ambiguous?: string[];
+}
+
+/** "Al-Asl (Muhammad ibn al-Hasan al-Shaybani)": the title with the author from its note. */
+export function bookLabel(answer: { text: string; note?: string | null }): string {
+  const author = /^By ([^(,]+)/.exec(answer.note ?? "")?.[1]?.trim();
+  return author ? `${answer.text} (${author})` : answer.text;
 }
 
 /** The latest wrong answer to the current question, shown if the breath runs out after it. */
@@ -392,6 +400,10 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           },
           now
         );
+      }
+      if (verdict.status === "ambiguous") {
+        // Not a wrong answer: no try is used, and the player is asked to say which book.
+        return { ...state, now, draft: input, notice: { input, reason: null, ambiguous: verdict.answers.map(bookLabel) } };
       }
       if (verdict.nearMiss) {
         return wrongTry(state, question, { input, nearMiss: verdict.nearMiss }, verdict.nearMiss.note, elapsedMs, now);

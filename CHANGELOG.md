@@ -4,6 +4,91 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 21 December 2026: close spellings are checked word by word
+
+- Bug fix: "Mukhtasar al-Karkhi" was accepted as "Jami' al-Ummahat" (a different, Maliki book)
+  because the typo allowance for a long name could all be spent on the one word that tells two
+  books apart. For names of two or more words, no word may be swapped for a different word: each
+  may carry a slip (one edit, or what its own length allows, compared as typed) but not more
+  (`wordsAreClose` in `src/lib/validation.ts`). After review, the rule was narrowed so ordinary
+  slips pass as before: of 6,195 one-letter slips across the bank, 5,817 are accepted (5,819
+  before the rule); 5 that used to reach the wrong answer now reach the right one (e.g. "Musnad
+  al-Shaiyyin" is al-Shamiyyin, not al-Shafi'i) and 7 are refused ("al-abi" for "al-Nabi", which
+  the spelling rules read as "Abu"). A test guards the overall rate.
+- **Levels in this PR need a qualified reviewer.** About 300 fiqh-book answers were regraded from
+  AI research reports and my own judgement (the level-6 rebalance, both audits and the
+  six-level criteria below). They are not settled until a qualified reviewer has checked them.
+- Content: "Mukhtasar al-Karkhi" (the Hanafi text by al-Karkhi, d. 340 AH) is now an answer to the
+  fiqh and Hanafi book questions (level 6, next to its commentary). Checked against three
+  independent sources, named in the entry (Ençakar's 2017 article, Hajji Khalifah's Kashf al-Zunun,
+  and an edited Hanafi text quoting it); not flagged `?`, as the owner asked for no separate review.
+- Rarity (owner's call): the six Deobandi fatwa collections (Imdad al-Fatawa, Fatawa Rashidiyyah,
+  Kifayat al-Mufti, Fatawa Dar al-'Ulum Deoband, Fatawa Mahmudiyyah, Ahsan al-Fatawa) moved from
+  level 5 to 2 in `books-hanafi` and `books-fiqh`, because most students in Deobandi curricula know them.
+- Rarity (second audit, applied except for the Deobandi fatwa books above): 86 more fiqh books in
+  the four school lists regraded by how widely each is known (beginner primers to 1-2, standard
+  commentaries to 3, glosses and fatwa collections to 4); al-Jami' of al-Khallal (lost original)
+  moved from 5 to 6. `books-fiqh` follows the school lists. This reverses earlier gradings in
+  this PR's own first pass; the audit is an unreviewed AI report, so a qualified reviewer should
+  check it.
+- New at level 1 (owner's request), in `books-hanafi` and `books-fiqh`: Ta'leem al-Haqq (Taleemul
+  Haq, a Hanafi manual by Shabbir Ahmad E. Desai in Urdu and English, built on Kifayatullah's
+  Ta'lim al-Islam), the Safar Islamic Studies textbook series (Safar Publications) and the
+  An-Nasihah Islamic Curriculum (An Nasihah Publications). The last two are English curriculum
+  series with fiqh units, not single fiqh books; sources are shop listings named in the entries.
+- Rarity (owner's feedback): Al-Hadiyyah al-'Ala'iyyah and Qurrat 'Uyun al-Akhyar, both by Ibn
+  'Abidin's son 'Ala' al-Din, are not well known and moved to level 4 (they were 1 and 4).
+- Shared book names ask for the author: when a bare name matches more than one book in a book
+  question ("al mabsut" is al-Sarakhsi's Mabsut and Imam Muhammad's Al-Asl, also called Al-Mabsut),
+  the game lists those books with their authors and asks the player to be more specific. This is
+  not a wrong answer and uses no try (in Halaqa it does count as a wrong try). Books questions
+  only; the Ottoman sultans and letters keep their current behaviour.
+- Bank build: an included answer used to be dropped whole when one of its aliases matched a name
+  already in the question. Now only that alias is dropped and the answer stays. This restores five
+  answers to `books-fiqh` (al-Asl, al-Ashbah wa al-Naza'ir of al-Suyuti, al-Iqna' of al-Hajjawi,
+  al-Muharrar of Majd al-Din, al-Sharh al-Kabir of Ibn Abi 'Umar). `+id` in an include line keeps
+  all of an answer's aliases on purpose (used for al-Asl's "Al-Mabsut" in `books-fiqh`).
+- Rarity (owner's feedback): three level-1 books moved to level 2 (Student of Knowledge):
+  Adab al-Mashy ila al-Salah (`books-hanbali`, and `books-fiqh` through its include), and the
+  modern handbooks Mukhtasar al-Fiqh al-Islami and al-Durus al-Muhimmah li-'Ammat al-Ummah
+  (`books-fiqh`). They are known to students of a basic syllabus, not to laymen.
+- Rarity (owner's call): al-Hidayah, its commentaries al-Binayah, Fath al-Qadir and al-'Inayah,
+  and Imam Muhammad's al-Asl (al-Mabsut), al-Jami' al-Saghir and al-Jami' al-Kabir moved from
+  level 3 to 2 in `books-hanafi` and `books-fiqh`: students meet them alongside al-Hidayah in the
+  Dar al-'Ulum curriculum. Al-Siyar and al-Sarakhsi's al-Mabsut stay at 3.
+- Rarity (owner's six-level criteria, applied book by book): 64 more fiqh books moved by the
+  survival / mufti-recall / syllabus / archive tests, mostly from level 5: standard glosses and
+  major commentaries to 3-4, student texts and modern study manuals to 2. The new levels are my
+  own judgement against the criteria, not a checked ranking: a qualified reviewer should look at
+  them.
+- Rarity: too many answers sat at level 6 (Shaykh al-Islam), e.g. 236 of 506 on `books-fiqh`.
+  - Fiqh book questions (`books-fiqh`, `-hanafi`, `-maliki`, `-shafii`, `-hanbali`): level 6 is now
+    kept for books that **no longer exist** (known only by name or through quotations). Every book
+    still in print or on Shamela/Turath moved to level 5 (154 answers). Level 6 there now holds
+    four lost books, each with three sources in its entry: Mukhtasar al-Karkhi (Hanafi), and, new,
+    al-Asadiyyah of Asad ibn al-Furat (Maliki), al-Hujjah of al-Shafi'i (his old Baghdad school) and
+    al-Shafi of Ghulam al-Khallal (Hanbali, lost apart from a fragment).
+  - Other book lists: books whose author is a household name (al-Nawawi, Ibn Taymiyyah, Ibn Rajab
+    and so on) moved from level 6 to 5 in `hadith-commentaries`, `books-rijal` and
+    `arabic-grammar-books` (35 answers). The author list was my judgement: **a reviewer should check.**
+  - Both edit levels set earlier; flagged here as a reversal of earlier grading.
+- `books-fiqh`: the 509 answers regraded by curriculum and fatwa authority, as set out in the
+  owner's audit (112 moves): Layman 4 → 19, Student 13 → 31, Scholar 15 → 41, Mufti 14 → 39,
+  Grand Mufti 459 → 373, Shaykh al-Islam 4 → 6 (al-Wadihah of Ibn Habib and al-'Utbiyyah join the
+  lost books). Primers (Nur al-Idah, Safinat al-Naja, Matn Abi Shuja') are now level 1; Radd
+  al-Muhtar, al-Mughni, al-Majmu' and al-Mudawwanah level 4. The audit came from an AI research
+  report built on study-guide pages (SeekersGuidance and similar), **a qualified reviewer should
+  check the levels.** The four school questions now take the same level for every book as `books-fiqh` (139 moves: the Hanafi, Maliki, Shafi'i and Hanbali book questions), so a book has one level everywhere. To do this the bank format
+  gained `include: books-hanafi @nur-al-idah=1` (one included answer at its own level); documented
+  in `content/README.md`. Reverses earlier gradings; flagged here.
+- Two more lost books at level 6: al-Mawaziyyah of Ibn al-Mawwaz (Maliki, in `books-maliki` and
+  `books-fiqh`) and Latif al-Qawl of al-Tabari (`books-fiqh` only; the Jariri school has no
+  question), each with three sources named in the entry. Al-Mawaziyyah is known through quotation
+  (the sources don't say outright that it is lost); a suggested "al-Mabsut of al-Tabari" and the
+  Ta'liqah of Abu Hamid al-Isfarayini were left out as unconfirmed.
+- `npm run bank` now warns when level 6 is the largest level of a question, or 30% or more of its
+  answers (it still builds; the warning only points at lists to look at again).
+
 ## 21 December 2026: weekly content update (25 new questions, 1,327 answers)
 
 - **25 new questions, 1,316 answers** (content files only; no game code changed):

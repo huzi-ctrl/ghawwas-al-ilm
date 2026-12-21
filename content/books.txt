@@ -229,80 +229,79 @@ difficulty: hard
 source: Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
 note: Books from all four Sunni schools count; the schools' own questions list many more.
 stopwords: kitab, al
-include: books-hanafi, books-maliki, books-shafii, books-hanbali
+include: books-hanafi @nur-al-idah=1 @ta-leem-al-haqq=1 @safar-islamic-studies=1 @an-nasihah-islamic-curriculum=1 @bahishti-zewar=1 @al-hadiyyah-al-ala-iyyah=4 @maraqi-al-falah=2 @al-wiqayah=2 @sharh-al-wiqayah=2 @al-nuqayah=2 @al-mukhtar-li-al-fatwa=2 @al-ikhtiyar-li-ta-lil-al-mukhtar=2 @multaqa-al-abhur=2 @bidayat-al-mubtadi=2 @al-lubab-fi-sharh-al-kitab=2 @al-asl=2 +al-asl @al-jami-al-saghir=2 @al-jami-al-kabir=2 @al-siyar-al-saghir=3 @al-siyar-al-kabir=3 @fath-al-qadir=2 @tabyin-al-haqa-iq=3 @al-inayah=2 @al-binayah=2 @al-ashbah-wa-al-naza-ir-of-ibn-nujaym=3 @fatawa-qadikhan=4 @imdad-al-fatawa=2 @fatawa-rashidiyyah=2 @kifayat-al-mufti=2 @fatawa-dar-al-ulum-deoband=2 @fatawa-mahmudiyyah=2 @ahsan-al-fatawa=2 @al-muhit-al-burhani=4 @al-fatawa-al-bazzaziyyah=4 @al-fatawa-al-tatarkhaniyyah=4 @i-la-al-sunan=4 @majallat-al-ahkam-al-adliyyah=3 @mukhtasar-al-quduri=1 @fiqh-al-ibadat-ala-al-madhhab-al-hanafi=1 @munyat-al-musalli=2 @tuhfat-al-muluk=2 @al-tashil-al-daruri-li-masa-il-al-quduri=2 @al-fiqh-al-hanafi-wa-adillatuh=2 @al-fiqh-al-hanafi-fi-thawbih-al-jadid=2 @al-kafi-fi-al-fiqh-al-hanafi=2 @mukhtasar-al-tahawi=3 @kitab-al-kharaj=3 @tuhfat-al-fuqaha=3 @al-jawharah-al-nayyirah=3 @majma-al-bahrayn=3 @tanwir-al-absar=3 @durar-al-hukkam=3 @majma-al-anhur=3 @ghunyat-al-mutamalli=3 @hashiyat-al-tahtawi=3 @durar-al-hukkam-sharh-majallat-al-ahkam=3 @al-nahr-al-fa-iq=4 @al-uqud-al-durriyyah=4 @minhat-al-khaliq=4 @al-nihayah-fi-sharh-al-hidayah=4 @nata-ij-al-afkar=4 @hashiyat-sa-di-chalabi=4 @hashiyat-al-shilbi=4 @takmilat-al-bahr-al-ra-iq=4 @qurrat-uyun-al-akhyar=4 @al-durr-al-muntaqa=4 @al-fatawa-al-mahdiyyah=4 @khizanat-al-muftin=4 @al-tashih-wa-al-tarjih=4 @taqrirat-al-rafi-i=4 @ghunyat-dhawi-al-ahkam=4 @murshid-al-hayran=4 @sharh-al-majallah-of-rustam-baz=4 @sharh-mukhtasar-al-tahawi=4 @sabil-al-falah-fi-sharh-nur-al-idah=2 @nazm-nur-al-idah=2 @umdat-al-ri-ayah=3 @fath-bab-al-inayah=3 @al-hidayah=2, books-maliki @mukhtasar-al-akhdari=1 @al-ashmawiyyah=1 @al-murshid-al-mu-in=1 @aqrab-al-masalik=2 @al-sharh-al-saghir=2 @al-qawanin-al-fiqhiyyah=2 @al-talqin=2 @al-furuq=3 @al-kafi-of-ibn-abd-al-barr=3 @al-istidhkar=3 @al-muntaqa=3 @al-muqaddimat-al-mumahhidat=3 @hashiyat-al-dusuqi=4 @minah-al-jalil=4 @sharh-al-kharshi=4 @al-wadihah=6 @al-utbiyyah=6 @al-mawaziyyah=6 @al-mudawwanah=3 @al-khulasah-al-fiqhiyyah=1 @fiqh-al-ibadat-ala-al-madhhab-al-maliki=1 @ashal-al-masalik=2 @irshad-al-salik=2 @al-durr-al-thamin=2 @kifayat-al-talib-al-rabbani=2 @al-thamar-al-dani=2 @al-fawakih-al-dawani=2 @bulghat-al-salik=2 @al-bayan-wa-al-tahsil=3 @al-nawadir-wa-al-ziyadat=3 @al-ma-unah=3 @al-ishraf=3 @tahdhib-al-mudawwanah=3 @jami-al-ummahat=3 @al-tafri=3 @tuhfat-al-hukkam=3 @al-madkhal-of-ibn-al-hajj=3 @al-taj-wa-al-iklil=4 @sharh-al-zarqani-ala-mukhtasar-khalil=4 @al-mi-yar-al-mu-rib=4 @tabsirat-al-hukkam=4 @al-tawdih=4 @hashiyat-al-adawi=4 @al-shamil=4 @tahbir-al-mukhtasar=4 @iqd-al-jawahir-al-thaminah=4 @al-tabsirah-of-al-lakhmi=4 @fath-al-ali-al-malik=4 @hashiyat-al-rahuni=4 @tawdih-al-ahkam-sharh-tuhfat-al-hukkam=4 @shifa-al-ghalil-fi-hall-muqfal-khalil=4 @sharh-al-talqin=3 @jawahir-al-iklil=3 @sharh-zarruq-ala-al-risalah=3 @sharh-ibn-naji-ala-al-risalah=3 @ashal-al-madarik=2, books-shafii @safinat-al-naja=1 @al-muqaddimah-al-hadramiyyah=1 @al-fiqh-al-manhaji=1 @fath-al-qarib=2 @kifayat-al-akhyar=2 @matn-al-zubad=2 @fath-al-mu-in=2 @al-taqrirat-al-sadidah=2 @mukhtasar-al-muzani=3 @al-tanbih=3 @al-iqna-of-al-shirbini=3 @fath-al-wahhab=3 @al-basit=3 @al-wasit=3 @al-hawi-al-kabir=3 @nihayat-al-matlab=3 @asna-al-matalib=4 @fath-al-aziz=4 @al-fatawa-al-kubra-al-fiqhiyyah=4 @fatawa-al-subki=4 @al-wajiz=3 @fiqh-al-ibadat-ala-al-madhhab-al-shafi-i=1 @al-yaqut-al-nafis=1 @al-minhaj-al-qawim=2 @busharat-al-karim=2 @nihayat-al-zayn=2 @i-anat-al-talibin=2 @hashiyat-al-bajuri=2 @al-tadhhib-fi-adillat-matn-al-ghayah-wa-al-taqrib=2 @manhaj-al-tullab=2 @al-muharrar-of-al-rafi-i=3 @kanz-al-raghibin=3 @al-tahdhib-of-al-baghawi=3 @al-idah-fi-manasik-al-hajj=3 @al-iqna-of-al-mawardi=3 @hashiyata-qalyubi-wa-umayrah=4 @hashiyat-al-bujayrimi=4 @hashiyat-al-jamal=4 @fatawa-al-nawawi=4 @rawd-al-talib=4 @al-bahjah-al-wardiyyah=4 @fatawa-al-ramli=4 @al-bayan-of-al-imrani=3 @al-hawi-al-saghir=3 @kifayat-al-nabih=3 @bahr-al-madhhab=3 @ghayat-al-bayan=3 @fath-al-rahman-bi-sharh-zubad-ibn-raslan=3 @al-anwar-li-a-mal-al-abrar=3 @al-najm-al-wahhaj=4 @al-ghurar-al-bahiyyah=4 @al-muhimmat=4 @takmilat-al-subki-ala-al-majmu=4 @takmilat-al-muti-i-ala-al-majmu=4 @fatawa-ibn-al-salah=4 @nihayat-al-tadrib=2 @ithaf-al-arib-bi-sharh-al-ghayah-wa-al-taqrib=2 @al-siraj-al-wahhaj=2, books-hanbali @bidayat-al-abid-wa-kifayat-al-zahid=1 @akhsar-al-mukhtasarat=1 @dalil-al-talib=2 @manar-al-sabil=2 @umdat-al-talib-li-nayl-al-ma-arib=2 @mukhtasar-al-khiraqi=3 @al-sharh-al-mumti=3 @al-qawa-id-of-ibn-rajab=3 @muntaha-al-iradat=4 @sharh-muntaha-al-iradat=4 @ghayat-al-muntaha=4 @matalib-uli-al-nuha=4 @al-furu=4 @al-mubdi=4 @al-ikhtiyarat-al-fiqhiyyah=4 @umdat-al-fiqh=1 @adab-al-mashy-ila-al-salah=2 @al-uddah-sharh-al-umdah=2 @nayl-al-ma-arib=2 @al-rawd-al-nadi=2 @kashf-al-mukhaddarat=2 @al-madkhal-ila-madhhab-al-imam-ahmad=2 @al-hidayah-of-abu-al-khattab=3 @sharh-umdat-al-fiqh-of-ibn-taymiyyah=3 @al-ahkam-al-sultaniyyah-of-abu-ya-la=3 @hashiyat-al-rawd-al-murbi=3 @masa-il-al-imam-ahmad=4 @al-tanqih-al-mushbi=4 @al-ri-ayah-al-kubra=4 @mukhtasar-al-fatawa-al-misriyyah=4 @al-jami-of-al-khallal=6 @al-muharrar-of-majd-al-din=3 @al-mumti-fi-sharh-al-muqni=4 @sharh-al-zarkashi-ala-mukhtasar-al-khiraqi=4 @al-ri-ayah-al-sughra=4 @hashiyat-ibn-qa-id=4 @hashiyat-al-khalwati=4 @sifat-al-mufti-wa-al-mustafti=4 @mukhtasar-al-ifadat=2 @mukhtasar-al-insaf-wa-al-sharh-al-kabir=3
 answers:
 level: 1
-Al-Muwatta' | الموطأ | Muwatta; Muwatta Malik | By Malik (d. 179), both hadith and fiqh
-Al-Umm | الأم | Kitab al-Umm | By al-Shafi'i (d. 204)
-Al-Hidayah | الهداية | Hidaya | By al-Marghinani (d. 593), Hanafi
 Fiqh al-Sunnah | فقه السنة | Fiqh us-Sunnah | By Sayyid Sabiq (d. 1420)
-level: 2
-Al-Mughni | المغني | Al-Mughni of Ibn Qudamah | By Ibn Qudamah (d. 620), Hanbali
-Al-Mudawwanah | المدونة | Mudawwana | Compiled by Sahnun (d. 240), Maliki
-Al-Risalah of Ibn Abi Zayd | الرسالة لابن أبي زيد | Risalah al-Qayrawani | By Ibn Abi Zayd al-Qayrawani (d. 386), Maliki
-Al-Majmu' | المجموع شرح المهذب | Majmu Sharh al-Muhadhdhab | By al-Nawawi (d. 676), Shafi'i
-Minhaj al-Talibin | منهاج الطالبين | Minhaj | By al-Nawawi (d. 676), Shafi'i
-Radd al-Muhtar | رد المحتار | Hashiyat Ibn 'Abidin | By Ibn 'Abidin (d. 1252), Hanafi
-Bidayat al-Mujtahid | بداية المجتهد | Bidayat al-Mujtahid wa Nihayat al-Muqtasid | By Ibn Rushd (d. 595), comparative
-Al-Muhalla | المحلى | Muhalla | By Ibn Hazm (d. 456), Zahiri
+Matn Abi Shuja' | متن أبي شجاع | Al-Ghayah wa al-Taqrib; Abu Shuja | By Abu Shuja' (d. after 500), Shafi'i
+Sifat Salat al-Nabi | صفة صلاة النبي صلى الله عليه وسلم | The Prophet's Prayer Described | By Muhammad Nasir al-Din al-Albani (d. 1420); Ibn Baz and Ibn 'Uthaymin wrote short works of the same title | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Minhaj al-Salikin | منهج السالكين وتوضيح الفقه في الدين |  | By 'Abd al-Rahman al-Sa'di (d. 1376) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Al-Wajiz fi Fiqh al-Sunnah wa al-Kitab al-'Aziz | الوجيز في فقه السنة والكتاب العزيز |  | By 'Abd al-'Azim Badawi, a modern handbook | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Al-Fiqh al-Muyassar fi Daw' al-Kitab wa al-Sunnah | الفقه الميسر في ضوء الكتاب والسنة |  | By a group of scholars, a modern handbook | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Fiqh al-'Ibadat of Ibn 'Uthaymin | فقه العبادات لابن عثيمين |  | By Muhammad ibn Salih al-'Uthaymin (d. 1421) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Mukhtasar al-Quduri | مختصر القدوري | Al-Quduri | By al-Quduri (d. 428), Hanafi
+'Umdat al-Fiqh | عمدة الفقه | Al-'Umdah | By Ibn Qudamah (d. 620), Hanbali
+level: 2
+Al-Risalah of Ibn Abi Zayd | الرسالة لابن أبي زيد | Risalah al-Qayrawani | By Ibn Abi Zayd al-Qayrawani (d. 386), Maliki
 'Umdat al-Salik | عمدة السالك | Reliance of the Traveller | By Ibn al-Naqib (d. 769), Shafi'i
 Zad al-Mustaqni' | زاد المستقنع | Zad al-Mustaqni | By al-Hajjawi (d. 968), Hanbali
-Al-Fiqh al-Islami wa Adillatuh | الفقه الإسلامي وأدلته | Fiqh al-Islami | By Wahbah al-Zuhayli (d. 1436)
 Al-Fiqh 'ala al-Madhahib al-Arba'ah | الفقه على المذاهب الأربعة | Fiqh on the Four Schools | By 'Abd al-Rahman al-Jaziri (d. 1360)
+Kanz al-Daqa'iq | كنز الدقائق | Kanz | By Abu al-Barakat al-Nasafi (d. 710), Hanafi
+Al-Rawd al-Murbi' | الروض المربع | Rawd al-Murbi | By al-Buhuti (d. 1051), Hanbali
+Ahkam al-Jana'iz | أحكام الجنائز |  | By Muhammad Nasir al-Din al-Albani (d. 1420), on funerals | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Hajjat al-Nabi | حجة النبي صلى الله عليه وسلم |  | By Muhammad Nasir al-Din al-Albani (d. 1420) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Al-Hidayah | الهداية | Hidaya | By al-Marghinani (d. 593), Hanafi
+Al-Durus al-Muhimmah li-'Ammat al-Ummah | الدروس المهمة لعامة الأمة |  | By 'Abd al-'Aziz ibn Baz (d. 1420) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Mukhtasar al-Fiqh al-Islami | مختصر الفقه الإسلامي في ضوء القرآن والسنة |  | By Muhammad ibn Ibrahim al-Tuwayjri | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 level: 3
-Mukhtasar Khalil | مختصر خليل | Khalil | By Khalil ibn Ishaq (d. 776), Maliki
 Al-Mabsut | المبسوط | Mabsut al-Sarakhsi | By al-Sarakhsi (d. c. 483), Hanafi
 Bada'i' al-Sana'i' | بدائع الصنائع | Badai al-Sanai | By al-Kasani (d. 587), Hanafi
-Kanz al-Daqa'iq | كنز الدقائق | Kanz | By Abu al-Barakat al-Nasafi (d. 710), Hanafi
-Al-Durr al-Mukhtar | الدر المختار | Durr al-Mukhtar | By al-Haskafi (d. 1088), Hanafi
-Al-Fatawa al-Hindiyyah | الفتاوى الهندية | Fatawa 'Alamgiri; Al-Fatawa al-'Alamgiriyyah | Compiled for Aurangzeb, Hanafi
-Rawdat al-Talibin | روضة الطالبين | Rawdah | By al-Nawawi (d. 676), Shafi'i
 Al-Muhadhdhab | المهذب | Muhadhdhab | By Abu Ishaq al-Shirazi (d. 476), Shafi'i
-Tuhfat al-Muhtaj | تحفة المحتاج | Tuhfah | By Ibn Hajar al-Haytami (d. 974), Shafi'i
-Matn Abi Shuja' | متن أبي شجاع | Al-Ghayah wa al-Taqrib; Abu Shuja | By Abu Shuja' (d. after 500), Shafi'i
-'Umdat al-Fiqh | عمدة الفقه | Al-'Umdah | By Ibn Qudamah (d. 620), Hanbali
-Al-Rawd al-Murbi' | الروض المربع | Rawd al-Murbi | By al-Buhuti (d. 1051), Hanbali
 Al-Ahkam al-Sultaniyyah | الأحكام السلطانية | Ahkam Sultaniyya | By al-Mawardi (d. 450), on government
 Al-Mawsu'ah al-Fiqhiyyah al-Kuwaytiyyah | الموسوعة الفقهية الكويتية | The Kuwaiti Encyclopaedia of Fiqh; Al-Mawsu'ah al-Fiqhiyyah | By a committee of scholars for Kuwait's Ministry of Awqaf | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Sifat Salat al-Nabi | صفة صلاة النبي صلى الله عليه وسلم | The Prophet's Prayer Described | By Muhammad Nasir al-Din al-Albani (d. 1420); Ibn Baz and Ibn 'Uthaymin wrote short works of the same title | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Al-Muwatta' | الموطأ | Muwatta; Muwatta Malik | By Malik (d. 179), both hadith and fiqh
+Minhaj al-Talibin | منهاج الطالبين | Minhaj | By al-Nawawi (d. 676), Shafi'i
+Bidayat al-Mujtahid | بداية المجتهد | Bidayat al-Mujtahid wa Nihayat al-Muqtasid | By Ibn Rushd (d. 595), comparative
+Al-Muhalla | المحلى | Muhalla | By Ibn Hazm (d. 456), Zahiri
+Al-Fiqh al-Islami wa Adillatuh | الفقه الإسلامي وأدلته | Fiqh al-Islami | By Wahbah al-Zuhayli (d. 1436)
+Al-Kafi of Ibn Qudamah | الكافي لابن قدامة | Al-Kafi fi Fiqh al-Imam Ahmad | By Ibn Qudamah (d. 620), Hanbali
+Al-Muqni' | المقنع | Muqni | By Ibn Qudamah (d. 620), Hanbali
+Al-Durar al-Bahiyyah | الدرر البهية |  | By al-Shawkani (d. 1250), a short handbook of fiqh from the evidence | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Al-Sayl al-Jarrar | السيل الجرار المتدفق على حدائق الأزهار |  | By al-Shawkani (d. 1250) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Al-Rawdah al-Nadiyyah | الروضة الندية شرح الدرر البهية |  | By Siddiq Hasan Khan (d. 1307), on al-Shawkani's al-Durar al-Bahiyyah | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+Al-Mudawwanah | المدونة | Mudawwana | Compiled by Sahnun (d. 240), Maliki
 level: 4
 Al-Bahr al-Ra'iq | البحر الرائق | Al-Bahr al-Raiq | By Ibn Nujaym (d. 970), Hanafi
 Nihayat al-Muhtaj | نهاية المحتاج | Nihayah | By Shams al-Din al-Ramli (d. 1004), Shafi'i
 Mughni al-Muhtaj | مغني المحتاج | Mughni al-Muhtaj | By al-Khatib al-Shirbini (d. 977), Shafi'i
-Al-Kafi of Ibn Qudamah | الكافي لابن قدامة | Al-Kafi fi Fiqh al-Imam Ahmad | By Ibn Qudamah (d. 620), Hanbali
-Al-Muqni' | المقنع | Muqni | By Ibn Qudamah (d. 620), Hanbali
 Kashshaf al-Qina' | كشاف القناع | Kashshaf al-Qina | By al-Buhuti (d. 1051), Hanbali
 Al-Insaf | الإنصاف | Al-Insaf of al-Mardawi | By al-Mardawi (d. 885), Hanbali
 Al-Dhakhirah | الذخيرة | Dhakhira | By al-Qarafi (d. 684), Maliki
 Mawahib al-Jalil | مواهب الجليل | Mawahib | By al-Hattab (d. 954), Maliki
 Hujjat Allah al-Balighah | حجة الله البالغة |  | By Shah Wali Allah al-Dihlawi (d. 1176), on the purposes behind the rulings | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Al-Ijma' of Ibn al-Mundhir | الإجماع لابن المنذر | Kitab al-Ijma' | By Ibn al-Mundhir (d. 318), the points of law on which scholars agreed | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Ahkam al-Jana'iz | أحكام الجنائز |  | By Muhammad Nasir al-Din al-Albani (d. 1420), on funerals | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Minhaj al-Salikin | منهج السالكين وتوضيح الفقه في الدين |  | By 'Abd al-Rahman al-Sa'di (d. 1376) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Al-Wajiz fi Fiqh al-Sunnah wa al-Kitab al-'Aziz | الوجيز في فقه السنة والكتاب العزيز |  | By 'Abd al-'Azim Badawi, a modern handbook | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-level: 5
+Al-Umm | الأم | Kitab al-Umm | By al-Shafi'i (d. 204)
+Al-Mughni | المغني | Al-Mughni of Ibn Qudamah | By Ibn Qudamah (d. 620), Hanbali
+Al-Majmu' | المجموع شرح المهذب | Majmu Sharh al-Muhadhdhab | By al-Nawawi (d. 676), Shafi'i
+Radd al-Muhtar | رد المحتار | Hashiyat Ibn 'Abidin | By Ibn 'Abidin (d. 1252), Hanafi
+Mukhtasar Khalil | مختصر خليل | Khalil | By Khalil ibn Ishaq (d. 776), Maliki
+Al-Durr al-Mukhtar | الدر المختار | Durr al-Mukhtar | By al-Haskafi (d. 1088), Hanafi
+Al-Fatawa al-Hindiyyah | الفتاوى الهندية | Fatawa 'Alamgiri; Al-Fatawa al-'Alamgiriyyah | Compiled for Aurangzeb, Hanafi
+Rawdat al-Talibin | روضة الطالبين | Rawdah | By al-Nawawi (d. 676), Shafi'i
+Tuhfat al-Muhtaj | تحفة المحتاج | Tuhfah | By Ibn Hajar al-Haytami (d. 974), Shafi'i
 Al-Sharh al-Kabir | الشرح الكبير للدردير | Sharh al-Dardir | By al-Dardir (d. 1201), Maliki
 Al-Awsat fi al-Sunan wa al-Ijma' wa al-Ikhtilaf | الأوسط في السنن والإجماع والاختلاف | Al-Awsat of Ibn al-Mundhir | By Ibn al-Mundhir (d. 318) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+level: 5
 Al-Ishraf 'ala Madhahib al-'Ulama' | الإشراف على مذاهب العلماء |  | By Ibn al-Mundhir (d. 318) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Maratib al-Ijma' | مراتب الإجماع |  | By Ibn Hazm (d. 456) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Ikhtilaf al-Fuqaha' of al-Tabari | اختلاف الفقهاء لابن جرير |  | By Ibn Jarir al-Tabari (d. 310) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Tahdhib al-Athar | تهذيب الآثار |  | By Ibn Jarir al-Tabari (d. 310) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Manasik al-Hajj of Ibn Taymiyyah | مناسك الحج لابن تيمية |  | By Ibn Taymiyyah (d. 728) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Al-Durar al-Bahiyyah | الدرر البهية |  | By al-Shawkani (d. 1250), a short handbook of fiqh from the evidence | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Al-Sayl al-Jarrar | السيل الجرار المتدفق على حدائق الأزهار |  | By al-Shawkani (d. 1250) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Al-Rawdah al-Nadiyyah | الروضة الندية شرح الدرر البهية |  | By Siddiq Hasan Khan (d. 1307), on al-Shawkani's al-Durar al-Bahiyyah | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Islah al-Masajid | إصلاح المساجد من البدع والعوائد |  | By Jamal al-Din al-Qasimi (d. 1332) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Tamam al-Minnah | تمام المنة في التعليق على فقه السنة |  | By Muhammad Nasir al-Din al-Albani (d. 1420), notes on Fiqh al-Sunnah | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Jilbab al-Mar'ah al-Muslimah | جلباب المرأة المسلمة في الكتاب والسنة |  | By Muhammad Nasir al-Din al-Albani (d. 1420) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Hajjat al-Nabi | حجة النبي صلى الله عليه وسلم |  | By Muhammad Nasir al-Din al-Albani (d. 1420) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Fiqh al-'Ibadat of Ibn 'Uthaymin | فقه العبادات لابن عثيمين |  | By Muhammad ibn Salih al-'Uthaymin (d. 1421) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Al-Durus al-Muhimmah li-'Ammat al-Ummah | الدروس المهمة لعامة الأمة |  | By 'Abd al-'Aziz ibn Baz (d. 1420) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Al-Fiqh al-Muyassar fi Daw' al-Kitab wa al-Sunnah | الفقه الميسر في ضوء الكتاب والسنة |  | By a group of scholars, a modern handbook | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
-Mukhtasar al-Fiqh al-Islami | مختصر الفقه الإسلامي في ضوء القرآن والسنة |  | By Muhammad ibn Ibrahim al-Tuwayjri | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Sahih Fiqh al-Sunnah | صحيح فقه السنة وأدلته وتوضيح مذاهب الأئمة |  | By Kamal ibn al-Sayyid Salim | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Al-Muhit al-Radawi | المحيط الرضوي | Al-Muhit al-Radawi; Muhit Radiwi | A Hanafi fiqh compendium by Radi al-Din al-Sarakhsi. Verified by Claude (for the owners).
-level: 6
 Al-Manasik of Ibn Abi 'Arubah | المناسك لابن أبي عروبة |  | By Sa'id ibn Abi 'Arubah (d. 156), on the Hajj rites | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Al-Makasib wa al-Wara' | المكاسب والورع والشبهة |  | By al-Harith al-Muhasibi (d. 243) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Al-Ashribah of Ibn Qutaybah | الأشربة وذكر اختلاف الناس فيها |  | By Ibn Qutaybah (d. 276) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
@@ -331,6 +330,9 @@ Mawsu'at al-Ijma' fi al-Fiqh al-Islami | موسوعة الإجماع في الف
 Al-Mu'amalat al-Maliyyah Asalatan wa Mu'asaratan | المعاملات المالية أصالة ومعاصرة |  | By Dubyan al-Dubyan, on financial transactions | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Mawsu'at Ahkam al-Taharah | موسوعة أحكام الطهارة |  | By Dubyan al-Dubyan | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Al-Hijab fi al-Shar' wa al-Fitrah | الحجاب في الشرع والفطرة |  | By 'Abd al-'Aziz al-Turayfi | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
+level: 6
+Latif al-Qawl fi Ahkam Shara'i' al-Islam | لطيف القول في أحكام شرائع الإسلام | Latif al-Qawl; Al-Latif of al-Tabari | By Ibn Jarir al-Tabari (d. 310), his large book setting out his own fiqh (the Jariri school), of about eighty-three chapters; lost, known through his own references to it and his abridgement al-Khafif | Hitit Ilahiyat Dergisi, article on al-Tabari's Latif al-Qawl (dergipark.org.tr/tr/pub/hid/issue/85845/1436786); Alukah, Hawla Musannafat wa Athar al-Imam Ibn Jarir al-Tabari, part 8; Alukah, Kutub al-Imam al-Tabari wa Atharuh
+
 near:
 Bulugh al-Maram | A collection of legal hadith rather than a book of fiqh. | Bulugh
 
@@ -825,24 +827,24 @@ Al-Ta'dil wa al-Tajrih | التعديل والتجريح لمن خرج له ال
 Mu'jam al-Sahabah of al-Baghawi | معجم الصحابة للبغوي |  | By Abu al-Qasim al-Baghawi (d. 317) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Mu'jam al-Sahabah of Ibn Qani' | معجم الصحابة لابن قانع |  | By Ibn Qani' (d. 351) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Tarikh Ibn Abi Khaythamah | التاريخ الكبير لابن أبي خيثمة |  | By Ibn Abi Khaythamah (d. 279) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
-level: 6
 Al-Asami wa al-Kuna of Ahmad | الأسامي والكنى للإمام أحمد |  | By Ahmad ibn Hanbal (d. 241) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Al-Munfaridat wa al-Wuhdan | المنفردات والوحدان |  | By Muslim ibn al-Hajjaj (d. 261) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
-Tabaqat al-Asma' al-Mufradah | طبقات الأسماء المفردة |  | By al-Bardiji (d. 301) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Al-Tabaqat of al-Nasa'i | الطبقات للنسائي |  | By al-Nasa'i (d. 303) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Dhikr al-Mudallisin | ذكر المدلسين |  | By al-Nasa'i (d. 303) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
-Tarikh Asma' al-Du'afa' wa al-Kadhdhabin | تاريخ أسماء الضعفاء والكذابين |  | By Ibn Shahin (d. 385) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
-Al-Mukhtalaf fihim | المختلف فيهم |  | By Ibn Shahin (d. 385) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Dhikr Asma' al-Tabi'in wa man ba'dahum | ذكر أسماء التابعين ومن بعدهم |  | By al-Daraqutni (d. 385) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Ma'rifat al-Sahabah of Ibn Mandah | معرفة الصحابة لابن منده |  | By Ibn Mandah (d. 395) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Fath al-Bab fi al-Kuna wa al-Alqab | فتح الباب في الكنى والألقاب |  | By Ibn Mandah (d. 395) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
+Bayan Khata' al-Bukhari fi Tarikhih | بيان خطأ البخاري في تاريخه |  | By Ibn Abi Hatim (d. 327) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
+Tasmiyat man Akhrajahum al-Bukhari wa Muslim | تسمية من أخرجهم البخاري ومسلم |  | By al-Hakim al-Naysaburi (d. 405) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
+Tahdhib Mustamirr al-Awham | تهذيب مستمر الأوهام |  | By Ibn Makula (d. 475) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
+level: 6
+Tabaqat al-Asma' al-Mufradah | طبقات الأسماء المفردة |  | By al-Bardiji (d. 301) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
+Tarikh Asma' al-Du'afa' wa al-Kadhdhabin | تاريخ أسماء الضعفاء والكذابين |  | By Ibn Shahin (d. 385) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
+Al-Mukhtalaf fihim | المختلف فيهم |  | By Ibn Shahin (d. 385) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Al-Hidayah wa al-Irshad fi Ma'rifat Ahl al-Thiqah | الهداية والإرشاد في معرفة أهل الثقة والسداد | Rijal Sahih al-Bukhari of al-Kalabadhi | By Abu Nasr al-Kalabadhi (d. 398) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Rijal Sahih Muslim | رجال صحيح مسلم |  | By Ibn Manjawayh (d. 428) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Al-Asami wa al-Kuna of Abu Ahmad al-Hakim | الأسامي والكنى لأبي أحمد الحاكم |  | By Abu Ahmad al-Hakim (d. 378) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
-Bayan Khata' al-Bukhari fi Tarikhih | بيان خطأ البخاري في تاريخه |  | By Ibn Abi Hatim (d. 327) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
-Tasmiyat man Akhrajahum al-Bukhari wa Muslim | تسمية من أخرجهم البخاري ومسلم |  | By al-Hakim al-Naysaburi (d. 405) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Taqyid al-Muhmal wa Tamyiz al-Mushkil | تقييد المهمل وتمييز المشكل |  | By Abu 'Ali al-Ghassani (d. 498) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
-Tahdhib Mustamirr al-Awham | تهذيب مستمر الأوهام |  | By Ibn Makula (d. 475) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Ghawamid al-Asma' al-Mubhamah | غوامض الأسماء المبهمة |  | By Ibn Bashkuwal (d. 578) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Al-Taqyid li-Ma'rifat Ruwat al-Sunan wa al-Masanid | التقييد لمعرفة رواة السنن والمسانيد |  | By Ibn Nuqtah (d. 629) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Takmilat al-Ikmal | تكملة الإكمال |  | By Ibn Nuqtah (d. 629) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
@@ -1288,137 +1290,118 @@ source: Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajj
 stopwords: kitab, al, of
 answers:
 level: 1
-Al-Hidayah | الهداية | Hidaya; Al-Hidayah fi Sharh Bidayat al-Mubtadi | By Burhan al-Din al-Marghinani (d. 593)
-Mukhtasar al-Quduri | مختصر القدوري | Al-Quduri; Quduri | By Abu al-Husayn al-Quduri (d. 428)
-level: 2
-Radd al-Muhtar | رد المحتار على الدر المختار | Hashiyat Ibn 'Abidin; Fatawa Shami; Al-Shami | By Ibn 'Abidin (d. 1252)
-Al-Durr al-Mukhtar | الدر المختار | Durr al-Mukhtar | By 'Ala' al-Din al-Haskafi (d. 1088)
-Al-Mabsut | المبسوط | Mabsut al-Sarakhsi | By Shams al-A'immah al-Sarakhsi (d. c. 483)
-Bada'i' al-Sana'i' | بدائع الصنائع | Badai al-Sanai | By 'Ala' al-Din al-Kasani (d. 587)
-Kanz al-Daqa'iq | كنز الدقائق | Kanz | By Abu al-Barakat al-Nasafi (d. 710)
+Ta'leem al-Haqq | تعليم الحق | Taleemul Haq; Taleem ul Haq; Talimul Haq; Teachings of Islam | A Hanafi manual of worship and belief for madrasa students, in Urdu and English, by Shabbir Ahmad E. Desai, drawing largely on Kifayatullah's Ta'lim al-Islam (not Mufti Zakariyya Makada's three-volume book of the same name) | Jamiat Ulama Transvaal store (jamiat.org.za/store/product/talimul-haq); The Islam Shop (theislamshop.com, Taleemul Haq, Mustafah Publishers); archive.org full text of Taleemul Haq
+Safar Islamic Studies | سفر للدراسات الإسلامية | Safar Learn about Islam; Safar Academy textbooks; Safar Publications | An English-language Islamic studies textbook series for schools and madrasas, with units on belief, fiqh and history (the Year 8 book is edited by Maulana Muhi Uddin and Muhammed Tufail) | Safar Year 8 Islamic Studies Textbook and Safar Year 5 Islamic Studies Textbook (theislamshop.com, madrasah syllabus)
+An-Nasihah Islamic Curriculum | المنهج الإسلامي للنصيحة | An Nasihah; An-Nasiha; Annasihah | An English-language Islamic curriculum series of coursebooks by An Nasihah Publications, a team of muftis and 'ulama from Darul Uloom Leicester, Dewsbury and Bury (founded 2008) | An Nasihah Islamic Curriculum (theislamshop.com)
 Nur al-Idah | نور الإيضاح | Nur ul Idah | By Hasan al-Shurunbulali (d. 1069)
-Al-Fatawa al-Hindiyyah | الفتاوى الهندية | Fatawa 'Alamgiri; Al-Fatawa al-'Alamgiriyyah | Compiled by a committee of scholars for the emperor Aurangzeb
 Bahishti Zewar | بهشتي زيور | Heavenly Ornaments | By Ashraf 'Ali Thanawi (d. 1362), in Urdu
-level: 3
-Fath al-Qadir | فتح القدير | Fath al-Qadir of Ibn al-Humam | By Kamal al-Din Ibn al-Humam (d. 861), a commentary on al-Hidayah
-Al-Bahr al-Ra'iq | البحر الرائق | Al-Bahr al-Raiq | By Ibn Nujaym (d. 970), a commentary on Kanz al-Daqa'iq
+Mukhtasar al-Quduri | مختصر القدوري | Al-Quduri; Quduri | By Abu al-Husayn al-Quduri (d. 428)
+Fiqh al-'Ibadat 'ala al-Madhhab al-Hanafi | فقه العبادات على المذهب الحنفي |  | By Najah al-Halabi, a modern textbook | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+level: 2
+Kanz al-Daqa'iq | كنز الدقائق | Kanz | By Abu al-Barakat al-Nasafi (d. 710)
 Maraqi al-Falah | مراقي الفلاح | Maraqi | By al-Shurunbulali (d. 1069), his own commentary on Nur al-Idah
-Tabyin al-Haqa'iq | تبيين الحقائق | Tabyin | By Fakhr al-Din al-Zayla'i (d. 743), a commentary on Kanz al-Daqa'iq
 Al-Ikhtiyar li-Ta'lil al-Mukhtar | الاختيار لتعليل المختار | Al-Ikhtiyar | By 'Abdullah ibn Mahmud al-Mawsili (d. 683)
 Multaqa al-Abhur | ملتقى الأبحر | Multaqa | By Ibrahim al-Halabi (d. 956)
-Al-Ashbah wa al-Naza'ir of Ibn Nujaym | الأشباه والنظائر لابن نجيم | Al-Ashbah wa al-Naza'ir; Ashbah | By Ibn Nujaym (d. 970), on legal maxims
-Mukhtasar al-Tahawi | مختصر الطحاوي | | By Abu Ja'far al-Tahawi (d. 321)
-Al-Jami' al-Saghir | الجامع الصغير | | By Muhammad ibn al-Hasan al-Shaybani (d. 189)
-Al-Asl | الأصل | Kitab al-Asl; Al-Mabsut of al-Shaybani | By Muhammad ibn al-Hasan al-Shaybani (d. 189)
-Kitab al-Kharaj | كتاب الخراج | Al-Kharaj of Abu Yusuf | By Abu Yusuf (d. 182), on land tax and public finance
-Fatawa Qadikhan | فتاوى قاضيخان | Al-Fatawa al-Khaniyyah | By Qadikhan (d. 592)
 Sharh al-Wiqayah | شرح الوقاية | | By Sadr al-Shari'ah al-Mahbubi (d. 747)
 Al-Lubab fi Sharh al-Kitab | اللباب في شرح الكتاب | Al-Lubab | By 'Abd al-Ghani al-Maydani (d. 1298), a commentary on Mukhtasar al-Quduri
-I'la' al-Sunan | إعلاء السنن | Ila al-Sunan | By Zafar Ahmad al-'Uthmani (d. 1394), the hadith evidence for Hanafi rulings
-level: 4
-Al-Nahr al-Fa'iq | النهر الفائق | Al-Nahr al-Faiq | By Siraj al-Din 'Umar Ibn Nujaym (d. 1005), the brother of Zayn al-Din, a commentary on Kanz al-Daqa'iq
-Majma' al-Anhur | مجمع الأنهر | Majma al-Anhur | By Shaykhi Zadah (d. 1078), a commentary on Multaqa al-Abhur
-Tanwir al-Absar | تنوير الأبصار | Tanwir | By Muhammad al-Timurtashi (d. 1004)
-Al-Jami' al-Kabir | الجامع الكبير | | By Muhammad ibn al-Hasan al-Shaybani (d. 189)
-Al-Siyar al-Kabir | السير الكبير | Sharh al-Siyar al-Kabir | By al-Shaybani (d. 189), on the law of war and peace; known through al-Sarakhsi's commentary
-Al-Muhit al-Burhani | المحيط البرهاني | | By Burhan al-Din Mahmud ibn Mazah (d. 616)
-Al-Fatawa al-Bazzaziyyah | الفتاوى البزازية | Bazzaziyya | By Ibn al-Bazzaz al-Kardari (d. 827)
-Al-Fatawa al-Tatarkhaniyyah | الفتاوى التاتارخانية | Tatarkhaniyya | A large collection of fatwas compiled in Delhi in the 8th century AH
-Tuhfat al-Fuqaha' | تحفة الفقهاء | | By 'Ala' al-Din al-Samarqandi (d. 539), on which al-Kasani's Bada'i' is a commentary
 Al-Wiqayah | الوقاية | Wiqayat al-Riwayah | By Burhan al-Shari'ah Mahmud al-Mahbubi (7th century AH)
-Durar al-Hukkam | درر الحكام شرح غرر الأحكام | Durar al-Hukkam Sharh Ghurar al-Ahkam | By Molla Khusraw (d. 885)
-Al-'Inayah | العناية شرح الهداية | Al-Inaya | By Akmal al-Din al-Babarti (d. 786), a commentary on al-Hidayah
-Al-Binayah | البناية شرح الهداية | Al-Binaya | By Badr al-Din al-'Ayni (d. 855), a commentary on al-Hidayah
-Hashiyat al-Tahtawi | حاشية الطحطاوي على مراقي الفلاح | Tahtawi | By Ahmad al-Tahtawi (d. 1231)
-Al-Jawharah al-Nayyirah | الجوهرة النيرة | Jawhara | By Abu Bakr al-Haddad al-'Abbadi (d. 800), a commentary on Mukhtasar al-Quduri
 Bidayat al-Mubtadi | بداية المبتدي | Bidayah | By Burhan al-Din al-Marghinani (d. 593), the text he explained in al-Hidayah | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Al-Mukhtar li-al-Fatwa | المختار للفتوى | Al-Mukhtar | By 'Abdullah ibn Mahmud al-Mawsili (d. 683), the text he explained in al-Ikhtiyar | Turath library, Hanafi fiqh (turath.io/category/14)
-Majma' al-Bahrayn | مجمع البحرين وملتقى النيرين | Majma al-Bahrayn wa Multaqa al-Nayyirayn | By Muzaffar al-Din Ibn al-Sa'ati (d. 694), one of the standard Hanafi texts | Turath library, Hanafi fiqh (turath.io/category/14)
-Majallat al-Ahkam al-'Adliyyah | مجلة الأحكام العدلية | Al-Majallah; Mecelle | The Ottoman civil code drawn from Hanafi fiqh (1293 AH), explained in Durar al-Hukkam Sharh Majallat al-Ahkam | Turath library, Hanafi fiqh (turath.io/category/14)
-level: 5
 Al-Nuqayah | النقاية | Mukhtasar al-Wiqayah | By Sadr al-Shari'ah al-Mahbubi (d. 747)
-Ghunyat al-Mutamalli | غنية المتملي | Halabi Kabir; Sharh Munyat al-Musalli | By Ibrahim al-Halabi (d. 956), on the prayer
-Munyat al-Musalli | منية المصلي | | By Sadid al-Din al-Kashghari (d. 705)
-Minhat al-Khaliq | منحة الخالق | | By Ibn 'Abidin (d. 1252), glosses on al-Bahr al-Ra'iq
-Al-'Uqud al-Durriyyah | العقود الدرية في تنقيح الفتاوى الحامدية | Tanqih al-Fatawa al-Hamidiyyah | By Ibn 'Abidin (d. 1252), his edition of the fatwas of Hamid al-'Imadi
-Ikhtilaf Abi Hanifah wa Ibn Abi Layla | اختلاف أبي حنيفة وابن أبي ليلى |  | By Abu Yusuf (d. 182) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Hujjah 'ala Ahl al-Madinah | الحجة على أهل المدينة | Kitab al-Hujjah | By Muhammad ibn al-Hasan al-Shaybani (d. 189) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Sharh Mukhtasar al-Tahawi | شرح مختصر الطحاوي | Sharh Mukhtasar al-Tahawi of al-Jassas | By Abu Bakr al-Jassas (d. 370) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Tajrid | التجريد | Al-Tajrid of al-Quduri | By Abu al-Husayn al-Quduri (d. 428), on the differences between the Hanafis and the Shafi'is | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Tuhfat al-Muluk | تحفة الملوك |  | By Zayn al-Din Muhammad ibn Abi Bakr al-Razi (d. after 666) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Nihayah fi Sharh al-Hidayah | النهاية في شرح الهداية | Al-Nihayah of al-Sighnaqi | By Husam al-Din al-Sighnaqi (d. 714) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Tashih wa al-Tarjih | التصحيح والترجيح على مختصر القدوري | Tashih al-Quduri | By Qasim Ibn Qutlubugha (d. 879) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Nata'ij al-Afkar | نتائج الأفكار في كشف الرموز والأسرار | Takmilat Fath al-Qadir | By Qadi Zadah (d. 988), completing Ibn al-Humam's Fath al-Qadir | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Fath Bab al-'Inayah | فتح باب العناية بشرح النقاية | Sharh al-Nuqayah of 'Ali al-Qari | By Mulla 'Ali al-Qari (d. 1014) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Majma' al-Damanat | مجمع الضمانات |  | By Ghanim ibn Muhammad al-Baghdadi (d. 1030), on liability | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Qurrat 'Uyun al-Akhyar | قرة عيون الأخيار | Takmilat Radd al-Muhtar; Takmilat Hashiyat Ibn 'Abidin | By 'Ala' al-Din ibn 'Abidin (d. 1306), completing his father's Radd al-Muhtar | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Majmu'at Rasa'il Ibn 'Abidin | مجموعة رسائل ابن عابدين | Rasa'il Ibn 'Abidin | The collected treatises of Ibn 'Abidin (d. 1252) | Turath library, Hanafi fiqh (turath.io/category/14)
-Murshid al-Hayran | مرشد الحيران إلى معرفة أحوال الإنسان |  | By Muhammad Qadri Pasha (d. 1306), Hanafi law of transactions set out as articles | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Durar al-Hukkam Sharh Majallat al-Ahkam | درر الحكام شرح مجلة الأحكام | Sharh al-Majallah of 'Ali Haydar | By 'Ali Haydar (d. 1353), a commentary on the Ottoman Majallah | Turath library, Hanafi fiqh (turath.io/category/14)
-'Umdat al-Ri'ayah | عمدة الرعاية على شرح الوقاية |  | By 'Abd al-Hayy al-Laknawi (d. 1304), glosses on Sharh al-Wiqayah | Turath library, Hanafi fiqh (turath.io/category/14)
 Imdad al-Fatawa | إمداد الفتاوى | Imdadul Fatawa | Fatwas of Ashraf 'Ali Thanawi (d. 1943) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Fatawa Rashidiyyah | فتاوى رشيدية | Fatawa Rashidiya; Fatawa-e-Rashidiya | Fatwas of Rashid Ahmad Gangohi (d. 1905) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Kifayat al-Mufti | كفاية المفتي | Kifayatul Mufti | Fatwas of Kifayatullah Dehlawi (d. 1952) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Fatawa Dar al-'Ulum Deoband | فتاوى دار العلوم ديوبند | Fatawa Darul Uloom Deoband | Fatwas of the Deoband seminary, from 'Aziz al-Rahman 'Uthmani onwards | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
-Sabil al-Falah fi Sharh Nur al-Idah | سبيل الفلاح في شرح نور الإيضاح |  | By Muhammad Muhyi al-Din 'Abd al-Hamid (d. 1393) | Turath library, Hanafi fiqh (turath.io/category/14)
 Fatawa Mahmudiyyah | فتاوى محمودية | Fatawa Mahmudiya | Fatwas of Mahmud Hasan Gangohi (d. 1996) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Ahsan al-Fatawa | أحسن الفتاوى | Ahsanul Fatawa | Fatwas of Rashid Ahmad Ludhianvi (d. 2002) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
-level: 6
-Al-Radd 'ala Siyar al-Awza'i | الرد على سير الأوزاعي |  | By Abu Yusuf (d. 182) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Munyat al-Musalli | منية المصلي | | By Sadid al-Din al-Kashghari (d. 705)
+Tuhfat al-Muluk | تحفة الملوك |  | By Zayn al-Din Muhammad ibn Abi Bakr al-Razi (d. after 666) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Tashil al-Daruri li-Masa'il al-Quduri | التسهيل الضروري لمسائل القدوري |  | By Muhammad 'Ashiq Ilahi al-Barni (d. 1422) | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Fiqh al-Hanafi wa Adillatuh | الفقه الحنفي وأدلته |  | By As'ad Muhammad Sa'id al-Saghirji, a modern textbook | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Fiqh al-Hanafi fi Thawbih al-Jadid | الفقه الحنفي في ثوبه الجديد |  | By 'Abd al-Hamid Mahmud Tahmaz (d. 1431), a modern textbook | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Kafi fi al-Fiqh al-Hanafi | الكافي في الفقه الحنفي |  | By Wahbi Sulayman Ghawji (d. 1434), a modern textbook | Turath library, Hanafi fiqh (turath.io/category/14)
+Sabil al-Falah fi Sharh Nur al-Idah | سبيل الفلاح في شرح نور الإيضاح |  | By Muhammad Muhyi al-Din 'Abd al-Hamid (d. 1393) | Turath library, Hanafi fiqh (turath.io/category/14)
+Nazm Nur al-Idah | نظم نور الإيضاح |  | By 'Abd al-Karim ibn 'Abdullah Hamzah, Nur al-Idah set as a poem | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Fath al-Qadir | فتح القدير | Fath al-Qadir of Ibn al-Humam | By Kamal al-Din Ibn al-Humam (d. 861), a commentary on al-Hidayah
+Al-Jami' al-Saghir | الجامع الصغير | | By Muhammad ibn al-Hasan al-Shaybani (d. 189)
+Al-Asl | الأصل | Kitab al-Asl; Al-Mabsut; Al-Mabsut of al-Shaybani | By Muhammad ibn al-Hasan al-Shaybani (d. 189)
+Al-Hidayah | الهداية | Hidaya; Al-Hidayah fi Sharh Bidayat al-Mubtadi | By Burhan al-Din al-Marghinani (d. 593)
+Al-Jami' al-Kabir | الجامع الكبير | | By Muhammad ibn al-Hasan al-Shaybani (d. 189)
+Al-'Inayah | العناية شرح الهداية | Al-Inaya | By Akmal al-Din al-Babarti (d. 786), a commentary on al-Hidayah
+Al-Binayah | البناية شرح الهداية | Al-Binaya | By Badr al-Din al-'Ayni (d. 855), a commentary on al-Hidayah
+level: 3
+Tabyin al-Haqa'iq | تبيين الحقائق | Tabyin | By Fakhr al-Din al-Zayla'i (d. 743), a commentary on Kanz al-Daqa'iq
+Al-Ashbah wa al-Naza'ir of Ibn Nujaym | الأشباه والنظائر لابن نجيم | Al-Ashbah wa al-Naza'ir; Ashbah | By Ibn Nujaym (d. 970), on legal maxims
+Al-Mabsut | المبسوط | Mabsut al-Sarakhsi | By Shams al-A'immah al-Sarakhsi (d. c. 483)
+Bada'i' al-Sana'i' | بدائع الصنائع | Badai al-Sanai | By 'Ala' al-Din al-Kasani (d. 587)
+Al-Siyar al-Kabir | السير الكبير | Sharh al-Siyar al-Kabir | By al-Shaybani (d. 189), on the law of war and peace; known through al-Sarakhsi's commentary
+Majallat al-Ahkam al-'Adliyyah | مجلة الأحكام العدلية | Al-Majallah; Mecelle | The Ottoman civil code drawn from Hanafi fiqh (1293 AH), explained in Durar al-Hukkam Sharh Majallat al-Ahkam | Turath library, Hanafi fiqh (turath.io/category/14)
 Al-Siyar al-Saghir | السير الصغير |  | By Muhammad ibn al-Hasan al-Shaybani (d. 189) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Ghunyat al-Mutamalli | غنية المتملي | Halabi Kabir; Sharh Munyat al-Musalli | By Ibrahim al-Halabi (d. 956), on the prayer
+Durar al-Hukkam Sharh Majallat al-Ahkam | درر الحكام شرح مجلة الأحكام | Sharh al-Majallah of 'Ali Haydar | By 'Ali Haydar (d. 1353), a commentary on the Ottoman Majallah | Turath library, Hanafi fiqh (turath.io/category/14)
+Mukhtasar al-Tahawi | مختصر الطحاوي | | By Abu Ja'far al-Tahawi (d. 321)
+Kitab al-Kharaj | كتاب الخراج | Al-Kharaj of Abu Yusuf | By Abu Yusuf (d. 182), on land tax and public finance
+Majma' al-Anhur | مجمع الأنهر | Majma al-Anhur | By Shaykhi Zadah (d. 1078), a commentary on Multaqa al-Abhur
+Tanwir al-Absar | تنوير الأبصار | Tanwir | By Muhammad al-Timurtashi (d. 1004)
+Tuhfat al-Fuqaha' | تحفة الفقهاء | | By 'Ala' al-Din al-Samarqandi (d. 539), on which al-Kasani's Bada'i' is a commentary
+Durar al-Hukkam | درر الحكام شرح غرر الأحكام | Durar al-Hukkam Sharh Ghurar al-Ahkam | By Molla Khusraw (d. 885)
+Hashiyat al-Tahtawi | حاشية الطحطاوي على مراقي الفلاح | Tahtawi | By Ahmad al-Tahtawi (d. 1231)
+Al-Jawharah al-Nayyirah | الجوهرة النيرة | Jawhara | By Abu Bakr al-Haddad al-'Abbadi (d. 800), a commentary on Mukhtasar al-Quduri
+Majma' al-Bahrayn | مجمع البحرين وملتقى النيرين | Majma al-Bahrayn wa Multaqa al-Nayyirayn | By Muzaffar al-Din Ibn al-Sa'ati (d. 694), one of the standard Hanafi texts | Turath library, Hanafi fiqh (turath.io/category/14)
+Fath Bab al-'Inayah | فتح باب العناية بشرح النقاية | Sharh al-Nuqayah of 'Ali al-Qari | By Mulla 'Ali al-Qari (d. 1014) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+'Umdat al-Ri'ayah | عمدة الرعاية على شرح الوقاية |  | By 'Abd al-Hayy al-Laknawi (d. 1304), glosses on Sharh al-Wiqayah | Turath library, Hanafi fiqh (turath.io/category/14)
+level: 4
+Al-Muhit al-Burhani | المحيط البرهاني | | By Burhan al-Din Mahmud ibn Mazah (d. 616)
+Al-Fatawa al-Bazzaziyyah | الفتاوى البزازية | Bazzaziyya | By Ibn al-Bazzaz al-Kardari (d. 827)
+Al-Fatawa al-Tatarkhaniyyah | الفتاوى التاتارخانية | Tatarkhaniyya | A large collection of fatwas compiled in Delhi in the 8th century AH
+Radd al-Muhtar | رد المحتار على الدر المختار | Hashiyat Ibn 'Abidin; Fatawa Shami; Al-Shami | By Ibn 'Abidin (d. 1252)
+Al-Durr al-Mukhtar | الدر المختار | Durr al-Mukhtar | By 'Ala' al-Din al-Haskafi (d. 1088)
+Al-Fatawa al-Hindiyyah | الفتاوى الهندية | Fatawa 'Alamgiri; Al-Fatawa al-'Alamgiriyyah | Compiled by a committee of scholars for the emperor Aurangzeb
+Al-Bahr al-Ra'iq | البحر الرائق | Al-Bahr al-Raiq | By Ibn Nujaym (d. 970), a commentary on Kanz al-Daqa'iq
+Fatawa Qadikhan | فتاوى قاضيخان | Al-Fatawa al-Khaniyyah | By Qadikhan (d. 592)
+I'la' al-Sunan | إعلاء السنن | Ila al-Sunan | By Zafar Ahmad al-'Uthmani (d. 1394), the hadith evidence for Hanafi rulings
+Al-'Uqud al-Durriyyah | العقود الدرية في تنقيح الفتاوى الحامدية | Tanqih al-Fatawa al-Hamidiyyah | By Ibn 'Abidin (d. 1252), his edition of the fatwas of Hamid al-'Imadi
+Al-Nahr al-Fa'iq | النهر الفائق | Al-Nahr al-Faiq | By Siraj al-Din 'Umar Ibn Nujaym (d. 1005), the brother of Zayn al-Din, a commentary on Kanz al-Daqa'iq
+Minhat al-Khaliq | منحة الخالق | | By Ibn 'Abidin (d. 1252), glosses on al-Bahr al-Ra'iq
+Sharh Mukhtasar al-Tahawi | شرح مختصر الطحاوي | Sharh Mukhtasar al-Tahawi of al-Jassas | By Abu Bakr al-Jassas (d. 370) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Nihayah fi Sharh al-Hidayah | النهاية في شرح الهداية | Al-Nihayah of al-Sighnaqi | By Husam al-Din al-Sighnaqi (d. 714) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Tashih wa al-Tarjih | التصحيح والترجيح على مختصر القدوري | Tashih al-Quduri | By Qasim Ibn Qutlubugha (d. 879) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Nata'ij al-Afkar | نتائج الأفكار في كشف الرموز والأسرار | Takmilat Fath al-Qadir | By Qadi Zadah (d. 988), completing Ibn al-Humam's Fath al-Qadir | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Murshid al-Hayran | مرشد الحيران إلى معرفة أحوال الإنسان |  | By Muhammad Qadri Pasha (d. 1306), Hanafi law of transactions set out as articles | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Durr al-Muntaqa | الدر المنتقى في شرح الملتقى |  | By 'Ala' al-Din al-Haskafi (d. 1088), a commentary on Multaqa al-Abhur | Turath library, Hanafi fiqh (turath.io/category/14)
+Khizanat al-Muftin | خزانة المفتين |  | By al-Husayn ibn Muhammad al-Samnaqani (d. 746) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Hashiyat Sa'di Chalabi | حاشية سعدي جلبي على العناية |  | By Sa'd Allah Sa'di Chalabi (d. 945), glosses on al-'Inayah, printed with Fath al-Qadir | Turath library, Hanafi fiqh (turath.io/category/14)
+Hashiyat al-Shilbi | حاشية الشلبي على تبيين الحقائق |  | By Shihab al-Din Ahmad al-Shilbi (d. 1021), glosses on Tabyin al-Haqa'iq | Turath library, Hanafi fiqh (turath.io/category/14)
+Ghunyat Dhawi al-Ahkam | غنية ذوي الأحكام في بغية درر الحكام |  | By Hasan al-Shurunbulali (d. 1069), glosses on Durar al-Hukkam | Turath library, Hanafi fiqh (turath.io/category/14)
+Takmilat al-Bahr al-Ra'iq | تكملة البحر الرائق | Takmilat al-Turi | By Muhammad ibn Husayn al-Turi (12th century AH), completing al-Bahr al-Ra'iq | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Fatawa al-Mahdiyyah | الفتاوى المهدية في الوقائع المصرية |  | By Muhammad al-'Abbasi al-Mahdi (d. 1315), Mufti of Egypt | Turath library, Hanafi fiqh (turath.io/category/14)
+Taqrirat al-Rafi'i | تقريرات الرافعي على حاشية ابن عابدين |  | By 'Abd al-Qadir al-Rafi'i (d. 1323), notes on Radd al-Muhtar | Turath library, Hanafi fiqh (turath.io/category/14)
+Sharh al-Majallah of Rustam Baz | شرح المجلة |  | By Salim Rustam Baz al-Lubnani (d. 1338) | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Hadiyyah al-'Ala'iyyah | الهدية العلائية |  | By 'Ala' al-Din ibn 'Abidin (d. 1306), a primer for schoolchildren | Turath library, Hanafi fiqh (turath.io/category/14)
+Qurrat 'Uyun al-Akhyar | قرة عيون الأخيار | Takmilat Radd al-Muhtar; Takmilat Hashiyat Ibn 'Abidin | By 'Ala' al-Din ibn 'Abidin (d. 1306), completing his father's Radd al-Muhtar | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+level: 5
+Ikhtilaf Abi Hanifah wa Ibn Abi Layla | اختلاف أبي حنيفة وابن أبي ليلى |  | By Abu Yusuf (d. 182) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Hujjah 'ala Ahl al-Madinah | الحجة على أهل المدينة | Kitab al-Hujjah | By Muhammad ibn al-Hasan al-Shaybani (d. 189) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Tajrid | التجريد | Al-Tajrid of al-Quduri | By Abu al-Husayn al-Quduri (d. 428), on the differences between the Hanafis and the Shafi'is | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Majma' al-Damanat | مجمع الضمانات |  | By Ghanim ibn Muhammad al-Baghdadi (d. 1030), on liability | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Majmu'at Rasa'il Ibn 'Abidin | مجموعة رسائل ابن عابدين | Rasa'il Ibn 'Abidin | The collected treatises of Ibn 'Abidin (d. 1252) | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Radd 'ala Siyar al-Awza'i | الرد على سير الأوزاعي |  | By Abu Yusuf (d. 182) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Al-Makharij fi al-Hiyal | المخارج في الحيل |  | By Muhammad ibn al-Hasan al-Shaybani (d. 189), on legal devices | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Kitab al-Kasb | الكسب | Al-Kasb | By Muhammad ibn al-Hasan al-Shaybani (d. 189), on earning a living; known through al-Sarakhsi's commentary | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Nawadir of Mu'alla ibn Mansur | النوادر |  | By Mu'alla ibn Mansur al-Razi (d. 211) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Ahkam al-Waqf | أحكام الوقف | Kitab Ahkam al-Waqf | By Hilal ibn Yahya al-Ra'y (d. 245), on endowments | Turath library, Hanafi fiqh (turath.io/category/14)
-Kitab al-Nafaqat | كتاب النفقات | Al-Nafaqat of al-Khassaf | By Abu Bakr al-Khassaf (d. 261), on maintenance | Turath library, Hanafi fiqh (turath.io/category/14)
 Al-Shurut al-Saghir | الشروط الصغير |  | By Abu Ja'far al-Tahawi (d. 321), on drafting legal documents | Turath library, Hanafi fiqh (turath.io/category/14)
 Mukhtasar Ikhtilaf al-'Ulama' | مختصر اختلاف العلماء |  | By Abu Bakr al-Jassas (d. 370), abridging al-Tahawi's book on the disagreements of the jurists | Turath library, Hanafi fiqh (turath.io/category/14)
-'Uyun al-Masa'il | عيون المسائل |  | By Abu al-Layth al-Samarqandi (d. 373) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Sharh Mukhtasar al-Karkhi | شرح مختصر الكرخي |  | By Abu al-Husayn al-Quduri (d. 428) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Ta'sis al-Nazar | تأسيس النظر |  | By Abu Zayd al-Dabusi (d. 430), on the principles behind the jurists' disagreements | Turath library, Hanafi fiqh (turath.io/category/14)
 Al-Manasik min al-Asrar | المناسك من الأسرار |  | By Abu Zayd al-Dabusi (d. 430), on the rites of Hajj | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Nutaf fi al-Fatawa | النتف في الفتاوى |  | By 'Ali ibn al-Husayn al-Sughdi (d. 461) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Al-Nukat Sharh Ziyadat al-Ziyadat | النكت شرح زيادات الزيادات |  | By Shams al-A'immah al-Sarakhsi (d. c. 483), on al-Shaybani's Ziyadat al-Ziyadat | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Hayrat al-Fuqaha' | حيرة الفقهاء |  | By al-Sadr al-Shahid 'Umar ibn Mazah (d. 536) | Turath library, Hanafi fiqh (turath.io/category/14)
-Sharh al-Jami' al-Saghir of al-Sadr al-Shahid | شرح الجامع الصغير للصدر الشهيد |  | By al-Sadr al-Shahid 'Umar ibn Mazah (d. 536) | Turath library, Hanafi fiqh (turath.io/category/14)
-Kitab al-Hitan | كتاب الحيطان |  | By al-Sadr al-Shahid 'Umar ibn Mazah (d. 536), on walls, roads and neighbours | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Manzumah fi al-Khilafiyyat | المنظومة في الخلافيات | Manzumat al-Nasafi | By Najm al-Din 'Umar al-Nasafi (d. 537), a poem on the disagreements of the imams | Turath library, Hanafi fiqh (turath.io/category/14)
 Ru'us al-Masa'il | رؤوس المسائل |  | By Jar Allah al-Zamakhshari (d. 538) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Tariqat al-Khilaf | طريقة الخلاف في الفقه بين الأئمة الأسلاف |  | By Muhammad ibn 'Abd al-Hamid al-Asmandi (d. 552) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Fiqh al-Nafi' | الفقه النافع |  | By Nasir al-Din Abu al-Qasim al-Samarqandi (d. 556) | Turath library, Hanafi fiqh (turath.io/category/14)
 Sharh al-Ziyadat of Qadikhan | شرح الزيادات |  | By Qadikhan (d. 592) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Hawi al-Qudsi | الحاوي القدسي |  | By Jamal al-Din Ahmad al-Ghaznawi (d. 593) | Turath library, Hanafi fiqh (turath.io/category/14)
-Khulasat al-Dala'il | خلاصة الدلائل في تنقيح المسائل |  | By Husam al-Din 'Ali ibn Makki al-Razi (d. 598), a commentary on Mukhtasar al-Quduri | Turath library, Hanafi fiqh (turath.io/category/14)
-Jami' Ahkam al-Sighar | جامع أحكام الصغار |  | By Muhammad ibn Mahmud al-Usrushani (d. 632), on rulings concerning children | Turath library, Hanafi fiqh (turath.io/category/14)
-Sharh Mushkilat al-Quduri | شرح مشكلات القدوري |  | By Badr al-Din Khwaharzadah al-Kardari (d. 651) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Wasa'il al-Aslaf ila Masa'il al-Khilaf | وسائل الأسلاف إلى مسائل الخلاف |  | By Sibt Ibn al-Jawzi (d. 654) | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Lubab fi al-Jam' bayn al-Sunnah wa al-Kitab | اللباب في الجمع بين السنة والكتاب |  | By 'Ali ibn Zakariyya al-Manbiji (d. 686), the evidence for Hanafi rulings | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Khizanat al-Muftin | خزانة المفتين |  | By al-Husayn ibn Muhammad al-Samnaqani (d. 746) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Mi'raj al-Dirayah | معراج الدراية في شرح الهداية |  | By Qiwam al-Din al-Kaki (d. 749), a commentary on al-Hidayah | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-'Uyun al-Madhahib | عيون المذاهب الكاملي | Al-Kamili | By Qiwam al-Din al-Kaki (d. 749), on the four schools | Turath library, Hanafi fiqh (turath.io/category/14)
-Durr al-Muhtadi wa Dhukhr al-Muqtadi | در المهتدي وذخر المقتدي |  | Attributed to Abu Bakr al-Hamili | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Jawahir min Fiqh al-Hanafiyyah | الجواهر من فقه الحنفية |  | By Tahir ibn Shaykh al-Islam al-Khwarizmi (8th century AH) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Ghurrah al-Munifah | الغرة المنيفة في تحقيق بعض مسائل الإمام أبي حنيفة |  | By Siraj al-Din 'Umar al-Ghaznawi (d. 773) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Tanbih 'ala Mushkilat al-Hidayah | التنبيه على مشكلات الهداية |  | By Ibn Abi al-'Izz al-Hanafi (d. 792) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Mu'tasar min al-Mukhtasar | المعتصر من المختصر من مشكل الآثار |  | By Abu al-Mahasin Yusuf ibn Musa al-Malati, abridging al-Tahawi's Mushkil al-Athar | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Kawakib al-Nayyirat | الكواكب النيرات في إثبات وصول الحسنات |  | By Ibn al-Dayri (d. 827) | Turath library, Hanafi fiqh (turath.io/category/14)
-Sharh Tuhfat al-Muluk of Ibn Malak | شرح تحفة الملوك لابن ملك |  | By Muhammad ibn 'Abd al-Latif Ibn Malak (d. 854) | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Bahr al-'Amiq | البحر العميق في مناسك المعتمر والحاج إلى البيت العتيق |  | By Ibn al-Diya' al-Makki (d. 854), on the rites of Hajj and 'Umrah | Turath library, Hanafi fiqh (turath.io/category/14)
 Minhat al-Suluk | منحة السلوك في شرح تحفة الملوك |  | By Badr al-Din al-'Ayni (d. 855) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Mujibat al-Ahkam wa Waqi'at al-Ayyam | موجبات الأحكام وواقعات الأيام |  | By Qasim Ibn Qutlubugha (d. 879) | Turath library, Hanafi fiqh (turath.io/category/14)
-Lisan al-Hukkam | لسان الحكام في معرفة الأحكام |  | By Lisan al-Din Ibn al-Shihnah (d. 882), on judging | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Al-Idah fi Sharh al-Islah | الإيضاح في شرح الإصلاح |  | By Ibn Kamal Pasha (d. 940) | Turath library, Hanafi fiqh (turath.io/category/14)
-Hashiyat Sa'di Chalabi | حاشية سعدي جلبي على العناية |  | By Sa'd Allah Sa'di Chalabi (d. 945), glosses on al-'Inayah, printed with Fath al-Qadir | Turath library, Hanafi fiqh (turath.io/category/14)
 Al-Fawa'id al-Zayniyyah | الفوائد الزينية في مذهب الحنفية |  | By Zayn al-Din Ibn Nujaym (d. 970) | Turath library, Hanafi fiqh (turath.io/category/14)
 Dhukhr al-Muta'ahhilin | ذخر المتأهلين والنساء |  | By Muhammad al-Birgivi (d. 981), on menstruation and postnatal bleeding | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Inqadh al-Halikin | إنقاذ الهالكين |  | By Muhammad al-Birgivi (d. 981), on taking payment for reciting the Qur'an | Turath library, Hanafi fiqh (turath.io/category/14)
 Risalah fi Jawaz Waqf al-Nuqud | رسالة في جواز وقف النقود |  | By Abu al-Su'ud Efendi (d. 982), on endowing cash | Turath library, Hanafi fiqh (turath.io/category/14)
-Hashiyat al-Shilbi | حاشية الشلبي على تبيين الحقائق |  | By Shihab al-Din Ahmad al-Shilbi (d. 1021), glosses on Tabyin al-Haqa'iq | Turath library, Hanafi fiqh (turath.io/category/14)
 Fath al-Rahman fi Ithbat Madhhab al-Nu'man | فتح الرحمن في إثبات مذهب النعمان |  | By 'Abd al-Haqq al-Dihlawi (d. 1052) | Turath library, Hanafi fiqh (turath.io/category/14)
-Ghunyat Dhawi al-Ahkam | غنية ذوي الأحكام في بغية درر الحكام |  | By Hasan al-Shurunbulali (d. 1069), glosses on Durar al-Hukkam | Turath library, Hanafi fiqh (turath.io/category/14)
-Mufidat al-Husna | مفيدة الحسنى لدفع ظن الخلو بالسكنى |  | By Hasan al-Shurunbulali (d. 1069) | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Durr al-Muntaqa | الدر المنتقى في شرح الملتقى |  | By 'Ala' al-Din al-Haskafi (d. 1088), a commentary on Multaqa al-Abhur | Turath library, Hanafi fiqh (turath.io/category/14)
-Takmilat al-Bahr al-Ra'iq | تكملة البحر الرائق | Takmilat al-Turi | By Muhammad ibn Husayn al-Turi (12th century AH), completing al-Bahr al-Ra'iq | Turath library, Hanafi fiqh (turath.io/category/14)
 Rashahat al-Aqlam | رشحات الأقلام شرح كفاية الغلام | Sharh Ahkam al-Islam | By 'Abd al-Ghani al-Nabulusi (d. 1143) | Turath library, Hanafi fiqh (turath.io/category/14)
 Al-Jawhar al-Kulli | الجوهر الكلي شرح عمدة المصلي |  | By 'Abd al-Ghani al-Nabulusi (d. 1143) | Turath library, Hanafi fiqh (turath.io/category/14)
 Nihayat al-Murad | نهاية المراد في شرح هدية ابن العماد |  | By 'Abd al-Ghani al-Nabulusi (d. 1143) | Turath library, Hanafi fiqh (turath.io/category/14)
@@ -1436,17 +1419,41 @@ Raf' al-Intiqad wa Daf' al-I'tirad | رفع الانتقاض ودفع الاعت
 Raf' al-Taraddud fi 'Aqd al-Asabi' | رفع التردد في عقد الأصابع عند التشهد |  | By Ibn 'Abidin (d. 1252), on pointing the finger in the tashahhud | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Manhal al-Waridin | منهل الواردين من بحار الفيض على ذخر المتأهلين |  | By Ibn 'Abidin (d. 1252), a commentary on al-Birgivi's book on menstruation | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Al-Nafi' al-Kabir | النافع الكبير لمن يطالع الجامع الصغير |  | By 'Abd al-Hayy al-Laknawi (d. 1304), on al-Shaybani's al-Jami' al-Saghir | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Al-Hadiyyah al-'Ala'iyyah | الهدية العلائية |  | By 'Ala' al-Din ibn 'Abidin (d. 1306), a primer for schoolchildren | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Fatawa al-Mahdiyyah | الفتاوى المهدية في الوقائع المصرية |  | By Muhammad al-'Abbasi al-Mahdi (d. 1315), Mufti of Egypt | Turath library, Hanafi fiqh (turath.io/category/14)
-Taqrirat al-Rafi'i | تقريرات الرافعي على حاشية ابن عابدين |  | By 'Abd al-Qadir al-Rafi'i (d. 1323), notes on Radd al-Muhtar | Turath library, Hanafi fiqh (turath.io/category/14)
-Sharh al-Majallah of Rustam Baz | شرح المجلة |  | By Salim Rustam Baz al-Lubnani (d. 1338) | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Tashil al-Daruri li-Masa'il al-Quduri | التسهيل الضروري لمسائل القدوري |  | By Muhammad 'Ashiq Ilahi al-Barni (d. 1422) | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Fiqh al-Hanafi wa Adillatuh | الفقه الحنفي وأدلته |  | By As'ad Muhammad Sa'id al-Saghirji, a modern textbook | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Fiqh al-Hanafi fi Thawbih al-Jadid | الفقه الحنفي في ثوبه الجديد |  | By 'Abd al-Hamid Mahmud Tahmaz (d. 1431), a modern textbook | Turath library, Hanafi fiqh (turath.io/category/14)
-Al-Kafi fi al-Fiqh al-Hanafi | الكافي في الفقه الحنفي |  | By Wahbi Sulayman Ghawji (d. 1434), a modern textbook | Turath library, Hanafi fiqh (turath.io/category/14)
-Fiqh al-'Ibadat 'ala al-Madhhab al-Hanafi | فقه العبادات على المذهب الحنفي |  | By Najah al-Halabi, a modern textbook | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
-Nazm Nur al-Idah | نظم نور الإيضاح |  | By 'Abd al-Karim ibn 'Abdullah Hamzah, Nur al-Idah set as a poem | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Nawadir of Mu'alla ibn Mansur | النوادر |  | By Mu'alla ibn Mansur al-Razi (d. 211) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Ahkam al-Waqf | أحكام الوقف | Kitab Ahkam al-Waqf | By Hilal ibn Yahya al-Ra'y (d. 245), on endowments | Turath library, Hanafi fiqh (turath.io/category/14)
+Kitab al-Nafaqat | كتاب النفقات | Al-Nafaqat of al-Khassaf | By Abu Bakr al-Khassaf (d. 261), on maintenance | Turath library, Hanafi fiqh (turath.io/category/14)
+'Uyun al-Masa'il | عيون المسائل |  | By Abu al-Layth al-Samarqandi (d. 373) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Sharh Mukhtasar al-Karkhi | شرح مختصر الكرخي |  | By Abu al-Husayn al-Quduri (d. 428) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Nutaf fi al-Fatawa | النتف في الفتاوى |  | By 'Ali ibn al-Husayn al-Sughdi (d. 461) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Hayrat al-Fuqaha' | حيرة الفقهاء |  | By al-Sadr al-Shahid 'Umar ibn Mazah (d. 536) | Turath library, Hanafi fiqh (turath.io/category/14)
+Sharh al-Jami' al-Saghir of al-Sadr al-Shahid | شرح الجامع الصغير للصدر الشهيد |  | By al-Sadr al-Shahid 'Umar ibn Mazah (d. 536) | Turath library, Hanafi fiqh (turath.io/category/14)
+Kitab al-Hitan | كتاب الحيطان |  | By al-Sadr al-Shahid 'Umar ibn Mazah (d. 536), on walls, roads and neighbours | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Manzumah fi al-Khilafiyyat | المنظومة في الخلافيات | Manzumat al-Nasafi | By Najm al-Din 'Umar al-Nasafi (d. 537), a poem on the disagreements of the imams | Turath library, Hanafi fiqh (turath.io/category/14)
+Tariqat al-Khilaf | طريقة الخلاف في الفقه بين الأئمة الأسلاف |  | By Muhammad ibn 'Abd al-Hamid al-Asmandi (d. 552) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Fiqh al-Nafi' | الفقه النافع |  | By Nasir al-Din Abu al-Qasim al-Samarqandi (d. 556) | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Hawi al-Qudsi | الحاوي القدسي |  | By Jamal al-Din Ahmad al-Ghaznawi (d. 593) | Turath library, Hanafi fiqh (turath.io/category/14)
+Khulasat al-Dala'il | خلاصة الدلائل في تنقيح المسائل |  | By Husam al-Din 'Ali ibn Makki al-Razi (d. 598), a commentary on Mukhtasar al-Quduri | Turath library, Hanafi fiqh (turath.io/category/14)
+Jami' Ahkam al-Sighar | جامع أحكام الصغار |  | By Muhammad ibn Mahmud al-Usrushani (d. 632), on rulings concerning children | Turath library, Hanafi fiqh (turath.io/category/14)
+Sharh Mushkilat al-Quduri | شرح مشكلات القدوري |  | By Badr al-Din Khwaharzadah al-Kardari (d. 651) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Wasa'il al-Aslaf ila Masa'il al-Khilaf | وسائل الأسلاف إلى مسائل الخلاف |  | By Sibt Ibn al-Jawzi (d. 654) | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Lubab fi al-Jam' bayn al-Sunnah wa al-Kitab | اللباب في الجمع بين السنة والكتاب |  | By 'Ali ibn Zakariyya al-Manbiji (d. 686), the evidence for Hanafi rulings | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Mi'raj al-Dirayah | معراج الدراية في شرح الهداية |  | By Qiwam al-Din al-Kaki (d. 749), a commentary on al-Hidayah | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+'Uyun al-Madhahib | عيون المذاهب الكاملي | Al-Kamili | By Qiwam al-Din al-Kaki (d. 749), on the four schools | Turath library, Hanafi fiqh (turath.io/category/14)
+Durr al-Muhtadi wa Dhukhr al-Muqtadi | در المهتدي وذخر المقتدي |  | Attributed to Abu Bakr al-Hamili | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Jawahir min Fiqh al-Hanafiyyah | الجواهر من فقه الحنفية |  | By Tahir ibn Shaykh al-Islam al-Khwarizmi (8th century AH) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Ghurrah al-Munifah | الغرة المنيفة في تحقيق بعض مسائل الإمام أبي حنيفة |  | By Siraj al-Din 'Umar al-Ghaznawi (d. 773) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Tanbih 'ala Mushkilat al-Hidayah | التنبيه على مشكلات الهداية |  | By Ibn Abi al-'Izz al-Hanafi (d. 792) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Mu'tasar min al-Mukhtasar | المعتصر من المختصر من مشكل الآثار |  | By Abu al-Mahasin Yusuf ibn Musa al-Malati, abridging al-Tahawi's Mushkil al-Athar | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Al-Kawakib al-Nayyirat | الكواكب النيرات في إثبات وصول الحسنات |  | By Ibn al-Dayri (d. 827) | Turath library, Hanafi fiqh (turath.io/category/14)
+Sharh Tuhfat al-Muluk of Ibn Malak | شرح تحفة الملوك لابن ملك |  | By Muhammad ibn 'Abd al-Latif Ibn Malak (d. 854) | Turath library, Hanafi fiqh (turath.io/category/14)
+Al-Bahr al-'Amiq | البحر العميق في مناسك المعتمر والحاج إلى البيت العتيق |  | By Ibn al-Diya' al-Makki (d. 854), on the rites of Hajj and 'Umrah | Turath library, Hanafi fiqh (turath.io/category/14)
+Mujibat al-Ahkam wa Waqi'at al-Ayyam | موجبات الأحكام وواقعات الأيام |  | By Qasim Ibn Qutlubugha (d. 879) | Turath library, Hanafi fiqh (turath.io/category/14)
+Lisan al-Hukkam | لسان الحكام في معرفة الأحكام |  | By Lisan al-Din Ibn al-Shihnah (d. 882), on judging | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+Mufidat al-Husna | مفيدة الحسنى لدفع ظن الخلو بالسكنى |  | By Hasan al-Shurunbulali (d. 1069) | Turath library, Hanafi fiqh (turath.io/category/14)
 Al-Masbuk 'ala Minhat al-Suluk | المسبوك على منحة السلوك في شرح تحفة الملوك |  | By 'Abd al-Muhsin al-Qasim, a modern commentary | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
+level: 6
+Mukhtasar al-Karkhi | مختصر الكرخي | Al-Mukhtasar of al-Karkhi; Mukhtasar Abi al-Hasan al-Karkhi | By Abu al-Hasan al-Karkhi (d. 340), an early Hanafi abridgment, explained by al-Quduri and al-Jassas | O. Ençakar, "Mukhtasar al-Karkhi", Islam Arastirmalari Dergisi 37 (2017); Hajji Khalifah, Kashf al-Zunun; al-Karkhi's Mukhtasar as quoted in an edited Hanafi text on al-Maktaba al-Shamela (shamela.ws/book/985)
+
 near:
 Al-Fiqh al-Akbar | Attributed to Abu Hanifah, but a book of creed ('aqidah), not of fiqh in the legal sense. | Fiqh Akbar
 Al-Muhalla | By Ibn Hazm, a Zahiri, not a Hanafi. | Muhalla
@@ -1460,115 +1467,118 @@ source: Ibn Farhun, al-Dibaj al-Mudhahhab; Makhluf, Shajarat al-Nur al-Zakiyyah;
 stopwords: kitab, al, of
 answers:
 level: 1
-Al-Muwatta' | الموطأ | Muwatta; Muwatta Malik | By Imam Malik (d. 179), both hadith and fiqh
-Al-Risalah of Ibn Abi Zayd | الرسالة لابن أبي زيد | Risalah al-Qayrawani; Al-Risalah | By Ibn Abi Zayd al-Qayrawani (d. 386)
-Mukhtasar Khalil | مختصر خليل | Khalil | By Khalil ibn Ishaq al-Jundi (d. 776)
-level: 2
-Al-Mudawwanah | المدونة | Mudawwana; Al-Mudawwanah al-Kubra | Compiled by Sahnun (d. 240) from Malik's answers through Ibn al-Qasim
 Al-Murshid al-Mu'in | المرشد المعين | Matn Ibn 'Ashir; Ibn Ashir | A teaching poem by 'Abd al-Wahid Ibn 'Ashir (d. 1040)
 Mukhtasar al-Akhdari | مختصر الأخضري | Al-Akhdari | By 'Abd al-Rahman al-Akhdari (d. 983)
 Al-'Ashmawiyyah | العشماوية | Matn al-'Ashmawiyyah | By 'Abd al-Bari al-'Ashmawi (10th century AH)
-level: 3
+Fiqh al-'Ibadat 'ala al-Madhhab al-Maliki | فقه العبادات على المذهب المالكي |  | By Kawkab 'Ubayd, a modern textbook | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Al-Khulasah al-Fiqhiyyah | الخلاصة الفقهية على مذهب السادة المالكية |  | By Muhammad al-'Arabi al-Qarawi, a modern textbook | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+level: 2
+Al-Risalah of Ibn Abi Zayd | الرسالة لابن أبي زيد | Risalah al-Qayrawani; Al-Risalah | By Ibn Abi Zayd al-Qayrawani (d. 386)
 Al-Qawanin al-Fiqhiyyah | القوانين الفقهية | Qawanin | By Ibn Juzayy al-Kalbi (d. 741)
-Al-Sharh al-Kabir of al-Dardir | الشرح الكبير للدردير | Al-Sharh al-Kabir; Sharh al-Dardir | By Ahmad al-Dardir (d. 1201), on Mukhtasar Khalil
-Hashiyat al-Dusuqi | حاشية الدسوقي | Dusuqi | By Muhammad 'Arafah al-Dusuqi (d. 1230), on al-Dardir's commentary
-Al-Dhakhirah | الذخيرة | Dhakhira | By Shihab al-Din al-Qarafi (d. 684)
-Mawahib al-Jalil | مواهب الجليل | Mawahib; Al-Hattab | By al-Hattab (d. 954), on Mukhtasar Khalil
-Al-Kafi of Ibn 'Abd al-Barr | الكافي في فقه أهل المدينة | Al-Kafi fi Fiqh Ahl al-Madinah; Al-Kafi | By Ibn 'Abd al-Barr (d. 463)
-Tuhfat al-Hukkam | تحفة الحكام | Al-'Asimiyyah | A poem on judgeship by Ibn 'Asim al-Gharnati (d. 829)
-Al-Fawakih al-Dawani | الفواكه الدواني | | By Ahmad al-Nafrawi (d. 1126), on al-Risalah
 Aqrab al-Masalik | أقرب المسالك | | By Ahmad al-Dardir (d. 1201)
 Al-Sharh al-Saghir | الشرح الصغير | | By Ahmad al-Dardir (d. 1201), on his own Aqrab al-Masalik
-Bulghat al-Salik | بلغة السالك | Hashiyat al-Sawi | By Ahmad al-Sawi (d. 1241), on al-Sharh al-Saghir
-Bidayat al-Mujtahid | بداية المجتهد ونهاية المقتصد | Bidayat al-Mujtahid wa Nihayat al-Muqtasid | By Ibn Rushd the grandson (d. 595), a Maliki's survey of where the jurists agree and differ | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-level: 4
-Al-Muqaddimat al-Mumahhidat | المقدمات الممهدات | Al-Muqaddimat | By Ibn Rushd the grandfather (d. 520)
-Al-Bayan wa al-Tahsil | البيان والتحصيل | | By Ibn Rushd the grandfather (d. 520), on al-'Utbiyyah
 Al-Talqin | التلقين | | By al-Qadi 'Abd al-Wahhab al-Baghdadi (d. 422)
+Irshad al-Salik | إرشاد السالك إلى أشرف المسالك |  | By Ibn 'Askar al-Baghdadi (d. 732) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Ashal al-Masalik | أسهل المسالك في مذهب الإمام مالك |  | By Muhammad al-Bashshar (d. after 1161), a teaching poem | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Al-Fawakih al-Dawani | الفواكه الدواني | | By Ahmad al-Nafrawi (d. 1126), on al-Risalah
+Bulghat al-Salik | بلغة السالك | Hashiyat al-Sawi | By Ahmad al-Sawi (d. 1241), on al-Sharh al-Saghir
+Kifayat al-Talib al-Rabbani | كفاية الطالب الرباني | | By Abu al-Hasan al-Manufi (d. 939), on al-Risalah
+Al-Thamar al-Dani | الثمر الداني شرح رسالة ابن أبي زيد القيرواني |  | By Salih 'Abd al-Sami' al-Abi al-Azhari (d. 1335), a commentary on al-Risalah | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Al-Durr al-Thamin | الدر الثمين والمورد المعين | Mayyarah al-Kabir; Sharh Mayyarah | By Muhammad Mayyarah (d. 1072), a commentary on Ibn 'Ashir's al-Murshid al-Mu'in | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Ashal al-Madarik | أسهل المدارك شرح إرشاد السالك |  | By Abu Bakr al-Kishnawi (d. 1397) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+level: 3
+Al-Kafi of Ibn 'Abd al-Barr | الكافي في فقه أهل المدينة | Al-Kafi fi Fiqh Ahl al-Madinah; Al-Kafi | By Ibn 'Abd al-Barr (d. 463)
+Bidayat al-Mujtahid | بداية المجتهد ونهاية المقتصد | Bidayat al-Mujtahid wa Nihayat al-Muqtasid | By Ibn Rushd the grandson (d. 595), a Maliki's survey of where the jurists agree and differ | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Al-Muwatta' | الموطأ | Muwatta; Muwatta Malik | By Imam Malik (d. 179), both hadith and fiqh
+Al-Muqaddimat al-Mumahhidat | المقدمات الممهدات | Al-Muqaddimat | By Ibn Rushd the grandfather (d. 520)
+Al-Muntaqa | المنتقى شرح الموطأ | Al-Muntaqa | By Abu al-Walid al-Baji (d. 474), a commentary on the Muwatta'
+Al-Istidhkar | الاستذكار | | By Ibn 'Abd al-Barr (d. 463), on the Muwatta'
+Al-Furuq | الفروق | Anwar al-Buruq fi Anwa' al-Furuq | By al-Qarafi (d. 684), on the distinctions between legal rules
+Al-Mudawwanah | المدونة | Mudawwana; Al-Mudawwanah al-Kubra | Compiled by Sahnun (d. 240) from Malik's answers through Ibn al-Qasim
+Tuhfat al-Hukkam | تحفة الحكام | Al-'Asimiyyah | A poem on judgeship by Ibn 'Asim al-Gharnati (d. 829)
+Al-Bayan wa al-Tahsil | البيان والتحصيل | | By Ibn Rushd the grandfather (d. 520), on al-'Utbiyyah
 Al-Ma'unah | المعونة على مذهب عالم المدينة | Al-Maunah | By al-Qadi 'Abd al-Wahhab al-Baghdadi (d. 422)
 Al-Ishraf | الإشراف على نكت مسائل الخلاف | Al-Ishraf 'ala Nukat Masa'il al-Khilaf | By al-Qadi 'Abd al-Wahhab al-Baghdadi (d. 422)
 Al-Tafri' | التفريع | Al-Tafri | By Ibn al-Jallab (d. 378)
 Al-Nawadir wa al-Ziyadat | النوادر والزيادات | Al-Nawadir | By Ibn Abi Zayd al-Qayrawani (d. 386)
 Tahdhib al-Mudawwanah | تهذيب المدونة | | By Abu Sa'id al-Baradhi'i (5th century AH)
 Jami' al-Ummahat | جامع الأمهات | Mukhtasar Ibn al-Hajib; Al-Mukhtasar al-Far'i | By Ibn al-Hajib (d. 646)
-Kifayat al-Talib al-Rabbani | كفاية الطالب الرباني | | By Abu al-Hasan al-Manufi (d. 939), on al-Risalah
-Hashiyat al-'Adawi | حاشية العدوي | 'Adawi | By 'Ali al-Sa'idi al-'Adawi (d. 1189)
+Al-Madkhal of Ibn al-Hajj | المدخل | Al-Madkhal | By Ibn al-Hajj al-'Abdari (d. 737) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Sharh al-Talqin | شرح التلقين |  | By Abu 'Abdullah al-Mazari (d. 536) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Jawahir al-Iklil | جواهر الإكليل شرح مختصر خليل |  | By Salih 'Abd al-Sami' al-Abi al-Azhari (d. 1335) | Turath library, Maliki fiqh (turath.io/category/15)
+Sharh Zarruq 'ala al-Risalah | شرح زروق على متن الرسالة |  | By Ahmad Zarruq (d. 899) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Sharh Ibn Naji 'ala al-Risalah | شرح ابن ناجي التنوخي على متن الرسالة |  | By Qasim ibn 'Isa Ibn Naji al-Tanukhi (d. 837) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+level: 4
 Sharh al-Kharshi | شرح الخرشي | Al-Kharashi | By Muhammad al-Kharshi (d. 1101), on Mukhtasar Khalil
 Minah al-Jalil | منح الجليل | | By Muhammad 'Ulaysh (d. 1299), on Mukhtasar Khalil
+Mukhtasar Khalil | مختصر خليل | Khalil | By Khalil ibn Ishaq al-Jundi (d. 776)
+Al-Sharh al-Kabir of al-Dardir | الشرح الكبير للدردير | Al-Sharh al-Kabir; Sharh al-Dardir | By Ahmad al-Dardir (d. 1201), on Mukhtasar Khalil
+Hashiyat al-Dusuqi | حاشية الدسوقي | Dusuqi | By Muhammad 'Arafah al-Dusuqi (d. 1230), on al-Dardir's commentary
+Al-Dhakhirah | الذخيرة | Dhakhira | By Shihab al-Din al-Qarafi (d. 684)
+Mawahib al-Jalil | مواهب الجليل | Mawahib; Al-Hattab | By al-Hattab (d. 954), on Mukhtasar Khalil
+Hashiyat al-'Adawi | حاشية العدوي | 'Adawi | By 'Ali al-Sa'idi al-'Adawi (d. 1189)
 Al-Taj wa al-Iklil | التاج والإكليل | | By al-Mawwaq (d. 897), on Mukhtasar Khalil
 Al-Mi'yar al-Mu'rib | المعيار المعرب | Al-Mi'yar | By Ahmad al-Wansharisi (d. 914), a great collection of fatwas from the Maghrib and al-Andalus
 Tabsirat al-Hukkam | تبصرة الحكام | | By Ibn Farhun (d. 799), on judgeship
-Al-Muntaqa | المنتقى شرح الموطأ | Al-Muntaqa | By Abu al-Walid al-Baji (d. 474), a commentary on the Muwatta'
-Al-Istidhkar | الاستذكار | | By Ibn 'Abd al-Barr (d. 463), on the Muwatta'
-Al-Furuq | الفروق | Anwar al-Buruq fi Anwa' al-Furuq | By al-Qarafi (d. 684), on the distinctions between legal rules
 Al-Tawdih | التوضيح | | By Khalil ibn Ishaq (d. 776), a commentary on Jami' al-Ummahat
-Al-Madkhal of Ibn al-Hajj | المدخل | Al-Madkhal | By Ibn al-Hajj al-'Abdari (d. 737) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Sharh al-Zarqani 'ala Mukhtasar Khalil | شرح الزرقاني على مختصر خليل | Sharh al-Zurqani | By 'Abd al-Baqi al-Zarqani (d. 1099) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Al-Thamar al-Dani | الثمر الداني شرح رسالة ابن أبي زيد القيرواني |  | By Salih 'Abd al-Sami' al-Abi al-Azhari (d. 1335), a commentary on al-Risalah | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Al-Durr al-Thamin | الدر الثمين والمورد المعين | Mayyarah al-Kabir; Sharh Mayyarah | By Muhammad Mayyarah (d. 1072), a commentary on Ibn 'Ashir's al-Murshid al-Mu'in | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-level: 5
-Al-Wadihah | الواضحة | | By 'Abd al-Malik ibn Habib (d. 238), known from later quotation
-Al-'Utbiyyah | العتبية | Al-Mustakhrajah | By Muhammad al-'Utbi (d. 255)
 Al-Shamil | الشامل في فقه الإمام مالك | | By Bahram al-Damiri (d. 805)
 'Iqd al-Jawahir al-Thaminah | عقد الجواهر الثمينة في مذهب عالم المدينة |  | By Jalal al-Din Ibn Shas (d. 616) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Tabsirah of al-Lakhmi | التبصرة |  | By Abu al-Hasan al-Lakhmi (d. 478) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Fath al-'Ali al-Malik | فتح العلي المالك في الفتوى على مذهب الإمام مالك | Fatawa 'Illaysh | By Muhammad 'Illaysh (d. 1299) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Tahbir al-Mukhtasar | تحبير المختصر |  | By Bahram al-Damiri (d. 805), a commentary on Mukhtasar Khalil | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Shifa' al-Ghalil fi Hall Muqfal Khalil | شفاء الغليل في حل مقفل خليل |  | By Ibn Ghazi al-Miknasi (d. 919) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Hashiyat al-Rahuni | حاشية الرهوني على شرح الزرقاني |  | By Muhammad ibn Ahmad al-Rahuni (d. 1230) | Turath library, Maliki fiqh (turath.io/category/15)
+Tawdih al-Ahkam Sharh Tuhfat al-Hukkam | توضيح الأحكام شرح تحفة الحكام |  | By 'Uthman ibn al-Makki al-Tuzari | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+level: 5
 Al-Jami' li-Masa'il al-Mudawwanah | الجامع لمسائل المدونة | Ibn Yunus | By Ibn Yunus al-Siqilli (d. 451) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Sharh al-Talqin | شرح التلقين |  | By Abu 'Abdullah al-Mazari (d. 536) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Tanbihat al-Mustanbatah | التنبيهات المستنبطة على الكتب المدونة والمختلطة |  | By al-Qadi 'Iyad (d. 544), on al-Mudawwanah | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Mukhtasar al-Fiqhi of Ibn 'Arafah | المختصر الفقهي لابن عرفة | Mukhtasar Ibn 'Arafah | By Ibn 'Arafah al-Warghami (d. 803) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Irshad al-Salik | إرشاد السالك إلى أشرف المسالك |  | By Ibn 'Askar al-Baghdadi (d. 732) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Fath al-'Ali al-Malik | فتح العلي المالك في الفتوى على مذهب الإمام مالك | Fatawa 'Illaysh | By Muhammad 'Illaysh (d. 1299) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Jawahir al-Iklil | جواهر الإكليل شرح مختصر خليل |  | By Salih 'Abd al-Sami' al-Abi al-Azhari (d. 1335) | Turath library, Maliki fiqh (turath.io/category/15)
-Ashal al-Madarik | أسهل المدارك شرح إرشاد السالك |  | By Abu Bakr al-Kishnawi (d. 1397) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Sharh Zarruq 'ala al-Risalah | شرح زروق على متن الرسالة |  | By Ahmad Zarruq (d. 899) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Ashal al-Masalik | أسهل المسالك في مذهب الإمام مالك |  | By Muhammad al-Bashshar (d. after 1161), a teaching poem | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-level: 6
 Majalis Ibn al-Qasim | مجالس ابن القاسم التي سأل عنها مالكا |  | By 'Abd al-Rahman ibn al-Qasim (d. 191) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Kitab al-Hajj min Mudawwanat Ashhab | كتاب الحج من مدونة أشهب | Mudawwanat Ashhab | By Ashhab ibn 'Abd al-'Aziz (d. 204) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Al-Dhabb 'an Madhhab Malik | الذب عن مذهب الإمام مالك |  | By Ibn Abi Zayd al-Qayrawani (d. 386) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Sharh al-Risalah of al-Qadi 'Abd al-Wahhab | شرح الرسالة للقاضي عبد الوهاب |  | By al-Qadi 'Abd al-Wahhab al-Baghdadi (d. 422) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+'Uyun al-Masa'il of al-Qadi 'Abd al-Wahhab | عيون المسائل للقاضي عبد الوهاب |  | By al-Qadi 'Abd al-Wahhab al-Baghdadi (d. 422) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Ikhtilaf Aqwal Malik wa Ashabih | اختلاف أقوال مالك وأصحابه |  | By Ibn 'Abd al-Barr (d. 463) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Masa'il Abi al-Walid Ibn Rushd | مسائل أبي الوليد ابن رشد | Fatawa Ibn Rushd | By Ibn Rushd the grandfather (d. 520) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Sharh al-Tafri' of al-Qarafi | شرح التفريع للقرافي |  | By Shihab al-Din al-Qarafi (d. 684) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+Irshad al-Salik ila Af'al al-Manasik | إرشاد السالك إلى أفعال المناسك |  | By Burhan al-Din Ibn Farhun (d. 799), on the rites of Hajj | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+'Uddat al-Buruq | عدة البروق في جمع ما في المذهب من الجموع والفروق |  | By Ahmad al-Wansharisi (d. 914) | Turath library, Maliki fiqh (turath.io/category/15)
+Tahrir al-Kalam fi Masa'il al-Iltizam | تحرير الكلام في مسائل الالتزام |  | By al-Hattab (d. 954) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Mukhtasar al-Saghir of Ibn 'Abd al-Hakam | المختصر الصغير لابن عبد الحكم |  | By 'Abdullah ibn 'Abd al-Hakam (d. 214) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Ahkam of Ibn Habib | الأحكام لعبد الملك بن حبيب |  | By 'Abd al-Malik ibn Habib (d. 238) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Radd 'ala al-Shafi'i | الرد على الشافعي |  | By Abu Bakr Ibn al-Labbad (d. 333) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Sharh al-Mukhtasar al-Kabir of al-Abhari | شرح المختصر الكبير للأبهري |  | By Abu Bakr al-Abhari (d. 375), on Ibn 'Abd al-Hakam's Mukhtasar | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Tawassut bayna Malik wa Ibn al-Qasim | التوسط بين مالك وابن القاسم |  | By Abu 'Ubayd al-Jubayri (d. 378) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Al-Dhabb 'an Madhhab Malik | الذب عن مذهب الإمام مالك |  | By Ibn Abi Zayd al-Qayrawani (d. 386) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 'Uyun al-Adillah | عيون الأدلة في مسائل الخلاف |  | By Ibn al-Qassar (d. 397) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Sharh al-Risalah of al-Qadi 'Abd al-Wahhab | شرح الرسالة للقاضي عبد الوهاب |  | By al-Qadi 'Abd al-Wahhab al-Baghdadi (d. 422) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-'Uyun al-Masa'il of al-Qadi 'Abd al-Wahhab | عيون المسائل للقاضي عبد الوهاب |  | By al-Qadi 'Abd al-Wahhab al-Baghdadi (d. 422) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Ikhtilaf Aqwal Malik wa Ashabih | اختلاف أقوال مالك وأصحابه |  | By Ibn 'Abd al-Barr (d. 463) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Diwan al-Ahkam al-Kubra | ديوان الأحكام الكبرى | Al-Ahkam al-Kubra of Ibn Sahl | By Abu al-Asbagh Ibn Sahl (d. 486), on court cases | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Nawazil Ibn Bishtighir | نوازل ابن بشتغير |  | By Ahmad ibn Sa'id ibn Bishtighir al-Lurqi (d. 516) | Turath library, Maliki fiqh (turath.io/category/15)
-Masa'il Abi al-Walid Ibn Rushd | مسائل أبي الوليد ابن رشد | Fatawa Ibn Rushd | By Ibn Rushd the grandfather (d. 520) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Tanbih 'ala Mabadi' al-Tawjih | التنبيه على مبادئ التوجيه |  | By Ibrahim ibn Bashir (d. after 536) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Manahij al-Tahsil | مناهج التحصيل ونتائج لطائف التأويل |  | By 'Ali ibn Sa'id al-Rajraji (d. after 633), on al-Mudawwanah | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Rawdat al-Mustabin | روضة المستبين في شرح كتاب التلقين |  | By Ibn Bazizah al-Tunisi (d. 673) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Sharh al-Tafri' of al-Qarafi | شرح التفريع للقرافي |  | By Shihab al-Din al-Qarafi (d. 684) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Lubab al-Lubab | لباب اللباب |  | By Ibn Rashid al-Qafsi (d. 736) | Turath library, Maliki fiqh (turath.io/category/15)
 Sharh al-I'lam bi-Hudud Qawa'id al-Islam | شرح الإعلام بحدود قواعد الإسلام |  | By Abu al-'Abbas al-Qabbab (d. 778) | Turath library, Maliki fiqh (turath.io/category/15)
-Irshad al-Salik ila Af'al al-Manasik | إرشاد السالك إلى أفعال المناسك |  | By Burhan al-Din Ibn Farhun (d. 799), on the rites of Hajj | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Tahbir al-Mukhtasar | تحبير المختصر |  | By Bahram al-Damiri (d. 805), a commentary on Mukhtasar Khalil | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Durar fi Sharh al-Mukhtasar | الدرر في شرح المختصر |  | By Bahram al-Damiri (d. 805) | Turath library, Maliki fiqh (turath.io/category/15)
-Sharh Ibn Naji 'ala al-Risalah | شرح ابن ناجي التنوخي على متن الرسالة |  | By Qasim ibn 'Isa Ibn Naji al-Tanukhi (d. 837) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Fatawa Ibn Siraj | فتاوى قاضي الجماعة ابن سراج الأندلسي |  | By Ibn Siraj al-Andalusi (d. 848), chief judge of Granada | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Sharh Hudud Ibn 'Arafah | شرح حدود ابن عرفة | Al-Hidayah al-Kafiyah al-Shafiyah | By Abu 'Abdullah al-Rassa' (d. 894) | Turath library, Maliki fiqh (turath.io/category/15)
-'Uddat al-Buruq | عدة البروق في جمع ما في المذهب من الجموع والفروق |  | By Ahmad al-Wansharisi (d. 914) | Turath library, Maliki fiqh (turath.io/category/15)
-Shifa' al-Ghalil fi Hall Muqfal Khalil | شفاء الغليل في حل مقفل خليل |  | By Ibn Ghazi al-Miknasi (d. 919) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Jawahir al-Durar | جواهر الدرر في حل ألفاظ المختصر |  | By Shams al-Din al-Tata'i (d. 942) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Mawhub al-Jalil | موهوب الجليل في شرح مختصر خليل |  | By Ibn Abi Bakr al-Wadani | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Tahrir al-Kalam fi Masa'il al-Iltizam | تحرير الكلام في مسائل الالتزام |  | By al-Hattab (d. 954) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Khulasat al-Jawahir al-Zakiyyah | خلاصة الجواهر الزكية في فقه المالكية |  | By Ahmad ibn Turki al-Maliki (d. 979), a commentary on al-'Ashmawiyyah | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Sharh al-Manhaj al-Muntakhab | شرح المنهج المنتخب إلى قواعد المذهب |  | By Ahmad al-Manjur (d. 995) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Zahrat al-Wardiyyah | الزهرات الوردية في الفتاوى الأجهورية | Fatawa al-Ajhuri | By 'Ali al-Ajhuri (d. 1066) | Turath library, Maliki fiqh (turath.io/category/15)
 Al-Hashiyah al-Saniyyah 'ala al-Jawahir al-Zakiyyah | الحاشية السنية والتحقيقات البهية على الجواهر الزكية |  | By Yusuf ibn Sa'id al-Safti | Turath library, Maliki fiqh (turath.io/category/15)
-Hashiyat al-Rahuni | حاشية الرهوني على شرح الزرقاني |  | By Muhammad ibn Ahmad al-Rahuni (d. 1230) | Turath library, Maliki fiqh (turath.io/category/15)
 Daw' al-Shumu' | ضوء الشموع شرح المجموع |  | By Muhammad al-Amir al-Maliki (d. 1232) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Ajwibat al-Tasuli | أجوبة التسولي عن مسائل الأمير عبد القادر في الجهاد |  | By 'Ali ibn 'Abd al-Salam al-Tasuli (d. 1258) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Lawami' al-Durar | لوامع الدرر في هتك أستار المختصر |  | By Muhammad ibn Salim al-Majlisi (d. 1302) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Tawdih al-Ahkam Sharh Tuhfat al-Hukkam | توضيح الأحكام شرح تحفة الحكام |  | By 'Uthman ibn al-Makki al-Tuzari | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Ghunyat al-Nasik | غنية الناسك في علم المناسك |  | By Ibn Mu'alla al-Sabti | Turath library, Maliki fiqh (turath.io/category/15)
 Siraj al-Salik | سراج السالك شرح أسهل المسالك |  | By 'Uthman Hasanayn Barri al-Ja'li | Turath library, Maliki fiqh (turath.io/category/15)
 Mawahib al-Jalil min Adillat Khalil | مواهب الجليل من أدلة خليل |  | By Ahmad ibn Ahmad al-Mukhtar al-Shinqiti, the evidence for Mukhtasar Khalil | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Fiqh al-'Ibadat 'ala al-Madhhab al-Maliki | فقه العبادات على المذهب المالكي |  | By Kawkab 'Ubayd, a modern textbook | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
-Al-Khulasah al-Fiqhiyyah | الخلاصة الفقهية على مذهب السادة المالكية |  | By Muhammad al-'Arabi al-Qarawi, a modern textbook | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
+level: 6
+Al-Asadiyyah | الأسدية | Asadiyya; Al-Asadiyya; Asadiyyah | By Asad ibn al-Furat (d. 213), Ibn al-Qasim's answers to Iraqi-style questions, the basis of Sahnun's al-Mudawwanah; now lost (fragments once attributed to it carry Hanafi material instead) | M. Koçinkağ, "An Evaluation of Asad b. al-Furat's al-Asadiyya", Theosophia 5 (2022); N. Hentati, Hanafi Fiqh in Ifriqiya in the 3rd/9th Century (Brill, 2024); Harran Universitesi Ilahiyat Fakultesi Dergisi 27 (2012), on Asad ibn al-Furat
+Al-Mawaziyyah | الموازية | Kitab Ibn al-Mawwaz; Al-Mawwaziyyah; Mawaziyya | By Muhammad ibn Ibrahim Ibn al-Mawwaz (d. 269 or 281, the sources differ), a large early Maliki work; known today only through later quotation, above all Ibn Abi Zayd's al-Nawadir wa al-Ziyadat | Shamela, Istilah al-Madhhab 'ind al-Malikiyyah (shamela.ws/book/150934); K. Kara, al-Mawaziyyah extracted from al-Nawadir wa al-Ziyadat, Univ. of Tripoli thesis, 2013 (search.mandumah.com/Record/847374); edhh.org, Manhaj al-Bahth fi al-Turath al-Fiqhi, on Qadi 'Iyad's description
+Al-Wadihah | الواضحة | | By 'Abd al-Malik ibn Habib (d. 238), known from later quotation
+Al-'Utbiyyah | العتبية | Al-Mustakhrajah | By Muhammad al-'Utbi (d. 255)
+
 near:
 Bidayat al-Mujtahid | By the Maliki judge Ibn Rushd, but a comparison of all the schools rather than a book of Maliki fiqh. | Bidayat al-Mujtahid wa Nihayat al-Muqtasid
 Al-Umm | By al-Shafi'i. | Kitab al-Umm
@@ -1581,98 +1591,93 @@ source: Ibn Qadi Shuhbah, Tabaqat al-Shafi'iyyah; Taj al-Din al-Subki, Tabaqat a
 stopwords: kitab, al, of
 answers:
 level: 1
-Al-Umm | الأم | Kitab al-Umm | By al-Shafi'i (d. 204)
 Matn Abi Shuja' | متن أبي شجاع | Al-Ghayah wa al-Taqrib; Abu Shuja; Al-Taqrib | By Abu Shuja' al-Isfahani (d. after 500)
-level: 2
-Al-Majmu' | المجموع شرح المهذب | Majmu Sharh al-Muhadhdhab; Majmu | By al-Nawawi (d. 676)
-'Umdat al-Salik | عمدة السالك | Reliance of the Traveller | By Ibn al-Naqib al-Misri (d. 769)
-Rawdat al-Talibin | روضة الطالبين | Rawdah | By al-Nawawi (d. 676)
-Tuhfat al-Muhtaj | تحفة المحتاج | Tuhfah | By Ibn Hajar al-Haytami (d. 974), on Minhaj al-Talibin
-Mughni al-Muhtaj | مغني المحتاج | | By al-Khatib al-Shirbini (d. 977), on Minhaj al-Talibin
-Fath al-Mu'in | فتح المعين | | By Zayn al-Din al-Malibari (d. c. 987)
 Safinat al-Naja | سفينة النجا | Safinah | By Salim ibn Sumayr al-Hadrami (d. 1271)
+Al-Muqaddimah al-Hadramiyyah | المقدمة الحضرمية | Bafadl; Mukhtasar Ba Fadl | By 'Abdullah Ba Fadl al-Hadrami (d. 918)
+Al-Fiqh al-Manhaji | الفقه المنهجي على مذهب الإمام الشافعي |  | By Mustafa al-Khinn, Mustafa al-Bugha and 'Ali al-Sharbaji, a modern textbook | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Fiqh al-'Ibadat 'ala al-Madhhab al-Shafi'i | فقه العبادات على المذهب الشافعي |  | By Duriyyah al-'Aytah, a modern textbook | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Yaqut al-Nafis | الياقوت النفيس | | By Ahmad ibn 'Umar al-Shatiri (d. 1360)
+level: 2
+'Umdat al-Salik | عمدة السالك | Reliance of the Traveller | By Ibn al-Naqib al-Misri (d. 769)
+Fath al-Mu'in | فتح المعين | | By Zayn al-Din al-Malibari (d. c. 987)
+Fath al-Qarib | فتح القريب المجيب | Sharh Ibn Qasim | By Ibn Qasim al-Ghazzi (d. 918), on Matn Abi Shuja'
+Kifayat al-Akhyar | كفاية الأخيار | | By Taqi al-Din al-Hisni (d. 829), on Matn Abi Shuja'
+Matn al-Zubad | متن الزبد | Al-Zubad; Zubad Ibn Raslan | A teaching poem by Ibn Raslan (d. 844)
+Al-Taqrirat al-Sadidah | التقريرات السديدة في المسائل المفيدة |  | By Hasan al-Kaf, a modern Hadrami textbook | Turath library, Shafi'i fiqh (turath.io/category/16)
+Nihayat al-Zayn | نهاية الزين في إرشاد المبتدئين |  | By Nawawi al-Jawi (d. 1316) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Tadhhib fi Adillat Matn al-Ghayah wa al-Taqrib | التذهيب في أدلة متن الغاية والتقريب |  | By Mustafa Dib al-Bugha, the evidence for Matn Abi Shuja' | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+I'anat al-Talibin | إعانة الطالبين | | By Abu Bakr Shatta al-Dimyati (d. 1310), on Fath al-Mu'in
+Hashiyat al-Bajuri | حاشية الباجوري على ابن قاسم | Bajuri | By Ibrahim al-Bajuri (d. 1276), on Fath al-Qarib
+Manhaj al-Tullab | منهج الطلاب | | By Zakariyya al-Ansari (d. 926), an abridgement of Minhaj al-Talibin
+Al-Minhaj al-Qawim | المنهاج القويم | | By Ibn Hajar al-Haytami (d. 974), on al-Muqaddimah al-Hadramiyyah
+Busharat al-Karim | بشرى الكريم بشرح مسائل التعليم | Sharh al-Muqaddimah al-Hadramiyyah | By Sa'id Ba'ishn (d. 1270) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Nihayat al-Tadrib | نهاية التدريب في نظم غاية التقريب | Nazm al-'Imriti | By Sharaf al-Din al-'Imriti (d. after 989), Matn Abi Shuja' set as a poem | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Siraj al-Wahhaj | السراج الوهاج على متن المنهاج |  | By Muhammad al-Zuhri al-Ghamrawi (living in 1337) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Ithaf al-Arib bi-Sharh al-Ghayah wa al-Taqrib | إتحاف الأريب بشرح الغاية والتقريب |  | By Abu al-Ma'ati al-Shabrawi, a modern commentary on Matn Abi Shuja' | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 level: 3
 Minhaj al-Talibin | منهاج الطالبين | Minhaj | By al-Nawawi (d. 676)
-Nihayat al-Muhtaj | نهاية المحتاج | | By Shams al-Din al-Ramli (d. 1004), on Minhaj al-Talibin
 Mukhtasar al-Muzani | مختصر المزني | Al-Muzani | By Isma'il al-Muzani (d. 264)
 Al-Muhadhdhab | المهذب | Muhadhdhab | By Abu Ishaq al-Shirazi (d. 476)
 Al-Tanbih | التنبيه | | By Abu Ishaq al-Shirazi (d. 476)
 Al-Hawi al-Kabir | الحاوي الكبير | Al-Hawi | By al-Mawardi (d. 450)
 Al-Wasit | الوسيط | | By al-Ghazali (d. 505)
 Al-Wajiz | الوجيز | | By al-Ghazali (d. 505)
-Fath al-Qarib | فتح القريب المجيب | Sharh Ibn Qasim | By Ibn Qasim al-Ghazzi (d. 918), on Matn Abi Shuja'
 Al-Iqna' of al-Shirbini | الإقناع في حل ألفاظ أبي شجاع | Al-Iqna' | By al-Khatib al-Shirbini (d. 977), on Matn Abi Shuja'
-Kifayat al-Akhyar | كفاية الأخيار | | By Taqi al-Din al-Hisni (d. 829), on Matn Abi Shuja'
-I'anat al-Talibin | إعانة الطالبين | | By Abu Bakr Shatta al-Dimyati (d. 1310), on Fath al-Mu'in
 Al-Ashbah wa al-Naza'ir of al-Suyuti | الأشباه والنظائر للسيوطي | Al-Ashbah wa al-Naza'ir | By al-Suyuti (d. 911), on legal maxims
-Al-Muqaddimah al-Hadramiyyah | المقدمة الحضرمية | Bafadl; Mukhtasar Ba Fadl | By 'Abdullah Ba Fadl al-Hadrami (d. 918)
-Hashiyat al-Bajuri | حاشية الباجوري على ابن قاسم | Bajuri | By Ibrahim al-Bajuri (d. 1276), on Fath al-Qarib
-Matn al-Zubad | متن الزبد | Al-Zubad; Zubad Ibn Raslan | A teaching poem by Ibn Raslan (d. 844)
-Al-Yaqut al-Nafis | الياقوت النفيس | | By Ahmad ibn 'Umar al-Shatiri (d. 1360)
-level: 4
 Nihayat al-Matlab | نهاية المطلب في دراية المذهب | | By Imam al-Haramayn al-Juwayni (d. 478)
 Al-Basit | البسيط | | By al-Ghazali (d. 505)
-Fath al-'Aziz | فتح العزيز شرح الوجيز | Al-'Aziz; Al-Sharh al-Kabir of al-Rafi'i | By al-Rafi'i (d. 623), on al-Ghazali's al-Wajiz
+Fath al-Wahhab | فتح الوهاب | | By Zakariyya al-Ansari (d. 926), on his own Manhaj al-Tullab
 Al-Muharrar of al-Rafi'i | المحرر للرافعي | Al-Muharrar | By al-Rafi'i (d. 623), which al-Nawawi abridged as Minhaj al-Talibin
 Kanz al-Raghibin | كنز الراغبين | Sharh al-Mahalli | By Jalal al-Din al-Mahalli (d. 864), on Minhaj al-Talibin
-Hashiyata Qalyubi wa 'Umayrah | حاشيتا قليوبي وعميرة | Qalyubi wa Umayrah | Glosses on al-Mahalli by al-Qalyubi (d. 1069) and 'Umayrah (d. 957)
-Asna al-Matalib | أسنى المطالب | | By Zakariyya al-Ansari (d. 926), on Rawd al-Talib
-Manhaj al-Tullab | منهج الطلاب | | By Zakariyya al-Ansari (d. 926), an abridgement of Minhaj al-Talibin
-Fath al-Wahhab | فتح الوهاب | | By Zakariyya al-Ansari (d. 926), on his own Manhaj al-Tullab
 Al-Bayan of al-'Imrani | البيان في مذهب الإمام الشافعي | Al-Bayan | By Yahya ibn Abi al-Khayr al-'Imrani (d. 558)
 Al-Tahdhib of al-Baghawi | التهذيب في فقه الإمام الشافعي | | By al-Baghawi (d. 516)
-Al-Minhaj al-Qawim | المنهاج القويم | | By Ibn Hajar al-Haytami (d. 974), on al-Muqaddimah al-Hadramiyyah
 Al-Iqna' of al-Mawardi | الإقناع للماوردي |  | By Abu al-Hasan al-Mawardi (d. 450) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Idah fi Manasik al-Hajj | الإيضاح في مناسك الحج والعمرة | Manasik al-Nawawi | By al-Nawawi (d. 676) | Turath library, Shafi'i fiqh (turath.io/category/16)
+Al-Hawi al-Saghir | الحاوي الصغير | | By Najm al-Din 'Abd al-Ghaffar al-Qazwini (d. 665)
+Kifayat al-Nabih | كفاية النبيه في شرح التنبيه |  | By Ibn al-Rif'ah (d. 710) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Bahr al-Madhhab | بحر المذهب |  | By Abu al-Mahasin al-Ruyani (d. 502) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Ghayat al-Bayan | غاية البيان شرح زبد ابن رسلان |  | By Shams al-Din al-Ramli (d. 1004) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Fath al-Rahman bi-Sharh Zubad Ibn Raslan | فتح الرحمن بشرح زبد ابن رسلان |  | By Shihab al-Din al-Ramli (d. 957) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Anwar li-A'mal al-Abrar | الأنوار لأعمال الأبرار |  | By Yusuf al-Ardabili (d. 799) | Turath library, Shafi'i fiqh (turath.io/category/16)
+level: 4
+Fath al-'Aziz | فتح العزيز شرح الوجيز | Al-'Aziz; Al-Sharh al-Kabir of al-Rafi'i | By al-Rafi'i (d. 623), on al-Ghazali's al-Wajiz
+Asna al-Matalib | أسنى المطالب | | By Zakariyya al-Ansari (d. 926), on Rawd al-Talib
 Al-Fatawa al-Kubra al-Fiqhiyyah | الفتاوى الكبرى الفقهية | Fatawa Ibn Hajar al-Haytami | By Ibn Hajar al-Haytami (d. 974) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Umm | الأم | Kitab al-Umm | By al-Shafi'i (d. 204)
+Al-Majmu' | المجموع شرح المهذب | Majmu Sharh al-Muhadhdhab; Majmu | By al-Nawawi (d. 676)
+Rawdat al-Talibin | روضة الطالبين | Rawdah | By al-Nawawi (d. 676)
+Tuhfat al-Muhtaj | تحفة المحتاج | Tuhfah | By Ibn Hajar al-Haytami (d. 974), on Minhaj al-Talibin
+Mughni al-Muhtaj | مغني المحتاج | | By al-Khatib al-Shirbini (d. 977), on Minhaj al-Talibin
+Nihayat al-Muhtaj | نهاية المحتاج | | By Shams al-Din al-Ramli (d. 1004), on Minhaj al-Talibin
+Fatawa al-Subki | فتاوى السبكي |  | By Taqi al-Din al-Subki (d. 756) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Rawd al-Talib | روض الطالب | | By Ibn al-Muqri (d. 837), an abridgement of Rawdat al-Talibin
+Al-Bahjah al-Wardiyyah | البهجة الوردية | Al-Bahjah | A long teaching poem of Shafi'i fiqh by Ibn al-Wardi (d. 749)
+Fatawa al-Ramli | فتاوى الرملي |  | By Shihab al-Din al-Ramli (d. 957) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Hashiyata Qalyubi wa 'Umayrah | حاشيتا قليوبي وعميرة | Qalyubi wa Umayrah | Glosses on al-Mahalli by al-Qalyubi (d. 1069) and 'Umayrah (d. 957)
 Hashiyat al-Bujayrimi | حاشية البجيرمي | Tuhfat al-Habib; Bujayrimi 'ala al-Khatib | By Sulayman al-Bujayrimi (d. 1221), on al-Khatib al-Shirbini's al-Iqna' and on Sharh al-Manhaj | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Hashiyat al-Jamal | حاشية الجمل على شرح المنهج | Futuhat al-Wahhab | By Sulayman al-Jamal (d. 1204) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Fatawa al-Nawawi | فتاوى النووي | Al-Fatawa al-Muntakhabah | By al-Nawawi (d. 676) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Idah fi Manasik al-Hajj | الإيضاح في مناسك الحج والعمرة | Manasik al-Nawawi | By al-Nawawi (d. 676) | Turath library, Shafi'i fiqh (turath.io/category/16)
-Busharat al-Karim | بشرى الكريم بشرح مسائل التعليم | Sharh al-Muqaddimah al-Hadramiyyah | By Sa'id Ba'ishn (d. 1270) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Fiqh al-Manhaji | الفقه المنهجي على مذهب الإمام الشافعي |  | By Mustafa al-Khinn, Mustafa al-Bugha and 'Ali al-Sharbaji, a modern textbook | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-level: 5
-Rawd al-Talib | روض الطالب | | By Ibn al-Muqri (d. 837), an abridgement of Rawdat al-Talibin
-Al-Bahjah al-Wardiyyah | البهجة الوردية | Al-Bahjah | A long teaching poem of Shafi'i fiqh by Ibn al-Wardi (d. 749)
-Al-Hawi al-Saghir | الحاوي الصغير | | By Najm al-Din 'Abd al-Ghaffar al-Qazwini (d. 665)
-Kifayat al-Nabih | كفاية النبيه في شرح التنبيه |  | By Ibn al-Rif'ah (d. 710) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Ghayah fi Ikhtisar al-Nihayah | الغاية في اختصار النهاية |  | By al-'Izz ibn 'Abd al-Salam (d. 660), abridging al-Juwayni's Nihayat al-Matlab | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Bahr al-Madhhab | بحر المذهب |  | By Abu al-Mahasin al-Ruyani (d. 502) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Hilyat al-'Ulama' | حلية العلماء في معرفة مذاهب الفقهاء |  | By Abu Bakr al-Shashi (d. 507) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Fatawa Ibn al-Salah | فتاوى ابن الصلاح |  | By Ibn al-Salah (d. 643) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Takmilat al-Subki 'ala al-Majmu' | تكملة السبكي على المجموع |  | By Taqi al-Din al-Subki (d. 756), continuing al-Nawawi's al-Majmu' | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Takmilat al-Muti'i 'ala al-Majmu' | تكملة المطيعي على المجموع شرح المهذب |  | By Muhammad Najib al-Muti'i (d. 1407), completing al-Majmu' | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Fatawa al-Subki | فتاوى السبكي |  | By Taqi al-Din al-Subki (d. 756) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Muhimmat | المهمات في شرح الروضة والرافعي |  | By Jamal al-Din al-Isnawi (d. 772) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Najm al-Wahhaj | النجم الوهاج في شرح المنهاج |  | By Kamal al-Din al-Damiri (d. 808) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Bidayat al-Muhtaj | بداية المحتاج في شرح المنهاج |  | By Ibn Qadi Shuhbah (d. 874) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Ghurar al-Bahiyyah | الغرر البهية في شرح البهجة الوردية |  | By Zakariyya al-Ansari (d. 926) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Fatawa al-Ramli | فتاوى الرملي |  | By Shihab al-Din al-Ramli (d. 957) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Ghayat al-Bayan | غاية البيان شرح زبد ابن رسلان |  | By Shams al-Din al-Ramli (d. 1004) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Fath al-Rahman bi-Sharh Zubad Ibn Raslan | فتح الرحمن بشرح زبد ابن رسلان |  | By Shihab al-Din al-Ramli (d. 957) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Nihayat al-Tadrib | نهاية التدريب في نظم غاية التقريب | Nazm al-'Imriti | By Sharaf al-Din al-'Imriti (d. after 989), Matn Abi Shuja' set as a poem | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Nihayat al-Zayn | نهاية الزين في إرشاد المبتدئين |  | By Nawawi al-Jawi (d. 1316) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Anwar li-A'mal al-Abrar | الأنوار لأعمال الأبرار |  | By Yusuf al-Ardabili (d. 799) | Turath library, Shafi'i fiqh (turath.io/category/16)
+level: 5
+Al-Ghayah fi Ikhtisar al-Nihayah | الغاية في اختصار النهاية |  | By al-'Izz ibn 'Abd al-Salam (d. 660), abridging al-Juwayni's Nihayat al-Matlab | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Hilyat al-'Ulama' | حلية العلماء في معرفة مذاهب الفقهاء |  | By Abu Bakr al-Shashi (d. 507) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Bidayat al-Muhtaj | بداية المحتاج في شرح المنهاج |  | By Ibn Qadi Shuhbah (d. 874) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Talkhis of Ibn al-Qass | التلخيص |  | By Abu al-'Abbas Ibn al-Qass al-Tabari (d. 335) | Turath library, Shafi'i fiqh (turath.io/category/16)
-Al-Taqrirat al-Sadidah | التقريرات السديدة في المسائل المفيدة |  | By Hasan al-Kaf, a modern Hadrami textbook | Turath library, Shafi'i fiqh (turath.io/category/16)
-level: 6
 Kitab al-Amr wa al-Nahy 'ala Ma'na al-Shafi'i | كتاب الأمر والنهي على معنى الشافعي |  | By Isma'il al-Muzani (d. 264) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Lubab fi al-Fiqh al-Shafi'i | اللباب في الفقه الشافعي |  | By Ibn al-Mahamili (d. 415) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Khilafiyyat | الخلافيات |  | By Abu Bakr al-Bayhaqi (d. 458), on the disagreements between al-Shafi'i and Abu Hanifah | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Ta'liqah of al-Qadi Husayn | التعليقة للقاضي حسين |  | By al-Qadi Husayn al-Marwarrudhi (d. 462) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Istilam | الاصطلام في الخلاف بين الإمامين الشافعي وأبي حنيفة |  | By Abu al-Muzaffar al-Sam'ani (d. 489) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Jam' wa al-Farq | الجمع والفرق |  | By Abu Muhammad al-Juwayni (d. 438) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Al-Tabsirah fi al-Waswasah | التبصرة في ترتيب أبواب التمييز بين الاحتياط والوسوسة |  | By Abu Muhammad al-Juwayni (d. 438) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Al-Ta'liqah al-Kubra of al-Tabari | التعليقة الكبرى في الفروع |  | By Abu al-Tayyib al-Tabari (d. 450) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Sharh Mushkil al-Wasit | شرح مشكل الوسيط |  | By Ibn al-Salah (d. 643) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Nihayat al-Iqdam fi Ma'akhidh al-Ahkam | نهاية الإقدام في مآخذ الأحكام |  | By Shihab al-Din al-Zanjani (d. 656) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Ta'jiz fi Ikhtisar al-Wajiz | التعجيز في اختصار الوجيز |  | By Taj al-Din Ibn Yunus al-Mawsili (d. 671) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Daqa'iq al-Minhaj | دقائق المنهاج |  | By al-Nawawi (d. 676) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Mukhtasar al-Khilafiyyat | مختصر الخلافيات للبيهقي |  | By Ibn Farah al-Ishbili (d. 699) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Tuhfat al-Labib fi Sharh al-Taqrib | تحفة اللبيب في شرح التقريب |  | By Ibn Daqiq al-'Id (d. 702) | Turath library, Shafi'i fiqh (turath.io/category/16)
-Al-Matlab al-'Ali | المطلب العالي في شرح وسيط الغزالي |  | By Ibn al-Rif'ah (d. 710) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Qada' al-Arab fi As'ilat Halab | قضاء الأرب في أسئلة حلب |  | By Taqi al-Din al-Subki (d. 756) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Tarshih al-Tawshih | ترشيح التوشيح وتوضيح الترجيح |  | By Taj al-Din al-Subki (d. 771) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Tahrir al-Masalik ila 'Umdat al-Salik | تحرير المسالك إلى عمدة السالك |  | By Ibn al-Naqib (d. 769) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Al-Hidayah ila Awham al-Kifayah | الهداية إلى أوهام الكفاية |  | By Jamal al-Din al-Isnawi (d. 772) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Masa'il al-Fiqhiyyah allati Infarada biha al-Shafi'i | المسائل الفقهية التي انفرد بها الإمام الشافعي |  | By Ibn Kathir (d. 774) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Irshad al-Faqih ila Ma'rifat Adillat al-Tanbih | إرشاد الفقيه إلى معرفة أدلة التنبيه |  | By Ibn Kathir (d. 774) | Turath library, Shafi'i fiqh (turath.io/category/16)
@@ -1681,18 +1686,25 @@ Al-Tadhkirah fi al-Fiqh al-Shafi'i | التذكرة في الفقه الشافع
 'Ujalat al-Muhtaj | عجالة المحتاج إلى توجيه المنهاج |  | By Ibn al-Mulaqqin (d. 804) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Tadrib fi al-Fiqh al-Shafi'i | التدريب في الفقه الشافعي |  | By Siraj al-Din al-Bulqini (d. 805) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Tahrir al-Fatawi | تحرير الفتاوي على التنبيه والمنهاج والحاوي |  | By Wali al-Din Ibn al-'Iraqi (d. 826) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Lubab fi al-Fiqh al-Shafi'i | اللباب في الفقه الشافعي |  | By Ibn al-Mahamili (d. 415) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Ta'liqah of al-Qadi Husayn | التعليقة للقاضي حسين |  | By al-Qadi Husayn al-Marwarrudhi (d. 462) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Istilam | الاصطلام في الخلاف بين الإمامين الشافعي وأبي حنيفة |  | By Abu al-Muzaffar al-Sam'ani (d. 489) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Nihayat al-Iqdam fi Ma'akhidh al-Ahkam | نهاية الإقدام في مآخذ الأحكام |  | By Shihab al-Din al-Zanjani (d. 656) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Ta'jiz fi Ikhtisar al-Wajiz | التعجيز في اختصار الوجيز |  | By Taj al-Din Ibn Yunus al-Mawsili (d. 671) | Turath library, Shafi'i fiqh (turath.io/category/16)
+Mukhtasar al-Khilafiyyat | مختصر الخلافيات للبيهقي |  | By Ibn Farah al-Ishbili (d. 699) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+Al-Matlab al-'Ali | المطلب العالي في شرح وسيط الغزالي |  | By Ibn al-Rif'ah (d. 710) | Turath library, Shafi'i fiqh (turath.io/category/16)
+Tahrir al-Masalik ila 'Umdat al-Salik | تحرير المسالك إلى عمدة السالك |  | By Ibn al-Naqib (d. 769) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Ikhlas al-Nawi | إخلاص الناوي في إرشاد الغاوي |  | By Isma'il Ibn al-Muqri (d. 837) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Jawahir al-'Uqud | جواهر العقود ومعين القضاة والموقعين والشهود |  | By Shams al-Din al-Minhaji al-Asyuti (d. 880), on drafting legal documents | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 I'lam al-Nabih bima Zada 'ala al-Minhaj | إعلام النبيه بما زاد عن المنهاج |  | By Ibn Qadi 'Ajlun (d. 876) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Al-Tibyan fima Yahill wa Yahrum min al-Hayawan | التبيان فيما يحل ويحرم من الحيوان |  | By Shihab al-Din Ibn al-'Imad (d. 808) | Turath library, Shafi'i fiqh (turath.io/category/16)
 Al-Ajwibah al-'Aythawiyyah | الأجوبة العيثاوية عن المسائل الطرابلسية |  | By Shihab al-Din al-'Aythawi | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Fatawa al-Khalili | فتاوى الخليلي على المذهب الشافعي |  | By Muhammad al-Khalili (d. 1147) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Siraj al-Wahhaj | السراج الوهاج على متن المنهاج |  | By Muhammad al-Zuhri al-Ghamrawi (living in 1337) | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Al-Ajwibah al-Jaliyyah | الأجوبة الجلية عن الأسئلة الشرعية |  | By Muhammad 'Abdullah al-Jurdani (d. 1331) | Turath library, Shafi'i fiqh (turath.io/category/16)
-Fiqh al-'Ibadat 'ala al-Madhhab al-Shafi'i | فقه العبادات على المذهب الشافعي |  | By Duriyyah al-'Aytah, a modern textbook | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Al-Tadhhib fi Adillat Matn al-Ghayah wa al-Taqrib | التذهيب في أدلة متن الغاية والتقريب |  | By Mustafa Dib al-Bugha, the evidence for Matn Abi Shuja' | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
-Ithaf al-Arib bi-Sharh al-Ghayah wa al-Taqrib | إتحاف الأريب بشرح الغاية والتقريب |  | By Abu al-Ma'ati al-Shabrawi, a modern commentary on Matn Abi Shuja' | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
 Mukhtasar Tuhfat al-Muhtaj | مختصر تحفة المحتاج بشرح المنهاج |  | By Mustafa Sumayt, a modern abridgment | al-Maktaba al-Shamela, Shafi'i fiqh (shamela.ws/category/16)
+level: 6
+Al-Hujjah of al-Shafi'i | الحجة للشافعي | Kitab al-Hujjah of al-Shafi'i; Al-Hujjah fi al-Madhhab al-Qadim; Al-Hujjah; Al-Hujja | By al-Shafi'i (d. 204), his old (Baghdad) school, transmitted by al-Za'farani; it has not reached us | Alukah, al-Ta'rif bi al-Shafi'iyyah wa Mu'allafatihim (alukah.net/sharia/0/6202); Durriyah al-'Aytah, Fiqh al-'Ibadat 'ala al-Madhhab al-Shafi'i, vol. 1, p. 13; Arabic Wikipedia, al-Shafi'iyyah
+
 near:
 Al-Risalah of al-Shafi'i | By al-Shafi'i, but a founding book of usul al-fiqh (legal theory), not of fiqh rulings. | Risalah of Shafii
 Ihya' 'Ulum al-Din | By al-Ghazali, but a book of spirituality and ethics rather than Shafi'i fiqh. | Ihya
@@ -1705,97 +1717,99 @@ source: Ibn Abi Ya'la, Tabaqat al-Hanabilah; Ibn Rajab, Dhayl Tabaqat al-Hanabil
 stopwords: kitab, al, of
 answers:
 level: 1
-Al-Mughni | المغني | Al-Mughni of Ibn Qudamah | By Ibn Qudamah (d. 620)
-Zad al-Mustaqni' | زاد المستقنع | Zad | By al-Hajjawi (d. 968)
+Bidayat al-'Abid wa Kifayat al-Zahid | بداية العابد وكفاية الزاهد |  | By 'Abd al-Rahman al-Ba'li (d. 1192) | Turath library, Hanbali fiqh (turath.io/category/17)
+'Umdat al-Fiqh | عمدة الفقه | Al-'Umdah | By Ibn Qudamah (d. 620)
+Akhsar al-Mukhtasarat | أخصر المختصرات | | By Ibn Balban (d. 1083)
 level: 2
 Al-Rawd al-Murbi' | الروض المربع | Rawd al-Murbi | By Mansur al-Buhuti (d. 1051), on Zad al-Mustaqni'
-'Umdat al-Fiqh | عمدة الفقه | Al-'Umdah | By Ibn Qudamah (d. 620)
+Zad al-Mustaqni' | زاد المستقنع | Zad | By al-Hajjawi (d. 968)
+Dalil al-Talib | دليل الطالب | | By Mar'i ibn Yusuf al-Karmi (d. 1033)
+Manar al-Sabil | منار السبيل | | By Ibrahim ibn Duyan (d. 1353), on Dalil al-Talib
+'Umdat al-Talib li-Nayl al-Ma'arib | عمدة الطالب لنيل المآرب |  | By Mansur al-Buhuti (d. 1051) | Turath library, Hanbali fiqh (turath.io/category/17)
+Al-Rawd al-Nadi | الروض الندي شرح كافي المبتدي |  | By Ahmad ibn 'Abdullah al-Ba'li (d. 1189) | Turath library, Hanbali fiqh (turath.io/category/17)
+Kashf al-Mukhaddarat | كشف المخدرات لشرح أخصر المختصرات |  | By 'Abd al-Rahman al-Ba'li (d. 1192) | Turath library, Hanbali fiqh (turath.io/category/17)
+Al-'Uddah Sharh al-'Umdah | العدة شرح العمدة | Al-'Uddah | By Baha' al-Din al-Maqdisi (d. 624), on 'Umdat al-Fiqh
+Nayl al-Ma'arib | نيل المآرب | | By 'Abd al-Qadir al-Taghlibi (d. 1135), on Dalil al-Talib
+Al-Madkhal ila Madhhab al-Imam Ahmad | المدخل إلى مذهب الإمام أحمد بن حنبل | Madkhal Ibn Badran | By 'Abd al-Qadir Ibn Badran (d. 1346), an introduction to the school | Turath library, Hanbali fiqh (turath.io/category/17)
+Mukhtasar al-Ifadat | مختصر الإفادات في ربع العبادات والآداب |  | By Ibn Balban (d. 1083) | Turath library, Hanbali fiqh (turath.io/category/17)
+Adab al-Mashy ila al-Salah | آداب المشي إلى الصلاة |  | By Muhammad ibn 'Abd al-Wahhab (d. 1206) | Turath library, Hanbali fiqh (turath.io/category/17)
+level: 3
+Al-Muqni' | المقنع | | By Ibn Qudamah (d. 620)
+Al-Iqna' of al-Hajjawi | الإقناع لطالب الانتفاع | Al-Iqna' | By al-Hajjawi (d. 968)
 Al-Kafi of Ibn Qudamah | الكافي في فقه الإمام أحمد | Al-Kafi fi Fiqh al-Imam Ahmad | By Ibn Qudamah (d. 620)
 Mukhtasar al-Khiraqi | مختصر الخرقي | Al-Khiraqi | By Abu al-Qasim al-Khiraqi (d. 334), the commentary on which is al-Mughni
 Al-Sharh al-Mumti' | الشرح الممتع على زاد المستقنع | | By Muhammad ibn Salih al-'Uthaymin (d. 1421), on Zad al-Mustaqni'
-level: 3
-Al-Muqni' | المقنع | | By Ibn Qudamah (d. 620)
-Kashshaf al-Qina' | كشاف القناع | | By al-Buhuti (d. 1051), on al-Iqna'
-Al-Insaf | الإنصاف | | By 'Ala' al-Din al-Mardawi (d. 885)
-Al-Furu' | الفروع | | By Ibn Muflih (d. 763)
-Muntaha al-Iradat | منتهى الإرادات | Al-Muntaha | By Ibn al-Najjar al-Futuhi (d. 972)
-Al-Iqna' of al-Hajjawi | الإقناع لطالب الانتفاع | Al-Iqna' | By al-Hajjawi (d. 968)
-Dalil al-Talib | دليل الطالب | | By Mar'i ibn Yusuf al-Karmi (d. 1033)
-Manar al-Sabil | منار السبيل | | By Ibrahim ibn Duyan (d. 1353), on Dalil al-Talib
-Al-Sharh al-Kabir of Ibn Abi 'Umar | الشرح الكبير على المقنع | Al-Sharh al-Kabir; Al-Shafi | By Shams al-Din Ibn Abi 'Umar al-Maqdisi (d. 682), on al-Muqni'
-Akhsar al-Mukhtasarat | أخصر المختصرات | | By Ibn Balban (d. 1083)
+Al-Qawa'id of Ibn Rajab | تقرير القواعد وتحرير الفوائد | Qawa'id Ibn Rajab | By Ibn Rajab (d. 795), on legal maxims
 Hashiyat al-Rawd al-Murbi' | حاشية الروض المربع | Hashiyat Ibn Qasim | By 'Abd al-Rahman ibn Qasim (d. 1392)
-Masa'il al-Imam Ahmad | مسائل الإمام أحمد | Masa'il Ahmad | The questions Ahmad (d. 241) answered, recorded by his sons and students such as Abu Dawud and Ibn Hani'
+Al-Muharrar of Majd al-Din | المحرر في الفقه | Al-Muharrar | By Majd al-Din Ibn Taymiyyah (d. 652), the grandfather of Ibn Taymiyyah
+Al-Hidayah of Abu al-Khattab | الهداية لأبي الخطاب | Hidayat Abi al-Khattab | By Abu al-Khattab al-Kalwadhani (d. 510)
+Al-Ahkam al-Sultaniyyah of Abu Ya'la | الأحكام السلطانية لأبي يعلى | | By al-Qadi Abu Ya'la (d. 458), on the law of government
+Sharh 'Umdat al-Fiqh of Ibn Taymiyyah | شرح عمدة الفقه لابن تيمية |  | By Ibn Taymiyyah (d. 728), on Ibn Qudamah's 'Umdat al-Fiqh | Turath library, Hanbali fiqh (turath.io/category/17)
+Mukhtasar al-Insaf wa al-Sharh al-Kabir | مختصر الإنصاف والشرح الكبير |  | By Muhammad ibn 'Abd al-Wahhab (d. 1206) | Turath library, Hanbali fiqh (turath.io/category/17)
 level: 4
 Sharh Muntaha al-Iradat | شرح منتهى الإرادات | Daqa'iq Uli al-Nuha | By al-Buhuti (d. 1051)
 Ghayat al-Muntaha | غاية المنتهى | | By Mar'i ibn Yusuf al-Karmi (d. 1033)
 Matalib Uli al-Nuha | مطالب أولي النهى | | By Mustafa al-Ruhaybani (d. 1243), on Ghayat al-Muntaha
 Al-Mubdi' | المبدع شرح المقنع | | By Burhan al-Din Ibn Muflih (d. 884), on al-Muqni'
-Al-Muharrar of Majd al-Din | المحرر في الفقه | Al-Muharrar | By Majd al-Din Ibn Taymiyyah (d. 652), the grandfather of Ibn Taymiyyah
-Al-Hidayah of Abu al-Khattab | الهداية لأبي الخطاب | Hidayat Abi al-Khattab | By Abu al-Khattab al-Kalwadhani (d. 510)
-Al-'Uddah Sharh al-'Umdah | العدة شرح العمدة | Al-'Uddah | By Baha' al-Din al-Maqdisi (d. 624), on 'Umdat al-Fiqh
-Nayl al-Ma'arib | نيل المآرب | | By 'Abd al-Qadir al-Taghlibi (d. 1135), on Dalil al-Talib
-Al-Jami' of al-Khallal | الجامع لعلوم الإمام أحمد | Al-Jami' li-'Ulum al-Imam Ahmad | Ahmad's rulings gathered by Abu Bakr al-Khallal (d. 311)
-Al-Qawa'id of Ibn Rajab | تقرير القواعد وتحرير الفوائد | Qawa'id Ibn Rajab | By Ibn Rajab (d. 795), on legal maxims
 Al-Ikhtiyarat al-Fiqhiyyah | الاختيارات الفقهية | | The legal choices of Ibn Taymiyyah (d. 728), gathered by 'Ala' al-Din al-Ba'li (d. 803)
-Al-Ahkam al-Sultaniyyah of Abu Ya'la | الأحكام السلطانية لأبي يعلى | | By al-Qadi Abu Ya'la (d. 458), on the law of government
-Sharh 'Umdat al-Fiqh of Ibn Taymiyyah | شرح عمدة الفقه لابن تيمية |  | By Ibn Taymiyyah (d. 728), on Ibn Qudamah's 'Umdat al-Fiqh | Turath library, Hanbali fiqh (turath.io/category/17)
-Al-Madkhal ila Madhhab al-Imam Ahmad | المدخل إلى مذهب الإمام أحمد بن حنبل | Madkhal Ibn Badran | By 'Abd al-Qadir Ibn Badran (d. 1346), an introduction to the school | Turath library, Hanbali fiqh (turath.io/category/17)
-Adab al-Mashy ila al-Salah | آداب المشي إلى الصلاة |  | By Muhammad ibn 'Abd al-Wahhab (d. 1206) | Turath library, Hanbali fiqh (turath.io/category/17)
-level: 5
-Al-Mustaw'ib | المستوعب | | By Muhammad ibn 'Abdillah al-Samurri (d. 616)
+Al-Mughni | المغني | Al-Mughni of Ibn Qudamah | By Ibn Qudamah (d. 620)
+Kashshaf al-Qina' | كشاف القناع | | By al-Buhuti (d. 1051), on al-Iqna'
+Al-Insaf | الإنصاف | | By 'Ala' al-Din al-Mardawi (d. 885)
+Al-Furu' | الفروع | | By Ibn Muflih (d. 763)
+Muntaha al-Iradat | منتهى الإرادات | Al-Muntaha | By Ibn al-Najjar al-Futuhi (d. 972)
+Al-Sharh al-Kabir of Ibn Abi 'Umar | الشرح الكبير على المقنع | Al-Sharh al-Kabir; Al-Shafi | By Shams al-Din Ibn Abi 'Umar al-Maqdisi (d. 682), on al-Muqni'
 Al-Ri'ayah al-Kubra | الرعاية الكبرى | Al-Ri'ayah | By Ibn Hamdan (d. 695)
 Al-Tanqih al-Mushbi' | التنقيح المشبع | Al-Tanqih | By al-Mardawi (d. 885)
-Al-Tadhkirah of Ibn 'Aqil | التذكرة في الفقه لابن عقيل | | By Ibn 'Aqil (d. 513)
+Mukhtasar al-Fatawa al-Misriyyah | مختصر الفتاوى المصرية |  | By Badr al-Din al-Ba'li (d. 778), abridging Ibn Taymiyyah's Egyptian fatwas | Turath library, Hanbali fiqh (turath.io/category/17)
+Masa'il al-Imam Ahmad | مسائل الإمام أحمد | Masa'il Ahmad | The questions Ahmad (d. 241) answered, recorded by his sons and students such as Abu Dawud and Ibn Hani'
 Sharh al-Zarkashi 'ala Mukhtasar al-Khiraqi | شرح الزركشي على مختصر الخرقي |  | By Shams al-Din al-Zarkashi (d. 772) | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Mumti' fi Sharh al-Muqni' | الممتع في شرح المقنع |  | By Zayn al-Din Ibn al-Munajja (d. 695) | Turath library, Hanbali fiqh (turath.io/category/17)
+Al-Ri'ayah al-Sughra | الرعاية الصغرى في الفقه |  | By Ibn Hamdan al-Harrani (d. 695) | Turath library, Hanbali fiqh (turath.io/category/17)
+Sifat al-Mufti wa al-Mustafti | صفة المفتي والمستفتي |  | By Ibn Hamdan al-Harrani (d. 695) | Turath library, Hanbali fiqh (turath.io/category/17)
+Hashiyat al-Khalwati | حاشية الخلوتي على منتهى الإرادات |  | By Muhammad al-Khalwati (d. 1088) | Turath library, Hanbali fiqh (turath.io/category/17)
+Hashiyat Ibn Qa'id | حاشية ابن قائد على منتهى الإرادات |  | By 'Uthman Ibn Qa'id al-Najdi (d. 1097) | Turath library, Hanbali fiqh (turath.io/category/17)
+level: 5
+Al-Mustaw'ib | المستوعب | | By Muhammad ibn 'Abdillah al-Samurri (d. 616)
+Al-Tadhkirah of Ibn 'Aqil | التذكرة في الفقه لابن عقيل | | By Ibn 'Aqil (d. 513)
 Masa'il al-Imam Ahmad riwayat Abi Dawud | مسائل الإمام أحمد رواية أبي داود السجستاني | Masa'il Abi Dawud | Ahmad's answers recorded by Abu Dawud al-Sijistani (d. 275) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
 Masa'il al-Imam Ahmad riwayat 'Abdullah | مسائل الإمام أحمد رواية ابنه عبد الله | Masa'il 'Abdullah ibn Ahmad | Ahmad's answers recorded by his son 'Abdullah (d. 290) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
 Masa'il al-Imam Ahmad riwayat Salih | مسائل الإمام أحمد رواية ابنه أبي الفضل صالح | Masa'il Salih ibn Ahmad | Ahmad's answers recorded by his son Salih (d. 266) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
-Al-Ri'ayah al-Sughra | الرعاية الصغرى في الفقه |  | By Ibn Hamdan al-Harrani (d. 695) | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Minah al-Shafiyat | المنح الشافيات بشرح مفردات الإمام أحمد |  | By Mansur al-Buhuti (d. 1051), on the positions only Ahmad held | Turath library, Hanbali fiqh (turath.io/category/17)
-level: 6
 Kitab al-Ashribah of Ahmad | الأشربة لأحمد بن حنبل | Al-Ashribah | By Ahmad ibn Hanbal (d. 241), on drinks | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
+Al-Ta'liqah al-Kabirah | التعليقة الكبيرة |  | By al-Qadi Abu Ya'la ibn al-Farra' (d. 458) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
+Al-Riwayatayn wa al-Wajhayn | الروايتين والوجهين |  | By al-Qadi Abu Ya'la ibn al-Farra' (d. 458) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
+Al-Muqni' fi Sharh Mukhtasar al-Khiraqi | المقنع في شرح مختصر الخرقي |  | By Abu 'Ali Ibn al-Banna (d. 471) | Turath library, Hanbali fiqh (turath.io/category/17)
+Al-Madhhab al-Ahmad | المذهب الأحمد في مذهب الإمام أحمد |  | By Ibn al-Jawzi (d. 597) | Turath library, Hanbali fiqh (turath.io/category/17)
+Dar' al-Lawm wa al-Daym | درء اللوم والضيم في صوم يوم الغيم |  | By Ibn al-Jawzi (d. 597), on fasting a cloudy thirtieth of Sha'ban | Turath library, Hanbali fiqh (turath.io/category/17)
+'Umdat al-Hazim | عمدة الحازم في الزوائد على مختصر أبي القاسم |  | By Ibn Qudamah (d. 620) | Turath library, Hanbali fiqh (turath.io/category/17)
+Sharh al-Muqni' of Baha' al-Din | شرح المقنع لبهاء الدين المقدسي |  | By Baha' al-Din al-Maqdisi (d. 624) | Turath library, Hanbali fiqh (turath.io/category/17)
+Al-Masa'il al-Mardiniyyah | المسائل الماردينية |  | By Ibn Taymiyyah (d. 728) | Turath library, Hanbali fiqh (turath.io/category/17)
+Naqd Maratib al-Ijma' | نقد مراتب الإجماع |  | By Ibn Taymiyyah (d. 728), on Ibn Hazm's Maratib al-Ijma' | Turath library, Hanbali fiqh (turath.io/category/17)
+Al-Nukat wa al-Fawa'id al-Saniyyah | النكت والفوائد السنية على مشكل المحرر |  | By Shams al-Din Ibn Muflih (d. 763) | Turath library, Hanbali fiqh (turath.io/category/17)
+Al-Istikhraj li-Ahkam al-Kharaj | الاستخراج لأحكام الخراج |  | By Ibn Rajab (d. 795), on land tax | Turath library, Hanbali fiqh (turath.io/category/17)
+Fath Wahhab al-Ma'arib | فتح وهاب المآرب على دليل الطالب |  | By Ibn 'Awad al-Mardawi | Turath library, Hanbali fiqh (turath.io/category/17)
 Kitab al-Salah of Ahmad | الصلاة لأحمد بن حنبل | Risalat al-Salah | Attributed to Ahmad ibn Hanbal (d. 241) | Turath library, Hanbali fiqh (turath.io/category/17)
 Masa'il al-Imam Ahmad wa Ishaq ibn Rahawayh | مسائل الإمام أحمد وإسحاق بن راهويه | Masa'il al-Kawsaj | Recorded by Ishaq ibn Mansur al-Kawsaj (d. 251) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
 Masa'il Harb al-Kirmani | مسائل حرب الكرماني |  | Recorded by Harb ibn Isma'il al-Kirmani (d. 280) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
 Juz' fi Masa'il 'an Ahmad ibn Hanbal | جزء في مسائل عن أبي عبد الله أحمد بن حنبل |  | By Abu al-Qasim al-Baghawi (d. 317) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
 Al-Irshad ila Sabil al-Rashad | الإرشاد إلى سبيل الرشاد |  | By Abu 'Ali ibn Abi Musa al-Hashimi (d. 428) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
-Al-Ta'liqah al-Kabirah | التعليقة الكبيرة |  | By al-Qadi Abu Ya'la ibn al-Farra' (d. 458) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
-Al-Riwayatayn wa al-Wajhayn | الروايتين والوجهين |  | By al-Qadi Abu Ya'la ibn al-Farra' (d. 458) | al-Maktaba al-Shamela, Hanbali fiqh (shamela.ws/category/17)
-Al-Muqni' fi Sharh Mukhtasar al-Khiraqi | المقنع في شرح مختصر الخرقي |  | By Abu 'Ali Ibn al-Banna (d. 471) | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Intisar fi al-Masa'il al-Kibar | الانتصار في المسائل الكبار |  | By Abu al-Khattab al-Kalwadhani (d. 510) | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Masa'il allati Halafa 'alayha Ahmad | المسائل التي حلف عليها أحمد بن حنبل |  | By Abu al-Husayn Ibn Abi Ya'la (d. 526) | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Mufradat of Ibn al-Zaghuni | المفردات لابن الزاغوني |  | By Ibn al-Zaghuni (d. 527) | Turath library, Hanbali fiqh (turath.io/category/17)
-Al-Madhhab al-Ahmad | المذهب الأحمد في مذهب الإمام أحمد |  | By Ibn al-Jawzi (d. 597) | Turath library, Hanbali fiqh (turath.io/category/17)
-Dar' al-Lawm wa al-Daym | درء اللوم والضيم في صوم يوم الغيم |  | By Ibn al-Jawzi (d. 597), on fasting a cloudy thirtieth of Sha'ban | Turath library, Hanbali fiqh (turath.io/category/17)
-'Umdat al-Hazim | عمدة الحازم في الزوائد على مختصر أبي القاسم |  | By Ibn Qudamah (d. 620) | Turath library, Hanbali fiqh (turath.io/category/17)
-Sharh al-Muqni' of Baha' al-Din | شرح المقنع لبهاء الدين المقدسي |  | By Baha' al-Din al-Maqdisi (d. 624) | Turath library, Hanbali fiqh (turath.io/category/17)
-Sifat al-Mufti wa al-Mustafti | صفة المفتي والمستفتي |  | By Ibn Hamdan al-Harrani (d. 695) | Turath library, Hanbali fiqh (turath.io/category/17)
-Al-Masa'il al-Mardiniyyah | المسائل الماردينية |  | By Ibn Taymiyyah (d. 728) | Turath library, Hanbali fiqh (turath.io/category/17)
-Naqd Maratib al-Ijma' | نقد مراتب الإجماع |  | By Ibn Taymiyyah (d. 728), on Ibn Hazm's Maratib al-Ijma' | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Wajiz fi al-Fiqh of al-Dujayli | الوجيز في الفقه على مذهب الإمام أحمد |  | By al-Husayn ibn Yusuf al-Dujayli (d. 732) | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Munawwar fi Rajih al-Muharrar | المنور في راجح المحرر |  | By Taqi al-Din al-Adami | Turath library, Hanbali fiqh (turath.io/category/17)
-Al-Nukat wa al-Fawa'id al-Saniyyah | النكت والفوائد السنية على مشكل المحرر |  | By Shams al-Din Ibn Muflih (d. 763) | Turath library, Hanbali fiqh (turath.io/category/17)
-Mukhtasar al-Fatawa al-Misriyyah | مختصر الفتاوى المصرية |  | By Badr al-Din al-Ba'li (d. 778), abridging Ibn Taymiyyah's Egyptian fatwas | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Muqarrar 'ala Abwab al-Muharrar | المقرر على أبواب المحرر |  | By Yusuf ibn Majid al-Maqdisi | Turath library, Hanbali fiqh (turath.io/category/17)
-Al-Istikhraj li-Ahkam al-Kharaj | الاستخراج لأحكام الخراج |  | By Ibn Rajab (d. 795), on land tax | Turath library, Hanbali fiqh (turath.io/category/17)
 Tuhfat al-Raki' wa al-Sajid | تحفة الراكع والساجد بأحكام المساجد |  | By Abu Bakr al-Jura'i (d. 883), on mosques | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Manhaj al-Sahih | المنهج الصحيح في الجمع بين ما في المقنع والتنقيح |  | By Shihab al-Din al-'Askari | Turath library, Hanbali fiqh (turath.io/category/17)
-'Umdat al-Talib li-Nayl al-Ma'arib | عمدة الطالب لنيل المآرب |  | By Mansur al-Buhuti (d. 1051) | Turath library, Hanbali fiqh (turath.io/category/17)
-Mukhtasar al-Ifadat | مختصر الإفادات في ربع العبادات والآداب |  | By Ibn Balban (d. 1083) | Turath library, Hanbali fiqh (turath.io/category/17)
-Hashiyat al-Khalwati | حاشية الخلوتي على منتهى الإرادات |  | By Muhammad al-Khalwati (d. 1088) | Turath library, Hanbali fiqh (turath.io/category/17)
-Hashiyat Ibn Qa'id | حاشية ابن قائد على منتهى الإرادات |  | By 'Uthman Ibn Qa'id al-Najdi (d. 1097) | Turath library, Hanbali fiqh (turath.io/category/17)
 Hidayat al-Raghib | هداية الراغب لشرح عمدة الطالب |  | By 'Uthman Ibn Qa'id al-Najdi (d. 1097) | Turath library, Hanbali fiqh (turath.io/category/17)
 Maslak al-Raghib | مسلك الراغب لشرح دليل الطالب |  | By Ibrahim al-'Awfi al-Salihi | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Fawakih al-'Adidah | الفواكه العديدة في المسائل المفيدة |  | By Ahmad al-Manqur (d. 1125) | Turath library, Hanbali fiqh (turath.io/category/17)
-Fath Wahhab al-Ma'arib | فتح وهاب المآرب على دليل الطالب |  | By Ibn 'Awad al-Mardawi | Turath library, Hanbali fiqh (turath.io/category/17)
-Al-Rawd al-Nadi | الروض الندي شرح كافي المبتدي |  | By Ahmad ibn 'Abdullah al-Ba'li (d. 1189) | Turath library, Hanbali fiqh (turath.io/category/17)
-Bidayat al-'Abid wa Kifayat al-Zahid | بداية العابد وكفاية الزاهد |  | By 'Abd al-Rahman al-Ba'li (d. 1192) | Turath library, Hanbali fiqh (turath.io/category/17)
-Kashf al-Mukhaddarat | كشف المخدرات لشرح أخصر المختصرات |  | By 'Abd al-Rahman al-Ba'li (d. 1192) | Turath library, Hanbali fiqh (turath.io/category/17)
-Mukhtasar al-Insaf wa al-Sharh al-Kabir | مختصر الإنصاف والشرح الكبير |  | By Muhammad ibn 'Abd al-Wahhab (d. 1206) | Turath library, Hanbali fiqh (turath.io/category/17)
 Al-Fawa'id al-Muntakhabat | الفوائد المنتخبات في شرح أخصر المختصرات |  | By 'Uthman Ibn Jami' (d. 1240) | Turath library, Hanbali fiqh (turath.io/category/17)
 Hashiyat al-Labadi | حاشية اللبدي على نيل المآرب |  | By 'Abd al-Ghani al-Labadi (d. 1319) | Turath library, Hanbali fiqh (turath.io/category/17)
+level: 6
+Al-Shafi of Ghulam al-Khallal | الشافي لغلام الخلال | Al-Shafi fi al-Fiqh; Shafi of Ghulam al-Khallal | By Abu Bakr 'Abd al-'Aziz Ghulam al-Khallal (d. 363), about eighty parts; lost apart from a fragment, known through quotations by Abu Ya'la, Ibn Taymiyyah, Ibn Rajab and al-Mardawi | Al-Zirikli, al-A'lam (s.v. Ghulam al-Khallal); Ibn Abi Ya'la, Tabaqat al-Hanabilah, as cited in Arabic Wikipedia (Ghulam al-Khallal); Abu Hamzah Ma'mun, introduction to the fragment of al-Shafi fi al-Fiqh (2022)
+Al-Jami' of al-Khallal | الجامع لعلوم الإمام أحمد | Al-Jami' li-'Ulum al-Imam Ahmad | Ahmad's rulings gathered by Abu Bakr al-Khallal (d. 311)
+
 near:
 Al-Muhalla | By Ibn Hazm, a Zahiri, not a Hanbali. | Muhalla
 Bulugh al-Maram | A collection of legal hadith by Ibn Hajar, a Shafi'i, not a book of Hanbali fiqh. | Bulugh

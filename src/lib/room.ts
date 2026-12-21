@@ -346,6 +346,8 @@ export function submit(s: RoomState, playerId: string, text: string, question: Q
   const verdict = validateAnswer(question, input);
   if (verdict.status === "accepted") return { kind: "done", state: rightAnswer(s, playerId, verdict.answer, false, now, now) };
   if (verdict.status === "empty") return { kind: "ignored" };
+  // Several books share the name: the player must say which, so it is a wrong try, not checked.
+  if (verdict.status === "ambiguous") return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: `More than one book has this name. Add the author: ${verdict.answers.map((a) => a.text).join(" / ")}.` }, now) };
   if (verdict.status === "rejected" && verdict.nearMiss) return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: verdict.nearMiss.note }, now) };
   const entries = { ...s.entries, [playerId]: { ...e, checking: { text: input, sentAt: now } } };
   return { kind: "check", text: input, state: bump(s, { entries }) };

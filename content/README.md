@@ -73,7 +73,9 @@ are plausible wrong answers that get an explanation instead of points.
 book of fiqh") accepts everything its narrower questions list ("name a Hanafi book…"). Included
 answers keep their own ids and sources and are level 5 or rarer there (an answer the general
 question should rank higher must be listed in it), unless a level follows the question's id:
-`include: quran-qurra=4` puts every included answer at level 4 exactly. Includes do not chain.
+`include: quran-qurra=4` puts every included answer at level 4 exactly, and `@answer-id=3` after a
+question's id puts that one included answer at level 3 (`include: books-hanafi @nur-al-idah=1`).
+Includes do not chain.
 
 **Book lists from the catalogues.** The answers to the book questions (books of a school or a
 genre, and the books of al-Ghazali, al-Suyuti, Ibn Taymiyyah and Ibn al-Qayyim) were checked
