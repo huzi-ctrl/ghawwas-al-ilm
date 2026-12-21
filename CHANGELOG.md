@@ -14,6 +14,16 @@ detail.
   fiqh and Hanafi book questions (level 6, next to its commentary). Checked against three
   independent sources, named in the entry (Ençakar's 2017 article, Hajji Khalifah's Kashf al-Zunun,
   and an edited Hanafi text quoting it); not flagged `?`, as the owner asked for no separate review.
+- Rarity: too many answers sat at level 6 (Shaykh al-Islam), e.g. 236 of 506 on `books-fiqh`. Books
+  whose author is a household name in their school (al-Shaybani, al-Nawawi, Ibn Taymiyyah, Ibn
+  'Abidin and so on) moved from level 6 to 5, because people who have studied an author's works
+  will know them: 117 answers across `books-hanafi`, `-maliki`, `-shafii`, `-hanbali`,
+  `hadith-commentaries`, `books-rijal` and `arabic-grammar-books` (`books-fiqh` follows, as it
+  borrows from the schools). The author list was my judgement, not a measurement: **a reviewer should
+  check these levels.** `books-suyuti` is unchanged (every answer is by al-Suyuti).
+  This edits the levels set earlier; it is flagged here as a reversal of earlier grading.
+- `npm run bank` now warns when level 6 is the largest level of a question, or 30% or more of its
+  answers (it still builds; the warning only points at lists to look at again).
 
 ## 20 December 2026: the checker's explanations in Arabic
 
