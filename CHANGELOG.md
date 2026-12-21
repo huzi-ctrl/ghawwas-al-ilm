@@ -10,6 +10,10 @@ detail.
   because the typo allowance for a long name could all be spent on the one word that tells two
   books apart. For names of two or more words, each word must now be a close typo of its own
   counterpart (`wordsAreClose` in `src/lib/validation.ts`); ordinary typos still pass.
+- Content: "Mukhtasar al-Karkhi" (the Hanafi text by al-Karkhi, d. 340 AH) is now an answer to the
+  fiqh and Hanafi book questions (level 6, next to its commentary). Checked against three
+  independent sources, named in the entry (Ençakar's 2017 article, Hajji Khalifah's Kashf al-Zunun,
+  and an edited Hanafi text quoting it); not flagged `?`, as the owner asked for no separate review.
 
 ## 20 December 2026: the checker's explanations in Arabic
 

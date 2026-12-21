@@ -113,8 +113,11 @@ describe("typos and plurals", () => {
   });
 
   it("does not let a long name spend its typos on the word that tells books apart", () => {
-    // "Mukhtasar al-Karkhi" is a different book from "Mukhtasar al-Far'i" (Jami' al-Ummahat).
-    expect(accepted("books-fiqh", "Mukhtasar Al Karkhi")).toBe(null);
+    // "Mukhtasar al-Karkhi" (Hanafi) is a different book from "Mukhtasar al-Far'i" (Jami' al-Ummahat).
+    expect(accepted("books-fiqh", "Mukhtasar al-Karkhy")).toBe("Mukhtasar al-Karkhi");
+    expect(accepted("books-fiqh", "Mukhtasar Al Karkhi")).not.toBe("Jami' al-Ummahat");
+    expect(accepted("books-fiqh", "Mukhtasar Al Karkhi")).toBe("Mukhtasar al-Karkhi");
+    expect(accepted("books-fiqh", "Mukhtasar al-Far'i")).toBe("Jami' al-Ummahat");
     expect(accepted("books-fiqh", "Mukhtasar al-Quduri")).toBe("Mukhtasar al-Quduri");
     expect(accepted("books-fiqh", "Mukhtasar al-Qudori")).toBe("Mukhtasar al-Quduri");
   });
