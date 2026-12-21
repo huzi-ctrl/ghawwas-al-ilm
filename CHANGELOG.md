@@ -145,7 +145,6 @@ detail.
   and +5 (`SPEED_BONUS`). When everyone has answered, or the time is up, everyone's answers are
   shown for 8 seconds (the host can move on sooner); after the last question the highest total
   wins (ties are shared).
-- **Wording**: Changed “right answers” to “correct answers” in the Halaqa instructions.
 - **Settings in the lobby**, chosen by the host: 5, 10 or 15 questions; 20, 30, 45 or 60 seconds
   a question; all questions or easy ones only. A new room starts from the maker's own mode.
 - Others' answers stay hidden until the question is over; the players list shows only who is
@@ -154,6 +153,10 @@ detail.
 - Files: `src/lib/room.ts` (rules, rewritten, with tests), `worker/room.ts`,
   `src/lib/roomClient.ts`, `src/components/screens/RoomScreen.tsx`, the room strings and the
   privacy text. Rooms saved by the old game are dropped (they were forgotten within the hour anyway).
+
+## 19 December 2026: Halaqa wording changed from "right answers" to "correct answers"
+
+- Changed “right answers” to “correct answers” in the Halaqa instructions.
 
 ## 19 December 2026: the dive stays in view when the iPhone keyboard opens
 
