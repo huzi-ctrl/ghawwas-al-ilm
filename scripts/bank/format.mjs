@@ -198,11 +198,20 @@ export function resolveIncludes(questions, errors) {
         continue;
       }
       const skip = new Set(rest.filter((r) => r.startsWith("-")).map((r) => r.slice(1)));
+      // "@nur-al-idah=1": that one included answer sits at that level here, as the owners chose.
+      const only = new Map();
+      for (const r of rest.filter((r) => r.startsWith("@"))) {
+        const [oid, olevel] = r.slice(1).split("=");
+        const n = Number(olevel);
+        if (!(Number.isInteger(n) && n >= 1 && n <= 6)) errors.push(`${q.id}: include level "${olevel}" for ${oid} is not 1 to 6`);
+        else only.set(oid, n);
+      }
       const source = byId.get(sourceId);
       if (!source) {
         errors.push(`${q.id}: include names an unknown question "${sourceId}"`);
         continue;
       }
+      for (const id of only.keys()) if (!source.answers.some((a) => a.id === id)) errors.push(`${q.id}: include sets the level of "${id}", which ${sourceId} does not have`);
       for (const id of skip) if (!source.answers.some((a) => a.id === id)) errors.push(`${q.id}: include skips "${id}", which ${sourceId} does not have`);
       for (const a of source.answers) {
         if (a.from || skip.has(a.id)) continue;
@@ -212,7 +221,7 @@ export function resolveIncludes(questions, errors) {
           errors.push(`${q.id}: included answer id "${a.id}" from ${sourceId} clashes with one of its own`);
           continue;
         }
-        q.answers.push({ ...a, level: level ?? Math.max(a.level, INCLUDED_MIN_LEVEL), from: sourceId });
+        q.answers.push({ ...a, level: only.get(a.id) ?? level ?? Math.max(a.level, INCLUDED_MIN_LEVEL), from: sourceId });
         keys.forEach((k) => taken.add(k));
         ids.add(a.id);
       }

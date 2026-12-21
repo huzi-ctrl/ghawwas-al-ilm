@@ -129,6 +129,18 @@ describe("typos and plurals", () => {
     expect(validateAnswer(q("books-hanafi"), "Mukhtasar al-Quduri")).toMatchObject({ status: "accepted", answer: { level: 1 } });
   });
 
+  it("grades the fiqh books by curriculum and authority", () => {
+    const level = (input: string) => {
+      const r = validateAnswer(q("books-fiqh"), input);
+      return r.status === "accepted" ? r.answer.level : null;
+    };
+    expect(level("Nur al-Idah")).toBe(1); // a first primer, borrowed from the Hanafi list
+    expect(level("Fath al-Qarib")).toBe(2);
+    expect(level("Fath al-Qadir")).toBe(3);
+    expect(level("Radd al-Muhtar")).toBe(4);
+    expect(level("Al-'Utbiyyah")).toBe(6);
+  });
+
   it("accepts plurals of English answers", () => {
     expect(accepted("arabic-english-loanwords", "jars")).toBe("Jar");
     expect(accepted("quran-animals", "flies")).toBe("Fly");

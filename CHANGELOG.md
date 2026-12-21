@@ -25,6 +25,15 @@ detail.
     and so on) moved from level 6 to 5 in `hadith-commentaries`, `books-rijal` and
     `arabic-grammar-books` (35 answers). The author list was my judgement: **a reviewer should check.**
   - Both edit levels set earlier; flagged here as a reversal of earlier grading.
+- `books-fiqh`: the 509 answers regraded by curriculum and fatwa authority, as set out in the
+  owner's audit (112 moves): Layman 4 → 19, Student 13 → 31, Scholar 15 → 41, Mufti 14 → 39,
+  Grand Mufti 459 → 373, Shaykh al-Islam 4 → 6 (al-Wadihah of Ibn Habib and al-'Utbiyyah join the
+  lost books). Primers (Nur al-Idah, Safinat al-Naja, Matn Abi Shuja') are now level 1; Radd
+  al-Muhtar, al-Mughni, al-Majmu' and al-Mudawwanah level 4. The audit came from an AI research
+  report built on study-guide pages (SeekersGuidance and similar), **a qualified reviewer should
+  check the levels.** The four school questions keep their own levels. To do this the bank format
+  gained `include: books-hanafi @nur-al-idah=1` (one included answer at its own level); documented
+  in `content/README.md`. Reverses earlier gradings; flagged here.
 - `npm run bank` now warns when level 6 is the largest level of a question, or 30% or more of its
   answers (it still builds; the warning only points at lists to look at again).
 

@@ -309,7 +309,8 @@ describe("answers borrowed from other questions (include lines)", () => {
   it("makes borrowed answers rare in the question that borrows them, and marks where they came from", () => {
     for (const q of QUESTIONS) {
       for (const a of q.answers.filter((x) => x.from)) {
-        expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
+        // books-fiqh grades each borrowed book itself (`@id=level` in its include).
+        if (q.id !== "books-fiqh") expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
         expect(getQuestion(a.from!)?.answers.some((s) => s.id === a.id), `${q.id}/${a.id} from ${a.from}`).toBe(true);
       }
     }
