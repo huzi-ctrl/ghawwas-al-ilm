@@ -71,6 +71,7 @@ describe("question bank integrity", () => {
       "scholars-shafii:ibnhajar", // al-'Asqalani and al-Haytami
       "history-abbasid-caliphs:rashid", // Harun al-Rashid and al-Rashid billah
       "arabic-numbers:خمس", "arabic-numbers:عشر", // unvowelled: five or a fifth, ten or a tenth
+      "books-fiqh:hujjah", // al-Shaybani's al-Hujjah 'ala Ahl al-Madinah and al-Shafi'i's lost al-Hujjah
     ]);
     for (const q of QUESTIONS) {
       const index = indexQuestion(q);
