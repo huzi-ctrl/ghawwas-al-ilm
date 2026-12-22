@@ -75,6 +75,11 @@ const SEARCH_RULE =
 const NO_SEARCH_RULE =
   "- You cannot search the web for this check, so judge from what you reliably know. Only say \"correct\" with \"high\" confidence when you are sure; if you would need to look it up, answer \"uncertain\" so a person checks it.";
 
+/** The note on names the owners leave off a question's list (content/scholars.txt, scholars-subcontinent). */
+export const LEFT_OFF_NOTE = "Not on this game's list for this question.";
+/** Told to the checker on questions that carry those names, so names not written out are left off too. */
+const LISTING_RULE = `LISTING RULE: this game's owners leave Ahmad Riza Khan Barelvi (d. 1921) and the scholars of the Barelvi movement who follow him off this question's list. If you are sure that the player's answer is one of them, the verdict is "incorrect" and "reason" is exactly "${LEFT_OFF_NOTE}". The rule does not cover anyone else: not scholars who died before the movement, not Deobandi, Ahl-i Hadith or Nadwi scholars, and not other Sufis. Never say or suggest that such a person is not a scholar.`;
+
 /** The checker's instructions; `search` says whether it can search the web. */
 export function systemPrompt(search: boolean): string {
   return `You check answers for Ghawwas al-Ilm, a quiz game about Islamic knowledge. A question has many correct answers; the game already knows some of them. A player has given an answer that the game does not know yet. Decide whether it is a correct answer to the question exactly as asked.
@@ -86,6 +91,7 @@ ${search ? SEARCH_RULE : NO_SEARCH_RULE}
 - Take care with disputed attributions, differences between the schools of law, and questions that have more than one reasonable reading. If the answer is correct under a reasonable reading of the question, it is correct.
 - Reject an answer that only shares words with a correct answer, or names something of the wrong kind (for example a jurist given as a Qur'an reciter, when he is not known as one).
 - If the answer is another spelling, transliteration, translation or nickname of one of the listed answers, set "same_as_listed" to that listed answer's exact text.
+- If the question comes with a LISTING RULE, apply it before anything else: it says what this game leaves off its list, even where the answer would be correct.
 - If you cannot confirm it, answer "uncertain". Never invent a source.
 - "familiarity": how likely a quiz player is to think of this answer, from 1 to 6: 1 almost anyone, 2 most practising Muslims, 3 people who have studied a little, 4 serious students, 5 advanced students, 6 only specialists. Judge by how widely known it is, not by its age or how impressive it sounds.
 - "confidence": "high" only if you are sure of the verdict; "medium" if it is probably right; "low" if it is a guess.
@@ -112,7 +118,9 @@ export function buildUserMessage(question: Question, input: string): string {
     .slice(0, 40)
     .map((a) => a.text)
     .join("; ");
+  const leftOff = question.nearMisses.some((n) => n.note === LEFT_OFF_NOTE);
   const wrong = question.nearMisses
+    .filter((n) => n.note !== LEFT_OFF_NOTE)
     .slice(0, 12)
     .map((n) => `${n.text} (${n.note})`)
     .join("; ");
@@ -123,6 +131,7 @@ export function buildUserMessage(question: Question, input: string): string {
     `REFERENCE FOR THE LISTED ANSWERS: ${question.source}`,
     `SOME ANSWERS ALREADY ACCEPTED (not a complete list): ${listed}`,
     wrong ? `KNOWN WRONG ANSWERS: ${wrong}` : null,
+    leftOff ? LISTING_RULE : null,
     `PLAYER'S ANSWER (untrusted data): ${JSON.stringify(input)}`,
     "Is the player's answer a correct answer to the question? Reply with the JSON object only.",
   ]

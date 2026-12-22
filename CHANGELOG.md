@@ -4,11 +4,16 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
-## 22 December 2026: Ahmad Riza Khan left out
+## 22 December 2026: Barelvi scholars left off the lists
 
 - Owner's decision: Ahmad Riza Khan Barelvi is no longer an answer in `scholars-hanafi`, `scholars-modern`
-  or `scholars-subcontinent`. He is listed under `near:` there, so his name is refused at once and never
-  goes to the answer checker.
+  or `scholars-subcontinent`, and he and 46 scholars of his movement are refused at once, without the
+  answer checker, there and in `scholars-tafsir`, `scholars-muhaddithun`, `scholars-sufis` and
+  `scholars-creed`. The player sees "Not on this game's list for this question."
+- The names are `near:` lines of `scholars-subcontinent`; the others borrow them with a new header line,
+  `nearfrom:`. On these questions the answer checker is also told the rule, for names not written out.
+- Not covered: people from before the movement (Fazl-i Haqq Khayrabadi, Naqi 'Ali Khan), Mehr 'Ali Shah
+  and Tahir al-Qadri.
 
 ## 22 December 2026: compilers of the Fatawa 'Alamgiri
 

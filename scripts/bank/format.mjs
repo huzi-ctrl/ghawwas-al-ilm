@@ -50,7 +50,7 @@ const list = (s, sep) =>
 
 const keywords = (s) => list(s, ";").map((group) => list(group, "+"));
 
-const HEADER_KEYS = new Set(["category", "prompt", "ar", "difficulty", "source", "note", "stopwords", "strict", "include"]);
+const HEADER_KEYS = new Set(["category", "prompt", "ar", "difficulty", "source", "note", "stopwords", "strict", "include", "nearfrom"]);
 
 /** Parses one category file into question objects; `unjudged` lists questions without level lines. */
 export function parseCategoryFile(text, category, file = `${category}.txt`) {
@@ -155,6 +155,7 @@ export function parseCategoryFile(text, category, file = `${category}.txt`) {
       nearMisses,
     };
     if (h.include) out.include = h.include;
+    if (h.nearfrom) out.nearfrom = h.nearfrom;
     return out;
   });
   return { questions: out, errors, unjudged };
@@ -237,6 +238,21 @@ export function resolveIncludes(questions, errors) {
   }
 }
 
+/** Resolves `nearfrom:` lines: adds the near misses of the named question after the question's own. */
+export function resolveNearFrom(questions, errors) {
+  const byId = new Map(questions.map((q) => [q.id, q]));
+  for (const q of questions) {
+    if (!q.nearfrom) continue;
+    const source = byId.get(q.nearfrom);
+    if (!source || source.nearfrom) errors.push(`${q.id}: nearfrom names an unknown question, or one that borrows itself: "${q.nearfrom}"`);
+    else {
+      const own = new Set(q.nearMisses.map((m) => plainKey(m.text)));
+      q.nearMisses.push(...source.nearMisses.filter((m) => !own.has(plainKey(m.text))));
+    }
+  }
+  for (const q of questions) delete q.nearfrom;
+}
+
 /** A retired question saved with the old tiers, read with levels. */
 function upgradeRetired(q) {
   return {
@@ -259,6 +275,7 @@ export function readBank(readText, readJson) {
     unjudged.push(...u);
   }
   resolveIncludes(questions, errors);
+  resolveNearFrom(questions, errors);
   const retired = readJson("retired.json").map(upgradeRetired);
   const seen = new Set();
   for (const q of [...questions, ...retired]) {

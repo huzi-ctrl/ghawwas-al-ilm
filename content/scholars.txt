@@ -62,6 +62,7 @@ ar: اذكر عالمًا ألّف تفسيرًا مشهورًا للقرآن
 difficulty: medium
 source: Each scholar's best-known tafsir and death date.
 stopwords: imam, shaykh, sheikh, allamah, hafiz, tafsir, tafseer, of, maulana, mawlana, الإمام, الشيخ, شيخ, العلامة, تفسير, allama, hazrat, hadrat
+nearfrom: scholars-subcontinent
 answers:
 level: 1
 Ibn Kathir | ابن كثير | Ibn Katheer; Tafsir al-Qur'an al-'Azim |  | Tafsir al-Qur'an al-'Azim; d. 774 AH
@@ -121,6 +122,7 @@ ar: اذكر عالمًا من علماء الحديث
 difficulty: medium
 source: Scholars renowned for collecting, criticising or teaching hadith.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
+nearfrom: scholars-subcontinent
 answers:
 level: 1
 Al-Bukhari | البخاري | Bukhari; Imam Bukhari; Muhammad ibn Ismail al-Bukhari
@@ -264,6 +266,7 @@ ar: اذكر عالمًا حنفيًّا
 difficulty: hard
 source: Scholars of the Hanafi school; al-Laknawi, al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya (Cairo, 1324 AH; OpenITI text of Shamela 132617). Levels: Wikipedia's List of Hanafis = 3, al-Zirikli's al-A'lam = 4, otherwise 5 (6 when Laknawi gives no death year and no works).
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, hanafi, al-hanafi, allama, hazrat, hadrat
+nearfrom: scholars-subcontinent
 answers:
 level: 1
 Abu Hanifah | أبو حنيفة | Abu Hanifa; Imam Abu Hanifa; Nu'man ibn Thabit | Founder of the school.
@@ -794,7 +797,6 @@ Hisham ibn 'Abd Allah al-Razi | هشام بن عبد الله الرازي | His
 Yahya ibn Bakhshi al-Rumi | يحيى بن بخشي الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 224
 Abu Ya'qub al-Sayyari | أبو يعقوب السياري | Yusuf ibn Mansur al-Sayyari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 233
 near:
-Ahmad Riza Khan Barelvi | Not on this game's list for this question. | Ahmad Rida Khan; Ahmad Raza Khan; Ahmed Raza Khan; Ahmad Raza Khan Barelvi; Ahmad Raza Barelvi; Ahmad Raza; Raza Khan; Raza Khan Barelvi; Ala Hazrat; A'la Hadrat; Ala Hazrat Barelvi; Ala Hazrat Ahmad Raza Khan; Fazil-e-Barelvi; أحمد رضا خان; أحمد رضا خان البريلوي; أحمد رضا; أعلى حضرت | ahmad+raza; ahmad+riza; ahmad+rida; ahmad+reza; ahmad+rza; ahmad+ridha; ahmed+raza; ahmed+riza; ahmed+rida; ahmed+reza; ahmed+rza; ahmed+ridha; ahmet+raza; ahmet+riza; ahmet+rida; ahmet+reza; ahmet+rza; ahmet+ridha; ahmd+raza; ahmd+riza; ahmd+rida; ahmd+reza; ahmd+rza; ahmd+ridha; ala+hazrat; ala+hadrat; aala+hazrat; alahazrat; aalahazrat; alahadrat; أحمد+رضا; أعلى+حضرت; اعلی+حضرت; احمد+رضا
 Al-Shafi'i | The founder of the Shafi'i school. | Shafii
 Malik ibn Anas | The founder of the Maliki school. | Imam Malik
 Al-Ghazali | A Shafi'i scholar. | Ghazali
@@ -864,6 +866,7 @@ ar: اذكر عالمًا اشتهر بكتاب في العقيدة
 difficulty: hard
 source: Each scholar with the creed work they are known for.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
+nearfrom: scholars-subcontinent
 answers:
 level: 1
 Ibn Taymiyyah | ابن تيمية | Ibn Taimiyya; Al-Aqidah al-Wasitiyyah; Wasitiyyah | Al-'Aqidah al-Wasitiyyah.
@@ -924,6 +927,7 @@ ar: اذكر عالمًا اشتهر بتزكية النفس
 difficulty: medium
 source: Scholars and masters known for tazkiyah (purifying the soul), most of them from the history of tasawwuf.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, sayyidi, sidi, khwaja, hazrat, mawlana, allama, hadrat
+nearfrom: scholars-subcontinent
 answers:
 level: 1
 Jalal al-Din Rumi | جلال الدين الرومي | Rumi; Mawlana Rumi | Poet of the Masnavi. Many scholars criticised parts of his poetry as innovation.
@@ -1046,6 +1050,7 @@ ar: اذكر عالمًا أو مفكرًا مسلمًا بارزًا توفي �
 difficulty: medium
 source: Khayr al-Din al-Zirikli, al-A'lam; standard biographies. Years are death years CE.
 stopwords: shaykh, sheikh, imam, allamah, mawlana, mufti, allama, hazrat, hadrat, العلامة
+nearfrom: scholars-subcontinent
 answers:
 level: 1
 Muhammad Iqbal | محمد إقبال | Allama Iqbal; Iqbal | Philosopher and poet (d. 1938)
@@ -1105,7 +1110,6 @@ level: 6
 Kifayatullah Dehlawi | كفاية الله الدهلوي | Mufti Kifayatullah; Kifayat Allah Dihlawi | Author of Kifayat al-Mufti (d. 1952) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Sarfraz Khan Safdar | سرفراز خان صفدر | Sarfaraz Khan Safdar | (d. 2009) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 near:
-Ahmad Riza Khan Barelvi | Not on this game's list for this question. | Ahmad Rida Khan; Ahmad Raza Khan; Ahmed Raza Khan; Ahmad Raza Khan Barelvi; Ahmad Raza Barelvi; Ahmad Raza; Raza Khan; Raza Khan Barelvi; Ala Hazrat; A'la Hadrat; Ala Hazrat Barelvi; Ala Hazrat Ahmad Raza Khan; Fazil-e-Barelvi; أحمد رضا خان; أحمد رضا خان البريلوي; أحمد رضا; أعلى حضرت | ahmad+raza; ahmad+riza; ahmad+rida; ahmad+reza; ahmad+rza; ahmad+ridha; ahmed+raza; ahmed+riza; ahmed+rida; ahmed+reza; ahmed+rza; ahmed+ridha; ahmet+raza; ahmet+riza; ahmet+rida; ahmet+reza; ahmet+rza; ahmet+ridha; ahmd+raza; ahmd+riza; ahmd+rida; ahmd+reza; ahmd+rza; ahmd+ridha; ala+hazrat; ala+hadrat; aala+hazrat; alahazrat; aalahazrat; alahadrat; أحمد+رضا; أعلى+حضرت; اعلی+حضرت; احمد+رضا
 Al-Ghazali | Abu Hamid al-Ghazali died in 505 AH (1111 CE). | Abu Hamid al-Ghazali; Imam Ghazali
 
 === scholars-subcontinent
@@ -1203,7 +1207,55 @@ Muhammad Shafi' Sirhindi | محمد شفيع السرهندي | Maulana Muhammad
 Wajih al-Rabb | وجيه الرب | Mulla Wajih al-Rab; Wajihur Rab | Named as a compiler of the Fatawa 'Alamgiri in a royal decree | Bayyinat (Banuri Town), Fatawa 'Alamgiri aur us ke mu'allifin, no. 26; al-Da'i (Darul Uloom Deoband), 1439 AH, issue 9-10
 Sarfraz Khan Safdar | سرفراز خان صفدر | Sarfaraz Khan Safdar | (d. 2009) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 near:
+# Owners' decision, 22 December 2026: Ahmad Riza Khan and the scholars of his movement are left off the
+# lists. Other questions borrow these lines with nearfrom:, and the answer checker is told the rule.
 Ahmad Riza Khan Barelvi | Not on this game's list for this question. | Ahmad Rida Khan; Ahmad Raza Khan; Ahmed Raza Khan; Ahmad Raza Khan Barelvi; Ahmad Raza Barelvi; Ahmad Raza; Raza Khan; Raza Khan Barelvi; Ala Hazrat; A'la Hadrat; Ala Hazrat Barelvi; Ala Hazrat Ahmad Raza Khan; Fazil-e-Barelvi; أحمد رضا خان; أحمد رضا خان البريلوي; أحمد رضا; أعلى حضرت | ahmad+raza; ahmad+riza; ahmad+rida; ahmad+reza; ahmad+rza; ahmad+ridha; ahmed+raza; ahmed+riza; ahmed+rida; ahmed+reza; ahmed+rza; ahmed+ridha; ahmet+raza; ahmet+riza; ahmet+rida; ahmet+reza; ahmet+rza; ahmet+ridha; ahmd+raza; ahmd+riza; ahmd+rida; ahmd+reza; ahmd+rza; ahmd+ridha; ala+hazrat; ala+hadrat; aala+hazrat; alahazrat; aalahazrat; alahadrat; أحمد+رضا; أعلى+حضرت; اعلی+حضرت; احمد+رضا
+Mustafa Raza Khan | Not on this game's list for this question. | Mustafa Raza Khan Qadri; Mustafa Rida Khan; Mufti-e-Azam-e-Hind; مصطفى رضا خان | mustafa+raza; mustafa+riza; mustafa+rida; mustafa+reza
+Hamid Raza Khan | Not on this game's list for this question. | Hamid Rida Khan; Hujjat al-Islam Hamid Raza Khan; حامد رضا خان | hamid+raza; hamid+riza; hamid+rida
+Akhtar Raza Khan | Not on this game's list for this question. | Akhtar Raza Khan Azhari; Akhtar Rida Khan; Tajush Shariah; Taj al-Shari'ah Akhtar Raza; أختر رضا خان; اختر رضا خان | akhtar+raza; akhtar+riza; akhtar+rida; tajush; tajushshariah; tajusharia
+Asjad Raza Khan | Not on this game's list for this question. | Asjad Rida Khan | asjad+raza
+Ibrahim Raza Khan | Not on this game's list for this question. | Ibrahim Rida Khan | ibrahim+raza+khan; ibrahim+rida+khan
+Hassan Raza Khan | Not on this game's list for this question. | Hasan Raza Khan; Hasan Rida Khan; حسن رضا خان | hassan+raza; hasan+raza; hasan+rida+khan
+Sibtain Raza Khan | Not on this game's list for this question. | Sibtayn Raza Khan | sibtain+raza; sibtayn+raza
+Tahsin Raza Khan | Not on this game's list for this question. | Tehseen Raza Khan | tahsin+raza; tehseen+raza
+Subhan Raza Khan | Not on this game's list for this question. | Subhan Rida Khan | subhan+raza
+Amjad 'Ali A'zami | Not on this game's list for this question. | Amjad Ali Aazmi; Amjad Ali Azmi; Sadr al-Shari'ah Amjad Ali; أمجد علي الأعظمي; امجد علی اعظمی | amjad+ali
+Na'im al-Din Muradabadi | Not on this game's list for this question. | Naeem-ud-Deen Muradabadi; Naeemuddin Muradabadi; Naimuddin Moradabadi; نعيم الدين المرادآبادي; نعيم الدين مراد آبادي | naeemuddin; naimuddin; naeem+muradabadi; naim+muradabadi; naeem+moradabadi; naim+moradabadi
+Ahmad Yar Khan Na'imi | Not on this game's list for this question. | Ahmad Yar Khan Naeemi; Ahmed Yar Khan Naeemi; Ahmed Yaar Khan; أحمد يار خان النعيمي; احمد یار خان نعیمی | ahmad+yar; ahmed+yar; ahmad+yaar; ahmed+yaar
+Sardar Ahmad Chishti | Not on this game's list for this question. | Sardar Ahmad Qadri; Sardar Ahmad Faisalabadi; Muhaddith-e-Azam Pakistan; سردار أحمد; سردار احمد | sardar+ahmad; sardar+ahmed
+Ahmad Sa'id Kazmi | Not on this game's list for this question. | Ahmad Saeed Kazmi; Ahmed Saeed Kazmi; Ghazali-e-Zaman; أحمد سعيد الكاظمي; احمد سعید کاظمی | ahmad+kazmi; ahmed+kazmi; saeed+kazmi; said+kazmi; saeed+kazimi
+Shah Ahmad Noorani | Not on this game's list for this question. | Shah Ahmad Nurani; Ahmad Noorani Siddiqi; Ahmed Noorani; الشاه أحمد النوراني; شاہ احمد نورانی | ahmad+noorani; ahmed+noorani; ahmad+nurani; ahmed+nurani
+'Abd al-'Alim Siddiqi | Not on this game's list for this question. | Abdul Aleem Siddiqi; Abdul Aleem Siddiqui; Abdul Alim Siddiqi; عبد العليم الصديقي | aleem+siddiqi; aleem+siddiqui; alim+siddiqi; alim+siddiqui
+Diya' al-Din Madani | Not on this game's list for this question. | Ziauddin Madani; Diyauddin Madani; Qutb-e-Madina; ضياء الدين المدني | ziauddin+madani; diyauddin+madani; zia+madani
+Zafar al-Din Bihari | Not on this game's list for this question. | Zafaruddin Bihari; Zafar-ud-Din Bihari; Malik al-Ulama Zafaruddin; ظفر الدين البهاري | zafaruddin+bihari; zafar+bihari
+'Abd al-Hamid Badayuni | Not on this game's list for this question. | Abdul Hamid Qadri Badayuni; Abdul Hamid Badayuni; عبد الحامد البدايوني | hamid+badayuni; hamid+qadri+badayuni
+'Abd al-Ghafur Hazarvi | Not on this game's list for this question. | Abdul Ghafoor Hazarvi; عبد الغفور الهزاروي | ghafoor+hazarvi; ghafur+hazarvi
+Jama'at 'Ali Shah | Not on this game's list for this question. | Peer Jamaat Ali Shah; Pir Jamaat Ali Shah; Jamaat Ali Shah; جماعت علي شاه; جماعت علی شاہ | jamaat+ali; jamaat+shah
+Muhammad Karam Shah al-Azhari | Not on this game's list for this question. | Pir Karam Shah; Peer Karam Shah; Karam Shah al-Azhari; محمد كرم شاه الأزهري; پیر کرم شاہ | karam+shah
+Ghulam Rasul Sa'idi | Not on this game's list for this question. | Ghulam Rasool Saeedi; Ghulam Rasul Saeedi; غلام رسول السعيدي; غلام رسول سعیدی | rasool+saeedi; rasul+saeedi; rasul+saidi; rasool+saidi
+Fayd Ahmad Uwaysi | Not on this game's list for this question. | Faiz Ahmad Owaisi; Faiz Ahmed Owaisi; Faiz Ahmad Uwaisi; فيض أحمد الأويسي; فیض احمد اویسی | faiz+owaisi; faiz+uwaisi; faiz+uwaysi
+'Abd al-Hakim Sharaf Qadri | Not on this game's list for this question. | Abdul Hakim Sharaf Qadri; Abdul Hakeem Sharaf Qadri; عبد الحكيم شرف القادري | sharaf+qadri
+Hashmat 'Ali Khan | Not on this game's list for this question. | Hashmat Ali Khan; Hashmat Ali Khan Lakhnawi; حشمت علي خان | hashmat+ali
+Shah 'Abd al-'Aziz Mubarakpuri | Not on this game's list for this question. | Shah Abdul Aziz Muradabadi; Abdul Aziz Mubarakpuri; Hafiz-e-Millat; عبد العزيز المرادآبادي | aziz+muradabadi; aziz+moradabadi; aziz+mubarakpuri; azeez+muradabadi
+Arshad al-Qadri | Not on this game's list for this question. | Arshadul Qadri; Arshadul Qaudri; Arshad ul Qadri; أرشد القادري; ارشد القادری | arshadul; arshad+qadri
+Ziya' al-Mustafa Qadri | Not on this game's list for this question. | Ziaul Mustafa Razvi Qadri; Zia ul Mustafa; Ziaul Mustafa Azmi | ziaul+mustafa; zia+mustafa
+'Abd al-Mustafa al-Azhari | Not on this game's list for this question. | Abdul Mustafa Al-Azhari; Abdul Mustafa Azmi | abdul+mustafa+azhari; abdul+mustafa+azmi
+Shafi' Okarvi | Not on this game's list for this question. | Shafee Okarvi; Muhammad Shafi Okarvi; شفيع الأوكاروي; شفیع اوکاڑوی | okarvi; okarwi
+Ilyas Qadri | Not on this game's list for this question. | Ilyas Attar Qadri; Muhammad Ilyas Attar; Ilyas Attari; إلياس العطار القادري; الیاس قادری; الیاس عطار قادری | ilyas+qadri; ilyas+attar; ilyas+attari; ilyas+qadiri
+Khadim Husayn Rizvi | Not on this game's list for this question. | Khadim Hussain Rizvi; خادم حسين الرضوي; خادم حسین رضوی | khadim+rizvi; khadim+razavi
+Sa'd Husayn Rizvi | Not on this game's list for this question. | Saad Hussain Rizvi; Saad Rizvi | saad+rizvi
+Sarfraz Ahmad Na'imi | Not on this game's list for this question. | Sarfraz Ahmed Naeemi; Sarfaraz Ahmad Naeemi | sarfraz+naeemi; sarfaraz+naeemi; sarfraz+naimi
+Munib al-Rahman | Not on this game's list for this question. | Muneeb-ur-Rehman; Mufti Muneeb ur Rehman; Munib ur Rahman; منيب الرحمن | muneeb+rehman; munib+rahman; muneeb+rahman
+Qamar al-Zaman A'zami | Not on this game's list for this question. | Qamaruzzaman Azmi; Allama Qamaruzzaman Azmi; قمر الزمان الأعظمي | qamaruzzaman
+Shakir 'Ali Nuri | Not on this game's list for this question. | Shakir Ali Noori; Muhammad Shakir Ali Noori | shakir+noori; shakir+nuri
+Waqar al-Din Qadri | Not on this game's list for this question. | Waqaruddin Qadri; Waqar ud Din Qadri | waqaruddin
+Shuja'at 'Ali Qadri | Not on this game's list for this question. | Syed Shujaat Ali Qadri; Shujaat Ali Qadri | shujaat+ali
+Muslih al-Din Siddiqi | Not on this game's list for this question. | Muslehuddin Siddiqui; Muhammad Muslehuddin Siddiqui | muslehuddin+siddiqui; muslihuddin+siddiqi
+Turab al-Haqq Qadri | Not on this game's list for this question. | Shah Turab-ul-Haq; Turab ul Haq Qadri; Shah Turab ul Haq Qadri | turab+haq
+'Abd al-Sattar Khan Niyazi | Not on this game's list for this question. | Abdul Sattar Khan Niazi; Abdus Sattar Niazi | sattar+niazi; sattar+niyazi
+Ashfaq Husayn Na'imi | Not on this game's list for this question. | Ashfaq Hussain Naeemi; Ashfaque Hussain Naeemi | ashfaq+naeemi; ashfaque+naeemi
+Madani Miyan Ashrafi | Not on this game's list for this question. | Muhammad Madni Ashraf Ashrafi Al-Jilani; Madani Mian; Madni Miyan | madni+ashrafi; madani+ashrafi
+Shams Barelvi | Not on this game's list for this question. | Shamsul-hasan Shams Barelvi; Shams al-Hasan Barelvi | shams+barelvi; shamsul+barelvi
 
 === scholars-andalus
 prompt: Name a scholar, scientist or poet of al-Andalus

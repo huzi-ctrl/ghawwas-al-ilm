@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getQuestion } from "../src/lib/questions";
-import { anthropicVerifier, API_URL, buildUserMessage, extractJson, readVerdict, searchedUrls } from "./verifier";
+import { validateAnswer } from "../src/lib/validation";
+import { anthropicVerifier, API_URL, buildUserMessage, extractJson, LEFT_OFF_NOTE, readVerdict, searchedUrls } from "./verifier";
 
 const reciters = getQuestion("quran-reciters")!;
 
@@ -111,6 +112,14 @@ describe("the request to Claude", () => {
     expect(message).toContain("Mishary Rashid al-'Afasy");
   });
 
+  it("tells the checker what the owners leave off a list, only where they do", () => {
+    const subcontinent = getQuestion("scholars-subcontinent")!;
+    const message = buildUserMessage(subcontinent, "Someone");
+    expect(message).toContain("LISTING RULE");
+    expect(message).toContain(LEFT_OFF_NOTE);
+    expect(buildUserMessage(reciters, "Someone")).not.toContain("LISTING RULE");
+  });
+
   it("calls the Messages API with the key in a header, web search and a timeout", async () => {
     const calls: { url: string; init: RequestInit }[] = [];
     const fakeFetch = (async (url: string, init: RequestInit) => {
@@ -190,4 +199,16 @@ describe("a paused turn", () => {
     expect(calls).toBe(3);
     expect(v.verdict).toBe("uncertain");
   });
+});
+
+describe("names the owners leave off the scholar lists", () => {
+  it.each(["scholars-subcontinent", "scholars-hanafi", "scholars-modern", "scholars-tafsir", "scholars-muhaddithun", "scholars-sufis", "scholars-creed"])(
+    "are refused in %s without the answer checker",
+    (id) => {
+      const question = getQuestion(id)!;
+      for (const typed of ["Ahmed Raza Khan", "Ala Hazrat", "Amjad Ali Azmi", "Maulana Ilyas Qadri", "Mufti Ahmad Yar Khan Naeemi"]) {
+        expect(validateAnswer(question, typed), typed).toMatchObject({ status: "rejected", nearMiss: { note: LEFT_OFF_NOTE } });
+      }
+    },
+  );
 });
