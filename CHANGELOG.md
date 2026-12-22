@@ -4,6 +4,12 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 22 December 2026: Ahmad Riza Khan left out
+
+- Owner's decision: Ahmad Riza Khan Barelvi is no longer an answer in `scholars-hanafi`, `scholars-modern`
+  or `scholars-subcontinent`. He is listed under `near:` there, so his name is refused at once and never
+  goes to the answer checker.
+
 ## 22 December 2026: compilers of the Fatawa 'Alamgiri
 
 - `scholars-subcontinent` (owner's request): 25 scholars who worked on the Fatawa 'Alamgiri (al-Fatawa
