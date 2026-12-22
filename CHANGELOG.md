@@ -6,8 +6,15 @@ detail.
 
 ## 22 December 2026: Abu Turab al-Zahiri
 
-- `scholars-subcontinent`: Abu Turab al-Zahiri added at level 6 (owner's request). Born in British
+- `scholars-subcontinent`: Abu Turab al-Zahiri added at level 5 (owner's request). Born in British
   India and later settled in Makkah, counted the same way as Murtada al-Zabidi.
+- Rarity (owner's call): well-known Deobandi scholars move from level 5 to 3 (a famous student of a
+  well-known Deobandi teacher, the founder of a seminary, or the author of a famous book).
+  `scholars-subcontinent`: Zafar Ahmad 'Uthmani, Yusuf Banuri, Habib al-Rahman al-A'zami, 'Aziz
+  al-Rahman 'Uthmani, Ahmad 'Ali Lahori, Mahmud Hasan Gangohi, Rashid Ahmad Ludhianvi, Yusuf
+  Ludhianvi, Manzur Nu'mani, Rafi' 'Uthmani. `scholars-hanafi`: Mahmud al-Hasan, Khalil Ahmad
+  Saharanpuri, Zafar Ahmad 'Uthmani, Zakariyya Kandhlawi, Husayn Ahmad Madani, Shabbir Ahmad
+  'Uthmani, Kifayatullah Dehlawi, Mahmud Hasan Gangohi.
 
 ## 21 December 2026: Hanafi scholars from al-Laknawi's al-Fawa'id al-Bahiyya
 
