@@ -28,7 +28,7 @@ describe("the diving report", () => {
     expect(s.depth).toBe(3100);
     // Grades 6, 5, 4, 3, 2 and 4 average 4: Mufti. The miss does not count.
     expect(s.scholarly).toEqual({ rank: "mufti", average: 4, counted: 6 });
-    // 310 points is 3,100 m: the Deep (from 300 points), and its pearl.
+    // 310 points is 3,100 m: the Deep (from 250 points), and its pearl.
     expect(s.stage.id).toBe("deep");
     expect(s.pearl.id).toBe("jiwan");
     expect(s.milestones.map((m) => m.id)).toEqual(["banks", "reefs", "deep"]);

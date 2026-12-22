@@ -1,5 +1,18 @@
 # Changelog
 
+## 21 December 2026: Easier pearl and sea-stage thresholds
+
+- **Lowered the depth thresholds for the six pearl awards**: Majhulah starts at 0 m for any
+  positive score, with Badlah at 600 m, Qulwah at 1,500 m, Jiwan at 2,500 m, Danah at 3,250 m
+  and Durrat al-ʿIlm at 4,250 m (60, 150, 250, 325 and 425 points above the 0-point Majhulah
+  floor).
+- **Updated sea-stage progression and corresponding water-depth colour transitions** to the
+  revised stage boundaries.
+- **Updated English and Arabic in-game tips and README documentation** to describe the revised
+  pearl thresholds.
+- **Updated tests for the revised boundaries**, covering stage and pearl thresholds and
+  next-pearl requirements.
+
 Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchanged as commit
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
