@@ -7,8 +7,9 @@ detail.
 ## 22 December 2026: compilers of the Fatawa 'Alamgiri
 
 - `scholars-subcontinent` (owner's request): 25 scholars who worked on the Fatawa 'Alamgiri (al-Fatawa
-  al-Hindiyyah). Shaykh Nizam Burhanpuri and 23 other compilers at level 5; Shah 'Abd al-Rahim Dehlawi, who
-  reviewed the work, at level 4. Checked against 'Abd al-Hayy al-Hasani's Nuzhat al-Khawatir and the
+  al-Hindiyyah). Shah 'Abd al-Rahim Dehlawi, who reviewed the work, at level 4; Shaykh Nizam Burhanpuri
+  and 'Ali Akbar Allahabadi (Fusul-i Akbari) at 5; the 22 little-known compilers at 6 (owner's call, though
+  it makes level 6 the largest level here). Checked against 'Abd al-Hayy al-Hasani's Nuzhat al-Khawatir and the
   lists published by Bayyinat (Banuri Town) and al-Da'i (Deoband).
 - Left out for weak evidence: 'Inayat Allah Mungeri, Ghulam Muhammad, Abu al-Farah, Muhammad Fa'iq and
   Diya' al-Din.
