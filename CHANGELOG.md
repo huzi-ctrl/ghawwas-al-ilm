@@ -24,6 +24,9 @@ detail.
   `scholars-modern`: Zakariyya and Yusuf Kandhlawi, Shafi' 'Uthmani. New at level 1 in
   `scholars-subcontinent` and `scholars-modern`: In'am al-Hasan Kandhlawi (d. 1995) and his son
   Zubayr al-Hasan Kandhlawi (d. 2014).
+- `scholars-tafsir` (owner's call): Mufti Muhammad Shafi' (Ma'arif al-Qur'an) 3 → 1; Shabbir Ahmad
+  'Uthmani 5 → 3, note now names Tafsir-e-Usmani; Muhammad Taqi 'Uthmani added at 1 (Tawdih
+  al-Qur'an; The Meanings of the Noble Qur'an).
 - `scholars-subcontinent`: Wasiullah Abbas (b. 1948) added at level 5 (owner's request): born in Uttar
   Pradesh, teaches in Makkah.
 
