@@ -4,6 +4,11 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 22 December 2026: Abu Turab al-Zahiri
+
+- `scholars-subcontinent`: Abu Turab al-Zahiri added at level 6 (owner's request). Born in British
+  India and later settled in Makkah, counted the same way as Murtada al-Zabidi.
+
 ## 21 December 2026: Hanafi scholars from al-Laknawi's al-Fawa'id al-Bahiyya
 
 - **471 new answers to `scholars-hanafi`** (51 → 522), one for each biography in 'Abd al-Hayy
