@@ -14,7 +14,11 @@ detail.
   al-Rahman 'Uthmani, Ahmad 'Ali Lahori, Mahmud Hasan Gangohi, Rashid Ahmad Ludhianvi, Yusuf
   Ludhianvi, Manzur Nu'mani, Rafi' 'Uthmani. `scholars-hanafi`: Mahmud al-Hasan, Khalil Ahmad
   Saharanpuri, Zafar Ahmad 'Uthmani, Zakariyya Kandhlawi, Husayn Ahmad Madani, Shabbir Ahmad
-  'Uthmani, Kifayatullah Dehlawi, Mahmud Hasan Gangohi.
+  'Uthmani, Kifayatullah Dehlawi, Mahmud Hasan Gangohi. Also to 3: Rashid Ahmad Ludhianvi
+  (`scholars-hanafi`, from 6), Khalil Ahmad Saharanpuri and Qari Muhammad Tayyib
+  (`scholars-subcontinent`, from 4), Qari Muhammad Tayyib (`scholars-modern`, from 5).
+- `scholars-subcontinent`: Wasiullah Abbas (b. 1948) added at level 5 (owner's request): born in Uttar
+  Pradesh, teaches in Makkah.
 
 ## 21 December 2026: Hanafi scholars from al-Laknawi's al-Fawa'id al-Bahiyya
 
