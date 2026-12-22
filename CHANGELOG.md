@@ -4,6 +4,16 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 22 December 2026: compilers of the Fatawa 'Alamgiri
+
+- `scholars-subcontinent` (owner's request): 25 scholars who worked on the Fatawa 'Alamgiri (al-Fatawa
+  al-Hindiyyah). Shaykh Nizam Burhanpuri and 23 other compilers at level 5; Shah 'Abd al-Rahim Dehlawi, who
+  reviewed the work, at level 4. Checked against 'Abd al-Hayy al-Hasani's Nuzhat al-Khawatir and the
+  lists published by Bayyinat (Banuri Town) and al-Da'i (Deoband).
+- Left out for weak evidence: 'Inayat Allah Mungeri, Ghulam Muhammad, Abu al-Farah, Muhammad Fa'iq and
+  Diya' al-Din.
+- Rahmatullah Kairanawi moves from level 6 to 4.
+
 ## 22 December 2026: Abu Turab al-Zahiri
 
 - `scholars-subcontinent`: Abu Turab al-Zahiri added at level 5 (owner's request). Born in British
