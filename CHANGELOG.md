@@ -259,6 +259,10 @@ detail.
   `src/lib/roomClient.ts`, `src/components/screens/RoomScreen.tsx`, the room strings and the
   privacy text. Rooms saved by the old game are dropped (they were forgotten within the hour anyway).
 
+## 19 December 2026: Halaqa wording changed from "right answers" to "correct answers"
+
+- Changed “right answers” to “correct answers” in the Halaqa instructions.
+
 ## 19 December 2026: the dive stays in view when the iPhone keyboard opens
 
 - **Bug fix** (`useSettleWhileKeyboardOpen`, `src/components/useKeyboard.ts`): on an iPhone, opening the
