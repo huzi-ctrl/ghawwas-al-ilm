@@ -18,8 +18,9 @@ detail.
   (`scholars-hanafi`, from 6), Khalil Ahmad Saharanpuri and Qari Muhammad Tayyib
   (`scholars-subcontinent`, from 4), Qari Muhammad Tayyib (`scholars-modern`, from 5).
 - Rarity (owner's call): the Tablighi leaders and the two 'Uthmanis to level 1, as the names most
-  people know. `scholars-subcontinent`: Zakariyya, Ilyas and Yusuf Kandhlawi, Taqi and Shafi'
-  'Uthmani. `scholars-hanafi`: Taqi 'Uthmani, Mufti Muhammad Shafi', Zakariyya Kandhlawi.
+  people know. `scholars-subcontinent`: Zakariyya, Ilyas and Yusuf Kandhlawi, Taqi, Shafi' and
+  Shabbir Ahmad 'Uthmani. `scholars-hanafi`: Taqi 'Uthmani, Mufti Muhammad Shafi', Shabbir Ahmad 'Uthmani, Zakariyya
+  Kandhlawi.
   `scholars-modern`: Zakariyya and Yusuf Kandhlawi, Shafi' 'Uthmani. New at level 1 in
   `scholars-subcontinent` and `scholars-modern`: In'am al-Hasan Kandhlawi (d. 1995) and his son
   Zubayr al-Hasan Kandhlawi (d. 2014).
