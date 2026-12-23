@@ -167,7 +167,8 @@ from earlier versions of the game are converted when loaded (internal storage ke
 original `islamic-krillion.` prefix for that reason). The server stores the answers typed that are not on
 the list, and rate-limit counters keyed by a salted, daily-changing hash of the network address,
 never the address itself. Errors the game hits are reported to the Worker's logs (message and page
-path only). The in-game **Privacy** sheet (Menu → Privacy) says this to players; keep it true to
+path only). Visits and plays are added up per day (`worker/visitors.ts`): each browser says which day
+of its own tally it is, with no id. The in-game **Privacy** sheet (Menu → Privacy) says this to players; keep it true to
 the code. A challenge link carries only question ids and a score.
 
 ## Content status

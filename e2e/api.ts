@@ -52,6 +52,10 @@ export async function fakeApi(page: Page, options: Partial<Omit<FakeApi, "sent">
     const body = route.request().postDataJSON?.() ?? null;
     if (path === "/api/health") return json(route, { ok: true, checker: api.checker, database: true, review: false });
     if (path === "/api/answers") return json(route, { day: "2026-12-14", questions: {} });
+    if (path === "/api/count") {
+      api.sent.push({ path, body });
+      return json(route, { ok: true });
+    }
     if (path === "/api/today") {
       const dive = api.today ?? 1;
       const now = SERVER_NOW.getTime() + (dive - 1) * 86_400_000;

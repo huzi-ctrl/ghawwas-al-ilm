@@ -91,6 +91,15 @@
     <button type="button" class="ghost" id="export">Download reviewed answers</button>
   </div>
   <details>
+    <summary>Visitors and players</summary>
+    <p id="people-total" class="muted"></p>
+    <table id="people">
+      <thead><tr><th>Day (UK)</th><th>Visited</th><th>Played</th><th>Played before</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="muted">Each browser counts once a day. Someone using two devices counts twice.</p>
+  </details>
+  <details>
     <summary>What the answer checker cost</summary>
     <table id="costs">
       <thead><tr><th>Day (UTC)</th><th>Checks</th><th>Searches</th><th>Tokens</th><th>Estimated cost</th></tr></thead>

@@ -411,6 +411,7 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
           <p className="sheet-text">{t.privacyGroups}</p>
           <p className="sheet-text">{t.privacyStrings}</p>
           <p className="sheet-text">{t.privacyTally}</p>
+          <p className="sheet-text">{t.privacyVisits}</p>
           <p className="sheet-text">{t.privacyErrors}</p>
           <p className="sheet-text">{t.privacyContact(<a href={`mailto:${PRIVACY_CONTACT}`}>{PRIVACY_CONTACT}</a>)}</p>
         </>

@@ -15,6 +15,7 @@ import {
 } from "react";
 import { parseChallenge, type Challenge } from "@/lib/challenge";
 import { dailyQuestions, EASY_QUESTIONS, todayFromDevice } from "@/lib/daily";
+import { countDay } from "@/lib/dayCount";
 import { dailyDiveId } from "@/lib/easy";
 import { QUESTIONS_PER_GAME } from "@/lib/scoring";
 import {
@@ -313,6 +314,21 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       document.removeEventListener("visibilitychange", again);
     };
   }, []);
+
+  // Count this browser's visit, and its first dive, once a day each (src/lib/dayCount.ts). A tab
+  // left open overnight counts when it is looked at again.
+  const online = api !== null;
+  const diving = isDiving(state);
+  useEffect(() => {
+    if (!online || !today) return;
+    const count = () => {
+      if (document.visibilityState !== "visible") return;
+      void countDay("visit", today).then(() => (diving ? countDay("play", today) : undefined));
+    };
+    count();
+    document.addEventListener("visibilitychange", count);
+    return () => document.removeEventListener("visibilitychange", count);
+  }, [online, today, diving]);
 
   // The checker becomes usable mid-dive once the API answers.
   useEffect(() => {
