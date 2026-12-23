@@ -8,6 +8,7 @@ import type { CheckInfo, CheckOutcome } from "./game";
 import type { Answer, Question } from "./questions";
 import { cleanArabicName, cleanArabicText } from "./arabic";
 import { isLevel } from "./rarity";
+import { answerNamed, validateAnswer } from "./validation";
 import { loadReviewQueue, queueForReview, saveReviewQueue } from "./storage";
 
 export interface ArchiveAnswerDto {
@@ -178,11 +179,30 @@ export function archiveAnswer(dto: ArchiveAnswerDto): Answer {
   };
 }
 
-/** The question with archive answers added (the same object if there is nothing new). */
+/**
+ * The question with archive answers added (the same object if there is nothing new). One that names
+ * an answer already on the list (listed since, or missed by the checker) is not added again: its
+ * other spellings go to the listed answer, so that answer has one entry and one level.
+ */
 export function withArchiveAnswers(question: Question, dtos: readonly ArchiveAnswerDto[]): Question {
   const known = new Set(question.answers.map((a) => a.id));
-  const added = dtos.filter((d) => !known.has(d.id)).map(archiveAnswer);
-  return added.length ? { ...question, answers: [...question.answers, ...added] } : question;
+  const added: Answer[] = [];
+  const spellings = new Map<string, string[]>();
+  for (const answer of dtos.filter((d) => !known.has(d.id)).map(archiveAnswer)) {
+    const listed = answerNamed(question, answer.text);
+    if (!listed) added.push(answer);
+    else {
+      // Only spellings the list does not know: one may be another answer's name.
+      const extra = [answer.textAr, ...answer.aliases].filter((s): s is string => {
+        const known = s ? validateAnswer(question, s) : null;
+        return known?.status === "rejected" && !known.nearMiss;
+      });
+      if (extra.length) spellings.set(listed.id, [...(spellings.get(listed.id) ?? []), ...extra]);
+    }
+  }
+  if (!added.length && !spellings.size) return question;
+  const answers = question.answers.map((a) => (spellings.has(a.id) ? { ...a, aliases: [...a.aliases, ...spellings.get(a.id)!] } : a));
+  return { ...question, answers: [...answers, ...added] };
 }
 
 /** The dive's questions that have answers accepted since the bank was written, with those answers added (null without the API). */

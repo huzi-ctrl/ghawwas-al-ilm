@@ -24,7 +24,7 @@ import { cleanArabicName, cleanArabicText } from "../src/lib/arabic";
 import { NEW_ANSWER_DEFAULT_LEVEL } from "../src/config/rules";
 import type { Question } from "../src/lib/questions";
 import { isLevel } from "../src/lib/rarity";
-import { editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
+import { answerNamed, editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
 import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
 import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
@@ -231,6 +231,14 @@ async function allow(db: SqlDatabase, bucket: string, limit: number, windowMs: n
   return (row?.count ?? 0) <= limit;
 }
 
+/**
+ * Deletes the counts whose hour or day is over (hourly, from scheduled() in worker/index.ts), so
+ * that they go even when nobody is playing: the privacy sheet says when.
+ */
+export async function clearOldCounts(env: Env, now: Date): Promise<void> {
+  await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at <= ?").bind(now.getTime()).run();
+}
+
 function numberSetting(value: string | undefined, fallback: number): number {
   const n = Number(value);
   return Number.isFinite(n) && n >= 0 ? n : fallback;
@@ -300,7 +308,12 @@ async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_su
   return result.meta.last_row_id;
 }
 
-function replyFor(row: ArchiveRow, cached: boolean): CheckReply {
+function replyFor(row: ArchiveRow, cached: boolean, question: Question): CheckReply {
+  if (row.status === "ai_accepted" || row.status === "verified") {
+    // Its name may be on the question's list (added since): then it is that answer, at its level.
+    const listed = answerNamed(question, row.canonical ?? row.input);
+    if (listed) return { status: "listed", answerId: listed.id, reason: `Another way of writing ${listed.text}.` };
+  }
   switch (row.status) {
     case "alias":
       return { status: "listed", answerId: row.alias_of ?? "", reason: row.reason };
@@ -526,7 +539,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
       existing.attempts < MAX_ATTEMPTS &&
       now.getTime() - Date.parse(existing.updated_at) >= RETRY_AFTER_MS &&
       deps.verifier !== null;
-    if (!retry) return json(replyFor(existing, true));
+    if (!retry) return json(replyFor(existing, true, question));
   }
 
   // A new answer from a live room is written to the archive too, so it has an hourly limit of its
@@ -610,33 +623,32 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
 
   // The checker is shown only some of a long list, so it may accept an answer under a name that is
   // on the list without saying so. That is the listed answer, at the listed answer's level.
-  const named = verdict.verdict === "correct" && verdict.canonical ? validateAnswer(question, verdict.canonical) : null;
-  const sameName = named?.status === "accepted" && (named.method === "exact" || named.method === "spelling");
+  const sameName = verdict.verdict === "correct" && verdict.canonical ? answerNamed(question, verdict.canonical) : null;
 
   // Another spelling of a listed answer: file the spelling, score the listed answer.
   if (verdict.sameAsListed || sameName) {
     const said = verdict.sameAsListed ? validateAnswer(question, verdict.sameAsListed) : null;
-    const match = said?.status === "accepted" || !sameName ? said! : named!;
-    if (match.status === "accepted" && match === said && !aliasIsSupported(question, match.answer, input, verdict)) {
-      const suggestion = `The checker thinks this is another way of writing ${match.answer.text}: saved for a reviewer to confirm.`;
+    const match = said?.status === "accepted" ? said.answer : sameName;
+    if (match && said?.status === "accepted" && !aliasIsSupported(question, match, input, verdict)) {
+      const suggestion = `The checker thinks this is another way of writing ${match.text}: saved for a reviewer to confirm.`;
       return savePending(suggestion, true, suggestion, verdict);
     }
-    if (match.status === "accepted") {
-      const reason = `Another way of writing ${match.answer.text}.`;
+    if (match) {
+      const reason = `Another way of writing ${match.text}.`;
       if (existing) {
         await db
           .prepare("UPDATE archive_answers SET status = 'alias', alias_of = ?, reason = ?, checked_by = ?, attempts = attempts + 1, updated_at = ? WHERE id = ?")
-          .bind(match.answer.id, reason, verdict.model, stamp, existing.id)
+          .bind(match.id, reason, verdict.model, stamp, existing.id)
           .run();
       } else {
         const id = await insertRow(db, {
           question_id: questionId,
           input,
           status: "alias",
-          canonical: match.answer.text,
+          canonical: match.text,
           canonical_ar: null,
           aliases: "[]",
-          alias_of: match.answer.id,
+          alias_of: match.id,
           level: null,
           reason,
           reason_ar: null,
@@ -648,7 +660,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
         });
         await addKeys(db, question, id, [input]);
       }
-      return json({ status: "listed", answerId: match.answer.id, reason } satisfies CheckReply);
+      return json({ status: "listed", answerId: match.id, reason } satisfies CheckReply);
     }
   }
 
@@ -663,7 +675,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     if (twin && (twin.status === "ai_accepted" || twin.status === "verified") && twin.id !== existing?.id) {
       if (existing) await db.prepare("DELETE FROM archive_answers WHERE id = ?").bind(existing.id).run();
       await addKeys(db, question, twin.id, [input]);
-      return json(replyFor(twin, true));
+      return json(replyFor(twin, true, question));
     }
   }
 
@@ -708,7 +720,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     .bind(note ?? checkerNote(verdict), id)
     .run();
   const row = await db.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
-  return json(replyFor(row!, false));
+  return json(replyFor(row!, false, question));
 }
 
 // ── Answers accepted since the bank was written, for the game ─────────────────────────────
@@ -1039,6 +1051,7 @@ export function newRoomCode(random: () => number = Math.random): string {
 
 /**
  * POST /api/rooms { easy? }     makes a private room and returns its code
+ * GET  /api/rooms/<code>        whether there is a room with that code (404 "no_room" if not)
  * GET  /api/rooms/<code>/live   the room's WebSocket (handled by the room's Durable Object)
  */
 async function roomsApi(request: Request, env: Env, deps: Deps, path: string, method: string): Promise<Response> {
@@ -1069,6 +1082,12 @@ async function roomsApi(request: Request, env: Env, deps: Deps, path: string, me
     if (!ROOM_CODE.test(code)) return problem(404, "no_room", "There is no room with that code.");
     if (request.headers.get("upgrade")?.toLowerCase() !== "websocket") return problem(426, "upgrade_required", "Connect with a WebSocket.");
     return rooms.get(rooms.idFromName(code)).fetch(request);
+  }
+  const asked = /^\/api\/rooms\/([A-Za-z]{4})$/.exec(path);
+  if (asked && method === "GET") {
+    const code = asked[1].toUpperCase();
+    const there = ROOM_CODE.test(code) && (await rooms.get(rooms.idFromName(code)).fetch(new Request(`https://room/${code}/exists`))).ok;
+    return there ? json({ code }) : problem(404, "no_room", "There is no room with that code.");
   }
   return problem(404, "not_found", "No such route.");
 }
@@ -1103,7 +1122,13 @@ async function groupsApi(request: Request, env: Env, deps: Deps, path: string, m
 
   const match = /^\/api\/groups\/([^/]+)(?:\/(join|score|leave))?$/.exec(path);
   if (!match) return problem(404, "not_found", "No such API route.");
-  const code = normaliseCode(decodeURIComponent(match[1]));
+  let typed = "";
+  try {
+    typed = decodeURIComponent(match[1]);
+  } catch {
+    // Not a readable address ("%zz"), so not a group's code either.
+  }
+  const code = normaliseCode(typed);
   if (!CODE_PATTERN.test(code)) return problem(404, "no_group", "There is no group with that code.");
   const group = await findGroup(db, code);
   if (!group) return problem(404, "no_group", "There is no group with that code.");

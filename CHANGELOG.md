@@ -1,5 +1,22 @@
 # Changelog
 
+## 23 December 2026: smaller fixes from the review
+
+- **Halaqa**: an answer the checker can't confirm is no longer called wrong (it still uses one of the three tries, as
+  in a dive). A book name that several books share asks for the author without using a try, as in a dive. Reasons
+  are shown in Arabic to players who chose Arabic. A player whose halaqa has been forgotten is told so, instead of
+  "reconnecting" for ever (new `GET /api/rooms/<code>`). Names lose invisible characters that reverse the text around them.
+- **Answers held twice**: 68 of the 512 accepted answers on the live site name an answer that is also in the content files,
+  some at another level. The game and the server now treat them as the listed answer, at its level. This also stops
+  "which book?" being asked when there is only one (Al-Asl). The database rows are unchanged.
+- **The checker's Arabic explanations** are kept after a reload.
+- **Privacy sheet**: says what the delete button does and does not delete, which limits are counted, and when the
+  counts go; they are now deleted every hour even when nobody is playing.
+- **Deploys** fail their health check when the site can't reach its database.
+- **Review page**: the checker's cost is worked out from the prices of the checker in use (Gemini), not Claude's.
+- A group address that can't be read gives "no such group", not a server error.
+- No new migration.
+
 ## 23 December 2026: legendary pearl threshold
 
 - Durrat al-ʿIlm now begins at 6,000 m / 600 points; the Pearl Banks, Reefs, Open Deep and

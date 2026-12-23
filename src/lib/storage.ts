@@ -119,6 +119,7 @@ function savedCheck(v: unknown): CheckInfo | null {
   return {
     verdict: v.verdict as CheckInfo["verdict"],
     reason: typeof v.reason === "string" ? v.reason : null,
+    ...(typeof v.reasonAr === "string" ? { reasonAr: v.reasonAr } : {}),
     sources,
     ref: typeof v.ref === "string" ? v.ref : null,
   };
