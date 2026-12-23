@@ -2395,3 +2395,277 @@ Afnan | أفنان |  | Branches (Qur'an 55:48)
 Tasnim | تسنيم | Tasneem | A spring in Paradise
 Barakah | بركة | Baraka | Blessing
 Lamis | لميس | Lamees | Soft to the touch
+
+=== arabic-feelings-words
+prompt: Give an Arabic word for a feeling, wish or state of mind
+ar: اذكر كلمة عربية تدل على شعور أو رغبة أو حال نفسية
+difficulty: medium
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; al-Tha'alibi, Fiqh al-Lughah (the degrees of love, anger and joy)
+stopwords: al, the
+answers:
+level: 1
+Hubb | حب | Houb | Love
+Farah | فرح |  | Joy
+Huzn | حزن | Huzun | Sadness
+Khawf | خوف | Khauf | Fear
+Ghadab | غضب | Ghadhab | Anger
+Sabr | صبر |  | Patience
+level: 2
+Sa'adah | سعادة | Saadah; Saada | Happiness
+Shawq | شوق | Shauq | Longing
+Amal | أمل |  | Hope
+Rahmah | رحمة | Rahma | Mercy
+Hasad | حسد |  | Envy
+Khajal | خجل |  | Shyness, embarrassment
+Surur | سرور | Suroor | Delight
+Ta'ab | تعب | Taab | Tiredness
+Ju' | جوع | Joo | Hunger
+'Atash | عطش | Atash | Thirst
+Nadam | ندم |  | Regret
+Shukr | شكر |  | Thankfulness
+level: 3
+'Ishq | عشق |  | Passionate love
+Mawaddah | مودة | Mawadda | Affection
+Ya's | يأس | Yas | Despair
+Rida | رضا | Ridha | Contentment
+Qalaq | قلق |  | Worry
+Hamm | هم |  | Concern that weighs on one
+Ghamm | غم |  | Gloom
+Haya' | حياء | Haya | Modesty
+Karahiyyah | كراهية | Karaha | Hatred
+Dahshah | دهشة | Dahsha | Astonishment
+Malal | ملل |  | Boredom
+Ghayrah | غيرة | Ghira; Gheerah | Protective jealousy
+Raghbah | رغبة | Raghba | Wish
+Hanin | حنين | Haneen | Yearning, homesickness
+Shaja'ah | شجاعة | Shajaah; Shajaa | Courage
+Raja' | رجاء | Raja | Hope with effort
+level: 4
+Ghayz | غيظ | Ghaidh | Rage held inside
+Ru'b | رعب | Rub | Terror
+'Ajab | عجب | Ajab | Wonder
+Tuma'ninah | طمأنينة | Tumaninah; Tamaninah | Calm of heart
+Sakinah | سكينة | Sakina | Deep peace
+Hayrah | حيرة | Hayra | Confusion
+Asaf | أسف |  | Sorrow, regret
+Kibr | كبر |  | Arrogance
+Hiqd | حقد |  | Grudge
+Bughd | بغض | Bughdh | Loathing
+Shafaqah | شفقة | Shafaqa | Pity, tender concern
+Ka'abah | كآبة | Kaabah | Gloom, depression
+Tama' | طمع | Tama | Greed
+Shakk | شك |  | Doubt
+Yaqin | يقين | Yaqeen | Certainty
+Alam | ألم |  | Pain
+level: 5
+Hawa | هوى | Hawaa | Love, desire
+Gharam | غرام |  | Infatuation
+Walah | وله |  | Love that bewilders
+Shaghaf | شغف |  | Love that reaches the heart's covering (Qur'an 12:30)
+Jaza' | جزع | Jaza | Panic, impatience
+Hala' | هلع | Hala | Anxious dread
+Faza' | فزع | Faza | Alarm
+Rahbah | رهبة | Rahba | Awe, dread
+Khashyah | خشية | Khashya | Fear with reverence
+Lahfah | لهفة | Lahfa | Eager worry
+Hasrah | حسرة | Hasra | Bitter regret
+Suhd | سهد |  | Sleeplessness
+Ulfah | ألفة | Ulfa | Closeness
+Wahshah | وحشة | Wahsha | Loneliness
+Ibtihaj | ابتهاج |  | Rejoicing
+Istiya' | استياء | Istiyaa | Displeasure
+level: 6
+Huyam | هيام |  | Love that wanders like madness
+Sababah | صبابة | Sababa | Tender passion
+Jawa | جوى |  | Burning love or grief within
+Kamad | كمد |  | Hidden grief
+Hanaq | حنق |  | Fury
+Jadhal | جذل |  | Glee
+Wajd | وجد |  | Ecstasy of love or grief
+Tarah | ترح | Tarah | Sorrow, the opposite of farah
+
+=== arabic-city-words
+prompt: Give an Arabic word for a place or thing in a town: a building, shop, road or means of travel
+ar: اذكر كلمة عربية لمكان أو شيء في المدينة: مبنى أو متجر أو طريق أو وسيلة سفر
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+stopwords: al, the
+answers:
+level: 1
+Masjid | مسجد |  | Mosque
+Bayt | بيت | Bait; Beit | House
+Suq | سوق | Souq; Souk | Market
+Madrasah | مدرسة | Madrasa; Madrassa | School
+Madinah | مدينة | Medina | City
+Bab | باب | Baab | Door, gate
+level: 2
+Shari' | شارع | Share; Shaari | Street
+Tariq | طريق | Tareeq | Road
+Sayyarah | سيارة | Sayyara | Car
+Mustashfa | مستشفى | Mustashfaa | Hospital
+Maktabah | مكتبة | Maktaba | Library, bookshop
+Mat'am | مطعم | Matam | Restaurant
+Matar | مطار |  | Airport
+Ta'irah | طائرة | Taira; Tayyarah | Aeroplane
+Funduq | فندق |  | Hotel
+Dukkan | دكان | Dukan | Shop
+Qaryah | قرية | Qarya | Village
+Jisr | جسر |  | Bridge
+Jami'ah | جامعة | Jamia | University
+Qitar | قطار |  | Train
+level: 3
+Hadiqah | حديقة | Hadiqa | Garden, park
+Maktab | مكتب |  | Office, desk
+Masna' | مصنع | Masna | Factory
+Mahattah | محطة | Mahatta | Station
+Bank | بنك | Masraf; مصرف | Bank
+Darrajah | دراجة | Darraja | Bicycle
+Safinah | سفينة | Safina | Ship
+Qasr | قصر |  | Palace, castle
+Qal'ah | قلعة | Qala | Fort
+Makhbaz | مخبز |  | Bakery
+Matjar | متجر |  | Store
+Saydaliyyah | صيدلية | Saidaliya | Pharmacy
+Mat-haf | متحف | Mathaf | Museum
+Mal'ab | ملعب | Malab | Playground, stadium
+Hafilah | حافلة | Hafila; Bas | Bus
+Burj | برج |  | Tower
+Jami' | جامع | Jami | Congregational mosque
+Maqha | مقهى | Qahwah; Cafe | Café
+level: 4
+Maydan | ميدان | Midan; Meydan | Public square
+Mina' | ميناء | Mina | Harbour
+Maqbarah | مقبرة | Maqbara | Graveyard
+Mahkamah | محكمة | Mahkama | Court
+Sijn | سجن |  | Prison
+Baladiyyah | بلدية | Baladiya | Town council
+Safarah | سفارة | Safara | Embassy
+Wizarah | وزارة | Wizara | Ministry
+Haram | حرم |  | Sanctuary, campus
+Manarah | منارة | Manara; Mi'dhanah | Minaret, lighthouse
+Rasif | رصيف | Raseef | Pavement, quay
+Nafaq | نفق |  | Tunnel
+Hayy | حي | Hai | Quarter, neighbourhood
+Zuqaq | زقاق |  | Alley
+Sur | سور | Soor | City wall
+'Imarah | عمارة | Imara | Building
+Shurtah | شرطة | Shurta | Police
+Barid | بريد | Bareed | Post
+Markab | مركب |  | Boat, vessel
+level: 5
+Hammam | حمام |  | Bath-house
+Khan | خان |  | Caravan inn
+Ribat | رباط |  | Frontier post, lodge
+Madhbah | مذبح | Madhbah | Slaughterhouse
+Mustawda' | مستودع | Mustawda | Warehouse
+Mawqif | موقف |  | Car park, stop
+Nadi | ناد | Naadi | Club
+Isharah | إشارة | Ishara | Signal, traffic light
+Sahah | ساحة | Saha | Open square
+Dar | دار | Daar | House, home
+Shahinah | شاحنة | Shahina | Lorry
+Is'af | إسعاف | Isaf | Ambulance service
+Warshah | ورشة | Warsha | Workshop
+Kulliyyah | كلية | Kulliya | College
+Markaz | مركز |  | Centre
+Dahiyah | ضاحية | Dahiya | Suburb
+level: 6
+Qaysariyyah | قيسارية | Qaysariya; Qissaria | Covered market
+Darb | درب |  | Lane
+Khandaq | خندق |  | Moat, trench
+Bimaristan | بيمارستان | Maristan | Old word for hospital
+Sabil | سبيل | Sabeel | Public drinking fountain
+Murabba'ah | مربعة |  | Crossroads; square block
+Takiyyah | تكية | Takiya; Tekke | Sufi lodge, hospice
+
+=== arabic-plurals
+prompt: Give the plural of an Arabic word (for example, the plural of kitab, "book")
+ar: اذكر جمع كلمة عربية (مثل جمع كتاب)
+difficulty: medium
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; W. Wright, A Grammar of the Arabic Language, vol. 1 (the broken plurals)
+note: Broken or regular plurals both count.
+stopwords: al, the, plural, of
+answers:
+level: 1
+Kutub | كتب | Kutoob | Books (kitab)
+Muslimun | مسلمون | Muslimeen; Muslimin; مسلمين | Muslims (muslim)
+Masajid | مساجد | Masaajid | Mosques (masjid)
+Awlad | أولاد | Awlaad | Children (walad)
+Rusul | رسل |  | Messengers (rasul)
+Anbiya' | أنبياء | Anbiya | Prophets (nabi)
+level: 2
+Buyut | بيوت | Buyoot | Houses (bayt)
+'Ulama' | علماء | Ulama | Scholars ('alim)
+Abwab | أبواب | Abwaab | Doors (bab)
+Ayyam | أيام | Ayyaam | Days (yawm)
+Banat | بنات | Banaat | Girls (bint)
+Rijal | رجال | Rijaal | Men (rajul)
+Nisa' | نساء | Nisa | Women (from no singular of its root; imra'ah)
+Mu'minun | مؤمنون | Muminun; Mumineen | Believers (mu'min)
+Qulub | قلوب | Quloob | Hearts (qalb)
+Suwar | سور |  | Surahs (surah)
+Ayat | آيات | Ayaat | Verses, signs (ayah)
+Malaikah | ملائكة | Malaika; Malaaikah | Angels (malak)
+Aqlam | أقلام | Aqlaam | Pens (qalam)
+level: 3
+Bihar | بحار | Bihaar; Buhur | Seas (bahr)
+Jibal | جبال | Jibaal | Mountains (jabal)
+Nujum | نجوم | Nujoom | Stars (najm)
+Anhar | أنهار | Anhaar | Rivers (nahr)
+Ikhwan | إخوان | Ikhwah; Ikhwaan; إخوة | Brothers (akh)
+Asdiqa' | أصدقاء | Asdiqa | Friends (sadiq)
+Mudun | مدن |  | Cities (madinah)
+Bilad | بلاد | Bilaad; Buldan | Lands (balad)
+Ashjar | أشجار | Ashjaar; Shajar | Trees (shajarah)
+Lughat | لغات | Lughaat | Languages (lughah)
+Duwal | دول |  | States (dawlah)
+Muluk | ملوك | Mulook | Kings (malik)
+A'mal | أعمال | Amal; Amaal | Deeds ('amal)
+Adyan | أديان |  | Religions (din)
+Tullab | طلاب | Tullaab; Talabah | Students (talib)
+Durus | دروس | Duroos | Lessons (dars)
+Asma' | أسماء | Asmaa | Names (ism)
+level: 4
+Ahadith | أحاديث | Ahaadith | Hadiths (hadith)
+Hudud | حدود | Hudood | Limits (hadd)
+Sunan | سنن |  | Ways (sunnah)
+Fatawa | فتاوى | Fataawa | Fatwas (fatwa)
+Madaris | مدارس | Madaaris | Schools (madrasah)
+Alwan | ألوان | Alwaan | Colours (lawn)
+Ansar | أنصار | Ansaar | Helpers (nasir)
+Awqat | أوقات | Awqaat | Times (waqt)
+Arwah | أرواح | Arwah; Arwaah | Souls (ruh)
+Shuhada' | شهداء | Shuhada | Martyrs, witnesses (shahid)
+Fuqara' | فقراء | Fuqara | Poor people (faqir)
+Suyuf | سيوف | Suyoof | Swords (sayf)
+'Uyun | عيون | Uyoon; A'yun | Eyes, springs ('ayn)
+Aydi | أيد | Aydin; Ayadi; الأيدي | Hands (yad)
+Hujjaj | حجاج | Hujjaaj | Pilgrims (hajj)
+Kuffar | كفار | Kuffaar; Kafirun | Disbelievers (kafir)
+Shu'ub | شعوب | Shuoob | Peoples (sha'b)
+level: 5
+Qaba'il | قبائل | Qabail | Tribes (qabilah)
+Mafatih | مفاتيح | Mafateeh | Keys (miftah)
+Kilab | كلاب | Kilaab | Dogs (kalb)
+Usud | أسود | Usood | Lions (asad)
+Turuq | طرق |  | Roads (tariq)
+Jumal | جمل |  | Sentences (jumlah)
+Huruf | حروف | Huroof | Letters (harf)
+Asabi' | أصابع | Asabi | Fingers (isba')
+La'ali' | لآلئ | Laali; Laalii | Pearls (lu'lu'ah)
+Khulafa' | خلفاء | Khulafa | Caliphs (khalifah)
+Wuzara' | وزراء | Wuzara | Ministers (wazir)
+Asatidhah | أساتذة | Asatidha | Teachers (ustadh)
+Mashayikh | مشايخ | Shuyukh; Mashaikh; شيوخ | Shaykhs (shaykh)
+Du'at | دعاة | Duat | Callers to Islam (da'i)
+Qudat | قضاة | Qudaat | Judges (qadi)
+Ghazawat | غزوات | Ghazawaat | Battles (ghazwah)
+Fara'id | فرائض | Faraid | Duties (faridah)
+level: 6
+Awsiya' | أوصياء | Awsiya | Executors (wasi)
+'Afarit | عفاريت | Afarit; Afareet | Strong jinn ('ifrit)
+Salatin | سلاطين | Salateen | Sultans (sultan)
+Huffaz | حفاظ | Huffaaz | Memorisers (hafiz)
+Tujjar | تجار | Tujjaar | Merchants (tajir)
+Qurra' | قراء | Qurra | Reciters (qari')
+Aghniya' | أغنياء | Aghniya | Rich people (ghani)
