@@ -1,5 +1,12 @@
 # Changelog
 
+## 23 December 2026: 40 new questions (batch 4 of 5)
+
+- **40 new questions with 3,353 answers**: Companions at Hudaybiyah, in al-Baqi' and behind the occasions of revelation; the Trench, the conquest of Makkah and the Farewell Hajj; Mongol, African, Ottoman and modern history; the body, nature and household in hadith; wudu, Hajj and fasting; Surat Yusuf, time, speakers and places in the Qur'an; Saudi Arabia, India, Iran and landscapes; Arabic opposites, home and health words.
+- Seven are cut from dates, names and titles already in the bank: two on when scholars died, one on authors in the hadith sciences, three on when books were written, and one on titles that speak of guidance.
+- References marked "Check in" name a standard work to check; they have not been opened for each answer.
+- The daily dives are dealt again to include them. No new migration.
+
 ## 23 December 2026: 40 new questions (batch 3 of 5)
 
 - **40 new questions with 3,204 answers**: Companions in Egypt, in the later wars and around the conquest of Makkah; Uhud, expeditions and stories of the prophets; Umayyad, Abbasid, Andalusi and Indian history; adhkar, rights and descriptions of Paradise; halal and haram animals, obligations and marriage; Surat al-Baqarah, angels, feelings and rulings in the Qur'an; Pakistan, Turkey, Palestine and Indonesia; Arabic plurals, feelings and town words.

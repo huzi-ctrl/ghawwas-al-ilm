@@ -2669,3 +2669,284 @@ Huffaz | حفاظ | Huffaaz | Memorisers (hafiz)
 Tujjar | تجار | Tujjaar | Merchants (tajir)
 Qurra' | قراء | Qurra | Reciters (qari')
 Aghniya' | أغنياء | Aghniya | Rich people (ghani)
+
+=== arabic-opposites
+prompt: Give an Arabic word from a common pair of opposites (such as "big" and "small")
+ar: اذكر كلمة عربية من زوج شائع من الأضداد (مثل كبير وصغير)
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+stopwords: al, the
+answers:
+level: 1
+Kabir | كبير | Kabeer | Big (opposite of saghir)
+Saghir | صغير | Sagheer | Small (opposite of kabir)
+Halal | حلال |  | Allowed (opposite of haram)
+Haram | حرام |  | Forbidden (opposite of halal)
+Jannah | جنة | Janna | Paradise (opposite of nar)
+Nar | نار | Naar | Fire (opposite of jannah)
+level: 2
+Layl | ليل | Lail | Night (opposite of nahar)
+Nahar | نهار |  | Day (opposite of layl)
+Tawil | طويل | Taweel | Long (opposite of qasir)
+Qasir | قصير | Qaseer | Short (opposite of tawil)
+Jadid | جديد | Jadeed | New (opposite of qadim)
+Qadim | قديم | Qadeem | Old (opposite of jadid)
+Harr | حار | Haarr | Hot (opposite of barid)
+Barid | بارد | Baarid | Cold (opposite of harr)
+Hayah | حياة | Hayat | Life (opposite of mawt)
+Mawt | موت | Maut | Death (opposite of hayah)
+Khayr | خير | Khair | Good (opposite of sharr)
+Sharr | شر |  | Evil (opposite of khayr)
+Na'am | نعم | Naam | Yes (opposite of la)
+La | لا | Laa | No (opposite of na'am)
+level: 3
+Nur | نور | Noor | Light (opposite of zalam)
+Zalam | ظلام | Zulmah; Dhalam | Darkness (opposite of nur)
+Iman | إيمان |  | Faith (opposite of kufr)
+Kufr | كفر |  | Disbelief (opposite of iman)
+Haqq | حق |  | Truth (opposite of batil)
+Batil | باطل | Baatil | Falsehood (opposite of haqq)
+Fawq | فوق |  | Above (opposite of taht)
+Taht | تحت |  | Below (opposite of fawq)
+Yamin | يمين | Yameen | Right (opposite of shimal)
+Yasar | يسار | Shimal | Left (opposite of yamin)
+Qarib | قريب | Qareeb | Near (opposite of ba'id)
+Ba'id | بعيد | Baid; Baeed | Far (opposite of qarib)
+Ghani | غني |  | Rich (opposite of faqir)
+Faqir | فقير | Faqeer | Poor (opposite of ghani)
+Qawi | قوي | Qawiyy | Strong (opposite of da'if)
+Da'if | ضعيف | Daif; Daeef | Weak (opposite of qawi)
+Sidq | صدق |  | Truthfulness (opposite of kadhib)
+Kadhib | كذب |  | Lying (opposite of sidq)
+level: 4
+Sahl | سهل |  | Easy (opposite of sa'b)
+Sa'b | صعب | Saab | Hard (opposite of sahl)
+Harb | حرب |  | War (opposite of silm)
+Silm | سلم | Salam | Peace (opposite of harb)
+Dakhil | داخل | Daakhil | Inside (opposite of kharij)
+Kharij | خارج | Khaarij | Outside (opposite of dakhil)
+Awwal | أول |  | First (opposite of akhir)
+Akhir | آخر | Aakhir | Last (opposite of awwal)
+Kathir | كثير | Katheer | Many (opposite of qalil)
+Qalil | قليل | Qaleel | Few (opposite of kathir)
+'Alim | عالم | Aalim | Learned (opposite of jahil)
+Jahil | جاهل | Jaahil | Ignorant (opposite of 'alim)
+Zahir | ظاهر |  | Outward (opposite of batin)
+Batin | باطن |  | Inward (opposite of zahir)
+Dunya | دنيا |  | This world (opposite of akhirah)
+Akhirah | آخرة | Akhira | The next life (opposite of dunya)
+Hudur | حضور |  | Presence (opposite of ghiyab)
+Ghiyab | غياب |  | Absence (opposite of hudur)
+level: 5
+'Adl | عدل | Adl | Justice (opposite of zulm)
+Zulm | ظلم | Dhulm | Wrong (opposite of 'adl)
+Ribh | ربح | Rabh | Profit (opposite of khasarah)
+Khasarah | خسارة | Khasara | Loss (opposite of ribh)
+'Usr | عسر | Usr | Hardship (opposite of yusr)
+Yusr | يسر |  | Ease (opposite of 'usr)
+Ghaliz | غليظ | Ghaleez | Thick (opposite of raqiq)
+Raqiq | رقيق | Raqeeq | Thin, fine (opposite of ghaliz)
+Wasi' | واسع | Wasi | Wide (opposite of dayyiq)
+Dayyiq | ضيق |  | Narrow (opposite of wasi')
+Sari' | سريع | Saree | Fast (opposite of bati')
+Bati' | بطيء | Batee | Slow (opposite of sari')
+Hulw | حلو | Halw | Sweet (opposite of murr)
+Murr | مر |  | Bitter (opposite of hulw)
+level: 6
+'Amiq | عميق | Ameeq | Deep (opposite of dahl)
+Khafif | خفيف | Khafeef | Light in weight (opposite of thaqil)
+Thaqil | ثقيل | Thaqeel | Heavy (opposite of khafif)
+Ratb | رطب |  | Moist (opposite of yabis)
+Yabis | يابس |  | Dry (opposite of ratb)
+Muqbil | مقبل |  | Coming (opposite of mudbir)
+
+=== arabic-home-kitchen
+prompt: Give an Arabic word for something found in a home, kitchen or workshop
+ar: اذكر كلمة عربية لشيء في البيت أو المطبخ أو الورشة
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+stopwords: al, the
+answers:
+level: 1
+Bab | باب | Baab | Door
+Kursi | كرسي |  | Chair
+Kitab | كتاب | Kitaab | Book
+Qalam | قلم |  | Pen
+Bayt | بيت | Bait | House
+Miftah | مفتاح | Miftaah | Key
+level: 2
+Sarir | سرير | Sareer | Bed
+Tawilah | طاولة | Tawila | Table
+Maktab | مكتب |  | Desk
+Sikkin | سكين | Sikkeen | Knife
+Ka's | كأس | Kas | Glass, cup
+Sa'ah | ساعة | Saa; Saah | Clock
+Matbakh | مطبخ |  | Kitchen
+Ghurfah | غرفة | Ghurfa | Room
+Nafidhah | نافذة | Nafidha; Shubbak | Window
+Hammam | حمام |  | Bathroom
+Haqibah | حقيبة | Haqiba; Shantah | Bag
+Fanus | فانوس | Fanoos | Lantern
+Sajjadah | سجادة | Sajjada | Prayer rug, carpet
+level: 3
+Mil'aqah | ملعقة | Milaqa | Spoon
+Shawkah | شوكة | Shawka | Fork
+Sahn | صحن | Tabaq | Plate
+Finjan | فنجان |  | Coffee cup
+Ibriq | إبريق | Ibreeq | Jug
+Jidar | جدار | Ha'it | Wall
+Saqf | سقف |  | Ceiling, roof
+Mir'ah | مرآة | Mirat; Miraya | Mirror
+Wisadah | وسادة | Wisada; Mikhaddah | Pillow
+Siraj | سراج | Siraaj | Lamp
+Misbah | مصباح |  | Lamp
+Mishkah | مشكاة | Mishkat | Niche for a lamp
+Sullam | سلم |  | Ladder, stairs
+Sabun | صابون | Saboon | Soap
+Mandil | منديل | Mandeel | Handkerchief
+Furn | فرن | Forn | Oven
+Thallajah | ثلاجة | Thallaja | Fridge
+Miqass | مقص |  | Scissors
+Misht | مشط | Musht | Comb
+Hatif | هاتف | Telephone; Tilifun | Telephone
+level: 4
+Khizanah | خزانة | Khizana | Cupboard
+Sitarah | ستارة | Sitara | Curtain
+Bisat | بساط |  | Rug
+Hasir | حصير | Haseer | Mat
+Qidr | قدر |  | Cooking pot
+Miqlah | مقلاة | Miqla | Frying pan
+Dalw | دلو |  | Bucket
+Miknasah | مكنسة | Miknasa | Broom
+Mitraqah | مطرقة | Mitraqa | Hammer
+Mismar | مسمار |  | Nail
+Minshar | منشار |  | Saw
+Khayt | خيط | Khait | Thread
+Ibrah | إبرة | Ibra | Needle
+Sham'ah | شمعة | Shama | Candle
+Qufl | قفل |  | Padlock
+Rukn | ركن |  | Corner
+Arikah | أريكة | Areeka | Sofa
+Zujajah | زجاجة | Zujaja | Bottle
+Firash | فراش |  | Mattress, bed
+Daftar | دفتر |  | Notebook
+Sunduq | صندوق | Sandooq | Box
+level: 5
+Tannur | تنور | Tannoor | Clay oven
+Mawqid | موقد |  | Stove
+Ghata' | غطاء | Ghita | Cover, lid
+Lihaf | لحاف |  | Quilt
+Mikwah | مكواة | Mikwa | Iron for clothes
+Mirwahah | مروحة | Mirwaha | Fan
+Hanafiyyah | حنفية | Hanafiya; Sunbur | Tap
+Hawd | حوض |  | Basin
+Mahd | مهد |  | Cradle
+Raff | رف |  | Shelf
+Mibrad | مبرد |  | File
+Fa's | فأس | Fas | Axe
+Habl | حبل |  | Rope
+Hawun | هاون |  | Mortar
+Raha | رحى | Rahaa | Hand-mill
+Munkhul | منخل |  | Sieve
+Midfa'ah | مدفأة | Midfaa | Heater
+Satl | سطل |  | Pail
+level: 6
+Mizlaj | مزلاج |  | Bolt of a door
+'Atabah | عتبة | Ataba | Doorstep
+Mizab | ميزاب | Mizrab | Roof spout
+Kammashah | كماشة | Kammasha | Pliers
+Izmil | إزميل |  | Chisel
+Qirbah | قربة | Qirba | Water-skin
+Jarrah | جرة | Jarra | Clay jar
+
+=== arabic-health-words
+prompt: Give an Arabic word to do with health, illness, medicine or cleanliness
+ar: اذكر كلمة عربية تتعلق بالصحة أو المرض أو الدواء أو النظافة
+difficulty: medium
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+stopwords: al, the
+answers:
+level: 1
+Tabib | طبيب | Tabeeb | Doctor
+Marid | مريض | Mareed; Mareedh | Ill person
+Dawa' | دواء | Dawa | Medicine
+Mustashfa | مستشفى |  | Hospital
+Dam | دم |  | Blood
+Ma' | ماء | Maa | Water
+level: 2
+Sihhah | صحة | Sihha | Health
+Shifa' | شفاء | Shifa | Cure
+Marad | مرض | Maradh | Illness
+Alam | ألم |  | Pain
+Humma | حمى | Hummaa | Fever
+Suda' | صداع | Sudaa | Headache
+Su'al | سعال | Sual | Cough
+Nawm | نوم | Naum | Sleep
+Nazafah | نظافة | Nadhafa; Nazafa | Cleanliness
+Saydaliyyah | صيدلية | Saidaliya | Pharmacy
+Sabun | صابون | Saboon | Soap
+Jurh | جرح |  | Wound
+level: 3
+'Afiyah | عافية | Afiya; Aafiyah | Well-being
+'Ilaj | علاج | Ilaj | Treatment
+Zukam | زكام | Zukaam | Cold in the nose
+Waba' | وباء | Waba | Epidemic
+Ta'un | طاعون | Taoon | Plague
+Hijamah | حجامة | Hijama | Cupping
+Mumarrid | ممرض | Mumarridah | Nurse
+'Iyadah | عيادة | Iyada | Clinic
+A'ma | أعمى | Aama | Blind
+Asamm | أصم |  | Deaf
+A'raj | أعرج | Araj | Lame
+Hasasiyyah | حساسية | Hasasiya | Allergy
+Kasr | كسر |  | Fracture
+Ta'ab | تعب | Taab | Tiredness
+Waja' | وجع | Waja | Ache
+Tibb | طب |  | Medicine as a science
+Ghidha' | غذاء | Ghidha | Nourishment
+level: 4
+Jarrah | جراح | Jarraah | Surgeon
+'Amaliyyah | عملية | Amaliyya | Operation
+Hubub | حبوب | Huboob; Habbah | Pills
+Sharab | شراب |  | Syrup
+Ibrah | إبرة | Ibra; Huqnah | Injection
+Nabd | نبض |  | Pulse
+Darajat hararah | درجة حرارة | Darajat al-hararah | Temperature
+Fayrus | فيروس | Virus | Virus
+Sukkari | سكري | Sukkariy | Diabetes
+Saratan | سرطان | Sarataan | Cancer
+Judham | جذام |  | Leprosy
+Qay' | قيء | Qay | Vomiting
+Is-hal | إسهال | Ishal | Diarrhoea
+Dimad | ضماد | Dimada | Bandage
+Hamil | حامل | Haamil | Pregnant
+Wiladah | ولادة | Wilada | Birth
+'Adwa | عدوى | Adwa | Infection
+Riyadah | رياضة | Riyada | Exercise
+level: 5
+Marham | مرهم |  | Ointment
+Ru'af | رعاف | Ruaf | Nosebleed
+Rabw | ربو |  | Asthma
+Shalal | شلل |  | Paralysis
+Kahhal | كحال |  | Eye doctor in old medicine
+Bimaristan | بيمارستان | Maristan | Old word for hospital
+Waram | ورم | Warm | Swelling
+Hurqah | حرقة | Hurqa | Burning, heartburn
+Hakkah | حكة | Hakka | Itching
+Jarab | جرب |  | Scabies
+Baras | برص |  | Vitiligo, a skin condition
+Hasbah | حصبة | Hasba | Measles
+Judari | جدري | Judariyy | Smallpox
+Naqahah | نقاهة | Naqaha | Convalescence
+Himyah | حمية | Himya | Diet
+Takhdir | تخدير |  | Anaesthetic
+Tahlil | تحليل | Tahleel | Medical test
+Ashi''ah | أشعة | Ashia | X-ray
+Laqah | لقاح | Liqah; Tat'im | Vaccine
+level: 6
+Tiryaq | ترياق |  | Antidote
+Saqam | سقم | Suqm | Sickness
+Kayy | كي |  | Cautery
+Ramad | رمد |  | Eye inflammation
+Zamanah | زمانة | Zamana | Chronic illness
+Shaqiqah | شقيقة | Shaqiqa | Migraine
