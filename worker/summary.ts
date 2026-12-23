@@ -4,7 +4,9 @@
 // It holds counts and the answers the checker accepted that day (its log, since accepted answers
 // are final without review): nothing about any player.
 
+import { diveDate } from "../src/lib/dailyDeal";
 import { utcDay, type SqlDatabase } from "./db";
+import { dayFigures, visitorTotals, type DayFigures, type VisitorTotals } from "./visitors";
 
 export interface DailySummary {
   day: string;
@@ -18,6 +20,8 @@ export interface DailySummary {
   /** Answers the checker accepted today, oldest first (at most ACCEPTED_LIST). */
   acceptedToday: { question: string; answer: string; level: number | null; note: string | null }[];
   groups: { total: number; activeToday: number };
+  /** Visitors and players: today so far, yesterday, and everyone since counting began. */
+  people: { today: DayFigures; yesterday: DayFigures; totals: VisitorTotals };
 }
 
 /** How many of the day's accepted answers the email lists. */
@@ -43,6 +47,9 @@ export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): P
     .all<{ question_id: string; answer: string; level: number | null; flag_reason: string | null }>();
   const groups = await first<{ n: number }>("SELECT COUNT(*) AS n FROM groups");
   const active = await first<{ n: number }>("SELECT COUNT(DISTINCT group_code) AS n FROM group_scores WHERE dive = ?", dive);
+  const recent = await dayFigures(db, 2);
+  const on = (date: string): DayFigures => recent.find((r) => r.day === date) ?? { day: date, visitors: 0, players: 0, returning: 0 };
+  const people = { today: on(diveDate(dive)), yesterday: on(diveDate(dive - 1)), totals: await visitorTotals(db) };
   return {
     day,
     dive,
@@ -53,14 +60,23 @@ export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): P
     waiting: { pending: Number(pending?.n ?? 0) },
     acceptedToday: accepted.results.map((r) => ({ question: r.question_id, answer: r.answer, level: r.level === null ? null : Number(r.level), note: r.flag_reason })),
     groups: { total: Number(groups?.n ?? 0), activeToday: Number(active?.n ?? 0) },
+    people,
   };
 }
 
 export function formatSummary(s: DailySummary, site = "https://ghawwas-al-ilm.co.uk"): { subject: string; text: string } {
   const toReview = s.waiting.pending;
   const subject = `Ghawwas al-Ilm, Dive #${s.dive}: ${s.plays} ${s.plays === 1 ? "diver" : "divers"}${toReview ? `, ${toReview} to review` : ""}`;
+  const figures = (d: DayFigures) => `${d.visitors} visited, ${d.players} played (${d.returning} of them had played on an earlier day)`;
+  const { today, yesterday, totals } = s.people;
   const text = [
     `Ghawwas al-Ilm, ${s.day} (Dive #${s.dive})`,
+    "",
+    `Today so far: ${figures(today)}`,
+    `Yesterday: ${figures(yesterday)}`,
+    ...(totals.since
+      ? [`Since ${totals.since}: ${totals.visitors} visitors, ${totals.players} players; ${totals.days2} have played on 2 or more days, ${totals.days3} on 3 or more, ${totals.days7} on 7 or more`]
+      : []),
     "",
     `Daily dives finished today: ${s.plays}${s.easyPlays ? `, and ${s.easyPlays} in easy mode` : ""}`,
     `Answers checked by the answer checker: ${s.checks}`,

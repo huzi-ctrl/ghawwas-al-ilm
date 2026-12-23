@@ -1,5 +1,17 @@
 # Changelog
 
+## 23 December 2026: Visitor and player counts
+
+- **The owners can see how many people visit, play, and play on more than one day**: on the review
+  page ("Visitors and players", last 30 days and totals) and in the nightly summary email.
+- **No one is identified.** Each browser keeps its own tally of days (`src/lib/dayCount.ts`) and
+  sends, once a day each, "a visit" or "a play" and which day of its tally it is
+  (`POST /api/count`, `worker/visitors.ts`). No id, no cookie, no outside service. Playing means
+  beginning a dive (daily or practice) or a Halaqa. Players from before today start from their
+  saved dives, so they do not count as new. The privacy sheet says all this, in both languages.
+- "People" are browsers: two devices count twice, and clearing browser data starts again.
+- **New migration `0007_day_counts.sql`**: the deploy workflow applies it.
+
 ## 21 December 2026: Easier pearl and sea-stage thresholds
 
 - **Lowered the depth thresholds for the six pearl awards**: Majhulah starts at 0 m for any

@@ -490,6 +490,30 @@ describe("errors from players' browsers", () => {
 
 vi.setConfig({ testTimeout: 10_000 });
 
+describe("visitors and players", () => {
+  it("adds up visits, plays and players who come back, for the reviewers only", async () => {
+    const on = (day: string): Deps => ({ ...deps(), now: () => new Date(`${day}T12:00:00Z`) });
+    const count = (day: string, body: unknown) => call("POST", "/api/count", body, { deps: on(day) });
+    expect((await count("2026-12-20", { event: "visit", days: 1, first: true })).body).toEqual({ ok: true });
+    await count("2026-12-20", { event: "play", days: 1, first: true });
+    // An earlier player, first counted on their 4th day: past 2 and 3 days, not 7.
+    await count("2026-12-20", { event: "play", days: 4, first: true });
+    await count("2026-12-21", { event: "play", days: 2, first: false });
+    await count("2026-12-22", { event: "play", days: 3, first: false });
+    const { visitors } = (await call("GET", "/api/admin/stats", undefined, { token: ADMIN })).body;
+    expect(visitors.totals).toEqual({ since: "2026-12-20", visitors: 1, players: 2, days2: 2, days3: 2, days7: 0 });
+    expect(visitors.days).toEqual([
+      { day: "2026-12-22", visitors: 0, players: 1, returning: 1 },
+      { day: "2026-12-21", visitors: 0, players: 1, returning: 1 },
+      { day: "2026-12-20", visitors: 1, players: 2, returning: 1 },
+    ]);
+    for (const bad of [{ event: "x", days: 1, first: true }, { event: "play", days: 0, first: true }, { event: "play", days: 1 }]) {
+      expect((await count("2026-12-20", bad)).status).toBe(400);
+    }
+    expect((await call("GET", "/api/admin/stats")).status).toBe(401);
+  });
+});
+
 describe("the daily dive, by the server's clock", () => {
   const at = (iso: string): Deps => ({ ...deps(), now: () => new Date(iso) });
   it("serves today's dive and dives that have opened, never tomorrow's", async () => {

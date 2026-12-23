@@ -303,6 +303,17 @@ async function sendBatch(limit: number): Promise<number> {
 }
 
 
+/** Counts one visit or play for today (src/lib/dayCount.ts); whether the site took it. */
+export async function sendDayCount(event: "visit" | "play", days: number, first: boolean): Promise<boolean> {
+  const reply = await getJson<{ ok: boolean }>("/count", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ event, days, first }),
+    keepalive: true,
+  });
+  return reply?.ok === true;
+}
+
 // ── Errors in the game, reported to the site's log ─────────────────────────────────────────
 
 /** Most error reports one page load sends, so a loop that keeps failing cannot flood the API. */
