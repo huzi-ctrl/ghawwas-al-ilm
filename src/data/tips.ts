@@ -234,7 +234,7 @@ export const DIVE_TIPS: readonly DiveTip[] = [
   {
     id: "play-pearl",
     kind: "play",
-    text: "The pearl you bring up is decided by your total score: 60 points for Badlah, 425 for Durrat al-ʿIlm.",
+    text: "The pearl you bring up is decided by your total score: 60 points for Badlah, 500 for Durrat al-ʿIlm.",
     source: null,
   },
 ];

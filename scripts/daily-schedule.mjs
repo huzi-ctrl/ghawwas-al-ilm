@@ -7,9 +7,9 @@
 //   npm run schedule -- --check      fail if the schedule names unknown questions, uses a
 //                                    retired question on a day still to come, or runs out soon
 //
-// Days up to and including today are never changed. A later day is dealt again only when it
-// names a question that is no longer asked (or, in the easy schedule, no longer easy); the rest
-// stay as they were. "easy" holds the easy-mode daily dives (src/lib/easy.ts), dealt the same way
+// Days up to and including today are never changed. On a later day, a question that is no longer
+// asked (or, in the easy schedule, no longer easy) is swapped for another of its category, the one
+// whose nearest other use is furthest away; the day's other questions stay as they were. "easy" holds the easy-mode daily dives (src/lib/easy.ts), dealt the same way
 // from the easy questions only.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -46,7 +46,7 @@ if (args.includes("--check")) {
       if (!Array.isArray(ids) || ids.length !== QUESTIONS_PER_DIVE) problems.push(`${label} ${n}: needs ${QUESTIONS_PER_DIVE} question ids`);
       for (const id of ids ?? []) {
         if (!known.has(id)) problems.push(`${label} ${n}: no question "${id}" in the bank`);
-        else if (n >= today && !usable(id)) problems.push(`${label} ${n}: "${id}" can no longer be asked there; run npm run schedule`);
+        else if (n > today && !usable(id)) problems.push(`${label} ${n}: "${id}" can no longer be asked there; run npm run schedule`);
       }
     });
   }
@@ -62,7 +62,22 @@ if (args.includes("--check")) {
   process.exit(0);
 }
 
-/** Keeps the days already dealt that can still be asked, and deals the rest from the pool. */
+/** The question of the same category to ask on day `n` in place of `id`, used furthest from that day. */
+function replacement(dives, n, id, pool) {
+  let best = null;
+  let bestGap = 0;
+  for (const q of pool) {
+    if (q.category !== known.get(id).category || dives[n - 1].includes(q.id)) continue;
+    let gap = Infinity;
+    dives.forEach((ids, i) => {
+      if (ids.includes(q.id)) gap = Math.min(gap, Math.abs(i + 1 - n));
+    });
+    if (gap > bestGap) [best, bestGap] = [q.id, gap];
+  }
+  return best;
+}
+
+/** Keeps the days already dealt, swaps the questions that can no longer be asked, and deals new days from the pool. */
 function freeze(previous, pool, usable) {
   const dives = [];
   let kept = 0;
@@ -70,15 +85,25 @@ function freeze(previous, pool, usable) {
   for (let n = 1; n <= today + ahead; n++) {
     const existing = previous[n - 1];
     const valid = Array.isArray(existing) && existing.length === QUESTIONS_PER_DIVE && existing.every((id) => known.has(id));
-    if (valid && (n <= today || existing.every(usable))) {
-      dives.push(existing);
+    if (valid) {
+      dives.push([...existing]);
       kept++;
       continue;
     }
     if (existing) redealt++;
     dives.push(dealDailyQuestions(n, pool, QUESTIONS_PER_DIVE).map((q) => q.id));
   }
-  return { dives, kept, redealt };
+  let swapped = 0;
+  for (let n = today + 1; n <= dives.length; n++) {
+    dives[n - 1].forEach((id, i) => {
+      if (usable(id)) return;
+      const other = replacement(dives, n, id, pool);
+      if (!other) throw new Error(`day ${n}: nothing of its category can replace "${id}"`);
+      dives[n - 1][i] = other;
+      swapped++;
+    });
+  }
+  return { dives, kept, redealt, swapped };
 }
 
 const normal = freeze(schedule.dives, active, isActive);
@@ -89,5 +114,5 @@ writeFileSync(
   `{"generatedAt":${JSON.stringify(new Date().toISOString().slice(0, 10))},"dives":${lines(normal.dives)},\n"easy":${lines(easy.dives)}}\n`
 );
 for (const [label, r] of [["daily schedule", normal], ["easy schedule", easy]]) {
-  console.log(`${label}: dives 1-${r.dives.length} (today is dive ${today}); ${r.kept} kept, ${r.redealt} dealt again, ${r.dives.length - r.kept - r.redealt} new`);
+  console.log(`${label}: dives 1-${r.dives.length} (today is dive ${today}); ${r.kept} kept (${r.swapped} questions swapped), ${r.redealt} dealt again, ${r.dives.length - r.kept - r.redealt} new`);
 }

@@ -12058,5 +12058,710 @@
     "note": "Believers who were protected, not punished."
    }
   ]
+ },
+ {
+  "id": "quran-short-surahs",
+  "category": "quran",
+  "prompt": "Name a surah with fewer than 20 verses",
+  "promptAr": "اذكر سورة عدد آياتها أقل من عشرين آية",
+  "difficulty": "medium",
+  "status": "draft",
+  "source": "Verse counts follow the Kufan count used in the Hafs mushaf.",
+  "note": null,
+  "stopwords": [
+   "surah",
+   "surat",
+   "sura",
+   "soorah",
+   "chapter",
+   "سورة"
+  ],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "surah-103",
+    "text": "Al-'Asr",
+    "textAr": "العصر",
+    "level": 1,
+    "aliases": [
+     "Asr",
+     "Asar",
+     "Time",
+     "The Time",
+     "The Declining Day",
+     "The Afternoon",
+     "Afternoon",
+     "The Epoch"
+    ],
+    "source": "Surah 103: 3 verses",
+    "note": "The shortest surahs, with Al-Kawthar and An-Nasr."
+   },
+   {
+    "id": "surah-108",
+    "text": "Al-Kawthar",
+    "textAr": "الكوثر",
+    "level": 1,
+    "aliases": [
+     "Kawthar",
+     "Kauthar",
+     "Kausar",
+     "Kawsar",
+     "Kowsar",
+     "Abundance",
+     "The Abundance",
+     "Plenty"
+    ],
+    "source": "Surah 108: 3 verses",
+    "note": "The shortest surahs, with Al-Kawthar and An-Nasr."
+   },
+   {
+    "id": "surah-112",
+    "text": "Al-Ikhlas",
+    "textAr": "الإخلاص",
+    "level": 1,
+    "aliases": [
+     "Ikhlas",
+     "Ikhlaas",
+     "Sincerity",
+     "The Sincerity",
+     "Purity of Faith",
+     "The Purity",
+     "Qul Huwallahu Ahad",
+     "Tawhid",
+     "The Unity",
+     "Monotheism"
+    ],
+    "source": "Surah 112: 4 verses",
+    "note": null
+   },
+   {
+    "id": "surah-114",
+    "text": "An-Nas",
+    "textAr": "الناس",
+    "level": 1,
+    "aliases": [
+     "Nas",
+     "Naas",
+     "Mankind",
+     "Humankind",
+     "The People"
+    ],
+    "source": "Surah 114: 6 verses",
+    "note": null
+   },
+   {
+    "id": "surah-113",
+    "text": "Al-Falaq",
+    "textAr": "الفلق",
+    "level": 1,
+    "aliases": [
+     "Falaq",
+     "The Daybreak",
+     "Daybreak",
+     "The Rising Dawn"
+    ],
+    "source": "Surah 113: 5 verses",
+    "note": null
+   },
+   {
+    "id": "surah-1",
+    "text": "Al-Fatihah",
+    "textAr": "الفاتحة",
+    "level": 1,
+    "aliases": [
+     "Fatiha",
+     "Fatihah",
+     "Faatiha",
+     "The Opening",
+     "Opening",
+     "Umm al-Kitab",
+     "Umm al-Quran",
+     "Sab al-Mathani"
+    ],
+    "source": "Surah 1: 7 verses",
+    "note": null
+   },
+   {
+    "id": "surah-110",
+    "text": "An-Nasr",
+    "textAr": "النصر",
+    "level": 2,
+    "aliases": [
+     "Nasr",
+     "Nasar",
+     "The Help",
+     "The Divine Support",
+     "Divine Support",
+     "Succour"
+    ],
+    "source": "Surah 110: 3 verses",
+    "note": "The shortest surahs, with Al-Kawthar and An-Nasr."
+   },
+   {
+    "id": "surah-109",
+    "text": "Al-Kafirun",
+    "textAr": "الكافرون",
+    "level": 2,
+    "aliases": [
+     "Kafirun",
+     "Kafiroon",
+     "Kaafiroon",
+     "Kafiruun",
+     "The Disbelievers",
+     "Disbelievers",
+     "The Unbelievers"
+    ],
+    "source": "Surah 109: 6 verses",
+    "note": null
+   },
+   {
+    "id": "surah-111",
+    "text": "Al-Masad",
+    "textAr": "المسد",
+    "level": 2,
+    "aliases": [
+     "Masad",
+     "Al-Lahab",
+     "Lahab",
+     "Abu Lahab",
+     "Tabbat",
+     "Tabbat Yada",
+     "The Palm Fibre",
+     "The Palm Fiber",
+     "Palm Fibre",
+     "The Flame"
+    ],
+    "source": "Surah 111: 5 verses",
+    "note": null
+   },
+   {
+    "id": "surah-105",
+    "text": "Al-Fil",
+    "textAr": "الفيل",
+    "level": 2,
+    "aliases": [
+     "Fil",
+     "Feel",
+     "The Elephant",
+     "Elephant"
+    ],
+    "source": "Surah 105: 5 verses",
+    "note": null
+   },
+   {
+    "id": "surah-106",
+    "text": "Quraysh",
+    "textAr": "قريش",
+    "level": 2,
+    "aliases": [
+     "Quraish",
+     "Qureish",
+     "Kuraysh",
+     "Koraish",
+     "Qureshi"
+    ],
+    "source": "Surah 106: 4 verses",
+    "note": null
+   },
+   {
+    "id": "surah-97",
+    "text": "Al-Qadr",
+    "textAr": "القدر",
+    "level": 2,
+    "aliases": [
+     "Qadr",
+     "Qadar",
+     "Kadr",
+     "The Night of Power",
+     "The Night of Decree",
+     "Power",
+     "Laylat al-Qadr",
+     "Lailatul Qadr"
+    ],
+    "source": "Surah 97: 5 verses",
+    "note": null
+   },
+   {
+    "id": "surah-107",
+    "text": "Al-Ma'un",
+    "textAr": "الماعون",
+    "level": 2,
+    "aliases": [
+     "Maun",
+     "Ma'oon",
+     "Maoon",
+     "Small Kindnesses",
+     "The Small Kindnesses",
+     "Neighbourly Assistance",
+     "Almsgiving",
+     "Assistance"
+    ],
+    "source": "Surah 107: 7 verses",
+    "note": null
+   },
+   {
+    "id": "surah-95",
+    "text": "At-Tin",
+    "textAr": "التين",
+    "level": 3,
+    "aliases": [
+     "Tin",
+     "Teen",
+     "The Fig",
+     "The Fig Tree",
+     "Fig"
+    ],
+    "source": "Surah 95: 8 verses",
+    "note": null
+   },
+   {
+    "id": "surah-99",
+    "text": "Az-Zalzalah",
+    "textAr": "الزلزلة",
+    "level": 3,
+    "aliases": [
+     "Zalzalah",
+     "Zalzala",
+     "Zilzal",
+     "Zilzaal",
+     "The Earthquake",
+     "Earthquake",
+     "The Quaking"
+    ],
+    "source": "Surah 99: 8 verses",
+    "note": null
+   },
+   {
+    "id": "surah-102",
+    "text": "At-Takathur",
+    "textAr": "التكاثر",
+    "level": 3,
+    "aliases": [
+     "Takathur",
+     "Takasur",
+     "Takaathur",
+     "Rivalry in World Increase",
+     "The Piling Up",
+     "Competition in Increase",
+     "Vying for Increase"
+    ],
+    "source": "Surah 102: 8 verses",
+    "note": null
+   },
+   {
+    "id": "surah-94",
+    "text": "Ash-Sharh",
+    "textAr": "الشرح",
+    "level": 3,
+    "aliases": [
+     "Sharh",
+     "Inshirah",
+     "Al-Inshirah",
+     "Alam Nashrah",
+     "Alam Nashrah Laka",
+     "The Opening Up",
+     "The Expansion",
+     "The Relief",
+     "The Consolation",
+     "Solace"
+    ],
+    "source": "Surah 94: 8 verses",
+    "note": null
+   },
+   {
+    "id": "surah-104",
+    "text": "Al-Humazah",
+    "textAr": "الهمزة",
+    "level": 3,
+    "aliases": [
+     "Humazah",
+     "Humaza",
+     "The Traducer",
+     "The Slanderer",
+     "The Backbiter",
+     "The Gossipmonger"
+    ],
+    "source": "Surah 104: 9 verses",
+    "note": null
+   },
+   {
+    "id": "surah-98",
+    "text": "Al-Bayyinah",
+    "textAr": "البينة",
+    "level": 3,
+    "aliases": [
+     "Bayyinah",
+     "Bayyina",
+     "Bayinah",
+     "The Clear Proof",
+     "The Clear Evidence",
+     "The Evidence",
+     "Lam Yakun"
+    ],
+    "source": "Surah 98: 8 verses",
+    "note": null
+   },
+   {
+    "id": "surah-93",
+    "text": "Ad-Duha",
+    "textAr": "الضحى",
+    "level": 3,
+    "aliases": [
+     "Duha",
+     "Dhuha",
+     "Zuha",
+     "The Morning Hours",
+     "Morning Brightness",
+     "The Forenoon"
+    ],
+    "source": "Surah 93: 11 verses",
+    "note": null
+   },
+   {
+    "id": "surah-96",
+    "text": "Al-'Alaq",
+    "textAr": "العلق",
+    "level": 3,
+    "aliases": [
+     "Alaq",
+     "Iqra",
+     "Iqra'",
+     "The Clot",
+     "The Clinging Clot",
+     "The Embryo"
+    ],
+    "source": "Surah 96: 19 verses",
+    "note": null
+   },
+   {
+    "id": "surah-100",
+    "text": "Al-'Adiyat",
+    "textAr": "العاديات",
+    "level": 3,
+    "aliases": [
+     "Adiyat",
+     "Aadiyat",
+     "The Chargers",
+     "The Coursers",
+     "The War Horses"
+    ],
+    "source": "Surah 100: 11 verses",
+    "note": null
+   },
+   {
+    "id": "surah-101",
+    "text": "Al-Qari'ah",
+    "textAr": "القارعة",
+    "level": 3,
+    "aliases": [
+     "Qariah",
+     "Qaria",
+     "The Calamity",
+     "The Striking Hour",
+     "The Clatterer"
+    ],
+    "source": "Surah 101: 11 verses",
+    "note": null
+   },
+   {
+    "id": "surah-49",
+    "text": "Al-Hujurat",
+    "textAr": "الحجرات",
+    "level": 3,
+    "aliases": [
+     "Hujurat",
+     "Hujuraat",
+     "The Private Apartments",
+     "The Rooms",
+     "The Inner Apartments"
+    ],
+    "source": "Surah 49: 18 verses",
+    "note": null
+   },
+   {
+    "id": "surah-87",
+    "text": "Al-A'la",
+    "textAr": "الأعلى",
+    "level": 4,
+    "aliases": [
+     "Ala",
+     "A'la",
+     "Aala",
+     "The Most High",
+     "Sabbih"
+    ],
+    "source": "Surah 87: 19 verses",
+    "note": null
+   },
+   {
+    "id": "surah-91",
+    "text": "Ash-Shams",
+    "textAr": "الشمس",
+    "level": 4,
+    "aliases": [
+     "Shams",
+     "The Sun"
+    ],
+    "source": "Surah 91: 15 verses",
+    "note": null
+   },
+   {
+    "id": "surah-86",
+    "text": "At-Tariq",
+    "textAr": "الطارق",
+    "level": 4,
+    "aliases": [
+     "Tariq",
+     "Taariq",
+     "The Night Comer",
+     "The Nightcomer",
+     "The Morning Star"
+    ],
+    "source": "Surah 86: 17 verses",
+    "note": null
+   },
+   {
+    "id": "surah-82",
+    "text": "Al-Infitar",
+    "textAr": "الانفطار",
+    "level": 4,
+    "aliases": [
+     "Infitar",
+     "The Cleaving",
+     "The Cleaving Asunder",
+     "The Splitting Open"
+    ],
+    "source": "Surah 82: 19 verses",
+    "note": null
+   },
+   {
+    "id": "surah-62",
+    "text": "Al-Jumu'ah",
+    "textAr": "الجمعة",
+    "level": 4,
+    "aliases": [
+     "Jumuah",
+     "Jumu'a",
+     "Juma",
+     "Jummah",
+     "Friday",
+     "The Congregation"
+    ],
+    "source": "Surah 62: 11 verses",
+    "note": null
+   },
+   {
+    "id": "surah-61",
+    "text": "As-Saff",
+    "textAr": "الصف",
+    "level": 4,
+    "aliases": [
+     "Saff",
+     "Saf",
+     "The Ranks",
+     "The Battle Array"
+    ],
+    "source": "Surah 61: 14 verses",
+    "note": null
+   },
+   {
+    "id": "surah-63",
+    "text": "Al-Munafiqun",
+    "textAr": "المنافقون",
+    "level": 5,
+    "aliases": [
+     "Munafiqun",
+     "Munafiqoon",
+     "The Hypocrites"
+    ],
+    "source": "Surah 63: 11 verses",
+    "note": null
+   },
+   {
+    "id": "surah-65",
+    "text": "At-Talaq",
+    "textAr": "الطلاق",
+    "level": 5,
+    "aliases": [
+     "Talaq",
+     "Talaaq",
+     "Divorce",
+     "The Divorce"
+    ],
+    "source": "Surah 65: 12 verses",
+    "note": null
+   },
+   {
+    "id": "surah-66",
+    "text": "At-Tahrim",
+    "textAr": "التحريم",
+    "level": 5,
+    "aliases": [
+     "Tahrim",
+     "Tahreem",
+     "The Prohibition",
+     "The Banning"
+    ],
+    "source": "Surah 66: 12 verses",
+    "note": null
+   },
+   {
+    "id": "surah-64",
+    "text": "At-Taghabun",
+    "textAr": "التغابن",
+    "level": 6,
+    "aliases": [
+     "Taghabun",
+     "Taghaabun",
+     "Mutual Disillusion",
+     "The Mutual Loss and Gain"
+    ],
+    "source": "Surah 64: 18 verses",
+    "note": null
+   },
+   {
+    "id": "surah-60",
+    "text": "Al-Mumtahanah",
+    "textAr": "الممتحنة",
+    "level": 6,
+    "aliases": [
+     "Mumtahanah",
+     "Mumtahina",
+     "Mumtahinah",
+     "The Woman to be Examined",
+     "The Examined One"
+    ],
+    "source": "Surah 60: 13 verses",
+    "note": null
+   }
+  ],
+  "nearMisses": [
+   {
+    "text": "Al-Balad",
+    "aliases": [
+     "Balad",
+     "The City"
+    ],
+    "note": "Al-Balad has exactly 20 verses, so not fewer than 20."
+   },
+   {
+    "text": "Al-Muzzammil",
+    "aliases": [
+     "Muzzammil",
+     "Muzammil",
+     "The Enshrouded One",
+     "The Wrapped One"
+    ],
+    "note": "Al-Muzzammil has exactly 20 verses, so not fewer than 20."
+   },
+   {
+    "text": "Al-Layl",
+    "aliases": [
+     "Layl",
+     "Lail",
+     "The Night"
+    ],
+    "note": "Al-Layl has 21 verses."
+   },
+   {
+    "text": "Al-Buruj",
+    "aliases": [
+     "Buruj",
+     "Burooj",
+     "The Constellations",
+     "The Mansions of the Stars"
+    ],
+    "note": "Al-Buruj has 22 verses."
+   },
+   {
+    "text": "Al-Mujadilah",
+    "aliases": [
+     "Mujadilah",
+     "Mujadila",
+     "The Pleading Woman"
+    ],
+    "note": "Al-Mujadilah has 22 verses."
+   },
+   {
+    "text": "Al-Hashr",
+    "aliases": [
+     "Hashr",
+     "The Exile",
+     "The Banishment"
+    ],
+    "note": "Al-Hashr has 24 verses."
+   },
+   {
+    "text": "Al-Ghashiyah",
+    "aliases": [
+     "Ghashiyah",
+     "Ghashiya",
+     "The Overwhelming Event"
+    ],
+    "note": "Al-Ghashiyah has 26 verses."
+   },
+   {
+    "text": "Al-Fajr",
+    "aliases": [
+     "Fajr",
+     "The Dawn"
+    ],
+    "note": "Al-Fajr has 30 verses."
+   },
+   {
+    "text": "Al-Mulk",
+    "aliases": [
+     "Mulk",
+     "Tabarak",
+     "The Sovereignty",
+     "The Dominion"
+    ],
+    "note": "Al-Mulk has 30 verses."
+   },
+   {
+    "text": "An-Naba'",
+    "aliases": [
+     "Naba",
+     "The Tidings",
+     "The Great News"
+    ],
+    "note": "An-Naba' has 40 verses."
+   },
+   {
+    "text": "Ar-Rahman",
+    "aliases": [
+     "Rahman",
+     "The Most Merciful",
+     "The Beneficent"
+    ],
+    "note": "Ar-Rahman has 78 verses."
+   },
+   {
+    "text": "Ya-Sin",
+    "aliases": [
+     "Yasin",
+     "Yaseen",
+     "Ya Seen"
+    ],
+    "note": "Ya-Sin has 83 verses."
+   },
+   {
+    "text": "Al-Kahf",
+    "aliases": [
+     "Kahf",
+     "The Cave"
+    ],
+    "note": "Al-Kahf has 110 verses."
+   },
+   {
+    "text": "Al-Baqarah",
+    "aliases": [
+     "Baqara",
+     "Baqra",
+     "The Cow"
+    ],
+    "note": "The longest surah, with 286 verses."
+   }
+  ]
  }
 ]

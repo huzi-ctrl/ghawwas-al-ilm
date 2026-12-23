@@ -17,6 +17,20 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 23 December 2026: harder top pearls, the Prophet's ﷺ family, one surah question retired
+
+- **Danah now needs 350 points (3,500 m) and Durrat al-ʿIlm 500 (5,000 m)**, up from 325 and 425
+  (owner). Jiwan stays at 250.
+- **`prophets-family` levels** (owner): his well-known children (Zaynab, Ruqayyah, Umm Kulthum,
+  al-Qasim and Ibrahim, with Fatimah already there) are level 1, beside al-Hasan and al-Husayn.
+  Maymunah, Safiyyah, Juwayriyah, Umm Habibah, Zaynab bint Khuzaymah and Mariyah move 3 → 4, and
+  Abu al-'As and Thuwaybah 4 → 5.
+- **`quran-short-surahs` retired** (owner): surahs with fewer than 20 verses have no fair common
+  and rare answers. Dive 10 (23 December) keeps it; deploy after that day is over.
+- **`npm run schedule` now swaps only the retired question** on a later day, for the one of its
+  category used furthest from that day. It used to deal the whole day again, which could repeat
+  other questions within a few days. Its check no longer fails on today's dive.
+
 ## 21 December 2026: Hanafi scholars from al-Laknawi's al-Fawa'id al-Bahiyya
 
 - **471 new answers to `scholars-hanafi`** (51 → 522), one for each biography in 'Abd al-Hayy
