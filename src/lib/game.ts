@@ -45,9 +45,30 @@ export const RELOAD_GRACE_MS = 5000;
  * How much of a reload's time goes back to the breath: the time the page was away, but no more than
  * RELOAD_GRACE_MS for one question in all (`usedMs` were given back to this question before).
  */
-export function reloadCredit(saved: { phase: string; phaseEndsAt: number | null; leftAt?: number }, usedMs: number, now: number): number {
+export function reloadCredit(saved: SavedBreath, usedMs: number, now: number): number {
   const running = (saved.phase === "answering" || saved.phase === "preview") && saved.phaseEndsAt !== null && saved.leftAt !== undefined;
-  return running ? Math.max(0, Math.min(now - saved.leftAt!, RELOAD_GRACE_MS - usedMs)) : 0;
+  // A held breath was not running, so there is nothing to give back for that part of the reload.
+  return running ? Math.max(0, Math.min(now - Math.max(saved.leftAt!, saved.heldUntil ?? 0), RELOAD_GRACE_MS - usedMs)) : 0;
+}
+
+/** The breath of an unfinished dive, as it was saved. */
+export interface SavedBreath {
+  phase: string;
+  phaseEndsAt: number | null;
+  /** The breath was held until then (a notice, or "Leave the dive?"): phaseEndsAt counts that hold. */
+  heldUntil?: number | null;
+  leftAt?: number;
+}
+
+/**
+ * When the saved phase ends after a reload. The question is on screen again, so a hold ends here
+ * with the breath that was left: otherwise reloading behind "Leave the dive?" would turn its ten
+ * minutes' pause into breath.
+ */
+export function endsAfterReload(saved: SavedBreath, usedMs: number, now: number): number | null {
+  if (saved.phaseEndsAt === null) return null;
+  const holdLeft = Math.max(0, (saved.heldUntil ?? 0) - now);
+  return saved.phaseEndsAt - holdLeft + reloadCredit(saved, usedMs, now);
 }
 
 /** The longest the breath stays paused behind "Leave the dive?" (the question is hidden meanwhile). */

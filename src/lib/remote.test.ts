@@ -135,6 +135,23 @@ describe("answers saved on this device", () => {
     expect(loadReviewQueue()).toEqual([]);
   });
 
+  it("drops an answer the site refuses for good, so it does not hold up the ones behind it", async () => {
+    queueForReview({ questionId: "a-retired-question", input: "Aaa bbb", at: 1 });
+    queueForReview({ questionId: "books-fiqh", input: "Ccc ddd", at: 2 });
+    const json = (status: number, body: unknown) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+    serve((_, init) => (String(init.body).includes("retired") ? json(404, { error: "unknown_question" }) : json(200, { status: "pending", reason: "Saved" })));
+    expect(await sendQueuedAnswers()).toBe(1);
+    expect(loadReviewQueue()).toEqual([]);
+    // Over a limit, or a page that is not the API's: kept for later.
+    queueForReview({ questionId: "books-fiqh", input: "Eee fff", at: 3 });
+    serve(() => json(429, { error: "too_many_answers" }));
+    expect(await sendQueuedAnswers()).toBe(0);
+    serve(() => new Response("Not found", { status: 404 }));
+    expect(await sendQueuedAnswers()).toBe(0);
+    expect(loadReviewQueue()).toHaveLength(1);
+    localStorage.clear();
+  });
+
   it("tells the player an answer refused for being one too many is kept, not lost", async () => {
     serve(() => new Response('{"error":"too_many_answers"}', { status: 429, headers: { "content-type": "application/json" } }));
     const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Nabih");

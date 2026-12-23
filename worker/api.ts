@@ -58,6 +58,8 @@ export interface Env {
   CHECKER_PER_IP_HOURLY?: string;
   /** Most unlisted answers one network address may send per hour, checked or not (default 60): keeps the archive and D1's daily writes from being flooded. */
   SUBMIT_PER_IP_HOURLY?: string;
+  /** Most new answers one network address may add per hour in live rooms (default 300: a class may share one). */
+  ROOM_SUBMIT_PER_IP_HOURLY?: string;
   /** "false" turns the answer checker off without removing the key. */
   CHECKER_ENABLED?: string;
   ADMIN_TOKEN?: string;
@@ -212,7 +214,7 @@ async function sha256(text: string): Promise<string> {
 }
 
 /** A daily-changing, salted hash of the caller's network address (never stored in the clear). */
-async function callerHash(request: Request, env: Env, now: Date): Promise<string> {
+export async function callerHash(request: Request, env: Env, now: Date): Promise<string> {
   const ip = request.headers.get("cf-connecting-ip") ?? request.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
   return (await sha256(`${env.HASH_SALT ?? "ghawwas"}|${utcDay(now)}|${ip}`)).slice(0, 32);
 }
@@ -381,8 +383,23 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
       body: JSON.stringify({ questionId: row.question_id, answer: row.input }),
     });
     try {
-      const reply = (await (await checkAnswer(request, env, deps, true)).json()) as { status?: string };
-      if (reply.status !== "pending") decided++;
+      const reply = (await (await checkAnswer(request, env, deps, true)).json()) as CheckReply | { status?: undefined; error: string };
+      if (reply.status === undefined) {
+        // Its question cannot be asked about (retired since): this counts as a try, so that after
+        // MAX_ATTEMPTS it stops taking a place from answers that can be checked.
+        await env.DB.prepare("UPDATE archive_answers SET attempts = attempts + 1, updated_at = ? WHERE id = ?").bind(deps.now().toISOString(), row.id).run();
+        continue;
+      }
+      if (reply.status === "pending") continue;
+      decided++;
+      // Decided by the question's own list, which has gained this answer since: the row is
+      // settled here (checkAnswer looks at the list before the archive, and leaves the row alone).
+      if (reply.status === "listed" || reply.status === "rejected") {
+        const listed = reply.status === "listed";
+        await env.DB.prepare("UPDATE archive_answers SET status = ?, alias_of = ?, reason = ?, updated_at = ? WHERE id = ? AND status = 'pending'")
+          .bind(listed ? "alias" : "ai_rejected", listed ? reply.answerId : null, reply.reason ?? "On the question's list.", deps.now().toISOString(), row.id)
+          .run();
+      }
     } catch (error) {
       console.error("recheck failed:", error instanceof Error ? error.message : String(error));
     }
@@ -393,14 +410,15 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
 /**
  * An answer given in a live room (worker/room.ts), checked as in a dive: the list, then the
  * archive of earlier verdicts (instant), then the answer checker within the rooms' daily share.
+ * `caller` is the player's callerHash: new answers count towards their hourly limit.
  */
-export async function roomCheck(env: Env, deps: Deps, questionId: string, input: string): Promise<CheckReply> {
+export async function roomCheck(env: Env, deps: Deps, questionId: string, input: string, caller: string): Promise<CheckReply> {
   const request = new Request("https://internal/api/check", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ questionId, answer: input }),
   });
-  return (await (await checkAnswer(request, env, deps, true, true)).json()) as CheckReply;
+  return (await (await checkAnswer(request, env, deps, true, caller)).json()) as CheckReply;
 }
 
 async function recordUsage(db: SqlDatabase, day: string, verdict: Verdict): Promise<void> {
@@ -466,7 +484,7 @@ function aliasIsSupported(question: Question, answer: Question["answers"][number
   return false;
 }
 
-async function checkAnswer(request: Request, env: Env, deps: Deps, internal = false, room = false): Promise<Response> {
+async function checkAnswer(request: Request, env: Env, deps: Deps, internal = false, roomCaller: string | null = null): Promise<Response> {
   const body = await readJson(request, 4096);
   if (!body) return problem(400, "bad_request", "Send JSON: {\"questionId\": \"…\", \"answer\": \"…\"}.");
   const questionId = typeof body.questionId === "string" ? body.questionId : "";
@@ -509,6 +527,12 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
       now.getTime() - Date.parse(existing.updated_at) >= RETRY_AFTER_MS &&
       deps.verifier !== null;
     if (!retry) return json(replyFor(existing, true));
+  }
+
+  // A new answer from a live room is written to the archive too, so it has an hourly limit of its
+  // own per network address. Past it the answer is not kept.
+  if (!existing && roomCaller !== null && !(await allow(db, `room-submit:${roomCaller}`, numberSetting(env.ROOM_SUBMIT_PER_IP_HOURLY, 300), 3_600_000, now.getTime()))) {
+    return json({ status: "pending", reason: "Too many new answers sent from here this hour." } satisfies CheckReply);
   }
 
   // 3. The answer checker, within its limits.
@@ -567,7 +591,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   const day = utcDay(now);
   // Live rooms have their own share of the day's checks, so a busy evening of rooms can't leave
   // solo divers without the checker.
-  if (room && !(await reserveCheck(db, `rooms:${day}`, numberSetting(env.ROOM_CHECKS_DAILY, 200)))) {
+  if (roomCaller !== null && !(await reserveCheck(db, `rooms:${day}`, numberSetting(env.ROOM_CHECKS_DAILY, 200)))) {
     return savePending("The answer checker has reached today's limit: saved for a reviewer instead.", false);
   }
   if (!(await reserveCheck(db, day, numberSetting(env.CHECKER_DAILY_LIMIT, 100)))) {
@@ -584,10 +608,16 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   }
   await recordUsage(db, day, verdict);
 
+  // The checker is shown only some of a long list, so it may accept an answer under a name that is
+  // on the list without saying so. That is the listed answer, at the listed answer's level.
+  const named = verdict.verdict === "correct" && verdict.canonical ? validateAnswer(question, verdict.canonical) : null;
+  const sameName = named?.status === "accepted" && (named.method === "exact" || named.method === "spelling");
+
   // Another spelling of a listed answer: file the spelling, score the listed answer.
-  if (verdict.sameAsListed) {
-    const match = validateAnswer(question, verdict.sameAsListed);
-    if (match.status === "accepted" && !aliasIsSupported(question, match.answer, input, verdict)) {
+  if (verdict.sameAsListed || sameName) {
+    const said = verdict.sameAsListed ? validateAnswer(question, verdict.sameAsListed) : null;
+    const match = said?.status === "accepted" || !sameName ? said! : named!;
+    if (match.status === "accepted" && match === said && !aliasIsSupported(question, match.answer, input, verdict)) {
       const suggestion = `The checker thinks this is another way of writing ${match.answer.text}: saved for a reviewer to confirm.`;
       return savePending(suggestion, true, suggestion, verdict);
     }

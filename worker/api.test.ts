@@ -85,7 +85,8 @@ describe("hourly rechecks", () => {
     ]);
     const { recheckPending } = await import("./api");
     // Too soon: nothing is asked again.
-    const later = fakeVerifier(verdict({ canonical: "Umm Waraqah" }));
+    // (A name that is not on the list: under a listed one it would be filed as that answer.)
+    const later = fakeVerifier(verdict({ canonical: "Umm Waraqah al-Shahidah of Madinah" }));
     expect(await recheckPending(env(), deps(later))).toEqual({ checked: 0, decided: 0 });
     now = new Date(now.getTime() + 60 * 60_000);
     expect(await recheckPending(env(), deps(later))).toEqual({ checked: 1, decided: 1 });
@@ -106,6 +107,56 @@ describe("hourly rechecks", () => {
     }
     expect(v.calls).toBe(3);
     expect(db.raw.prepare("SELECT status, attempts FROM archive_answers").get()).toEqual({ status: "pending", attempts: 3 });
+  });
+});
+
+describe("answers that can no longer be rechecked", () => {
+  it("settles one its question has since listed, and gives up on one whose question is retired", async () => {
+    const { recheckPending } = await import("./api");
+    await check("sahabah-women", "Zzqx Bbbb");
+    await check("sahabah-women", "Yyqx Cccc");
+    const listed = getQuestion("sahabah-women")!.answers[0];
+    db.raw.prepare("UPDATE archive_answers SET question_id = 'no-longer-asked' WHERE id = 1").run();
+    db.raw.prepare("UPDATE archive_answers SET input = ? WHERE id = 2").run(listed.text);
+    const v = fakeVerifier(verdict({}));
+    const checked: number[] = [];
+    for (let i = 0; i < 5; i++) {
+      now = new Date(now.getTime() + 60 * 60_000);
+      checked.push((await recheckPending(env(), deps(v))).checked);
+    }
+    expect(checked).toEqual([2, 1, 1, 0, 0]);
+    expect(v.calls).toBe(0);
+    expect(db.raw.prepare("SELECT status, alias_of, attempts FROM archive_answers ORDER BY id").all()).toEqual([
+      { status: "pending", alias_of: null, attempts: 3 },
+      { status: "alias", alias_of: listed.id, attempts: 0 },
+    ]);
+  });
+});
+
+describe("answers from live rooms", () => {
+  it("limits the new answers one address may add in an hour, and still answers from the archive", async () => {
+    const { roomCheck } = await import("./api");
+    const e = env({ ROOM_SUBMIT_PER_IP_HOURLY: "2" });
+    const v = deps(fakeVerifier(verdict({ verdict: "incorrect", reason: "No." })));
+    const ask = async (text: string, caller: string) => (await roomCheck(e, v, "sahabah-women", text, caller)).status;
+    expect(await ask("Zzqx Bbbb", "one")).toBe("rejected");
+    expect(await ask("Yyqx Cccc", "one")).toBe("rejected");
+    expect(await ask("Wwqx Dddd", "one")).toBe("pending");
+    expect(db.raw.prepare("SELECT COUNT(*) AS n FROM archive_answers").get()).toEqual({ n: 2 });
+    expect(await ask("Zzqx Bbbb", "one")).toBe("rejected"); // known: no new row
+    expect(await ask("Wwqx Dddd", "two")).toBe("rejected"); // someone else
+  });
+});
+
+describe("an answer accepted under a listed name", () => {
+  it("scores the listed answer, not a second copy at the checker's level", async () => {
+    const question = getQuestion("quran-surahs")!;
+    const listed = question.answers.at(-1)!;
+    const v = fakeVerifier(verdict({ canonical: listed.text, familiarity: 6 }));
+    const r = await check(question.id, "Wxyzzy Qqqq", { deps: deps(v) });
+    expect(r.body).toMatchObject({ status: "listed", answerId: listed.id });
+    expect((await check(question.id, "Wxyzzy Qqqq", { deps: deps(v) })).body).toMatchObject({ status: "listed", answerId: listed.id });
+    expect(v.calls).toBe(1);
   });
 });
 

@@ -103,8 +103,8 @@ describe("daily progress and settings", () => {
     saveDailyProgress({ ...progress, mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
     expect(loadDailyProgress()).toMatchObject({ mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
     // What a reload needs to give its time back, and easy mode, survive the round trip.
-    saveDailyProgress({ ...progress, leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
-    expect(loadDailyProgress()).toMatchObject({ leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
+    saveDailyProgress({ ...progress, leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, heldUntil: 9_000, easy: true });
+    expect(loadDailyProgress()).toMatchObject({ leftAt: 5_000, heldUntil: 9_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
     saveDailyProgress(null);
     expect(loadDailyProgress()).toBeNull();
     localStorage.setItem("islamic-krillion.daily-progress.v1", JSON.stringify({ ...progress, phase: "finished" }));
