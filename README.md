@@ -44,7 +44,7 @@ Putting it online: **[DEPLOYMENT.md](DEPLOYMENT.md)**. Writing questions: **[con
 Wrong answers, skips and running out of breath score nothing.
 
 **The pearl** comes from the dive's *total* points: Majhūlah for any points, Badlah from 60,
-Qulwah from 150, Jīwan from 250, Dānah from 325 and Durrat al-ʿIlm from 425 (the most is 700).
+Qulwah from 150, Jīwan from 250, Dānah from 325 and Durrat al-ʿIlm from 600 (the most is 700).
 **The scholarly rank** is the *average grade* of the dive's answers that scored (Layman 1,
 Student of Knowledge 2, Scholar 3, Mufti 4, Grand Mufti 5, Shaykh al-Islam 6), rounded to the
 nearest title with halves rounding up; misses, skips and answers awaiting review are left out, and
@@ -74,10 +74,10 @@ level the checker judged once (Grand Mufti by default) and keeps it.
 | 1,500 m | The Reefs · الشِّعاب | Qulwah · القولوة |
 | 2,500 m | The Open Deep · اللُّجّة | Jīwan · الجيون |
 | 3,250 m | The Darkness · الظلمات | Dānah · الدانة |
-| 4,250 m | The Shoreless Sea · البحر الذي لا ساحل له | Durrat al-ʿIlm · درّة العلم (legendary) |
+| 6,000 m | The Shoreless Sea · البحر الذي لا ساحل له | Durrat al-ʿIlm · درّة العلم (legendary) |
 
 One pearl per dive, by the deepest stage reached, which the total score decides: the stages
-begin at 0, 60, 150, 250, 325 and 425 points (a dive with no points brings up an empty shell). The first five are real grades of Gulf pearl as the pearl merchants named them; Durrat
+begin at 0, 60, 150, 250, 325 and 600 points (a dive with no points brings up an empty shell). The first five are real grades of Gulf pearl as the pearl merchants named them; Durrat
 al-ʿIlm is invented for the game and labelled as such. The depths are a game scale: real Gulf
 divers worked about 9–18 m down, and the sea shows real markers (18 m, 90 m, 200 m, 1,000 m,
 4,000 m, 6,000 m) with their sources. Pearl grades, pearling terms and tips are sourced in
