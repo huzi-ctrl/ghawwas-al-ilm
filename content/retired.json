@@ -12763,5 +12763,3308 @@
     "note": "The longest surah, with 286 verses."
    }
   ]
+ },
+ {
+  "id": "quran-surahs",
+  "category": "quran",
+  "prompt": "Name a surah of the Qur'an",
+  "promptAr": "اذكر سورة من سور القرآن",
+  "difficulty": "easy",
+  "status": "draft",
+  "source": "The 114 surahs in mushaf order; English renderings follow common translations.",
+  "note": "Tiers estimate how often players name each surah; recalibrate from real submissions.",
+  "stopwords": [
+   "surah",
+   "surat",
+   "sura",
+   "soorah",
+   "surahs",
+   "chapter",
+   "سورة"
+  ],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "surah-1",
+    "text": "Al-Fatihah",
+    "textAr": "الفاتحة",
+    "level": 1,
+    "aliases": [
+     "Fatiha",
+     "Fatihah",
+     "Faatiha",
+     "The Opening",
+     "Opening",
+     "Umm al-Kitab",
+     "Umm al-Quran",
+     "Sab al-Mathani"
+    ],
+    "source": "Surah 1",
+    "note": null
+   },
+   {
+    "id": "surah-2",
+    "text": "Al-Baqarah",
+    "textAr": "البقرة",
+    "level": 1,
+    "aliases": [
+     "Baqara",
+     "Baqra",
+     "The Cow",
+     "Cow"
+    ],
+    "source": "Surah 2",
+    "note": null
+   },
+   {
+    "id": "surah-18",
+    "text": "Al-Kahf",
+    "textAr": "الكهف",
+    "level": 1,
+    "aliases": [
+     "Kahf",
+     "Kahaf",
+     "The Cave",
+     "Cave"
+    ],
+    "source": "Surah 18",
+    "note": null
+   },
+   {
+    "id": "surah-36",
+    "text": "Ya-Sin",
+    "textAr": "يس",
+    "level": 1,
+    "aliases": [
+     "Yasin",
+     "Yaseen",
+     "Ya Seen",
+     "Yaa Seen",
+     "Yasien"
+    ],
+    "source": "Surah 36",
+    "note": null
+   },
+   {
+    "id": "surah-55",
+    "text": "Ar-Rahman",
+    "textAr": "الرحمن",
+    "level": 1,
+    "aliases": [
+     "Rahman",
+     "Rahmaan",
+     "The Most Merciful",
+     "The Beneficent",
+     "The Most Gracious",
+     "The Merciful"
+    ],
+    "source": "Surah 55",
+    "note": null
+   },
+   {
+    "id": "surah-67",
+    "text": "Al-Mulk",
+    "textAr": "الملك",
+    "level": 1,
+    "aliases": [
+     "Mulk",
+     "The Sovereignty",
+     "The Dominion",
+     "The Kingdom",
+     "Tabarak",
+     "Tabaraka"
+    ],
+    "source": "Surah 67",
+    "note": null
+   },
+   {
+    "id": "surah-112",
+    "text": "Al-Ikhlas",
+    "textAr": "الإخلاص",
+    "level": 1,
+    "aliases": [
+     "Ikhlas",
+     "Ikhlaas",
+     "Sincerity",
+     "The Sincerity",
+     "Purity of Faith",
+     "The Purity",
+     "Qul Huwallahu Ahad",
+     "Tawhid",
+     "The Unity",
+     "Monotheism"
+    ],
+    "source": "Surah 112",
+    "note": null
+   },
+   {
+    "id": "surah-113",
+    "text": "Al-Falaq",
+    "textAr": "الفلق",
+    "level": 1,
+    "aliases": [
+     "Falaq",
+     "The Daybreak",
+     "Daybreak",
+     "The Rising Dawn"
+    ],
+    "source": "Surah 113",
+    "note": null
+   },
+   {
+    "id": "surah-114",
+    "text": "An-Nas",
+    "textAr": "الناس",
+    "level": 1,
+    "aliases": [
+     "Nas",
+     "Naas",
+     "Mankind",
+     "Humankind",
+     "The People"
+    ],
+    "source": "Surah 114",
+    "note": null
+   },
+   {
+    "id": "surah-3",
+    "text": "Aal-Imran",
+    "textAr": "آل عمران",
+    "level": 2,
+    "aliases": [
+     "Al-Imran",
+     "Ali Imran",
+     "Al Imraan",
+     "Imran",
+     "The Family of Imran",
+     "Family of Imran"
+    ],
+    "source": "Surah 3",
+    "note": null
+   },
+   {
+    "id": "surah-4",
+    "text": "An-Nisa",
+    "textAr": "النساء",
+    "level": 2,
+    "aliases": [
+     "Nisa",
+     "Nisaa",
+     "The Women",
+     "Women"
+    ],
+    "source": "Surah 4",
+    "note": null
+   },
+   {
+    "id": "surah-5",
+    "text": "Al-Ma'idah",
+    "textAr": "المائدة",
+    "level": 2,
+    "aliases": [
+     "Maidah",
+     "Maida",
+     "The Table Spread",
+     "The Table",
+     "Table Spread",
+     "The Repast"
+    ],
+    "source": "Surah 5",
+    "note": null
+   },
+   {
+    "id": "surah-12",
+    "text": "Yusuf",
+    "textAr": "يوسف",
+    "level": 2,
+    "aliases": [
+     "Yousuf",
+     "Yusof",
+     "Yousef",
+     "Yusef",
+     "Joseph"
+    ],
+    "source": "Surah 12",
+    "note": null
+   },
+   {
+    "id": "surah-14",
+    "text": "Ibrahim",
+    "textAr": "إبراهيم",
+    "level": 2,
+    "aliases": [
+     "Ebrahim",
+     "Ibraheem",
+     "Abraham"
+    ],
+    "source": "Surah 14",
+    "note": null
+   },
+   {
+    "id": "surah-19",
+    "text": "Maryam",
+    "textAr": "مريم",
+    "level": 2,
+    "aliases": [
+     "Mariam",
+     "Maryum",
+     "Mary"
+    ],
+    "source": "Surah 19",
+    "note": null
+   },
+   {
+    "id": "surah-24",
+    "text": "An-Nur",
+    "textAr": "النور",
+    "level": 2,
+    "aliases": [
+     "Nur",
+     "Noor",
+     "The Light",
+     "Light"
+    ],
+    "source": "Surah 24",
+    "note": null
+   },
+   {
+    "id": "surah-47",
+    "text": "Muhammad",
+    "textAr": "محمد",
+    "level": 2,
+    "aliases": [
+     "Mohammed",
+     "Mohammad",
+     "Muhammed",
+     "Al-Qital",
+     "Qital"
+    ],
+    "source": "Surah 47",
+    "note": null
+   },
+   {
+    "id": "surah-49",
+    "text": "Al-Hujurat",
+    "textAr": "الحجرات",
+    "level": 2,
+    "aliases": [
+     "Hujurat",
+     "Hujuraat",
+     "The Rooms",
+     "The Chambers",
+     "The Private Apartments",
+     "The Inner Apartments",
+     "The Dwellings"
+    ],
+    "source": "Surah 49",
+    "note": null
+   },
+   {
+    "id": "surah-56",
+    "text": "Al-Waqi'ah",
+    "textAr": "الواقعة",
+    "level": 2,
+    "aliases": [
+     "Waqiah",
+     "Waqia",
+     "Waqiyah",
+     "The Inevitable",
+     "The Event",
+     "The Inevitable Event"
+    ],
+    "source": "Surah 56",
+    "note": null
+   },
+   {
+    "id": "surah-71",
+    "text": "Nuh",
+    "textAr": "نوح",
+    "level": 2,
+    "aliases": [
+     "Nooh",
+     "Noah"
+    ],
+    "source": "Surah 71",
+    "note": null
+   },
+   {
+    "id": "surah-93",
+    "text": "Ad-Duha",
+    "textAr": "الضحى",
+    "level": 3,
+    "aliases": [
+     "Duha",
+     "Dhuha",
+     "Zuha",
+     "Doha",
+     "The Morning Hours",
+     "The Forenoon",
+     "The Morning Brightness",
+     "The Morning Light"
+    ],
+    "source": "Surah 93",
+    "note": null
+   },
+   {
+    "id": "surah-97",
+    "text": "Al-Qadr",
+    "textAr": "القدر",
+    "level": 3,
+    "aliases": [
+     "Qadr",
+     "Qadar",
+     "Kadr",
+     "The Night of Power",
+     "The Night of Decree",
+     "Power",
+     "Laylat al-Qadr",
+     "Lailatul Qadr"
+    ],
+    "source": "Surah 97",
+    "note": null
+   },
+   {
+    "id": "surah-99",
+    "text": "Az-Zalzalah",
+    "textAr": "الزلزلة",
+    "level": 3,
+    "aliases": [
+     "Zalzalah",
+     "Zalzala",
+     "Zilzal",
+     "Zilzaal",
+     "The Earthquake",
+     "Earthquake",
+     "The Quaking"
+    ],
+    "source": "Surah 99",
+    "note": null
+   },
+   {
+    "id": "surah-103",
+    "text": "Al-'Asr",
+    "textAr": "العصر",
+    "level": 3,
+    "aliases": [
+     "Asr",
+     "Asar",
+     "Time",
+     "The Time",
+     "The Declining Day",
+     "The Afternoon",
+     "Afternoon",
+     "The Epoch"
+    ],
+    "source": "Surah 103",
+    "note": null
+   },
+   {
+    "id": "surah-105",
+    "text": "Al-Fil",
+    "textAr": "الفيل",
+    "level": 3,
+    "aliases": [
+     "Fil",
+     "Feel",
+     "The Elephant",
+     "Elephant"
+    ],
+    "source": "Surah 105",
+    "note": null
+   },
+   {
+    "id": "surah-106",
+    "text": "Quraysh",
+    "textAr": "قريش",
+    "level": 3,
+    "aliases": [
+     "Quraish",
+     "Qureish",
+     "Kuraysh",
+     "Koraish",
+     "Qureshi"
+    ],
+    "source": "Surah 106",
+    "note": null
+   },
+   {
+    "id": "surah-107",
+    "text": "Al-Ma'un",
+    "textAr": "الماعون",
+    "level": 3,
+    "aliases": [
+     "Maun",
+     "Ma'oon",
+     "Maoon",
+     "Small Kindnesses",
+     "The Small Kindnesses",
+     "Neighbourly Assistance",
+     "Almsgiving",
+     "Assistance"
+    ],
+    "source": "Surah 107",
+    "note": null
+   },
+   {
+    "id": "surah-108",
+    "text": "Al-Kawthar",
+    "textAr": "الكوثر",
+    "level": 3,
+    "aliases": [
+     "Kawthar",
+     "Kauthar",
+     "Kausar",
+     "Kawsar",
+     "Kowsar",
+     "Abundance",
+     "The Abundance",
+     "Plenty"
+    ],
+    "source": "Surah 108",
+    "note": null
+   },
+   {
+    "id": "surah-109",
+    "text": "Al-Kafirun",
+    "textAr": "الكافرون",
+    "level": 3,
+    "aliases": [
+     "Kafirun",
+     "Kafiroon",
+     "Kaafiroon",
+     "Kafiruun",
+     "The Disbelievers",
+     "Disbelievers",
+     "The Unbelievers"
+    ],
+    "source": "Surah 109",
+    "note": null
+   },
+   {
+    "id": "surah-110",
+    "text": "An-Nasr",
+    "textAr": "النصر",
+    "level": 3,
+    "aliases": [
+     "Nasr",
+     "Nasar",
+     "The Help",
+     "The Divine Support",
+     "Divine Support",
+     "Succour"
+    ],
+    "source": "Surah 110",
+    "note": null
+   },
+   {
+    "id": "surah-111",
+    "text": "Al-Masad",
+    "textAr": "المسد",
+    "level": 3,
+    "aliases": [
+     "Masad",
+     "Al-Lahab",
+     "Lahab",
+     "Abu Lahab",
+     "Tabbat",
+     "Tabbat Yada",
+     "The Palm Fibre",
+     "The Palm Fiber",
+     "Palm Fibre",
+     "The Flame"
+    ],
+    "source": "Surah 111",
+    "note": null
+   },
+   {
+    "id": "surah-6",
+    "text": "Al-An'am",
+    "textAr": "الأنعام",
+    "level": 3,
+    "aliases": [
+     "Anam",
+     "Anaam",
+     "The Cattle",
+     "Cattle",
+     "Livestock"
+    ],
+    "source": "Surah 6",
+    "note": null
+   },
+   {
+    "id": "surah-7",
+    "text": "Al-A'raf",
+    "textAr": "الأعراف",
+    "level": 3,
+    "aliases": [
+     "Araf",
+     "Aaraf",
+     "The Heights",
+     "Heights"
+    ],
+    "source": "Surah 7",
+    "note": null
+   },
+   {
+    "id": "surah-8",
+    "text": "Al-Anfal",
+    "textAr": "الأنفال",
+    "level": 3,
+    "aliases": [
+     "Anfal",
+     "The Spoils of War",
+     "Spoils of War",
+     "The Spoils"
+    ],
+    "source": "Surah 8",
+    "note": null
+   },
+   {
+    "id": "surah-9",
+    "text": "At-Tawbah",
+    "textAr": "التوبة",
+    "level": 3,
+    "aliases": [
+     "Tawba",
+     "Taubah",
+     "Tauba",
+     "Towbah",
+     "Bara'ah",
+     "Baraah",
+     "The Repentance",
+     "Repentance"
+    ],
+    "source": "Surah 9",
+    "note": null
+   },
+   {
+    "id": "surah-10",
+    "text": "Yunus",
+    "textAr": "يونس",
+    "level": 3,
+    "aliases": [
+     "Younus",
+     "Yoonus",
+     "Younes",
+     "Jonah"
+    ],
+    "source": "Surah 10",
+    "note": null
+   },
+   {
+    "id": "surah-11",
+    "text": "Hud",
+    "textAr": "هود",
+    "level": 3,
+    "aliases": [
+     "Hood"
+    ],
+    "source": "Surah 11",
+    "note": null
+   },
+   {
+    "id": "surah-16",
+    "text": "An-Nahl",
+    "textAr": "النحل",
+    "level": 3,
+    "aliases": [
+     "Nahl",
+     "The Bee",
+     "The Bees",
+     "Bee"
+    ],
+    "source": "Surah 16",
+    "note": null
+   },
+   {
+    "id": "surah-17",
+    "text": "Al-Isra",
+    "textAr": "الإسراء",
+    "level": 3,
+    "aliases": [
+     "Isra",
+     "Israa",
+     "Bani Israil",
+     "Bani Israel",
+     "Bani Isra'il",
+     "The Night Journey",
+     "Night Journey"
+    ],
+    "source": "Surah 17",
+    "note": null
+   },
+   {
+    "id": "surah-20",
+    "text": "Ta-Ha",
+    "textAr": "طه",
+    "level": 3,
+    "aliases": [
+     "Taha",
+     "Taa Haa"
+    ],
+    "source": "Surah 20",
+    "note": null
+   },
+   {
+    "id": "surah-21",
+    "text": "Al-Anbiya",
+    "textAr": "الأنبياء",
+    "level": 3,
+    "aliases": [
+     "Anbiya",
+     "Anbiyaa",
+     "The Prophets",
+     "Prophets"
+    ],
+    "source": "Surah 21",
+    "note": null
+   },
+   {
+    "id": "surah-22",
+    "text": "Al-Hajj",
+    "textAr": "الحج",
+    "level": 3,
+    "aliases": [
+     "Hajj",
+     "Haj",
+     "The Pilgrimage",
+     "Pilgrimage"
+    ],
+    "source": "Surah 22",
+    "note": null
+   },
+   {
+    "id": "surah-27",
+    "text": "An-Naml",
+    "textAr": "النمل",
+    "level": 3,
+    "aliases": [
+     "Naml",
+     "The Ant",
+     "The Ants",
+     "Ants",
+     "Ant"
+    ],
+    "source": "Surah 27",
+    "note": null
+   },
+   {
+    "id": "surah-28",
+    "text": "Al-Qasas",
+    "textAr": "القصص",
+    "level": 3,
+    "aliases": [
+     "Qasas",
+     "The Stories",
+     "The Story",
+     "Stories"
+    ],
+    "source": "Surah 28",
+    "note": null
+   },
+   {
+    "id": "surah-29",
+    "text": "Al-'Ankabut",
+    "textAr": "العنكبوت",
+    "level": 3,
+    "aliases": [
+     "Ankabut",
+     "Ankaboot",
+     "The Spider",
+     "Spider"
+    ],
+    "source": "Surah 29",
+    "note": null
+   },
+   {
+    "id": "surah-30",
+    "text": "Ar-Rum",
+    "textAr": "الروم",
+    "level": 3,
+    "aliases": [
+     "Rum",
+     "Room",
+     "Roum",
+     "The Romans",
+     "Romans",
+     "The Byzantines",
+     "Byzantines"
+    ],
+    "source": "Surah 30",
+    "note": null
+   },
+   {
+    "id": "surah-31",
+    "text": "Luqman",
+    "textAr": "لقمان",
+    "level": 3,
+    "aliases": [
+     "Lukman",
+     "Loqman",
+     "Luqmaan"
+    ],
+    "source": "Surah 31",
+    "note": null
+   },
+   {
+    "id": "surah-32",
+    "text": "As-Sajdah",
+    "textAr": "السجدة",
+    "level": 3,
+    "aliases": [
+     "Sajdah",
+     "Sajda",
+     "The Prostration",
+     "Prostration"
+    ],
+    "source": "Surah 32",
+    "note": null
+   },
+   {
+    "id": "surah-33",
+    "text": "Al-Ahzab",
+    "textAr": "الأحزاب",
+    "level": 3,
+    "aliases": [
+     "Ahzab",
+     "The Confederates",
+     "Confederates",
+     "The Clans",
+     "The Combined Forces",
+     "The Allies"
+    ],
+    "source": "Surah 33",
+    "note": null
+   },
+   {
+    "id": "surah-48",
+    "text": "Al-Fath",
+    "textAr": "الفتح",
+    "level": 3,
+    "aliases": [
+     "Fath",
+     "Fatah",
+     "Fat-h",
+     "The Victory",
+     "Victory",
+     "The Conquest"
+    ],
+    "source": "Surah 48",
+    "note": null
+   },
+   {
+    "id": "surah-62",
+    "text": "Al-Jumu'ah",
+    "textAr": "الجمعة",
+    "level": 3,
+    "aliases": [
+     "Jumuah",
+     "Jumu'a",
+     "Jumah",
+     "Juma",
+     "Jummah",
+     "Jumma",
+     "Friday",
+     "The Congregation"
+    ],
+    "source": "Surah 62",
+    "note": null
+   },
+   {
+    "id": "surah-72",
+    "text": "Al-Jinn",
+    "textAr": "الجن",
+    "level": 3,
+    "aliases": [
+     "Jinn",
+     "Jin",
+     "The Jinn"
+    ],
+    "source": "Surah 72",
+    "note": null
+   },
+   {
+    "id": "surah-73",
+    "text": "Al-Muzzammil",
+    "textAr": "المزمل",
+    "level": 3,
+    "aliases": [
+     "Muzzammil",
+     "Muzammil",
+     "Muzzamil",
+     "The Enshrouded One",
+     "The Wrapped One",
+     "The Enwrapped One"
+    ],
+    "source": "Surah 73",
+    "note": null
+   },
+   {
+    "id": "surah-74",
+    "text": "Al-Muddaththir",
+    "textAr": "المدثر",
+    "level": 3,
+    "aliases": [
+     "Muddaththir",
+     "Muddathir",
+     "Mudathir",
+     "Muddassir",
+     "Mudassir",
+     "The Cloaked One",
+     "The One Wrapped Up",
+     "The Cloaked"
+    ],
+    "source": "Surah 74",
+    "note": null
+   },
+   {
+    "id": "surah-78",
+    "text": "An-Naba",
+    "textAr": "النبأ",
+    "level": 3,
+    "aliases": [
+     "Naba",
+     "Naba'",
+     "Nabaa",
+     "The Tidings",
+     "The News",
+     "The Great News",
+     "The Announcement",
+     "Amma"
+    ],
+    "source": "Surah 78",
+    "note": null
+   },
+   {
+    "id": "surah-80",
+    "text": "'Abasa",
+    "textAr": "عبس",
+    "level": 3,
+    "aliases": [
+     "Abasa",
+     "Abas",
+     "He Frowned",
+     "Frowned"
+    ],
+    "source": "Surah 80",
+    "note": null
+   },
+   {
+    "id": "surah-81",
+    "text": "At-Takwir",
+    "textAr": "التكوير",
+    "level": 3,
+    "aliases": [
+     "Takwir",
+     "Takweer",
+     "The Overthrowing",
+     "The Folding Up",
+     "The Enfolding"
+    ],
+    "source": "Surah 81",
+    "note": null
+   },
+   {
+    "id": "surah-87",
+    "text": "Al-A'la",
+    "textAr": "الأعلى",
+    "level": 3,
+    "aliases": [
+     "Ala",
+     "Aala",
+     "The Most High",
+     "Most High"
+    ],
+    "source": "Surah 87",
+    "note": null
+   },
+   {
+    "id": "surah-88",
+    "text": "Al-Ghashiyah",
+    "textAr": "الغاشية",
+    "level": 3,
+    "aliases": [
+     "Ghashiyah",
+     "Ghashiya",
+     "Ghaashiyah",
+     "The Overwhelming",
+     "The Overwhelming Event",
+     "The Pall"
+    ],
+    "source": "Surah 88",
+    "note": null
+   },
+   {
+    "id": "surah-89",
+    "text": "Al-Fajr",
+    "textAr": "الفجر",
+    "level": 3,
+    "aliases": [
+     "Fajr",
+     "Fajar",
+     "The Dawn",
+     "Dawn"
+    ],
+    "source": "Surah 89",
+    "note": null
+   },
+   {
+    "id": "surah-91",
+    "text": "Ash-Shams",
+    "textAr": "الشمس",
+    "level": 3,
+    "aliases": [
+     "Shams",
+     "The Sun",
+     "Sun"
+    ],
+    "source": "Surah 91",
+    "note": null
+   },
+   {
+    "id": "surah-92",
+    "text": "Al-Layl",
+    "textAr": "الليل",
+    "level": 3,
+    "aliases": [
+     "Layl",
+     "Lail",
+     "The Night",
+     "Night"
+    ],
+    "source": "Surah 92",
+    "note": null
+   },
+   {
+    "id": "surah-94",
+    "text": "Ash-Sharh",
+    "textAr": "الشرح",
+    "level": 3,
+    "aliases": [
+     "Sharh",
+     "Inshirah",
+     "Al-Inshirah",
+     "Alam Nashrah",
+     "Alam Nashrah Laka",
+     "The Opening Up",
+     "The Expansion",
+     "The Relief",
+     "The Consolation",
+     "Solace"
+    ],
+    "source": "Surah 94",
+    "note": null
+   },
+   {
+    "id": "surah-95",
+    "text": "At-Tin",
+    "textAr": "التين",
+    "level": 3,
+    "aliases": [
+     "Tin",
+     "Teen",
+     "The Fig",
+     "The Fig Tree",
+     "Fig"
+    ],
+    "source": "Surah 95",
+    "note": null
+   },
+   {
+    "id": "surah-96",
+    "text": "Al-'Alaq",
+    "textAr": "العلق",
+    "level": 3,
+    "aliases": [
+     "Alaq",
+     "The Clot",
+     "The Clinging Clot",
+     "The Embryo",
+     "Iqra"
+    ],
+    "source": "Surah 96",
+    "note": null
+   },
+   {
+    "id": "surah-101",
+    "text": "Al-Qari'ah",
+    "textAr": "القارعة",
+    "level": 3,
+    "aliases": [
+     "Qariah",
+     "Qari'a",
+     "Qaria",
+     "The Calamity",
+     "The Striking Hour",
+     "The Striking Calamity",
+     "The Clatterer"
+    ],
+    "source": "Surah 101",
+    "note": null
+   },
+   {
+    "id": "surah-102",
+    "text": "At-Takathur",
+    "textAr": "التكاثر",
+    "level": 3,
+    "aliases": [
+     "Takathur",
+     "Takasur",
+     "Takaathur",
+     "Rivalry in World Increase",
+     "The Piling Up",
+     "Competition in Increase",
+     "Vying for Increase"
+    ],
+    "source": "Surah 102",
+    "note": null
+   },
+   {
+    "id": "surah-98",
+    "text": "Al-Bayyinah",
+    "textAr": "البينة",
+    "level": 4,
+    "aliases": [
+     "Bayyinah",
+     "Bayyina",
+     "Bayinah",
+     "The Clear Proof",
+     "The Clear Evidence",
+     "The Evidence",
+     "Lam Yakun"
+    ],
+    "source": "Surah 98",
+    "note": null
+   },
+   {
+    "id": "surah-100",
+    "text": "Al-'Adiyat",
+    "textAr": "العاديات",
+    "level": 4,
+    "aliases": [
+     "Adiyat",
+     "Aadiyat",
+     "The Chargers",
+     "The Coursers",
+     "The War Horses",
+     "The Charging Steeds",
+     "The Runners"
+    ],
+    "source": "Surah 100",
+    "note": null
+   },
+   {
+    "id": "surah-104",
+    "text": "Al-Humazah",
+    "textAr": "الهمزة",
+    "level": 4,
+    "aliases": [
+     "Humazah",
+     "Humaza",
+     "The Traducer",
+     "The Slanderer",
+     "The Backbiter",
+     "The Gossipmonger"
+    ],
+    "source": "Surah 104",
+    "note": null
+   },
+   {
+    "id": "surah-13",
+    "text": "Ar-Ra'd",
+    "textAr": "الرعد",
+    "level": 4,
+    "aliases": [
+     "Rad",
+     "Raad",
+     "The Thunder",
+     "Thunder"
+    ],
+    "source": "Surah 13",
+    "note": null
+   },
+   {
+    "id": "surah-23",
+    "text": "Al-Mu'minun",
+    "textAr": "المؤمنون",
+    "level": 4,
+    "aliases": [
+     "Muminun",
+     "Muminoon",
+     "Mu'minoon",
+     "The Believers",
+     "Believers"
+    ],
+    "source": "Surah 23",
+    "note": null
+   },
+   {
+    "id": "surah-25",
+    "text": "Al-Furqan",
+    "textAr": "الفرقان",
+    "level": 4,
+    "aliases": [
+     "Furqan",
+     "Furqaan",
+     "The Criterion",
+     "Criterion"
+    ],
+    "source": "Surah 25",
+    "note": null
+   },
+   {
+    "id": "surah-38",
+    "text": "Sad",
+    "textAr": "ص",
+    "level": 4,
+    "aliases": [
+     "Saad",
+     "Swad",
+     "Suad"
+    ],
+    "source": "Surah 38",
+    "note": null
+   },
+   {
+    "id": "surah-39",
+    "text": "Az-Zumar",
+    "textAr": "الزمر",
+    "level": 4,
+    "aliases": [
+     "Zumar",
+     "The Groups",
+     "The Troops",
+     "Groups",
+     "Troops",
+     "The Crowds"
+    ],
+    "source": "Surah 39",
+    "note": null
+   },
+   {
+    "id": "surah-50",
+    "text": "Qaf",
+    "textAr": "ق",
+    "level": 4,
+    "aliases": [
+     "Qaaf"
+    ],
+    "source": "Surah 50",
+    "note": null
+   },
+   {
+    "id": "surah-52",
+    "text": "At-Tur",
+    "textAr": "الطور",
+    "level": 4,
+    "aliases": [
+     "Tur",
+     "Toor",
+     "The Mount",
+     "The Mountain",
+     "Mount"
+    ],
+    "source": "Surah 52",
+    "note": null
+   },
+   {
+    "id": "surah-53",
+    "text": "An-Najm",
+    "textAr": "النجم",
+    "level": 4,
+    "aliases": [
+     "Najm",
+     "The Star",
+     "Star"
+    ],
+    "source": "Surah 53",
+    "note": null
+   },
+   {
+    "id": "surah-54",
+    "text": "Al-Qamar",
+    "textAr": "القمر",
+    "level": 4,
+    "aliases": [
+     "Qamar",
+     "Kamar",
+     "The Moon",
+     "Moon"
+    ],
+    "source": "Surah 54",
+    "note": null
+   },
+   {
+    "id": "surah-57",
+    "text": "Al-Hadid",
+    "textAr": "الحديد",
+    "level": 4,
+    "aliases": [
+     "Hadid",
+     "Hadeed",
+     "The Iron",
+     "Iron"
+    ],
+    "source": "Surah 57",
+    "note": null
+   },
+   {
+    "id": "surah-59",
+    "text": "Al-Hashr",
+    "textAr": "الحشر",
+    "level": 4,
+    "aliases": [
+     "Hashr",
+     "The Exile",
+     "The Gathering",
+     "The Mustering",
+     "The Banishment"
+    ],
+    "source": "Surah 59",
+    "note": null
+   },
+   {
+    "id": "surah-61",
+    "text": "As-Saff",
+    "textAr": "الصف",
+    "level": 4,
+    "aliases": [
+     "Saff",
+     "Saf",
+     "The Ranks",
+     "The Row",
+     "The Battle Array"
+    ],
+    "source": "Surah 61",
+    "note": null
+   },
+   {
+    "id": "surah-65",
+    "text": "At-Talaq",
+    "textAr": "الطلاق",
+    "level": 4,
+    "aliases": [
+     "Talaq",
+     "Talaaq",
+     "Divorce",
+     "The Divorce"
+    ],
+    "source": "Surah 65",
+    "note": null
+   },
+   {
+    "id": "surah-66",
+    "text": "At-Tahrim",
+    "textAr": "التحريم",
+    "level": 4,
+    "aliases": [
+     "Tahrim",
+     "Tahreem",
+     "The Prohibition",
+     "Prohibition",
+     "The Forbidding"
+    ],
+    "source": "Surah 66",
+    "note": null
+   },
+   {
+    "id": "surah-68",
+    "text": "Al-Qalam",
+    "textAr": "القلم",
+    "level": 4,
+    "aliases": [
+     "Qalam",
+     "Kalam",
+     "The Pen",
+     "Pen",
+     "Nun",
+     "Nun wal Qalam"
+    ],
+    "source": "Surah 68",
+    "note": null
+   },
+   {
+    "id": "surah-69",
+    "text": "Al-Haqqah",
+    "textAr": "الحاقة",
+    "level": 4,
+    "aliases": [
+     "Haqqah",
+     "Haaqqah",
+     "Haqqa",
+     "The Reality",
+     "The Sure Reality",
+     "The Inevitable Reality"
+    ],
+    "source": "Surah 69",
+    "note": null
+   },
+   {
+    "id": "surah-75",
+    "text": "Al-Qiyamah",
+    "textAr": "القيامة",
+    "level": 4,
+    "aliases": [
+     "Qiyamah",
+     "Qiyama",
+     "Qiyamat",
+     "The Resurrection",
+     "Resurrection"
+    ],
+    "source": "Surah 75",
+    "note": null
+   },
+   {
+    "id": "surah-76",
+    "text": "Al-Insan",
+    "textAr": "الإنسان",
+    "level": 4,
+    "aliases": [
+     "Insan",
+     "Insaan",
+     "Ad-Dahr",
+     "Dahr",
+     "Man",
+     "The Human",
+     "Human"
+    ],
+    "source": "Surah 76",
+    "note": null
+   },
+   {
+    "id": "surah-79",
+    "text": "An-Nazi'at",
+    "textAr": "النازعات",
+    "level": 4,
+    "aliases": [
+     "Naziat",
+     "Naazi'aat",
+     "Those Who Drag Forth",
+     "Those Who Pull Out",
+     "The Snatchers"
+    ],
+    "source": "Surah 79",
+    "note": null
+   },
+   {
+    "id": "surah-82",
+    "text": "Al-Infitar",
+    "textAr": "الانفطار",
+    "level": 4,
+    "aliases": [
+     "Infitar",
+     "Infitaar",
+     "The Cleaving",
+     "The Cleaving Asunder",
+     "The Bursting Apart"
+    ],
+    "source": "Surah 82",
+    "note": null
+   },
+   {
+    "id": "surah-84",
+    "text": "Al-Inshiqaq",
+    "textAr": "الانشقاق",
+    "level": 4,
+    "aliases": [
+     "Inshiqaq",
+     "Inshiqaaq",
+     "The Splitting Open",
+     "The Sundering",
+     "The Rending Asunder"
+    ],
+    "source": "Surah 84",
+    "note": null
+   },
+   {
+    "id": "surah-85",
+    "text": "Al-Buruj",
+    "textAr": "البروج",
+    "level": 4,
+    "aliases": [
+     "Buruj",
+     "Burooj",
+     "The Constellations",
+     "The Mansions of the Stars",
+     "The Great Stars"
+    ],
+    "source": "Surah 85",
+    "note": null
+   },
+   {
+    "id": "surah-86",
+    "text": "At-Tariq",
+    "textAr": "الطارق",
+    "level": 4,
+    "aliases": [
+     "Tariq",
+     "Taariq",
+     "Tarik",
+     "The Night-Comer",
+     "The Nightcomer",
+     "The Morning Star",
+     "The Night Star"
+    ],
+    "source": "Surah 86",
+    "note": null
+   },
+   {
+    "id": "surah-90",
+    "text": "Al-Balad",
+    "textAr": "البلد",
+    "level": 4,
+    "aliases": [
+     "Balad",
+     "The City",
+     "City",
+     "The Land"
+    ],
+    "source": "Surah 90",
+    "note": null
+   },
+   {
+    "id": "surah-63",
+    "text": "Al-Munafiqun",
+    "textAr": "المنافقون",
+    "level": 5,
+    "aliases": [
+     "Munafiqun",
+     "Munafiqoon",
+     "Munafiqeen",
+     "The Hypocrites",
+     "Hypocrites"
+    ],
+    "source": "Surah 63",
+    "note": null
+   },
+   {
+    "id": "surah-83",
+    "text": "Al-Mutaffifin",
+    "textAr": "المطففين",
+    "level": 5,
+    "aliases": [
+     "Mutaffifin",
+     "Mutaffifeen",
+     "Mutaffifun",
+     "Tatfif",
+     "The Defrauders",
+     "The Cheats",
+     "Those Who Give Less"
+    ],
+    "source": "Surah 83",
+    "note": null
+   },
+   {
+    "id": "surah-15",
+    "text": "Al-Hijr",
+    "textAr": "الحجر",
+    "level": 5,
+    "aliases": [
+     "Hijr",
+     "The Rocky Tract",
+     "Rocky Tract",
+     "The Stoneland"
+    ],
+    "source": "Surah 15",
+    "note": null
+   },
+   {
+    "id": "surah-26",
+    "text": "Ash-Shu'ara",
+    "textAr": "الشعراء",
+    "level": 5,
+    "aliases": [
+     "Shuara",
+     "Shuaraa",
+     "Shoara",
+     "The Poets",
+     "Poets"
+    ],
+    "source": "Surah 26",
+    "note": null
+   },
+   {
+    "id": "surah-34",
+    "text": "Saba",
+    "textAr": "سبأ",
+    "level": 5,
+    "aliases": [
+     "Saba'",
+     "Sheba"
+    ],
+    "source": "Surah 34",
+    "note": null
+   },
+   {
+    "id": "surah-35",
+    "text": "Fatir",
+    "textAr": "فاطر",
+    "level": 5,
+    "aliases": [
+     "Faatir",
+     "The Originator",
+     "Originator",
+     "Al-Mala'ikah",
+     "Malaikah",
+     "The Angels"
+    ],
+    "source": "Surah 35",
+    "note": null
+   },
+   {
+    "id": "surah-37",
+    "text": "As-Saffat",
+    "textAr": "الصافات",
+    "level": 5,
+    "aliases": [
+     "Saffat",
+     "Saaffaat",
+     "Those Ranged in Ranks",
+     "Those Who Set the Ranks"
+    ],
+    "source": "Surah 37",
+    "note": null
+   },
+   {
+    "id": "surah-40",
+    "text": "Ghafir",
+    "textAr": "غافر",
+    "level": 5,
+    "aliases": [
+     "Ghaafir",
+     "The Forgiver",
+     "Forgiver",
+     "Al-Mu'min",
+     "Mumin",
+     "The Believer"
+    ],
+    "source": "Surah 40",
+    "note": null
+   },
+   {
+    "id": "surah-41",
+    "text": "Fussilat",
+    "textAr": "فصلت",
+    "level": 5,
+    "aliases": [
+     "Fusilat",
+     "Fussilaat",
+     "Explained in Detail",
+     "Ha Mim Sajdah",
+     "Hamim Sajdah",
+     "Ha-Mim As-Sajdah"
+    ],
+    "source": "Surah 41",
+    "note": null
+   },
+   {
+    "id": "surah-42",
+    "text": "Ash-Shura",
+    "textAr": "الشورى",
+    "level": 5,
+    "aliases": [
+     "Shura",
+     "Shoora",
+     "The Consultation",
+     "Consultation"
+    ],
+    "source": "Surah 42",
+    "note": null
+   },
+   {
+    "id": "surah-43",
+    "text": "Az-Zukhruf",
+    "textAr": "الزخرف",
+    "level": 5,
+    "aliases": [
+     "Zukhruf",
+     "Zukhraf",
+     "The Gold Adornments",
+     "Gold Adornments",
+     "Ornaments of Gold",
+     "The Ornaments"
+    ],
+    "source": "Surah 43",
+    "note": null
+   },
+   {
+    "id": "surah-44",
+    "text": "Ad-Dukhan",
+    "textAr": "الدخان",
+    "level": 5,
+    "aliases": [
+     "Dukhan",
+     "Dukhaan",
+     "The Smoke",
+     "Smoke"
+    ],
+    "source": "Surah 44",
+    "note": null
+   },
+   {
+    "id": "surah-51",
+    "text": "Adh-Dhariyat",
+    "textAr": "الذاريات",
+    "level": 5,
+    "aliases": [
+     "Dhariyat",
+     "Dhaariyaat",
+     "Zariyat",
+     "Thariyat",
+     "The Winnowing Winds",
+     "The Scattering Winds",
+     "The Scatterers"
+    ],
+    "source": "Surah 51",
+    "note": null
+   },
+   {
+    "id": "surah-77",
+    "text": "Al-Mursalat",
+    "textAr": "المرسلات",
+    "level": 5,
+    "aliases": [
+     "Mursalat",
+     "Mursalaat",
+     "Those Sent Forth",
+     "The Emissaries",
+     "Those Sent"
+    ],
+    "source": "Surah 77",
+    "note": null
+   },
+   {
+    "id": "surah-45",
+    "text": "Al-Jathiyah",
+    "textAr": "الجاثية",
+    "level": 6,
+    "aliases": [
+     "Jathiya",
+     "Jaathiyah",
+     "The Kneeling",
+     "The Crouching",
+     "Kneeling"
+    ],
+    "source": "Surah 45",
+    "note": null
+   },
+   {
+    "id": "surah-46",
+    "text": "Al-Ahqaf",
+    "textAr": "الأحقاف",
+    "level": 6,
+    "aliases": [
+     "Ahqaf",
+     "Ahqaaf",
+     "The Wind-Curved Sandhills",
+     "The Sand Dunes",
+     "The Dunes",
+     "Sand Dunes"
+    ],
+    "source": "Surah 46",
+    "note": null
+   },
+   {
+    "id": "surah-58",
+    "text": "Al-Mujadilah",
+    "textAr": "المجادلة",
+    "level": 6,
+    "aliases": [
+     "Mujadila",
+     "Mujaadilah",
+     "Mujadalah",
+     "The Pleading Woman",
+     "She Who Disputes",
+     "The Disputation",
+     "The Pleading"
+    ],
+    "source": "Surah 58",
+    "note": null
+   },
+   {
+    "id": "surah-60",
+    "text": "Al-Mumtahanah",
+    "textAr": "الممتحنة",
+    "level": 6,
+    "aliases": [
+     "Mumtahana",
+     "Mumtahina",
+     "Mumtahinah",
+     "The Examined One",
+     "She That Is to Be Examined",
+     "The Woman Examined"
+    ],
+    "source": "Surah 60",
+    "note": null
+   },
+   {
+    "id": "surah-64",
+    "text": "At-Taghabun",
+    "textAr": "التغابن",
+    "level": 6,
+    "aliases": [
+     "Taghabun",
+     "Taghaabun",
+     "Mutual Disillusion",
+     "The Mutual Disillusion",
+     "Mutual Loss and Gain",
+     "The Mutual Loss and Gain"
+    ],
+    "source": "Surah 64",
+    "note": null
+   },
+   {
+    "id": "surah-70",
+    "text": "Al-Ma'arij",
+    "textAr": "المعارج",
+    "level": 6,
+    "aliases": [
+     "Maarij",
+     "Ma'aarij",
+     "The Ascending Stairways",
+     "The Ways of Ascent",
+     "The Ascending Ways"
+    ],
+    "source": "Surah 70",
+    "note": null
+   }
+  ],
+  "nearMisses": []
+ },
+ {
+  "id": "quran-juz-amma",
+  "category": "quran",
+  "prompt": "Name a surah from Juz' 'Amma (the 30th part, surahs 78 to 114)",
+  "promptAr": "اذكر سورة من جزء عمّ",
+  "difficulty": "easy",
+  "status": "draft",
+  "source": "Juz' 'Amma runs from An-Naba' (78) to An-Nas (114).",
+  "note": null,
+  "stopwords": [
+   "surah",
+   "surat",
+   "sura",
+   "soorah",
+   "chapter",
+   "سورة"
+  ],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "surah-112",
+    "text": "Al-Ikhlas",
+    "textAr": "الإخلاص",
+    "level": 1,
+    "aliases": [
+     "Ikhlas",
+     "Ikhlaas",
+     "Sincerity",
+     "The Sincerity",
+     "Purity of Faith",
+     "The Purity",
+     "Qul Huwallahu Ahad",
+     "Tawhid",
+     "The Unity",
+     "Monotheism"
+    ],
+    "source": "Surah 112",
+    "note": null
+   },
+   {
+    "id": "surah-113",
+    "text": "Al-Falaq",
+    "textAr": "الفلق",
+    "level": 1,
+    "aliases": [
+     "Falaq",
+     "The Daybreak",
+     "Daybreak",
+     "The Rising Dawn"
+    ],
+    "source": "Surah 113",
+    "note": null
+   },
+   {
+    "id": "surah-114",
+    "text": "An-Nas",
+    "textAr": "الناس",
+    "level": 1,
+    "aliases": [
+     "Nas",
+     "Naas",
+     "Mankind",
+     "Humankind",
+     "The People"
+    ],
+    "source": "Surah 114",
+    "note": null
+   },
+   {
+    "id": "surah-78",
+    "text": "An-Naba",
+    "textAr": "النبأ",
+    "level": 2,
+    "aliases": [
+     "Naba",
+     "Naba'",
+     "Nabaa",
+     "The Tidings",
+     "The News",
+     "The Great News",
+     "The Announcement",
+     "Amma"
+    ],
+    "source": "Surah 78",
+    "note": null
+   },
+   {
+    "id": "surah-93",
+    "text": "Ad-Duha",
+    "textAr": "الضحى",
+    "level": 2,
+    "aliases": [
+     "Duha",
+     "Dhuha",
+     "Zuha",
+     "Doha",
+     "The Morning Hours",
+     "The Forenoon",
+     "The Morning Brightness",
+     "The Morning Light"
+    ],
+    "source": "Surah 93",
+    "note": null
+   },
+   {
+    "id": "surah-97",
+    "text": "Al-Qadr",
+    "textAr": "القدر",
+    "level": 2,
+    "aliases": [
+     "Qadr",
+     "Qadar",
+     "Kadr",
+     "The Night of Power",
+     "The Night of Decree",
+     "Power",
+     "Laylat al-Qadr",
+     "Lailatul Qadr"
+    ],
+    "source": "Surah 97",
+    "note": null
+   },
+   {
+    "id": "surah-99",
+    "text": "Az-Zalzalah",
+    "textAr": "الزلزلة",
+    "level": 2,
+    "aliases": [
+     "Zalzalah",
+     "Zalzala",
+     "Zilzal",
+     "Zilzaal",
+     "The Earthquake",
+     "Earthquake",
+     "The Quaking"
+    ],
+    "source": "Surah 99",
+    "note": null
+   },
+   {
+    "id": "surah-103",
+    "text": "Al-'Asr",
+    "textAr": "العصر",
+    "level": 2,
+    "aliases": [
+     "Asr",
+     "Asar",
+     "Time",
+     "The Time",
+     "The Declining Day",
+     "The Afternoon",
+     "Afternoon",
+     "The Epoch"
+    ],
+    "source": "Surah 103",
+    "note": null
+   },
+   {
+    "id": "surah-105",
+    "text": "Al-Fil",
+    "textAr": "الفيل",
+    "level": 2,
+    "aliases": [
+     "Fil",
+     "Feel",
+     "The Elephant",
+     "Elephant"
+    ],
+    "source": "Surah 105",
+    "note": null
+   },
+   {
+    "id": "surah-106",
+    "text": "Quraysh",
+    "textAr": "قريش",
+    "level": 2,
+    "aliases": [
+     "Quraish",
+     "Qureish",
+     "Kuraysh",
+     "Koraish",
+     "Qureshi"
+    ],
+    "source": "Surah 106",
+    "note": null
+   },
+   {
+    "id": "surah-107",
+    "text": "Al-Ma'un",
+    "textAr": "الماعون",
+    "level": 2,
+    "aliases": [
+     "Maun",
+     "Ma'oon",
+     "Maoon",
+     "Small Kindnesses",
+     "The Small Kindnesses",
+     "Neighbourly Assistance",
+     "Almsgiving",
+     "Assistance"
+    ],
+    "source": "Surah 107",
+    "note": null
+   },
+   {
+    "id": "surah-108",
+    "text": "Al-Kawthar",
+    "textAr": "الكوثر",
+    "level": 2,
+    "aliases": [
+     "Kawthar",
+     "Kauthar",
+     "Kausar",
+     "Kawsar",
+     "Kowsar",
+     "Abundance",
+     "The Abundance",
+     "Plenty"
+    ],
+    "source": "Surah 108",
+    "note": null
+   },
+   {
+    "id": "surah-109",
+    "text": "Al-Kafirun",
+    "textAr": "الكافرون",
+    "level": 2,
+    "aliases": [
+     "Kafirun",
+     "Kafiroon",
+     "Kaafiroon",
+     "Kafiruun",
+     "The Disbelievers",
+     "Disbelievers",
+     "The Unbelievers"
+    ],
+    "source": "Surah 109",
+    "note": null
+   },
+   {
+    "id": "surah-110",
+    "text": "An-Nasr",
+    "textAr": "النصر",
+    "level": 2,
+    "aliases": [
+     "Nasr",
+     "Nasar",
+     "The Help",
+     "The Divine Support",
+     "Divine Support",
+     "Succour"
+    ],
+    "source": "Surah 110",
+    "note": null
+   },
+   {
+    "id": "surah-111",
+    "text": "Al-Masad",
+    "textAr": "المسد",
+    "level": 2,
+    "aliases": [
+     "Masad",
+     "Al-Lahab",
+     "Lahab",
+     "Abu Lahab",
+     "Tabbat",
+     "Tabbat Yada",
+     "The Palm Fibre",
+     "The Palm Fiber",
+     "Palm Fibre",
+     "The Flame"
+    ],
+    "source": "Surah 111",
+    "note": null
+   },
+   {
+    "id": "surah-80",
+    "text": "'Abasa",
+    "textAr": "عبس",
+    "level": 3,
+    "aliases": [
+     "Abasa",
+     "Abas",
+     "He Frowned",
+     "Frowned"
+    ],
+    "source": "Surah 80",
+    "note": null
+   },
+   {
+    "id": "surah-81",
+    "text": "At-Takwir",
+    "textAr": "التكوير",
+    "level": 3,
+    "aliases": [
+     "Takwir",
+     "Takweer",
+     "The Overthrowing",
+     "The Folding Up",
+     "The Enfolding"
+    ],
+    "source": "Surah 81",
+    "note": null
+   },
+   {
+    "id": "surah-87",
+    "text": "Al-A'la",
+    "textAr": "الأعلى",
+    "level": 3,
+    "aliases": [
+     "Ala",
+     "Aala",
+     "The Most High",
+     "Most High"
+    ],
+    "source": "Surah 87",
+    "note": null
+   },
+   {
+    "id": "surah-88",
+    "text": "Al-Ghashiyah",
+    "textAr": "الغاشية",
+    "level": 3,
+    "aliases": [
+     "Ghashiyah",
+     "Ghashiya",
+     "Ghaashiyah",
+     "The Overwhelming",
+     "The Overwhelming Event",
+     "The Pall"
+    ],
+    "source": "Surah 88",
+    "note": null
+   },
+   {
+    "id": "surah-89",
+    "text": "Al-Fajr",
+    "textAr": "الفجر",
+    "level": 3,
+    "aliases": [
+     "Fajr",
+     "Fajar",
+     "The Dawn",
+     "Dawn"
+    ],
+    "source": "Surah 89",
+    "note": null
+   },
+   {
+    "id": "surah-91",
+    "text": "Ash-Shams",
+    "textAr": "الشمس",
+    "level": 3,
+    "aliases": [
+     "Shams",
+     "The Sun",
+     "Sun"
+    ],
+    "source": "Surah 91",
+    "note": null
+   },
+   {
+    "id": "surah-92",
+    "text": "Al-Layl",
+    "textAr": "الليل",
+    "level": 3,
+    "aliases": [
+     "Layl",
+     "Lail",
+     "The Night",
+     "Night"
+    ],
+    "source": "Surah 92",
+    "note": null
+   },
+   {
+    "id": "surah-94",
+    "text": "Ash-Sharh",
+    "textAr": "الشرح",
+    "level": 3,
+    "aliases": [
+     "Sharh",
+     "Inshirah",
+     "Al-Inshirah",
+     "Alam Nashrah",
+     "Alam Nashrah Laka",
+     "The Opening Up",
+     "The Expansion",
+     "The Relief",
+     "The Consolation",
+     "Solace"
+    ],
+    "source": "Surah 94",
+    "note": null
+   },
+   {
+    "id": "surah-95",
+    "text": "At-Tin",
+    "textAr": "التين",
+    "level": 3,
+    "aliases": [
+     "Tin",
+     "Teen",
+     "The Fig",
+     "The Fig Tree",
+     "Fig"
+    ],
+    "source": "Surah 95",
+    "note": null
+   },
+   {
+    "id": "surah-96",
+    "text": "Al-'Alaq",
+    "textAr": "العلق",
+    "level": 3,
+    "aliases": [
+     "Alaq",
+     "The Clot",
+     "The Clinging Clot",
+     "The Embryo",
+     "Iqra"
+    ],
+    "source": "Surah 96",
+    "note": null
+   },
+   {
+    "id": "surah-100",
+    "text": "Al-'Adiyat",
+    "textAr": "العاديات",
+    "level": 3,
+    "aliases": [
+     "Adiyat",
+     "Aadiyat",
+     "The Chargers",
+     "The Coursers",
+     "The War Horses",
+     "The Charging Steeds",
+     "The Runners"
+    ],
+    "source": "Surah 100",
+    "note": null
+   },
+   {
+    "id": "surah-101",
+    "text": "Al-Qari'ah",
+    "textAr": "القارعة",
+    "level": 3,
+    "aliases": [
+     "Qariah",
+     "Qari'a",
+     "Qaria",
+     "The Calamity",
+     "The Striking Hour",
+     "The Striking Calamity",
+     "The Clatterer"
+    ],
+    "source": "Surah 101",
+    "note": null
+   },
+   {
+    "id": "surah-102",
+    "text": "At-Takathur",
+    "textAr": "التكاثر",
+    "level": 3,
+    "aliases": [
+     "Takathur",
+     "Takasur",
+     "Takaathur",
+     "Rivalry in World Increase",
+     "The Piling Up",
+     "Competition in Increase",
+     "Vying for Increase"
+    ],
+    "source": "Surah 102",
+    "note": null
+   },
+   {
+    "id": "surah-79",
+    "text": "An-Nazi'at",
+    "textAr": "النازعات",
+    "level": 4,
+    "aliases": [
+     "Naziat",
+     "Naazi'aat",
+     "Those Who Drag Forth",
+     "Those Who Pull Out",
+     "The Snatchers"
+    ],
+    "source": "Surah 79",
+    "note": null
+   },
+   {
+    "id": "surah-82",
+    "text": "Al-Infitar",
+    "textAr": "الانفطار",
+    "level": 4,
+    "aliases": [
+     "Infitar",
+     "Infitaar",
+     "The Cleaving",
+     "The Cleaving Asunder",
+     "The Bursting Apart"
+    ],
+    "source": "Surah 82",
+    "note": null
+   },
+   {
+    "id": "surah-83",
+    "text": "Al-Mutaffifin",
+    "textAr": "المطففين",
+    "level": 4,
+    "aliases": [
+     "Mutaffifin",
+     "Mutaffifeen",
+     "Mutaffifun",
+     "Tatfif",
+     "The Defrauders",
+     "The Cheats",
+     "Those Who Give Less"
+    ],
+    "source": "Surah 83",
+    "note": null
+   },
+   {
+    "id": "surah-85",
+    "text": "Al-Buruj",
+    "textAr": "البروج",
+    "level": 4,
+    "aliases": [
+     "Buruj",
+     "Burooj",
+     "The Constellations",
+     "The Mansions of the Stars",
+     "The Great Stars"
+    ],
+    "source": "Surah 85",
+    "note": null
+   },
+   {
+    "id": "surah-86",
+    "text": "At-Tariq",
+    "textAr": "الطارق",
+    "level": 4,
+    "aliases": [
+     "Tariq",
+     "Taariq",
+     "Tarik",
+     "The Night-Comer",
+     "The Nightcomer",
+     "The Morning Star",
+     "The Night Star"
+    ],
+    "source": "Surah 86",
+    "note": null
+   },
+   {
+    "id": "surah-98",
+    "text": "Al-Bayyinah",
+    "textAr": "البينة",
+    "level": 4,
+    "aliases": [
+     "Bayyinah",
+     "Bayyina",
+     "Bayinah",
+     "The Clear Proof",
+     "The Clear Evidence",
+     "The Evidence",
+     "Lam Yakun"
+    ],
+    "source": "Surah 98",
+    "note": null
+   },
+   {
+    "id": "surah-104",
+    "text": "Al-Humazah",
+    "textAr": "الهمزة",
+    "level": 5,
+    "aliases": [
+     "Humazah",
+     "Humaza",
+     "The Traducer",
+     "The Slanderer",
+     "The Backbiter",
+     "The Gossipmonger"
+    ],
+    "source": "Surah 104",
+    "note": null
+   },
+   {
+    "id": "surah-84",
+    "text": "Al-Inshiqaq",
+    "textAr": "الانشقاق",
+    "level": 5,
+    "aliases": [
+     "Inshiqaq",
+     "Inshiqaaq",
+     "The Splitting Open",
+     "The Sundering",
+     "The Rending Asunder"
+    ],
+    "source": "Surah 84",
+    "note": null
+   },
+   {
+    "id": "surah-90",
+    "text": "Al-Balad",
+    "textAr": "البلد",
+    "level": 6,
+    "aliases": [
+     "Balad",
+     "The City",
+     "City",
+     "The Land"
+    ],
+    "source": "Surah 90",
+    "note": null
+   }
+  ],
+  "nearMisses": [
+   {
+    "text": "Al-Fatihah",
+    "aliases": [
+     "Fatiha",
+     "Fatihah",
+     "Faatiha",
+     "The Opening",
+     "Opening",
+     "Umm al-Kitab",
+     "Umm al-Quran",
+     "Sab al-Mathani",
+     "الفاتحة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Baqarah",
+    "aliases": [
+     "Baqara",
+     "Baqra",
+     "The Cow",
+     "Cow",
+     "البقرة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Aal-Imran",
+    "aliases": [
+     "Al-Imran",
+     "Ali Imran",
+     "Al Imraan",
+     "Imran",
+     "The Family of Imran",
+     "Family of Imran",
+     "آل عمران"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "An-Nisa",
+    "aliases": [
+     "Nisa",
+     "Nisaa",
+     "The Women",
+     "Women",
+     "النساء"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Ma'idah",
+    "aliases": [
+     "Maidah",
+     "Maida",
+     "The Table Spread",
+     "The Table",
+     "Table Spread",
+     "The Repast",
+     "المائدة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-An'am",
+    "aliases": [
+     "Anam",
+     "Anaam",
+     "The Cattle",
+     "Cattle",
+     "Livestock",
+     "الأنعام"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-A'raf",
+    "aliases": [
+     "Araf",
+     "Aaraf",
+     "The Heights",
+     "Heights",
+     "الأعراف"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Anfal",
+    "aliases": [
+     "Anfal",
+     "The Spoils of War",
+     "Spoils of War",
+     "The Spoils",
+     "الأنفال"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "At-Tawbah",
+    "aliases": [
+     "Tawba",
+     "Taubah",
+     "Tauba",
+     "Towbah",
+     "Bara'ah",
+     "Baraah",
+     "The Repentance",
+     "Repentance",
+     "التوبة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Yunus",
+    "aliases": [
+     "Younus",
+     "Yoonus",
+     "Younes",
+     "Jonah",
+     "يونس"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Hud",
+    "aliases": [
+     "Hood",
+     "هود"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Yusuf",
+    "aliases": [
+     "Yousuf",
+     "Yusof",
+     "Yousef",
+     "Yusef",
+     "Joseph",
+     "يوسف"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ar-Ra'd",
+    "aliases": [
+     "Rad",
+     "Raad",
+     "The Thunder",
+     "Thunder",
+     "الرعد"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ibrahim",
+    "aliases": [
+     "Ebrahim",
+     "Ibraheem",
+     "Abraham",
+     "إبراهيم"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Hijr",
+    "aliases": [
+     "Hijr",
+     "The Rocky Tract",
+     "Rocky Tract",
+     "The Stoneland",
+     "الحجر"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "An-Nahl",
+    "aliases": [
+     "Nahl",
+     "The Bee",
+     "The Bees",
+     "Bee",
+     "النحل"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Isra",
+    "aliases": [
+     "Isra",
+     "Israa",
+     "Bani Israil",
+     "Bani Israel",
+     "Bani Isra'il",
+     "The Night Journey",
+     "Night Journey",
+     "الإسراء"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Kahf",
+    "aliases": [
+     "Kahf",
+     "Kahaf",
+     "The Cave",
+     "Cave",
+     "الكهف"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Maryam",
+    "aliases": [
+     "Mariam",
+     "Maryum",
+     "Mary",
+     "مريم"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ta-Ha",
+    "aliases": [
+     "Taha",
+     "Taa Haa",
+     "طه"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Anbiya",
+    "aliases": [
+     "Anbiya",
+     "Anbiyaa",
+     "The Prophets",
+     "Prophets",
+     "الأنبياء"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Hajj",
+    "aliases": [
+     "Hajj",
+     "Haj",
+     "The Pilgrimage",
+     "Pilgrimage",
+     "الحج"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Mu'minun",
+    "aliases": [
+     "Muminun",
+     "Muminoon",
+     "Mu'minoon",
+     "The Believers",
+     "Believers",
+     "المؤمنون"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "An-Nur",
+    "aliases": [
+     "Nur",
+     "Noor",
+     "The Light",
+     "Light",
+     "النور"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Furqan",
+    "aliases": [
+     "Furqan",
+     "Furqaan",
+     "The Criterion",
+     "Criterion",
+     "الفرقان"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ash-Shu'ara",
+    "aliases": [
+     "Shuara",
+     "Shuaraa",
+     "Shoara",
+     "The Poets",
+     "Poets",
+     "الشعراء"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "An-Naml",
+    "aliases": [
+     "Naml",
+     "The Ant",
+     "The Ants",
+     "Ants",
+     "Ant",
+     "النمل"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Qasas",
+    "aliases": [
+     "Qasas",
+     "The Stories",
+     "The Story",
+     "Stories",
+     "القصص"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-'Ankabut",
+    "aliases": [
+     "Ankabut",
+     "Ankaboot",
+     "The Spider",
+     "Spider",
+     "العنكبوت"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ar-Rum",
+    "aliases": [
+     "Rum",
+     "Room",
+     "Roum",
+     "The Romans",
+     "Romans",
+     "The Byzantines",
+     "Byzantines",
+     "الروم"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Luqman",
+    "aliases": [
+     "Lukman",
+     "Loqman",
+     "Luqmaan",
+     "لقمان"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "As-Sajdah",
+    "aliases": [
+     "Sajdah",
+     "Sajda",
+     "The Prostration",
+     "Prostration",
+     "السجدة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Ahzab",
+    "aliases": [
+     "Ahzab",
+     "The Confederates",
+     "Confederates",
+     "The Clans",
+     "The Combined Forces",
+     "The Allies",
+     "الأحزاب"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Saba",
+    "aliases": [
+     "Saba'",
+     "Sheba",
+     "سبأ"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Fatir",
+    "aliases": [
+     "Faatir",
+     "The Originator",
+     "Originator",
+     "Al-Mala'ikah",
+     "Malaikah",
+     "The Angels",
+     "فاطر"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ya-Sin",
+    "aliases": [
+     "Yasin",
+     "Yaseen",
+     "Ya Seen",
+     "Yaa Seen",
+     "Yasien",
+     "يس"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "As-Saffat",
+    "aliases": [
+     "Saffat",
+     "Saaffaat",
+     "Those Ranged in Ranks",
+     "Those Who Set the Ranks",
+     "الصافات"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Sad",
+    "aliases": [
+     "Saad",
+     "Swad",
+     "Suad",
+     "ص"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Az-Zumar",
+    "aliases": [
+     "Zumar",
+     "The Groups",
+     "The Troops",
+     "Groups",
+     "Troops",
+     "The Crowds",
+     "الزمر"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ghafir",
+    "aliases": [
+     "Ghaafir",
+     "The Forgiver",
+     "Forgiver",
+     "Al-Mu'min",
+     "Mumin",
+     "The Believer",
+     "غافر"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Fussilat",
+    "aliases": [
+     "Fusilat",
+     "Fussilaat",
+     "Explained in Detail",
+     "Ha Mim Sajdah",
+     "Hamim Sajdah",
+     "Ha-Mim As-Sajdah",
+     "فصلت"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ash-Shura",
+    "aliases": [
+     "Shura",
+     "Shoora",
+     "The Consultation",
+     "Consultation",
+     "الشورى"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Az-Zukhruf",
+    "aliases": [
+     "Zukhruf",
+     "Zukhraf",
+     "The Gold Adornments",
+     "Gold Adornments",
+     "Ornaments of Gold",
+     "The Ornaments",
+     "الزخرف"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ad-Dukhan",
+    "aliases": [
+     "Dukhan",
+     "Dukhaan",
+     "The Smoke",
+     "Smoke",
+     "الدخان"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Jathiyah",
+    "aliases": [
+     "Jathiya",
+     "Jaathiyah",
+     "The Kneeling",
+     "The Crouching",
+     "Kneeling",
+     "الجاثية"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Ahqaf",
+    "aliases": [
+     "Ahqaf",
+     "Ahqaaf",
+     "The Wind-Curved Sandhills",
+     "The Sand Dunes",
+     "The Dunes",
+     "Sand Dunes",
+     "الأحقاف"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Muhammad",
+    "aliases": [
+     "Mohammed",
+     "Mohammad",
+     "Muhammed",
+     "Al-Qital",
+     "Qital",
+     "محمد"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Fath",
+    "aliases": [
+     "Fath",
+     "Fatah",
+     "Fat-h",
+     "The Victory",
+     "Victory",
+     "The Conquest",
+     "الفتح"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Hujurat",
+    "aliases": [
+     "Hujurat",
+     "Hujuraat",
+     "The Rooms",
+     "The Chambers",
+     "The Private Apartments",
+     "The Inner Apartments",
+     "The Dwellings",
+     "الحجرات"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Qaf",
+    "aliases": [
+     "Qaaf",
+     "ق"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Adh-Dhariyat",
+    "aliases": [
+     "Dhariyat",
+     "Dhaariyaat",
+     "Zariyat",
+     "Thariyat",
+     "The Winnowing Winds",
+     "The Scattering Winds",
+     "The Scatterers",
+     "الذاريات"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "At-Tur",
+    "aliases": [
+     "Tur",
+     "Toor",
+     "The Mount",
+     "The Mountain",
+     "Mount",
+     "الطور"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "An-Najm",
+    "aliases": [
+     "Najm",
+     "The Star",
+     "Star",
+     "النجم"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Qamar",
+    "aliases": [
+     "Qamar",
+     "Kamar",
+     "The Moon",
+     "Moon",
+     "القمر"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Ar-Rahman",
+    "aliases": [
+     "Rahman",
+     "Rahmaan",
+     "The Most Merciful",
+     "The Beneficent",
+     "The Most Gracious",
+     "The Merciful",
+     "الرحمن"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Waqi'ah",
+    "aliases": [
+     "Waqiah",
+     "Waqia",
+     "Waqiyah",
+     "The Inevitable",
+     "The Event",
+     "The Inevitable Event",
+     "الواقعة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Hadid",
+    "aliases": [
+     "Hadid",
+     "Hadeed",
+     "The Iron",
+     "Iron",
+     "الحديد"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Mujadilah",
+    "aliases": [
+     "Mujadila",
+     "Mujaadilah",
+     "Mujadalah",
+     "The Pleading Woman",
+     "She Who Disputes",
+     "The Disputation",
+     "The Pleading",
+     "المجادلة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Hashr",
+    "aliases": [
+     "Hashr",
+     "The Exile",
+     "The Gathering",
+     "The Mustering",
+     "The Banishment",
+     "الحشر"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Mumtahanah",
+    "aliases": [
+     "Mumtahana",
+     "Mumtahina",
+     "Mumtahinah",
+     "The Examined One",
+     "She That Is to Be Examined",
+     "The Woman Examined",
+     "الممتحنة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "As-Saff",
+    "aliases": [
+     "Saff",
+     "Saf",
+     "The Ranks",
+     "The Row",
+     "The Battle Array",
+     "الصف"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Jumu'ah",
+    "aliases": [
+     "Jumuah",
+     "Jumu'a",
+     "Jumah",
+     "Juma",
+     "Jummah",
+     "Jumma",
+     "Friday",
+     "The Congregation",
+     "الجمعة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Munafiqun",
+    "aliases": [
+     "Munafiqun",
+     "Munafiqoon",
+     "Munafiqeen",
+     "The Hypocrites",
+     "Hypocrites",
+     "المنافقون"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "At-Taghabun",
+    "aliases": [
+     "Taghabun",
+     "Taghaabun",
+     "Mutual Disillusion",
+     "The Mutual Disillusion",
+     "Mutual Loss and Gain",
+     "The Mutual Loss and Gain",
+     "التغابن"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "At-Talaq",
+    "aliases": [
+     "Talaq",
+     "Talaaq",
+     "Divorce",
+     "The Divorce",
+     "الطلاق"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "At-Tahrim",
+    "aliases": [
+     "Tahrim",
+     "Tahreem",
+     "The Prohibition",
+     "Prohibition",
+     "The Forbidding",
+     "التحريم"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Mulk",
+    "aliases": [
+     "Mulk",
+     "The Sovereignty",
+     "The Dominion",
+     "The Kingdom",
+     "Tabarak",
+     "Tabaraka",
+     "الملك"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Qalam",
+    "aliases": [
+     "Qalam",
+     "Kalam",
+     "The Pen",
+     "Pen",
+     "Nun",
+     "Nun wal Qalam",
+     "القلم"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Haqqah",
+    "aliases": [
+     "Haqqah",
+     "Haaqqah",
+     "Haqqa",
+     "The Reality",
+     "The Sure Reality",
+     "The Inevitable Reality",
+     "الحاقة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Ma'arij",
+    "aliases": [
+     "Maarij",
+     "Ma'aarij",
+     "The Ascending Stairways",
+     "The Ways of Ascent",
+     "The Ascending Ways",
+     "المعارج"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Nuh",
+    "aliases": [
+     "Nooh",
+     "Noah",
+     "نوح"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Jinn",
+    "aliases": [
+     "Jinn",
+     "Jin",
+     "The Jinn",
+     "الجن"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Muzzammil",
+    "aliases": [
+     "Muzzammil",
+     "Muzammil",
+     "Muzzamil",
+     "The Enshrouded One",
+     "The Wrapped One",
+     "The Enwrapped One",
+     "المزمل"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Muddaththir",
+    "aliases": [
+     "Muddaththir",
+     "Muddathir",
+     "Mudathir",
+     "Muddassir",
+     "Mudassir",
+     "The Cloaked One",
+     "The One Wrapped Up",
+     "The Cloaked",
+     "المدثر"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Qiyamah",
+    "aliases": [
+     "Qiyamah",
+     "Qiyama",
+     "Qiyamat",
+     "The Resurrection",
+     "Resurrection",
+     "القيامة"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Insan",
+    "aliases": [
+     "Insan",
+     "Insaan",
+     "Ad-Dahr",
+     "Dahr",
+     "Man",
+     "The Human",
+     "Human",
+     "الإنسان"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   },
+   {
+    "text": "Al-Mursalat",
+    "aliases": [
+     "Mursalat",
+     "Mursalaat",
+     "Those Sent Forth",
+     "The Emissaries",
+     "Those Sent",
+     "المرسلات"
+    ],
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+   }
+  ]
  }
 ]
