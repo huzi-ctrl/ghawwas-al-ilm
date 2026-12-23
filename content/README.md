@@ -66,7 +66,10 @@ fields can be left out; an empty source means the question's source.
 - `@id` before the text keeps an existing answer id (saved results refer to answer ids).
 
 **Near misses**, one per line: `text | note shown to the player | aliases | keywords`. These
-are plausible wrong answers that get an explanation instead of points.
+are plausible wrong answers that get an explanation instead of points. A header line
+`nearfrom: scholars-subcontinent` also uses that question's near misses. Names the owners leave off a
+list carry the note "Not on this game's list for this question."; the answer checker is then told the
+rule too (`LISTING_RULE` in `worker/verifier.ts`).
 
 **Includes.** `include: a, b -x -y` adds every answer of questions `a` and `b` (except answers
 `x` and `y` of the question just before them) to this question, so a general question ("name a

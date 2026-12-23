@@ -109,6 +109,54 @@ Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchan
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
 
+## 22 December 2026: Barelvi scholars left off the lists
+
+- Owner's decision: Ahmad Riza Khan Barelvi is no longer an answer in `scholars-hanafi`, `scholars-modern`
+  or `scholars-subcontinent`, and he and 46 scholars of his movement are refused at once, without the
+  answer checker, there and in `scholars-tafsir`, `scholars-muhaddithun`, `scholars-sufis` and
+  `scholars-creed`. The player sees "Not on this game's list for this question."
+- The names are `near:` lines of `scholars-subcontinent`; the others borrow them with a new header line,
+  `nearfrom:`. On these questions the answer checker is also told the rule, for names not written out.
+- Not covered: people from before the movement (Fazl-i Haqq Khayrabadi, Naqi 'Ali Khan), Mehr 'Ali Shah
+  and Tahir al-Qadri.
+
+## 22 December 2026: compilers of the Fatawa 'Alamgiri
+
+- `scholars-subcontinent` (owner's request): 25 scholars who worked on the Fatawa 'Alamgiri (al-Fatawa
+  al-Hindiyyah). Shah 'Abd al-Rahim Dehlawi, who reviewed the work, at level 4; Shaykh Nizam Burhanpuri
+  and 'Ali Akbar Allahabadi (Fusul-i Akbari) at 5; the 22 little-known compilers at 6 (owner's call, though
+  it makes level 6 the largest level here). Checked against 'Abd al-Hayy al-Hasani's Nuzhat al-Khawatir and the
+  lists published by Bayyinat (Banuri Town) and al-Da'i (Deoband).
+- Left out for weak evidence: 'Inayat Allah Mungeri, Ghulam Muhammad, Abu al-Farah, Muhammad Fa'iq and
+  Diya' al-Din.
+- Rahmatullah Kairanawi moves from level 6 to 4.
+
+## 22 December 2026: Abu Turab al-Zahiri
+
+- `scholars-subcontinent`: Abu Turab al-Zahiri added at level 5 (owner's request). Born in British
+  India and later settled in Makkah, counted the same way as Murtada al-Zabidi.
+- Rarity (owner's call): well-known Deobandi scholars move from level 5 to 3 (a famous student of a
+  well-known Deobandi teacher, the founder of a seminary, or the author of a famous book).
+  `scholars-subcontinent`: Zafar Ahmad 'Uthmani, Yusuf Banuri, Habib al-Rahman al-A'zami, 'Aziz
+  al-Rahman 'Uthmani, Ahmad 'Ali Lahori, Mahmud Hasan Gangohi, Rashid Ahmad Ludhianvi, Yusuf
+  Ludhianvi, Manzur Nu'mani, Rafi' 'Uthmani. `scholars-hanafi`: Mahmud al-Hasan, Khalil Ahmad
+  Saharanpuri, Zafar Ahmad 'Uthmani, Zakariyya Kandhlawi, Husayn Ahmad Madani, Shabbir Ahmad
+  'Uthmani, Kifayatullah Dehlawi, Mahmud Hasan Gangohi. Also to 3: Rashid Ahmad Ludhianvi
+  (`scholars-hanafi`, from 6), Khalil Ahmad Saharanpuri and Qari Muhammad Tayyib
+  (`scholars-subcontinent`, from 4), Qari Muhammad Tayyib (`scholars-modern`, from 5).
+- Rarity (owner's call): the Tablighi leaders and the two 'Uthmanis to level 1, as the names most
+  people know. `scholars-subcontinent`: Zakariyya, Ilyas and Yusuf Kandhlawi, Taqi, Shafi' and
+  Shabbir Ahmad 'Uthmani. `scholars-hanafi`: Taqi 'Uthmani, Mufti Muhammad Shafi', Shabbir Ahmad 'Uthmani, Zakariyya
+  Kandhlawi.
+  `scholars-modern`: Zakariyya and Yusuf Kandhlawi, Shafi' 'Uthmani. New at level 1 in
+  `scholars-subcontinent` and `scholars-modern`: In'am al-Hasan Kandhlawi (d. 1995) and his son
+  Zubayr al-Hasan Kandhlawi (d. 2014).
+- `scholars-tafsir` (owner's call): Mufti Muhammad Shafi' (Ma'arif al-Qur'an) 3 → 1; Shabbir Ahmad
+  'Uthmani 5 → 3, note now names Tafsir-e-Usmani; Muhammad Taqi 'Uthmani added at 1 (Tawdih
+  al-Qur'an; The Meanings of the Noble Qur'an).
+- `scholars-subcontinent`: Wasiullah Abbas (b. 1948) added at level 5 (owner's request): born in Uttar
+  Pradesh, teaches in Makkah.
+
 ## 21 December 2026: Hanafi scholars from al-Laknawi's al-Fawa'id al-Bahiyya
 
 - **471 new answers to `scholars-hanafi`** (51 → 522), one for each biography in 'Abd al-Hayy
