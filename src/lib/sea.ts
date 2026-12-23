@@ -1,6 +1,6 @@
 // The sea a dive goes down through: six stages, and the pearl waiting at the bottom of each.
 // The depth comes from the dive's total points (METRES_PER_POINT), so the deepest stage
-// reached, and with it the pearl, is decided by the score: 0, 60, 150, 250, 325 and 425 points.
+// reached, and with it the pearl, is decided by the score: 0, 60, 150, 250, 325 and 600 points.
 // Stage starts are in src/config/rules.ts.
 
 import { METRES_PER_POINT, STAGE_STARTS, type StageId } from "../config/rules";

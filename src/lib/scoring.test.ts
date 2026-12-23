@@ -122,7 +122,9 @@ describe("depth stages and pearls", () => {
     expect(stageFor(3249).id).toBe("deep");
     expect(stageFor(3250).id).toBe("darkness");
     expect(stageFor(4249).id).toBe("darkness");
-    expect(stageFor(4250).id).toBe("shoreless");
+    expect(stageFor(4250).id).toBe("darkness");
+    expect(stageFor(5999).id).toBe("darkness");
+    expect(stageFor(6000).id).toBe("shoreless");
     expect(stageFor(MAX_DEPTH).id).toBe("shoreless");
   });
 
@@ -137,17 +139,20 @@ describe("depth stages and pearls", () => {
   it("gives one pearl per dive, decided by the total score", () => {
     const at = (points: number) => pearlFor(calculateDepth(points), points).id;
     expect(pearlFor(0, 0)).toBe(EMPTY_SHELL);
-    expect([5, 59, 60, 149, 150, 249, 250, 324, 325, 424, 425, 700].map(at)).toEqual([
+    expect([5, 59, 60, 149, 150, 249, 250, 324, 325, 599, 600, 700].map(at)).toEqual([
       "majhulah", "majhulah", "badlah", "badlah", "qulwah", "qulwah", "jiwan", "jiwan", "danah", "danah", "durrah", "durrah",
     ]);
-    expect(STAGES.map(pearlMinPoints)).toEqual([0, 60, 150, 250, 325, 425]);
+    expect(STAGES.map(pearlMinPoints)).toEqual([0, 60, 150, 250, 325, 600]);
+    expect(pearlMinPoints(STAGES.find((s) => s.id === "deep")!)).toBe(250);
+    expect(pearlMinPoints(STAGES.find((s) => s.id === "darkness")!)).toBe(325);
   });
 
   it("says how many points the next pearl needs", () => {
     expect(nextPearl(0)).toMatchObject({ pearl: { id: "majhulah" }, needed: 1 });
     expect(nextPearl(20)).toMatchObject({ pearl: { id: "badlah" }, needed: 40 });
     expect(nextPearl(310)).toMatchObject({ pearl: { id: "danah" }, needed: 15 });
-    expect(nextPearl(425)).toBeNull();
+    expect(nextPearl(599)).toMatchObject({ pearl: { id: "durrah" }, needed: 1 });
+    expect(nextPearl(600)).toBeNull();
   });
 
   it("keeps the rarest pearl for the deepest stage, and labels it as fictional", () => {
@@ -159,8 +164,12 @@ describe("depth stages and pearls", () => {
     expect(new Set(ALL_PEARLS.map((p) => p.id)).size).toBe(ALL_PEARLS.length);
   });
 
-  it("needs at least 425 points for the legendary pearl", () => {
-    expect(pearlFor(calculateDepth(424), 424).id).toBe("danah");
-    expect(pearlFor(calculateDepth(425), 425).id).toBe("durrah");
+  it("needs exactly 6000 m and 600 points for the legendary pearl", () => {
+    expect(pearlFor(4249, 424).id).not.toBe("durrah");
+    expect(pearlFor(4250, 425).id).not.toBe("durrah");
+    expect(pearlFor(5999, 599).id).not.toBe("durrah");
+    expect(pearlFor(6000, 600).id).toBe("durrah");
+    expect(pearlFor(calculateDepth(599), 599).id).toBe("danah");
+    expect(pearlFor(calculateDepth(600), 600).id).toBe("durrah");
   });
 });

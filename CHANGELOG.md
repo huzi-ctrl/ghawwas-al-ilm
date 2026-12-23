@@ -1,5 +1,10 @@
 # Changelog
 
+## 23 December 2026: legendary pearl threshold
+
+- Durrat al-ʿIlm now begins at 6,000 m / 600 points; the Pearl Banks, Reefs, Open Deep and
+  Darkness remain at 60 / 600 m, 150 / 1,500 m, 250 / 2,500 m and 325 / 3,250 m.
+
 ## 23 December 2026: weekly content update (28 new questions, 1,553 answers)
 
 - **28 new questions, 1,402 answers** (content files only; no game code changed):
@@ -57,7 +62,7 @@
 - **Lowered the depth thresholds for the six pearl awards**: Majhulah starts at 0 m for any
   positive score, with Badlah at 600 m, Qulwah at 1,500 m, Jiwan at 2,500 m, Danah at 3,250 m
   and Durrat al-ʿIlm at 4,250 m (60, 150, 250, 325 and 425 points above the 0-point Majhulah
-  floor).
+  floor). The final threshold was later raised to 600 points / 6,000 m on 23 December 2026.
 - **Updated sea-stage progression and corresponding water-depth colour transitions** to the
   revised stage boundaries.
 - **Updated English and Arabic in-game tips and README documentation** to describe the revised
