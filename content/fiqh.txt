@@ -1081,3 +1081,312 @@ Ihtiba' | احتباء | Ihtiba; Ihtibaa | Sitting with the knees drawn up in a 
 Zur | زور | Zoor | "Falsehood": the Prophet's name for false hair joined to the hair | Sahih al-Bukhari 5938, 3488
 level: 6
 Sufrah | صفرة | Sufra; Yellow dye | Dyeing with yellow, which Ibn 'Umar did because he saw the Prophet do it | Sahih al-Bukhari 166
+
+=== fiqh-prayer-acts
+prompt: Name something said or done in the prayer (salah)
+ar: اذكر قولًا أو فعلًا من أقوال الصلاة وأفعالها
+difficulty: easy
+source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 1 (the pillars, duties and sunnahs of prayer)
+note: The schools differ on which of these are required and which are recommended; all count here.
+stopwords: the, a, saying, reciting, of, in, for
+answers:
+level: 1
+Bowing | الركوع | Ruku; Rukoo
+Prostration | السجود | Sujud; Sajdah; Prostrating
+Reciting al-Fatihah | قراءة الفاتحة | Fatiha; Surah Fatihah; Al-Fatihah
+Takbir | تكبيرة الإحرام | Allahu akbar; Takbirat al-ihram; Opening takbir
+Standing | القيام | Qiyam
+Salam | التسليم | Taslim; Assalamu alaikum; Final salam
+level: 2
+Tashahhud | التشهد | At-tahiyyat; Tahiyyat; Attahiyat
+Intention | النية | Niyyah; Niyah
+Sitting | الجلوس | Jalsah; Sitting between the two prostrations; Final sitting; Qadah
+Raising the hands | رفع اليدين | Rafa al-yadayn; Raising hands
+Folding the hands | وضع اليمنى على اليسرى | Right hand over left; Hands on chest; Folding hands
+Saying Amin | التأمين | Ameen; Amin
+Reciting a surah | قراءة سورة بعد الفاتحة | Surah after Fatihah; Reciting Quran
+Salawat on the Prophet ﷺ | الصلاة الإبراهيمية | Durood; Salat Ibrahimiyyah; Allahumma salli ala Muhammad
+Facing the qiblah | استقبال القبلة | Qiblah; Facing the Kabah
+Subhana Rabbiya al-A'la | سبحان ربي الأعلى | Subhana rabbiyal ala; Tasbih in sujud
+Subhana Rabbiya al-'Azim | سبحان ربي العظيم | Subhana rabbiyal azeem; Tasbih in ruku
+Du'a al-qunut | دعاء القنوت | Qunut; Qunoot
+level: 3
+Opening du'a | دعاء الاستفتاح | Thana; Subhanaka; Istiftah; Subhanakallahumma
+Bismillah | البسملة | Basmalah
+A'udhu billah | الاستعاذة | Taawwudh; Istiadhah
+Sami'a Allahu liman hamidah | سمع الله لمن حمده | Tasmi; Samiallahu liman hamidah
+Rabbana laka al-hamd | ربنا لك الحمد | Rabbana wa lakal hamd; Tahmid
+Rising from bowing | الاعتدال | Itidal; Qawmah; Standing after ruku
+Calmness | الطمأنينة | Tumaninah; Tranquility; Stillness
+Du'a in prostration | الدعاء في السجود | Dua in sujud
+Turning the head right and left | الالتفات بالتسليم | Turning the head; Turning right and left
+Raising the index finger | رفع السبابة | Pointing finger; Index finger in tashahhud; Moving the finger
+Looking at the place of prostration | النظر إلى موضع السجود | Looking down; Eyes on sujud
+Humility | الخشوع | Khushu; Focus; Concentration
+Following the imam | متابعة الإمام | Imam; Following imam
+level: 4
+Prostration of forgetfulness | سجود السهو | Sujud al-sahw; Sajdah sahw
+Rabbi ighfir li | رب اغفر لي | Rabbighfirli; Dua between prostrations
+Hands on the knees | وضع اليدين على الركبتين | Holding the knees
+Reciting aloud | الجهر | Jahr; Loud recitation
+Reciting quietly | الإسرار | Sirr; Silent recitation
+Iftirash | الافتراش | Sitting on the left foot
+Tawarruk | التورك | Tawarruk sitting
+Seven bones on the ground | السجود على سبعة أعظم | Seven limbs; Seven body parts; Forehead on the ground
+The first tashahhud | التشهد الأول | Middle tashahhud; First sitting
+Prostration of recitation | سجدة التلاوة | Sajdah tilawah; Sujud al-tilawah
+Order | الترتيب | Tartib; Doing it in order
+Takbirs of movement | تكبيرات الانتقال | Takbir between positions; Takbirat al-intiqal
+level: 5
+Seeking refuge from four things | الاستعاذة من أربع | Dua before salam; Refuge from Dajjal
+Keeping the arms off the ground | مجافاة العضدين | Elbows off the ground; Elbows raised
+Straight back in bowing | استواء الظهر في الركوع | Flat back; Straight back
+Toes towards the qiblah | توجيه الأصابع إلى القبلة | Toes facing qiblah
+Jalsat al-istirahah | جلسة الاستراحة | Sitting of rest
+Straightening the rows | تسوية الصفوف | Straight rows; Filling gaps
+Saying salam to the angels and people beside one | نية السلام على الحاضرين | Salam to angels
+Pausing between recitations | السكتات | Saktah; Pausing; Silent pause
+Placing the knees or hands first | النزول إلى السجود | Going down to sujud; Knees before hands
+Shorter second rak'ah | تطويل الركعة الأولى | Longer first rakah
+Subbuh quddus | سبوح قدوس | Subbuhun quddusun
+Prompting the imam | الفتح على الإمام | Correcting the imam; Saying subhanallah to the imam
+level: 6
+Tashbik avoided | ترك تشبيك الأصابع | Not interlacing fingers
+Spacing the fingers in bowing | تفريج الأصابع في الركوع | Spreading fingers
+Standing with the feet apart | تفريج القدمين | Feet apart; Foot spacing
+Rolling the finger into a ring | تحليق الإبهام والوسطى | Circle with thumb and finger
+Mil'a al-samawat | ملء السماوات وملء الأرض | Mil as-samawati; Hamdan kathiran tayyiban
+Repelling one who passes in front | دفع المار | Stopping someone passing; Sutrah
+
+=== fiqh-invalidators
+prompt: Name something that breaks wudu, the prayer, the fast or ihram (in at least one of the four schools)
+ar: اذكر شيئًا يبطل الوضوء أو الصلاة أو الصوم أو يُمنع في الإحرام (في أحد المذاهب الأربعة على الأقل)
+difficulty: easy
+source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vols 1-3 (nullifiers of wudu, prayer and fasting; prohibitions of ihram)
+note: The schools differ on several of these; one school is enough.
+stopwords: the, a, one, while, during, in
+answers:
+level: 1
+Eating | الأكل | Food; Eating on purpose
+Drinking | الشرب | Drinking water
+Sleeping | النوم | Sleep; Deep sleep
+Passing wind | خروج الريح | Breaking wind; Farting; Gas; Wind
+Going to the toilet | البول والغائط | Urine; Urinating; Stool; Using the bathroom; Defecating
+Talking | الكلام | Speaking; Talking in prayer
+level: 2
+Laughing | الضحك | Laughing in prayer; Laughter; Qahqahah
+Intercourse | الجماع | Sex; Sexual relations; Marital relations
+Menstruation | الحيض | Periods; Period; Hayd
+Bleeding | خروج الدم | Blood; Bleeding from a wound
+Vomiting | القيء | Vomit; Vomiting on purpose; Throwing up
+Fainting | الإغماء | Losing consciousness; Unconsciousness
+Perfume in ihram | الطيب | Perfume; Using perfume
+Cutting hair in ihram | حلق الشعر | Shaving; Cutting hair; Removing hair
+Cutting nails in ihram | تقليم الأظفار | Clipping nails; Nails; Cutting nails
+Turning away from the qiblah | الانحراف عن القبلة | Facing away from qiblah; Not facing qiblah
+Smoking | التدخين | Cigarettes; Shisha
+Hunting in ihram | الصيد | Hunting; Killing game
+level: 3
+Touching the private part | مس الفرج | Touching private parts
+Touching the other sex | لمس المرأة | Touching a woman; Touching opposite gender
+Apostasy | الردة | Leaving Islam; Riddah
+Insanity | الجنون | Madness; Losing one's mind
+Drunkenness | السكر | Intoxication; Being drunk
+Post-natal bleeding | النفاس | Nifas; Postpartum bleeding
+Excessive movement in prayer | العمل الكثير | Too much movement; Moving a lot; Many movements
+Sewn clothes for men in ihram | لبس المخيط | Stitched clothing; Sewn clothing; Wearing normal clothes
+Covering the head in ihram | تغطية الرأس | Covering head; Wearing a hat
+Cupping | الحجامة | Hijamah; Hijama
+Ejaculation | الإنزال | Masturbation; Istimna
+Uncovering the 'awrah | كشف العورة | Awrah exposed; Awrah
+Injections that nourish | الحقن المغذية | Injections; Nutritional drip; IV drip
+level: 4
+Leaving a pillar out | ترك ركن | Missing a pillar; Skipping ruku; Missing rukn
+Marriage contract in ihram | عقد النكاح | Getting married; Nikah
+Niqab and gloves in ihram | النقاب والقفازان | Niqab; Gloves
+Eating camel meat | أكل لحم الإبل | Camel meat | Breaks wudu in the Hanbali school
+Madhy | المذي | Prostatic fluid; Pre-seminal fluid
+Impurity on body or clothes | النجاسة | Najasah; Filth on clothes
+Changing the intention | قطع النية | Breaking intention; Ending the intention; Intention to break the fast
+Kissing with desire | التقبيل بشهوة | Kissing
+Swallowing something on purpose | ابتلاع شيء عمدا | Swallowing a stone; Swallowing medicine; Pills; Medicine
+Drops in the nose | السعوط | Nose drops; Snuff; Inhaler
+End of khuff wiping time | انقضاء مدة المسح | Khuff time ending; Taking off the khuff
+Finding water after tayammum | وجود الماء للمتيمم | Finding water
+Passing out of the time of Friday prayer | خروج وقت الجمعة | Time running out
+level: 5
+Going ahead of the imam | التقدم على الإمام | Standing in front of the imam; Preceding the imam
+Adding a pillar on purpose | زيادة ركن عمدا | Extra ruku; Extra sajdah
+Istihadah | الاستحاضة | Irregular bleeding
+Worms or stones from the body | خروج الدود والحصى | Worms; Stones
+Pus | القيح | Pus from a wound
+Washing the dead | غسل الميت | Washing a body | Breaks wudu in the Hanbali school
+Sleeping while lying down | النوم مضطجعا | Lying down sleep
+Reciting the Qur'an wrongly so the meaning changes | اللحن المغير للمعنى | Wrong recitation; Lahn
+Water swallowed in rinsing the nose | المبالغة في المضمضة | Swallowing water in wudu; Rinsing too much
+Sobbing or groaning aloud | الأنين | Crying aloud; Groaning; Moaning
+Enema | الحقنة الشرجية | Enemas; Huqnah
+Oiling the hair in ihram | الادهان | Hair oil; Oiling hair
+level: 6
+Ear drops | التقطير في الأذن | Drops in the ear
+Tooth-gap food swallowed | ابتلاع ما بين الأسنان | Food between the teeth
+A foreign object left in the body by a wound | الجائفة | Jaifah; Medicine in a deep wound
+Women praying beside men in one line | محاذاة المرأة | Muhadhat | Breaks the man's prayer in the Hanafi school
+Remembering a missed prayer | تذكر الفائتة | Missed prayer | Breaks it in the Hanafi school, to keep the order
+Reading from a mushaf in prayer | القراءة من المصحف | Reading from mushaf | Breaks it according to Abu Hanifah
+
+=== fiqh-special-days
+prompt: Name something recommended on a Friday, an Eid day, in Ramadan or in the first ten days of Dhu al-Hijjah
+ar: اذكر عملًا مستحبًّا في يوم الجمعة أو العيدين أو رمضان أو عشر ذي الحجة
+difficulty: easy
+source: Check in: Ibn al-Qayyim, Zad al-Ma'ad, vols 1-2; Ibn Rajab, Lata'if al-Ma'arif
+stopwords: the, a, on, in, for, saying, doing, to, of
+answers:
+level: 1
+Fasting | الصيام | Fasting Ramadan; Sawm
+Eid prayer | صلاة العيد | Salat al-Eid; Praying Eid
+Friday prayer | صلاة الجمعة | Jumuah; Jummah; Jumma prayer
+Tarawih | التراويح | Taraweeh; Taraweeh prayer
+Reciting the Qur'an | قراءة القرآن | Reading Quran; Finishing the Quran; Khatm
+Charity | الصدقة | Sadaqah; Giving charity
+level: 2
+Ghusl | الغسل | Bathing; Taking a bath; Shower
+Wearing best clothes | لبس أحسن الثياب | New clothes; Best clothes; Nice clothes
+Perfume | التطيب | Attar; Wearing perfume; Fragrance
+Reading Surat al-Kahf | قراءة سورة الكهف | Surah Kahf; Kahf
+Suhur | السحور | Sahur; Suhoor; Pre-dawn meal
+Iftar with dates | الإفطار على التمر | Iftar; Dates; Breaking the fast with dates
+Takbir | التكبير | Eid takbir; Takbirat; Allahu akbar
+Sacrifice | الأضحية | Qurbani; Udhiyah; Qurban; Sacrificing an animal
+I'tikaf | الاعتكاف | Itikaf
+Seeking Laylat al-Qadr | تحري ليلة القدر | Laylatul Qadr; Night of Power
+Fasting the Day of 'Arafah | صيام يوم عرفة | Arafah fast; Fasting Arafah
+Zakat al-fitr | زكاة الفطر | Fitrana; Fitrah; Zakat ul fitr
+Du'a | الدعاء | Supplication; Dua at iftar
+level: 3
+Going early to the mosque | التبكير إلى المسجد | Early to Jumuah; Going early
+Listening to the sermon | الإنصات للخطبة | Khutbah; Listening to the khutbah
+Salawat on the Prophet ﷺ | الصلاة على النبي | Durood; Sending blessings
+Miswak | السواك | Siwak; Brushing teeth
+Feeding a fasting person | تفطير الصائم | Feeding others; Giving iftar; Feeding the poor
+Congratulating others | التهنئة بالعيد | Eid mubarak; Taqabbal Allah; Eid greetings
+Visiting family | زيارة الأقارب | Visiting relatives; Family ties; Visiting friends
+Night prayer | قيام الليل | Tahajjud; Qiyam al-layl
+'Umrah in Ramadan | العمرة في رمضان | Umrah
+Dhikr | ذكر الله | Remembrance; Tasbih; Tahlil
+Hajj | الحج | Pilgrimage
+Eating before Eid al-Fitr prayer | الأكل قبل صلاة الفطر | Eating dates before Eid; Breakfast on Eid
+Sharing the sacrifice meat | توزيع لحم الأضحية | Giving meat to the poor; Distributing meat
+level: 4
+Hastening the iftar | تعجيل الفطر | Breaking the fast early
+Delaying suhur | تأخير السحور | Late suhoor
+Taking a different way home from Eid prayer | مخالفة الطريق | Different route; Another way home
+Trimming the nails | تقليم الأظفار | Cutting nails; Nails
+Du'a in the last hour of Friday | ساعة الإجابة يوم الجمعة | Hour of response; Last hour of Jumuah; Friday hour
+Not cutting hair or nails before sacrifice | ترك أخذ الشعر والأظفار | Leaving hair and nails; Not cutting hair
+Witr | الوتر | Witr prayer
+Tahiyyat al-masjid | تحية المسجد | Two rakahs on entering
+Walking to the prayer | المشي إلى الصلاة | Walk to the mosque; Walking
+Guarding the tongue | حفظ اللسان | Avoiding backbiting; Good speech
+Playing and joy at Eid | إظهار الفرح | Being happy; Celebrating; Games
+Praying Eid in open ground | صلاة العيد في المصلى | Musalla; Eid in the open; Eidgah
+Repentance | التوبة | Istighfar; Seeking forgiveness
+level: 5
+Eating after the Eid al-Adha prayer | تأخير الأكل يوم الأضحى | Not eating before Eid al-Adha
+Surat al-Sajdah and al-Insan at Friday Fajr | قراءة السجدة والإنسان في فجر الجمعة | Sajdah and Insan; Surah Sajdah
+Sitting near the imam | الدنو من الإمام | Close to the imam; First row
+Prayers before and after Jumu'ah | سنة الجمعة | Sunnah of Jumuah; Four rakahs after Jumuah
+Teaching children to fast | تعويد الصبيان الصيام | Children fasting
+"Allahumma innaka 'afuwwun" | اللهم إنك عفو | Allahumma innaka afuwwun; Dua of Laylatul Qadr
+Restricted takbir after prayers | التكبير المقيد | Takbir after prayers; Takbir tashriq; Ayyam al-tashriq
+Women attending the Eid prayer | خروج النساء للعيد | Women at Eid
+Studying the Qur'an with another | مدارسة القرآن | Revising the Quran together; Mudarasah
+Waking the family | إيقاظ الأهل في العشر | Waking family for prayer; Waking one's family
+Fasting the first nine days | صيام تسع ذي الحجة | Nine days of Dhul Hijjah; Fasting nine days
+Witnessing the slaughter | شهود الأضحية | Slaughtering with one's own hand
+level: 6
+Al-A'la and al-Ghashiyah in the prayer | قراءة الأعلى والغاشية | Surah Ala and Ghashiyah
+Qaf and al-Qamar at Eid | قراءة ق والقمر | Surah Qaf; Surah Qamar
+Facing the preacher | استقبال الخطيب | Facing the khatib
+Moving place if drowsy | التحول عند النعاس | Changing place when sleepy
+Raising the voice with takbir on the way | الجهر بالتكبير في الطريق | Loud takbir
+Tightening the belt in the last ten nights | شد المئزر | Shadd al-mizar; Extra effort in last ten nights
+Fattening the sacrifice | تسمين الأضحية | Choosing a good animal
+
+=== fiqh-mosque-manners
+prompt: Name a manner or rule of the mosque, or something found in a mosque
+ar: اذكر أدبًا أو حكمًا من آداب المسجد وأحكامه، أو شيئًا يوجد في المسجد
+difficulty: easy
+source: Check in: al-Zarkashi, I'lam al-Sajid bi-Ahkam al-Masajid
+stopwords: the, a, in, to, of, mosque, masjid
+answers:
+level: 1
+Taking off shoes | خلع النعلين | Shoes off; Removing shoes
+Prayer mat | السجادة | Carpet; Prayer rug; Sajjadah
+Minaret | المئذنة | Manarah
+Minbar | المنبر | Pulpit; Mimbar
+Being quiet | خفض الصوت | Silence; Not talking loudly; Not raising the voice
+Imam | الإمام
+Wudu area | الميضأة | Wudu place; Ablution fountain; Wudu khana
+level: 2
+Mihrab | المحراب | Prayer niche; Niche
+Entering with the right foot | الدخول باليمنى | Right foot first
+Leaving with the left foot | الخروج باليسرى | Left foot out
+Praying two rak'ahs on entering | تحية المسجد | Tahiyyat al-masjid; Two rakahs
+Dome | القبة | Qubbah
+Qur'an copies | المصاحف | Mushaf; Mushafs; Quran
+Muezzin | المؤذن | Muadhin; Muazzin
+Adhan | الأذان | Call to prayer
+Straight rows | تسوية الصفوف | Rows; Saff; Straightening rows
+Cleanliness | نظافة المسجد | Keeping it clean; Cleaning the mosque; Clean
+Du'a on entering | دعاء دخول المسجد | Entering dua; Allahumma iftah li
+Phone on silent | إسكات الهاتف | Switch off phone; Mobile phone; Silent phone
+level: 3
+Not eating garlic or onion before | ترك أكل الثوم والبصل | No garlic; Onion smell; Bad smell
+Not passing in front of someone praying | عدم المرور أمام المصلي | Not walking in front
+Not buying and selling | ترك البيع والشراء | No trade; No selling
+Du'a on leaving | دعاء الخروج من المسجد | Leaving dua; Allahumma inni asaluka min fadlik
+Walking calmly to prayer | المشي بسكينة | Not running; Walking calmly
+Women's section | مصلى النساء | Ladies area; Womens prayer area
+Bookshelf | خزانة الكتب | Bookshelves; Library; Books
+Clock | الساعة | Prayer times; Prayer timetable
+Khutbah | الخطبة | Sermon; Friday sermon
+Shoe rack | رف الأحذية | Shoe shelf; Shoe racks
+Courtyard | الصحن | Sahn
+Loudspeaker | مكبر الصوت | Microphone; Speakers
+Good clothes | أخذ الزينة | Dressing well; Clean clothes; Modest clothing
+level: 4
+Not announcing lost things | ترك إنشاد الضالة | Lost property
+Not stepping over people | ترك تخطي الرقاب | Not stepping over necks
+Not spitting | ترك البصاق | No spitting
+I'tikaf | الاعتكاف | Itikaf; Retreat
+Filling the front rows first | إتمام الصف الأول | Front row; First row
+Donation box | صندوق التبرعات | Charity box
+Teaching circle | حلقة العلم | Halaqah; Study circle; Lessons; Madrasa
+Chandelier | الثريا | Lamps; Lights
+Pillars | الأعمدة | Columns
+Calligraphy | الخط العربي | Quran verses on walls
+Not lying in the way or reserving places | ترك حجز المكان | Reserving a place
+Menstruating women not staying | منع الحائض من المكث | Janabah; Being pure; No junub
+Waiting for the prayer | انتظار الصلاة | Waiting for salah
+level: 5
+Sutrah | السترة | Sutra
+Muballigh platform | دكة المبلغ | Dikkah; Muezzin platform; Muballigh
+Greeting those present | السلام على من في المسجد | Salam on entering
+Not interlacing the fingers | ترك تشبيك الأصابع | Interlacing fingers
+Not leaving after the adhan | عدم الخروج بعد الأذان | Leaving after adhan
+Qur'an stand | حامل المصحف | Rehal; Kursi; Book stand
+Burning incense | تجمير المسجد | Bukhoor; Incense; Perfuming the mosque
+Tasbih beads | المسبحة | Tasbih; Prayer beads; Misbahah
+Curtain or partition | الستارة | Partition; Curtain; Screen
+Crescent on the dome | الهلال | Crescent; Finial
+Endowment | الوقف | Waqf; Mosque waqf
+Funeral area | مكان صلاة الجنازة | Janazah area; Funeral prayer
+level: 6
+Not carrying uncovered blades | إمساك نصال السهام | Holding arrowheads; No weapons
+Not reciting bad poetry | ترك تناشد الأشعار | Poetry
+Not taking graves as mosques | ترك اتخاذ القبور مساجد | Graves
+Maqsurah | المقصورة | Royal enclosure; Maqsura
+Iwan | الإيوان | Vaulted hall; Eyvan
+Not carrying out punishments there | ترك إقامة الحدود | Hudud in mosque
+Ablution pool | البركة | Hawd; Pool

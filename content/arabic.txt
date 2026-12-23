@@ -2007,3 +2007,91 @@ Kaghad | كاغد | Kaghid; Kaaghad | Paper (a Persian word taken into Arabic) |
 near:
 Book | Give the Arabic word, such as kitab. | Pen; School; Teacher; Student
 Da'wah | Da'wah (دعوة) is a call or invitation; the inkwell is dawat (دواة). | Dawah; دعوة
+
+=== arabic-verbs
+prompt: Give a common Arabic verb (any form: he wrote, I write, to write…)
+ar: اذكر فعلًا عربيًّا شائعًا
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+note: The past, present and command of one verb are one answer.
+stopwords: to, he, she, i
+answers:
+level: 1
+Kataba | كتب | Yaktubu; Aktub; Uktub; كتب; يكتب | He wrote
+Qara'a | قرأ | Yaqra; Iqra; يقرأ; اقرأ | He read
+Akala | أكل | Yakulu; Kul; يأكل | He ate
+Shariba | شرب | Yashrabu; Ishrab; يشرب | He drank
+Dhahaba | ذهب | Yadhhabu; Idhhab; يذهب | He went
+Qala | قال | Yaqulu; Qul; يقول; قل | He said
+level: 2
+Fa'ala | فعل | Yafalu; يفعل | He did
+Jalasa | جلس | Yajlisu; Ijlis; يجلس | He sat
+Nama | نام | Yanamu; ينام | He slept
+Fataha | فتح | Yaftahu; Iftah; يفتح | He opened
+Dakhala | دخل | Yadkhulu; يدخل | He entered
+Kharaja | خرج | Yakhruju; يخرج | He went out
+Sami'a | سمع | Yasmau; Isma; يسمع | He heard
+Nazara | نظر | Yanzuru; Unzur; ينظر | He looked
+'Alima | علم | Yalamu; يعلم | He knew
+Daraba | ضرب | Yadribu; يضرب | He hit
+Kana | كان | Yakunu; Kun; يكون; كن | He was
+Hafiza | حفظ | Yahfazu; يحفظ | He memorised, he kept
+Darasa | درس | Yadrusu; يدرس | He studied
+Ja'a | جاء | Yajiu; Jaa; يجيء | He came
+level: 3
+Nasara | نصر | Yansuru; Unsur; ينصر | He helped
+Khalaqa | خلق | Yakhluqu; يخلق | He created
+'Amila | عمل | Yamalu; يعمل | He worked
+Ra'a | رأى | Yara; يرى | He saw
+Akhadha | أخذ | Yakhudhu; يأخذ | He took
+A'ta | أعطى | Yuti; يعطي | He gave
+Taraka | ترك | Yatruku; يترك | He left
+Raja'a | رجع | Yarjiu; يرجع | He returned
+Sa'ala | سأل | Yasalu; يسأل | He asked
+Shakara | شكر | Yashkuru; يشكر | He thanked
+'Abada | عبد | Yabudu; Nabudu; يعبد | He worshipped
+Sajada | سجد | Yasjudu; يسجد | He prostrated
+Amana | آمن | Yuminu; يؤمن | He believed
+Kasara | كسر | Yaksiru; يكسر | He broke
+Rakiba | ركب | Yarkabu; يركب | He rode
+Bada'a | بدأ | Yabdau; يبدأ | He began
+level: 4
+Ghasala | غسل | Yaghsilu; يغسل | He washed
+Tabakha | طبخ | Yatbukhu; يطبخ | He cooked
+La'iba | لعب | Yalabu; يلعب | He played
+Dahika | ضحك | Yadhaku; يضحك | He laughed
+Baka | بكى | Yabki; يبكي | He wept
+Masha | مشى | Yamshi; يمشي | He walked
+Wajada | وجد | Yajidu; يجد | He found
+Nasiya | نسي | Yansa; ينسى | He forgot
+Dhakara | ذكر | Yadhkuru; Udhkur; يذكر | He mentioned, he remembered
+Ahabba | أحب | Yuhibbu; Uhibbu; يحب | He loved
+Safara | سافر | Yusafiru; يسافر | He travelled
+Waqafa | وقف | Yaqifu; يقف | He stood
+Kasaba | كسب | Yaksibu; يكسب | He earned
+Hamala | حمل | Yahmilu; يحمل | He carried
+Sabara | صبر | Yasbiru; Isbir; يصبر | He was patient
+Ghafara | غفر | Yaghfiru; Ighfir; يغفر | He forgave
+level: 5
+Rakada | ركض | Yarkudu; يركض | He ran
+Zara'a | زرع | Yazrau; يزرع | He sowed
+Bana | بنى | Yabni; يبني | He built
+Ba'a | باع | Yabiu; يبيع | He sold
+Ishtara | اشترى | Yashtari; يشتري | He bought
+Wa'ada | وعد | Yaidu; يعد | He promised
+Sara | صار | Yasiru; يصير | He became
+Istaghfara | استغفر | Yastaghfiru; Astaghfiru; يستغفر | He sought forgiveness
+Ta'allama | تعلم | Yataallamu; يتعلم | He learned
+Hajara | هجر | Yahjuru; يهجر | He abandoned
+Ijtama'a | اجتمع | Yajtamiu; يجتمع | He gathered
+Arada | أراد | Yuridu; Uridu; يريد | He wanted
+Qata'a | قطع | Yaqtau; يقطع | He cut
+level: 6
+Ittakhadha | اتخذ | Yattakhidhu; يتخذ | He adopted
+Istaqama | استقام | Yastaqimu; يستقيم | He was upright
+Zalzala | زلزل | Yuzalzilu; يزلزل | He shook
+Waswasa | وسوس | Yuwaswisu; يوسوس | He whispered
+Itma'anna | اطمأن | Yatmainnu; يطمئن | He was at ease
+Iqsha'arra | اقشعر | Yaqshairru; يقشعر | He shivered
+Laysa | ليس |  | He is not (a verb that has only a past form)
+Tafa | طاف | Yatufu; يطوف | He circled

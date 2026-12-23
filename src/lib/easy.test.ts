@@ -16,6 +16,8 @@ describe("easy mode", () => {
     // Every subject is represented, so an easy dive can be varied.
     expect(new Set(EASY_QUESTIONS.map((q) => q.category)).size).toBe(new Set(QUESTIONS.map((q) => q.category)).size);
     expect(isEasyQuestion({ id: "arabic-prosody", answers: Array.from({ length: 20 }, () => ({ level: 1 })) })).toBe(false);
+    // Famous names, but the question is really about dates.
+    expect(isEasyQuestion({ id: "scholars-died-3", answers: Array.from({ length: 20 }, () => ({ level: 1 })) })).toBe(false);
   });
 
   it("has an easy daily dive for every scheduled day, made only of easy questions", () => {

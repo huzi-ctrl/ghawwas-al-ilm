@@ -1491,3 +1491,193 @@ level: 6
 Yerevan | يريفان | Erivan; Iravan; Irevan | Armenia: capital of the Muslim-ruled Erivan Khanate, whose khan built the Blue Mosque (1765–66) | en.wikipedia.org/wiki/Blue_Mosque,_Yerevan
 near:
 Elista | Capital of Kalmykia, whose people are mainly Buddhist. |
+
+=== geography-muslim-peoples
+prompt: Name a people or ethnic group that is mostly Muslim, or has a large Muslim community
+ar: اذكر شعبًا أو قومية أكثرها مسلمون أو فيها جماعة مسلمة كبيرة
+difficulty: easy
+source: Check in: Richard V. Weekes (ed.), Muslim Peoples: A World Ethnographic Survey
+stopwords: the, people, peoples
+answers:
+level: 1
+Arabs | العرب | Arab
+Turks | الأتراك | Turk; Turkish
+Kurds | الأكراد | Kurd; Kurdish
+Persians | الفرس | Persian; Iranians
+Punjabis | البنجابيون | Punjabi
+Bengalis | البنغاليون | Bengali; Bangladeshis
+Pashtuns | البشتون | Pashtun; Pathan; Pathans; Afghans
+level: 2
+Somalis | الصوماليون | Somali
+Malays | الملايو | Malay
+Berbers | الأمازيغ | Amazigh; Berber; Imazighen
+Bosniaks | البوشناق | Bosnian; Bosnians; Bosniak
+Albanians | الألبان | Albanian
+Uyghurs | الأويغور | Uighur; Uyghur; Uighurs
+Rohingya | الروهينغا | Rohingyas
+Kashmiris | الكشميريون | Kashmiri
+Sindhis | السنديون | Sindhi
+Chechens | الشيشان | Chechen
+Uzbeks | الأوزبك | Uzbek
+Hausa | الهوسا | Hausas
+Indonesians (Javanese) | الجاويون | Javanese; Indonesians; Javanese people
+level: 3
+Tatars | التتار | Tatar
+Baloch | البلوش | Baluchi; Balochi; Baluch
+Tajiks | الطاجيك | Tajik
+Kazakhs | الكازاخ | Kazakh
+Turkmens | التركمان | Turkmen
+Azerbaijanis | الأذريون | Azeri; Azeris; Azerbaijani
+Fulani | الفولان | Fulbe; Peul; Fula
+Swahili | السواحيليون | Swahilis
+Gujaratis | الغوجاراتيون | Gujarati; Memon; Bohra
+Hui | الهوي | Hui Chinese; Chinese Muslims
+Nubians | النوبيون | Nubian
+Bedouin | البدو | Bedouins
+Tuareg | الطوارق | Touareg
+Kyrgyz | القرغيز | Kirghiz
+Hazaras | الهزارة | Hazara
+Oromo | الأورومو | Oromos
+level: 4
+Wolof | الولوف
+Mandinka | الماندينكا | Mandingo; Malinke; Mande
+Yoruba | اليوروبا
+Circassians | الشركس | Circassian; Adyghe; Cherkess
+Avars | الأفار | Avar
+Bashkirs | البشكير | Bashkir
+Kosovars | الكوسوفيون | Kosovar Albanians
+Sundanese | السونديون
+Acehnese | الآتشيون | Aceh; Achinese
+Moors | المور | Mauritanians; Bidan
+Afar | العفر | Danakil
+Beja | البجا
+Pomaks | البوماك | Pomak; Bulgarian Muslims
+Cham | التشام | Chams
+Maguindanao | الماغينداناو | Moro; Moros; Maranao
+Sudanese Arabs | عرب السودان | Sudanese; Baggara
+level: 5
+Ingush | الإنغوش
+Lezgins | اللزغيون | Lezgin
+Crimean Tatars | تتار القرم | Crimean Tatar
+Songhai | السونغاي | Songhay
+Kanuri | الكانوري
+Bambara | البامبارا | Bamana
+Minangkabau | المينانغكاباو | Minang
+Bugis | البوقيس | Buginese
+Madurese | المادوريون
+Mappila | المابيلا | Moplah; Malabar Muslims; Malayali Muslims
+Karakalpaks | القراقلباق | Karakalpak
+Soninke | السوننكي | Sarakole
+Brahui | البراهوي
+Maldivians | المالديفيون | Dhivehi
+Saho | الساهو
+Comorians | القمريون | Comorian
+level: 6
+Balkars | البلقار | Balkar; Karachay
+Nogai | النوغاي | Nogais
+Kumyks | القوميق | Kumyk
+Dungans | الدونغان | Dungan
+Salar | السالار
+Tausug | التاوسوغ | Suluk
+Abkhaz | الأبخاز | Abkhazians
+Zaghawa | الزغاوة
+Laz | اللاز
+Qashqai | القشقاي
+
+=== geography-languages
+prompt: Name a language spoken by a large Muslim community
+ar: اذكر لغة يتكلم بها جماعة كبيرة من المسلمين
+difficulty: easy
+source: Check in: Ethnologue; Encyclopaedia of Islam (the article on each language)
+stopwords: the, language, lughat
+answers:
+level: 1
+Arabic | العربية | Arabi
+Urdu | الأردية
+Turkish | التركية
+Persian | الفارسية | Farsi
+Bengali | البنغالية | Bangla
+English | الإنجليزية
+Malay | الملايوية | Bahasa Melayu
+level: 2
+Punjabi | البنجابية
+Pashto | البشتو | Pushto
+Indonesian | الإندونيسية | Bahasa Indonesia; Bahasa
+Somali | الصومالية
+Kurdish | الكردية
+Swahili | السواحيلية | Kiswahili
+Hindi | الهندية
+Hausa | الهوسا
+Bosnian | البوسنية
+French | الفرنسية
+Sindhi | السندية
+Gujarati | الغوجاراتية
+Uzbek | الأوزبكية
+Albanian | الألبانية
+level: 3
+Kashmiri | الكشميرية
+Balochi | البلوشية | Baluchi
+Uyghur | الأويغورية | Uighur
+Azerbaijani | الأذرية | Azeri
+Kazakh | الكازاخية
+Tajik | الطاجيكية
+Dari | الدرية
+Turkmen | التركمانية
+Kyrgyz | القرغيزية
+Tatar | التترية
+Chechen | الشيشانية
+Berber | الأمازيغية | Tamazight; Amazigh
+Javanese | الجاوية
+Tamil | التاميلية
+Malayalam | المالايالامية
+Russian | الروسية
+Chinese | الصينية | Mandarin
+level: 4
+Fulani | الفولانية | Fula; Fulfulde; Pulaar
+Wolof | الولوفية
+Yoruba | اليوروبية
+Amharic | الأمهرية
+Oromo | الأورومية | Afaan Oromo
+Saraiki | السرائيكية | Siraiki
+Rohingya | الروهينغية
+Dhivehi | الديفيهية | Maldivian
+Bashkir | البشكيرية
+Sundanese | السوندية
+Mandinka | الماندينكية | Mandingo
+Tigrinya | التغرينية
+Bambara | البامبارية
+Marathi | المراثية
+Telugu | التيلوغوية
+Patani Malay | ملايو فطاني | Yawi; Jawi
+Assamese | الآسامية
+Ottoman Turkish | التركية العثمانية | Osmanlica; Ottoman
+level: 5
+Kabyle | القبائلية | Taqbaylit
+Tuareg | لغة الطوارق | Tamasheq; Tamahaq
+Afar | العفرية
+Beja | البجاوية
+Nubian | النوبية
+Kanuri | الكانورية
+Songhai | السونغية | Songhay; Zarma
+Acehnese | الآتشية
+Minangkabau | المينانغكاباوية | Minang
+Buginese | البوقسية | Bugis
+Madurese | المادورية
+Avar | الأفارية
+Circassian | الشركسية | Adyghe; Kabardian
+Harari | الهررية
+Brahui | البراهوية
+Hindko | الهندكو
+Konkani | الكونكانية
+Sylheti | السيلهتية
+Comorian | القمرية | Shikomori
+level: 6
+Chagatai | الجغتائية | Chagatay
+Tausug | التاوسوغية
+Maguindanao | الماغينداناوية | Maranao
+Lezgian | اللزغية | Lezgin
+Karakalpak | القراقلباقية
+Zazaki | الزازاكية | Zaza
+Ingush | الإنغوشية
+Kumyk | القوميقية
+Crimean Tatar | التترية القرمية
