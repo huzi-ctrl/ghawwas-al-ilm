@@ -483,6 +483,19 @@ test("asks 'Did you mean …?' for a misspelt name, and counts it on yes", async
   await expect(page.locator(".reveal")).toContainText("and said you meant this.");
 });
 
+test("counts a visit and the day's first dive once each, reloads included", async ({ page }) => {
+  const api = await fakeApi(page);
+  await page.goto("/");
+  const counts = () => api.sent.filter((s) => s.path === "/api/count").map((s) => s.body);
+  const visit = { event: "visit", days: 1, first: true };
+  await expect.poll(counts).toEqual([visit]);
+  await begin(page);
+  await expect.poll(counts).toEqual([visit, { event: "play", days: 1, first: true }]);
+  await page.reload();
+  await expect(page.locator("#question-prompt")).toBeVisible();
+  expect(counts()).toHaveLength(2);
+});
+
 test("compares a finished daily dive with everyone, and counts it once", async ({ page }) => {
   const api = await open(page);
   await begin(page);

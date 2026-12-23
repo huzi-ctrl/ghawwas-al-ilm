@@ -562,6 +562,8 @@ export const en = {
     "If you make or join a group to dive with friends, the site keeps the group’s name, the nickname you choose and your daily dive totals (dive number and points, for the last 60 dives). Everyone with the group’s code can see them. Your device keeps a private key that proves you are in the group; the site stores only a scrambled form of it. Leaving a group deletes your nickname and totals from it, and a group with nobody left is deleted.",
   privacyTally:
     "When you finish a daily dive, its number and your total (for example “Dive #3, 145 points”) are added to an anonymous tally, so the game can tell you how deep you went compared with everyone. An easy-mode dive is marked as such and counted apart. Nothing else is sent with it.",
+  privacyVisits:
+    "To know how many people use the game, your browser tells the site once a day that it was opened, and once that you played, with how many different days it has done so (for example “a dive, 3rd day”). The site only adds these up. Nothing that identifies you or your device is sent with them, though a scrambled network address limits abuse as above, for up to a day. Browsers with Global Privacy Control turned on are not counted.",
   privacyErrors:
     "If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the site’s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web host does.",
   privacyContact: (link: ReactNode): ReactNode => (
@@ -1175,6 +1177,8 @@ export const ar: Messages = {
     "إن أنشأتَ مجموعة للغوص مع أصدقائك أو انضممتَ إليها، يحتفظ الموقع باسم المجموعة وباللقب الذي تختاره وبمجاميع غوصاتك اليومية (رقم الغوصة والنقاط، لآخر 60 غوصة). ويراها كل من لديه رمز المجموعة. ويحتفظ جهازك بمفتاح خاص يثبت أنك في المجموعة، ولا يخزّن الموقع منه إلا صيغة مشوَّشة. ومغادرتك المجموعة تحذف لقبك ومجاميعك منها، والمجموعة التي لا يبقى فيها أحد تُحذف.",
   privacyTally:
     "حين تُكمل غوصة يومية، يُضاف رقمها ومجموعك (مثلًا «الغوصة رقم 3، 145 نقطة») إلى إحصاء مجهول الهوية، لتخبرك اللعبة بعمق غوصك مقارنةً بالجميع. والغوصة في الوضع السهل تُعلَّم بذلك وتُحصى وحدها. ولا يُرسل معه شيء آخر.",
+  privacyVisits:
+    "ولمعرفة عدد من يستعملون اللعبة، يُخبر متصفحك الموقع مرة في اليوم بأنه فتحها، ومرة بأنك لعبت، مع عدد الأيام المختلفة التي حدث فيها ذلك (مثلًا «غوصة، اليوم الثالث»). ولا يفعل الموقع إلا جمع هذه الأعداد. ولا يُرسل معها ما يدل عليك أو على جهازك، غير أن صيغة مشوَّشة من عنوان الشبكة تُستعمل لمنع إساءة الاستعمال كما سبق، مدة يوم على الأكثر. ولا تُحصى المتصفحات التي فُعّل فيها خيار التحكم العالمي في الخصوصية.",
   privacyErrors:
     "إن واجهت اللعبة خطأً، فقد ترسل رسالة الخطأ والصفحة التي وقع فيها (لا ما كتبتَه أبدًا) إلى سجلات الموقع، وتُحفظ بضعة أيام. والموقع مستضاف لدى Cloudflare، وهي تتعامل مع الطلبات كما يفعل أيّ مستضيف للمواقع.",
   privacyContact: (link: ReactNode): ReactNode => (

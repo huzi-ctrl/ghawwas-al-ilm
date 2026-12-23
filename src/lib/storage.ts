@@ -19,6 +19,9 @@ const REVIEW_QUEUE_KEY = "islamic-krillion.review-queue.v1";
 /** The friends' groups this player is in (src/lib/groups.ts). */
 export const GROUPS_KEY = "ghawwas.groups.v1";
 
+/** This browser's count of the days it visited and played (src/lib/dayCount.ts); not part of a backup. */
+export const DAY_COUNT_KEY = "ghawwas.days.v1";
+
 /** Every key this game writes (for exporting and importing a player's saved progress). */
 export const SAVE_KEYS = [HISTORY_KEY, LEGACY_BEST_KEY, RECENT_KEY, PROGRESS_KEY, SETTINGS_KEY, RANK_PROGRESS_KEY, REVIEW_QUEUE_KEY, GROUPS_KEY] as const;
 
@@ -223,6 +226,7 @@ export function clearHistory(): void {
   write(PROGRESS_KEY, null);
   write(RANK_PROGRESS_KEY, null);
   write(RECENT_KEY, null);
+  write(DAY_COUNT_KEY, null);
 }
 
 export function loadRecentQuestionIds(): string[] {

@@ -7,11 +7,13 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import { useT } from "@/i18n";
+import { countDay } from "@/lib/dayCount";
 import { getQuestion } from "@/lib/questions";
 import { ROOM_MIN_PLAYERS, ROOM_QUESTION_COUNTS, ROOM_SECONDS, ROOM_TRIES, type RoomSettings, type RoomView } from "@/lib/room";
 import { cleanRoomCode, makeRoom, saveRoomName, savedRoomName, TYPING_SHOWS_MS, useRoom } from "@/lib/roomClient";
 import { TopBar } from "../chrome/TopBar";
 import { BreathMeter } from "../game/DiveParts";
+import { useTodayDiveNumber } from "../clock";
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
 import { DiveWorld } from "../scene/DiveWorld";
@@ -121,6 +123,12 @@ function RoomLive({ code, name }: { code: string; name: string }) {
   const go = useGo();
   const { view, error, status, offsetMs, typing, send, sendTyping } = useRoom(code, name);
   const now = useNow(offsetMs);
+  // A Halaqa counts as playing today, as a dive does.
+  const today = useTodayDiveNumber();
+  const playing = view?.phase === "question";
+  useEffect(() => {
+    if (playing && today) void countDay("play", today);
+  }, [playing, today]);
   const [copied, setCopied] = useState(false);
   const leave = () => {
     window.history.replaceState(null, "", window.location.pathname + window.location.search);

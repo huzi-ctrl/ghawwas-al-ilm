@@ -339,7 +339,7 @@ signed-in address with each decision; without it, the name the reviewer types is
 ## 10. Backing up the database
 
 The database holds the answer archive (every unlisted answer, the checker's verdicts and your
-reviews) and short-lived rate-limit counters. It holds no answer counts: rarity is fixed in the
+reviews), daily visitor and player counts, and short-lived rate-limit counters. It holds no answer counts: rarity is fixed in the
 content files and does not change with play.
 
 - **Automatic:** D1's Time Travel lets you restore the database to any minute in the last 7 days

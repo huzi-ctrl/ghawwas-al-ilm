@@ -136,7 +136,8 @@
 
   // The tab labels carry how many answers each holds; the checker's tabs show only when it has any.
   async function counts() {
-    const { archive, flagged = {}, checkerUsage } = await api("stats");
+    const { archive, flagged = {}, checkerUsage, visitors } = await api("stats");
+    if (visitors) renderPeople(visitors);
     renderCosts(checkerUsage || []);
     labels.forEach((label, b) => {
       const n = archive[b.dataset.status] || 0;
@@ -145,6 +146,15 @@
       if (b.hasAttribute("data-checker")) b.hidden = n === 0;
     });
     return archive;
+  }
+
+  function renderPeople({ days, totals }) {
+    document.querySelector("#people tbody").replaceChildren(
+      ...days.map((d) => el("tr", {}, el("td", {}, d.day), el("td", {}, String(d.visitors)), el("td", {}, String(d.players)), el("td", {}, String(d.returning))))
+    );
+    document.getElementById("people-total").textContent = totals.since
+      ? `Since ${totals.since}: ${totals.visitors} visitors, ${totals.players} players. ${totals.days2} have played on 2 or more days, ${totals.days3} on 3 or more, ${totals.days7} on 7 or more.`
+      : "Nothing counted yet.";
   }
 
   function query(offset) {
