@@ -2507,3 +2507,476 @@ Mukabbir | المكبر | Muballigh
 Tabligh | التبليغ خلف الإمام | Relaying the takbir
 Takhatti | تخطي الرقاب | Stepping over necks
 Salas al-bawl | سلس البول | Madhur; Incontinence
+
+=== fiqh-charity-uses
+prompt: Name something a person can give as charity or set up as a lasting endowment (waqf)
+ar: اذكر شيئًا يمكن التصدق به أو وقفه في سبيل الله
+difficulty: easy
+source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 8 (waqf); al-Khassaf, Ahkam al-Awqaf
+note: Good deeds the hadith call charity count too.
+stopwords: the, a, an, giving, for, of, to
+answers:
+level: 1
+Money | المال | Cash
+Food | الطعام | Meals
+Mosque | المسجد | Building a mosque; Masjid
+Water well | البئر | Well; Digging a well
+Clothes | الثياب | Clothing
+Qur'an copies | المصاحف | Qurans; Mushaf
+level: 2
+Water | الماء | Drinking water
+School | المدرسة | Madrasah
+Hospital | المستشفى | Clinic
+House | البيت | Home; Shelter
+Books | الكتب | Library
+Land | الأرض
+Trees | غرس الأشجار | Planting a tree; Orchard
+A smile | التبسم | Smiling
+Medicine | الدواء | Medical care
+Gold and silver | الذهب والفضة | Gold; Jewellery; Silver
+Dates | التمر
+Animals | الأنعام | Sheep; Cow; Goat; Camel
+Time | الوقت | Volunteering; Helping
+level: 3
+Beneficial knowledge | العلم النافع | Teaching; Knowledge
+Graveyard | المقبرة | Cemetery; Burial land
+Shop or rental property | العقار | Shop; Building; Property
+Farm | المزرعة | Garden
+Road or bridge | الطريق والجسر | Bridge; Road
+Orphanage | دار الأيتام | Caring for orphans; Orphan sponsorship
+Prayer mats | السجاد | Carpets; Mosque carpets
+Removing harm from the road | إماطة الأذى | Clearing the road
+A kind word | الكلمة الطيبة | Good word
+Blankets | البطانيات | Bedding
+Freeing a slave | عتق الرقبة | Freeing slaves
+Paying off someone's debt | قضاء دين الغير | Debt relief
+Books of hadith | كتب الحديث | Islamic books
+Horse | الخيل | Horses
+Iftar | تفطير الصائم | Feeding a fasting person
+Water fountain | السبيل | Sabil; Water tank
+University | الجامعة | Scholarship; Student fees
+Wheelchair | الكرسي المتحرك | Wheelchairs; Walking aids
+level: 4
+Tools of a trade | أدوات العمل | Tools; Sewing machine
+Armour and weapons | السلاح | Weapons; Armour
+Lamp for a mosque | السراج | Lamps; Electricity; Lighting
+Guest-house | الخان | Inn; Travellers' lodge
+Soup kitchen | التكية | Imaret; Food bank
+Meat of a sacrifice | لحم الأضحية | Meat; Qurbani meat
+Crops | الزرع والثمار | Fruit; Grain
+Vehicle | السيارة | Car; Ambulance; Bus
+Shares in a company | الأسهم | Shares; Stocks
+Interceding for someone | الشفاعة الحسنة | Good intercession
+Enjoining good | الأمر بالمعروف | Forbidding evil
+Tasbih | التسبيح | Dhikr; Subhanallah
+Lending | القرض الحسن | Interest-free loan; Loan
+Blood | التبرع بالدم | Blood donation
+Shrouds | الأكفان | Shroud; Funeral costs
+Solar panel | الألواح الشمسية | Solar panels
+Toys | الألعاب | Gifts for children
+level: 5
+River or canal | إجراء النهر | Canal; River
+Milking animal on loan | المنيحة | Manihah
+Sharing food with family | النفقة على الأهل | Spending on family
+Making peace | الإصلاح بين الناس | Reconciliation; Justice between people
+Observatory or bimaristan | البيمارستان | Bimaristan
+Cooking pots | القدور | Utensils; Dishes
+Trust fund | وقف النقود | Cash waqf; Endowment fund
+Website or app | الموقع الإلكتروني | Website; App; Lectures online
+Two rak'ahs of Duha | ركعتا الضحى | Duha prayer
+Helping someone mount | إعانة الرجل على دابته | Carrying luggage
+Two walking steps to prayer | الخطوة إلى الصلاة | Steps to the mosque
+Bird feed | إطعام الطيور | Feeding birds; Feeding animals
+Tent | الخيمة | Tents
+Heating or fuel | الوقود | Fuel; Coal
+level: 6
+Holding back from evil | الإمساك عن الشر | Avoiding harm
+Salary for an imam | راتب الإمام | Imam's wages; Teacher's wages
+Ablution area | الميضأة | Wudu area; Toilets
+Wedding dress and jewels to lend | حلي العارية | Wedding clothes
+Copying a manuscript | نسخ المخطوطات | Copying books
+Lighthouse or fort | الرباط | Ribat; Frontier fort
+
+=== fiqh-modern-issues
+prompt: Name a modern matter that scholars and fiqh councils have issued rulings on
+ar: اذكر مسألة معاصرة أفتى فيها العلماء والمجامع الفقهية
+difficulty: medium
+source: Check in: the resolutions of the International Islamic Fiqh Academy (Jeddah); Muhammad Taqi Usmani, Buhuth fi Qadaya Fiqhiyyah Mu'asirah
+note: The ruling itself is not asked for, only the topic.
+stopwords: the, a, of, in, on, and
+answers:
+level: 1
+Music | الموسيقى | Instruments
+Mortgages | الرهن العقاري | Mortgage; House loan
+Smoking | التدخين | Cigarettes
+Photography | التصوير | Photos; Pictures; Selfies
+Credit cards | البطاقات الائتمانية | Credit card
+Insurance | التأمين | Car insurance; Life insurance
+level: 2
+Organ donation | زراعة الأعضاء | Organ transplant
+IVF | أطفال الأنابيب | Test-tube babies; Fertility treatment
+Vaccines | اللقاحات | Vaccination; Covid vaccine
+Contraception | منع الحمل | Birth control; Family planning
+Abortion | الإجهاض
+Cryptocurrency | العملات الرقمية | Bitcoin
+Islamic banking | المصارف الإسلامية | Banks
+Stocks and shares | الأسهم | Stocks; Shares
+Blood transfusion | نقل الدم | Blood donation
+Voting | الانتخابات | Elections
+Plastic surgery | جراحة التجميل | Cosmetic surgery
+Moonsighting by calculation | الحساب الفلكي | Moonsighting; Astronomical calculation; Telescope
+Television | التلفاز | Films; TV
+level: 3
+Student loans | قروض الطلاب | Loans
+Animal stunning | صعق الحيوان | Stunning; Halal meat
+Gelatine | الجيلاتين | Gelatin
+Alcohol in medicine and perfume | الكحول في الأدوية | Alcohol in perfume; Alcohol gel; Hand sanitiser
+Vaping | السجائر الإلكترونية | E-cigarettes; Shisha
+Genetic engineering | الهندسة الوراثية | DNA; Gene editing; GM food
+Cloning | الاستنساخ
+Surrogacy | الأم البديلة | Surrogate mother
+Post-mortem | تشريح الجثث | Autopsy
+Life support | أجهزة الإنعاش | Brain death; Ventilator
+Euthanasia | القتل الرحيم
+Prayer on a plane | الصلاة في الطائرة | Praying in a car; Prayer in a train
+Combining prayers in short nights | أوقات الصلاة في البلاد العليا | Prayer times in the north; Isha in summer
+Online marriage | عقد النكاح عبر الإنترنت | Nikah by phone; Marriage online
+Social media | وسائل التواصل الاجتماعي | Internet
+Loudspeakers in prayer | مكبرات الصوت | Microphone; Loudspeaker
+Paper money | النقود الورقية | Currency; Zakat on money
+Nail polish | طلاء الأظافر | Breathable nail polish; Makeup
+Gambling and lottery | اليانصيب | Lottery; Raffles; Prize bonds
+level: 4
+Milk banks | بنوك الحليب | Breast milk bank
+DNA testing for lineage | البصمة الوراثية | DNA test; Paternity test
+Takaful | التكافل
+Sukuk | الصكوك
+Murabahah finance | المرابحة للآمر بالشراء | Murabahah
+Pensions | المعاش التقاعدي | Pension
+Zakat on salaries | زكاة الرواتب | Zakat on shares; Zakat on income
+Forex | تجارة العملات | Currency trading
+Pyramid selling | التسويق الشبكي | Network marketing; MLM
+Cremation | حرق الموتى
+Tattoo removal | إزالة الوشم | Tattoos
+Injections while fasting | الإبر للصائم | Inhaler while fasting; Injections
+Reading Qur'an from a phone | قراءة القرآن من الهاتف | Quran apps; Mobile phone
+Artificial intelligence | الذكاء الاصطناعي | AI
+Cultured meat | اللحوم المستنبتة | Lab-grown meat
+Citizenship in non-Muslim countries | التجنس | Nationality; Living in non-Muslim lands
+Civil divorce | الطلاق المدني | Court divorce; Khul in court
+Triple divorce by text | الطلاق بالرسائل | Divorce by text
+Video games | ألعاب الفيديو | Gaming
+level: 5
+Copyright | حقوق الملكية الفكرية | Intellectual property; Piracy
+Tawarruq | التورق المنظم
+Leasing ending in ownership | الإجارة المنتهية بالتمليك | Hire purchase; Ijarah
+Options and futures | عقود الخيارات | Futures; Options; Derivatives
+Sperm freezing | تجميد النطف | Egg freezing; Embryo freezing
+Stem cells | الخلايا الجذعية
+Choosing a baby's sex | اختيار جنس الجنين | Gender selection
+Sterilisation | التعقيم | Vasectomy
+Stoning floors in Mina | توسعة الجمرات | Multi-storey Jamarat; Tawaf on upper floors
+Ihram in an aeroplane | الإحرام في الطائرة | Ihram at Jeddah
+Hormones to delay periods | حبوب تأخير الحيض | Delaying periods
+Escrow and deposits | العربون | Deposit; Arbun
+Inflation and debts | تغير قيمة العملة | Inflation
+Khutbah in other languages | الخطبة بغير العربية | Friday sermon in English
+Acting | التمثيل | Cartoons; Theatre
+Hair transplant | زراعة الشعر
+level: 6
+Penalty clause | الشرط الجزائي | Late payment fee
+Insects in food | الحشرات في الأغذية | Cochineal; E-numbers
+Diminishing partnership | المشاركة المتناقصة | Musharakah mutanaqisah
+Space travel prayer | صلاة رائد الفضاء | Praying in space
+Recycled water | المياه المعالجة | Treated sewage water
+Letters of guarantee | خطاب الضمان | Letter of guarantee; Letters of credit
+
+=== fiqh-eid-qurbani
+prompt: Name something connected with the two 'Ids, the sacrifice (udhiyah) or the 'aqiqah
+ar: اذكر شيئًا يتعلق بالعيدين أو الأضحية أو العقيقة
+difficulty: easy
+source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vols 2 and 3; Ibn Qudamah, al-Mughni (Kitab al-Adahi)
+stopwords: the, a, of, on, for, to, eid
+answers:
+level: 1
+Eid prayer | صلاة العيد | Salat al-Eid
+Sheep | الضأن | Ram; Lamb
+Goat | الماعز | Goats
+Cow | البقر | Bull; Cattle; Buffalo
+Camel | الإبل | Camels
+Takbirs | التكبير | Takbir; Takbeer
+level: 2
+Zakat al-fitr | زكاة الفطر | Fitrana; Fitrah
+New or best clothes | لبس أحسن الثياب | New clothes; Best clothes
+Ghusl | الغسل | Bathing; Shower
+Perfume | الطيب | Attar
+Giving meat to the poor | إطعام الفقراء | Meat to the poor; Charity
+Sharing with neighbours | الإهداء للجيران | Neighbours; Relatives
+Khutbah | خطبة العيد | Sermon
+Eating dates before Eid al-Fitr | أكل التمر قبل الخروج | Dates; Eating before prayer
+Saying Bismillah | التسمية | Bismillah
+Naming the baby | تسمية المولود | Naming
+Shaving the baby's head | حلق رأس المولود | Shaving the head
+Greetings | التهنئة | Eid Mubarak; Taqabbal Allahu minna
+Gifts | الهدايا | Eidi; Presents
+level: 3
+Different route home | مخالفة الطريق | Another way back
+Seventh day | اليوم السابع | Day seven
+Two sheep for a boy | شاتان عن الغلام | Two animals for a boy
+One sheep for a girl | شاة عن الجارية | One animal for a girl
+Slaughtering after the prayer | الذبح بعد الصلاة | After Eid prayer
+Three days | أيام النحر | Three days of sacrifice; 10th to 12th
+Dhu al-Hijjah | ذو الحجة | 10th Dhul Hijjah
+Shawwal | شوال | 1st Shawwal
+Prayer ground | المصلى | Eidgah; Open field; Park
+No adhan | بلا أذان ولا إقامة | No iqamah
+A sharp knife | إحداد الشفرة | Knife; Sharpening
+Facing the qiblah | استقبال القبلة | Qiblah
+One year old | سنة | Age of the animal; Age
+Seven shares | الاشتراك في سبع | Seven people share a cow; Seven people
+Moonsighting | رؤية الهلال | Moon
+Silver equal to the hair's weight | التصدق بوزن الشعر | Weight of hair in silver
+Thirds of the meat | تقسيم اللحم أثلاثا | Dividing into three
+Going out early | التبكير | Going early; Walking to prayer
+level: 4
+Not cutting hair and nails | الإمساك عن الشعر والأظفار | Hair and nails
+Forbidden to fast | تحريم صوم العيد | No fasting
+Takbirs of tashriq | تكبيرات التشريق | Tashriq
+Extra takbirs | التكبيرات الزوائد | Six takbirs; Twelve takbirs
+Blind animal | العوراء | One-eyed animal; Blind
+Lame animal | العرجاء | Limping animal; Lame
+Sick animal | المريضة | Diseased animal
+Thin animal | العجفاء | Skinny animal
+Selling the skin forbidden | النهي عن بيع الجلد | Hide; Skin
+Butcher not paid with meat | ألا يعطى الجزار منها | Butcher; Butcher's wages
+Tahnik | التحنيك | Date for the baby
+Women attending | خروج النساء | Women and children
+Appointing someone to slaughter | التوكيل في الذبح | Wakil; Qurbani abroad
+Two rak'ahs | ركعتان | Two rakahs
+Playing and singing | اللعب واللهو | Duff; Games
+Sacrifice of Ibrahim | ذبح إبراهيم | Ibrahim; Ismail
+Visiting family | صلة الأرحام | Family; Visiting
+Nisab for the sacrifice | النصاب | Nisab
+level: 5
+Horn or ear broken | مقطوعة الأذن | Cut ear; Broken horn
+On behalf of the dead | الأضحية عن الميت | For the deceased
+Sacrificing for the whole family | عن أهل البيت | One for the family
+Staple food | الصاع من القوت | Sa of wheat; Dates or barley; Rice
+Before the prayer | إخراج الفطرة قبل الصلاة | Paying fitrah early
+Delaying the Eid al-Fitr prayer a little | تأخير صلاة الفطر | Delaying prayer
+Animal not slaughtered in front of another | ألا تذبح أمام أخرى | Not in front of others
+Laying it on its left side | إضجاعها على الأيسر | Left side
+Castrated ram | الخصي | Two rams; Horned rams
+Women in menstruation attend | حضور الحيض | Menstruating women
+Making up the Eid prayer | قضاء صلاة العيد | Missed Eid prayer
+Eid on a Friday | اجتماع العيد والجمعة | Friday and Eid
+Rubbing saffron on the head | تلطيخ الرأس بالزعفران | Saffron
+Vowed sacrifice | الأضحية المنذورة | Vow; Nadhr
+Adhan in the newborn's ear | الأذان في أذن المولود | Adhan
+level: 6
+Jadha' | الجذع من الضأن | Six-month sheep
+Musinnah | المسنة
+'Atirah | العتيرة | Rajab sacrifice
+Fourteenth or twenty-first day | الرابع عشر | 14th day; 21st day
+Not breaking the bones | ترك كسر العظام | Bones
+Storing the meat over three days | ادخار اللحوم | Storing meat
+
+=== fiqh-children-family
+prompt: Name a right, duty or rule between parents and children, or between husband and wife
+ar: اذكر حقًّا أو واجبًا أو حكمًا بين الوالدين والأولاد أو بين الزوجين
+difficulty: medium
+source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vols 9-10; Ibn al-Qayyim, Tuhfat al-Mawdud
+stopwords: the, a, of, to, for, their, each, other
+answers:
+level: 1
+Food and clothing | الطعام والكسوة | Food; Clothes; Feeding
+A good name | الاسم الحسن | Naming
+Love and mercy | المودة والرحمة | Love; Kindness; Mercy
+Respect | الاحترام | Respecting parents
+Education | التعليم | Teaching; Teaching Quran; Schooling
+Obedience | الطاعة | Obeying parents
+level: 2
+Mahr | المهر | Dowry
+A home | السكنى | House; Shelter; Housing
+Teaching prayer | تعليم الصلاة | Prayer at seven; Prayer
+Fairness between children | العدل بين الأولاد | Equal treatment; Justice
+Breastfeeding | الرضاع | Nursing
+Du'a | الدعاء | Praying for parents; Dua for children
+Inheritance | الميراث
+Aqiqah | العقيقة
+Protection | الحماية | Safety; Keeping safe
+Care in old age | رعاية الوالدين في الكبر | Looking after elderly parents; Elderly parents
+Faithfulness | العفة | Loyalty; Fidelity
+Good treatment | المعاشرة بالمعروف | Living kindly
+Money | النفقة | Spending; Nafaqah; Maintenance
+Playing | اللعب | Playing with children
+level: 3
+Custody | الحضانة | Hadanah
+Keeping secrets | حفظ الأسرار | Secrets
+Separate beds at ten | التفريق في المضاجع | Separating beds; Separate beds
+Helping at home | المساعدة في البيت | Housework; Helping with chores
+Medical care | العلاج | Healthcare; Medicine
+Discipline | التأديب | Manners; Good manners; Upbringing
+Choosing a good spouse | اختيار الزوج الصالح | Choosing a good mother
+Consent to marriage | الرضا بالزواج | Agreement; Choice of spouse
+Marrying them off | التزويج | Helping them marry
+Visiting parents | زيارة الوالدين | Visiting; Allowing family visits
+Intimacy | حق الفراش | Physical relations
+Lineage | النسب | Nasab; Father's name
+Circumcision | الختان | Khitan
+Patience | الصبر | Forgiving each other; Forgiveness
+Consultation | المشاورة | Shura; Discussing
+Adhan in the ear | الأذان في أذن المولود | Adhan
+Permission to go out | الإذن في الخروج | Permission
+Not saying "uff" | النهي عن قول أف | No uff; Not shouting
+level: 4
+Paying parents' debts | قضاء دين الوالدين | Paying debts
+Honouring parents' friends | إكرام أصدقاء الوالدين | Parents' friends
+Fulfilling parents' bequest | إنفاذ الوصية | Will; Wasiyyah
+Teaching a trade or sport | تعليم الحرفة والسباحة | Swimming; Archery; Trade
+'Iddah | العدة | Waiting period
+Equal nights between wives | القسم بين الزوجات | Qasm; Nights between wives
+Guardianship in marriage | الولاية في النكاح | Wali
+Looking after property | حفظ المال | Guarding the home; Child's property
+Hajj for a parent | الحج عن الوالدين | Hajj on behalf of parents
+Reconciling by two arbiters | الحكمان | Arbiters; Arbitration
+Compensation gift on divorce | متعة المطلقة | Mutah gift
+Kissing children | تقبيل الأولاد | Hugging; Affection
+Beautifying oneself | التزين | Dressing up; Looking nice
+No obedience in sin | لا طاعة في معصية | Not obeying in sin
+Asking leave at three times | استئذان الأطفال | Children asking permission; Knocking
+Wife's own wealth | استقلال مال الزوجة | Her own money
+Not harming each other | النهي عن المضارة | No harm; No violence
+level: 5
+Shaving the newborn's hair | حلق شعر المولود | Shaving hair
+Taking back a gift from a child | الرجوع في الهبة | Gift
+Weaning by agreement | الفطام عن تراض | Weaning; Two years nursing
+Wage for the nursing mother | أجرة الرضاع | Paying the nurse
+Child's choice between parents | تخيير الطفل | Choosing between parents
+Khul' | الخلع | Khula
+Servant for the wife | خادم الزوجة | Maid
+Father's need from son's wealth | أخذ الوالد من مال ولده | Father taking son's money
+Honeymoon days: seven or three | سبع للبكر وثلاث للثيب | Seven nights for a virgin
+Travelling with one's wife by lot | القرعة بين النساء | Drawing lots
+Mourning | الإحداد | Ihdad
+Ruqyah | الرقية | Protection from evil eye
+Teaching halal and haram | تعليم الحلال والحرام | Teaching wudu; Aqidah
+Taking children to the mosque | اصطحاب الأولاد إلى المسجد | Mosque
+Permission for jihad and travel | استئذان الوالدين | Parents' permission
+level: 6
+Not carrying on a voluntary fast without asking | صوم النفل بالإذن | Voluntary fasting
+Adoption without changing the name | كفالة اليتيم | Fostering; Kafalah
+Ila' limit | مدة الإيلاء | Four months; Ila
+Li'an | اللعان
+Keeping children in at dusk | كف الصبيان عند المساء | Children indoors at dusk
+
+=== fiqh-courts-contracts-words
+prompt: Give a fiqh term used in courts, contracts, family or criminal law
+ar: اذكر مصطلحًا فقهيًّا من مصطلحات القضاء أو العقود أو الأسرة أو الجنايات
+difficulty: hard
+source: Check in: al-Mawsu'ah al-Fiqhiyyah al-Kuwaytiyyah, under each term; Majallat al-Ahkam al-'Adliyyah
+stopwords: al, the
+answers:
+level: 1
+Nikah | النكاح
+Talaq | الطلاق
+Riba | الربا
+Qadi | القاضي
+Mahr | المهر
+Bay' | البيع | Bay
+level: 2
+Shahadah | الشهادة | Testimony
+Diyah | الدية
+Qisas | القصاص
+Hadd | الحد | Hudud
+Wali | الولي
+'Iddah | العدة | Iddah
+Khul' | الخلع | Khula
+Waqf | الوقف
+Wasiyyah | الوصية
+Kaffarah | الكفارة
+Dayn | الدين
+Fatwa | الفتوى
+Nadhr | النذر
+Hibah | الهبة
+level: 3
+Ijarah | الإجارة
+Rahn | الرهن
+Wakalah | الوكالة
+Kafalah | الكفالة
+Hawalah | الحوالة
+Mudarabah | المضاربة
+Musharakah | المشاركة | Sharikah
+Murabahah | المرابحة
+Salam | السلم
+Gharar | الغرر
+Maysir | الميسر | Qimar
+Ta'zir | التعزير | Tazir
+Bayyinah | البينة
+Yamin | اليمين
+Iqrar | الإقرار
+Faskh | الفسخ
+Nafaqah | النفقة
+Hadanah | الحضانة
+Ghasb | الغصب
+Amanah | الأمانة
+Zihar | الظهار
+Li'an | اللعان | Lian
+level: 4
+Ila' | الإيلاء | Ila
+Istisna' | الاستصناع | Istisna
+Shuf'ah | الشفعة | Shufah
+Khiyar | الخيار
+Daman | الضمان
+Sulh | الصلح
+Iqalah | الإقالة
+'Ariyah | العارية | Ariyah
+Luqatah | اللقطة
+Laqit | اللقيط
+Hajr | الحجر
+Qadhf | القذف
+Hirabah | الحرابة
+Baghy | البغي
+Tahkim | التحكيم
+Da'wa | الدعوى | Dawa
+Qard | القرض
+Muzara'ah | المزارعة | Muzaraah
+Musaqah | المساقاة
+Ju'alah | الجعالة | Jualah
+Raj'ah | الرجعة | Rajah
+Nasab | النسب
+Kafa'ah | الكفاءة | Kafaah; Kufu
+Ijab and qabul | الإيجاب والقبول | Ijab; Qabul
+level: 5
+Qasamah | القسامة
+'Aqilah | العاقلة | Aqilah
+Arsh | الأرش
+Ghurrah | الغرة
+Hiyazah | الحيازة
+'Inah | العينة | Inah
+Tawliyah | التولية
+Wadi'ah (sale at a loss) | الوضيعة | Sale at a loss
+Muqasah | المقاصة
+Ibra' | الإبراء | Ibra
+Ta'liq | التعليق | Taliq
+Tafwid | التفويض
+Istihqaq | الاستحقاق
+Ikrah | الإكراه
+Safah | السفه
+Taflis | التفليس | Iflas
+Ihya' al-mawat | إحياء الموات | Ihya al-mawat
+Irtifaq | الارتفاق
+'Urbun | العربون | Arbun; Urbun
+Tadlis | التدليس
+Najsh | النجش
+Ghabn | الغبن
+Istibra' | الاستبراء | Istibra
+Tazkiyah of witnesses | تزكية الشهود | Tazkiyah
+level: 6
+Muhayaah | المهايأة
+Nukul | النكول
+Hukr | الحكر
+Khiyar al-majlis | خيار المجلس
+Qismah | القسمة
+Muzabanah | المزابنة
+Hukumat 'adl | حكومة عدل | Hukumah

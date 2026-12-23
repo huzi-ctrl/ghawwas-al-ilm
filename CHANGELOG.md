@@ -1,5 +1,12 @@
 # Changelog
 
+## 23 December 2026: 40 new questions (batch 5 of 5)
+
+- **40 new questions with 3,349 answers**: Companions of the conquests and the Suffah, women known as Umm, and families of Companions; prophecies, special gifts, words, trials and the Prophet's family tree; offices and titles, North Africa, the Seljuks and Safavids, and Southeast Asia; manners, narrators and short sayings in hadith; charity, modern issues, 'Id, family and court terms in fiqh; popular surahs, roles, groups and what Allah does in the Qur'an; North Africa, the Gulf, Central Asia and the Levant; Arabic verbal nouns, trade, doers and travel.
+- Seven are cut from dates, names and titles already in the bank: one on when scholars died, two on authors by subject, one on names ending in al-Din, and three on when books were written.
+- References marked "Check in" name a standard work to check; they have not been opened for each answer.
+- The daily dives are dealt again to include them. No new migration.
+
 ## 23 December 2026: 40 new questions (batch 4 of 5)
 
 - **40 new questions with 3,353 answers**: Companions at Hudaybiyah, in al-Baqi' and behind the occasions of revelation; the Trench, the conquest of Makkah and the Farewell Hajj; Mongol, African, Ottoman and modern history; the body, nature and household in hadith; wudu, Hajj and fasting; Surat Yusuf, time, speakers and places in the Qur'an; Saudi Arabia, India, Iran and landscapes; Arabic opposites, home and health words.

@@ -2950,3 +2950,393 @@ Kayy | كي |  | Cautery
 Ramad | رمد |  | Eye inflammation
 Zamanah | زمانة | Zamana | Chronic illness
 Shaqiqah | شقيقة | Shaqiqa | Migraine
+
+=== arabic-masdars
+prompt: Give an Arabic verbal noun (masdar), the name of an action such as "reading" or "going"
+ar: اذكر مصدرًا عربيًّا يدل على فعل، مثل القراءة أو الذهاب
+difficulty: medium
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; W. Wright, A Grammar of the Arabic Language, vol. 1 (the infinitives)
+stopwords: al, the
+answers:
+level: 1
+Qira'ah | قراءة | Qiraah; Qiraa | Reading
+Kitabah | كتابة | Kitaba | Writing
+Akl | أكل |  | Eating
+Shurb | شرب |  | Drinking
+Nawm | نوم | Naum | Sleeping
+Salah | صلاة | Salat | Praying
+Sawm | صوم | Siyam | Fasting
+level: 2
+Dhahab | ذهاب | Dhahaab | Going
+Julus | جلوس | Juloos | Sitting
+Qiyam | قيام | Qiyaam | Standing
+La'ib | لعب | Laib; Lu'b | Playing
+Sujud | سجود | Sujood | Prostrating
+Ruku' | ركوع | Rukoo; Ruku | Bowing
+Du'a' | دعاء | Dua | Calling, supplicating
+Safar | سفر |  | Travelling
+Dars | درس | Dirasah | Studying
+Ta'lim | تعليم | Taleem | Teaching
+Kalam | كلام |  | Speaking
+Bay' | بيع | Bay | Selling
+Fahm | فهم |  | Understanding
+level: 3
+Hifz | حفظ | Hifdh | Memorising, guarding
+Sama' | سماع | Sama; Istima | Hearing
+Nazar | نظر | Nadhar | Looking
+Dukhul | دخول | Dukhool | Entering
+Khuruj | خروج | Khurooj | Going out
+Ruju' | رجوع | Ruju | Returning
+Wusul | وصول | Wusool | Arriving
+Shira' | شراء | Shira | Buying
+Tabkh | طبخ |  | Cooking
+Ghasl | غسل |  | Washing
+Jihad | جهاد |  | Striving
+Islah | إصلاح |  | Repairing, reforming
+Ikram | إكرام |  | Honouring
+Taslim | تسليم | Tasleem | Greeting, handing over
+Tilawah | تلاوة | Tilawa | Reciting
+Hijrah | هجرة | Hijra | Emigrating
+'Ibadah | عبادة | Ibada | Worshipping
+Bina' | بناء | Bina | Building
+'Amal | عمل | Amal | Working
+level: 4
+Istighfar | استغفار |  | Asking forgiveness
+Inkar | إنكار |  | Denying
+Infaq | إنفاق |  | Spending
+Takbir | تكبير |  | Saying Allahu Akbar
+Ta'allum | تعلم | Taallum | Learning
+Tafakkur | تفكر |  | Reflecting
+Tadabbur | تدبر |  | Pondering
+Ijtihad | اجتهاد |  | Exerting effort
+Ikhtilaf | اختلاف |  | Differing
+Ittihad | اتحاد |  | Uniting
+Musa'adah | مساعدة | Musaada | Helping
+Mushahadah | مشاهدة | Mushahada | Watching
+Mudhakarah | مذاكرة | Mudhakara | Revising
+Sibahah | سباحة | Sibaha | Swimming
+Jary | جري |  | Running
+Mashy | مشي |  | Walking
+Tajdid | تجديد |  | Renewing
+Tafsir | تفسير |  | Explaining
+Isti'mal | استعمال | Istimal | Using
+Intizar | انتظار | Intidhar | Waiting
+level: 5
+Istiqamah | استقامة | Istiqama | Being upright
+Istikhraj | استخراج |  | Extracting
+Istiqbal | استقبال |  | Facing, welcoming
+Infijar | انفجار |  | Bursting
+Inkisar | انكسار |  | Breaking
+Ihtiram | احترام |  | Respecting
+Iftitah | افتتاح |  | Opening
+Tawakkul | توكل |  | Relying on Allah
+Ta'awun | تعاون | Taawun | Cooperating
+Tanafus | تنافس |  | Competing
+Mujadalah | مجادلة | Mujadala | Arguing
+Muhasabah | محاسبة | Muhasaba | Calling oneself to account
+Tarjamah | ترجمة | Tarjama | Translating
+Hafr | حفر |  | Digging
+Zar' | زرع | Zar | Planting
+Rasm | رسم |  | Drawing
+Ghina' | غناء | Ghina | Singing
+Buka' | بكاء | Buka | Weeping
+level: 6
+Istiqrar | استقرار |  | Settling
+Ihmirar | احمرار |  | Reddening
+Zalzalah | زلزلة | Zilzal | Quaking
+Waswasah | وسوسة | Waswasa | Whispering
+Itmi'nan | اطمئنان | Itminan | Being at rest
+Dahrajah | دحرجة | Dahraja | Rolling
+Khilafah | خلافة | Khilafa | Succeeding someone
+
+=== arabic-money-trade
+prompt: Give an Arabic word to do with money, buying, selling or measuring
+ar: اذكر كلمة عربية تتعلق بالمال أو البيع والشراء أو الكيل والوزن
+difficulty: medium
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+stopwords: al, the
+answers:
+level: 1
+Mal | مال | Maal | Wealth
+Suq | سوق | Souq; Souk | Market
+Riba | ربا |  | Usury
+Dinar | دينار |  | Gold coin
+Dirham | درهم |  | Silver coin
+Zakah | زكاة | Zakat | Alms due
+level: 2
+Bay' | بيع | Bay | Sale
+Shira' | شراء | Shira | Purchase
+Tajir | تاجر | Taajir | Merchant
+Tijarah | تجارة | Tijara | Trade
+Thaman | ثمن |  | Price
+Dhahab | ذهب |  | Gold
+Fiddah | فضة | Fidda | Silver
+Nuqud | نقود | Fulus; Nuqood | Money
+Sadaqah | صدقة | Sadaqa | Charity
+Bank | بنك | Masraf | Bank
+Ghali | غال | Ghaali | Expensive
+Rakhis | رخيص | Rakhees | Cheap
+Dukkan | دكان | Dukaan | Shop
+level: 3
+Si'r | سعر | Sir; Siir | Rate, price
+Dayn | دين |  | Debt
+Qard | قرض | Qardh | Loan
+Ribh | ربح |  | Profit
+Khasarah | خسارة | Khasara | Loss
+Mizan | ميزان | Meezan | Scales
+Riyal | ريال |  | Coin of several Arab states
+Hadiyyah | هدية | Hadiya | Gift
+Ujrah | أجرة | Ujra; Ajr | Wage
+Bida'ah | بضاعة | Bidaah; Bidaa | Goods
+Mushtari | مشتر | Mushtaree | Buyer
+Ba'i' | بائع | Bai | Seller
+Fatura | فاتورة | Fatoorah | Bill
+Hisab | حساب | Hisaab | Account
+Daribah | ضريبة | Dariba | Tax
+Kanz | كنز |  | Treasure
+Mirath | ميراث | Meerath | Inheritance
+level: 4
+Ratib | راتب | Raatib | Salary
+'Umlah | عملة | Umla | Currency
+Sharikah | شركة | Sharika | Company, partnership
+Wazn | وزن |  | Weight
+Kayl | كيل | Kail | Measure of volume
+Sa' | صاع | Saa | Measure of four mudd
+Mudd | مد |  | Two handfuls
+Rahn | رهن |  | Pledge
+Ijar | إيجار | Eejar | Rent
+Kharaj | خراج |  | Land tax
+Jizyah | جزية | Jizya | Tribute
+Khumus | خمس | Khums | A fifth
+'Aqd | عقد | Aqd | Contract
+Daf' | دفع | Daf | Payment
+Takhfid | تخفيض | Takhfeed | Discount
+Zabun | زبون | Zaboon | Customer
+Rasid | رصيد | Raseed | Balance
+Istithmar | استثمار | Istithmaar | Investment
+Sarraf | صراف | Sarraaf | Money-changer
+level: 5
+Mithqal | مثقال |  | Weight of a dinar
+Uqiyyah | أوقية | Awqiyah; Uqiyya | Ounce of forty dirhams
+Nisab | نصاب |  | Threshold for zakat
+Wakil | وكيل | Wakeel | Agent
+Kafil | كفيل | Kafeel | Guarantor
+Sunduq | صندوق | Sandooq | Cash box, fund
+Simsar | سمسار |  | Broker
+Dallal | دلال |  | Auctioneer
+Mazad | مزاد |  | Auction
+Gharamah | غرامة | Gharama | Fine
+Muflis | مفلس |  | Bankrupt
+Fakkah | فكة | Fakka | Small change
+Ra's al-mal | رأس المال | Ras al-mal | Capital
+Fa'idah | فائدة | Faida | Interest, benefit
+Makhzan | مخزن |  | Storehouse
+Rizq | رزق |  | Provision
+Sakk | صك | Shik | Deed, cheque
+Qist | قسط |  | Instalment
+'Ushr | عشر | Ushr | Tithe
+level: 6
+Qintar | قنطار |  | Large weight
+Ratl | رطل |  | Pound weight
+Qirat | قيراط | Qeerat | Carat
+Sikkah | سكة | Sikka | Minted coin
+Suftajah | سفتجة | Suftaja | Bill of exchange
+Danaq | دانق | Daniq | Sixth of a dirham
+Wasq | وسق |  | Sixty sa'
+Maks | مكس |  | Market tax
+
+=== arabic-doers
+prompt: Give an Arabic word for a person who does something, such as "writer" or "traveller"
+ar: اذكر كلمة عربية تدل على من يقوم بالفعل، مثل كاتب أو مسافر
+difficulty: medium
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; W. Wright, A Grammar of the Arabic Language, vol. 1 (the active participles)
+stopwords: al, the
+answers:
+level: 1
+Muslim | مسلم |  | One who submits
+Imam | إمام |  | One who leads
+Hajji | حاج | Hajj; Haji | Pilgrim
+Katib | كاتب | Kaatib | Writer
+Talib | طالب | Taalib | Student, seeker
+Mu'min | مؤمن | Mumin | Believer
+level: 2
+'Alim | عالم | Aalim | Scholar
+Kafir | كافر | Kaafir | Disbeliever
+Mu'allim | معلم | Muallim | Teacher
+Mujahid | مجاهد |  | One who strives
+Hafiz | حافظ | Haafiz | Memoriser
+Qari' | قارئ | Qari | Reciter, reader
+Musafir | مسافر | Musaafir | Traveller
+Mudarris | مدرس |  | Teacher
+Qadi | قاض | Qaadi; القاضي | Judge
+Munafiq | منافق |  | Hypocrite
+Mushrik | مشرك |  | One who associates partners with Allah
+Muhajir | مهاجر |  | Emigrant
+Mu'adhdhin | مؤذن | Muazzin; Muezzin | One who calls the adhan
+level: 3
+Shahid | شاهد | Shaahid | Witness
+Khatib | خطيب | Khateeb | Preacher
+Sa'im | صائم | Saim | One who fasts
+Musalli | مصل | Musallee; المصلي | One who prays
+Zalim | ظالم | Dhalim | Wrongdoer
+Sadiq | صادق | Saadiq | One who tells the truth
+Kadhib | كاذب | Kaadhib | Liar
+Sabir | صابر | Saabir | Patient one
+Shakir | شاكر | Shaakir | Thankful one
+'Abid | عابد | Abid; Aabid | Worshipper
+Khadim | خادم | Khaadim | Servant
+Qa'id | قائد | Qaid | Leader
+Sariq | سارق | Saariq | Thief
+Qatil | قاتل | Qaatil | Killer
+La'ib | لاعب | Laib | Player
+Tabbakh | طباخ | Tabbaakh | Cook
+Khabbaz | خباز | Khabbaaz | Baker
+Mufti | مفت | المفتي | One who gives fatwas
+Tajir | تاجر | Taajir | Trader
+Sha'ir | شاعر | Shair | Poet
+level: 4
+Mufassir | مفسر |  | Explainer of the Qur'an
+Muhaddith | محدث |  | Hadith scholar
+Faqih | فقيه | Faqeeh | Expert in law
+Mu'allif | مؤلف | Muallif | Author
+Mutarjim | مترجم |  | Translator
+Muhandis | مهندس |  | Engineer
+Sa'iq | سائق | Saiq | Driver
+Zari' | زارع | Muzari; Zaari | Farmer
+Haris | حارس | Haaris | Guard
+Ra'i | راع | Rai; الراعي | Shepherd
+Fatih | فاتح | Faatih | Conqueror, opener
+Nasir | ناصر | Naasir | Helper
+Najjar | نجار | Najjaar | Carpenter
+Khayyat | خياط | Khayyaat | Tailor
+Muqatil | مقاتل |  | Fighter
+Muhsin | محسن |  | One who does good
+Muttaqi | متق | Muttaqee; المتقي | One mindful of Allah
+Zahid | زاهد | Zaahid | One who renounces the world
+Da'i | داع | Dai; الداعي | Caller
+Sami' | سامع | Sami; Mustami | Listener
+Ja'i' | جائع | Jai | Hungry one
+level: 5
+Musannif | مصنف |  | Compiler
+Nasikh | ناسخ | Naasikh | Copyist
+Mu'tamir | معتمر | Mutamir | One doing umrah
+Mu'takif | معتكف | Mutakif | One in retreat in the mosque
+Mutakallim | متكلم |  | Speaker, theologian
+Muta'allim | متعلم | Mutaallim | Learner
+Mujtahid | مجتهد |  | One who exerts effort
+Muqallid | مقلد |  | One who follows a school
+Mujaddid | مجدد |  | Renewer
+Murabit | مرابط |  | One who guards the frontier
+Muhtasib | محتسب |  | Market inspector
+Rami | رام | الرامي | Archer
+Faris | فارس | Faaris | Horseman
+Sabih | سابح | Saabih | Swimmer
+Ghawwas | غواص | Ghawwaas | Diver
+Bahhar | بحار | Bahhaar; Mallah | Sailor
+Haddad | حداد | Haddaad | Blacksmith
+Mustashriq | مستشرق |  | Orientalist
+Mutasaddiq | متصدق |  | One who gives charity
+level: 6
+Munajjim | منجم |  | Astrologer
+Mu'abbir | معبر | Muabbir | Interpreter of dreams
+Warraq | وراق | Warraaq | Paper-seller, copyist
+'Attar | عطار | Attaar | Perfumer
+Rahhalah | رحالة | Rahhala | Great traveller
+Hajib | حاجب | Haajib | Doorkeeper
+Mustawdi' | مستودع | Mustawdi | One who leaves a deposit
+
+=== arabic-travel-directions
+prompt: Give an Arabic word to do with travel, distance, direction or place
+ar: اذكر كلمة عربية تتعلق بالسفر أو المسافة أو الجهات أو المكان
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+stopwords: al, the
+answers:
+level: 1
+Safar | سفر |  | Journey
+Tariq | طريق | Tareeq | Road
+Hajj | حج |  | Pilgrimage
+Qiblah | قبلة | Qibla | Direction of prayer
+Yamin | يمين | Yameen | Right
+Shimal | شمال | Shamal | North, left
+level: 2
+Janub | جنوب | Janoob | South
+Sharq | شرق |  | East
+Gharb | غرب |  | West
+Yasar | يسار | Yasaar | Left
+Hijrah | هجرة | Hijra | Emigration
+Sayyarah | سيارة | Sayyara | Car
+Ta'irah | طائرة | Taira | Aeroplane
+Safinah | سفينة | Safina | Ship
+Jamal | جمل |  | Camel
+Musafir | مسافر |  | Traveller
+Matar | مطار |  | Airport
+Qitar | قطار |  | Train
+Balad | بلد |  | Country, town
+level: 3
+Fawq | فوق | Fauq | Above
+Taht | تحت |  | Below
+Amam | أمام |  | In front
+Wara' | وراء | Wara; Khalf | Behind
+Qarib | قريب | Qareeb | Near
+Ba'id | بعيد | Baid | Far
+Dakhil | داخل | Daakhil | Inside
+Kharij | خارج | Khaarij | Outside
+Sabil | سبيل | Sabeel | Way
+Sirat | صراط | Siraat | Path
+Rihlah | رحلة | Rihla | Trip
+Makan | مكان | Makaan | Place
+Hudud | حدود | Hudood | Borders
+Jawaz | جواز | Jawaz safar | Passport
+Tadhkirah | تذكرة | Tadhkira | Ticket
+Kharitah | خريطة | Kharita | Map
+Funduq | فندق |  | Hotel
+Miqat | ميقات | Meeqat | Fixed place or time for ihram
+Mahattah | محطة | Mahatta | Station
+level: 4
+Masafah | مسافة | Masafa | Distance
+Qafilah | قافلة | Qafila | Caravan
+Khaymah | خيمة | Khaima | Tent
+Haqibah | حقيبة | Haqiba | Suitcase
+Mamarr | ممر |  | Passage
+Mil | ميل | Meel | Mile
+Farsakh | فرسخ |  | Three miles
+Barid | بريد | Bareed | Twelve miles, post
+Manzil | منزل |  | Stopping place, house
+Marhalah | مرحلة | Marhala | Stage, day's journey
+Dalil | دليل | Daleel | Guide
+Zad | زاد | Zaad | Provisions
+Ziyarah | زيارة | Ziyara | Visit
+Nuzhah | نزهة | Nuzha | Outing
+Ittijah | اتجاه |  | Direction
+Janib | جانب | Jaanib | Side
+Wasat | وسط |  | Middle
+Rakib | راكب | Raakib | Rider, passenger
+Markab | مركب |  | Boat
+Ghurbah | غربة | Ghurba | Being far from home
+level: 5
+Rahil | رحيل | Raheel | Departure
+'Awdah | عودة | Awda; Auda | Return
+Istirahah | استراحة | Istiraha | Rest stop
+Wada' | وداع | Wada | Farewell
+Bawsalah | بوصلة | Bawsala; Bosla | Compass
+Rahilah | راحلة | Rahila | Riding animal
+Hawdaj | هودج | Haudaj | Camel litter
+Zawraq | زورق | Zauraq | Small boat
+Sahil | ساحل | Saahil | Coast
+Ufuq | أفق |  | Horizon
+Buq'ah | بقعة | Buqa | Spot of land
+Mi'bar | معبر | Mabar | Crossing
+Ta'shirah | تأشيرة | Tashira; Visa | Visa
+Muqim | مقيم | Muqeem | Resident
+Iqamah | إقامة | Iqama | Staying, residence
+Watan | وطن |  | Homeland
+Shira' | شراع | Shiraa | Sail
+Rukub | ركوب | Rukoob | Riding
+level: 6
+Mafazah | مفازة | Mafaza | Waterless desert
+Rihal | رحال | Rihaal | Saddles; journeys
+Tarhal | ترحال | Tirhal | Constant travelling
+Dhahab wa iyab | ذهاب وإياب |  | Going and returning
+Sura | سرى |  | Travelling by night
+Idlaj | إدلاج | Idlaaj | Setting out before dawn
