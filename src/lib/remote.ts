@@ -289,15 +289,18 @@ export function sendQueuedAnswers(limit = 5): Promise<number> {
 async function sendBatch(limit: number): Promise<number> {
   let sent = 0;
   for (const item of loadReviewQueue().slice(0, limit)) {
-    const reply = await getJson<CheckReply>("/check", {
+    const { body: reply, error } = await callApi<CheckReply>("/check", {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ questionId: item.questionId, answer: item.input }),
     });
-    if (!reply) break;
+    // Refused for good (its question has been retired, or the site cannot read it): dropped, so it
+    // does not hold up the answers behind it. Anything else (offline, busy, a limit) is tried later.
+    const refused = error === "unknown_question" || error === "bad_request";
+    if (!reply && !refused) break;
     // Re-read the queue: answers may have been added while this one was being sent.
     saveReviewQueue(loadReviewQueue().filter((q) => !(q.questionId === item.questionId && q.input === item.input)));
-    sent++;
+    if (reply) sent++;
   }
   return sent;
 }

@@ -40,7 +40,7 @@ import {
   type CheckVerdict,
   type RoomState,
 } from "../src/lib/room";
-import { roomCheck, type CheckReply, type Env } from "./api";
+import { callerHash, roomCheck, type CheckReply, type Env } from "./api";
 import { chooseVerifier } from "./checker";
 
 interface RoomEnv extends Env {
@@ -54,6 +54,8 @@ const DECK_SIZE = Math.max(...ROOM_QUESTION_COUNTS);
 
 interface Attachment {
   playerId?: string;
+  /** The connection's callerHash (daily-changing, salted), for the hourly limit on new answers. */
+  caller?: string;
 }
 
 async function playerIdFor(key: string): Promise<string> {
@@ -125,9 +127,10 @@ export class DiveRoom extends DurableObject<RoomEnv> {
       return new Response("ok");
     }
     if (!(await this.load())) return new Response("There is no room with that code.", { status: 404 });
+    const caller = await callerHash(request, this.env, new Date());
     const pair = new WebSocketPair();
     this.ctx.acceptWebSocket(pair[1]);
-    pair[1].serializeAttachment({});
+    pair[1].serializeAttachment({ caller } satisfies Attachment);
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
 
@@ -146,7 +149,7 @@ export class DiveRoom extends DurableObject<RoomEnv> {
     if (message.type === "hello") {
       if (typeof message.key !== "string" || message.key.length < 16 || message.key.length > 128) return fail("bad_request");
       const playerId = await playerIdFor(message.key);
-      socket.serializeAttachment({ playerId } satisfies Attachment);
+      socket.serializeAttachment({ ...attachment, playerId } satisfies Attachment);
       const joined = join(this.room!, playerId, cleanName(message.name));
       if (joined.error) return fail(joined.error);
       return this.save(joined.state);
@@ -184,19 +187,19 @@ export class DiveRoom extends DurableObject<RoomEnv> {
       if (outcome.kind === "ignored") return;
       await this.save(outcome.state);
       if (outcome.kind === "done") return;
-      const verdict = await this.check(question, outcome.text);
+      const verdict = await this.check(question, outcome.text, attachment.caller ?? "unknown");
       return this.save(checked(this.room!, playerId, outcome.text, verdict, Date.now()));
     }
   }
 
   /** The checker's verdict, or "too slow" past ROOM_CHECK_CAP_MS (the check still finishes and is kept). */
-  private async check(question: Question, text: string): Promise<CheckVerdict> {
+  private async check(question: Question, text: string, caller: string): Promise<CheckVerdict> {
     const deps = {
       now: () => new Date(),
       loadQuestion: (id: string) => this.question(id),
       verifier: chooseVerifier(this.env),
     };
-    const verdict = roomCheck(this.env, deps, question.id, text)
+    const verdict = roomCheck(this.env, deps, question.id, text, caller)
       .then((reply) => verdictFrom(reply, question))
       .catch((): CheckVerdict => ({ kind: "unknown", tooSlow: false }));
     const slow = new Promise<CheckVerdict>((ok) => setTimeout(() => ok({ kind: "unknown", tooSlow: true }), ROOM_CHECK_CAP_MS));

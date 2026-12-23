@@ -62,6 +62,8 @@ export interface DailyProgress {
   phase: "preview" | "answering" | "reveal";
   round: number;
   phaseEndsAt: number | null;
+  /** The breath was held until then (phaseEndsAt counts the hold): the hold ends on a reload. */
+  heldUntil?: number | null;
   startedAt: number;
   results: RoundResult[];
   /** An answer of the current round awaiting review, if any. */
@@ -267,6 +269,7 @@ export function loadDailyProgress(): DailyProgress | null {
     mode: v.mode === "practice" ? "practice" : "daily",
     replayOf: typeof v.replayOf === "number" && Number.isInteger(v.replayOf) && v.replayOf > 0 ? v.replayOf : null,
     unlistedTries: typeof v.unlistedTries === "number" && v.unlistedTries >= 0 ? Math.floor(v.unlistedTries) : 0,
+    ...(typeof v.heldUntil === "number" && Number.isFinite(v.heldUntil) ? { heldUntil: v.heldUntil } : {}),
     // Kept so a reload gives its time back to the breath (they were dropped here at first).
     ...(typeof v.leftAt === "number" && Number.isFinite(v.leftAt) ? { leftAt: v.leftAt } : {}),
     ...(typeof v.graceRound === "number" && Number.isFinite(v.graceRound) ? { graceRound: v.graceRound } : {}),

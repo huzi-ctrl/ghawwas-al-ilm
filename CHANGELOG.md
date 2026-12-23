@@ -1,5 +1,23 @@
 # Changelog
 
+## 23 December 2026: fixes from a review of the whole project
+
+- **Reloading behind "Leave the dive?" no longer buys breath.** The dialog's ten-minute pause was saved as
+  breath, so a reload gave a daily question over 600 seconds. A reload now gives back only what was left.
+- **The nightly email lists every accepted answer once.** It listed answers first given that calendar day, so
+  those accepted after it was sent (20:00 UTC), or on a later day's recheck, never appeared. It now covers the 24
+  hours since the last one. The first email after this deploy starts there; earlier gaps are on the review page.
+- **No second copies of listed answers.** The checker sees only 40 of a question's answers; when it accepts an
+  answer under a name that is on the full list, the listed answer is scored, at its own level. Copies already in the
+  archive are left as they are.
+- **Reviewers' names and sign-in addresses stay out of the content files** (`npm run review:merge` writes "Verified
+  by a reviewer"): the repository is public.
+- **Answers for retired questions no longer block others**, neither in a player's saved queue nor in the hourly
+  rechecks. A waiting answer that its question now lists is settled by the recheck.
+- **Halaqa answers have an hourly limit on new answers** per network address: `ROOM_SUBMIT_PER_IP_HOURLY`, 300 by
+  default (higher than solo play's 120, as a class may share one address). Answers seen before do not count.
+- No new migration.
+
 ## 23 December 2026: weekly content update (28 new questions, 1,553 answers)
 
 - **28 new questions, 1,402 answers** (content files only; no game code changed):

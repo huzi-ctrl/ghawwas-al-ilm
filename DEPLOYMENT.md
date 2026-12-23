@@ -198,6 +198,7 @@ npx wrangler secret put MAIL_FORWARD_TO     # e.g. one@example.com,two@example.c
 | `CHECKER_DAILY_LIMIT` | `500` | Most checks per day for the whole site: the hard cap on daily cost |
 | `CHECKER_PER_IP_HOURLY` | `60` | Most checks per hour from one network address |
 | `SUBMIT_PER_IP_HOURLY` | `120` | Most unlisted answers one network address may send per hour, checked or not (keeps the archive and D1's daily writes from being flooded; extra answers stay on the player's device and are sent later) |
+| `ROOM_SUBMIT_PER_IP_HOURLY` | `300` | Most new answers one network address may add per hour in Halaqa rooms (not set in `wrangler.jsonc`: the default is in the code) |
 
 ---
 
