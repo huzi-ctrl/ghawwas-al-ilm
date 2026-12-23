@@ -1,5 +1,45 @@
 # Changelog
 
+## 23 December 2026: weekly content update (28 new questions, 1,553 answers)
+
+- **28 new questions, 1,402 answers** (content files only; no game code changed):
+  - Qur'an: `quran-duas` (du'a's of the Qur'an, by their words or by who made them, 71), `quran-parables`
+    (48), `quran-named-verses` (verses with their own name, like Ayat al-Kursi, 33). Every verse was looked
+    up in the Uthmani text (the `quran-json` package: quranenc.com text, Saheeh International).
+  - Hadith: the books of `hadith-abu-dawud-books` (43), `hadith-tirmidhi-books` (49), `hadith-nasai-books`
+    (52, with sunnah.com's book 35b) and `hadith-ibn-majah-books` (38), from the sunnah.com indexes;
+    `hadith-bukhari-teachers` (50 shaykhs, each with a chain in the Sahih where he is al-Bukhari's first name).
+  - Prophets & Sirah: `prophets-ibrahim-story` (40), `prophets-isa-maryam-story` (50),
+    `prophets-dawud-sulayman-story` (51), each checked in the verse given; `prophets-delegations` (73 tribes
+    that sent a delegation, from Ibn Sa'd's chapter on the wufud and Ibn Hisham).
+  - Books: `books-nawawi` (31), `books-ibn-rajab` (46), `books-ibn-abi-al-dunya` (59), `books-ibn-hazm` (36),
+    from their Shamela author pages (44, 184, 273, 2) and Rasa'il Ibn Hazm; each answer names its book page.
+  - Scholars: `scholars-qadis` (famous judges, 48), `scholars-laqabs` (scholars known by a nickname, 48).
+  - History: `history-iran-rulers` (rulers of Iran, Afghanistan and Central Asia, 59, from Bosworth's New
+    Islamic Dynasties and Wikipedia's lists), `history-royal-women` (48).
+  - Fiqh: `fiqh-qada` (judgeship, claims and testimony, 53; every Arabic term found in al-Mughni),
+    `fiqh-adornment` (the fitrah, dress and adornment, 48).
+  - Arabic: `arabic-particles` (60, from Mughni al-Labib and al-Jana al-Dani; `strict: yes`), `arabic-horses`
+    (60, from al-Tha'alibi's Fiqh al-Lughah and Lisan al-'Arab), `arabic-learning` (words of study and books, 61).
+  - Places: `geography-oic-capitals` (61), `geography-caucasus-volga` (35). Sahabah: `sahabah-sham`
+    (Companions who settled or died in al-Sham, 51, mainly from Khalifah ibn Khayyat's Tabaqat).
+- **Grown** (151 answers): `prophets-opponents` 33 → 50, `geography-centres-of-learning` 33 → 48,
+  `history-cities-founded` 34 → 53, `arabic-islamic-phrases` 34 → 56, `prophets-miracles` 34 → 54,
+  `fiqh-taharah` 35 → 56, `hadith-signs-of-the-hour` 35 → 48, `geography-africa-cities` 35 → 52,
+  `fiqh-conditions-of-salah` 33 → 40. Existing answers and levels unchanged.
+- **Flagged "?" for a reviewer** (48). Most are in `quran-named-verses` (15: names whose verse scholars differ
+  on, or whose use needs confirming; six names used mainly in Shi'i works were left out) and `quran-parables`
+  (9: verses that may not count as a mathal). Others: four books of al-Nawawi (attribution), al-Nasikh wa
+  al-Mansukh of Ibn Hazm, Ahmad ibn Hanbal as a direct shaykh in the Sahih, Hajar in the Ibrahim story,
+  al-Baydawi as qadi, Jerusalem / Ramallah / Aden as capitals, Grozny, Makhachkala, Kubachi and Yerevan, six
+  places of death in `sahabah-sham`, two du'a's, and Tirana as a city founded by Muslims.
+- `quran-named-verses` (33) and `books-nawawi` (31) are close to 30: dropping their flagged answers would take
+  them under it.
+- Web pages were read through a summarising tool, and some sites (sunnah.com hadith pages, Turath, parts of
+  Wikipedia) could not be opened; a reviewer should open the cited page before confirming an entry.
+- New questions are not in the frozen daily dives already scheduled; they appear in practice and Halaqa, and in
+  daily dives only when future days are dealt again.
+
 ## 21 December 2026: Easier pearl and sea-stage thresholds
 
 - **Lowered the depth thresholds for the six pearl awards**: Majhulah starts at 0 m for any

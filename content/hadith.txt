@@ -339,6 +339,11 @@ A landslide in the west | خسف بالمغرب |  |  |  | landslide+west; sinki
 A landslide in Arabia | خسف بجزيرة العرب |  |  |  | landslide+arabia; sinking+arabia; khasf+arabia; landslide+arabian
 Muslims fighting the Jews, the stones and trees speaking | قتال اليهود | Stone and tree speaking; Gharqad tree; Fighting the Jews |  | Bukhari 2926; Muslim 2922 | jews; gharqad; stone+tree; tree+speak; stone+speak
 Arabia turning green with meadows and rivers | عود جزيرة العرب مروجًا وأنهارًا | Arabia becoming green; Arabian desert turning green; Meadows and rivers in Arabia |  | Muslim 157 | arabia+green; desert+green; meadows; arabia+river; green+arabia
+The conquest of Constantinople | فتح القسطنطينية | Conquest of Constantinople; Conquest of Istanbul |  | Muslim 2897; Muslim 2920a | constantinople; istanbul; qustantiniyya
+The great battle with the Romans at Dabiq | الملحمة الكبرى | Al-Malhamah; Battle of Dabiq; Romans at al-A'maq |  | Muslim 2897 | dabiq; amaq; malhama
+The wind that takes the souls of the believers | الريح التي تقبض أرواح المؤمنين | Gentle wind; Wind from Yemen |  | Muslim 117 | wind
+The Ka'bah destroyed by Dhu al-Suwayqatayn | تخريب الكعبة على يد ذي السويقتين | Dhu al-Suwayqatayn; Ka'bah destroyed; Destruction of the Kaaba |  | Bukhari 1591 | suwayqatayn; kaaba+destroy; kabah+destroy; kaaba+demolish
+Musical instruments made lawful | استحلال المعازف | Music made lawful; Music spreading | Named with zina, silk and wine | Bukhari 5590 | music; instrument; maazif
 level: 5
 The death of the Prophet ﷺ | موت النبي ﷺ | Death of the Prophet; Passing of the Prophet | The first of six signs in the hadith of 'Awf ibn Malik | Bukhari 3176 | death+prophet; prophet+die; prophet+pass
 The sending of the Prophet ﷺ | بعثة النبي ﷺ | The Prophet's mission; Coming of the Prophet; Prophethood of Muhammad | "I and the Hour have been sent like these two." | Bukhari 6504 | prophet+sent; sending+prophet; coming+prophet; bithah; bi'thah
@@ -346,11 +351,19 @@ The conquest of Jerusalem | فتح بيت المقدس | Conquest of Jerusalem; 
 Abundant wealth | استفاضة المال | Abundance of wealth; Wealth overflowing; Nobody to accept charity |  | Bukhari 3176; Bukhari 1036 | wealth; money+plenty; abundance; charity+refuse; nobody+charity
 A fire in the Hijaz | نار تخرج من أرض الحجاز | Fire in the Hijaz; Fire lighting up the necks of camels in Busra | Many link it to the volcanic eruption near Madinah in 654 AH | Bukhari 7118; Muslim 2902 | fire+hijaz; fire+busra; fire+madinah; fire+camel
 A plague like the murrain of sheep | موتان كقعاص الغنم | Plague; Plague of 'Amwas; Murrain | Often linked to the plague of 'Amwas (18 AH) | Bukhari 3176 | plague; amwas; murrain; pestilence; epidemic
+A man wishing he were in the grave | تمني الموت عند القبر | Wishing to be in the grave |  | Bukhari 7115 | grave+wish; wish+grave; wish+dead
+Two great groups fighting with one claim | اقتتال فئتين عظيمتين دعواهما واحدة | Two great groups fighting |  | Bukhari 7121 | two+groups; two+parties
+The army swallowed by the earth at al-Bayda' | الجيش الذي يخسف به بالبيداء | Army swallowed; Army attacking the Ka'bah |  | Bukhari 2118 | army+swallow; bayda; baida
+The women of Daws circling Dhu al-Khalasah | طواف نساء دوس حول ذي الخلصة | Dhu al-Khalasah; Idol worship returning |  | Bukhari 7116 | khalasa; daws; idol+return; idol+worship
+The Ruwaybidah speaking for the people | نطق الرويبضة | Ruwaybidah; Ruwaibidah; Liars believed and the honest disbelieved |  | Ibn Majah 4036 (graded hasan) | ruwaybid; ruwaibid; liar+believed
+'Allah, Allah' no longer said on earth | ألا يقال في الأرض الله الله | No one saying Allah |  | Muslim 148a | nobody+allah; no+one+allah; allah+allah
+A truce with the Romans, then their betrayal | الهدنة مع بني الأصفر ثم غدرهم | Truce with Banu al-Asfar; Eighty banners |  | Bukhari 3176 | truce; asfar; eighty+banners
 level: 6
 Fighting the Turks | قتال الترك | Turks; Small eyes and flat noses |  | Bukhari 2928 | turk
 Competing over mosques | التباهي في المساجد | Boasting about mosques; Decorated mosques; Competing in building mosques |  | Abu Dawud 449; Ibn Majah 739 | mosque+compet; mosque+boast; mosque+decorat; masjid+boast
 The man from Qahtan | خروج رجل من قحطان | Qahtani; The Qahtani; Man of Qahtan | A man from Qahtan who drives people with his staff | Bukhari 3517 | qahtan
 The Romans becoming most numerous | الروم أكثر الناس | Romans the majority; Rome most numerous |  | Muslim 2898 | romans+most; romans+majority; rome+numerous; romans+numerous
+The rule of al-Jahjah | ملك الجهجاه | Jahjah; Al-Jahjah |  | Muslim 2911 | jahjah
 near:
 The blowing of the Trumpet | That is the Hour itself, not a sign before it. | Trumpet; Sur; Blowing of the trumpet; The horn
 The Day of Judgement | That is the Hour itself, not one of its signs. | Qiyamah; Day of Resurrection; Judgement Day
@@ -892,3 +905,322 @@ level: 5
 level: 6
 @muwatta-book-34 Kira' al-Ard | كراء الأرض | Renting land; Kira al-Ard; Land rent | Book 34 of al-Muwatta' (Yahya ibn Yahya's transmission) | sunnah.com/malik/34
 @muwatta-book-60 Da'wat al-Mazlum | دعوة المظلوم | Supplication of the unjustly wronged; Dua of the oppressed; Dawat al-mazlum | Book 60 of al-Muwatta' (Yahya ibn Yahya's transmission) | sunnah.com/malik/60
+
+
+=== hadith-abu-dawud-books
+prompt: Name a book (kitab) of Sunan Abi Dawud, the 43 books the collection is divided into
+ar: اذكر كتابًا من كتب سنن أبي داود (كتبه الثلاثة والأربعين)
+difficulty: hard
+source: Sunan Abi Dawud as numbered on sunnah.com/abudawud (43 books); each answer gives its book number there. Arabic titles as on sunnah.com, without the word كتاب.
+note: Book titles only, in Arabic or English; the smaller chapters (bab) inside each book are not counted. Sunnah.com splits the prayer into several books (prayer, travel, voluntary prayers, Ramadan, prostration of the Qur'an, witr): each counts.
+stopwords: kitab, book, of, the, al, كتاب
+answers:
+level: 1
+@abudawud-book-1 Al-Taharah | الطهارة | Purification; Purity; Taharah; Tahara | Book 1 of Sunan Abi Dawud | sunnah.com/abudawud/1
+@abudawud-book-2 Al-Salat | الصلاة | Prayer; Prayers; Salah; Salat | Book 2 of Sunan Abi Dawud | sunnah.com/abudawud/2
+@abudawud-book-9 Al-Zakat | الزكاة | Zakat; Zakah; Alms | Book 9 of Sunan Abi Dawud | sunnah.com/abudawud/9
+@abudawud-book-14 Al-Siyam | الصوم | Fasting; Siyam; Sawm | Book 14 of Sunan Abi Dawud (Arabic title on sunnah.com: كتاب الصوم) | sunnah.com/abudawud/14
+@abudawud-book-11 Al-Manasik | المناسك | Hajj; Pilgrimage; Rites of Hajj; Manasik; Manasik wa al-Hajj | Book 11 of Sunan Abi Dawud | sunnah.com/abudawud/11
+@abudawud-book-12 Al-Nikah | النكاح | Marriage; Nikah | Book 12 of Sunan Abi Dawud | sunnah.com/abudawud/12
+level: 2
+@abudawud-book-13 Al-Talaq | الطلاق | Divorce; Talaq | Book 13 of Sunan Abi Dawud | sunnah.com/abudawud/13
+@abudawud-book-15 Al-Jihad | الجهاد | Jihad | Book 15 of Sunan Abi Dawud | sunnah.com/abudawud/15
+@abudawud-book-21 Al-Jana'iz | الجنائز | Funerals; Janaiz; Janazah; Funeral | Book 21 of Sunan Abi Dawud | sunnah.com/abudawud/21
+@abudawud-book-23 Al-Buyu' | البيوع | Commercial transactions; Transactions; Sales; Buyu; Trade | Book 23 of Sunan Abi Dawud | sunnah.com/abudawud/23
+@abudawud-book-26 Al-'Ilm | العلم | Knowledge; Ilm | Book 26 of Sunan Abi Dawud | sunnah.com/abudawud/26
+@abudawud-book-42 Al-Sunnah | السنة | Sunnah; Model behaviour of the Prophet; Model behavior of the Prophet | Book 42 of Sunan Abi Dawud | sunnah.com/abudawud/42
+@abudawud-book-43 Al-Adab | الأدب | Manners; General behaviour; General behavior; Etiquette; Adab | Book 43 of Sunan Abi Dawud | sunnah.com/abudawud/43
+@abudawud-book-34 Al-Libas | اللباس | Clothing; Clothes; Dress; Libas | Book 34 of Sunan Abi Dawud | sunnah.com/abudawud/34
+@abudawud-book-29 Al-Tibb | الطب | Medicine; Tibb | Book 29 of Sunan Abi Dawud | sunnah.com/abudawud/29
+@abudawud-book-8 Al-Witr | الوتر | Witr; Witr prayer | Book 8 of Sunan Abi Dawud | sunnah.com/abudawud/8
+@abudawud-book-38 Al-Mahdi | المهدي | Mahdi; The Promised Deliverer; Imam Mahdi | Book 38 of Sunan Abi Dawud | sunnah.com/abudawud/38
+level: 3
+@abudawud-book-6 Shahr Ramadan | شهر رمضان | Ramadan; Month of Ramadan; Injunctions about Ramadan | Book 6 of Sunan Abi Dawud | sunnah.com/abudawud/6
+@abudawud-book-3 Al-Istisqa' | الاستسقاء | Prayer for rain; Rain; Istisqa | Book 3 of Sunan Abi Dawud | sunnah.com/abudawud/3
+@abudawud-book-18 Al-Wasaya | الوصايا | Wills; Wasaya; Wasiyyah; Bequests | Book 18 of Sunan Abi Dawud | sunnah.com/abudawud/18
+@abudawud-book-19 Al-Fara'id | الفرائض | Inheritance; Shares of inheritance; Faraid | Book 19 of Sunan Abi Dawud | sunnah.com/abudawud/19
+@abudawud-book-22 Al-Ayman wa al-Nudhur | الأيمان والنذور | Oaths and vows; Oaths; Vows; Nudhur; Ayman | Book 22 of Sunan Abi Dawud | sunnah.com/abudawud/22
+@abudawud-book-27 Al-Ashribah | الأشربة | Drinks; Ashribah; Beverages | Book 27 of Sunan Abi Dawud | sunnah.com/abudawud/27
+@abudawud-book-28 Al-At'imah | الأطعمة | Foods; Food; Atimah | Book 28 of Sunan Abi Dawud | sunnah.com/abudawud/28
+@abudawud-book-40 Al-Hudud | الحدود | Prescribed punishments; Legal punishments; Hudud | Book 40 of Sunan Abi Dawud | sunnah.com/abudawud/40
+@abudawud-book-41 Al-Diyat | الديات | Blood money; Blood-wit; Diyat; Diyah | Book 41 of Sunan Abi Dawud | sunnah.com/abudawud/41
+@abudawud-book-37 Al-Fitan wa al-Malahim | الفتن والملاحم | Trials; Tribulations; Fitan; Trials and fierce battles | Book 37 of Sunan Abi Dawud (not Book 39, al-Malahim alone) | sunnah.com/abudawud/37
+@abudawud-book-16 Al-Dahaya | الضحايا | Sacrifice; Sacrifices; Dahaya; Udhiyah; Qurbani; Adahi | Book 16 of Sunan Abi Dawud | sunnah.com/abudawud/16
+@abudawud-book-25 Al-Aqdiyah | الأقضية | The office of the judge; Judgements; Judgments; Aqdiyah | Book 25 of Sunan Abi Dawud | sunnah.com/abudawud/25
+@abudawud-book-31 Al-'Itq | العتق | Manumission of slaves; Freeing slaves; Emancipation; Itq | Book 31 of Sunan Abi Dawud | sunnah.com/abudawud/31
+level: 4
+@abudawud-book-4 Salat al-Safar | صلاة السفر | Prayer during journey; Prayer while travelling; Travel prayer; Salat al-Safar | Book 4 of Sunan Abi Dawud | sunnah.com/abudawud/4
+@abudawud-book-5 Al-Tatawwu' | التطوع | Voluntary prayers; Tatawwu; Supererogatory prayers | Book 5 of Sunan Abi Dawud | sunnah.com/abudawud/5
+@abudawud-book-7 Sujud al-Qur'an | سجود القرآن | Prostration while reciting the Qur'an; Prostration of recitation; Sujud al-Tilawah; Sujud al-Quran | Book 7 of Sunan Abi Dawud | sunnah.com/abudawud/7
+@abudawud-book-10 Al-Luqatah | اللقطة | Lost and found items; Lost property; Luqatah; Luqata | Book 10 of Sunan Abi Dawud | sunnah.com/abudawud/10
+@abudawud-book-17 Al-Sayd | الصيد | Game; Hunting; Sayd | Book 17 of Sunan Abi Dawud | sunnah.com/abudawud/17
+@abudawud-book-24 Al-Ijarah | الإجارة | Wages; Hiring; Ijarah; Ijara | Book 24 of Sunan Abi Dawud | sunnah.com/abudawud/24
+@abudawud-book-20 Al-Kharaj wa al-Imarah wa al-Fay' | الخراج والإمارة والفيء | Tribute, spoils and rulership; Kharaj; Imarah; Fay; Rulership | Book 20 of Sunan Abi Dawud | sunnah.com/abudawud/20
+@abudawud-book-39 Al-Malahim | الملاحم | Battles; Great battles; Malahim | Book 39 of Sunan Abi Dawud (not Book 37, al-Fitan wa al-Malahim) | sunnah.com/abudawud/39
+@abudawud-book-36 Al-Khatam | الخاتم | Signet rings; Signet-rings; Rings; Khatam | Book 36 of Sunan Abi Dawud | sunnah.com/abudawud/36
+level: 5
+@abudawud-book-35 Al-Tarajjul | الترجل | Combing the hair; Hair grooming; Tarajjul | Book 35 of Sunan Abi Dawud | sunnah.com/abudawud/35
+@abudawud-book-30 Al-Kahanah wa al-Tatayyur | الكهانة والتطير | Divination and omens; Divination; Omens; Kahanah; Tatayyur | Book 30 of Sunan Abi Dawud | sunnah.com/abudawud/30
+@abudawud-book-33 Al-Hammam | الحمام | Hot baths; Bathhouse; Public baths; Hammam | Book 33 of Sunan Abi Dawud | sunnah.com/abudawud/33
+level: 6
+@abudawud-book-32 Al-Huruf wa al-Qira'at | الحروف والقراءات | Dialects and readings of the Qur'an; Huruf; Qiraat; Readings of the Qur'an | Book 32 of Sunan Abi Dawud | sunnah.com/abudawud/32
+near:
+Al-Marasil | A separate book by Abu Dawud (hadith with the Companion missing), not a book of the Sunan. | Marasil; Kitab al-Marasil
+
+=== hadith-tirmidhi-books
+prompt: Name a book (kitab) of Jami' al-Tirmidhi, the 49 books the collection is divided into
+ar: اذكر كتابًا من كتب جامع الترمذي (كتبه التسعة والأربعين)
+difficulty: hard
+source: Jami' al-Tirmidhi as numbered on sunnah.com/tirmidhi (49 books); each answer gives its book number there. Arabic titles as on sunnah.com, without the words كتاب or أبواب and the closing words عن رسول الله صلى الله عليه وسلم.
+note: Book titles only, in Arabic or English; the smaller chapters (bab) inside each book are not counted.
+stopwords: kitab, book, books, chapters, of, on, the, al, كتاب, أبواب
+answers:
+level: 1
+@tirmidhi-book-1 Al-Taharah | الطهارة | Purification; Purity; Taharah; Tahara | Book 1 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/1
+@tirmidhi-book-2 Al-Salat | الصلاة | Prayer; Prayers; Salah; Salat | Book 2 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/2
+@tirmidhi-book-7 Al-Zakat | الزكاة | Zakat; Zakah; Alms | Book 7 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/7
+@tirmidhi-book-8 Al-Sawm | الصوم | Fasting; Sawm; Siyam | Book 8 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/8
+@tirmidhi-book-9 Al-Hajj | الحج | Hajj; Pilgrimage | Book 9 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/9
+@tirmidhi-book-11 Al-Nikah | النكاح | Marriage; Nikah | Book 11 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/11
+level: 2
+@tirmidhi-book-3 Al-Witr | الوتر | Witr; Witr prayer | Book 3 of Jami' al-Tirmidhi (Abwab al-Witr) | sunnah.com/tirmidhi/3
+@tirmidhi-book-4 Al-Jumu'ah | الجمعة | Friday; Friday prayer; Day of Friday; Jumuah; Jumua | Book 4 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/4
+@tirmidhi-book-5 Al-'Idayn | العيدين | Two Eids; Eids; Eid prayer; Idayn | Book 5 of Jami' al-Tirmidhi (Abwab al-'Idayn) | sunnah.com/tirmidhi/5
+@tirmidhi-book-10 Al-Jana'iz | الجنائز | Funerals; Janaiz; Janazah; Funeral | Book 10 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/10
+@tirmidhi-book-13 Al-Talaq wa al-Li'an | الطلاق واللعان | Divorce; Talaq; Divorce and Li'an; Li'an; Lian | Book 13 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/13
+@tirmidhi-book-14 Al-Buyu' | البيوع | Business; Sales; Transactions; Buyu; Trade | Book 14 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/14
+@tirmidhi-book-23 Al-Jihad | الجهاد | Jihad | Book 23 of Jami' al-Tirmidhi (Book 22 is the virtues of jihad, Book 21 the expeditions) | sunnah.com/tirmidhi/23
+@tirmidhi-book-40 Al-Iman | الإيمان | Faith; Belief; Iman; Eemaan | Book 40 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/40
+@tirmidhi-book-41 Al-'Ilm | العلم | Knowledge; Ilm | Book 41 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/41
+@tirmidhi-book-43 Al-Adab | الأدب | Manners; Etiquette; Adab | Book 43 of Jami' al-Tirmidhi (Book 42 is seeking permission and manners) | sunnah.com/tirmidhi/43
+@tirmidhi-book-47 Tafsir al-Qur'an | تفسير القرآن | Tafsir; Commentary on the Qur'an; Tafseer | Book 47 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/47
+@tirmidhi-book-48 Al-Da'awat | الدعوات | Supplication; Supplications; Invocations; Dua; Daawat | Book 48 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/48
+@tirmidhi-book-49 Al-Manaqib | المناقب | Virtues; Merits; Manaqib | Book 49 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/49
+@tirmidhi-book-33 Al-Fitan | الفتن | Tribulations; Trials; Fitan | Book 33 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/33
+@tirmidhi-book-24 Al-Libas | اللباس | Clothing; Clothes; Dress; Libas | Book 24 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/24
+@tirmidhi-book-28 Al-Tibb | الطب | Medicine; Tibb | Book 28 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/28
+@tirmidhi-book-38 Sifat al-Jannah | صفة الجنة | Paradise; Jannah; Description of Paradise | Book 38 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/38
+level: 3
+@tirmidhi-book-6 Al-Safar | السفر | Travelling; Traveling; Travel; Safar | Book 6 of Jami' al-Tirmidhi (Abwab al-Safar) | sunnah.com/tirmidhi/6
+@tirmidhi-book-12 Al-Rada' | الرضاع | Suckling; Breastfeeding; Rada; Rida'ah | Book 12 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/12
+@tirmidhi-book-15 Al-Ahkam | الأحكام | Judgements; Judgments; Rulings; Ahkam | Book 15 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/15
+@tirmidhi-book-16 Al-Diyat | الديات | Blood money; Diyat; Diyah | Book 16 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/16
+@tirmidhi-book-17 Al-Hudud | الحدود | Legal punishments; Prescribed punishments; Hudud | Book 17 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/17
+@tirmidhi-book-19 Al-Adahi | الأضاحي | Sacrifices; Adahi; Udhiyah; Qurbani | Book 19 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/19
+@tirmidhi-book-20 Al-Nudhur wa al-Ayman | النذور والأيمان | Vows and oaths; Oaths; Vows; Nudhur; Ayman | Book 20 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/20
+@tirmidhi-book-25 Al-At'imah | الأطعمة | Food; Foods; Atimah | Book 25 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/25
+@tirmidhi-book-26 Al-Ashribah | الأشربة | Drinks; Ashribah; Beverages | Book 26 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/26
+@tirmidhi-book-27 Al-Birr wa al-Silah | البر والصلة | Righteousness and maintaining ties of kinship; Birr; Silah; Joining ties of kinship | Book 27 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/27
+@tirmidhi-book-29 Al-Fara'id | الفرائض | Inheritance; Faraid | Book 29 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/29
+@tirmidhi-book-30 Al-Wasaya | الوصايا | Wills; Wills and testament; Wasaya; Wasiyyah | Book 30 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/30
+@tirmidhi-book-32 Al-Qadar | القدر | Destiny; Decree; Divine decree; Qadar; Predestination | Book 32 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/32
+@tirmidhi-book-34 Al-Ru'ya | الرؤيا | Dreams; Ru'ya; Ruya; Visions | Book 34 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/34
+@tirmidhi-book-36 Al-Zuhd | الزهد | Zuhd; Asceticism; Abstinence | Book 36 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/36
+@tirmidhi-book-39 Sifat Jahannam | صفة جهنم | Hellfire; Hell; Jahannam; Description of Hellfire | Book 39 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/39
+@tirmidhi-book-45 Thawab al-Qur'an | ثواب القرآن | Virtues of the Qur'an; Reward of the Qur'an; Fadail al-Quran; Thawab al-Quran | Book 45 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/45
+@tirmidhi-book-22 Fada'il al-Jihad | فضائل الجهاد | Virtues of jihad; Merits of jihad; Fadail al-Jihad | Book 22 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/22
+level: 4
+@tirmidhi-book-18 Al-Sayd wa al-Dhaba'ih | الصيد والذبائح | Hunting; Slaughtering; Hunting and slaughtering; Sayd; Dhabaih | Book 18 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/18
+@tirmidhi-book-21 Al-Siyar | السير | Military expeditions; Expeditions; Siyar | Book 21 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/21
+@tirmidhi-book-35 Al-Shahadat | الشهادات | Witnesses; Testimony; Shahadat | Book 35 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/35
+@tirmidhi-book-37 Sifat al-Qiyamah wa al-Raqa'iq wa al-Wara' | صفة القيامة والرقائق والورع | Day of Judgement; Day of Judgment; Description of the Day of Judgement; Qiyamah; Raqaiq; Riqaq; Wara | Book 37 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/37
+@tirmidhi-book-42 Al-Isti'dhan wa al-Adab | الاستئذان والآداب | Seeking permission; Asking permission; Istidhan; Isti'dhan | Book 42 of Jami' al-Tirmidhi (Book 43 is al-Adab alone) | sunnah.com/tirmidhi/42
+level: 5
+@tirmidhi-book-44 Al-Amthal | الأمثال | Parables; Amthal; Examples; Similitudes | Book 44 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/44
+@tirmidhi-book-46 Al-Qira'at | القراءات | Recitation; Readings; Qiraat; Recitations of the Qur'an | Book 46 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/46
+level: 6
+@tirmidhi-book-31 Al-Wala' wa al-Hibah | الولاء والهبة | Wala' and gifts; Wala; Gifts; Hibah | Book 31 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/31
+near:
+Al-Shama'il al-Muhammadiyyah | A separate book by al-Tirmidhi on the Prophet's description, not a book of the Jami'. | Shamail; Shama'il; Shamail Muhammadiyyah
+
+=== hadith-nasai-books
+prompt: Name a book (kitab) of Sunan al-Nasa'i
+ar: اذكر كتابًا من كتب سنن النسائي
+difficulty: hard
+source: Sunan al-Nasa'i (al-Sunan al-Sughra, al-Mujtaba) as numbered on sunnah.com/nasai (books 1 to 51, with the Book of Agriculture as 35b); each answer gives its book number there. Arabic titles as on sunnah.com, without the word كتاب.
+note: Book titles only, in Arabic or English; the smaller chapters (bab) inside each book are not counted. Al-'Umra and al-Ruqba (books 33 and 34) are kinds of life grant of property, not the 'umrah pilgrimage.
+stopwords: kitab, book, of, the, al, كتاب
+answers:
+level: 1
+@nasai-book-1 Al-Taharah | الطهارة | Purification; Purity; Taharah; Tahara | Book 1 of Sunan al-Nasa'i | sunnah.com/nasai/1
+@nasai-book-5 Al-Salah | الصلاة | Prayer; Prayers; Salah; Salat | Book 5 of Sunan al-Nasa'i | sunnah.com/nasai/5
+@nasai-book-22 Al-Siyam | الصيام | Fasting; Siyam; Sawm | Book 22 of Sunan al-Nasa'i | sunnah.com/nasai/22
+@nasai-book-23 Al-Zakah | الزكاة | Zakat; Zakah; Alms | Book 23 of Sunan al-Nasa'i | sunnah.com/nasai/23
+@nasai-book-24 Manasik al-Hajj | مناسك الحج | Hajj; Pilgrimage; Rites of Hajj; Manasik | Book 24 of Sunan al-Nasa'i | sunnah.com/nasai/24
+@nasai-book-26 Al-Nikah | النكاح | Marriage; Nikah | Book 26 of Sunan al-Nasa'i | sunnah.com/nasai/26
+level: 2
+@nasai-book-3 Al-Hayd wa al-Istihadah | الحيض والاستحاضة | Menstruation; Hayd; Haid; Istihadah; Menstruation and istihadah | Book 3 of Sunan al-Nasa'i | sunnah.com/nasai/3
+@nasai-book-4 Al-Ghusl wa al-Tayammum | الغسل والتيمم | Ghusl; Tayammum; Bathing; Ghusl and tayammum; Dry ablution | Book 4 of Sunan al-Nasa'i | sunnah.com/nasai/4
+@nasai-book-7 Al-Adhan | الأذان | Call to prayer; Adhan; Adhaan; Azan | Book 7 of Sunan al-Nasa'i | sunnah.com/nasai/7
+@nasai-book-8 Al-Masajid | المساجد | Mosques; Masjids; Masajid | Book 8 of Sunan al-Nasa'i | sunnah.com/nasai/8
+@nasai-book-14 Al-Jumu'ah | الجمعة | Friday; Friday prayer; Jumuah; Jumua | Book 14 of Sunan al-Nasa'i | sunnah.com/nasai/14
+@nasai-book-21 Al-Jana'iz | الجنائز | Funerals; Janaiz; Janazah; Funeral | Book 21 of Sunan al-Nasa'i | sunnah.com/nasai/21
+@nasai-book-25 Al-Jihad | الجهاد | Jihad | Book 25 of Sunan al-Nasa'i | sunnah.com/nasai/25
+@nasai-book-27 Al-Talaq | الطلاق | Divorce; Talaq | Book 27 of Sunan al-Nasa'i | sunnah.com/nasai/27
+@nasai-book-44 Al-Buyu' | البيوع | Financial transactions; Transactions; Sales; Buyu; Trade | Book 44 of Sunan al-Nasa'i | sunnah.com/nasai/44
+@nasai-book-47 Al-Iman wa Shara'i'uh | الإيمان وشرائعه | Faith; Belief; Iman; Faith and its signs | Book 47 of Sunan al-Nasa'i | sunnah.com/nasai/47
+@nasai-book-16 Al-Kusuf | الكسوف | Eclipses; Eclipse; Eclipse prayer; Kusuf | Book 16 of Sunan al-Nasa'i | sunnah.com/nasai/16
+level: 3
+@nasai-book-6 Al-Mawaqit | المواقيت | Times of prayer; Prayer times; Mawaqit | Book 6 of Sunan al-Nasa'i | sunnah.com/nasai/6
+@nasai-book-9 Al-Qiblah | القبلة | Qiblah; Qibla; Direction of prayer | Book 9 of Sunan al-Nasa'i | sunnah.com/nasai/9
+@nasai-book-10 Al-Imamah | الإمامة | Leading the prayer; Imamah; Imama | Book 10 of Sunan al-Nasa'i | sunnah.com/nasai/10
+@nasai-book-13 Al-Sahw | السهو | Forgetfulness in prayer; Sahw; Forgetfulness | Book 13 of Sunan al-Nasa'i | sunnah.com/nasai/13
+@nasai-book-15 Taqsir al-Salah fi al-Safar | تقصير الصلاة في السفر | Shortening the prayer; Shortening the prayer when travelling; Taqsir; Qasr | Book 15 of Sunan al-Nasa'i | sunnah.com/nasai/15
+@nasai-book-17 Al-Istisqa' | الاستسقاء | Praying for rain; Prayer for rain; Rain; Istisqa | Book 17 of Sunan al-Nasa'i | sunnah.com/nasai/17
+@nasai-book-18 Salat al-Khawf | صلاة الخوف | Fear prayer; Prayer of fear; Khawf | Book 18 of Sunan al-Nasa'i | sunnah.com/nasai/18
+@nasai-book-19 Salat al-'Idayn | صلاة العيدين | Two Eids; Eids; Eid prayer; Prayer for the two Eids; Idayn | Book 19 of Sunan al-Nasa'i | sunnah.com/nasai/19
+@nasai-book-20 Qiyam al-Layl wa Tatawwu' al-Nahar | قيام الليل وتطوع النهار | Night prayer; Qiyam al-Layl; Qiyam al-Lail; Voluntary prayers; Tahajjud | Book 20 of Sunan al-Nasa'i | sunnah.com/nasai/20
+@nasai-book-30 Al-Wasaya | الوصايا | Wills; Wasaya; Wasiyyah; Bequests | Book 30 of Sunan al-Nasa'i | sunnah.com/nasai/30
+@nasai-book-32 Al-Hibah | الهبة | Gifts; Hibah; Hiba | Book 32 of Sunan al-Nasa'i (Book 31, al-Nahl, is presents) | sunnah.com/nasai/32
+@nasai-book-35 Al-Ayman wa al-Nudhur | الأيمان والنذور | Oaths and vows; Oaths; Vows; Nudhur; Ayman | Book 35 of Sunan al-Nasa'i | sunnah.com/nasai/35
+@nasai-book-40 Al-'Aqiqah | العقيقة | Aqiqah; Aqiqa; Sacrifice on the birth of a child | Book 40 of Sunan al-Nasa'i | sunnah.com/nasai/40
+@nasai-book-42 Al-Sayd wa al-Dhaba'ih | الصيد والذبائح | Hunting and slaughtering; Hunting; Slaughtering; Sayd; Dhabaih | Book 42 of Sunan al-Nasa'i | sunnah.com/nasai/42
+@nasai-book-43 Al-Dahaya | الضحايا | Sacrifices; Dahaya; Udhiyah; Qurbani; Adahi | Book 43 of Sunan al-Nasa'i | sunnah.com/nasai/43
+@nasai-book-46 Qat' al-Sariq | قطع السارق | Cutting off the hand of the thief; Theft; Thieves; Qat al-Sariq | Book 46 of Sunan al-Nasa'i | sunnah.com/nasai/46
+@nasai-book-48 Al-Zinah | الزينة | Adornment; Zinah; Zina'ah; Beautification | Book 48 of Sunan al-Nasa'i (Arabic title on sunnah.com: كتاب الزينة من السنن) | sunnah.com/nasai/48
+@nasai-book-50 Al-Isti'adhah | الاستعاذة | Seeking refuge; Seeking refuge with Allah; Istiadhah; Isti'adha | Book 50 of Sunan al-Nasa'i | sunnah.com/nasai/50
+@nasai-book-51 Al-Ashribah | الأشربة | Drinks; Ashribah; Beverages | Book 51 of Sunan al-Nasa'i | sunnah.com/nasai/51
+@nasai-book-39 Al-Bay'ah | البيعة | Pledge of allegiance; Allegiance; Bay'ah; Bayah | Book 39 of Sunan al-Nasa'i | sunnah.com/nasai/39
+level: 4
+@nasai-book-2 Al-Miyah | المياه | Water; Waters; Miyah | Book 2 of Sunan al-Nasa'i | sunnah.com/nasai/2
+@nasai-book-11 Al-Iftitah | الافتتاح | Commencement of the prayer; Opening the prayer; Iftitah | Book 11 of Sunan al-Nasa'i | sunnah.com/nasai/11
+@nasai-book-12 Al-Tatbiq | التطبيق | Tatbiq; Clasping one's hands together; Clasping the hands | Book 12 of Sunan al-Nasa'i | sunnah.com/nasai/12
+@nasai-book-28 Al-Khayl | الخيل | Horses; Horses, races and shooting; Khayl; Horse racing | Book 28 of Sunan al-Nasa'i | sunnah.com/nasai/28
+@nasai-book-36 'Ishrat al-Nisa' | عشرة النساء | Kind treatment of women; Treatment of women; Ishrat al-Nisa | Book 36 of Sunan al-Nasa'i | sunnah.com/nasai/36
+@nasai-book-37 Tahrim al-Dam | تحريم الدم | Prohibition of bloodshed; Fighting; Tahrim al-Dam | Book 37 of Sunan al-Nasa'i | sunnah.com/nasai/37
+@nasai-book-38 Qasm al-Fay' | قسم الفيء | Distribution of al-fay'; Distribution of the spoils; Fay; Qasm al-Fay | Book 38 of Sunan al-Nasa'i | sunnah.com/nasai/38
+@nasai-book-45 Al-Qasamah | القسامة | Qasamah; Qasama; Retaliation; Qisas; Blood money; Diyat | Book 45 of Sunan al-Nasa'i: oaths of qasamah, retaliation and blood money | sunnah.com/nasai/45
+@nasai-book-49 Adab al-Qudah | آداب القضاة | Etiquette of judges; Manners of judges; Judges; Adab al-Qudat; Adab al-Qudah | Book 49 of Sunan al-Nasa'i | sunnah.com/nasai/49
+@nasai-book-35b Al-Muzara'ah | المزارعة | Agriculture; Muzaraah; Sharecropping | Book 35b of Sunan al-Nasa'i | sunnah.com/nasai/35b
+level: 5
+@nasai-book-29 Al-Ahbas | الإحباس | Endowments; Endowment; Ahbas; Waqf; Awqaf | Book 29 of Sunan al-Nasa'i | sunnah.com/nasai/29
+@nasai-book-31 Al-Nahl | النحل | Presents; Nahl | Book 31 of Sunan al-Nasa'i (Book 32 is al-Hibah) | sunnah.com/nasai/31
+@nasai-book-41 Al-Fara' wa al-'Atirah | الفرع والعتيرة | Fara' and 'Atirah; Fara; Atirah; Farah and Atirah | Book 41 of Sunan al-Nasa'i | sunnah.com/nasai/41
+level: 6
+@nasai-book-33 Al-Ruqba | الرقبى | Ruqba; Ruqbah; Ruqba life grant | Book 33 of Sunan al-Nasa'i: a grant of property that goes to whichever of the two outlives the other | sunnah.com/nasai/33
+@nasai-book-34 Life grants (al-'Umra) | العمرى | Al-Umra life grant; Umra life grant; Life grant; Life grants; Life tenancy | Book 34 of Sunan al-Nasa'i: al-'Umra (العمرى), a grant of property for a person's lifetime. Not the 'umrah pilgrimage, so a bare "Umra" is not taken as this answer. | sunnah.com/nasai/34
+near:
+'Amal al-Yawm wa al-Laylah | A book by al-Nasa'i (also part of his al-Sunan al-Kubra), not a book of the Sunan al-Sughra. | Amal al-Yawm wa al-Laylah; Amal al-Yawm wal-Laylah
+Al-'Umrah (the pilgrimage) | The 'umrah pilgrimage falls under the Book of Hajj (Manasik al-Hajj, Book 24). Book 34, al-'Umra, is about life grants of property. | Umrah; Umra; Omra; Minor pilgrimage
+
+=== hadith-ibn-majah-books
+prompt: Name a book (kitab) of Sunan Ibn Majah, the Introduction and the 37 books after it
+ar: اذكر كتابًا من كتب سنن ابن ماجه (المقدمة والكتب السبعة والثلاثين)
+difficulty: hard
+source: Sunan Ibn Majah as numbered on sunnah.com/ibnmajah (Introduction and 37 books); each answer gives its book number there. Arabic titles as on sunnah.com, without the word كتاب.
+note: Book titles only, in Arabic or English; the smaller chapters (bab) inside each book are not counted.
+stopwords: kitab, book, chapters, of, on, the, al, كتاب
+answers:
+level: 1
+@ibnmajah-book-1 Al-Taharah wa Sunanuha | الطهارة وسننها | Purification; Purity; Taharah; Tahara; Purification and its Sunnah | Book 1 of Sunan Ibn Majah | sunnah.com/ibnmajah/1
+@ibnmajah-book-2 Al-Salah | الصلاة | Prayer; Prayers; Salah; Salat | Book 2 of Sunan Ibn Majah (Book 5 is establishing the prayer) | sunnah.com/ibnmajah/2
+@ibnmajah-book-7 Al-Siyam | الصيام | Fasting; Siyam; Sawm | Book 7 of Sunan Ibn Majah | sunnah.com/ibnmajah/7
+@ibnmajah-book-8 Al-Zakat | الزكاة | Zakat; Zakah; Alms | Book 8 of Sunan Ibn Majah (Book 15 is al-Sadaqat, charity) | sunnah.com/ibnmajah/8
+@ibnmajah-book-9 Al-Nikah | النكاح | Marriage; Nikah | Book 9 of Sunan Ibn Majah | sunnah.com/ibnmajah/9
+@ibnmajah-book-25 Al-Manasik | المناسك | Hajj; Pilgrimage; Hajj rituals; Rites of Hajj; Manasik | Book 25 of Sunan Ibn Majah | sunnah.com/ibnmajah/25
+level: 2
+@ibnmajah-book-0 Al-Muqaddimah | المقدمة | Introduction; Muqaddimah; The Book of the Sunnah; Sunnah | The Introduction, before Book 1 of Sunan Ibn Majah; sunnah.com titles it in English "The Book of the Sunnah" | sunnah.com/ibnmajah/introduction
+@ibnmajah-book-3 Al-Adhan wa al-Sunnah fiha | الأذان والسنة فيها | Call to prayer; Adhan; Adhaan; Azan | Book 3 of Sunan Ibn Majah | sunnah.com/ibnmajah/3
+@ibnmajah-book-4 Al-Masajid wa al-Jama'at | المساجد والجماعات | Mosques; Masajid; Mosques and congregations; Congregations | Book 4 of Sunan Ibn Majah | sunnah.com/ibnmajah/4
+@ibnmajah-book-6 Al-Jana'iz | الجنائز | Funerals; Janaiz; Janazah; Funeral | Book 6 of Sunan Ibn Majah | sunnah.com/ibnmajah/6
+@ibnmajah-book-10 Al-Talaq | الطلاق | Divorce; Talaq | Book 10 of Sunan Ibn Majah | sunnah.com/ibnmajah/10
+@ibnmajah-book-12 Al-Tijarat | التجارات | Business transactions; Business; Trade; Tijarat; Commerce | Book 12 of Sunan Ibn Majah | sunnah.com/ibnmajah/12
+@ibnmajah-book-24 Al-Jihad | الجهاد | Jihad | Book 24 of Sunan Ibn Majah | sunnah.com/ibnmajah/24
+@ibnmajah-book-32 Al-Libas | اللباس | Dress; Clothing; Clothes; Libas | Book 32 of Sunan Ibn Majah | sunnah.com/ibnmajah/32
+@ibnmajah-book-33 Al-Adab | الأدب | Etiquette; Manners; Adab | Book 33 of Sunan Ibn Majah | sunnah.com/ibnmajah/33
+@ibnmajah-book-34 Al-Du'a' | الدعاء | Supplication; Supplications; Dua; Du'a | Book 34 of Sunan Ibn Majah | sunnah.com/ibnmajah/34
+@ibnmajah-book-36 Al-Fitan | الفتن | Tribulations; Trials; Fitan | Book 36 of Sunan Ibn Majah | sunnah.com/ibnmajah/36
+@ibnmajah-book-37 Al-Zuhd | الزهد | Zuhd; Asceticism | Book 37 of Sunan Ibn Majah | sunnah.com/ibnmajah/37
+@ibnmajah-book-31 Al-Tibb | الطب | Medicine; Tibb | Book 31 of Sunan Ibn Majah | sunnah.com/ibnmajah/31
+@ibnmajah-book-29 Al-At'imah | الأطعمة | Food; Foods; Atimah | Book 29 of Sunan Ibn Majah | sunnah.com/ibnmajah/29
+level: 3
+@ibnmajah-book-5 Iqamat al-Salah wa al-Sunnah fiha | إقامة الصلاة والسنة فيها | Establishing the prayer; Iqamat al-Salah; Iqamah of the prayer | Book 5 of Sunan Ibn Majah (Book 2 is al-Salah) | sunnah.com/ibnmajah/5
+@ibnmajah-book-13 Al-Ahkam | الأحكام | Rulings; Judgements; Judgments; Ahkam | Book 13 of Sunan Ibn Majah | sunnah.com/ibnmajah/13
+@ibnmajah-book-14 Al-Hibat | الهبات | Gifts; Hibat; Hibah | Book 14 of Sunan Ibn Majah | sunnah.com/ibnmajah/14
+@ibnmajah-book-15 Al-Sadaqat | الصدقات | Charity; Charities; Sadaqat; Sadaqah | Book 15 of Sunan Ibn Majah (Book 8 is al-Zakat) | sunnah.com/ibnmajah/15
+@ibnmajah-book-19 Al-'Itq | العتق | Manumission of slaves; Manumission; Freeing slaves; Emancipation; Itq | Book 19 of Sunan Ibn Majah | sunnah.com/ibnmajah/19
+@ibnmajah-book-20 Al-Hudud | الحدود | Legal punishments; Prescribed punishments; Hudud | Book 20 of Sunan Ibn Majah | sunnah.com/ibnmajah/20
+@ibnmajah-book-21 Al-Diyat | الديات | Blood money; Diyat; Diyah | Book 21 of Sunan Ibn Majah | sunnah.com/ibnmajah/21
+@ibnmajah-book-22 Al-Wasaya | الوصايا | Wills; Wasaya; Wasiyyah; Bequests | Book 22 of Sunan Ibn Majah | sunnah.com/ibnmajah/22
+@ibnmajah-book-23 Al-Fara'id | الفرائض | Inheritance; Shares of inheritance; Faraid | Book 23 of Sunan Ibn Majah | sunnah.com/ibnmajah/23
+@ibnmajah-book-26 Al-Adahi | الأضاحي | Sacrifices; Adahi; Udhiyah; Qurbani | Book 26 of Sunan Ibn Majah | sunnah.com/ibnmajah/26
+@ibnmajah-book-27 Al-Dhaba'ih | الذبائح | Slaughtering; Slaughter; Dhabaih | Book 27 of Sunan Ibn Majah (Book 28 is hunting) | sunnah.com/ibnmajah/27
+@ibnmajah-book-30 Al-Ashribah | الأشربة | Drinks; Ashribah; Beverages | Book 30 of Sunan Ibn Majah | sunnah.com/ibnmajah/30
+@ibnmajah-book-35 Ta'bir al-Ru'ya | تعبير الرؤيا | Interpretation of dreams; Dreams; Tabir; Ta'bir al-Ru'ya | Book 35 of Sunan Ibn Majah | sunnah.com/ibnmajah/35
+level: 4
+@ibnmajah-book-11 Al-Kaffarat | الكفارات | Expiation; Expiations; Kaffarat; Kaffarah | Book 11 of Sunan Ibn Majah | sunnah.com/ibnmajah/11
+@ibnmajah-book-18 Al-Luqatah | اللقطة | Lost property; Lost and found; Luqatah; Luqata | Book 18 of Sunan Ibn Majah | sunnah.com/ibnmajah/18
+@ibnmajah-book-28 Al-Sayd | الصيد | Hunting; Game; Sayd | Book 28 of Sunan Ibn Majah (Book 27 is slaughtering) | sunnah.com/ibnmajah/28
+level: 5
+@ibnmajah-book-16 Al-Ruhun | الرهون | Pawning; Pledges; Mortgages; Ruhun; Rahn | Book 16 of Sunan Ibn Majah | sunnah.com/ibnmajah/16
+level: 6
+@ibnmajah-book-17 Al-Shuf'ah | الشفعة | Pre-emption; Preemption; Shufah; Shuf'a | Book 17 of Sunan Ibn Majah | sunnah.com/ibnmajah/17
+
+=== hadith-bukhari-teachers
+prompt: Name a teacher (shaykh) from whom al-Bukhari narrates directly in his Sahih
+ar: اذكر شيخًا من شيوخ البخاري الذين روى عنهم مباشرة في صحيحه
+difficulty: hard
+source: Sahih al-Bukhari as numbered on sunnah.com: each answer names a hadith whose chain begins with this shaykh, the first name after al-Bukhari's own "haddathana" (he told us). Where the chain gives only part of the name, the identification follows the narrator pages of sunnah.com and en.tohed.com and Ibn Hajar's Fath al-Bari.
+note: Only the men al-Bukhari heard from himself and names first in a chain of the Sahih count, not the earlier narrators further up the chain.
+stopwords: imam, shaykh, al, الإمام, الشيخ
+answers:
+level: 1
+Al-Humaydi | الحميدي عبد الله بن الزبير | Humaydi; Humaidi; Al-Humaidi; Abdullah ibn al-Zubayr al-Humaydi; Abu Bakr al-Humaydi | The first shaykh of the Sahih: hadith 1 opens "haddathana al-Humaydi 'Abdullah ibn al-Zubayr" | sunnah.com/bukhari:1
+? Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad ibn Muhammad ibn Hanbal; Ibn Hanbal | Al-Bukhari names him directly only rarely: in hadith 5879 he writes "wa zadani Ahmad" (and Ahmad added for me) from al-Ansari, and en.tohed.com links that Ahmad to Ibn Hanbal; in hadith 4473 he narrates from him through Ahmad ibn al-Hasan. A reviewer should confirm in Fath al-Bari that the Ahmad of 5879 is Ibn Hanbal. | sunnah.com/bukhari:5879 (read on en.tohed.com/hadith/rawi/488/bukhari)
+'Ali ibn al-Madini | علي بن المديني | Ibn al-Madini; Ali ibn al-Madini; Ali ibn Abdullah al-Madini; Ali ibn Abd Allah ibn Jafar al-Madini; Ibn al-Madeeni | Named in the Sahih as "'Ali ibn 'Abdullah" or "'Ali" | sunnah.com/bukhari:113 (حدثنا علي بن عبد الله)
+level: 2
+Ishaq ibn Rahawayh | إسحاق بن راهويه | Ibn Rahawayh; Ishaq ibn Rahwayh; Ishaq ibn Rahuyah; Ishaq ibn Ibrahim al-Hanzali; Ishaq al-Hanzali | Named in the Sahih as "Ishaq ibn Ibrahim al-Hanzali" | sunnah.com/bukhari:135 (حدثنا إسحاق بن إبراهيم الحنظلي)
+Yahya ibn Ma'in | يحيى بن معين | Ibn Ma'in; Ibn Main; Yahya ibn Main | Al-Bukhari narrates from him directly once, together with Sadaqah ("haddathani Yahya ibn Ma'in wa Sadaqah"), and elsewhere through other shaykhs (hadith 3857, 4665) | sunnah.com/bukhari:3751 (read on en.tohed.com/hadith/rawi/8341/bukhari)
+Abu Bakr ibn Abi Shaybah | أبو بكر بن أبي شيبة | Abdullah ibn Abi Shaybah; Abdullah ibn Muhammad ibn Abi Shaybah; Abu Bakr ibn Abi Shaiba | Author of the Musannaf; named in the Sahih as "'Abdullah ibn Abi Shaybah" (not his brother 'Uthman) | sunnah.com/bukhari:1216 (read on en.tohed.com/hadith/rawi/5049/bukhari)
+Qutaybah ibn Sa'id | قتيبة بن سعيد | Qutaybah; Qutaiba; Qutaiba ibn Said; Qutayba ibn Sa'id al-Thaqafi; Abu Raja' Qutaybah | | sunnah.com/bukhari:133 (حدثنا قتيبة بن سعيد)
+'Abdullah ibn Yusuf al-Tinnisi | عبد الله بن يوسف التنيسي | Abdullah ibn Yusuf; Abdullah bin Yusuf; Al-Tinnisi; Tinnisi | | sunnah.com/bukhari:2 (حدثنا عبد الله بن يوسف)
+Yahya ibn Bukayr | يحيى بن بكير | Ibn Bukayr; Yahya ibn Bukair; Yahya bin Bukair; Yahya ibn Abdullah ibn Bukayr | | sunnah.com/bukhari:3 (حدثنا يحيى بن بكير)
+Makki ibn Ibrahim | مكي بن إبراهيم | Makki; Al-Makki ibn Ibrahim; Makki ibn Ibrahim al-Balkhi | Several of al-Bukhari's chains with only three narrators up to the Prophet (thulathiyyat) are through him | sunnah.com/bukhari:109 (حدثنا مكي بن إبراهيم)
+Abu Nu'aym al-Fadl ibn Dukayn | أبو نعيم الفضل بن دكين | Abu Nuaym; Abu Nuaim; Al-Fadl ibn Dukayn; Fadl ibn Dukain | | sunnah.com/bukhari:112 (حدثنا أبو نعيم الفضل بن دكين)
+level: 3
+Muhammad ibn Bashshar | محمد بن بشار بندار | Bundar; Bundaar; Bindar; Muhammad ibn Bashar | | sunnah.com/bukhari:69 (حدثنا محمد بن بشار)
+Muhammad ibn al-Muthanna | محمد بن المثنى | Ibn al-Muthanna; Muhammad ibn Muthanna; Abu Musa al-Anazi; Abu Musa al-Zaman | | sunnah.com/bukhari:16 (حدثنا محمد بن المثنى)
+Musaddad | مسدد بن مسرهد | Musaddad ibn Musarhad; Musadad | | sunnah.com/bukhari:13 (حدثنا مسدد)
+Musa ibn Isma'il al-Tabudhaki | موسى بن إسماعيل التبوذكي | Musa ibn Ismail; Musa bin Ismail; Al-Tabudhaki; Tabudhaki; Abu Salamah al-Tabudhaki | | sunnah.com/bukhari:5 (حدثنا موسى بن إسماعيل)
+Adam ibn Abi Iyas | آدم بن أبي إياس | Adam ibn Abi Ayas; Adam bin Abi Iyas; Ibn Abi Iyas | | sunnah.com/bukhari:10 (حدثنا آدم بن أبي إياس)
+'Abdullah ibn Maslamah al-Qa'nabi | عبد الله بن مسلمة القعنبي | Al-Qanabi; Qanabi; Al-Qa'nabi; Abdullah ibn Maslamah; Abdullah bin Maslama | | sunnah.com/bukhari:19 (حدثنا عبد الله بن مسلمة)
+Abu al-Yaman al-Hakam ibn Nafi' | أبو اليمان الحكم بن نافع | Abu al-Yaman; Abul Yaman; Al-Hakam ibn Nafi; Hakam ibn Nafi | | sunnah.com/bukhari:7 (حدثنا أبو اليمان الحكم بن نافع)
+'Abdan | عبدان | Abdan; Abdullah ibn Uthman al-Marwazi; Abdan al-Marwazi | 'Abdan is the nickname of 'Abdullah ibn 'Uthman al-Marwazi | sunnah.com/bukhari:6 (حدثنا عبدان)
+Abu 'Asim al-Nabil | أبو عاصم النبيل الضحاك بن مخلد | Abu Asim; Abu Aasim; Al-Dahhak ibn Makhlad; Dahhak ibn Makhlad; Abu Asim al-Nabil | One of the shaykhs of al-Bukhari's chains with only three narrators (thulathiyyat) | sunnah.com/bukhari:1395 (حدثنا أبو عاصم الضحاك بن مخلد; read on en.tohed.com/hadith/rawi/1494/bukhari)
+Isma'il ibn Abi Uways | إسماعيل بن أبي أويس | Ismail ibn Abi Uways; Ibn Abi Uways; Ismail ibn Abi Owais; Ismail ibn Abdullah ibn Abi Uways | | sunnah.com/bukhari:76 (حدثنا إسماعيل بن أبي أويس)
+Sulayman ibn Harb | سليمان بن حرب | Sulaiman ibn Harb; Sulayman bin Harb | | sunnah.com/bukhari:21 (حدثنا سليمان بن حرب)
+Abu al-Walid al-Tayalisi | أبو الوليد الطيالسي هشام بن عبد الملك | Abu al-Walid; Abul Walid; Hisham ibn Abd al-Malik; Hisham ibn Abdul Malik al-Tayalisi | | sunnah.com/bukhari:150 (حدثنا أبو الوليد هشام بن عبد الملك)
+'Ubaydullah ibn Musa | عبيد الله بن موسى | Ubaydullah ibn Musa; Ubaidullah ibn Musa; Ubaidullah bin Musa al-Absi | | sunnah.com/bukhari:8 (حدثنا عبيد الله بن موسى)
+Muhammad ibn Yusuf al-Firyabi | محمد بن يوسف الفريابي | Al-Firyabi; Firyabi; Al-Faryabi; Faryabi | Named in the Sahih only as "Muhammad ibn Yusuf"; en.tohed.com identifies the shaykh of these chains as al-Firyabi (another Muhammad ibn Yusuf, al-Baykandi, also taught al-Bukhari, so a bare "Muhammad ibn Yusuf" is not taken) | sunnah.com/bukhari:68 (read on en.tohed.com/hadith/rawi/7345/bukhari)
+level: 4
+Muhammad ibn 'Abdullah al-Ansari | محمد بن عبد الله الأنصاري | Muhammad ibn Abdullah al-Ansari; Muhammad ibn Abd Allah al-Ansari; Muhammad ibn Abdullah ibn al-Muthanna al-Ansari | A descendant of Anas ibn Malik; one of the shaykhs of al-Bukhari's thulathiyyat | sunnah.com/bukhari:2703 (حدثنا محمد بن عبد الله الأنصاري; read on en.tohed.com/hadith/rawi/7103/bukhari)
+Khallad ibn Yahya | خلاد بن يحيى | Khallad; Khalad ibn Yahya; Khallad ibn Yahya al-Sulami | | sunnah.com/bukhari:277 (حدثنا خلاد بن يحيى; read on en.tohed.com/hadith/rawi/2725/bukhari)
+Muhammad ibn Salam al-Baykandi | محمد بن سلام البيكندي | Muhammad ibn Salam; Muhammad ibn Sallam; Al-Baykandi; Baykandi; Paykandi | | sunnah.com/bukhari:20 (حدثنا محمد بن سلام)
+'Abdullah ibn Muhammad al-Musnadi | عبد الله بن محمد المسندي | Al-Musnadi; Musnadi; Abdullah ibn Muhammad al-Jufi; Abdullah ibn Muhammad al-Musnadi | | sunnah.com/bukhari:25 (حدثنا عبد الله بن محمد المسندي)
+Sa'id ibn Abi Maryam | سعيد بن أبي مريم | Said ibn Abi Maryam; Ibn Abi Maryam; Saeed ibn Abi Maryam | | sunnah.com/bukhari:103 (حدثنا سعيد بن أبي مريم)
+'Arim | عارم أبو النعمان محمد بن الفضل | Arim; Aarim; Abu al-Numan; Abu al-Nu'man Arim; Muhammad ibn al-Fadl Arim | | sunnah.com/bukhari:60 (حدثنا أبو النعمان عارم بن الفضل)
+Qabisah ibn 'Uqbah | قبيصة بن عقبة | Qabisah; Qabisa; Qabisa ibn Uqba; Qabeesah | | sunnah.com/bukhari:34 (حدثنا قبيصة بن عقبة)
+Hajjaj ibn Minhal | حجاج بن منهال | Hajjaj ibn al-Minhal; Al-Hajjaj ibn Minhal | | sunnah.com/bukhari:55 (حدثنا حجاج بن منهال; read on en.tohed.com/hadith/rawi/2291/bukhari)
+'Amr ibn 'Ali al-Fallas | عمرو بن علي الفلاس | Amr ibn Ali; Amr ibn Ali al-Fallas; Al-Fallas; Fallas | | sunnah.com/bukhari:182 (حدثنا عمرو بن علي)
+'Uthman ibn Abi Shaybah | عثمان بن أبي شيبة | Uthman ibn Abi Shaybah; Uthman ibn Abi Shaiba; Usman ibn Abi Shaybah | Brother of Abu Bakr ibn Abi Shaybah | sunnah.com/bukhari:70 (حدثنا عثمان بن أبي شيبة)
+Abu Kurayb Muhammad ibn al-'Ala' | أبو كريب محمد بن العلاء | Abu Kurayb; Abu Kuraib; Muhammad ibn al-Ala; Muhammad ibn al-Ala' | | sunnah.com/bukhari:79 (حدثنا محمد بن العلاء)
+Muslim ibn Ibrahim | مسلم بن إبراهيم | Muslim bin Ibrahim; Muslim ibn Ibrahim al-Farahidi | Not Imam Muslim ibn al-Hajjaj, who was al-Bukhari's student | sunnah.com/bukhari:44 (حدثنا مسلم بن إبراهيم)
+level: 5
+Sa'id ibn 'Ufayr | سعيد بن عفير | Said ibn Ufayr; Said ibn Ufair; Ibn Ufayr; Said ibn Kathir ibn Ufayr | | sunnah.com/bukhari:71 (حدثنا سعيد بن عفير)
+Ibrahim ibn al-Mundhir | إبراهيم بن المنذر | Ibrahim ibn al-Mundhir al-Hizami; Ibrahim ibn Mundhir; Al-Hizami | | sunnah.com/bukhari:148 (حدثنا إبراهيم بن المنذر)
+Ahmad ibn Yunus | أحمد بن يونس | Ahmad bin Yunus; Ahmad ibn Abdullah ibn Yunus | | sunnah.com/bukhari:26 (حدثنا أحمد بن يونس)
+'Ali ibn al-Ja'd | علي بن الجعد | Ali ibn al-Jad; Ali ibn al-Ja'd; Ibn al-Jad | | sunnah.com/bukhari:53 (حدثنا علي بن الجعد)
+Malik ibn Isma'il | مالك بن إسماعيل | Malik ibn Ismail; Abu Ghassan Malik ibn Ismail; Abu Ghassan al-Nahdi | | sunnah.com/bukhari:170 (حدثنا مالك بن إسماعيل)
+Muhammad ibn Muqatil | محمد بن مقاتل | Muhammad ibn Muqatil al-Marwazi; Abu al-Hasan Muhammad ibn Muqatil | | sunnah.com/bukhari:65 (حدثنا محمد بن مقاتل أبو الحسن)
+'Abd al-'Aziz ibn 'Abdullah al-Uwaysi | عبد العزيز بن عبد الله الأويسي | Abd al-Aziz ibn Abdullah; Abdul Aziz ibn Abdullah al-Uwaysi; Al-Uwaysi; Uwaysi | | sunnah.com/bukhari:159 (حدثنا عبد العزيز بن عبد الله الأويسي)
+Abu Mus'ab al-Zuhri | أبو مصعب أحمد بن أبي بكر | Abu Musab; Abu Mus'ab; Ahmad ibn Abi Bakr; Ahmad ibn Abi Bakr Abu Musab | Transmitter of Malik's Muwatta' | sunnah.com/bukhari:119 (حدثنا أحمد بن أبي بكر أبو مصعب)
+Abu al-Rabi' al-Zahrani | أبو الربيع سليمان بن داود الزهراني | Abu al-Rabi; Abul Rabi; Sulayman Abu al-Rabi; Sulayman ibn Dawud al-Zahrani; Sulayman ibn Dawud al-Ataki | Named in the Sahih as "Sulayman Abu al-Rabi'" | sunnah.com/bukhari:33 (حدثنا سليمان أبو الربيع)
+level: 6
+Yahya ibn Sulayman al-Ju'fi | يحيى بن سليمان الجعفي | Yahya ibn Sulayman; Yahya ibn Sulaiman; Yahya ibn Sulayman al-Jufi | Named in the Sahih as "Yahya ibn Sulayman" | sunnah.com/bukhari:114 (حدثنا يحيى بن سليمان); Check in: Ibn Hajar, Fath al-Bari on hadith 114
+Sadaqah ibn al-Fadl | صدقة بن الفضل | Sadaqah; Sadaqa ibn al-Fadl; Sadaqah al-Marwazi | Named in the Sahih as "Sadaqah" | sunnah.com/bukhari:115 (حدثنا صدقة); Check in: Ibn Hajar, Fath al-Bari on hadith 115
+Ahmad ibn 'Abdullah al-Manjufi | أحمد بن عبد الله بن علي المنجوفي | Al-Manjufi; Manjufi; Ahmad ibn Abdullah ibn Ali al-Manjufi | | sunnah.com/bukhari:47 (حدثنا أحمد بن عبد الله بن علي المنجوفي)
+Muhammad ibn Sinan | محمد بن سنان | Muhammad bin Sinan | | sunnah.com/bukhari:59 (حدثنا محمد بن سنان)
+near:
+Malik ibn Anas | Malik died in 179, before al-Bukhari was born (194); al-Bukhari narrates his hadith through shaykhs such as 'Abdullah ibn Yusuf and Isma'il ibn Abi Uways. | Imam Malik; Malik
+Sufyan ibn 'Uyaynah | He died in 198, when al-Bukhari was a boy; al-Bukhari narrates from him through al-Humaydi, 'Ali ibn al-Madini and others. | Sufyan ibn Uyaynah; Ibn Uyaynah
+Muslim ibn al-Hajjaj | Imam Muslim was al-Bukhari's student, not his teacher. | Imam Muslim; Muslim
