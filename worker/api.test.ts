@@ -148,6 +148,39 @@ describe("answers from live rooms", () => {
   });
 });
 
+describe("an accepted answer its question has listed since", () => {
+  it("is scored as the listed answer", async () => {
+    const question = getQuestion("quran-surahs")!;
+    const listed = question.answers.at(-1)!;
+    await check(question.id, "Wxyzzy Qqqq", { deps: deps(fakeVerifier(verdict({ canonical: "Wxyzzy Qqqq", familiarity: 1 }))) });
+    db.raw.prepare("UPDATE archive_answers SET canonical = ?").run(listed.text);
+    expect((await check(question.id, "Wxyzzy Qqqq")).body).toMatchObject({ status: "listed", answerId: listed.id });
+  });
+});
+
+describe("counts of network addresses", () => {
+  it("are deleted once their hour or day is over, whoever is playing", async () => {
+    const { clearOldCounts } = await import("./api");
+    const add = db.raw.prepare("INSERT INTO rate_limits (bucket, count, expires_at) VALUES (?, 1, ?)");
+    add.run("over", now.getTime());
+    add.run("open", now.getTime() + 1);
+    await clearOldCounts(env(), now);
+    expect(db.raw.prepare("SELECT bucket FROM rate_limits").all()).toEqual([{ bucket: "open" }]);
+  });
+});
+
+describe("whether a live room exists", () => {
+  it("says so for its code, and no_room for any other", async () => {
+    const ROOMS = { idFromName: (n: string) => n, get: (n: string) => ({ fetch: async (r: Request) => new Response(null, { status: n === "ABCD" && r.url.endsWith("/exists") ? 200 : 404 }) }) };
+    const e = { ...env(), ROOMS } as any;
+    const ask = async (path: string) => handleApi(new Request(`https://site.test${path}`), e, deps(null));
+    expect((await ask("/api/rooms/abcd")).status).toBe(200);
+    const gone = await ask("/api/rooms/WXYZ");
+    expect([gone.status, ((await gone.json()) as any).error]).toEqual([404, "no_room"]);
+    expect((await ask("/api/rooms/ABCI")).status).toBe(404); // no I or O in codes
+  });
+});
+
 describe("an answer accepted under a listed name", () => {
   it("scores the listed answer, not a second copy at the checker's level", async () => {
     const question = getQuestion("quran-surahs")!;
@@ -685,6 +718,7 @@ describe("friends' groups", () => {
   it("refuses bad input and limits how many groups one address makes", async () => {
     expect((await call("POST", "/api/groups", { name: " ", nickname: "A" })).status).toBe(400);
     expect((await call("GET", "/api/groups/NOPE")).status).toBe(404);
+    expect((await call("GET", "/api/groups/%zz")).status).toBe(404);
     // Markup in a nickname is not kept.
     const made = (await call("POST", "/api/groups", { name: "<b>Mine</b>", nickname: "<i>Me</i>" }, { ip: "192.0.2.9" })).body;
     expect(made.name).not.toMatch(/[<>]/);

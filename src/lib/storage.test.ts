@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 import type { RoundResult } from "./game";
 import {
   clearHistory,
+  savedRound,
   exportSave,
   importSave,
   loadDailyProgress,
@@ -153,5 +154,13 @@ describe("answers awaiting review and backups", () => {
     expect(importSave({ game: "other" })).toMatchObject({ ok: false });
     expect(importSave({ game: "ghawwas-al-ilm", version: 1, data: { "islamic-krillion.dives.v2": [{ id: 1 }] } })).toMatchObject({ ok: false });
     expect(importSave("nonsense")).toMatchObject({ ok: false });
+  });
+});
+
+describe("the checker's reason in a saved round", () => {
+  it("keeps its Arabic wording through a reload", () => {
+    const check = { verdict: "ai_rejected", reason: "No.", reasonAr: "لا.", sources: [], ref: null };
+    const round = { questionId: "q", input: "a", outcome: "rejected", points: 0, check };
+    expect(savedRound(JSON.parse(JSON.stringify(round)))?.check).toEqual(check);
   });
 });

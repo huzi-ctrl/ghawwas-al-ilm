@@ -403,6 +403,7 @@ and 10.
 | Claude API | No free tier; credits from $5 |
 | Claude Haiku 5.5 (prompts up to 100,000 tokens) | $0.10 per million input tokens, $0.50 per million output tokens |
 | Claude web search | $10 per 1,000 searches, plus the search results as input tokens |
+| Gemini 3.5 Flash-Lite, the checker in use (23 December 2026) | Free tier; paid: $0.30 per million input tokens, $2.50 per million output tokens; Google Search $14 per 1,000 after 5,000 free a month |
 
 **Estimates** (my arithmetic, not quotes):
 

@@ -174,7 +174,7 @@ function RoomLive({ code, name }: { code: string; name: string }) {
       )}
       {view?.phase === "question" && <Asking key={view.round} view={view} now={now} onType={sendTyping} onAnswer={(text) => send({ type: "answer", text })} />}
       {view?.phase === "reveal" && <Reveal view={view} now={now} onNext={() => send({ type: "next" })} />}
-      {view?.phase === "finished" && <Finished view={view} onRematch={() => send({ type: "rematch" })} />}
+      {view?.phase === "finished" && <Finished view={view} open={status !== "gone"} onRematch={() => send({ type: "rematch" })} />}
       {view && view.phase !== "finished" && <Players view={view} typing={typingNow} />}
     </>
   );
@@ -369,10 +369,18 @@ function Asking({ view, now, onType, onAnswer }: { view: RoomView; now: number; 
         </form>
       )}
       {mine?.checking && <p className="card-note">{t.room.checking}</p>}
-      {mine?.status === "thinking" && lastWrong && (
-        <p className="answer-notice answer-wrong" role="alert" dir="auto">
-          {lastWrong.tooSlow ? t.room.tooSlow(lastWrong.text) : t.room.wrongTry(lastWrong.text, lastWrong.reason)} {t.room.triesLeft(ROOM_TRIES - mine.wrong.length)}
-        </p>
+      {mine?.status === "thinking" && mine.whichBook ? (
+        <div className="answer-notice" role="alert" dir="auto">
+          {t.ambiguousNotice(<bdi>{mine.whichBook.text}</bdi>, mine.whichBook.books.join("; "))}
+        </div>
+      ) : (
+        mine?.status === "thinking" &&
+        lastWrong && (
+          <p className={lastWrong.unsure || lastWrong.tooSlow ? "answer-notice" : "answer-notice answer-wrong"} role="alert" dir="auto">
+            {lastWrong.tooSlow ? t.room.tooSlow(lastWrong.text) : lastWrong.unsure ? t.room.unsure(lastWrong.text) : t.room.wrongTry(lastWrong.text)}{" "}
+            {lastWrong.nearMiss ? t.nearMissNote(lastWrong.reason) : lastWrong.reason ? t.reason(lastWrong.reason, lastWrong.reasonAr, "rejected") : null} {t.room.triesLeft(ROOM_TRIES - mine.wrong.length)}
+          </p>
+        )
       )}
     </section>
   );
@@ -420,7 +428,7 @@ function Reveal({ view, now, onNext }: { view: RoomView; now: number; onNext: ()
   );
 }
 
-function Finished({ view, onRematch }: { view: RoomView; onRematch: () => void }) {
+function Finished({ view, open, onRematch }: { view: RoomView; open: boolean; onRematch: () => void }) {
   const t = useT();
   const winners = view.players.filter((p) => view.winnerIds.includes(p.id));
   const ranked = [...view.players].sort((a, b) => b.points - a.points);
@@ -445,7 +453,7 @@ function Finished({ view, onRematch }: { view: RoomView; onRematch: () => void }
           </li>
         ))}
       </ol>
-      {view.hostId === view.you ? (
+      {!open ? null : view.hostId === view.you ? (
         <button type="button" className="px-btn px-btn-wide" onClick={onRematch}>
           {t.room.rematch}
         </button>

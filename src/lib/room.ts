@@ -13,8 +13,10 @@
 // the answer checker about answers that are not on the list.
 
 import { MAX_UNLISTED_TRIES } from "../config/rules";
+import { bookLabel } from "./game";
 import type { GradeId } from "./grades";
 import type { Answer, Question } from "./questions";
+import { cleanName as cleanChosenName } from "./names";
 import { rarityOf } from "./rarity";
 import { validateAnswer } from "./validation";
 
@@ -67,8 +69,14 @@ export interface RoomPlayer {
 export interface WrongTry {
   text: string;
   reason: string;
+  /** The checker's reason in Arabic, when it gave one. */
+  reasonAr?: string | null;
+  /** The reason is the question's own note on a near miss (in English only). */
+  nearMiss?: boolean;
   /** The checker could not answer in time. */
   tooSlow?: boolean;
+  /** The checker could not tell (or could not be asked): a try, but not called wrong. */
+  unsure?: boolean;
 }
 
 /** One diver's answering on the current question. */
@@ -77,6 +85,8 @@ export interface Entry {
   status: "thinking" | "right" | "out";
   /** Wrong tries so far. */
   wrong: WrongTry[];
+  /** Several books share the name just given: the diver should add the author. Not a try. */
+  whichBook?: { text: string; books: string[] } | null;
   /** The answer being checked, and when it was sent. */
   checking: { text: string; sentAt: number } | null;
   /** The right answer, once given. */
@@ -142,10 +152,8 @@ export function newRoom(code: string, settings: RoomSettings = defaultSettings()
 
 const bump = (s: RoomState, patch: Partial<RoomState>): RoomState => ({ ...s, ...patch, version: s.version + 1 });
 
-/** A nickname as shown in the room: trimmed, single spaces, at most NAME_MAX characters. */
-export function cleanName(name: unknown): string {
-  return typeof name === "string" ? name.replace(/\s+/g, " ").trim().slice(0, NAME_MAX) : "";
-}
+/** A nickname as shown in the room, at most NAME_MAX characters. */
+export const cleanName = (name: unknown): string => cleanChosenName(name, NAME_MAX);
 
 /** A player joins (or comes back). Only in the lobby can a new player join. */
 export function join(s: RoomState, id: string, name: string): { state: RoomState; error?: "full" | "started" | "no_name" } {
@@ -327,7 +335,7 @@ function rightAnswer(s: RoomState, playerId: string, answer: Pick<Answer, "text"
 function wrongTry(s: RoomState, playerId: string, attempt: WrongTry, now: number): RoomState {
   const e = s.entries[playerId];
   const wrong = [...e.wrong, attempt];
-  const entries = { ...s.entries, [playerId]: { ...e, checking: null, wrong, status: wrong.length >= ROOM_TRIES ? ("out" as const) : e.status } };
+  const entries = { ...s.entries, [playerId]: { ...e, checking: null, whichBook: null, wrong, status: wrong.length >= ROOM_TRIES ? ("out" as const) : e.status } };
   return maybeReveal(bump(s, { entries }), now);
 }
 
@@ -346,16 +354,19 @@ export function submit(s: RoomState, playerId: string, text: string, question: Q
   const verdict = validateAnswer(question, input);
   if (verdict.status === "accepted") return { kind: "done", state: rightAnswer(s, playerId, verdict.answer, false, now, now) };
   if (verdict.status === "empty") return { kind: "ignored" };
-  // Several books share the name: the player must say which, so it is a wrong try, not checked.
-  if (verdict.status === "ambiguous") return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: `More than one book has this name. Add the author: ${verdict.answers.map((a) => a.text).join(" / ")}.` }, now) };
-  if (verdict.status === "rejected" && verdict.nearMiss) return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: verdict.nearMiss.note }, now) };
-  const entries = { ...s.entries, [playerId]: { ...e, checking: { text: input, sentAt: now } } };
+  // Several books share the name: the diver is asked which, as in a dive, and it is not a try.
+  if (verdict.status === "ambiguous") {
+    const entries = { ...s.entries, [playerId]: { ...e, whichBook: { text: input, books: verdict.answers.map(bookLabel) } } };
+    return { kind: "done", state: bump(s, { entries }) };
+  }
+  if (verdict.status === "rejected" && verdict.nearMiss) return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: verdict.nearMiss.note, nearMiss: true }, now) };
+  const entries = { ...s.entries, [playerId]: { ...e, whichBook: null, checking: { text: input, sentAt: now } } };
   return { kind: "check", text: input, state: bump(s, { entries }) };
 }
 
 export type CheckVerdict =
   | { kind: "accepted"; answer: Pick<Answer, "id" | "text" | "level"> }
-  | { kind: "rejected"; reason: string }
+  | { kind: "rejected"; reason: string; reasonAr?: string | null }
   /** The checker could not decide, or took longer than ROOM_CHECK_CAP_MS. */
   | { kind: "unknown"; tooSlow: boolean };
 
@@ -364,8 +375,8 @@ export function checked(s: RoomState, playerId: string, text: string, verdict: C
   const e = s.entries[playerId];
   if (s.phase !== "question" || !e?.checking || e.checking.text !== text) return s;
   if (verdict.kind === "accepted") return rightAnswer(s, playerId, verdict.answer, true, e.checking.sentAt, now);
-  if (verdict.kind === "rejected") return wrongTry(s, playerId, { text, reason: verdict.reason }, now);
-  return wrongTry(s, playerId, { text, reason: "", tooSlow: verdict.tooSlow }, now);
+  if (verdict.kind === "rejected") return wrongTry(s, playerId, { text, reason: verdict.reason, ...(verdict.reasonAr ? { reasonAr: verdict.reasonAr } : {}) }, now);
+  return wrongTry(s, playerId, { text, reason: "", ...(verdict.tooSlow ? { tooSlow: true } : { unsure: true }) }, now);
 }
 
 /** The host starts another game in the same room, with the same settings and players. */

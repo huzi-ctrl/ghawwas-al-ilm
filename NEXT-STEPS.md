@@ -133,9 +133,9 @@ Steps 2–3 take a few minutes and cost nothing.
 - The checker still uses `web_search_20250305`. `web_search_20260318` is supported by Haiku 5.5,
   but should be tried against the real API (source checking depends on the result format)
   before switching.
-- Not built: a full Arabic (right-to-left) interface, sync between devices (needs accounts),
-  reminders when a new dive opens (needs notifications), and a shared daily score comparison
-  (needs scores sent to the server, which players could fake).
+- Daily scores are sent by the player's own browser, so the comparison with everyone can be faked.
+- Not built: sync between devices (needs accounts) and reminders when a new dive opens (needs
+  notifications).
 
 ## Old copies
 

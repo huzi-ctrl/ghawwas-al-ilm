@@ -38,16 +38,7 @@ export function normaliseCode(value: unknown): string {
   return typeof value === "string" ? value.toUpperCase().replace(/[\s-]+/g, "") : "";
 }
 
-/** A nickname or group name: printable, single-spaced, 1 to `max` characters; "" when unusable. */
-export function cleanName(value: unknown, max: number): string {
-  if (typeof value !== "string") return "";
-  return value
-    .replace(/[\u0000-\u001f\u007f-\u009f​-‏‪-‮⁦-⁩<>]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim()
-    .slice(0, max)
-    .trim();
-}
+export { cleanName } from "../src/lib/names";
 
 export function newSecret(): string {
   return [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b.toString(16).padStart(2, "0")).join("");

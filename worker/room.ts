@@ -127,6 +127,7 @@ export class DiveRoom extends DurableObject<RoomEnv> {
       return new Response("ok");
     }
     if (!(await this.load())) return new Response("There is no room with that code.", { status: 404 });
+    if (url.pathname.endsWith("/exists")) return new Response("ok");
     const caller = await callerHash(request, this.env, new Date());
     const pair = new WebSocketPair();
     this.ctx.acceptWebSocket(pair[1]);
@@ -247,6 +248,6 @@ export function verdictFrom(reply: CheckReply, question: Question): CheckVerdict
     return answer ? { kind: "accepted", answer } : { kind: "unknown", tooSlow: false };
   }
   if (reply.status === "accepted") return { kind: "accepted", answer: { id: reply.answer.id, text: reply.answer.text, level: reply.answer.level as Question["answers"][number]["level"] } };
-  if (reply.status === "rejected") return { kind: "rejected", reason: reply.reason };
+  if (reply.status === "rejected") return { kind: "rejected", reason: reply.reason, reasonAr: reply.reasonAr };
   return { kind: "unknown", tooSlow: false };
 }

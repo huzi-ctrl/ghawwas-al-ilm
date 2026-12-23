@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { getQuestion } from "./questions";
 import { apiHealth, checkAnswerRemotely, configureApi, installErrorReporting, loadArchive, sendQueuedAnswers, withArchiveAnswers, type ArchiveAnswerDto } from "./remote";
+import { roomIsGone } from "./roomClient";
 import { loadReviewQueue, queueForReview } from "./storage";
 import { validateAnswer } from "./validation";
 
@@ -34,11 +35,12 @@ function serve(handler: Handler) {
 const ok = (body: unknown) => new Response(JSON.stringify(body), { status: 200, headers: { "content-type": "application/json" } });
 const fiqh = getQuestion("books-fiqh")!;
 const reciters = getQuestion("quran-reciters")!;
+// A made-up title: a real one may be added to the list, and is then scored as the listed answer.
 const dto: ArchiveAnswerDto = {
   id: "arc-7",
-  text: "Kifayat al-Nabih",
-  textAr: "كفاية النبيه",
-  aliases: ["Kifayat al-Nabih fi Sharh al-Tanbih"],
+  text: "Kifayat al-Zzuhri",
+  textAr: "كفاية الززهري",
+  aliases: ["Kifayat al-Zzuhri fi Sharh al-Qqasd"],
   level: 5,
   status: "ai_accepted",
   reason: "A Shafi'i commentary on al-Tanbih.",
@@ -46,6 +48,39 @@ const dto: ArchiveAnswerDto = {
 };
 
 beforeEach(() => memory.clear());
+
+describe("accepted answers that are already on the list", () => {
+  it("adds their other spellings to the listed answer, not a second copy", () => {
+    const surahs = getQuestion("quran-surahs")!;
+    const insan = validateAnswer(surahs, "Al-Insan") as { answer: { id: string; level: number } };
+    const copy: ArchiveAnswerDto = { ...dto, id: "arc-825", text: "Surat Al-Insan", textAr: null, aliases: ["Zzqx Wwqx", "Al-Baqarah"], level: 1 };
+    const next = withArchiveAnswers(surahs, [copy]);
+    expect(next.answers).toHaveLength(surahs.answers.length);
+    expect(validateAnswer(next, "Zzqx Wwqx")).toMatchObject({ status: "accepted", answer: { id: insan.answer.id, level: insan.answer.level } });
+    expect(validateAnswer(next, "Al-Baqarah")).toMatchObject({ answer: { id: (validateAnswer(surahs, "Al-Baqarah") as { answer: { id: string } }).answer.id } });
+  });
+
+  it("does not ask which book is meant when the only other one is a copy", () => {
+    const next = withArchiveAnswers(fiqh, [{ ...dto, text: "Fath al-Qadir", textAr: null, aliases: [] }]);
+    expect(validateAnswer(fiqh, "Fath al-Qadir").status).toBe("accepted");
+    expect(validateAnswer(next, "Fath al-Qadir").status).toBe("accepted");
+  });
+});
+
+describe("a live room that has gone", () => {
+  it("is told apart from a connection that is down", async () => {
+    const json = (status: number, body: unknown) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+    serve(() => json(404, { error: "no_room" }));
+    expect(await roomIsGone("ABCD")).toBe(true);
+    expect(requests[0].path).toBe("/rooms/ABCD");
+    serve(() => ok({ code: "ABCD" }));
+    expect(await roomIsGone("ABCD")).toBe(false);
+    serve(() => {
+      throw new TypeError("Failed to fetch");
+    });
+    expect(await roomIsGone("ABCD")).toBe(false);
+  });
+});
 
 describe("the game without its API", () => {
   it("knows there is no API when the site has none, or it is unreachable", async () => {
@@ -63,14 +98,14 @@ describe("the game without its API", () => {
     serve(() => {
       throw new TypeError("Network down");
     });
-    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Nabih");
+    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Zzuhri");
     expect(outcome).toMatchObject({ kind: "unverified", check: { verdict: "unavailable" } });
-    expect(loadReviewQueue().map((q) => q.input)).toEqual(["Kifayat al-Nabih"]);
+    expect(loadReviewQueue().map((q) => q.input)).toEqual(["Kifayat al-Zzuhri"]);
     // Later, when the API answers again, the saved answers are sent and the queue empties.
     serve(() => ok({ status: "pending", reason: "Saved for a reviewer to check." }));
     expect(await sendQueuedAnswers()).toBe(1);
     expect(loadReviewQueue()).toEqual([]);
-    expect(requests[0]).toEqual({ path: "/check", body: { questionId: "books-fiqh", answer: "Kifayat al-Nabih" } });
+    expect(requests[0]).toEqual({ path: "/check", body: { questionId: "books-fiqh", answer: "Kifayat al-Zzuhri" } });
   });
 
   it("treats a server error as unreachable, not as a wrong answer", async () => {
@@ -82,14 +117,14 @@ describe("the game without its API", () => {
 describe("the answer checker's replies", () => {
   it("turns an accepted answer into a scorable answer added to the question, with safe sources only", async () => {
     serve(() => ok({ status: "accepted", answer: dto, verdict: "ai_accepted", cached: false }));
-    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Nabih");
+    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Zzuhri");
     expect(outcome.kind).toBe("accepted");
     if (outcome.kind !== "accepted") return;
-    expect(outcome.answer).toMatchObject({ id: "arc-7", text: "Kifayat al-Nabih", level: 5, archive: { status: "ai_accepted" } });
+    expect(outcome.answer).toMatchObject({ id: "arc-7", text: "Kifayat al-Zzuhri", level: 5, archive: { status: "ai_accepted" } });
     expect(outcome.check.sources).toEqual([{ title: "Catalogue", url: "https://example.org/k" }]);
     // The question now accepts it, and its other spellings, without asking again.
-    expect(validateAnswer(outcome.question, "كفاية النبيه")).toMatchObject({ status: "accepted", answer: { id: "arc-7" } });
-    expect(validateAnswer(outcome.question, "kifayat al nabih fi sharh al tanbih")).toMatchObject({ status: "accepted" });
+    expect(validateAnswer(outcome.question, "كفاية الززهري")).toMatchObject({ status: "accepted", answer: { id: "arc-7" } });
+    expect(validateAnswer(outcome.question, "kifayat al zzuhri fi sharh al qqasd")).toMatchObject({ status: "accepted" });
   });
 
   it("scores another spelling of a listed answer as that answer", async () => {
@@ -154,9 +189,9 @@ describe("answers saved on this device", () => {
 
   it("tells the player an answer refused for being one too many is kept, not lost", async () => {
     serve(() => new Response('{"error":"too_many_answers"}', { status: 429, headers: { "content-type": "application/json" } }));
-    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Nabih");
+    const outcome = await checkAnswerRemotely(fiqh, "Kifayat al-Zzuhri");
     expect(outcome).toMatchObject({ kind: "unverified", check: { reason: expect.stringMatching(/kept on your device/) } });
-    expect(loadReviewQueue().map((q) => q.input)).toEqual(["Kifayat al-Nabih"]);
+    expect(loadReviewQueue().map((q) => q.input)).toEqual(["Kifayat al-Zzuhri"]);
   });
 
   it("keeps an answer queued when the server says too many were sent", async () => {
