@@ -1805,3 +1805,139 @@ Al-Hisab | الحساب | Arithmetic; Hisab | Needed for inheritance
 level: 6
 'Ilm al-Wad' | علم الوضع | Ilm al-Wad; Wad' | The theory of how words were assigned meanings
 Al-Tawjih | توجيه القراءات | Tawjih al-Qira'at; Ihtijaj lil-Qira'at; الاحتجاج للقراءات | Explaining the reasons for each reading
+
+
+=== scholars-qadis
+prompt: Name a famous judge (qadi) of Islamic history
+ar: اذكر قاضيًا مشهورًا من قضاة التاريخ الإسلامي
+difficulty: hard
+source: Check in: al-Dhahabi, Siyar A'lam al-Nubala' (the judge's biography); Waki', Akhbar al-Qudat; Ibn Hajar, Raf' al-Isr 'an Qudat Misr (shamela.ws/book/12724)
+note: Only people who actually held the office of judge. Several famous scholars refused it, among them Abu Hanifah and Sufyan al-Thawri.
+stopwords: qadi, judge, imam, shaykh, the, القاضي, الإمام
+answers:
+level: 1
+Shurayh al-Qadi | شريح القاضي | Shurayh; Shuraih; Qadi Shurayh; Shurayh ibn al-Harith; Shuraih al-Qadi | Qadi of Kufa for some sixty years, appointed by 'Umar (d. c. 78–80 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala' (Shurayh al-Qadi); Waki', Akhbar al-Qudat
+Abu Yusuf | أبو يوسف القاضي | Abu Yusuf al-Qadi; Ya'qub ibn Ibrahim al-Ansari; Imam Abu Yusuf; Qadi Abu Yusuf | Chief judge (qadi al-qudat) of Baghdad under Harun al-Rashid, the first to bear the title (d. 182 AH) | sunnah.com/narrator/34174
+Al-Qadi 'Iyad | القاضي عياض | Qadi Iyad; Iyad ibn Musa; 'Iyad al-Yahsubi; Qadi Ayyad | Qadi of Ceuta and later of Granada (d. 544 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala' ('Iyad ibn Musa)
+level: 2
+Ibn Khaldun | ابن خلدون | 'Abd al-Rahman ibn Khaldun; Ibn Khaldoun | Maliki chief judge of Cairo several times from 1384 (d. 808 AH / 1406) | Check in: Ibn Hajar, Raf' al-Isr 'an Qudat Misr; al-Sakhawi, al-Daw' al-Lami'
+Ibn Hajar al-'Asqalani | ابن حجر العسقلاني | Ibn Hajar Asqalani; al-Hafiz Ibn Hajar; al-'Asqalani; Asqalani | Shafi'i chief judge of Egypt, on and off from 827 AH (d. 852 AH) | Check in: al-Sakhawi, al-Jawahir wa-l-Durar; Ibn Taghribirdi, al-Nujum al-Zahirah
+Averroes | ابن رشد الحفيد | Ibn Rushd al-Hafid; Ibn Rushd the grandson; Ibn Rushd the philosopher | The philosopher Ibn Rushd: qadi of Seville (1169), then chief judge of Cordoba (d. 595 AH / 1198) | Check in: al-Dhahabi, Siyar A'lam al-Nubala' (Ibn Rushd al-Hafid); Ibn al-Abbar, al-Takmilah
+Mu'adh ibn Jabal | معاذ بن جبل | Muadh ibn Jabal; Mu'az bin Jabal | Companion sent by the Prophet ﷺ to Yemen to judge and teach (the hadith "By what will you judge?") (d. 18 AH) | Check in: Sunan Abi Dawud, Kitab al-Aqdiyah (hadith of Mu'adh, "bima taqdi")
+'Ali ibn Abi Talib | علي بن أبي طالب | Ali ibn Abi Talib; Ali bin Abi Talib; Imam Ali | Sent by the Prophet ﷺ to Yemen as judge; famed as the best judge of the Companions (d. 40 AH) | Check in: Sunan Abi Dawud, Kitab al-Aqdiyah ('Ali: "The Messenger of Allah sent me to Yemen as judge")
+Abu Bakr ibn al-'Arabi | أبو بكر بن العربي | Ibn al-Arabi al-Maliki; Qadi Abu Bakr ibn al-Arabi; Abu Bakr ibn al-Arabi | Qadi of Seville (528 AH); not the Sufi Ibn 'Arabi (d. 543 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala' (Ibn al-'Arabi, Abu Bakr)
+Al-Mawardi | الماوردي | Mawardi; Abu al-Hasan al-Mawardi; 'Ali ibn Muhammad al-Mawardi | Judge in several districts, given the title aqda al-qudat in Baghdad (429 AH) (d. 450 AH) | Check in: al-Subki, Tabaqat al-Shafi'iyyah al-Kubra; Yaqut, Mu'jam al-Udaba'
+Sahnun | سحنون | Sahnoon; Suhnun; 'Abd al-Salam ibn Sa'id al-Tanukhi | Qadi of Ifriqiya at Qayrawan from 234 AH until his death (240 AH) | Check in: al-Qadi 'Iyad, Tartib al-Madarik (Sahnun)
+Iyas ibn Mu'awiyah | إياس بن معاوية | Iyas al-Muzani; Iyas ibn Muawiya; Iyas al-Qadi | Qadi of Basra under 'Umar ibn 'Abd al-'Aziz, proverbial for his sharp judgement (d. 122 AH) | Check in: Waki', Akhbar al-Qudat; al-Dhahabi, Siyar A'lam al-Nubala'
+Ibn Battutah | ابن بطوطة | Ibn Battuta; Ibn Batuta | The traveller was a Maliki judge in Delhi under Muhammad ibn Tughluq and in the Maldives (d. 770s AH) | Check in: Ibn Battutah, Tuhfat al-Nuzzar (the Rihlah), the chapters on Delhi and the Maldives
+level: 3
+Ibn Abi Layla | ابن أبي ليلى | Muhammad ibn 'Abd al-Rahman ibn Abi Layla; Ibn Abi Laila | Qadi of Kufa for over thirty years under the Umayyads and Abbasids (d. 148 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; Waki', Akhbar al-Qudat
+Muhammad ibn al-Hasan al-Shaybani | محمد بن الحسن الشيباني | al-Shaybani; Imam Muhammad; Shaybani | Qadi of al-Raqqah under Harun al-Rashid (d. 189 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; al-Khatib, Tarikh Baghdad
+Abu al-Darda' | أبو الدرداء | Abu Darda; Abu al-Darda; 'Uwaymir | Companion; qadi of Damascus in the time of 'Umar and 'Uthman (d. 32 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala' (Abu al-Darda'); Ibn 'Asakir, Tarikh Dimashq
+Ibn Daqiq al-'Id | ابن دقيق العيد | Ibn Daqiq al-Eid; Taqi al-Din ibn Daqiq al-'Id | Shafi'i chief judge of Egypt from 695 AH until his death (702 AH) | Check in: Ibn Hajar, Raf' al-Isr; al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+Taqi al-Din al-Subki | تقي الدين السبكي | Taqi al-Subki; 'Ali ibn 'Abd al-Kafi al-Subki; Taqiyy al-Din al-Subki | Shafi'i chief judge of Damascus from 739 AH (d. 756 AH) | Check in: Taj al-Din al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+Ibn Khallikan | ابن خلكان | Ahmad ibn Khallikan; Ibn Khalikan | Shafi'i chief judge of Damascus (from 659 AH, twice), author of Wafayat al-A'yan (d. 681 AH) | Check in: al-Dhahabi, Tarikh al-Islam; al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+Zakariyya al-Ansari | زكريا الأنصاري | Zakariya al-Ansari; Shaykh al-Islam Zakariyya | Shafi'i chief judge of Egypt under Sultan Qaytbay (from 886 AH) (d. 926 AH) | Check in: al-Sakhawi, al-Daw' al-Lami'; Ibn al-'Imad, Shadharat al-Dhahab
+Badr al-Din al-'Ayni | بدر الدين العيني | al-'Ayni; al-Aini; Badruddin Aini | Hanafi chief judge of Cairo under the Mamluks (d. 855 AH) | Check in: al-Sakhawi, al-Daw' al-Lami'
+Al-Shawkani | الشوكاني | Shawkani; Muhammad ibn 'Ali al-Shawkani; Imam al-Shawkani | Chief judge of Sana'a for the Zaydi imams from 1209 AH until his death (1250 AH) | Check in: al-Shawkani, al-Badr al-Tali'
+Ebussuud Efendi | أبو السعود أفندي | Ebussuud; Abu al-Su'ud; Abu al-Suud al-'Imadi; Ebu's-su'ud | Ottoman judge of Bursa and Istanbul and kadiasker of Rumelia before becoming şeyhülislam (d. 982 AH / 1574) | Check in: Encyclopaedia of Islam, "Abu 'l-Su'ud"; TDV İslâm Ansiklopedisi, "Ebüssuûd Efendi"
+Al-Qadi 'Abd al-Jabbar | القاضي عبد الجبار | Abd al-Jabbar al-Hamadhani; Qadi Abd al-Jabbar | Mu'tazili theologian; chief judge of Rayy under the Buyids (from 367 AH) (d. 415 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; al-Khatib, Tarikh Baghdad
+Al-Qadi Abu Ya'la | القاضي أبو يعلى | Abu Ya'la al-Farra'; Abu Ya'la ibn al-Farra'; Qadi Abu Yala | Hanbali; judge of the caliph's palace district in Baghdad and of Harran and Hulwan (d. 458 AH) | Check in: Ibn Abi Ya'la, Tabaqat al-Hanabilah; al-Dhahabi, Siyar A'lam al-Nubala'
+Ahmad ibn Abi Du'ad | أحمد بن أبي دؤاد | Ibn Abi Duad; Ibn Abi Du'ad | Chief judge under al-Mu'tasim and al-Wathiq, behind the Mihnah (d. 240 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; al-Khatib, Tarikh Baghdad
+Al-Baqillani | الباقلاني | Baqillani; Abu Bakr al-Baqillani | Ash'ari theologian; chief judge in Baghdad and in 'Ukbara (d. 403 AH) | en.wikipedia.org/wiki/Al-Baqillani
+Ibn Qutaybah | ابن قتيبة | Ibn Qutayba; Ibn Qutaibah; Ibn Qutaybah al-Dinawari | Qadi of Dinawar, hence al-Dinawari (d. 276 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; al-Khatib, Tarikh Baghdad
+level: 4
+Yahya ibn Aktham | يحيى بن أكثم | Yahya bin Aktham | Qadi of Basra, then chief judge of Baghdad under al-Ma'mun (d. 242 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; Waki', Akhbar al-Qudat
+Isma'il ibn Ishaq al-Qadi | إسماعيل بن إسحاق القاضي | Isma'il al-Qadi; Ismail al-Qadi; Ismail ibn Ishaq | Maliki; judge of eastern Baghdad, then of all Baghdad for twenty-two years (d. 282 AH) | hadithtransmitters.hawramani.com (al-Dhahabi, Siyar: إسماعيل القاضي أبو إسحاق بن إسحاق الأزدي)
+Al-Sha'bi | الشعبي | Sha'bi; 'Amir al-Sha'bi; 'Amir ibn Sharahil | Qadi of Kufa under 'Umar ibn 'Abd al-'Aziz (d. c. 104 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; Waki', Akhbar al-Qudat
+Ibn Shubrumah | ابن شبرمة | 'Abd Allah ibn Shubrumah; Ibn Shubruma | Judge of the Sawad of Kufa for the caliph al-Mansur (d. 144 AH) | sunnah.com/narrator/4856
+Sharik al-Nakha'i | شريك النخعي | Sharik ibn 'Abd Allah; Sharik al-Qadi; Sharik ibn Abdullah al-Nakhai | Qadi of Wasit and of Kufa under the Abbasids (d. 177 AH) | sunnah.com/narrator/3792
+Hafs ibn Ghiyath | حفص بن غياث | Hafs bin Ghiyath; Hafs al-Nakha'i | Judge of eastern Baghdad, then of Kufa, under Harun al-Rashid (d. 194 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; al-Khatib, Tarikh Baghdad
+Mundhir ibn Sa'id al-Balluti | منذر بن سعيد البلوطي | Mundhir al-Balluti; Mundhir ibn Said | Chief judge of Merida, then judge of Cordoba under 'Abd al-Rahman III and al-Hakam II (d. 355 AH / 966) | en.wikipedia.org/wiki/Mundhir_ibn_Sa%27%C4%ABd_al-Ball%C5%AB%E1%B9%AD%C4%AB
+Ibn Rushd al-Jadd | ابن رشد الجد | Ibn Rushd the grandfather; Ibn Rushd the elder; Abu al-Walid ibn Rushd al-Jadd | Maliki jurist, grandfather of Averroes; chief judge of Cordoba (d. 520 AH) | Check in: al-Qadi 'Iyad, al-Ghunyah; al-Dhahabi, Siyar A'lam al-Nubala'
+Badr al-Din ibn Jama'ah | بدر الدين بن جماعة | Badr al-Din ibn Jamaa; Muhammad ibn Ibrahim ibn Jama'ah | Shafi'i chief judge of Egypt and of Damascus (d. 733 AH) | Check in: al-Subki, Tabaqat al-Shafi'iyyah al-Kubra; Ibn Hajar, al-Durar al-Kaminah
+Taj al-Din al-Subki | تاج الدين السبكي | Taj al-Subki; 'Abd al-Wahhab al-Subki; Tajuddin Subki | Son of Taqi al-Din; Shafi'i chief judge of Damascus (d. 771 AH) | Check in: Ibn Hajar, al-Durar al-Kaminah
+Al-Qadi 'Abd al-Wahhab | القاضي عبد الوهاب البغدادي | 'Abd al-Wahhab al-Baghdadi; Qadi Abd al-Wahhab al-Baghdadi | Maliki; judge of Badaraya and Bakusaya in Iraq, later a Maliki judge in Cairo (d. 422 AH) | en.wikipedia.org/wiki/Qadi_Abd_al-Wahhab
+Al-Qadi al-Nu'man | القاضي النعمان | al-Nu'man ibn Muhammad; Qadi Numan; al-Qadi al-Numan | Isma'ili jurist; chief judge of the Fatimid caliph al-Mu'izz (d. 363 AH) | Check in: Encyclopaedia of Islam, "al-Nu'man"; Ibn Khallikan, Wafayat al-A'yan
+Ibn 'Abd al-Barr | ابن عبد البر | Ibn Abd al-Barr; Abu 'Umar ibn 'Abd al-Barr | Maliki hadith master of al-Andalus; qadi of Lisbon (d. 463 AH) | en.wikipedia.org/wiki/Ibn_%27Abd_al-Barr
+Abu 'Ubayd al-Qasim ibn Sallam | أبو عبيد القاسم بن سلام | Abu Ubayd; al-Qasim ibn Sallam; Abu 'Ubaid | Qadi of Tarsus for eighteen years (d. 224 AH) | hadithtransmitters.hawramani.com/?p=135477 (al-Khatib, Tarikh Baghdad)
+level: 5
+Ka'b ibn Sur | كعب بن سور | Ka'b ibn Sur al-Azdi; Kab ibn Sur | Qadi of Basra appointed by 'Umar; killed at the Battle of the Camel (d. 36 AH) | islamansiklopedisi.org.tr/kab-b-sur
+Ibn Lahi'ah | ابن لهيعة | 'Abd Allah ibn Lahi'ah; Ibn Lahia | Qadi of Egypt 155–164 AH (772–780), the first appointed directly by a caliph, al-Mansur (d. 174 AH) | en.wikipedia.org/wiki/Ibn_Lahi%27a
+Yahya ibn Sa'id al-Ansari | يحيى بن سعيد الأنصاري | Yahya ibn Said al-Ansari | Tabi'i of Madinah; qadi of Madinah and later of Iraq under al-Mansur (d. 143 AH) | sunnah.com/narrator/8272
+? Al-Baydawi | البيضاوي | Baydawi; Qadi Baydawi; Nasir al-Din al-Baydawi; al-Baidawi | Author of Anwar al-Tanzil; called al-Qadi, and said to have been chief judge of Shiraz (Fars). Check: Wikipedia says he was appointed qadi of Fars under Arghun but gave the post up; confirm in al-Subki, Tabaqat al-Shafi'iyyah al-Kubra | en.wikipedia.org/wiki/Qadi_Baydawi; Check in: al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+level: 6
+Ibn Abi 'Asim | ابن أبي عاصم | Ibn Abi Asim; Abu Bakr ibn Abi 'Asim | Hadith master, author of al-Sunnah; qadi of Isfahan for some years (d. 287 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; Abu Nu'aym, Tarikh Isbahan
+Al-Qadi al-Jurjani | القاضي الجرجاني | 'Ali ibn 'Abd al-'Aziz al-Jurjani; Qadi Jurjani | Literary critic (al-Wasatah); chief judge of Rayy (d. 392 AH); not 'Abd al-Qahir al-Jurjani | Check in: Yaqut, Mu'jam al-Udaba'; al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+near:
+Abu Hanifah | Abu Hanifah refused the office of judge, even under punishment from the caliph al-Mansur. His student Abu Yusuf did become chief judge. | Abu Hanifa; Imam Abu Hanifah
+Sufyan al-Thawri | Sufyan al-Thawri refused to serve as judge and went into hiding rather than accept. | Sufyan Thawri; al-Thawri
+Ibn 'Arabi | The Sufi Muhyi al-Din Ibn 'Arabi was not a judge; the qadi of Seville was the Maliki Abu Bakr ibn al-'Arabi. | Ibn Arabi; Muhyi al-Din ibn Arabi
+
+=== scholars-laqabs
+prompt: Name a scholar best known by a nickname (laqab), like al-A'mash or Sibawayh
+ar: اذكر عالمًا اشتهر بلقبه، مثل الأعمش أو سيبويه
+difficulty: hard
+source: Check in: Ibn Hajar, Nuzhat al-Albab fi al-Alqab (shamela.ws/book/5809); al-Dhahabi, Siyar A'lam al-Nubala'
+note: A laqab is a nickname or title by which a scholar is known instead of his name. Place names (nisbahs like al-Bukhari) and "Ibn …" names do not count.
+stopwords: imam, shaykh, the, al-imam, الإمام
+answers:
+level: 1
+Sibawayh | سيبويه | Sibawayhi; Sibawaih; Sibawayah; 'Amr ibn 'Uthman ibn Qanbar | Persian for "scent of apples": the grammarian 'Amr ibn 'Uthman ibn Qanbar (d. c. 180 AH) | Check in: al-Suyuti, Bughyat al-Wu'at; al-Dhahabi, Siyar A'lam al-Nubala'
+Al-A'mash | الأعمش | A'mash; al-Amash; Sulayman ibn Mihran | "The bleary-eyed": Sulayman ibn Mihran, hadith master and Qur'an reader of Kufa (d. 148 AH)
+Zayn al-'Abidin | زين العابدين | Zain ul Abidin; Zayn al-Abidin; 'Ali ibn al-Husayn | "Ornament of the worshippers": 'Ali ibn al-Husayn ibn 'Ali (d. 94 AH)
+level: 2
+Al-Sadiq | الصادق | Ja'far al-Sadiq; Jafar al-Sadiq; Ja'far ibn Muhammad | "The truthful": Ja'far ibn Muhammad, great-grandson of 'Ali (d. 148 AH)
+Al-Baqir | الباقر | Muhammad al-Baqir; Muhammad ibn 'Ali ibn al-Husayn | "He who splits open (knowledge)": Muhammad ibn 'Ali ibn al-Husayn (d. c. 114 AH)
+Warsh | ورش | Warsh 'an Nafi'; 'Uthman ibn Sa'id al-Misri | Nickname given by his teacher Nafi': 'Uthman ibn Sa'id al-Misri, transmitter of Nafi''s reading (d. 197 AH) | Check in: Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
+Qalun | قالون | Qaloon; 'Isa ibn Mina | "Good" (in Greek), the name Nafi' gave him: 'Isa ibn Mina, transmitter of Nafi''s reading (d. 220 AH) | Check in: Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
+Al-Kisa'i | الكسائي | Kisai; al-Kisai; 'Ali ibn Hamzah al-Kisa'i | "Of the cloak": 'Ali ibn Hamzah, grammarian and one of the Seven Readers (d. 189 AH) | Check in: Ibn al-Jazari, Ghayat al-Nihayah; al-Suyuti, Bughyat al-Wu'at
+Al-Jahiz | الجاحظ | Jahiz; 'Amr ibn Bahr | "The goggle-eyed": 'Amr ibn Bahr of Basra, the great prose writer (d. 255 AH) | Check in: Yaqut, Mu'jam al-Udaba'; al-Dhahabi, Siyar A'lam al-Nubala'
+Imam al-Haramayn | إمام الحرمين | Imam ul Haramain; 'Abd al-Malik al-Juwayni; Abu al-Ma'ali al-Juwayni | "Imam of the two Sanctuaries", from his years teaching in Makkah and Madinah: 'Abd al-Malik al-Juwayni (d. 478 AH) | Check in: al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+Sahnun | سحنون | Sahnoon; Suhnun; 'Abd al-Salam ibn Sa'id al-Tanukhi | A bird's name, given for his sharpness: 'Abd al-Salam ibn Sa'id al-Tanukhi, author of al-Mudawwanah (d. 240 AH) | Check in: al-Qadi 'Iyad, Tartib al-Madarik
+Sultan al-'Ulama' | سلطان العلماء | Sultan al-Ulama; Sultan ul Ulama; 'Izz al-Din ibn 'Abd al-Salam; al-'Izz ibn 'Abd al-Salam | "Sultan of the scholars", given by Ibn Daqiq al-'Id: 'Izz al-Din 'Abd al-'Aziz ibn 'Abd al-Salam (d. 660 AH) | Check in: al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+level: 3
+Al-Mubarrad | المبرد | Mubarrad; Muhammad ibn Yazid al-Mubarrad | Grammarian of Basra, Muhammad ibn Yazid (d. 285 AH) | Check in: al-Suyuti, Bughyat al-Wu'at
+Tha'lab | ثعلب | Thalab; Tha'lab al-Nahwi; Ahmad ibn Yahya | "The fox": Ahmad ibn Yahya, grammarian of Kufa (d. 291 AH) | Check in: al-Suyuti, Bughyat al-Wu'at
+Al-Farra' | الفراء | Farra; al-Farra; Yahya ibn Ziyad | "The furrier" (or "who splits words open"): Yahya ibn Ziyad, grammarian of Kufa, author of Ma'ani al-Qur'an (d. 207 AH) | Check in: al-Suyuti, Bughyat al-Wu'at; Yaqut, Mu'jam al-Udaba'
+Al-Akhfash | الأخفش | Akhfash; al-Akhfash al-Awsat; Sa'id ibn Mas'adah | "The weak-sighted": best known is al-Akhfash al-Awsat, Sa'id ibn Mas'adah, student of Sibawayh (d. c. 215 AH); two other grammarians, al-Akbar and al-Asghar, shared the name | Check in: al-Suyuti, Bughyat al-Wu'at
+Qunbul | قنبل | Qumbul; Muhammad ibn 'Abd al-Rahman al-Makhzumi | Transmitter of Ibn Kathir's reading, Muhammad ibn 'Abd al-Rahman al-Makhzumi of Makkah (d. 291 AH) | Check in: Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
+Rabi'at al-Ra'y | ربيعة الرأي | Rabi'ah al-Ra'y; Rabiat al-Ray; Rabi'ah ibn Abi 'Abd al-Rahman | "Rabi'ah of opinion": Rabi'ah ibn Abi 'Abd al-Rahman Farrukh, teacher of Malik (d. 136 AH)
+Ta'us | طاوس | Tawus; Taus; Tawus ibn Kaysan; Ta'us ibn Kaysan | "The peacock": Ta'us ibn Kaysan of Yemen, whose name is said to have been Dhakwan (d. 106 AH)
+Al-Zajjaj | الزجاج | Zajjaj; Ibrahim ibn al-Sari | "The glass-maker", his first trade: Ibrahim ibn al-Sari, grammarian, author of Ma'ani al-Qur'an (d. 311 AH) | Check in: al-Suyuti, Bughyat al-Wu'at
+Al-Khatib al-Baghdadi | الخطيب البغدادي | al-Khatib; Khatib Baghdadi; Ahmad ibn 'Ali ibn Thabit | "The preacher": Ahmad ibn 'Ali ibn Thabit, author of Tarikh Baghdad (d. 463 AH)
+Jar Allah | جار الله | Jarullah; Jar Allah al-Zamakhshari; Mahmud ibn 'Umar al-Zamakhshari | "Neighbour of Allah", from his years beside the Ka'bah: al-Zamakhshari, author of al-Kashshaf (d. 538 AH) | Check in: Ibn Khallikan, Wafayat al-A'yan; al-Dhahabi, Siyar A'lam al-Nubala'
+Al-Quduri | القدوري | Quduri; Qudoori; Ahmad ibn Muhammad al-Quduri | From the trade of pots (qudur): Ahmad ibn Muhammad, author of the Hanafi Mukhtasar (d. 428 AH) | Check in: Ibn Abi al-Wafa', al-Jawahir al-Mudiyyah; al-Sam'ani, al-Ansab
+Al-Jassas | الجصاص | Jassas; Abu Bakr al-Jassas; Abu Bakr al-Razi al-Jassas | "The plasterer": Abu Bakr Ahmad ibn 'Ali al-Razi, Hanafi author of Ahkam al-Qur'an (d. 370 AH) | Check in: Ibn Abi al-Wafa', al-Jawahir al-Mudiyyah
+Al-Qaffal | القفال | Qaffal; al-Qaffal al-Shashi; al-Qaffal al-Marwazi | "The locksmith": two Shafi'is share it, al-Qaffal al-Shashi (al-Kabir, d. 365 AH) and al-Qaffal al-Marwazi (al-Saghir, d. 417 AH) | Check in: al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
+Al-A'raj | الأعرج | A'raj; al-Araj; 'Abd al-Rahman ibn Hurmuz | "The lame": best known is 'Abd al-Rahman ibn Hurmuz of Madinah, student of Abu Hurayrah (d. 117 AH); others shared it
+Ghundar | غندر | Ghundar al-Basri; Muhammad ibn Ja'far al-Hudhali | Nickname given by Ibn Jurayj: Muhammad ibn Ja'far al-Hudhali of Basra, Shu'bah's student (d. 193 AH); others were later called Ghundar too
+Bundar | بندار | Bundar al-Basri; Muhammad ibn Bashshar | "Keeper (of hadith)", Persian: Muhammad ibn Bashshar of Basra, teacher of al-Bukhari and Muslim (d. 252 AH)
+level: 4
+Niftawayh | نفطويه | Niftawaih; Nifatawayh; Ibrahim ibn Muhammad ibn 'Arafah | Grammarian of Baghdad, Ibrahim ibn Muhammad ibn 'Arafah al-Azdi (d. 323 AH) | Check in: al-Suyuti, Bughyat al-Wu'at; Yaqut, Mu'jam al-Udaba'
+Ashhab | أشهب | Ashhab ibn 'Abd al-'Aziz; Miskin ibn 'Abd al-'Aziz | Maliki of Egypt, student of Malik; Ashhab ("grey") is a laqab, his name was Miskin (d. 204 AH) | Check in: al-Qadi 'Iyad, Tartib al-Madarik; Ibn Hajar, Taqrib al-Tahdhib
+Abu al-Zinad | أبو الزناد | Abu Zinad; Abu al-Zanad; 'Abd Allah ibn Dhakwan | A laqab in the form of a kunya (his kunya was Abu 'Abd al-Rahman): 'Abd Allah ibn Dhakwan of Madinah (d. 130 AH)
+Al-Bazzar | البزار | Bazzar; Ahmad ibn 'Amr al-Bazzar; Abu Bakr al-Bazzar | From the trade of seed oil (bazr): Ahmad ibn 'Amr, author of the Musnad (d. 292 AH)
+Al-Khallal | الخلال | Khallal; Abu Bakr al-Khallal; Ahmad ibn Muhammad ibn Harun | "The vinegar-seller": Abu Bakr Ahmad ibn Muhammad, who gathered Ahmad ibn Hanbal's answers (d. 311 AH) | Check in: Ibn Abi Ya'la, Tabaqat al-Hanabilah
+Ruways | رويس | Ruwais; Muhammad ibn al-Mutawakkil | Transmitter of Ya'qub al-Hadrami's reading, Muhammad ibn al-Mutawakkil al-Lu'lu'i (d. 238 AH) | Check in: Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
+Qutrub | قطرب | Qutrub al-Nahwi; Muhammad ibn al-Mustanir | A restless night creature, the name Sibawayh gave him: Muhammad ibn al-Mustanir, grammarian (d. 206 AH) | Check in: al-Suyuti, Bughyat al-Wu'at
+'Arim | عارم | Arim; Muhammad ibn al-Fadl al-Sadusi; Abu al-Nu'man 'Arim | Hadith master of Basra, Muhammad ibn al-Fadl al-Sadusi, teacher of al-Bukhari (d. 224 AH)
+Al-Khassaf | الخصاف | Khassaf; Ahmad ibn 'Umar al-Khassaf | "The cobbler": Ahmad ibn 'Umar (or 'Amr) al-Shaybani, Hanafi author of Adab al-Qadi (d. 261 AH) | Check in: Ibn Abi al-Wafa', al-Jawahir al-Mudiyyah
+Al-Sayyid al-Sharif | السيد الشريف الجرجاني | al-Sayyid al-Sharif al-Jurjani; Sayyid Sharif Jurjani; 'Ali ibn Muhammad al-Jurjani | 'Ali ibn Muhammad al-Jurjani, author of al-Ta'rifat (d. 816 AH) | Check in: al-Sakhawi, al-Daw' al-Lami'
+level: 5
+Mutayyan | مطين | Mutayyin; Muhammad ibn 'Abd Allah al-Hadrami | "Smeared with mud", from a childhood incident: Muhammad ibn 'Abd Allah al-Hadrami, hadith master of Kufa (d. 297 AH)
+Jazarah | جزرة | Jazara; Salih Jazarah; Salih ibn Muhammad al-Baghdadi | "Carrot", from a slip in reading a hadith: Salih ibn Muhammad al-Baghdadi, hadith critic (d. 293 AH)
+Sa'iqah | صاعقة | Saiqah; Sa'iqa; Muhammad ibn 'Abd al-Rahim | "Thunderbolt", for his memory: Muhammad ibn 'Abd al-Rahim al-Baghdadi, teacher of al-Bukhari (d. 255 AH)
+Duhaym | دحيم | Duhaim; 'Abd al-Rahman ibn Ibrahim al-Dimashqi | Hadith master of Damascus, 'Abd al-Rahman ibn Ibrahim (d. 245 AH)
+'Abdan | عبدان | Abdan; 'Abd Allah ibn 'Uthman al-Marwazi | 'Abd Allah ibn 'Uthman ibn Jabalah of Marw, teacher of al-Bukhari (d. 221 AH)
+Ghulam Tha'lab | غلام ثعلب | Ghulam Thalab; Abu 'Umar al-Zahid; Muhammad ibn 'Abd al-Wahid | "Tha'lab's boy", for his long attendance on Tha'lab: Abu 'Umar Muhammad ibn 'Abd al-Wahid al-Zahid (d. 345 AH) | Check in: al-Suyuti, Bughyat al-Wu'at
+Abu al-'Abbas al-Asamm | أبو العباس الأصم | al-Asamm al-Naysaburi; Muhammad ibn Ya'qub al-Asamm | "The deaf": Muhammad ibn Ya'qub of Naysabur, narrator of al-Shafi'i's books (d. 346 AH); not the Mu'tazili Abu Bakr al-Asamm
+Ghulam al-Khallal | غلام الخلال | Ghulam al-Khalal; 'Abd al-'Aziz ibn Ja'far | "Al-Khallal's boy": 'Abd al-'Aziz ibn Ja'far, Hanbali, al-Khallal's student (d. 363 AH) | Check in: Ibn Abi Ya'la, Tabaqat al-Hanabilah
+level: 6
+Sajjadah | سجادة | Sajjada; al-Hasan ibn Hammad al-Hadrami | "Prayer mat": al-Hasan ibn Hammad al-Hadrami of Baghdad, hadith narrator (d. 241 AH) | Check in: al-Khatib, Tarikh Baghdad; Ibn Hajar, Tahdhib al-Tahdhib
+Al-A'lam al-Shantamari | الأعلم الشنتمري | al-A'lam; al-Alam al-Shantamari; Yusuf ibn Sulayman al-Shantamari | "Split-lipped": Yusuf ibn Sulayman of Santa Maria (al-Andalus), grammarian (d. 476 AH) | Check in: al-Suyuti, Bughyat al-Wu'at
+near:
+Al-Bukhari | Al-Bukhari is a nisbah (to the city of Bukhara), not a laqab. | Bukhari; Imam Bukhari
+Al-Nawawi | Al-Nawawi is a nisbah (to the village of Nawa), not a laqab. | Nawawi; Imam Nawawi
+Shaykh al-Islam | A title given to many scholars, not the laqab of one man. | Shaykh ul Islam; Shaikh al-Islam
+Hujjat al-Islam | A title given to al-Ghazali and others; it is not one man's nickname. | Hujjatul Islam

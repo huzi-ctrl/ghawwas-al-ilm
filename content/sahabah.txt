@@ -792,3 +792,77 @@ level: 6
 @cmd-malik-dukhshum Malik ibn al-Dukhshum | مالك بن الدخشم | Malik ibn al-Dukhshum; Malik bin Dukhshum | Sent with Ma'n ibn 'Adi to burn Masjid al-Dirar | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: the burning of Masjid al-Dirar after Tabuk (9 AH); Wikipedia lists the demolition without naming who did it
 near:
 Muhammad ﷺ | The Prophet ﷺ himself led the ghazawat; this question asks for the leaders he sent. | Prophet Muhammad; Muhammad; The Prophet
+
+
+
+=== sahabah-sham
+prompt: Name a Companion who settled or died in al-Sham (today's Syria, Lebanon, Jordan or Palestine)
+ar: اذكر صحابيًا سكن الشام أو مات فيها
+difficulty: hard
+source: Khalifah ibn Khayyat, al-Tabaqat (Shamela 8682, read in the OpenITI copy): the section 'Those of the Companions who came to al-Sham' (pp. 547–560) and the tribal entries ('of those who lived in al-Sham', 'died in al-Sham')
+note: Al-Sham here is the region of today's Syria, Lebanon, Jordan and Palestine; the Companions who fell at Mu'tah, Ajnadayn, Yarmouk and Marj al-Suffar died there.
+stopwords: al, ibn, bin, the, sayyiduna
+answers:
+level: 1
+Bilal ibn Rabah | بلال بن رباح | Bilal; Bilal al-Habashi; Bilal ibn Rabah al-Habashi | Died in Damascus, 20 or 21 AH
+Abu 'Ubaydah ibn al-Jarrah | أبو عبيدة بن الجراح | Abu Ubaidah; Abu Ubayda; Amir ibn Abdullah ibn al-Jarrah | Commander in al-Sham; died in the plague of 'Amwas, 18 AH
+Mu'awiyah ibn Abi Sufyan | معاوية بن أبي سفيان | Muawiyah; Muawiya; Mu'awiya | Governor of al-Sham, then caliph; died in al-Sham (Damascus), 60 AH
+? Khalid ibn al-Walid | خالد بن الوليد | Khalid bin Walid; Sayf Allah; Saifullah; Sword of Allah | Died in Hims, 21 AH, by most reports; Ibn 'Abd al-Barr and Ibn al-Athir also mention a report that he died in Madinah. Reviewer: confirm | hadithtransmitters.hawramani.com (Ibn Hibban, al-Thiqat; Usd al-Ghabah; al-Isti'ab; al-Suyuti)
+level: 2
+Mu'adh ibn Jabal | معاذ بن جبل | Muadh; Muadh bin Jabal; Muaz ibn Jabal | Died in the plague of 'Amwas, 18 AH
+Abu al-Darda' | أبو الدرداء | Abu Darda; Abud Darda; Uwaymir ibn Amir | Lived in al-Sham (Damascus); died 31 or 32 AH
+Yazid ibn Abi Sufyan | يزيد بن أبي سفيان | Yazid ibn Abu Sufyan | Commander and governor in al-Sham; died in the plague of 'Amwas, 18 AH
+Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar; Jafar al-Tayyar; Ja'far al-Tayyar | Martyred at Mu'tah, in today's Jordan
+Zayd ibn Harithah | زيد بن حارثة | Zaid ibn Haritha; Zayd ibn Haritha | Martyred at Mu'tah, in today's Jordan, as its commander | Check in: Ibn Hisham, al-Sirah al-Nabawiyyah (the expedition of Mu'tah)
+'Abdullah ibn Rawahah | عبد الله بن رواحة | Abdullah ibn Rawaha; Ibn Rawahah | Martyred at Mu'tah, in today's Jordan | Check in: Ibn Hisham, al-Sirah al-Nabawiyyah (the expedition of Mu'tah)
+Shurahbil ibn Hasanah | شرحبيل بن حسنة | Shurahbil; Shurahbil ibn Hasana; Shurahbil ibn Abdullah | Commander in al-Sham; died in the plague of 'Amwas, 18 AH
+'Ubadah ibn al-Samit | عبادة بن الصامت | Ubadah ibn Samit; Ubada | Sent by 'Umar to teach in al-Sham; died in Palestine (al-Ramlah or Jerusalem), 34 AH | hadithtransmitters.hawramani.com (Ibn Sa'd; Ibn Hibban; al-Isti'ab; Usd al-Ghabah)
+Tamim al-Dari | تميم الداري | Tamim ibn Aws; Abu Ruqayyah | Moved to his native Palestine in 655 and died there in 661 (40 AH); buried by tradition at Bayt Jibrin near Hebron | en.wikipedia.org/wiki/Tamim_al-Dari
+Dihyah al-Kalbi | دحية الكلبي | Dihya; Dihyah ibn Khalifah; Dahiyah al-Kalbi | Settled in al-Mizzah, by Damascus (al-Dhahabi, Siyar); lived into Mu'awiyah's caliphate | hadithtransmitters.hawramani.com (Siyar; Ibn Sa'd; al-Isti'ab)
+level: 3
+'Ikrimah ibn Abi Jahl | عكرمة بن أبي جهل | Ikrimah; Ikrima ibn Abi Jahl | Martyred at Marj al-Suffar or Yarmouk (both in al-Sham)
+Sa'd ibn 'Ubadah | سعد بن عبادة | Sad ibn Ubadah; Saad ibn Ubada | Chief of the Khazraj; died in Hawran, in al-Sham, about 15 AH | hadithtransmitters.hawramani.com (Ibn Sa'd; Siyar; al-Isti'ab)
+Suhayl ibn 'Amr | سهيل بن عمرو | Suhail ibn Amr; Suhayl ibn Amr | Martyred at Marj al-Suffar or Yarmouk (Khalifah)
+Abu Umamah al-Bahili | أبو أمامة الباهلي | Abu Umama; Sudayy ibn Ajlan | Moved from Egypt to Hims and died there, 81 or 86 AH | hadithtransmitters.hawramani.com (al-Isti'ab; Usd al-Ghabah)
+Wathilah ibn al-Asqa' | واثلة بن الأسقع | Wathila; Wathilah ibn Asqa; Wasila | Lived near Damascus; died in Damascus or Jerusalem, 83 or 85 AH | hadithtransmitters.hawramani.com (Ibn Sa'd; Siyar; Usd al-Ghabah)
+Fadalah ibn 'Ubayd | فضالة بن عبيد | Fadala ibn Ubayd; Fudalah ibn Ubaid | Settled in Damascus and was its judge for Mu'awiyah; died there, 53 AH (other dates are given) | hadithtransmitters.hawramani.com (Ibn Sa'd; al-Isti'ab; Mukhtasar Tarikh Dimashq)
+Shaddad ibn Aws | شداد بن أوس | Shaddad; Shaddad ibn Aus | Died in al-Sham, 58 AH
+Al-Nu'man ibn Bashir | النعمان بن بشير | Numan ibn Bashir; Nu'man ibn Bashir | Killed in al-Sham at the start of 64 AH
+'Iyad ibn Ghanm | عياض بن غنم | Iyad ibn Ghanam; Iyadh ibn Ghanm | Conqueror of al-Jazirah; died in al-Sham, 20 AH
+Wahshi ibn Harb | وحشي بن حرب | Wahshi; Wahshy | Died in Hims
+Al-Fadl ibn al-'Abbas | الفضل بن العباس | Fadl ibn Abbas; Al-Fazl ibn Abbas | The Prophet's ﷺ cousin; martyred in al-Sham at Ajnadayn, Marj al-Suffar or Yarmouk (Khalifah gives all three)
+Al-Harith ibn Hisham | الحارث بن هشام | Harith ibn Hisham | Abu Jahl's brother; martyred at Yarmouk (Khalifah)
+? Thawban | ثوبان مولى رسول الله | Thawban mawla Rasul Allah; Thauban; Abu Abdullah Thawban | The Prophet's ﷺ freedman; settled in Hims and died there, 54 AH, according to Ibn Sa'd, al-Isti'ab and Siyar, but Khalifah and Ibn Manzur say he died in Egypt. Reviewer: confirm | hadithtransmitters.hawramani.com (Siyar; al-Isti'ab; Khalifah)
+level: 4
+Asma' bint Yazid | أسماء بنت يزيد بن السكن | Asma bint Yazid; Asma bint Yazid ibn al-Sakan; Umm Amir al-Ashhaliyyah | Killed nine Byzantines with a tent pole at Yarmouk; settled in Damascus (al-Dhahabi, Siyar) | hadithtransmitters.hawramani.com (Siyar; Usd al-Ghabah)
+'Awf ibn Malik al-Ashja'i | عوف بن مالك الأشجعي | Awf ibn Malik; Auf ibn Malik | Settled in Hims and had a house in Damascus; died in Damascus, 73 AH | hadithtransmitters.hawramani.com (Ibn Sa'd; Usd al-Ghabah)
+Abu Tha'labah al-Khushani | أبو ثعلبة الخشني | Abu Thalaba; Abu Tha'laba al-Khushani; Jurthum | Settled in al-Sham (Darayya); died 75 AH | hadithtransmitters.hawramani.com (Ibn Sa'd; Siyar; al-Isti'ab)
+'Abdullah ibn Busr | عبد الله بن بسر | Abdullah ibn Busr al-Mazini; Ibn Busr | Lived in Hims; died in al-Sham, 88 AH (Ibn al-Athir gives 96) | hadithtransmitters.hawramani.com (Siyar; Ibn Hibban; Usd al-Ghabah)
+Al-'Irbad ibn Sariyah | العرباض بن سارية | Irbad ibn Sariya; Irbaadh; Al-Irbad | Lived in al-Sham; died in Ibn al-Zubayr's time or 75 AH
+'Amr ibn 'Abasah | عمرو بن عبسة | Amr ibn Abasa; Amr ibn Abasah | Lived in al-Sham
+Abu Malik al-Ash'ari | أبو مالك الأشعري | Abu Malik Ashari; Abu Malik al-Ashari | Lived in al-Sham; died in 'Umar's caliphate
+Sa'id ibn 'Amir al-Jumahi | سعيد بن عامر الجمحي | Said ibn Amir; Sa'id ibn Amir ibn Hidhyam | Died in al-Sham
+Khalid ibn Sa'id ibn al-'As | خالد بن سعيد بن العاص | Khalid ibn Said; Khalid ibn Sa'id | One of the first Muslims; martyred at Marj al-Suffar
+Aban ibn Sa'id ibn al-'As | أبان بن سعيد بن العاص | Aban ibn Said; Aban | Martyred at Ajnadayn, Yarmouk or Marj al-Suffar (Khalifah)
+Al-Miqdam ibn Ma'dikarib | المقدام بن معديكرب | Miqdam ibn Madikarib; Al-Miqdam ibn Ma'di Karib | Lived in al-Sham; died 87 AH
+? Abu Jandal ibn Suhayl | أبو جندل بن سهيل | Abu Jandal; Abu Jandal ibn Suhayl ibn Amr | Khalifah says he died in al-Sham, but the same entry also gives details (fled to the Prophet ﷺ at Badr, martyred at al-Yamamah) usually told of his brother 'Abdullah ibn Suhayl. Reviewer: confirm his place of death in al-Isabah or Siyar
+level: 5
+Al-Nawwas ibn Sam'an | النواس بن سمعان | Nawwas ibn Saman; Nawas ibn Sam'an | Lived in al-Sham
+'Utbah ibn 'Abd al-Sulami | عتبة بن عبد السلمي | Utbah ibn Abd; Utba ibn Abd al-Sulami | In al-Sham; died late in 'Abd al-Malik's reign (87 AH according to al-Waqidi)
+Ka'b ibn Murrah al-Bahzi | كعب بن مرة البهزي | Kab ibn Murrah; Ka'b ibn Murra | Lived in al-Sham; died 57 AH
+Abu Hind al-Dari | أبو هند الداري | Abu Hind; Burayr ibn Abdullah | Of Tamim al-Dari's clan, Banu al-Dar; lived in al-Sham
+'Abdullah ibn Hawalah | عبد الله بن حوالة | Ibn Hawalah; Ibn Hawala; Abu Hawalah | Lived in al-Sham
+? Habib ibn Maslamah al-Fihri | حبيب بن مسلمة الفهري | Habib ibn Maslama; Habib ibn Maslamah | Commander under Mu'awiyah. Khalifah gives two reports: died in al-Sham, or in Armenia, 42 AH. Reviewer: confirm
+? Umm al-Darda' al-Kubra | أم الدرداء الكبرى | Khayrah bint Abi Hadrad; Khayra bint Abi Hadrad; Umm al-Darda al-Kubra | Wife of Abu al-Darda'; a Companion who died before him. Her place of death was not found in the sources read (Mukhtasar Tarikh Dimashq includes her). Reviewer: confirm that she lived or died in al-Sham | hadithtransmitters.hawramani.com (Ibn Hibban, al-Thiqat; Usd al-Ghabah; Mukhtasar Tarikh Dimashq)
+level: 6
+'Abdullah ibn Qurt al-Thumali | عبد الله بن قرط الثمالي | Abdullah ibn Qurt; Ibn Qurt | Lived in al-Sham; died 58 AH
+'Abd al-Rahman ibn Shibl | عبد الرحمن بن شبل | Abdur Rahman ibn Shibl; Ibn Shibl | An Ansari of the Aws who lived in al-Sham
+Ka'b ibn 'Asim al-Ash'ari | كعب بن عاصم الأشعري | Kab ibn Asim; Ka'b ibn Asim | Lived in al-Sham; narrated 'It is not righteousness to fast while travelling'
+Dhu al-Lihyah al-Kilabi | ذو اللحية الكلابي | Dhul Lihyah; Shurayh ibn Amir al-Kilabi | Lived in al-Sham
+? Al-Dahhak ibn Qays al-Fihri | الضحاك بن قيس الفهري | Dahhak ibn Qays; Ad-Dahhak ibn Qais | Killed at Marj Rahit, near Damascus, 64 AH. Khalifah lists him with the Companions who came to al-Sham, but he was young when the Prophet ﷺ died and his companionship is debated. Reviewer: confirm
+near:
+Umm al-Darda' al-Sughra | Hujaymah of Damascus was a Tabi'iyyah (a Successor); it is Umm al-Darda' al-Kubra, Khayrah, who was a Companion. | Hujaymah bint Huyayy; Juhaymah
+Ka'b al-Ahbar | A Successor (Tabi'i) who settled in Hims; he became Muslim after the Prophet's ﷺ lifetime. | Kab al-Ahbar; Ka'b al-Habr
+Abu Muslim al-Khawlani | A Successor of Damascus; he became Muslim in the Prophet's ﷺ lifetime but never met him. | Abu Muslim Khawlani
+Abu Idris al-Khawlani | A Successor and judge of Damascus, not a Companion. | Abu Idris Khawlani
+'Umar ibn 'Abd al-'Aziz | A Successor (Tabi'i) and Umayyad caliph, not a Companion. | Umar ibn Abdul Aziz; Umar II

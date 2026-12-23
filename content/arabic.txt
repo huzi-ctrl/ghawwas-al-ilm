@@ -386,6 +386,7 @@ La hawla wa la quwwata illa billah | لا حول ولا قوة إلا بالله
 Ramadan Mubarak | رمضان مبارك | Ramadan Kareem; Ramadan Karim
 'Eid Mubarak | عيد مبارك | Eid Mubarak
 @allahu-alam Allahu a'lam | الله أعلم | Allahu alam; Allah knows best
+Subhanahu wa ta'ala | سبحانه وتعالى | Subhanahu wa taala; SWT | Said after the name of Allah
 level: 3
 Subhan Allahi wa bihamdihi | سبحان الله وبحمده | Subhanallahi wa bihamdihi
 @hasbunallahu-wa-nima-al-wakil Hasbunallahu wa ni'ma al-wakil | حسبنا الله ونعم الوكيل | Hasbunallah; Hasbiyallah; Hasbunallahu wa nimal wakeel
@@ -396,12 +397,34 @@ Radiyallahu 'anhu | رضي الله عنه | Radiallahu anhu; Radiyallahu anha
 Tabarak Allah | تبارك الله | Tabarakallah
 Rabbana wa laka al-hamd | ربنا ولك الحمد | Rabbana lakal hamd
 Sami' Allahu liman hamidah | سمع الله لمن حمده | Samiallahu liman hamidah
+Wa iyyakum | وإياكم | Wa iyyak; Waiyyakum | The reply to Jazak Allahu khayran
+Rahimahullah | رحمه الله | Rahimahu Allah; Allah yarhamuh; Rahimahallah | Said after the name of someone who has died
+'Azza wa jall | عز وجل | Azza wa jal; Azzawajal | Said after the name of Allah
+'Alayhi al-salam | عليه السلام | Alayhis salam; Alaihis salam | Said after the name of a prophet or an angel
+Subhana rabbiya al-'azim | سبحان ربي العظيم | Subhana rabbiyal azim | Said in ruku' | Check in: Sahih Muslim 772
+Subhana rabbiya al-a'la | سبحان ربي الأعلى | Subhana rabbiyal ala | Said in sujud | Check in: Sahih Muslim 772
 level: 4
 Fi amanillah | في أمان الله | Fi amanillah
 Allahumma salli 'ala Muhammad | اللهم صل على محمد | Allahumma salli ala Muhammad
 Hayya 'ala al-salah | حي على الصلاة | Hayya alas salah
 Qad qamat al-salah | قد قامت الصلاة | Qad qamatis salah
 Taqabbal Allahu minna wa minkum | تقبل الله منا ومنكم | Taqabbalallahu minna wa minkum | The traditional Eid greeting.
+Hayya 'ala al-falah | حي على الفلاح | Hayya alal falah | From the adhan
+Ashhadu anna Muhammadan rasul Allah | أشهد أن محمدًا رسول الله | Ashhadu anna Muhammadar rasulullah | From the shahadah and the adhan
+Al-salatu khayrun min al-nawm | الصلاة خير من النوم | As-salatu khairum minan naum | Said in the adhan of Fajr | Check in: Sunan Abi Dawud 500
+Yahdikumullah wa yuslihu balakum | يهديكم الله ويصلح بالكم | Yahdikumullah | The sneezer's reply to Yarhamuk Allah | sunnah.com/bukhari:6224
+Rabbi zidni 'ilma | رب زدني علمًا | Rabbi zidni ilma | Ta-Ha 20:114
+Rabbana atina fi al-dunya hasanah | ربنا آتنا في الدنيا حسنة | Rabbana atina fid dunya hasanah | Al-Baqarah 2:201
+Allahu al-musta'an | الله المستعان | Allahul mustaan; Wallahul mustaan | Yusuf 12:18
+Shafakallah | شفاك الله | Shafak Allah; Shafakallahu | Said to someone who is ill
+Hafizahullah | حفظه الله | Hafidhahullah; Hafizahallah | Said after the name of a living scholar
+Jalla jalaluh | جل جلاله | Jalla jalaluhu | Said after the name of Allah
+level: 5
+Subhanaka Allahumma wa bihamdik | سبحانك اللهم وبحمدك | Subhanakallahumma wa bihamdika; Kaffarat al-majlis | Begins the expiation of a gathering (and the opening supplication of the prayer) | sunnah.com/tirmidhi:3433
+La ba'sa tahurun in sha' Allah | لا بأس طهور إن شاء الله | La bas tahurun inshallah | Said when visiting the sick | sunnah.com/bukhari:3616
+Ya muqallib al-qulub thabbit qalbi 'ala dinik | يا مقلب القلوب ثبت قلبي على دينك | Ya muqallibal qulub | sunnah.com/tirmidhi:2140
+La ilaha illa anta subhanaka inni kuntu min al-zalimin | لا إله إلا أنت سبحانك إني كنت من الظالمين | Dua of Yunus; La ilaha illa anta subhanaka | The supplication of Yunus | Al-Anbiya' 21:87
+Ahsan Allahu 'aza'akum | أحسن الله عزاءكم | Ahsanallahu azaakum | A condolence
 level: 6
 Subbuhun quddus | سبوح قدوس | Subbuhun quddusun; Subbuh quddus; Subbuhun quddusun rabbul mala'ikati war-ruh | Said in ruku' and sujud: "Subbuhun quddusun, rabb al-mala'ikati wa al-ruh" | Sahih Muslim 487
 === arabic-animals
@@ -1739,3 +1762,248 @@ Qahqa' | قهقاع | Qahqa; Qahqaa | The "laugh" of a bear
 Hatrashah | حترشة | Hatrasha | The sound of locusts eating
 Kalhabah | كلحبة | Kalhaba | The crackle of a fire catching
 Nashnashah | نشنشة | Nashnasha | The sizzle of a frying pan
+
+
+=== arabic-particles
+prompt: Name an Arabic particle (harf, like min, inna or lam)
+ar: اذكر حرفًا من حروف المعاني (مثل من وإنّ ولم)
+difficulty: hard
+source: Ibn Hisham, Mughni al-Labib 'an Kutub al-A'arib, chapter 1, arranged by particle (OpenITI 0761JamalDinIbnHisham.MughniLabib.JK001131); al-Muradi, al-Jana al-Dani fi Huruf al-Ma'ani (OpenITI 0749BadrDinMisriMuradi.JanaDani.JK010091). Every particle below has its own entry in both books unless its source names one.
+note: Answers are particles of meaning (huruf al-ma'ani), not nouns or verbs; the use is shown after the answer. Short particles are matched by exact spelling, so in, inna, an and anna (or la, lam and the letter lam) are separate answers.
+stopwords: the, particle, harf, حرف
+strict: yes
+answers:
+level: 1
+Min | من | Mina; Minn | A preposition: from, of
+Fi | في | Fee; Fii | A preposition: in
+Ila | إلى | Ilaa | A preposition: to, until
+'Ala | على | Ala; Alaa; 'Alaa | A preposition: on, against (Ibn Hisham: also a noun when it means "above")
+Inna | إنّ | Innah; Inna wa akhawatuha; إن المكسورة المشددة | Emphasis, governing the noun in the accusative; the head of "inna and its sisters"
+La | لا | Laa; La al-nafiyah; La al-nahiyah; La al-nafiyah li al-jins | Negation and prohibition
+level: 2
+'An | عن | 3an | A preposition: from, about
+The letter waw | الواو | Waw; Wa; Waaw; Waw al-'atf; Waw al-qasam; Waw al-hal; و | The conjunction "and", the waw of oath and others (Ibn Hisham counts fifteen kinds)
+The letter ba' | الباء | Ba; Ba'; Baa; Bi; Ba al-jarr; ب | The preposition bi-: with, by, in (Ibn Hisham gives it fourteen meanings)
+Ya | يا | Yaa; Ya al-nida' | The vocative particle, the most used of them
+Hal | هل | Hal al-istifhamiyyah | Question asking for yes or no
+Lam | لم | Lam al-jazimah; Lam al-nafiyah | Negates the past, putting the verb in the jussive
+Lan | لن | Lan al-nasibah | Negates the future, putting the verb in the subjunctive
+Anna | أنّ المفتوحة المشددة | Annah; أنّ المفتوحة | "That": emphasis, governing like inna (one of inna's sisters)
+Thumma | ثمّ | Thuma; Thumm; Summa | "Then": conjunction with sequence and delay
+Aw | أو | Au | "Or"
+Qad | قد | Kad | With the past: it has happened; with the present: sometimes
+Sawfa | سوف | Sawf; Saufa; Sowfa | Future: "will" (later)
+Hatta | حتى | Hattaa; Hata | "Until", "even": a preposition, a conjunction, or a particle of beginning
+Lakinna | لكنّ | Laakinna; Lakinnah; Lakenna | "But": correction, governing like inna (one of inna's sisters)
+Na'am | نعم | Naam; Na'm | "Yes": confirming what was said
+Bal | بل | Bal al-idrabiyyah | "Rather": turning from one statement to another
+Law | لو | Lau | "If" (of what did not or cannot happen)
+level: 3
+The letter lam | اللام | Laam; Li; Lam al-jarr; Lam al-ta'lil; Lam al-amr; Lam al-ibtida'; ل | The lam: the preposition li-, the lam of command and the lam of emphasis
+The letter kaf | الكاف | Kaf; Kaaf; Ka; Kaf al-tashbih; ك | The preposition ka-: like
+The letter fa' | الفاء | Fa; Fa'; Faa; Fa al-'atf; Fa al-sababiyyah; ف | The fa: "and so", "then"
+The letter sin | السين | Sin; Seen; Sa; Sin al-tanfis; س | The sa- of the future: "will" (soon)
+The hamzah | الهمزة | Hamzah; Hamza; Hamzat al-istifham; Alif; The alif; Alif al-istifham; الألف; أ | The hamzah (Ibn Hisham: "the single alif") of question and of calling the near
+An al-masdariyyah | أنْ المفتوحة الخفيفة | An al-nasibah; An al-khafifah; An al-mufassirah; أن المصدرية; أن الناصبة | An ("that"), the light an: puts the verb in the subjunctive, or explains, or is lightened from anna | Ibn Hisham, Mughni al-Labib, the entry "an al-maftuhah al-hamzah al-sakinah al-nun"; al-Muradi, al-Jana al-Dani
+In | إنْ المكسورة الخفيفة | In al-shartiyyah; In al-nafiyah; In al-khafifah; إن الشرطية; إن النافية | In: "if" (conditional), "not" (negation), or lightened from inna
+Ka'anna | كأنّ | Kaanna; Ka'annah; Kaannah | "As if": likening, one of inna's sisters
+Layta | ليت | Laita; Laytah; Layt | "If only": wishing, one of inna's sisters
+La'alla | لعلّ | Laalla; La'allah; La'ala | "Perhaps": hope, one of inna's sisters
+Lawla | لولا | Laula; Lawlaa; Lola | "Were it not for"; also "why not"
+Lamma | لمّا | Lammaa | "Not yet" (with the jussive); "when" (with the past); "except"
+Am | أم | Am al-muttasilah; Am al-munqati'ah | "Or" in questions
+Kay | كي | Kai; Kayma; كيما | "So that": puts the verb in the subjunctive
+Idhan | إذن | Izan; Idhn; Ithan; Idhen | "In that case": a particle of answer that can put the verb in the subjunctive
+Bala | بلى | Balaa | "Yes indeed": answering a negative question (as in Qur'an 7:172)
+Kalla | كلا | Kallaa | "By no means": rebuke and denial
+Illa | إلّا | Illaa; Illa al-istithna'iyyah | "Except": the particle of exception
+Rubba | ربّ | Ruba; Rubbama; ربما | "Many a", "seldom": a preposition
+Ma | ما | Ma al-nafiyah; Ma al-masdariyyah; Ma al-kaffah | Ma as a particle: negation, the masdar ma, or the ma that stops another particle working (it is also a noun)
+Al | أل | Al al-ta'rif; Alif lam; أل التعريف | The definite article (Ibn Hisham: also a relative noun or an extra al)
+level: 4
+The letter ta' | التاء | Ta; Ta'; Taa; Ta al-qasam; ت | The ta of oath (tallahi), and the ta of the feminine
+Lakin | لكنْ ساكنة النون | Laakin; Laken; Lakin al-khafifah; لكن الخفيفة | Lakin with a light nun: a conjunction of correction, or lightened from lakinna
+Amma | أمّا | Ammaa; Amma ba'd | "As for": condition, detail and emphasis
+Imma | إمّا المكسورة | Immaa | "Either ... or"
+Mundhu | منذ | Munzu; Mundh | "Since": a preposition (or a noun)
+Hasha | حاشا | Hashaa | "Except": a preposition of exception (Ibn Hisham: also a verb, or a word of declaring God far above, as in hasha lillah)
+Khala | خلا | Khalaa | "Except": a preposition of exception (or a verb)
+Lata | لات | Laata; Lata hin | "It is not (the time)", as in Qur'an 38:3
+Halla | هلّا | Hallaa | "Why not": urging | al-Muradi, al-Jana al-Dani (entry هلا)
+level: 5
+Ajal | أجل |  | "Yes": confirming | al-Muradi, al-Jana al-Dani (entry أجل); Ibn Hisham, Mughni al-Labib, chapter 1 (under the hamzah, in brackets)
+Ala al-istiftahiyyah | ألا الاستفتاحية | Ala al-istiftah; ألا بفتح الهمزة والتخفيف | Ala, the opening particle that calls attention ("ala inna ...")
+Lawma | لوما | Lauma | "Were it not for", "why not": like lawla
+The letter nun | النون | Nun; Noon; Nun al-tawkid; Nun al-wiqayah; ن | The nun of emphasis on verbs (and the nun of protection)
+Aya | أيا | Ayaa | Calling the far | al-Muradi, al-Jana al-Dani (entry أيا); Ibn Hisham, Mughni al-Labib, chapter 1 (under the hamzah, in brackets)
+level: 6
+Jayr | جير | Jair; Jeer; Jayri | "Yes indeed": an answer particle like na'am
+Haya | هيا | Hayaa | Calling the far (its ha is said to replace the hamzah of aya) | al-Muradi, al-Jana al-Dani (entry هيا)
+near:
+Ma'a | A noun (ism), not a particle: Ibn Hisham proves it from its tanwin (ma'an) and from "dhahabtu min ma'ihi". | مع
+'Inda | A noun (ism) of place and time, not a particle (Ibn Hisham). | Inda; عند
+Man | A noun (ism): "who". | من الاسمية
+Kayfa | A noun (ism): "how". | Kaifa; كيف
+Ayna | A noun (ism): "where". | Aina; أين
+Kana | A verb (kana and its sisters), not a particle. | Kaana; كان
+Ana | A pronoun (a noun), not a particle. | أنا
+
+=== arabic-horses
+prompt: Name an Arabic word for a horse: its kind, colour, markings, age, gait or place in a race (like faras or kumayt)
+ar: اذكر لفظًا عربيًا من أسماء الخيل وصفاتها: نوعها أو لونها أو شياتها أو سنّها أو عدوها أو مرتبتها في السباق (مثل الفرس والكميت)
+difficulty: hard
+source: Al-Tha'alibi, Fiqh al-Lughah, the chapters on the horse: the white of its face and limbs, its colours, its age, its noble qualities, its gaits and the order of the racehorses (OpenITI 0429AbuMansurThacalibi.FiqhLugha.Shamela0011235); every word and meaning below is given there unless its source names Ibn Manzur, Lisan al-'Arab (OpenITI 0711IbnManzurIfriqi.LisanCarab.Shamela0001687) under a root.
+note: Answers are Arabic words; the English meaning is shown after the answer. The ages are the horse's year of life as al-Tha'alibi gives them.
+stopwords: al
+answers:
+level: 1
+Faras | فرس | Afras; أفراس | A horse, male or female | Lisan al-'Arab, root ف ر س
+Hisan | حصان | Hisaan; Hesan | A stallion | Lisan al-'Arab, root ح ص ن
+Khayl | خيل | Khail; Kheil; Khuyul; خيول | Horses (the collective word) | Lisan al-'Arab, root خ ي ل
+Muhr | مهر | Mohr; Muhur | A foal, from its birth
+level: 2
+Muhrah | مهرة | Muhra; Mohra | A filly | Lisan al-'Arab, root م ه ر
+Jawad | جواد | Jawaad; Jiyad; جياد | A fine, swift horse (plural jiyad, as in Qur'an 38:31)
+Kumayt | كميت | Kumait; Kumeit | A bay: red mixed with black
+Adham | أدهم |  | A black horse
+Ashqar | أشقر | Ashkar | A chestnut: red without black
+Ashhab | أشهب |  | A grey: white mixed with a little black
+Ablaq | أبلق | Ablak | A piebald: the white of the legs rising to the flanks and thighs
+Agharr | أغر | Aghar; Ghurrah; غرة | A horse with a blaze (ghurrah) on its forehead | Al-Tha'alibi, Fiqh al-Lughah (al-ghurrah); Lisan al-'Arab, root غ ر ر (فرس أغر)
+Muhajjal | محجل | Muhajal; Tahjil; تحجيل | A horse with white on its legs, not reaching the knees
+Sabiq | سابق | Saabiq | The first horse in a race
+'Atiq | عتيق | Atiq; Ateeq; 'Itaq; عتاق | A horse of noble stock
+Hajin | هجين | Hajeen | A half-bred horse, foaled by a birdhawn mare to an Arab stallion | Lisan al-'Arab, root ه ج ن (al-Azhari)
+Birdhawn | برذون | Birdhaun; Burdhun; Bardhun; Birzawn; Barathin; براذين | A non-Arab horse | Lisan al-'Arab, root ب ر ذ ن
+Safin | صافن | Saafin; Safinat; الصافنات | A horse standing on three legs and the tip of the fourth hoof (Qur'an 38:31) | Lisan al-'Arab, root ص ف ن
+level: 3
+Hijr | حجر | Hijr | A mare | Lisan al-'Arab, root ح ج ر
+Fuluw | فلو | Filw; Falw; Fulu | A weaned foal, the stage after muhr
+Hawli | حولي | Hawliy; Hauli | A yearling
+Jadha' | جذع | Jadha; Jadhaa | A horse in its second year
+Thaniyy | ثني | Thani; Thaniy | A horse in its third year
+Raba' | رباع | Rabaa; Ruba' | A horse in its fourth year
+Qarih | قارح | Qaarih; Qareh | A horse in its fifth year, its teeth complete
+Mudhakki | مذك | Mudhaki; Mudhakkiy; Madhaki; مذاكي | A horse past its fifth year, to the end of its life
+Ward | ورد | Wird | A colour between the chestnut and the bay
+Ahwa | أحوى | Ahwaa | A colour between black and dark green
+Musalli | مصلي | Musali; Mussalli | The second horse in a race, its head at the croup of the first | Al-Tha'alibi, Fiqh al-Lughah; Lisan al-'Arab, root ص ل ا
+Sukayt | سكيت | Sukait; Sukkayt; Sukkait | The last (tenth) horse in a race, in al-Farra''s list | Al-Tha'alibi, Fiqh al-Lughah; Lisan al-'Arab, root س ك ت
+Qurhah | قرحة | Qurha; Aqrah; أقرح | A white spot on the forehead the size of a dirham
+A'sam | أعصم | Asam | A horse with white on its forelegs and not its hind legs
+Khabab | خبب | Khabab | A trot, the first of the horse's paces
+Taqrib | تقريب | Taqreeb | A canter, lifting both forelegs and putting them down together
+Ihdar | إحضار | Ihzar; Ihdaar | A gallop
+'Anaq | عنق | Anaq | A long-striding pace
+Hamlajah | هملجة | Hamlaja; Himlaj; Himlaaj; هملاج | An ambling pace, quick with short steps
+Ramakah | رمكة | Ramaka; Ramak | A birdhawn mare kept for breeding | Lisan al-'Arab, root ر م ك
+level: 4
+Tali | تالي | Taali | The fourth horse in a race in both lists al-Tha'alibi gives
+Muqaffi | مقفي | Muqaffi | The third horse in a race, in al-Jahiz's list
+'Atif | عاطف | Atif; Aatif | The fifth horse in a race in al-Jahiz's list (sixth in al-Farra''s)
+Mudhammir | مذمر | Mudhamir | The sixth horse in a race, in al-Jahiz's list
+Bari' | بارع | Bari; Baari | The seventh horse in a race, in al-Jahiz's list
+Latim | لطيم | Lateem | The last of al-Jahiz's eight racehorses (it was slapped); also a horse whose blaze turns to one cheek
+Murtah | مرتاح | Murtaah | The fifth horse in a race, in al-Farra''s list
+Fiskil | فسكل | Fiskal; Fuskul; Fiskul | The horse that comes last in a race | Lisan al-'Arab, root ف س ك ل
+Shimrakh | شمراخ | Shumrukh | A blaze that runs down over the nose without reaching the lips
+Shadikhah | شادخة | Shadikha | A blaze that fills the forehead
+Abrash | أبرش | Abrash | Flecked with small spots of another colour
+Sakb | سكب | Sakab | Light and swift in running; the name of one of the Prophet's horses
+Irkha' | إرخاء | Irkha; Irkhaa | A gallop faster than ihdar
+level: 5
+Hazi | حظي | Haziy | The seventh horse in a race, in al-Farra''s list
+Mu'ammal | مؤمل | Muammal | The eighth horse in a race, in al-Farra''s list
+Artham | أرثم |  | A horse with white on its upper lip
+Almaz | ألمظ | Almadh | A horse with white on its lower lip
+Ghaybahi | غيهبي | Ghaihabi; Ghayhabi | An intensely black horse
+Shikal | شكال | Shikaal | White on one foreleg and the hind leg of the other side, disliked
+Ihmaj | إهماج | Ihmaaj | The horse's utmost effort in running, the last of its paces
+level: 6
+Sinnabi | صنابي | Sinabi | A grey with red mixed in
+Mudannar | مدنر | Mudanar | A horse with spots above those of the abrash
+near:
+Mahr | Mahr (مَهْر) is a dowry; the foal is muhr (مُهْر).
+Horse | Give the Arabic word, such as faras. | Stallion; Mare; Foal
+Jamal | A camel, not a horse. | Naqah; ناقة; جمل
+Himar | A donkey, not a horse. | حمار
+Baghl | A mule, not a horse. | Bighal; بغل
+
+=== arabic-learning
+prompt: Name an Arabic word from the world of study and books (like qalam, kitab, madrasah or ijazah)
+ar: اذكر كلمة عربية من عالم العلم والكتب (مثل القلم والكتاب والمدرسة والإجازة)
+difficulty: medium
+source: Ibn Manzur, Lisan al-'Arab (OpenITI 0711IbnManzurIfriqi.LisanCarab.Shamela0001687), under the root named in each answer; for modern senses, Check in: Hans Wehr, A Dictionary of Modern Written Arabic; for the ways of receiving hadith, Check in: Ibn al-Salah, Muqaddimah (the 24th kind, on hearing and receiving hadith).
+note: Answers are Arabic words; the English meaning is shown after the answer.
+stopwords: al
+answers:
+level: 1
+Kitab | كتاب | Kitaab; Kutub; كتب | A book | Lisan al-'Arab, root ك ت ب
+Qalam | قلم | Kalam; Aqlam; أقلام | A pen | Lisan al-'Arab, root ق ل م
+Madrasah | مدرسة | Madrasa; Madrassa; Madaris; مدارس | A school | Check in: Hans Wehr, root د ر س
+Mu'allim | معلم | Muallim; Mualim | A teacher | Check in: Hans Wehr, root ع ل م
+Talib | طالب | Taalib; Tullab; Talib al-'ilm; طالب العلم; طلاب | A student; talib al-'ilm, a student of knowledge | Check in: Hans Wehr, root ط ل ب
+Dars | درس | Duroos; Durus; دروس | A lesson | Lisan al-'Arab, root د ر س (درس الكتاب يدرسه درسا)
+Maktabah | مكتبة | Maktaba | A library, a bookshop | Check in: Hans Wehr, root ك ت ب
+level: 2
+Daftar | دفتر | Dafter; Dafatir; دفاتر | A notebook, gathered sheets | Lisan al-'Arab, root د ف ت ر
+Waraqah | ورقة | Waraqa; Waraq; Awraq; أوراق | A sheet of paper, a leaf of a book | Lisan al-'Arab, root و ر ق
+Sahifah | صحيفة | Sahifa; Suhuf; صحف | A written sheet; suhuf, scriptures (Qur'an 87:19) | Lisan al-'Arab, root ص ح ف
+Hibr | حبر | Hibr | Ink | Lisan al-'Arab, root ح ب ر
+Midad | مداد | Midaad | Ink | Lisan al-'Arab, root م د د
+Lawh | لوح | Lauh; Alwah; ألواح | A board or tablet written on | Lisan al-'Arab, root ل و ح
+Kurrasah | كراسة | Kurrasa; Kurras; Karrasa; كراس; كراريس | A quire, an exercise book | Lisan al-'Arab, root ك ر س
+Ustadh | أستاذ | Ustaz; Ostaz; Ustadha | A teacher, a professor | Check in: Hans Wehr
+Shaykh | شيخ | Shaikh; Sheikh; Mashayikh; مشايخ | A teacher of the religious sciences | Check in: Hans Wehr, root ش ي خ
+Tilmidh | تلميذ | Tilmiz; Talamidh; Talamiz; تلاميذ | A pupil (in Lisan: a follower, an attendant) | Lisan al-'Arab, root ت ل م ذ; Check in: Hans Wehr
+Jami'ah | جامعة | Jamia; Jamiah; Jaami'ah | A university | Check in: Hans Wehr, root ج م ع
+Kuttab | الكتاتيب | Kutab; Katatib; Maktab; مكتب | A school where children learned to read, write and recite the Qur'an (plural katatib) | Lisan al-'Arab, root ك ت ب (والمكتب والكتّاب: موضع تعليم الكتاب)
+Ijazah | إجازة | Ijaza; Ijazat | A teacher's licence to transmit a book or teach | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
+'Ilm | علم | Ilm; Elm; 'Ulum; علوم | Knowledge | Lisan al-'Arab, root ع ل م
+Hifz | حفظ | Hifdh; Hifth | Learning by heart | Lisan al-'Arab, root ح ف ظ
+Imtihan | امتحان | Imtihaan | An examination | Check in: Hans Wehr, root م ح ن
+level: 3
+Dawat | دواة | Dawaat | An inkwell | Lisan al-'Arab, root د و ا
+Mihbarah | محبرة | Mihbara; Mahbarah; Mahbara | An inkwell, the place of the ink | Lisan al-'Arab, root ح ب ر
+Matn | متن | Mutun; متون | The core text of a book, or of a hadith | Check in: Hans Wehr, root م ت ن
+Sharh | شرح | Shuruh; شروح | A commentary | Check in: Hans Wehr, root ش ر ح
+Hashiyah | حاشية | Hashiya; Hawashi; حواشي | A gloss written on a commentary; the margin | Lisan al-'Arab, root ح ش ا (حاشية كل شيء: جانبه وطرفه); Check in: Hans Wehr
+Mukhtasar | مختصر | Mukhtasar | An abridgement | Check in: Hans Wehr, root خ ص ر
+Risalah | رسالة | Risala; Rasa'il; رسائل | A letter; a treatise | Lisan al-'Arab, root ر س ل; Check in: Hans Wehr
+Isnad | إسناد | Isnaad; Sanad; سند | The chain of transmitters | Check in: Ibn al-Salah, Muqaddimah
+Halqah | حلقة | Halaqa; Halaqah; Halqa | A study circle round a teacher | Check in: Hans Wehr, root ح ل ق
+Imla' | إملاء | Imla; Imlaa | Dictation | Lisan al-'Arab, root م ل ا (والإملاء والإملال على الكاتب واحد)
+Sifr | سفر | Asfar; أسفار | A large book (asfar, Qur'an 62:5) | Lisan al-'Arab, root س ف ر
+Qirtas | قرطاس | Qirtaas; Qaratis | A sheet of papyrus or paper (Qur'an 6:7) | Lisan al-'Arab, root ق ر ط س
+Mudarris | مدرس | Mudaris; Mudarrisah | A teacher | Check in: Hans Wehr, root د ر س
+Faqih | فقيه | Faqeeh; Fuqaha'; فقهاء | A scholar of fiqh | Lisan al-'Arab, root ف ق ه
+'Alim | عالم | Alim; Aalim; 'Ulama'; علماء | A scholar | Check in: Hans Wehr, root ع ل م
+Muhaddith | محدث | Muhadith; Muhaddithun | A scholar of hadith | Lisan al-'Arab, root ح د ث
+Nuskhah | نسخة | Nuskha; Nusakh; نسخ | A copy of a book | Lisan al-'Arab, root ن س خ
+Munazarah | مناظرة | Munazara; Munadharah; Munadhara | A debate | Lisan al-'Arab, root ن ظ ر
+Mudhakarah | مذاكرة | Mudhakara; Muzakarah; Muzakara | Revision; going over knowledge with another | Check in: Hans Wehr, root ذ ك ر
+Sama' | سماع | Sama; Samaa | Hearing a book or hadith from the teacher, the highest way of receiving it | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
+Juz' | جزء | Juz; Ajza'; أجزاء | A part of a book; a small hadith booklet | Lisan al-'Arab, root ج ز أ
+Satr | سطر | Sutur; Astur; سطور | A line of writing | Lisan al-'Arab, root س ط ر
+level: 4
+Raqq | رق | Raqq | Parchment (Qur'an 52:3) | Lisan al-'Arab, root ر ق ق
+Mustamli | مستملي | Mustamli | The one who asks the teacher to dictate and repeats it to the gathering | Lisan al-'Arab, root م ل ا (واستمليته الكتاب: سألته أن يمليه علي); Check in: al-Sam'ani, Adab al-Imla' wa al-Istimla'
+Nasikh | ناسخ | Naasikh; Nussakh; نساخ | A copyist | Lisan al-'Arab, root ن س خ (والكاتب ناسخ ومنتسخ)
+Warraq | وراق | Warraaq; Warrak | A copyist and seller of books | Check in: Hans Wehr; al-Sam'ani, al-Ansab
+Qimatr | قمطر | Qimatr; Qamatir; قماطر | A box in which books are kept | Lisan al-'Arab, root ق م ط ر
+Fihris | فهرس | Fihrist; Faharis; فهرست; فهارس | An index, a catalogue of books | Lisan al-'Arab, root ف ه ر س
+'Ard | عرض | Ard; Qira'ah 'ala al-shaykh; القراءة على الشيخ | Reading a book to the teacher, a way of receiving hadith | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
+Munawalah | مناولة | Munawala | The teacher handing over his book for transmission, a way of receiving hadith | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
+Mukatabah | مكاتبة | Mukataba | Receiving hadith in writing from the teacher | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
+Rihlah | رحلة | Rihla; Rihlah fi talab al-'ilm | A journey in search of knowledge | Check in: al-Khatib al-Baghdadi, al-Rihlah fi Talab al-Hadith
+Mujallad | مجلد | Mujalladat; مجلدات | A bound volume | Check in: Hans Wehr, root ج ل د
+Hamish | هامش | Haamish; Hawamish | The margin of a page | Check in: Hans Wehr
+level: 5
+Wijadah | وجادة | Wijada | Finding a scholar's writing and transmitting from it, the last of the eight ways Ibn al-Salah lists | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
+Mashyakhah | مشيخة | Mashyakha | A list of a scholar's teachers and what he heard from them | Check in: al-Kattani, Fihris al-Faharis
+level: 6
+Tirs | طرس | Tirs; Atras; Turus | A sheet written on again after it was erased | Lisan al-'Arab, root ط ر س
+Kaghad | كاغد | Kaghid; Kaaghad | Paper (a Persian word taken into Arabic) | Lisan al-'Arab, root ك غ د
+near:
+Book | Give the Arabic word, such as kitab. | Pen; School; Teacher; Student
+Da'wah | Da'wah (دعوة) is a call or invitation; the inkwell is dawat (دواة). | Dawah; دعوة
