@@ -9,6 +9,7 @@ import {
   isDiving,
   NOTICE_HOLD_MS,
   RELOAD_GRACE_MS,
+  endsAfterReload,
   reloadCredit,
   PREVIEW_MS,
   timeLeft,
@@ -273,6 +274,20 @@ describe("answers that are not on the list", () => {
     expect(reloadCredit(saved, RELOAD_GRACE_MS, 14_000)).toBe(0);
     expect(reloadCredit({ ...saved, phase: "reveal" }, 0, 14_000)).toBe(0); // no breath running
     expect(reloadCredit({ phase: "answering", phaseEndsAt: 50_000 }, 0, 14_000)).toBe(0); // page not left
+  });
+
+  it("does not turn a held breath into breath to spend when the page is reloaded", () => {
+    const open = answering(false);
+    const left = open.phaseEndsAt! - at(4_000);
+    const asked = run(open, { type: "pause", now: at(4_000) }); // "Leave the dive?"
+    const saved = { phase: asked.phase, phaseEndsAt: asked.phaseEndsAt, heldUntil: asked.heldUntil, leftAt: at(5_000) };
+    expect(endsAfterReload(saved, 0, at(7_000))! - at(7_000)).toBe(left); // just what was left, reload time included
+    expect(endsAfterReload(saved, 0, at(300_000))! - at(300_000)).toBe(left);
+    // A breath that was not held still gets the reload's time back.
+    expect(endsAfterReload({ phase: "answering", phaseEndsAt: at(20_000), heldUntil: null, leftAt: at(5_000) }, 0, at(7_000))).toBe(at(22_000));
+    // The hold ran out while the page was away: only the time after it is given back.
+    expect(endsAfterReload({ phase: "answering", phaseEndsAt: at(20_000), heldUntil: at(6_000), leftAt: at(5_000) }, 0, at(7_000))).toBe(at(21_000));
+    expect(endsAfterReload({ phase: "reveal", phaseEndsAt: null }, 0, at(7_000))).toBeNull();
   });
 
   it("can skip a question", () => {

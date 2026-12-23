@@ -27,6 +27,7 @@ describe("the owners' daily summary", () => {
       newAnswers: { accepted: 1, rejected: 1, pending: 0 },
       waiting: { pending: 1 },
       acceptedToday: [{ question: "q", answer: "Answer A", level: 5, note: "Worth a look: no web source" }],
+      acceptedCount: 1,
       groups: { total: 1, activeToday: 0 },
       people: {
         today: { day: "2026-12-17", visitors: 10, players: 7, returning: 3 },
@@ -40,6 +41,22 @@ describe("the owners' daily summary", () => {
     expect(text).toContain("- q: Answer A (level 5). Worth a look: no web source");
     expect(text).toContain("Today so far: 10 visited, 7 played (3 of them had played on an earlier day)");
     expect(text).toContain("nothing about any player.");
+  });
+
+  it("lists every accepted answer in exactly one evening's email, however late it was accepted", async () => {
+    const db = testDatabase();
+    db.raw.exec(`
+      INSERT INTO archive_answers (question_id, input, status, created_at, updated_at, canonical) VALUES
+        ('q', 'a', 'ai_accepted', '2026-12-17T19:59:59.000Z', '2026-12-17T19:59:59.000Z', 'Before'),
+        ('q', 'b', 'ai_accepted', '2026-12-17T20:00:05.000Z', '2026-12-17T20:00:05.000Z', 'During'),
+        ('q', 'c', 'ai_accepted', '2026-12-17T23:30:00.000Z', '2026-12-17T23:30:00.000Z', 'Late'),
+        ('q', 'd', 'ai_accepted', '2026-12-15T10:00:00.000Z', '2026-12-18T09:17:00.000Z', 'Rechecked');
+    `);
+    const listed = async (at: string) => (await gatherSummary(db, new Date(at), 4)).acceptedToday.map((a) => a.answer);
+    // The trigger never fires on the exact second.
+    expect(await listed("2026-12-17T20:00:09Z")).toEqual(["Before"]);
+    expect(await listed("2026-12-18T20:00:41Z")).toEqual(["During", "Late", "Rechecked"]);
+    expect(await listed("2026-12-19T20:00:02Z")).toEqual([]);
   });
 
   it("writes a plain-text email with CRLF line ends and an encoded non-ASCII subject", () => {
