@@ -2180,3 +2180,453 @@ Rawh | روح | Rawh ibn 'Abd al-Mu'min | d. 234 AH
 Ishaq al-Warraq | إسحاق الوراق | Ishaq ibn Ibrahim | d. 286 AH
 Idris al-Haddad | إدريس الحداد | Idris ibn 'Abd al-Karim | d. 292 AH
 Al-Yazidi | يحيى اليزيدي | Yahya al-Yazidi | d. 202 AH
+
+=== scholars-abu
+prompt: Name a scholar best known by a kunya: a name that begins with Abu
+ar: اذكر عالمًا اشتهر بكنيته، أي باسم يبدأ بـ«أبو»
+difficulty: medium
+source: The scholars listed in this bank, after al-Dhahabi, Siyar A'lam al-Nubala'; al-Sam'ani, al-Ansab; al-Zirikli, al-A'lam
+stopwords: abu, imam
+answers:
+level: 1
+Abu Dawud | أبو داود | Abu Dawood; Abu Daud
+Abu Hanifah | أبو حنيفة | Abu Hanifa; Imam Abu Hanifa; Nu'man ibn Thabit | Founder of the school.
+Abu Yusuf | أبو يوسف | Qadi Abu Yusuf
+level: 2
+Abu Bakr ibn al-'Arabi | أبو بكر بن العربي | Qadi Abu Bakr ibn al-Arabi
+Abu al-Hasan al-Ash'ari | أبو الحسن الأشعري | Al-Ashari; Al-Ibanah | Al-Ibanah; Maqalat al-Islamiyyin.
+Abu al-Hasan al-Shadhili | أبو الحسن الشاذلي | Al-Shadhili
+Abu Ishaq al-Shatibi | أبو إسحاق الشاطبي | Al-Shatibi | Author of al-Muwafaqat (d. 790)
+Abu al-Aswad al-Du'ali | أبو الأسود الدؤلي | Abu al-Aswad; Abul Aswad al-Duali | Of Basra (d. 69)
+level: 3
+Abu Ishaq al-Shirazi | أبو إسحاق الشيرازي | Al-Shirazi
+Abu Mansur al-Maturidi | أبو منصور الماتريدي | Al-Maturidi
+Abu al-Yusr al-Bazdawi | أبو اليسر البزدوي | Sadr al-Islam al-Bazdawi; Muhammad ibn Muhammad al-Bazdawi | d. 493 AH
+Abu Sulayman al-Juzjani | أبو سليمان الجوزجاني | Musa ibn Sulayman al-Juzjani; Al-Juzajani
+Abu al-Walid al-Baji | أبو الوليد الباجي | Al-Baji
+Abu Yazid al-Bistami | أبو يزيد البسطامي | Bayazid Bastami; Al-Bistami
+Abu Dawud al-Sijistani | أبو داود السجستاني |  | Ahmad's student; compiler of the Sunan (d. 275)
+Abu Ya'la al-Farra' | أبو يعلى الفراء | Al-Qadi Abu Ya'la; Abu Yala | Of Baghdad (d. 458)
+Abu al-Darda' | أبو الدرداء | 'Uwaymir | Companion; qadi of Damascus in the time of 'Umar and 'Uthman (d. 32 AH)
+Abu 'Amr al-Basri | أبو عمرو البصري | Abu 'Amr | One of the seven readers, of Basra (d. 154)
+level: 4
+Abu Bakr al-Khallal | أبو بكر الخلال | Al-Khallal
+Abu al-Khattab al-Kalwadhani | أبو الخطاب الكلوذاني | Abu al-Khattab; Al-Kalwadhani; Kalwazani
+Abu Hayyan al-Andalusi | أبو حيان الأندلسي | Abu Hayyan; Al-Bahr al-Muhit
+Abu Zur'ah al-Razi | أبو زرعة الرازي | Abu Zurah
+Abu Hatim al-Razi | أبو حاتم الرازي | Abu Hatim
+Abu Shuja' | أبو شجاع
+Abu al-Barakat al-Nasafi | أبو البركات النسفي | Al-Nasafi
+Abu Ishaq al-Saffar | أبو إسحاق الصفار | Ibrahim ibn Isma'il al-Saffar; Al-Zahid al-Saffar | d. 534 AH
+Abu 'Ali al-Nasafi | أبو علي النسفي | Al-Husayn ibn Khidr al-Nasafi | d. 424 AH
+Abu al-'Ala' al-Istuwa'i | أبو العلاء الاستوائي | Sa'id ibn Muhammad al-Istuwa'i | d. 432 AH
+Abu Khazim al-Qadi | أبو خازم القاضي | 'Abd al-Hamid ibn 'Abd al-'Aziz; Abu Khazim | d. 292 AH
+Abu al-Mafakhir al-Kardari | أبو المفاخر الكردري | 'Abd al-Ghafur ibn Luqman al-Kardari | d. 562 AH
+Abu Muhammad al-Nasihi | أبو محمد الناصحي | 'Abd Allah ibn al-Husayn al-Nasihi | d. 447 AH
+Abu Sa'd al-Harawi | أبو سعد الهروي | 'Abd al-Majid ibn Isma'il al-Harawi | d. 537 AH
+Abu al-Qasim ibn Burhan al-'Ukbari | ابن برهان العكبري | 'Abd al-Wahid ibn 'Ali al-'Ukbari | d. 456 AH
+Abu al-Hasan al-Naysaburi al-Hanafi | أبو الحسن النيسابوري | 'Ali ibn al-Hasan al-Naysaburi | d. 484 AH
+Abu al-Qasim al-Simnani | أبو القاسم السمناني | 'Ali ibn Muhammad al-Simnani | d. 499 AH
+Abu al-Qasim al-Tanukhi | أبو القاسم التنوخي | 'Ali ibn Muhammad al-Tanukhi | d. 342 AH
+Abu Ja'far al-Simnani | أبو جعفر السمناني | Muhammad ibn Ahmad al-Simnani | d. 444 AH
+Abu 'Abd Allah al-Zahid al-Bukhari | أبو عبد الله الزاهد |  | d. 546 AH
+Abu al-Husayn al-Nasihi | أبو الحسين الناصحي | Muhammad ibn 'Abd Allah al-Nasihi | d. 484 AH
+Abu 'Abd Allah al-Damghani | أبو عبد الله الدامغاني | Muhammad ibn 'Ali al-Damghani; Al-Damghani | d. 478 AH
+Abu al-Mu'ayyad al-Khwarizmi | أبو المؤيد الخوارزمي | Muhammad ibn Mahmud al-Khwarizmi; Al-Khatib al-Khwarizmi | d. 655 AH
+Abu 'Abd Allah al-Jurjani | أبو عبد الله الجرجاني | Muhammad ibn Yahya al-Jurjani | d. 397 AH
+Abu al-Mahamid al-Lu'lu'i | أبو المحامد اللؤلؤي | Mahmud ibn Muhammad al-Lu'lu'i | d. 671 AH
+Abu Muhammad Mansur al-Khwarizmi | منصور بن أحمد الخوارزمي |  | d. 775 AH
+Abu al-Mu'in al-Nasafi | أبو المعين النسفي | Maymun ibn Muhammad al-Nasafi; Abu al-Mu'in al-Makhuli | d. 508 AH
+Abu Talib al-Makki | أبو طالب المكي
+Abu 'Abd al-Rahman al-Sulami | أبو عبد الرحمن السلمي | Al-Sulami
+Abu Salamah ibn 'Abd al-Rahman | أبو سلمة بن عبد الرحمن
+Abu Bakr ibn 'Abd al-Rahman | أبو بكر بن عبد الرحمن
+Abu al-'Aliyah | أبو العالية | Abu al-Aliya
+Abu Hayyan al-Gharnati | أبو حيان الغرناطي |  | Author of al-Bahr al-Muhit (d. 745)
+Abu al-Fida' | أبو الفداء | Abulfeda | Al-Mukhtasar fi Akhbar al-Bashar (d. 732)
+Abu Shamah | أبو شامة | Abu Shama | Kitab al-Rawdatayn (d. 665)
+Abu Bakr al-Marrudhi | أبو بكر المروذي | Al-Marrudhi | Ahmad's student (d. 275)
+Abu Bakr al-Athram | أبو بكر الأثرم | Al-Athram | Ahmad's student (d. 273)
+Abu Thawr | أبو ثور | Ibrahim ibn Khalid | Al-Shafi'i's student (d. 240)
+Abu 'Ubayd al-Qasim ibn Sallam | أبو عبيد القاسم بن سلام | Abu Ubayd; Al-Qasim ibn Sallam | Taught in Baghdad (d. 224)
+Abu al-Zinad | أبو الزناد | Abdullah ibn Dhakwan | Of Madinah (d. 130)
+Abu Ja'far al-Madani | أبو جعفر المدني | Abu Ja'far; Yazid ibn al-Qa'qa' | One of the ten readers, of Madinah (d. 130)
+level: 5
+Abu al-Su'ud | أبو السعود | Abu Saud; Ebussuud; Irshad al-Aql al-Salim
+Abu Nu'aym al-Isfahani | أبو نعيم الأصبهاني | Abu Nuaym
+Abu al-Layth al-Samarqandi | أبو الليث السمرقندي
+Abu al-'Abbas al-Saruji | أبو العباس السروجي | Ahmad ibn Ibrahim al-Saruji
+Abu Bakr al-Juzjani | أبو بكر الجوزجاني | Ahmad ibn Ishaq al-Juzjani
+Abu Nasr al-Saffar | أبو نصر الصفار | Ahmad ibn Ishaq al-Saffar
+Abu Hamid al-Marwazi al-Hanafi | أبو حامد المروزي | Ahmad ibn al-Hasan al-Marwazi
+Abu Hafs al-Kabir | أبو حفص الكبير | Ahmad ibn Hafs al-Bukhari; Abu Hafs al-Bukhari
+Abu Nasr al-Righadmuni | أبو نصر الريغدموني | Ahmad ibn 'Abd al-Rahman al-Righadmuni
+Abu Bakr al-Warraq | أبو بكر الوراق | Abu Bakr al-Warraq al-Tirmidhi
+Abu Mansur al-Istuwa'i | أبو منصور الاستوائي | Ahmad ibn Muhammad ibn Sa'id al-Istuwa'i
+Abu 'Amr al-Tabari | أبو عمرو الطبري | Ahmad ibn Muhammad al-Tabari
+Abu al-'Abbas al-Birti | أبو العباس البرتي | Ahmad ibn Muhammad al-Birti
+Abu al-Badi' al-Makhuli | أبو البديع المكحولي | Ahmad ibn Muhammad ibn Makhul
+Abu al-'Abbas al-Qunawi | أبو العباس القونوي | Ahmad ibn Mas'ud al-Qunawi
+Abu Ibrahim al-Saffar | أبو إبراهيم الصفار | Isma'il ibn Ahmad al-Saffar
+Abu Muhammad Isma'il ibn al-Hasan | إسماعيل بن الحسن
+Abu Ja'far al-Ustrushani | أبو جعفر الأستروشني
+Abu 'Abd Allah al-Za'farani | أبو عبد الله الزعفراني | Al-Hasan ibn Ahmad al-Za'farani
+Abu Thabit al-Bazdawi | أبو ثابت البزدوي | Al-Hasan ibn 'Ali al-Bazdawi
+Abu al-Hasan al-Rustughfani | أبو الحسن الرستغفني | Al-Rustughfani
+Abu Muti' al-Balkhi | أبو مطيع البلخي | Al-Hakam ibn 'Abd Allah al-Balkhi
+Abu al-Saraya al-Qurashi | أبو السرايا القرشي | Khalifah ibn Sulayman al-Khwarizmi
+Abu Nasr al-Ghaznawi | أبو نصر الغزنوي | Sa'd ibn 'Abd Allah al-Ghaznawi
+Abu al-Faraj al-Baghdadi | أبو الفرج البغدادي | 'Abd al-Rahman ibn Shuja' al-Baghdadi
+Abu Muhammad al-Khabzakhazi | أبو محمد الخبزاخزي | 'Abd al-Rahman ibn al-Fadl al-Khabzakhazi
+Abu Khalifah al-Khwarizmi | أبو خليفة الخوارزمي | 'Abd al-'Aziz ibn 'Abd al-Sayyid al-Khwarizmi
+Abu 'Umar al-Baykandi | أبو عمر البيكندي | 'Uthman ibn 'Ali al-Baykandi
+Abu al-Qasim al-Yazdi | أبو القاسم اليزدي | 'Ali ibn Bundar al-Yazdi
+Abu al-Hasan al-Khatibi | أبو الحسن الخطيبي | 'Ali ibn 'Abd Allah al-Khatibi
+Abu 'Ali al-Daqqaq | أبو علي الدقاق
+Abu Shuja' al-Bistami | أبو شجاع البسطامي | 'Umar ibn Muhammad al-Bistami; Diya' al-Islam al-Bistami
+Abu Ja'far al-Nasafi | أبو جعفر النسفي | Muhammad ibn Ahmad al-Nasafi
+Abu Ja'far al-Barkadi | أبو جعفر البركدي | Muhammad ibn Ahmad ibn Sallam al-Bukhari
+Abu 'Asim al-'Amiri | أبو عاصم العامري | Muhammad ibn Ahmad al-'Amiri
+Abu Bakr al-Iskaf | أبو بكر الإسكاف | Muhammad ibn Ahmad al-Iskaf al-Balkhi
+Abu Bakr al-Astarabadhi | أبو بكر الاستراباذي | Muhammad ibn Ja'far al-Astarabadhi
+Abu Nasr ibn Sallam | محمد بن سلام البلخي | Muhammad ibn Sallam al-Balkhi
+Abu Mansur al-Sam'ani | أبو منصور السمعاني | Muhammad ibn 'Abd al-Jabbar al-Sam'ani
+Abu Ja'far al-Hinduwani | أبو جعفر الهندواني | Al-Hinduwani; Muhammad ibn 'Abd Allah al-Hinduwani
+Abu 'Abd Allah al-Sa'ighi | أبو عبد الله الصائغي | Muhammad ibn 'Abd Allah al-Sa'ighi
+Abu Bakr al-Fadl al-Kamari | أبو بكر الفضل الكماري | Muhammad ibn al-Fadl al-Bukhari
+Abu Muhammad al-Qatwani | أبو محمد القطواني | Muhammad ibn Muhammad ibn Ayyub
+Abu Tahir al-Dabbas | أبو طاهر الدباس | Muhammad ibn Muhammad ibn Sufyan
+Abu Nasr ibn Sahl al-Naysaburi | محمد بن محمد بن سهل
+Abu Ishaq al-Nawqadi | أبو إسحاق النوقدي | Muhammad ibn Mansur al-Nawqadi
+Abu Bakr al-Khwarizmi al-Hanafi | أبو بكر الخوارزمي | Muhammad ibn Musa al-Khwarizmi
+Abu Bakr ibn al-Yaman al-Samarqandi | محمد بن اليمان السمرقندي | Muhammad ibn al-Yaman
+Abu al-Qasim Mas'ud al-Khwarizmi | مسعود بن محمد الخوارزمي
+Abu 'Abd Allah Yusuf al-Jurjani | يوسف بن محمد الجرجاني
+Abu Isma'il al-Harawi | أبو إسماعيل الهروي | Al-Harawi; Al-Ansari al-Harawi; Dhamm al-Kalam | Dhamm al-Kalam wa Ahlih.
+Abu Wa'il Shaqiq ibn Salamah | أبو وائل شقيق بن سلمة | Abu Wail
+Abu Hafs 'Umar al-Nasafi | أبو حفص عمر النسفي | Najm al-Din al-Nasafi | Author of al-'Aqa'id al-Nasafiyyah (d. 537)
+Abu Mus'ab al-Zuhri | أبو مصعب الزهري | Abu Musab | Transmitted the Muwatta' (d. 242)
+Abu al-Hasan al-Karkhi | أبو الحسن الكرخي | Al-Karkhi | Hanafi of Baghdad (d. 340)
+Abu 'Ali al-Farisi | أبو علي الفارسي | Al-Farisi | Grammarian of Baghdad (d. 377)
+Abu 'Ubaydah Ma'mar ibn al-Muthanna | أبو عبيدة معمر بن المثنى | Abu Ubaydah Ma'mar; Ma'mar ibn al-Muthanna | Of Basra (d. 209)
+Abu Bakr al-Shibli | أبو بكر الشبلي | Al-Shibli | Of Baghdad (d. 334)
+Abu al-Qasim al-Baghawi | أبو القاسم البغوي | Ibn Bint Mani' | Hadith scholar of Baghdad (d. 317)
+Abu Hazim Salamah ibn Dinar | أبو حازم سلمة بن دينار | Abu Hazim al-A'raj | Of Madinah (d. c. 140)
+Abu al-'Abbas al-Asamm | أبو العباس الأصم | al-Asamm al-Naysaburi; Muhammad ibn Ya'qub al-Asamm | "The deaf": Muhammad ibn Ya'qub of Naysabur, narrator of al-Shafi'i's books (d. 346 AH); not the Mu'tazili Abu Bakr al-Asamm
+Abu al-Harith | أبو الحارث | Al-Layth ibn Khalid | Transmitter of al-Kisa'i (d. 240)
+Abu 'Awanah | أبو عوانة
+Abu Dawud al-Tayalisi | أبو داود الطيالسي | Tayalisi
+Abu Ishaq al-Muhallabi | أبو إسحاق المهلبي | Ibrahim ibn Muhammad al-Muhallabi
+Abu Sa'id al-Barda'i | أبو سعيد البردعي | Ahmad ibn al-Husayn al-Barda'i
+Abu Hamid al-Balkhi | أبو حامد البلخي | Ahmad ibn Sahl al-Balkhi
+level: 6
+Abu Nasr al-'Iyadi | أبو نصر العياضي | Ahmad ibn al-'Abbas al-'Iyadi
+Abu Hamid al-Naysaburi al-Hanafi | أبو حامد النيسابوري | Ahmad ibn 'Abd al-Rahman al-Naysaburi
+Abu al-Qasim al-Saffar | أبو القاسم الصفار | Ahmad ibn 'Isma al-Saffar
+Abu al-Nasr al-'Iraqi | أبو النصر العراقي | Ahmad ibn 'Amr al-Bukhari
+Abu 'Ali al-Shashi | أبو علي الشاشي | Ahmad ibn Muhammad al-Shashi
+Abu Bakr al-Tawawisi | أبو بكر الطواويسي | Ahmad ibn Muhammad al-Tawawisi
+Abu Bakr al-Damghani | أبو بكر الدامغاني | Ahmad ibn Muhammad al-Damghani
+Abu Nasr al-Isbijabi | أبو نصر الإسبيجابي | Ahmad ibn Mansur al-Isbijabi
+Abu Bakr ibn Hamid | أبو بكر بن حامد
+Abu 'Ali al-Samarqandi | أبو علي السمرقندي | Al-Hasan ibn Dawud al-Samarqandi
+Abu 'Abd Allah al-Basri | أبو عبد الله البصري | Al-Husayn ibn 'Ali al-Basri
+Abu Hafs al-Sifkardi | أبو حفص السفكردي
+Abu Dharr al-Bukhari | أبو ذر البخاري
+Abu Talib al-Barda'i | أبو طالب البردعي | Sa'id ibn Muhammad al-Barda'i
+Abu Sahl al-Zujaji | أبو سهل الزجاجي
+Abu al-Ghana'im al-Baghdadi | أبو الغنائم البغدادي | Shuja' ibn al-Hasan
+Abu 'Ali al-Razi | أبو علي الرازي | 'Abd Allah ibn Ja'far al-Razi
+Abu al-Haytham al-Naysaburi | أبو الهيثم النيسابوري | 'Utbah ibn Khaythamah
+Abu 'Ismah ibn Abi al-Layth | أبو عصمة البخاري
+Abu Bakr al-'Iyadi | أبو بكر العياضي | Muhammad ibn Ahmad al-'Iyadi
+Abu Bakr al-Qadhdhar | أبو بكر القذار | Muhammad ibn Ahmad al-Qadhdhar al-Balkhi
+Abu Bakr al-Quduri | أبو بكر القدوري | Muhammad ibn Ahmad al-Quduri
+Abu Bakr al-Nasafi | أبو بكر النسفي | Muhammad ibn al-Hasan al-Nasafi
+Abu al-Ma'ali al-'Amiri | أبو المعالي العامري | Muhammad ibn Nasr al-'Amiri
+Abu 'Ali Muhammad ibn al-Walid al-Samarqandi | محمد بن الوليد السمرقندي
+Abu al-Fath al-Qantari | أبو الفتح القنطري | Muhammad ibn Yusuf al-Qantari
+Abu al-Fadl al-Ghaznawi al-Baghdadi | أبو الفضل الغزنوي | Muhammad ibn Yusuf al-Ghaznawi
+Abu Muhammad al-Balkhi | أبو محمد البلخي | Mahmud ibn Husayn al-Balkhi
+Abu Sahl Musa ibn Nasr al-Razi | موسى بن نصر الرازي
+Abu Ahmad al-'Iyadi | أبو أحمد العياضي | Nasr ibn Ahmad al-'Iyadi
+Abu Nasr al-Dabusi | أبو نصر الدبوسي
+Abu Ya'qub al-Sayyari | أبو يعقوب السياري | Yusuf ibn Mansur al-Sayyari
+Abu al-Muzaffar al-Isfara'ini | أبو المظفر الإسفراييني | Al-Isfarayini; Al-Tabsir fi al-Din | Al-Tabsir fi al-Din.
+Abu Sa'id al-Kharraz | أبو سعيد الخراز | Al-Kharraz
+Abu Talib al-Mushkani | أبو طالب المشكاني | Abu Talib | Ahmad's student (d. 244)
+Abu Hamid al-Isfara'ini | أبو حامد الإسفراييني | Abu Hamid al-Isfarayini | Shafi'i of Baghdad (d. 406)
+Abu Zayd al-Ansari | أبو زيد الأنصاري | Abu Zayd | (d. 215)
+Abu 'Amr ibn al-'Ala' | أبو عمرو بن العلاء |  | Grammarian and Qur'an reader (d. 154)
+Abu al-Barakat al-Anbari | أبو البركات الأنباري | Al-Anbari | Author of al-Insaf (d. 577)
+
+=== scholars-fiqh-authors
+prompt: Name a scholar who wrote a book of fiqh, in any of the four schools
+ar: اذكر عالمًا ألّف كتابًا في الفقه على أحد المذاهب الأربعة
+difficulty: medium
+source: The books listed in this bank, after Hajji Khalifah, Kashf al-Zunun; the standard histories of each school
+note: The note names one of the author's books.
+stopwords: imam, shaykh
+answers:
+level: 1
+Muhammad Nasir al-Din al-Albani | محمد ناصر الدين الألباني | Al-Albani | Sifat Salat al-Nabi; d. 1420 AH
+Muhammad ibn Salih al-'Uthaymin | محمد بن صالح العثيمين | Ibn Uthaymin; Uthaymeen | Fiqh al-'Ibadat of Ibn 'Uthaymin; d. 1421 AH
+'Abd al-'Aziz ibn Baz | عبد العزيز بن باز | Ibn Baz; Bin Baz | Al-Durus al-Muhimmah li-'Ammat al-Ummah; d. 1420 AH
+Malik ibn Anas | مالك بن أنس | Imam Malik; Malik | Al-Muwatta'; d. 179 AH
+Al-Nawawi | النووي | Imam Nawawi | Minhaj al-Talibin; d. 676 AH
+Ibn Rushd | ابن رشد الحفيد | Averroes; Ibn Rushd al-Hafid | Bidayat al-Mujtahid; d. 595 AH
+Ibn Hazm | ابن حزم | Ibn Hazm al-Andalusi | Al-Muhalla; d. 456 AH
+Al-Shafi'i | الشافعي | Imam Shafi'i; Muhammad ibn Idris al-Shafi'i | Al-Umm; d. 204 AH
+Al-Tabari | الطبري | Ibn Jarir; Ibn Jarir al-Tabari; Jami al-Bayan | Ikhtilaf al-Fuqaha' of al-Tabari; d. 310 AH
+Ibn Taymiyyah | ابن تيمية | Ibn Taimiyya; Ibn Taymiya; Taymiyyah; Taqi al-Din Ibn Taymiyyah | Sharh 'Umdat al-Fiqh of Ibn Taymiyyah; d. 728 AH
+Al-Tahawi | الطحاوي | Al-Aqidah al-Tahawiyyah; Tahawiyyah | Mukhtasar al-Tahawi; d. 321 AH
+Abu Yusuf | أبو يوسف | Qadi Abu Yusuf | Kitab al-Kharaj; d. 182 AH
+Al-Qadi 'Iyad | القاضي عياض | Iyad ibn Musa; 'Iyad al-Yahsubi; Qadi Ayyad | Al-Tanbihat al-Mustanbatah; d. 544 AH
+Al-Ghazali | الغزالي |  | Al-Wasit; d. 505 AH
+Ibn Kathir | ابن كثير | Ibn Katheer; Tafsir al-Qur'an al-'Azim | Al-Masa'il al-Fiqhiyyah allati Infarada biha al-Shafi'i; d. 774 AH
+Muhammad ibn 'Abd al-Wahhab | محمد بن عبد الوهاب | Ibn Abd al-Wahhab; Kitab al-Tawhid | Adab al-Mashy ila al-Salah; d. 1206 AH
+Abu Dawud | أبو داود | Abu Dawood; Abu Daud; Abu Dawud al-Sijistani | Masa'il al-Imam Ahmad riwayat Abi Dawud; d. 275 AH
+Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad; Ibn Hanbal; Ahmed bin Hanbal | Kitab al-Ashribah of Ahmad; d. 241 AH
+Ibn al-Jawzi | ابن الجوزي | Abu al-Faraj ibn al-Jawzi | Al-Madhhab al-Ahmad; d. 597 AH
+level: 2
+'Abd al-Rahman al-Sa'di | عبد الرحمن السعدي | Al-Sa'di; Taysir al-Karim al-Rahman | Minhaj al-Salikin; d. 1376 AH
+Ibn Qudamah | ابن قدامة المقدسي | Ibn Qudama; Ibn Qudamah al-Maqdisi; Muwaffaq al-Din Ibn Qudamah | 'Umdat al-Fiqh; d. 620 AH
+Al-Marghinani | المرغيناني |  | Al-Hidayah; d. 593 AH
+Al-Mawardi | الماوردي | Abu al-Hasan al-Mawardi | Al-Ahkam al-Sultaniyyah; d. 450 AH
+Al-Shawkani | الشوكاني | Muhammad al-Shawkani | Al-Durar al-Bahiyyah; d. 1250 AH
+Sahnun | سحنون | Sahnoon | Al-Mudawwanah; d. 240 AH
+Ibn 'Abidin | ابن عابدين |  | Radd al-Muhtar; d. 1252 AH
+Ashraf 'Ali Thanawi | أشرف علي التهانوي | Thanvi | Bahishti Zewar; d. 1362 AH
+Muhammad ibn al-Hasan al-Shaybani | محمد بن الحسن الشيباني | Al-Shaybani; Imam Muhammad; Muhammad al-Shaybani | Al-Jami' al-Saghir; d. 189 AH
+Ibn 'Abd al-Barr | ابن عبد البر | Ibn Abdul Barr | Al-Kafi of Ibn 'Abd al-Barr; d. 463 AH
+Al-Muzani | المزني | Isma'il al-Muzani | Mukhtasar al-Muzani; d. 264 AH
+Jalal al-Din al-Suyuti | جلال الدين السيوطي | Suyuti; Jalalayn; Tafsir al-Jalalayn; Al-Durr al-Manthur | Al-Ashbah wa al-Naza'ir of al-Suyuti; d. 911 AH
+Sultan al-'Ulama' | سلطان العلماء | Sultan ul Ulama; 'Izz al-Din ibn 'Abd al-Salam; al-'Izz ibn 'Abd al-Salam | Al-Ghayah fi Ikhtisar al-Nihayah; d. 660 AH
+Ibn Rajab | ابن رجب الحنبلي | Ibn Rajab al-Hanbali; Zayn al-Din Ibn Rajab | Al-Qawa'id of Ibn Rajab; d. 795 AH
+level: 3
+Al-Quduri | القدوري |  | Mukhtasar al-Quduri; d. 428 AH
+Ibn Abi Zayd al-Qayrawani | ابن أبي زيد القيرواني | Ibn Abi Zayd; Al-Qayrawani | Al-Risalah of Ibn Abi Zayd; d. 386 AH
+Mansur al-Buhuti | منصور البهوتي | Al-Buhuti; Bahuti | Al-Rawd al-Murbi'; d. 1051 AH
+Al-Sarakhsi | السرخسي |  | Al-Mabsut; d. 483 AH
+Al-Kasani | الكاساني |  | Bada'i' al-Sana'i'; d. 587 AH
+Abu Ishaq al-Shirazi | أبو إسحاق الشيرازي | Al-Shirazi; Abu Ishaq | Al-Muhadhdhab; d. 476 AH
+Ibn Nujaym | ابن نجيم | Ibn Nujaim | Al-Ashbah wa al-Naza'ir of Ibn Nujaym; d. 970 AH
+Al-Mardawi | المرداوي | Al-Mirdawi; Ala al-Din al-Mardawi | Al-Insaf; d. 885 AH
+Al-Qarafi | القرافي |  | Al-Furuq; d. 684 AH
+Khalil ibn Ishaq | خليل بن إسحاق | Khalil; Shaykh Khalil | Mukhtasar Khalil; d. 776 AH
+Ibn Hajar al-Haytami | ابن حجر الهيتمي | Haytami; Ibn Hajar | Al-Minhaj al-Qawim; d. 974 AH
+Al-Harith al-Muhasibi | الحارث المحاسبي | Al-Muhasibi | Al-Makasib wa al-Wara'; d. 243 AH
+Ibn Qutaybah | ابن قتيبة | Ibn Qutayba; Ibn Qutaibah | Al-Ashribah of Ibn Qutaybah; d. 276 AH
+Badr al-Din al-'Ayni | بدر الدين العيني | al-'Ayni; al-Aini; Badruddin Aini | Al-Binayah; d. 855 AH
+Mulla 'Ali al-Qari | ملا علي القاري | Ali al-Qari | Fath Bab al-'Inayah; d. 1014 AH
+Al-Jassas | الجصاص | Abu Bakr al-Jassas; Abu Bakr al-Razi al-Jassas | Sharh Mukhtasar al-Tahawi; d. 370 AH
+Al-Khassaf | الخصاف | Ahmad ibn 'Umar al-Khassaf; Abu Bakr al-Khassaf | Kitab al-Hiyal of al-Khassaf; d. 261 AH
+Jar Allah | جار الله | Jarullah; Jar Allah al-Zamakhshari; Mahmud ibn 'Umar al-Zamakhshari | Ru'us al-Masa'il; d. 538 AH
+Murtada al-Zabidi | مرتضى الزبيدي | Al-Zabidi; Murtaza Zabidi | 'Uqud al-Jawahir al-Munifah; d. 1205 AH
+Najm al-Din 'Umar al-Nasafi | نجم الدين عمر النسفي | Abu Hafs 'Umar al-Nasafi; Mufti al-Thaqalayn; 'Umar ibn Muhammad al-Nasafi | Al-Manzumah fi al-Khilafiyyat; d. 537 AH
+Abu al-Walid al-Baji | أبو الوليد الباجي | Al-Baji | Al-Muntaqa; d. 474 AH
+Ahmad Zarruq | أحمد زروق | Zarruq | Sharh Zarruq 'ala al-Risalah; d. 899 AH
+'Abd al-Rahman ibn al-Qasim | عبد الرحمن بن القاسم | Ibn al-Qasim | Majalis Ibn al-Qasim; d. 191 AH
+Ashhab | أشهب | Ashhab ibn 'Abd al-'Aziz | Kitab al-Hajj min Mudawwanat Ashhab; d. 204 AH
+Asad ibn al-Furat | أسد بن الفرات | Asad | Al-Asadiyyah; d. 213 AH
+Zakariyya al-Ansari | زكريا الأنصاري | Zakariya al-Ansari; Shaykh al-Islam Zakariyya | Manhaj al-Tullab; d. 926 AH
+Al-Rafi'i | الرافعي |  | Al-Muharrar of al-Rafi'i; d. 623 AH
+Jalal al-Din al-Mahalli | جلال الدين المحلي | Al-Mahalli | Kanz al-Raghibin; d. 864 AH
+Al-Baghawi | البغوي | Ma'alim al-Tanzil | Al-Tahdhib of al-Baghawi; d. 516 AH
+Taqi al-Din al-Subki | تقي الدين السبكي | Taqi al-Subki; 'Ali ibn 'Abd al-Kafi al-Subki; Taqiyy al-Din al-Subki | Fatawa al-Subki; d. 756 AH
+Ibn al-Salah | ابن الصلاح |  | Fatawa Ibn al-Salah; d. 643 AH
+Ibn Daqiq al-'Id | ابن دقيق العيد | Ibn Daqiq al-Eid; Taqi al-Din ibn Daqiq al-'Id | Tuhfat al-Labib fi Sharh al-Taqrib; d. 702 AH
+Al-Qadi Abu Ya'la | القاضي أبو يعلى | Abu Ya'la; Ibn al-Farra; Abu Ya'la al-Farra | Al-Ahkam al-Sultaniyyah of Abu Ya'la; d. 458 AH
+Ibn Muflih | ابن مفلح | Shams al-Din Ibn Muflih | Al-Furu'; d. 763 AH
+Ibn 'Aqil | ابن عقيل | Abu al-Wafa' ibn 'Aqil | Al-Tadhkirah of Ibn 'Aqil; d. 513 AH
+level: 4
+Ibn Naqib al-Misri | ابن النقيب المصري | Ibn al-Naqib | 'Umdat al-Salik; d. 769 AH
+Abu al-Barakat al-Nasafi | أبو البركات النسفي | Al-Nasafi | Kanz al-Daqa'iq; d. 710 AH
+Wahbah al-Zuhayli | وهبة الزحيلي | Zuhayli | Al-Fiqh al-Islami wa Adillatuh; d. 1436 AH
+Siddiq Hasan Khan | صديق حسن خان | Siddiq Hasan Khan al-Qannawji | Al-Rawdah al-Nadiyyah; d. 1307 AH
+Shams al-Din al-Ramli | شمس الدين الرملي | Al-Ramli | Ghayat al-Bayan; d. 1004 AH
+Al-Khatib al-Shirbini | الخطيب الشربيني | Shirbini | Al-Iqna' of al-Shirbini; d. 977 AH
+Al-Hattab | الحطاب |  | Mawahib al-Jalil; d. 954 AH
+Al-Haskafi | الحصكفي |  | Al-Durr al-Mukhtar; d. 1088 AH
+Al-Dardir | الدردير |  | Aqrab al-Masalik; d. 1201 AH
+Ibn Hubayrah | ابن هبيرة | Yahya ibn Hubayrah; Awn al-Din ibn Hubayrah | Ikhtilaf al-A'immah al-'Ulama'; d. 560 AH
+Mustafa al-Siba'i | مصطفى السباعي | Sibai | Al-Mar'ah bayna al-Fiqh wa al-Qanun; d. 1384 AH
+Al-Shurunbulali | الشرنبلالي |  | Maraqi al-Falah; d. 1069 AH
+Ibn al-Sa'ati | ابن الساعاتي | Muzaffar al-Din ibn al-Sa'ati; Ahmad ibn 'Ali ibn Tha'lab | Majma' al-Bahrayn; d. 694 AH
+Burhan al-Din Mahmud ibn Mazah | برهان الدين محمود بن مازه | Mahmud ibn Ahmad ibn Mazah; Sahib al-Muhit al-Burhani | Al-Muhit al-Burhani; d. 616 AH
+Al-Bazzazi | البزازي | Hafiz al-Din al-Bazzazi; Ibn al-Bazzaz al-Kardari; Muhammad ibn Muhammad ibn Shihab al-Kardari | Al-Fatawa al-Bazzaziyyah; d. 827 AH
+Qadikhan | قاضيخان | Fakhr al-Din Qadikhan; Al-Hasan ibn Mansur al-Uzjandi | Fatawa Qadikhan; d. 592 AH
+Al-Sighnaqi | السغناقي | Husam al-Din al-Sighnaqi; Al-Hasan ibn 'Ali al-Sighnaqi | Al-Nihayah fi Sharh al-Hidayah; d. 714 AH
+Abu al-Qasim al-Simnani | أبو القاسم السمناني | 'Ali ibn Muhammad al-Simnani | Rawdat al-Qudat; d. 499 AH
+Abu al-Su'ud | أبو السعود العمادي | Ebussuud; Abu al-Su'ud Efendi; Abu al-Su'ud al-'Imadi | Risalah fi Jawaz Waqf al-Nuqud; d. 982 AH
+Al-Sughdi | السغدي | Rukn al-Islam al-Sughdi; 'Ali ibn al-Husayn al-Sughdi | Al-Nutaf fi al-Fatawa; d. 461 AH
+Sibt ibn al-Jawzi | سبط ابن الجوزي | Sibt | Wasa'il al-Aslaf ila Masa'il al-Khilaf; d. 654 AH
+Ibn Juzayy | ابن جزي | Ibn Juzayy al-Kalbi | Al-Qawanin al-Fiqhiyyah; d. 741 AH
+Al-Qadi 'Abd al-Wahhab | القاضي عبد الوهاب البغدادي | 'Abd al-Wahhab al-Baghdadi; Qadi Abd al-Wahhab al-Baghdadi | Al-Talqin; d. 422 AH
+Ibn Rushd al-Jadd | ابن رشد الجد | Ibn Rushd the grandfather; Ibn Rushd the elder; Abu al-Walid ibn Rushd al-Jadd | Al-Muqaddimat al-Mumahhidat; d. 520 AH
+Al-Wansharisi | الونشريسي | Ahmad al-Wansharisi | Al-Mi'yar al-Mu'rib; d. 914 AH
+Ibn Farhun | ابن فرحون | Ibn Farhoon | Tabsirat al-Hukkam; d. 799 AH
+'Abd al-Malik ibn Habib | عبد الملك بن حبيب | Ibn Habib | Al-Ahkam of Ibn Habib; d. 238 AH
+Ibrahim al-Bajuri | إبراهيم الباجوري | Al-Bayjuri | Hashiyat al-Bajuri; d. 1276 AH
+Taj al-Din al-Subki | تاج الدين السبكي | Taj al-Subki; 'Abd al-Wahhab al-Subki; Tajuddin Subki | Tarshih al-Tawshih; d. 771 AH
+Al-Khiraqi | الخرقي | Abu al-Qasim al-Khiraqi | Mukhtasar al-Khiraqi; d. 334 AH
+Abu al-Khattab al-Kalwadhani | أبو الخطاب الكلوذاني | Abu al-Khattab; Al-Kalwadhani; Kalwazani | Al-Hidayah of Abu al-Khattab; d. 510 AH
+Abu Bakr al-Khallal | أبو بكر الخلال | Al-Khallal | Al-Jami' of al-Khallal; d. 311 AH
+level: 5
+Musa al-Hajjawi | موسى الحجاوي | Al-Hajjawi; Hajawi | Zad al-Mustaqni'; d. 968 AH
+Jamal al-Din al-Qasimi | جمال الدين القاسمي | Al-Qasimi | Islah al-Masajid; d. 1332 AH
+Muhammad ibn Nasr al-Marwazi | محمد بن نصر المروزي | Al-Marwazi; Ibn Nasr al-Marwazi | Ikhtilaf al-'Ulama' of al-Marwazi; d. 294 AH
+Ibrahim al-Halabi | إبراهيم الحلبي |  | Multaqa al-Abhur; d. 956 AH
+'Ala' al-Din al-Samarqandi | علاء الدين السمرقندي | Muhammad ibn Ahmad al-Samarqandi; Abu Bakr al-Samarqandi | Tuhfat al-Fuqaha'; d. 539 AH
+Molla Khusraw | ملا خسرو | Molla Hüsrev | Durar al-Hukkam; d. 885 AH
+Ahmad al-Tahtawi | أحمد الطحطاوي | Al-Tahtawi | Hashiyat al-Tahtawi; d. 1231 AH
+Zafar Ahmad 'Uthmani | ظفر أحمد العثماني | Zafar Ahmad Usmani | I'la' al-Sunan; d. 1394 AH
+Ibn Kamal Pasha | ابن كمال باشا | Kemalpashazade | Al-Idah fi Sharh al-Islah; d. 940 AH
+'Abd al-Ghani al-Nabulusi | عبد الغني النابلسي | Al-Nabulusi | Rashahat al-Aqlam; d. 1143 AH
+Abu al-Layth al-Samarqandi | أبو الليث السمرقندي |  | 'Uyun al-Masa'il; d. 373 AH
+Abu al-Hasan al-Karkhi | أبو الحسن الكرخي | Al-Karkhi | Mukhtasar al-Karkhi; d. 340 AH
+Ibn al-Hajib | ابن الحاجب |  | Jami' al-Ummahat; d. 646 AH
+Muhammad 'Illaysh | محمد عليش | Illaysh | Fath al-'Ali al-Malik; d. 1299 AH
+Ibn Qasim al-Ghazzi | ابن قاسم الغزي |  | Fath al-Qarib; d. 918 AH
+Siraj al-Din al-Bulqini | البلقيني | Al-Bulqini | Al-Tadrib fi al-Fiqh al-Shafi'i; d. 805 AH
+Majd al-Din Ibn Taymiyyah | مجد الدين ابن تيمية | Majd ibn Taymiyyah; Abu al-Barakat Ibn Taymiyyah; Majd al-Din Abu al-Barakat | Al-Muharrar of Majd al-Din; d. 652 AH
+Ibn al-Najjar al-Futuhi | ابن النجار الفتوحي | Al-Futuhi; Ibn al-Najjar | Muntaha al-Iradat; d. 972 AH
+Abu al-Qasim al-Baghawi | أبو القاسم البغوي | Ibn Bint Mani' | Juz' fi Masa'il 'an Ahmad ibn Hanbal; d. 317 AH
+Ghulam al-Khallal | غلام الخلال | Abu Bakr Abd al-Aziz Ghulam al-Khallal | Al-Shafi of Ghulam al-Khallal; d. 363 AH
+level: 6
+'Abd al-Hayy al-Laknawi | عبد الحي اللكنوي | Laknawi; Lucknawi | 'Umdat al-Ri'ayah; d. 1304 AH
+Mu'alla ibn Mansur | معلى بن منصور | Mu'alla ibn Mansur al-Razi | Al-Nawadir of Mu'alla ibn Mansur; d. 211 AH
+Al-Abhari | الأبهري | Abu Bakr al-Abhari | Sharh al-Mukhtasar al-Kabir of al-Abhari; d. 375 AH
+Ibn al-Qassar | ابن القصار |  | 'Uyun al-Adillah; d. 397 AH
+Ibn al-Mulaqqin | ابن الملقن |  | Al-Tadhkirah fi al-Fiqh al-Shafi'i; d. 804 AH
+Ishaq ibn Mansur al-Kawsaj | إسحاق بن منصور الكوسج | Al-Kawsaj | Masa'il al-Imam Ahmad wa Ishaq ibn Rahawayh; d. 251 AH
+
+=== scholars-usul-authors
+prompt: Name a scholar who wrote a book on the principles of fiqh (usul al-fiqh)
+ar: اذكر عالمًا ألّف في أصول الفقه
+difficulty: medium
+source: The books listed in this bank, after Hajji Khalifah, Kashf al-Zunun; histories of usul al-fiqh
+note: The note names one of the author's books.
+stopwords: imam, shaykh
+answers:
+level: 1
+Al-Shafi'i | الشافعي | Imam Shafi'i; Muhammad ibn Idris al-Shafi'i | Al-Risalah of al-Shafi'i; d. 204 AH
+Al-Ghazali | الغزالي |  | Al-Mustasfa; d. 505 AH
+Ibn Hazm | ابن حزم | Ibn Hazm al-Andalusi | Al-Ihkam of Ibn Hazm; d. 456 AH
+Ibn al-Qayyim | ابن قيم الجوزية | Ibn ul Qayyim; Ibn Qayyim al-Jawziyyah; Ibn al-Qayyim al-Jawziyya | I'lam al-Muwaqqi'in; d. 751 AH
+Muhammad ibn Salih al-'Uthaymin | محمد بن صالح العثيمين | Ibn Uthaymin; Uthaymeen | Al-Usul min 'Ilm al-Usul; d. 1421 AH
+level: 2
+Al-Shatibi | الشاطبي |  | Al-Muwafaqat; d. 790 AH
+Ibn Qudamah | ابن قدامة المقدسي | Ibn Qudama; Ibn Qudamah al-Maqdisi; Muwaffaq al-Din Ibn Qudamah | Rawdat al-Nazir; d. 620 AH
+Fakhr al-Din al-Razi | فخر الدين الرازي | Al-Razi; Fakhruddin Razi; Mafatih al-Ghayb; Al-Tafsir al-Kabir | Al-Mahsul; d. 606 AH
+Al-Shawkani | الشوكاني | Muhammad al-Shawkani | Irshad al-Fuhul; d. 1250 AH
+Al-Baydawi | البيضاوي | Baidawi; Anwar al-Tanzil | Minhaj al-Wusul; d. 685 AH
+Averroes | ابن رشد الحفيد | Ibn Rushd al-Hafid; Ibn Rushd the grandson; Ibn Rushd the philosopher | Al-Daruri fi Usul al-Fiqh; d. 595 AH
+'Abd al-Rahman al-Sa'di | عبد الرحمن السعدي | Al-Sa'di; Taysir al-Karim al-Rahman | Risalah Latifah fi Usul al-Fiqh; d. 1376 AH
+Abu Bakr ibn al-'Arabi | أبو بكر بن العربي | Qadi Abu Bakr ibn al-Arabi | Al-Mahsul of Ibn al-'Arabi; d. 543 AH
+Sultan al-'Ulama' | سلطان العلماء | Sultan ul Ulama; 'Izz al-Din ibn 'Abd al-Salam; al-'Izz ibn 'Abd al-Salam | Al-Imam fi Bayan Adillat al-Ahkam; d. 660 AH
+level: 3
+Al-Juwayni (Imam al-Haramayn) | الجويني | Imam al-Haramayn | Al-Waraqat; d. 478 AH
+Al-Sarakhsi | السرخسي |  | Usul al-Sarakhsi; d. 483 AH
+Al-Qarafi | القرافي |  | Al-Furuq; d. 684 AH
+Muhammad al-Tahir ibn 'Ashur | محمد الطاهر بن عاشور | Ibn Ashur | Maqasid al-Shari'ah al-Islamiyyah; d. 1393 AH
+Sadr al-Shari'a al-Asghar | صدر الشريعة الأصغر | Sadr al-Shari'ah; 'Ubayd Allah ibn Mas'ud al-Mahbubi; Sadr al-Shari'a al-Thani | Al-Tawdih; d. 747 AH
+Sa'd al-Din al-Taftazani | سعد الدين التفتازاني | Al-Taftazani | Al-Talwih; d. 792 AH
+Abu Ishaq al-Shirazi | أبو إسحاق الشيرازي | Al-Shirazi; Abu Ishaq | Al-Luma'; d. 476 AH
+Jalal al-Din al-Mahalli | جلال الدين المحلي | Al-Mahalli | Sharh al-Waraqat of al-Mahalli; d. 864 AH
+Muhammad al-Amin al-Shinqiti | محمد الأمين الشنقيطي | Al-Shinqiti; Shanqiti; Adwa al-Bayan | Mudhakkirat Usul al-Fiqh; d. 1393 AH
+Taqi al-Din al-Subki | تقي الدين السبكي | Taqi al-Subki; 'Ali ibn 'Abd al-Kafi al-Subki; Taqiyy al-Din al-Subki | Al-Ibhaj fi Sharh al-Minhaj; d. 756 AH
+Al-Qadi Abu Ya'la | القاضي أبو يعلى | Abu Ya'la; Ibn al-Farra; Abu Ya'la al-Farra | Al-'Uddah; d. 458 AH
+Al-Jassas | الجصاص | Abu Bakr al-Jassas; Abu Bakr al-Razi al-Jassas | Al-Fusul fi al-Usul; d. 370 AH
+Al-Baqillani | الباقلاني | Abu Bakr al-Baqillani | Al-Taqrib wa al-Irshad; d. 403 AH
+Ibn 'Aqil | ابن عقيل | Abu al-Wafa' ibn 'Aqil | Al-Wadih fi Usul al-Fiqh; d. 513 AH
+Abu al-Walid al-Baji | أبو الوليد الباجي | Al-Baji | Al-Isharat fi Usul al-Fiqh; d. 474 AH
+Al-Mardawi | المرداوي | Al-Mirdawi; Ala al-Din al-Mardawi | Al-Tahbir Sharh al-Tahrir; d. 885 AH
+Ibn Muflih | ابن مفلح | Shams al-Din Ibn Muflih | Usul al-Fiqh of Ibn Muflih; d. 763 AH
+Shams al-Din al-Fanari | شمس الدين الفناري | Al-Fanari; Molla Fenari; Muhammad ibn Hamzah al-Fanari | Fusul al-Bada'i'; d. 834 AH
+level: 4
+Taj al-Din al-Subki | تاج الدين السبكي | Taj al-Subki; 'Abd al-Wahhab al-Subki; Tajuddin Subki | Jam' al-Jawami'; d. 771 AH
+Al-Bazdawi | البزدوي | Fakhr al-Islam al-Bazdawi | Usul al-Bazdawi; d. 482 AH
+Abu al-Barakat al-Nasafi | أبو البركات النسفي | Al-Nasafi | Al-Manar; d. 710 AH
+Ibn al-Humam | ابن الهمام |  | Al-Tahrir; d. 861 AH
+Abu al-Khattab al-Kalwadhani | أبو الخطاب الكلوذاني | Abu al-Khattab; Al-Kalwadhani; Kalwazani | Al-Tamhid of al-Kalwadhani; d. 510 AH
+Ibn Juzayy | ابن جزي | Ibn Juzay | Taqrib al-Wusul ila 'Ilm al-Usul; d. 741 AH
+'Adud al-Din al-Iji | عضد الدين الإيجي | Al-Iji; Al-Mawaqif | Sharh al-'Adud; d. 756 AH
+'Abd al-Hamid ibn Badis | عبد الحميد بن باديس | Ibn Badis | Mabadi' al-Usul; d. 1359 AH
+Ibn al-Sa'ati | ابن الساعاتي | Muzaffar al-Din ibn al-Sa'ati; Ahmad ibn 'Ali ibn Tha'lab | Badi' al-Nizam; d. 694 AH
+Al-Sighnaqi | السغناقي | Husam al-Din al-Sighnaqi; Al-Hasan ibn 'Ali al-Sighnaqi | Al-Kafi Sharh Usul al-Bazdawi; d. 714 AH
+level: 5
+Sayf al-Din al-Amidi | سيف الدين الآمدي | Al-Amidi; Ghayat al-Maram | Al-Ihkam of al-Amidi; d. 631 AH
+Ibn al-Hajib | ابن الحاجب |  | Mukhtasar Ibn al-Hajib; d. 646 AH
+Ibn al-Najjar al-Futuhi | ابن النجار الفتوحي | Al-Futuhi; Ibn al-Najjar | Sharh al-Kawkab al-Munir; d. 972 AH
+Al-Tufi | الطوفي | Najm al-Din al-Tufi | Sharh Mukhtasar al-Rawdah; d. 716 AH
+Al-Dabusi | الدبوسي |  | Taqwim al-Adillah; d. 430 AH
+'Ala' al-Din al-Samarqandi | علاء الدين السمرقندي | Muhammad ibn Ahmad al-Samarqandi; Abu Bakr al-Samarqandi | Mizan al-Usul; d. 539 AH
+level: 6
+Ibn al-Qassar | ابن القصار |  | Al-Muqaddimah fi al-Usul of Ibn al-Qassar; d. 397 AH
+
+=== scholars-died-5
+prompt: Name a scholar who died in the fifth century AH (1010–1107 CE)
+ar: اذكر عالمًا تُوفي في القرن الخامس الهجري
+difficulty: hard
+source: Death years as given for each scholar in this bank's other questions, after al-Dhahabi, Siyar A'lam al-Nubala'; Ibn Khallikan, Wafayat al-A'yan; al-Zirikli, al-A'lam
+note: Scholars of any subject count. Sources sometimes differ by a year or two.
+stopwords: imam, shaykh, al-imam, الإمام
+answers:
+level: 1
+Ibn Hazm | ابن حزم | Ibn Hazm al-Andalusi | d. 456 AH
+Ibn Sina | ابن سينا | Avicenna | d. 428 AH
+level: 2
+Al-Mawardi | الماوردي | Al-Nukat wa al-Uyun; Abu al-Hasan al-Mawardi; 'Ali ibn Muhammad al-Mawardi | d. 450 AH
+Ibn 'Abd al-Barr | ابن عبد البر | Abu 'Umar ibn 'Abd al-Barr | d. 463 AH
+Al-Biruni | البيروني | Abu Rayhan al-Biruni | d. 440 AH
+Al-Juwayni | الجويني | Imam al-Haramayn; Imam ul Haramain; 'Abd al-Malik al-Juwayni; Abu al-Ma'ali al-Juwayni | d. 478 AH
+Al-Khatib al-Baghdadi | الخطيب البغدادي | Al-Khatib; Ahmad ibn 'Ali ibn Thabit | d. 463 AH
+level: 3
+Abu al-Yusr al-Bazdawi | أبو اليسر البزدوي | Sadr al-Islam al-Bazdawi; Muhammad ibn Muhammad al-Bazdawi | d. 493 AH
+Al-Qadi Abu Ya'la | القاضي أبو يعلى | Abu Ya'la; Ibn al-Farra; Abu Ya'la al-Farra; Abu Ya'la ibn al-Farra' | d. 458 AH
+Al-Zahrawi | الزهراوي | Abulcasis; Abu al-Qasim al-Zahrawi | d. 404 AH
+Ibn Zaydun | ابن زيدون | Ibn Zaidun | d. 463 AH
+Al-Baqillani | الباقلاني | Abu Bakr al-Baqillani | d. 403 AH
+Abu Ishaq al-Shirazi | أبو إسحاق الشيرازي | Al-Shirazi; Abu Ishaq | d. 476 AH
+Al-Quduri | القدوري | Qudoori; Ahmad ibn Muhammad al-Quduri | d. 428 AH
+Al-Qadi 'Abd al-Jabbar | القاضي عبد الجبار | Abd al-Jabbar al-Hamadhani | d. 415 AH
+level: 4
+Al-Natifi | الناطفي | Abu al-'Abbas al-Natifi; Ahmad ibn Muhammad al-Natifi | d. 446 AH
+Al-Aqta' | الأقطع | Ahmad ibn Muhammad al-Aqta' | d. 474 AH
+Al-Mustaghfiri | المستغفري | Ja'far ibn Muhammad al-Mustaghfiri; Abu al-'Abbas al-Mustaghfiri | d. 432 AH
+Abu 'Ali al-Nasafi | أبو علي النسفي | Al-Husayn ibn Khidr al-Nasafi | d. 424 AH
+Al-Saymari | الصيمري | Abu 'Abd Allah al-Saymari; Al-Husayn ibn 'Ali al-Saymari | d. 436 AH
+Abu al-'Ala' al-Istuwa'i | أبو العلاء الاستوائي | Sa'id ibn Muhammad al-Istuwa'i | d. 432 AH
+Abu Muhammad al-Nasihi | أبو محمد الناصحي | 'Abd Allah ibn al-Husayn al-Nasihi | d. 447 AH
+Abu al-Qasim ibn Burhan al-'Ukbari | ابن برهان العكبري | 'Abd al-Wahid ibn 'Ali al-'Ukbari | d. 456 AH
+Abu al-Hasan al-Naysaburi al-Hanafi | أبو الحسن النيسابوري | 'Ali ibn al-Hasan al-Naysaburi | d. 484 AH
+Al-Sughdi | السغدي | Rukn al-Islam al-Sughdi; 'Ali ibn al-Husayn al-Sughdi | d. 461 AH
+Abu al-Qasim al-Simnani | أبو القاسم السمناني | 'Ali ibn Muhammad al-Simnani | d. 499 AH
+Abu Ja'far al-Simnani | أبو جعفر السمناني | Muhammad ibn Ahmad al-Simnani | d. 444 AH
+Bakr Khwaharzadah | بكر خواهر زاده | Khwaharzadah; Khwaharzada; Muhammad ibn al-Husayn al-Bukhari; Bakr Khwaharzada | d. 483 AH
+Abu al-Husayn al-Nasihi | أبو الحسين الناصحي | Muhammad ibn 'Abd Allah al-Nasihi | d. 484 AH
+Abu 'Abd Allah al-Damghani | أبو عبد الله الدامغاني | Muhammad ibn 'Ali al-Damghani; Al-Damghani | d. 478 AH
+Ibn Hamid | ابن حامد | Ibn Haamid; Al-Hasan ibn Hamid | d. 403 AH
+Al-Wahidi | الواحدي | Asbab al-Nuzul | d. 468 AH
+Al-Tha'labi | الثعلبي | Al-Kashf wa al-Bayan | d. 427 AH
+Abu al-Walid al-Baji | أبو الوليد الباجي | Al-Baji | d. 474 AH
+Al-Humaydi | الحميدي | Abu 'Abdullah al-Humaydi | d. 488 AH
+Wallada bint al-Mustakfi | ولادة بنت المستكفي | Wallada | d. 484 AH
+Al-Mu'tamid ibn 'Abbad | المعتمد بن عباد | Al-Mutamid | d. 488 AH
+'Abd al-Qahir al-Jurjani | عبد القاهر الجرجاني | Abd al-Qahir | d. 471 AH
+Al-Sarakhsi | السرخسي | Shams al-A'immah al-Sarakhsi | d. 483 AH
+Al-Bazdawi | البزدوي | Fakhr al-Islam al-Bazdawi | d. 482 AH
+Al-Bayhaqi | البيهقي | Imam Bayhaqi | d. 458 AH
+Al-Hakim al-Naysaburi | الحاكم النيسابوري | Al-Hakim | d. 405 AH
+Al-Qushayri | القشيري | Abu al-Qasim al-Qushayri | d. 465 AH
+Al-Qadi 'Abd al-Wahhab al-Baghdadi | القاضي عبد الوهاب البغدادي | Qadi Abd al-Wahhab; Abd al-Wahhab al-Baghdadi | d. 422 AH
+level: 5
+Ibn Hayyan | ابن حيان | Ibn Hayyan al-Qurtubi | d. 469 AH
+Ibn Sidah | ابن سيده | Ibn Sida | d. 458 AH
+Abu Nu'aym al-Isfahani | أبو نعيم الأصفهاني | Abu Nuaym | d. 430 AH
+Miskawayh | مسكويه | Ibn Miskawayh | d. 421 AH
+level: 6
+Al-'Utbi | العتبي |  | d. 427 AH
+Abu Hamid al-Isfara'ini | أبو حامد الإسفراييني | Abu Hamid al-Isfarayini | d. 406 AH
+Al-A'lam al-Shantamari | الأعلم الشنتمري | al-A'lam; Yusuf ibn Sulayman al-Shantamari | d. 476 AH

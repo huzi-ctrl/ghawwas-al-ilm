@@ -1681,3 +1681,392 @@ Zazaki | الزازاكية | Zaza
 Ingush | الإنغوشية
 Kumyk | القوميقية
 Crimean Tatar | التترية القرمية
+
+=== geography-makkah-madinah
+prompt: Name a place, building or landmark in or near Makkah or Madinah
+ar: اذكر مكانًا أو بناءً أو معلمًا في مكة أو المدينة أو قربهما
+difficulty: easy
+source: Check in: al-Azraqi, Akhbar Makkah; al-Samhudi, Wafa' al-Wafa bi-Akhbar Dar al-Mustafa
+note: Places of today and of the past both count.
+stopwords: the, of, mosque, masjid, mount, jabal
+answers:
+level: 1
+Ka'bah | الكعبة | Kaaba; House of Allah
+Masjid al-Haram | المسجد الحرام | Haram; Grand Mosque
+The Prophet's Mosque | المسجد النبوي | Masjid al-Nabawi; Masjid Nabawi
+'Arafah | عرفة | Arafat; Jabal al-Rahmah
+Zamzam | زمزم | Well of Zamzam
+Uhud | جبل أحد | Mount Uhud
+Mina | منى
+level: 2
+Safa | الصفا
+Marwah | المروة
+Quba' | قباء | Masjid Quba
+Cave of Hira | غار حراء | Hira; Jabal al-Nur
+Cave of Thawr | غار ثور | Thawr; Jabal Thawr
+Al-Baqi' | البقيع | Jannat al-Baqi; Baqi
+Muzdalifah | المزدلفة
+Masjid al-Qiblatayn | مسجد القبلتين | Qiblatayn; Mosque of two qiblahs
+The Rawdah | الروضة الشريفة | Rawdah; Riyad al-Jannah
+Black Stone | الحجر الأسود | Hajar al-Aswad
+Maqam Ibrahim | مقام إبراهيم | Station of Ibrahim
+The green dome | القبة الخضراء | Green dome
+Clock Tower | برج الساعة | Makkah Clock Tower; Abraj al-Bait; Zamzam Tower
+The Jamarat | الجمرات | Jamarat Bridge; Stoning pillars
+level: 3
+Hijr Isma'il | حجر إسماعيل | Hatim; Hijr
+Jannat al-Mu'alla | المعلاة | Al-Mu'alla; Jannatul Mualla
+Masjid al-Khayf | مسجد الخيف | Khayf
+Masjid Namirah | مسجد نمرة | Namirah
+Masjid 'Aishah | مسجد التنعيم | Tan'im; Tanim
+Well of 'Uthman | بئر عثمان | Bir Uthman; Bir Rumah
+Seven Mosques | المساجد السبعة | Seven mosques of Khandaq
+Archers' hill | جبل الرماة | Jabal al-Rumah; Mount of archers
+Dhu al-Hulayfah | ذو الحليفة | Abyar Ali; Bir Ali; Miqat
+Hudaybiyah | الحديبية
+Masjid al-Jinn | مسجد الجن | Mosque of the Jinn
+Masjid al-Jumu'ah | مسجد الجمعة | Jumuah mosque
+Multazam | الملتزم
+Mizab al-Rahmah | ميزاب الرحمة | Mizab; Golden spout
+Masjid al-Ghamamah | مسجد الغمامة | Ghamamah
+level: 4
+Masjid al-Ijabah | مسجد الإجابة | Ijabah
+Wadi al-'Aqiq | وادي العقيق | Aqiq valley
+Jabal Sal' | جبل سلع | Mount Sala; Sal
+Suffah | الصفة | Ahl al-Suffah
+Jabal Abi Qubays | جبل أبي قبيس | Abu Qubays
+Wadi Muhassir | وادي محسر | Muhassir
+Al-Mash'ar al-Haram | المشعر الحرام
+Birthplace of the Prophet ﷺ | دار المولد النبوي | House of the Mawlid; Makkah Library; Birthplace
+Ji'ranah | الجعرانة | Jiranah
+Thaniyyat al-Wada' | ثنية الوداع
+Shi'b Abi Talib | شعب أبي طالب
+Saqifat Bani Sa'idah | سقيفة بني ساعدة | Saqifah
+Makkah Museum | متحف مكة | Makkah Museum; Exhibition of the Two Mosques
+Kiswah factory | مصنع الكسوة | Kiswah
+Jeddah | جدة
+King Fahd Qur'an Complex | مجمع الملك فهد | Quran printing complex
+Hijaz Railway Station | محطة سكة حديد الحجاز | Hijaz railway
+level: 5
+Dar al-Arqam | دار الأرقم
+Dar al-Nadwah | دار الندوة
+Masjid al-Fath | مسجد الفتح
+Masjid al-Bay'ah | مسجد البيعة | Bayah mosque
+Masjid Abi Dharr | مسجد أبي ذر | Masjid al-Sajdah
+Masjid al-Fadikh | مسجد الفضيخ | Fadikh
+Jabal 'Ayr | جبل عير | Ayr
+Dhu Tuwa | ذو طوى
+Al-Hazwarah | الحزورة
+Al-Hajun | الحجون | Hajun
+Ajyad | أجياد
+Harrat Waqim | حرة واقم | Al-Harrah; Harrah
+Garden of Salman | بستان سلمان | Salman's garden
+Mu'arras | المعرس
+Khandaq | الخندق | The trench
+Grave of Hamzah | قبر حمزة | Martyrs of Uhud; Shuhada Uhud cemetery
+Bab al-Salam | باب السلام
+Bab Jibril | باب جبريل | Gate of Jibril
+level: 6
+Bi'r Ghars | بئر غرس | Ghars
+Bi'r Aris | بئر أريس | Bir al-Khatam; Well of the ring
+Bi'r Ha' | بيرحاء | Bayruha
+Jabal Thabir | جبل ثبير | Thabir
+Jabal Khandamah | جبل خندمة | Khandamah
+Mashrabat Umm Ibrahim | مشربة أم إبراهيم
+Shadharwan | الشاذروان
+Al-Musalla of Eid | المصلى | Manakhah; Munakhah
+
+=== geography-food
+prompt: Name a dish, sweet or drink of the Muslim lands
+ar: اذكر طعامًا أو حلوى أو شرابًا من بلاد المسلمين
+difficulty: easy
+source: Check in: Alan Davidson, The Oxford Companion to Food; Claudia Roden, A New Book of Middle Eastern Food
+stopwords: the, a, dish, of
+answers:
+level: 1
+Biryani | البرياني | Biriyani
+Kebab | الكباب | Kebabs; Kabab; Doner
+Hummus | الحمص | Houmous
+Falafel | الفلافل
+Couscous | الكسكس | Kuskus
+Baklava | البقلاوة | Baklawa
+Samosa | السمبوسك | Samosas; Sambusa
+Coffee | القهوة | Arabic coffee; Turkish coffee
+level: 2
+Shawarma | الشاورما | Shawerma
+Tagine | الطاجين | Tajine
+Pilau | البيلاف | Pilaf; Pulao; Pilav
+Kofta | الكفتة | Kofte
+Tea | الشاي | Chai; Mint tea
+Naan | النان | Nan
+Curry | الكاري
+Halva | الحلوى | Halwa; Halawa
+Mandi | المندي
+Haleem | الحليم | Harees; Harissa
+Rendang | الرندانغ
+Nihari | النهاري
+Dates | التمر
+Kunafa | الكنافة | Knafeh; Kanafeh
+Tabbouleh | التبولة | Tabouli
+Satay | الساتيه
+Turkish delight | راحة الحلقوم | Lokum
+level: 3
+Kabsa | الكبسة | Kabsah
+Mansaf | المنسف
+Maqluba | المقلوبة | Maqlouba
+Koshari | الكشري | Kushari
+Molokhia | الملوخية | Mulukhiyah
+Ful medames | الفول المدمس | Ful; Foul
+Shakshuka | الشكشوكة
+Dolma | الدولمة | Stuffed vine leaves; Warak enab; Sarma
+Baba ghanoush | بابا غنوج | Mutabbal; Moutabal
+Fattoush | الفتوش
+Paratha | البراتا
+Gulab jamun | جلاب جامن
+Jalebi | الزلابية | Zalabia; Jilapi
+Kheer | الأرز بالحليب | Rice pudding; Firni
+Lassi | اللاسي
+Ayran | العيران | Laban; Doogh
+Nasi goreng | ناسي غورينغ
+Manakish | المناقيش | Manakeesh; Zaatar bread
+Harira | الحريرة
+Pastilla | البسطيلة | Bastilla
+Chapati | الشباتي | Roti
+level: 4
+Machboos | المجبوس | Majboos
+Jollof rice | أرز الجولوف | Jollof
+Thieboudienne | ثيبودين | Ceebu jen; Thiebou dieune
+Plov | البلوف | Osh
+Manti | المانتي | Mantu
+Borek | البوريك | Burek; Bourek; Byrek
+Injera | الإنجيرا
+Suya | السويا
+Fesenjan | الفسنجان
+Ghormeh sabzi | قورمه سبزي
+Kibbeh | الكبة | Kubba
+Labneh | اللبنة
+Ma'amoul | المعمول | Maamoul
+Basbousa | البسبوسة | Namoura; Revani
+Umm Ali | أم علي
+Qatayef | القطايف
+Laksa | اللاكسا
+Tharid | الثريد | Thareed
+Nasi lemak | ناسي ليماك
+Karahi | الكراهي | Balti
+Lahmacun | لحم بعجين | Lahm bi ajeen
+Sahlab | السحلب | Salep
+level: 5
+Beshbarmak | البشبرماق
+Lagman | اللغمان | Laghman
+Kumis | القميز | Kumiss
+Bamia | البامية | Okra stew
+Saleeg | السليق
+Jareesh | الجريش
+Musakhan | المسخن
+Feseekh | الفسيخ
+Msemen | المسمن
+Zerde | الزردة | Zarda
+Asida | العصيدة | Aseeda
+Freekeh | الفريكة
+Iskender | الإسكندر
+Khichdi | الكشري الهندي | Khichri
+Payesh | شير خورما | Sheer khurma; Semai; Vermicelli
+Tahdig | ته ديك
+Bobotie | البوبوتي
+Chebakia | الشباكية
+Gado-gado | غادو غادو
+Kahk | الكعك | Kaak
+level: 6
+Kabuli palaw | قابلي بلاو | Qabuli
+Bint al-sahn | بنت الصحن
+Saltah | السلتة
+Shuwa | الشواء العماني
+Tuwo | التوو
+Chak-chak | تشاك تشاك
+Samsa | السمسة
+Aushak | أوشك | Ashak
+Tahchin | ته جين
+Merguez | المرقاز
+Muhallebi | المهلبية | Muhallabia
+
+=== geography-muslim-minorities
+prompt: Name a country where Muslims are a minority but have a community of at least about 100,000
+ar: اذكر دولة المسلمون فيها أقلية ولهم جماعة لا تقل عن نحو مئة ألف
+difficulty: medium
+source: Check in: Pew Research Center, The Future of the Global Muslim Population (tables by country)
+stopwords: the, republic, of
+answers:
+level: 1
+United Kingdom | المملكة المتحدة | UK; Britain; England; Great Britain
+France | فرنسا
+India | الهند
+United States | الولايات المتحدة | USA; US; America
+Germany | ألمانيا
+China | الصين
+level: 2
+Canada | كندا
+Russia | روسيا
+Netherlands | هولندا | Holland
+Belgium | بلجيكا
+Spain | إسبانيا
+Italy | إيطاليا
+Australia | أستراليا
+Sweden | السويد
+South Africa | جنوب أفريقيا
+Thailand | تايلاند
+Philippines | الفلبين
+Sri Lanka | سريلانكا
+Singapore | سنغافورة
+Greece | اليونان
+Austria | النمسا
+Switzerland | سويسرا
+level: 3
+Ethiopia | إثيوبيا
+Kenya | كينيا
+Tanzania | تنزانيا
+Uganda | أوغندا
+Ghana | غانا
+Myanmar | ميانمار | Burma
+Bulgaria | بلغاريا
+Denmark | الدنمارك
+Norway | النرويج
+Nepal | نيبال
+Israel | إسرائيل
+Cyprus | قبرص
+Serbia | صربيا
+North Macedonia | مقدونيا الشمالية | Macedonia
+Brazil | البرازيل
+Argentina | الأرجنتين
+Japan | اليابان
+Mauritius | موريشيوس
+Cameroon | الكاميرون
+Ivory Coast | ساحل العاج | Cote d'Ivoire
+Finland | فنلندا
+level: 4
+Mozambique | موزمبيق
+Georgia | جورجيا
+Benin | بنين
+Togo | توغو
+Cambodia | كمبوديا
+Vietnam | فيتنام
+Madagascar | مدغشقر
+Malawi | ملاوي
+Rwanda | رواندا
+Burundi | بوروندي
+DR Congo | الكونغو الديمقراطية | Congo; Democratic Republic of the Congo
+Central African Republic | أفريقيا الوسطى
+Ukraine | أوكرانيا
+Montenegro | الجبل الأسود
+Venezuela | فنزويلا
+South Korea | كوريا الجنوبية | Korea
+Liberia | ليبيريا
+Eritrea | إريتريا
+level: 5
+Gabon | الغابون
+Zambia | زامبيا
+Zimbabwe | زيمبابوي
+Angola | أنغولا
+Trinidad and Tobago | ترينيداد وتوباغو | Trinidad
+Suriname | سورينام
+Hong Kong | هونغ كونغ |  | A special region of China
+South Sudan | جنوب السودان
+level: 6
+Mexico | المكسيك
+Guinea-Bissau | غينيا بيساو
+Réunion | ريونيون | Reunion | A French overseas department
+Mongolia | منغوليا |  | The Kazakhs of Bayan-Ölgii
+
+=== geography-egypt
+prompt: Name a city, place or landmark in Egypt
+ar: اذكر مدينة أو مكانًا أو معلمًا في مصر
+difficulty: medium
+source: Check in: al-Maqrizi, al-Khitat; Encyclopaedia of Islam, 'Misr'
+stopwords: the, of, egypt, city, mosque
+answers:
+level: 1
+Cairo | القاهرة | Al-Qahirah
+Pyramids | الأهرامات | Giza Pyramids; Pyramid
+The Nile | النيل | River Nile
+Al-Azhar | الأزهر | Al-Azhar Mosque; Azhar University
+Alexandria | الإسكندرية
+Sinai | سيناء | Mount Sinai
+level: 2
+Giza | الجيزة
+Suez Canal | قناة السويس | Suez
+Luxor | الأقصر
+Aswan | أسوان | Aswan Dam; High Dam
+Sharm El Sheikh | شرم الشيخ
+Sphinx | أبو الهول
+Red Sea | البحر الأحمر
+The Citadel | قلعة صلاح الدين | Cairo Citadel; Saladin Citadel
+Khan el-Khalili | خان الخليلي
+Hurghada | الغردقة
+Mosque of 'Amr ibn al-'As | جامع عمرو بن العاص | Amr ibn al-As Mosque
+Port Said | بورسعيد
+level: 3
+Ibn Tulun Mosque | جامع ابن طولون
+Fustat | الفسطاط
+Al-Husayn Mosque | مسجد الحسين | Hussein Mosque
+Muhammad Ali Mosque | مسجد محمد علي | Alabaster Mosque
+Sultan Hasan Mosque | مسجد السلطان حسن
+Lake Nasser | بحيرة ناصر
+Mansoura | المنصورة | Mansura
+Tanta | طنطا
+Fayoum | الفيوم | Faiyum
+Damietta | دمياط
+Asyut | أسيوط | Assiut
+Ismailia | الإسماعيلية
+Taba | طابا
+Dahab | دهب
+Siwa | سيوة | Siwa Oasis
+Bibliotheca Alexandrina | مكتبة الإسكندرية | Library of Alexandria
+Valley of the Kings | وادي الملوك
+Karnak | الكرنك
+level: 4
+Rosetta | رشيد | Rashid; Rosetta Stone
+Minya | المنيا
+Sohag | سوهاج
+Qena | قنا
+Beni Suef | بني سويف
+Zagazig | الزقازيق
+Al-Hakim Mosque | جامع الحاكم
+Imam al-Shafi'i's tomb | ضريح الإمام الشافعي | Al-Shafi'i mausoleum
+Bab Zuwaylah | باب زويلة | Bab Zuweila
+Saqqara | سقارة
+Memphis | منف
+Abu Simbel | أبو سمبل
+Marsa Matruh | مرسى مطروح | Matrouh
+Qaitbay Citadel | قلعة قايتباي | Citadel of Qaitbay
+Al-Arish | العريش
+El Alamein | العلمين
+Sayyidah Zaynab Mosque | مسجد السيدة زينب
+Helwan | حلوان
+Mount Muqattam | جبل المقطم | Muqattam
+level: 5
+Edfu | إدفو
+Kom Ombo | كوم أمبو
+Bab al-Futuh | باب الفتوح
+Bab al-Nasr | باب النصر
+Dakhla | الداخلة
+Kharga | الخارجة
+Farafra | الفرافرة
+Bahariya | البحرية
+Damanhur | دمنهور
+Shibin El Kom | شبين الكوم
+El Mahalla El Kubra | المحلة الكبرى | Mahalla
+Al-Aqmar Mosque | جامع الأقمر
+Al-Rifa'i Mosque | مسجد الرفاعي
+Al-Mu'izz Street | شارع المعز | Muizz Street
+City of the Dead | القرافة | Qarafa
+Safaga | سفاجا
+Al-Qusayr | القصير | El Quseir
+level: 6
+Al-Bahnasa | البهنسا | Oxyrhynchus
+Tinnis | تنيس
+Bilbays | بلبيس
+Qus | قوص
+Rafah | رفح
+The Nilometer | مقياس النيل | Nilometer
+Esna | إسنا
+Akhmim | أخميم
+Dendera | دندرة

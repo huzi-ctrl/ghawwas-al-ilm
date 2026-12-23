@@ -2095,3 +2095,303 @@ Itma'anna | اطمأن | Yatmainnu; يطمئن | He was at ease
 Iqsha'arra | اقشعر | Yaqshairru; يقشعر | He shivered
 Laysa | ليس |  | He is not (a verb that has only a past form)
 Tafa | طاف | Yatufu; يطوف | He circled
+
+=== arabic-adjectives
+prompt: Give a common Arabic describing word (adjective)
+ar: اذكر صفة شائعة في اللغة العربية
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
+note: Masculine and feminine forms are one answer. Colours count.
+stopwords: al
+answers:
+level: 1
+Kabir | كبير | Kabirah; Kabeer; كبيرة | Big
+Saghir | صغير | Saghirah; Sagheer; صغيرة | Small
+Jamil | جميل | Jamilah; Jameel; جميلة | Beautiful
+Jadid | جديد | Jadidah; Jadeed; جديدة | New
+Tawil | طويل | Tawilah; Taweel; طويلة | Long, tall
+Hasan | حسن | Hasanah; حسنة | Good
+level: 2
+Qasir | قصير | Qasirah; Qaseer | Short
+Qadim | قديم | Qadimah; Qadeem | Old
+Sari' | سريع | Sariah; Saree | Fast
+Karim | كريم | Karimah; Kareem | Generous
+Jayyid | جيد | Jayyidah | Good
+Sa'id | سعيد | Saidah; Saeed | Happy
+Hazin | حزين | Hazinah; Hazeen | Sad
+Qawi | قوي | Qawiyyah | Strong
+Da'if | ضعيف | Daifah; Daeef | Weak
+Abyad | أبيض | Bayda | White
+Aswad | أسود | Sawda | Black
+Ahmar | أحمر | Hamra | Red
+Akhdar | أخضر | Khadra | Green
+Barid | بارد | Baridah | Cold
+Harr | حار | Harrah | Hot
+level: 3
+Sahl | سهل | Sahlah | Easy
+Sa'b | صعب | Sabah | Hard
+Nazif | نظيف | Nazifah; Nadheef | Clean
+Wasi' | واسع | Wasiah | Wide
+Qarib | قريب | Qaribah; Qareeb | Near
+Ba'id | بعيد | Baidah; Baeed | Far
+Kathir | كثير | Kathirah; Katheer | Many
+Qalil | قليل | Qalilah; Qaleel | Few
+Thaqil | ثقيل | Thaqilah; Thaqeel | Heavy
+Khafif | خفيف | Khafifah; Khafeef | Light
+Marid | مريض | Maridah; Mareed | Ill
+Jaw'an | جوعان | Jawanah; Jai | Hungry
+Ghani | غني | Ghaniyyah | Rich
+Faqir | فقير | Faqirah; Faqeer | Poor
+Sadiq | صادق | Sadiqah | Truthful
+Salih | صالح | Salihah | Righteous
+Azraq | أزرق | Zarqa | Blue
+Asfar | أصفر | Safra | Yellow
+level: 4
+'Azim | عظيم | Azimah; Azeem | Great
+Ladhidh | لذيذ | Ladhidhah; Latheeth | Delicious
+Wasikh | وسخ | Wasikhah | Dirty
+Dayyiq | ضيق | Dayyiqah | Narrow
+Bati' | بطيء | Batiah | Slow
+Shuja' | شجاع | Shujaah | Brave
+Jaban | جبان | Jabanah | Cowardly
+Dhaki | ذكي | Dhakiyyah | Clever
+'Alim | عالم | Alimah | Learned
+Jahil | جاهل | Jahilah | Ignorant
+Hulw | حلو | Hulwah | Sweet
+Murr | مر | Murrah | Bitter
+Salim | سليم | Salimah; Saleem | Sound
+Ta'ban | تعبان | Tabanah | Tired
+'Atshan | عطشان | Atshanah; Atshan | Thirsty
+Fadil | فاضل | Fadilah | Virtuous
+Mashhur | مشهور | Mashhurah; Mashhoor | Famous
+Qabih | قبيح | Qabihah; Qabeeh | Ugly
+level: 5
+'Ariid | عريض | Aridah; Areed | Broad
+'Amiq | عميق | Amiqah; Ameeq | Deep
+Latif | لطيف | Latifah; Lateef | Gentle
+Ratb | رطب | Ratbah | Moist
+Yabis | يابس | Yabisah | Dry
+Layyin | لين | Layyinah | Soft
+Sulb | صلب | Sulbah | Hard, solid
+Hamid | حامض | Hamidah | Sour
+Malih | مالح | Malihah | Salty
+Bakhil | بخيل | Bakhilah; Bakheel | Miserly
+Kasul | كسول | Kasulah; Kaslan; Kasool | Lazy
+Hakim | حكيم | Hakimah; Hakeem | Wise
+Sabur | صبور | Sabirah; Saboor | Very patient
+Mujtahid | مجتهد | Mujtahidah | Hard-working
+Thamin | ثمين | Thaminah; Thameen | Precious
+level: 6
+Nahif | نحيف | Nahifah; Naheef | Thin
+Samin | سمين | Saminah; Sameen | Fat
+Ghaliz | غليظ | Ghalizah; Ghaleez | Thick, harsh
+Wasim | وسيم | Wasimah; Waseem | Handsome
+Asmar | أسمر | Samra | Brown-skinned
+Raqiq | رقيق | Raqiqah; Raqeeq | Fine, tender
+Hadd | حاد | Haddah | Sharp
+
+=== arabic-boys-names
+prompt: Give an Arabic boy's name and you will learn its meaning
+ar: اذكر اسمًا عربيًّا للذكور لتتعلم معناه
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; Lisan al-'Arab (the root of each name)
+note: Names used in Arabic count, even when they came from another language, such as the names of the prophets.
+stopwords: name
+answers:
+level: 1
+Muhammad | محمد | Mohammed; Mohamed; Mohammad | Much praised
+Ahmad | أحمد | Ahmed | Most praiseworthy
+'Ali | علي | Ali | High
+'Umar | عمر | Omar; Umer | Related to life and building up
+Hasan | حسن | Hassan | Good, handsome
+Yusuf | يوسف | Yousuf; Yousef; Joseph | The prophet Yusuf's name, of Hebrew origin
+Ibrahim | إبراهيم | Ebrahim; Abraham | The prophet Ibrahim's name
+'Abdullah | عبد الله | Abdallah | Servant of Allah
+level: 2
+Husayn | حسين | Hussain; Hussein | Little Hasan
+Khalid | خالد | Khaled | Lasting
+Hamzah | حمزة | Hamza | Linked to a lion, or firmness
+Bilal | بلال |  | Moisture, what wets
+'Uthman | عثمان | Usman; Osman | A young bustard
+Isma'il | إسماعيل | Ismail; Ishmael | The prophet Isma'il's name
+Zayd | زيد | Zaid; Zayed | Increase
+Mustafa | مصطفى | Mostafa | Chosen
+Salman | سلمان |  | Safe, sound
+Adam | آدم | Aadam | The first man's name
+Musa | موسى | Moosa; Moses | The prophet Musa's name
+Idris | إدريس | Idrees | The prophet Idris's name
+'Abd al-Rahman | عبد الرحمن | Abdurrahman; Abdul Rahman | Servant of the Most Merciful
+Tariq | طارق | Tarek | Night-comer; a star
+Karim | كريم | Kareem | Generous
+Isa | عيسى | Eesa; Issa | The prophet 'Isa's name
+level: 3
+Anas | أنس |  | Friendliness
+Sa'id | سعيد | Saeed; Saeid | Happy, fortunate
+Sa'd | سعد | Saad | Good fortune
+Jamal | جمال | Gamal | Beauty
+Salih | صالح | Saleh | Righteous
+Mahmud | محمود | Mahmoud; Mehmood | Praised
+Rashid | راشد | Rashed | Rightly guided
+Nur | نور | Noor | Light
+Faysal | فيصل | Faisal | Decisive judge; a sword
+'Imran | عمران | Imraan | A name of flourishing
+Yasin | ياسين | Yaseen | The letters that open Surah 36
+Hamid | حامد | Hamed | One who praises
+Jabir | جابر | Jaber | One who mends
+Amin | أمين | Ameen | Trustworthy
+Faruq | فاروق | Farooq; Farouk | One who separates truth from falsehood
+Sulayman | سليمان | Suleiman; Suleman | The prophet Sulayman's name
+Harun | هارون | Haroon | The prophet Harun's name
+Dawud | داود | Dawood; David | The prophet Dawud's name
+Yahya | يحيى |  | He lives
+'Ammar | عمار | Ammaar | One who builds up much
+level: 4
+Mu'adh | معاذ | Muaz; Moaz | Protected
+Usamah | أسامة | Osama; Usama | A name of the lion
+Asad | أسد | Assad | Lion
+Talhah | طلحة | Talha | An acacia tree
+Zubayr | زبير | Zubair | Strong
+Ayman | أيمن | Aiman | Blessed, on the right
+Walid | وليد | Waleed | Newborn
+Fahd | فهد | Fahad | Cheetah
+Nasir | ناصر | Nasser | Helper
+Majid | ماجد | Majed | Glorious
+Sami | سامي |  | High
+Rayyan | ريان | Rayan | Well watered; a gate of Paradise
+Suhayl | سهيل | Suhail | The star Canopus
+Jarir | جرير |  | A camel's rope
+Hudhayfah | حذيفة | Huzaifa; Hudhaifa | A small young sheep, in one account
+Mus'ab | مصعب | Musab | A stallion camel, hard to ride
+Bashir | بشير | Basheer | Bringer of good news
+Kamal | كمال |  | Perfection
+Zakariyya | زكريا | Zakariya; Zakaria | The prophet Zakariyya's name
+Haydar | حيدر | Haider; Hyder | Lion
+level: 5
+Layth | ليث | Laith | Lion
+Usayd | أسيد | Osaid; Usaid | Little lion
+Hisham | هشام |  | Generosity (one who breaks bread for others)
+Ziyad | زياد | Ziad | Increase
+Ma'n | معن | Maan | A little, easy good
+Qays | قيس | Qais | Firmness; measure
+Badr | بدر | Bader | Full moon
+Hilal | هلال |  | Crescent moon
+Shihab | شهاب |  | Shooting star
+Sayf | سيف | Saif | Sword
+Muhannad | مهند | Mohanad | A sword of Indian steel
+Husam | حسام | Hussam | A sharp sword
+Ghayth | غيث | Ghaith | Rain that helps
+Marwan | مروان |  | From a hard white stone
+Luqman | لقمان | Lokman | The wise man of Surah 31
+Shu'ayb | شعيب | Shoaib; Shuaib | The prophet Shu'ayb's name
+Nu'man | نعمان | Noman; Numan | Blood; red anemones
+Thabit | ثابت | Thabet | Firm
+'Asim | عاصم | Asim | Protector
+level: 6
+Dirgham | ضرغام |  | Lion
+Hatim | حاتم | Hatem | A judge
+'Ukkashah | عكاشة | Ukasha; Okasha | A spider's web, in one account
+Mundhir | منذر | Munthir | Warner
+Rabah | رباح |  | Profit
+Burhan | برهان |  | Proof
+Labid | لبيد | Labeed | One who stays
+
+=== arabic-girls-names
+prompt: Give an Arabic girl's name and you will learn its meaning
+ar: اذكر اسمًا عربيًّا للإناث لتتعلم معناه
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; Lisan al-'Arab (the root of each name)
+note: Names used in Arabic count, even when they came from another language.
+stopwords: name
+answers:
+level: 1
+Fatimah | فاطمة | Fatima; Fatma | One who weans
+'A'ishah | عائشة | Aisha; Ayesha; Aishah | Living
+Khadijah | خديجة | Khadija | Born early
+Maryam | مريم | Mariam; Mary | The name of 'Isa's mother
+Zaynab | زينب | Zainab; Zaynab | A sweet-smelling tree
+Nur | نور | Noor; Noura; Nura | Light
+Sarah | سارة | Sara | The name of Ibrahim's wife
+level: 2
+Hafsah | حفصة | Hafsa | Young lioness
+Asma' | أسماء | Asma | Loftiness; also 'names'
+Amina | أمينة | Ameena | Trustworthy
+Aminah | آمنة | Amna; Aamina | Safe
+Safiyyah | صفية | Safiya; Safia | Pure, chosen
+Ruqayyah | رقية | Ruqaya; Rukaya | Rising, charm
+Layla | ليلى | Laila; Leila | Of the night
+Jamilah | جميلة | Jamila | Beautiful
+Iman | إيمان | Eman | Faith
+Huda | هدى | Hoda | Guidance
+Yasmin | ياسمين | Yasmeen; Jasmine | Jasmine
+Salma | سلمى | Selma | Safe, at peace
+Hana | هناء | Hanaa | Happiness
+level: 3
+Sumayyah | سمية | Sumaya; Sumaiya | High above
+Hajar | هاجر | Hagar | The name of Isma'il's mother
+Zahra' | زهراء | Zahra | Radiant
+Karimah | كريمة | Karima | Generous
+Amal | أمل |  | Hope
+Rahmah | رحمة | Rahma | Mercy
+Halimah | حليمة | Halima | Forbearing
+Nadiyah | نادية | Nadia | Caller
+Salihah | صالحة | Saliha; Saleha | Righteous
+Hind | هند |  | An old Arab name, linked to a herd of camels
+Lubna | لبنى |  | A tree with sweet resin
+Rayhanah | ريحانة | Rayhana; Rehana | Sweet basil
+Jannah | جنة | Janna; Jannat | Garden, Paradise
+Samirah | سميرة | Samira; Sameera | Companion in evening talk
+Farah | فرح |  | Joy
+Ayah | آية | Aya | Sign, verse
+Maymunah | ميمونة | Maymuna; Maimuna | Blessed
+Rabi'ah | رابعة | Rabia | Fourth
+Umaymah | أميمة | Umaima; Omaima | Little mother
+level: 4
+Rim | ريم | Reem | White gazelle
+Dalal | دلال |  | Gentle charm
+Lina | لينا | Leena | Tender; a palm
+Mona | منى | Muna | Wishes
+Hiba | هبة | Hibah; Heba | Gift
+Nada | ندى |  | Dew; generosity
+Du'a' | دعاء | Dua; Doaa | Prayer
+Shaymaa | شيماء | Shaima; Shayma | One with a beauty mark
+Najwa | نجوى |  | Private talk
+Basmah | بسمة | Basma | Smile
+Rania | رانية | Raniyah | Gazing
+Hanan | حنان |  | Tenderness
+Warda | وردة | Wardah | Rose
+Lamya' | لمياء | Lamia; Lamya | Dark-lipped
+Sana' | سناء | Sana | Radiance
+Wafa' | وفاء | Wafa | Faithfulness
+Suhaylah | سهيلة | Suhaila | Easy, smooth
+Hamidah | حميدة | Hamida | Praiseworthy
+Arwa | أروى |  | Mountain goats
+Juwayriyah | جويرية | Juwairiya; Juwayriyyah | Little girl
+level: 5
+Rufaydah | رفيدة | Rufaida | Little support
+Nusaybah | نسيبة | Nusaiba | Of good family
+Khawlah | خولة | Khawla; Khaula | A gazelle
+Ghadah | غادة | Ghada | Graceful young woman
+'Abir | عبير | Abeer | Fragrance
+Shadha | شذى | Shatha | Scent
+Najla' | نجلاء | Najla | Wide-eyed
+Hawra' | حوراء | Hawra | One with beautiful dark eyes
+Lu'lu'ah | لؤلؤة | Lulua; Lulu | Pearl
+Durrah | درة | Durra; Dorra | A large pearl
+Jumanah | جمانة | Jumana | A pearl, or a silver bead
+Farida | فريدة | Faridah | Unique; a gem
+Marjan | مرجان | Marjana | Coral
+Anisah | أنيسة | Anisa | Good company
+Rumaysa' | رميصاء | Rumaysa | Name of Umm Sulaym
+Su'ad | سعاد | Suad; Souad | Good fortune
+'Atikah | عاتكة | Atika | Pure; perfumed
+Buthaynah | بثينة | Buthaina | Soft level ground
+Israa | إسراء | Isra | Night journey
+level: 6
+Mayyadah | ميادة | Mayada | Swaying
+Shifa' | شفاء | Shifa | Healing
+Wijdan | وجدان |  | Feeling
+Ruba | ربى |  | Hills
+Afnan | أفنان |  | Branches (Qur'an 55:48)
+Tasnim | تسنيم | Tasneem | A spring in Paradise
+Barakah | بركة | Baraka | Blessing
+Lamis | لميس | Lamees | Soft to the touch

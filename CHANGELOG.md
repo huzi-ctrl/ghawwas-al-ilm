@@ -1,5 +1,12 @@
 # Changelog
 
+## 23 December 2026: 40 new questions (batch 2 of 5)
+
+- **40 new questions with 3,061 answers**: Khazraj, Aws and Quraysh, the Hijrah, Badr and Surat al-Kahf, inventions and trade goods, famous hadith by their opening words, forbidden sales, Makkah and Madinah, food, and Arabic names with their meanings.
+- Seven are cut from facts already in the bank (names, authors, dates and titles); a question about dates stays out of easy mode.
+- References marked "Check in" name a standard work to check; they have not been opened for each answer.
+- The daily dives are dealt again to include them. No new migration.
+
 ## 23 December 2026: 40 new questions (batch 1 of 5)
 
 - **40 new questions with 2,536 answers**, in all ten subjects: groups of Companions, deeds and things in the hadith, commands and
