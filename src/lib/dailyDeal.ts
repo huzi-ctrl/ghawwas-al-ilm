@@ -3,9 +3,8 @@
 // freeze the schedule into src/data/daily-schedule.json.
 //
 // Categories are taken in a fixed scrambled order, seven at a time, so each dive covers seven
-// different categories and every category comes round equally often. Within a category,
-// questions are dealt from a seeded shuffle and none repeats until all of that category's
-// questions have been used.
+// different categories and every category comes round equally often. Within a category the
+// schedule (dealSchedule) prefers questions not asked yet, then the ones that have waited longest.
 
 /** Seeded PRNG (mulberry32) for repeatable selections in tests and shared dives. */
 export function seededRandom(seed: number): () => number {
@@ -62,6 +61,65 @@ export function dealDailyQuestions<Q extends { id: string; category: string }>(d
     if (!picked.includes(question)) picked.push(question);
   }
   return seededShuffle(picked, `islamic-krillion/dive/${n}`);
+}
+
+/** What the scheduler knows of a question already dealt: the last dive that used it. */
+type LastUsed = Map<string, number>;
+
+/**
+ * Picks the question of a category for dive `n`: one that has never been asked if there is one,
+ * otherwise one of the third that has waited longest, so repeats stay as far apart as the
+ * category allows without always coming round in the same order.
+ */
+function pickRested<Q extends { id: string }>(list: readonly Q[], last: LastUsed, n: number): Q | undefined {
+  const byAge = [...list].sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0) || a.id.localeCompare(b.id));
+  const unused = byAge.filter((q) => !last.has(q.id));
+  const rested = unused.length ? unused : byAge.slice(0, Math.max(1, Math.floor(byAge.length / 3)));
+  return rested[hash(`islamic-krillion/pick/${n}/${rested.length}/${rested[0]?.id ?? ""}`) % rested.length];
+}
+
+/**
+ * The schedule from dive 1 to `until`. Dives up to `keep` stay as `previous` has them, except
+ * that after `today` a question that can no longer be asked is swapped for another of its
+ * category. Every dive after `keep` is dealt from the whole pool, so new questions join on their own.
+ */
+export function dealSchedule<Q extends { id: string; category: string }>(
+  previous: readonly (readonly string[])[],
+  pool: readonly Q[],
+  options: { today: number; keep: number; until: number; count: number; categoryOf: (id: string) => string | undefined }
+): string[][] {
+  const { today, keep, until, count, categoryOf } = options;
+  const byCategory = new Map<string, Q[]>();
+  for (const q of pool) byCategory.set(q.category, [...(byCategory.get(q.category) ?? []), q]);
+  const categories = seededShuffle([...byCategory.keys()].sort(), "islamic-krillion/categories");
+  const usable = new Set(pool.map((q) => q.id));
+  const last: LastUsed = new Map();
+  const dives: string[][] = [];
+  for (let n = 1; n <= until; n++) {
+    const existing = previous[n - 1];
+    let ids: string[];
+    if (n <= today && existing) {
+      ids = [...existing];
+    } else if (n <= keep && existing?.length === count) {
+      ids = [...existing];
+      ids.forEach((id, i) => {
+        if (usable.has(id)) return;
+        const free = (byCategory.get(categoryOf(id) ?? "") ?? pool).filter((q) => !ids.includes(q.id));
+        ids[i] = (pickRested(free, last, n) ?? pickRested(pool.filter((q) => !ids.includes(q.id)), last, n))!.id;
+      });
+    } else {
+      ids = [];
+      for (let i = 0; i < count; i++) {
+        const list = byCategory.get(categories[((n - 1) * count + i) % categories.length])!;
+        const q = pickRested(list.filter((x) => !ids.includes(x.id)), last, n);
+        if (q) ids.push(q.id);
+      }
+      ids = seededShuffle(ids, `islamic-krillion/dive/${n}`);
+    }
+    for (const id of ids) last.set(id, n);
+    dives.push(ids);
+  }
+  return dives;
 }
 
 // ── The day ────────────────────────────────────────────────────────────────────────────────

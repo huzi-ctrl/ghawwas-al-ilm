@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { dailyQuestions, diveNumberAt, msUntilNextDive, nextDiveAt, todayFromDevice } from "./daily";
-import { dealDailyQuestions, weekStartDive } from "./dailyDeal";
+import { dealDailyQuestions, dealSchedule, weekStartDive } from "./dailyDeal";
 import { CATEGORIES, QUESTIONS } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 import { dailyStreak, dailyStreakInfo, deeperThanShare, scoreCurve } from "./stats";
@@ -91,6 +91,41 @@ describe("dailyQuestions", () => {
     for (let n = 1; n <= 90; n++) for (const q of dailyQuestions(n)) counts.set(q.category, (counts.get(q.category) ?? 0) + 1);
     expect(counts.size).toBe(CATEGORIES.length);
     expect(new Set(counts.values())).toEqual(new Set([(90 * QUESTIONS_PER_GAME) / CATEGORIES.length]));
+  });
+});
+
+describe("the frozen schedule", () => {
+  const pool = ["a", "b", "c", "d"].flatMap((category) => Array.from({ length: 6 }, (_, i) => ({ id: `${category}${i}`, category })));
+  const options = { today: 5, keep: 8, until: 60, count: 2, categoryOf: (id: string) => id[0] };
+  const previous = Array.from({ length: 20 }, (_, i) => [`a${i % 2}`, `b${i % 2}`]);
+
+  it("never changes a day up to today, or the week after it", () => {
+    expect(dealSchedule(previous, pool, options).slice(0, 8)).toEqual(previous.slice(0, 8));
+  });
+
+  it("swaps only the question that can no longer be asked, and never on a day already opened", () => {
+    const dives = dealSchedule(previous, pool.filter((q) => q.id !== "a1"), options);
+    expect(dives.slice(0, 5)).toEqual(previous.slice(0, 5));
+    expect(dives[5][0]).toMatch(/^a[^1]$/);
+    expect(dives[5][1]).toBe(previous[5][1]);
+    expect(dives.slice(5).flat()).not.toContain("a1");
+  });
+
+  it("asks every question, new ones first, and keeps repeats apart", () => {
+    const dives = dealSchedule(previous, pool, options);
+    expect(new Set(dives.flat()).size).toBe(pool.length);
+    const last = new Map<string, number>();
+    dives.forEach((ids, i) => {
+      expect(new Set(ids).size).toBe(2);
+      for (const id of ids) {
+        if (i >= 12) expect(i - (last.get(id) ?? -99), `${id} on day ${i + 1}`).toBeGreaterThanOrEqual(6);
+        last.set(id, i);
+      }
+    });
+  });
+
+  it("gives the same schedule whatever order the bank is in", () => {
+    expect(dealSchedule(previous, [...pool].reverse(), options)).toEqual(dealSchedule(previous, pool, options));
   });
 });
 

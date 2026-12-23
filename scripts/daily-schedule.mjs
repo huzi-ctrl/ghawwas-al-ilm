@@ -1,26 +1,30 @@
 // Freezes the daily dives into src/data/daily-schedule.json, so editing the question bank never
 // changes a dive that players may already have played or are about to play.
 //
-//   npm run schedule                 keep every day up to today, fill or repair the rest, and
-//                                    extend the schedule to a year ahead
-//   npm run schedule -- --days 500   extend it to 500 days ahead instead
+//   npm run schedule                 keep the days up to a week from now, deal the rest from
+//                                    every question in play, a year ahead
+//   npm run schedule -- --days 500   deal 500 days ahead instead
 //   npm run schedule -- --check      fail if the schedule names unknown questions, uses a
-//                                    retired question on a day still to come, or runs out soon
+//                                    retired question on a day still to come, never uses a
+//                                    question in play, or runs out soon
 //
-// Days up to and including today are never changed. A later day is dealt again only when it
-// names a question that is no longer asked (or, in the easy schedule, no longer easy); the rest
-// stay as they were. "easy" holds the easy-mode daily dives (src/lib/easy.ts), dealt the same way
-// from the easy questions only.
+// Days up to and including today are never changed. The HOLD_DAYS after it are kept too, so a
+// pull request may wait that long before it is merged; there only a question that is no longer
+// asked (or, in the easy schedule, no longer easy) is swapped. If a pull request has waited
+// longer, take main's schedule file and run this again before merging. "easy" holds the easy-mode
+// daily dives (src/lib/easy.ts), dealt the same way from the easy questions only.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { dealDailyQuestions, diveNumberFor } from "../src/lib/dailyDeal.ts";
+import { dealSchedule, diveNumberFor } from "../src/lib/dailyDeal.ts";
 import { isEasyQuestion } from "../src/lib/easy.ts";
 
 const QUESTIONS_PER_DIVE = 7;
 /** The check fails when fewer days than this are scheduled after today, and warns below WARN_DAYS. */
 const MIN_DAYS = 14;
 const WARN_DAYS = 60;
+/** Days after today that stay as they were dealt. */
+const HOLD_DAYS = 7;
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "src/data/daily-schedule.json");
@@ -50,6 +54,11 @@ if (args.includes("--check")) {
       }
     });
   }
+  for (const [list, label, pool] of [[schedule.dives, "daily", active], [schedule.easy, "easy", easyPool]]) {
+    const used = new Set(list.flat());
+    const missing = pool.filter((q) => !used.has(q.id)).map((q) => q.id);
+    if (missing.length) problems.push(`the ${label} schedule never asks ${missing.join(", ")}: run npm run schedule`);
+  }
   if (schedule.easy.length < schedule.dives.length) problems.push("the easy schedule is shorter than the normal one: run npm run schedule");
   const left = schedule.dives.length - today;
   if (left < MIN_DAYS) problems.push(`only ${Math.max(0, left)} days are scheduled after today: run npm run schedule`);
@@ -62,32 +71,24 @@ if (args.includes("--check")) {
   process.exit(0);
 }
 
-/** Keeps the days already dealt that can still be asked, and deals the rest from the pool. */
-function freeze(previous, pool, usable) {
-  const dives = [];
-  let kept = 0;
-  let redealt = 0;
-  for (let n = 1; n <= today + ahead; n++) {
-    const existing = previous[n - 1];
-    const valid = Array.isArray(existing) && existing.length === QUESTIONS_PER_DIVE && existing.every((id) => known.has(id));
-    if (valid && (n <= today || existing.every(usable))) {
-      dives.push(existing);
-      kept++;
-      continue;
-    }
-    if (existing) redealt++;
-    dives.push(dealDailyQuestions(n, pool, QUESTIONS_PER_DIVE).map((q) => q.id));
-  }
-  return { dives, kept, redealt };
-}
+const deal = (previous, pool) => {
+  const dives = dealSchedule(previous, pool, {
+    today,
+    keep: today + HOLD_DAYS,
+    until: today + ahead,
+    count: QUESTIONS_PER_DIVE,
+    categoryOf: (id) => known.get(id)?.category,
+  });
+  return { dives, kept: dives.filter((ids, i) => String(ids) === String(previous[i])).length };
+};
 
-const normal = freeze(schedule.dives, active, isActive);
-const easy = freeze(schedule.easy, easyPool, isEasy);
+const normal = deal(schedule.dives, active);
+const easy = deal(schedule.easy, easyPool);
 const lines = (list) => JSON.stringify(list).replace(/\],\[/g, "],\n[");
 writeFileSync(
   out,
   `{"generatedAt":${JSON.stringify(new Date().toISOString().slice(0, 10))},"dives":${lines(normal.dives)},\n"easy":${lines(easy.dives)}}\n`
 );
 for (const [label, r] of [["daily schedule", normal], ["easy schedule", easy]]) {
-  console.log(`${label}: dives 1-${r.dives.length} (today is dive ${today}); ${r.kept} kept, ${r.redealt} dealt again, ${r.dives.length - r.kept - r.redealt} new`);
+  console.log(`${label}: dives 1-${r.dives.length} (today is dive ${today}); ${r.kept} as before, ${r.dives.length - r.kept} dealt`);
 }

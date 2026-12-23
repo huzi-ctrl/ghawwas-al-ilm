@@ -2043,7 +2043,7 @@ Al-Kashkul | الكشكول | Kashkul | By Baha' al-Din al-'Amili (d. 1031) | Op
 Fakihat al-Khulafa' wa Mufakahat al-Zurafa' | فاكهة الخلفاء ومفاكهة الظرفاء | Fakihat al-Khulafa | Fables, by Ibn 'Arabshah (d. 854) | OpenITI 0854IbnCarabshah.FakihatKhulafa
 Al-Muwashsha | الموشى | Al-Zarf wa al-Zurafa | Manners of the refined, by al-Washsha' (d. 325) | OpenITI 0325IbnIshaqWashsha.Muwashsha
 Al-Hawamil wa al-Shawamil | الهوامل والشوامل | Al-Hawamil wa al-Shawamil | Questions of al-Tawhidi answered by Miskawayh (d. 421) | OpenITI 0421Miskawayh.HawamilWaShawamil
-? Al-Mahasin wa al-Addad | المحاسن والأضداد | Al-Mahasin wa al-Addad | Attributed to al-Jahiz (d. 255); the attribution is doubted, check before confirming | OpenITI 0255Jahiz.MahasinWaAddad
+Al-Mahasin wa al-Addad | المحاسن والأضداد | Al-Mahasin wa al-Addad | Printed under al-Jahiz's name (d. 255); the attribution is doubted | OpenITI 0255Jahiz.MahasinWaAddad
 Nathr al-Durr | نثر الدر | Nathr al-Durr | By Abu Sa'd al-Abi (d. 421) | OpenITI 0421AbuSacdAbi.NathrDurr
 Sihr al-Balaghah wa Sirr al-Bara'ah | سحر البلاغة وسر البراعة | Sihr al-Balagha | By al-Tha'alibi (d. 429) | OpenITI 0429AbuMansurThacalibi.SihrBalagha
 Qutb al-Surur | قطب السرور في أوصاف الخمور | Qutb al-Surur | By al-Raqiq al-Qayrawani (d. c. 425) | OpenITI 0425RaqiqQayrawani.QutbSurur
@@ -2256,7 +2256,7 @@ level: 6
 @jawzi-ikhbar-rusukh Ikhbar Ahl al-Rusukh fi al-Fiqh wa al-Tahdith bi-Miqdar al-Mansukh min al-Hadith | إخبار أهل الرسوخ في الفقه والتحديث بمقدار المنسوخ من الحديث | Ikhbar Ahl al-Rusukh |  | shamela.ws/book/22002
 @jawzi-ilam-alim I'lam al-'Alim ba'da Rusukhih bi-Nasikh al-Hadith wa Mansukhih | إعلام العالم بعد رسوخه بناسخ الحديث ومنسوخه | Ilam al-Alim |  | shamela.ws/book/9369
 @jawzi-mujtaba Al-Mujtaba min al-Mujtana | المجتبى من المجتنى | Al-Mujtaba |  | shamela.ws/book/122409
-? @jawzi-akhbar-nisa Akhbar al-Nisa' | أخبار النساء | Akhbar al-Nisa | Shamela lists it under Ibn al-Jawzi; its attribution has been questioned: check before confirming | shamela.ws/book/21563
+@jawzi-akhbar-nisa Akhbar al-Nisa' | أخبار النساء | Akhbar al-Nisa | Printed under his name; the attribution has been questioned | shamela.ws/book/21563
 near:
 Mukhtasar Minhaj al-Qasidin | The abridgement is by Ibn Qudamah al-Maqdisi (d. 689 AH); Ibn al-Jawzi wrote Minhaj al-Qasidin itself. | Mukhtasar Minhaj al-Qasideen
 Ihya' 'Ulum al-Din | By al-Ghazali; Ibn al-Jawzi wrote Minhaj al-Qasidin as a reworking of it. | Ihya Ulum al-Din; Ihya
@@ -2296,7 +2296,7 @@ Tashih al-Tanbih | تصحيح التنبيه | Tashih at-Tanbih; Al-'Umdah fi Ta
 Al-Tahqiq | التحقيق | Tahqiq; At-Tahqiq; Kitab al-Tahqiq | Shafi'i fiqh, left incomplete (to the prayer of the traveller) | areq.net/m/مؤلفات_الإمام_النووي.html; printed edition listed at sifatusafwa.com (Kitab at-Tahqiq fi Fiqh al-Imam Shafi'i)
 Al-Ijaz fi Sharh Sunan Abi Dawud | الإيجاز في شرح سنن أبي داود | Al-Ijaz; Ijaz; Sharh Sunan Abi Dawud | An unfinished commentary | shamela.ws/book/5064
 Al-Isharat ila Bayan al-Asma' al-Mubhamat | الإشارات إلى بيان الأسماء المبهمات | Al-Isharat; Isharat; Al-Asma al-Mubhamat | Abridged from al-Khatib al-Baghdadi's book on unnamed people in hadith | research.kwaretech.com/Record/in00000387935 (ed. Taha 'Affan al-Hamdani, 2009)
-? Adab al-Fatwa wa al-Mufti wa al-Mustafti | آداب الفتوى والمفتي والمستفتي | Adab al-Fatwa; Adab al-Mufti wa al-Mustafti | Check whether this is a separate book or the section of al-Majmu''s introduction printed on its own | shamela.ws/book/6345
+Adab al-Fatwa wa al-Mufti wa al-Mustafti | آداب الفتوى والمفتي والمستفتي | Adab al-Fatwa; Adab al-Mufti wa al-Mustafti | The section on fatwa from the introduction of al-Majmu', printed on its own | shamela.ws/book/6345
 level: 5
 Al-Talkhis Sharh al-Jami' al-Sahih | التلخيص شرح الجامع الصحيح للبخاري | Al-Talkhis; Sharh Sahih al-Bukhari; Sharh al-Bukhari li al-Nawawi | His unfinished commentary on Sahih al-Bukhari | alarabimag.com/books/30956; areq.net/m/مؤلفات_الإمام_النووي.html (قطعة من شرح صحيح البخاري)
 Al-Tanqih fi Sharh al-Wasit | التنقيح في شرح الوسيط | Al-Tanqih; Tanqih; Sharh al-Wasit | Notes on al-Ghazali's al-Wasit, left incomplete | shamela.ws/book/317/9 (al-Sakhawi, al-Manhal al-'Adhb al-Rawi)
@@ -2305,9 +2305,9 @@ Al-Tarkhis bi al-Qiyam | الترخيص بالقيام لذوي الفضل وا�
 Al-Usul wa al-Dawabit | الأصول والضوابط | Al-Usul wad-Dawabit; Usul wa Dawabit |  | shamela.ws/book/6285
 Juz' fi I'tiqad al-Salaf fi al-Huruf wa al-Aswat | جزء فيه ذكر اعتقاد السلف في الحروف والأصوات | Itiqad al-Salaf fi al-Huruf wa al-Aswat; Al-Huruf wa al-Aswat | Written shortly before his death | shamela.ws/book/11137
 level: 6
-? Tabaqat al-Fuqaha' al-Shafi'iyyah | طبقات الفقهاء الشافعية | Tabaqat al-Fuqaha al-Shafiiyyah; Tabaqat al-Shafi'iyyah | Ibn al-Salah's work as revised and supplemented by al-Nawawi and tidied by al-Mizzi (ed. Muhyi al-Din Najib, Dar al-Basha'ir, 1992); check that it counts as al-Nawawi's book | ci.nii.ac.jp/ncid/BA72710264; areq.net/m/مؤلفات_الإمام_النووي.html (مسودة من طبقات الفقهاء)
-? Hizb al-Nawawi | حزب الإمام النووي | Hizb an-Nawawi; Hizb al-Imam al-Nawawi | A short litany of supplications, not a book in the usual sense; check the attribution | Check in: Brockelmann, Geschichte der arabischen Litteratur, entry on al-Nawawi
-? Al-Maqasid | المقاصد في بيان ما يجب معرفته من الدين | Maqasid al-Nawawi; Maqasid an-Nawawi; Al-Maqasid fi al-Tawhid wa al-'Ibadah | A short primer (tawhid, worship, Sufism); check the attribution to al-Nawawi, which some researchers question | Check in: Brockelmann, Geschichte der arabischen Litteratur, entry on al-Nawawi
+Tabaqat al-Fuqaha' al-Shafi'iyyah | طبقات الفقهاء الشافعية | Tabaqat al-Fuqaha al-Shafiiyyah; Tabaqat al-Shafi'iyyah | Ibn al-Salah's work as revised and supplemented by al-Nawawi and tidied by al-Mizzi | ci.nii.ac.jp/ncid/BA72710264; areq.net/m/مؤلفات_الإمام_النووي.html (مسودة من طبقات الفقهاء)
+Hizb al-Nawawi | حزب الإمام النووي | Hizb an-Nawawi; Hizb al-Imam al-Nawawi | A short litany of supplications attributed to him | Printed as Hizb al-Imam al-Nawawi in many editions
+Al-Maqasid | المقاصد في بيان ما يجب معرفته من الدين | Maqasid al-Nawawi; Maqasid an-Nawawi; Al-Maqasid fi al-Tawhid wa al-'Ibadah | A short primer (tawhid, worship, Sufism) printed under his name; some researchers question the attribution | Al-Maqasid: Nawawi's Manual of Islam, tr. Nuh Ha Mim Keller
 near:
 Fath al-Bari | Ibn Hajar al-'Asqalani's commentary on al-Bukhari; al-Nawawi's great commentary is on Muslim. | Fath ul Bari; Fathul Bari
 Bulugh al-Maram | By Ibn Hajar al-'Asqalani, not al-Nawawi. | Bulughul Maram; Bulugh ul Maram
@@ -2488,7 +2488,6 @@ Al-Mufadalah bayn al-Sahabah | المفاضلة بين الصحابة | Al-Mufad
 Maratib al-'Ulum | مراتب العلوم | Maratib al-Ulum; Risalah fi Maratib al-Ulum | On the ranks of the sciences | shamela.ws/book/1038 (named in the collection's description, not in its index)
 Asma' al-Sahabah al-Ruwat | أسماء الصحابة الرواة وما لكل واحد من العدد | Asma al-Sahabah al-Ruwat; Asma' as-Sahabah ar-Ruwat | The Companions who narrated and how many hadiths each | shamela.ws/book/30044
 Ashab al-Futya min al-Sahabah | أصحاب الفتيا من الصحابة ومن بعدهم على مراتبهم في كثرة الفتيا | Ashab al-Futya; Ashab al-Fatwa min al-Sahabah |  | shamela.ws/book/30046
-? Al-Nasikh wa al-Mansukh | الناسخ والمنسوخ في القرآن الكريم | An-Nasikh wal-Mansukh; Al-Nasikh wa al-Mansukh li Ibn Hazm | Check the attribution: Shamela lists it under Ibn Hazm (ed. 'Abd al-Ghaffar al-Bandari, 1986), but its link to Abu Muhammad Ibn Hazm should be confirmed | shamela.ws/book/2216
 level: 5
 Al-Qira'at al-Mashhurah fi al-Amsar | القراءات المشهورة في الأمصار الآتية مجيء التواتر | Al-Qiraat al-Mashhurah; Al-Qira'at al-Mashhura | Printed with Jawami' al-Sirah | shamela.ws/book/30043
 Jumal Futuh al-Islam | جمل فتوح الإسلام بعد رسول الله صلى الله عليه وسلم | Jumal Futuh al-Islam; Risalah fi Jumal Futuh al-Islam | The conquests after the Prophet; printed with Jawami' al-Sirah | shamela.ws/book/30048
@@ -2504,5 +2503,6 @@ Risalah fi al-Imamah | رسالة في الإمامة | Fi al-Imamah; Risalat al
 Arwah Ahl al-Shaqa' | رسالة في حكم من قال إن أرواح أهل الشقاء معذبة إلى يوم الدين | Arwah Ahl al-Shaqa Mu'adhdhabah; Hukm man Qala inna Arwah Ahl al-Shaqa' Mu'adhdhabah | On whether the souls of the damned are punished until the Last Day | shamela.ws/book/1038
 Fasl fi Ma'rifat al-Nafs bi-Ghayriha wa Jahliha bi-Dhatiha | فصل في معرفة النفس بغيرها وجهلها بذاتها | Ma'rifat al-Nafs bi Ghayriha; Marifat al-Nafs bi Ghayriha | A short piece on self-knowledge | shamela.ws/book/1038
 near:
+Al-Nasikh wa al-Mansukh | Printed under his name, but its opening names Abu 'Abdullah Muhammad ibn Hazm, a different scholar. | An-Nasikh wal-Mansukh; الناسخ والمنسوخ; Al-Nasikh wa al-Mansukh li Ibn Hazm
 Bidayat al-Mujtahid | By Ibn Rushd, not Ibn Hazm. | Bidayat al-Mujtahid wa Nihayat al-Muqtasid
 Al-Milal wa al-Nihal | Al-Shahrastani's book; Ibn Hazm's book on religions and sects is al-Fisal. | Milal wa Nihal

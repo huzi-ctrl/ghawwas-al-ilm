@@ -1,5 +1,15 @@
 # Changelog
 
+## 23 December 2026: every question reaches the daily dives
+
+- **Upcoming dives are dealt again from every question in play.** Before, 68 questions never came up in the year ahead
+  and some repeated within days. Now all of them come up, a question returns after 15 days at the earliest (easy mode: 10),
+  and new questions join when `npm run schedule` is run. The check fails if a question in play is never asked.
+- Days up to a week after the run keep their questions; there only a retired question is swapped.
+- **The 62 flagged answers are reviewed**: 60 confirmed, some with the scholars' disagreement noted; two became explained near misses
+  (*al-Nasikh wa al-Mansukh* printed under Ibn Hazm's name, and Hajar in the Qur'an's story of Ibrahim).
+- No new migration.
+
 ## 23 December 2026: smaller fixes from the review
 
 - **Halaqa**: an answer the checker can't confirm is no longer called wrong (it still uses one of the three tries, as
