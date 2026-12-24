@@ -7,9 +7,11 @@ spellings, at least 30 distinct answers per question, sources present).
 
 `npm run bank -- --check` checks without writing (the site build runs it first).
 
-**Daily dives are frozen** in `src/data/daily-schedule.json`. After retiring a question, run
-`npm run schedule`: days up to today stay exactly as they were, and later days that used the
-retired question are dealt again. `npm run check` fails until you do.
+**Daily dives are frozen** in `src/data/daily-schedule.json`. After adding or retiring a
+question, run `npm run schedule`: days up to today stay exactly as they were, the week after
+keeps its questions (a retired one is swapped), and every later day is dealt again from all the
+questions in play. `npm run check` fails until you do. If the pull request then waits more than a
+week, take main's schedule file and run it again before merging.
 
 - `meta.json`: bank version, review notice and the categories.
 - `<category>.txt`: the questions of one category.
