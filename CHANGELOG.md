@@ -1,5 +1,12 @@
 # Changelog
 
+## 23 December 2026: 40 new questions (batch 3 of 5)
+
+- **40 new questions with 3,204 answers**: Companions in Egypt, in the later wars and around the conquest of Makkah; Uhud, expeditions and stories of the prophets; Umayyad, Abbasid, Andalusi and Indian history; adhkar, rights and descriptions of Paradise; halal and haram animals, obligations and marriage; Surat al-Baqarah, angels, feelings and rulings in the Qur'an; Pakistan, Turkey, Palestine and Indonesia; Arabic plurals, feelings and town words.
+- Six are cut from dates, names and titles already in the bank: two on when scholars died, one on nisbahs, two on when books were written, and one on abridgements.
+- References marked "Check in" name a standard work to check; they have not been opened for each answer.
+- The daily dives are dealt again to include them. No new migration.
+
 ## 23 December 2026: 40 new questions (batch 2 of 5)
 
 - **40 new questions with 3,061 answers**: Khazraj, Aws and Quraysh, the Hijrah, Badr and Surat al-Kahf, inventions and trade goods, famous hadith by their opening words, forbidden sales, Makkah and Madinah, food, and Arabic names with their meanings.

@@ -2070,3 +2070,414 @@ The Nilometer | مقياس النيل | Nilometer
 Esna | إسنا
 Akhmim | أخميم
 Dendera | دندرة
+
+=== geography-pakistan-bangladesh
+prompt: Name a city, region, river or landmark in Pakistan or Bangladesh
+ar: اذكر مدينة أو إقليمًا أو نهرًا أو معلمًا في باكستان أو بنغلاديش
+difficulty: easy
+source: Check in: Encyclopaedia Britannica, 'Pakistan' and 'Bangladesh'
+stopwords: the, city, river, mosque
+answers:
+level: 1
+Karachi | كراتشي
+Lahore | لاهور
+Islamabad | إسلام آباد
+Dhaka | دكا
+Punjab | البنجاب
+Kashmir | كشمير | Azad Kashmir
+Sylhet | سيلهت
+level: 2
+Peshawar | بيشاور
+Multan | ملتان
+Faisalabad | فيصل آباد
+Rawalpindi | راولبندي
+Sindh | السند
+Quetta | كويتا
+Hyderabad | حيدر آباد السند
+Sialkot | سيالكوت
+Chittagong | شيتاغونغ | Chattogram
+Badshahi Mosque | مسجد بادشاهي
+Faisal Mosque | مسجد فيصل
+Indus | نهر السند | Indus River
+K2 | كي تو | Mount Godwin-Austen
+Balochistan | بلوشستان
+level: 3
+Gujranwala | غوجرانوالا
+Khyber Pass | ممر خيبر | Khyber Pakhtunkhwa; KPK
+Mirpur | ميربور
+Swat | سوات
+Gilgit | جلجت | Gilgit-Baltistan
+Cox's Bazar | كوكس بازار
+Khulna | خولنا
+Rajshahi | راجشاهي
+Mohenjo-daro | موهينجو دارو | Mohenjo Daro
+Lahore Fort | قلعة لاهور
+Shalimar Gardens | حدائق شاليمار
+Minar-e-Pakistan | مينار باكستان
+Murree | مري
+Hunza | هونزا
+Gujrat | غوجرات
+Jhelum | جهلم
+Baitul Mukarram | بيت المكرم | Baitul Mokarram Mosque
+Padma | نهر بادما | Ganges
+Bahawalpur | بهاولبور
+level: 4
+Abbottabad | أبوت آباد
+Sargodha | سرغودها
+Sukkur | سكر
+Thatta | تتا | Shah Jahan Mosque Thatta
+Muzaffarabad | مظفر آباد
+Skardu | سكردو
+Gwadar | جوادر
+Mardan | مردان
+Larkana | لاركانه
+Comilla | كوميلا | Cumilla
+Barisal | باريسال | Barishal
+Bogra | بوغرا | Bogura
+Rangpur | رانغبور
+Mymensingh | ميمنسينغ
+Taxila | تاكسيلا
+Harappa | هرابا
+Wazir Khan Mosque | مسجد وزير خان
+Jamuna | نهر جامونا | Brahmaputra
+Sixty Dome Mosque | مسجد القباب الستين | Bagerhat
+Sundarbans | سونداربانس
+Chitral | شترال
+Nanga Parbat | نانغا باربات
+Data Darbar | داتا دربار
+level: 5
+Kohat | كوهات
+Bannu | بنو
+Dera Ghazi Khan | ديرة غازي خان
+Dera Ismail Khan | ديرة إسماعيل خان
+Sahiwal | ساهيوال
+Okara | أوكارا
+Kasur | قصور
+Chiniot | شنيوت
+Waziristan | وزيرستان
+Makli | مكلي | Makli Necropolis
+Rohtas Fort | قلعة روهتاس
+Lalbagh Fort | قلعة لال باغ
+Sonargaon | سونارغاون
+Narayanganj | نارايانغانج
+Jessore | جيسور | Jashore
+Chenab | نهر جناب
+Ravi | نهر رافي
+Sutlej | نهر سوتلج
+Karakoram Highway | طريق كاراكورام | Karakoram
+Mansehra | مانسهره
+Akora Khattak | أكورة ختك
+level: 6
+Uch | أوج | Uch Sharif
+Bhera | بهيره
+Kalat | قلات
+Khairpur | خيربور
+Dinajpur | ديناجبور
+Pabna | بابنا
+Khewra Salt Mine | منجم خيورا | Khewra
+
+=== geography-turkey
+prompt: Name a city, region, mosque or landmark in Turkey
+ar: اذكر مدينة أو إقليمًا أو مسجدًا أو معلمًا في تركيا
+difficulty: easy
+source: Check in: Encyclopaedia Britannica, 'Turkey'; Godfrey Goodwin, A History of Ottoman Architecture (the mosques)
+stopwords: the, city, mosque
+answers:
+level: 1
+Istanbul | إسطنبول | Constantinople
+Ankara | أنقرة
+Blue Mosque | الجامع الأزرق | Sultan Ahmed Mosque
+Hagia Sophia | آيا صوفيا | Aya Sofya; Ayasofya
+Izmir | إزمير | Smyrna
+Antalya | أنطاليا
+level: 2
+Bursa | بورصة
+Konya | قونية
+Topkapi Palace | قصر توبكابي | Topkapi
+Bosphorus | البوسفور
+Cappadocia | كابادوكيا
+Trabzon | طرابزون
+Suleymaniye Mosque | جامع السليمانية | Suleymaniye
+Edirne | أدرنة
+Grand Bazaar | السوق المسقوف | Kapali Carsi
+Gallipoli | جاليبولي | Canakkale; Dardanelles
+Adana | أضنة
+Anatolia | الأناضول
+Bodrum | بودروم
+Gaziantep | غازي عنتاب | Antep
+level: 3
+Mount Ararat | جبل أرارات | Agri
+Sanliurfa | شانلي أورفا | Urfa; Edessa
+Diyarbakir | ديار بكر | Amida
+Galata Tower | برج غلطة
+Dolmabahce Palace | قصر دولما بهجة
+Pamukkale | باموق قلعة
+Ephesus | أفسس
+Eyup Sultan Mosque | مسجد أبي أيوب الأنصاري | Eyup Sultan; Eyup
+Selimiye Mosque | جامع السليمية | Selimiye
+Kayseri | قيصرية
+Erzurum | أرضروم
+Van | وان | Lake Van
+Mardin | ماردين
+Samsun | سامسون
+Alanya | ألانيا
+Uskudar | أسكدار
+Golden Horn | القرن الذهبي
+Taksim | تقسيم
+Fatih Mosque | جامع الفاتح | Fatih
+level: 4
+Hatay | هاتاي | Antakya; Antioch
+Sivas | سيواس
+Mersin | مرسين
+Iznik | إزنيك | Nicaea
+Manisa | مغنيسا
+Kars | قارص
+Rize | ريزه
+Malatya | ملاطية
+Eskisehir | أسكي شهر
+Amasya | أماسيا
+Sakarya | سكاريا
+Marmara | بحر مرمرة | Sea of Marmara
+Gobekli Tepe | كوبكلي تبه
+Harran | حران
+Ulu Cami of Bursa | أولو جامع | Ulu Cami; Grand Mosque of Bursa
+Camlica Mosque | جامع تشامليجا
+Taurus Mountains | جبال طوروس | Taurus
+Basilica Cistern | صهريج البازيليك
+Kocatepe Mosque | جامع كوجاتبه
+Batman | باتمان
+Tigris | دجلة
+Euphrates | الفرات
+level: 5
+Sogut | سوغوت
+Tokat | توقات
+Kutahya | كوتاهية
+Afyonkarahisar | أفيون قره حصار | Afyon
+Ahlat | أخلاط
+Malazgirt | ملاذكرد | Manzikert
+Nusaybin | نصيبين
+Elazig | إيلازيغ
+Bitlis | بدليس
+Safranbolu | سفرانبولو
+Hasankeyf | حصن كيفا
+Divrigi | ديوريغي | Divrigi Great Mosque
+Mevlana Museum | متحف مولانا | Rumi's tomb; Mevlana
+Rumeli Fortress | قلعة روملي | Rumeli Hisari
+Yildiz Palace | قصر يلدز
+Rustem Pasha Mosque | جامع رستم باشا
+Kahramanmaras | قهرمان مرعش | Maras
+Isparta | إسبرطة
+Sinop | سينوب
+Nigde | نيغدة
+Ordu | أوردو
+level: 6
+Birgi | بيركي
+Karaman | كرمان
+Silvan | ميافارقين | Mayyafariqin
+Cizre | جزيرة ابن عمر | Jazirat Ibn Umar
+Bilecik | بيله جك
+Beysehir | بي شهير | Esrefoglu Mosque
+Tarsus | طرسوس
+
+=== geography-palestine
+prompt: Name a city, village, holy place or landmark in the land of Palestine
+ar: اذكر مدينة أو قرية أو مكانًا مقدسًا أو معلمًا في أرض فلسطين
+difficulty: easy
+source: Check in: Guy Le Strange, Palestine under the Moslems; Mustafa Murad al-Dabbagh, Biladuna Filastin
+note: Historic Palestine: all the land between the river and the sea.
+stopwords: the, city, of, mosque, gate
+answers:
+level: 1
+Jerusalem | القدس | Al-Quds; Bayt al-Maqdis
+Al-Aqsa Mosque | المسجد الأقصى | Al-Aqsa; Masjid al-Aqsa
+Dome of the Rock | قبة الصخرة
+Gaza | غزة
+Hebron | الخليل | Al-Khalil
+Bethlehem | بيت لحم
+level: 2
+Nablus | نابلس
+Ramallah | رام الله
+Jericho | أريحا
+Jenin | جنين
+Haifa | حيفا
+Jaffa | يافا
+Acre | عكا | Akka
+Nazareth | الناصرة
+Rafah | رفح
+Khan Yunis | خان يونس
+Dead Sea | البحر الميت
+Jordan River | نهر الأردن
+West Bank | الضفة الغربية
+Ibrahimi Mosque | المسجد الإبراهيمي | Cave of the Patriarchs; Haram al-Ibrahimi
+level: 3
+Tulkarm | طولكرم
+Qalqilya | قلقيلية
+Lydda | اللد | Ludd; Lod
+Ramla | الرملة
+Ascalon | عسقلان | Ashkelon
+Beersheba | بئر السبع
+Safad | صفد | Safed
+Tiberias | طبرية | Lake Tiberias; Sea of Galilee
+Western Wall | حائط البراق | Buraq Wall; Wailing Wall
+Damascus Gate | باب العمود | Bab al-Amud
+Church of the Holy Sepulchre | كنيسة القيامة
+Church of the Nativity | كنيسة المهد
+Galilee | الجليل
+Negev | النقب | Naqab
+Mount of Olives | جبل الزيتون
+Sheikh Jarrah | الشيخ جراح
+Deir al-Balah | دير البلح
+Jabalia | جباليا
+level: 4
+Beit Lahia | بيت لاهيا
+Beit Hanoun | بيت حانون
+Silwan | سلوان
+Tubas | طوباس
+Salfit | سلفيت
+Beisan | بيسان | Beth Shean
+Qibli Mosque | المصلى القبلي | Al-Qibli
+Marwani Prayer Hall | المصلى المرواني | Marwani Mosque; Solomon's Stables
+Lions' Gate | باب الأسباط | Bab al-Asbat
+Bab al-Rahmah | باب الرحمة | Golden Gate
+Mughrabi Gate | باب المغاربة | Moroccan Gate; Mughrabi Quarter
+Ashdod | أسدود | Isdud
+Umm al-Fahm | أم الفحم
+Deir Yassin | دير ياسين
+Birzeit | بيرزيت
+Mount Carmel | جبل الكرمل
+Great Omari Mosque | المسجد العمري الكبير | Omari Mosque of Gaza
+Mosque of Umar | مسجد عمر | Umar Mosque
+Caesarea | قيسارية
+Sebastia | سبسطية
+Hittin | حطين | Hattin
+level: 5
+Shuja'iyya | الشجاعية
+Al-Jazzar Mosque | جامع الجزار
+'Ayn Jalut | عين جالوت | Ain Jalut
+Marj Ibn 'Amir | مرج ابن عامر | Jezreel Valley
+Nabi Musa | مقام النبي موسى | Maqam Nabi Musa
+Beit Jala | بيت جالا
+Beit Sahour | بيت ساحور
+Halhul | حلحول
+Yatta | يطا
+Qalandiya | قلنديا
+Al-Ram | الرام
+Abu Dis | أبو ديس
+Herod's Gate | باب الساهرة | Bab al-Zahra
+Majdal | المجدل | Al-Majdal
+Shefa-Amr | شفا عمرو
+Hisham's Palace | قصر هشام | Khirbat al-Mafjar
+Kafr Qasim | كفر قاسم
+Mount Gerizim | جبل جرزيم
+Mamilla Cemetery | مقبرة مأمن الله | Mamilla
+level: 6
+Bayt Jibrin | بيت جبرين
+Imwas | عمواس | Emmaus
+Arsuf | أرسوف
+Lajjun | اللجون
+Tantura | الطنطورة
+Silat al-Dhahr | سيلة الظهر
+Minat al-Qal'a | ميناء القلعة
+Burj al-Laqlaq | برج اللقلق
+
+=== geography-indonesia-malaysia
+prompt: Name a city, island, mosque or landmark in Indonesia, Malaysia or Brunei
+ar: اذكر مدينة أو جزيرة أو مسجدًا أو معلمًا في إندونيسيا أو ماليزيا أو بروناي
+difficulty: medium
+source: Check in: Encyclopaedia Britannica, 'Indonesia', 'Malaysia' and 'Brunei'
+stopwords: the, city, island, mosque
+answers:
+level: 1
+Jakarta | جاكرتا
+Kuala Lumpur | كوالالمبور | KL
+Bali | بالي
+Java | جاوة
+Sumatra | سومطرة
+Borneo | بورنيو | Kalimantan
+level: 2
+Aceh | آتشيه | Banda Aceh
+Penang | بينانغ
+Malacca | ملقا | Melaka
+Bandung | باندونغ
+Surabaya | سورابايا
+Yogyakarta | يوغياكارتا | Jogja
+Istiqlal Mosque | مسجد الاستقلال
+Petronas Towers | برجا بتروناس | Petronas Twin Towers
+Langkawi | لنكاوي
+Bandar Seri Begawan | بندر سري بكاوان
+Lombok | لومبوك
+Medan | ميدان
+Sulawesi | سولاويزي | Celebes
+Johor Bahru | جوهر بهرو | Johor
+level: 3
+Putrajaya | بوتراجايا
+Kelantan | كلنتن | Kota Bharu
+Terengganu | ترغكانو | Kuala Terengganu
+Sabah | صباح | Kota Kinabalu
+Sarawak | سراواك | Kuching
+Selangor | سلانجور | Shah Alam
+Perak | بيراق | Ipoh
+Kedah | قدح | Alor Setar
+Krakatoa | كراكاتوا
+Makassar | ماكاسار
+Palembang | باليمبانغ
+Semarang | سمارانغ
+Baiturrahman Mosque | مسجد بيت الرحمن | Baiturrahman Grand Mosque
+Borobudur | بوروبودور
+Bogor | بوغور
+Komodo | كومودو
+Papua | بابوا
+Mount Kinabalu | جبل كينابالو
+Sultan Omar Ali Saifuddin Mosque | مسجد السلطان عمر علي سيف الدين | Omar Ali Saifuddien Mosque
+level: 4
+Pahang | باهانغ | Kuantan
+Perlis | برليس
+Negeri Sembilan | نكري سمبيلن | Seremban
+Maluku | جزر الملوك | Moluccas; Spice Islands
+Ternate | ترنات
+Madura | مادورا
+Demak | ديماك | Demak Great Mosque
+Cirebon | تشيربون
+Banten | بانتن
+Surakarta | سوراكارتا | Solo
+Padang | بادانغ
+Banjarmasin | بنجرماسين
+Pontianak | بونتياناك
+Malang | مالانغ
+Lake Toba | بحيرة توبا
+Nusantara | نوسانتارا
+Mount Merapi | جبل ميرابي
+Putra Mosque | مسجد بوترا
+Kudus | قدس | Menara Kudus Mosque
+Balikpapan | باليكبابان
+Batam | باتام
+level: 5
+Tidore | تيدور
+Pekanbaru | بيكان بارو
+Jambi | جامبي
+Bengkulu | بنغكولو
+Lampung | لامبونغ
+Gorontalo | غورونتالو
+Manado | مانادو
+Sumbawa | سومباوا
+Flores | فلوريس
+Kampung Laut Mosque | مسجد كامبونغ لاوت
+National Mosque of Malaysia | المسجد الوطني | Masjid Negara
+Gresik | غريسيك
+Ampel Mosque | مسجد أمبيل | Sunan Ampel
+Tuban | توبان
+Batu Caves | كهوف باتو
+Labuan | لابوان
+Bukittinggi | بوكيتينغي
+Crystal Mosque | المسجد البلوري
+Jame' Asr Hassanil Bolkiah | جامع عصر حسن البلقية | Jame Asr Mosque
+Samarinda | ساماريندا
+level: 6
+Barus | باروس | Fansur
+Pasai | باساي | Samudera Pasai
+Riau | رياو
+Trowulan | تروولان
+Bangka | بانكا | Bangka Belitung
+Banda Islands | جزر باندا
+Buton | بوتون
+Temburong | تمبورونغ

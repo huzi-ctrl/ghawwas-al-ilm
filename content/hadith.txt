@@ -2078,3 +2078,359 @@ Raja' ibn Haywah | رجاء بن حيوة
 'Abd al-Rahman ibn al-Qasim | عبد الرحمن بن القاسم بن محمد
 Bukayr ibn al-Ashajj | بكير بن الأشج
 Mu'adhah al-'Adawiyyah | معاذة العدوية
+
+=== hadith-adhkar
+prompt: Give a dhikr, du'a or blessed phrase taught in the hadith
+ar: اذكر ذكرًا أو دعاءً أو عبارة مباركة وردت في السنة
+difficulty: easy
+source: Check in: al-Nawawi, al-Adhkar; al-Qahtani, Hisn al-Muslim
+stopwords: the, dua, for, saying
+answers:
+level: 1
+Subhan Allah | سبحان الله | Subhanallah
+Alhamdulillah | الحمد لله | Al-hamdu lillah
+Allahu Akbar | الله أكبر
+La ilaha illa Allah | لا إله إلا الله | La ilaha illallah; Shahadah
+Bismillah | بسم الله
+Astaghfirullah | أستغفر الله | Istighfar
+As-salamu 'alaykum | السلام عليكم | Assalamu alaikum; Salam
+level: 2
+Subhan Allahi wa bihamdih | سبحان الله وبحمده | Subhanallahi wa bihamdihi
+La hawla wa la quwwata illa billah | لا حول ولا قوة إلا بالله | La hawla; Hawqala
+Allahumma salli 'ala Muhammad | اللهم صل على محمد | Durood; Salawat; Salat Ibrahimiyyah
+Ayat al-Kursi | آية الكرسي | Ayatul Kursi
+Yarhamuk Allah | يرحمك الله | Yarhamukallah
+Bismika Allahumma amutu wa ahya | باسمك اللهم أموت وأحيا | Dua before sleep; Allahumma bismika amutu
+Allahumma innaka 'afuwwun | اللهم إنك عفو تحب العفو فاعف عني | Dua of Laylat al-Qadr
+Al-Ikhlas, al-Falaq and al-Nas | المعوذات | Three Quls; Muawwidhat; Surah Ikhlas
+Inna lillahi wa inna ilayhi raji'un | إنا لله وإنا إليه راجعون | Inna lillah; Istirja
+A'udhu billahi min al-shaytan al-rajim | أعوذ بالله من الشيطان الرجيم | Audhu billah; Taawwudh
+Subhana Rabbiya al-'Azim | سبحان ربي العظيم | Subhana Rabbiyal Azeem
+Subhana Rabbiya al-A'la | سبحان ربي الأعلى | Subhana Rabbiyal Ala
+Yahdikumullah wa yuslihu balakum | يهديكم الله ويصلح بالكم | Yahdikumullah
+level: 3
+Subhan Allah al-'Azim | سبحان الله العظيم | Subhanallahil Azeem
+La ilaha illa Allah wahdahu la sharika lah | لا إله إلا الله وحده لا شريك له | La ilaha illallah wahdahu
+Allahumma anta al-salam | اللهم أنت السلام | Allahumma antas salam
+Allahumma inni a'udhu bika min al-khubuthi wa al-khaba'ith | اللهم إني أعوذ بك من الخبث والخبائث | Toilet dua; Bathroom dua
+Ghufranak | غفرانك | Dua leaving the toilet
+Allahumma bi'ilmika astakhiruka | اللهم إني أستخيرك بعلمك | Istikhara dua; Istikharah
+Sayyid al-istighfar | سيد الاستغفار | Allahumma anta Rabbi
+Dhahaba al-zama' | ذهب الظمأ | Iftar dua; Dhahabaz zamau
+Allahumma iftah li abwaba rahmatik | اللهم افتح لي أبواب رحمتك | Entering the mosque; Mosque dua
+Allahumma inni as'aluka min fadlik | اللهم إني أسألك من فضلك | Leaving the mosque
+Hasbunallahu wa ni'ma al-wakil | حسبنا الله ونعم الوكيل | Hasbunallah
+Dua al-qunut | دعاء القنوت | Qunut; Allahumma ihdini
+Barakallahu fik | بارك الله فيك | Barakallah; Barakallahu lakuma
+Labbayk Allahumma labbayk | لبيك اللهم لبيك | Talbiyah; Labbaik
+Rabbighfir li | رب اغفر لي
+Subhanaka Allahumma wa bihamdik | سبحانك اللهم وبحمدك | Kaffarat al-majlis; Dua ending a gathering; Thana
+level: 4
+Asbahna wa asbaha al-mulku lillah | أصبحنا وأصبح الملك لله | Morning dua; Asbahna
+Amsayna wa amsa al-mulku lillah | أمسينا وأمسى الملك لله | Evening dua; Amsayna
+Bismillahi alladhi la yadurru | بسم الله الذي لا يضر مع اسمه شيء | Bismillahilladhi la yadurru
+Raditu billahi rabban | رضيت بالله ربا | Radhitu billahi Rabba
+A'udhu bi kalimatillahi al-tammat | أعوذ بكلمات الله التامات | Audhu bikalimatillah
+Allahumma inni a'udhu bika min al-hammi wa al-hazan | اللهم إني أعوذ بك من الهم والحزن | Dua for worry; Anxiety dua
+Allahumma ajirni min al-nar | اللهم أجرني من النار | Save me from the Fire
+Ya Muqallib al-qulub | يا مقلب القلوب ثبت قلبي على دينك | Ya muqallibal quloob
+Allahumma a'inni 'ala dhikrik | اللهم أعني على ذكرك وشكرك | Allahumma ainni
+Allahumma rabba al-nas | اللهم رب الناس أذهب البأس | Dua for the sick; Adhhibil bas
+La ilaha illa Allah al-'Azim al-Halim | لا إله إلا الله العظيم الحليم | Dua of distress
+Allahumma barik lana fihi | اللهم بارك لنا فيه | Dua after milk; Food dua
+Allahumma sayyiban nafi'a | اللهم صيبا نافعا | Rain dua
+Alhamdulillah alladhi ahyana | الحمد لله الذي أحيانا | Waking dua; Dua on waking
+Jazakallahu khayran | جزاك الله خيرا | Jazakallah
+Tawakkaltu 'ala Allah | بسم الله توكلت على الله | Leaving home; Bismillahi tawakkaltu
+level: 5
+Allahumma lakal hamd | اللهم لك الحمد | Night prayer dua; Allahumma lakal hamdu anta nur
+Subbuhun quddus | سبوح قدوس رب الملائكة والروح | Subbuhun Quddusun
+Rabbana wa laka al-hamd | ربنا ولك الحمد | Rabbana lakal hamd
+Allahumma inni as'aluka 'ilman nafi'a | اللهم إني أسألك علما نافعا | Beneficial knowledge
+Allahumma inni as'aluka al-huda | اللهم إني أسألك الهدى والتقى | Huda wat-tuqa
+Allahumma 'afini fi badani | اللهم عافني في بدني | Afini fi badani
+Allahumma inni as'aluka al-'afiyah | اللهم إني أسألك العفو والعافية | Afiyah
+Allahumma rabba hadhihi al-da'wah | اللهم رب هذه الدعوة التامة | Dua after adhan
+Bismillahi awwalahu wa akhirah | بسم الله أوله وآخره | Forgot Bismillah
+Allahumma ahillahu 'alayna | اللهم أهله علينا | New moon dua
+Allahumma hasanta khalqi | اللهم حسنت خلقي | Mirror dua
+Baraka Allahu laka wa baraka 'alayk | بارك الله لك وبارك عليك | Wedding dua
+Ayibuna ta'ibuna | آيبون تائبون عابدون | Returning from travel dua
+Astawdi'ukum Allah | أستودع الله دينك | Farewell dua; Astawdiullah
+level: 6
+Subhan Allahi 'adada khalqih | سبحان الله وبحمده عدد خلقه | Adada khalqihi
+Allahumma alhimni rushdi | اللهم ألهمني رشدي | Alhimni rushdi
+Allahumma ij'al fi qalbi nura | اللهم اجعل في قلبي نورا | Dua for light
+Allahumma inni zalamtu nafsi | اللهم إني ظلمت نفسي ظلما كثيرا | Dua of Abu Bakr
+Allahumma rahmataka arju | اللهم رحمتك أرجو | Rahmataka arju
+Ya Hayyu ya Qayyum | يا حي يا قيوم برحمتك أستغيث | Ya Hayyu Ya Qayyum
+
+=== hadith-paradise-hell
+prompt: Name something or someone the hadith describe in Paradise or Hell
+ar: اذكر شيئًا أو أحدًا وصفته الأحاديث في الجنة أو النار
+difficulty: medium
+source: Check in: al-Bukhari, Kitab Bad' al-Khalq (book 59) and Kitab al-Riqaq (book 81); Muslim, Kitab al-Jannah (book 51)
+stopwords: the, a, of, in, paradise, hell, jannah
+answers:
+level: 1
+Rivers | الأنهار | River; Rivers of milk and honey
+Al-Firdaws | الفردوس | Firdaus
+Fire | النار | Hellfire
+Palaces | القصور | Palace
+Eight gates | أبواب الجنة الثمانية | Gates; Doors of Paradise
+Houris | الحور العين | Hur; Hoor al-ayn
+level: 2
+Al-Kawthar | الكوثر | Kawthar
+Al-Rayyan | باب الريان | Rayyan; Gate of fasting
+Pearls | اللؤلؤ | Pearl tents; Hollow pearl
+Musk | المسك | Soil of musk; Perfume
+Gold and silver | الذهب والفضة | Bricks of gold and silver; Gold
+Honey | العسل
+Milk | اللبن
+Trees | الشجر | Tree with shade for a hundred years; Tree
+Chains | السلاسل | Fetters
+Seventy thousand without reckoning | سبعون ألفا بغير حساب | 70000 people; Seventy thousand
+Prophets | الأنبياء | Muhammad
+Seeing Allah | رؤية الله | The greatest reward
+Martyrs | الشهداء | Martyr
+level: 3
+Birds | الطير | Green birds; Birds like camels
+Sidrat al-Muntaha | سدرة المنتهى | Lote tree
+Fruit | الفاكهة | Fruits
+Wine | الخمر | River of wine
+Zaqqum | الزقوم
+Tents | الخيام | Tent
+The last man to enter | آخر أهل الجنة دخولا | Last person to enter Paradise; Last to leave Hell
+Snakes and scorpions | الحيات والعقارب | Scorpions; Snakes
+Malik | مالك خازن النار | Keeper of Hell
+Al-Sirat | الصراط | Bridge
+Boiling water | الحميم | Hamim
+Silk | الحرير | Silk clothes; Handkerchiefs of Sad
+Bilal's footsteps | خشخشة نعلي بلال | Bilal; Sandals of Bilal
+The market of Paradise | سوق الجنة | Friday market; Market
+A hundred levels | مئة درجة | Hundred degrees; Levels
+Whale liver | زيادة كبد الحوت | Fish liver; First food
+Al-Wasilah | الوسيلة | Wasilah; Station of the Prophet
+Poor people | الفقراء | The poor
+level: 4
+Horses | الخيل | Horse of ruby
+Al-Rumaysa' | الرميصاء | Umm Sulaym; Rumaysa
+'Umar's palace | قصر عمر | Palace of Umar
+Khadijah's house of reeds | بيت خديجة من قصب | Khadijahs house; House of hollow pearl
+Ja'far with wings | جعفر الطيار | Jafar; Wings of Jafar
+The woman who tied up a cat | المرأة صاحبة الهرة | Cat woman; Cat
+'Amr ibn Luhayy | عمرو بن لحي
+Abu Talib in shallow fire | أبو طالب في ضحضاح | Abu Talib; Sandals of fire
+Belching like musk | جشاء كريح المسك | Burping musk; Sweat of musk
+No sleep | لا ينامون | No sleep in Paradise
+Eternal youth | لا يفنى شبابهم | Age thirty-three; Youth; Never growing old
+Sixty cubits tall | ستون ذراعا | Height of Adam; Tall as Adam
+Combs of gold | أمشاط الذهب | Gold combs
+Aloeswood censers | مجامر الألوة | Incense; Oud
+A tooth like Uhud | ضرس الكافر مثل أحد | Molar like Uhud; Huge tooth
+The stone that fell seventy years | حجر رمي به في النار | Stone falling; Falling stone
+Death slaughtered as a ram | ذبح الموت | Ram; Death slaughtered
+The breath of Hell: heat and cold | نفسا جهنم | Two breaths; Summer heat; Zamharir
+level: 5
+Sayhan, Jayhan, Euphrates and Nile | سيحان وجيحان والفرات والنيل | Nile; Euphrates
+The river of life | نهر الحياة | Water of life
+The two eyes safe from fire | عينان لا تمسهما النار | Eye that wept; Weeping eye
+Fatimah, leader of the women | فاطمة سيدة نساء أهل الجنة | Fatimah; Fatimah al-Zahra
+Al-Hasan and al-Husayn, leaders of the youth | سيدا شباب أهل الجنة | Hasan and Husayn; Hasan; Husayn
+Tuba | طوبى | Tuba tree
+Khabal: the pus of its people | طينة الخبال | Tinat al-khabal; Pus
+Ghassaq | الغساق
+Children of the believers | ولدان المؤمنين | Children; Ibrahim with the children
+The Bedouin who wished to farm | الأعرابي الذي يزرع | Farming in Paradise; Farmer
+The people of the heights | الغرف | Upper rooms; Rooms; Ghuraf
+A whip's length better than the world | موضع سوط | Place of a whip
+Most of its people the weak | الضعفاء | The weak; Humble people
+The arrogant | المتكبرون | Tyrants; Arrogant people
+Seventy thousand reins | سبعون ألف زمام | Reins of Hell
+Haritha ibn al-Nu'man's recitation | قراءة حارثة بن النعمان | Harithah; Harithah ibn al-Numan
+level: 6
+Bariq | بارق | River at the gate
+'Adn | جنة عدن | Adn; Eden
+Sa'ud: the mountain of fire | صعود | Saud
+Ibn Jud'an | ابن جدعان
+Hijab of light | حجاب النور | Veil lifted
+The north wind of Paradise | ريح الشمال | North wind
+
+=== hadith-rights-people
+prompt: Name a person or creature whose rights or good treatment the Prophet ﷺ spoke about
+ar: اذكر إنسانًا أو مخلوقًا أوصى النبي ﷺ بحقه أو بالإحسان إليه
+difficulty: easy
+source: Check in: al-Bukhari, al-Adab al-Mufrad; al-Nawawi, Riyad al-Salihin (the chapters on rights)
+stopwords: the, a, an, people, person, one's
+answers:
+level: 1
+Mothers | الأم | Mother; Mum
+Fathers | الأب | Father; Parents
+Neighbours | الجار | Neighbour
+Orphans | اليتيم | Orphan
+Wives | الزوجة | Wife; Women
+Children | الأطفال | Child; Kids; Young
+The poor | الفقراء والمساكين | Poor; Needy; Miskin
+level: 2
+Guests | الضيف | Guest
+Relatives | الأرحام | Family; Kin; Ties of kinship
+Husbands | الزوج | Husband
+Daughters | البنات | Daughter; Girls
+Animals | الحيوان | Animal; Beasts
+The elderly | كبار السن | Old people; Elders; Elder
+Servants | الخادم | Servant; Maid
+Slaves | المملوك | Slave
+Widows | الأرملة | Widow
+The sick | المريض | Sick person; Ill
+Muslims | المسلم | Fellow Muslim; Brother in Islam
+Workers | الأجير | Worker; Employee; Labourer
+Travellers | المسافر وابن السبيل | Traveller; Wayfarer
+level: 3
+Cats | الهرة | Cat
+Dogs | الكلب | Dog; Thirsty dog
+Birds | الطير | Bird; Sparrow
+Teachers and scholars | العلماء | Scholars; Teachers; Scholar; Teacher
+Students of knowledge | طالب العلم | Students; Student
+The dead | الميت | Dead; Deceased; Funeral
+Non-Muslims under treaty | المعاهد | Dhimmi; Muahid; Non-Muslims
+The oppressed | المظلوم | Oppressed person
+Debtors | المدين | Debtor; One in debt
+Friends | الصديق | Friend; Companion
+Leaders | ولي الأمر | Ruler; Leader; Rulers
+Aunts | الخالة | Aunt; Maternal aunt
+Uncles | العم | Uncle
+Sisters | الأخوات | Sister
+The hungry | الجائع | Hungry person
+Prisoners | الأسير | Prisoner; Captive; Captives
+Camels | الإبل | Camel
+Babies | الرضيع | Baby; Newborn; Infant
+The Prophet's family | أهل البيت | Ahl al-Bayt
+level: 4
+The Ansar | الأنصار | Ansar
+The Companions | الصحابة | Sahabah; Companions
+The blind | الأعمى | Blind person; Blind
+The person sneezing | العاطس | Sneezer; One who sneezes
+Creditors | الدائن | Creditor; Lender
+Buyers and sellers | البائع والمشتري | Seller; Buyer; Customer
+Passers-by | المار في الطريق | Road users; The road
+Partners | الشريك | Partner
+The divorced woman | المطلقة | Divorced woman
+New converts | حديث العهد بالإسلام | New Muslim; Revert
+Seekers of advice | المستشير | One asking advice
+Trees and plants | الشجر | Trees; Plants
+Horses | الخيل | Horse
+Ants | النمل | Ant
+Sheep for slaughter | الذبيحة | Slaughter animal; Sheep
+The beggar | السائل | Beggar; One who asks
+Bride | المخطوبة | Fiancée; Virgin bride; Bride
+The people of Egypt | أهل مصر | Copts; Egyptians
+level: 5
+Foster mother | المرضعة | Foster family; Halimah
+Father's friends | أهل ود أبيه | Friends of one's father
+Someone sitting between two | الجالس بين اثنين | Two people talking
+The one whose food is eaten | صاحب الطعام | Host; Cook
+The people of Yemen | أهل اليمن | Yemenis
+The congregation behind an imam | المأمومون | Congregation; Worshippers
+Enemies in war | العدو في الحرب | Enemies; Women and children in war
+Monks in war | الرهبان | Monks
+The messenger or envoy | الرسول المبعوث | Envoy; Envoys; Ambassador
+One's own body | النفس والجسد | Body; Self; Eyes
+The absent brother | الغائب | Absent person
+The convicted sinner | المذنب | Sinner; Drunkard
+The bankrupt | المفلس | Bankrupt
+The insane | المجنون | Mentally ill; Insane
+level: 6
+The orphan girl in marriage | اليتيمة | Orphan girl
+Bees and hoopoes | النحل والهدهد | Bee; Hoopoe; Shrike
+Frogs | الضفدع | Frog
+The mule or donkey branded on the face | الحمار الموسوم | Donkey; Branded donkey
+The jinn | الجن | Bones left for jinn
+The angels beside you | الملائكة | Angels
+
+=== hadith-numbers-times
+prompt: Name a day, night, month, hour or season mentioned in the hadith
+ar: اذكر يومًا أو ليلة أو شهرًا أو وقتًا ورد ذكره في الحديث
+difficulty: medium
+source: Check in: al-Nawawi, Riyad al-Salihin; Ibn Rajab, Lata'if al-Ma'arif
+stopwords: the, a, of, day, night, month, time
+answers:
+level: 1
+Friday | يوم الجمعة | Jumuah; Jummah
+Ramadan | رمضان
+Laylat al-Qadr | ليلة القدر | Night of Power; Laylatul Qadr
+Eid al-Fitr | عيد الفطر | Eid
+Eid al-Adha | عيد الأضحى
+Day of 'Arafah | يوم عرفة | Arafah; Arafat day
+'Ashura' | عاشوراء | Ashura
+level: 2
+Monday | يوم الاثنين
+Thursday | يوم الخميس
+Day of Judgement | يوم القيامة | Last Day; Yawm al-Qiyamah
+Dawn | الفجر | Fajr
+Noon | الظهر | Zuhr; Midday
+Afternoon | العصر | Asr
+Sunset | المغرب | Maghrib
+Night prayer time | العشاء | Isha
+The last third of the night | ثلث الليل الآخر | Last third; Tahajjud time
+Muharram | المحرم
+Dhu al-Hijjah | ذو الحجة | Dhul Hijjah
+Morning and evening | الصباح والمساء | Morning; Evening
+Sha'ban | شعبان
+level: 3
+The white days | الأيام البيض | 13th 14th 15th; Ayyam al-bid
+The first ten days of Dhu al-Hijjah | عشر ذي الحجة | Ten days of Dhul Hijjah
+The last ten nights | العشر الأواخر | Last ten nights of Ramadan
+Six days of Shawwal | ست من شوال | Shawwal
+The days of tashriq | أيام التشريق | Tashriq
+The day of sacrifice | يوم النحر | Yawm al-Nahr
+The hour on Friday | ساعة يوم الجمعة | Hour of response; Friday hour
+Suhur time | وقت السحور | Suhur; Pre-dawn
+Iftar time | وقت الإفطار | Iftar; Time of breaking the fast
+Midnight | نصف الليل | Half of the night
+Rajab | رجب
+Between adhan and iqamah | بين الأذان والإقامة | Adhan and iqamah
+Forenoon | الضحى | Duha; Chasht
+The 27th night | ليلة سبع وعشرين | Twenty-seventh night; 27th of Ramadan
+Safar | صفر
+Saturday | يوم السبت
+Sunday | يوم الأحد
+level: 4
+Tasu'a' | تاسوعاء | Ninth of Muharram
+Dhu al-Qa'dah | ذو القعدة
+The sacred months | الأشهر الحرم | Four sacred months
+The day of tarwiyah | يوم التروية | Tarwiyah; 8th Dhul Hijjah
+Forty days | أربعون يوما | Forty; Forty nights
+Three days | ثلاثة أيام | Three nights
+Sunrise | طلوع الشمس | Ishraq
+The summer | الصيف | Heat; Summer
+The winter | الشتاء | Winter
+Day of Badr | يوم بدر | Badr; 17 Ramadan
+Day of Uhud | غزوة أحد | Uhud
+When rain falls | وقت نزول المطر | Rain; Time of rain
+The time of prostration | وقت السجود | Sujud; In sujud
+An eclipse | الكسوف | Solar eclipse; Lunar eclipse
+The daytime nap | القيلولة | Qaylulah; Nap; Siesta
+The week after birth | اليوم السابع | Seventh day; Aqiqah day
+level: 5
+The hundredth year | رأس مئة سنة | Every hundred years; Century
+Half of Sha'ban | ليلة النصف من شعبان | 15th Shaban; Middle of Shaban; Laylat al-Baraah
+A day like a year | يوم كسنة | Dajjal's days; Days of the Dajjal
+Mid-morning when camels' calves feel the heat | حين ترمض الفصال | Awwabin; Awwabin time
+The twilight | الشفق | Shafaq; Dusk
+Day of doubt | يوم الشك | Yawm al-shakk
+Four months and ten days | أربعة أشهر وعشر | Iddah of a widow; Mourning
+The thirty years of caliphate | ثلاثون سنة | Thirty years
+The day of Hunayn | يوم حنين | Hunayn
+Day of Khaybar | يوم خيبر | Khaybar
+Day of the conquest | يوم الفتح | Conquest of Makkah; Fath
+The time the Fire is stoked: zenith | حين يقوم قائم الظهيرة | Zenith; Zawal
+A hundred and twenty days | مئة وعشرون يوما | 120 days; Soul breathed in
+The day of resurrection's fifty thousand years | خمسون ألف سنة | Fifty thousand years; 50000 years
+level: 6
+Yawm al-Qarr | يوم القر | Qarr; 11th Dhul Hijjah
+Yawm al-Bu'ath | يوم بعاث | Buath
+The first portion of the night | فحمة العشاء | Early night; Nightfall; Keep children in
+Wednesday | يوم الأربعاء
+Tuesday | يوم الثلاثاء
+The night of the Mi'raj | ليلة أسري به | Miraj; Isra night
+Nayruz and Mihrajan | النيروز والمهرجان | Nayruz; Jahiliyyah festivals
