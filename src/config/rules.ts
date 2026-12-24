@@ -70,7 +70,7 @@ export type StageId = "shallows" | "banks" | "reefs" | "deep" | "darkness" | "sh
 /**
  * Where each stage of the sea begins, in metres below the surface. The dive's total decides how
  * deep it goes (10 m a point), so these are also the score bands for the pearl:
- * 0, 60, 150, 250, 350 and 500 points.
+ * 0, 60, 150, 250, 350 and 600 points.
  */
 export const STAGE_STARTS: Record<StageId, number> = {
   shallows: 0,
@@ -78,7 +78,7 @@ export const STAGE_STARTS: Record<StageId, number> = {
   reefs: 1_500,
   deep: 2_500,
   darkness: 3_500,
-  shoreless: 5_000,
+  shoreless: 6_000,
 };
 
 // ── Career rank (long-term, kept between visits) ───────────────────────────────────────────

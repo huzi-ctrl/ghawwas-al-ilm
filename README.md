@@ -6,7 +6,7 @@ and 25 seconds of breath to answer it. The rarer your correct answer, the higher
 the deeper the diver sinks. Where the dive ends decides the one pearl you bring up.
 
 - A **daily dive**, numbered, the same seven questions for everyone that day, played once.
-- **Practice dives**, as many as you like, from all 143 questions or from one subject.
+- **Practice dives**, as many as you like, from all 211 questions or from one subject.
 - **Challenge links**: send a friend a link to dive the same questions and try to beat your score.
 - Original retro pixel art: the dhow, the diver, six stages of the sea, real Gulf pearl grades.
 
@@ -44,7 +44,7 @@ Putting it online: **[DEPLOYMENT.md](DEPLOYMENT.md)**. Writing questions: **[con
 Wrong answers, skips and running out of breath score nothing.
 
 **The pearl** comes from the dive's *total* points: Majhūlah for any points, Badlah from 60,
-Qulwah from 150, Jīwan from 250, Dānah from 350 and Durrat al-ʿIlm from 500 (the most is 700).
+Qulwah from 150, Jīwan from 250, Dānah from 350 and Durrat al-ʿIlm from 600 (the most is 700).
 **The scholarly rank** is the *average grade* of the dive's answers that scored (Layman 1,
 Student of Knowledge 2, Scholar 3, Mufti 4, Grand Mufti 5, Shaykh al-Islam 6), rounded to the
 nearest title with halves rounding up; misses, skips and answers awaiting review are left out, and
@@ -74,10 +74,10 @@ level the checker judged once (Grand Mufti by default) and keeps it.
 | 1,500 m | The Reefs · الشِّعاب | Qulwah · القولوة |
 | 2,500 m | The Open Deep · اللُّجّة | Jīwan · الجيون |
 | 3,500 m | The Darkness · الظلمات | Dānah · الدانة |
-| 5,000 m | The Shoreless Sea · البحر الذي لا ساحل له | Durrat al-ʿIlm · درّة العلم (legendary) |
+| 6,000 m | The Shoreless Sea · البحر الذي لا ساحل له | Durrat al-ʿIlm · درّة العلم (legendary) |
 
 One pearl per dive, by the deepest stage reached, which the total score decides: the stages
-begin at 0, 60, 150, 250, 350 and 500 points (a dive with no points brings up an empty shell). The first five are real grades of Gulf pearl as the pearl merchants named them; Durrat
+begin at 0, 60, 150, 250, 350 and 600 points (a dive with no points brings up an empty shell). The first five are real grades of Gulf pearl as the pearl merchants named them; Durrat
 al-ʿIlm is invented for the game and labelled as such. The depths are a game scale: real Gulf
 divers worked about 9–18 m down, and the sea shows real markers (18 m, 90 m, 200 m, 1,000 m,
 4,000 m, 6,000 m) with their sources. Pearl grades, pearling terms and tips are sourced in
@@ -167,12 +167,13 @@ from earlier versions of the game are converted when loaded (internal storage ke
 original `islamic-krillion.` prefix for that reason). The server stores the answers typed that are not on
 the list, and rate-limit counters keyed by a salted, daily-changing hash of the network address,
 never the address itself. Errors the game hits are reported to the Worker's logs (message and page
-path only). The in-game **Privacy** sheet (Menu → Privacy) says this to players; keep it true to
+path only). Visits and plays are added up per day (`worker/visitors.ts`): each browser says which day
+of its own tally it is, with no id. The in-game **Privacy** sheet (Menu → Privacy) says this to players; keep it true to
 the code. A challenge link carries only question ids and a score.
 
 ## Content status
 
-143 questions in ten categories (plus 44 retired ones kept so old results still display),
+211 questions in ten categories (plus 44 retired ones kept so old results still display),
 7,024 answers written for them (30 to 148 per question) and 7,457 accepted in all once the general
 questions take in their narrower ones' answers (51.1 per question on average), with 437 explained
 near misses. Every answer has a source and a rarity level fixed once by hand. The book questions

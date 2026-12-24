@@ -29,6 +29,12 @@ export type ValidationResult =
 
 export const MAX_ANSWER_LENGTH = 80;
 
+/** The question's own answer that goes by this name (exactly, or in another transliteration), if any. */
+export function answerNamed(question: Question, name: string): Answer | null {
+  const found = validateAnswer(question, name);
+  return found.status === "accepted" && (found.method === "exact" || found.method === "spelling") ? found.answer : null;
+}
+
 const ARABIC = /[؀-ۿ]/;
 const APOSTROPHES = /['’‘`´ʿʾʻʼ′]/g;
 const LIGATURES = /[ﷲﷺﷻ]/g; // ﷲ ﷺ ﷻ

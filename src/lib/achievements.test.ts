@@ -76,6 +76,20 @@ describe("the diving report", () => {
     expect(s.achievements.map((a) => a.id)).toEqual(["full-catch", "no-easy-answers", "three-rare", "two-shaykh", "archive", "deepest", "legendary"]);
   });
 
+  it("awards the legendary pearl only at 600 points", () => {
+    const below = ["q1", "q2", "q3", "q4", "q5"].map((q) => round(q, "shaykhAlIslam"));
+    below.push(round("q6", "muftiAmm"), round("q7", null));
+    expect(summariseDive(below).points).toBe(575);
+    expect(summariseDive(below).pearl.id).toBe("danah");
+    expect(summariseDive(below).achievements.map((a) => a.id)).not.toContain("legendary");
+
+    const atThreshold = ["q1", "q2", "q3", "q4", "q5", "q6"].map((q) => round(q, "shaykhAlIslam"));
+    atThreshold.push(round("q7", null));
+    expect(summariseDive(atThreshold).points).toBe(600);
+    expect(summariseDive(atThreshold).pearl.id).toBe("durrah");
+    expect(summariseDive(atThreshold).achievements.map((a) => a.id)).toContain("legendary");
+  });
+
   it("comes up with an empty shell from a dive without points", () => {
     const s = summariseDive(Array.from({ length: 7 }, (_, i) => round(`q${i}`, null)));
     expect(s.pearl.id).toBe("empty");

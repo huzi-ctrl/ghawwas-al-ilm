@@ -8,12 +8,13 @@
 //   GET  /api/dives/<n>/scores       how many players finished that dive with each total
 //   POST /api/check                  check an answer that is not on a question's list
 //   GET  /api/answers?q=id,id        answers accepted since the bank was written, for some questions
+//   POST /api/count                  count a visit or a play today (anonymous; worker/visitors.ts)
 //   POST /api/client-error           an error the game hit in a player's browser (logged only)
 //   GET  /api/admin/answers          (reviewer) list archive answers by status, question or search
 //   POST /api/admin/answers/<id>     (reviewer) verify, reject, or link an answer
 //   POST /api/admin/answers/bulk     (reviewer) verify or reject several answers at once
 //   GET  /api/admin/export           (reviewer) reviewed answers, ready to add to the content files
-//   GET  /api/admin/stats            (reviewer) archive and checker usage totals
+//   GET  /api/admin/stats            (reviewer) archive and checker usage totals, visitors and players
 //   /api/groups…                     friends' groups and their boards (worker/groups.ts)
 //
 // Nothing here identifies a player: rate limits use a salted hash of the network address that
@@ -23,12 +24,13 @@ import { cleanArabicName, cleanArabicText } from "../src/lib/arabic";
 import { NEW_ANSWER_DEFAULT_LEVEL } from "../src/config/rules";
 import type { Question } from "../src/lib/questions";
 import { isLevel } from "../src/lib/rarity";
-import { editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
+import { answerNamed, editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
 import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
 import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
 import { boardFor, cleanName, CODE_PATTERN, createGroup, findGroup, isMember, joinGroup, leaveGroup, normaliseCode, recordGroupScore } from "./groups";
-import { diveNumberAt } from "../src/lib/dailyDeal";
+import { diveDate, diveNumberAt } from "../src/lib/dailyDeal";
+import { dayFigures, recordCount, validCount, visitorTotals } from "./visitors";
 import { REVIEW_FROM_LEVEL, type Source, type Verdict, type Verifier } from "./verifier";
 
 export interface Env {
@@ -56,6 +58,8 @@ export interface Env {
   CHECKER_PER_IP_HOURLY?: string;
   /** Most unlisted answers one network address may send per hour, checked or not (default 60): keeps the archive and D1's daily writes from being flooded. */
   SUBMIT_PER_IP_HOURLY?: string;
+  /** Most new answers one network address may add per hour in live rooms (default 300: a class may share one). */
+  ROOM_SUBMIT_PER_IP_HOURLY?: string;
   /** "false" turns the answer checker off without removing the key. */
   CHECKER_ENABLED?: string;
   ADMIN_TOKEN?: string;
@@ -210,7 +214,7 @@ async function sha256(text: string): Promise<string> {
 }
 
 /** A daily-changing, salted hash of the caller's network address (never stored in the clear). */
-async function callerHash(request: Request, env: Env, now: Date): Promise<string> {
+export async function callerHash(request: Request, env: Env, now: Date): Promise<string> {
   const ip = request.headers.get("cf-connecting-ip") ?? request.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
   return (await sha256(`${env.HASH_SALT ?? "ghawwas"}|${utcDay(now)}|${ip}`)).slice(0, 32);
 }
@@ -225,6 +229,14 @@ async function allow(db: SqlDatabase, bucket: string, limit: number, windowMs: n
     .run();
   const row = await db.prepare("SELECT count FROM rate_limits WHERE bucket = ?").bind(key).first<{ count: number }>();
   return (row?.count ?? 0) <= limit;
+}
+
+/**
+ * Deletes the counts whose hour or day is over (hourly, from scheduled() in worker/index.ts), so
+ * that they go even when nobody is playing: the privacy sheet says when.
+ */
+export async function clearOldCounts(env: Env, now: Date): Promise<void> {
+  await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at <= ?").bind(now.getTime()).run();
 }
 
 function numberSetting(value: string | undefined, fallback: number): number {
@@ -296,7 +308,12 @@ async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_su
   return result.meta.last_row_id;
 }
 
-function replyFor(row: ArchiveRow, cached: boolean): CheckReply {
+function replyFor(row: ArchiveRow, cached: boolean, question: Question): CheckReply {
+  if (row.status === "ai_accepted" || row.status === "verified") {
+    // Its name may be on the question's list (added since): then it is that answer, at its level.
+    const listed = answerNamed(question, row.canonical ?? row.input);
+    if (listed) return { status: "listed", answerId: listed.id, reason: `Another way of writing ${listed.text}.` };
+  }
   switch (row.status) {
     case "alias":
       return { status: "listed", answerId: row.alias_of ?? "", reason: row.reason };
@@ -379,8 +396,23 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
       body: JSON.stringify({ questionId: row.question_id, answer: row.input }),
     });
     try {
-      const reply = (await (await checkAnswer(request, env, deps, true)).json()) as { status?: string };
-      if (reply.status !== "pending") decided++;
+      const reply = (await (await checkAnswer(request, env, deps, true)).json()) as CheckReply | { status?: undefined; error: string };
+      if (reply.status === undefined) {
+        // Its question cannot be asked about (retired since): this counts as a try, so that after
+        // MAX_ATTEMPTS it stops taking a place from answers that can be checked.
+        await env.DB.prepare("UPDATE archive_answers SET attempts = attempts + 1, updated_at = ? WHERE id = ?").bind(deps.now().toISOString(), row.id).run();
+        continue;
+      }
+      if (reply.status === "pending") continue;
+      decided++;
+      // Decided by the question's own list, which has gained this answer since: the row is
+      // settled here (checkAnswer looks at the list before the archive, and leaves the row alone).
+      if (reply.status === "listed" || reply.status === "rejected") {
+        const listed = reply.status === "listed";
+        await env.DB.prepare("UPDATE archive_answers SET status = ?, alias_of = ?, reason = ?, updated_at = ? WHERE id = ? AND status = 'pending'")
+          .bind(listed ? "alias" : "ai_rejected", listed ? reply.answerId : null, reply.reason ?? "On the question's list.", deps.now().toISOString(), row.id)
+          .run();
+      }
     } catch (error) {
       console.error("recheck failed:", error instanceof Error ? error.message : String(error));
     }
@@ -391,14 +423,15 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
 /**
  * An answer given in a live room (worker/room.ts), checked as in a dive: the list, then the
  * archive of earlier verdicts (instant), then the answer checker within the rooms' daily share.
+ * `caller` is the player's callerHash: new answers count towards their hourly limit.
  */
-export async function roomCheck(env: Env, deps: Deps, questionId: string, input: string): Promise<CheckReply> {
+export async function roomCheck(env: Env, deps: Deps, questionId: string, input: string, caller: string): Promise<CheckReply> {
   const request = new Request("https://internal/api/check", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ questionId, answer: input }),
   });
-  return (await (await checkAnswer(request, env, deps, true, true)).json()) as CheckReply;
+  return (await (await checkAnswer(request, env, deps, true, caller)).json()) as CheckReply;
 }
 
 async function recordUsage(db: SqlDatabase, day: string, verdict: Verdict): Promise<void> {
@@ -464,7 +497,7 @@ function aliasIsSupported(question: Question, answer: Question["answers"][number
   return false;
 }
 
-async function checkAnswer(request: Request, env: Env, deps: Deps, internal = false, room = false): Promise<Response> {
+async function checkAnswer(request: Request, env: Env, deps: Deps, internal = false, roomCaller: string | null = null): Promise<Response> {
   const body = await readJson(request, 4096);
   if (!body) return problem(400, "bad_request", "Send JSON: {\"questionId\": \"…\", \"answer\": \"…\"}.");
   const questionId = typeof body.questionId === "string" ? body.questionId : "";
@@ -506,7 +539,13 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
       existing.attempts < MAX_ATTEMPTS &&
       now.getTime() - Date.parse(existing.updated_at) >= RETRY_AFTER_MS &&
       deps.verifier !== null;
-    if (!retry) return json(replyFor(existing, true));
+    if (!retry) return json(replyFor(existing, true, question));
+  }
+
+  // A new answer from a live room is written to the archive too, so it has an hourly limit of its
+  // own per network address. Past it the answer is not kept.
+  if (!existing && roomCaller !== null && !(await allow(db, `room-submit:${roomCaller}`, numberSetting(env.ROOM_SUBMIT_PER_IP_HOURLY, 300), 3_600_000, now.getTime()))) {
+    return json({ status: "pending", reason: "Too many new answers sent from here this hour." } satisfies CheckReply);
   }
 
   // 3. The answer checker, within its limits.
@@ -565,7 +604,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   const day = utcDay(now);
   // Live rooms have their own share of the day's checks, so a busy evening of rooms can't leave
   // solo divers without the checker.
-  if (room && !(await reserveCheck(db, `rooms:${day}`, numberSetting(env.ROOM_CHECKS_DAILY, 200)))) {
+  if (roomCaller !== null && !(await reserveCheck(db, `rooms:${day}`, numberSetting(env.ROOM_CHECKS_DAILY, 200)))) {
     return savePending("The answer checker has reached today's limit: saved for a reviewer instead.", false);
   }
   if (!(await reserveCheck(db, day, numberSetting(env.CHECKER_DAILY_LIMIT, 100)))) {
@@ -582,29 +621,34 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   }
   await recordUsage(db, day, verdict);
 
+  // The checker is shown only some of a long list, so it may accept an answer under a name that is
+  // on the list without saying so. That is the listed answer, at the listed answer's level.
+  const sameName = verdict.verdict === "correct" && verdict.canonical ? answerNamed(question, verdict.canonical) : null;
+
   // Another spelling of a listed answer: file the spelling, score the listed answer.
-  if (verdict.sameAsListed) {
-    const match = validateAnswer(question, verdict.sameAsListed);
-    if (match.status === "accepted" && !aliasIsSupported(question, match.answer, input, verdict)) {
-      const suggestion = `The checker thinks this is another way of writing ${match.answer.text}: saved for a reviewer to confirm.`;
+  if (verdict.sameAsListed || sameName) {
+    const said = verdict.sameAsListed ? validateAnswer(question, verdict.sameAsListed) : null;
+    const match = said?.status === "accepted" ? said.answer : sameName;
+    if (match && said?.status === "accepted" && !aliasIsSupported(question, match, input, verdict)) {
+      const suggestion = `The checker thinks this is another way of writing ${match.text}: saved for a reviewer to confirm.`;
       return savePending(suggestion, true, suggestion, verdict);
     }
-    if (match.status === "accepted") {
-      const reason = `Another way of writing ${match.answer.text}.`;
+    if (match) {
+      const reason = `Another way of writing ${match.text}.`;
       if (existing) {
         await db
           .prepare("UPDATE archive_answers SET status = 'alias', alias_of = ?, reason = ?, checked_by = ?, attempts = attempts + 1, updated_at = ? WHERE id = ?")
-          .bind(match.answer.id, reason, verdict.model, stamp, existing.id)
+          .bind(match.id, reason, verdict.model, stamp, existing.id)
           .run();
       } else {
         const id = await insertRow(db, {
           question_id: questionId,
           input,
           status: "alias",
-          canonical: match.answer.text,
+          canonical: match.text,
           canonical_ar: null,
           aliases: "[]",
-          alias_of: match.answer.id,
+          alias_of: match.id,
           level: null,
           reason,
           reason_ar: null,
@@ -616,7 +660,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
         });
         await addKeys(db, question, id, [input]);
       }
-      return json({ status: "listed", answerId: match.answer.id, reason } satisfies CheckReply);
+      return json({ status: "listed", answerId: match.id, reason } satisfies CheckReply);
     }
   }
 
@@ -631,7 +675,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     if (twin && (twin.status === "ai_accepted" || twin.status === "verified") && twin.id !== existing?.id) {
       if (existing) await db.prepare("DELETE FROM archive_answers WHERE id = ?").bind(existing.id).run();
       await addKeys(db, question, twin.id, [input]);
-      return json(replyFor(twin, true));
+      return json(replyFor(twin, true, question));
     }
   }
 
@@ -676,7 +720,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     .bind(note ?? checkerNote(verdict), id)
     .run();
   const row = await db.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
-  return json(replyFor(row!, false));
+  return json(replyFor(row!, false, question));
 }
 
 // ── Answers accepted since the bank was written, for the game ─────────────────────────────
@@ -891,15 +935,18 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
 }
 
 async function stats(env: Env): Promise<Response> {
-  const [byStatus, usage, flagged] = await Promise.all([
+  const [byStatus, usage, flagged, days, totals] = await Promise.all([
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers GROUP BY status").all<{ status: string; n: number }>(),
     env.DB.prepare("SELECT * FROM checker_usage ORDER BY day DESC LIMIT 30").all(),
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers WHERE flagged = 1 GROUP BY status").all<{ status: string; n: number }>(),
+    dayFigures(env.DB),
+    visitorTotals(env.DB),
   ]);
   return json({
     archive: Object.fromEntries(byStatus.results.map((r) => [r.status, Number(r.n)])),
     flagged: Object.fromEntries(flagged.results.map((r) => [r.status, Number(r.n)])),
     checkerUsage: usage.results,
+    visitors: { days, totals },
   });
 }
 
@@ -940,6 +987,24 @@ async function clientError(request: Request, env: Env, deps: Deps): Promise<Resp
     })
   );
   return json({ ok: true, logged: true });
+}
+
+// ── Visitors and players (worker/visitors.ts) ──────────────────────────────────────────────
+
+/** Visits, and plays, one network address may add in a day: a school or mobile network may share one. */
+const COUNTS_PER_CALLER_PER_DAY = 200;
+
+async function countVisit(request: Request, env: Env, deps: Deps): Promise<Response> {
+  const count = validCount(await readJson(request, 1024));
+  if (!count) return problem(400, "bad_request", "Send event (visit or play), days and first.");
+  const now = deps.now();
+  const caller = await callerHash(request, env, now);
+  await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
+  if (!(await allow(env.DB, `count:${count.event}:${caller}`, COUNTS_PER_CALLER_PER_DAY, 86_400_000, now.getTime()))) {
+    return problem(429, "too_many_counts", "Too many visits counted from here today.");
+  }
+  await recordCount(env.DB, diveDate(diveNumberAt(now.getTime())), count);
+  return json({ ok: true });
 }
 
 // ── Daily dive scores ──────────────────────────────────────────────────────────────────────
@@ -986,6 +1051,7 @@ export function newRoomCode(random: () => number = Math.random): string {
 
 /**
  * POST /api/rooms { easy? }     makes a private room and returns its code
+ * GET  /api/rooms/<code>        whether there is a room with that code (404 "no_room" if not)
  * GET  /api/rooms/<code>/live   the room's WebSocket (handled by the room's Durable Object)
  */
 async function roomsApi(request: Request, env: Env, deps: Deps, path: string, method: string): Promise<Response> {
@@ -1016,6 +1082,12 @@ async function roomsApi(request: Request, env: Env, deps: Deps, path: string, me
     if (!ROOM_CODE.test(code)) return problem(404, "no_room", "There is no room with that code.");
     if (request.headers.get("upgrade")?.toLowerCase() !== "websocket") return problem(426, "upgrade_required", "Connect with a WebSocket.");
     return rooms.get(rooms.idFromName(code)).fetch(request);
+  }
+  const asked = /^\/api\/rooms\/([A-Za-z]{4})$/.exec(path);
+  if (asked && method === "GET") {
+    const code = asked[1].toUpperCase();
+    const there = ROOM_CODE.test(code) && (await rooms.get(rooms.idFromName(code)).fetch(new Request(`https://room/${code}/exists`))).ok;
+    return there ? json({ code }) : problem(404, "no_room", "There is no room with that code.");
   }
   return problem(404, "not_found", "No such route.");
 }
@@ -1050,7 +1122,13 @@ async function groupsApi(request: Request, env: Env, deps: Deps, path: string, m
 
   const match = /^\/api\/groups\/([^/]+)(?:\/(join|score|leave))?$/.exec(path);
   if (!match) return problem(404, "not_found", "No such API route.");
-  const code = normaliseCode(decodeURIComponent(match[1]));
+  let typed = "";
+  try {
+    typed = decodeURIComponent(match[1]);
+  } catch {
+    // Not a readable address ("%zz"), so not a group's code either.
+  }
+  const code = normaliseCode(typed);
   if (!CODE_PATTERN.test(code)) return problem(404, "no_group", "There is no group with that code.");
   const group = await findGroup(db, code);
   if (!group) return problem(404, "no_group", "There is no group with that code.");
@@ -1141,6 +1219,7 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
     if (path === "/api/rooms" || path.startsWith("/api/rooms/")) return await roomsApi(request, env, deps, path, method);
     if (path === "/api/check" && method === "POST") return await checkAnswer(request, env, deps);
     if (path === "/api/answers" && method === "GET") return await answersFor(request, env, deps);
+    if (path === "/api/count" && method === "POST") return await countVisit(request, env, deps);
     if (path === "/api/client-error" && method === "POST") return await clientError(request, env, deps);
 
     if (path.startsWith("/api/admin/")) {

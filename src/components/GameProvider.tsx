@@ -15,11 +15,13 @@ import {
 } from "react";
 import { parseChallenge, type Challenge } from "@/lib/challenge";
 import { dailyQuestions, EASY_QUESTIONS, todayFromDevice } from "@/lib/daily";
+import { countDay } from "@/lib/dayCount";
 import { dailyDiveId } from "@/lib/easy";
 import { QUESTIONS_PER_GAME } from "@/lib/scoring";
 import {
   answerKey,
   answersToQueue,
+  endsAfterReload,
   gameReducer,
   isDiving,
   initialGameState,
@@ -167,7 +169,7 @@ function restoredState(progress: DailyProgress | null, today: number, now: numbe
     phase: progress.phase,
     questions: questions as Question[],
     round: progress.round,
-    phaseEndsAt: progress.phaseEndsAt === null ? null : progress.phaseEndsAt + credit,
+    phaseEndsAt: endsAfterReload(progress, used, now),
     reloadGrace: { round: progress.round, usedMs: used + credit },
     now,
     startedAt: progress.startedAt,
@@ -314,6 +316,21 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
+  // Count this browser's visit, and its first dive, once a day each (src/lib/dayCount.ts). A tab
+  // left open overnight counts when it is looked at again.
+  const online = api !== null;
+  const diving = isDiving(state);
+  useEffect(() => {
+    if (!online || !today) return;
+    const count = () => {
+      if (document.visibilityState !== "visible") return;
+      void countDay("visit", today).then(() => (diving ? countDay("play", today) : undefined));
+    };
+    count();
+    document.addEventListener("visibilitychange", count);
+    return () => document.removeEventListener("visibilitychange", count);
+  }, [online, today, diving]);
+
   // The checker becomes usable mid-dive once the API answers.
   useEffect(() => {
     if (api && isDiving(state) && state.checkAvailable !== api.checker) dispatch({ type: "refresh", checkAvailable: api.checker });
@@ -416,6 +433,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       phase,
       round: state.round,
       phaseEndsAt,
+      heldUntil: checking ? null : (state.heldUntil ?? null),
       startedAt: state.startedAt,
       results: state.results,
       pendingInput: checking ? state.checking!.input : state.pendingInput,

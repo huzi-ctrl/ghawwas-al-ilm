@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 import type { RoundResult } from "./game";
 import {
   clearHistory,
+  savedRound,
   exportSave,
   importSave,
   loadDailyProgress,
@@ -103,8 +104,8 @@ describe("daily progress and settings", () => {
     saveDailyProgress({ ...progress, mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
     expect(loadDailyProgress()).toMatchObject({ mode: "practice", diveNumber: 0, replayOf: 3, unlistedTries: 2 });
     // What a reload needs to give its time back, and easy mode, survive the round trip.
-    saveDailyProgress({ ...progress, leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
-    expect(loadDailyProgress()).toMatchObject({ leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
+    saveDailyProgress({ ...progress, leftAt: 5_000, graceRound: 0, graceUsedMs: 1_200, heldUntil: 9_000, easy: true });
+    expect(loadDailyProgress()).toMatchObject({ leftAt: 5_000, heldUntil: 9_000, graceRound: 0, graceUsedMs: 1_200, easy: true });
     saveDailyProgress(null);
     expect(loadDailyProgress()).toBeNull();
     localStorage.setItem("islamic-krillion.daily-progress.v1", JSON.stringify({ ...progress, phase: "finished" }));
@@ -153,5 +154,13 @@ describe("answers awaiting review and backups", () => {
     expect(importSave({ game: "other" })).toMatchObject({ ok: false });
     expect(importSave({ game: "ghawwas-al-ilm", version: 1, data: { "islamic-krillion.dives.v2": [{ id: 1 }] } })).toMatchObject({ ok: false });
     expect(importSave("nonsense")).toMatchObject({ ok: false });
+  });
+});
+
+describe("the checker's reason in a saved round", () => {
+  it("keeps its Arabic wording through a reload", () => {
+    const check = { verdict: "ai_rejected", reason: "No.", reasonAr: "لا.", sources: [], ref: null };
+    const round = { questionId: "q", input: "a", outcome: "rejected", points: 0, check };
+    expect(savedRound(JSON.parse(JSON.stringify(round)))?.check).toEqual(check);
   });
 });

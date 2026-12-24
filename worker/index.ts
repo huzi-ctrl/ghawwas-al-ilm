@@ -3,7 +3,7 @@
 // are set with `npx wrangler secret put …` and never appear in the game's code.
 
 import type { Question } from "../src/lib/questions";
-import { handleApi, recheckPending, type Env } from "./api";
+import { clearOldCounts, handleApi, recheckPending, type Env } from "./api";
 import { forwardAddresses, forwardEmail, type IncomingEmail } from "./mail";
 import { chooseVerifier } from "./checker";
 import { buildMime, formatSummary, gatherSummary } from "./summary";
@@ -72,6 +72,7 @@ const worker = {
   // checked again; each evening the owners' daily summary email follows that hour's rechecks.
   async scheduled(event: { cron?: string }, env: WorkerEnv): Promise<void> {
     const origin = "https://ghawwas-al-ilm.co.uk";
+    await clearOldCounts(env, new Date()).catch((error: unknown) => console.error("old counts not cleared:", error instanceof Error ? error.message : String(error)));
     const result = await recheckPending(env, {
       now: () => new Date(),
       loadQuestion: (id) => loadQuestion(env, origin, id),

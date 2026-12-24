@@ -1,11 +1,117 @@
 # Changelog
 
+## 24 December 2026: Danah at 350, the Prophet's ﷺ family, three surah questions retired
+
+- **Danah now needs 350 points (3,500 m)**, up from 325 (owner). Jiwan stays at 250 and Durrat al-ʿIlm at 600.
+- **`prophets-family` levels** (owner): his well-known children (Zaynab, Ruqayyah, Umm Kulthum,
+  al-Qasim and Ibrahim, with Fatimah already there) are level 1, beside al-Hasan and al-Husayn.
+  Maymunah, Safiyyah, Juwayriyah, Umm Habibah, Zaynab bint Khuzaymah and Mariyah move 3 → 4, and
+  Abu al-'As and Thuwaybah 4 → 5.
+- **`quran-short-surahs`, `quran-surahs` and `quran-juz-amma` retired** (owner): a player who knows
+  the surahs can name any of them, so there are no fair common and rare answers. Dive 10
+  (23 December) keeps `quran-short-surahs`.
+- **`npm run schedule` now swaps only the retired question** on a later day, for the one of its
+  category used furthest from that day. It used to deal the whole day again, which could repeat
+  other questions within a few days. Its check no longer fails on today's dive.
+
+## 23 December 2026: smaller fixes from the review
+
+- **Halaqa**: an answer the checker can't confirm is no longer called wrong (it still uses one of the three tries, as
+  in a dive). A book name that several books share asks for the author without using a try, as in a dive. Reasons
+  are shown in Arabic to players who chose Arabic. A player whose halaqa has been forgotten is told so, instead of
+  "reconnecting" for ever (new `GET /api/rooms/<code>`). Names lose invisible characters that reverse the text around them.
+- **Answers held twice**: 68 of the 512 accepted answers on the live site name an answer that is also in the content files,
+  some at another level. The game and the server now treat them as the listed answer, at its level. This also stops
+  "which book?" being asked when there is only one (Al-Asl). The database rows are unchanged.
+- **The checker's Arabic explanations** are kept after a reload.
+- **Privacy sheet**: says what the delete button does and does not delete, which limits are counted, and when the
+  counts go; they are now deleted every hour even when nobody is playing.
+- **Deploys** fail their health check when the site can't reach its database.
+- **Review page**: the checker's cost is worked out from the prices of the checker in use (Gemini), not Claude's.
+- A group address that can't be read gives "no such group", not a server error.
+- No new migration.
+
+## 23 December 2026: legendary pearl threshold
+
+- Durrat al-ʿIlm now begins at 6,000 m / 600 points; the Pearl Banks, Reefs, Open Deep and
+  Darkness remain at 60 / 600 m, 150 / 1,500 m, 250 / 2,500 m and 325 / 3,250 m.
+
+## 23 December 2026: fixes from a review of the whole project
+
+- **Reloading behind "Leave the dive?" no longer buys breath.** The dialog's ten-minute pause was saved as
+  breath, so a reload gave a daily question over 600 seconds. A reload now gives back only what was left.
+- **The nightly email lists every accepted answer once.** It listed answers first given that calendar day, so
+  those accepted after it was sent (20:00 UTC), or on a later day's recheck, never appeared. It now covers the 24
+  hours since the last one. The first email after this deploy starts there; earlier gaps are on the review page.
+- **No second copies of listed answers.** The checker sees only 40 of a question's answers; when it accepts an
+  answer under a name that is on the full list, the listed answer is scored, at its own level. Copies already in the
+  archive are left as they are.
+- **Reviewers' names and sign-in addresses stay out of the content files** (`npm run review:merge` writes "Verified
+  by a reviewer"): the repository is public.
+- **Answers for retired questions no longer block others**, neither in a player's saved queue nor in the hourly
+  rechecks. A waiting answer that its question now lists is settled by the recheck.
+- **Halaqa answers have an hourly limit on new answers** per network address: `ROOM_SUBMIT_PER_IP_HOURLY`, 300 by
+  default (higher than solo play's 120, as a class may share one address). Answers seen before do not count.
+- No new migration.
+
+## 23 December 2026: weekly content update (28 new questions, 1,553 answers)
+
+- **28 new questions, 1,402 answers** (content files only; no game code changed):
+  - Qur'an: `quran-duas` (du'a's of the Qur'an, by their words or by who made them, 71), `quran-parables`
+    (48), `quran-named-verses` (verses with their own name, like Ayat al-Kursi, 33). Every verse was looked
+    up in the Uthmani text (the `quran-json` package: quranenc.com text, Saheeh International).
+  - Hadith: the books of `hadith-abu-dawud-books` (43), `hadith-tirmidhi-books` (49), `hadith-nasai-books`
+    (52, with sunnah.com's book 35b) and `hadith-ibn-majah-books` (38), from the sunnah.com indexes;
+    `hadith-bukhari-teachers` (50 shaykhs, each with a chain in the Sahih where he is al-Bukhari's first name).
+  - Prophets & Sirah: `prophets-ibrahim-story` (40), `prophets-isa-maryam-story` (50),
+    `prophets-dawud-sulayman-story` (51), each checked in the verse given; `prophets-delegations` (73 tribes
+    that sent a delegation, from Ibn Sa'd's chapter on the wufud and Ibn Hisham).
+  - Books: `books-nawawi` (31), `books-ibn-rajab` (46), `books-ibn-abi-al-dunya` (59), `books-ibn-hazm` (36),
+    from their Shamela author pages (44, 184, 273, 2) and Rasa'il Ibn Hazm; each answer names its book page.
+  - Scholars: `scholars-qadis` (famous judges, 48), `scholars-laqabs` (scholars known by a nickname, 48).
+  - History: `history-iran-rulers` (rulers of Iran, Afghanistan and Central Asia, 59, from Bosworth's New
+    Islamic Dynasties and Wikipedia's lists), `history-royal-women` (48).
+  - Fiqh: `fiqh-qada` (judgeship, claims and testimony, 53; every Arabic term found in al-Mughni),
+    `fiqh-adornment` (the fitrah, dress and adornment, 48).
+  - Arabic: `arabic-particles` (60, from Mughni al-Labib and al-Jana al-Dani; `strict: yes`), `arabic-horses`
+    (60, from al-Tha'alibi's Fiqh al-Lughah and Lisan al-'Arab), `arabic-learning` (words of study and books, 61).
+  - Places: `geography-oic-capitals` (61), `geography-caucasus-volga` (35). Sahabah: `sahabah-sham`
+    (Companions who settled or died in al-Sham, 51, mainly from Khalifah ibn Khayyat's Tabaqat).
+- **Grown** (151 answers): `prophets-opponents` 33 → 50, `geography-centres-of-learning` 33 → 48,
+  `history-cities-founded` 34 → 53, `arabic-islamic-phrases` 34 → 56, `prophets-miracles` 34 → 54,
+  `fiqh-taharah` 35 → 56, `hadith-signs-of-the-hour` 35 → 48, `geography-africa-cities` 35 → 52,
+  `fiqh-conditions-of-salah` 33 → 40. Existing answers and levels unchanged.
+- **Flagged "?" for a reviewer** (48). Most are in `quran-named-verses` (15: names whose verse scholars differ
+  on, or whose use needs confirming; six names used mainly in Shi'i works were left out) and `quran-parables`
+  (9: verses that may not count as a mathal). Others: four books of al-Nawawi (attribution), al-Nasikh wa
+  al-Mansukh of Ibn Hazm, Ahmad ibn Hanbal as a direct shaykh in the Sahih, Hajar in the Ibrahim story,
+  al-Baydawi as qadi, Jerusalem / Ramallah / Aden as capitals, Grozny, Makhachkala, Kubachi and Yerevan, six
+  places of death in `sahabah-sham`, two du'a's, and Tirana as a city founded by Muslims.
+- `quran-named-verses` (33) and `books-nawawi` (31) are close to 30: dropping their flagged answers would take
+  them under it.
+- Web pages were read through a summarising tool, and some sites (sunnah.com hadith pages, Turath, parts of
+  Wikipedia) could not be opened; a reviewer should open the cited page before confirming an entry.
+- New questions are not in the frozen daily dives already scheduled; they appear in practice and Halaqa, and in
+  daily dives only when future days are dealt again.
+
+## 23 December 2026: Visitor and player counts
+
+- **The owners can see how many people visit, play, and play on more than one day**: on the review
+  page ("Visitors and players", last 30 days and totals) and in the nightly summary email.
+- **No one is identified.** Each browser keeps its own tally of days (`src/lib/dayCount.ts`) and
+  sends, once a day each, "a visit" or "a play" and which day of its tally it is
+  (`POST /api/count`, `worker/visitors.ts`). No id, no cookie, no outside service. Playing means
+  beginning a dive (daily or practice) or a Halaqa. Players from before today start from their
+  saved dives, so they do not count as new. The privacy sheet says all this, in both languages.
+- "People" are browsers: two devices count twice, and clearing browser data starts again.
+- **New migration `0007_day_counts.sql`**: the deploy workflow applies it.
+
 ## 21 December 2026: Easier pearl and sea-stage thresholds
 
 - **Lowered the depth thresholds for the six pearl awards**: Majhulah starts at 0 m for any
   positive score, with Badlah at 600 m, Qulwah at 1,500 m, Jiwan at 2,500 m, Danah at 3,250 m
   and Durrat al-ʿIlm at 4,250 m (60, 150, 250, 325 and 425 points above the 0-point Majhulah
-  floor).
+  floor). The final threshold was later raised to 600 points / 6,000 m on 23 December 2026.
 - **Updated sea-stage progression and corresponding water-depth colour transitions** to the
   revised stage boundaries.
 - **Updated English and Arabic in-game tips and README documentation** to describe the revised
@@ -16,21 +122,6 @@
 Changes since the code as originally sent (`ghawwas-al-ilm.zip`, imported unchanged as commit
 `bbe4351`). See everything at once with `git diff bbe4351 HEAD`; each commit below has the
 detail.
-
-## 23 December 2026: harder top pearls, the Prophet's ﷺ family, three surah questions retired
-
-- **Danah now needs 350 points (3,500 m) and Durrat al-ʿIlm 500 (5,000 m)**, up from 325 and 425
-  (owner). Jiwan stays at 250.
-- **`prophets-family` levels** (owner): his well-known children (Zaynab, Ruqayyah, Umm Kulthum,
-  al-Qasim and Ibrahim, with Fatimah already there) are level 1, beside al-Hasan and al-Husayn.
-  Maymunah, Safiyyah, Juwayriyah, Umm Habibah, Zaynab bint Khuzaymah and Mariyah move 3 → 4, and
-  Abu al-'As and Thuwaybah 4 → 5.
-- **`quran-short-surahs`, `quran-surahs` and `quran-juz-amma` retired** (owner): a player who knows
-  the surahs can name any of them, so there are no fair common and rare answers. Dive 10
-  (23 December) keeps `quran-short-surahs`; deploy after that day is over.
-- **`npm run schedule` now swaps only the retired question** on a later day, for the one of its
-  category used furthest from that day. It used to deal the whole day again, which could repeat
-  other questions within a few days. Its check no longer fails on today's dive.
 
 ## 21 December 2026: Hanafi scholars from al-Laknawi's al-Fawa'id al-Bahiyya
 

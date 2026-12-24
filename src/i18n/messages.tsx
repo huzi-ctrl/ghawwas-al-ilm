@@ -105,7 +105,8 @@ export const en = {
     answerPlaceholder: "Your answer",
     send: "Answer",
     triesLeft: (n: number) => `${n} ${n === 1 ? "try" : "tries"} left`,
-    wrongTry: (text: string, reason: string) => `${text} isn't right.${reason ? ` ${reason}` : ""}`,
+    wrongTry: (text: string) => `${text} isn't right.`,
+    unsure: (text: string) => `We couldn't confirm ${text}, so it can't score here. It counts as a try.`,
     tooSlow: (text: string) => `${text} couldn't be checked in time, so it counts as a try.`,
     checking: "Checking your answer…",
     youAnswered: (text: string, detail: string) => `Your answer: ${text} (${detail}). Waiting for the others…`,
@@ -549,19 +550,21 @@ export const en = {
   // ── Privacy ──
   privacy: "Privacy",
   privacyIntro:
-    "There are no accounts, no advertising and no tracking. Your dives, streak, rank and settings are saved in this browser only. Settings has a backup you can download, and a button that deletes it all.",
+    "There are no accounts, no advertising and no tracking. Your dives, streak, rank and settings are saved in this browser only. Settings has a backup you can download, and a button that deletes your dives, streak and rank. Your settings, your friends’ groups, and your Halaqa name and key stay until you clear this site’s data in your browser.",
   privacyKept:
     "When you give an answer that is not on a question’s list, this site keeps the text you typed and which question it was for, so it can be checked and added for everyone. It is not linked to you: no name, account or address is kept with it.",
   privacyChecker: (service: string | null, searches: boolean, gemini: boolean) =>
     `To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (${service || "an AI provider"})${searches ? ", which searches the web for sources" : ""}.${gemini ? " Google may keep what it is sent and use it to improve its products, so do not type anything personal as an answer." : ""}`,
   privacyAbuse:
-    "To stop abuse, the site counts how many answers come from each network address in an hour, using a scrambled form of the address that changes every day and is not stored in the clear. The counts are cleared out after the hour.",
+    "To stop abuse, the site counts how much comes from each network address: answers, error reports, new halaqas and groups joined in an hour, and visits, scores and new groups in a day. It uses a scrambled form of the address that changes every day, and never stores the address in the clear. Each count is deleted within about an hour of its hour or day ending.",
   privacyStrings:
     "In a Halaqa game, the site keeps the name you give, your answers and the scores while the game lasts; everyone in it sees your answers once each question is over. Your device keeps a random key so you can rejoin. A halaqa is forgotten an hour after everyone has left. Answers not on our list are checked and kept like any other.",
   privacyGroups:
     "If you make or join a group to dive with friends, the site keeps the group’s name, the nickname you choose and your daily dive totals (dive number and points, for the last 60 dives). Everyone with the group’s code can see them. Your device keeps a private key that proves you are in the group; the site stores only a scrambled form of it. Leaving a group deletes your nickname and totals from it, and a group with nobody left is deleted.",
   privacyTally:
     "When you finish a daily dive, its number and your total (for example “Dive #3, 145 points”) are added to an anonymous tally, so the game can tell you how deep you went compared with everyone. An easy-mode dive is marked as such and counted apart. Nothing else is sent with it.",
+  privacyVisits:
+    "To know how many people use the game, your browser tells the site once a day that it was opened, and once that you played, with how many different days it has done so (for example “a dive, 3rd day”). The site only adds these up. Nothing that identifies you or your device is sent with them, though a scrambled network address limits abuse as above. Browsers with Global Privacy Control turned on are not counted.",
   privacyErrors:
     "If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the site’s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web host does.",
   privacyContact: (link: ReactNode): ReactNode => (
@@ -708,7 +711,8 @@ export const ar: Messages = {
     answerPlaceholder: "إجابتك",
     send: "أجب",
     triesLeft: (n: number) => (n === 1 ? "بقيت محاولة واحدة" : n === 2 ? "بقيت محاولتان" : `بقيت ${n} محاولات`),
-    wrongTry: (text: string, reason: string) => `${text} ليست صحيحة.${reason ? ` ${reason}` : ""}`,
+    wrongTry: (text: string) => `${text} ليست صحيحة.`,
+    unsure: (text: string) => `تعذّر علينا تأكيد ${text}، فلا نقاط لها هنا، وتُحتسب محاولة.`,
     tooSlow: (text: string) => `تعذّر فحص ${text} في الوقت، فتُحتسب محاولة.`,
     checking: "جارٍ فحص إجابتك…",
     youAnswered: (text: string, detail: string) => `إجابتك: ${text} (${detail}). بانتظار الآخرين…`,
@@ -1162,19 +1166,21 @@ export const ar: Messages = {
 
   privacy: "الخصوصية",
   privacyIntro:
-    "لا حسابات ولا إعلانات ولا تتبّع. غوصاتك وسلسلة أيامك ورتبتك وإعداداتك محفوظة في هذا المتصفح فقط. وفي الإعدادات نسخة احتياطية يمكنك تنزيلها، وزرٌّ يحذف ذلك كله.",
+    "لا حسابات ولا إعلانات ولا تتبّع. غوصاتك وسلسلة أيامك ورتبتك وإعداداتك محفوظة في هذا المتصفح فقط. وفي الإعدادات نسخة احتياطية يمكنك تنزيلها، وزرٌّ يحذف غوصاتك وسلسلة أيامك ورتبتك. أما إعداداتك ومجموعات أصدقائك واسمك ومفتاحك في الحلقة فتبقى حتى تمسح بيانات هذا الموقع من متصفحك.",
   privacyKept:
     "حين تعطي إجابة ليست في قائمة السؤال، يحتفظ الموقع بالنص الذي كتبتَه وبالسؤال الذي كان له، ليُفحص ويُضاف للجميع. ولا يُربط بك: لا يُحفظ معه اسم ولا حساب ولا عنوان.",
   privacyChecker: (service: string | null, searches: boolean, gemini: boolean) =>
     `ولفحص مثل هذه الإجابة، يرسل الموقع السؤال وإجابتك، ولا شيء عنك، إلى خدمة ذكاء اصطناعي (${service || "مزوّد ذكاء اصطناعي"})${searches ? " تبحث في الإنترنت عن مصادر" : ""}.${gemini ? " وقد تحتفظ Google بما يُرسل إليها وتستعمله لتحسين منتجاتها، فلا تكتب شيئًا شخصيًّا في إجابتك." : ""}`,
   privacyAbuse:
-    "ولمنع إساءة الاستعمال، يعدّ الموقع الإجابات الواردة من كل عنوان شبكة في الساعة، مستعملًا صيغة مشوَّشة من العنوان تتغيّر كل يوم ولا تُحفظ بصيغتها الأصلية. وتُمحى هذه الأعداد بعد انقضاء الساعة.",
+    "ولمنع إساءة الاستعمال، يعدّ الموقع ما يرد من كل عنوان شبكة: الإجابات وتقارير الأخطاء والحلقات الجديدة والانضمام إلى المجموعات في الساعة، والزيارات والنتائج والمجموعات الجديدة في اليوم. ويستعمل صيغة مشوَّشة من العنوان تتغيّر كل يوم، ولا يخزّن العنوان نفسه أبدًا. ويُحذف كل عدد خلال ساعة تقريبًا من انتهاء ساعته أو يومه.",
   privacyStrings:
     "في لعبة الحلقة يحتفظ الموقع بالاسم الذي تختاره وبإجاباتك وبالنتائج ما دامت اللعبة قائمة، ويرى كل من فيها إجاباتك بعد انتهاء كل سؤال. ويحتفظ جهازك بمفتاح عشوائي لتعود إليها. وتُنسى الحلقة بعد ساعة من مغادرة الجميع. والإجابات التي ليست في قائمتنا تُفحص وتُحفظ كغيرها.",
   privacyGroups:
     "إن أنشأتَ مجموعة للغوص مع أصدقائك أو انضممتَ إليها، يحتفظ الموقع باسم المجموعة وباللقب الذي تختاره وبمجاميع غوصاتك اليومية (رقم الغوصة والنقاط، لآخر 60 غوصة). ويراها كل من لديه رمز المجموعة. ويحتفظ جهازك بمفتاح خاص يثبت أنك في المجموعة، ولا يخزّن الموقع منه إلا صيغة مشوَّشة. ومغادرتك المجموعة تحذف لقبك ومجاميعك منها، والمجموعة التي لا يبقى فيها أحد تُحذف.",
   privacyTally:
     "حين تُكمل غوصة يومية، يُضاف رقمها ومجموعك (مثلًا «الغوصة رقم 3، 145 نقطة») إلى إحصاء مجهول الهوية، لتخبرك اللعبة بعمق غوصك مقارنةً بالجميع. والغوصة في الوضع السهل تُعلَّم بذلك وتُحصى وحدها. ولا يُرسل معه شيء آخر.",
+  privacyVisits:
+    "ولمعرفة عدد من يستعملون اللعبة، يُخبر متصفحك الموقع مرة في اليوم بأنه فتحها، ومرة بأنك لعبت، مع عدد الأيام المختلفة التي حدث فيها ذلك (مثلًا «غوصة، اليوم الثالث»). ولا يفعل الموقع إلا جمع هذه الأعداد. ولا يُرسل معها ما يدل عليك أو على جهازك، غير أن صيغة مشوَّشة من عنوان الشبكة تُستعمل لمنع إساءة الاستعمال كما سبق. ولا تُحصى المتصفحات التي فُعّل فيها خيار التحكم العالمي في الخصوصية.",
   privacyErrors:
     "إن واجهت اللعبة خطأً، فقد ترسل رسالة الخطأ والصفحة التي وقع فيها (لا ما كتبتَه أبدًا) إلى سجلات الموقع، وتُحفظ بضعة أيام. والموقع مستضاف لدى Cloudflare، وهي تتعامل مع الطلبات كما يفعل أيّ مستضيف للمواقع.",
   privacyContact: (link: ReactNode): ReactNode => (

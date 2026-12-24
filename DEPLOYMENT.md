@@ -198,6 +198,7 @@ npx wrangler secret put MAIL_FORWARD_TO     # e.g. one@example.com,two@example.c
 | `CHECKER_DAILY_LIMIT` | `500` | Most checks per day for the whole site: the hard cap on daily cost |
 | `CHECKER_PER_IP_HOURLY` | `60` | Most checks per hour from one network address |
 | `SUBMIT_PER_IP_HOURLY` | `120` | Most unlisted answers one network address may send per hour, checked or not (keeps the archive and D1's daily writes from being flooded; extra answers stay on the player's device and are sent later) |
+| `ROOM_SUBMIT_PER_IP_HOURLY` | `300` | Most new answers one network address may add per hour in Halaqa rooms (not set in `wrangler.jsonc`: the default is in the code) |
 
 ---
 
@@ -339,7 +340,7 @@ signed-in address with each decision; without it, the name the reviewer types is
 ## 10. Backing up the database
 
 The database holds the answer archive (every unlisted answer, the checker's verdicts and your
-reviews) and short-lived rate-limit counters. It holds no answer counts: rarity is fixed in the
+reviews), daily visitor and player counts, and short-lived rate-limit counters. It holds no answer counts: rarity is fixed in the
 content files and does not change with play.
 
 - **Automatic:** D1's Time Travel lets you restore the database to any minute in the last 7 days
@@ -402,6 +403,7 @@ and 10.
 | Claude API | No free tier; credits from $5 |
 | Claude Haiku 5.5 (prompts up to 100,000 tokens) | $0.10 per million input tokens, $0.50 per million output tokens |
 | Claude web search | $10 per 1,000 searches, plus the search results as input tokens |
+| Gemini 3.5 Flash-Lite, the checker in use (23 December 2026) | Free tier; paid: $0.30 per million input tokens, $2.50 per million output tokens; Google Search $14 per 1,000 after 5,000 free a month |
 
 **Estimates** (my arithmetic, not quotes):
 

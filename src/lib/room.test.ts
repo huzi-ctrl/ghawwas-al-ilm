@@ -175,3 +175,23 @@ describe("live multiplayer room (Halaqa)", () => {
     expect(JSON.stringify(view)).not.toContain(`"${DECK[2]}"`);
   });
 });
+
+describe("answers a Halaqa cannot settle", () => {
+  it("does not call an answer the checker was unsure of wrong, though it uses a try", () => {
+    const s = stateOf(submit(started(), "a", "Wxyzzy Qqqq", Q, NOW + 1_000));
+    const unsure = checked(s, "a", "Wxyzzy Qqqq", { kind: "unknown", tooSlow: false }, NOW + 2_000);
+    expect(unsure.entries.a.wrong).toEqual([{ text: "Wxyzzy Qqqq", reason: "", unsure: true }]);
+    const no = checked(s, "a", "Wxyzzy Qqqq", { kind: "rejected", reason: "No.", reasonAr: "لا." }, NOW + 2_000);
+    expect(no.entries.a.wrong).toEqual([{ text: "Wxyzzy Qqqq", reason: "No.", reasonAr: "لا." }]);
+  });
+
+  it("asks which book a shared name means without using a try", () => {
+    const books = getQuestion("books-fiqh") as Question;
+    const s = { ...started(), questionId: books.id };
+    const asked = stateOf(submit(s, "a", "al-Mabsut", books, NOW + 1_000));
+    expect(asked.entries.a).toMatchObject({ status: "thinking", wrong: [], whichBook: { text: "al-Mabsut" } });
+    expect(asked.entries.a.whichBook!.books.length).toBeGreaterThan(1);
+    const then = stateOf(submit(asked, "a", "Wxyzzy Qqqq", books, NOW + 2_000));
+    expect(then.entries.a.whichBook).toBeNull();
+  });
+});

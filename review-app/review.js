@@ -136,7 +136,8 @@
 
   // The tab labels carry how many answers each holds; the checker's tabs show only when it has any.
   async function counts() {
-    const { archive, flagged = {}, checkerUsage } = await api("stats");
+    const { archive, flagged = {}, checkerUsage, visitors } = await api("stats");
+    if (visitors) renderPeople(visitors);
     renderCosts(checkerUsage || []);
     labels.forEach((label, b) => {
       const n = archive[b.dataset.status] || 0;
@@ -145,6 +146,15 @@
       if (b.hasAttribute("data-checker")) b.hidden = n === 0;
     });
     return archive;
+  }
+
+  function renderPeople({ days, totals }) {
+    document.querySelector("#people tbody").replaceChildren(
+      ...days.map((d) => el("tr", {}, el("td", {}, d.day), el("td", {}, String(d.visitors)), el("td", {}, String(d.players)), el("td", {}, String(d.returning))))
+    );
+    document.getElementById("people-total").textContent = totals.since
+      ? `Since ${totals.since}: ${totals.visitors} visitors, ${totals.players} players. ${totals.days2} have played on 2 or more days, ${totals.days3} on 3 or more, ${totals.days7} on 7 or more.`
+      : "Nothing counted yet.";
   }
 
   function query(offset) {
@@ -208,11 +218,18 @@
   }
 
   // ── What the answer checker cost ──
-  // Estimates from the prices on 15 December 2026 (Claude Haiku 5.5: $0.10 per million input
-  // tokens, $0.50 per million output tokens; web search $10 per 1,000 searches). The Anthropic
-  // Console's Usage page has the exact figures.
-  const PRICE = { input: 0.1 / 1e6, output: 0.5 / 1e6, search: 10 / 1000 };
-  function renderCosts(rows) {
+  // Estimates from the providers' prices, for the checker in use now (a day on another checker or
+  // model is priced as this one). Gemini 3.5 Flash-Lite, 23 December 2026: $0.30 per million input
+  // tokens, $2.50 per million output tokens, search $14 per 1,000 after 5,000 free a month. Claude
+  // Haiku 5.5, 15 December 2026: $0.10 and $0.50 per million; web search $10 per 1,000. The
+  // provider's own usage page has the exact figures.
+  const PRICES = {
+    gemini: { name: "Gemini 3.5 Flash-Lite's paid prices; its free tier costs nothing", input: 0.3 / 1e6, output: 2.5 / 1e6, search: 14 / 1000 },
+    claude: { name: "Claude Haiku 5.5's prices", input: 0.1 / 1e6, output: 0.5 / 1e6, search: 10 / 1000 },
+  };
+  async function renderCosts(rows) {
+    const health = await fetch("/api/health").then((r) => r.json()).catch(() => ({}));
+    const PRICE = /claude|anthropic/i.test(health.checkerService || "") ? PRICES.claude : PRICES.gemini;
     const body = $("#costs tbody");
     const money = (n) => `$${n.toFixed(n < 1 ? 3 : 2)}`;
     let sum = 0;
@@ -223,7 +240,7 @@
         return el("tr", {}, el("td", {}, r.day), el("td", {}, String(r.calls)), el("td", {}, String(r.searches)), el("td", {}, String(r.input_tokens + r.output_tokens)), el("td", {}, money(cost)));
       })
     );
-    $("#costs-total").textContent = rows.length ? `About ${money(sum)} over the last ${rows.length} day(s) with checks (an estimate).` : "The answer checker has not run yet.";
+    $("#costs-total").textContent = rows.length ? `About ${money(sum)} over the last ${rows.length} day(s) with checks (an estimate, at ${PRICE.name}).` : "The answer checker has not run yet.";
   }
 
   // ── Questions, for the filter ──

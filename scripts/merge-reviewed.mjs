@@ -28,7 +28,9 @@ export function judgementsFromExport(exported) {
       const level = Number.isInteger(e.level) && e.level >= 1 && e.level <= 6 ? e.level : 5;
       const aliases = (e.aliases ?? []).map((a) => field(a).replace(/;/g, ",")).filter(Boolean).join("; ");
       const source = e.sources?.[0] ? `${field(e.sources[0].title)} (${field(e.sources[0].url)})` : "";
-      const note = field(e.reviewedBy ? `${e.reason ?? ""} Verified by ${e.reviewedBy}.` : e.reason);
+      // Never the reviewer's name or sign-in address: the content files are public. Who verified
+      // what stays in the database.
+      const note = field(e.reviewedBy ? `${e.reason ?? ""} Verified by a reviewer.` : e.reason);
       return [level, field(e.text), field(e.textAr), aliases, note, source].join(" | ");
     });
     if (add.length) out[qid] = { add };

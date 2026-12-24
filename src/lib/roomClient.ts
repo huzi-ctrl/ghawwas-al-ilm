@@ -54,6 +54,11 @@ export async function makeRoom(easy: boolean): Promise<{ code: string } | { erro
   return { error: status === 0 ? "offline" : (error ?? "other") };
 }
 
+/** Whether the server says there is no such room (false when it can't be reached: that may pass). */
+export async function roomIsGone(code: string): Promise<boolean> {
+  return (await callApi<{ code: string }>(`/rooms/${code}`)).error === "no_room";
+}
+
 export type RoomStatus = "connecting" | "open" | "reconnecting" | "gone";
 
 /** How often "I'm typing" is sent to the others, at most. */
@@ -76,10 +81,10 @@ export function useRoom(code: string | null, name: string) {
   useEffect(() => {
     if (!code || !name) return;
     let live = true;
-    let opened = false;
     let tries = 0;
     let timer: ReturnType<typeof setTimeout> | undefined;
     const connect = () => {
+      let opened = false;
       const ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/api/rooms/${code}/live`);
       socket.current = ws;
       ws.onopen = () => {
@@ -112,14 +117,21 @@ export function useRoom(code: string | null, name: string) {
       };
       ws.onclose = () => {
         if (!live) return;
-        // Never got in: the room does not exist (or has been forgotten).
-        if (!opened && tries >= 2) {
+        setStatus("reconnecting");
+        const again = () => {
+          timer = setTimeout(connect, Math.min(10_000, 800 * 2 ** tries++));
+        };
+        if (opened) return again();
+        // Never got in: the connection is down, or the room does not exist (or has been
+        // forgotten since). A failed WebSocket does not say which, so ask.
+        void roomIsGone(code).then((gone) => {
+          if (!live) return;
+          if (!gone) return again();
           setStatus("gone");
           setError("no_room");
-          return;
-        }
-        setStatus("reconnecting");
-        timer = setTimeout(connect, Math.min(10_000, 800 * 2 ** tries++));
+          // The final scores stay on screen; anything else is over.
+          setView((v) => (v?.phase === "finished" ? v : null));
+        });
       };
     };
     connect();

@@ -72,5 +72,12 @@ jobs:
       - name: Health check
         if: steps.secrets.outputs.ready == 'true'
         run: |
-          sleep 10
-          curl -fsS https://ghawwas-al-ilm.co.uk/api/health
+          # The site answers even when its database does not, so ask about the database too.
+          for i in 1 2 3; do
+            sleep 10
+            reply=$(curl -fsS https://ghawwas-al-ilm.co.uk/api/health) || reply=""
+            echo "$reply"
+            case "$reply" in *'"database":true'*) exit 0 ;; esac
+          done
+          echo "::error::The site is not answering, or cannot reach its database."
+          exit 1

@@ -19,6 +19,9 @@ const REVIEW_QUEUE_KEY = "islamic-krillion.review-queue.v1";
 /** The friends' groups this player is in (src/lib/groups.ts). */
 export const GROUPS_KEY = "ghawwas.groups.v1";
 
+/** This browser's count of the days it visited and played (src/lib/dayCount.ts); not part of a backup. */
+export const DAY_COUNT_KEY = "ghawwas.days.v1";
+
 /** Every key this game writes (for exporting and importing a player's saved progress). */
 export const SAVE_KEYS = [HISTORY_KEY, LEGACY_BEST_KEY, RECENT_KEY, PROGRESS_KEY, SETTINGS_KEY, RANK_PROGRESS_KEY, REVIEW_QUEUE_KEY, GROUPS_KEY] as const;
 
@@ -59,6 +62,8 @@ export interface DailyProgress {
   phase: "preview" | "answering" | "reveal";
   round: number;
   phaseEndsAt: number | null;
+  /** The breath was held until then (phaseEndsAt counts the hold): the hold ends on a reload. */
+  heldUntil?: number | null;
   startedAt: number;
   results: RoundResult[];
   /** An answer of the current round awaiting review, if any. */
@@ -114,6 +119,7 @@ function savedCheck(v: unknown): CheckInfo | null {
   return {
     verdict: v.verdict as CheckInfo["verdict"],
     reason: typeof v.reason === "string" ? v.reason : null,
+    ...(typeof v.reasonAr === "string" ? { reasonAr: v.reasonAr } : {}),
     sources,
     ref: typeof v.ref === "string" ? v.ref : null,
   };
@@ -223,6 +229,7 @@ export function clearHistory(): void {
   write(PROGRESS_KEY, null);
   write(RANK_PROGRESS_KEY, null);
   write(RECENT_KEY, null);
+  write(DAY_COUNT_KEY, null);
 }
 
 export function loadRecentQuestionIds(): string[] {
@@ -263,6 +270,7 @@ export function loadDailyProgress(): DailyProgress | null {
     mode: v.mode === "practice" ? "practice" : "daily",
     replayOf: typeof v.replayOf === "number" && Number.isInteger(v.replayOf) && v.replayOf > 0 ? v.replayOf : null,
     unlistedTries: typeof v.unlistedTries === "number" && v.unlistedTries >= 0 ? Math.floor(v.unlistedTries) : 0,
+    ...(typeof v.heldUntil === "number" && Number.isFinite(v.heldUntil) ? { heldUntil: v.heldUntil } : {}),
     // Kept so a reload gives its time back to the breath (they were dropped here at first).
     ...(typeof v.leftAt === "number" && Number.isFinite(v.leftAt) ? { leftAt: v.leftAt } : {}),
     ...(typeof v.graceRound === "number" && Number.isFinite(v.graceRound) ? { graceRound: v.graceRound } : {}),

@@ -8,6 +8,7 @@ import type { CheckInfo, CheckOutcome } from "./game";
 import type { Answer, Question } from "./questions";
 import { cleanArabicName, cleanArabicText } from "./arabic";
 import { isLevel } from "./rarity";
+import { answerNamed, validateAnswer } from "./validation";
 import { loadReviewQueue, queueForReview, saveReviewQueue } from "./storage";
 
 export interface ArchiveAnswerDto {
@@ -178,11 +179,30 @@ export function archiveAnswer(dto: ArchiveAnswerDto): Answer {
   };
 }
 
-/** The question with archive answers added (the same object if there is nothing new). */
+/**
+ * The question with archive answers added (the same object if there is nothing new). One that names
+ * an answer already on the list (listed since, or missed by the checker) is not added again: its
+ * other spellings go to the listed answer, so that answer has one entry and one level.
+ */
 export function withArchiveAnswers(question: Question, dtos: readonly ArchiveAnswerDto[]): Question {
   const known = new Set(question.answers.map((a) => a.id));
-  const added = dtos.filter((d) => !known.has(d.id)).map(archiveAnswer);
-  return added.length ? { ...question, answers: [...question.answers, ...added] } : question;
+  const added: Answer[] = [];
+  const spellings = new Map<string, string[]>();
+  for (const answer of dtos.filter((d) => !known.has(d.id)).map(archiveAnswer)) {
+    const listed = answerNamed(question, answer.text);
+    if (!listed) added.push(answer);
+    else {
+      // Only spellings the list does not know: one may be another answer's name.
+      const extra = [answer.textAr, ...answer.aliases].filter((s): s is string => {
+        const known = s ? validateAnswer(question, s) : null;
+        return known?.status === "rejected" && !known.nearMiss;
+      });
+      if (extra.length) spellings.set(listed.id, [...(spellings.get(listed.id) ?? []), ...extra]);
+    }
+  }
+  if (!added.length && !spellings.size) return question;
+  const answers = question.answers.map((a) => (spellings.has(a.id) ? { ...a, aliases: [...a.aliases, ...spellings.get(a.id)!] } : a));
+  return { ...question, answers: [...answers, ...added] };
 }
 
 /** The dive's questions that have answers accepted since the bank was written, with those answers added (null without the API). */
@@ -289,19 +309,33 @@ export function sendQueuedAnswers(limit = 5): Promise<number> {
 async function sendBatch(limit: number): Promise<number> {
   let sent = 0;
   for (const item of loadReviewQueue().slice(0, limit)) {
-    const reply = await getJson<CheckReply>("/check", {
+    const { body: reply, error } = await callApi<CheckReply>("/check", {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ questionId: item.questionId, answer: item.input }),
     });
-    if (!reply) break;
+    // Refused for good (its question has been retired, or the site cannot read it): dropped, so it
+    // does not hold up the answers behind it. Anything else (offline, busy, a limit) is tried later.
+    const refused = error === "unknown_question" || error === "bad_request";
+    if (!reply && !refused) break;
     // Re-read the queue: answers may have been added while this one was being sent.
     saveReviewQueue(loadReviewQueue().filter((q) => !(q.questionId === item.questionId && q.input === item.input)));
-    sent++;
+    if (reply) sent++;
   }
   return sent;
 }
 
+
+/** Counts one visit or play for today (src/lib/dayCount.ts); whether the site took it. */
+export async function sendDayCount(event: "visit" | "play", days: number, first: boolean): Promise<boolean> {
+  const reply = await getJson<{ ok: boolean }>("/count", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ event, days, first }),
+    keepalive: true,
+  });
+  return reply?.ok === true;
+}
 
 // ── Errors in the game, reported to the site's log ─────────────────────────────────────────
 

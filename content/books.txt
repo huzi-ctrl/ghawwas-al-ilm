@@ -2260,3 +2260,249 @@ level: 6
 near:
 Mukhtasar Minhaj al-Qasidin | The abridgement is by Ibn Qudamah al-Maqdisi (d. 689 AH); Ibn al-Jawzi wrote Minhaj al-Qasidin itself. | Mukhtasar Minhaj al-Qasideen
 Ihya' 'Ulum al-Din | By al-Ghazali; Ibn al-Jawzi wrote Minhaj al-Qasidin as a reworking of it. | Ihya Ulum al-Din; Ihya
+
+
+
+=== books-nawawi
+prompt: Name a book by Imam al-Nawawi
+ar: اذكر كتابًا من كتب الإمام النووي
+difficulty: medium
+source: Al-Maktaba al-Shamela, author page 44 (Yahya ibn Sharaf al-Nawawi, d. 676 AH); each answer names its book page there.
+note: Yahya ibn Sharaf al-Nawawi (d. 676 AH). His two books called al-Minhaj are different answers: the commentary on Sahih Muslim, and Minhaj al-Talibin in Shafi'i fiqh.
+stopwords: kitab, al, the, book, imam, of, كتاب
+answers:
+level: 1
+Riyad al-Salihin | رياض الصالحين | Riyad as-Salihin; Riyadh us Saliheen; Riyad us Salihin; Riyadus Salihin; Riyaz us Saliheen; The Gardens of the Righteous |  | shamela.ws/book/2348
+Al-Arba'in al-Nawawiyyah | الأربعون النووية | Arbain Nawawi; Al-Arba'in; Arbain; Arba'een; Forty Hadith of Nawawi; Al-Arbain an-Nawawiyyah; Nawawi's Forty; Arba'in Nawawi; Forty Hadith; الأربعين النووية |  | shamela.ws/book/12836
+Al-Adhkar | الأذكار | Adhkar; Al-Azkar; Azkar; Kitab al-Adhkar; Hilyat al-Abrar; حلية الأبرار | Also called Hilyat al-Abrar | shamela.ws/book/1956
+level: 2
+Sharh Sahih Muslim | المنهاج شرح صحيح مسلم بن الحجاج | Sharh Muslim; Sharh an-Nawawi ala Muslim; Sharh al-Nawawi 'ala Muslim; Al-Minhaj Sharh Sahih Muslim; Al-Minhaj bi Sharh Sahih Muslim; شرح النووي على مسلم; شرح صحيح مسلم | His commentary on Sahih Muslim, titled al-Minhaj (not Minhaj al-Talibin) | shamela.ws/book/1711
+Al-Majmu' Sharh al-Muhadhdhab | المجموع شرح المهذب | Majmu; Al-Majmoo; Al-Majmu Sharh al-Muhadhdhab; Majmu Sharh al-Muhadhab; المجموع | On al-Shirazi's al-Muhadhdhab; he reached the chapter on riba, and others completed it | shamela.ws/book/2186
+Minhaj al-Talibin | منهاج الطالبين وعمدة المفتين | Minhaj at-Talibin; Minhaj al-Talibeen; Minhaj al-Talibin wa Umdat al-Muftin; منهاج الطالبين | His Shafi'i fiqh manual, abridged from al-Rafi'i's al-Muharrar (not the commentary on Muslim) | shamela.ws/book/12096
+Al-Tibyan fi Adab Hamalat al-Qur'an | التبيان في آداب حملة القرآن | Tibyan; At-Tibyan; Al-Tibyan; Adab Hamalat al-Quran; Etiquette with the Quran |  | shamela.ws/book/1969
+Rawdat al-Talibin | روضة الطالبين وعمدة المفتين | Rawdah; Rawdat at-Talibin; Rawdat al-Talibin wa Umdat al-Muftin; Al-Rawdah; روضة الطالبين | Abridged from al-Rafi'i's al-Sharh al-Kabir | shamela.ws/book/499
+level: 3
+Bustan al-'Arifin | بستان العارفين | Bustan al-Arifin; Bustan ul Arifeen; Bustanul Arifin |  | shamela.ws/book/12719
+Al-Taqrib wa al-Taysir | التقريب والتيسير لمعرفة سنن البشير النذير | Taqrib; At-Taqrib; Al-Taqrib wa at-Taysir; Taqreeb | On hadith terminology; abridged from his own Irshad | shamela.ws/book/5586
+Tahdhib al-Asma' wa al-Lughat | تهذيب الأسماء واللغات | Tahdhib al-Asma wal-Lughat; Tahdhib al-Asma; Tahdheeb al-Asma |  | shamela.ws/book/9702
+Fatawa al-Nawawi | فتاوى النووي | Fatawa; Al-Fatawa; Fatawa an-Nawawi; Al-Masa'il al-Manthurah; Al-Masail al-Manthurah; المسائل المنثورة | His fatwas, arranged by his student Ibn al-'Attar | shamela.ws/book/497
+Al-Idah fi Manasik al-Hajj wa al-'Umrah | الإيضاح في مناسك الحج والعمرة | Al-Idah; Idah; Al-Iydah; Al-Idah fi al-Manasik; Al-Idah fi Manasik al-Hajj |  | shamela.ws/book/96232
+Khulasat al-Ahkam | خلاصة الأحكام في مهمات السنن وقواعد الإسلام | Khulasat al-Ahkam fi Muhimmat al-Sunan; Khulasah; Al-Khulasah |  | shamela.ws/book/5920
+level: 4
+Irshad Tullab al-Haqa'iq | إرشاد طلاب الحقائق إلى معرفة سنن خير الخلائق | Irshad Tullab al-Haqaiq; Al-Irshad; Irshad | The longer work on hadith terminology from which he abridged al-Taqrib | shamela.ws/book/127654
+Daqa'iq al-Minhaj | دقائق المنهاج | Daqaiq al-Minhaj; Al-Daqaiq | On the wording of Minhaj al-Talibin | shamela.ws/book/6134
+Tahrir Alfaz al-Tanbih | تحرير ألفاظ التنبيه | Tahrir Alfaz at-Tanbih; Tahrir al-Tanbih; Lughat al-Fiqh | On the wording of al-Shirazi's al-Tanbih | shamela.ws/book/7043
+Tashih al-Tanbih | تصحيح التنبيه | Tashih at-Tanbih; Al-'Umdah fi Tashih al-Tanbih; Al-Umdah fi Tashih al-Tanbih |  | research.kwaretech.com/Record/in00000476179 (ed. Muhammad 'Uqlah Ibrahim, Mu'assasat al-Risalah, 1996)
+Al-Tahqiq | التحقيق | Tahqiq; At-Tahqiq; Kitab al-Tahqiq | Shafi'i fiqh, left incomplete (to the prayer of the traveller) | areq.net/m/مؤلفات_الإمام_النووي.html; printed edition listed at sifatusafwa.com (Kitab at-Tahqiq fi Fiqh al-Imam Shafi'i)
+Al-Ijaz fi Sharh Sunan Abi Dawud | الإيجاز في شرح سنن أبي داود | Al-Ijaz; Ijaz; Sharh Sunan Abi Dawud | An unfinished commentary | shamela.ws/book/5064
+Al-Isharat ila Bayan al-Asma' al-Mubhamat | الإشارات إلى بيان الأسماء المبهمات | Al-Isharat; Isharat; Al-Asma al-Mubhamat | Abridged from al-Khatib al-Baghdadi's book on unnamed people in hadith | research.kwaretech.com/Record/in00000387935 (ed. Taha 'Affan al-Hamdani, 2009)
+? Adab al-Fatwa wa al-Mufti wa al-Mustafti | آداب الفتوى والمفتي والمستفتي | Adab al-Fatwa; Adab al-Mufti wa al-Mustafti | Check whether this is a separate book or the section of al-Majmu''s introduction printed on its own | shamela.ws/book/6345
+level: 5
+Al-Talkhis Sharh al-Jami' al-Sahih | التلخيص شرح الجامع الصحيح للبخاري | Al-Talkhis; Sharh Sahih al-Bukhari; Sharh al-Bukhari li al-Nawawi | His unfinished commentary on Sahih al-Bukhari | alarabimag.com/books/30956; areq.net/m/مؤلفات_الإمام_النووي.html (قطعة من شرح صحيح البخاري)
+Al-Tanqih fi Sharh al-Wasit | التنقيح في شرح الوسيط | Al-Tanqih; Tanqih; Sharh al-Wasit | Notes on al-Ghazali's al-Wasit, left incomplete | shamela.ws/book/317/9 (al-Sakhawi, al-Manhal al-'Adhb al-Rawi)
+Ru'us al-Masa'il | رؤوس المسائل وتحفة طلاب الفضائل | Ruus al-Masail; Ru'us al-Masa'il wa Tuhfat Tullab al-Fada'il; Tuhfat Tullab al-Fadail |  | ci.nii.ac.jp/ncid/BB12305072 (ed. 'Abd al-Jawad Hamam, Dar al-Nawadir, 2010); shamela.ws/book/317/9
+Al-Tarkhis bi al-Qiyam | الترخيص بالقيام لذوي الفضل والمزية | Al-Tarkhis; Al-Tarkhis fi al-Ikram bi al-Qiyam; Tarkhis bil-Qiyam | On standing up to honour people of merit | areq.net/m/مؤلفات_الإمام_النووي.html (الترخيص في الإكرام والقيام)
+Al-Usul wa al-Dawabit | الأصول والضوابط | Al-Usul wad-Dawabit; Usul wa Dawabit |  | shamela.ws/book/6285
+Juz' fi I'tiqad al-Salaf fi al-Huruf wa al-Aswat | جزء فيه ذكر اعتقاد السلف في الحروف والأصوات | Itiqad al-Salaf fi al-Huruf wa al-Aswat; Al-Huruf wa al-Aswat | Written shortly before his death | shamela.ws/book/11137
+level: 6
+? Tabaqat al-Fuqaha' al-Shafi'iyyah | طبقات الفقهاء الشافعية | Tabaqat al-Fuqaha al-Shafiiyyah; Tabaqat al-Shafi'iyyah | Ibn al-Salah's work as revised and supplemented by al-Nawawi and tidied by al-Mizzi (ed. Muhyi al-Din Najib, Dar al-Basha'ir, 1992); check that it counts as al-Nawawi's book | ci.nii.ac.jp/ncid/BA72710264; areq.net/m/مؤلفات_الإمام_النووي.html (مسودة من طبقات الفقهاء)
+? Hizb al-Nawawi | حزب الإمام النووي | Hizb an-Nawawi; Hizb al-Imam al-Nawawi | A short litany of supplications, not a book in the usual sense; check the attribution | Check in: Brockelmann, Geschichte der arabischen Litteratur, entry on al-Nawawi
+? Al-Maqasid | المقاصد في بيان ما يجب معرفته من الدين | Maqasid al-Nawawi; Maqasid an-Nawawi; Al-Maqasid fi al-Tawhid wa al-'Ibadah | A short primer (tawhid, worship, Sufism); check the attribution to al-Nawawi, which some researchers question | Check in: Brockelmann, Geschichte der arabischen Litteratur, entry on al-Nawawi
+near:
+Fath al-Bari | Ibn Hajar al-'Asqalani's commentary on al-Bukhari; al-Nawawi's great commentary is on Muslim. | Fath ul Bari; Fathul Bari
+Bulugh al-Maram | By Ibn Hajar al-'Asqalani, not al-Nawawi. | Bulughul Maram; Bulugh ul Maram
+'Umdat al-Ahkam | By 'Abd al-Ghani al-Maqdisi, not al-Nawawi. | Umdat al-Ahkam; Umdatul Ahkam
+
+=== books-ibn-rajab
+prompt: Name a book by Ibn Rajab al-Hanbali
+ar: اذكر كتابًا من كتب ابن رجب الحنبلي
+difficulty: hard
+source: Al-Maktaba al-Shamela, author page 184 (Ibn Rajab al-Hanbali, d. 795 AH); each answer names its book page there. Many short treatises are also in Majmu' Rasa'il Ibn Rajab (ed. Tal'at al-Hulwani, shamela.ws/book/95735).
+note: Zayn al-Din 'Abd al-Rahman ibn Ahmad ibn Rajab (d. 795 AH). His Fath al-Bari is his own unfinished commentary on al-Bukhari, not Ibn Hajar's.
+stopwords: kitab, al, the, book, of, كتاب
+answers:
+level: 1
+Jami' al-'Ulum wa al-Hikam | جامع العلوم والحكم | Jami al-Ulum wal-Hikam; Jami al-Uloom wal-Hikam; Jamiul Ulum wal Hikam; Jami' al-'Ulum | His commentary on fifty hadiths (al-Nawawi's forty and his own additions) | shamela.ws/book/949
+Lata'if al-Ma'arif | لطائف المعارف فيما لمواسم العام من الوظائف | Lataif al-Maarif; Lata'if al-Ma'arif fima li-Mawasim al-'Am min al-Waza'if; Lataiful Maarif | On the seasons of the Islamic year | shamela.ws/book/1151
+level: 2
+Fath al-Bari (Ibn Rajab) | فتح الباري شرح صحيح البخاري لابن رجب | Fath al-Bari; Fath al-Bari li Ibn Rajab; Fath al-Bari Ibn Rajab; فتح الباري لابن رجب; فتح الباري | His unfinished commentary on Sahih al-Bukhari (not Ibn Hajar's of the same name) | shamela.ws/book/137
+Dhayl Tabaqat al-Hanabilah | ذيل طبقات الحنابلة | Dhail Tabaqat al-Hanabilah; Al-Dhayl 'ala Tabaqat al-Hanabilah; Dhayl Tabaqat al-Hanabila | His continuation of Ibn Abi Ya'la's biographies of Hanbalis | shamela.ws/book/31366
+Sharh 'Ilal al-Tirmidhi | شرح علل الترمذي | Sharh Ilal al-Tirmidhi; Sharh Ilal at-Tirmidhi; Sharh al-Ilal |  | shamela.ws/book/9552
+Al-Qawa'id | تقرير القواعد وتحرير الفوائد | Qawaid Ibn Rajab; Al-Qawaid al-Fiqhiyyah; Taqrir al-Qawa'id wa Tahrir al-Fawa'id; Taqrir al-Qawaid; قواعد ابن رجب | Legal maxims of Hanbali fiqh | shamela.ws/book/30
+Kashf al-Kurbah fi Wasf Ahl al-Ghurbah | كشف الكربة في وصف حال أهل الغربة | Kashf al-Kurbah; Kashf al-Kurba; Kashf al-Kurbah fi Wasf Hal Ahl al-Ghurbah | On the hadith of the strangers (al-ghuraba') | shamela.ws/book/10782
+Al-Takhwif min al-Nar | التخويف من النار والتعريف بحال دار البوار | Takhwif min an-Nar; At-Takhwif min an-Nar; Al-Takhwif |  | shamela.ws/book/4033
+Ahwal al-Qubur | أهوال القبور وأحوال أهلها إلى النشور | Ahwal al-Qubur wa Ahwal Ahliha; Ahwal al-Quboor |  | shamela.ws/book/10900
+level: 3
+Al-Farq bayn al-Nasihah wa al-Ta'yir | الفرق بين النصيحة والتعيير | Al-Farq bayna an-Nasihah wat-Tayir; Al-Farq bayn al-Nasiha wa al-Tayir; The difference between advising and shaming |  | shamela.ws/book/22566
+Bayan Fadl 'Ilm al-Salaf 'ala 'Ilm al-Khalaf | بيان فضل علم السلف على علم الخلف | Fadl Ilm al-Salaf ala Ilm al-Khalaf; Fadl 'Ilm al-Salaf; Bayan Fadl Ilm as-Salaf; فضل علم السلف على علم الخلف |  | shamela.ws/book/132
+Al-Dhull wa al-Inkisar lil-'Aziz al-Jabbar | الذل والانكسار للعزيز الجبار | Adh-Dhull wal-Inkisar; Al-Dhull wa al-Inkisar; Al-Khushu' fi al-Salah | Also printed as al-Khushu' fi al-Salah | shamela.ws/book/151118
+Tasliyat Nufus al-Nisa' wa al-Rijal 'inda Faqd al-Atfal | تسلية نفوس النساء والرجال عند فقد الأطفال | Tasliyat Nufus al-Nisa wa al-Rijal; Tasliyat Nufus; Consolation on the loss of children |  | shamela.ws/book/1519
+Ikhtiyar al-Awla fi Sharh Hadith Ikhtisam al-Mala' al-A'la | اختيار الأولى في شرح حديث اختصام الملأ الأعلى | Ikhtiyar al-Awla; Ikhtisam al-Mala al-Ala; Sharh Hadith Ikhtisam al-Mala' al-A'la |  | shamela.ws/book/22720
+Kalimat al-Ikhlas wa Tahqiq Ma'naha | كلمة الإخلاص وتحقيق معناها | Kalimat al-Ikhlas; Al-Tawhid aw Tahqiq Kalimat al-Ikhlas; Tahqiq Kalimat al-Ikhlas | On "la ilaha illa Allah" | shamela.ws/book/6490
+Al-Istikhraj li-Ahkam al-Kharaj | الاستخراج لأحكام الخراج | Al-Istikhraj; Istikhraj li Ahkam al-Kharaj; Ahkam al-Kharaj | On the land tax | shamela.ws/book/6238
+Nur al-Iqtibas fi Mishkat Wasiyyat al-Nabi li-Ibn 'Abbas | نور الاقتباس في مشكاة وصية النبي صلى الله عليه وسلم لابن عباس | Nur al-Iqtibas; Noor al-Iqtibas; Wasiyyat al-Nabi li Ibn Abbas | On the hadith "Be mindful of Allah and He will protect you" | shamela.ws/book/151142
+Al-Mahajjah fi Sayr al-Duljah | المحجة في سير الدلجة | Al-Mahajjah; Al-Mahajja fi Sayr ad-Duljah; Sayr al-Duljah |  | shamela.ws/book/151148
+Istinshaq Nasim al-Uns min Nafahat Riyad al-Quds | استنشاق نسيم الأنس من نفحات رياض القدس | Istinshaq Nasim al-Uns; Nasim al-Uns |  | shamela.ws/book/151144
+Dhamm Qaswat al-Qalb | ذم قسوة القلب | Dhamm Qaswat al-Qalb; Qaswat al-Qalb; The hardness of the heart |  | shamela.ws/book/151116
+level: 4
+Warathat al-Anbiya' | ورثة الأنبياء شرح حديث أبي الدرداء | Warathat al-Anbiya; Heirs of the Prophets; Sharh Hadith Abi al-Darda' | On the hadith of Abu al-Darda' on seeking knowledge | shamela.ws/book/151109
+Sharh Hadith "Ma Dhi'ban Ja'i'an" | شرح حديث ما ذئبان جائعان | Ma Dhiban Jaian; Sharh Hadith Ma Dhi'ban Ja'i'an; Two hungry wolves | On greed for wealth and status | shamela.ws/book/151110
+Sharh Hadith "Labbayk Allahumma Labbayk" | شرح حديث لبيك اللهم لبيك | Sharh Hadith Labbayk; Labbayk Allahumma Labbayk |  | shamela.ws/book/5767
+Al-Hikam al-Jadirah bi al-Idha'ah | الحكم الجديرة بالإذاعة من قول النبي صلى الله عليه وسلم بعثت بالسيف بين يدي الساعة | Al-Hikam al-Jadirah bil-Idha'ah; Al-Hikam al-Jadirah |  | shamela.ws/book/26141
+Nuzhat al-Asma' fi Mas'alat al-Sama' | نزهة الأسماع في مسألة السماع | Nuzhat al-Asma; Nuzhat al-Asma fi Masalat al-Sama; Ahkam al-Ghina' wa al-Ma'azif | On singing and musical instruments | shamela.ws/book/151126
+Al-Radd 'ala man Ittaba'a Ghayr al-Madhahib al-Arba'ah | الرد على من اتبع غير المذاهب الأربعة | Al-Radd ala man Ittaba Ghayr al-Madhahib al-Arbaah; Ghayr al-Madhahib al-Arba'ah |  | shamela.ws/book/151134
+Fada'il al-Sham | فضائل الشام | Fadail al-Sham; Fada'il ash-Sham; Virtues of al-Sham |  | shamela.ws/book/151143
+Tafsir Surat al-Ikhlas | تفسير سورة الإخلاص | Tafsir Surah al-Ikhlas; Tafsir Surat al-Ikhlas li Ibn Rajab |  | shamela.ws/book/151129
+Tafsir Surat al-Nasr | تفسير سورة النصر | Tafsir Surah an-Nasr; Tafsir Surat an-Nasr |  | shamela.ws/book/151128
+Ghayat al-Naf' fi Sharh Hadith Tamthil al-Mu'min bi Khamat al-Zar' | غاية النفع في شرح حديث تمثيل المؤمن بخامة الزرع | Ghayat al-Naf; Ghayat an-Naf'; Khamat al-Zar' |  | shamela.ws/book/151114
+Sharh Hadith Shaddad ibn Aws | جزء من الكلام على حديث شداد بن أوس إذا كنز الناس الذهب والفضة | Hadith Shaddad ibn Aws; Idha Kanaza al-Nas al-Dhahab wa al-Fiddah |  | shamela.ws/book/151120
+level: 5
+Al-Bisharah al-'Uzma lil-Mu'min bi-anna Hazzahu min al-Nar al-Humma | البشارة العظمى للمؤمن بأن حظه من النار الحمى | Al-Bisharah al-Uzma; Al-Bishara al-Uzma | On fever as the believer's share of the Fire | shamela.ws/book/151121
+Sadaqat al-Sirr wa Fadluha | صدقة السر وفضلها | Sadaqat al-Sirr; Secret charity |  | shamela.ws/book/151125
+Dhamm al-Khamr | ذم الخمر | Dhamm al-Khamr; Censure of wine |  | shamela.ws/book/151117
+Sirat 'Abd al-Malik ibn 'Umar ibn 'Abd al-'Aziz | سيرة عبد الملك بن عمر بن عبد العزيز | Sirat Abd al-Malik ibn Umar; Sirat Abd al-Malik ibn Umar ibn Abd al-Aziz | The son of the caliph 'Umar ibn 'Abd al-'Aziz | shamela.ws/book/151127
+Ahkam al-Ikhtilaf fi Ru'yat Hilal Dhi al-Hijjah | أحكام الاختلاف في رؤية هلال ذي الحجة | Ahkam al-Ikhtilaf fi Ruyat Hilal Dhil-Hijjah; Ru'yat Hilal Dhi al-Hijjah; Risalah fi Ru'yat Hilal Dhi al-Hijjah; رسالة في رؤية هلال ذي الحجة | Also listed on Shamela as Risalah fi Ru'yat Hilal Dhi al-Hijjah (book 151132) | shamela.ws/book/667
+Ahkam al-Khawatim | أحكام الخواتيم وما يتعلق بها | Ahkam al-Khawatim; The rulings on rings |  | shamela.ws/book/151136
+Sharh Hadith "Mathal al-Islam" | شرح حديث مثل الإسلام | Mathal al-Islam; Sharh Hadith Mathal al-Islam |  | shamela.ws/book/151113
+Sharh Hadith 'Ammar ibn Yasir | شرح حديث عمار بن ياسر | Hadith Ammar ibn Yasir; Sharh Hadith Ammar |  | shamela.ws/book/151112
+Al-Kalam 'ala Qawlihi Ta'ala "Innama Yakhsha Allah min 'Ibadihi al-'Ulama'" | الكلام على قوله تعالى إنما يخشى الله من عباده العلماء | Innama Yakhsha Allah min Ibadihi al-Ulama; Innama Yakhsha Allah | On Qur'an 35:28 | shamela.ws/book/151138
+Juz' fi Hadith "Yatba'u al-Mayyit Thalath" | جزء فيه الكلام على حديث يتبع الميت ثلاث | Yatba al-Mayyit Thalath; Hadith Yatba'u al-Mayyit Thalath |  | shamela.ws/book/151124
+level: 6
+Sharh Hadith "Inna Aghbat Awliya'i" | شرح حديث إن أغبط أوليائي | Inna Aghbat Awliyai; Sharh Hadith Inna Aghbat Awliya'i |  | shamela.ws/book/151137
+Al-Qawl al-Sawab fi Tazwij Ummahat Awlad al-Ghiyab | القول الصواب في تزويج أمهات أولاد الغياب | Al-Qawl as-Sawab; Tazwij Ummahat Awlad al-Ghiyab |  | shamela.ws/book/151131
+Qa'idah fi Ikhraj al-Zakah 'ala al-Fawr | قاعدة في إخراج الزكاة على الفور | Qaidah fi Ikhraj az-Zakah; Ikhraj al-Zakah ala al-Fawr |  | shamela.ws/book/151133
+Mukhtasar fi Mu'amalat al-Zalim al-Sariq | مختصر في معاملة الظالم السارق | Muamalat al-Zalim al-Sariq; Mu'amalat az-Zalim as-Sariq |  | shamela.ws/book/151135
+Muqaddimah fi anna Jami' al-Rusul kana Dinuhum al-Islam | مقدمة تشتمل على أن جميع الرسل كان دينهم الإسلام | Jami al-Rusul Dinuhum al-Islam; Anna Jami' al-Rusul kana Dinuhum al-Islam |  | shamela.ws/book/151130
+near:
+Tabaqat al-Hanabilah | By Ibn Abi Ya'la; Ibn Rajab wrote its continuation, Dhayl Tabaqat al-Hanabilah. | Tabaqat al-Hanabila
+Zad al-Ma'ad | By Ibn al-Qayyim, Ibn Rajab's teacher. | Zad al-Maad; Zad ul Maad
+
+=== books-ibn-abi-al-dunya
+prompt: Name a book by Ibn Abi al-Dunya
+ar: اذكر كتابًا من كتب ابن أبي الدنيا
+difficulty: hard
+source: Al-Maktaba al-Shamela, author page 273 (Abu Bakr 'Abd Allah ibn Muhammad ibn Abi al-Dunya, d. 281 AH); each answer names its book page there.
+note: Abu Bakr ibn Abi al-Dunya of Baghdad (d. 281 AH) wrote many short books of reports on piety and manners, each on one theme.
+stopwords: kitab, al, the, book, of, كتاب
+answers:
+level: 1
+Dhamm al-Dunya | ذم الدنيا | Dhamm ad-Dunya; Dhammud Dunya; Censure of the world; Dispraise of the world |  | shamela.ws/book/21546
+Al-Samt wa Adab al-Lisan | الصمت وآداب اللسان | As-Samt; Al-Samt; Samt; Kitab al-Samt; Silence; Adab al-Lisan |  | shamela.ws/book/13039
+Al-Sabr wa al-Thawab 'alayh | الصبر والثواب عليه | As-Sabr; Al-Sabr; Sabr; Patience; Al-Sabr wa al-Thawab |  | shamela.ws/book/8259
+Al-Shukr | الشكر | Ash-Shukr; Shukr; Gratitude; Kitab al-Shukr |  | shamela.ws/book/13036
+level: 2
+Makarim al-Akhlaq | مكارم الأخلاق | Makarim al-Akhlaq li Ibn Abi al-Dunya; Noble character |  | shamela.ws/book/13180
+Muhasabat al-Nafs | محاسبة النفس | Muhasabat an-Nafs; Muhasabah; Self-accounting; Holding oneself to account |  | shamela.ws/book/12739
+Al-Faraj ba'd al-Shiddah | الفرج بعد الشدة | Al-Faraj bad al-Shiddah; Al-Faraj ba'd ash-Shiddah; Relief after hardship |  | shamela.ws/book/9307
+Qisar al-Amal | قصر الأمل | Qasr al-Amal; Qisr al-Amal; Short hopes |  | shamela.ws/book/6899
+Al-Tawbah | التوبة | At-Tawbah; Tawbah; Repentance |  | shamela.ws/book/8253
+Al-Zuhd | الزهد | Az-Zuhd; Zuhd; Kitab al-Zuhd |  | shamela.ws/book/8216
+Al-Yaqin | اليقين | Al-Yaqeen; Yaqin; Certainty |  | shamela.ws/book/8220
+Husn al-Zann billah | حسن الظن بالله | Husn az-Zann billah; Husn al-Dhann billah; Thinking well of Allah |  | shamela.ws/book/13113
+Al-Tawakkul 'ala Allah | التوكل على الله | At-Tawakkul; Al-Tawakkul; Tawakkul; Reliance on Allah |  | shamela.ws/book/8254
+Al-Wara' | الورع | Al-Wara; Wara'; Scrupulousness |  | shamela.ws/book/13078
+level: 3
+Sifat al-Jannah | صفة الجنة | Sifat al-Jannah li Ibn Abi al-Dunya; Description of Paradise |  | shamela.ws/book/8234
+Sifat al-Nar | صفة النار | Sifat an-Nar; Description of Hell |  | shamela.ws/book/13128
+Al-Qubur | القبور | Al-Qubur; Al-Quboor; The graves |  | shamela.ws/book/10628
+Al-Ahwal | الأهوال | Al-Ahwal; The terrors | On the terrors of the Day of Judgement | shamela.ws/book/12704
+Dhamm al-Ghibah wa al-Namimah | ذم الغيبة والنميمة | Dhamm al-Ghibah; Al-Ghibah wa al-Namimah; Backbiting and slander |  | shamela.ws/book/8241
+Al-Amr bi al-Ma'ruf wa al-Nahy 'an al-Munkar | الأمر بالمعروف والنهي عن المنكر | Al-Amr bil-Maruf wan-Nahy an al-Munkar; Al-Amr bil-Ma'ruf |  | shamela.ws/book/8207
+Al-Ikhlas wa al-Niyyah | الإخلاص والنية | Al-Ikhlas wan-Niyyah; Sincerity and intention |  | shamela.ws/book/6225
+Al-Rida 'an Allah bi-Qada'ih | الرضا عن الله بقضائه | Ar-Rida an Allah; Al-Rida; Contentment with Allah's decree |  | shamela.ws/book/13024
+Al-Hilm | الحلم | Al-Hilm; Forbearance |  | shamela.ws/book/13014
+Al-Tawadu' wa al-Khumul | التواضع والخمول | At-Tawadu wal-Khumul; Al-Tawadu; Humility and obscurity |  | shamela.ws/book/13009
+Al-Ikhwan | الإخوان | Al-Ikhwan; Brothers; Brotherhood |  | shamela.ws/book/12990
+Al-'Uzlah wa al-Infirad | العزلة والانفراد | Al-Uzlah wal-Infirad; Al-Uzlah; Seclusion |  | shamela.ws/book/26356
+Maka'id al-Shaytan | مكائد الشيطان | Makaid ash-Shaytan; Makaid al-Shaytan; The plots of Satan |  | shamela.ws/book/8061
+Al-'Aql wa Fadluh | العقل وفضله | Al-Aql wa Fadluh; Al-Aql; The intellect and its virtue |  | shamela.ws/book/3732
+level: 4
+Mujabu al-Da'wah | مجابو الدعوة | Mujabu ad-Dawah; Mujabi al-Da'wah; Those whose prayers are answered |  | shamela.ws/book/12936
+Al-Muhtadarin | المحتضرين | Al-Muhtadarin; Al-Muhtadareen; The dying |  | shamela.ws/book/13058
+Man 'Asha ba'd al-Mawt | من عاش بعد الموت | Man Asha bad al-Mawt; Those who lived after death |  | shamela.ws/book/13183
+Al-Hamm wa al-Huzn | الهم والحزن | Al-Hamm wal-Huzn; Worry and grief |  | shamela.ws/book/13076
+Al-Ju' | الجوع | Al-Ju; Al-Joo'; Hunger |  | shamela.ws/book/9306
+Al-Riqqah wa al-Buka' | الرقة والبكاء | Ar-Riqqah wal-Buka; Al-Riqqa wa al-Buka; Tenderness and weeping |  | shamela.ws/book/8256
+Al-Qana'ah wa al-Ta'affuf | القناعة والتعفف | Al-Qanaah wat-Taaffuf; Al-Qana'ah; Contentment |  | shamela.ws/book/22347
+Al-Manamat | المنامات | Al-Manamat; Dreams |  | shamela.ws/book/13070
+Al-Awliya' | الأولياء | Al-Awliya; The friends of Allah |  | shamela.ws/book/13003
+Islah al-Mal | إصلاح المال | Islah al-Mal; Managing wealth |  | shamela.ws/book/13187
+Al-Nafaqah 'ala al-'Iyal | النفقة على العيال | An-Nafaqah ala al-Iyal; Al-Iyal; Spending on one's family |  | shamela.ws/book/13075
+Qada' al-Hawa'ij | قضاء الحوائج | Qada al-Hawaij; Fulfilling needs |  | shamela.ws/book/13149
+Mudarat al-Nas | مداراة الناس | Mudarat an-Nas; Mudaraat al-Nas |  | shamela.ws/book/13152
+Dhamm al-Malahi | ذم الملاهي | Dhamm al-Malahi; Censure of amusements |  | shamela.ws/book/8230
+Al-'Uqubat | العقوبات | Al-Uqubat; Punishments |  | shamela.ws/book/8266
+Fada'il Ramadan | فضائل رمضان | Fadail Ramadan; Virtues of Ramadan |  | shamela.ws/book/10799
+level: 5
+Istina' al-Ma'ruf | اصطناع المعروف | Istina al-Maruf; Doing kindness |  | shamela.ws/book/6022
+Al-Marad wa al-Kaffarat | المرض والكفارات | Al-Marad wal-Kaffarat; Illness and expiations |  | shamela.ws/book/13064
+Al-Hawatif | الهواتف | Hawatif al-Jinan; Al-Hawatif; هواتف الجنان | Voices heard from the unseen | shamela.ws/book/28237
+Al-I'tibar wa A'qab al-Surur | الاعتبار وأعقاب السرور | Al-Itibar wa Aqab as-Surur; Al-I'tibar |  | shamela.ws/book/12996
+Al-Ishraf fi Manazil al-Ashraf | الإشراف في منازل الأشراف | Al-Ishraf; Manazil al-Ashraf |  | shamela.ws/book/12994
+Al-'Umr wa al-Shayb | العمر والشيب | Al-Umr wash-Shayb; Life span and grey hair |  | shamela.ws/book/13044
+Dhamm al-Muskir | ذم المسكر | Dhamm al-Muskir; Censure of intoxicants |  | shamela.ws/book/13117
+Dhamm al-Baghy | ذم البغي | Dhamm al-Baghi; Censure of oppression |  | shamela.ws/book/8228
+Qira al-Dayf | قرى الضيف | Qira ad-Dayf; Hospitality to the guest |  | shamela.ws/book/11030
+Al-Wajal wa al-Tawaththuq bi al-'Amal | الوجل والتوثق بالعمل | Al-Wajal wat-Tawaththuq bil-Amal; Al-Wajal |  | shamela.ws/book/13077
+Maqtal 'Ali | مقتل علي | Maqtal Ali; Maqtal Amir al-Mu'minin; The killing of 'Ali |  | shamela.ws/book/12751
+Al-Mutamannin | المتمنين | Al-Mutamannin; Al-Mutamanneen; Those who wished |  | shamela.ws/book/13057
+level: 6
+Al-Matar wa al-Ra'd wa al-Barq | المطر والرعد والبرق | Al-Matar war-Rad wal-Barq; Rain, thunder and lightning |  | shamela.ws/book/8273
+Kalam al-Layali wa al-Ayyam | كلام الليالي والأيام | Kalam al-Layali wal-Ayyam; What the nights and days say |  | shamela.ws/book/8242
+Hilm Mu'awiyah | حلم معاوية | Hilm Muawiyah; The forbearance of Mu'awiyah |  | shamela.ws/book/26874
+near:
+Ihya' 'Ulum al-Din | By al-Ghazali, who quotes Ibn Abi al-Dunya often. | Ihya Ulum al-Din; Ihya
+
+=== books-ibn-hazm
+prompt: Name a book by Ibn Hazm al-Andalusi
+ar: اذكر كتابًا من كتب ابن حزم الأندلسي
+difficulty: hard
+source: Al-Maktaba al-Shamela, author page 2 (Abu Muhammad 'Ali ibn Ahmad ibn Sa'id ibn Hazm al-Zahiri, d. 456 AH); each answer names its book page there. Shorter treatises are in Rasa'il Ibn Hazm (ed. Ihsan 'Abbas, 4 vols, 1980-1983; shamela.ws/book/1038).
+note: Abu Muhammad 'Ali ibn Hazm of Cordoba (d. 456 AH), the Zahiri jurist.
+stopwords: kitab, al, the, book, of, risalah, risalat, كتاب, رسالة
+answers:
+level: 1
+Al-Muhalla | المحلى بالآثار | Al-Muhalla bil-Athar; Muhalla; Al-Mohalla | His great book of Zahiri fiqh | shamela.ws/book/767
+Tawq al-Hamamah | طوق الحمامة في الألفة والألاف | Tawq al-Hamama; Tawq al-Hamamah fi al-Ulfah wa al-Ullaf; The Ring of the Dove; The Dove's Neck-Ring | On love | shamela.ws/book/10518
+level: 2
+Al-Fisal fi al-Milal wa al-Ahwa' wa al-Nihal | الفصل في الملل والأهواء والنحل | Al-Fisal; Al-Fasl; Al-Fasl fi al-Milal; Al-Fisal fi al-Milal wal-Ahwa wan-Nihal | On religions and sects | shamela.ws/book/6521
+Al-Ihkam fi Usul al-Ahkam | الإحكام في أصول الأحكام | Al-Ihkam; Ihkam fi Usul al-Ahkam | Usul al-fiqh | shamela.ws/book/10432
+Maratib al-Ijma' | مراتب الإجماع | Maratib al-Ijma; Maratib al-Ijmaa | Points of scholarly consensus | shamela.ws/book/12446
+Jamharat Ansab al-'Arab | جمهرة أنساب العرب | Jamharat Ansab al-Arab; Jamharah; Ansab al-Arab | Genealogies of the Arabs | shamela.ws/book/9793
+Al-Akhlaq wa al-Siyar | الأخلاق والسير في مداواة النفوس | Al-Akhlaq was-Siyar; Mudawat al-Nufus; Mudawat an-Nufus; Al-Akhlaq wa al-Siyar fi Mudawat al-Nufus; مداواة النفوس | Also called Mudawat al-Nufus | shamela.ws/book/6874
+level: 3
+Jawami' al-Sirah | جوامع السيرة | Jawami al-Sirah; Jawami' as-Sirah; Jawami al-Seerah | A short biography of the Prophet | shamela.ws/book/1036
+Hajjat al-Wada' | حجة الوداع | Hajjat al-Wada; Hijjat al-Wada'; The Farewell Pilgrimage |  | shamela.ws/book/13109
+Al-Taqrib li-Hadd al-Mantiq | التقريب لحد المنطق والمدخل إليه بالألفاظ العامية والأمثلة الفقهية | At-Taqrib li Hadd al-Mantiq; Al-Taqrib; Hadd al-Mantiq | On logic | shamela.ws/book/1028
+Al-Nubdhah al-Kafiyah | النبذة الكافية في أحكام أصول الدين | An-Nubdhah al-Kafiyah; Al-Nubdha al-Kafiya; Al-Nubdhah |  | shamela.ws/book/6321
+Rasa'il Ibn Hazm | رسائل ابن حزم الأندلسي | Rasail Ibn Hazm; Rasa'il; The Epistles of Ibn Hazm | His treatises, collected by Ihsan 'Abbas | shamela.ws/book/1038
+Mulakhkhas Ibtal al-Qiyas | ملخص إبطال القياس والرأي والاستحسان والتقليد والتعليل | Ibtal al-Qiyas; Mulakhas Ibtal al-Qiyas; Mulakhkhas Ibtal al-Qiyas wa al-Ra'y | Against analogy and opinion in law | research.kwaretech.com/Record/in00000443664 (ed. Sa'id al-Afghani)
+Al-Durrah fima Yajib I'tiqaduh | الدرة فيما يجب اعتقاده | Al-Durrah; Ad-Durrah fima Yajib Itiqaduh | On creed | noor-book.com (الدرة فيما يجب اعتقاده, listed under Ibn Hazm al-Andalusi); Check in: the edition of Ahmad al-Hamad and Sa'id al-Qazaqi
+Al-I'rab 'an al-Hayrah wa al-Iltibas | الإعراب عن الحيرة والالتباس الموجودين في مذاهب أهل الرأي والقياس | Al-Irab an al-Hayrah; Al-I'rab | Against the schools of opinion and analogy | shamela.ws/book/33
+level: 4
+Naqt al-'Arus fi Tawarikh al-Khulafa' | نقط العروس في تواريخ الخلفاء | Naqt al-Arus; Nuqat al-Arus; Naqt al-'Arus | Curiosities of the history of the caliphs | shamela.ws/book/1038
+Al-Radd 'ala Ibn al-Naghrilah al-Yahudi | الرد على ابن النغريلة اليهودي | Al-Radd ala Ibn al-Naghrila; Al-Radd ala Ibn al-Naghrilah; Ibn al-Naghrilah |  | shamela.ws/book/1038
+Risalah fi Fadl al-Andalus wa Dhikr Rijaliha | رسالة في فضل الأندلس وذكر رجالها | Fadl al-Andalus; Risalah fi Fadl al-Andalus; فضل الأندلس | In praise of al-Andalus and its scholars | shamela.ws/book/1038
+Risalah fi al-Ghina' al-Mulhi | رسالة في الغناء الملهي أمباح هو أم محظور | Al-Ghina al-Mulhi; Risalah fi al-Ghina'; Al-Ghina' al-Mulhi a-Mubah Huwa am Mahzur | On whether music is permitted | shamela.ws/book/1038
+Al-Mufadalah bayn al-Sahabah | المفاضلة بين الصحابة | Al-Mufadalah bayna as-Sahabah; Risalah fi al-Mufadalah bayn al-Sahabah; Al-Mufadala | On the ranking of the Companions in merit | Check in: the edition of Sa'id al-Afghani (Damascus)
+Maratib al-'Ulum | مراتب العلوم | Maratib al-Ulum; Risalah fi Maratib al-Ulum | On the ranks of the sciences | shamela.ws/book/1038 (named in the collection's description, not in its index)
+Asma' al-Sahabah al-Ruwat | أسماء الصحابة الرواة وما لكل واحد من العدد | Asma al-Sahabah al-Ruwat; Asma' as-Sahabah ar-Ruwat | The Companions who narrated and how many hadiths each | shamela.ws/book/30044
+Ashab al-Futya min al-Sahabah | أصحاب الفتيا من الصحابة ومن بعدهم على مراتبهم في كثرة الفتيا | Ashab al-Futya; Ashab al-Fatwa min al-Sahabah |  | shamela.ws/book/30046
+? Al-Nasikh wa al-Mansukh | الناسخ والمنسوخ في القرآن الكريم | An-Nasikh wal-Mansukh; Al-Nasikh wa al-Mansukh li Ibn Hazm | Check the attribution: Shamela lists it under Ibn Hazm (ed. 'Abd al-Ghaffar al-Bandari, 1986), but its link to Abu Muhammad Ibn Hazm should be confirmed | shamela.ws/book/2216
+level: 5
+Al-Qira'at al-Mashhurah fi al-Amsar | القراءات المشهورة في الأمصار الآتية مجيء التواتر | Al-Qiraat al-Mashhurah; Al-Qira'at al-Mashhura | Printed with Jawami' al-Sirah | shamela.ws/book/30043
+Jumal Futuh al-Islam | جمل فتوح الإسلام بعد رسول الله صلى الله عليه وسلم | Jumal Futuh al-Islam; Risalah fi Jumal Futuh al-Islam | The conquests after the Prophet; printed with Jawami' al-Sirah | shamela.ws/book/30048
+Asma' al-Khulafa' wa al-Wulat | أسماء الخلفاء والولاة وذكر مددهم | Asma al-Khulafa wal-Wulat; Asma' al-Khulafa' al-Mahdiyyin | Printed with Jawami' al-Sirah and in his Rasa'il | shamela.ws/book/30050
+Risalah fi Ummahat al-Khulafa' | رسالة في أمهات الخلفاء | Ummahat al-Khulafa; Ummahat al-Khulafa' | The mothers of the caliphs | shamela.ws/book/1038
+Al-Radd 'ala al-Kindi | كتاب في الرد على الكندي | Al-Radd ala al-Kindi; Ar-Radd ala al-Kindi | Against the philosopher al-Kindi | shamela.ws/book/1038
+Risalat al-Bayan 'an Haqiqat al-Iman | رسالة البيان عن حقيقة الإيمان | Al-Bayan an Haqiqat al-Iman; Haqiqat al-Iman |  | shamela.ws/book/1038
+Risalat al-Talkhis li-Wujuh al-Takhlis | رسالة التلخيص لوجوه التخليص | Al-Talkhis li Wujuh al-Takhlis; At-Talkhis li Wujuh at-Takhlis |  | shamela.ws/book/1038
+Risalat al-Tawqif 'ala Shari' al-Najat | رسالة التوقيف على شارع النجاة | At-Tawqif ala Shari an-Najat; Al-Tawqif ala Shari al-Najat |  | shamela.ws/book/1038
+level: 6
+Al-Radd 'ala al-Hatif min Bu'd | رسالة في الرد على الهاتف من بعد | Al-Radd ala al-Hatif min Bud; Ar-Radd ala al-Hatif |  | shamela.ws/book/1038
+Risalah fi al-Imamah | رسالة في الإمامة | Fi al-Imamah; Risalat al-Imamah | His short treatise on the imamate | shamela.ws/book/1038
+Arwah Ahl al-Shaqa' | رسالة في حكم من قال إن أرواح أهل الشقاء معذبة إلى يوم الدين | Arwah Ahl al-Shaqa Mu'adhdhabah; Hukm man Qala inna Arwah Ahl al-Shaqa' Mu'adhdhabah | On whether the souls of the damned are punished until the Last Day | shamela.ws/book/1038
+Fasl fi Ma'rifat al-Nafs bi-Ghayriha wa Jahliha bi-Dhatiha | فصل في معرفة النفس بغيرها وجهلها بذاتها | Ma'rifat al-Nafs bi Ghayriha; Marifat al-Nafs bi Ghayriha | A short piece on self-knowledge | shamela.ws/book/1038
+near:
+Bidayat al-Mujtahid | By Ibn Rushd, not Ibn Hazm. | Bidayat al-Mujtahid wa Nihayat al-Muqtasid
+Al-Milal wa al-Nihal | Al-Shahrastani's book; Ibn Hazm's book on religions and sects is al-Fisal. | Milal wa Nihal

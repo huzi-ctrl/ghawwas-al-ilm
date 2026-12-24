@@ -85,7 +85,8 @@ describe("hourly rechecks", () => {
     ]);
     const { recheckPending } = await import("./api");
     // Too soon: nothing is asked again.
-    const later = fakeVerifier(verdict({ canonical: "Umm Waraqah" }));
+    // (A name that is not on the list: under a listed one it would be filed as that answer.)
+    const later = fakeVerifier(verdict({ canonical: "Umm Waraqah al-Shahidah of Madinah" }));
     expect(await recheckPending(env(), deps(later))).toEqual({ checked: 0, decided: 0 });
     now = new Date(now.getTime() + 60 * 60_000);
     expect(await recheckPending(env(), deps(later))).toEqual({ checked: 1, decided: 1 });
@@ -106,6 +107,89 @@ describe("hourly rechecks", () => {
     }
     expect(v.calls).toBe(3);
     expect(db.raw.prepare("SELECT status, attempts FROM archive_answers").get()).toEqual({ status: "pending", attempts: 3 });
+  });
+});
+
+describe("answers that can no longer be rechecked", () => {
+  it("settles one its question has since listed, and gives up on one whose question is retired", async () => {
+    const { recheckPending } = await import("./api");
+    await check("sahabah-women", "Zzqx Bbbb");
+    await check("sahabah-women", "Yyqx Cccc");
+    const listed = getQuestion("sahabah-women")!.answers[0];
+    db.raw.prepare("UPDATE archive_answers SET question_id = 'no-longer-asked' WHERE id = 1").run();
+    db.raw.prepare("UPDATE archive_answers SET input = ? WHERE id = 2").run(listed.text);
+    const v = fakeVerifier(verdict({}));
+    const checked: number[] = [];
+    for (let i = 0; i < 5; i++) {
+      now = new Date(now.getTime() + 60 * 60_000);
+      checked.push((await recheckPending(env(), deps(v))).checked);
+    }
+    expect(checked).toEqual([2, 1, 1, 0, 0]);
+    expect(v.calls).toBe(0);
+    expect(db.raw.prepare("SELECT status, alias_of, attempts FROM archive_answers ORDER BY id").all()).toEqual([
+      { status: "pending", alias_of: null, attempts: 3 },
+      { status: "alias", alias_of: listed.id, attempts: 0 },
+    ]);
+  });
+});
+
+describe("answers from live rooms", () => {
+  it("limits the new answers one address may add in an hour, and still answers from the archive", async () => {
+    const { roomCheck } = await import("./api");
+    const e = env({ ROOM_SUBMIT_PER_IP_HOURLY: "2" });
+    const v = deps(fakeVerifier(verdict({ verdict: "incorrect", reason: "No." })));
+    const ask = async (text: string, caller: string) => (await roomCheck(e, v, "sahabah-women", text, caller)).status;
+    expect(await ask("Zzqx Bbbb", "one")).toBe("rejected");
+    expect(await ask("Yyqx Cccc", "one")).toBe("rejected");
+    expect(await ask("Wwqx Dddd", "one")).toBe("pending");
+    expect(db.raw.prepare("SELECT COUNT(*) AS n FROM archive_answers").get()).toEqual({ n: 2 });
+    expect(await ask("Zzqx Bbbb", "one")).toBe("rejected"); // known: no new row
+    expect(await ask("Wwqx Dddd", "two")).toBe("rejected"); // someone else
+  });
+});
+
+describe("an accepted answer its question has listed since", () => {
+  it("is scored as the listed answer", async () => {
+    const question = getQuestion("quran-makki-surahs")!;
+    const listed = question.answers.at(-1)!;
+    await check(question.id, "Wxyzzy Qqqq", { deps: deps(fakeVerifier(verdict({ canonical: "Wxyzzy Qqqq", familiarity: 1 }))) });
+    db.raw.prepare("UPDATE archive_answers SET canonical = ?").run(listed.text);
+    expect((await check(question.id, "Wxyzzy Qqqq")).body).toMatchObject({ status: "listed", answerId: listed.id });
+  });
+});
+
+describe("counts of network addresses", () => {
+  it("are deleted once their hour or day is over, whoever is playing", async () => {
+    const { clearOldCounts } = await import("./api");
+    const add = db.raw.prepare("INSERT INTO rate_limits (bucket, count, expires_at) VALUES (?, 1, ?)");
+    add.run("over", now.getTime());
+    add.run("open", now.getTime() + 1);
+    await clearOldCounts(env(), now);
+    expect(db.raw.prepare("SELECT bucket FROM rate_limits").all()).toEqual([{ bucket: "open" }]);
+  });
+});
+
+describe("whether a live room exists", () => {
+  it("says so for its code, and no_room for any other", async () => {
+    const ROOMS = { idFromName: (n: string) => n, get: (n: string) => ({ fetch: async (r: Request) => new Response(null, { status: n === "ABCD" && r.url.endsWith("/exists") ? 200 : 404 }) }) };
+    const e = { ...env(), ROOMS } as any;
+    const ask = async (path: string) => handleApi(new Request(`https://site.test${path}`), e, deps(null));
+    expect((await ask("/api/rooms/abcd")).status).toBe(200);
+    const gone = await ask("/api/rooms/WXYZ");
+    expect([gone.status, ((await gone.json()) as any).error]).toEqual([404, "no_room"]);
+    expect((await ask("/api/rooms/ABCI")).status).toBe(404); // no I or O in codes
+  });
+});
+
+describe("an answer accepted under a listed name", () => {
+  it("scores the listed answer, not a second copy at the checker's level", async () => {
+    const question = getQuestion("quran-makki-surahs")!;
+    const listed = question.answers.at(-1)!;
+    const v = fakeVerifier(verdict({ canonical: listed.text, familiarity: 6 }));
+    const r = await check(question.id, "Wxyzzy Qqqq", { deps: deps(v) });
+    expect(r.body).toMatchObject({ status: "listed", answerId: listed.id });
+    expect((await check(question.id, "Wxyzzy Qqqq", { deps: deps(v) })).body).toMatchObject({ status: "listed", answerId: listed.id });
+    expect(v.calls).toBe(1);
   });
 });
 
@@ -490,6 +574,30 @@ describe("errors from players' browsers", () => {
 
 vi.setConfig({ testTimeout: 10_000 });
 
+describe("visitors and players", () => {
+  it("adds up visits, plays and players who come back, for the reviewers only", async () => {
+    const on = (day: string): Deps => ({ ...deps(), now: () => new Date(`${day}T12:00:00Z`) });
+    const count = (day: string, body: unknown) => call("POST", "/api/count", body, { deps: on(day) });
+    expect((await count("2026-12-20", { event: "visit", days: 1, first: true })).body).toEqual({ ok: true });
+    await count("2026-12-20", { event: "play", days: 1, first: true });
+    // An earlier player, first counted on their 4th day: past 2 and 3 days, not 7.
+    await count("2026-12-20", { event: "play", days: 4, first: true });
+    await count("2026-12-21", { event: "play", days: 2, first: false });
+    await count("2026-12-22", { event: "play", days: 3, first: false });
+    const { visitors } = (await call("GET", "/api/admin/stats", undefined, { token: ADMIN })).body;
+    expect(visitors.totals).toEqual({ since: "2026-12-20", visitors: 1, players: 2, days2: 2, days3: 2, days7: 0 });
+    expect(visitors.days).toEqual([
+      { day: "2026-12-22", visitors: 0, players: 1, returning: 1 },
+      { day: "2026-12-21", visitors: 0, players: 1, returning: 1 },
+      { day: "2026-12-20", visitors: 1, players: 2, returning: 1 },
+    ]);
+    for (const bad of [{ event: "x", days: 1, first: true }, { event: "play", days: 0, first: true }, { event: "play", days: 1 }]) {
+      expect((await count("2026-12-20", bad)).status).toBe(400);
+    }
+    expect((await call("GET", "/api/admin/stats")).status).toBe(401);
+  });
+});
+
 describe("the daily dive, by the server's clock", () => {
   const at = (iso: string): Deps => ({ ...deps(), now: () => new Date(iso) });
   it("serves today's dive and dives that have opened, never tomorrow's", async () => {
@@ -610,6 +718,7 @@ describe("friends' groups", () => {
   it("refuses bad input and limits how many groups one address makes", async () => {
     expect((await call("POST", "/api/groups", { name: " ", nickname: "A" })).status).toBe(400);
     expect((await call("GET", "/api/groups/NOPE")).status).toBe(404);
+    expect((await call("GET", "/api/groups/%zz")).status).toBe(404);
     // Markup in a nickname is not kept.
     const made = (await call("POST", "/api/groups", { name: "<b>Mine</b>", nickname: "<i>Me</i>" }, { ip: "192.0.2.9" })).body;
     expect(made.name).not.toMatch(/[<>]/);
