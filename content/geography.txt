@@ -2893,3 +2893,425 @@ Ismoil Somoni Peak | قمة إسماعيل السامي | Ismail Samani Peak
 Korab | كوراب
 Tirich Mir | تيريش مير
 Noshaq | نوشاق
+
+=== geography-morocco-algeria-tunisia
+prompt: Name a city, region, mosque or landmark in Morocco, Algeria or Tunisia
+ar: اذكر مدينة أو منطقة أو مسجدًا أو معلمًا في المغرب أو الجزائر أو تونس
+difficulty: medium
+source: Check in: Encyclopaedia Britannica, under each country; Encyclopaedia of Islam
+stopwords: the, city, of, mosque
+answers:
+level: 1
+Casablanca | الدار البيضاء
+Marrakesh | مراكش | Marrakech
+Algiers | الجزائر العاصمة
+Tunis | مدينة تونس
+Fez | فاس | Fes
+Rabat | الرباط
+level: 2
+Tangier | طنجة | Tangiers
+Agadir | أكادير
+Hassan II Mosque | مسجد الحسن الثاني
+Sahara | الصحراء الكبرى
+Atlas Mountains | جبال الأطلس | Atlas
+Oran | وهران
+Kairouan | القيروان
+Chefchaouen | شفشاون
+Constantine | قسنطينة
+Carthage | قرطاج
+Al-Qarawiyyin | جامع القرويين | Qarawiyyin
+Meknes | مكناس
+level: 3
+Koutoubia Mosque | جامع الكتبية | Kutubiyya; Koutoubia
+Jemaa el-Fnaa | جامع الفنا
+Essaouira | الصويرة | Mogador
+Tetouan | تطوان
+Hassan Tower | صومعة حسان
+Zaytuna Mosque | جامع الزيتونة | Zaytuna
+Great Mosque of Kairouan | جامع عقبة | Mosque of Uqbah
+Sousse | سوسة
+Sfax | صفاقس
+Djerba | جربة
+Hammamet | الحمامات
+Tlemcen | تلمسان
+Annaba | عنابة
+Oujda | وجدة
+Kasbah of Algiers | قصبة الجزائر | Casbah
+El Jem | الجم
+Rif | الريف
+Ouarzazate | ورزازات
+level: 4
+Bizerte | بنزرت
+Monastir | المنستير
+Mahdia | المهدية
+Nador | الناظور
+Sale | سلا
+Safi | آسفي
+El Jadida | الجديدة
+Larache | العرائش
+Setif | سطيف
+Batna | باتنة
+Biskra | بسكرة
+Ghardaia | غرداية
+Bejaia | بجاية
+Blida | البليدة
+Tamanrasset | تمنراست
+Gabes | قابس
+Tozeur | توزر
+Djamaa el Djazair | جامع الجزائر | Great Mosque of Algiers
+Mount Toubkal | جبل توبقال | Toubkal
+Laayoune | العيون
+Merzouga | مرزوكة
+Aït Benhaddou | آيت بن حدو | Ait Benhaddou
+level: 5
+Ksar el-Kebir | القصر الكبير
+Taza | تازة
+Errachidia | الرشيدية | Tafilalt
+Zagora | زاكورة
+Volubilis | وليلي | Walili
+Moulay Idriss | مولاي إدريس زرهون
+Tinmel | تينملل
+Timimoun | تيميمون
+Tizi Ouzou | تيزي وزو
+Mostaganem | مستغانم
+El Oued | الوادي
+Sidi Bel Abbes | سيدي بلعباس
+Ouargla | ورقلة
+Tassili n'Ajjer | طاسيلي ناجر | Tassili
+Gafsa | قفصة
+Le Kef | الكاف
+Nabeul | نابل
+Kerkennah | قرقنة
+Bou Inania | المدرسة البوعنانية | Bou Inania Madrasa
+Saadian Tombs | قبور السعديين
+Ketchaoua Mosque | جامع كتشاوة | Ketchaoua
+Matmata | مطماطة
+level: 6
+Sijilmasa | سجلماسة
+Aghmat | أغمات
+Qal'at Bani Hammad | قلعة بني حماد
+Taroudant | تارودانت
+Tataouine | تطاوين
+Asilah | أصيلة
+Tiaret | تيارت | Tahert
+
+=== geography-gulf-yemen
+prompt: Name a city, island, region or landmark in the UAE, Oman, Yemen, Qatar, Bahrain or Kuwait
+ar: اذكر مدينة أو جزيرة أو منطقة أو معلمًا في الإمارات أو عُمان أو اليمن أو قطر أو البحرين أو الكويت
+difficulty: easy
+source: Check in: Encyclopaedia Britannica, under each country; Yaqut al-Hamawi, Mu'jam al-Buldan
+stopwords: the, city, of
+answers:
+level: 1
+Dubai | دبي
+Abu Dhabi | أبو ظبي
+Doha | الدوحة
+Kuwait City | مدينة الكويت
+Muscat | مسقط
+Sana'a | صنعاء | Sanaa
+level: 2
+Burj Khalifa | برج خليفة
+Sheikh Zayed Mosque | مسجد الشيخ زايد | Sheikh Zayed Grand Mosque
+Sharjah | الشارقة
+Aden | عدن
+Manama | المنامة
+Salalah | صلالة
+Ajman | عجمان
+Ras al-Khaimah | رأس الخيمة
+Fujairah | الفجيرة
+Al Ain | العين
+Hadramawt | حضرموت
+Kuwait Towers | أبراج الكويت
+Palm Jumeirah | نخلة جميرا
+Burj Al Arab | برج العرب
+level: 3
+Ta'izz | تعز | Taiz
+Hudaydah | الحديدة | Hodeidah
+Marib | مأرب
+Socotra | سقطرى
+Nizwa | نزوى
+Sohar | صحار
+Sur | صور العمانية
+Tarim | تريم
+Umm al-Quwain | أم القيوين
+Sultan Qaboos Mosque | جامع السلطان قابوس
+Muharraq | المحرق
+Al Wakrah | الوكرة
+Al Khor | الخور
+Lusail | لوسيل
+Museum of Islamic Art | متحف الفن الإسلامي
+Louvre Abu Dhabi | اللوفر أبو ظبي
+Mocha | المخا
+Hawalli | حولي
+Jumeirah Mosque | مسجد جميرا
+level: 4
+Zabid | زبيد
+Shibam | شبام
+Ibb | إب
+Dhamar | ذمار
+Sa'dah | صعدة | Saada
+Dhofar | ظفار
+Musandam | مسندم
+Al-Mukalla | المكلا | Mukalla
+Failaka | فيلكا
+Bubiyan | بوبيان
+Riffa | الرفاع
+Al-Fateh Mosque | جامع الفاتح | Ahmed Al Fateh Mosque
+Ibri | عبري
+Al Rayyan | الريان
+Jebel Shams | جبل شمس
+Jebel Ali | جبل علي
+Al-Jahra | الجهراء | Jahra
+Hatta | حتا
+Yas Island | جزيرة ياس
+Great Mosque of Sana'a | الجامع الكبير بصنعاء
+Liwa | ليوا
+Bab al-Mandab | باب المندب | Bab el-Mandeb
+Masirah | مصيرة
+King Fahd Causeway | جسر الملك فهد
+level: 5
+Bahla | بهلاء | Bahla Fort
+Rustaq | الرستاق
+Mirbat | مرباط
+Khasab | خصب
+Al Zubarah | الزبارة | Zubarah
+Dukhan | دخان
+Ghumdan | قصر غمدان | Ghumdan Palace
+Say'un | سيئون | Seiyun
+Dar al-Hajar | دار الحجر
+Al-Janad | الجند
+Jibla | جبلة
+Queen Arwa Mosque | مسجد الملكة أروى
+Bidiyah Mosque | مسجد البدية | Al Badiyah Mosque
+Khor Fakkan | خورفكان
+Kalba | كلباء
+Qal'at al-Bahrain | قلعة البحرين | Bahrain Fort
+Sitra | سترة
+Perim | بريم
+Shabwah | شبوة
+Dibba | دبا
+Wahiba Sands | رمال وهيبة
+Al-Ahmadi | الأحمدي | Ahmadi
+Dam of Marib | سد مأرب
+level: 6
+Sirwah | صرواح
+Shihr | الشحر
+Baraqish | براقش
+Julfar | جلفار
+Samharam | سمهرم
+Al-Khamis Mosque | مسجد الخميس | Khamis Mosque
+Dilmun | دلمون
+Hawar | جزر حوار | Hawar Islands
+
+=== geography-central-asia
+prompt: Name a city, region or landmark in Uzbekistan, Kazakhstan, Tajikistan, Turkmenistan, Kyrgyzstan or Afghanistan
+ar: اذكر مدينة أو إقليمًا أو معلمًا في أوزبكستان أو كازاخستان أو طاجيكستان أو تركمانستان أو قيرغيزستان أو أفغانستان
+difficulty: hard
+source: Check in: W. Barthold, Turkestan down to the Mongol Invasion; Guy Le Strange, The Lands of the Eastern Caliphate; Encyclopaedia Britannica
+stopwords: the, city, of, mosque
+answers:
+level: 1
+Kabul | كابول
+Samarkand | سمرقند
+Bukhara | بخارى
+Tashkent | طشقند
+Kandahar | قندهار | Qandahar
+level: 2
+Herat | هراة
+Balkh | بلخ
+Astana | أستانا | Nur-Sultan
+Dushanbe | دوشنبه
+Ashgabat | عشق آباد
+Bishkek | بيشكيك
+Almaty | ألماتي
+Mazar-i-Sharif | مزار شريف
+Registan | ريكستان
+Hindu Kush | هندوكوش
+Fergana | فرغانة
+Aral Sea | بحر آرال
+Silk Road | طريق الحرير
+level: 3
+Jalalabad | جلال آباد
+Ghazni | غزنة
+Merv | مرو
+Khiva | خيوة
+Termez | ترمذ | Tirmidh
+Kunduz | قندوز
+Bamiyan | باميان
+Osh | أوش
+Khujand | خجند
+Andijan | أنديجان
+Namangan | نمنكان
+Amu Darya | جيحون | Oxus; Jayhun
+Syr Darya | سيحون | Jaxartes; Sayhun
+Khwarazm | خوارزم | Khorezm
+Pamir | البامير
+Tian Shan | تيان شان
+Panjshir | بنجشير
+Shymkent | شيمكنت
+Helmand | هلمند
+level: 4
+Shahrisabz | شهرسبز | Kesh
+Nasaf | نسف | Qarshi; Nakhshab
+Kokand | خوقند
+Turkistan | تركستان | Yasi
+Taraz | طراز | Talas
+Otrar | أترار | Farab
+Urgench | أوركنج | Gurganj
+Badakhshan | بدخشان
+Gur-e Amir | كور أمير
+Bibi Khanym Mosque | مسجد بيبي خانم
+Shah-i-Zinda | شاه زندة
+Kalyan Minaret | منارة كلان | Kalon Minaret
+Minaret of Jam | منارة جام
+Issyk-Kul | إيسيك كول
+Baikonur | بايكونور
+Paghman | بغمان
+Khost | خوست
+Kunar | كونر
+Nuristan | نورستان
+Farah | فراه
+Nukus | نوكوس
+Karakum | قراقوم
+Kyzylkum | قزل قوم
+level: 5
+Khatlon | ختلان | Khuttal
+Bost | بست | Lashkar Gah
+Nisa | نسا
+Sarakhs | سرخس
+Abiward | أبيورد
+Taloqan | طالقان
+Maymana | ميمنة
+Zaranj | زرنج
+Paktia | بكتيا
+Wakhan | وخان
+Uzgen | أوزكند | Ozgon
+Margilan | مرغينان | Marghinan
+Isfijab | إسبيجاب | Sayram
+Khoja Ahmad Yasawi Mausoleum | ضريح أحمد يسوي
+Samanid Mausoleum | ضريح السامانيين | Ismail Samani Mausoleum
+Ark of Bukhara | أرك بخارى
+Mir-i Arab Madrasah | مدرسة مير عرب | Mir-i Arab
+Aktau | أكتاو
+Turkmenbashi | تركمان باشي
+Mary | ماري
+Balasaghun | بلاساغون | Burana Tower
+Khartang | خرتنك | Tomb of Bukhari
+level: 6
+Shash | الشاش | Chach
+Panjakent | بنجيكث | Penjikent
+Kunya-Urgench | كنيا أوركنج
+Afrasiab | أفراسياب
+Istaravshan | أسروشنة | Ustrushana
+Kulob | كولاب
+Ghor | غور
+Paykend | بيكند
+
+=== geography-levant-iraq
+prompt: Name a city, castle, mosque or landmark in Jordan, Lebanon, Syria or Iraq
+ar: اذكر مدينة أو قلعة أو مسجدًا أو معلمًا في الأردن أو لبنان أو سوريا أو العراق
+difficulty: medium
+source: Check in: Guy Le Strange, Palestine under the Moslems and Baghdad during the Abbasid Caliphate; Encyclopaedia Britannica
+stopwords: the, city, of, mosque
+answers:
+level: 1
+Baghdad | بغداد
+Damascus | دمشق
+Beirut | بيروت
+Amman | عمان الأردن
+Petra | البتراء
+Aleppo | حلب
+level: 2
+Umayyad Mosque | الجامع الأموي
+Mosul | الموصل
+Basra | البصرة
+Kufa | الكوفة
+Karbala | كربلاء
+Najaf | النجف
+Homs | حمص
+Aqaba | العقبة
+Tigris | دجلة
+Euphrates | الفرات
+Dead Sea | البحر الميت
+Babylon | بابل
+Tripoli of Lebanon | طرابلس الشام | Tripoli
+Sidon | صيدا
+level: 3
+Hama | حماة
+Palmyra | تدمر
+Samarra | سامراء
+Fallujah | الفلوجة
+Kirkuk | كركوك
+Erbil | أربيل | Irbil
+Baalbek | بعلبك
+Tyre | صور
+Latakia | اللاذقية
+Dara'a | درعا | Daraa
+Irbid | إربد
+Zarqa | الزرقاء
+Wadi Rum | وادي رم
+Raqqa | الرقة
+Idlib | إدلب
+Citadel of Aleppo | قلعة حلب | Aleppo Citadel
+Krak des Chevaliers | قلعة الحصن
+Malwiya | الملوية | Spiral minaret of Samarra
+Jerash | جرش
+Byblos | جبيل | Jbeil
+level: 4
+Deir ez-Zor | دير الزور
+Tikrit | تكريت
+Ramadi | الرمادي | Anbar
+Bosra | بصرى | Busra al-Sham
+Karak | الكرك | Kerak
+Ajloun | عجلون | Ajlun Castle
+Ma'an | معان | Maan
+Salt | السلط
+Madaba | مادبا
+Mu'tah | مؤتة | Mutah
+Zahle | زحلة
+Sulaymaniyah | السليمانية
+Duhok | دهوك
+Nineveh | نينوى
+Ctesiphon | المدائن | Al-Madain; Taq Kisra
+Khalid ibn al-Walid Mosque | مسجد خالد بن الوليد
+Al-Nuri Mosque | جامع النوري
+Mount Qasioun | جبل قاسيون | Qasiyun
+Yarmouk | اليرموك
+Orontes | نهر العاصي
+Wasit | واسط
+Imam Abu Hanifa Mosque | جامع الإمام الأعظم | Azamiyyah
+Ghouta | الغوطة
+Cave of the Seven Sleepers | كهف الرقيم | Raqim
+level: 5
+Tartus | طرطوس
+Manbij | منبج
+Al-Hasakah | الحسكة | Hasakah
+Qamishli | القامشلي
+Masyaf | مصياف
+Qusayr 'Amra | قصر عمرة
+Shobak | الشوبك | Montreal
+Umm Qais | أم قيس
+Azraq | الأزرق
+Humaymah | الحميمة | Humayma
+Al-Qadisiyyah | القادسية | Qadisiyyah
+Nasiriyah | الناصرية
+Amarah | العمارة
+Al-Hillah | الحلة | Hillah
+Sinjar | سنجار
+Anjar | عنجر
+Beiteddine | بيت الدين
+Maarat al-Nu'man | معرة النعمان
+Al-Mustansiriyya | المدرسة المستنصرية | Mustansiriyyah
+Ukhaidir | قصر الأخيضر | Ukhaydir
+Tekkiye of Sulayman | التكية السليمانية
+Ur | أور
+Jazirah | الجزيرة الفراتية | Upper Mesopotamia
+level: 6
+Rusafa | الرصافة
+Anah | عانة
+Hit | هيت
+Udhruh | أذرح | Adhruh
+Dabiq | دابق
+Apamea | أفاميا
+Busayra | بصيرا
+Qasr al-Hayr al-Sharqi | قصر الحير الشرقي | Qasr al-Hayr

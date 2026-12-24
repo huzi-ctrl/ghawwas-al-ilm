@@ -2783,3 +2783,413 @@ Objectives Resolution | قرار الأهداف
 The adhan in Turkish | الأذان بالتركية
 D-8 | مجموعة الثماني الإسلامية | Developing Eight
 Sarekat Islam | ساريكات إسلام
+
+=== history-offices-titles
+prompt: Name an office, rank or title used in Muslim states
+ar: اذكر منصبًا أو رتبة أو لقبًا استُعمل في الدول الإسلامية
+difficulty: hard
+source: Check in: al-Qalqashandi, Subh al-A'sha; al-Mawardi, al-Ahkam al-Sultaniyyah; Encyclopaedia of Islam
+stopwords: al, the
+answers:
+level: 1
+Sultan | السلطان
+Caliph | الخليفة | Khalifah; Khalifa
+Amir | الأمير | Emir
+Imam | الإمام
+King | الملك | Malik
+Qadi | القاضي | Judge; Kazi
+level: 2
+Wazir | الوزير | Vizier
+Mufti | المفتي
+Shah | الشاه
+Pasha | باشا
+Amir al-Mu'minin | أمير المؤمنين | Commander of the faithful
+Shaykh al-Islam | شيخ الإسلام | Sheikh ul-Islam
+Khan | خان
+Bey | بك | Beg
+Janissary | الإنكشاري | Janissaries
+Governor | الوالي | Wali
+Nawab | نواب
+Muezzin | المؤذن | Muadhdhin
+Mujahid | المجاهد | Ghazi
+level: 3
+Hajib | الحاجب | Chamberlain
+Muhtasib | المحتسب | Market inspector
+Grand Vizier | الصدر الأعظم | Sadrazam
+Atabeg | أتابك
+Nizam | نظام
+Mirza | ميرزا
+Agha | آغا
+Begum | بيكم
+Valide Sultan | السلطانة الوالدة
+Sharif | الشريف | Sharif of Makkah
+Khedive | الخديوي
+Mamluk | المملوك
+Katib | الكاتب | Scribe; Secretary
+Qadi al-Qudat | قاضي القضاة | Chief judge
+Dey | الداي
+Hafiz | الحافظ
+Sayyid | السيد
+Khatib | الخطيب
+Mansa | منسا
+Padishah | بادشاه
+level: 4
+Sipahi | السباهي
+Beylerbey | بكلربكي
+Kadiasker | قاضي العسكر | Kazasker
+Mudarris | المدرس
+Naqib al-Ashraf | نقيب الأشراف | Naqib
+Defterdar | الدفتردار
+Kapudan Pasha | قبودان باشا
+Subahdar | صوبيدار | Subedar
+Sadr | الصدر
+Khaqan | خاقان
+Amir al-Umara' | أمير الأمراء
+Amir al-Hajj | أمير الحج
+Sahib al-Shurtah | صاحب الشرطة | Chief of police
+Sahib al-Barid | صاحب البريد | Postmaster
+Na'ib | النائب | Naib; Nawwab
+Reis | الريس | Rais; Captain
+Qa'id | القائد | Qaid; Commander
+Ustadh al-Dar | أستاذ الدار | Ustadar
+Mai | ماي
+Askia | أسكيا
+Shaykh of the tariqah | شيخ الطريقة | Shaykh
+Chief physician | رئيس الأطباء | Hekimbasi
+level: 5
+Dawadar | الدوادار
+Silahdar | السلحدار
+Amir Akhur | أمير آخور
+Ispahsalar | إسفهسلار
+Marzuban | مرزبان
+Na'ib al-Saltanah | نائب السلطنة | Viceroy
+Jashnigir | الجاشنكير | Food taster
+Nishanci | النشانجي
+Reis ul-Kuttab | رئيس الكتاب | Reisulkuttab
+Bakhshi | بخشي
+Zamindar | زميندار
+Mansabdar | منصبدار
+Jagirdar | جاكيردار
+Faujdar | فوجدار
+Kotwal | كوتوال
+Ghulam | الغلام
+Qizilbash | قزلباش
+Sahib al-Mazalim | صاحب المظالم | Judge of grievances
+Chelebi | جلبي
+Ra'is al-Ru'asa' | رئيس الرؤساء
+level: 6
+Muqta' | المقطع | Iqta holder
+Jamdar | الجمدار
+Tawashi | الطواشي
+Ra's Nawbah | رأس نوبة
+Subasi | صوباشي
+Wali al-'Ahd | ولي العهد | Crown prince; Heir
+
+=== history-maghrib-era
+prompt: Name a person, state, city or battle from the Muslim history of North Africa west of Egypt
+ar: اذكر شخصًا أو دولة أو مدينة أو معركة من تاريخ المغرب الإسلامي
+difficulty: hard
+source: Check in: Jamil Abun-Nasr, A History of the Maghrib in the Islamic Period; Ibn Khaldun, Kitab al-'Ibar
+stopwords: the, of, battle
+answers:
+level: 1
+Morocco | المغرب
+Algeria | الجزائر
+Tunisia | تونس
+Libya | ليبيا
+Omar Mukhtar | عمر المختار | Umar al-Mukhtar
+Tariq ibn Ziyad | طارق بن زياد
+level: 2
+Kairouan | القيروان | Qayrawan
+Fez | فاس | Fes
+Marrakesh | مراكش | Marrakech
+'Uqbah ibn Nafi' | عقبة بن نافع
+Ibn Khaldun | ابن خلدون
+Ibn Battuta | ابن بطوطة
+Al-Qarawiyyin | جامع القرويين | University of al-Qarawiyyin; Qarawiyyin
+Yusuf ibn Tashfin | يوسف بن تاشفين
+Almoravids | المرابطون | Murabitun
+Almohads | الموحدون | Muwahhidun
+Emir Abdelkader | الأمير عبد القادر | Abd al-Qadir al-Jazairi
+Fatimids | الفاطميون | Fatimid
+Berbers | البربر | Amazigh
+level: 3
+Musa ibn Nusayr | موسى بن نصير
+Fatima al-Fihri | فاطمة الفهرية | Fatimah al-Fihriyyah
+Idrisids | الأدارسة | Idrisid
+Aghlabids | الأغالبة | Aghlabid
+Idris I | إدريس الأول | Idris ibn Abdullah
+Sahnun | سحنون
+Tripoli | طرابلس
+Zaytuna | جامع الزيتونة | Zaytuna Mosque
+Ibn Tumart | ابن تومرت
+Abd al-Mu'min | عبد المؤمن بن علي
+Barbarossa | خير الدين بربروس | Khayr al-Din Barbarossa
+Marinids | المرينيون | Marinid
+Hafsids | الحفصيون | Hafsid
+Saadis | السعديون | Saadian
+Alawis | العلويون | Alaouite
+Three Kings | وادي المخازن | Wadi al-Makhazin; Alcazarquivir
+Ahmad al-Mansur | أحمد المنصور الذهبي
+Meknes | مكناس
+Tlemcen | تلمسان
+Rabat | الرباط
+Abd el-Krim | عبد الكريم الخطابي | Abd al-Karim al-Khattabi
+level: 4
+Zirids | الزيريون | Zirid
+Hammadids | الحماديون | Hammadid
+Rustamids | الرستميون | Rustamid
+Tahert | تاهرت
+Mawlay Isma'il | المولى إسماعيل | Moulay Ismail
+Ya'qub al-Mansur | يعقوب المنصور
+Mahdia | المهدية
+Al-Kahina | الكاهنة | Dihya
+Hassan ibn al-Nu'man | حسان بن النعمان
+Oruc Reis | عروج
+Ibn Badis | عبد الحميد بن باديس | Abd al-Hamid ibn Badis
+Sijilmasa | سجلماسة
+Bejaia | بجاية
+Zayyanids | الزيانيون | Zayyanid; Abd al-Wadids
+Husaynids of Tunis | الحسينيون
+Karamanlis | القرمانليون | Karamanli
+Sanusis | السنوسية | Sanusi
+Banu Hilal | بنو هلال
+Hassan Tower | صومعة حسان
+Ibn Yasin | عبد الله بن ياسين
+Idris II | إدريس الثاني
+Lalla Fatma N'Soumer | لالة فاطمة نسومر
+level: 5
+Kusaylah | كسيلة
+Zuhayr ibn Qays | زهير بن قيس البلوي
+Abu al-Muhajir Dinar | أبو المهاجر دينار
+Asad ibn al-Furat | أسد بن الفرات
+Yahya ibn Ibrahim | يحيى بن إبراهيم
+Zaynab al-Nafzawiyyah | زينب النفزاوية
+Abu al-Hasan al-Marini | أبو الحسن المريني
+Turgut Reis | درغوث | Dragut
+Bulukkin ibn Ziri | بلكين بن زيري | Buluggin
+Al-Mu'izz ibn Badis | المعز بن باديس
+Qal'at Bani Hammad | قلعة بني حماد
+Isly | إيسلي
+Anwal | أنوال | Annual
+Al-Mokrani revolt | ثورة المقراني | Mokrani
+Khayr al-Din al-Tunisi | خير الدين التونسي
+Abu Yazid | أبو يزيد مخلد بن كيداد
+Barghawata | برغواطة
+Sale | سلا
+Ahmad Bey | أحمد باي
+level: 6
+Midrarids | المدراريون | Banu Midrar
+Aghmat | أغمات
+Tinmel | تينملل
+Wattasids | الوطاسيون | Wattasid
+Barqah | برقة | Cyrenaica
+Abu Hammu Musa II | أبو حمو موسى الثاني
+Bu Himara | بو حمارة
+
+=== history-seljuk-safavid
+prompt: Name a person, state, place or battle from the history of Seljuk and Safavid lands
+ar: اذكر شخصًا أو دولة أو مكانًا أو معركة من تاريخ السلاجقة أو الصفويين
+difficulty: hard
+source: Check in: A. C. S. Peacock, The Great Seljuk Empire; Roger Savory, Iran under the Safavids; Ibn al-Athir, al-Kamil
+stopwords: the, of, battle, shah, sultan
+answers:
+level: 1
+Alp Arslan | ألب أرسلان
+Isfahan | أصفهان
+Rumi | جلال الدين الرومي | Jalal al-Din Rumi
+Al-Ghazali | الغزالي | Imam Ghazali
+Konya | قونية
+Baghdad | بغداد
+level: 2
+Nizam al-Mulk | نظام الملك
+Malik Shah | ملكشاه
+Manzikert | ملاذكرد
+Tughril Beg | طغرل بك | Tughril
+Shah Ismail | الشاه إسماعيل الصفوي | Ismail I
+Shah Abbas | الشاه عباس | Abbas I; Abbas the Great
+Chaldiran | جالديران
+Omar Khayyam | عمر الخيام
+Nishapur | نيسابور
+Tabriz | تبريز
+Sultanate of Rum | سلاجقة الروم | Seljuks of Rum
+Nizamiyyah | المدرسة النظامية | Nizamiyya
+level: 3
+Seljuk | سلجوق | Saljuq
+Chaghri Beg | جغري بك | Chaghri
+Sanjar | سنجر | Ahmad Sanjar
+Hasan-i Sabbah | حسن الصباح | Hasan al-Sabbah
+Alamut | ألموت
+Dandanqan | دندانقان
+Ghaznavids | الغزنويون | Ghaznavid
+Romanos Diogenes | رومانوس ديوجينيس | Romanos IV
+Kose Dag | كوسه داغ
+Myriokephalon | ميريوكيفالون
+Kilij Arslan | قلج أرسلان
+Tahmasp | طهماسب | Tahmasp I
+Qizilbash | قزلباش
+Qazvin | قزوين
+Naqsh-e Jahan | نقش جهان
+Ardabil | أردبيل
+Merv | مرو
+Zangids | الزنكيون | Zengids; Imad al-Din Zangi
+Kayqubad | علاء الدين كيقباد | Ala al-Din Kayqubad
+Al-Juwayni | الجويني | Imam al-Haramayn
+level: 4
+Suleiman ibn Qutalmish | سليمان بن قتلمش
+Berkyaruq | بركياروق
+Muhammad Tapar | محمد تابار
+Terken Khatun | تركان خاتون
+Artuqids | الأراتقة | Artuqid
+Danishmendids | الدانشمنديون | Danishmend
+Khwarazmshahs | خوارزمشاهية | Khwarazmians
+Qara Khitai | القراخطائيون
+Qatwan | قطوان
+Artuk Bey | أرتق بك
+Safi al-Din Ardabili | صفي الدين الأردبيلي
+Shah Safi | الشاه صفي
+Abbas II | عباس الثاني
+Sultan Husayn | الشاه سلطان حسين
+Nader Shah | نادر شاه
+Mahmud Hotak | محمود هوتك
+Al-Karaki | المحقق الكركي
+Mir Damad | ميرداماد
+Mulla Sadra | ملا صدرا
+Al-Majlisi | محمد باقر المجلسي | Allamah Majlisi
+Siyasatnama | سياست نامه
+Kaykhusraw | كيخسرو
+Mas'ud of Ghazna | مسعود الغزنوي
+level: 5
+Israil ibn Seljuk | إسرائيل بن سلجوق | Arslan Israil
+Tutush | تتش
+Ridwan of Aleppo | رضوان بن تتش
+Duqaq | دقاق
+Al-Kunduri | الكندري | Amid al-Mulk
+Qavurt | قاورد
+Muhammad Shaybani | محمد الشيباني | Shaybani Khan
+Haydar | حيدر الصفوي | Shaykh Haydar
+Junayd Safavi | جنيد الصفوي | Shaykh Junayd
+Allahverdi Khan | الله وردي خان
+Farahabad | فرح آباد
+Chehel Sotoun | جهل ستون
+Ali Qapu | عالي قابو
+Si-o-se-pol | سي وسه بل
+New Julfa | جلفا الجديدة
+Gulnabad | كلناباد
+Reza Abbasi | رضا عباسي
+Pervane | البرواناه | Muin al-Din Pervane
+Izz al-Din Kaykaus | عز الدين كيكاوس
+Mu'izzi | معزي
+Eldiguzids | الإلدكزيون
+level: 6
+Hormuz | هرمز | Capture of Hormuz
+Saltukids | السلتوقيون
+Mengujekids | المنكوجكيون
+Isma'il II | إسماعيل الثاني
+Muhammad Khodabanda | محمد خدابنده
+Gevher Nesibe | كوهر نسيبة
+
+=== history-southeast-asia
+prompt: Name a person, sultanate, place or organisation from the history of Islam in Southeast Asia or China
+ar: اذكر شخصًا أو سلطنة أو مكانًا أو منظمة من تاريخ الإسلام في جنوب شرق آسيا أو الصين
+difficulty: hard
+source: Check in: M. C. Ricklefs, A History of Modern Indonesia; Barbara Watson Andaya, A History of Malaysia; Donald Leslie, Islam in Traditional China
+stopwords: the, of, sultanate, sultan
+answers:
+level: 1
+Indonesia | إندونيسيا
+Malaysia | ماليزيا
+China | الصين
+Brunei | بروناي
+Aceh | آتشيه
+Java | جاوة
+level: 2
+Malacca | ملقا | Melaka
+Sumatra | سومطرة
+Zheng He | تشنغ خه | Cheng Ho
+Philippines | الفلبين
+Mindanao | مينداناو
+Johor | جوهر
+Sukarno | سوكارنو
+Traders | التجار | Merchants; Arab traders
+Xinjiang | شينجيانغ | East Turkestan
+Uyghurs | الأويغور | Uighurs
+Wali Songo | الأولياء التسعة | Nine saints
+Hui | الهوي | Hui Muslims
+Xi'an Mosque | مسجد شيآن | Great Mosque of Xian
+level: 3
+Pasai | باساي | Samudera Pasai
+Demak | ديماك
+Mataram | ماتارام
+Diponegoro | ديبونيغورو | Prince Diponegoro
+Sunan Kalijaga | سونان كاليجاغا
+Sunan Ampel | سونان أمبيل
+Sulu | سولو
+Patani | فطاني | Pattani
+Banten | بانتن
+Ternate | ترنات
+Nahdlatul Ulama | نهضة العلماء
+Muhammadiyah | المحمدية
+Java War | حرب جاوة
+Aceh War | حرب آتشيه
+Iskandar Muda | إسكندر مودا
+Parameswara | باراميسوارا | Iskandar Shah
+Tunku Abdul Rahman | تنكو عبد الرحمن
+Hassanal Bolkiah | حسن البلقية
+Quanzhou | تشوانتشو | Zaytun
+Guangzhou | قوانغتشو | Canton; Huaisheng Mosque
+level: 4
+Hang Tuah | هانغ تواه
+Sultan Agung | السلطان أغونغ
+Sultan Hasanuddin | السلطان حسن الدين
+Tidore | تيدور
+Makassar | ماكاسار | Gowa
+Kedah | قدح
+Perak | بيراق
+Kelantan | كلنتن
+Terengganu Stone | حجر ترغكانو | Batu Bersurat
+Cut Nyak Dhien | تجوت نياء ضين
+Teuku Umar | تيوكو عمر
+Ahmad Dahlan | أحمد دحلان
+Hasyim Asy'ari | هاشم أشعري
+Padri War | حرب بادري | Imam Bonjol
+Sultan Kudarat | السلطان قدرت
+Hamzah Fansuri | حمزة فنصوري
+Al-Raniri | نور الدين الرانيري
+Al-Sinkili | عبد الرؤوف السنكيلي | Abd al-Rauf
+Hamka | حمكا
+Ma Huan | ما هوان
+Kashgar | كاشغر
+Champa | تشامبا
+Rohingya | الروهينغا
+Arakan | أراكان | Rakhine
+Sarekat Islam | ساريكات إسلام
+level: 5
+Sunan Gunung Jati | سونان غونونغ جاتي
+Sunan Giri | سونان غيري
+Sunan Kudus | سونان قدس
+Maulana Malik Ibrahim | مولانا مالك إبراهيم
+Mansur Shah | منصور شاه
+Tun Perak | تون بيراق
+Raden Patah | رادين باتاه
+Sultan Trenggana | ترنغانا
+Sharif Kabungsuwan | شريف كابونغسوان
+Sharif ul-Hashim | شريف الهاشم
+Maguindanao | ماغينداناو
+Cirebon | تشيربون
+Du Wenxiu | دو ون شيو | Panthay Rebellion
+Yaqub Beg | يعقوب بك
+Liu Zhi | ليو تشي
+Ma Zhu | ما تشو
+Hu Dengzhou | هو دنغ تشو
+Ma Bufang | ما بوفانغ
+Ajall Shams al-Din | السيد الأجل شمس الدين | Sayyid Ajall
+Trunajaya | تروناجايا
+level: 6
+Fatimah bint Maymun | فاطمة بنت ميمون | Leran gravestone
+Malik al-Salih | الملك الصالح | First ruler of Pasai
+Peureulak | برلاك | Perlak
+Nahrasiyah | نهرسية
+Snouck Hurgronje | سنوك هورخرونيه
+Ahmad al-Fatani | أحمد الفطاني
+Dawud al-Fatani | داود الفطاني
