@@ -13,6 +13,10 @@
 - **Every bit of the Urdu is a draft written with AI assistance** and needs an Urdu-speaking reviewer: the
   interface (`src/i18n/ur.tsx`, `tipsUr.ts`) and the questions (`content/urdu/`, described in `content/README.md`).
   Notes and sources on right answers stay in English, as in Arabic mode.
+- **The meanings of the Arabic words were checked against dictionaries**: all 1,646 in the `arabic-*` questions, in two typed
+  Arabic-Urdu dictionaries, then Hans Wehr and Lisan al-'Arab for those not found there; Gulf pearling and dress words
+  online. The translated answers of the other questions were compared by program with these and two English-Urdu lists, and
+  the short ones that differed were read. 22 were corrected.
 - **The Urdu of the questions is its own file** (`questions.ur.json`, 450 KB compressed) and so are the two Urdu
   fonts (Noto Nastaliq Urdu for reading, Baloo Bhaijaan 2 for buttons and labels; both under the SIL Open Font
   Licence). Only players who choose Urdu fetch the questions and the Nastaliq font; the small label font (38 KB)
