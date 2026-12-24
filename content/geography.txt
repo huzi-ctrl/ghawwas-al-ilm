@@ -2481,3 +2481,415 @@ Bangka | بانكا | Bangka Belitung
 Banda Islands | جزر باندا
 Buton | بوتون
 Temburong | تمبورونغ
+
+=== geography-saudi-arabia
+prompt: Name a city, region, mosque or landmark in Saudi Arabia
+ar: اذكر مدينة أو منطقة أو مسجدًا أو معلمًا في المملكة العربية السعودية
+difficulty: easy
+source: Check in: Encyclopaedia Britannica, 'Saudi Arabia'; Hamad al-Jasir, al-Mu'jam al-Jughrafi
+stopwords: the, city, of, mount, mosque
+answers:
+level: 1
+Makkah | مكة | Mecca
+Madinah | المدينة | Medina
+Riyadh | الرياض
+Jeddah | جدة
+Ka'bah | الكعبة | Kaaba
+Prophet's Mosque | المسجد النبوي | Masjid al-Nabawi
+level: 2
+Masjid al-Haram | المسجد الحرام | Grand Mosque
+Arafat | عرفات | Arafah
+Mina | منى
+Muzdalifah | مزدلفة
+Uhud | جبل أحد | Mount Uhud
+Dammam | الدمام
+Ta'if | الطائف | Taif
+Tabuk | تبوك
+Hijaz | الحجاز
+Najd | نجد
+Quba | مسجد قباء | Masjid Quba
+Cave of Hira | غار حراء | Hira; Jabal al-Nur
+Clock Tower | برج الساعة | Abraj al-Bait
+level: 3
+Khobar | الخبر | Al-Khobar
+Yanbu | ينبع
+Abha | أبها
+Najran | نجران
+Jizan | جازان | Jazan
+Khaybar | خيبر
+Badr | بدر
+Al-Ula | العلا | AlUla
+Mada'in Salih | مدائن صالح | Al-Hijr; Hegra
+Ha'il | حائل | Hail
+Buraydah | بريدة
+Al-Baqi' | البقيع | Jannat al-Baqi
+Cave of Thawr | غار ثور | Thawr
+Masjid al-Qiblatayn | مسجد القبلتين | Qiblatayn
+Asir | عسير
+Neom | نيوم
+Al-Ahsa | الأحساء | Hofuf
+Empty Quarter | الربع الخالي | Rub al-Khali
+Diriyah | الدرعية
+level: 4
+Dhahran | الظهران
+Jubail | الجبيل
+Khamis Mushait | خميس مشيط
+Al-Bahah | الباحة | Baha
+Unayzah | عنيزة
+Qassim | القصيم | Al-Qassim
+Al-Kharj | الخرج
+Al-Jawf | الجوف
+Sakaka | سكاكا
+Ar'ar | عرعر | Arar
+Al-Qatif | القطيف | Qatif
+Tayma | تيماء
+Dumat al-Jandal | دومة الجندل
+Hudaybiyah | الحديبية
+Hunayn | حنين
+Masjid al-Khayf | مسجد الخيف | Khayf
+Masjid Nimrah | مسجد نمرة | Namirah
+Juhfah | الجحفة
+Dhu al-Hulayfah | ذو الحليفة | Abyar Ali
+Rabigh | رابغ
+Safa | الصفا | Marwah
+Nafud | النفود | An-Nafud; Nafud Desert
+Farasan | جزر فرسان | Farasan Islands
+level: 5
+Masmak | قصر المصمك | Masmak Fort
+Al-Majma'ah | المجمعة | Majmaah
+Al-Zulfi | الزلفي
+Shaqra | شقراء
+Wadi al-Dawasir | وادي الدواسر
+Bisha | بيشة
+Al-Qunfudhah | القنفذة
+Umluj | أملج
+Al-Wajh | الوجه
+Duba | ضباء
+Hafar al-Batin | حفر الباطن
+Tuwaiq | جبال طويق | Jabal Tuwaiq
+Jabal Sawda | جبل السودة | Al-Soudah
+Fadak | فدك | Al-Hait
+Masjid al-Ghamamah | مسجد الغمامة
+Masjid al-Jinn | مسجد الجن
+Tan'im | التنعيم | Masjid Aishah; Masjid al-Taneem
+Ji'ranah | الجعرانة | Jiranah
+Wadi Hanifah | وادي حنيفة
+Al-Dahna | الدهناء | Dahna
+level: 6
+Al-Fau | قرية الفاو | Qaryat al-Faw
+Jubbah | جبة
+Sharurah | شرورة
+Thadiq | ثادق
+Turaif | طريف
+Rijal Almaa | رجال ألمع
+Jabal Shammar | جبل شمر | Aja and Salma
+
+=== geography-india
+prompt: Name a city, state, monument or place in India linked with Muslim history or community
+ar: اذكر مدينة أو ولاية أو معلمًا في الهند له صلة بتاريخ المسلمين أو مجتمعهم
+difficulty: medium
+source: Check in: Catherine Asher, Architecture of Mughal India; Encyclopaedia Britannica, 'India'
+stopwords: the, city, of, mosque
+answers:
+level: 1
+Delhi | دلهي | New Delhi
+Taj Mahal | تاج محل
+Agra | آغرا
+Hyderabad | حيدر آباد
+Kashmir | كشمير
+Mumbai | مومباي | Bombay
+level: 2
+Lucknow | لكهنؤ
+Deoband | ديوبند | Darul Uloom Deoband
+Aligarh | عليكرة
+Red Fort | القلعة الحمراء | Lal Qila
+Jama Masjid | المسجد الجامع بدلهي | Jama Masjid Delhi
+Gujarat | كجرات
+Kerala | كيرالا
+Qutub Minar | قطب منار | Qutb Minar
+Kolkata | كلكتا | Calcutta
+Srinagar | سريناغر
+Bihar | بيهار
+Fatehpur Sikri | فتح بور سيكري
+Ajmer | أجمير | Ajmer Sharif
+Uttar Pradesh | أتر برديش | UP
+level: 3
+Ahmedabad | أحمد آباد
+Bhopal | بهوبال
+Surat | سورت
+Assam | آسام
+West Bengal | البنغال الغربية | Bengal
+Bareilly | بريلي
+Saharanpur | سهارنبور | Mazahir Uloom
+Charminar | شار منار
+Humayun's Tomb | ضريح همايون
+Agra Fort | حصن آغرا
+Mysore | ميسور
+Bijapur | بيجابور
+Golconda | غولكندة
+Aurangabad | أورنك آباد
+Malabar | مليبار
+Rampur | رامبور
+Bangalore | بنغالور | Bengaluru
+Nizamuddin | نظام الدين | Nizamuddin Dargah; Nizamuddin Markaz
+Azamgarh | أعظم كره
+level: 4
+Calicut | كاليكوت | Kozhikode
+Gulbarga | كلبركة
+Bidar | بيدر
+Panipat | باني بت
+Badaun | بدايون | Budaun
+Jaunpur | جونبور
+Allahabad | الله آباد | Prayagraj
+Kanpur | كانبور
+Patna | بتنا
+Meerut | ميروت
+Moradabad | مراد آباد
+Tonk | تونك
+Gol Gumbaz | غول غومباز
+Bibi Ka Maqbara | ضريح رابعة الدوراني
+Mecca Masjid | مكة مسجد
+Lakshadweep | لكشديب
+Srirangapatna | سرنغابتم | Seringapatam
+Cheraman Mosque | مسجد شيرمان | Cheraman Juma Masjid
+Malerkotla | ماليركوتلا
+Sirhind | سرهند
+Bara Imambara | بارا إمام بارا
+Nadwah | ندوة العلماء | Nadwatul Ulama
+Gangoh | كنكوه
+Hazratbal | مسجد حضرتبل | Hazratbal Shrine
+level: 5
+Thana Bhawan | تهانه بهون
+Nanauta | نانوتة
+Kandhla | كاندهلة
+Firangi Mahal | فرنكي محل
+Purana Qila | القلعة القديمة
+Tughlaqabad | تغلق آباد
+Hauz Khas | حوض خاص
+Moti Masjid | موتي مسجد
+Burhanpur | برهانبور
+Mandu | ماندو
+Ahmednagar | أحمد نكر
+Daulatabad | دولة آباد
+Murshidabad | مرشد آباد
+Sasaram | ساسارام | Tomb of Sher Shah
+Dabhel | دابهيل
+Kakori | كاكوري
+Bilgram | بلكرام
+Vellore | ويلور | Baqiyat Salihat
+Itimad-ud-Daulah | ضريح اعتماد الدولة | Baby Taj
+Sikandra | سكندرا | Akbar's Tomb
+Kayalpattinam | كايل بتنم
+level: 6
+Phulwari Sharif | بهلواري شريف
+Khuldabad | خلد آباد
+Khambhat | كنباية | Cambay
+Pandua | باندوا | Adina Mosque
+Rohilkhand | روهيلكهند
+Champaner | جامبانير
+Kodungallur | كدنغلور | Cranganore
+Amroha | أمروهة
+
+=== geography-iran
+prompt: Name a city, province, shrine or landmark in Iran
+ar: اذكر مدينة أو إقليمًا أو مزارًا أو معلمًا في إيران
+difficulty: medium
+source: Check in: Guy Le Strange, The Lands of the Eastern Caliphate; Encyclopaedia Iranica
+stopwords: the, city, of, mosque
+answers:
+level: 1
+Tehran | طهران
+Isfahan | أصفهان | Esfahan
+Shiraz | شيراز
+Mashhad | مشهد
+Qom | قم
+Tabriz | تبريز
+level: 2
+Persepolis | تخت جمشيد
+Hamadan | همدان
+Kerman | كرمان
+Yazd | يزد
+Ahvaz | الأهواز | Ahwaz
+Bandar Abbas | بندر عباس
+Khorasan | خراسان | Khurasan
+Caspian Sea | بحر قزوين
+Nishapur | نيسابور | Neyshabur
+Damavand | دماوند | Mount Damavand
+Persian Gulf | الخليج | Strait of Hormuz; Arabian Gulf
+Kurdistan | كردستان
+Tus | طوس
+level: 3
+Imam Reza Shrine | مرقد الإمام الرضا
+Naqsh-e Jahan | ميدان نقش جهان | Imam Square; Naqsh-e Jahan Square
+Shah Mosque | مسجد الشاه | Imam Mosque
+Sheikh Lotfollah Mosque | مسجد الشيخ لطف الله
+Rayy | الري | Ray; Rey
+Qazvin | قزوين
+Kermanshah | كرمانشاه
+Urmia | أرومية | Lake Urmia
+Zahedan | زاهدان
+Abadan | عبادان
+Rasht | رشت
+Ardabil | أردبيل
+Kashan | كاشان
+Khuzestan | خوزستان
+Balochistan | بلوشستان | Sistan and Baluchestan
+Azerbaijan | أذربيجان
+Kish | كيش | Kish Island
+Alamut | ألموت
+Arak | أراك
+level: 4
+Bushehr | بوشهر
+Gorgan | جرجان | Jurjan
+Zanjan | زنجان
+Khorramshahr | خرمشهر | Muhammarah
+Sanandaj | سنندج
+Bam | بم | Arg-e Bam
+Birjand | بيرجند
+Semnan | سمنان
+Shushtar | تستر | Tustar
+Susa | السوس | Shush
+Nahavand | نهاوند
+Jundishapur | جنديسابور | Gondishapur
+Bastam | بسطام
+Maragheh | مراغة
+Fars | فارس
+Gilan | جيلان
+Mazandaran | مازندران | Tabaristan
+Zagros | جبال زاغروس
+Elburz | جبال ألبرز | Alborz
+Qeshm | قشم
+Soltaniyeh | السلطانية
+Sabzevar | سبزوار | Bayhaq
+level: 5
+Khoy | خوي
+Pasargadae | باسارغاد
+Naqsh-e Rostam | نقش رستم
+Dezful | دزفول
+Damghan | دامغان
+Saveh | ساوة
+Borujerd | بروجرد
+Khorramabad | خرم آباد
+Sari | ساري
+Amol | آمل
+Lahijan | لاهيجان
+Na'in | نائين | Nain
+Chabahar | تشابهار
+Sirjan | سيرجان
+Istakhr | إصطخر
+Firuzabad | فيروز آباد
+Goharshad Mosque | مسجد جوهر شاد
+Vakil Mosque | مسجد وكيل
+Nasir al-Mulk Mosque | مسجد نصير الملك | Pink Mosque
+Karun | نهر كارون
+Khwaf | خواف
+Dasht-e Kavir | دشت كوير
+level: 6
+Kazerun | كازرون
+Quchan | قوتشان
+Torbat-e Jam | تربت جام
+Gonbad-e Qabus | كنبد قابوس
+Ramhormoz | رامهرمز
+Dasht-e Lut | دشت لوط
+Abarkuh | أبرقوه
+Siraf | سيراف
+
+=== geography-landscapes
+prompt: Name a desert, mountain, range, valley or volcano in a Muslim-majority land
+ar: اذكر صحراء أو جبلًا أو سلسلة جبال أو واديًا أو بركانًا في بلد أغلبيته مسلمة
+difficulty: medium
+source: Check in: Encyclopaedia Britannica, under each place; Yaqut al-Hamawi, Mu'jam al-Buldan
+stopwords: the, mount, mountains, mountain, desert, valley, jabal, of
+answers:
+level: 1
+Sahara | الصحراء الكبرى | Sahara Desert
+Mount Uhud | جبل أحد | Uhud
+Mount Sinai | جبل الطور | Jabal Musa; Tur; Sinai
+Mount Arafat | جبل الرحمة | Jabal al-Rahmah; Arafat
+K2 | كي تو
+Jabal al-Nur | جبل النور | Hira
+level: 2
+Atlas Mountains | جبال الأطلس | Atlas
+Himalayas | جبال الهيمالايا
+Mount Ararat | جبل أرارات | Ararat
+Empty Quarter | الربع الخالي | Rub al-Khali
+Arabian Desert | الصحراء العربية
+Hindu Kush | هندوكوش
+Karakoram | كاراكورام
+Krakatoa | كراكاتوا
+Nile Valley | وادي النيل
+Mount Judi | جبل الجودي | Judi
+Jabal Thawr | جبل ثور | Thawr
+Khyber Pass | ممر خيبر | Khyber
+level: 3
+Taurus Mountains | جبال طوروس | Taurus
+Zagros | جبال زاغروس
+Pamir | البامير | Pamirs
+Mount Kinabalu | جبل كينابالو | Kinabalu
+Hoggar | الهقار | Ahaggar
+Tibesti | تيبستي
+Mount Lebanon | جبل لبنان
+Beqaa | البقاع | Bekaa
+Wadi Rum | وادي رم
+Taklamakan | تكلمكان
+Karakum | قراقوم
+Kyzylkum | قزل قوم
+Mount Merapi | جبل ميرابي | Merapi
+Mount Damavand | جبل دماوند | Damavand
+Tian Shan | تيان شان
+Mount Toubkal | جبل توبقال | Toubkal
+Thar Desert | صحراء ثار | Thar; Cholistan
+Swat Valley | وادي سوات | Swat
+Nanga Parbat | نانغا باربات
+level: 4
+Nafud | النفود
+Dahna | الدهناء
+Hejaz Mountains | جبال الحجاز | Sarawat
+Asir Mountains | جبال عسير | Asir
+Jebel Shams | جبل شمس
+Jabal al-Akhdar | الجبل الأخضر | Green Mountain
+Wadi Hadramawt | وادي حضرموت | Hadramawt
+Libyan Desert | الصحراء الليبية
+Nubian Desert | الصحراء النوبية
+Jebel Marra | جبل مرة
+Mount Hermon | جبل الشيخ | Jabal al-Shaykh
+Mount Qasioun | جبل قاسيون | Qasiyun
+Rif | جبال الريف
+Aïr | جبال آير | Air
+Elburz | ألبرز | Alborz
+Mount Bromo | جبل برومو | Bromo
+Mount Tambora | تامبورا | Tambora
+Wadi Musa | وادي موسى
+Syrian Desert | بادية الشام
+Panjshir | بنجشير
+Fergana | فرغانة
+Sulaiman Mountains | جبال سليمان
+Mount Erciyes | جبل أرجييس
+level: 5
+Aures | الأوراس
+Mount Nebo | جبل نيبو
+Dasht-e Lut | دشت لوط | Lut Desert
+Dasht-e Kavir | دشت كوير
+Registan Desert | ريغستان
+Jebel Hafeet | جبل حفيت
+Jebel Jais | جبل جيس
+Jabal an-Nabi Shu'ayb | جبل النبي شعيب
+Tassili | طاسيلي | Tassili n'Ajjer
+White Desert | الصحراء البيضاء
+Danakil | الدناكل | Afar
+Jabal Radwa | جبل رضوى | Radwa
+Mount Rinjani | جبل رينجاني | Rinjani
+Mount Kerinci | جبل كيرينسي | Kerinci
+Sabalan | سبلان
+Hunza Valley | وادي هونزا | Hunza
+Wadi Araba | وادي عربة
+Great Eastern Erg | العرق الشرقي الكبير | Grand Erg Oriental
+Emi Koussi | إيمي كوسي
+Wahiba Sands | رمال وهيبة | Sharqiya Sands
+level: 6
+Djurdjura | جرجرة
+Jabal Aja | جبل أجا | Aja and Salma
+Ismoil Somoni Peak | قمة إسماعيل السامي | Ismail Samani Peak
+Korab | كوراب
+Tirich Mir | تيريش مير
+Noshaq | نوشاق

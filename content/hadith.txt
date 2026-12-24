@@ -2434,3 +2434,382 @@ Wednesday | يوم الأربعاء
 Tuesday | يوم الثلاثاء
 The night of the Mi'raj | ليلة أسري به | Miraj; Isra night
 Nayruz and Mihrajan | النيروز والمهرجان | Nayruz; Jahiliyyah festivals
+
+=== hadith-body
+prompt: Name a part of the body the Prophet ﷺ mentioned in a hadith
+ar: اذكر عضوًا من أعضاء الجسم ذكره النبي ﷺ في حديث
+difficulty: easy
+source: Check in: al-Nawawi, Riyad al-Salihin; al-Bukhari and Muslim (purification, prayer, manners)
+stopwords: the, a, your, of
+answers:
+level: 1
+Hand | اليد | Hands
+Heart | القلب | Hearts
+Tongue | اللسان
+Eye | العين | Eyes
+Face | الوجه
+Mouth | الفم
+Head | الرأس
+level: 2
+Foot | القدم | Feet
+Ear | الأذن | Ears
+Nose | الأنف
+Hair | الشعر
+Stomach | البطن | Belly
+Teeth | الأسنان | Tooth
+Finger | الإصبع | Fingers
+Beard | اللحية
+Leg | الرجل | Legs
+Knee | الركبة | Knees
+Blood | الدم
+Back | الظهر
+Neck | العنق
+level: 3
+Moustache | الشارب
+Nails | الأظفار | Fingernails; Nail
+Armpit | الإبط | Armpits
+Forehead | الجبهة
+Shoulder | المنكب | Shoulders; Shoulder to shoulder
+Heel | العقب | Heels; Ankles
+Elbow | المرفق | Elbows
+Chest | الصدر
+Arm | العضد | Arms
+Cheek | الخد | Cheeks
+Thigh | الفخذ
+Private parts | الفرج | Between the legs
+Skin | الجلد
+Bone | العظم | Bones
+Palm | الكف | Palms
+Thumb | الإبهام
+Index finger | السبابة | Forefinger; Pointing finger
+level: 4
+Joints | المفاصل | Joint; 360 joints; Sulama
+Tailbone | عجب الذنب | Coccyx
+Rib | الضلع | Ribs
+Wrist | الرسغ | Wrists
+Intestine | المعى | Intestines; Gut
+Eyebrow | الحاجب | Eyebrows
+Lips | الشفتان | Lip
+Throat | الحلق
+Forearm | الذراع | Forearms; Arm's length
+Backbone | الصلب | Spine
+Liver | الكبد | Every moist liver
+Molar teeth | النواجذ | Molars
+Lap | الحجر
+Little finger | الخنصر | Pinky
+Pubic hair | العانة
+Forelock | الناصية
+Womb | الرحم
+Brain | الدماغ
+Sweat | العرق
+Saliva | الريق | Spit
+level: 5
+Nostrils | المنخران | Nostril
+Jaw | اللحي | Between the jaws; Jaws
+Collarbone | الترقوة | Throat bones; Taraqi
+Toes | أصابع القدم | Toe; Between the toes
+Shin | الساق | Calf
+Waist | الخاصرة | Hips; Hip
+Back of the neck | القفا | Nape; Qafiyah
+Veins | مجرى الدم | Vein; Bloodstream
+Temples | الصدغ
+Grey hair | الشيب | White hair
+Fingertips | الأنامل | Fingertip
+Plaits | الضفائر | Braids
+Navel | السرة
+Foreskin | القلفة
+Birthmark between the shoulders | خاتم النبوة | Seal of prophethood
+level: 6
+Sole of the foot | أخمص القدم | Sole; Embers under the sole
+Clot in the heart | المضغة | Mudghah; Morsel of flesh
+Middle finger | الوسطى
+Eyelashes | أشفار العين | Eyelash
+Pupil of the eye | الحدقة | Pupil
+
+=== hadith-nature
+prompt: Name something from nature the Prophet ﷺ mentioned: sky, weather, land, plants or water
+ar: اذكر شيئًا من الطبيعة ذكره النبي ﷺ: من السماء أو الطقس أو الأرض أو النبات أو الماء
+difficulty: medium
+source: Check in: al-Bukhari, Kitab Bad' al-Khalq (book 59) and Kitab al-Istisqa' (book 15); al-Nawawi, Riyad al-Salihin
+stopwords: the, a, of
+answers:
+level: 1
+Sun | الشمس
+Moon | القمر | Full moon
+Rain | المطر
+Date palm | النخلة | Palm tree; Palm
+Water | الماء
+Mountain | الجبل | Mountains; Uhud
+Fire | النار
+level: 2
+Stars | النجوم | Star
+Sea | البحر | Ocean
+Wind | الريح | Winds
+River | النهر | Rivers
+Sky | السماء | Heavens
+Earth | الأرض | Land; Soil
+Stone | الحجر | Rock; Stones
+Tree | الشجرة | Trees
+Clouds | السحاب | Cloud
+Thunder | الرعد
+Sand | الرمل
+Dust | التراب | Dirt
+Olive | الزيتون | Olive tree
+Dates | التمر | Date
+level: 3
+Eclipse | الكسوف | Solar eclipse
+Dawn | الفجر
+Night | الليل
+Shade | الظل | Shadow
+Heat | الحر | Hot weather
+Cold | البرد
+Snow | الثلج
+Hail | البرد النازل | Hailstones
+Citron | الأترجة | Utrujjah
+Basil | الريحانة | Sweet basil; Rayhan
+Colocynth | الحنظلة | Bitter apple; Hanzalah
+Sidr | السدر | Lote tree
+Well | البئر | Wells
+Seed | الحبة | Seeds; Planting a seed
+Grape | العنب | Grapes; Vine
+Wheat | القمح
+Barley | الشعير
+Desert | الصحراء | Wilderness
+Lightning | البرق
+Black seed | الحبة السوداء | Nigella
+level: 4
+Foam of the sea | زبد البحر | Sea foam
+Drought | الجدب | Famine
+Flood | السيل | Torrent
+Fresh green plant | الخامة من الزرع | Tender plant; Soft plant
+Cedar | الأرزة | Cypress; Pine
+Mustard seed | حبة الخردل | Mustard
+Thorn | الشوكة | Thorns; Thorn branch
+Truffles | الكمأة | Truffle
+Aloeswood | العود الهندي | Oud; Costus
+Henna | الحناء
+Musk | المسك
+Cave | الغار
+Valley | الوادي | Valleys; Valley of gold
+Arak tree | الأراك | Siwak tree
+Sunset | غروب الشمس
+Sunrise | طلوع الشمس
+Grass | الكلأ | Pasture; Herbage
+Ember | الجمرة | Hot coal; Coal
+Palm shoot | الفسيلة | Sapling; Seedling
+level: 5
+Barren land | القيعان | Hard ground
+Earthquake | الزلازل | Earthquakes
+Horizon | الأفق | Star on the horizon
+Pleiades | الثريا | Thurayya
+Idhkhir | الإذخر | Lemongrass
+Acacia | السمرة | Samurah
+Gharqad | الغرقد | Boxthorn
+Senna | السنا
+Gold and silver mines | معادن | Metals
+Black lava field | الحرة | Harrah; Lava
+Mirage | السراب
+Cress | الثفاء
+Aloes | الصبر | Aloe
+Palm pith | الجمار | Heart of palm
+Meteor | الشهاب | Shooting star; Shooting stars
+Spring rain | الربيع | Spring; Spring growth
+Salt | الملح
+level: 6
+Zephyr | الصبا | East wind; Saba
+West wind | الدبور | Dabur
+Sa'dan thorns | شوك السعدان | Sadan
+Wars and saffron | الورس والزعفران | Saffron; Wars
+Halo of cloud | الغمامة | Ghamamah; Canopy of cloud
+
+=== hadith-people-condemned
+prompt: Name a kind of person the Prophet ﷺ warned, cursed, or said would face punishment
+ar: اذكر صنفًا من الناس حذّرهم النبي ﷺ أو لعنهم أو توعّدهم بالعقوبة
+difficulty: medium
+source: Check in: al-Dhahabi, al-Kaba'ir; al-Mundhiri, al-Targhib wa al-Tarhib
+stopwords: the, a, one, who, person, someone, people
+answers:
+level: 1
+Liar | الكاذب | Liars; Lying
+Murderer | القاتل | Killer
+Thief | السارق | Thieves
+Drinker of alcohol | شارب الخمر | Drunkard; Alcoholic
+Backbiter | المغتاب | Backbiting
+Arrogant person | المتكبر | Proud; Arrogant
+level: 2
+Undutiful to parents | العاق لوالديه | Disobeying parents; Disrespectful to parents
+Cheat | الغاش | Cheater; Cheating
+Hypocrite | المنافق | Hypocrites
+Dealer in usury | آكل الربا | Usury; Taking interest
+Tale-bearer | النمام | Gossip; Nammam
+Oppressor | الظالم | Tyrant; Unjust
+Adulterer | الزاني | Fornicator
+Show-off | المرائي | Showing off
+Bad neighbour | جار السوء | Harms the neighbour
+Miser | البخيل | Stingy; Miserly
+Breaker of family ties | قاطع الرحم | Cutting ties of kinship
+Betrayer of trust | الخائن | Traitor; Treacherous
+level: 3
+Witch or sorcerer | الساحر | Magician; Sorcerer
+Fortune-teller | الكاهن | Soothsayer; Kahin; Astrologer
+Briber | الراشي | Bribery; Bribe taker
+False witness | شاهد الزور | False testimony
+Abandoner of prayer | تارك الصلاة | Missing prayer
+Withholder of zakat | مانع الزكاة | Not paying zakat
+Two-faced person | ذو الوجهين | Two-faced
+Slanderer | القاذف | False accuser; Slander
+Devourer of orphans' wealth | آكل مال اليتيم | Eating orphan's property
+Imitator of the other sex | المتشبهون | Men imitating women; Women imitating men
+False swearer | الحالف كاذبا | False oath
+Curser | اللعان | One who curses; Foul-mouthed
+Reminder of his gifts | المنان | Mannan; Reminding of charity
+Image-maker | المصور | Picture maker; Musawwir
+Unjust judge | القاضي الجائر | Bad judge
+Hoarder | المحتكر | Muhtakir; Monopoly
+Eater of haram | آكل الحرام | Haram earnings
+level: 4
+Trailer of his garment | المسبل | Musbil; Trousers below ankles
+Wailing woman | النائحة | Wailing at funerals
+Tattooer | الواشمة | Tattoo; Tattooing
+Adder of false hair | الواصلة | Hair extensions; Wig
+Animal torturer | معذب الحيوان | Cruel to animals; Woman who starved a cat
+Land-grabber | غاصب الأرض | Land thief; Steals land
+Debtor who can pay | مماطل الغني | Delaying debts
+Spy on people | المتجسس | Eavesdropper; Peeping
+Deserter in battle | الفار من الزحف | Running from battle
+Inventor in religion | المبتدع | Bidah; Innovator
+Liar upon the Prophet ﷺ | الكاذب على النبي | Fabricator of hadith
+Rebel ruler | الإمام الجائر | Unjust ruler; Unjust leader
+Curser of the Companions | ساب الصحابة | Insults Companions
+Old adulterer | الشيخ الزاني
+Poor and arrogant man | العائل المستكبر | Poor but arrogant
+Withholder of wages | مانع أجر الأجير | Not paying workers
+Stealer from the spoils | الغال | Ghulul
+Passer in front of someone praying | المار بين يدي المصلي | Passing in front of prayer
+Careless with urine | من لا يستتر من بوله | Not careful with urine
+Precedes the imam | من يسابق الإمام | Races the imam; Moves before the imam
+level: 5
+Slave seller of a free man | بائع الحر | Sells a free person
+Plucker of eyebrows | النامصة | Eyebrow plucking
+Curser of his own parents | لاعن والديه | Curses parents
+Slaughterer for other than Allah | الذابح لغير الله
+Changer of landmarks | مغير منار الأرض | Moves boundary marks
+Hider of knowledge | كاتم العلم | Conceals knowledge
+Denier of his child | منكر ولده | Disowning a child
+Claimer of a false father | المنتسب لغير أبيه | False lineage
+Dayyuth | الديوث | Cuckold
+Exposes his own sins | المجاهر | Mujahir
+Teller of bedroom secrets | مفشي سر الزوجة | Reveals marital secrets
+Husband unjust between wives | الجائر بين زوجتيه | Unfair to wives
+Withholder of spare water | مانع فضل الماء | Refuses water
+User of gold and silver dishes | الشارب في آنية الذهب والفضة | Gold and silver vessels
+Loiterer who relieves himself on the road | المتخلي في طريق الناس | Urinates on the path
+Wife-tempter | من خبب امرأة على زوجها | Breaks up a marriage
+Bankrupt on Judgement Day | المفلس | Bankrupt
+Beggar with no need | السائل من غير حاجة | Begging without need
+Man wearing gold or silk | لابس الذهب والحرير | Men wearing silk
+level: 6
+Tax extortioner | صاحب المكس | Maks collector
+Muhallil | المحلل والمحلل له | Halala
+Teeth-filer | المتفلجة | Gap in the teeth
+Grave robber | النباش | Grave digger
+Hater of the Ansar | مبغض الأنصار | Hates the Ansar
+
+=== hadith-household
+prompt: Name an object of clothing, home or daily life that appears in hadith
+ar: اذكر لباسًا أو أداة أو متاعًا من متاع البيت والحياة اليومية ورد في الأحاديث
+difficulty: medium
+source: Check in: al-Bukhari, Kitab al-Libas (book 77); al-Tirmidhi, al-Shama'il
+stopwords: the, a, an, of
+answers:
+level: 1
+Siwak | السواك | Miswak; Toothstick
+Shoes | النعلان | Sandals; Sandal
+Ring | الخاتم | Silver ring
+Bed | الفراش | Mattress
+Lamp | السراج | Lamps; Light
+Perfume | الطيب | Attar
+Sword | السيف
+level: 2
+Turban | العمامة | Imamah
+Shirt | القميص | Qamis; Thobe
+Trousers | السراويل
+Cloak | الرداء | Rida
+Socks | الجورب | Leather socks; Khuff; Khuffayn
+Comb | المشط
+Mirror | المرآة
+Pillow | الوسادة | Cushion
+Blanket | اللحاف | Quilt
+Silk | الحرير
+Gold | الذهب | Gold ring
+Cup | القدح | Glass; Bowl; Drinking cup
+Plate | الصحفة | Dish
+Cooking pot | القدر | Pot
+Door | الباب | Doors
+Knife | السكين
+Mat | الحصير | Prayer mat; Straw mat
+level: 3
+Kohl | الكحل | Ithmid; Surma
+Waist-wrapper | الإزار | Izar; Loincloth
+Water-skin | القربة | Waterskin
+Curtain | الستر | Curtains; Curtain with pictures
+Tent | الخيمة
+Basket | المكتل | Baskets
+Bucket | الدلو | Pail
+Saddle | السرج | Saddles
+Rope | الحبل
+Needle | المخيط | Needles
+Hat | القلنسوة | Cap; Kufi; Topi
+Gloves | القفاز | Glove
+Face veil | النقاب | Niqab
+Headscarf | الخمار | Khimar
+Oven | التنور | Tannur
+Scales | الميزان | Scale
+Bag | الجراب | Pouch; Purse
+Staff | العصا | Stick
+Pen | القلم | Pens
+level: 4
+Burdah | البردة | Striped cloak; Burd
+Jubbah | الجبة | Gown
+Anklet | الخلخال | Anklets
+Necklace | القلادة | Aishah's necklace; Necklaces
+Earring | القرط | Earrings
+Bracelet | السوار | Bangles; Bracelets
+Pitcher | الإبريق | Jug; Ewer
+Basin | الطست | Washbasin; Washtub
+Spear | العنزة | Short spear; Sutrah
+Shield | الترس | Shields
+Leather mat | النطع | Table spread; Sufrah
+Hand-mill | الرحى | Millstone; Hand mill
+Bell | الجرس | Bells
+Chair | الكرسي
+Dice | النرد | Backgammon; Nard
+Camel litter | الهودج | Howdah
+Drinking trough | الحوض
+Whip | السوط
+Armour | الدرع | Coat of mail
+level: 5
+Fur or hides | الجلد المدبوغ | Tanned hide; Hides
+Khamisah | الخميصة | Khamisah of Abu Jahm; Patterned cloak
+Bellows | الكير | Blacksmith's bellows
+Tray | الخوان | Dining table
+Amulet | التميمة | Taweez; Amulets
+Bow | القوس | Bows
+Duff | الدف | Drum; Tambourine
+Anbijaniyyah | الأنبجانية
+Hullah | الحلة | Suit; Red suit
+Burnous | البرنس | Hooded cloak
+Reins | الزمام | Bridle; Halter
+Nose ring | الخزامة
+Dried gourd | الدباء | Gourd vessels
+Sa' measure | الصاع | Sa; Mudd
+Toothpick | الخلال | Khilal
+Palm-fibre stuffing | الليف | Palm fibre
+Hasir wall screen | الحجرة من الحصير | Partition
+level: 6
+Hantam jar | الحنتم | Green jar; Hantam
+Muzaffat | المزفت | Tarred jar; Pitch jar
+Mishrabah | المشربة | Upper room
+Qatifah | القطيفة | Velvet cloak
+Mirt | المرط | Woollen wrapper
+Sabtiyyah sandals | النعال السبتية | Hairless leather sandals
