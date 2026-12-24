@@ -815,7 +815,7 @@ test("the note and the source of a right answer are in Urdu, in the dive and in 
   const notes: string[] = [];
   for (let i = 0; i < 7; i++) {
     const question = await currentUrduQuestion(page);
-    const answer = question.answers.find((a) => (question.id === "arabic-nature" ? a.text === "Shams" : a.note && !a.from && URDU[question.id].notes?.[a.id])) ?? answerOfLevel(question, 1);
+    const answer = question.answers.find((a) => (question.id === "arabic-nature" ? a.text === "Shams" : a.note && !a.from && URDU[question.id].notes?.[a.id]))!;
     const note = URDU[question.id].notes?.[answer.id];
     await openAnswers(page);
     await submitUrdu(page, answer.text);
