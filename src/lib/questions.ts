@@ -19,6 +19,7 @@ export interface Category {
   id: CategoryId;
   name: string;
   nameAr: string;
+  nameUr: string;
 }
 
 export interface Answer {
@@ -44,6 +45,9 @@ export interface Answer {
   from?: string;
   /** Set for answers added from the answer archive rather than the curated list. */
   archive?: ArchiveInfo;
+  /** The answer in Urdu and its other Urdu forms (content/urdu/), once addUrdu has added them. */
+  textUr?: string | null;
+  aliasesUr?: string[];
 }
 
 /** How an answer outside the curated list came to be accepted. */
@@ -55,6 +59,8 @@ export interface ArchiveInfo {
   reason: string | null;
   /** The same in Arabic, when the checker gave it. */
   reasonAr?: string | null;
+  /** The same in Urdu, when the checker gave it. */
+  reasonUr?: string | null;
 }
 
 /** A plausible answer that is not accepted, with the reason shown to the player. */
@@ -64,6 +70,10 @@ export interface NearMiss {
   note: string;
   /** Qualifying words that turn an accepted answer into this near miss ("eating *forgetfully*"). */
   keywords?: string[][];
+  /** The near miss in Urdu, its other Urdu forms, and the note in Urdu, once addUrdu has added them. */
+  textUr?: string | null;
+  aliasesUr?: string[];
+  noteUr?: string | null;
 }
 
 export type ContentStatus = "draft" | "reviewed" | "published";
@@ -85,6 +95,9 @@ export interface Question {
   nearMisses: NearMiss[];
   /** No longer asked, but kept so results of earlier dives still show. */
   retired?: boolean;
+  /** The question in Urdu, and words ignored in an Urdu answer to it, once addUrdu has added them. */
+  promptUr?: string | null;
+  stopwordsUr?: string[];
 }
 
 export interface QuestionBank {

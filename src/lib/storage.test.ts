@@ -116,6 +116,8 @@ describe("daily progress and settings", () => {
     expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
     saveSettings({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
     expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
+    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ur", easy: false });
+    expect(loadSettings().language).toBe("ur");
     localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud", language: "fr" }));
     expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
     // Settings saved before the language choice existed load with no language chosen yet.
@@ -158,9 +160,13 @@ describe("answers awaiting review and backups", () => {
 });
 
 describe("the checker's reason in a saved round", () => {
-  it("keeps its Arabic wording through a reload", () => {
-    const check = { verdict: "ai_rejected", reason: "No.", reasonAr: "لا.", sources: [], ref: null };
+  it("keeps its Arabic and Urdu wording through a reload", () => {
+    const check = { verdict: "ai_rejected", reason: "No.", reasonAr: "لا.", reasonUr: "نہیں۔", sources: [], ref: null };
     const round = { questionId: "q", input: "a", outcome: "rejected", points: 0, check };
     expect(savedRound(JSON.parse(JSON.stringify(round)))?.check).toEqual(check);
+  });
+  it("keeps the Urdu name of an answer the checker accepted", () => {
+    const round = { questionId: "q", input: "a", outcome: "accepted", points: 25, grade: "alim", answerId: "arc-1", answerText: "Ostrich", answerTextUr: "شتر مرغ" };
+    expect(savedRound(JSON.parse(JSON.stringify(round)))).toMatchObject({ answerText: "Ostrich", answerTextUr: "شتر مرغ" });
   });
 });

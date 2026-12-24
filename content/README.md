@@ -15,6 +15,7 @@ week, take main's schedule file and run it again before merging.
 
 - `meta.json`: bank version, review notice and the categories.
 - `<category>.txt`: the questions of one category.
+- `urdu/<category>.txt`: the Urdu of those questions (see "Urdu" below).
 - `retired.json`: questions no longer asked. They stay in the data so the results of dives
   that used them can still be shown.
 
@@ -97,6 +98,35 @@ rules it out (with a reason) or, if it cannot decide, keeps it awaiting review. 
 marked as automatic until a reviewer confirms or overturns them on the review page (`/review/`).
 Reviewed answers can be exported there and added to these files with
 `npm run review:merge -- <exported file>`.
+
+## Urdu
+
+`urdu/<category>.txt` holds the Urdu for the questions in `<category>.txt`, which players who chose
+Urdu see. `npm run bank` turns it into `src/data/questions.ur.json`.
+
+```
+=== quran-animals                  the question's id
+prompt: قرآن میں ذکر کیے گئے کسی جانور کا نام بتائیں
+stopwords: جانور                    words ignored when matching, as in the main file
+answers:
+bee | شہد کی مکھی | مدھ مکھی          answer id | the Urdu shown | other Urdu forms; …
+near:
+Cat | بلی | بلی کا ذکر حدیث میں ہے، قرآن میں نہیں۔
+                                   the near miss's English text | its Urdu; … | the note in Urdu
+```
+
+- An **answer id** is its English text in lower-case letters and hyphens (`Surat al-Fil` → `surat-al-fil`), or
+  the `@id` in the main file. An answer that an `include:` line borrows takes its Urdu from its own question.
+- **Write what an Urdu speaker would say.** People, books and Islamic terms keep their usual Urdu names;
+  other answers are translated. Verses, du'as and adhkar stay in Arabic. For a question about Arabic words, give
+  the word with its meaning in brackets: `شمس (سورج)`. What is in brackets is shown, not matched.
+- **Leave out what the game already accepts**: titles and blessings (حضرت، رضی اللہ عنہ، علیہ السلام), کا/کی/کے, plural
+  endings, a closing کرنا or دینا, Arabic keyboard letters (ك ي ة) and missing marks. Prophets are written `حضرت موسیٰؑ`
+  and Companions `عمر بن خطابؓ`.
+- **One Urdu name, one answer.** A form that is already another answer's name is left out, and a unit test fails if
+  an Urdu name counts for the wrong answer.
+- **Missing Urdu never fails the check.** `npm run bank` lists what has none; the game shows its English and Arabic.
+- **For a reviewer**, `npm run review:export` puts the Urdu beside the English and Arabic in one spreadsheet.
 
 Everything here is a draft written with AI assistance. Nothing is marked verified: a
 qualified reviewer must check every question, answer, rarity and source before release.

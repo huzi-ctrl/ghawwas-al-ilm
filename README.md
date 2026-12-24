@@ -8,6 +8,7 @@ the deeper the diver sinks. Where the dive ends decides the one pearl you bring 
 - A **daily dive**, numbered, the same seven questions for everyone that day, played once.
 - **Practice dives**, as many as you like, from all 211 questions or from one subject.
 - **Challenge links**: send a friend a link to dive the same questions and try to beat your score.
+- In **English, Arabic or Urdu**; answers count in any of them.
 - Original retro pixel art: the dhow, the diver, six stages of the sea, real Gulf pearl grades.
 
 Putting it online: **[DEPLOYMENT.md](DEPLOYMENT.md)**. Writing questions: **[content/README.md](content/README.md)**.
@@ -18,7 +19,7 @@ Putting it online: **[DEPLOYMENT.md](DEPLOYMENT.md)**. Writing questions: **[con
 
 1. **Aboard the dhow.** The dive opens at the surface; the diver goes over the side.
 2. **Underwater, a question.** 3 seconds to read it, then 25 seconds of breath. Type one answer
-   (English, transliteration or Arabic script), or skip.
+   (English, transliteration, Arabic or Urdu), or skip.
 3. **The answer is judged.** On the list: accepted at once. Not on the list: on the website it goes
    to the answer checker; it is never marked wrong only for being missing (see below).
 4. **Its grade, its points, the descent.** The diver sinks by the answer's points, past real depth

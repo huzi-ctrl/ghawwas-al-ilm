@@ -91,6 +91,8 @@ export interface CheckInfo {
   reason: string | null;
   /** The same in Arabic, for players who chose Arabic (the checker's own; null when it gave none). */
   reasonAr?: string | null;
+  /** The same in Urdu, for players who chose Urdu. */
+  reasonUr?: string | null;
   sources: { title: string; url: string }[];
   /** The archive's id for the answer, used to look up a later review. */
   ref: string | null;
@@ -102,8 +104,9 @@ export interface RoundResult {
   input: string | null;
   outcome: Outcome;
   answerId: string | null;
-  /** The accepted answer's name when it came from the answer archive rather than the curated list. */
+  /** The accepted answer's name when it came from the answer archive rather than the curated list, and its Urdu name if it has one. */
   answerText?: string | null;
+  answerTextUr?: string | null;
   grade: GradeId | null;
   points: number;
   method: MatchMethod | "archive" | null;
@@ -124,22 +127,29 @@ export interface Checking {
 export interface Notice {
   input: string;
   reason: string | null;
-  /** The reason in Arabic, when the checker gave one. */
+  /** The reason in Arabic and in Urdu, when there is one. */
   reasonAr?: string | null;
-  /** The reason is a near miss's note from the question files (written in English only). */
+  reasonUr?: string | null;
+  /** The reason is a near miss's note from the question files (written in English, with an Urdu version). */
   nearMiss?: boolean;
   /** A listed answer the input is probably a misspelling of: "Did you mean …?" */
-  suggestion?: { answerId: string; text: string } | null;
+  suggestion?: { answerId: string; text: string; textUr?: string | null } | null;
   /** The answer was wrong (a known near miss, or the checker rejected it): try another. */
   wrong?: boolean;
   /** Several books share this name: each with its author, so the player can say which. */
   ambiguous?: string[];
+  ambiguousUr?: string[];
 }
 
 /** "Al-Asl (Muhammad ibn al-Hasan al-Shaybani)": the title with the author from its note. */
 export function bookLabel(answer: { text: string; note?: string | null }): string {
   const author = /^By ([^(,]+)/.exec(answer.note ?? "")?.[1]?.trim();
   return author ? `${answer.text} (${author})` : answer.text;
+}
+
+/** The same in Urdu, where the name of a book that shares its title already gives the author (content/urdu/books.txt). */
+export function bookLabelUr(answer: { text: string; textUr?: string | null; note?: string | null }): string {
+  return answer.textUr ?? bookLabel(answer);
 }
 
 /** The latest wrong answer to the current question, shown if the breath runs out after it. */
@@ -257,6 +267,11 @@ function emptyResult(question: Question, outcome: Outcome, input: string | null 
   };
 }
 
+/** An archive answer's name, kept with the result: it is not on the question's own list to look up later. */
+function archiveName(answer: Answer): Pick<RoundResult, "answerText" | "answerTextUr"> {
+  return answer.archive ? { answerText: answer.text, ...(answer.textUr ? { answerTextUr: answer.textUr } : {}) } : { answerText: undefined };
+}
+
 const AWAITING_REVIEW: CheckInfo = { verdict: "pending", reason: null, sources: [], ref: null };
 
 /** Breath ran out: the answer awaiting review if there is one, otherwise no answer. */
@@ -325,13 +340,19 @@ function releaseBreath(state: GameState, now: number): GameState {
   return { ...state, phaseEndsAt: state.phaseEndsAt - (state.heldUntil - now), heldUntil: null, now };
 }
 
+/** Why an answer was not accepted: in English, and in Arabic and Urdu where there is one. */
+type Reason = Pick<CheckInfo, "reason" | "reasonAr" | "reasonUr">;
+
+/** The Arabic and Urdu of a reason, leaving out what is not there. */
+const translations = ({ reasonAr, reasonUr }: Reason) => ({ ...(reasonAr ? { reasonAr } : {}), ...(reasonUr ? { reasonUr } : {}) });
+
 /** A wrong answer: try again while breath and tries remain, otherwise the question ends with it. */
-function wrongTry(state: GameState, question: Question, wrong: WrongTry, reason: string | null, elapsedMs: number, now: number, reasonAr: string | null = null): GameState {
+function wrongTry(state: GameState, question: Question, wrong: WrongTry, why: Reason, elapsedMs: number, now: number): GameState {
   const unlistedTries = (state.unlistedTries ?? 0) + 1;
   if (unlistedTries >= MAX_UNLISTED_TRIES) {
     return finishRound(state, { ...emptyResult(question, "rejected", wrong.input, elapsedMs), nearMiss: wrong.nearMiss ?? null, check: wrong.check }, now);
   }
-  return holdBreath({ ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason, ...(reasonAr ? { reasonAr } : {}), ...(wrong.nearMiss ? { nearMiss: true } : {}), wrong: true } }, now);
+  return holdBreath({ ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason: why.reason, ...translations(why), ...(wrong.nearMiss ? { nearMiss: true } : {}), wrong: true } }, now);
 }
 
 /** The question ends with this answer kept for review: the last unlisted try it takes. */
@@ -411,12 +432,19 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           {
             ...emptyResult(question, "accepted", input, elapsedMs),
             answerId: verdict.answer.id,
-            answerText: verdict.answer.archive ? verdict.answer.text : undefined,
+            ...archiveName(verdict.answer),
             grade: verdict.grade,
             points: verdict.points,
             method: verdict.answer.archive ? "archive" : verdict.method,
             check: verdict.answer.archive
-              ? { verdict: verdict.answer.archive.status, reason: verdict.answer.archive.reason, reasonAr: verdict.answer.archive.reasonAr ?? null, sources: verdict.answer.archive.sources, ref: null }
+              ? {
+                  verdict: verdict.answer.archive.status,
+                  reason: verdict.answer.archive.reason,
+                  reasonAr: verdict.answer.archive.reasonAr ?? null,
+                  reasonUr: verdict.answer.archive.reasonUr ?? null,
+                  sources: verdict.answer.archive.sources,
+                  ref: null,
+                }
               : undefined,
           },
           now
@@ -424,10 +452,12 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       }
       if (verdict.status === "ambiguous") {
         // Not a wrong answer: no try is used, and the player is asked to say which book.
-        return { ...state, now, draft: input, notice: { input, reason: null, ambiguous: verdict.answers.map(bookLabel) } };
+        const books = { ambiguous: verdict.answers.map(bookLabel), ambiguousUr: verdict.answers.map(bookLabelUr) };
+        return { ...state, now, draft: input, notice: { input, reason: null, ...books } };
       }
       if (verdict.nearMiss) {
-        return wrongTry(state, question, { input, nearMiss: verdict.nearMiss }, verdict.nearMiss.note, elapsedMs, now);
+        const { note, noteUr } = verdict.nearMiss;
+        return wrongTry(state, question, { input, nearMiss: verdict.nearMiss }, { reason: note, reasonUr: noteUr }, elapsedMs, now);
       }
       // Not on the list and not a known near miss. If it looks like a misspelling of one
       // listed answer, ask first; the breath keeps running while the player decides.
@@ -437,7 +467,11 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           ...state,
           now,
           pendingInput: input,
-          notice: { input, reason: null, suggestion: { answerId: suggestion.id, text: suggestion.text } },
+          notice: {
+            input,
+            reason: null,
+            suggestion: { answerId: suggestion.id, text: suggestion.text, ...(suggestion.textUr ? { textUr: suggestion.textUr } : {}) },
+          },
         };
       }
       // Otherwise check it, or keep it for review. Only so many unlisted answers per question.
@@ -470,7 +504,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           {
             ...emptyResult(question, "accepted", input, elapsedMs),
             answerId: result.answer.id,
-            answerText: result.answer.archive ? result.answer.text : undefined,
+            ...archiveName(result.answer),
             grade: rarity.grade,
             points: rarity.points,
             method: result.answer.archive ? "archive" : "spelling",
@@ -499,10 +533,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           { ...state, phase: "answering", phaseEndsAt: now + remainingMs, checking: null, unlistedTries: Math.max(0, (state.unlistedTries ?? 0) - 1) },
           question,
           { input, check: result.check },
-          result.check.reason,
+          result.check,
           elapsedMs,
-          now,
-          result.check.reasonAr ?? null
+          now
         );
       }
       // Could not decide: back to answering with the breath that was left, unless that was the
@@ -518,7 +551,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           now,
           checking: null,
           pendingInput: input,
-          notice: { input, reason: result.check.reason, ...(result.check.reasonAr ? { reasonAr: result.check.reasonAr } : {}) },
+          notice: { input, reason: result.check.reason, ...translations(result.check) },
         },
         now
       );

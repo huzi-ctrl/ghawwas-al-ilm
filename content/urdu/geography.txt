@@ -1,0 +1,2933 @@
+# The Urdu for the questions in ../geography.txt. See "Urdu" in ../README.md for the format.
+# answer-id | Urdu shown to players | other Urdu forms that count ; ...
+
+
+=== geography-quran-places
+prompt: زمین کی کسی ایسی جگہ کا نام بتائیں جس کا نام قرآن میں آیا ہے
+stopwords: کوہ, جبل, شہر, وادی
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+madinah | مدینہ | مدینہ منورہ; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+the-kabah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+egypt-misr | مصر
+al-masjid-al-aqsa | مسجد اقصیٰ | اقصیٰ
+al-masjid-al-haram | مسجد حرام | حرام
+badr | بدر | غزوہ بدر; جنگ بدر
+hunayn | حنین
+babylon-babil | بابل
+mount-sinai | کوہ طور | طور سینا; سینا; طور
+arafat | عرفات | جبل رحمت
+al-safa | صفا
+al-marwah | مروہ
+saba-sheba | سبا
+bakkah | بکہ
+yathrib | یثرب
+madyan | مدین
+the-holy-land | ارض مقدس | مقدس سرزمین
+iram | ارم | ستونوں والا ارم
+al-ahqaf | احقاف
+al-hijr | حجر | مدائن صالح
+mount-judi | کوہ جودی | جودی
+valley-of-the-ants | چیونٹیوں کی وادی | وادی نمل
+the-cave | غار | کہف; اصحاب کہف کا غار
+maqam-ibrahim | مقام ابراہیم
+al-mashar-al-haram | مشعر حرام | مشعر
+tuwa | طویٰ | وادی طویٰ
+majma-al-bahrayn | مجمع البحرین | دو دریاؤں کے ملنے کی جگہ
+al-rass | رس
+al-aykah | ایکہ | لکڑی
+the-overturned-cities | الٹائی گئی بستیاں | مؤتفکہ
+near:
+Jerusalem | یروشلم; بیت المقدس; القدس | براہِ راست نام نہیں؛ قرآن میں مسجدِ اقصیٰ (17:1) اور مقدس سرزمین (5:21) کا ذکر ہے۔
+Muzdalifah | مزدلفہ | نام نہیں آیا؛ مشعرِ حرام (2:198) اسی میں ہے۔
+Mina | منیٰ | قرآن میں اس کا نام نہیں آیا۔
+Sodom | سدوم | نام نہیں آیا؛ قرآن میں قومِ لوط کا ذکر ہے۔
+Jannah | جنت; جہنم; فردوس | یہ زمین کی جگہ نہیں۔
+
+=== geography-caliphate-capitals
+prompt: کسی ایسے شہر کا نام بتائیں جو 1924 سے پہلے کسی خلافت، سلطنت یا مسلمان ریاست کا دارالحکومت رہا
+stopwords: شہر
+answers:
+madinah | مدینہ | مدینہ منورہ; یثرب; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+baghdad | بغداد
+damascus | دمشق | شام
+istanbul | استنبول
+cairo | قاہرہ
+cordoba | قرطبہ
+granada | غرناطہ
+delhi | دہلی | دلی
+isfahan | اصفہان
+samarkand | سمرقند
+kufah | کوفہ
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+kairouan | قیروان
+fez | فاس
+agra | آگرہ
+bukhara | بخارا
+marrakesh | مراکش
+samarra | سامرا
+lahore | لاہور
+herat | ہرات
+tunis | تونس
+raqqa | رقہ
+konya | قونیہ
+edirne | ادرنہ
+bursa | بروصہ | برسا
+tabriz | تبریز
+hyderabad | حیدرآباد
+ghazni | غزنی
+merv | مرو
+aleppo | حلب
+shiraz | شیراز
+fustat | فسطاط
+mahdia | مہدیہ
+sokoto | سوکوٹو
+harran | حران
+meknes | مکناس
+zanzibar | زنجبار
+harar | ہرر
+malacca | ملاکا
+al-hashimiyyah-al-anbar | ہاشمیہ | انبار
+raqqada | رقادہ
+al-mansuriyya | منصوریہ
+madinat-al-zahra | مدینۃ الزہراء
+tahert | تاہرت
+hamdallahi | حمداللہی
+near:
+Jerusalem | یروشلم; بیت المقدس; القدس | مسلمانوں کے لیے مقدس ہے، مگر کسی مسلمان ریاست کا دارالحکومت نہیں رہا۔
+Ankara | انقرہ | جمہوریہ ترکی کا دارالحکومت، جو عثمانی سلطنت کے خاتمے کے بعد بنی۔
+
+=== geography-mosques
+prompt: کسی مشہور مسجد کا نام بتائیں
+stopwords: مسجد, جامع, جامعہ, کبیر
+answers:
+masjid-al-haram | مسجد حرام | حرام
+masjid-al-nabawi | مسجدِ نبوی | نبوی; مسجد النبی; مسجد نبوی شریف
+al-aqsa-mosque | مسجد اقصیٰ | اقصیٰ
+masjid-quba | مسجد قبا | قبا
+sultan-ahmed-blue-mosque | سلطان احمد مسجد | نیلی مسجد; سلطان احمد
+sheikh-zayed-grand-mosque | شیخ زاید مسجد | شیخ زاید
+hagia-sophia | آیا صوفیہ
+umayyad-mosque | جامع اموی | مسجد اموی; خلافتِ امویہ
+dome-of-the-rock | قبۃ الصخرہ
+faisal-mosque | فیصل مسجد | فیصل
+badshahi-mosque | بادشاہی مسجد | بادشاہی
+jama-masjid-delhi | جامع مسجد دہلی
+hassan-ii-mosque | مسجد حسن ثانی
+great-mosque-of-cordoba | مسجدِ قرطبہ | جامع قرطبہ; قرطبہ
+al-azhar-mosque | جامع ازہر | جامعہ ازہر; مسجد ازہر; ازہر
+suleymaniye-mosque | سلیمانیہ مسجد | سلیمانیہ
+masjid-al-qiblatayn | مسجد قبلتین | قبلتین
+great-mosque-of-kairouan | جامع قیروان | مسجد عقبہ; قیروان; عقبہ
+istiqlal-mosque | مسجد استقلال | استقلال
+al-qarawiyyin-mosque | جامع قرویین | جامعہ قرویین; قرویین
+mosque-of-ibn-tulun | مسجد ابن طولون | جامع ابن طولون; ابن طولون; ابن طولون دمشقی
+great-mosque-of-samarra | سامرا کی جامع مسجد | سامرا; ملویہ
+shah-imam-mosque-isfahan | شاہ مسجد اصفہان | مسجدِ شاہ
+selimiye-mosque | سلیمیہ مسجد | سلیمیہ
+great-mosque-of-djenne | جینے کی جامع مسجد | جینے
+djinguereber-mosque | جنگریبر مسجد
+masjid-nimrah | مسجد نمرہ | نمرہ
+masjid-al-khayf | مسجد خیف | خیف
+mosque-of-amr-ibn-al-as | مسجد عمرو بن العاص | عمرو بن عاصؓ
+muhammad-ali-mosque | محمد علی مسجد | محمد علی
+sultan-qaboos-grand-mosque | سلطان قابوس مسجد | سلطان قابوس
+sheikh-lotfollah-mosque | مسجد شیخ لطف اللہ | لطف اللہ
+great-mosque-of-xian | شیان کی جامع مسجد | شیان
+bibi-khanym-mosque | بی بی خانم مسجد | بی خانم; بی بی خانم
+gazi-husrev-beg-mosque | غازی خسرو بیگ مسجد
+grand-mosque-of-paris | پیرس کی جامع مسجد | پیرس
+east-london-mosque | ایسٹ لندن مسجد | مشرقی لندن مسجد; ایسٹ لندن
+masjid-al-jinn | مسجد جن
+masjid-al-fath-the-seven-mosques | مسجد فتح | سات مساجد
+masjid-negara | ملائیشیا کی قومی مسجد
+nasir-al-mulk-pink-mosque | نصیر الملک مسجد | گلابی مسجد; نصیر الملک
+great-mosque-of-kufa | مسجدِ کوفہ | کوفہ
+masjid-al-tanim-aishah | مسجدِ تنعیم | مسجدِ عائشہ; تنعیم
+mosque-madrasa-of-sultan-hassan | سلطان حسن مسجد | سلطان حسن
+kalyan-mosque | کلیان مسجد | کالیان مسجد; کلیان
+masjid-al-ijabah | مسجد اجابہ | اجابہ
+wazir-khan-mosque | مسجد وزیر خان | وزیر خان
+masjid-al-ghamamah | مسجد غمامہ | غمامہ
+larabanga-mosque | لارابانگا مسجد | لارابانگا
+sankore-mosque | سنکورے مسجد | سنکورے
+ulu-cami-bursa | بورصہ کی جامع مسجد | اولو جامع
+rustem-pasha-mosque | رستم پاشا مسجد | رستم پاشا
+huaisheng-mosque | ہوائی شینگ مسجد | شینگ
+great-mosque-of-kilwa | کلوہ کی جامع مسجد | کلوہ
+near:
+The Ka'bah | کعبہ; خانہ کعبہ | کعبہ مسجدِ حرام کے اندر ہے؛ وہ خود مسجد نہیں۔
+Taj Mahal | تاج محل | یہ مقبرہ ہے، اگرچہ اس کے پاس ایک مسجد ہے۔
+
+=== geography-oic-members
+prompt: اسلامی تعاون تنظیم (او آئی سی) کے کسی رکن ملک کا نام بتائیں
+stopwords: جمہوریہ, مملکت, ریاست
+answers:
+saudi-arabia | سعودی عرب | سعودی
+pakistan | پاکستان
+egypt | مصر
+turkey-turkiye | ترکی | ترکیہ
+indonesia | انڈونیشیا
+iran | ایران | فارس
+iraq | عراق
+malaysia | ملائیشیا | ملائشیا
+bangladesh | بنگلہ دیش
+morocco | مراکش
+united-arab-emirates | متحدہ عرب امارات | امارات; دبئی
+jordan | اردن
+afghanistan | افغانستان
+qatar | قطر
+kuwait | کویت
+syria | شام
+algeria | الجزائر
+tunisia | تونس
+libya | لیبیا
+lebanon | لبنان
+oman | عمان
+yemen | یمن
+bahrain | بحرین
+palestine | فلسطین
+sudan | سوڈان
+somalia | صومالیہ
+nigeria | نائجیریا
+senegal | سینیگال
+mali | مالی
+uzbekistan | ازبکستان
+kazakhstan | قازقستان
+azerbaijan | آذربائیجان
+albania | البانیا | البانیہ
+maldives | مالدیپ
+brunei | برونائی
+chad | چاڈ
+mauritania | موریتانیہ
+niger | نائجر
+djibouti | جبوتی
+comoros | کوموروس | جزائر قمر
+burkina-faso | برکینا فاسو
+the-gambia | گیمبیا
+guinea | گنی
+sierra-leone | سیرالیون
+tajikistan | تاجکستان
+kyrgyzstan | کرغزستان
+turkmenistan | ترکمانستان
+cameroon | کیمرون
+cote-divoire | آئیوری کوسٹ
+guinea-bissau | گنی بساؤ
+benin | بینن
+togo | ٹوگو
+gabon | گیبون
+uganda | یوگنڈا
+mozambique | موزمبیق
+guyana | گیانا
+suriname | سرینام
+near:
+Bosnia and Herzegovina | بوسنیا; بوسنیا و ہرزیگووینا | مبصر ملک ہے، رکن نہیں۔
+Russia | روس | مبصر ملک ہے، رکن نہیں۔
+Thailand | تھائی لینڈ | مبصر ملک ہے، رکن نہیں۔
+Central African Republic | وسطی افریقی جمہوریہ | مبصر ملک ہے، رکن نہیں۔
+India | ہندوستان; بھارت; انڈیا | او آئی سی کا رکن نہیں۔
+Ethiopia | ایتھوپیا; حبشہ | او آئی سی کا رکن نہیں۔
+Eritrea | اریٹریا | او آئی سی کا رکن نہیں۔
+
+=== geography-hajj-places
+prompt: حج یا عمرے میں جانے والی کسی جگہ کا نام بتائیں
+stopwords: کوہ, جبل, وادی
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+the-kabah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+masjid-al-haram | مسجد حرام | حرام
+arafat | عرفات
+mina | منیٰ
+muzdalifah | مزدلفہ
+safa | صفا
+marwah | مروہ
+the-zamzam-well | زمزم کا کنواں | چاہ زمزم
+the-jamarat | جمرات | ستون
+the-black-stone | حجر اسود
+maqam-ibrahim | مقام ابراہیم | مقام
+the-prophet-s-mosque | مسجد نبوی | مسجد النبی; مسجد نبوی شریف
+jabal-al-rahmah | جبل رحمت
+hijr-ismail-al-hatim | حجر اسماعیل | حطیم
+madinah | مدینہ | مدینہ منورہ; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+masjid-nimrah | مسجد نمرہ | نمرہ
+masjid-al-khayf | مسجد خیف | خیف
+al-mashar-al-haram | مشعر حرام
+masjid-quba | مسجد قبا | قبا
+al-multazam | ملتزم
+al-rukn-al-yamani | رکن یمانی | رکنِ یمانی کو چھونا
+al-tanim-masjid-aishah | تنعیم | مسجد عائشہ
+dhul-hulayfah-abyar-ali | ذوالحلیفہ | ابیار علی
+wadi-muhassir | وادی محسر | محسر
+al-jiranah | جعرانہ
+jamrat-al-aqabah | جمرہ عقبہ | بڑا شیطان
+mount-uhud | جبل احد | احد پہاڑ; احد
+al-baqi | بقیع | جنت البقیع
+jabal-al-nur | جبل نور | غار حرا; حرا
+qarn-al-manazil | قرن المنازل | قرن
+yalamlam | یلملم
+dhat-irq | ذات عرق
+al-juhfah | جحفہ | رابغ
+jabal-thawr | جبل ثور | ثور; غار ثور
+near:
+Jerusalem | یروشلم; بیت المقدس; مسجدِ اقصیٰ; اقصیٰ | مسجدِ اقصیٰ تیسری مقدس ترین مسجد ہے، مگر وہاں جانا حج یا عمرے کا حصہ نہیں۔
+
+=== geography-andalus
+prompt: اندلس (مسلم سپین اور پرتگال) کے کسی شہر کا نام بتائیں
+stopwords: شہر
+answers:
+cordoba-qurtubah | قرطبہ
+granada-gharnatah | غرناطہ
+seville-ishbiliyah | اشبیلیہ
+toledo-tulaytulah | طلیطلہ
+malaga-malaqah | مالقہ
+valencia-balansiyah | بلنسیہ
+zaragoza-saraqustah | سرقسطہ
+gibraltar-jabal-tariq | جبل الطارق | جبل طارق
+almeria-al-mariyyah | المریہ
+murcia-mursiyah | مرسیہ
+lisbon-al-ushbunah | لزبن | اشبونہ
+madrid-majrit | میڈرڈ | مجریط
+ronda-rundah | رندہ
+jaen-jayyan | جیان
+cadiz-qadis | قادس
+madinat-al-zahra | مدینۃ الزہراء
+badajoz-batalyaws | بطلیوس
+algeciras-al-jazirah-al-khadra | الجزیرۃ الخضراء
+merida-maridah | ماردہ
+jerez-sharish | شریش
+tarifa | طریف
+huesca-washqah | وشقہ
+lleida-laridah | لاردہ
+tortosa-turtushah | طرطوشہ
+denia-daniyah | دانیہ
+silves-shilb | شلب
+mertola-mirtulah | میرتلہ
+calatayud-qalat-ayyub | قلعہ ایوب
+guadalajara-wadi-al-hijarah | وادی الحجارہ
+medinaceli-madinat-salim | مدینہ سالم
+ecija-istijjah | استجہ
+carmona-qarmunah | قرمونہ
+barcelona-barshalunah | بارسلونا | برشلونہ
+evora-yaburah | یابرہ
+coimbra-qulumriyyah | قلمریہ
+santarem-shantarin | شنترین
+near:
+Paris | پیرس | کبھی اندلس کا حصہ نہیں رہا۔
+Rome | روم | کبھی اندلس کا حصہ نہیں رہا۔
+Narbonne | ناربون; اربونہ | آٹھویں صدی میں مسلمانوں کے پاس تھا، مگر فرانس میں ہے، خاص اندلس سے باہر۔
+
+=== geography-centres-of-learning
+prompt: کسی مشہور اسلامی علمی مرکز کا نام بتائیں (یونیورسٹی یا مدرسہ)
+stopwords: یونیورسٹی, مدرسہ, جامعہ, کالج
+answers:
+al-azhar | جامعہ ازہر | الازہر
+al-qarawiyyin | جامعہ قرویین | قرویین
+islamic-university-of-madinah | جامعہ اسلامیہ مدینہ | مدینہ یونیورسٹی
+darul-uloom-deoband | دارالعلوم دیوبند | دیوبند
+house-of-wisdom-bayt-al-hikmah | بیت الحکمت
+al-zaytunah | جامعہ زیتونہ | زیتونہ
+nizamiyya-of-baghdad | نظامیہ بغداد | مدرسہ نظامیہ بغداد
+umm-al-qura-university | جامعہ ام القریٰ | ام القریٰ
+nadwat-al-ulama | ندوۃ العلماء | ندوۃ
+aligarh-muslim-university | علی گڑھ مسلم یونیورسٹی | علی گڑھ
+international-islamic-university-malaysia | بین الاقوامی اسلامی یونیورسٹی ملائیشیا
+sankore-timbuktu | سنکورے | ٹمبکٹو کی سنکورے یونیورسٹی; ٹمبکٹو
+al-mustansiriyya | مستنصریہ | مدرسہ مستنصریہ
+dar-al-hadith-al-ashrafiyyah | دارالحدیث اشرفیہ | اشرفیہ
+gazi-husrev-beg-madrasa | غازی خسرو بیگ مدرسہ
+suleymaniye-madrasa | سلیمانیہ مدرسہ | سلیمانیہ
+nizamiyya-of-nishapur | نظامیہ نیشاپور
+ulugh-beg-madrasa | مدرسہ الغ بیگ | الغ بیگ
+imam-muhammad-ibn-saud-islamic-university | جامعہ امام محمد بن سعود
+international-islamic-university-islamabad | بین الاقوامی اسلامی یونیورسٹی اسلام آباد
+dar-al-ulum-cairo | دارالعلوم قاہرہ
+darul-uloom-karachi | دارالعلوم کراچی
+mazahir-uloom | مظاہر علوم | مظاہر علوم سہارنپور; سہارنپور
+dar-al-mustafa-tarim | دارالمصطفیٰ تریم | تریم
+hawza-of-najaf | حوزہ نجف | حوزہ علمیہ نجف
+hawza-of-qom | حوزہ قم | حوزہ علمیہ قم
+darul-uloom-bury | دارالعلوم بری
+al-sawlatiyya | مدرسہ صولتیہ | صولتیہ
+pondok-modern-darussalam-gontor | گونتور | جدید مدرسہ دارالسلام گونتور
+jamia-nizamia-hyderabad | جامعہ نظامیہ حیدرآباد | جامعہ نظامیہ
+al-attarine-madrasa | مدرسہ عطارین | عطارین
+bou-inania-madrasa | مدرسہ بوعنانیہ | بوعنانیہ
+ben-youssef-madrasa | مدرسہ ابن یوسف | ابن یوسف
+mir-i-arab-madrasa | مدرسہ میر عرب | میر عرب
+sahn-seman | صحن ثمان
+dar-al-ilm-fatimid-cairo | دارالعلم قاہرہ
+ribat-tarim | رباط تریم
+dar-al-hadith-al-hasaniyya | دارالحدیث حسنیہ | حسنیہ
+al-saffarin-madrasa | مدرسہ صفارین | صفارین
+madrasa-of-sultan-hasan | مدرسہ سلطان حسن | سلطان حسن
+al-nuriyya | مدرسہ نوریہ دمشق | نوریہ
+al-zahiriyya | مدرسہ ظاہریہ دمشق | ظاہریہ
+jamia-uloom-ul-islamia | جامعہ بنوری ٹاؤن | جامعۃ العلوم الاسلامیہ; بنوری ٹاؤن
+jamia-ashrafia-lahore | جامعہ اشرفیہ لاہور
+al-yusufiyya | مدرسہ یوسفیہ غرناطہ | یوسفیہ
+al-salihiyya | مدرسہ صالحیہ قاہرہ | صالحیہ
+sher-dor-madrasa | مدرسہ شیردار | شیردار
+manzar-e-islam | منظر اسلام
+
+=== geography-nisbah-places
+prompt: کسی ایسی جگہ کا نام بتائیں جس کی نسبت سے کوئی مشہور عالم جانا جاتا ہے (جیسے بخاری کے لیے بخارا)
+stopwords: شہر
+answers:
+bukhara | بخارا
+nishapur | نیشاپور
+tirmidh-termez | ترمذ
+baghdad | بغداد
+damascus | دمشق
+samarkand | سمرقند
+qazwin | قزوین
+sijistan | سجستان | سیستان
+cordoba-qurtubah | قرطبہ
+tabaristan | طبرستان
+rayy | رے
+bayhaq | بیہق
+basra | بصرہ
+kufa | کوفہ
+nasa | نسا
+ascalon-asqalan | عسقلان
+asyut-suyut | اسیوط
+nawa | نویٰ
+tus | طوس
+shiraz | شیراز
+zamakhshar | زمخشر
+xativa-shatibah | شاطبہ
+balkh | بلخ
+isfahan | اصبہان
+tabriz | تبریز
+jurjan | جرجان | گرگان
+khwarazm | خوارزم
+jerusalem-bayt-al-maqdis | بیت المقدس | یروشلم
+aleppo-halab | حلب
+farab | فاراب | اترار
+shawkan | شوکان
+marghinan-margilan | مرغینان
+sarakhs | سرخس
+kashgar | کاشغر
+hamadan | ہمدان
+juwayn | جوین
+al-mizzah | مزہ
+kairouan-qayrawan | قیروان
+al-bayda | بیضاء
+taftazan | تفتازان
+busir | بوصیر
+merv-marw | مرو
+harran | حران
+gilan-jilan | گیلان
+mosul | موصل
+alus | الوس
+al-qarafah | قرافہ
+bistam | بسطام
+tustar | تستر
+daraqutn | دار القطن
+zabid | زبید
+sakha | سخا
+bulqinah | بلقینہ
+taha-upper-egypt | طحا
+
+=== geography-iraq-cities
+prompt: عراق کے کسی تاریخی شہر کا نام بتائیں
+stopwords: شہر
+answers:
+baghdad | بغداد
+basra | بصرہ
+kufa | کوفہ
+mosul | موصل
+karbala | کربلا | سانحہ کربلا; واقعہ کربلا
+najaf | نجف | نجف اشرف
+samarra | سامرا
+babylon-babil | بابل
+erbil | اربیل
+kirkuk | کرکوک
+tikrit | تکریت
+wasit | واسط
+ctesiphon-al-madain | مدائن
+nineveh | نینویٰ
+ur | ار | اور
+hilla | حلہ
+ramadi | رمادی
+fallujah | فلوجہ
+kut | کوت
+amarah | عمارہ
+nasiriyah | ناصریہ
+al-anbar | انبار
+kadhimiya | کاظمین | کاظمیہ
+al-hirah | حیرہ
+hit | ہیت
+anah | عانہ
+sulaymaniyah | سلیمانیہ
+duhok | دہوک
+al-ubullah | ابلہ
+jalula | جلولاء
+baqubah | بعقوبہ
+uruk-warka | وارکا
+ashur | آشور
+nimrud | نمرود
+hatra | حضر
+samawah | سماوہ
+diwaniyah | دیوانیہ
+al-zubayr | زبیر
+near:
+Damascus | دمشق | شام میں ہے، عراق میں نہیں۔
+Tehran | تہران | ایران میں ہے، عراق میں نہیں۔
+Aleppo | حلب | شام میں ہے، عراق میں نہیں۔
+
+=== geography-levant-cities
+prompt: بلادِ شام کے کسی شہر یا قصبے کا نام بتائیں
+stopwords: شہر
+answers:
+damascus | دمشق | شام
+jerusalem | بیت المقدس | القدس; یروشلم
+aleppo | حلب
+beirut | بیروت
+amman | عمان
+gaza | غزہ
+homs | حمص
+hama | حماہ
+hebron | الخلیل
+nablus | نابلس
+jaffa | یافا
+acre | عکا
+haifa | حیفا
+bethlehem | بیت لحم
+tripoli | طرابلس
+sidon | صیدا
+tyre | صور
+latakia | لاذقیہ
+jericho | اریحا
+ramla | رملہ
+lydda | لد
+tiberias | طبریہ
+safad | صفد
+aqabah | عقبہ
+baalbek | بعلبک
+palmyra | تدمر | پالمیرا
+irbid | اربد
+karak | کرک
+ma-an | معان
+busra | بصریٰ
+dar-a | درعا
+tartus | طرطوس
+antioch | انطاکیہ
+raqqa | رقہ
+deir-ez-zor | دیر الزور
+byblos | جبیل
+idlib | ادلب
+jenin | جنین
+ascalon | عسقلان
+caesarea | قیساریہ
+ma-arrat-al-nu-man | معرۃ النعمان | معرۃ
+manbij | منبج
+salamiyah | سلمیہ
+near:
+Baghdad | بغداد | عراق میں ہے، شام میں نہیں۔
+Cairo | قاہرہ | مصر میں ہے، شام میں نہیں۔
+
+=== geography-north-africa-cities
+prompt: مصر یا شمالی افریقہ کے کسی شہر کا نام بتائیں
+stopwords: شہر
+answers:
+cairo | قاہرہ
+alexandria | اسکندریہ
+marrakesh | مراکش
+tunis | تونس
+fez | فاس
+casablanca | کاسابلانکا | دارالبیضاء
+algiers | الجزائر شہر | الجزائر
+tripoli | طرابلس
+rabat | رباط
+kairouan | قیروان
+aswan | اسوان
+luxor | الاقصر | لکسر
+tangier | طنجہ
+benghazi | بن غازی
+oran | وہران
+constantine | قسنطینہ
+tlemcen | تلمسان
+meknes | مکناس
+sfax | صفاقس
+sousse | سوسہ
+damietta | دمیاط
+rosetta | رشید
+suez | سویز
+port-said | پورٹ سعید
+tanta | طنطا
+mansoura | منصورہ
+asyut | اسیوط
+fayyum | فیوم
+siwa | سیوہ
+misrata | مصراتہ
+ghadames | غدامس
+agadir | اگادیر
+essaouira | صویرہ
+chefchaouen | شفشاون
+nouakchott | نواکشوط
+mahdia | مہدیہ
+monastir | منستیر
+bizerte | بنزرت
+bejaia | بجایہ
+annaba | عنابہ
+ghardaia | غردایہ
+tetouan | تطوان
+oujda | وجدہ
+chinguetti | شنقیط
+near:
+Khartoum | خرطوم | سوڈان میں ہے، جو عام طور پر مصر اور مغرب سے باہر گنا جاتا ہے۔
+
+=== geography-iran-central-asia-cities
+prompt: ایران، افغانستان یا وسطی ایشیا کے کسی شہر کا نام بتائیں
+stopwords: شہر
+answers:
+tehran | تہران
+isfahan | اصفہان
+samarkand | سمرقند
+bukhara | بخارا
+kabul | کابل
+shiraz | شیراز
+tabriz | تبریز
+mashhad | مشہد
+herat | ہرات
+tashkent | تاشقند
+qom | قم
+kandahar | قندھار
+nishapur | نیشاپور
+balkh | بلخ
+ghazni | غزنی
+khiva | خیوہ
+merv | مرو
+hamadan | ہمدان
+kerman | کرمان
+yazd | یزد
+tus | طوس
+rayy | رے
+kashan | کاشان
+qazvin | قزوین
+ardabil | اردبیل
+zanjan | زنجان
+kermanshah | کرمانشاہ
+ahvaz | اہواز
+mazar-i-sharif | مزار شریف | مزار
+bamiyan | بامیان
+ashgabat | اشک آباد
+dushanbe | دوشنبہ
+termez | ترمذ
+karshi | قرشی | نسف
+fergana | فرغانہ
+kokand | خوقند
+andijan | اندیجان
+urgench | ارگنج | کہنہ ارگنج
+turkistan | ترکستان
+shahrisabz | شہر سبز
+near:
+Baghdad | بغداد | عراق میں ہے۔
+Lahore | لاہور | پاکستان میں ہے۔
+
+=== geography-arabia-cities
+prompt: جزیرہ نما عرب کے کسی شہر یا قصبے کا نام بتائیں
+stopwords: شہر
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+madinah | مدینہ | مدینہ منورہ; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+riyadh | ریاض
+jeddah | جدہ
+dubai | دبئی
+doha | دوحہ
+kuwait-city | کویت سٹی | کویت
+muscat | مسقط
+abu-dhabi | ابوظہبی
+manama | منامہ
+sana-a | صنعاء
+aden | عدن
+ta-if | طائف
+dammam | دمام
+tabuk | تبوک
+sharjah | شارجہ
+khobar | الخبر | خبر
+dhahran | ظہران
+abha | ابہا
+ha-il | حائل
+buraydah | بریدہ
+najran | نجران
+jizan | جازان | جیزان
+yanbu | ینبع
+khaybar | خیبر
+unayzah | عنیزہ
+al-ula | العلا
+diriyah | درعیہ
+hofuf | ہفوف | الاحساء
+qatif | قطیف
+muharraq | محرق
+al-ain | العین
+ras-al-khaimah | راس الخیمہ
+salalah | صلالہ
+marib | مارب
+nizwa | نزویٰ
+sur | صور
+ta-izz | تعز
+hodeidah | حدیدہ
+zabid | زبید
+shibam | شبام
+mukalla | مکلا
+tarim | تریم
+near:
+Baghdad | بغداد | عراق میں ہے۔
+Amman | عمان (اردن); اردن کا عمان | اردن میں ہے، بلادِ شام میں۔
+
+=== geography-africa-cities
+prompt: صحرائے اعظم کے جنوب میں افریقہ کے کسی ایسے شہر کا نام بتائیں جس کی لمبی مسلم تاریخ ہے
+stopwords: شہر
+answers:
+timbuktu | ٹمبکٹو
+kano | کانو
+mogadishu | موغادیشو
+zanzibar | زنجبار
+khartoum | خرطوم
+djenne | جینے
+sokoto | سوکوٹو
+harar | ہرر
+mombasa | ممباسا
+dakar | ڈاکار
+touba | طوبیٰ
+lamu | لامو
+gao | گاؤ
+omdurman | ام درمان
+agadez | اغادیز
+katsina | کاتسینا
+zaria | زاریا
+cape-town | کیپ ٹاؤن
+maiduguri | میدوگوری
+zinder | زندر
+kaolack | کاولاک
+tivaouane | تیواون
+bamako | باماکو
+mopti | موپتی
+segou | سیگو
+djibouti | جبوتی
+n-djamena | نجامینا
+suakin | سواکن
+massawa | مصوع
+chinguetti | شنقیط
+ilorin | الورین
+moroni | مورونی
+zeila | زیلع
+berbera | بربرہ
+hargeisa | ہرگیسا
+malindi | مالندی
+kilwa-kisiwani | کلوہ
+sennar | سنار
+oualata | ولاتہ
+timbo | تمبو
+kankan | کانکان
+pate | پاتے
+barawa | براوہ
+merca | مرکہ
+el-fasher | الفاشر
+tadjoura | تاجورہ
+abeche | ابیشے
+ouadane | وادان
+tichitt | تیشیت
+kong | کونگ
+kukawa | کوکاوا
+massenya | ماسینیا
+near:
+Cairo | قاہرہ | شمالی افریقہ میں ہے۔
+Nairobi | نیروبی | کینیا کا دارالحکومت، جدید شہر جس کی لمبی مسلم تاریخ نہیں۔
+
+=== geography-turkey-balkans-cities
+prompt: ترکی یا بلقان کے کسی ایسے شہر کا نام بتائیں جس کا عثمانی یا اسلامی ورثہ ہے
+stopwords: شہر
+answers:
+istanbul | استنبول
+bursa | بروصہ | برسا
+konya | قونیہ
+edirne | ادرنہ
+ankara | انقرہ
+sarajevo | سرائیوو
+izmir | ازمیر
+mostar | موستار
+kayseri | قیصری
+trabzon | طرابزون | فتحِ طرابزون
+erzurum | ارض روم
+diyarbak-r | دیار بکر
+mardin | ماردین
+sanl-urfa | شانلی عرفہ | اورفہ; الرہا
+gaziantep | غازی عنتاب | عنتاب
+amasya | اماسیہ
+iznik | ازنیق
+manisa | مانیسا
+sivas | سیواس
+kutahya | کوتاہیہ
+malatya | ملاطیہ
+adana | ادانہ
+van | وان
+bitlis | بتلیس
+skopje | اسکوپیہ
+tetovo | تیتوو
+prizren | پرزرین
+pristina | پریشتینا
+tirana | تیرانا
+sofia | صوفیہ
+belgrade | بلغراد
+thessaloniki | سالونیکا
+shkoder | شکودر
+berat | برات
+elbasan | ایلباسان
+travnik | تراونک
+banja-luka | بنیا لوکا
+novi-pazar | نووی پازار
+plovdiv | پلوودیف | فلبہ
+
+=== geography-subcontinent-cities
+prompt: برصغیر کے کسی ایسے شہر کا نام بتائیں جس کا نمایاں مسلم ورثہ ہے
+stopwords: شہر
+answers:
+delhi | دہلی | دلی
+lahore | لاہور
+karachi | کراچی
+agra | آگرہ
+hyderabad | حیدرآباد دکن | حیدرآباد
+dhaka | ڈھاکہ | ڈھاکا
+lucknow | لکھنؤ
+islamabad | اسلام آباد
+peshawar | پشاور
+multan | ملتان
+srinagar | سری نگر | سرینگر
+aligarh | علی گڑھ
+deoband | دیوبند
+bhopal | بھوپال
+ajmer | اجمیر | اجمیر شریف
+fatehpur-sikri | فتح پور سیکری | فتح پور
+ahmedabad | احمد آباد
+bijapur | بیجاپور
+golconda | گولکنڈہ
+rawalpindi | راولپنڈی
+chittagong | چٹاگانگ
+bidar | بیدر
+gulbarga | گلبرگہ
+aurangabad | اورنگ آباد
+murshidabad | مرشد آباد
+rampur | رام پور
+saharanpur | سہارنپور
+jaunpur | جونپور
+mandu | مانڈو
+burhanpur | برہان پور
+sialkot | سیالکوٹ
+sylhet | سلہٹ
+bareilly | بریلی
+srirangapatna | سرنگاپٹم
+patna | پٹنہ
+thatta | ٹھٹھہ
+hyderabad-in-sindh | حیدرآباد سندھ
+uch-sharif | اوچ شریف | اوچ
+gaur | گوڑ
+near:
+Kabul | کابل | افغانستان میں ہے۔
+
+=== geography-asia-east
+prompt: جنوب مشرقی یا مشرقی ایشیا کے کسی ایسے شہر یا علاقے کا نام بتائیں جہاں کافی مسلمان یا مسلم ورثہ ہے
+stopwords: شہر
+answers:
+jakarta | جکارتہ
+kuala-lumpur | کوالالمپور
+aceh | آچے
+brunei | برونائی | بندر سری بگاوان
+malacca | ملاکا
+xinjiang | سنکیانگ | شنجیانگ
+yogyakarta | یوگیاکارتا
+mindanao | منڈاناؤ
+penang | پینانگ
+singapore | سنگاپور
+kashgar | کاشغر
+kelantan | کیلنتان
+terengganu | ترنگانو
+johor | جوہور | جوہور بارو
+makassar | مکاسر
+surakarta | سوراکارتا
+demak | دیمک
+banten | بانتین
+ternate | ترناتے
+tidore | تیدورے
+palembang | پالمبانگ
+pattani | پتانی
+yala | یالا
+narathiwat | ناراتھیوات
+sulu | سولو
+marawi | مراوی
+xi-an | شیان
+cotabato | کوتاباتو
+quanzhou | زیتون | چوانژو
+guangzhou | گوانگژو
+ningxia | ننگشیا
+linxia | لنشیا
+urumqi | ارمچی
+yarkand | یارقند
+hotan | ختن
+turpan | تورفان
+champa | چمپا | چام
+
+=== geography-waters
+prompt: مسلم دنیا کے کسی سمندر، خلیج، آبنائے، دریا یا جھیل کا نام بتائیں
+stopwords: دریا, جھیل
+answers:
+nile | دریائے نیل | نیل
+euphrates | دریائے فرات | فرات
+tigris | دریائے دجلہ | دجلہ
+red-sea | بحیرہ احمر
+mediterranean-sea | بحیرہ روم
+persian-gulf | خلیج فارس
+dead-sea | بحیرہ مردار
+jordan | دریائے اردن
+indus | دریائے سندھ | سندھ
+arabian-sea | بحیرہ عرب
+caspian-sea | بحیرہ کیسپین | بحیرہ خزر; کیسپین
+indian-ocean | بحر ہند
+black-sea | بحیرہ اسود
+bosphorus | آبنائے باسفورس | باسفورس
+strait-of-gibraltar | آبنائے جبل الطارق | جبل الطارق
+bab-al-mandab | باب المندب
+strait-of-hormuz | آبنائے ہرمز | ہرمز
+gulf-of-aden | خلیج عدن | عدن
+gulf-of-oman | خلیج عمان | عمان
+oxus | دریائے جیحون | آمو دریا
+jaxartes | دریائے سیحون | سیر دریا
+niger | دریائے نائجر
+senegal | دریائے سینیگال | سینیگال
+aral-sea | بحیرہ ارال | ارال
+dardanelles | درہ دانیال
+lake-chad | جھیل چاڈ | چاڈ
+sea-of-galilee | بحیرہ طبریہ | طبریہ
+lake-van | جھیل وان | وان
+lake-urmia | جھیل ارومیہ | ارومیہ
+orontes | دریائے عاصی
+shatt-al-arab | شط العرب
+barada | دریائے بردیٰ
+karun | دریائے کارون
+great-zab | زاب کبیر | زاب; جنگِ زاب
+helmand | دریائے ہلمند
+kabul-river | دریائے کابل | کابل
+chenab | دریائے چناب
+guadalquivir | وادی الکبیر
+ravi | دریائے راوی
+jhelum | دریائے جہلم
+sutlej | دریائے ستلج
+near:
+Amazon | ایمیزون; امیزون | جنوبی امریکہ میں ہے۔
+Thames | ٹیمز | انگلینڈ میں ہے۔
+
+=== geography-monuments
+prompt: کسی ایسی مشہور اسلامی عمارت کا نام بتائیں جو مسجد نہیں ہے
+answers:
+taj-mahal | تاج محل | تاج
+alhambra | الحمرا
+dome-of-the-rock | قبۃ الصخرہ
+topkap-palace | توپ کاپی محل | توپ کاپی
+qutb-minar | قطب مینار
+registan | ریگستان | ریگستان سمرقند
+red-fort | لال قلعہ
+humayun-s-tomb | ہمایوں کا مقبرہ | مقبرہ ہمایوں
+gur-e-amir | گور امیر
+charminar | چار مینار
+generalife | جنت العریف
+madinat-al-zahra | مدینۃ الزہراء
+naqsh-e-jahan-square | میدان نقش جہاں
+citadel-of-aleppo | قلعہ حلب
+cairo-citadel | قلعہ صلاح الدین | قاہرہ کا قلعہ
+bab-zuwayla | باب زویلہ
+agra-fort | آگرہ کا قلعہ
+lahore-fort | شاہی قلعہ لاہور | لاہور کا قلعہ; شاہی قلعہ
+shalimar-gardens | شالیمار باغ
+bibi-ka-maqbara | بی بی کا مقبرہ
+gol-gumbaz | گول گنبد
+buland-darwaza | بلند دروازہ
+shah-i-zinda | شاہ زندہ
+tomb-of-isma-il-samani | مقبرہ اسماعیل سامانی | مقبرہ سامانی
+ark-of-bukhara | ارک بخارا | ارک; تابوت
+kalyan-minaret | مینار کلاں
+minaret-of-jam | مینار جام | جام
+giralda | جیرالڈا | خیرالدا
+gonbad-e-qabus | گنبد قابوس
+dome-of-soltaniyeh | گنبد سلطانیہ
+ali-qapu | عالی قاپو
+chehel-sotoun | چہل ستون
+si-o-se-pol | سی و سہ پل
+qusayr-amra | قصیر عمرہ
+mshatta | قصر مشتیٰ | مشتیٰ
+khirbat-al-mafjar | خربۃ المفجر | قصر ہشام
+al-mustansiriyya | مستنصریہ
+bou-inania-madrasa | مدرسہ بوعنانیہ | بوعنانیہ
+ben-youssef-madrasa | مدرسہ ابن یوسف | ابن یوسف
+aljaferia | قصر جعفریہ
+mausoleum-of-hafez | مزار حافظ | حافظیہ
+ribat-of-monastir | رباط منستیر
+near:
+Hagia Sophia | آیا صوفیہ | لمبے عرصے مسجد رہی، اور 2020 سے پھر مسجد ہے۔
+
+=== geography-islands
+prompt: کسی ایسے جزیرے (یا جزیروں) کا نام بتائیں جہاں آج مسلمان زیادہ ہیں یا جہاں لمبے عرصے مسلمانوں کی حکومت رہی
+stopwords: جزیرہ, جزائر
+answers:
+java | جاوا
+sumatra | سماٹرا
+sicily | صقلیہ | سسلی
+zanzibar | زنجبار
+bahrain | بحرین
+the-maldives | مالدیپ
+crete | کریٹ | قندیہ
+djerba | جربہ
+socotra | سقطریٰ
+mallorca | میورقہ
+malta | مالٹا
+cyprus | قبرص
+rhodes | روڈس
+lamu | لامو
+mindanao | منڈاناؤ
+borneo | بورنیو
+sulawesi | سولاویسی
+madura | مدورا
+lombok | لومبوک
+comoros | کوموروس | جزائر قمر
+pemba | پیمبا
+kilwa-kisiwani | کلوہ
+mombasa-island | ممباسا
+ibiza | یابسہ | ابیزا
+menorca | منورقہ
+sulu | سولو
+ternate | ترناتے
+tidore | تیدورے
+mayotte | مایوٹ
+anjouan | انجوان
+moheli | موہیلی
+hormuz | ہرمز
+kish | کیش
+qeshm | قشم
+failaka | فیلکہ
+tarut | تاروت
+farasan | فرسان
+dahlak | دہلک
+suakin | سواکن
+lakshadweep | لکشدیپ
+kerkennah | قرقنہ
+muharraq | محرق
+pantelleria | قوصرہ
+ilha-de-mocambique | جزیرہ موزمبیق
+masirah | مصیرہ
+kamaran | کمران
+bangka | بانگکا
+langkawi | لنکاوی
+minicoy | منی کوئے
+lesbos | لیسبوس | مدللی
+chios | خیوس
+euboea | ایوبیا
+abu-musa | ابو موسیٰ
+pate | پاتے
+mafia | مافیا
+abd-al-kuri | عبدالکوری
+near:
+Sri Lanka | سری لنکا | وہاں مسلمان اقلیت ہیں اور کبھی مسلمانوں کی حکومت نہیں رہی۔
+Madagascar | مڈغاسکر | مسلمان اقلیت ہیں؛ وہاں مسلمانوں کی حکومت نہیں رہی۔
+
+=== geography-regions
+prompt: پرانی مسلم دنیا کے کسی تاریخی علاقے یا صوبے کا نام بتائیں (جیسے خراسان یا حجاز)
+stopwords: علاقہ, بلاد
+answers:
+al-hijaz | حجاز
+al-sham | شام
+al-iraq | عراق
+misr | مصر
+al-yaman | یمن
+al-andalus | اندلس
+khurasan | خراسان
+najd | نجد
+tihamah | تہامہ
+al-yamamah | یمامہ
+uman | عمان
+hadramawt | حضرموت
+al-maghrib | مغرب | المغرب; مراکش
+ifriqiyah | افریقیہ
+ma-wara-al-nahr | ماوراء النہر
+fars | فارس
+al-sind | سندھ
+al-habashah | حبشہ
+al-bahrayn | بحرین
+khwarazm | خوارزم
+al-jazirah | الجزیرہ
+adharbayjan | آذربائیجان
+arminiyah | آرمینیہ
+tabaristan | طبرستان | مازندران
+jurjan | جرجان | گرگان
+sijistan | سجستان | سیستان
+kirman | کرمان
+khuzistan | خوزستان
+barqah | برقہ
+al-sa-id | صعید مصر | بالائی مصر
+al-nubah | نوبہ
+makran | مکران
+al-jibal | الجبال
+al-daylam | دیلم
+al-thughur | ثغور | سرحدی علاقے
+al-sawad | سواد عراق
+bilad-al-rum | بلاد روم | روم; اناطولیہ
+al-sus | سوس
+filastin | فلسطین
+al-urdunn | اردن
+al-awasim | عواصم
+al-bata-ih | بطائح
+al-ghur | غور | غور اردن
+farghanah | فرغانہ
+al-shash | شاش | تاشقند
+al-sughd | سغد
+quhistan | قہستان
+qumis | قومس
+usrushanah | اسروشنہ
+kabul | کابل
+al-taliqan | طالقان
+al-hawf | حوف
+al-arud | عروض | علم عروض
+
+=== geography-ports
+prompt: مسلم دنیا کی کسی تاریخی بندرگاہ کا نام بتائیں (1900 سے پہلے)
+stopwords: بندرگاہ, بندر
+answers:
+jeddah | جدہ
+alexandria | اسکندریہ
+aden | عدن
+basra | بصرہ
+istanbul | استنبول
+muscat | مسقط
+tunis | تونس
+algiers | الجزائر شہر | الجزائر
+tripoli | طرابلس
+beirut | بیروت
+acre | عکا
+damietta | دمیاط
+mocha | مخا
+hormuz | ہرمز
+zanzibar | زنجبار
+mombasa | ممباسا
+kilwa | کلوہ
+mogadishu | موغادیشو
+izmir | ازمیر
+ceuta | سبتہ
+siraf | سیراف
+suhar | صحار
+latakia | لاذقیہ
+tyre | صور
+jaffa | یافا
+ascalon | عسقلان
+rosetta | رشید
+sousse | سوسہ
+mahdiyya | مہدیہ
+bijayah | بجایہ
+sale | سلا
+almeria | المریہ
+malaga | مالقہ
+suakin | سواکن
+antalya | انطالیہ
+trabzon | طرابزون | فتحِ طرابزون
+sinop | سینوپ
+malacca | ملاکا
+surat | سورت
+calicut | کالی کٹ
+bandar-abbas | بندر عباس
+malindi | مالندی
+al-ubullah | ابلہ
+aydhab | عیذاب
+al-qulzum | قلزم
+al-jar | جار
+al-daybul | دیبل
+kanbayah | کھمبات
+daniyah | دانیہ
+palermo | پالرمو | بلرم
+candia | قندیہ
+kish | کیش
+tarsus | طرسوس
+bushehr | بوشہر
+aceh | آچے
+bari | باری
+al-shu-aybah | شعیبہ
+
+=== geography-oic-capitals
+prompt: اسلامی تعاون تنظیم (او آئی سی) کے کسی رکن ملک کے دارالحکومت کا نام بتائیں
+stopwords: شہر
+answers:
+riyadh | ریاض
+cairo | قاہرہ
+baghdad | بغداد
+damascus | دمشق
+tehran | تہران
+islamabad | اسلام آباد
+kabul | کابل
+ankara | انقرہ
+jakarta | جکارتہ
+kuala-lumpur | کوالالمپور
+dhaka | ڈھاکہ | ڈھاکا
+amman | عمان
+beirut | بیروت
+doha | دوحہ
+abu-dhabi | ابوظہبی
+kuwait-city | کویت سٹی | کویت
+muscat | مسقط
+manama | منامہ
+sana-a | صنعاء
+tunis | تونس
+algiers | الجزائر شہر | الجزائر
+rabat | رباط
+tripoli | طرابلس
+khartoum | خرطوم
+jerusalem | بیت المقدس | القدس; یروشلم
+mogadishu | موغادیشو
+dakar | ڈاکار
+baku | باکو
+tashkent | تاشقند
+astana | آستانہ
+tirana | تیرانا
+male | مالے
+abuja | ابوجا
+nouakchott | نواکشوط
+bamako | باماکو
+bandar-seri-begawan | بندر سری بگاوان | بندر
+djibouti-city | جبوتی
+dushanbe | دوشنبہ
+ashgabat | اشک آباد
+bishkek | بشکیک
+n-djamena | نجامینا
+niamey | نیامی
+ouagadougou | واگادوگو
+conakry | کوناکری
+freetown | فری ٹاؤن
+banjul | بانجول
+kampala | کمپالا
+moroni | مورونی
+putrajaya | پتراجایا
+ramallah | رام اللہ
+aden | عدن
+yaounde | یاؤندے
+libreville | لیبرویل
+bissau | بساؤ
+porto-novo | پورٹو نووو
+lome | لومے
+yamoussoukro | یاموسوکرو
+maputo | ماپوتو
+cotonou | کوتونو
+paramaribo | پاراماریبو
+georgetown | جارج ٹاؤن
+near:
+Abidjan | عابدجان | آئیوری کوسٹ کا سب سے بڑا شہر اور تجارتی مرکز؛ دارالحکومت یاموسوکرو ہے۔
+Almaty | الماتی | 1997 تک قازقستان کا دارالحکومت؛ اب آستانہ ہے۔
+Karachi | کراچی | پاکستان کا پہلا دارالحکومت؛ اب اسلام آباد ہے۔
+Lagos | لاگوس | 1991 تک نائیجیریا کا دارالحکومت؛ اب ابوجا ہے۔
+Istanbul | استنبول | ترکی کا سب سے بڑا شہر؛ دارالحکومت انقرہ ہے۔
+Dubai | دبئی | امارات کا سب سے بڑا شہر؛ دارالحکومت ابو ظہبی ہے۔
+Jeddah | جدہ | سعودی عرب کی بڑی بندرگاہ اور او آئی سی کا صدر دفتر؛ دارالحکومت ریاض ہے۔
+Makkah | مکہ; مکہ مکرمہ | اسلام کا سب سے مقدس شہر؛ سعودی عرب کا دارالحکومت ریاض ہے۔
+Casablanca | کاسابلانکا; دار البیضاء | مراکش کا سب سے بڑا شہر؛ دارالحکومت رباط ہے۔
+Port Sudan | پورٹ سوڈان | جنگ کے دوران سوڈان کی حکومت کا مرکز (2023 تا 2026)؛ دارالحکومت خرطوم ہے۔
+Nusantara | نوسنتارا | انڈونیشیا کا آئندہ دارالحکومت؛ ابھی جکارتہ ہی دارالحکومت ہے۔
+Sarajevo | سرائیوو | بوسنیا و ہرزیگووینا کا دارالحکومت، جو او آئی سی کا مبصر ہے، رکن نہیں۔
+Moscow | ماسکو | روس کا دارالحکومت، جو او آئی سی کا مبصر ہے، رکن نہیں۔
+Bangkok | بنکاک | تھائی لینڈ کا دارالحکومت، جو او آئی سی کا مبصر ہے، رکن نہیں۔
+Bangui | بنگی | وسطی افریقی جمہوریہ کا دارالحکومت، جو او آئی سی کا مبصر ہے، رکن نہیں۔
+
+=== geography-caucasus-volga
+prompt: قفقاز، وولگا اور یورال یا کریمیا کے کسی ایسے شہر، قصبے یا گاؤں کا نام بتائیں جس کی لمبی مسلم تاریخ ہے
+stopwords: شہر, گاؤں
+answers:
+kazan | قازان
+baku | باکو
+grozny | گروزنی
+derbent | دربند
+bakhchisaray | باغچہ سرائے
+astrakhan | استراخان
+ufa | اوفا
+tbilisi | تفلیس | تبلیسی
+makhachkala | مخاچ قلعہ
+bolghar | بلغار
+sarai | سرائے
+ganja | گنجہ
+shamakhi | شماخی
+nakhchivan | نخچیوان
+sheki | شکی
+simferopol | سمفروپول
+gunib | غونیب
+khunzakh | خونزاخ
+kasimov | قاسموف
+quba | قوبا | قبہ
+shusha | شوشا
+barda | بردعہ
+yevpatoria | یوپاتوریا | گوزلیو
+feodosia | کفہ | فیوڈوسیا
+staryi-krym | قدیم قرم | ستاری کریم
+buynaksk | بوئیناکسک
+vedeno | ویدینو
+gimry | گمری
+bilar | بیلار
+karasubazar | قرہ سو بازار
+dargo | دارگو
+kumukh | کموخ
+tarki | تارکی
+kubachi | کوباچی
+yerevan | یریوان
+near:
+Elista | ایلستا | کالمیکیا کا دارالحکومت، جس کے لوگ زیادہ تر بدھ مت کے ماننے والے ہیں۔
+
+=== geography-muslim-peoples
+prompt: کسی ایسی قوم کا نام بتائیں جو زیادہ تر مسلمان ہے یا جس میں مسلمانوں کی بڑی تعداد ہے
+stopwords: قوم, لوگ
+answers:
+arabs | عرب
+turks | ترک | ترکی
+kurds | کرد | کردی
+persians | فارسی | ایرانی
+punjabis | پنجابی
+bengalis | بنگالی
+pashtuns | پشتون | پٹھان
+somalis | صومالی
+malays | ملائی
+berbers | بربر
+bosniaks | بوسنیائی
+albanians | البانوی
+uyghurs | ایغور
+rohingya | روہنگیا
+kashmiris | کشمیری
+sindhis | سندھی
+chechens | چیچن
+uzbeks | ازبک
+hausa | ہاؤسا
+indonesians | جاوی
+tatars | تاتار
+baloch | بلوچ
+tajiks | تاجک
+kazakhs | قازق
+turkmens | ترکمان
+azerbaijanis | آذری | آذربائیجانی
+fulani | فولانی
+swahili | سواحلی
+gujaratis | گجراتی
+hui | ہوئی
+nubians | نوبی
+bedouin | بدو | دیہاتی
+tuareg | طوارق
+kyrgyz | کرغیز
+hazaras | ہزارہ
+oromo | اورومو
+wolof | وولف
+mandinka | مندنکا
+yoruba | یوروبا
+circassians | چرکس | چرکسی
+avars | آوار
+bashkirs | باشکیر
+kosovars | کوسووی
+sundanese | سنڈانی
+acehnese | آچے کے لوگ | آچے
+moors | مور
+afar | عفار | دناکل
+beja | بجا
+pomaks | پوماک
+cham | چام
+maguindanao | ماگنداناؤ
+sudanese-arabs | سوڈانی عرب
+ingush | انگش
+lezgins | لزگی
+crimean-tatars | کریمیائی تاتار | کریمیائی تاتاری
+songhai | سونگھائی
+kanuri | کانوری
+bambara | بمبارا
+minangkabau | منانگ کباؤ | منانگ
+bugis | بوگس
+madurese | مدوری
+mappila | ماپلا
+karakalpaks | قرہ قلپاق
+soninke | سوننکے
+brahui | براہوی
+maldivians | مالدیپی | دیویہی
+saho | ساہو
+comorians | کوموری
+balkars | بلکار
+nogai | نوغائی
+kumyks | کومیک
+dungans | دونگان
+salar | سالار
+tausug | تاؤسوگ
+abkhaz | ابخاز
+zaghawa | زغاوہ
+laz | لاز
+qashqai | قشقائی
+
+=== geography-languages
+prompt: کسی ایسی زبان کا نام بتائیں جو مسلمانوں کی بڑی تعداد بولتی ہے
+stopwords: زبان
+answers:
+arabic | عربی
+urdu | اردو
+turkish | ترکی
+persian | فارسی
+bengali | بنگالی | بنگلہ
+english | انگریزی
+malay | ملائی
+punjabi | پنجابی
+pashto | پشتو
+indonesian | انڈونیشیائی
+somali | صومالی
+kurdish | کردی
+swahili | سواحلی
+hindi | ہندی
+hausa | ہاؤسا
+bosnian | بوسنیائی
+french | فرانسیسی
+sindhi | سندھی
+gujarati | گجراتی
+uzbek | ازبک
+albanian | البانوی
+kashmiri | کشمیری
+balochi | بلوچی
+uyghur | ایغور
+azerbaijani | آذری | آذربائیجانی
+kazakh | قازق
+tajik | تاجک
+dari | دری
+turkmen | ترکمان
+kyrgyz | کرغیز
+tatar | تاتاری
+chechen | چیچن
+berber | بربری
+javanese | جاوی
+tamil | تامل
+malayalam | ملیالم
+russian | روسی
+chinese | چینی
+fulani | فولانی
+wolof | وولف
+yoruba | یوروبا
+amharic | امہری
+oromo | اورومو
+saraiki | سرائیکی
+rohingya | روہنگیا
+dhivehi | دیویہی
+bashkir | باشکیر
+sundanese | سنڈانی
+mandinka | مندنکا
+tigrinya | تگرینیا
+bambara | بمبارا
+marathi | مراٹھی
+telugu | تیلگو
+patani-malay | پتانی ملائی
+assamese | آسامی
+ottoman-turkish | عثمانی ترکی | سلطنتِ عثمانیہ
+kabyle | قبائلی
+tuareg | طوارقی
+afar | عفار
+beja | بجا
+nubian | نوبی
+kanuri | کانوری
+songhai | سونگھائی
+acehnese | آچے
+minangkabau | منانگ کباؤ | منانگ
+buginese | بوگس
+madurese | مدوری
+avar | آوار
+circassian | چرکسی
+harari | ہراری
+brahui | براہوی
+hindko | ہندکو
+konkani | کونکنی
+sylheti | سلہٹی
+comorian | کوموری
+chagatai | چغتائی
+tausug | تاؤسوگ
+maguindanao | ماگنداناؤ
+lezgian | لزگی
+karakalpak | قرہ قلپاق
+zazaki | زازاکی
+ingush | انگش
+kumyk | کومیک
+crimean-tatar | کریمیائی تاتاری
+
+=== geography-makkah-madinah
+prompt: مکہ یا مدینہ میں یا ان کے قریب کسی جگہ، عمارت یا نشان کا نام بتائیں
+stopwords: مسجد, کوہ, جبل
+answers:
+ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+masjid-al-haram | مسجد حرام | حرام
+the-prophet-s-mosque | مسجد نبوی | مسجد النبی; مسجد نبوی شریف
+arafah | عرفات | عرفہ; جبل رحمت
+zamzam | زمزم کا کنواں | چاہ زمزم
+uhud | جبل احد | احد پہاڑ; احد; غزوہ احد; جنگ احد
+mina | منیٰ
+safa | صفا
+marwah | مروہ
+quba | قبا | مسجد قبا
+cave-of-hira | غار حرا | حرا; جبل نور
+cave-of-thawr | غار ثور | ثور; جبل ثور
+al-baqi | بقیع | جنت البقیع
+muzdalifah | مزدلفہ
+masjid-al-qiblatayn | مسجد قبلتین | قبلتین
+the-rawdah | روضہ | ریاض الجنہ
+black-stone | حجر اسود
+maqam-ibrahim | مقام ابراہیم
+the-green-dome | گنبد خضریٰ | سبز گنبد
+clock-tower | کلاک ٹاور | مکہ کلاک ٹاور
+the-jamarat | جمرات
+hijr-isma-il | حجر اسماعیل | حطیم; حجر
+jannat-al-mu-alla | جنت المعلیٰ
+masjid-al-khayf | مسجد خیف | خیف
+masjid-namirah | مسجد نمرہ | نمرہ
+masjid-aishah | مسجد عائشہ
+well-of-uthman | بئر عثمان | عثمان کا کنواں; بئر رومہ
+seven-mosques | سات مساجد | سبع مساجد
+archers-hill | جبل رماۃ | تیر اندازوں کی پہاڑی
+dhu-al-hulayfah | ذوالحلیفہ | ابیار علی; میقات
+hudaybiyah | حدیبیہ
+masjid-al-jinn | مسجد جن
+masjid-al-jumu-ah | مسجد جمعہ
+multazam | ملتزم
+mizab-al-rahmah | میزاب رحمت | میزاب
+masjid-al-ghamamah | مسجد غمامہ | غمامہ
+masjid-al-ijabah | مسجد اجابہ | اجابہ
+wadi-al-aqiq | وادی عقیق
+jabal-sal | جبل سلع | سلع
+suffah | صفہ
+jabal-abi-qubays | جبل ابو قبیس | ابو قبیس
+wadi-muhassir | وادی محسر | محسر
+al-mash-ar-al-haram | مشعر حرام
+birthplace-of-the-prophet | مولد النبی | نبی ﷺ کی جائے پیدائش
+ji-ranah | جعرانہ
+thaniyyat-al-wada | ثنیۃ الوداع
+shi-b-abi-talib | شعب ابی طالب
+saqifat-bani-sa-idah | سقیفہ بنی ساعدہ | سقیفہ
+makkah-museum | مکہ میوزیم
+kiswah-factory | غلاف کعبہ کا کارخانہ | کسوہ فیکٹری; کسوہ
+jeddah | جدہ
+king-fahd-qur-an-complex | شاہ فہد قرآن کمپلیکس
+hijaz-railway-station | حجاز ریلوے اسٹیشن | حجاز ریلوے
+dar-al-arqam | دار ارقم
+dar-al-nadwah | دار الندوہ
+masjid-al-fath | مسجد فتح
+masjid-al-bay-ah | مسجد بیعت
+masjid-abi-dharr | مسجد ابو ذر
+masjid-al-fadikh | مسجد فضیخ | فضیخ
+jabal-ayr | جبل عیر | عیر
+dhu-tuwa | ذی طویٰ
+al-hazwarah | حزورہ
+al-hajun | حجون
+ajyad | اجیاد
+harrat-waqim | حرہ واقم | حرہ
+garden-of-salman | سلمان کا باغ | باغ سلمان
+mu-arras | معرس
+khandaq | خندق
+grave-of-hamzah | حمزہ کی قبر | مزار حمزہ
+bab-al-salam | باب السلام
+bab-jibril | باب جبریل
+bi-r-ghars | بئر غرس | غرس
+bi-r-aris | بئر اریس
+bi-r-ha | بئر حاء
+jabal-thabir | جبل ثبیر | ثبیر
+jabal-khandamah | جبل خندمہ | خندمہ
+mashrabat-umm-ibrahim | مشربہ ام ابراہیم
+shadharwan | شاذروان
+al-musalla-of-eid | عیدگاہ
+
+=== geography-food
+prompt: مسلم ملکوں کے کسی کھانے، مٹھائی یا مشروب کا نام بتائیں
+answers:
+biryani | بریانی
+kebab | کباب
+hummus | حمص
+falafel | فلافل
+couscous | کسکس
+baklava | بقلاوہ
+samosa | سموسہ
+coffee | کافی | قہوہ
+shawarma | شاورما
+tagine | طاجن
+pilau | پلاؤ
+kofta | کوفتہ
+tea | چائے
+naan | نان
+curry | سالن
+halva | حلوہ
+mandi | مندی
+haleem | حلیم
+rendang | رینڈانگ
+nihari | نہاری
+dates | کھجور
+kunafa | کنافہ
+tabbouleh | تبولہ
+satay | ساتے
+turkish-delight | ترکش ڈیلائٹ | لقم
+kabsa | کبسہ
+mansaf | منسف
+maqluba | مقلوبہ
+koshari | کشری
+molokhia | ملوخیہ
+ful-medames | فول مدمس | فول
+shakshuka | شکشوکہ
+dolma | دولمہ
+baba-ghanoush | بابا غنوج
+fattoush | فتوش
+paratha | پراٹھا
+gulab-jamun | گلاب جامن
+jalebi | جلیبی
+kheer | کھیر
+lassi | لسی
+ayran | آئران
+nasi-goreng | ناسی گورینگ
+manakish | مناقیش
+harira | حریرہ
+pastilla | بسطیلہ
+chapati | چپاتی
+machboos | مچبوس
+jollof-rice | جولوف چاول | جولوف
+thieboudienne | تھیبودین
+plov | ازبک پلاؤ
+manti | منتو
+borek | بوریک
+injera | انجیرا
+suya | سویا کباب
+fesenjan | فسنجان
+ghormeh-sabzi | قرمہ سبزی
+kibbeh | کبہ
+labneh | لبنہ
+ma-amoul | معمول
+basbousa | بسبوسہ
+umm-ali | ام علی
+qatayef | قطائف
+laksa | لکسا
+tharid | ثرید
+nasi-lemak | ناسی لیماک
+karahi | کڑاہی
+lahmacun | لحم عجین
+sahlab | سحلب
+beshbarmak | بیش بارماق
+lagman | لغمان
+kumis | قمیز
+bamia | بامیہ
+saleeg | سلیق
+jareesh | جریش
+musakhan | مسخن
+feseekh | فسیخ
+msemen | مسمن
+zerde | زردہ
+asida | عصیدہ
+freekeh | فریکہ
+iskender | اسکندر کباب
+khichdi | کھچڑی
+payesh | پایش
+tahdig | تہ دیگ
+bobotie | بوبوتی
+chebakia | شباکیہ
+gado-gado | گاڈو گاڈو
+kahk | کحک
+kabuli-palaw | کابلی پلاؤ | کابلی
+bint-al-sahn | بنت الصحن
+saltah | سلتہ
+shuwa | شواء
+tuwo | تووو
+chak-chak | چک چک
+samsa | سمسہ
+aushak | آشک
+tahchin | تہ چین
+merguez | مرقاز
+muhallebi | محلبی
+
+=== geography-muslim-minorities
+prompt: کسی ایسے ملک کا نام بتائیں جہاں مسلمان اقلیت ہیں مگر ان کی تعداد کم از کم ایک لاکھ کے قریب ہے
+stopwords: جمہوریہ
+answers:
+united-kingdom | برطانیہ | انگلینڈ; انگلستان; یوکے
+france | فرانس
+india | بھارت | ہندوستان; انڈیا
+united-states | امریکہ | ریاستہائے متحدہ; امریکا
+germany | جرمنی
+china | چین
+canada | کینیڈا
+russia | روس
+netherlands | نیدرلینڈز | ہالینڈ
+belgium | بیلجیم
+spain | اسپین | ہسپانیہ
+italy | اٹلی
+australia | آسٹریلیا
+sweden | سویڈن
+south-africa | جنوبی افریقہ
+thailand | تھائی لینڈ
+philippines | فلپائن
+sri-lanka | سری لنکا
+singapore | سنگاپور
+greece | یونان
+austria | آسٹریا
+switzerland | سوئٹزرلینڈ
+ethiopia | ایتھوپیا
+kenya | کینیا
+tanzania | تنزانیہ
+uganda | یوگنڈا
+ghana | گھانا
+myanmar | میانمار | برما
+bulgaria | بلغاریہ
+denmark | ڈنمارک
+norway | ناروے
+nepal | نیپال
+israel | اسرائیل
+cyprus | قبرص
+serbia | سربیا
+north-macedonia | شمالی مقدونیہ | مقدونیہ
+brazil | برازیل
+argentina | ارجنٹائن
+japan | جاپان
+mauritius | ماریشس
+cameroon | کیمرون
+ivory-coast | آئیوری کوسٹ
+finland | فن لینڈ
+mozambique | موزمبیق
+georgia | جارجیا
+benin | بینن
+togo | ٹوگو
+cambodia | کمبوڈیا
+vietnam | ویتنام
+madagascar | مڈغاسکر
+malawi | ملاوی
+rwanda | روانڈا
+burundi | برونڈی
+dr-congo | جمہوری جمہوریہ کانگو | کانگو
+central-african-republic | وسطی افریقی جمہوریہ
+ukraine | یوکرین
+montenegro | مونٹینیگرو
+venezuela | وینزویلا
+south-korea | جنوبی کوریا | کوریا
+liberia | لائبیریا
+eritrea | اریٹیریا
+gabon | گیبون
+zambia | زیمبیا
+zimbabwe | زمبابوے
+angola | انگولا
+trinidad-and-tobago | ٹرینیڈاڈ و ٹوباگو | ٹرینیڈاڈ
+suriname | سرینام
+hong-kong | ہانگ کانگ
+south-sudan | جنوبی سوڈان
+mexico | میکسیکو
+guinea-bissau | گنی بساؤ
+reunion | ری یونین
+mongolia | منگولیا
+
+=== geography-egypt
+prompt: مصر کے کسی شہر، جگہ یا نشان کا نام بتائیں
+stopwords: مصر, شہر, مسجد
+answers:
+cairo | قاہرہ
+pyramids | اہرام مصر | اہرام
+the-nile | دریائے نیل | نیل
+al-azhar | جامعہ ازہر | الازہر; جامع ازہر
+alexandria | اسکندریہ
+sinai | سینا
+giza | جیزہ
+suez-canal | نہر سویز | سویز
+luxor | الاقصر | لکسر
+aswan | اسوان
+sharm-el-sheikh | شرم الشیخ
+sphinx | ابوالہول
+red-sea | بحیرہ احمر
+the-citadel | قلعہ صلاح الدین | قاہرہ کا قلعہ
+khan-el-khalili | خان الخلیلی
+hurghada | الغردقہ
+mosque-of-amr-ibn-al-as | مسجد عمرو بن العاص
+port-said | پورٹ سعید
+ibn-tulun-mosque | مسجد ابن طولون
+fustat | فسطاط
+al-husayn-mosque | مسجد حسین
+muhammad-ali-mosque | مسجد محمد علی
+sultan-hasan-mosque | مسجد سلطان حسن
+lake-nasser | جھیل ناصر
+mansoura | منصورہ
+tanta | طنطا
+fayoum | فیوم
+damietta | دمیاط
+asyut | اسیوط
+ismailia | اسماعیلیہ
+taba | طابا
+dahab | دہب
+siwa | سیوہ
+bibliotheca-alexandrina | کتب خانہ اسکندریہ
+valley-of-the-kings | وادی الملوک | بادشاہوں کی وادی
+karnak | کرنک
+rosetta | رشید
+minya | منیا
+sohag | سوہاج
+qena | قنا
+beni-suef | بنی سویف
+zagazig | زقازیق
+al-hakim-mosque | مسجد حاکم
+imam-al-shafi-i-s-tomb | امام شافعی کا مزار
+bab-zuwaylah | باب زویلہ
+saqqara | سقارہ
+memphis | منف | میمفس
+abu-simbel | ابو سمبل
+marsa-matruh | مرسیٰ مطروح | مطروح
+qaitbay-citadel | قلعہ قایتبائی
+al-arish | العریش
+el-alamein | العلمین
+sayyidah-zaynab-mosque | مسجد سیدہ زینب
+helwan | حلوان
+mount-muqattam | جبل مقطم | مقطم
+edfu | ادفو
+kom-ombo | کوم امبو
+bab-al-futuh | باب الفتوح
+bab-al-nasr | باب النصر
+dakhla | داخلہ
+kharga | خارجہ
+farafra | فرافرہ
+bahariya | بحریہ
+damanhur | دمنہور
+shibin-el-kom | شبین الکوم
+el-mahalla-el-kubra | المحلۃ الکبریٰ | المحلۃ
+al-aqmar-mosque | مسجد اقمر
+al-rifa-i-mosque | مسجد رفاعی
+al-mu-izz-street | شارع معز
+city-of-the-dead | قرافہ | شہر خموشاں
+safaga | سفاجا
+al-qusayr | قصیر
+al-bahnasa | بہنسا
+tinnis | تنیس
+bilbays | بلبیس
+qus | قوص
+rafah | رفح
+the-nilometer | نیلومیٹر | مقیاس نیل
+esna | اسنا
+akhmim | اخمیم
+dendera | دندرہ
+
+=== geography-pakistan-bangladesh
+prompt: پاکستان یا بنگلہ دیش کے کسی شہر، علاقے، دریا یا نشان کا نام بتائیں
+stopwords: شہر, دریا, مسجد
+answers:
+karachi | کراچی
+lahore | لاہور
+islamabad | اسلام آباد
+dhaka | ڈھاکہ | ڈھاکا
+punjab | پنجاب
+kashmir | کشمیر
+sylhet | سلہٹ
+peshawar | پشاور
+multan | ملتان
+faisalabad | فیصل آباد
+rawalpindi | راولپنڈی
+sindh | سندھ
+quetta | کوئٹہ
+hyderabad | حیدرآباد سندھ | حیدرآباد
+sialkot | سیالکوٹ
+chittagong | چٹاگانگ
+badshahi-mosque | بادشاہی مسجد
+faisal-mosque | فیصل مسجد
+indus | دریائے سندھ
+k2 | کے ٹو
+balochistan | بلوچستان
+gujranwala | گوجرانوالہ
+khyber-pass | درہ خیبر
+mirpur | میرپور
+swat | سوات
+gilgit | گلگت
+cox-s-bazar | کاکس بازار
+khulna | کھلنا
+rajshahi | راجشاہی
+mohenjo-daro | موہن جو دڑو | موئن جو دڑو
+lahore-fort | شاہی قلعہ لاہور | لاہور کا قلعہ
+shalimar-gardens | شالیمار باغ
+minar-e-pakistan | مینار پاکستان
+murree | مری
+hunza | ہنزہ
+gujrat | گجرات
+jhelum | دریائے جہلم
+baitul-mukarram | بیت المکرم
+padma | پدما
+bahawalpur | بہاولپور
+abbottabad | ایبٹ آباد
+sargodha | سرگودھا
+sukkur | سکھر
+thatta | ٹھٹھہ
+muzaffarabad | مظفر آباد
+skardu | سکردو
+gwadar | گوادر
+mardan | مردان
+larkana | لاڑکانہ
+comilla | کومیلا
+barisal | باریسال
+bogra | بوگرا
+rangpur | رنگ پور
+mymensingh | میمن سنگھ
+taxila | ٹیکسلا
+harappa | ہڑپہ
+wazir-khan-mosque | مسجد وزیر خان
+jamuna | جمنا
+sixty-dome-mosque | ساٹھ گنبد مسجد
+sundarbans | سندر بن
+chitral | چترال
+nanga-parbat | نانگا پربت
+data-darbar | داتا دربار
+kohat | کوہاٹ
+bannu | بنوں
+dera-ghazi-khan | ڈیرہ غازی خان
+dera-ismail-khan | ڈیرہ اسماعیل خان
+sahiwal | ساہیوال
+okara | اوکاڑہ
+kasur | قصور
+chiniot | چنیوٹ
+waziristan | وزیرستان
+makli | مکلی
+rohtas-fort | قلعہ روہتاس
+lalbagh-fort | لال باغ قلعہ
+sonargaon | سونار گاؤں
+narayanganj | نارائن گنج
+jessore | جیسور
+chenab | چناب
+ravi | راوی
+sutlej | ستلج
+karakoram-highway | شاہراہ قراقرم | قراقرم
+mansehra | مانسہرہ
+akora-khattak | اکوڑہ خٹک
+uch | اوچ | اوچ شریف
+bhera | بھیرہ
+kalat | قلات
+khairpur | خیرپور
+dinajpur | دیناج پور
+pabna | پابنا
+khewra-salt-mine | کھیوڑہ کی نمک کی کان | کھیوڑہ
+
+=== geography-turkey
+prompt: ترکی کے کسی شہر، علاقے، مسجد یا نشان کا نام بتائیں
+stopwords: شہر, مسجد
+answers:
+istanbul | استنبول
+ankara | انقرہ
+blue-mosque | نیلی مسجد | سلطان احمد مسجد
+hagia-sophia | آیا صوفیہ
+izmir | ازمیر
+antalya | انطالیہ
+bursa | بروصہ | برسا
+konya | قونیہ
+topkapi-palace | توپ کاپی محل | توپ کاپی
+bosphorus | آبنائے باسفورس | باسفورس
+cappadocia | کپادوکیہ
+trabzon | طرابزون
+suleymaniye-mosque | سلیمانیہ مسجد | سلیمانیہ
+edirne | ادرنہ
+grand-bazaar | گرینڈ بازار | قپالی چارشی
+gallipoli | گیلی پولی | درہ دانیال; چناق قلعہ
+adana | ادانہ
+anatolia | اناطولیہ
+bodrum | بودرم
+gaziantep | غازی عنتاب | عنتاب
+mount-ararat | کوہ ارارات
+sanliurfa | شانلی عرفہ | اورفہ; الرہا
+diyarbakir | دیار بکر | آمد
+galata-tower | غلطہ ٹاور | برج غلطہ
+dolmabahce-palace | دولمہ باغچہ محل
+pamukkale | پاموکالے
+ephesus | افسس
+eyup-sultan-mosque | ایوب سلطان مسجد | ایوب سلطان; ایوب
+selimiye-mosque | سلیمیہ مسجد | سلیمیہ
+kayseri | قیصری
+erzurum | ارض روم
+van | وان | جھیل وان
+mardin | ماردین
+samsun | سامسون
+alanya | علانیہ
+uskudar | اسکودار
+golden-horn | شاخ زریں
+taksim | تقسیم
+fatih-mosque | فاتح مسجد | فاتح
+hatay | ہاتائے | انطاکیہ
+sivas | سیواس
+mersin | مرسین
+iznik | ازنیق
+manisa | مانیسا
+kars | قارص
+rize | ریزہ
+malatya | ملاطیہ
+eskisehir | اسکی شہر
+amasya | اماسیہ
+sakarya | ساکاریا
+marmara | مرمرہ
+gobekli-tepe | گوبکلی تپہ
+harran | حران
+ulu-cami-of-bursa | بروصہ کی اولو جامع | اولو جامع; بورصہ کی جامع مسجد
+camlica-mosque | چاملیجہ مسجد
+taurus-mountains | کوہ طوروس | طوروس
+basilica-cistern | زیر زمین حوض | یریباتان
+kocatepe-mosque | قوجہ تپہ مسجد
+batman | باتمان
+tigris | دریائے دجلہ | دجلہ
+euphrates | دریائے فرات | فرات
+sogut | سوغوت
+tokat | توقات
+kutahya | کوتاہیہ
+afyonkarahisar | افیون قرہ حصار | افیون
+ahlat | اخلاط
+malazgirt | ملازگرد | جنگِ ملازکرد
+nusaybin | نصیبین
+elazig | العزیز | ایلازغ
+bitlis | بتلیس
+safranbolu | زعفران بولو
+hasankeyf | حصن کیفا
+divrigi | دیورگی
+mevlana-museum | مولانا میوزیم | مولانا رومی کا مزار; مولانا
+rumeli-fortress | قلعہ رومیلی
+yildiz-palace | یلدز محل
+rustem-pasha-mosque | رستم پاشا مسجد
+kahramanmaras | قہرمان مرعش | مرعش
+isparta | اسپارٹا
+sinop | سینوپ
+nigde | نگدہ
+ordu | اوردو
+birgi | برگی
+karaman | قرمان | کرمان
+silvan | سلوان | میافارقین
+cizre | جزیرہ ابن عمر
+bilecik | بیلہ جک
+beysehir | بے شہر
+tarsus | طرسوس
+
+=== geography-palestine
+prompt: سرزمینِ فلسطین کے کسی شہر، گاؤں، مقدس جگہ یا نشان کا نام بتائیں
+stopwords: شہر, مسجد, دروازہ
+answers:
+jerusalem | بیت المقدس | القدس; یروشلم
+al-aqsa-mosque | مسجد اقصیٰ | اقصیٰ
+dome-of-the-rock | قبۃ الصخرہ
+gaza | غزہ
+hebron | الخلیل
+bethlehem | بیت لحم
+nablus | نابلس
+ramallah | رام اللہ
+jericho | اریحا
+jenin | جنین
+haifa | حیفا
+jaffa | یافا
+acre | عکا
+nazareth | ناصرہ
+rafah | رفح
+khan-yunis | خان یونس
+dead-sea | بحیرہ مردار
+jordan-river | دریائے اردن
+west-bank | مغربی کنارہ
+ibrahimi-mosque | مسجد ابراہیمی
+tulkarm | طولکرم
+qalqilya | قلقیلیہ
+lydda | لد
+ramla | رملہ
+ascalon | عسقلان
+beersheba | بئر السبع
+safad | صفد
+tiberias | طبریہ | بحیرۂ طبریہ
+western-wall | دیوار براق | مغربی دیوار
+damascus-gate | باب دمشق | باب العامود
+church-of-the-holy-sepulchre | کنیسہ قیامت
+church-of-the-nativity | کنیسہ مہد
+galilee | الجلیل
+negev | نقب
+mount-of-olives | جبل زیتون
+sheikh-jarrah | شیخ جراح
+deir-al-balah | دیر البلح
+jabalia | جبالیا
+beit-lahia | بیت لاہیا
+beit-hanoun | بیت حانون
+silwan | سلوان
+tubas | طوباس
+salfit | سلفیت
+beisan | بیسان
+qibli-mosque | مسجد قبلی | قبلی
+marwani-prayer-hall | مصلیٰ مروانی
+lions-gate | باب اسباط
+bab-al-rahmah | باب رحمت
+mughrabi-gate | باب مغاربہ
+ashdod | اشدود
+umm-al-fahm | ام الفحم
+deir-yassin | دیر یاسین
+birzeit | بیر زیت
+mount-carmel | کوہ کرمل
+great-omari-mosque | جامع عمری کبیر
+mosque-of-umar | مسجد عمر
+caesarea | قیساریہ
+sebastia | سبسطیہ
+hittin | حطین
+shuja-iyya | شجاعیہ
+al-jazzar-mosque | مسجد جزار
+ayn-jalut | عین جالوت
+marj-ibn-amir | مرج ابن عامر
+nabi-musa | نبی موسیٰ
+beit-jala | بیت جالا
+beit-sahour | بیت ساحور
+halhul | حلحول
+yatta | یطا
+qalandiya | قلندیہ
+al-ram | رام
+abu-dis | ابو دیس
+herod-s-gate | باب ساہرہ
+majdal | مجدل
+shefa-amr | شفا عمرو
+hisham-s-palace | قصر ہشام | خربۃ المفجر
+kafr-qasim | کفر قاسم
+mount-gerizim | کوہ جرزیم
+mamilla-cemetery | مقبرہ مامن اللہ
+bayt-jibrin | بیت جبرین
+imwas | عمواس
+arsuf | ارسوف
+lajjun | لجون
+tantura | طنطورہ
+silat-al-dhahr | سیلۃ الظہر
+minat-al-qal-a | مینۃ القلعہ
+burj-al-laqlaq | برج اللقلق
+
+=== geography-indonesia-malaysia
+prompt: انڈونیشیا، ملائیشیا یا برونائی کے کسی شہر، جزیرے، مسجد یا نشان کا نام بتائیں
+stopwords: شہر, جزیرہ, مسجد
+answers:
+jakarta | جکارتہ
+kuala-lumpur | کوالالمپور
+bali | بالی
+java | جاوا
+sumatra | سماٹرا
+borneo | بورنیو
+aceh | آچے
+penang | پینانگ
+malacca | ملاکا
+bandung | بانڈونگ
+surabaya | سورابایا
+yogyakarta | یوگیاکارتا
+istiqlal-mosque | مسجد استقلال
+petronas-towers | پیٹروناس ٹاورز
+langkawi | لنکاوی
+bandar-seri-begawan | بندر سری بگاوان
+lombok | لومبوک
+medan | میدان
+sulawesi | سولاویسی
+johor-bahru | جوہور بارو | جوہور
+putrajaya | پتراجایا
+kelantan | کیلنتان
+terengganu | ترنگانو
+sabah | صباح
+sarawak | سراواک
+selangor | سیلنگور
+perak | پیراک
+kedah | کیداہ
+krakatoa | کراکاٹوا
+makassar | مکاسر
+palembang | پالمبانگ
+semarang | سیمارانگ
+baiturrahman-mosque | مسجد بیت الرحمن
+borobudur | بوروبودور
+bogor | بوگور
+komodo | کوموڈو
+papua | پاپوا
+mount-kinabalu | کوہ کنابالو
+sultan-omar-ali-saifuddin-mosque | سلطان عمر علی سیف الدین مسجد
+pahang | پاہانگ
+perlis | پرلس
+negeri-sembilan | نگری سمبیلان
+maluku | ملوکو
+ternate | ترناتے
+madura | مدورا
+demak | دیمک
+cirebon | سیریبون
+banten | بانتین
+surakarta | سوراکارتا
+padang | پادانگ
+banjarmasin | بنجرماسین
+pontianak | پونتیاناک
+malang | مالانگ
+lake-toba | جھیل ٹوبا
+nusantara | نوسنتارا
+mount-merapi | کوہ میراپی
+putra-mosque | پترا مسجد
+kudus | قدس
+balikpapan | بالیک پاپان
+batam | باتام
+tidore | تیدورے
+pekanbaru | پیکن بارو
+jambi | جامبی
+bengkulu | بینگکولو
+lampung | لامپونگ
+gorontalo | گورونتالو
+manado | مانادو
+sumbawa | سمباوا
+flores | فلورس
+kampung-laut-mosque | کامپونگ لاوت مسجد
+national-mosque-of-malaysia | ملائیشیا کی قومی مسجد
+gresik | گریسک
+ampel-mosque | امپیل مسجد | سونان امبیل
+tuban | توبان
+batu-caves | باتو غار
+labuan | لابوان
+bukittinggi | بوکیت تنگی
+crystal-mosque | کرسٹل مسجد
+jame-asr-hassanil-bolkiah | جامع عصر حسن البلقیہ
+samarinda | سماریندا
+barus | باروس
+pasai | پاسائی
+riau | ریاؤ
+trowulan | تروولان
+bangka | بانگکا
+banda-islands | جزائر باندا
+buton | بوتون
+temburong | تیمبورونگ
+
+=== geography-saudi-arabia
+prompt: سعودی عرب کے کسی شہر، علاقے، مسجد یا نشان کا نام بتائیں
+stopwords: شہر, کوہ, جبل, مسجد
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+madinah | مدینہ | مدینہ منورہ; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+riyadh | ریاض
+jeddah | جدہ
+ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+prophet-s-mosque | مسجد نبوی | مسجد النبی; مسجد نبوی شریف
+masjid-al-haram | مسجد حرام
+arafat | عرفات
+mina | منیٰ
+muzdalifah | مزدلفہ
+uhud | جبل احد | احد پہاڑ; احد; غزوہ احد; جنگ احد
+dammam | دمام
+ta-if | طائف
+tabuk | تبوک
+hijaz | حجاز
+najd | نجد
+quba | مسجد قبا | قبا
+cave-of-hira | غار حرا | حرا; جبل نور
+clock-tower | کلاک ٹاور | مکہ کلاک ٹاور
+khobar | الخبر
+yanbu | ینبع
+abha | ابہا
+najran | نجران
+jizan | جازان | جیزان
+khaybar | خیبر
+badr | بدر | غزوہ بدر; جنگ بدر
+al-ula | العلا
+mada-in-salih | مدائن صالح | حجر
+ha-il | حائل
+buraydah | بریدہ
+al-baqi | بقیع | جنت البقیع
+cave-of-thawr | غار ثور | ثور
+masjid-al-qiblatayn | مسجد قبلتین | قبلتین
+asir | عسیر
+neom | نیوم
+al-ahsa | الاحساء | ہفوف
+empty-quarter | ربع الخالی
+diriyah | درعیہ
+dhahran | ظہران
+jubail | جبیل
+khamis-mushait | خمیس مشیط
+al-bahah | الباحہ
+unayzah | عنیزہ
+qassim | قصیم
+al-kharj | الخرج
+al-jawf | الجوف
+sakaka | سکاکا
+ar-ar | عرعر
+al-qatif | قطیف
+tayma | تیماء
+dumat-al-jandal | دومۃ الجندل
+hudaybiyah | حدیبیہ
+hunayn | حنین
+masjid-al-khayf | مسجد خیف | خیف
+masjid-nimrah | مسجد نمرہ | نمرہ
+juhfah | جحفہ
+dhu-al-hulayfah | ذوالحلیفہ | ابیار علی
+rabigh | رابغ
+safa | صفا | مروہ
+nafud | نفود
+farasan | فرسان
+masmak | قصر مصمک | مصمک
+al-majma-ah | المجمعہ
+al-zulfi | زلفی
+shaqra | شقراء
+wadi-al-dawasir | وادی دواسر
+bisha | بیشہ
+al-qunfudhah | قنفذہ
+umluj | املج
+al-wajh | الوجہ
+duba | ضباء
+hafar-al-batin | حفر الباطن
+tuwaiq | طویق
+jabal-sawda | جبل سودہ | سودہ
+fadak | فدک
+masjid-al-ghamamah | مسجد غمامہ
+masjid-al-jinn | مسجد جن
+tan-im | تنعیم | مسجد عائشہ
+ji-ranah | جعرانہ
+wadi-hanifah | وادی حنیفہ
+al-dahna | الدہناء
+al-fau | الفاؤ
+jubbah | جبہ
+sharurah | شرورہ
+thadiq | ثادق
+turaif | طریف
+rijal-almaa | رجال المع
+jabal-shammar | جبل شمر
+
+=== geography-india
+prompt: ہندوستان کے کسی ایسے شہر، ریاست، عمارت یا جگہ کا نام بتائیں جس کا مسلم تاریخ یا آبادی سے تعلق ہے
+stopwords: شہر, مسجد
+answers:
+delhi | دہلی | دلی
+taj-mahal | تاج محل
+agra | آگرہ
+hyderabad | حیدرآباد
+kashmir | کشمیر
+mumbai | ممبئی | بمبئی
+lucknow | لکھنؤ
+deoband | دیوبند | دارالعلوم دیوبند
+aligarh | علی گڑھ
+red-fort | لال قلعہ
+jama-masjid | جامع مسجد دہلی | جامع مسجد
+gujarat | گجرات
+kerala | کیرالہ
+qutub-minar | قطب مینار
+kolkata | کولکاتا | کلکتہ
+srinagar | سری نگر | سرینگر
+bihar | بہار
+fatehpur-sikri | فتح پور سیکری
+ajmer | اجمیر | اجمیر شریف
+uttar-pradesh | اتر پردیش
+ahmedabad | احمد آباد
+bhopal | بھوپال
+surat | سورت
+assam | آسام
+west-bengal | مغربی بنگال | بنگال
+bareilly | بریلی
+saharanpur | سہارنپور | مظاہر علوم
+charminar | چار مینار
+humayun-s-tomb | ہمایوں کا مقبرہ | مقبرہ ہمایوں
+agra-fort | آگرہ کا قلعہ
+mysore | میسور
+bijapur | بیجاپور
+golconda | گولکنڈہ
+aurangabad | اورنگ آباد
+malabar | مالابار
+rampur | رام پور
+bangalore | بنگلور
+nizamuddin | درگاہ نظام الدین | نظام الدین
+azamgarh | اعظم گڑھ
+calicut | کالی کٹ
+gulbarga | گلبرگہ
+bidar | بیدر
+panipat | پانی پت
+badaun | بدایوں
+jaunpur | جونپور
+allahabad | الہ آباد
+kanpur | کانپور
+patna | پٹنہ
+meerut | میرٹھ
+moradabad | مراد آباد
+tonk | ٹونک
+gol-gumbaz | گول گنبد
+bibi-ka-maqbara | بی بی کا مقبرہ
+mecca-masjid | مکہ مسجد
+lakshadweep | لکشدیپ
+srirangapatna | سرنگاپٹم
+cheraman-mosque | چیرامن مسجد
+malerkotla | مالیر کوٹلہ
+sirhind | سرہند
+bara-imambara | بڑا امام باڑہ
+nadwah | ندوۃ العلماء | ندوۃ
+gangoh | گنگوہ
+hazratbal | حضرت بل
+thana-bhawan | تھانہ بھون
+nanauta | نانوتہ
+kandhla | کاندھلہ
+firangi-mahal | فرنگی محل
+purana-qila | پرانا قلعہ
+tughlaqabad | تغلق آباد
+hauz-khas | حوض خاص
+moti-masjid | موتی مسجد
+burhanpur | برہان پور
+mandu | مانڈو
+ahmednagar | احمد نگر
+daulatabad | دولت آباد
+murshidabad | مرشد آباد
+sasaram | سہسرام
+dabhel | ڈابھیل
+kakori | کاکوری
+bilgram | بلگرام
+vellore | ویلور
+itimad-ud-daulah | مقبرہ اعتماد الدولہ | اعتماد الدولہ
+sikandra | سکندرہ
+kayalpattinam | کایل پٹنم
+phulwari-sharif | پھلواری شریف
+khuldabad | خلد آباد
+khambhat | کھمبات
+pandua | پنڈوہ
+rohilkhand | روہیل کھنڈ
+champaner | چمپانیر
+kodungallur | کوڈنگلور
+amroha | امروہہ
+
+=== geography-iran
+prompt: ایران کے کسی شہر، صوبے، مزار یا نشان کا نام بتائیں
+stopwords: شہر, مسجد
+answers:
+tehran | تہران
+isfahan | اصفہان
+shiraz | شیراز
+mashhad | مشہد
+qom | قم
+tabriz | تبریز
+persepolis | تخت جمشید
+hamadan | ہمدان
+kerman | کرمان
+yazd | یزد
+ahvaz | اہواز
+bandar-abbas | بندر عباس
+khorasan | خراسان
+caspian-sea | بحیرہ کیسپین | بحیرہ خزر
+nishapur | نیشاپور
+damavand | دماوند | کوہ دماوند
+persian-gulf | خلیج فارس | آبنائے ہرمز
+kurdistan | کردستان
+tus | طوس
+imam-reza-shrine | امام رضا کا روضہ | روضہ امام رضا
+naqsh-e-jahan | میدان نقش جہاں | نقش جہاں
+shah-mosque | مسجد شاہ
+sheikh-lotfollah-mosque | مسجد شیخ لطف اللہ
+rayy | رے
+qazvin | قزوین
+kermanshah | کرمانشاہ
+urmia | ارومیہ | جھیل ارومیہ
+zahedan | زاہدان
+abadan | آبادان
+rasht | رشت
+ardabil | اردبیل
+kashan | کاشان
+khuzestan | خوزستان
+balochistan | بلوچستان
+azerbaijan | آذربائیجان
+kish | کیش
+alamut | الموت | قلعہ الموت
+arak | اراک
+bushehr | بوشہر
+gorgan | گرگان | جرجان
+zanjan | زنجان
+khorramshahr | خرم شہر
+sanandaj | سنندج
+bam | بم
+birjand | بیرجند
+semnan | سمنان
+shushtar | شوشتر
+susa | شوش | سوس
+nahavand | نہاوند
+jundishapur | جندی شاپور
+bastam | بسطام
+maragheh | مراغہ
+fars | فارس
+gilan | گیلان
+mazandaran | مازندران | طبرستان
+zagros | زاگرس
+elburz | البرز
+qeshm | قشم
+soltaniyeh | سلطانیہ
+sabzevar | سبزوار | بیہق
+khoy | خوی
+pasargadae | پاسارگاد
+naqsh-e-rostam | نقش رستم
+dezful | دزفول
+damghan | دامغان
+saveh | ساوہ
+borujerd | بروجرد
+khorramabad | خرم آباد
+sari | ساری
+amol | آمل
+lahijan | لاہیجان
+na-in | نائین
+chabahar | چابہار
+sirjan | سیرجان
+istakhr | اصطخر
+firuzabad | فیروز آباد
+goharshad-mosque | مسجد گوہر شاد
+vakil-mosque | مسجد وکیل
+nasir-al-mulk-mosque | مسجد نصیر الملک
+karun | کارون
+khwaf | خواف
+dasht-e-kavir | دشت کویر
+kazerun | کازرون
+quchan | قوچان
+torbat-e-jam | تربت جام
+gonbad-e-qabus | گنبد قابوس
+ramhormoz | رامہرمز
+dasht-e-lut | دشت لوط
+abarkuh | ابرکوہ
+siraf | سیراف
+
+=== geography-landscapes
+prompt: کسی مسلم اکثریتی ملک کے صحرا، پہاڑ، پہاڑی سلسلے، وادی یا آتش فشاں کا نام بتائیں
+stopwords: کوہ, پہاڑ, صحرا, وادی, جبل
+answers:
+sahara | صحرائے اعظم | صحارا
+mount-uhud | جبل احد | احد پہاڑ; احد
+mount-sinai | کوہ سینا | کوہ طور; طور; سینا
+mount-arafat | جبل رحمت | عرفات
+k2 | کے ٹو
+jabal-al-nur | جبل نور | حرا; غار حرا
+atlas-mountains | کوہ اطلس | اطلس
+himalayas | ہمالیہ
+mount-ararat | کوہ ارارات | ارارات
+empty-quarter | ربع الخالی
+arabian-desert | صحرائے عرب
+hindu-kush | ہندوکش
+karakoram | قراقرم
+krakatoa | کراکاٹوا
+nile-valley | وادی نیل
+mount-judi | کوہ جودی | جودی
+jabal-thawr | جبل ثور | ثور; غار ثور
+khyber-pass | درہ خیبر | خیبر
+taurus-mountains | کوہ طوروس | طوروس
+zagros | زاگرس
+pamir | پامیر
+mount-kinabalu | کوہ کنابالو
+hoggar | ہگار
+tibesti | تبستی
+mount-lebanon | کوہ لبنان
+beqaa | وادی بقاع
+wadi-rum | وادی رم
+taklamakan | تکلا مکان
+karakum | قراقم
+kyzylkum | قزل قم
+mount-merapi | کوہ میراپی | میراپی
+mount-damavand | کوہ دماوند | دماوند
+tian-shan | تیان شان
+mount-toubkal | کوہ توبقال | توبقال
+thar-desert | صحرائے تھر | تھر; صحرائے
+swat-valley | وادی سوات | سوات
+nanga-parbat | نانگا پربت
+nafud | نفود
+dahna | دہناء
+hejaz-mountains | کوہ حجاز
+asir-mountains | کوہ عسیر | عسیر
+jebel-shams | جبل شمس
+jabal-al-akhdar | جبل اخضر
+wadi-hadramawt | وادی حضرموت
+libyan-desert | صحرائے لیبیا
+nubian-desert | صحرائے نوبہ
+jebel-marra | جبل مرہ
+mount-hermon | جبل شیخ | کوہ حرمون
+mount-qasioun | جبل قاسیون | قاسیون
+rif | ریف
+air | ایر
+elburz | کوہ البرز
+mount-bromo | کوہ برومو | برومو
+mount-tambora | کوہ تمبورا
+wadi-musa | وادی موسیٰ
+syrian-desert | بادیہ شام | صحرائے شام
+panjshir | پنجشیر
+fergana | فرغانہ
+sulaiman-mountains | کوہ سلیمان
+mount-erciyes | کوہ ارجیس
+aures | اوراس
+mount-nebo | جبل نیبو
+dasht-e-lut | دشت لوط
+dasht-e-kavir | دشت کویر
+registan-desert | صحرائے ریگستان
+jebel-hafeet | جبل حفیت
+jebel-jais | جبل جیس
+jabal-an-nabi-shu-ayb | جبل نبی شعیب
+tassili | تاسیلی | تاسیلی ناجر
+white-desert | سفید صحرا
+danakil | دناکل | عفار
+jabal-radwa | جبل رضویٰ | رضویٰ; رضویٰ مولاۃ نبیؓ
+mount-rinjani | کوہ رنجانی | رنجانی
+mount-kerinci | کوہ کرنچی
+sabalan | سبلان
+hunza-valley | وادی ہنزہ | ہنزہ
+wadi-araba | وادی عربہ
+great-eastern-erg | عرق شرقی کبیر
+emi-koussi | ایمی کوسی
+wahiba-sands | رمال وہیبہ
+djurdjura | جرجرہ
+jabal-aja | جبل اجا
+ismoil-somoni-peak | چوٹی اسماعیل سامانی
+korab | کوراب
+tirich-mir | ترچ میر
+noshaq | نوشاق
+
+=== geography-morocco-algeria-tunisia
+prompt: مراکش، الجزائر یا تیونس کے کسی شہر، علاقے، مسجد یا نشان کا نام بتائیں
+stopwords: شہر, مسجد
+answers:
+casablanca | کاسابلانکا | دارالبیضاء
+marrakesh | مراکش
+algiers | الجزائر شہر | الجزائر
+tunis | تونس
+fez | فاس
+rabat | رباط
+tangier | طنجہ
+agadir | اگادیر
+hassan-ii-mosque | مسجد حسن ثانی
+sahara | صحرائے اعظم | صحارا
+atlas-mountains | کوہ اطلس | اطلس
+oran | وہران
+kairouan | قیروان
+chefchaouen | شفشاون
+constantine | قسنطینہ
+carthage | قرطاجنہ
+al-qarawiyyin | قرویین | جامعہ قرویین
+meknes | مکناس
+koutoubia-mosque | مسجد کتبیہ | کتبیہ
+jemaa-el-fnaa | جامع الفنا
+essaouira | صویرہ
+tetouan | تطوان
+hassan-tower | برج حسان | مینار حسان
+zaytuna-mosque | جامع زیتونہ | زیتونہ
+great-mosque-of-kairouan | جامع قیروان | مسجد عقبہ
+sousse | سوسہ
+sfax | صفاقس
+djerba | جربہ
+hammamet | حمامات
+tlemcen | تلمسان
+annaba | عنابہ
+oujda | وجدہ
+kasbah-of-algiers | قصبہ الجزائر | قصبہ
+el-jem | الجم
+rif | ریف
+ouarzazate | ورزازات
+bizerte | بنزرت
+monastir | منستیر
+mahdia | مہدیہ
+nador | ناظور
+sale | سلا
+safi | آسفی
+el-jadida | الجدیدہ
+larache | العرائش
+setif | سطیف
+batna | باتنہ
+biskra | بسکرہ
+ghardaia | غردایہ
+bejaia | بجایہ
+blida | بلیدہ
+tamanrasset | تمنراست
+gabes | قابس
+tozeur | توزر
+djamaa-el-djazair | جامع الجزائر
+mount-toubkal | کوہ توبقال | توبقال
+laayoune | العیون
+merzouga | مرزوگہ
+ait-benhaddou | آیت بن حدو
+ksar-el-kebir | قصر کبیر
+taza | تازہ
+errachidia | الرشیدیہ
+zagora | زاگورہ
+volubilis | ولیلی
+moulay-idriss | مولائے ادریس
+tinmel | تینمل
+timimoun | تیمیمون
+tizi-ouzou | تیزی وزو
+mostaganem | مستغانم
+el-oued | الوادی
+sidi-bel-abbes | سیدی بلعباس
+ouargla | ورقلہ
+tassili-n-ajjer | تاسیلی ناجر | تاسیلی
+gafsa | قفصہ
+le-kef | الکاف
+nabeul | نابل
+kerkennah | قرقنہ
+bou-inania | مدرسہ بوعنانیہ | بوعنانیہ
+saadian-tombs | سعدی مقبرے
+ketchaoua-mosque | مسجد کتشاوہ
+matmata | مطماطہ
+sijilmasa | سجلماسہ
+aghmat | اغمات
+qal-at-bani-hammad | قلعہ بنی حماد
+taroudant | تارودانت
+tataouine | تطاوین
+asilah | اصیلہ
+tiaret | تیارت
+
+=== geography-gulf-yemen
+prompt: متحدہ عرب امارات، عمان، یمن، قطر، بحرین یا کویت کے کسی شہر، جزیرے، علاقے یا نشان کا نام بتائیں
+stopwords: شہر
+answers:
+dubai | دبئی
+abu-dhabi | ابوظہبی
+doha | دوحہ
+kuwait-city | کویت سٹی
+muscat | مسقط
+sana-a | صنعاء
+burj-khalifa | برج خلیفہ
+sheikh-zayed-mosque | شیخ زاید مسجد
+sharjah | شارجہ
+aden | عدن
+manama | منامہ
+salalah | صلالہ
+ajman | عجمان
+ras-al-khaimah | راس الخیمہ
+fujairah | فجیرہ
+al-ain | العین
+hadramawt | حضرموت
+kuwait-towers | کویت ٹاورز
+palm-jumeirah | پام جمیرہ
+burj-al-arab | برج العرب
+ta-izz | تعز
+hudaydah | حدیدہ
+marib | مارب
+socotra | سقطریٰ
+nizwa | نزویٰ
+sohar | صحار
+sur | صور
+tarim | تریم
+umm-al-quwain | ام القوین
+sultan-qaboos-mosque | سلطان قابوس مسجد
+muharraq | محرق
+al-wakrah | الوکرہ
+al-khor | الخور
+lusail | لوسیل
+museum-of-islamic-art | اسلامی فن کا عجائب گھر
+louvre-abu-dhabi | لوور ابوظہبی
+mocha | مخا
+hawalli | حولی
+jumeirah-mosque | جمیرہ مسجد
+zabid | زبید
+shibam | شبام
+ibb | اب
+dhamar | ذمار
+sa-dah | صعدہ
+dhofar | ظفار
+musandam | مسندم
+al-mukalla | مکلا
+failaka | فیلکہ
+bubiyan | بوبیان
+riffa | رفاع
+al-fateh-mosque | فاتح مسجد
+ibri | عبری
+al-rayyan | الریان
+jebel-shams | جبل شمس
+jebel-ali | جبل علی
+al-jahra | جہراء
+hatta | حتا
+yas-island | جزیرہ یاس
+great-mosque-of-sana-a | جامع صنعاء | صنعاء کی جامع مسجد
+liwa | لیوا
+bab-al-mandab | باب المندب
+masirah | مصیرہ
+king-fahd-causeway | شاہ فہد پل
+bahla | بہلا
+rustaq | رستاق
+mirbat | مرباط
+khasab | خصب
+al-zubarah | زبارہ
+dukhan | دخان
+ghumdan | غمدان | قصر غمدان
+say-un | سیئون
+dar-al-hajar | دار الحجر
+al-janad | جند
+jibla | جبلہ
+queen-arwa-mosque | ملکہ اروی مسجد
+bidiyah-mosque | بدیہ مسجد
+khor-fakkan | خور فکان
+kalba | کلباء
+qal-at-al-bahrain | قلعہ بحرین
+sitra | سترہ
+perim | جزیرہ میون | پریم
+shabwah | شبوہ
+dibba | دبا
+wahiba-sands | رمال وہیبہ
+al-ahmadi | احمدی
+dam-of-marib | سد مارب | مارب کا بند
+sirwah | صرواح
+shihr | شحر
+baraqish | براقش
+julfar | جلفار
+samharam | سمہرم
+al-khamis-mosque | مسجد خمیس
+dilmun | دلمون
+hawar | جزائر حوار | حوار
+
+=== geography-central-asia
+prompt: ازبکستان، قازقستان، تاجکستان، ترکمانستان، کرغزستان یا افغانستان کے کسی شہر، علاقے یا نشان کا نام بتائیں
+stopwords: شہر, مسجد
+answers:
+kabul | کابل
+samarkand | سمرقند
+bukhara | بخارا
+tashkent | تاشقند
+kandahar | قندھار
+herat | ہرات
+balkh | بلخ
+astana | آستانہ
+dushanbe | دوشنبہ
+ashgabat | اشک آباد
+bishkek | بشکیک
+almaty | الماتے
+mazar-i-sharif | مزار شریف
+registan | ریگستان
+hindu-kush | ہندوکش
+fergana | فرغانہ
+aral-sea | بحیرہ ارال
+silk-road | شاہراہ ریشم
+jalalabad | جلال آباد
+ghazni | غزنی
+merv | مرو
+khiva | خیوہ
+termez | ترمذ
+kunduz | قندوز
+bamiyan | بامیان
+osh | اوش
+khujand | خجند
+andijan | اندیجان
+namangan | نمنگان
+amu-darya | آمو دریا | دریائے جیحون
+syr-darya | سیر دریا | دریائے سیحون
+khwarazm | خوارزم
+pamir | پامیر
+tian-shan | تیان شان
+panjshir | پنجشیر
+shymkent | شمکنت
+helmand | دریائے ہلمند
+shahrisabz | شہر سبز
+nasaf | نسف
+kokand | خوقند
+turkistan | ترکستان
+taraz | طراز | جنگِ تلاس
+otrar | اترار | فاراب
+urgench | ارگنج
+badakhshan | بدخشاں
+gur-e-amir | گور امیر
+bibi-khanym-mosque | مسجد بی بی خانم
+shah-i-zinda | شاہ زندہ
+kalyan-minaret | مینار کلاں
+minaret-of-jam | مینار جام
+issyk-kul | اسیک کول
+baikonur | بائیکونور
+paghman | پغمان
+khost | خوست
+kunar | کنڑ
+nuristan | نورستان
+farah | فراہ
+nukus | نوکوس
+karakum | قراقم
+kyzylkum | قزل قم
+khatlon | ختلان
+bost | بست
+nisa | نسا
+sarakhs | سرخس
+abiward | ابیورد
+taloqan | طالقان
+maymana | میمنہ
+zaranj | زرنج
+paktia | پکتیا
+wakhan | واخان
+uzgen | اوزگند
+margilan | مرغینان
+isfijab | اسفیجاب
+khoja-ahmad-yasawi-mausoleum | خواجہ احمد یسوی کا مقبرہ
+samanid-mausoleum | مقبرہ سامانی
+ark-of-bukhara | ارک بخارا
+mir-i-arab-madrasah | مدرسہ میر عرب | میر عرب
+aktau | اکتاؤ
+turkmenbashi | ترکمان باشی
+mary | ماری
+balasaghun | بلاساغون
+khartang | خرتنگ
+shash | شاش
+panjakent | پنجکنت
+kunya-urgench | کہنہ ارگنج
+afrasiab | افراسیاب
+istaravshan | استروشن
+kulob | کولاب
+ghor | غور
+paykend | پیکند
+
+=== geography-levant-iraq
+prompt: اردن، لبنان، شام یا عراق کے کسی شہر، قلعے، مسجد یا نشان کا نام بتائیں
+stopwords: شہر, مسجد
+answers:
+baghdad | بغداد
+damascus | دمشق
+beirut | بیروت
+amman | عمان
+petra | پیٹرا | بترا
+aleppo | حلب
+umayyad-mosque | جامع اموی | مسجد اموی
+mosul | موصل
+basra | بصرہ
+kufa | کوفہ
+karbala | کربلا | سانحہ کربلا; واقعہ کربلا
+najaf | نجف | نجف اشرف
+homs | حمص
+aqaba | عقبہ
+tigris | دریائے دجلہ | دجلہ
+euphrates | دریائے فرات | فرات
+dead-sea | بحیرہ مردار
+babylon | بابل
+tripoli-of-lebanon | طرابلس
+sidon | صیدا
+hama | حماہ
+palmyra | تدمر | پالمیرا
+samarra | سامرا
+fallujah | فلوجہ
+kirkuk | کرکوک
+erbil | اربیل
+baalbek | بعلبک
+tyre | صور
+latakia | لاذقیہ
+dara-a | درعا
+irbid | اربد
+zarqa | زرقاء
+wadi-rum | وادی رم
+raqqa | رقہ
+idlib | ادلب
+citadel-of-aleppo | قلعہ حلب
+krak-des-chevaliers | قلعہ حصن الاکراد
+malwiya | ملویہ | مینار ملویہ; ملویہ مینار
+jerash | جرش
+byblos | جبیل
+deir-ez-zor | دیر الزور
+tikrit | تکریت
+ramadi | رمادی | انبار
+bosra | بصریٰ
+karak | کرک
+ajloun | عجلون
+ma-an | معان
+salt | سلط
+madaba | مادبا
+mu-tah | موتہ
+zahle | زحلہ
+sulaymaniyah | سلیمانیہ
+duhok | دہوک
+nineveh | نینویٰ
+ctesiphon | مدائن
+khalid-ibn-al-walid-mosque | مسجد خالد بن ولید
+al-nuri-mosque | جامع نوری
+mount-qasioun | جبل قاسیون | قاسیون
+yarmouk | یرموک
+orontes | دریائے عاصی
+wasit | واسط
+imam-abu-hanifa-mosque | مسجد امام ابو حنیفہ
+ghouta | غوطہ
+cave-of-the-seven-sleepers | اصحاب کہف کا غار | کہف رقیم; رقیم
+tartus | طرطوس
+manbij | منبج
+al-hasakah | حسکہ
+qamishli | قامشلی
+masyaf | مصیاف
+qusayr-amra | قصیر عمرہ
+shobak | شوبک
+umm-qais | ام قیس
+azraq | ازرق
+humaymah | حمیمہ
+al-qadisiyyah | قادسیہ
+nasiriyah | ناصریہ
+amarah | عمارہ
+al-hillah | حلہ
+sinjar | سنجار
+anjar | عنجر
+beiteddine | بیت الدین
+maarat-al-nu-man | معرۃ النعمان
+al-mustansiriyya | مستنصریہ
+ukhaidir | اخیضر
+tekkiye-of-sulayman | تکیہ سلیمانیہ
+ur | ار | اور
+jazirah | الجزیرہ
+rusafa | رصافہ
+anah | عانہ
+hit | ہیت
+udhruh | اذرح
+dabiq | دابق
+apamea | افامیہ
+busayra | بصیرہ
+qasr-al-hayr-al-sharqi | قصر الحیر الشرقی | قصر الحیر

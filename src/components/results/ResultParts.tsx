@@ -9,7 +9,7 @@ import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS, placeAmong } from "@/lib/c
 import { msUntilNextDive } from "@/lib/daily";
 import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
-import { categoryName, pearlText, StageName, stageText, useT } from "@/i18n";
+import { answerText, categoryName, pearlText, promptText, StageName, stageText, useT } from "@/i18n";
 import { MESSAGES } from "@/i18n/messages";
 import { deeperAnswers, getAnswer, type Question } from "@/lib/questions";
 import { questionRarity } from "@/lib/rarity";
@@ -18,6 +18,7 @@ import { nextPearl, pearlMinPoints, STAGE_PEARLS, STAGES } from "@/lib/sea";
 import { shareDiveScore, type DiveScores } from "@/lib/remote";
 import { shareText } from "@/lib/share";
 import { deeperThanShare, scoreCurve } from "@/lib/stats";
+import { nearMissNoteUr } from "@/lib/urdu";
 import type { DiveRecord } from "@/lib/storage";
 import { useNow, useToday } from "../clock";
 import { SourceLinks, TitleText } from "../game/DiveParts";
@@ -62,8 +63,8 @@ export function PearlHero({ summary }: { summary: DiveSummary }) {
         <p className="pearl-hero-where">
           {t.foundAt(
             t.metres(depth),
-            t.lang === "ar" ? (
-              <span lang="ar">{stage.nameAr}</span>
+            t.lang !== "en" ? (
+              <span lang={t.lang}>{stageText(t, stage)}</span>
             ) : (
               <>
                 {stage.name} <span lang="ar">({stage.nameAr})</span>
@@ -203,8 +204,8 @@ export function Milestones({ summary }: { summary: DiveSummary }) {
           return (
             <li key={s.id} data-reached={reached || undefined} data-deepest={s.id === summary.stage.id || undefined}>
               {t.lang === "en" && <span className="stages-run-name">{s.name}</span>}
-              <span className="stages-run-ar" lang="ar">
-                {s.nameAr}
+              <span className="stages-run-ar" lang={t.lang === "ur" ? "ur" : "ar"}>
+                {t.lang === "ur" ? s.nameUr : s.nameAr}
               </span>
               <span className="stages-run-depth">{t.metres(s.from)}</span>
             </li>
@@ -343,11 +344,11 @@ const SPRITE_SCALE = 2;
 
 /** Each answer as a line from the surface down to its grade's emblem: rarer answers lie deeper. */
 export function DiveLog({ results }: { results: RoundResult[] }) {
-  const ruler = 44;
+  const t = useT();
+  const ruler = t.lang === "ur" ? 54 : 44; // Urdu spells its metres out
   const W = results.length * LOG_COL + ruler;
   const H = LOG_TOP + LOG_DEPTH + 30;
   const y = (metres: number) => LOG_TOP + (metres / 1000) * LOG_DEPTH;
-  const t = useT();
   const summary = results.map((r, i) => t.diveLogItem(i + 1, r.grade ? t.titles[r.grade] : null, t.metres(r.points * 10))).join("; ");
 
   return (
@@ -359,7 +360,7 @@ export function DiveLog({ results }: { results: RoundResult[] }) {
               <rect key={i} x={i * 8 + 2} y={y(m)} width={4} height={1} className="divelog-grid" />
             ))}
             <rect x={W - ruler + 4} y={y(m)} width={8} height={1.5} className="divelog-tick" />
-            <text x={W - 2} y={y(m) + 3.5} className="divelog-label" textAnchor="end">
+            <text x={W - 2} y={y(m) + 3.5} className="divelog-label" textAnchor={t.dir === "rtl" ? "start" : "end"}>
               {t.logMetres(m)}
             </text>
           </g>
@@ -411,8 +412,9 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
         const question = questions[i];
         const answer = getAnswer(question, r.answerId);
         const rarer = deeperAnswers(question, r.grade, 2);
-        const label = answer ? (t.lang === "ar" && answer.textAr ? answer.textAr : answer.text) : r.answerText ? r.answerText : r.input ? r.input : t.noAnswer;
-        const checkReason = r.check ? t.reason(r.check.reason, r.check.reasonAr, reasonKind(r.check.verdict)) : null;
+        const kept = (t.lang === "ur" && r.answerTextUr) || r.answerText;
+        const label = answer ? answerText(t, answer) : kept ? kept : r.input ? r.input : t.noAnswer;
+        const checkReason = r.check ? t.reason(r.check.reason, r.check.reasonAr, reasonKind(r.check.verdict), r.check.reasonUr) : null;
         return (
           <li key={question.id} className="log-row" data-grade={r.grade ?? undefined} data-outcome={r.outcome}>
             <span className="log-num" aria-hidden>
@@ -421,7 +423,7 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
             <div className="log-main">
               <p className="log-prompt">
                 <span className="log-category">{categoryName(t, question.category)}</span>{" "}
-                <span dir="auto">{t.lang === "ar" && question.promptAr ? question.promptAr : question.prompt}</span>
+                <span dir="auto">{promptText(t, question)}</span>
               </p>
               <p className="log-answer" dir="auto">
                 {answer || r.answerText ? label : r.input ? <Typed text={label} /> : label}
@@ -429,7 +431,8 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
               <p className="log-status">
                 {r.grade && (
                   <span className="log-grade">
-                    <TitleText id={r.grade} />.
+                    <TitleText id={r.grade} />
+                    {t.fullStop}
                   </span>
                 )}{" "}
                 {statusLine(r, t)}
@@ -438,20 +441,25 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
               <details className="log-more">
                 <summary>{t.details}</summary>
                 {r.input && <p>{t.youTypedPlain(<Typed text={r.input} />)}</p>}
-                {t.lang === "ar" && question.promptAr && (
+                {promptText(t, question) !== question.prompt && (
                   <p dir="ltr" lang="en">
                     {question.prompt}
                   </p>
                 )}
-                {answer?.textAr && (
-                  <p lang={t.lang === "ar" ? "en" : "ar"} dir={t.lang === "ar" ? "ltr" : "rtl"} className="ar-line">
-                    {t.lang === "ar" ? answer.text : answer.textAr}
+                {answer && t.lang !== "en" && answerText(t, answer) !== answer.text && (
+                  <p lang="en" dir="ltr" className="ar-line">
+                    {answer.text}
                   </p>
                 )}
-                {r.nearMiss && <p>{t.nearMissNote(r.nearMiss.note)}</p>}
+                {answer?.textAr && t.lang !== "ar" && (
+                  <p lang="ar" dir="rtl" className="ar-line">
+                    {answer.textAr}
+                  </p>
+                )}
+                {r.nearMiss && <p>{t.nearMissNote(r.nearMiss.note, nearMissNoteUr(question.id, r.nearMiss))}</p>}
                 {checkReason && <p dir="auto">{checkReason}</p>}
                 {r.check && <SourceLinks sources={r.check.sources} />}
-                {answer?.note && answer.note !== r.check?.reason && <p dir="auto">{answer.archive ? t.reason(answer.note, answer.archive.reasonAr, "accepted") : answer.note}</p>}
+                {answer?.note && answer.note !== r.check?.reason && <p dir="auto">{answer.archive ? t.reason(answer.note, answer.archive.reasonAr, "accepted", answer.archive.reasonUr) : answer.note}</p>}
                 {answer?.source && !answer.archive && <p className="log-source">{t.source(answer.source)}</p>}
                 {rarer.length > 0 && (
                   <p>
@@ -460,8 +468,8 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
                       const g = questionRarity(question).get(a.id)?.grade;
                       return (
                         <span key={a.id}>
-                          {j > 0 && (t.lang === "ar" ? "، " : ", ")}
-                          <span dir="auto">{t.lang === "ar" && a.textAr ? a.textAr : a.text}</span>
+                          {j > 0 && (t.lang === "en" ? ", " : "، ")}
+                          <span dir="auto">{answerText(t, a)}</span>
                           {g && (
                             <>
                               {" "}

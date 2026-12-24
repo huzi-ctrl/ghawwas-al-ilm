@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { DIVE_INTRO_MS } from "@/config/rules";
 import { answerMs, breathHeld, currentQuestion, introLeft, previewMs, timeLeft, totalDepth, type GameState } from "@/lib/game";
+import { getAnswer } from "@/lib/questions";
 import { calculateDepth } from "@/lib/scoring";
 import { stagesEntered, type Stage } from "@/lib/sea";
 import { StageName, useT } from "@/i18n";
@@ -143,8 +144,8 @@ export function GameScreen() {
   const sinking = result
     ? {
         label:
-          result.answerText ??
-          (result.answerId ? (question.answers.find((a) => a.id === result.answerId)?.text ?? result.input ?? "") : (result.input ?? "…")),
+          (t.lang === "ur" && (result.answerTextUr ?? getAnswer(question, result.answerId)?.textUr)) ||
+          (result.answerText ?? (result.answerId ? (getAnswer(question, result.answerId)?.text ?? result.input ?? "") : (result.input ?? "…"))),
         metres: calculateDepth(result.points),
         grade: result.grade,
       }

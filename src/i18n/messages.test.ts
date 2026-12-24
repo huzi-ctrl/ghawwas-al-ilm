@@ -1,11 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { DEPTH_MARKERS, DIVE_TIPS } from "../data/tips";
+import type { RoundResult } from "../lib/game";
 import { CATEGORIES } from "../lib/questions";
 import { ALL_PEARLS, STAGES } from "../lib/sea";
 import { GRADE_STYLE } from "../lib/labels";
+import { shareText } from "../lib/share";
 import { TITLES } from "../lib/titles";
-import { arCount, ar, en } from "./messages";
+import { arCount, ar, en, MESSAGES } from "./messages";
+import { LANGUAGES } from "./names";
 import { MARKERS_AR, TIPS_AR } from "./tipsAr";
+import { MARKERS_UR, TIPS_UR } from "./tipsUr";
+import { ur } from "./ur";
 
 /** Every string reachable in a dictionary: plain strings, nested records, and what functions return for sample arguments. */
 function leaves(value: unknown, path: string, out: [string, unknown][]) {
@@ -19,38 +24,56 @@ function leaves(value: unknown, path: string, out: [string, unknown][]) {
   }
 }
 
-describe("interface text", () => {
-  it("has the same keys in Arabic as in English", () => {
-    expect(Object.keys(ar).sort()).toEqual(Object.keys(en).sort());
-    for (const key of ["titles", "gradeDescriptions", "stageLines", "pearlRarity", "pearlDescriptions", "achievements", "backupErrors"] as const) {
-      expect(Object.keys(ar[key]).sort(), key).toEqual(Object.keys(en[key]).sort());
+/** Every piece of text in one language. */
+function texts(messages: typeof en): [string, string][] {
+  const out: [string, unknown][] = [];
+  leaves(messages, messages.lang, out);
+  return out.filter((entry): entry is [string, string] => typeof entry[1] === "string");
+}
+
+describe.each([ar, ur])("interface text ($lang)", (t) => {
+  it("has the same keys as in English", () => {
+    expect(Object.keys(t).sort()).toEqual(Object.keys(en).sort());
+    for (const key of ["titles", "gradeDescriptions", "stageLines", "pearlRarity", "pearlDescriptions", "achievements", "backupErrors", "room"] as const) {
+      expect(Object.keys(t[key]).sort(), key).toEqual(Object.keys(en[key]).sort());
     }
+    expect(Object.keys(t.room.errors).sort()).toEqual(Object.keys(en.room.errors).sort());
   });
 
-  it("leaves no Arabic text empty", () => {
-    const out: [string, unknown][] = [];
-    leaves(ar, "ar", out);
-    for (const [path, v] of out) {
-      if (typeof v === "string") expect(v.trim().length, path).toBeGreaterThan(0);
-    }
+  it("leaves no text empty", () => {
+    for (const [path, v] of texts(t)) expect(v.trim().length, path).toBeGreaterThan(0);
   });
 
-  it("writes the Arabic interface in Arabic (no English sentences left in)", () => {
-    const out: [string, unknown][] = [];
-    leaves(ar, "ar", out);
-    for (const [path, v] of out) {
-      if (typeof v !== "string" || ["ar.lang", "ar.dir", "ar.locale"].includes(path)) continue;
-      // Latin letters are allowed only for names written in English on purpose (the game's name, UTC, species, company names).
-      const latin = v.replace(/Ghawwas al-Ilm|UTC|Pinctada radiata|Pinctada margaritifera|Nafi'|Google|Cloudflare/g, "").match(/[A-Za-z]{3,}/g);
+  it("is written in its own script (no English sentences left in)", () => {
+    for (const [path, v] of texts(t)) {
+      if (/^\w+\.(lang|dir|locale)$/.test(path)) continue;
+      // Latin letters are allowed only for names written in English on purpose (the game's name, UTC,
+      // species, company names, a browser setting) and for a code to type.
+      const latin = v.replace(/Ghawwas al-Ilm|UTC|Pinctada radiata|Pinctada margaritifera|Nafi'|Google|Cloudflare|Global Privacy Control|^ABCD$/g, "").match(/[A-Za-z]{3,}/g);
       expect(latin, path).toBeNull();
     }
   });
+});
 
-  it("has Arabic for every stage line, diver's-log line, depth marker and category", () => {
-    for (const s of STAGES) expect(ar.stageLines[s.id]).toBeTruthy();
-    for (const tip of DIVE_TIPS) expect(TIPS_AR[tip.id], tip.id).toBeTruthy();
-    for (const m of DEPTH_MARKERS) expect(MARKERS_AR[m.metres], String(m.metres)).toBeTruthy();
-    for (const c of CATEGORIES) expect(c.nameAr, c.id).toBeTruthy();
+describe("interface text", () => {
+  it("spells Urdu with Urdu's own letters, not the Arabic ones that look like them", () => {
+    const urdu = [...texts(ur), ...Object.entries(TIPS_UR), ...Object.values(MARKERS_UR).flatMap((m) => [["marker", m.label], ["marker", m.text]] as [string, string][])];
+    for (const named of [...STAGES, ...ALL_PEARLS, ...CATEGORIES]) urdu.push([named.id, named.nameUr]);
+    // A quoted verse (﴿…﴾) stays in Arabic.
+    for (const [path, v] of urdu) expect(v.replace(/﴿.*?﴾/g, "").match(/[يىكةه]/g), `${path}: ${v}`).toBeNull();
+  });
+
+  it("offers every language there is, each by its own name", () => {
+    expect(LANGUAGES.map((l) => l.id).sort()).toEqual(Object.keys(MESSAGES).sort());
+    expect(LANGUAGES.map((l) => l.name)).toEqual(["English", "العربية", "اردو"]);
+    for (const { id } of LANGUAGES) expect(MESSAGES[id].lang).toBe(id);
+  });
+
+  it("has Arabic and Urdu for every stage line, diver's-log line, depth marker and category", () => {
+    for (const s of STAGES) expect(ar.stageLines[s.id] && ur.stageLines[s.id], s.id).toBeTruthy();
+    for (const tip of DIVE_TIPS) expect(TIPS_AR[tip.id] && TIPS_UR[tip.id], tip.id).toBeTruthy();
+    for (const m of DEPTH_MARKERS) expect(MARKERS_AR[m.metres] && MARKERS_UR[m.metres], String(m.metres)).toBeTruthy();
+    for (const c of CATEGORIES) expect(c.nameAr && c.nameUr, c.id).toBeTruthy();
   });
 
   it("keeps the English word for word: stage lines, pearls, grades and titles", () => {
@@ -63,7 +86,18 @@ describe("interface text", () => {
     for (const [id, title] of Object.entries(TITLES)) {
       expect(en.titles[id as keyof typeof TITLES]).toBe(title.label);
       expect(ar.titles[id as keyof typeof TITLES]).toBe(title.ar);
+      expect(ur.titles[id as keyof typeof TITLES]).toBe(title.ur);
     }
+  });
+
+  it("shares a result in the player's language", () => {
+    const results = [{ grade: "shaykhAlIslam", points: 100, outcome: "accepted" }] as RoundResult[];
+    const shared = (lang: "en" | "ar" | "ur") => shareText({ mode: "daily", diveNumber: 3, results }, MESSAGES[lang]);
+    expect(shared("ur")).toContain("غوطہ نمبر 3");
+    expect(shared("ur")).toContain("میں نے 1,000 میٹر گہرا غوطہ لگایا: 700 میں سے 100 پوائنٹ۔");
+    expect(shared("ur")).toContain("شیخ الاسلام");
+    expect(shared("ar")).toContain("شيخ الإسلام");
+    expect(shared("en")).toContain("Shaykh al-Islam");
   });
 
   it("words the English help exactly as the game has always said it (one sample of each sheet)", () => {

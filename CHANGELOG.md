@@ -1,5 +1,30 @@
 # Changelog
 
+## 24 December 2026: the game in Urdu
+
+- **A third language, اردو** (owner), in the first-visit choice and in Settings: menus, rules, sheets, live
+  rooms, ranks, tips, the shared result, and, unlike Arabic mode, **the questions, the answers' names and the
+  notes on wrong answers** as well (414 questions, 26,983 answers, 635 notes). The Arabic question still shows
+  below when "Arabic prompts" is on.
+- **Answers count in Urdu, Arabic or English, for the same points**, in dives and in live rooms. Urdu may be
+  typed with or without titles and blessings (حضرت، رضی اللہ عنہ), on an Arabic keyboard, joined or apart, and with
+  a closing verb (زکوٰۃ دینا). Every English and Arabic name in the bank is judged as before; a few shorter names in
+  Arabic script now count too, because Urdu uses them.
+- **Every bit of the Urdu is a draft written with AI assistance** and needs an Urdu-speaking reviewer: the
+  interface (`src/i18n/ur.tsx`, `tipsUr.ts`) and the questions (`content/urdu/`, described in `content/README.md`).
+  Notes and sources on right answers stay in English, as in Arabic mode.
+- **The Urdu of the questions is its own file** (`questions.ur.json`, 450 KB compressed) and so are the two Urdu
+  fonts (Noto Nastaliq Urdu for reading, Baloo Bhaijaan 2 for buttons and labels; both under the SIL Open Font
+  Licence). Only players who choose Urdu fetch the questions and the Nastaliq font; the small label font (38 KB)
+  also draws the word اردو on the language buttons. Everyone's app grows by about 20 KB compressed.
+- **The answer checker also gives a name and a reason in Urdu**, two more short fields in each reply it writes (a
+  slightly larger bill per check). They are kept in two new columns: **new migration `0008_urdu.sql`**, which the
+  deploy workflow applies. The review page can edit the Urdu name, and `npm run review:merge` carries it into `content/urdu/`.
+- **Nothing in a pull request is held up by missing Urdu**: `npm run bank` lists what has none, and the game shows
+  it in English and Arabic until someone adds it.
+- Also fixed in Arabic mode: labels cut off at the edge of the two report charts, the depth beside the diver
+  written back to front, and the hint in an empty answer box starting on the wrong side.
+
 ## 24 December 2026: the Prophet's ﷺ family, wider and re-ranked
 
 - **`prophets-family`** (owner): his parents, grandfather, wives, children, al-Hasan and al-Husayn,

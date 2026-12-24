@@ -1,0 +1,2773 @@
+# The Urdu for the questions in ../hadith.txt. See "Urdu" in ../README.md for the format.
+# answer-id | Urdu shown to players | other Urdu forms that count ; ...
+
+
+=== hadith-collections
+prompt: حدیث کی کسی کتاب کا نام بتائیں
+stopwords: کتاب, امام
+answers:
+sahih-al-bukhari | صحیح بخاری | بخاری; بخاری شریف
+sahih-muslim | صحیح مسلم | مسلم; مسلم شریف
+riyad-as-salihin | ریاض الصالحین
+al-arbain-an-nawawiyyah | الاربعون النوویہ | النوویہ; نووی; اربعین نووی; چالیس حدیثیں; الاربعین النوویہ
+sunan-abi-dawud | سنن ابی داؤد | ابو داؤد; ابو داؤد شریف; سنن ابو داؤد
+jami-at-tirmidhi | جامع ترمذی | ترمذی; ترمذی شریف; سنن ترمذی
+sunan-an-nasai | سنن نسائی | نسائی; مجتبیٰ; نسائی شریف
+sunan-ibn-majah | سنن ابن ماجہ | ابن ماجہ; ابن ماجہ شریف
+muwatta-malik | موطا مالک | موطا; موطا امام مالک
+musnad-ahmad | مسند احمد | مسند
+bulugh-al-maram | بلوغ المرام
+mishkat-al-masabih | مشکاۃ المصابیح | مشکوٰۃ المصابیح; مشکوٰۃ; مشکوٰۃ شریف; مشکاۃ
+sunan-ad-darimi | سنن دارمی | دارمی
+sahih-ibn-hibban | صحیح ابن حبان | ابن حبان
+sahih-ibn-khuzaymah | صحیح ابن خزیمہ | ابن خزیمہ
+al-mustadrak | المستدرک علیٰ الصحیحین | المستدرک
+al-adab-al-mufrad | الادب المفرد
+al-sunan-al-kubra-of-al-bayhaqi | السنن الکبریٰ للبیہقی | بیہقی
+umdat-al-ahkam | عمدۃ الاحکام
+al-shamail-al-muhammadiyyah | الشمائل المحمدیہ | الشمائل
+al-targhib-wa-al-tarhib | ترغیب و ترہیب
+sunan-ad-daraqutni | سنن دارقطنی | دارقطنی
+musannaf-abd-al-razzaq | مصنف عبد الرزاق | عبد الرزاق; عبد الرزاق صنعانی
+musannaf-ibn-abi-shaybah | مصنف ابن ابی شیبہ | ابن ابی شیبہ
+al-mujam-al-kabir | المعجم الکبیر | طبرانی
+shuab-al-iman | شعب الایمان
+majma-al-zawaid | مجمع الزوائد
+sharh-maani-al-athar | شرح معانی الآثار | طحاوی
+kanz-al-ummal | کنز العمال
+al-jami-al-saghir | الجامع الصغیر
+al-mu-jam-al-awsat | المعجم الاوسط
+al-mu-jam-al-saghir | المعجم الصغیر
+musnad-al-shafi-i | مسند شافعی
+al-sunan-al-kubra-of-al-nasa-i | السنن الکبریٰ للنسائی
+sahifat-hammam-ibn-munabbih | صحیفۃ ہمام بن منبہ
+musnad-al-humaydi | مسند حمیدی | حمیدی
+musnad-abi-dawud-al-tayalisi | مسند ابی داؤد الطیالسی | الطیالسی
+musnad-abi-yala | مسند ابی یعلیٰ
+musnad-al-bazzar | مسند البزار | البزار
+sunan-said-ibn-mansur | سنن سعید بن منصور | سعید بن منصور
+al-muntaqa-of-ibn-al-jarud | المنتقیٰ لابن الجارود
+mustakhraj-abi-awanah | مستخرج ابی عوانہ | ابو عوانہ
+musnad-ishaq-ibn-rahawayh | مسند اسحاق بن راہویہ
+kitab-al-athar-of-abu-yusuf | الآثار لابی یوسف
+kitab-al-athar-of-muhammad-ibn-al-hasan | الآثار لمحمد بن الحسن
+fada-il-al-sahabah-of-ahmad | فضائل الصحابۃ لاحمد بن حنبل
+al-ahad-wa-al-mathani | الآحاد والمثانی
+kitab-al-fitan-of-nu-aym-ibn-hammad | الفتن لنعیم بن حماد
+kitab-al-amwal-of-abu-ubayd | الاموال لابی عبید
+musnad-ibn-al-ja-d | مسند ابن الجعد
+al-muntakhab-min-musnad-abd-ibn-humayd | المنتخب من مسند عبد بن حمید | مسند عبد بن حمید
+musnad-al-harith | مسند الحارث
+musnad-al-shamiyyin | مسند الشامیین
+musnad-abi-hanifah | مسند ابی حنیفہ
+al-tibb-al-nabawi-of-abu-nu-aym | الطب النبوی لابی نعیم
+amal-al-yawm-wa-al-laylah-of-al-nasa-i | عمل الیوم واللیلۃ للنسائی
+makarim-al-akhlaq-of-al-khara-iti | مکارم الاخلاق للخرائطی
+al-jami-of-ibn-wahb | الجامع لابن وہب
+musnad-ibn-al-mubarak | مسند ابن المبارک
+ta-zim-qadr-al-salah | تعظیم قدر الصلاۃ
+majma-al-bahrayn-fi-zawa-id-al-mu-jamayn | مجمع البحرین فی زوائد المعجمین
+al-musnad-al-mustakhraj-ala-sahih-muslim | المسند المستخرج علیٰ صحیح مسلم
+kitab-al-tawhid-of-ibn-mandah | التوحید لابن مندہ
+kitab-al-iman-of-ibn-mandah | الایمان لابن مندہ
+musnad-al-shashi | مسند شاشی
+kitab-al-jihad-of-ibn-al-mubarak | الجہاد لابن المبارک
+kitab-al-kharaj-of-yahya-ibn-adam | الخراج لیحییٰ بن آدم
+al-sunan-al-ma-thurah | السنن الماثورۃ للشافعی | السنن الماثورۃ
+sunan-al-athram | سنن الاثرم
+mashyakhat-ibn-tahman | مشیخۃ ابن طہمان
+makarim-al-akhlaq-of-ibn-abi-al-dunya | مکارم الاخلاق لابن ابی الدنیا
+muhasabat-al-nafs | محاسبۃ النفس
+qasr-al-amal | قصر الامل
+mukhtasar-qiyam-al-layl | مختصر قیام اللیل
+kitab-al-azamah | العظمہ
+al-afrad-of-al-daraqutni | الافراد للدارقطنی
+al-mukhallisiyyat | المخلصیات
+al-arba-un-of-al-ajurri | الاربعون حدیثا للآجری
+near:
+Sahih Sittah | صحاحِ ستہ; کتبِ ستہ | یہ چھ کتابوں کا مجموعی نام ہے۔ ان میں سے کسی ایک کا نام بتائیں۔
+Fiqh al-Sunnah | فقہ السنہ | سید سابق کی فقہ کی کتاب، حدیث کا مجموعہ نہیں۔
+
+=== hadith-terms
+prompt: حدیث کی قسم یا درجہ بتانے والی کوئی اصطلاح بتائیں
+stopwords: حدیث, روایت
+answers:
+sahih | صحیح
+daif | ضعیف | کمزور
+hasan | حسن
+mawdu | موضوع | من گھڑت; جعلی
+mutawatir | متواتر
+ahad | آحاد | خبر واحد
+qudsi | حدیث قدسی | قدسی
+marfu | مرفوع
+mawquf | موقوف
+mursal | مرسل
+munqati | منقطع
+mashhur | مشہور
+gharib | غریب
+muttasil | متصل
+munkar | منکر
+matruk | متروک
+musnad | مسند
+muallaq | معلق
+mudallas | مدلس | تدلیس
+maqtu | مقطوع
+aziz | عزیز
+hasan-li-ghayrihi | حسن لغیرہ
+sahih-li-ghayrihi | صحیح لغیرہ
+mudal | معضل
+shadhdh | شاذ
+mudtarib | مضطرب
+muallal | معلل | معلول
+mudraj | مدرج
+maqlub | مقلوب
+muanan | معنعن
+muannan | مؤنن
+musahhaf | مصحف | تصحیف والی حدیث
+muharraf | محرف
+musalsal | مسلسل
+mudabbaj | مدبج
+mahfuz | محفوظ
+maruf | معروف
+mutabi | متابع
+shahid | شاہد | گواہ
+mursal-khafi | مرسل خفی
+isnad-ali-high-chain | سند عالی | عالی
+isnad-nazil-low-chain | سند نازل | نازل
+near:
+Isnad | اسناد; سند | یہ خود راویوں کی کڑی ہے، حدیث کا درجہ نہیں۔
+Matn | متن | یہ حدیث کے الفاظ ہیں، درجہ نہیں۔
+
+=== hadith-commentaries
+prompt: حدیث کی کسی کتاب کی مشہور شرح کا نام بتائیں
+stopwords: شرح
+answers:
+fath-al-bari | فتح الباری
+al-minhaj-sharh-sahih-muslim | المنہاج شرح صحیح مسلم | المنہاج; شرح صحیح مسلم; المنہاج شرح صحیح مسلم بن الحجاج; نووی
+tuhfat-al-ahwadhi | تحفۃ الاحوذی
+awn-al-mabud | عون المعبود
+subul-al-salam | سبل السلام
+jami-al-ulum-wa-al-hikam | جامع العلوم والحکم
+nayl-al-awtar | نیل الاوطار
+umdat-al-qari | عمدۃ القاری
+mirqat-al-mafatih | مرقاۃ المفاتیح
+irshad-al-sari | ارشاد الساری
+al-tamhid | التمہید
+maalim-al-sunan | معالم السنن
+fayd-al-qadir | فیض القدیر
+sharh-ibn-battal | شرح ابن بطال | ابن بطال
+dalil-al-falihin | دلیل الفالحین
+fath-al-bari-of-ibn-rajab | فتح الباری لابن رجب
+fayd-al-bari | فیض الباری
+fath-al-mulhim | فتح الملہم
+badhl-al-majhud | بذل المجہود
+awjaz-al-masalik | اوجز المسالک
+ihkam-al-ahkam | احکام الاحکام شرح عمدۃ الاحکام | احکام الاحکام
+al-kawakib-al-darari | الکواکب الدراری
+ikmal-al-mulim | اکمال المعلم
+alam-al-hadith | اعلام الحدیث
+al-istidhkar | الاستذکار
+al-mufhim | المفہم
+al-tawdih-li-sharh-al-jami-al-sahih | التوضیح لشرح الجامع الصحیح | التوضیح
+al-mu-lim-bi-fawa-id-muslim | المعلم بفوائد مسلم | المعلم
+aridat-al-ahwadhi | عارضۃ الاحوذی
+ma-arif-al-sunan | معارف السنن
+hashiyat-al-sindi-ala-al-nasa-i | حاشیۃ السندی علیٰ النسائی
+al-muntaqa-sharh-al-muwatta | المنتقیٰ شرح الموطا | المنتقیٰ
+sharh-al-zurqani-ala-al-muwatta | شرح الزرقانی علیٰ الموطا | شرح الزرقانی
+jam-al-wasa-il | جمع الوسائل فی شرح الشمائل | جمع الوسائل
+sharh-al-arba-in-of-ibn-daqiq-al-id | شرح الاربعین النوویۃ لابن دقیق العید
+ta-wil-mukhtalif-al-hadith | تاویل مختلف الحدیث
+dars-e-tirmidhi | درس ترمذی
+ikmal-ikmal-al-mu-lim | اکمال اکمال المعلم
+al-dibaj-ala-sahih-muslim | الدیباج علیٰ صحیح مسلم | الدیباج
+zahr-al-ruba-ala-al-mujtaba | زہر الربیٰ علیٰ المجتبیٰ | زہر الربیٰ
+al-kashif-an-haqa-iq-al-sunan | الکاشف عن حقائق السنن | الکاشف
+al-fath-al-mubin | الفتح المبین بشرح الاربعین
+tarh-al-tathrib | طرح التثریب فی شرح التقریب | طرح التثریب
+tahdhib-sunan-abi-dawud | تہذیب سنن ابی داؤد
+al-i-lam-bi-fawa-id-umdat-al-ahkam | الاعلام بفوائد عمدۃ الاحکام
+kashf-al-mushkil-min-hadith-al-sahihayn | کشف المشکل من حدیث الصحیحین
+al-masalik-fi-sharh-muwatta-malik | المسالک فی شرح موطا مالک
+al-qabas | القبس فی شرح موطا مالک بن انس | القبس
+ikhtilaf-al-hadith | اختلاف الحدیث
+minhat-al-allam-fi-sharh-bulugh-al-maram | منحۃ العلام فی شرح بلوغ المرام
+al-arf-al-shadhi | العرف الشذی
+al-taqassi-li-ma-fi-al-muwatta | التقصی لما فی الموطا
+bughyat-al-ra-id | بغیۃ الرائد لما تضمنہ حدیث ام زرع من الفوائد
+al-ifsah-an-ma-ani-al-sihah | الافصاح عن معانی الصحاح
+al-shafi-fi-sharh-musnad-al-shafi-i | الشافی فی شرح مسند الشافعی
+al-ijaz-fi-sharh-sunan-abi-dawud | الایجاز فی شرح سنن ابی داؤد
+tuhfat-al-abrar-sharh-masabih-al-sunnah | تحفۃ الابرار شرح مصابیح السنہ
+sharh-al-ilmam-bi-ahadith-al-ahkam | شرح الالمام باحادیث الاحکام
+al-ta-yin-fi-sharh-al-arba-in | التعیین فی شرح الاربعین
+ikhtiyar-al-awla | اختیار الاولیٰ فی شرح حدیث اختصام الملا الاعلیٰ | اختیار الاولیٰ
+fath-al-qawi-al-matin | فتح القوی المتین فی شرح الاربعین وتتمۃ الخمسین
+amani-al-ahbar | امانی الاحبار
+al-ta-liq-al-sabih | التعلیق الصبیح
+mushkil-al-hadith-wa-bayanuh | مشکل الحدیث وبیانہ
+tafsir-al-muwatta-of-al-qanazi-i | تفسیر الموطا للقنازعی
+mutali-al-anwar-ala-sihah-al-athar | مطالع الانوار علیٰ صحاح الآثار
+sharh-musnad-al-shafi-i-of-al-rafi-i | شرح مسند الشافعی للرافعی
+al-muyassar-fi-sharh-masabih-al-sunnah | المیسر فی شرح مصابیح السنہ
+shawahid-al-tawdih | شواہد التوضیح والتصحیح لمشکلات الجامع الصحیح | شواہد التوضیح
+al-mutawari-ala-abwab-al-bukhari | المتواری علیٰ ابواب البخاری
+al-uddah-fi-sharh-al-umdah | العدۃ فی شرح العمدہ
+al-mafatih-fi-sharh-al-masabih | المفاتیح فی شرح المصابیح
+al-nafh-al-shadhi | النفح الشذی فی شرح جامع الترمذی | النفح الشذی
+riyad-al-afham-fi-sharh-umdat-al-ahkam | ریاض الافہام فی شرح عمدۃ الاحکام
+al-i-lam-bi-sunnatih | الاعلام بسنتہ علیہ السلام شرح سنن ابن ماجہ | الاعلام بسنتہ
+masabih-al-jami | مصابیح الجامع
+mashariq-al-anwar-al-wahhajah | مشارق الانوار الوہاجۃ فی شرح سنن ابن ماجہ | مشارق الانوار الوہاجۃ
+tawfiq-al-rabb-al-mun-im | توفیق الرب المنعم بشرح صحیح الامام مسلم | توفیق الرب المنعم
+lami-al-darari | لامع الدراری
+al-kawkab-al-durri | الکوکب الدری
+near:
+Sahih al-Bukhari | صحیح بخاری; بخاری | یہ خود حدیث کی کتاب ہے، اس کی شرح نہیں۔
+Riyad as-Salihin | ریاض الصالحین | یہ حدیثوں کا انتخاب ہے، شرح نہیں۔
+
+=== hadith-book-genres
+prompt: حدیث کی کتابوں کی کوئی قسم بتائیں (کتاب کس ترتیب سے ہے یا اس میں کیا جمع کیا گیا ہے)
+stopwords: کتاب, کتب
+answers:
+sahih | صحیح
+sunan | سنن
+musnad | مسند
+jami | جامع
+arbain-forty | اربعین | چہل حدیث; چالیس حدیثیں; چالیس
+muwatta | موطا | مؤطا
+musannaf | مصنف
+sharh | شرح
+mujam | معجم
+mustadrak | مستدرک
+mukhtasar | مختصر | خلاصہ
+rijal | رجال | اسماء الرجال
+shama-il | شمائل
+targhib-wa-tarhib | ترغیب و ترہیب | ترغیب
+ahkam | احادیث احکام | احکام
+mawdu-at | موضوعات | من گھڑت احادیث
+dala-il-al-nubuwwah | دلائل نبوت | دلائل النبوۃ
+zuhd | زہد
+juz | جزء | جز
+atraf | اطراف
+zawaid | زوائد
+amali | امالی
+ilal | علل
+du-afa | ضعفاء | ضعیف راوی
+takhrij | تخریج
+tabaqat | طبقات
+mustakhraj | مستخرج
+gharib-al-hadith | غریب الحدیث | غریب
+amal-al-yawm-wa-al-laylah | عمل الیوم واللیلہ | دن رات کے اعمال
+thulathiyyat | ثلاثیات
+awali | عوالی
+musalsalat | مسلسلات
+mashyakhah | مشیخہ
+mukhtalif-al-hadith | مختلف الحدیث | مختلف; تاویل مختلف الحدیث
+su-alat | سوالات
+fawa-id | فوائد
+thabat | ثبت | الفہرست
+
+=== hadith-signs-of-the-hour
+prompt: حدیث میں بیان کی گئی قیامت کی کوئی چھوٹی یا بڑی نشانی بتائیں
+answers:
+the-dajjal | دجال | مسیح دجال; کانا دجال
+the-return-of-isa | حضرت عیسیٰؑ کا نزول | نزولِ عیسیٰ; حضرت عیسیٰ کی آمد; عیسیٰ کا آنا; عیسیٰ
+yajuj-and-majuj | یاجوج ماجوج
+the-sun-rising-from-the-west | سورج کا مغرب سے نکلنا | مغرب سے سورج کا نکلنا; مغرب سے سورج نکلنا; سورج کا مغرب سے طلوع ہونا; مغرب سے طلوع آفتاب
+the-mahdi | مہدی | امام مہدی
+the-beast-of-the-earth | دابۃ الارض | زمین کا جانور
+barefoot-shepherds-competing-in-tall-buildings | ننگے پاؤں چرواہوں کا اونچی عمارتوں میں مقابلہ | اونچی عمارتیں
+the-smoke | دھواں
+the-slave-woman-giving-birth-to-her-mistress | لونڈی کا اپنی مالکہ کو جننا
+knowledge-taken-away-and-ignorance-spreading | علم کا اٹھ جانا اور جہالت کا پھیلنا | علم کا اٹھ جانا; جہالت کا پھیلنا; جہالت
+zina-becoming-widespread | زنا کا عام ہونا | زنا
+earthquakes-increasing | زلزلوں کی کثرت | زلزلہ
+much-killing | قتل کی کثرت | ہرج
+time-passing-quickly | وقت کا تیزی سے گزرنا
+loss-of-trust | امانت کا ضائع ہونا
+wine-drunk-openly | شراب کا کھلے عام پیا جانا | شراب; شراب پینا; شراب نوشی
+women-outnumbering-men | عورتوں کی کثرت اور مردوں کی کمی
+the-fire-that-drives-people-to-their-gathering | لوگوں کو محشر کی طرف ہانکنے والی آگ | آگ
+the-euphrates-uncovering-a-mountain-of-gold | دریائے فرات سے سونے کا پہاڑ نکلنا
+thirty-liars-claiming-prophethood | نبوت کے تیس جھوٹے دعوے دار | تیس کذاب
+a-landslide-in-the-east | مشرق میں زمین کا دھنسنا | زمین کا تین جگہ دھنسنا
+a-landslide-in-the-west | مغرب میں زمین کا دھنسنا
+a-landslide-in-arabia | جزیرۂ عرب میں زمین کا دھنسنا
+muslims-fighting-the-jews-the-stones-and-trees-speaking | یہودیوں سے جنگ، پتھر اور درخت کا بولنا
+arabia-turning-green-with-meadows-and-rivers | سرزمینِ عرب کا سرسبز ہو جانا
+the-conquest-of-constantinople | قسطنطنیہ کی فتح
+the-great-battle-with-the-romans-at-dabiq | رومیوں سے دابق کی بڑی جنگ | ملحمۂ کبریٰ
+the-wind-that-takes-the-souls-of-the-believers | مومنوں کی روحیں قبض کرنے والی ہوا | پاکیزہ ہوا
+the-ka-bah-destroyed-by-dhu-al-suwayqatayn | ذو السویقتین کا کعبے کو ڈھانا | ذو السویقتین
+musical-instruments-made-lawful | گانے بجانے کے آلات کو حلال سمجھنا
+the-death-of-the-prophet | نبی ﷺ کی وفات
+the-sending-of-the-prophet | نبی ﷺ کی بعثت
+the-conquest-of-jerusalem | بیت المقدس کی فتح
+abundant-wealth | مال کی فراوانی | مال کی کثرت
+a-fire-in-the-hijaz | حجاز سے آگ کا نکلنا
+a-plague-like-the-murrain-of-sheep | بکریوں کی وبا جیسی موت | وبا; طاعون; طاعونِ عمواس
+a-man-wishing-he-were-in-the-grave | آدمی کا قبر دیکھ کر موت کی تمنا کرنا
+two-great-groups-fighting-with-one-claim | ایک ہی دعوے والے دو بڑے گروہوں کی جنگ
+the-army-swallowed-by-the-earth-at-al-bayda | بیداء میں دھنسنے والا لشکر
+the-women-of-daws-circling-dhu-al-khalasah | قبیلۂ دوس کی عورتوں کا ذو الخلصہ کا طواف | ذو الخلصہ
+the-ruwaybidah-speaking-for-the-people | رویبضہ کا بولنا | نااہل آدمی کا عوام کے معاملات میں بولنا; رویبضہ
+allah-allah-no-longer-said-on-earth | زمین پر اللہ اللہ کہنے والا نہ رہنا
+a-truce-with-the-romans-then-their-betrayal | رومیوں سے صلح اور پھر ان کی بدعہدی
+fighting-the-turks | ترکوں سے جنگ | ترک
+competing-over-mosques | مسجدوں پر فخر کرنا
+the-man-from-qahtan | قحطان کا ایک آدمی | قحطانی
+the-romans-becoming-most-numerous | رومیوں کا سب سے زیادہ ہونا
+the-rule-of-al-jahjah | جہجاہ کی بادشاہت | جہجاہ
+near:
+The blowing of the Trumpet | صور پھونکنا; صور | یہ خود قیامت ہے، اس سے پہلے کی نشانی نہیں۔
+The Day of Judgement | قیامت کا دن; قیامت | یہ خود قیامت ہے، اس کی نشانی نہیں۔
+
+=== hadith-jarh-wa-tadil
+prompt: حدیث کے راوی کی تعریف یا تنقید کے لیے استعمال ہونے والی کوئی اصطلاح بتائیں (جرح و تعدیل)
+answers:
+thiqah | ثقہ | معتبر
+da-if | ضعیف | کمزور
+kadhdhab | کذاب | جھوٹا; بہت جھوٹا
+hafiz | حافظ
+saduq | صدوق | سچا
+matruk | متروک
+majhul | مجہول | نامعلوم
+hujjah | حجت
+imam | امام | پیشوا
+mutqin | متقن
+adl | عدل | عادل
+dabit | ضابط
+wadda | وضاع | حدیث گھڑنے والا
+munkar-al-hadith | منکر الحدیث | منکر
+mudallis | مدلس
+thabt | ثبت | پختہ راوی
+mukhtalit | مختلط
+la-ba-sa-bihi | لا باس بہ | اس میں کوئی حرج نہیں
+layyin-al-hadith | لین الحدیث | لین
+sayyi-al-hifz | سیئ الحفظ | خراب حافظے والا; کمزور حافظہ
+muttaham-bil-kadhib | متہم بالکذب | جس پر جھوٹ کی تہمت ہو
+laysa-bil-qawi | لیس بالقوی | قوی نہیں
+majhul-al-hal | مجہول الحال
+maqbul | مقبول
+salih-al-hadith | صالح الحدیث | صالح; حضرت صالحؑ
+amir-al-mu-minin-fil-hadith | امیر المومنین فی الحدیث
+mahalluhu-al-sidq | محلہ الصدق
+shaykh | شیخ
+thiqah-thiqah | ثقہ ثقہ
+awthaq-al-nas | اوثق الناس | سب سے زیادہ ثقہ
+fihi-nazar | فیہ نظر
+sakatu-anhu | سکتوا عنہ | محدثین نے اس سے خاموشی اختیار کی
+laysa-bi-shay | لیس بشیء | کچھ نہیں
+wahin | واہی | بہت کمزور
+saqit | ساقط
+dhahib-al-hadith | ذاہب الحدیث
+yasriq-al-hadith | حدیث چرانے والا | یسرق الحدیث
+saduq-yahim | صدوق یہم | سچا مگر وہم کرنے والا
+yu-tabaru-bihi | یعتبر بہ | جس کی روایت بطور تائید لی جائے
+mudtarib-al-hadith | مضطرب الحدیث
+near:
+Sahih | صحیح | یہ حدیث کا درجہ ہے، راوی کے لیے اصطلاح نہیں۔
+Hasan | حسن | یہ حدیث کا درجہ ہے، راوی کے لیے اصطلاح نہیں۔
+
+=== hadith-women-narrators
+prompt: حدیث کی کتابوں کی کسی راویہ خاتون کا نام بتائیں (صحابیہ ہوں یا بعد کی راویہ)
+stopwords: ام المومنین
+answers:
+a-ishah | عائشہؓ | عائشہ بنت ابی بکر; اماں عائشہ
+umm-salamah | ام سلمہؓ
+hafsah | حفصہؓ
+fatimah-al-zahra | فاطمہ زہراؓ | فاطمہ; سیدہ فاطمہ; فاطمہ بنت محمد
+asma-bint-abi-bakr | اسماء بنت ابی بکرؓ | ذات النطاقین
+maymunah | میمونہؓ
+umm-habibah | ام حبیبہؓ
+umm-sulaym | ام سلیمؓ
+asma-bint-umays | اسماء بنت عمیسؓ
+zaynab-bint-jahsh | زینب بنت جحشؓ
+safiyyah-bint-huyayy | صفیہ بنت حییؓ | صفیہ
+juwayriyah | جویریہ بنت حارثؓ | جویریہ
+umm-atiyyah | ام عطیہؓ
+umm-hani | ام ہانئؓ
+fatimah-bint-qays | فاطمہ بنت قیسؓ
+umm-al-fadl | ام الفضلؓ
+umm-ayman | ام ایمنؓ
+al-rubayyi-bint-mu-awwidh | ربیع بنت معوذؓ | ربیع
+asma-bint-yazid | اسماء بنت یزیدؓ
+zaynab-bint-abi-salamah | زینب بنت ابی سلمہؓ
+umm-kulthum-bint-uqbah | ام کلثوم بنت عقبہؓ
+busrah-bint-safwan | بسرہ بنت صفوان | بسرہ
+umm-qays-bint-mihsan | ام قیس بنت محصن | ام قیس
+al-shifa-bint-abdullah | شفاء بنت عبد اللہؓ | شفاء
+khawlah-bint-hakim | خولہ بنت حکیم
+umm-al-darda-al-sughra | ام الدرداء صغریٰ | ام الدرداء
+subay-ah-al-aslamiyyah | سبیعہ اسلمیہ | سبیعہ
+hamnah-bint-jahsh | حمنہ بنت جحشؓ
+umm-waraqah | ام ورقہؓ
+amrah-bint-abd-al-rahman | عمرہ بنت عبد الرحمٰن
+hafsah-bint-sirin | حفصہ بنت سیرین
+mu-adhah-al-adawiyyah | معاذہ عدویہ
+a-ishah-bint-talhah | عائشہ بنت طلحہ
+fatimah-bint-al-mundhir | فاطمہ بنت منذر
+furay-ah-bint-malik | فریعہ بنت مالک | فریعہ
+a-ishah-bint-sa-d | عائشہ بنت سعد
+safiyyah-bint-shaybah | صفیہ بنت شیبہ
+umm-hisham-bint-harithah | ام ہشام بنت حارثہؓ
+khansa-bint-khidham | خنساء بنت خذام
+near:
+Karimah al-Marwaziyyah | کریمہ مروزیہ | انہوں نے صدیوں بعد صحیح بخاری پڑھائی (وفات 463ھ)؛ کتابوں کے مصنفین ان سے روایت نہیں کرتے۔
+Shuhdah al-Katibah | شہدہ کاتبہ | انہوں نے صدیوں بعد بغداد میں حدیث پڑھائی (وفات 574ھ)؛ کتابوں کے مصنفین ان سے روایت نہیں کرتے۔
+Sitt al-Wuzara' | ست الوزراء | انہوں نے صدیوں بعد صحیح بخاری پڑھائی (وفات 716ھ)؛ کتابوں کے مصنفین ان سے روایت نہیں کرتے۔
+Zaynab bint al-Kamal | زینب بنت کمال | انہوں نے صدیوں بعد دمشق میں حدیث پڑھائی (وفات 740ھ)؛ کتابوں کے مصنفین ان سے روایت نہیں کرتے۔
+'A'ishah bint 'Abd al-Hadi | عائشہ بنت عبد الہادی | انہوں نے صدیوں بعد حدیث پڑھائی (وفات 816ھ)، ابن حجر بھی ان کے شاگرد تھے؛ کتابوں کے مصنفین ان سے روایت نہیں کرتے۔
+Rabi'ah al-'Adawiyyah | رابعہ عدویہ; رابعہ بصری | عبادت کے لیے مشہور ہیں، حدیث کی روایت کے لیے نہیں۔
+
+=== hadith-named
+prompt: کوئی ایسی حدیث بتائیں جو اپنے نام سے مشہور ہے (جیسے "حدیثِ جبریل")
+stopwords: حدیث
+answers:
+hadith-jibril | حدیثِ جبریل | جبریل
+hadith-al-niyyah | حدیثِ نیت | اعمال کا دارومدار نیتوں پر ہے; نیت
+hadith-al-ifk | حدیثِ افک | افک; تہمت
+hadith-al-isra-wa-al-mi-raj | حدیثِ اسراء و معراج | حدیثِ معراج; اسراء; معراج
+hadith-al-shafa-ah | حدیثِ شفاعت | شفاعت
+hadith-ghadir-khumm | حدیثِ غدیرِ خم | غدیرِ خم
+hadith-al-thaqalayn | حدیثِ ثقلین | ثقلین
+hadith-al-kisa | حدیثِ کساء | چادر والی حدیث; کساء; چادر
+hadith-umm-zar | حدیثِ ام زرع | ام زرع
+hadith-ka-b-ibn-malik | حدیثِ کعب بن مالک | کعب بن مالک
+hadith-al-bitaqah | حدیثِ بطاقہ | پرچی والی حدیث; بطاقہ
+hadith-al-nuzul | حدیثِ نزول | نزول
+hadith-al-jariyah | حدیثِ جاریہ | لونڈی والی حدیث
+hadith-al-iftiraq | حدیثِ افتراق | تہتر فرقوں والی حدیث; افتراق; تہتر فرقے
+hadith-al-tajdid | حدیثِ تجدید | مجدد والی حدیث; مجدد
+hadith-al-sab-ah | عرش کے سایے والے سات لوگوں کی حدیث
+hadith-ibn-abbas-be-mindful-of-allah | حدیثِ ابن عباس: اللہ کو یاد رکھو
+hadith-al-wali | حدیثِ ولی | جو میرے ولی سے دشمنی کرے
+hadith-hiraql | حدیثِ ہرقل | ہرقل
+hadith-al-ghar | حدیثِ غار | غار والوں کی حدیث; غار
+hadith-al-abras-wa-al-aqra-wa-al-a-ma | کوڑھی، گنجے اور اندھے کی حدیث | کوڑھی، گنجا اور اندھا
+hadith-jurayj | حدیثِ جریج | جریج
+hadith-qatil-al-mi-ah | سو آدمیوں کے قاتل کی حدیث
+hadith-al-jassasah | حدیثِ جساسہ | جساسہ
+hadith-abu-dharr-o-my-servants | حدیثِ ابو ذر: اے میرے بندو
+hadith-mu-adh | حدیثِ معاذ
+hadith-al-asharah-al-mubashsharun | حدیثِ عشرۂ مبشرہ
+hadith-convey-from-me | حدیث: میری طرف سے پہنچا دو | بلغوا عنی
+hadith-shu-ab-al-iman | حدیثِ شعبِ ایمان | ایمان کی شاخوں والی حدیث; شعبِ ایمان
+hadith-al-ahruf-al-sab-ah | حدیثِ سبعہ احرف | سات حروف والی حدیث
+hadith-al-qullatayn | حدیثِ قلتین | دو مٹکوں والی حدیث; قلتین
+hadith-al-musi-salatahu | حدیثِ مسیء الصلاۃ | غلط نماز پڑھنے والے کی حدیث
+hadith-al-irbad | حدیثِ عرباض | عرباض بن ساریہؓ
+hadith-umm-ma-bad | حدیثِ ام معبد | ام معبد
+hadith-islam-salman | سلمان فارسی کے اسلام کی حدیث
+hadith-bi-r-buda-ah | حدیثِ بئرِ بضاعہ | بئرِ بضاعہ
+
+=== hadith-transmission-terms
+prompt: حدیث کے حاصل کرنے، آگے پہنچانے یا لکھنے کی کوئی اصطلاح بتائیں
+answers:
+isnad | اسناد
+matn | متن
+sanad | سند
+riwayah | روایت
+rawi | راوی
+ijazah | اجازت | اجازت حدیث
+muhaddith | محدث
+sama | سماع | سننا
+haddathana | حدثنا | ہم سے بیان کیا
+akhbarana | اخبرنا | ہمیں خبر دی
+sami-tu | سمعت | میں نے سنا
+talib-al-hadith | طالب حدیث | طالب علم حدیث
+ard | عرض | شیخ کو پڑھ کر سنانا
+anba-ana | انبانا
+an-anah | عنعنہ
+imla | املاء | املا
+rihlah-fi-talab-al-hadith | طلب حدیث کے لیے سفر | رحلت
+uluw-al-isnad | علو اسناد | عالی سند; علو
+tahammul | تحمل | حدیث حاصل کرنا
+ada | ادا | حدیث بیان کرنا
+kitabat-al-hadith | کتابت حدیث
+tadwin | تدوین | تدوین حدیث
+munawalah | مناولہ
+mukatabah | مکاتبہ | مکاتبت
+i-lam | اعلام
+wasiyyah | وصیت
+wijadah | وجادہ
+mustamli | مستملی
+nuzul-al-isnad | نزول اسناد | نازل سند
+dirayah | درایت
+mudhakarah | مذاکرہ
+tabaqat-al-sama | طبقات سماع
+majlis-al-imla | مجلس املاء
+musalsal | مسلسل
+mushafahah | مشافہہ | بالمشافہہ
+musnid | مسند | سند والا
+near:
+Tawatur | تواتر; متواتر | یہ روایت کا ایک درجہ ہے، حدیث کی قسموں میں گنا جاتا ہے۔
+
+=== hadith-nawawi-forty
+prompt: امام نووی کی چالیس حدیثوں میں سے کوئی حدیث بتائیں (اس کے مشہور الفاظ یا موضوع لکھیں)
+stopwords: حدیث
+answers:
+actions-are-by-intentions | اعمال کا دارومدار نیتوں پر ہے | نیت
+the-hadith-of-jibril | حدیثِ جبریل | جبریل
+islam-is-built-on-five | اسلام کی بنیاد پانچ چیزوں پر ہے
+the-creation-of-man-in-the-womb | ماں کے پیٹ میں انسان کی تخلیق
+whoever-innovates-in-this-affair-of-ours | جس نے ہمارے دین میں نئی بات نکالی وہ مردود ہے
+the-halal-is-clear-and-the-haram-is-clear | حلال واضح ہے اور حرام واضح ہے
+religion-is-sincere-counsel | دین خیر خواہی ہے
+allah-is-good-and-accepts-only-what-is-good | اللہ پاک ہے اور پاک چیز ہی قبول کرتا ہے
+i-have-been-ordered-to-fight-people | مجھے لوگوں سے لڑنے کا حکم دیا گیا ہے
+what-i-forbid-you-avoid | جس چیز سے منع کروں اس سے بچو
+leave-what-makes-you-doubt | شک والی چیز چھوڑ کر بے شک والی اختیار کرو
+leaving-what-does-not-concern-him | فضول باتوں کو چھوڑ دینا | لایعنی کو چھوڑ دینا
+none-of-you-believes-until-he-loves-for-his-brother | مومن وہ ہے جو اپنے بھائی کے لیے وہی پسند کرے جو اپنے لیے کرے
+the-blood-of-a-muslim-is-lawful-only-in-three-cases | مسلمان کا خون صرف تین صورتوں میں حلال ہے
+speak-good-or-keep-silent | اچھی بات کہے یا خاموش رہے
+do-not-become-angry | غصہ نہ کرو
+allah-has-prescribed-excellence-in-everything | اللہ نے ہر چیز میں احسان لازم کیا ہے
+fear-allah-wherever-you-are | جہاں بھی ہو اللہ سے ڈرو
+be-mindful-of-allah-and-he-will-protect-you | اللہ کو یاد رکھو، وہ تمہاری حفاظت کرے گا
+if-you-feel-no-shame-do-as-you-wish | جب حیا نہ رہے تو جو چاہو کرو
+no-harm-and-no-returning-harm | نہ نقصان اٹھانا ہے نہ نقصان پہنچانا
+whoever-sees-an-evil-let-him-change-it-with-his-hand | جو برائی دیکھے اسے ہاتھ سے بدلے
+be-in-the-world-as-a-stranger-or-a-traveller | دنیا میں مسافر یا اجنبی کی طرح رہو
+say-i-believe-in-allah-then-be-upright | کہو میں اللہ پر ایمان لایا، پھر ثابت قدم رہو
+if-i-pray-the-obligatory-prayers-will-i-enter-paradise | فرض نمازیں پڑھوں تو کیا جنت میں جاؤں گا؟
+purification-is-half-of-faith | پاکیزگی نصف ایمان ہے | صفائی آدھا ایمان ہے; صفائی نصف ایمان ہے
+o-my-servants-i-have-forbidden-injustice-for-myself | اے میرے بندو! میں نے اپنے اوپر ظلم حرام کیا ہے
+the-wealthy-have-taken-the-rewards | مال دار اجر لے گئے
+every-joint-owes-charity-each-day | ہر جوڑ پر روزانہ صدقہ ہے | راستے سے تکلیف دہ چیز ہٹانا
+righteousness-is-good-character | نیکی اچھا اخلاق ہے | نیکی حسنِ اخلاق ہے
+hold-to-my-sunnah-and-that-of-the-rightly-guided-caliphs | میری اور خلفائے راشدین کی سنت کو لازم پکڑو
+tell-me-of-a-deed-that-will-take-me-into-paradise | مجھے جنت میں لے جانے والا عمل بتائیے
+allah-has-laid-down-obligations-so-do-not-neglect-them | اللہ نے فرائض مقرر کیے ہیں، انہیں ضائع نہ کرو
+renounce-the-world-and-allah-will-love-you | دنیا سے بے رغبتی اختیار کرو، اللہ تم سے محبت کرے گا | زہد
+whoever-relieves-a-believer-of-a-hardship | جو کسی مومن کی تکلیف دور کرے
+whoever-shows-enmity-to-an-ally-of-mine | جو میرے ولی سے دشمنی کرے
+allah-has-pardoned-my-nation-for-mistakes-and-forgetfulness | اللہ نے میری امت کی خطا اور بھول معاف کر دی
+o-son-of-adam-as-long-as-you-call-upon-me | اے ابنِ آدم! جب تک تو مجھے پکارتا رہے گا
+if-people-were-given-according-to-their-claims | اگر لوگوں کو ان کے دعوے پر دے دیا جائے
+do-not-envy-one-another | ایک دوسرے سے حسد نہ کرو
+none-of-you-believes-until-his-desires-follow-what-i-brought | مومن وہ ہے جس کی خواہش میری لائی ہوئی شریعت کے تابع ہو
+allah-has-written-down-good-and-bad-deeds | اللہ نے نیکیاں اور برائیاں لکھ دی ہیں
+
+=== hadith-bukhari-books
+prompt: صحیح بخاری کی کسی "کتاب" کا نام بتائیں، یعنی ان 97 حصوں میں سے ایک جن میں یہ مجموعہ تقسیم ہے
+stopwords: کتاب
+answers:
+bukhari-book-1 | وحی کا آغاز | بدء الوحی; آغاز وحی
+bukhari-book-2 | ایمان
+bukhari-book-3 | علم
+bukhari-book-4 | وضو
+bukhari-book-8 | نماز | صلوٰۃ
+bukhari-book-24 | زکوٰۃ | زکات
+bukhari-book-25 | حج
+bukhari-book-30 | روزہ | روزے; صوم
+bukhari-book-5 | غسل
+bukhari-book-7 | تیمم
+bukhari-book-10 | اذان
+bukhari-book-11 | جمعہ | جمعہ کی نماز
+bukhari-book-23 | جنازے | جنائز
+bukhari-book-34 | خرید و فروخت | بیوع
+bukhari-book-56 | جہاد | جہاد و سیر
+bukhari-book-61 | مناقب | فضائل
+bukhari-book-64 | مغازی | غزوات
+bukhari-book-65 | تفسیر
+bukhari-book-66 | فضائل قرآن
+bukhari-book-67 | نکاح
+bukhari-book-68 | طلاق
+bukhari-book-70 | کھانے | اطعمہ; کھانا
+bukhari-book-76 | طب | علاج
+bukhari-book-77 | لباس
+bukhari-book-78 | آداب | ادب
+bukhari-book-80 | دعائیں | دعا
+bukhari-book-81 | رقاق | دل نرم کرنے والی باتیں
+bukhari-book-92 | فتنے | فتن
+bukhari-book-97 | توحید
+bukhari-book-6 | حیض
+bukhari-book-9 | نماز کے اوقات | اوقات نماز
+bukhari-book-13 | عیدین
+bukhari-book-14 | وتر
+bukhari-book-15 | استسقاء | بارش کی دعا
+bukhari-book-16 | گرہن | کسوف; سورج گرہن
+bukhari-book-19 | تہجد
+bukhari-book-26 | عمرہ
+bukhari-book-31 | نماز تراویح | تراویح
+bukhari-book-32 | لیلۃ القدر کی فضیلت | شب قدر کی فضیلت; شب قدر
+bukhari-book-33 | اعتکاف
+bukhari-book-49 | غلام آزاد کرنا | عتق
+bukhari-book-51 | ہبہ | تحفہ; تحفے
+bukhari-book-52 | گواہیاں | شہادتیں; گواہی; گواہ
+bukhari-book-55 | وصیتیں | وصیت
+bukhari-book-59 | مخلوق کی پیدائش | ابتدائے آفرینش; بدء الخلق
+bukhari-book-60 | انبیاء کے واقعات | احادیث الانبیاء; انبیاء
+bukhari-book-62 | صحابہ کے فضائل | فضائل صحابہ
+bukhari-book-63 | انصار کے مناقب | مناقب انصار; انصار
+bukhari-book-69 | اخراجات | نفقات; نفقہ
+bukhari-book-71 | عقیقہ
+bukhari-book-72 | ذبیحہ اور شکار | ذبائح و صید; ذبیحہ; ذبح کرنا; ذبیحے; شکار
+bukhari-book-73 | قربانی | قربانیاں; اضاحی
+bukhari-book-74 | مشروبات | اشربہ
+bukhari-book-75 | مریض | بیماری; بیمار
+bukhari-book-79 | اجازت لینا | استیذان
+bukhari-book-82 | تقدیر
+bukhari-book-83 | قسمیں اور نذریں | قسمیں
+bukhari-book-85 | میراث | فرائض; وراثت
+bukhari-book-86 | حدود
+bukhari-book-87 | دیت | دیات; خون بہا
+bukhari-book-93 | احکام
+bukhari-book-12 | نماز خوف | خوف
+bukhari-book-17 | قرآن کے سجدے | سجدہ تلاوت
+bukhari-book-18 | نماز قصر | قصر; نماز قصر کرنا
+bukhari-book-22 | سجدہ سہو | سہو
+bukhari-book-29 | مدینہ کے فضائل | فضائل مدینہ
+bukhari-book-35 | بیع سلم | سلم
+bukhari-book-36 | شفعہ | حق شفعہ
+bukhari-book-37 | اجارہ | کرایہ; مزدوری
+bukhari-book-41 | مزارعت | بٹائی; کھیتی باڑی; زراعت
+bukhari-book-45 | لقطہ | گری پڑی چیز
+bukhari-book-46 | مظالم | ظلم
+bukhari-book-47 | شراکت | شرکت
+bukhari-book-48 | رہن | گروی
+bukhari-book-53 | صلح
+bukhari-book-54 | شرطیں | شروط
+bukhari-book-57 | خمس کی فرضیت | فرض خمس; خمس
+bukhari-book-58 | جزیہ اور صلح | جزیہ
+bukhari-book-91 | خوابوں کی تعبیر | تعبیر; خواب
+bukhari-book-96 | کتاب و سنت کو مضبوطی سے تھامنا | اعتصام
+bukhari-book-21 | نماز میں کام | نماز میں عمل
+bukhari-book-27 | محصر | حج سے روکا گیا
+bukhari-book-28 | شکار کا بدلہ | جزائے صید
+bukhari-book-38 | حوالہ | قرض کی منتقلی
+bukhari-book-39 | کفالت | ضمانت
+bukhari-book-40 | وکالت
+bukhari-book-42 | مساقات | باغ کی بٹائی
+bukhari-book-43 | قرض لینا | استقراض
+bukhari-book-44 | جھگڑے | خصومات
+bukhari-book-50 | مکاتب
+bukhari-book-84 | قسموں کا کفارہ | کفارہ قسم; کفارہ
+bukhari-book-88 | مرتدوں سے توبہ کرانا | مرتد
+bukhari-book-89 | اکراہ | زبردستی; مجبور کرنا
+bukhari-book-90 | حیلے
+bukhari-book-94 | تمنا | آرزو
+bukhari-book-20 | مکہ اور مدینہ کی مسجد میں نماز کی فضیلت
+bukhari-book-95 | خبر واحد | اخبار آحاد
+near:
+Al-Shama'il | شمائل | امام ترمذی کی الگ کتاب، صحیح بخاری کا حصہ نہیں۔
+Al-Adab al-Mufrad | الادب المفرد | امام بخاری کی الگ کتاب، ان کی صحیح کا حصہ نہیں۔
+
+=== hadith-muslim-books
+prompt: صحیح مسلم کی کسی "کتاب" کا نام بتائیں، یعنی ان 56 حصوں میں سے ایک جن میں یہ مجموعہ تقسیم ہے
+stopwords: کتاب
+answers:
+muslim-book-1 | ایمان
+muslim-book-2 | طہارت | پاکی; پاکیزگی
+muslim-book-4 | نماز | صلوٰۃ
+muslim-book-12 | زکوٰۃ | زکات
+muslim-book-13 | روزے | صیام; روزہ
+muslim-book-15 | حج
+muslim-book-16 | نکاح
+muslim-book-3 | حیض
+muslim-book-7 | جمعہ | جمعہ کی نماز
+muslim-book-11 | جنازے | جنائز
+muslim-book-18 | طلاق
+muslim-book-21 | خرید و فروخت | بیوع
+muslim-book-32 | جہاد | جہاد و سیر; سیر
+muslim-book-42 | خواب | رویا
+muslim-book-46 | تقدیر
+muslim-book-47 | علم
+muslim-book-50 | توبہ
+muslim-book-56 | تفسیر
+muslim-book-5 | مسجدیں اور نماز کی جگہیں | مساجد; مسجد
+muslim-book-8 | نماز عیدین | عیدین کی نماز; نماز عید
+muslim-book-9 | نماز استسقاء | بارش کی نماز; استسقاء
+muslim-book-10 | گرہن | کسوف; سورج گرہن
+muslim-book-14 | اعتکاف
+muslim-book-17 | رضاعت | دودھ پلانا
+muslim-book-23 | میراث | فرائض; وراثت
+muslim-book-25 | وصیت
+muslim-book-29 | حدود
+muslim-book-33 | امارت | حکومت
+muslim-book-35 | قربانی | قربانیاں; اضاحی
+muslim-book-36 | مشروبات | اشربہ
+muslim-book-37 | لباس اور زینت | لباس; کپڑے
+muslim-book-38 | آداب
+muslim-book-39 | سلام | سلام کرنا
+muslim-book-41 | شعر | شاعری
+muslim-book-43 | فضائل
+muslim-book-44 | صحابہ کے فضائل | فضائل صحابہ
+muslim-book-54 | فتنے اور قیامت کی نشانیاں | فتنے
+muslim-book-55 | زہد اور رقائق | دنیا سے بے رغبتی; زہد
+muslim-book-0 | مقدمہ
+muslim-book-6 | مسافر کی نماز | مسافروں کی نماز اور قصر; مسافر; نماز قصر کرنا
+muslim-book-19 | لعان
+muslim-book-20 | غلام آزاد کرنا | عتق
+muslim-book-24 | ہبہ | تحفے
+muslim-book-26 | نذر | منت
+muslim-book-27 | قسمیں | قسم; قسم کھانا
+muslim-book-30 | فیصلے | اقضیہ
+muslim-book-31 | لقطہ | گری پڑی چیز
+muslim-book-34 | شکار اور ذبیحہ | ذبیحہ; شکار; ذبح; ذبیحے
+muslim-book-45 | نیکی اور صلہ رحمی اور آداب | صلہ
+muslim-book-48 | ذکر اور دعا اور توبہ اور استغفار | ذکر; دعا; استغفار
+muslim-book-49 | رقاق | دل نرم کرنے والی باتیں
+muslim-book-51 | منافقوں کی صفات اور احکام | منافقوں; منافق
+muslim-book-53 | جنت اور اس کی نعمتیں | جنت; جنت کی صفت
+muslim-book-22 | مساقات | باغ کی بٹائی
+muslim-book-28 | قسامت اور قصاص اور دیت | قصاص; دیت
+muslim-book-52 | قیامت اور جنت اور دوزخ کا حال | قیامت کا دن
+muslim-book-40 | الفاظ کا ادب | الفاظ کے آداب
+near:
+Al-Adab al-Mufrad | الادب المفرد | امام بخاری کی الگ کتاب، صحیح مسلم کا حصہ نہیں۔
+Al-Tamyiz | التمییز | حدیث کی چھپی خرابیوں پر امام مسلم کی الگ کتاب، ان کی صحیح کا حصہ نہیں۔
+
+=== hadith-muwatta-books
+prompt: امام مالک کی موطا کی کسی "کتاب" کا نام بتائیں
+stopwords: کتاب
+answers:
+muwatta-book-2 | طہارت | پاکی; پاکیزگی
+muwatta-book-3 | نماز | صلوٰۃ
+muwatta-book-17 | زکوٰۃ | زکات
+muwatta-book-18 | روزے | صیام; روزہ
+muwatta-book-20 | حج
+muwatta-book-28 | نکاح
+muwatta-book-29 | طلاق
+muwatta-book-5 | جمعہ
+muwatta-book-6 | رمضان کی نماز | رمضان میں نماز; تراویح
+muwatta-book-15 | قرآن | قرآن مجید
+muwatta-book-16 | جنازے | جنائز
+muwatta-book-21 | جہاد
+muwatta-book-27 | میراث | فرائض; وراثت
+muwatta-book-31 | خرید و فروخت | بیوع
+muwatta-book-46 | تقدیر
+muwatta-book-58 | صدقہ
+muwatta-book-59 | علم
+muwatta-book-1 | نماز کے اوقات | اوقات نماز
+muwatta-book-4 | سجدہ سہو | سہو
+muwatta-book-10 | عیدین
+muwatta-book-12 | نماز کسوف | گرہن کی نماز; کسوف; گرہن
+muwatta-book-13 | استسقاء | بارش کی دعا
+muwatta-book-14 | قبلہ
+muwatta-book-19 | اعتکاف
+muwatta-book-22 | نذریں اور قسمیں | قسم کھانا
+muwatta-book-23 | قربانیاں | قربانی
+muwatta-book-24 | ذبیحے | ذبائح; ذبح
+muwatta-book-25 | شکار
+muwatta-book-26 | عقیقہ
+muwatta-book-30 | رضاعت | دودھ پلانا
+muwatta-book-36 | فیصلے | اقضیہ
+muwatta-book-37 | وصیت
+muwatta-book-40 | حدود
+muwatta-book-42 | مشروبات | اشربہ
+muwatta-book-47 | حسن خلق | اچھے اخلاق; حسن اخلاق; اچھا اخلاق
+muwatta-book-48 | لباس
+muwatta-book-49 | نبی کا حلیہ | صفت نبی
+muwatta-book-52 | خواب | رویا
+muwatta-book-53 | سلام
+muwatta-book-57 | جہنم | دوزخ
+muwatta-book-61 | نبی کے نام | اسمائے نبی
+muwatta-book-7 | رات کی نماز | نماز شب; تہجد
+muwatta-book-8 | باجماعت نماز | نماز باجماعت; جماعت
+muwatta-book-9 | سفر میں نماز قصر | قصر; نماز قصر کرنا
+muwatta-book-11 | نماز خوف | خوف
+muwatta-book-33 | مساقات | باغ کی بٹائی
+muwatta-book-35 | شفعہ | حق شفعہ
+muwatta-book-38 | آزادی اور ولاء | عتق و ولاء; عتق; ولاء; غلام آزاد کرنا
+muwatta-book-39 | مکاتب
+muwatta-book-43 | دیتیں | دیت
+muwatta-book-44 | قسامت
+muwatta-book-45 | جامع | مدینہ
+muwatta-book-50 | نظر بد | نظر
+muwatta-book-51 | بال | بالوں کا بیان
+muwatta-book-54 | اجازت لینا | استیذان
+muwatta-book-55 | بیعت
+muwatta-book-56 | گفتگو | کلام
+muwatta-book-32 | مضاربت | قراض
+muwatta-book-41 | مدبر
+muwatta-book-34 | زمین کا کرایہ
+muwatta-book-60 | مظلوم کی دعا | مظلوم کی بددعا
+
+=== hadith-abu-dawud-books
+prompt: سنن ابی داؤد کی کسی "کتاب" کا نام بتائیں، یعنی ان 43 حصوں میں سے ایک جن میں یہ مجموعہ تقسیم ہے
+stopwords: کتاب
+answers:
+abudawud-book-1 | طہارت | پاکی; پاکیزگی
+abudawud-book-2 | نماز | صلوٰۃ
+abudawud-book-9 | زکوٰۃ | زکات
+abudawud-book-14 | روزہ | روزے; صوم
+abudawud-book-11 | مناسک | مناسک حج; حج
+abudawud-book-12 | نکاح
+abudawud-book-13 | طلاق
+abudawud-book-15 | جہاد
+abudawud-book-21 | جنازے | جنائز
+abudawud-book-23 | خرید و فروخت | بیوع
+abudawud-book-26 | علم
+abudawud-book-42 | سنت
+abudawud-book-43 | آداب | ادب
+abudawud-book-34 | لباس | کپڑے
+abudawud-book-29 | طب | علاج
+abudawud-book-8 | وتر
+abudawud-book-38 | مہدی | امام مہدی
+abudawud-book-6 | ماہ رمضان | رمضان کا مہینہ; رمضان
+abudawud-book-3 | استسقاء | بارش کی دعا
+abudawud-book-18 | وصیتیں | وصیت
+abudawud-book-19 | میراث | فرائض; وراثت
+abudawud-book-22 | قسمیں اور نذریں | قسم کھانا; قسمیں
+abudawud-book-27 | مشروبات | اشربہ
+abudawud-book-28 | کھانے | اطعمہ; کھانا
+abudawud-book-40 | حدود
+abudawud-book-41 | دیت | دیات; خون بہا
+abudawud-book-37 | فتنے اور جنگیں | فتنے
+abudawud-book-16 | قربانیاں | قربانی
+abudawud-book-25 | فیصلے | اقضیہ
+abudawud-book-31 | غلام آزاد کرنا | عتق
+abudawud-book-4 | سفر کی نماز | نماز سفر
+abudawud-book-5 | نفل نماز | نوافل
+abudawud-book-7 | قرآن کے سجدے | سجدہ تلاوت
+abudawud-book-10 | لقطہ | گری پڑی چیز
+abudawud-book-17 | شکار
+abudawud-book-24 | اجارہ | کرایہ; مزدوری
+abudawud-book-20 | خراج اور امارت اور فے | خراج; امارت; فے
+abudawud-book-39 | ملاحم | بڑی جنگیں
+abudawud-book-36 | انگوٹھی
+abudawud-book-35 | کنگھی کرنا
+abudawud-book-30 | کہانت اور بدشگونی | بدشگونی
+abudawud-book-33 | حمام
+abudawud-book-32 | حروف اور قراءات | حروف; قراءات
+near:
+Al-Marasil | المراسیل; مراسیل | امام ابو داؤد کی الگ کتاب (وہ حدیثیں جن میں صحابی کا نام نہیں)، سنن کا حصہ نہیں۔
+
+=== hadith-tirmidhi-books
+prompt: جامع ترمذی کی کسی "کتاب" کا نام بتائیں، یعنی ان 49 حصوں میں سے ایک جن میں یہ مجموعہ تقسیم ہے
+stopwords: کتاب, ابواب
+answers:
+tirmidhi-book-1 | طہارت | پاکی; پاکیزگی
+tirmidhi-book-2 | نماز | صلوٰۃ
+tirmidhi-book-7 | زکوٰۃ | زکات
+tirmidhi-book-8 | روزہ | روزے; صوم
+tirmidhi-book-9 | حج
+tirmidhi-book-11 | نکاح
+tirmidhi-book-3 | وتر
+tirmidhi-book-4 | جمعہ | جمعہ کی نماز
+tirmidhi-book-5 | عیدین | نماز عید
+tirmidhi-book-10 | جنازے | جنائز
+tirmidhi-book-13 | طلاق اور لعان | طلاق; لعان
+tirmidhi-book-14 | خرید و فروخت | بیوع
+tirmidhi-book-23 | جہاد
+tirmidhi-book-40 | ایمان
+tirmidhi-book-41 | علم
+tirmidhi-book-43 | آداب | ادب
+tirmidhi-book-47 | تفسیر قرآن | تفسیر
+tirmidhi-book-48 | دعائیں | دعا
+tirmidhi-book-49 | مناقب | فضائل
+tirmidhi-book-33 | فتنے | فتن
+tirmidhi-book-24 | لباس | کپڑے
+tirmidhi-book-28 | طب | علاج
+tirmidhi-book-38 | جنت کا بیان | جنت کی صفت; جنت
+tirmidhi-book-6 | سفر
+tirmidhi-book-12 | رضاعت | دودھ پلانا
+tirmidhi-book-15 | احکام
+tirmidhi-book-16 | دیت | دیات; خون بہا
+tirmidhi-book-17 | حدود
+tirmidhi-book-19 | قربانی | قربانیاں; اضاحی
+tirmidhi-book-20 | نذریں اور قسمیں | قسم کھانا; قسمیں
+tirmidhi-book-25 | کھانے | اطعمہ; کھانا
+tirmidhi-book-26 | مشروبات | اشربہ
+tirmidhi-book-27 | نیکی اور صلہ رحمی | صلہ
+tirmidhi-book-29 | میراث | فرائض; وراثت
+tirmidhi-book-30 | وصیتیں | وصیت
+tirmidhi-book-32 | تقدیر
+tirmidhi-book-34 | خواب | رویا
+tirmidhi-book-36 | زہد
+tirmidhi-book-39 | جہنم کا بیان | جہنم کی صفت; جہنم
+tirmidhi-book-45 | قرآن کا ثواب | فضائل قرآن
+tirmidhi-book-22 | جہاد کے فضائل | فضائل جہاد
+tirmidhi-book-18 | شکار اور ذبیحہ | ذبیحہ; شکار; ذبح کرنا; ذبیحے
+tirmidhi-book-21 | سیر | جنگ و صلح کے احکام
+tirmidhi-book-35 | گواہیاں | شہادتیں; گواہی; گواہ
+tirmidhi-book-37 | قیامت اور رقائق اور ورع | رقائق; ورع; قیامت کا دن; رقاق
+tirmidhi-book-42 | اجازت لینا اور آداب
+tirmidhi-book-44 | مثالیں | امثال
+tirmidhi-book-46 | قراءات | قرأتیں
+tirmidhi-book-31 | ولاء اور ہبہ | ولاء; ہبہ; تحفے
+near:
+Al-Shama'il al-Muhammadiyyah | الشمائل المحمدیہ; شمائل | نبی ﷺ کے حلیے پر امام ترمذی کی الگ کتاب، ان کی جامع کا حصہ نہیں۔
+
+=== hadith-nasai-books
+prompt: سنن نسائی کی کسی "کتاب" کا نام بتائیں
+stopwords: کتاب
+answers:
+nasai-book-1 | طہارت | پاکی; پاکیزگی
+nasai-book-5 | نماز | صلوٰۃ
+nasai-book-22 | روزے | صیام; روزہ
+nasai-book-23 | زکوٰۃ | زکات
+nasai-book-24 | مناسک حج | حج کے مناسک; مناسک; حج
+nasai-book-26 | نکاح
+nasai-book-3 | حیض اور استحاضہ | حیض; استحاضہ
+nasai-book-4 | غسل اور تیمم | غسل; تیمم
+nasai-book-7 | اذان
+nasai-book-8 | مسجدیں | مساجد; مسجد
+nasai-book-14 | جمعہ | جمعہ کی نماز
+nasai-book-21 | جنازے | جنائز
+nasai-book-25 | جہاد
+nasai-book-27 | طلاق
+nasai-book-44 | خرید و فروخت | بیوع
+nasai-book-47 | ایمان اور اس کے احکام | ایمان
+nasai-book-16 | گرہن | کسوف; سورج گرہن
+nasai-book-6 | اوقات | نماز کے اوقات
+nasai-book-9 | قبلہ
+nasai-book-10 | امامت
+nasai-book-13 | سجدہ سہو | سہو
+nasai-book-15 | سفر میں نماز قصر | قصر; نماز قصر کرنا
+nasai-book-17 | استسقاء | بارش کی دعا
+nasai-book-18 | نماز خوف | خوف
+nasai-book-19 | نماز عیدین | عیدین کی نماز; عیدین; نماز عید
+nasai-book-20 | رات کا قیام اور دن کے نوافل | قیام اللیل; تہجد
+nasai-book-30 | وصیتیں | وصیت
+nasai-book-32 | ہبہ | تحفہ; تحفے
+nasai-book-35 | قسمیں اور نذریں | قسم کھانا; قسمیں
+nasai-book-40 | عقیقہ
+nasai-book-42 | شکار اور ذبیحہ | ذبیحہ; شکار; ذبح کرنا; ذبیحے
+nasai-book-43 | قربانیاں | قربانی
+nasai-book-46 | چور کا ہاتھ کاٹنا | چوری
+nasai-book-48 | زینت | آرائش
+nasai-book-50 | استعاذہ | تعوذ; اعوذ باللہ; اللہ کی پناہ مانگنا
+nasai-book-51 | مشروبات | اشربہ
+nasai-book-39 | بیعت
+nasai-book-2 | پانی | پانی کے احکام
+nasai-book-11 | نماز کی ابتدا | نماز شروع کرنا
+nasai-book-12 | تطبیق
+nasai-book-28 | گھوڑے
+nasai-book-36 | عورتوں کے ساتھ حسن سلوک | عورتوں سے معاشرت
+nasai-book-37 | خون کی حرمت | لڑائی
+nasai-book-38 | فے کی تقسیم | فے
+nasai-book-45 | قسامت | قصاص; دیت
+nasai-book-49 | قاضیوں کے آداب | آداب قضا
+nasai-book-35b | مزارعت | بٹائی; کھیتی باڑی; زراعت
+nasai-book-29 | وقف | اوقاف
+nasai-book-31 | عطیہ
+nasai-book-41 | فرع اور عتیرہ | فرع; عتیرہ
+nasai-book-33 | رقبیٰ
+nasai-book-34 | عمریٰ | عمر بھر کا عطیہ
+near:
+'Amal al-Yawm wa al-Laylah | عمل الیوم واللیلہ | امام نسائی کی کتاب (ان کی سنن کبریٰ میں بھی ہے)، سنن صغریٰ کا حصہ نہیں۔
+Al-'Umrah (the pilgrimage) | عمرہ | عمرے کی عبادت کتاب الحج (مناسکِ حج، کتاب 24) میں ہے۔ کتاب 34 "العمریٰ" عمر بھر کے لیے دی گئی چیز کے بارے میں ہے۔
+
+=== hadith-ibn-majah-books
+prompt: سنن ابن ماجہ کی کسی "کتاب" کا نام بتائیں، مقدمہ اور اس کے بعد کی 37 کتابیں
+stopwords: کتاب
+answers:
+ibnmajah-book-1 | طہارت اور اس کی سنتیں | پاکیزگی; طہارت
+ibnmajah-book-2 | نماز | صلوٰۃ
+ibnmajah-book-7 | روزے | صیام; روزہ
+ibnmajah-book-8 | زکوٰۃ | زکات
+ibnmajah-book-9 | نکاح
+ibnmajah-book-25 | مناسک | مناسک حج; حج
+ibnmajah-book-0 | مقدمہ | سنت
+ibnmajah-book-3 | اذان اور اس کی سنت | اذان
+ibnmajah-book-4 | مسجدیں اور جماعت | مسجد
+ibnmajah-book-6 | جنازے | جنائز
+ibnmajah-book-10 | طلاق
+ibnmajah-book-12 | تجارت | خرید و فروخت
+ibnmajah-book-24 | جہاد
+ibnmajah-book-32 | لباس | کپڑے
+ibnmajah-book-33 | آداب | ادب
+ibnmajah-book-34 | دعا
+ibnmajah-book-36 | فتنے | فتن
+ibnmajah-book-37 | زہد
+ibnmajah-book-31 | طب | علاج
+ibnmajah-book-29 | کھانے | اطعمہ; کھانا
+ibnmajah-book-5 | نماز قائم کرنا اور اس کی سنت
+ibnmajah-book-13 | احکام
+ibnmajah-book-14 | ہبہ | تحفے
+ibnmajah-book-15 | صدقات | صدقہ
+ibnmajah-book-19 | غلام آزاد کرنا | عتق
+ibnmajah-book-20 | حدود
+ibnmajah-book-21 | دیت | دیات; خون بہا
+ibnmajah-book-22 | وصیتیں | وصیت
+ibnmajah-book-23 | میراث | فرائض; وراثت
+ibnmajah-book-26 | قربانی | قربانیاں; اضاحی
+ibnmajah-book-27 | ذبیحے | ذبائح; ذبح کرنا; ذبح
+ibnmajah-book-30 | مشروبات | اشربہ
+ibnmajah-book-35 | خوابوں کی تعبیر | خواب
+ibnmajah-book-11 | کفارے | کفارات; کفارہ
+ibnmajah-book-18 | لقطہ | گری پڑی چیز
+ibnmajah-book-28 | شکار
+ibnmajah-book-16 | رہن | گروی; ہوم لون
+ibnmajah-book-17 | شفعہ | حق شفعہ
+
+=== hadith-bukhari-teachers
+prompt: کسی ایسے استاد (شیخ) کا نام بتائیں جن سے امام بخاری اپنی صحیح میں براہِ راست روایت کرتے ہیں
+stopwords: امام, شیخ
+answers:
+al-humaydi | حمیدی عبد اللہ بن زبیر | حمیدی
+ahmad-ibn-hanbal | احمد بن حنبل | احمد; ابن حنبل; امام احمد بن حنبل; امام احمد
+ali-ibn-al-madini | علی بن مدینی | ابن مدینی
+ishaq-ibn-rahawayh | اسحاق بن راہویہ | ابن راہویہ
+yahya-ibn-ma-in | یحییٰ بن معین
+abu-bakr-ibn-abi-shaybah | ابوبکر بن ابی شیبہ
+qutaybah-ibn-sa-id | قتیبہ بن سعید | قتیبہ
+abdullah-ibn-yusuf-al-tinnisi | عبد اللہ بن یوسف تنیسی | عبد اللہ بن یوسف; تنیسی
+yahya-ibn-bukayr | یحییٰ بن بکیر
+makki-ibn-ibrahim | مکی بن ابراہیم | مکی
+abu-nu-aym-al-fadl-ibn-dukayn | ابو نعیم فضل بن دکین | ابو نعیم; فضل بن دکین
+muhammad-ibn-bashshar | محمد بن بشار بندار | محمد بن بشار; بندار
+muhammad-ibn-al-muthanna | محمد بن مثنیٰ | ابن مثنیٰ
+musaddad | مسدد بن مسرہد | مسدد
+musa-ibn-isma-il-al-tabudhaki | موسیٰ بن اسماعیل تبوذکی | موسیٰ بن اسماعیل; تبوذکی
+adam-ibn-abi-iyas | آدم بن ابی ایاس | ابن ابی ایاس
+abdullah-ibn-maslamah-al-qa-nabi | عبد اللہ بن مسلمہ قعنبی | قعنبی; عبد اللہ بن مسلمہ
+abu-al-yaman-al-hakam-ibn-nafi | ابو الیمان حکم بن نافع | ابو الیمان; حکم بن نافع
+abdan | عبدان
+abu-asim-al-nabil | ابو عاصم نبیل ضحاک بن مخلد | ابو عاصم نبیل; ابو عاصم; ضحاک بن مخلد
+isma-il-ibn-abi-uways | اسماعیل بن ابی اویس | ابن ابی اویس
+sulayman-ibn-harb | سلیمان بن حرب
+abu-al-walid-al-tayalisi | ابو الولید طیالسی ہشام بن عبد الملک | ابو الولید طیالسی; ابو الولید; ہشام بن عبد الملک
+ubaydullah-ibn-musa | عبید اللہ بن موسیٰ
+muhammad-ibn-yusuf-al-firyabi | محمد بن یوسف فریابی | فریابی
+muhammad-ibn-abdullah-al-ansari | محمد بن عبد اللہ انصاری
+khallad-ibn-yahya | خلاد بن یحییٰ | خلاد
+muhammad-ibn-salam-al-baykandi | محمد بن سلام بیکندی | محمد بن سلام; بیکندی
+abdullah-ibn-muhammad-al-musnadi | عبد اللہ بن محمد مسندی | مسندی
+sa-id-ibn-abi-maryam | سعید بن ابی مریم | ابن ابی مریم
+arim | عارم ابو النعمان محمد بن فضل | عارم; ابو النعمان
+qabisah-ibn-uqbah | قبیصہ بن عقبہ | قبیصہ
+hajjaj-ibn-minhal | حجاج بن منہال
+amr-ibn-ali-al-fallas | عمرو بن علی فلاس | عمرو بن علی; فلاس
+uthman-ibn-abi-shaybah | عثمان بن ابی شیبہ
+abu-kurayb-muhammad-ibn-al-ala | ابو کریب محمد بن علاء | ابو کریب; محمد بن علاء
+muslim-ibn-ibrahim | مسلم بن ابراہیم
+sa-id-ibn-ufayr | سعید بن عفیر | ابن عفیر
+ibrahim-ibn-al-mundhir | ابراہیم بن منذر
+ahmad-ibn-yunus | احمد بن یونس
+ali-ibn-al-ja-d | علی بن جعد | ابن جعد
+malik-ibn-isma-il | مالک بن اسماعیل
+muhammad-ibn-muqatil | محمد بن مقاتل
+abd-al-aziz-ibn-abdullah-al-uwaysi | عبد العزیز بن عبد اللہ اویسی | عبد العزیز بن عبد اللہ; اویسی
+abu-mus-ab-al-zuhri | ابو مصعب احمد بن ابی بکر | ابو مصعب; احمد بن ابی بکر
+abu-al-rabi-al-zahrani | ابو الربیع سلیمان بن داؤد زہرانی | ابو الربیع; سلیمان بن داؤد زہرانی
+yahya-ibn-sulayman-al-ju-fi | یحییٰ بن سلیمان جعفی | یحییٰ بن سلیمان
+sadaqah-ibn-al-fadl | صدقہ بن فضل | صدقہ
+ahmad-ibn-abdullah-al-manjufi | احمد بن عبد اللہ بن علی منجوفی | منجوفی
+muhammad-ibn-sinan | محمد بن سنان
+near:
+Malik ibn Anas | مالک بن انس; امام مالک | امام مالک 179ھ میں فوت ہوئے، امام بخاری کی پیدائش (194ھ) سے پہلے؛ بخاری ان کی حدیثیں عبد اللہ بن یوسف اور اسماعیل بن ابی اویس جیسے اساتذہ سے لیتے ہیں۔
+Sufyan ibn 'Uyaynah | سفیان بن عیینہ; ابن عیینہ | وہ 198ھ میں فوت ہوئے جب امام بخاری بچے تھے؛ بخاری ان سے حمیدی اور علی بن مدینی وغیرہ کے واسطے سے روایت کرتے ہیں۔
+Muslim ibn al-Hajjaj | مسلم بن حجاج; امام مسلم | امام مسلم، امام بخاری کے شاگرد تھے، استاد نہیں۔
+
+=== hadith-rewarded-deeds
+prompt: کوئی ایسی نیکی بتائیں جس کی حدیث میں تعریف یا جس پر ثواب کا وعدہ ہے
+answers:
+prayer | نماز | نماز پڑھنا
+fasting | روزہ | رمضان کے روزے
+charity | صدقہ | خیرات
+smiling | مسکرانا | مسکراہٹ
+kindness-to-parents | والدین سے حسنِ سلوک | ماں باپ کی خدمت; والدین کی اطاعت; والدین کی خدمت; والدین سے اچھا سلوک
+reciting-the-qur-an | قرآن کی تلاوت | قرآن پڑھنا; قراءت; تلاوت; تلاوت قرآن
+hajj | حج
+saying-salam | سلام کرنا | سلام پھیلانا; سلام
+feeding-others | کھانا کھلانا | کھانا
+dhikr | ذکر | اللہ کا ذکر
+good-character | اچھا اخلاق | حسنِ اخلاق; اخلاق
+seeking-knowledge | علم حاصل کرنا | طلبِ علم
+night-prayer | تہجد | قیام اللیل; رات کی نماز; رات کو نماز پڑھنا
+removing-harm-from-the-road | راستے سے تکلیف دہ چیز ہٹانا
+umrah | عمرہ
+jihad | جہاد
+kindness-to-neighbours | پڑوسی سے حسنِ سلوک | پڑوسی
+du-a | دعا | دعا کرنا
+visiting-the-sick | مریض کی عیادت | بیمار پرسی
+keeping-family-ties | صلہ رحمی
+caring-for-an-orphan | یتیم کی کفالت
+wudu | وضو
+sending-salawat-on-the-prophet | نبی ﷺ پر درود بھیجنا | درود; درود شریف; درود پڑھنا
+building-a-mosque | مسجد بنانا
+honesty | سچائی | سچ بولنا
+patience | صبر
+repentance | توبہ | استغفار; توبہ کرنا
+praying-in-congregation | باجماعت نماز
+kindness-to-animals | جانوروں پر رحم
+following-a-funeral | جنازے کے ساتھ جانا | جنازے میں شرکت; نماز جنازہ
+planting-a-tree | درخت لگانا
+hiding-a-muslim-s-faults | مسلمان کے عیب چھپانا | پردہ پوشی
+relieving-someone-s-hardship | کسی کی تکلیف دور کرنا
+giving-a-debtor-more-time | قرض دار کو مہلت دینا
+teaching-the-qur-an | قرآن سکھانا
+controlling-anger | غصہ پی جانا | غصہ روکنا
+humility | تواضع | عاجزی; انکساری
+reconciling-people | لوگوں میں صلح کرانا | صلح
+fasting-six-days-of-shawwal | شوال کے چھ روزے
+forgiving-others | معاف کرنا | درگزر
+feeding-a-fasting-person | روزہ دار کو افطار کرانا
+the-rawatib-prayers | سننِ رواتب | سنتِ مؤکدہ; رواتب
+walking-to-the-mosque | مسجد کی طرف چل کر جانا
+the-duha-prayer | چاشت کی نماز | نمازِ ضحیٰ; ضحیٰ; چاشت; اشراق
+raising-daughters-well | بیٹیوں کی اچھی تربیت
+freeing-a-slave | غلام آزاد کرنا
+loving-one-another-for-allah-s-sake | اللہ کے لیے آپس میں محبت
+repeating-the-words-of-the-adhan | اذان کا جواب دینا
+fasting-the-day-of-arafah | عرفہ کا روزہ
+using-the-siwak | مسواک کرنا | مسواک
+guarding-the-frontier | سرحد کی پہرے داری | رباط
+saying-bless-you-to-one-who-sneezes | چھینکنے والے کو جواب دینا | یرحمک اللہ کہنا
+calling-the-adhan | اذان دینا
+praying-in-the-first-row | پہلی صف میں نماز پڑھنا
+offering-condolences | تعزیت کرنا | تعزیت
+digging-a-well | کنواں کھودنا | کنواں کھدوانا; کنواں
+accepting-back-a-sale | بیچی ہوئی چیز واپس لے لینا | سودا واپس لینا; اقالہ
+
+=== hadith-warned-against
+prompt: کوئی ایسی چیز بتائیں جس سے حدیث میں منع کیا گیا یا خبردار کیا گیا ہے
+stopwords: گناہ
+answers:
+lying | جھوٹ
+backbiting | غیبت
+drinking-alcohol | شراب پینا | شراب نوشی; شراب
+stealing | چوری
+murder | قتل
+shirk | شرک
+adultery | زنا | بدکاری
+usury | سود | ربا
+anger | غصے کے وقت | غصہ
+envy | حسد
+pride | تکبر | غرور
+cheating | دھوکا | ملاوٹ
+disobeying-parents | والدین کی نافرمانی
+tale-bearing | چغل خوری | چغلی; تہمت
+magic | جادو | سحر
+oppression | ظلم
+swearing | گالی دینا | گالی گلوچ
+breaking-promises | وعدہ خلافی
+suspicion | بدگمانی
+spying | ٹوہ لگانا | جاسوسی; تجسس
+cutting-family-ties | قطع رحمی | رشتہ توڑنا
+showing-off | ریا | دکھاوا; ریاکاری
+suicide | خودکشی
+bribery | رشوت
+false-testimony | جھوٹی گواہی | جھوٹا گواہ
+betraying-a-trust | امانت میں خیانت
+harming-a-neighbour | پڑوسی کو تکلیف دینا
+eating-pork | سور کا گوشت کھانا | سور کا گوشت
+wastefulness | فضول خرچی | اسراف
+gold-and-silk-for-men | مردوں کا سونا اور ریشم پہننا | مردوں کے لیے سونا
+consuming-an-orphan-s-wealth | یتیم کا مال کھانا
+fleeing-the-battle | میدانِ جنگ سے بھاگنا
+slandering-chaste-women | پاک دامن عورتوں پر تہمت لگانا
+eating-with-the-left-hand | بائیں ہاتھ سے کھانا
+shunning-a-muslim-more-than-three-days | تین دن سے زیادہ ترکِ تعلق | تین دن سے زیادہ بات چیت چھوڑنا
+cursing-time | زمانے کو برا کہنا
+begging-without-need | بلا ضرورت مانگنا | بھیک مانگنا
+lying-about-the-prophet | نبی ﷺ پر جھوٹ باندھنا
+harming-animals | جانوروں کو تکلیف دینا
+stinginess | بخل | کنجوسی; لالچ
+hypocrisy | نفاق | منافقت
+hoarding-goods | ذخیرہ اندوزی
+wailing-over-the-dead | نوحہ | میت پر بین کرنا
+going-to-fortune-tellers | کاہن کے پاس جانا | نجومی کے پاس جانا; کاہن; کہانت
+being-alone-with-an-unrelated-woman | نامحرم عورت کے ساتھ تنہائی | نامحرم کے ساتھ خلوت
+trailing-the-garment-in-pride | تکبر سے کپڑا لٹکانا | ٹخنوں سے نیچے کپڑا
+relieving-oneself-in-the-road | راستے میں قضائے حاجت
+false-bidding | جھوٹی بولی لگانا | نجش
+tattooing | گودنا | گدوانا
+using-silver-and-gold-vessels | سونے چاندی کے برتن استعمال کرنا
+proposing-over-another-s-proposal | کسی کے پیغامِ نکاح پر پیغام دینا
+fasting-the-two-eid-days | عید کے دن روزہ رکھنا | عید کے دن روزہ
+omens | بدشگونی | بدفالی
+selling-what-one-does-not-own | جو چیز پاس نہ ہو اسے بیچنا
+uncertainty-in-sales | غیر یقینی سودا | غرر
+racing-ahead-of-the-imam | امام سے آگے بڑھنا
+wearing-one-shoe | ایک جوتا پہن کر چلنا
+blowing-into-a-drink | پینے کی چیز میں پھونک مارنا | کھانے پر پھونک مارنا
+continuous-fasting | مسلسل روزہ | صومِ وصال
+building-over-graves | قبروں پر عمارت بنانا
+
+=== hadith-animals
+prompt: حدیث میں ذکر کیے گئے کسی جانور، پرندے یا کیڑے کا نام بتائیں
+stopwords: جانور, پرندہ
+answers:
+camel | اونٹ | اونٹنی
+horse | گھوڑا | گھوڑے
+dog | کتا | کتے
+cat | بلی
+sheep | بھیڑ | دنبہ; بھیڑ بکری
+goat | بکری | بکرا
+donkey | گدھا | خر
+cow | گائے | بقرہ; چوپائے; بیل
+snake | سانپ
+fly | مکھی
+lion | شیر
+wolf | بھیڑیا
+bee | شہد کی مکھی | مدھ مکھی
+ant | چیونٹی | چیونٹیاں
+chicken | مرغی
+pig | سور | خنزیر
+scorpion | بچھو
+mouse | چوہا
+rooster | مرغ | مرغا
+mule | خچر
+crow | کوا
+dove | کبوتر | فاختہ
+mosquito | مچھر
+whale | وہیل | بڑی مچھلی; مچھلی
+locust | ٹڈی | ٹڈیاں
+falcon | باز
+rabbit | خرگوش
+elephant | ہاتھی | فیل
+gazelle | ہرن
+gecko | چھپکلی
+mastigure | گوہ | ضب
+frog | مینڈک
+kite | چیل
+hoopoe | ہدہد
+monkey | بندر
+sparrow | چڑیا
+hyena | لگڑ بگڑ | بجو
+fox | لومڑی
+moth | پروانہ | پتنگا; پتنگے
+lice | جوئیں | جوں
+leopard | چیتا | تیندوا; ببر شیر
+shrike | لٹورا | صرد
+partridge | تیتر | چکور
+flea | پسو
+wild-ass | جنگلی گدھا | گورخر; زیبرا
+worm | کیڑا | کیڑے
+sand-grouse | بھٹ تیتر | قطا
+red-bird | حمرہ | لال رنگ کی چڑیا
+beetle | گبریلا
+quail | بٹیر | سلویٰ
+little-nightingale | ننھی چڑیا | نغیر; بلبل
+jerboa | جربوع | لمبی ٹانگوں والا چوہا
+hedgehog | خار پشت | سیہ
+sea-beast | سمندری جانور عنبر | عنبر مچھلی; عنبر
+two-striped-snake | دو دھاری سانپ
+
+=== hadith-food-drink
+prompt: حدیث میں ذکر کیے گئے کسی کھانے یا مشروب کا نام بتائیں
+stopwords: کھانا
+answers:
+dates | کھجور
+honey | شہد
+milk | دودھ | اونٹنی کا دودھ
+water | پانی
+meat | گوشت
+bread | روٹی
+zamzam | زمزم کا کنواں | چاہ زمزم; آبِ زمزم
+olive-oil | زیتون کا تیل | روغنِ زیتون; زیتون; تیل
+black-seed | کلونجی
+tharid | ثرید
+vinegar | سرکہ
+ajwa-dates | عجوہ کھجور
+barley | جو
+grapes | انگور
+gourd | کدو | لوکی
+watermelon | تربوز
+cucumber | ککڑی | کھیرا
+wine | شراب
+garlic | لہسن
+onion | پیاز
+butter | مکھن
+ghee | گھی
+raisins | کشمش | منقیٰ
+wheat | گندم | گیہوں
+salt | نمک
+cheese | پنیر
+fresh-dates | تازہ کھجور | رطب
+shoulder-of-lamb | دستی | بکری کا شانہ
+fish | مچھلی
+talbinah | تلبینہ
+pomegranate | انار
+sawiq | ستو
+hays | حیس | کھجور، گھی اور پنیر کا حلوا
+nabidh | نبیذ
+truffles | کھمبی
+leeks | گندنا
+citron | ترنج
+dried-curd | خشک پنیر | اقط
+dried-meat | سوکھا گوشت | قدید
+chicken-meat | مرغی کا گوشت | مرغی
+sweets | حلوا | میٹھا; مٹھائی
+broth | شوربا
+chard | چقندر | چقندر کے پتے
+heart-of-palm | کھجور کا گودا | کھجور کا گابھا
+khazirah | خزیرہ
+egg | انڈا
+rabbit-meat | خرگوش کا گوشت | خرگوش
+lizard-meat | گوہ کا گوشت
+locusts | ٹڈیاں | ٹڈی
+senna | سنا | سنا مکی
+costus | قسطِ ہندی | عودِ ہندی
+arak-fruit | پیلو کا پھل
+unripe-dates | گدر کھجور | ادھ کچی کھجور
+millet | مکئی | جوار; باجرا
+honey-mead | شہد کی شراب | بتع
+barley-beer | جو کی شراب | مزر
+date-wine | کھجور کی شراب | فضیخ
+asidah | عصیدہ
+quince | بہی | بہی دانہ
+horse-meat | گھوڑے کا گوشت | گھوڑا
+near:
+Coffee | کافی; قہوہ | یہ عرب میں تقریباً آٹھ صدیاں بعد پہنچی۔
+Potato | آلو | یہ نو صدیاں بعد امریکہ سے آیا۔
+Tomato | ٹماٹر | یہ نو صدیاں بعد امریکہ سے آیا۔
+
+=== hadith-daily-sunnahs
+prompt: روزمرہ زندگی کی کوئی سنت یا ادب بتائیں (کھانا، سونا، لباس، سلام، گھر…)
+stopwords: سنت
+answers:
+saying-bismillah | بسم اللہ کہنا | بسم اللہ پڑھنا; بسم اللہ
+eating-with-the-right-hand | دائیں ہاتھ سے کھانا
+saying-salam | سلام کرنا
+using-the-miswak | مسواک کرنا | مسواک
+smiling | مسکرانا | مسکراہٹ
+saying-alhamdulillah | الحمد للہ کہنا | الحمد للہ
+washing-the-hands | ہاتھ دھونا
+sleeping-on-the-right-side | دائیں کروٹ سونا
+drinking-in-three-sips | تین سانسوں میں پینا | تین گھونٹ میں پینا
+sitting-while-drinking | بیٹھ کر پینا | بیٹھ کر پانی پینا
+growing-the-beard | داڑھی بڑھانا | داڑھی رکھنا; داڑھی
+trimming-the-nails | ناخن کاٹنا
+wearing-perfume | خوشبو لگانا | عطر لگانا; عطر; خوشبو
+entering-the-bathroom-left-foot-first | بیت الخلا میں پہلے بایاں پاؤں رکھنا
+entering-the-mosque-right-foot-first | مسجد میں پہلے دایاں پاؤں رکھنا
+du-a-before-sleep | سونے سے پہلے کی دعا
+du-a-on-leaving-home | گھر سے نکلنے کی دعا
+saying-yarhamuk-allah-to-one-who-sneezes | چھینکنے والے کو یرحمک اللہ کہنا | یرحمک اللہ
+wudu-before-sleeping | سونے سے پہلے وضو
+eating-from-what-is-nearest | اپنے سامنے سے کھانا
+shaking-hands | مصافحہ | ہاتھ ملانا
+trimming-the-moustache | مونچھیں کترنا | مونچھیں کاٹنا; مونچھ
+not-criticising-food | کھانے میں عیب نہ نکالنا
+starting-with-the-right | دائیں طرف سے شروع کرنا
+covering-the-mouth-when-yawning | جمائی کے وقت منہ ڈھانپنا | جمائی لینا
+asking-permission-to-enter | اندر آنے کی اجازت لینا
+ayat-al-kursi-before-sleep | سونے سے پہلے آیت الکرسی | آیت الکرسی
+sleeping-early | جلدی سونا
+wearing-white | سفید کپڑے پہننا
+licking-the-fingers | انگلیاں چاٹنا
+eating-with-three-fingers | تین انگلیوں سے کھانا
+dusting-the-bed | بستر جھاڑنا
+putting-on-the-right-shoe-first | پہلے دایاں جوتا پہننا
+midday-nap | قیلولہ | دوپہر کا آرام
+combing-the-hair | بالوں میں کنگھی کرنا
+applying-kohl | سرمہ لگانا | سرمہ; اثمد
+honouring-the-guest | مہمان نوازی | مہمان کا اکرام; مہمان
+eating-together | مل کر کھانا
+helping-at-home | گھر کے کام میں مدد کرنا | گھر والوں کی خدمت
+accepting-invitations | دعوت قبول کرنا
+picking-up-fallen-food | گرا ہوا لقمہ اٹھانا | گرا ہوا لقمہ
+covering-vessels-at-night | رات کو برتن ڈھانپنا
+putting-out-the-fire-at-night | رات کو آگ بجھانا | چراغ بجھانا
+closing-the-doors-at-night | رات کو دروازے بند کرنا
+keeping-children-in-at-sunset | مغرب کے وقت بچوں کو گھر میں رکھنا
+not-blowing-on-food | کھانے پر پھونک نہ مارنا | برتن میں سانس نہ لینا
+reciting-into-the-hands-and-wiping-the-body | پڑھ کر ہاتھوں پر دم کرنا اور جسم پر پھیرنا
+not-reclining-while-eating | ٹیک لگا کر نہ کھانا
+giving-gifts | تحفہ دینا | ہدیہ دینا; تحفے
+making-room-in-a-gathering | مجلس میں جگہ دینا
+the-rider-greets-the-walker | سوار کا پیدل چلنے والے کو سلام کرنا
+removing-underarm-hair | بغل کے بال صاف کرنا
+shaving-pubic-hair | زیرِ ناف بال صاف کرنا | زیرِ ناف بال
+du-a-on-wearing-new-clothes | نیا کپڑا پہننے کی دعا
+du-a-for-ending-a-gathering | مجلس ختم کرنے کی دعا | کفارۂ مجلس
+not-sleeping-on-the-stomach | پیٹ کے بل نہ سونا
+applying-kohl-an-odd-number-of-times | طاق عدد میں سرمہ لگانا
+walking-barefoot-sometimes | کبھی کبھی ننگے پاؤں چلنا
+
+=== hadith-people-of-old
+prompt: حدیث میں بیان کیے گئے پچھلے زمانے کے کسی شخص، گروہ یا قصے کا نام بتائیں
+stopwords: قصہ, آدمی
+answers:
+musa | حضرت موسیٰؑ | موسیٰ
+ibrahim | حضرت ابراہیمؑ | ابراہیم
+isa | حضرت عیسیٰؑ | عیسیٰ
+adam | حضرت آدمؑ | آدم
+nuh | حضرت نوحؑ | نوح
+yusuf | حضرت یوسفؑ | یوسف
+the-three-men-in-the-cave | غار میں پھنسے تین آدمی | غار والے
+the-man-who-killed-ninety-nine-people | ننانوے آدمیوں کا قاتل | سو آدمیوں کا قاتل
+maryam | حضرت مریمؑ | مریم
+sulayman | حضرت سلیمانؑ | سلیمان
+dawud | حضرت داؤدؑ | داؤد
+fir-awn | فرعون
+al-khidr | حضرت خضرؑ | خضر
+isma-il | حضرت اسماعیلؑ | اسماعیل
+hajar | حضرت ہاجرہؑ | ہاجرہ
+ayyub | حضرت ایوبؑ | ایوب
+jurayj-the-worshipper | جریج عابد | جریج
+the-boy-and-the-king | لڑکا اور بادشاہ | اصحابِ اخدود کا لڑکا; اصحابِ اخدود; خندق والے
+the-leper-the-bald-man-and-the-blind-man | کوڑھی، گنجا اور اندھا
+sarah | حضرت سارہؑ | سارہ; حضرت ابراہیمؑ کی بیوی
+asiyah | آسیہ | فرعون کی بیوی
+the-woman-who-gave-water-to-a-dog | کتے کو پانی پلانے والی عورت
+the-woman-who-starved-a-cat | بلی کو بھوکا مارنے والی عورت
+yunus | حضرت یونسؑ | یونس
+zakariyya | حضرت زکریاؑ | زکریا
+banu-isra-il | بنی اسرائیل
+ya-qub | حضرت یعقوبؑ | یعقوب
+the-babies-who-spoke-in-the-cradle | گود میں بولنے والے بچے | پنگھوڑے میں بولنے والے بچے
+the-hairdresser-of-pharaoh-s-daughter | فرعون کی بیٹی کی کنگھی کرنے والی
+the-man-who-borrowed-a-thousand-dinars | ہزار دینار قرض لینے والا
+yusha-ibn-nun | حضرت یوشع بن نون علیہ السلام | یوشع بن نون; یوشع
+yahya | حضرت یحییٰؑ | یحییٰ
+idris | حضرت ادریسؑ | ادریس
+harun | حضرت ہارونؑ | ہارون
+lut | حضرت لوطؑ | لوط
+thamud | ثمود
+ad | عاد
+the-man-who-told-his-sons-to-burn-his-body | جس نے بیٹوں کو اپنا جسم جلانے کی وصیت کی
+the-jar-of-gold | سونے کا گھڑا
+the-two-women-who-disputed-a-child | ایک بچے پر جھگڑنے والی دو عورتیں
+amr-ibn-luhayy | عمرو بن لحی
+the-boastful-man-swallowed-by-the-earth | اترانے والا آدمی جو زمین میں دھنس گیا
+the-cloud-that-watered-a-man-s-garden | بادل جس نے ایک آدمی کے باغ کو سیراب کیا
+the-trader-who-eased-debtors | قرض داروں سے نرمی کرنے والا تاجر
+the-man-who-removed-a-thorny-branch | کانٹے دار شاخ ہٹانے والا آدمی
+gog-and-magog | یاجوج ماجوج
+ishaq | حضرت اسحاقؑ | اسحاق
+qarun | قارون
+wadd-suwa-yaghuth-ya-uq-and-nasr | ود، سواع، یغوث، یعوق اور نسر
+al-jassasah | جساسہ
+abu-righal | ابو رغال
+the-prophet-who-burnt-the-ants | چیونٹیوں کو جلانے والے نبی
+those-who-changed-the-word-hittah | حطہ کا لفظ بدلنے والے | حطہ
+
+=== hadith-objects
+prompt: حدیث میں ذکر کی گئی روزمرہ کی کسی چیز، اوزار یا کپڑے کا نام بتائیں
+answers:
+sword | تلوار | تلواریں
+miswak | مسواک
+ring | انگوٹھی
+turban | عمامہ | پگڑی
+sandals | جوتے | جوتا
+bed | بستر | بچھونا
+pulpit | منبر
+cup | پیالی | جام; شیشہ
+bow | کمان
+arrow | تیر
+shield | ڈھال
+spear | نیزہ | نیزے
+cloak | چادر | بردہ
+shirt | کرتا | قمیص
+mat | چٹائی | جائے نماز
+well | کنواں
+lamp | چراغ
+comb | کنگھی
+mirror | آئینہ
+perfume | خوشبو | عطر
+knife | چھری | چاقو
+pillow | تکیہ
+rope | رسی
+armour | زرہ
+helmet | خود | لوہے کی ٹوپی
+izar | ازار | تہبند
+water-skin | مشک | مشکیزہ
+cooking-pot | ہانڈی | دیگچی; دیگ
+leather-socks | موزے | چمڑے کے موزے; موزہ
+kohl-jar | سرمہ دانی | سرمہ; اثمد
+saddle | کجاوہ
+staff | لاٹھی | عصا
+bowl | پیالہ | رکابی; پلیٹ
+scales | ترازو
+dinar | دینار
+dirham | درہم | چاندی کا سکہ
+curtain | پردہ
+headscarf | اوڑھنی | دوپٹہ; جلباب
+needle | سوئی
+axe | کلہاڑی
+bell | گھنٹی
+short-spear | چھوٹا نیزہ | برچھی; سترہ
+shroud | کفن
+bucket | ڈول
+whip | کوڑا
+banner | جھنڈا | پرچم
+necklace | ہار
+bracelet | کنگن | کڑا
+spade | بیلچہ | پھاوڑا
+basket | ٹوکری | ٹوکرا
+tent | خیمہ
+sieve | چھلنی
+dining-cloth | دسترخوان
+millstone | چکی
+mudd-measure | مد
+sa-measure | صاع
+gourd-vessel | کدو کا برتن | تونبا; تارکول لگا برتن
+velvet-cloth | مخملی چادر
+cupping-tool | سینگی | پچھنے کا آلہ
+straw-prayer-mat | چھوٹی چٹائی | خمرہ
+
+=== hadith-opening-words
+prompt: کسی مشہور حدیث کے شروع کے یا سب سے مشہور الفاظ بتائیں، عربی، اردو یا انگریزی میں
+stopwords: حدیث
+answers:
+actions-are-by-intentions | اعمال کا دارومدار نیتوں پر ہے | نیت
+none-of-you-believes-until-he-loves-for-his-brother-what-he-loves-for-himself | مومن وہ ہے جو اپنے بھائی کے لیے وہی پسند کرے جو اپنے لیے کرے
+the-strong-man-is-the-one-who-controls-his-anger | پہلوان وہ ہے جو غصے میں خود پر قابو رکھے | غصہ پی جانا
+the-best-of-you-learn-the-qur-an-and-teach-it | تم میں بہتر وہ ہے جو قرآن سیکھے اور سکھائے
+smiling-at-your-brother-is-charity | اپنے بھائی کے سامنے مسکرانا صدقہ ہے
+cleanliness-is-half-of-faith | صفائی نصف ایمان ہے | پاکیزگی نصف ایمان ہے
+islam-is-built-on-five | اسلام کی بنیاد پانچ چیزوں پر ہے
+religion-is-sincere-advice | دین خیر خواہی ہے
+speak-good-or-be-silent | اچھی بات کہے یا خاموش رہے
+do-not-be-angry | غصہ نہ کرو
+whoever-shows-no-mercy-is-shown-no-mercy | جو رحم نہیں کرتا اس پر رحم نہیں کیا جاتا
+the-best-of-you-are-the-best-to-their-families | تم میں بہتر وہ ہے جو اپنے گھر والوں کے لیے بہتر ہو
+seeking-knowledge-is-an-obligation | علم حاصل کرنا فرض ہے
+your-mother-your-mother-your-mother | تمہاری ماں، پھر تمہاری ماں، پھر تمہاری ماں
+the-one-who-cheats-us-is-not-one-of-us | جس نے ہمیں دھوکا دیا وہ ہم میں سے نہیں | دھوکا
+modesty-is-part-of-faith | حیا ایمان کا حصہ ہے
+the-upper-hand-is-better-than-the-lower-hand | اوپر والا ہاتھ نیچے والے ہاتھ سے بہتر ہے
+a-muslim-is-one-from-whose-tongue-and-hand-people-are-safe | مسلمان وہ ہے جس کی زبان اور ہاتھ سے مسلمان محفوظ رہیں
+pray-as-you-have-seen-me-pray | نماز ایسے پڑھو جیسے مجھے پڑھتے دیکھا ہے
+leave-what-makes-you-doubt | شک والی چیز چھوڑ دو
+fear-allah-wherever-you-are | جہاں بھی ہو اللہ سے ڈرو
+the-lawful-is-clear-and-the-unlawful-is-clear | حلال واضح ہے اور حرام واضح ہے
+allah-is-beautiful-and-loves-beauty | اللہ خوبصورت ہے اور خوبصورتی کو پسند کرتا ہے | اللہ جمیل ہے اور جمال کو پسند کرتا ہے
+no-harm-and-no-returning-harm | نہ نقصان اٹھانا ہے نہ نقصان پہنچانا
+be-in-this-world-like-a-stranger | دنیا میں مسافر کی طرح رہو
+every-innovation-is-misguidance | ہر بدعت گمراہی ہے
+make-things-easy-and-not-hard | آسانی کرو، سختی نہ کرو
+convey-from-me-even-one-verse | میری طرف سے پہنچا دو، چاہے ایک آیت ہو
+two-words-light-on-the-tongue | دو کلمے جو زبان پر ہلکے ہیں
+whoever-lies-about-me-on-purpose | جس نے جان بوجھ کر مجھ پر جھوٹ باندھا | نبی ﷺ پر جھوٹ باندھنا
+every-one-of-you-is-a-shepherd | تم میں سے ہر ایک نگہبان ہے | چرواہا
+tie-it-and-trust-in-allah | اونٹ باندھو اور توکل کرو
+the-believers-are-like-one-body | مومن ایک جسم کی طرح ہیں
+the-deeds-most-loved-by-allah-are-the-regular-ones | اللہ کو وہ عمل پسند ہے جو ہمیشہ کیا جائے، چاہے تھوڑا ہو
+allah-doesn-t-look-at-your-forms | اللہ تمہاری صورتوں کو نہیں دیکھتا
+gentleness-beautifies-everything | نرمی ہر چیز کو خوبصورت بناتی ہے
+the-world-is-a-prison-for-the-believer | دنیا مومن کا قید خانہ ہے
+whoever-travels-a-path-seeking-knowledge | جو علم کی تلاش میں کسی راستے پر چلے
+when-a-person-dies-his-deeds-end-except-three | انسان مر جائے تو تین کے سوا اس کے عمل ختم ہو جاتے ہیں
+charity-does-not-decrease-wealth | صدقہ مال کو کم نہیں کرتا
+whoever-does-not-thank-people | جو لوگوں کا شکر ادا نہیں کرتا وہ اللہ کا شکر ادا نہیں کرتا
+leaving-what-does-not-concern-you | فضول باتوں کو چھوڑ دینا | لایعنی کو چھوڑ دینا
+amazing-is-the-affair-of-the-believer | مومن کا معاملہ عجیب ہے
+take-advantage-of-five-before-five | پانچ چیزوں کو پانچ سے پہلے غنیمت جانو
+the-signs-of-a-hypocrite-are-three | منافق کی تین نشانیاں ہیں | منافق
+be-mindful-of-allah-and-he-will-protect-you | اللہ کو یاد رکھو، وہ تمہاری حفاظت کرے گا
+there-is-healing-in-the-black-seed | کلونجی میں شفا ہے | کلونجی
+paradise-is-surrounded-by-hardships | جنت مشقتوں سے گھیر دی گئی ہے
+whoever-sees-an-evil-let-him-change-it | جو برائی دیکھے اسے بدل دے
+a-man-follows-the-religion-of-his-friend | آدمی اپنے دوست کے دین پر ہوتا ہے
+give-the-worker-his-wage-before-his-sweat-dries | مزدور کی مزدوری پسینہ خشک ہونے سے پہلے دو
+souls-are-recruited-troops | روحیں جمع کیے ہوئے لشکر ہیں | نفس
+visit-the-graves | قبروں کی زیارت کرو | قبروں کی زیارت
+exchange-gifts-and-you-will-love-one-another | تحفے دو، محبت بڑھے گی
+mention-often-the-destroyer-of-pleasures | لذتوں کو ختم کرنے والی موت کو کثرت سے یاد کرو
+help-your-brother-whether-oppressor-or-oppressed | اپنے بھائی کی مدد کرو، ظالم ہو یا مظلوم
+beware-of-envy | حسد سے بچو
+the-merciful-are-shown-mercy-by-the-most-merciful | رحم کرنے والوں پر رحمٰن رحم کرتا ہے | رحمٰن
+allah-has-prescribed-excellence-in-everything | اللہ نے ہر چیز میں احسان لازم کیا ہے
+consult-your-heart | اپنے دل سے پوچھو | اپنے دل سے فتویٰ لو
+war-is-deception | جنگ دھوکا ہے | جنگ چال ہے
+a-believer-is-not-stung-twice-from-the-same-hole | مومن ایک سوراخ سے دو بار نہیں ڈسا جاتا
+be-restrained-in-worldly-things | دنیا سے بے رغبتی اختیار کرو | زہد
+
+=== hadith-places
+prompt: حدیث میں ذکر کی گئی کسی جگہ کا نام بتائیں
+stopwords: شہر
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+madinah | مدینہ | مدینہ منورہ; یثرب; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+jerusalem | بیت المقدس | یروشلم; مسجدِ اقصیٰ; القدس
+paradise | جنت | بہشت
+hell | جہنم | دوزخ
+arafah | عرفات | عرفہ
+mina | منیٰ
+muzdalifah | مزدلفہ
+uhud | احد | کوہِ احد; غزوہ احد; جنگ احد
+badr | بدر | غزوہ بدر; جنگ بدر
+quba | قبا | مسجد قبا
+the-prophet-s-mosque | مسجد نبوی | مسجد النبی; مسجد نبوی شریف
+al-sham | شام
+yemen | یمن
+constantinople | قسطنطنیہ | استنبول
+zamzam | زمزم کا کنواں | چاہ زمزم
+safa | صفا
+marwah | مروہ
+hira | حرا | غارِ حرا
+khaybar | خیبر
+rome | روم | رومہ
+ta-if | طائف
+tabuk | تبوک
+hudaybiyah | حدیبیہ
+damascus | دمشق
+egypt | مصر
+iraq | عراق
+persia | فارس | ایران
+abyssinia | حبشہ | ایتھوپیا
+dhu-al-hulayfah | ذوالحلیفہ | ابیار علی
+al-baqi | بقیع | جنت البقیع
+the-rawdah | روضہ | ریاض الجنہ
+hunayn | حنین
+al-juhfah | جحفہ
+yalamlam | یلملم
+qarn-al-manazil | قرن المنازل | قرن
+dhat-irq | ذات عرق
+najd | نجد
+the-euphrates | دریائے فرات | فرات
+the-nile | دریائے نیل | نیل
+bahrain | بحرین
+najran | نجران
+al-hawd | حوض | حوضِ کوثر; کوثر; طشت
+the-sirat | پل صراط | صراط
+sidrat-al-muntaha | سدرۃ المنتہیٰ | بیری
+al-abwa | ابواء
+khorasan | خراسان
+the-valley-of-al-aqiq | وادیٔ عقیق | عقیق
+al-hijr | حجر | مدائن صالح
+lake-tiberias | بحیرۂ طبریہ | طبریہ
+al-firdaws | فردوس | جنت الفردوس
+ludd | لد | بابِ لد
+al-a-maq-and-dabiq | اعماق اور دابق | دابق; اعماق
+the-white-minaret | سفید مینار | سفید منارہ
+bi-r-ruma | بئرِ رومہ | رومہ کا کنواں
+bi-r-ha | بئر حاء
+suq-ukaz | عکاظ کا بازار | سوقِ عکاظ; عکاظ
+tan-im | تنعیم | مسجد عائشہ
+dhu-al-khalasah | ذو الخلصہ
+dhu-tuwa | ذی طویٰ
+basra | بصرہ
+hadramawt | حضرموت
+san-a | صنعاء
+adan | عدن
+aylah | ایلہ
+ayr-and-thawr | عیر اور ثور | ثور; عیر
+al-muhassab | محصب
+jabal-al-tur | کوہِ طور
+al-khandaq | خندق | احزاب; غزوہ احزاب
+bab-al-rayyan | باب الریان | الریان
+al-hazwarah | حزورہ
+nahr-kirman | خوز اور کرمان | کرمان
+al-bayda | بیداء
+sayhan-and-jayhan | سیحان اور جیحان | سیحان; جیحان
+busra | بصریٰ
+sarif | سرف
+wadi-muhassir | وادی محسر | محسر
+
+=== hadith-health
+prompt: حدیث میں ذکر کی گئی کسی بیماری، علاج یا صحت کی عادت کا نام بتائیں
+answers:
+honey | شہد
+black-seed | کلونجی
+zamzam-water | آبِ زمزم | زمزم کا پانی; زمزم
+fever | بخار
+dates | کھجور
+plague | طاعون
+cupping | حجامہ | پچھنے لگوانا; سینگی
+miswak | مسواک
+ruqyah | رقیہ | دم; جھاڑ پھونک
+washing-hands | ہاتھ دھونا
+headache | سر درد | سر کا درد
+the-evil-eye | نظرِ بد | نظر لگنا; نظر
+quarantine | وبا والے شہر میں نہ جانا | قرنطینہ
+olive-oil | زیتون کا تیل | روغنِ زیتون
+fasting | روزہ
+not-overeating | پیٹ بھر کر نہ کھانا | کم کھانا
+leprosy | جذام | کوڑھ
+vinegar | سرکہ
+wudu-before-sleep | سونے سے پہلے وضو
+milk | دودھ
+senna | سنا | سنا مکی
+truffles | کھمبی
+henna | مہندی | حنا
+kohl | سرمہ | اثمد
+talbinah | تلبینہ
+indian-costus | قسطِ ہندی | عودِ ہندی
+cautery | داغنا | داغ لگانا
+visiting-the-sick | مریض کی عیادت | بیمار پرسی
+magic | جادو | سحر
+sneezing | چھینک آنے پر | چھینک; الحمد للہ کہنا
+cooling-fever-with-water | بخار کو پانی سے ٹھنڈا کرنا
+covering-food-and-water | کھانا اور پانی ڈھانپنا | برتن ڈھانپنا
+sleeping-on-the-right-side | دائیں کروٹ سونا
+circumcision | ختنہ
+stomach-ache | پیٹ کا درد | پیٹ درد
+camel-milk | اونٹنی کا دودھ
+eye-infection | آنکھ دکھنا | آشوبِ چشم
+scorpion-sting | بچھو کا ڈنک | بچھو کا کاٹنا; بچھو
+trimming-nails | ناخن کاٹنا
+not-breathing-into-the-cup | برتن میں سانس نہ لینا
+drinking-in-three-breaths | تین سانسوں میں پینا
+dipping-the-fly | مکھی کو ڈبونا | مکھی
+epilepsy | مرگی
+every-disease-has-a-cure | ہر بیماری کی دوا ہے
+blood-from-a-wound-stopped-with-ash | چٹائی کی راکھ سے زخم کا خون روکنا | راکھ
+placing-the-hand-on-the-pain | درد کی جگہ پر ہاتھ رکھنا
+barley | جو
+gourd | کدو | لوکی
+swimming | تیراکی | تیرنا
+shaving-body-hair | زیرِ ناف بال صاف کرنا
+worms | کیڑے | پیٹ کے کیڑے
+depression-and-grief | غم اور پریشانی | فکر و غم; غم; بے صبری
+pleurisy | ذات الجنب | پسلی کا درد
+tonsil-pain | گلے کا درد | حلق کی سوجن; عذرہ
+dropsy-or-belly-illness | پیٹ کی بیماری
+sheep-s-tail-fat-for-sciatica | عرق النساء کے لیے دنبے کی چکی
+smallpox-and-wounds-bandaged | زخم کی پٹی | جبیرہ
+ajwah-against-poison | زہر کے لیے عجوہ کھجور | زہر آلود بکری
+leucoderma | برص | پھلبہری
+baldness | گنج | گنجا پن
+blindness | اندھا پن | نابینائی; اندھا
+not-urinating-in-still-water | ٹھہرے پانی میں پیشاب نہ کرنا
+closing-doors-and-putting-out-lamps | دروازے بند کرنا اور چراغ بجھانا
+al-mu-awwidhat-blown-over-the-body | معوذات پڑھ کر جسم پر دم کرنا | معوذات
+lying-flat-on-the-stomach | پیٹ کے بل لیٹنا
+nosebleed | نکسیر
+aloe | ایلوا | صبر
+wars | ورس
+haemorrhoids | بواسیر
+foot-pain-treated-with-henna | پاؤں کے درد کا مہندی سے علاج
+nose-drops | ناک میں دوا ڈالنا | سعوط
+ladud | لدود | منہ کے کنارے سے دوا پلانا
+drinking-poison | زہر پینا
+
+=== hadith-early-narrators
+prompt: صحابہ کے بعد کی دو نسلوں کے کسی راویِ حدیث کا نام بتائیں
+stopwords: امام
+answers:
+al-hasan-al-basri | حسن بصری | خواجہ حسن بصری
+malik-ibn-anas | مالک بن انس | مالک; امام مالک
+sa-id-ibn-al-musayyib | سعید بن مسیب
+abu-hanifah | ابو حنیفہ نعمان | ابو حنیفہ; امام اعظم; امام اعظم ابو حنیفہ; امام ابو حنیفہ; نعمان بن ثابت
+muhammad-ibn-sirin | محمد بن سیرین | ابن سیرین
+ibn-shihab-al-zuhri | ابن شہاب زہری | زہری
+umar-ibn-abd-al-aziz | عمر بن عبد العزیز | عمر ثانی
+urwah-ibn-al-zubayr | عروہ بن زبیر | عروہ
+nafi-mawla-ibn-umar | نافع مولیٰ ابن عمر | نافع
+mujahid-ibn-jabr | مجاہد بن جبر | مجاہد
+sa-id-ibn-jubayr | سعید بن جبیر
+ata-ibn-abi-rabah | عطاء بن ابی رباح | عطاء
+qatadah-ibn-di-amah | قتادہ بن دعامہ | قتادہ
+al-qasim-ibn-muhammad | قاسم بن محمد
+sufyan-al-thawri | سفیان ثوری
+abdullah-ibn-al-mubarak | عبد اللہ بن مبارک | ابن مبارک
+ja-far-al-sadiq | جعفر صادق
+ikrimah-mawla-ibn-abbas | عکرمہ مولیٰ ابن عباس | عکرمہ
+tawus-ibn-kaysan | طاؤس بن کیسان | طاؤس
+al-sha-bi | شعبی | عامر شعبی
+ibrahim-al-nakha-i | ابراہیم نخعی | نخعی
+al-a-mash | اعمش
+salim-ibn-abdullah-ibn-umar | سالم بن عبد اللہ بن عمر | سالم بن عبد اللہ
+ali-ibn-al-husayn-zayn-al-abidin | علی بن حسین زین العابدین | زین العابدین; علی بن حسین
+muhammad-al-baqir | محمد باقر | باقر
+masruq-ibn-al-ajda | مسروق بن اجدع | مسروق
+alqamah-ibn-qays | علقمہ بن قیس | علقمہ
+amrah-bint-abd-al-rahman | عمرہ بنت عبد الرحمٰن
+hisham-ibn-urwah | ہشام بن عروہ
+makhul-al-shami | مکحول شامی | مکحول
+sufyan-ibn-uyaynah | سفیان بن عیینہ | ابن عیینہ
+shu-bah-ibn-al-hajjaj | شعبہ بن حجاج | شعبہ
+al-awza-i | اوزاعی
+al-layth-ibn-sa-d | لیث بن سعد
+thabit-al-bunani | ثابت بنانی | ثابت
+abu-salih-al-samman | ابو صالح سمان | ابو صالح
+al-a-raj | اعرج عبد الرحمٰن بن ہرمز | اعرج; عبد الرحمٰن بن ہرمز
+hammam-ibn-munabbih | ہمام بن منبہ
+wahb-ibn-munabbih | وہب بن منبہ
+abu-salamah-ibn-abd-al-rahman | ابو سلمہ بن عبد الرحمٰن
+abu-bakr-ibn-abd-al-rahman | ابوبکر بن عبد الرحمٰن بن حارث
+sulayman-ibn-yasar | سلیمان بن یسار
+ubaydullah-ibn-abdullah-ibn-utbah | عبید اللہ بن عبد اللہ بن عتبہ | عبید اللہ بن عبد اللہ
+kharijah-ibn-zayd-ibn-thabit | خارجہ بن زید بن ثابت
+ayyub-al-sakhtiyani | ایوب سختیانی
+al-aswad-ibn-yazid | اسود بن یزید
+muhammad-ibn-al-munkadir | محمد بن منکدر
+amr-ibn-dinar | عمرو بن دینار
+hafsah-bint-sirin | حفصہ بنت سیرین
+hammad-ibn-zayd | حماد بن زید
+hammad-ibn-salamah | حماد بن سلمہ
+waki-ibn-al-jarrah | وکیع بن جراح | وکیع
+yahya-ibn-sa-id-al-qattan | یحییٰ بن سعید قطان
+abd-al-rahman-ibn-mahdi | عبد الرحمٰن بن مہدی | ابن مہدی
+ibn-jurayj | ابن جریج
+ma-mar-ibn-rashid | معمر بن راشد | معمر
+yahya-ibn-sa-id-al-ansari | یحییٰ بن سعید انصاری
+abu-al-zubayr-al-makki | ابو الزبیر مکی
+abu-ishaq-al-sabi-i | ابو اسحاق سبیعی
+mansur-ibn-al-mu-tamir | منصور بن معتمر
+abu-qilabah | ابو قلابہ جرمی | ابو قلابہ
+abu-al-aliyah | ابو العالیہ ریاحی | ابو العالیہ
+abu-wa-il-shaqiq-ibn-salamah | ابو وائل شقیق بن سلمہ | ابو وائل; شقیق
+abidah-al-salmani | عبیدہ سلمانی
+zirr-ibn-hubaysh | زر بن حبیش
+zayd-ibn-aslam | زید بن اسلم
+yahya-ibn-abi-kathir | یحییٰ بن ابی کثیر
+rabi-ah-al-ra-y | ربیعۃ الرائے
+humayd-al-tawil | حمید طویل
+abu-idris-al-khawlani | ابو ادریس خولانی
+abu-uthman-al-nahdi | ابو عثمان نہدی
+sa-id-al-maqburi | سعید مقبری | مقبری
+abu-hazim-salamah-ibn-dinar | ابو حازم سلمہ بن دینار | ابو حازم
+raja-ibn-haywah | رجاء بن حیوہ
+abd-al-rahman-ibn-al-qasim | عبد الرحمٰن بن قاسم بن محمد | عبد الرحمٰن بن قاسم
+bukayr-ibn-al-ashajj | بکیر بن اشج
+mu-adhah-al-adawiyyah | معاذہ عدویہ
+
+=== hadith-adhkar
+prompt: حدیث میں سکھایا گیا کوئی ذکر، دعا یا بابرکت کلمہ بتائیں
+stopwords: دعا
+answers:
+subhan-allah | سبحان اللہ
+alhamdulillah | الحمد للہ
+allahu-akbar | اللہ اکبر
+la-ilaha-illa-allah | لا الہ الا اللہ | گواہی
+bismillah | بسم اللہ
+astaghfirullah | استغفر اللہ | استغفر
+as-salamu-alaykum | السلام علیکم | السلام
+subhan-allahi-wa-bihamdih | سبحان اللہ وبحمدہ
+la-hawla-wa-la-quwwata-illa-billah | لا حول ولا قوۃ الا باللہ | لا حول; قوۃ الا
+allahumma-salli-ala-muhammad | اللہم صل علیٰ محمد | درود شریف; درود; درود ابراہیمی
+ayat-al-kursi | آیت الکرسی
+yarhamuk-allah | یرحمک اللہ
+bismika-allahumma-amutu-wa-ahya | باسمک اللہم اموت و احیا | سونے کی دعا; سونے سے پہلے کی دعا
+allahumma-innaka-afuwwun | اللہم انک عفو تحب العفو فاعف عنی | لیلۃ القدر کی دعا
+al-ikhlas-al-falaq-and-al-nas | معوذات | سورۂ اخلاص، سورۂ فلق اور سورۂ ناس
+inna-lillahi-wa-inna-ilayhi-raji-un | انا للہ وانا الیہ راجعون | انا للہ; انا للہ وانا الیہ راجعون پڑھنا
+a-udhu-billahi-min-al-shaytan-al-rajim | اعوذ باللہ من الشیطٰن الرجیم | تعوذ; اعوذ باللہ
+subhana-rabbiya-al-azim | سبحان ربی العظیم | رکوع کی تسبیح
+subhana-rabbiya-al-a-la | سبحان ربی الاعلیٰ | سجدے کی تسبیح
+yahdikumullah-wa-yuslihu-balakum | یہدیکم اللہ ویصلح بالکم | یہدیکم اللہ
+subhan-allah-al-azim | سبحان اللہ العظیم
+la-ilaha-illa-allah-wahdahu-la-sharika-lah | لا الہ الا اللہ وحدہ لا شریک لہ | لا الہ الا اللہ وحدہ
+allahumma-anta-al-salam | اللہم انت السلام | نماز کے بعد کی دعا
+allahumma-inni-a-udhu-bika-min-al-khubuthi-wa-al-khaba-ith | اللہم انی اعوذ بک من الخبث والخبائث | بیت الخلا میں داخل ہونے کی دعا
+ghufranak | غفرانک | بیت الخلا سے نکلنے کی دعا
+allahumma-bi-ilmika-astakhiruka | اللہم انی استخیرک بعلمک | استخارے کی دعا; دعائے استخارہ; استخارے
+sayyid-al-istighfar | سید الاستغفار
+dhahaba-al-zama | ذہب الظما | افطار کی دعا
+allahumma-iftah-li-abwaba-rahmatik | اللہم افتح لی ابواب رحمتک | مسجد میں داخل ہونے کی دعا; مسجد میں داخل ہوتے وقت
+allahumma-inni-as-aluka-min-fadlik | اللہم انی اسئلک من فضلک | مسجد سے نکلنے کی دعا; مسجد سے نکلتے وقت
+hasbunallahu-wa-ni-ma-al-wakil | حسبنا اللہ ونعم الوکیل | حسبنا اللہ
+dua-al-qunut | دعائے قنوت | قنوت
+barakallahu-fik | بارک اللہ فیک | بارک اللہ
+labbayk-allahumma-labbayk | لبیک اللہم لبیک | تلبیہ; لبیک
+rabbighfir-li | رب اغفر لی | دو سجدوں کے درمیان کی دعا
+subhanaka-allahumma-wa-bihamdik | سبحانک اللہم وبحمدک | ثنا
+asbahna-wa-asbaha-al-mulku-lillah | اصبحنا واصبح الملک للہ | صبح کی دعا; اصبحنا
+amsayna-wa-amsa-al-mulku-lillah | امسینا وامسی الملک للہ | شام کی دعا; امسینا
+bismillahi-alladhi-la-yadurru | بسم اللہ الذی لا یضر مع اسمہ شیء | بسم اللہ الذی لا یضر
+raditu-billahi-rabban | رضیت باللہ ربا
+a-udhu-bi-kalimatillahi-al-tammat | اعوذ بکلمات اللہ التامات | اعوذ بکلمات اللہ
+allahumma-inni-a-udhu-bika-min-al-hammi-wa-al-hazan | اللہم انی اعوذ بک من الہم والحزن | غم اور پریشانی کی دعا
+allahumma-ajirni-min-al-nar | اللہم اجرنی من النار
+ya-muqallib-al-qulub | یا مقلب القلوب ثبت قلبی علیٰ دینک | یا مقلب القلوب
+allahumma-a-inni-ala-dhikrik | اللہم اعنی علیٰ ذکرک وشکرک | اللہم اعنی علیٰ ذکرک; اللہم اعنی
+allahumma-rabba-al-nas | اللہم رب الناس اذہب الباس | بیمار کے لیے دعا; اللہم رب الناس
+la-ilaha-illa-allah-al-azim-al-halim | لا الہ الا اللہ العظیم الحلیم | کرب کی دعا
+allahumma-barik-lana-fihi | اللہم بارک لنا فیہ
+allahumma-sayyiban-nafi-a | اللہم صیبا نافعا | بارش کی دعا
+alhamdulillah-alladhi-ahyana | الحمد للہ الذی احیانا | جاگنے کی دعا
+jazakallahu-khayran | جزاک اللہ خیرا | جزاک اللہ
+tawakkaltu-ala-allah | بسم اللہ توکلت علی اللہ | گھر سے نکلنے کی دعا; توکلت علی اللہ; بسم اللہ توکلت
+allahumma-lakal-hamd | اللہم لک الحمد
+subbuhun-quddus | سبوح قدوس رب الملائکۃ والروح
+rabbana-wa-laka-al-hamd | ربنا ولک الحمد
+allahumma-inni-as-aluka-ilman-nafi-a | اللہم انی اسئلک علما نافعا | نفع بخش علم
+allahumma-inni-as-aluka-al-huda | اللہم انی اسئلک الہدیٰ والتقیٰ | اللہم انی اسئلک الہدیٰ
+allahumma-afini-fi-badani | اللہم عافنی فی بدنی | عافنی فی بدنی
+allahumma-inni-as-aluka-al-afiyah | اللہم انی اسئلک العفو والعافیۃ | اللہم انی اسئلک العفو; العفو
+allahumma-rabba-hadhihi-al-da-wah | اللہم رب ہذہ الدعوۃ التامۃ | اذان کے بعد کی دعا; اللہم رب ہذہ الدعوۃ
+bismillahi-awwalahu-wa-akhirah | بسم اللہ اولہ وآخرہ
+allahumma-ahillahu-alayna | اللہم اہلہ علینا | چاند دیکھنے کی دعا
+allahumma-hasanta-khalqi | اللہم حسنت خلقی | آئینہ دیکھنے کی دعا
+baraka-allahu-laka-wa-baraka-alayk | بارک اللہ لک وبارک علیک | شادی کی مبارک باد کی دعا
+ayibuna-ta-ibuna | آئبون تائبون عابدون | سفر سے واپسی کی دعا; آئبون تائبون
+astawdi-ukum-allah | استودع اللہ دینک | رخصت کرنے کی دعا; استودع اللہ
+subhan-allahi-adada-khalqih | سبحان اللہ وبحمدہ عدد خلقہ | عدد خلقہ
+allahumma-alhimni-rushdi | اللہم الہمنی رشدی
+allahumma-ij-al-fi-qalbi-nura | اللہم اجعل فی قلبی نورا
+allahumma-inni-zalamtu-nafsi | اللہم انی ظلمت نفسی ظلما کثیرا | اللہم انی ظلمت نفسی
+allahumma-rahmataka-arju | اللہم رحمتک ارجو | رحمتک ارجو
+ya-hayyu-ya-qayyum | یا حی یا قیوم برحمتک استغیث | یا حی یا قیوم
+
+=== hadith-paradise-hell
+prompt: جنت یا دوزخ کی کوئی چیز یا شخص بتائیں جس کا حال حدیث میں بیان ہوا ہے
+stopwords: جنت, دوزخ, جہنم
+answers:
+rivers | نہریں | دریا
+al-firdaws | فردوس | جنت الفردوس
+fire | آگ
+palaces | محل | محلات
+eight-gates | جنت کے آٹھ دروازے | آٹھ دروازے
+houris | حوریں | حورِ عین
+al-kawthar | کوثر | حوضِ کوثر
+al-rayyan | ریان | باب الریان
+pearls | موتی
+musk | مشک | کستوری; خوشبو
+gold-and-silver | سونا اور چاندی | سونا
+honey | شہد
+milk | دودھ
+trees | درخت
+chains | زنجیریں
+seventy-thousand-without-reckoning | ستر ہزار لوگ جو بے حساب جنت میں جائیں گے
+prophets | انبیاء | محمد
+seeing-allah | اللہ کا دیدار | دیدارِ الٰہی
+martyrs | شہید | شہداء
+birds | پرندے | پرندہ; پنچھی
+sidrat-al-muntaha | سدرۃ المنتہیٰ | بیری
+fruit | پھل | میوے
+wine | شراب
+zaqqum | زقوم | تھوہر
+tents | خیمے | خیمہ
+the-last-man-to-enter | جنت میں سب سے آخر میں جانے والا
+snakes-and-scorpions | سانپ اور بچھو | بچھو; سانپ
+malik | مالک، داروغۂ جہنم | مالک
+al-sirat | پل صراط | صراط
+boiling-water | کھولتا پانی | کھولتا ہوا پانی
+silk | ریشم
+bilal-s-footsteps | بلال رضی اللہ عنہ کے قدموں کی آہٹ | بلال
+the-market-of-paradise | جنت کا بازار | بازار
+a-hundred-levels | سو درجے
+whale-liver | مچھلی کی کلیجی
+al-wasilah | وسیلہ
+poor-people | غریب لوگ | فقراء; غریب
+horses | گھوڑے
+al-rumaysa | رمیصاء | ام سلیم رضی اللہ عنہا; ام سلیم
+umar-s-palace | عمر رضی اللہ عنہ کا محل
+khadijah-s-house-of-reeds | خدیجہ رضی اللہ عنہا کا موتی کا گھر
+ja-far-with-wings | پروں والے جعفر رضی اللہ عنہ | جعفر طیار; جعفر
+the-woman-who-tied-up-a-cat | بلی کو باندھنے والی عورت | بلی
+amr-ibn-luhayy | عمرو بن لحی
+abu-talib-in-shallow-fire | ابو طالب ہلکی آگ میں | ابو طالب
+belching-like-musk | مشک جیسی ڈکار
+no-sleep | نیند نہ ہونا
+eternal-youth | ہمیشہ کی جوانی
+sixty-cubits-tall | ساٹھ ہاتھ لمبا قد
+combs-of-gold | سونے کی کنگھیاں
+aloeswood-censers | عود کی انگیٹھیاں | عود
+a-tooth-like-uhud | احد پہاڑ جتنا دانت | احد جتنی داڑھ
+the-stone-that-fell-seventy-years | ستر برس تک گرتا ہوا پتھر
+death-slaughtered-as-a-ram | موت کو مینڈھے کی شکل میں ذبح کیا جانا
+the-breath-of-hell-heat-and-cold | جہنم کے دو سانس: گرمی اور سردی
+sayhan-jayhan-euphrates-and-nile | سیحان، جیحان، فرات اور نیل | نیل; دریائے نیل; دریائے فرات
+the-river-of-life | نہرِ حیات | زندگی کی نہر
+the-two-eyes-safe-from-fire | دو آنکھیں جنہیں آگ نہ چھوئے گی
+fatimah-leader-of-the-women | فاطمہ رضی اللہ عنہا، جنتی عورتوں کی سردار | فاطمہ; فاطمہ زہراؓ
+al-hasan-and-al-husayn-leaders-of-the-youth | حسن اور حسین رضی اللہ عنہما، جنتی نوجوانوں کے سردار | حسن
+tuba | طوبیٰ
+khabal-the-pus-of-its-people | دوزخیوں کی پیپ | طینۃ الخبال
+ghassaq | غساق | پیپ
+children-of-the-believers | مومنوں کے بچے | بچے
+the-bedouin-who-wished-to-farm | کھیتی کی خواہش کرنے والا دیہاتی | کسان
+the-people-of-the-heights | بالا خانوں والے | حجرہ
+a-whip-s-length-better-than-the-world | کوڑے برابر جگہ دنیا سے بہتر
+most-of-its-people-the-weak | اکثر کمزور لوگ
+the-arrogant | تکبر کرنے والے
+seventy-thousand-reins | ستر ہزار لگامیں
+haritha-ibn-al-nu-man-s-recitation | حارثہ بن نعمان رضی اللہ عنہ کی قراءت | حارثہ; حارثہ بن نعمان
+bariq | بارق
+adn | عدن | جنتِ عدن
+sa-ud-the-mountain-of-fire | صعود | آگ کا پہاڑ
+ibn-jud-an | ابنِ جدعان
+hijab-of-light | نور کا پردہ | حجابِ نور
+the-north-wind-of-paradise | جنت کی شمالی ہوا
+
+=== hadith-rights-people
+prompt: کسی ایسے شخص یا مخلوق کا نام بتائیں جس کے حقوق یا اچھے سلوک کی نبی ﷺ نے بات کی
+stopwords: لوگ
+answers:
+mothers | ماں | والدہ
+fathers | باپ | والد
+neighbours | پڑوسی | ہمسایہ
+orphans | یتیم
+wives | بیوی | عورتیں
+children | بچے | بچہ
+the-poor | غریب | مسکین
+guests | مہمان
+relatives | رشتہ دار | قرابت دار
+husbands | شوہر | خاوند
+daughters | بیٹیاں | بیٹی
+animals | جانور
+the-elderly | بوڑھے | بزرگ
+servants | خادم | نوکر
+slaves | غلام
+widows | بیوہ
+the-sick | بیمار | مریض
+muslims | مسلمان
+workers | مزدور
+travellers | مسافر
+cats | بلی
+dogs | کتا
+birds | پرندے | پرندہ; پنچھی; چڑیا
+teachers-and-scholars | استاد اور علماء | عالم; استاد
+students-of-knowledge | طالبِ علم
+the-dead | میت | مردہ
+non-muslims-under-treaty | ذمی | معاہد
+the-oppressed | مظلوم
+debtors | مقروض | قرض دار
+friends | دوست
+leaders | حکمران | امیر; پیشوا
+aunts | خالہ
+uncles | چچا
+sisters | بہن | بہنیں
+the-hungry | بھوکا
+prisoners | قیدی
+camels | اونٹ
+babies | شیر خوار بچہ | دودھ پیتا بچہ
+the-prophet-s-family | اہلِ بیت
+the-ansar | انصار
+the-companions | صحابہ | صحابۂ کرام
+the-blind | اندھا | نابینا
+the-person-sneezing | چھینکنے والا
+creditors | قرض خواہ | قرض دینے والا
+buyers-and-sellers | خریدار اور بیچنے والا
+passers-by | راہ گیر | راستہ
+partners | شریک | ساجھی
+the-divorced-woman | طلاق یافتہ عورت | مطلقہ
+new-converts | نو مسلم
+seekers-of-advice | مشورہ مانگنے والا
+trees-and-plants | درخت اور پودے | درخت
+horses | گھوڑے | گھوڑا
+ants | چیونٹیاں | چیونٹی
+sheep-for-slaughter | ذبح کی جانے والی بکری | ذبیحہ; بھیڑ
+the-beggar | مانگنے والا | سائل
+bride | دلہن | منگیتر
+the-people-of-egypt | مصر کے لوگ | اہلِ مصر
+foster-mother | دودھ پلانے والی | رضاعی ماں
+father-s-friends | باپ کے دوست
+someone-sitting-between-two | دو آدمیوں کے درمیان بیٹھنے والا
+the-one-whose-food-is-eaten | کھانا کھلانے والا | میزبان
+the-people-of-yemen | یمن کے لوگ | اہلِ یمن
+the-congregation-behind-an-imam | مقتدی
+enemies-in-war | جنگ میں دشمن
+monks-in-war | جنگ میں راہب | راہب
+the-messenger-or-envoy | قاصد | ایلچی
+one-s-own-body | اپنا جسم | اپنی جان; جسم; آنکھیں
+the-absent-brother | غیر حاضر بھائی | غائب
+the-convicted-sinner | سزا یافتہ گنہگار | گنہگار
+the-bankrupt | مفلس | دیوالیہ
+the-insane | پاگل | دیوانہ; مجنون
+the-orphan-girl-in-marriage | نکاح میں یتیم لڑکی
+bees-and-hoopoes | شہد کی مکھی اور ہدہد | شہد کی مکھی; ہدہد; لٹورا
+frogs | مینڈک
+the-mule-or-donkey-branded-on-the-face | چہرے پر داغا ہوا گدھا | گدھا
+the-jinn | جن | جنات
+the-angels-beside-you | ساتھ رہنے والے فرشتے | فرشتے
+
+=== hadith-numbers-times
+prompt: حدیث میں ذکر کیے گئے کسی دن، رات، مہینے، گھڑی یا موسم کا نام بتائیں
+stopwords: دن, رات, مہینہ
+answers:
+friday | جمعہ
+ramadan | رمضان
+laylat-al-qadr | شب قدر | لیلۃ القدر; قدر کی رات
+eid-al-fitr | عید الفطر | عید; چھوٹی عید; میٹھی عید
+eid-al-adha | عید الاضحیٰ | بقرعید; بڑی عید; عید قربان
+day-of-arafah | یوم عرفہ | عرفہ کا دن; عرفہ; عرفات
+ashura | عاشورہ | عاشوراء
+monday | پیر | سوموار
+thursday | جمعرات
+day-of-judgement | قیامت کا دن | روزِ قیامت; آخرت کا دن
+dawn | فجر
+noon | ظہر
+afternoon | عصر
+sunset | مغرب
+night-prayer-time | عشاء
+the-last-third-of-the-night | رات کا آخری تہائی
+muharram | محرم
+dhu-al-hijjah | ذوالحجہ | ذی الحجہ
+morning-and-evening | صبح و شام | صبح; شام
+sha-ban | شعبان
+the-white-days | ایامِ بیض
+the-first-ten-days-of-dhu-al-hijjah | ذوالحجہ کے پہلے دس دن | عشرۂ ذوالحجہ
+the-last-ten-nights | آخری دس راتیں | آخری عشرہ
+six-days-of-shawwal | شوال کے چھ روزے | شوال
+the-days-of-tashriq | ایام تشریق | تشریق
+the-day-of-sacrifice | یوم النحر | قربانی کا دن
+the-hour-on-friday | جمعہ کی قبولیت کی گھڑی
+suhur-time | سحری کا وقت | سحری
+iftar-time | افطار کا وقت | افطار
+midnight | آدھی رات
+rajab | رجب
+between-adhan-and-iqamah | اذان اور اقامت کے درمیان
+forenoon | چاشت | ضحیٰ
+the-27th-night | ستائیسویں رات | ستائیسویں شب
+safar | صفر
+saturday | ہفتہ
+sunday | اتوار
+tasu-a | تاسوعاء | نو محرم
+dhu-al-qa-dah | ذوالقعدہ | ذی قعدہ
+the-sacred-months | حرمت والے مہینے | حرمت والے چار مہینے
+the-day-of-tarwiyah | یوم ترویہ | آٹھ ذوالحجہ; ترویہ
+forty-days | چالیس دن | چالیس; چالیس راتیں
+three-days | تین دن
+sunrise | طلوعِ آفتاب | سورج نکلنا; اشراق
+the-summer | گرمی | گرمی کا موسم
+the-winter | سردی | جاڑا
+day-of-badr | بدر کا دن | یومِ بدر; بدر
+day-of-uhud | احد کا دن | احد
+when-rain-falls | بارش کا وقت
+the-time-of-prostration | سجدے کا وقت | سجدے
+an-eclipse | گرہن | سورج گرہن
+the-daytime-nap | قیلولہ
+the-week-after-birth | ساتواں دن | پیدائش کا ساتواں دن
+the-hundredth-year | صدی کا آغاز | ہر سو سال
+half-of-sha-ban | پندرہ شعبان | شبِ برات
+a-day-like-a-year | ایک سال جیسا دن
+mid-morning-when-camels-calves-feel-the-heat | چاشت کا وقت جب اونٹنی کے بچوں کے پاؤں جلیں | پاؤں; اوابین
+the-twilight | شفق
+day-of-doubt | شک کا دن | یومِ شک
+four-months-and-ten-days | چار مہینے اور دس دن | سوگ
+the-thirty-years-of-caliphate | خلافت کے تیس سال
+the-day-of-hunayn | حنین کا دن | یومِ حنین; حنین
+day-of-khaybar | خیبر کا دن | یومِ خیبر; خیبر
+day-of-the-conquest | فتحِ مکہ کا دن | فتحِ مکہ
+the-time-the-fire-is-stoked-zenith | ٹھیک دوپہر کا وقت | زوال کا وقت; زوال
+a-hundred-and-twenty-days | ایک سو بیس دن
+the-day-of-resurrection-s-fifty-thousand-years | قیامت کے پچاس ہزار سال | پچاس ہزار برس
+yawm-al-qarr | یوم القر | گیارہ ذوالحجہ
+yawm-al-bu-ath | یومِ بعاث | بعاث
+the-first-portion-of-the-night | رات کا پہلا اندھیرا
+wednesday | بدھ
+tuesday | منگل
+the-night-of-the-mi-raj | معراج کی رات | شبِ معراج; معراج
+nayruz-and-mihrajan | نوروز اور مہرجان | نوروز
+
+=== hadith-body
+prompt: جسم کے کسی ایسے حصے کا نام بتائیں جس کا نبی ﷺ نے حدیث میں ذکر کیا
+answers:
+hand | ہاتھ
+heart | دل | قلب
+tongue | زبان
+eye | آنکھ | آنکھیں
+face | چہرہ
+mouth | منہ
+head | سر
+foot | قدم | پاؤں
+ear | کان
+nose | ناک
+hair | بال
+stomach | پیٹ
+teeth | دانت
+finger | انگلی | انگلیاں
+beard | داڑھی | ڈاڑھی
+leg | ٹانگ | پیر
+knee | گھٹنا
+blood | خون | لہو
+back | پیٹھ | پشت
+neck | گردن
+moustache | مونچھ | مونچھیں
+nails | ناخن
+armpit | بغل
+forehead | پیشانی | ماتھا
+shoulder | کندھا
+heel | ایڑی | ٹخنہ
+elbow | کہنی
+chest | سینہ | چھاتی
+arm | بازو
+cheek | گال | رخسار
+thigh | ران
+private-parts | شرم گاہ | شرمگاہ
+skin | کھال | جلد; چمڑی
+bone | ہڈی
+palm | ہتھیلی
+thumb | انگوٹھا
+index-finger | شہادت کی انگلی
+joints | جوڑ
+tailbone | دم کی ہڈی | ریڑھ کی ہڈی کا آخری سرا
+rib | پسلی | سینے کی ہڈیاں
+wrist | کلائی
+intestine | آنت | انتڑی; آنتیں
+eyebrow | بھنویں | ابرو
+lips | ہونٹ | لب
+throat | گلا | حلق
+forearm | کلائی سے کہنی تک
+backbone | ریڑھ کی ہڈی
+liver | جگر | کلیجا
+molar-teeth | داڑھ | داڑھیں
+lap | گود
+little-finger | چھنگلیا | چھوٹی انگلی
+pubic-hair | زیرِ ناف بال
+forelock | پیشانی کے بال
+womb | رحم | بچہ دانی
+brain | دماغ | بھیجا
+sweat | پسینہ
+saliva | تھوک | لعاب
+nostrils | نتھنے
+jaw | جبڑا
+collarbone | ہنسلی | ہنسلی کی ہڈی
+toes | پاؤں کی انگلیاں | پاؤں کی انگلیوں کا خلال
+shin | پنڈلی | بچھڑا
+waist | کمر | کوکھ; پہلو
+back-of-the-neck | گدی
+veins | رگیں | رگ
+temples | کنپٹی
+grey-hair | سفید بال | بڑھاپے کے سفید بال
+fingertips | انگلیوں کے پورے | پور
+plaits | چوٹیاں | مینڈھیاں
+navel | ناف
+foreskin | ختنے کی کھال
+birthmark-between-the-shoulders | مہرِ نبوت
+sole-of-the-foot | پاؤں کا تلوا | تلوا
+clot-in-the-heart | گوشت کا ٹکڑا
+middle-finger | درمیانی انگلی | بیچ کی انگلی
+eyelashes | پلکیں
+pupil-of-the-eye | آنکھ کی پتلی
+
+=== hadith-nature
+prompt: قدرت کی کوئی ایسی چیز بتائیں جس کا نبی ﷺ نے ذکر کیا: آسمان، موسم، زمین، پودے یا پانی
+answers:
+sun | سورج
+moon | چاند
+rain | بارش | مینہ
+date-palm | کھجور کا درخت
+water | پانی
+mountain | پہاڑ | احد
+fire | آگ
+stars | ستارے | تارے
+sea | سمندر
+wind | ہوا
+river | دریا | نہر; نہریں
+sky | آسمان
+earth | زمین
+stone | پتھر | چٹان
+tree | درخت
+clouds | بادل
+thunder | بادل گرجنے پر | گرج
+sand | ریت
+dust | مٹی | خاک
+olive | زیتون
+dates | کھجور
+eclipse | گرہن | سورج گرہن
+dawn | فجر | صبح
+night | رات
+shade | سایہ
+heat | گرمی
+cold | سردی | ٹھنڈ
+snow | برف
+hail | اولے
+citron | ترنج
+basil | ریحان | نازبو; تلسی; خوشبودار پھول
+colocynth | اندرائن | حنظل
+sidr | بیری کے پتے | بیری
+well | کنواں
+seed | بیج | دانہ
+grape | انگور
+wheat | گندم | گیہوں
+barley | جو
+desert | صحرا | ریگستان; میدانِ تیہ
+lightning | بجلی
+black-seed | کلونجی
+foam-of-the-sea | سمندر کا جھاگ
+drought | قحط | خشک سالی
+flood | سیلاب
+fresh-green-plant | نرم و نازک پودا | ہری کھیتی
+cedar | صنوبر | دیودار
+mustard-seed | رائی کا دانہ
+thorn | کانٹا
+truffles | کھمبی
+aloeswood | عودِ ہندی | عود; قسطِ ہندی
+henna | مہندی | حنا
+musk | مشک | کستوری
+cave | غار
+valley | وادی | وادیاں
+arak-tree | پیلو کا درخت
+sunset | غروبِ آفتاب | سورج ڈوبنا
+sunrise | طلوعِ آفتاب | سورج نکلنا
+grass | گھاس
+ember | انگارا | چنگاری
+palm-shoot | کھجور کا پودا
+barren-land | چٹیل زمین | بنجر زمین
+earthquake | زلزلہ
+horizon | افق
+pleiades | ثریا | پروین
+idhkhir | اذخر | خوشبودار گھاس
+acacia | کیکر | ببول
+gharqad | غرقد
+senna | سنا | سنا مکی
+gold-and-silver-mines | سونے چاندی کی کانیں
+black-lava-field | سیاہ پتھریلی زمین | حرہ
+mirage | سراب
+cress | ہالوں | ہالون
+aloes | ایلوا | صبر
+palm-pith | کھجور کا گودا | کھجور کا گابھا
+meteor | شہاب | ٹوٹتا تارا; شہابِ ثاقب
+spring-rain | بہار کی بارش | بہار
+salt | نمک
+zephyr | بادِ صبا | صبا
+west-wind | پچھم کی ہوا | دبور
+sa-dan-thorns | سعدان کے کانٹے | سعدان
+wars-and-saffron | ورس اور زعفران | ورس; زعفران
+halo-of-cloud | بادل کا سایہ | بادل کی ٹکڑی
+
+=== hadith-people-condemned
+prompt: کسی ایسی قسم کے آدمی کا نام بتائیں جسے نبی ﷺ نے خبردار کیا، لعنت کی یا سزا کی خبر دی
+stopwords: آدمی, شخص
+answers:
+liar | جھوٹا | جھوٹ بولنے والا; جھٹلانے والے; جھوٹ
+murderer | قاتل
+thief | چور
+drinker-of-alcohol | شرابی | شراب پینے والا
+backbiter | غیبت کرنے والا | غیبت
+arrogant-person | متکبر | مغرور; تکبر کرنے والے
+undutiful-to-parents | والدین کا نافرمان | والدین کی نافرمانی
+cheat | دھوکے باز | ملاوٹ کرنے والا; دھوکا
+hypocrite | منافق
+dealer-in-usury | سود خور | سود کھانے والا; سود
+tale-bearer | چغل خور
+oppressor | ظالم
+adulterer | زانی | زناکار
+show-off | ریاکار | دکھاوا کرنے والا; ریا
+bad-neighbour | برا پڑوسی
+miser | بخیل | کنجوس
+breaker-of-family-ties | رشتہ توڑنے والا | قطع رحمی کرنے والا
+betrayer-of-trust | خائن | خیانت کرنے والا
+witch-or-sorcerer | جادوگر
+fortune-teller | کاہن | نجومی
+briber | رشوت دینے والا | رشوت
+false-witness | جھوٹا گواہ | جھوٹی گواہی
+abandoner-of-prayer | نماز چھوڑنے والا | بے نمازی
+withholder-of-zakat | زکوٰۃ نہ دینے والا
+two-faced-person | دوغلا | دو رخا
+slanderer | تہمت لگانے والا | تہمت
+devourer-of-orphans-wealth | یتیم کا مال کھانے والا
+imitator-of-the-other-sex | مخالف جنس کی مشابہت کرنے والے
+false-swearer | جھوٹی قسم کھانے والا | جھوٹی قسم
+curser | لعنت کرنے والا
+reminder-of-his-gifts | احسان جتانے والا
+image-maker | تصویر بنانے والا | مصور
+unjust-judge | ظالم قاضی | ناانصاف قاضی
+hoarder | ذخیرہ اندوز
+eater-of-haram | حرام کھانے والا | حرام خور
+trailer-of-his-garment | کپڑا لٹکانے والا
+wailing-woman | نوحہ کرنے والی عورت
+tattooer | گودنے والی | گودنا
+adder-of-false-hair | نقلی بال جوڑنے والی | نقلی بال لگانا
+animal-torturer | جانور کو تکلیف دینے والا | بلی کو بھوکا مارنے والی عورت
+land-grabber | زمین پر ناجائز قبضہ کرنے والا
+debtor-who-can-pay | قرض کی ادائیگی میں ٹال مٹول کرنے والا مال دار
+spy-on-people | جاسوسی کرنے والا
+deserter-in-battle | میدانِ جنگ سے بھاگنے والا
+inventor-in-religion | بدعتی
+liar-upon-the-prophet | نبی ﷺ پر جھوٹ باندھنے والا
+rebel-ruler | ظالم حکمران
+curser-of-the-companions | صحابہ کو برا کہنے والا
+old-adulterer | بوڑھا زانی
+poor-and-arrogant-man | متکبر فقیر | غریب متکبر
+withholder-of-wages | مزدور کی مزدوری روکنے والا
+stealer-from-the-spoils | مالِ غنیمت میں خیانت کرنے والا
+passer-in-front-of-someone-praying | نمازی کے آگے سے گزرنے والا
+careless-with-urine | پیشاب سے نہ بچنے والا
+precedes-the-imam | امام سے آگے بڑھنے والا
+slave-seller-of-a-free-man | آزاد آدمی کو بیچنے والا
+plucker-of-eyebrows | بھنویں نوچنے والی
+curser-of-his-own-parents | اپنے ماں باپ کو گالی دینے والا | والدین پر لعنت کرنے والا
+slaughterer-for-other-than-allah | غیر اللہ کے لیے ذبح کرنے والا
+changer-of-landmarks | زمین کے نشان بدلنے والا
+hider-of-knowledge | علم چھپانے والا
+denier-of-his-child | اپنے بچے کا انکار کرنے والا
+claimer-of-a-false-father | اپنے باپ کے سوا کسی اور کی طرف نسبت کرنے والا
+dayyuth | دیوث
+exposes-his-own-sins | اپنے گناہ ظاہر کرنے والا
+teller-of-bedroom-secrets | میاں بیوی کا راز فاش کرنے والا
+husband-unjust-between-wives | بیویوں میں ناانصافی کرنے والا
+withholder-of-spare-water | زائد پانی روکنے والا
+user-of-gold-and-silver-dishes | سونے چاندی کے برتنوں میں کھانے پینے والا
+loiterer-who-relieves-himself-on-the-road | راستے میں قضائے حاجت کرنے والا
+wife-tempter | بیوی کو شوہر کے خلاف بھڑکانے والا
+bankrupt-on-judgement-day | قیامت کے دن کا مفلس
+beggar-with-no-need | بلا ضرورت مانگنے والا | بلا ضرورت مانگنا
+man-wearing-gold-or-silk | سونا یا ریشم پہننے والا مرد
+tax-extortioner | ظالمانہ ٹیکس لینے والا | بھتہ خور
+muhallil | حلالہ کرنے والا | محلل; حلالہ
+teeth-filer | دانتوں میں خلا بنوانے والی
+grave-robber | کفن چور
+hater-of-the-ansar | انصار سے بغض رکھنے والا
+
+=== hadith-household
+prompt: لباس، گھر یا روزمرہ زندگی کی کوئی ایسی چیز بتائیں جو حدیث میں آئی ہے
+answers:
+siwak | مسواک
+shoes | جوتے | جوتا
+ring | انگوٹھی
+bed | بستر | بچھونا
+lamp | چراغ | نور
+perfume | خوشبو | عطر
+sword | تلوار
+turban | عمامہ | پگڑی
+shirt | کرتا | قمیص
+trousers | شلوار | پاجامہ
+cloak | چادر
+socks | جرابیں | موزے; موزہ
+comb | کنگھی
+mirror | آئینہ
+pillow | تکیہ
+blanket | لحاف | کمبل
+silk | ریشم
+gold | سونا | زر
+cup | پیالہ | شیشہ; پانی پینے کا پیالہ
+plate | پلیٹ | رکابی
+cooking-pot | ہانڈی | دیگچی; دیگ
+door | دروازہ
+knife | چھری | چاقو
+mat | چٹائی | جائے نماز
+kohl | سرمہ | اثمد
+waist-wrapper | تہبند | لنگی; ازار
+water-skin | مشک | مشکیزہ
+curtain | پردہ
+tent | خیمہ
+basket | ٹوکری | ٹوکرا
+bucket | ڈول
+saddle | زین | کاٹھی
+rope | رسی
+needle | سوئی
+hat | ٹوپی
+gloves | دستانے
+face-veil | نقاب
+headscarf | اوڑھنی | دوپٹہ
+oven | تنور
+scales | ترازو
+bag | تھیلا | توشہ دان
+staff | لاٹھی | عصا
+pen | قلم
+burdah | بردہ | دھاری دار چادر
+jubbah | جبہ
+anklet | پازیب
+necklace | ہار
+earring | بالی | جھمکا
+bracelet | کنگن | کڑا
+pitcher | لوٹا | آفتابہ
+basin | طشت | تسلا
+spear | چھوٹا نیزہ | نیزہ; سترہ
+shield | ڈھال
+leather-mat | چمڑے کا دسترخوان | دسترخوان
+hand-mill | چکی
+bell | گھنٹی
+chair | کرسی
+dice | نرد | چوسر; پانسا
+camel-litter | ہودج | کجاوہ
+drinking-trough | حوض | پانی کی ناند
+whip | کوڑا
+armour | زرہ
+fur-or-hides | دباغت کی ہوئی کھال | چمڑا; کھال
+khamisah | خمیصہ | نقش دار سیاہ چادر
+bellows | دھونکنی | بھٹی
+tray | خوان | کھانے کی چوکی
+amulet | تعویذ
+bow | کمان
+duff | دف
+anbijaniyyah | انبجانیہ | سادہ موٹی چادر
+hullah | حلہ | جوڑا
+burnous | برنس | ٹوپی والا لبادہ
+reins | لگام | مہار
+nose-ring | نکیل | نتھ
+dried-gourd | کدو کا برتن | تونبا
+sa-measure | صاع | مد
+toothpick | خلال
+palm-fibre-stuffing | کھجور کی چھال
+hasir-wall-screen | چٹائی کا حجرہ | چٹائی کی اوٹ
+hantam-jar | سبز گھڑا | حنتم
+muzaffat | تارکول لگا برتن | مزفت
+mishrabah | مشربہ | بالا خانہ
+qatifah | مخملی چادر
+mirt | مرط | اونی چادر
+sabtiyyah-sandals | سبتی جوتے | بغیر بالوں کے چمڑے کے جوتے
+
+=== hadith-manners
+prompt: کوئی ایسا موقع یا کام بتائیں جس کے لیے نبی ﷺ نے آداب سکھائے
+stopwords: آداب
+answers:
+eating | کھانا کھانا | کھانا; دائیں ہاتھ سے کھانا
+drinking | پینا | شراب نوشی; شراب پینا
+greeting | سلام کرنا | سلام
+sleeping | سونا | نیند
+entering-the-toilet | بیت الخلا میں جاتے وقت | بیت الخلا
+sneezing | چھینک آنے پر | چھینک
+yawning | جمائی لینا | جمائی
+entering-the-mosque | مسجد میں داخل ہوتے وقت | مسجد
+visiting-the-sick | مریض کی عیادت | بیمار پرسی
+entering-the-home | گھر میں داخل ہونا
+getting-dressed | کپڑے پہننا | کپڑے
+travelling | سفر کرنا | سفر
+speaking | بات کرنا | گفتگو
+guests | مہمان نوازی | مہمان
+neighbours | پڑوسی | ہمسائے
+parents | والدین سے حسنِ سلوک | ماں باپ
+knocking-at-doors | دروازہ کھٹکھٹانا | اجازت لینا
+wearing-shoes | جوتا پہننا | جوتے
+anger | غصے کے وقت | غصہ; غصہ پی جانا
+shaking-hands | مصافحہ | ہاتھ ملانا
+making-du-a | دعا کرنا | دعا
+walking | چلنا
+sitting-in-a-gathering | مجلس میں بیٹھنا | قعدہ
+giving-gifts | تحفہ دینا | ہدیہ دینا; تحفے
+joking | مذاق کرنا | مزاح
+laughing | ہنسنا | مسکرانا; ہنسی
+combing-the-hair | کنگھی کرنا | بالوں میں کنگھی کرنا; بال
+riding | سواری کرنا | سواری
+buying-and-selling | خرید و فروخت
+lending-and-debt | قرض | لین دین; قرض کی ادائیگی
+giving-charity | صدقہ دینا | صدقہ
+attending-a-funeral | جنازے میں شرکت | جنازے کے ساتھ جانا
+marriage | نکاح | شادی
+whispering | سرگوشی | کانا پھوسی
+reading-qur-an | قرآن پڑھنا | تلاوت; قراءت
+teaching | پڑھانا | تعلیم دینا
+naming-a-child | بچے کا نام رکھنا | شیر خوار بچہ
+sitting-by-the-road | راستے میں بیٹھنا | راستہ
+slaughtering | ذبح کرنا
+keeping-secrets | راز رکھنا | راز کی حفاظت
+dreams | خواب
+fasting | روزہ رکھنا | روزہ
+sitting-between-two-people | دو آدمیوں کے درمیان بیٹھنا
+using-a-siwak | مسواک کرنا
+condoling | تعزیت کرنا
+advising | نصیحت کرنا | نصیحت
+shared-food | مل کر کھانا
+hosting-a-wedding-meal | ولیمہ
+accepting-invitations | دعوت قبول کرنا
+forbidding-wrong | برائی سے روکنا
+bathing | غسل | نہانا
+rain-and-wind | بارش اور ہوا | ہوا
+lying-down-position | لیٹنے کا طریقہ | دائیں کروٹ سونا
+covering-vessels-at-night | رات کو برتن ڈھانپنا
+seeing-something-you-like | پسندیدہ چیز دیکھنا | نظرِ بد
+visiting-graves | قبروں کی زیارت | قبرستان جانے کی دعا; قبرستان
+cutting-nails | ناخن کاٹنا | ناخن
+treating-servants | خادموں سے سلوک | خادم; مزدور
+apologising | معذرت کرنا | معافی مانگنا; صلح کرانا
+spitting | تھوکنا
+licking-the-fingers | انگلیاں چاٹنا | انگلیاں
+fallen-morsel | گرا ہوا لقمہ
+blowing-on-food | کھانے پر پھونک مارنا
+leaving-a-gathering | مجلس سے اٹھنا
+clapping-in-prayer | نماز میں تالی بجانا
+writing-letters | خط لکھنا
+looking-at-others-wealth | دوسروں کا مال دیکھنا | اپنے سے کم تر کو دیکھنا
+letting-someone-sit | مجلس میں جگہ دینا
+handing-round-a-drink | پینے کی چیز آگے بڑھانا | دائیں طرف سے دینا
+pointing-a-weapon | ہتھیار سے اشارہ کرنا
+praising-people | لوگوں کی تعریف کرنا
+carrying-the-dead-quickly | جنازہ جلدی لے جانا
+oaths | قسم کھانا | قسمیں
+returning-from-travel-at-night | رات کو سفر سے گھر لوٹنا
+hearing-the-adhan | اذان سننا | اذان
+drinking-from-the-mouth-of-the-water-skin | مشک کے منہ سے پینا
+sitting-half-in-the-sun | آدھا دھوپ اور آدھا سایے میں بیٹھنا
+eating-dates-in-twos | دو دو کھجوریں ملا کر کھانا
+lying-with-one-leg-over-the-other | ٹانگ پر ٹانگ رکھ کر لیٹنا
+dusting-the-bed | بستر جھاڑنا
+
+=== hadith-chain-narrators
+prompt: صحاحِ ستہ کی سندوں کے کسی ایسے راوی کا نام بتائیں جو صحابی نہیں تھے
+stopwords: امام
+answers:
+malik-ibn-anas | مالک بن انس | مالک; امام مالک
+ibn-shihab-al-zuhri | ابن شہاب زہری | زہری
+al-hasan-al-basri | حسن بصری | خواجہ حسن بصری
+ahmad-ibn-hanbal | احمد بن حنبل | احمد; امام احمد بن حنبل; امام احمد
+sufyan-al-thawri | سفیان ثوری
+nafi-mawla-ibn-umar | نافع مولیٰ ابن عمر | نافع
+sa-id-ibn-al-musayyab | سعید بن مسیب
+shu-bah-ibn-al-hajjaj | شعبہ بن حجاج | شعبہ
+sufyan-ibn-uyaynah | سفیان بن عیینہ
+abdullah-ibn-al-mubarak | عبد اللہ بن مبارک | ابن مبارک
+urwah-ibn-al-zubayr | عروہ بن زبیر
+ibn-sirin | محمد بن سیرین | ابن سیرین
+mujahid | مجاہد بن جبر | مجاہد
+ikrimah-mawla-ibn-abbas | عکرمہ مولیٰ ابن عباس | عکرمہ
+al-awza-i | اوزاعی
+al-layth-ibn-sa-d | لیث بن سعد
+al-a-mash | اعمش
+qatadah | قتادہ بن دعامہ | قتادہ
+hisham-ibn-urwah | ہشام بن عروہ
+abu-al-zinad | ابو الزناد
+al-a-raj | اعرج
+salim-ibn-abdullah | سالم بن عبد اللہ بن عمر | سالم بن عبد اللہ
+al-qasim-ibn-muhammad | قاسم بن محمد بن ابی بکر | قاسم بن محمد
+ata-ibn-abi-rabah | عطاء بن ابی رباح
+tawus | طاؤس بن کیسان | طاؤس
+al-sha-bi | عامر شعبی | شعبی
+ibrahim-al-nakha-i | ابراہیم نخعی
+alqamah | علقمہ بن قیس نخعی | علقمہ; علقمہ بن قیس
+abu-salamah-ibn-abd-al-rahman | ابو سلمہ بن عبد الرحمٰن
+hammam-ibn-munabbih | ہمام بن منبہ
+ma-mar-ibn-rashid | معمر بن راشد
+abd-al-razzaq | عبد الرزاق صنعانی | عبد الرزاق
+yahya-ibn-sa-id-al-qattan | یحییٰ بن سعید قطان
+waki-ibn-al-jarrah | وکیع بن جراح
+yahya-ibn-ma-in | یحییٰ بن معین
+ali-ibn-al-madini | علی بن مدینی
+ishaq-ibn-rahwayh | اسحاق بن راہویہ
+qutaybah-ibn-sa-id | قتیبہ بن سعید
+amrah-bint-abd-al-rahman | عمرہ بنت عبد الرحمٰن
+thabit-al-bunani | ثابت بنانی
+ayyub-al-sakhtiyani | ایوب سختیانی
+hammad-ibn-zayd | حماد بن زید
+hammad-ibn-salamah | حماد بن سلمہ
+abd-al-rahman-ibn-mahdi | عبد الرحمٰن بن مہدی
+ibn-jurayj | ابن جریج
+amr-ibn-dinar | عمرو بن دینار
+abu-ishaq-al-sabi-i | ابو اسحاق سبیعی
+mansur-ibn-al-mu-tamir | منصور بن معتمر
+abu-wa-il | ابو وائل شقیق بن سلمہ | ابو وائل; شقیق بن سلمہ
+masruq | مسروق بن اجدع | مسروق
+al-aswad-ibn-yazid | اسود بن یزید
+yahya-ibn-sa-id-al-ansari | یحییٰ بن سعید انصاری
+abu-salih-al-samman | ابو صالح سمان
+suhayl-ibn-abi-salih | سہیل بن ابی صالح
+sa-id-al-maqburi | سعید مقبری
+zayd-ibn-aslam | زید بن اسلم
+yahya-ibn-abi-kathir | یحییٰ بن ابی کثیر
+muhammad-ibn-al-munkadir | محمد بن منکدر
+abdullah-ibn-dinar | عبد اللہ بن دینار
+abu-bakr-ibn-abi-shaybah | ابوبکر بن ابی شیبہ
+abu-kurayb | ابو کریب محمد بن علاء | ابو کریب
+al-humaydi | حمیدی
+al-fudayl-ibn-iyad | فضیل بن عیاض
+yazid-ibn-harun | یزید بن ہارون
+muhammad-ibn-bashshar | محمد بن بشار | بندار
+muhammad-ibn-al-muthanna | محمد بن مثنیٰ
+zuhayr-ibn-harb | زہیر بن حرب
+affan-ibn-muslim | عفان بن مسلم
+abu-nu-aym-al-fadl-ibn-dukayn | ابو نعیم فضل بن دکین | فضل بن دکین
+abdullah-ibn-wahb | عبد اللہ بن وہب | ابن وہب
+yunus-ibn-yazid | یونس بن یزید ایلی | یونس بن یزید
+uqayl-ibn-khalid | عقیل بن خالد
+al-zubaydi | محمد بن ولید زبیدی | زبیدی
+khalid-al-hadhdha | خالد حذاء
+sulayman-al-taymi | سلیمان تیمی
+humayd-al-tawil | حمید طویل
+hushaym | ہشیم بن بشیر | ہشیم
+jarir-ibn-abd-al-hamid | جریر بن عبد الحمید
+ghundar | غندر محمد بن جعفر | غندر; محمد بن جعفر
+abu-usamah | ابو اسامہ حماد بن اسامہ | ابو اسامہ
+ubaydullah-ibn-umar-al-umari | عبید اللہ بن عمر عمری
+abu-qilabah | ابو قلابہ
+rawh-ibn-ubadah | روح بن عبادہ
+adam-ibn-abi-iyas | آدم بن ابی ایاس
+ibn-abi-dhi-b | ابن ابی ذئب
+musaddad | مسدد بن مسرہد | مسدد
+makki-ibn-ibrahim | مکی بن ابراہیم
+amr-ibn-shu-ayb | عمرو بن شعیب
+hannad-ibn-al-sari | ہناد بن سری
+bahz-ibn-hakim | بہز بن حکیم
+simak-ibn-harb | سماک بن حرب
+asim-al-ahwal | عاصم احول
+yahya-ibn-bukayr | یحییٰ بن عبد اللہ بن بکیر
+ibn-ulayyah | اسماعیل ابن علیہ | ابن علیہ
+abu-mu-awiyah-al-darir | ابو معاویہ ضریر
+
+=== hadith-short-sayings
+prompt: نبی ﷺ کا کوئی مختصر اور مشہور فرمان بتائیں، یا اس کے پہلے الفاظ لکھیں
+answers:
+actions-are-by-intentions | اعمال کا دارومدار نیتوں پر ہے | نیت
+cleanliness-is-half-of-faith | صفائی نصف ایمان ہے | پاکیزگی نصف ایمان ہے; صفائی
+do-not-get-angry | غصہ نہ کرو
+a-smile-is-charity | اپنے بھائی کے سامنے مسکرانا صدقہ ہے | مسکراہٹ
+religion-is-sincere-advice | دین خیر خواہی ہے
+paradise-is-at-your-mother-s-feet | جنت ماں کے قدموں تلے ہے
+love-for-your-brother-what-you-love-for-yourself | اپنے بھائی کے لیے وہی پسند کرو جو اپنے لیے کرتے ہو | مومن وہ ہے جو اپنے بھائی کے لیے وہی پسند کرے جو اپنے لیے کرے
+the-best-of-you-learn-the-qur-an-and-teach-it | تم میں بہتر وہ ہے جو قرآن سیکھے اور سکھائے
+speak-good-or-stay-silent | اچھی بات کہے یا خاموش رہے
+seeking-knowledge-is-an-obligation | علم حاصل کرنا فرض ہے
+charity-does-not-decrease-wealth | صدقہ مال کو کم نہیں کرتا
+allah-is-beautiful-and-loves-beauty | اللہ خوبصورت ہے اور خوبصورتی کو پسند کرتا ہے | اللہ جمیل ہے اور جمال کو پسند کرتا ہے
+modesty-is-part-of-faith | حیا ایمان کا حصہ ہے
+be-mindful-of-allah-wherever-you-are | جہاں بھی ہو اللہ سے ڈرو
+a-good-word-is-charity | اچھی بات صدقہ ہے
+whoever-cheats-us-is-not-one-of-us | جس نے ہمیں دھوکا دیا وہ ہم میں سے نہیں | دھوکا
+the-upper-hand-is-better-than-the-lower | اوپر والا ہاتھ نیچے والے ہاتھ سے بہتر ہے
+prayer-is-light | نماز نور ہے
+du-a-is-worship | دعا ہی عبادت ہے
+show-mercy-and-you-will-be-shown-mercy | زمین والوں پر رحم کرو، آسمان والا تم پر رحم کرے گا
+a-muslim-is-one-from-whose-tongue-and-hand-people-are-safe | مسلمان وہ ہے جس کی زبان اور ہاتھ سے مسلمان محفوظ رہیں
+the-strong-man-controls-himself-in-anger | پہلوان وہ ہے جو غصے میں خود پر قابو رکھے
+make-things-easy-not-hard | آسانی کرو، سختی نہ کرو
+exchange-gifts-and-love-one-another | تحفے دو، محبت بڑھے گی
+spread-peace | سلام پھیلاؤ | سلام کو عام کرو
+the-world-is-a-prison-for-the-believer | دنیا مومن کا قید خانہ ہے
+be-in-this-world-like-a-stranger | دنیا میں مسافر کی طرح رہو
+halal-is-clear-and-haram-is-clear | حلال واضح ہے اور حرام واضح ہے
+fasting-is-a-shield | روزہ ڈھال ہے
+the-best-of-you-are-best-to-their-families | تم میں بہتر وہ ہے جو اپنے گھر والوں کے لیے بہتر ہو
+war-is-deceit | جنگ دھوکا ہے | جنگ چال ہے
+leave-what-makes-you-doubt | شک والی چیز چھوڑ دو
+no-harm-and-no-reciprocating-harm | نہ نقصان اٹھاؤ نہ نقصان پہنچاؤ
+say-i-believe-in-allah-then-stay-firm | کہو میں اللہ پر ایمان لایا، پھر ثابت قدم رہو
+leaving-what-does-not-concern-you | فضول باتوں کو چھوڑ دینا | لایعنی کو چھوڑ دینا
+tie-your-camel | اونٹ باندھو اور توکل کرو
+paradise-is-under-the-shade-of-swords | جنت تلواروں کے سایے تلے ہے
+the-believer-is-a-mirror-to-his-brother | مومن مومن کا آئینہ ہے | آئینہ
+believers-are-like-one-body | مومن ایک جسم کی طرح ہیں
+a-believer-is-not-stung-twice | مومن ایک سوراخ سے دو بار نہیں ڈسا جاتا
+people-are-like-mines-of-gold | لوگ کانوں کی طرح ہیں
+souls-are-like-recruited-soldiers | روحیں جمع کیے ہوئے لشکر ہیں
+every-good-deed-is-charity | ہر نیکی صدقہ ہے
+oppression-will-be-darkness | ظلم قیامت کے دن اندھیرے ہوں گے
+beware-of-suspicion | بدگمانی سے بچو
+paradise-is-surrounded-by-hardships | جنت مشقتوں سے گھیر دی گئی ہے
+a-person-is-with-those-he-loves | آدمی اس کے ساتھ ہوگا جس سے محبت کرتا ہے
+the-most-beloved-deeds-are-regular | اللہ کو وہ عمل پسند ہے جو ہمیشہ کیا جائے
+whoever-guides-to-good-has-its-reward | جو نیکی کی راہ دکھائے اسے کرنے والے جیسا اجر ہے
+remember-death-often | لذتوں کو ختم کرنے والی موت کو کثرت سے یاد کرو
+your-lord-does-not-look-at-your-bodies | اللہ تمہارے جسموں کو نہیں دیکھتا | اللہ تمہاری صورتوں کو نہیں دیکھتا
+help-your-brother-oppressor-or-oppressed | اپنے بھائی کی مدد کرو، ظالم ہو یا مظلوم
+whoever-thanks-not-people-thanks-not-allah | جو لوگوں کا شکر ادا نہیں کرتا وہ اللہ کا شکر ادا نہیں کرتا
+every-one-of-you-is-a-shepherd | تم میں سے ہر ایک نگہبان ہے | چرواہا
+whoever-is-humble-allah-raises-him | جو اللہ کے لیے جھکے اللہ اسے بلند کرتا ہے
+eloquence-can-be-magic | بعض بیان جادو ہوتے ہیں
+patience-is-at-the-first-blow | صبر وہی ہے جو پہلے صدمے پر ہو
+the-one-consulted-is-trusted | جس سے مشورہ لیا جائے وہ امین ہے
+richness-is-richness-of-the-soul | اصل مال داری دل کی مال داری ہے
+allah-s-hand-is-with-the-group | جماعت پر اللہ کا ہاتھ ہے | جماعت
+take-benefit-of-five-before-five | پانچ چیزوں کو پانچ سے پہلے غنیمت جانو
+the-deen-is-ease | دین آسان ہے
+good-company-like-a-perfume-seller | اچھا ساتھی عطر بیچنے والے کی طرح ہے
+be-detached-from-the-world-and-allah-will-love-you | دنیا سے بے رغبتی اختیار کرو، اللہ تم سے محبت کرے گا | زہد
+two-hungry-wolves | دو بھوکے بھیڑیے
+no-obedience-in-disobedience-to-allah | خالق کی نافرمانی میں مخلوق کی اطاعت نہیں | گناہ میں اطاعت نہیں
+visit-seldom-grow-in-love | کبھی کبھی ملا کرو، محبت بڑھے گی
+the-oath-is-by-what-your-companion-believes | قسم کا مطلب قسم لینے والے کی نیت پر ہے
+early-morning-is-blessed | میری امت کی صبح میں برکت دی گئی | صبح میں برکت ہے
+the-one-with-a-right-may-speak | حق والے کو بولنے کا حق ہے
+proof-lies-on-the-claimant | ثبوت دعویٰ کرنے والے کے ذمے ہے | گواہی مدعی پر ہے
+
+=== hadith-dua-occasions
+prompt: کوئی ایسا موقع بتائیں جس کے لیے سنت میں دعا یا ذکر سکھایا گیا ہے (جیسے مسجد میں داخل ہونا)
+stopwords: دعا, وقت
+answers:
+before-eating | کھانے سے پہلے | کھانا کھانے کی دعا
+after-eating | کھانے کے بعد
+before-sleeping | سونے سے پہلے | سوتے وقت; سونے کی دعا
+on-waking-up | جاگنے پر | نیند سے جاگنے کی دعا
+entering-the-mosque | مسجد میں داخل ہوتے وقت
+leaving-the-mosque | مسجد سے نکلتے وقت
+entering-the-toilet | بیت الخلا میں جاتے وقت
+leaving-the-toilet | بیت الخلا سے نکلتے وقت
+morning-and-evening | صبح و شام کے اذکار | صبح شام
+after-the-prayer | نماز کے بعد | نماز کے بعد کے اذکار
+after-the-adhan | اذان کے بعد
+travelling | سفر کی دعا | سفر
+riding-a-mount-or-vehicle | سواری کی دعا | سواری پر بیٹھتے وقت
+returning-from-a-journey | سفر سے واپسی پر
+leaving-the-home | گھر سے نکلتے وقت
+entering-the-home | گھر میں داخل ہوتے وقت
+sneezing | چھینک آنے پر | چھینک; یرحمک اللہ
+rain | بارش ہونے پر | بارش
+seeing-the-new-moon | نیا چاند دیکھنے پر | چاند دیکھنے کی دعا
+breaking-the-fast | روزہ افطار کرتے وقت | افطار کی دعا
+laylat-al-qadr | شب قدر | لیلۃ القدر; قدر کی رات
+istikharah | استخارہ | استخارے کی دعا
+between-the-two-prostrations | دو سجدوں کے درمیان
+distress-and-anxiety | پریشانی اور غم کے وقت | غم
+visiting-the-sick | مریض کی عیادت | بیمار پرسی
+the-funeral-prayer | نماز جنازہ
+visiting-graves | قبروں کی زیارت | قبرستان جانے کی دعا; قبرستان
+a-calamity | مصیبت کے وقت | مصیبت
+anger | غصے کے وقت | غصہ
+congratulating-the-newly-married | نئے شادی شدہ جوڑے کو مبارک باد | شادی کی مبارک باد; نکاح
+fear-of-an-enemy | دشمن کا خوف
+wearing-new-clothes | نیا کپڑا پہنتے وقت | نئے کپڑے
+stopping-at-a-place | کسی جگہ ٹھہرتے وقت | پڑاؤ ڈالتے وقت
+strong-wind | تیز ہوا چلنے پر | آندھی
+thunder | بادل گرجنے پر | گرج
+hearing-a-rooster-or-a-donkey | مرغ یا گدھے کی آواز سن کر
+seeing-someone-afflicted | کسی مصیبت زدہ کو دیکھ کر
+debt | قرض کی ادائیگی | قرض
+entering-the-market | بازار میں داخل ہوتے وقت
+slaughtering-an-animal | ذبح کرتے وقت
+near:
+Birthday | سالگرہ | سنت میں سالگرہ کی کوئی دعا نہیں سکھائی گئی۔

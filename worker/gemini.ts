@@ -105,7 +105,7 @@ export function geminiVerifier(options: GeminiOptions): Verifier {
         contents: [{ role: "user", parts: [{ text: buildUserMessage(question, input) }] }],
         ...(search ? { tools: [{ google_search: {} }] } : {}),
         generationConfig: {
-          maxOutputTokens: options.maxTokens ?? 1024,
+          maxOutputTokens: options.maxTokens ?? 1536,
           // Without tools the reply can be held to JSON; with search the prompt asks for it instead.
           ...(search ? {} : { responseMimeType: "application/json" }),
         },

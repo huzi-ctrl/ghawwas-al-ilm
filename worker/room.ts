@@ -247,7 +247,10 @@ export function verdictFrom(reply: CheckReply, question: Question): CheckVerdict
     const answer = question.answers.find((a) => a.id === reply.answerId);
     return answer ? { kind: "accepted", answer } : { kind: "unknown", tooSlow: false };
   }
-  if (reply.status === "accepted") return { kind: "accepted", answer: { id: reply.answer.id, text: reply.answer.text, level: reply.answer.level as Question["answers"][number]["level"] } };
-  if (reply.status === "rejected") return { kind: "rejected", reason: reply.reason, reasonAr: reply.reasonAr };
+  if (reply.status === "accepted") {
+    const { id, text, textUr, level } = reply.answer;
+    return { kind: "accepted", answer: { id, text, textUr, level: level as Question["answers"][number]["level"] } };
+  }
+  if (reply.status === "rejected") return { kind: "rejected", reason: reply.reason, reasonAr: reply.reasonAr, reasonUr: reply.reasonUr };
   return { kind: "unknown", tooSlow: false };
 }

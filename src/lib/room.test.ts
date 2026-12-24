@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import urdu from "@/data/questions.ur.json";
 import { getQuestion, QUESTIONS, type Question } from "./questions";
 import {
   checked,
@@ -22,6 +23,7 @@ import {
   type RoomState,
   type SubmitOutcome,
 } from "./room";
+import { addUrdu, type UrduBank } from "./urdu";
 
 const Q = getQuestion("quran-surahs") as Question;
 const NOW = 1_000_000;
@@ -193,5 +195,31 @@ describe("answers a Halaqa cannot settle", () => {
     expect(asked.entries.a.whichBook!.books.length).toBeGreaterThan(1);
     const then = stateOf(submit(asked, "a", "Wxyzzy Qqqq", books, NOW + 2_000));
     expect(then.entries.a.whichBook).toBeNull();
+  });
+});
+
+describe("a Halaqa with Urdu speakers", () => {
+  // The server's copy of a question always has its Urdu, whatever language each diver plays in.
+  const [animals, books] = structuredClone(["quran-animals", "books-fiqh"].map((id) => getQuestion(id) as Question));
+  addUrdu([animals, books], urdu as unknown as UrduBank);
+  const asking = (q: Question) => ({ ...started(2), questionId: q.id });
+
+  it("takes answers in any of the languages for the same points, and shows them by both names", () => {
+    let s = stateOf(submit(asking(animals), "a", "Bee", animals, NOW + 1_000));
+    s = stateOf(submit(s, "b", "شہد کی مکھی", animals, NOW + 2_000));
+    expect(s.phase).toBe("reveal");
+    const [first, second] = s.rounds.at(-1)!.results;
+    expect(second).toMatchObject({ text: first.text, textUr: "شہد کی مکھی", points: first.points, grade: first.grade });
+    expect(first.textUr).toBe("شہد کی مکھی");
+  });
+
+  it("gives the reason for a wrong try, and the books that share a name, in Urdu too", () => {
+    const wrong = stateOf(submit(asking(animals), "a", "بلی", animals, NOW + 1_000)).entries.a.wrong[0];
+    expect(wrong).toMatchObject({ text: "بلی", nearMiss: true, reasonUr: expect.stringMatching(/قرآن/) });
+    const { whichBook } = stateOf(submit(asking(books), "a", "al-Mabsut", books, NOW + 1_000)).entries.a;
+    expect(whichBook!.booksUr).toHaveLength(whichBook!.books.length);
+    const s = stateOf(submit(asking(animals), "a", "Wxyzzy Qqqq", animals, NOW + 1_000));
+    const no = checked(s, "a", "Wxyzzy Qqqq", { kind: "rejected", reason: "No.", reasonUr: "نہیں۔" }, NOW + 2_000);
+    expect(no.entries.a.wrong).toEqual([{ text: "Wxyzzy Qqqq", reason: "No.", reasonUr: "نہیں۔" }]);
   });
 });

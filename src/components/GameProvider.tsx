@@ -36,6 +36,7 @@ import { creditDive, EMPTY_PROGRESS, type Progress } from "@/lib/progression";
 import { getQuestion, pickGameQuestions, QUESTIONS, type CategoryId, type Question } from "@/lib/questions";
 import { apiHealth, checkAnswerRemotely, fetchPastDive, fetchToday, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
 import { setSoundEnabled, sounds } from "@/lib/sound";
+import { loadUrdu, withUrdu } from "@/lib/urdu";
 import {
   clearHistory,
   DEFAULT_SETTINGS,
@@ -204,6 +205,8 @@ interface GameContextValue {
   shownDive: ShownDive | null;
   /** The site's API, once known (null: none, so answers wait for review on this device). */
   api: Health | null;
+  /** The questions have their Urdu (fetched only when the player has chosen Urdu). */
+  urduReady: boolean;
   startDaily: () => boolean;
   startPractice: (options?: PracticeOptions) => void;
   /** Replays a past daily dive (the archive): asks the server for its questions. False if it can't. */
@@ -275,6 +278,33 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       window.removeEventListener("online", ask);
     };
   }, []);
+
+  // For players who chose Urdu, the questions' Urdu (src/lib/urdu.ts). A dive under way takes it on
+  // when it arrives; until then its questions show in English and Arabic.
+  const urdu = settings.language === "ur";
+  const [urduReady, setUrduReady] = useState(false);
+  useEffect(() => {
+    if (!urdu || urduReady) return;
+    let live = true;
+    let retry: ReturnType<typeof setTimeout> | null = null;
+    const load = () =>
+      void loadUrdu().then((loaded) => {
+        if (!live) return;
+        if (loaded) setUrduReady(true);
+        else retry = setTimeout(load, 15_000);
+      });
+    load();
+    window.addEventListener("online", load);
+    return () => {
+      live = false;
+      if (retry) clearTimeout(retry);
+      window.removeEventListener("online", load);
+    };
+  }, [urdu, urduReady]);
+  const withoutUrdu = urduReady && isDiving(state) && state.questions.some((q) => withUrdu(q) !== q);
+  useEffect(() => {
+    if (withoutUrdu) dispatch({ type: "refresh", questions: state.questions.map(withUrdu) });
+  }, [withoutUrdu, state.questions]);
 
   // Which dive is open today. The website asks its server, so a changed device clock can't
   // open tomorrow's dive; the copy of the game without a server uses the device clock.
@@ -679,6 +709,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       dailyInProgress,
       shownDive,
       api,
+      urduReady,
       startDaily,
       startPractice,
       startReplay,
@@ -701,7 +732,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       forgetHistory,
       reloadSaved,
     }),
-    [state, history, settings, settingsLoaded, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, pauseBreath, resumeBreath, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+    [state, history, settings, settingsLoaded, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, urduReady, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, pauseBreath, resumeBreath, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
   );
   return (
     <GameContext.Provider value={value}>

@@ -8,7 +8,7 @@ import { calculateDepth, QUESTIONS_PER_GAME } from "@/lib/scoring";
 import { STAGE_PEARLS, STAGES } from "@/lib/sea";
 import { dailyStreakInfo, STREAK_SAVER_DIVES } from "@/lib/stats";
 import { dailyDiveId, EASY_ANSWER_SECONDS, EASY_READ_SECONDS } from "@/lib/easy";
-import { pearlText, useT } from "@/i18n";
+import { pearlText, stageText, useT } from "@/i18n";
 import { Logo } from "../brand/Logo";
 import { useSheets } from "../chrome/Sheets";
 import { TopBar } from "../chrome/TopBar";
@@ -190,7 +190,7 @@ function PracticeCard() {
               <option value="">{t.everySubject}</option>
               {CATEGORIES.map((c) => (
                 <option key={c.id} value={c.id}>
-                  {t.lang === "ar" ? `${c.nameAr} · ${c.name}` : `${c.name} · ${c.nameAr}`}
+                  {t.lang === "ur" ? c.nameUr : t.lang === "ar" ? `${c.nameAr} · ${c.name}` : `${c.name} · ${c.nameAr}`}
                 </option>
               ))}
             </select>
@@ -265,7 +265,8 @@ function DiveUnderway() {
         {dailyInProgress ? t.dailyUnderway : t.practiceUnderway}
       </h2>
       <p className="card-text">
-        {t.questionOf(state.round + 1, state.questions.length)}. {timed ? t.breathStillRunning(seconds) : t.breathIsPaused}
+        {t.questionOf(state.round + 1, state.questions.length)}
+        {t.fullStop} {timed ? t.breathStillRunning(seconds) : t.breathIsPaused}
       </p>
       <div className="underway-actions">
         <button type="button" className="px-btn px-btn-wide" onClick={() => go("game")}>
@@ -376,8 +377,8 @@ export function HomeScreen() {
                   <li key={s.id} className="stages-row" data-stage={s.id}>
                     <span className="stages-depth">{t.metres(s.from)}</span>
                     <span className="stages-name">
-                      {t.lang === "ar" ? (
-                        <span lang="ar">{s.nameAr}</span>
+                      {t.lang !== "en" ? (
+                        <span lang={t.lang}>{stageText(t, s)}</span>
                       ) : (
                         <>
                           {s.name}

@@ -296,13 +296,20 @@ function Lobby({ view, onSettings, onStart }: { view: RoomView; onSettings: (s: 
 
 function QuestionText({ id }: { id: string | null }) {
   const { settings } = useGame();
+  const t = useT();
   const question = id ? getQuestion(id) : undefined;
   if (!question) return null;
   return (
     <>
-      <p className="qcard-prompt" dir="auto">
-        {question.prompt}
-      </p>
+      {t.lang === "ur" && question.promptUr ? (
+        <p className="qcard-prompt" lang="ur" dir="rtl">
+          {question.promptUr}
+        </p>
+      ) : (
+        <p className="qcard-prompt" dir="auto">
+          {question.prompt}
+        </p>
+      )}
       {settings.arabic && question.promptAr && (
         <p className="qcard-prompt-ar" lang="ar" dir="rtl">
           {question.promptAr}
@@ -332,7 +339,7 @@ function Asking({ view, now, onType, onAnswer }: { view: RoomView; now: number; 
       <BreathMeter msLeft={msLeft} totalMs={view.settings.seconds * 1000} />
       {mine?.status === "right" && mine.answer ? (
         <p className="answer-notice answer-right" role="status" dir="auto">
-          {t.room.youAnswered(mine.answer.text, t.room.gradePoints(t.titles[mine.answer.grade], mine.answer.points))}
+          {t.room.youAnswered((t.lang === "ur" && mine.answer.textUr) || mine.answer.text, t.room.gradePoints(t.titles[mine.answer.grade], mine.answer.points))}
         </p>
       ) : mine?.status === "out" ? (
         <p className="answer-notice answer-wrong" role="status">
@@ -371,14 +378,14 @@ function Asking({ view, now, onType, onAnswer }: { view: RoomView; now: number; 
       {mine?.checking && <p className="card-note">{t.room.checking}</p>}
       {mine?.status === "thinking" && mine.whichBook ? (
         <div className="answer-notice" role="alert" dir="auto">
-          {t.ambiguousNotice(<bdi>{mine.whichBook.text}</bdi>, mine.whichBook.books.join("; "))}
+          {t.ambiguousNotice(<bdi>{mine.whichBook.text}</bdi>, ((t.lang === "ur" && mine.whichBook.booksUr) || mine.whichBook.books).join(t.lang === "ur" ? "؛ " : "; "))}
         </div>
       ) : (
         mine?.status === "thinking" &&
         lastWrong && (
           <p className={lastWrong.unsure || lastWrong.tooSlow ? "answer-notice" : "answer-notice answer-wrong"} role="alert" dir="auto">
             {lastWrong.tooSlow ? t.room.tooSlow(lastWrong.text) : lastWrong.unsure ? t.room.unsure(lastWrong.text) : t.room.wrongTry(lastWrong.text)}{" "}
-            {lastWrong.nearMiss ? t.nearMissNote(lastWrong.reason) : lastWrong.reason ? t.reason(lastWrong.reason, lastWrong.reasonAr, "rejected") : null} {t.room.triesLeft(ROOM_TRIES - mine.wrong.length)}
+            {lastWrong.nearMiss ? t.nearMissNote(lastWrong.reason, lastWrong.reasonUr) : lastWrong.reason ? t.reason(lastWrong.reason, lastWrong.reasonAr, "rejected", lastWrong.reasonUr) : null} {t.room.triesLeft(ROOM_TRIES - mine.wrong.length)}
           </p>
         )
       )}
@@ -407,7 +414,7 @@ function Reveal({ view, now, onNext }: { view: RoomView; now: number; onNext: ()
               {name(r.playerId)}
             </span>
             <bdi className="room-result-answer" dir="auto">
-              {r.text ?? t.room.noAnswer}
+              {(t.lang === "ur" && r.textUr) || (r.text ?? t.room.noAnswer)}
             </bdi>
             {r.grade && (
               <span className="room-result-points">

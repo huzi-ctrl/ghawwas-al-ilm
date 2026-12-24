@@ -1,6 +1,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any -- the tests read loosely typed JSON replies */
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { getQuestion } from "../src/lib/questions";
+import urdu from "../src/data/questions.ur.json";
+import { getQuestion, type Question } from "../src/lib/questions";
+import { addUrdu, type UrduBank } from "../src/lib/urdu";
 import { archiveKey, cleanInput, handleApi, type Deps, type Env } from "./api";
 import { testDatabase } from "./test/sqlite-d1";
 import { diveNumberAt } from "../src/lib/dailyDeal";
@@ -27,9 +29,11 @@ function verdict(v: Partial<Verdict>): Verdict {
     sameAsListed: null,
     canonical: null,
     canonicalAr: null,
+    canonicalUr: null,
     aliases: [],
     reason: "",
     reasonAr: null,
+    reasonUr: null,
     familiarity: 4,
     confidence: "high",
     sources: [{ title: "A source", url: "https://example.org/book" }],
@@ -287,6 +291,35 @@ describe("checking an answer", () => {
     expect(db.raw.prepare("SELECT reason_ar FROM archive_answers").get()).toEqual({ reason_ar: "فقيه، وليس من القرّاء." });
   });
 
+  it("keeps the checker's reason and the answer's name in Urdu, for later players too", async () => {
+    const v = fakeVerifier(
+      verdict({ verdict: "incorrect", reason: "A jurist, not a reciter.", reasonUr: "وہ فقیہ تھے، قاری نہیں۔", sources: [] }),
+      verdict({ canonical: "Rahmat al-Ummah", canonicalAr: "رحمة الأمة", canonicalUr: "رحمۃ الامۃ", reason: "A Shafi'i book.", reasonUr: "شافعی فقہ کی کتاب۔" })
+    );
+    expect((await check("quran-reciters", "Imam Shafii", { deps: deps(v) })).body).toMatchObject({ status: "rejected", reasonUr: "وہ فقیہ تھے، قاری نہیں۔" });
+    expect((await check("quran-reciters", "imam shafii", { deps: deps(v) })).body).toMatchObject({ cached: true, reasonUr: "وہ فقیہ تھے، قاری نہیں۔" });
+    const inUrdu = { textUr: "رحمۃ الامۃ", reasonUr: "شافعی فقہ کی کتاب۔" };
+    expect((await check("books-fiqh", "Rahmat al-Ummah", { deps: deps(v) })).body.answer).toMatchObject(inUrdu);
+    // Its Urdu name is known from now on, and every player who opens the question gets it.
+    expect((await check("books-fiqh", "رحمۃ الامۃ", { deps: deps(v) })).body).toMatchObject({ status: "accepted", cached: true, answer: inUrdu });
+    expect((await call("GET", "/api/answers?q=books-fiqh")).body.questions["books-fiqh"].answers[0]).toMatchObject(inUrdu);
+    expect(v.calls).toBe(2);
+    // An answer from before the Urdu has none, and says so.
+    db.raw.prepare("UPDATE archive_answers SET canonical_ur = NULL, reason_ur = NULL").run();
+    expect((await call("GET", "/api/answers?q=books-fiqh")).body.questions["books-fiqh"].answers[0]).toMatchObject({ textUr: null, reasonUr: null });
+  });
+
+  it("knows the list's Urdu names, and the notes on wrong answers, without asking the checker", async () => {
+    // The question files the site serves (q/<id>.json) have their Urdu in them.
+    const animals = structuredClone(getQuestion("quran-animals")) as Question;
+    addUrdu([animals], urdu as unknown as UrduBank);
+    const v = fakeVerifier(new Error("the checker should not be asked"));
+    const served: Deps = { ...deps(v), loadQuestion: async () => animals };
+    expect((await check("quran-animals", "شہد کی مکھی", { deps: served })).body).toMatchObject({ status: "listed", answerId: "bee" });
+    expect((await check("quran-animals", "بلی", { deps: served })).body).toMatchObject({ status: "rejected", verdict: "near_miss", reasonUr: expect.stringMatching(/قرآن/) });
+    expect(v.calls).toBe(0);
+  });
+
   it("files another spelling of a listed answer under that answer", async () => {
     const v = fakeVerifier(verdict({ sameAsListed: "Warsh", reason: "Another name for Warsh." }));
     const r = await check("quran-reciters", "Uthman ibn Said al-Misri", { deps: deps(v) });
@@ -382,8 +415,8 @@ describe("reviewing", () => {
     expect(pending.body.answers.map((a: any) => a.input)).toEqual(["Rahmat al-Ummah", "The Big Book of Everything", "Uthman al-Misri"]);
     const [nahr, big, uthman] = pending.body.answers;
 
-    const verified = await call("POST", `/api/admin/answers/${nahr.id}`, { action: "verify", canonical: "Rahmat al-Ummah", canonicalAr: "رحمة الأمة", level: 5, note: "Checked in Kashf al-Zunun" }, { token: ADMIN });
-    expect(verified.body.answer).toMatchObject({ status: "verified", canonical: "Rahmat al-Ummah", level: 5, reviewer_note: "Checked in Kashf al-Zunun" });
+    const verified = await call("POST", `/api/admin/answers/${nahr.id}`, { action: "verify", canonical: "Rahmat al-Ummah", canonicalAr: "رحمة الأمة", canonicalUr: "رحمۃ الامۃ", level: 5, note: "Checked in Kashf al-Zunun" }, { token: ADMIN });
+    expect(verified.body.answer).toMatchObject({ status: "verified", canonical: "Rahmat al-Ummah", canonical_ur: "رحمۃ الامۃ", level: 5, reviewer_note: "Checked in Kashf al-Zunun" });
     await call("POST", `/api/admin/answers/${big.id}`, { action: "reject", reason: "Not a real book." }, { token: ADMIN });
     await call("POST", `/api/admin/answers/${uthman.id}`, { action: "alias", aliasOf: "warsh" }, { token: ADMIN });
     expect((await call("POST", `/api/admin/answers/${uthman.id}`, { action: "alias", aliasOf: "nobody" }, { token: ADMIN })).status).toBe(400);
@@ -396,6 +429,7 @@ describe("reviewing", () => {
 
     const exported = await call("GET", "/api/admin/export", undefined, { token: ADMIN });
     expect(exported.body.questions["books-fiqh"].verified[0]).toMatch(/^Rahmat al-Ummah \| رحمة الأمة \|/);
+    expect(exported.body.questions["books-fiqh"].entries[0]).toMatchObject({ textAr: "رحمة الأمة", textUr: "رحمۃ الامۃ" });
     expect(exported.body.questions["books-fiqh"].rejected).toEqual(["The Big Book of Everything | Not a real book."]);
     const stats = await call("GET", "/api/admin/stats", undefined, { token: ADMIN });
     expect(stats.body.archive).toEqual({ verified: 1, reviewer_rejected: 1, alias: 1 });
@@ -550,7 +584,7 @@ describe("reviewing at scale", () => {
     await call("POST", `/api/admin/answers/${c}`, { action: "verify", canonical: "Eee Fff", level: 6, aliases: ["E. Fff"], reviewer: "Aisha" }, admin);
     const r = await call("GET", "/api/admin/export", undefined, admin);
     expect(r.body.questions["quran-reciters"].entries).toEqual([
-      { archiveId: c, text: "Eee Fff", textAr: null, aliases: ["E. Fff"], level: 6, reason: "Saved for a reviewer to check.", sources: [], reviewedBy: "Aisha" },
+      { archiveId: c, text: "Eee Fff", textAr: null, textUr: null, aliases: ["E. Fff"], level: 6, reason: "Saved for a reviewer to check.", sources: [], reviewedBy: "Aisha" },
     ]);
   });
 });

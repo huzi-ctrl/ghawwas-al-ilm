@@ -1,0 +1,2810 @@
+# The Urdu for the questions in ../prophets.txt. See "Urdu" in ../README.md for the format.
+# answer-id | Urdu shown to players | other Urdu forms that count ; ...
+
+
+=== history-ghazawat
+prompt: نبی ﷺ کی زندگی کی کسی فوجی مہم کا نام بتائیں، چاہے آپ خود لے کر گئے ہوں (غزوہ) یا کسی کو بھیجا ہو (سریہ)
+stopwords: غزوہ, جنگ, سریہ, معرکہ, بنو, بنی, واقعہ
+answers:
+badr | بدر | غزوہ بدر; جنگ بدر
+uhud | احد | کوہِ احد; غزوہ احد; جنگ احد
+al-khandaq | خندق | احزاب; غزوہ احزاب
+khaybar | خیبر
+conquest-of-makkah | فتحِ مکہ | مکہ
+hunayn | حنین
+tabuk | تبوک
+mu-tah | موتہ
+al-hudaybiyyah | صلحِ حدیبیہ | حدیبیہ
+banu-qurayzah | غزوۂ بنی قریظہ | بنو قریظہ; بنی قریظہ; قریظہ
+banu-al-mustaliq | غزوۂ بنی مصطلق | بنو مصطلق; بنی مصطلق; مصطلق
+banu-al-nadir | غزوۂ بنی نضیر | بنو نضیر; بنی نضیر; نضیر
+al-taif | طائف
+banu-qaynuqa | غزوۂ بنی قینقاع | بنو قینقاع; بنی قینقاع; قینقاع
+bi-r-ma-unah | واقعۂ بئر معونہ | بئر معونہ
+usamah-s-expedition | لشکرِ اسامہ | سریۂ اسامہ
+hamra-al-asad | غزوۂ حمراء الاسد | حمراء الاسد
+dhat-al-riqa | غزوۂ ذات الرقاع | ذات الرقاع
+al-raji | واقعۂ رجیع | رجیع
+nakhlah | سریۂ نخلہ | نخلہ
+dhat-al-salasil | ذات السلاسل
+dumat-al-jandal | دومۃ الجندل | دومۃ
+umrat-al-qada | عمرۃ القضاء | عمرۂ قضا
+hamzah-s-expedition-to-the-coast | سریۂ حمزہ
+waddan-al-abwa | غزوۂ ودان | ودان; غزوۂ ابواء
+buwat | غزوۂ بواط | بواط
+al-ushayrah | غزوۂ عشیرہ | عشیرہ
+the-killing-of-ka-b-ibn-al-ashraf | کعب بن اشرف کے قتل کا سریہ | کعب بن اشرف کا قتل; کعب بن اشرف
+first-badr-safawan | غزوۂ بدر اولیٰ | بدر اولیٰ; غزوۂ سفوان; سفوان
+al-khabat | سریۃ الخبط | سیف البحر; الخبط
+banu-sulaym-al-kudr | غزوۂ بنی سلیم | بنو سلیم; بنی سلیم; سلیم
+al-sawiq | ستو
+ubaydah-ibn-al-harith-s-expedition | سریۂ عبیدہ بن حارث | رابغ
+dhu-amarr-ghatafan | غزوۂ ذی امر | ذی امر; غزوۂ غطفان; غطفان
+bahran | غزوۂ بحران | بحران
+badr-al-mawid | بدر الموعد | غزوۂ بدر ثانیہ; بدر صغریٰ
+banu-lihyan | غزوۂ بنی لحیان | بنو لحیان; بنی لحیان; لحیان
+khalid-s-expedition-to-banu-jadhimah | بنی جذیمہ کی طرف سریۂ خالد | سریۂ بنی جذیمہ; بنی جذیمہ; جذیمہ; بنو جذیمہ
+zayd-ibn-harithah-s-raid-at-al-qaradah | سریۂ قردہ | قردہ
+dhu-qarad-al-ghabah | غزوۂ ذی قرد | ذی قرد; غزوۂ غابہ; غابہ
+near:
+Yarmuk | یرموک; جنگِ یرموک | 15 ہجری میں، نبی ﷺ کی وفات کے بعد لڑی گئی۔
+Qadisiyyah | قادسیہ; جنگِ قادسیہ | عمرؓ کے زمانے میں، نبی ﷺ کی وفات کے بعد لڑی گئی۔
+The Ridda wars | جنگِ ارتداد; فتنۂ ارتداد | ابوبکرؓ کے زمانے میں، نبی ﷺ کی وفات کے بعد لڑی گئیں۔
+Yamamah | یمامہ; جنگِ یمامہ | ابوبکرؓ کے زمانے میں (12ھ)، نبی ﷺ کی وفات کے بعد لڑی گئی۔
+
+=== quran-named-people
+prompt: 25 نبیوں کے علاوہ کسی ایسے انسان، فرشتے، جن یا بت کا نام بتائیں جس کا نام قرآن میں آیا ہے
+answers:
+maryam | حضرت مریمؑ | مریم
+firawn-pharaoh | فرعون
+iblis | ابلیس | شیطان
+jibril | جبریل | جبرائیل; روح الامین; جبریل امین; روح القدس
+luqman | حضرت لقمان | لقمان; لقمان حکیم; حکیم لقمان
+qarun | قارون
+haman | ہامان
+dhul-qarnayn | ذوالقرنین
+abu-lahab | ابو لہب
+mikail | میکائیل
+al-lat | لات | اللات
+al-uzza | عزیٰ
+manat | مناۃ
+jalut-goliath | جالوت
+zayd | زید | زید بن حارثہؓ
+azar | آزر
+talut-saul | طالوت
+yajuj-and-majuj | یاجوج ماجوج
+at-taghut | طاغوت
+imran | عمران
+harut-and-marut | ہاروت اور ماروت | ہاروت; ماروت
+malik | مالک
+as-samiri | سامری
+uzayr | عزیر
+ba-l | بعل
+al-jibt | جبت
+al-zabaniyah | زبانیہ | دوزخ کے پیادے
+wadd | ود
+suwa | سواع
+yaghuth | یغوث
+ya-uq | یعوق
+nasr | نسر
+tubba | تبع
+near:
+Adam | آدم | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Idris | ادریس | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Nuh | نوح | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Hud | ہود | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Salih | صالح | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Ibrahim | ابراہیم | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Lut | لوط | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Isma'il | اسماعیل | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Ishaq | اسحاق | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Ya'qub | یعقوب | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Yusuf | یوسف | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Ayyub | ایوب | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Shu'ayb | شعیب | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Musa | موسیٰ | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Harun | ہارون | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Dhul-Kifl | ذو الکفل | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Dawud | داؤد | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Sulayman | سلیمان | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Ilyas | الیاس | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Al-Yasa' | الیسع | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Yunus | یونس; ذو النون | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Zakariyya | زکریا | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Yahya | یحییٰ | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+'Isa | عیسیٰ; مسیح | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Muhammad | محمد ﷺ; محمد; احمد | 25 نبیوں میں سے ہیں؛ یہاں ان کے علاوہ کسی کا نام پوچھا گیا ہے۔
+Khadijah | خدیجہ | قرآن میں اس کا نام نہیں آیا۔
+'A'ishah | عائشہ | قرآن میں اس کا نام نہیں آیا۔
+Abu Bakr | ابوبکر; ابوبکر صدیق | آیت 9:40 میں "دو میں سے دوسرے" کہہ کر ذکر ہے، نام نہیں۔
+Hawwa' | حوا | حضرت آدمؑ کی بیوی کا نام قرآن میں نہیں آیا۔
+Asiyah | آسیہ | فرعون کی بیوی کی 66:11 میں تعریف ہے مگر نام نہیں۔
+Bilqis | بلقیس; ملکۂ سبا | ملکۂ سبا کا نام قرآن میں نہیں آیا۔
+Khidr | خضر | قرآن میں نام نہیں آیا؛ ان کی پہچان حدیث سے ہے۔
+Hajar | ہاجرہ | قرآن میں اس کا نام نہیں آیا۔
+Sarah | سارہ | قرآن میں اس کا نام نہیں آیا۔
+
+=== history-sirah-events
+prompt: نبی ﷺ کی زندگی کا کوئی واقعہ بتائیں
+stopwords: واقعہ, غزوہ, جنگ
+answers:
+his-birth-the-year-of-the-elephant | ولادتِ نبوی | نبی ﷺ کی ولادت; نبی ﷺ کی پیدائش; عام الفیل
+the-hijrah-to-madinah | ہجرتِ مدینہ | ہجرت
+isra-and-miraj | اسراء و معراج | معراج; اسراء
+the-first-revelation-in-the-cave-of-hira | پہلی وحی | غارِ حرا میں پہلی وحی; غار حرا
+the-conquest-of-makkah | فتحِ مکہ
+the-battle-of-badr | غزوۂ بدر | جنگِ بدر; بدر
+the-treaty-of-hudaybiyyah | صلحِ حدیبیہ | حدیبیہ
+the-farewell-pilgrimage | حجۃ الوداع
+the-battle-of-uhud | غزوۂ احد | جنگِ احد; احد
+the-migration-to-abyssinia | ہجرتِ حبشہ | حبشہ
+the-farewell-sermon | خطبۂ حجۃ الوداع | آخری خطبہ
+the-year-of-sorrow | عام الحزن | غم کا سال
+the-journey-to-taif | سفرِ طائف | طائف
+the-pledges-of-aqabah | بیعتِ عقبہ | عقبہ
+the-boycott-in-shib-abi-talib | شعبِ ابی طالب کا محاصرہ | شعبِ ابی طالب; بائیکاٹ
+marriage-to-khadijah | خدیجہ سے نکاح
+the-battle-of-the-trench | غزوۂ خندق | جنگِ خندق; غزوۂ احزاب; خندق; احزاب
+the-death-of-the-prophet | وفاتِ نبوی | نبی ﷺ کی وفات; نبی ﷺ کا وصال
+the-splitting-of-the-moon | چاند کے دو ٹکڑے ہونا | شق القمر; شق قمر
+the-brotherhood-of-the-muhajirun-and-ansar | مواخات | مواخاتِ مدینہ; انصار اور مہاجرین کا بھائی چارہ; بھائی چارہ
+the-incident-of-the-slander-al-ifk | واقعۂ افک | افک
+the-expedition-of-tabuk | غزوۂ تبوک | تبوک
+the-battle-of-hunayn | غزوۂ حنین | حنین
+the-opening-of-his-chest | شقِ صدر | سینہ چاک کیا جانا
+placing-the-black-stone-at-the-rebuilding-of-the-kabah | حجرِ اسود رکھنا | حجرِ اسود کی تنصیب; کعبے کی تعمیر; حجر اسود
+hilf-al-fudul | حلف الفضول
+meeting-the-monk-bahira | بحیرا راہب سے ملاقات | بحیرا; بحیرا راہب
+the-first-public-call-from-mount-safa | کوہِ صفا پر پہلی دعوت | کوہِ صفا کی دعوت
+the-change-of-the-qiblah | تحویلِ قبلہ
+building-masjid-quba-and-the-prophets-mosque | مسجدِ قبا اور مسجدِ نبوی کی تعمیر | مسجدِ قبا
+the-year-of-delegations | عام الوفود | وفود کا سال
+the-constitution-of-madinah | میثاقِ مدینہ
+letters-to-the-kings | بادشاہوں کو خطوط
+the-pledge-of-ridwan | بیعتِ رضوان
+ghadir-khumm | غدیرِ خم
+the-mubahalah-with-the-christians-of-najran | نجران کے عیسائیوں سے مباہلہ | مباہلہ; نجران
+
+=== prophets-family
+prompt: نبی ﷺ کے گھرانے کے کسی فرد کا نام بتائیں (بیوی، اولاد، نسل، والدین، دادا، نانا، چچا، پھوپھی، کزن یا داماد) یا آپ کو دودھ پلانے والی کسی خاتون کا
+answers:
+khadijah | خدیجہؓ | خدیجۃ الکبریٰ; خدیجہ بنت خویلد
+fatimah | فاطمہؓ | فاطمۃ الزہرا; فاطمہ زہرا; سیدہ فاطمہ; فاطمہ بنت محمد
+a-ishah | عائشہؓ | عائشہ صدیقہ; عائشہ بنت ابی بکر; اماں عائشہ
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+al-hasan-ibn-ali | حسن بن علیؓ | حسن; امام حسن
+al-husayn-ibn-ali | حسین بن علیؓ | حسین; امام حسین
+aminah-bint-wahb | آمنہ بنت وہب | آمنہ; بی بی آمنہ
+abdullah-ibn-abd-al-muttalib | عبداللہ بن عبدالمطلب | عبداللہ
+abd-al-muttalib | عبدالمطلب | شیبہ
+abu-talib | ابو طالب | ابوطالب
+hamzah | حمزہ بن عبدالمطلبؓ | حمزہ; امیر حمزہ; سید الشہداء حمزہ
+al-abbas | عباس بن عبدالمطلبؓ | عباس
+abu-lahab | ابو لہب | ابولہب
+zaynab | زینب بنت محمدؓ | زینب
+ruqayyah | رقیہؓ
+umm-kulthum | ام کلثومؓ
+al-qasim | قاسمؓ
+ibrahim | ابراہیم بن محمدؓ | ابراہیم
+abdullah-ibn-muhammad | عبداللہ بن محمدؓ | طیب; طاہر
+hafsah | حفصہؓ | حفصہ بنت عمر
+umm-salamah | ام سلمہؓ
+sawdah | سودہؓ | سودہ بنت زمعہ
+zaynab-bint-jahsh | زینب بنت جحشؓ
+safiyyah-bint-huyayy | صفیہ بنت حییؓ | صفیہ
+maymunah | میمونہؓ
+juwayriyah | جویریہؓ
+umm-habibah | ام حبیبہؓ | رملہ بنت ابی سفیان
+zaynab-bint-khuzaymah | زینب بنت خزیمہؓ | ام المساکین
+ja-far-al-sadiq | جعفر صادقؒ | امام جعفر صادق; امام جعفر
+muhammad-al-baqir | محمد باقرؒ | امام باقر; امام محمد باقر; باقر
+halimah-al-sa-diyyah | حلیمہ سعدیہؓ | حلیمہ; دائی حلیمہ
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
+ja-far-ibn-abi-talib | جعفر بن ابی طالبؓ | جعفر طیار
+abdullah-ibn-abbas | عبداللہ بن عباسؓ | ابن عباس
+al-zubayr-ibn-al-awwam | زبیر بن عوامؓ | زبیر
+zayn-al-abidin | زین العابدینؒ | امام زین العابدین; علی بن حسین
+zaynab-bint-ali | زینب بنت علیؓ | بی بی زینب
+mariyah-al-qibtiyyah | ماریہ قبطیہؓ | ماریہ
+umm-ayman | ام ایمنؓ
+safiyyah-bint-abd-al-muttalib | صفیہ بنت عبدالمطلبؓ
+umm-kulthum-bint-ali | ام کلثوم بنت علیؓ
+umamah-bint-abi-al-as | امامہ بنت ابی العاصؓ | امامہ
+musa-al-kazim | موسیٰ کاظمؒ | امام موسیٰ کاظم; کاظم
+aqil-ibn-abi-talib | عقیل بن ابی طالبؓ | عقیل
+umm-hani | ام ہانیؓ
+ali-al-rida | علی رضاؒ | امام علی رضا; امام رضا
+thuwaybah | ثویبہ
+abu-al-as-ibn-al-rabi | ابوالعاص بن ربیعؓ | ابوالعاص; ابن ربیع
+al-harith-ibn-abd-al-muttalib | حارث بن عبدالمطلب | حارث
+atikah-bint-abd-al-muttalib | عاتکہ بنت عبدالمطلب | عاتکہ
+al-fadl-ibn-al-abbas | فضل بن عباسؓ
+zayd-ibn-ali | زید بن علیؒ | امام زید
+nafisah-bint-al-hasan | نفیسہ بنت حسنؒ | سیدہ نفیسہ; نفیسہ
+sukaynah-bint-al-husayn | سکینہ بنت حسینؒ | سکینہ
+abu-sufyan-ibn-al-harith | ابوسفیان بن حارثؓ
+abdullah-ibn-jahsh | عبداللہ بن جحشؓ
+muhammad-al-nafs-al-zakiyyah | محمد نفس زکیہؒ | نفس زکیہ
+al-zubayr-ibn-abd-al-muttalib | زبیر بن عبدالمطلب
+arwa-bint-abd-al-muttalib | اروی بنت عبدالمطلب | ارویٰ
+umaymah-bint-abd-al-muttalib | امیمہ بنت عبدالمطلب | امیمہ
+umm-hakim-al-bayda | ام حکیم بیضاء | ام حکیم; بیضاء
+al-muqawwim | مقوم بن عبدالمطلب | مقوم
+hajl | حجل بن عبدالمطلب | حجل; غیداق
+dirar-ibn-abd-al-muttalib | ضرار بن عبدالمطلب | ضرار
+fatimah-bint-amr | فاطمہ بنت عمرو
+wahb-ibn-abd-manaf | وہب بن عبدمناف | وہب
+al-hasan-ibn-al-hasan | حسن بن حسنؒ | حسن مثنیٰ
+ali-al-akbar | علی اکبرؒ | علی اکبر بن حسین
+fatimah-bint-al-husayn | فاطمہ بنت حسینؒ
+hamnah-bint-jahsh | حمنہ بنت جحشؓ | حمنہ
+talib-ibn-abi-talib | طالب بن ابی طالب | طالب
+nawfal-ibn-al-harith | نوفل بن حارثؓ | نوفل
+ubaydullah-ibn-al-abbas | عبیداللہ بن عباسؓ
+utbah-ibn-abi-lahab | عتبہ بن ابی لہبؓ
+duba-ah-bint-al-zubayr | ضباعہ بنت زبیرؓ | ضباعہ
+durrah-bint-abi-lahab | درہ بنت ابی لہبؓ | درہ
+muhsin-ibn-ali | محسن بن علیؓ | محسن
+ali-ibn-abi-al-as | علی بن ابی العاصؓ
+abdullah-ibn-uthman | عبداللہ بن عثمانؓ
+qutham-ibn-abd-al-muttalib | قثم بن عبدالمطلب | قثم
+abd-al-ka-bah | عبدالکعبہ بن عبدالمطلب | عبدالکعبہ
+barrah-bint-abd-al-muttalib | برہ بنت عبدالمطلب | برہ
+qutham-ibn-al-abbas | قثم بن عباسؓ
+jumanah-bint-abi-talib | جمانہ بنت ابی طالبؓ | جمانہ
+umamah-bint-hamzah | امامہ بنت حمزہؓ
+zayd-ibn-al-hasan | زید بن حسنؒ
+barrah-bint-abd-al-uzza | برہ بنت عبدالعزیٰ
+near:
+Abu Jahl | ابو جہل; عمرو بن ہشام | آپ کا چچا نہیں تھا: ابو جہل بنو مخزوم سے تھا، بنو ہاشم سے نہیں۔ مخالفت کرنے والا چچا ابو لہب تھا۔
+Hajar | ہاجرہ | حضرت اسماعیلؑ کی والدہ، جو کئی پشت پہلے نبی ﷺ کے جد ہیں۔
+
+=== prophets-names-and-titles
+prompt: نبی محمد ﷺ کا کوئی نام یا لقب بتائیں
+answers:
+muhammad | محمد
+ahmad | احمد
+rasul-allah | رسول اللہ | اللہ کے رسول
+al-amin | امین | امانت دار
+al-mustafa | مصطفیٰ | چنے ہوئے; چنا ہوا
+khatam-al-nabiyyin | خاتم النبیین | آخری نبی
+abu-al-qasim | ابوالقاسم
+al-nabi | نبی | نبی کریم; نبی اکرم; نبی پاک
+al-rasul | رسول | پیغمبر
+rahmatan-lil-alamin | رحمۃ للعالمین | تمام جہانوں کے لیے رحمت; جہانوں کے لیے رحمت
+al-nabi-al-ummi | نبی امی
+al-habib | حبیب | حبیب اللہ
+al-mahi | ماحی | کفر مٹانے والے
+al-hashir | حاشر
+al-aqib | عاقب | سب کے بعد آنے والے
+al-bashir | بشیر | خوش خبری دینے والے
+al-nadhir | نذیر | ڈرانے والے; ڈرانے والا
+al-siraj-al-munir | سراج منیر | روشن چراغ
+al-shahid | شاہد | گواہ
+al-mubashshir | مبشر | بشارت دینے والے
+taha | طٰہٰ | طہ
+yasin | یٰسین | یس
+al-da-i-ila-allah | داعی الی اللہ | اللہ کی طرف بلانے والے
+al-muzzammil | مزمل | کپڑے میں لپٹنے والے
+al-muddaththir | مدثر | چادر اوڑھنے والے
+abd-allah | عبداللہ | اللہ کے بندے; اللہ کا بندہ
+sayyid-walad-adam | اولاد آدم کے سردار | سید ولد آدم
+al-sadiq-al-masduq | صادق و مصدوق | صادق
+nabi-al-rahmah | نبی رحمت
+sahib-al-maqam-al-mahmud | صاحب مقام محمود | مقام محمود والے; مقام محمود
+al-shafi | شفیع | شفاعت کرنے والے
+al-mujtaba | مجتبیٰ | برگزیدہ
+nabi-al-tawbah | نبی توبہ
+al-muqaffi | مقفی | سب سے آخر میں آنے والے
+nabi-al-malhamah | نبی ملحمہ
+al-ra-uf-al-rahim | رؤف و رحیم | شفیق اور مہربان
+al-mukhtar | مختار
+near:
+Isa | عیسیٰ | حضرت عیسیٰؑ دوسرے نبی ہیں، جنہوں نے "احمد" کی بشارت دی۔
+
+=== prophets-miracles
+prompt: قرآن یا سنت میں کسی نبی کو دیا گیا کوئی معجزہ بتائیں
+stopwords: معجزہ
+answers:
+the-qur-an | قرآن | قرآن مجید; قرآن پاک; قرآن شریف; قرآن کریم
+the-splitting-of-the-moon | چاند کے دو ٹکڑے ہونا | شق القمر; شق قمر
+the-night-journey-and-ascension | معراج | اسراء و معراج; شب معراج; اسراء
+musa-s-staff-turning-into-a-snake | حضرت موسیٰؑ کی لاٹھی کا سانپ بننا | عصائے موسیٰ; موسیٰ کی لاٹھی کا سانپ بننا; حضرت موسیٰؑ کا عصا
+the-parting-of-the-sea | سمندر کا پھٹنا | دریا کا پھٹنا; سمندر میں راستہ بننا
+ibrahim-saved-from-the-fire | حضرت ابراہیمؑ کا آگ سے بچنا | آگ کا ٹھنڈا ہو جانا; ابراہیم کا آگ سے بچنا; ٹھنڈی ہو جانے والی آگ; ابراہیم آگ میں; ابراہیم کو آگ کا نہ جلانا
+isa-speaking-in-the-cradle | حضرت عیسیٰؑ کا گہوارے میں بولنا | عیسیٰ کا گود میں کلام کرنا; عیسیٰ کا گہوارے میں بولنا
+the-virgin-birth-of-isa | حضرت عیسیٰؑ کی بغیر باپ کے پیدائش | عیسیٰ کی بغیر باپ کے پیدائش
+raising-the-dead | مردوں کو زندہ کرنا
+healing-the-blind-and-the-leper | اندھے اور کوڑھی کو شفا دینا | مادر زاد اندھے کو ٹھیک کرنا; اندھے کو ٹھیک کرنا
+yunus-kept-alive-in-the-whale | حضرت یونسؑ کا مچھلی کے پیٹ میں زندہ رہنا | یونس کا مچھلی کے پیٹ میں زندہ رہنا; مچھلی کا پیٹ
+the-she-camel-of-salih | حضرت صالحؑ کی اونٹنی | ناقہ صالح; صالح کی اونٹنی; اونٹنی
+water-flowing-from-his-fingers | انگلیوں سے پانی جاری ہونا | انگلیوں سے پانی کے چشمے; انگلیوں سے پانی نکلنا; انگلیوں سے پانی
+the-weeping-palm-trunk | کھجور کے تنے کا رونا | استوانہ حنانہ
+the-shining-white-hand | چمکتا ہوا سفید ہاتھ | ید بیضا; سفید ہاتھ
+twelve-springs-from-the-rock | پتھر سے بارہ چشمے پھوٹنا | بارہ چشمے
+sulayman-understanding-birds-and-ants | حضرت سلیمانؑ کا پرندوں اور چیونٹیوں کی بولی سمجھنا | پرندوں کی بولی; سلیمان کا پرندوں اور چیونٹیوں کی بولی سمجھنا
+sulayman-s-command-of-the-wind | حضرت سلیمانؑ کے لیے ہوا کا تابع ہونا | ہوا پر حکومت; سلیمان کے لیے ہوا کا تابع ہونا; ہوا
+the-ark-of-nuh | حضرت نوحؑ کی کشتی | کشتی نوح; نوح کی کشتی; بھری ہوئی کشتی
+birds-made-from-clay | مٹی کے پرندے میں جان پڑنا | مٹی کے پرندے
+the-jinn-working-for-sulayman | جنات کا حضرت سلیمانؑ کے لیے کام کرنا | جنوں کا تابع ہونا; جنات کا سلیمان کے لیے کام کرنا
+the-splitting-of-his-chest | سینہ مبارک کا چاک ہونا | شق صدر
+isa-raised-up-to-heaven | حضرت عیسیٰؑ کا آسمان پر اٹھایا جانا | رفع عیسیٰ; عیسیٰ کا آسمان پر اٹھایا جانا
+manna-and-quails | من و سلویٰ | من
+the-table-spread-from-heaven | آسمان سے دسترخوان اترنا | مائدہ; آسمانی خوان
+yusuf-s-shirt-restoring-ya-qub-s-sight | حضرت یوسفؑ کی قمیص سے حضرت یعقوبؑ کی بینائی لوٹنا | قمیص یوسف; یوسف کی قمیص سے یعقوب کی بینائی لوٹنا; کرتا
+food-multiplying | کھانے میں برکت | تھوڑا کھانا بہت سے لوگوں کو کافی ہونا
+iron-made-soft-for-dawud | حضرت داؤدؑ کے لیے لوہے کا نرم ہونا | داؤد کے لیے لوہے کا نرم ہونا
+mountains-and-birds-glorifying-with-dawud | پہاڑوں اور پرندوں کا حضرت داؤدؑ کے ساتھ تسبیح کرنا | پہاڑوں اور پرندوں کا داؤد کے ساتھ تسبیح کرنا
+the-throne-of-bilqis-brought-in-an-instant | بلقیس کا تخت پلک جھپکتے میں لایا جانا | تخت بلقیس
+the-plagues-sent-on-pharaoh-s-people | فرعون کی قوم پر عذاب | طوفان اور ٹڈیاں اور جوئیں اور مینڈک اور خون; نو نشانیاں
+the-healing-spring-of-ayyub | حضرت ایوبؑ کا شفا بخش چشمہ | ایوب کا چشمہ; ایوب کا شفا بخش چشمہ
+interpreting-dreams | خوابوں کی تعبیر
+rain-at-his-supplication | آپ کی دعا سے بارش ہونا | دعا سے بارش; استسقاء
+angels-fighting-at-badr | بدر میں فرشتوں کی مدد | فرشتوں کا بدر میں لڑنا
+the-slain-man-struck-with-part-of-the-cow | گائے کا ٹکڑا مارنے سے مقتول کا زندہ ہونا | بنی اسرائیل کی گائے
+telling-people-what-they-ate-and-stored | لوگوں کو بتانا کہ وہ کیا کھاتے اور کیا جمع کرتے ہیں
+suraqah-s-horse-sinking | سراقہؓ کے گھوڑے کا زمین میں دھنسنا
+the-handful-of-dust-thrown-at-the-enemy | دشمنوں کی طرف مٹی پھینکنا | مٹھی بھر خاک
+the-ram-that-ransomed-isma-il | حضرت اسماعیلؑ کے بدلے مینڈھا | اسماعیل کا فدیہ; اسماعیل کے بدلے مینڈھا; مینڈھا
+four-birds-brought-back-to-life | چار پرندوں کا زندہ ہونا | چار پرندے
+a-son-in-old-age | بڑھاپے میں بیٹا عطا ہونا | بڑھاپے میں اولاد
+the-mountain-raised-over-bani-isra-il | بنی اسرائیل پر پہاڑ کا اٹھایا جانا | کوہ طور کا اٹھایا جانا
+the-cloud-shading-bani-isra-il | بنی اسرائیل پر بادل کا سایہ
+zakariyya-unable-to-speak-for-three-days | حضرت زکریاؑ کا تین دن بات نہ کر سکنا | زکریا کا تین دن بات نہ کر سکنا
+a-spring-of-molten-copper | پگھلے ہوئے تانبے کا چشمہ | تانبے کا چشمہ; پگھلا ہوا پیتل
+the-stone-that-greeted-him | پتھر کا آپ کو سلام کرنا
+abu-hurayrah-s-memory | ابوہریرہ کا حافظہ
+the-romans-victory-foretold | رومیوں کی فتح کی پیش گوئی | روم کے غلبے کی خبر
+trees-moving-at-his-command | درختوں کا آپ کا حکم ماننا | درختوں کا چل کر آنا
+ali-s-eye-healed-at-khaybar | خیبر میں علی کی آنکھ کا ٹھیک ہونا
+seeing-behind-his-back | پیٹھ پیچھے دیکھنا | پیچھے سے دیکھ لینا
+mount-uhud-trembling | احد پہاڑ کا ہلنا
+the-well-of-al-hudaybiyyah-filling | حدیبیہ کے کنویں کا پانی سے بھر جانا
+
+=== prophets-sirah-places
+prompt: نبی ﷺ کی زندگی سے تعلق رکھنے والی کسی جگہ کا نام بتائیں
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+madinah | مدینہ | مدینہ منورہ; یثرب; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+cave-of-hira | غار حرا | حرا; جبل نور
+the-ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+cave-of-thawr | غار ثور | ثور; جبل ثور
+ta-if | طائف
+badr | بدر | غزوہ بدر; جنگ بدر
+uhud | احد | کوہِ احد; جبل احد; غزوہ احد; جنگ احد
+quba | قبا | مسجد قبا
+jerusalem | بیت المقدس | یروشلم; مسجدِ اقصیٰ; القدس
+khaybar | خیبر
+tabuk | تبوک
+the-prophet-s-mosque | مسجد نبوی | مسجد النبی; مسجد نبوی شریف
+hunayn | حنین
+al-hudaybiyyah | حدیبیہ
+shi-b-abi-talib | شعب ابی طالب
+dar-al-arqam | دار ارقم
+al-aqabah | عقبہ
+mount-safa | صفا | کوہِ صفا
+arafah | عرفات | عرفہ
+al-khandaq | خندق | احزاب; غزوہ احزاب
+busra | بصریٰ
+mina | منیٰ
+muzdalifah | مزدلفہ
+al-baqi | بقیع | جنت البقیع
+al-abwa | ابواء
+the-lands-of-banu-sa-d | بنی سعد کا علاقہ | بادیۂ بنی سعد; بنی سعد
+al-ji-ranah | جعرانہ
+ghadir-khumm | غدیرِ خم
+masjid-al-qiblatayn | مسجد قبلتین
+dhu-al-hulayfah | ذوالحلیفہ | ابیار علی
+thaniyyat-al-wada | ثنیۃ الوداع
+ukaz | عکاظ
+dhu-al-majaz | ذو المجاز
+mount-sal | جبلِ سلع | کوہِ سلع; سلع
+wadi-al-qura | وادی القریٰ
+fadak | فدک
+dumat-al-jandal | دومۃ الجندل
+al-ma-la | معلاۃ | جنت المعلیٰ; حجون
+near:
+Karbala | کربلا | جہاں حسینؓ 61 ہجری میں شہید ہوئے، نبی ﷺ کے بہت بعد۔
+
+=== prophets-opponents
+prompt: کسی ایسے شخص کا نام بتائیں جس نے نبی ﷺ کی زندگی میں آپ کی مخالفت کی (کچھ بعد میں مسلمان ہوئے)
+answers:
+abu-jahl | ابو جہل
+abu-lahab | ابو لہب
+abu-sufyan | ابو سفیانؓ
+umayyah-ibn-khalaf | امیہ بن خلف | امیہ
+hind-bint-utbah | ہند بنت عتبہؓ | ہند
+abdullah-ibn-ubayy | عبد اللہ بن ابی | عبد اللہ بن ابی ابن سلول; ابو ابن سلول
+musaylimah | مسیلمہ کذاب | مسیلمہ
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ خالد بن ولید
+utbah-ibn-rabi-ah | عتبہ بن ربیعہ | عتبہ
+al-walid-ibn-al-mughirah | ولید بن مغیرہ
+uqbah-ibn-abi-mu-ayt | عقبہ بن ابی معیط | عقبہ
+ikrimah-ibn-abi-jahl | عکرمہ بن ابی جہلؓ | عکرمہ
+amr-ibn-al-as | عمرو بن عاصؓ | عمرو
+wahshi | وحشی بن حربؓ | وحشی
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+ka-b-ibn-al-ashraf | کعب بن اشرف | کعب
+huyayy-ibn-akhtab | حیی بن اخطب
+shaybah-ibn-rabi-ah | شیبہ بن ربیعہ | شیبہ
+al-nadr-ibn-al-harith | نضر بن حارث | نضر
+ubayy-ibn-khalaf | ابی بن خلف
+al-as-ibn-wa-il | عاص بن وائل | ابن وائل
+umm-jamil | ام جمیل
+abu-sufyan-ibn-al-harith | ابو سفیان بن حارثؓ
+ka-b-ibn-zuhayr | کعب بن زہیرؓ
+labid-ibn-al-a-sam | لبید بن اعصم
+abdullah-ibn-sa-d-ibn-abi-sarh | عبد اللہ بن سعد بن ابی السرح | ابن ابی السرح
+utbah-ibn-abi-waqqas | عتبہ بن ابی وقاص
+zaynab-bint-al-harith | زینب بنت حارث
+ka-b-ibn-asad | کعب بن اسد
+safwan-ibn-umayyah | صفوان بن امیہؓ | صفوان
+suhayl-ibn-amr | سہیل بن عمروؓ | سہیل
+al-aswad-al-ansi | اسود عنسی | اسود
+tulayhah-al-asadi | طلیحہ اسدیؓ | طلیحہ
+abu-amir-al-rahib | ابو عامر راہب
+abu-rafi-sallam-ibn-abi-al-huqayq | ابو رافع سلام بن ابی الحقیق | ابو رافع; ابن ابی الحقیق
+amr-ibn-abd-wudd | عمرو بن عبد ود
+marhab | مرحب
+abdullah-ibn-khatal | عبد اللہ بن خطل | ابن خطل
+miqyas-ibn-subabah | مقیس بن صبابہ | مقیس
+ibn-qami-ah | ابن قمئہ
+al-aswad-ibn-al-muttalib | اسود بن مطلب
+al-aswad-ibn-abd-yaghuth | اسود بن عبد یغوث
+amir-ibn-al-tufayl | عامر بن طفیل
+malik-ibn-awf | مالک بن عوف نصریؓ | مالک بن عوف
+durayd-ibn-al-simmah | درید بن صمہ | درید
+khusraw-parviz | خسرو پرویز | کسریٰ پرویز; خسرو
+al-akhnas-ibn-shariq | اخنس بن شریق | اخنس
+arbad-ibn-qays | اربد بن قیس | اربد
+al-harith-ibn-al-tulatilah | حارث بن طلاطلہ
+abdullah-ibn-shihab-al-zuhri | عبد اللہ بن شہاب زہری | عبد اللہ بن شہاب
+near:
+Abu Talib | ابو طالب | انہوں نے ساری عمر نبی ﷺ کی حفاظت کی، اگرچہ اسلام قبول نہیں کیا۔
+Sajah | سجاح | اس نے نبی ﷺ کی وفات کے بعد نبوت کا دعویٰ کیا۔
+
+=== prophets-quran-stories
+prompt: قرآن میں بیان کیا گیا کوئی قصہ بتائیں
+stopwords: قصہ, اور
+answers:
+yusuf-and-his-brothers | حضرت یوسفؑ اور ان کے بھائی | قصہ یوسف; یوسف اور ان کے بھائی; کنواں
+musa-and-pharaoh | حضرت موسیٰؑ اور فرعون | موسیٰ اور فرعون
+nuh-and-the-flood | حضرت نوحؑ اور طوفان | طوفان نوح; نوح اور طوفان; طوفان
+the-people-of-the-cave | غار والے | اصحاب کہف
+adam-and-iblis | حضرت آدمؑ اور ابلیس | آدم اور شیطان; آدم اور ابلیس
+ibrahim-breaking-the-idols | حضرت ابراہیمؑ کا بت توڑنا | ابراہیم اور بت; ابراہیم کا بت توڑنا
+maryam-and-the-birth-of-isa | حضرت مریمؑ اور حضرت عیسیٰؑ کی پیدائش | مریم اور عیسیٰ کی پیدائش
+yunus-and-the-whale | حضرت یونسؑ اور مچھلی | یونس اور مچھلی
+musa-and-al-khidr | حضرت موسیٰؑ اور حضرت خضرؑ | موسیٰ اور خضر; خضر
+habil-and-qabil | ہابیل اور قابیل | آدم کے دو بیٹے; حضرت آدمؑ کے دو بیٹے
+the-people-of-the-elephant | ہاتھی والے | اصحاب فیل
+the-sacrifice-of-ibrahim-s-son | حضرت ابراہیمؑ کے بیٹے کی قربانی | اسماعیل کی قربانی; ابراہیم کے بیٹے کی قربانی
+musa-and-pharaoh-s-magicians | حضرت موسیٰؑ اور جادوگر | موسیٰ اور جادوگر; جادوگر
+sulayman-and-the-queen-of-sheba | حضرت سلیمانؑ اور ملکہ سبا | سلیمان اور بلقیس; سلیمان اور ملکہ سبا; بلقیس; ہدہد
+salih-and-the-she-camel | حضرت صالحؑ اور اونٹنی | صالح اور اونٹنی
+lut-and-his-people | حضرت لوطؑ اور ان کی قوم | قوم لوط; لوط اور ان کی قوم; لوط; سدوم
+the-golden-calf | سونے کا بچھڑا | بچھڑے کی پوجا
+the-cow-of-the-children-of-israel | بنی اسرائیل کی گائے
+dhul-qarnayn | ذوالقرنین
+qarun | قارون
+talut-and-jalut | طالوت اور جالوت
+sulayman-and-the-ant | حضرت سلیمانؑ اور چیونٹی | سلیمان اور چیونٹی; چیونٹی
+hud-and-ad | حضرت ہودؑ اور قوم عاد | قوم عاد; ہود اور قوم عاد
+shu-ayb-and-madyan | حضرت شعیبؑ اور مدین | شعیب اور اہل مدین; شعیب اور مدین; ناپ تول میں کمی
+ayyub-s-patience | حضرت ایوبؑ کا صبر | صبر ایوب; ایوب کا صبر
+zakariyya-and-the-birth-of-yahya | حضرت زکریاؑ اور حضرت یحییٰؑ کی پیدائش | زکریا اور یحییٰ کی پیدائش
+luqman-s-advice-to-his-son | لقمان کی اپنے بیٹے کو نصیحت | لقمان کی نصیحتیں; لقمان
+the-owner-of-the-two-gardens | دو باغوں والا | دو باغ
+the-people-of-the-ditch | خندق والے | اصحاب اخدود; خندق
+the-sabbath-breakers | ہفتے کے دن کی حرمت توڑنے والے | اصحاب سبت
+ibrahim-s-guests | حضرت ابراہیمؑ کے مہمان | ابراہیم کے مہمان
+the-town-in-ya-sin | سورۂ یس کی بستی والے | اصحاب قریہ; شہر کی پرلی طرف سے آنے والا آدمی
+the-man-raised-after-a-hundred-years | سو سال بعد زندہ ہونے والا شخص | عزیر
+ibrahim-and-the-four-birds | حضرت ابراہیمؑ اور چار پرندے | ابراہیم اور چار پرندے; چار پرندے
+harut-and-marut | ہاروت اور ماروت
+dawud-and-the-two-litigants | حضرت داؤدؑ اور دو جھگڑنے والے | داؤد اور دو جھگڑنے والے
+the-table-spread-from-heaven | آسمان سے اترا دسترخوان | مائدہ
+the-owners-of-the-orchard | باغ والے | اصحاب جنت
+saba-and-the-burst-dam | سبا اور بند کا سیلاب | قوم سبا; سیل عرم
+the-believer-of-pharaoh-s-family | آل فرعون کا مومن | مومن آل فرعون
+
+=== prophets-possessions
+prompt: نبی ﷺ کی کسی چیز کا اپنا نام بتائیں (تلوار، سواری، کمان، زرہ، جھنڈا…)
+stopwords: تلوار, گھوڑا, اونٹنی, خچر, گدھا, کمان, نیزہ, ڈھال, زرہ, جھنڈا
+answers:
+dhu-al-fiqar | ذو الفقار
+al-qaswa | قصواء
+duldul | دلدل
+ufayr | عفیر (یعفور) | یعفور
+al-adba | عضباء
+al-sakb | سکب
+al-murtajiz | مرتجز
+al-uqab | العقاب (جھنڈا) | عقاب
+al-anazah | عنزہ
+al-ma-thur | ماثور
+al-adb | عضب
+al-battar | بتار
+al-jad-a | جدعاء
+dhat-al-fudul | ذات الفضول
+al-katum | کتوم
+al-lizaz | لزاز
+al-luhayf | لحیف
+al-zarib | ظرب
+sabhah | سبحہ
+al-ward | ورد
+al-kafur | کافور
+al-mamshuq | ممشوق
+al-urjun | عرجون
+al-kann | کن
+al-qal-i | القلعی (تلوار) | قلعی
+al-hatf | حتف
+al-rasub | رسوب
+al-mikhdham | مخذم
+al-qadib | قضیب
+dhat-al-wishah | ذات الوشاح
+dhat-al-hawashi | ذات الحواشی
+al-sa-diyyah | السعدیہ (زرہ) | سعدیہ
+fiddah | فضہ (زرہ)
+al-batra | بتراء
+al-khirniq | خرنق
+al-zawra | زوراء
+al-rawha | روحاء
+al-safra | صفراء
+al-bayda | بیضاء
+al-sadad | سداد
+al-zaluq | زلوق
+al-fatq | فتق
+al-muthwi | مثوی
+al-muthanni | مثنی
+al-nab-ah | نبعہ
+al-muwashshah | موشح
+al-subugh | سبوغ
+al-sahab | سحاب
+al-rayyan | ریان
+al-gharra | غراء
+al-sadir | صادر
+al-sa-ah | سعہ
+al-dhabl | ذبل
+al-daj | داج
+al-jam | الجمع
+near:
+Al-Buraq | براق | معراج کی رات کی سواری، آپ کی ملکیت نہیں۔
+
+=== prophets-tribes
+prompt: نبی ﷺ کے زمانے کے کسی عرب قبیلے یا خاندان کا نام بتائیں (قریش کے خاندان اور مدینہ کے یہودی قبیلے بھی شامل ہیں)
+stopwords: بنو, بنی, قبیلہ
+answers:
+quraysh | قریش
+banu-hashim | بنو ہاشم | ہاشم; ہاشم بن عبد مناف; ہاشمی خاندان
+al-aws | اوس
+al-khazraj | خزرج
+banu-qurayzah | بنو قریظہ | قریظہ
+banu-umayyah | بنو امیہ | امیہ; خلافتِ امویہ
+banu-makhzum | بنو مخزوم | مخزوم
+banu-al-nadir | بنو نضیر | نضیر
+banu-qaynuqa | بنو قینقاع | قینقاع
+thaqif | ثقیف
+hawazin | ہوازن
+ghatafan | غطفان
+banu-taym | بنو تیم | تیم
+banu-adi | بنو عدی | عدی
+banu-zuhrah | بنو زہرہ | زہرہ
+khuza-ah | خزاعہ | بنو خزاعہ
+ghifar | غفار
+banu-tamim | بنو تمیم | تمیم
+banu-hanifah | بنو حنیفہ | حنیفہ
+daws | دوس
+banu-al-muttalib | بنو مطلب | مطلب
+banu-asad-ibn-abd-al-uzza | بنو اسد بن عبد العزیٰ | اسد بن عبد العزیٰ
+banu-nawfal | بنو نوفل | نوفل
+banu-abd-al-dar | بنو عبد الدار | عبد الدار
+banu-jumah | بنو جمح | جمح
+banu-sahm | بنو سہم | سہم
+banu-amir-ibn-lu-ayy | بنو عامر بن لؤی | عامر بن لؤی
+banu-al-mustaliq | بنو مصطلق | مصطلق
+kinanah | کنانہ
+banu-sulaym | بنو سلیم | سلیم
+banu-bakr | بنو بکر | بکر
+juhaynah | جہینہ
+muzaynah | مزینہ
+aslam | اسلم
+hudhayl | ہذیل
+banu-asad | بنو اسد
+banu-sa-d-ibn-bakr | بنو سعد بن بکر | بنو سعد; سعد بن بکر
+ghassan | غسان
+kalb | کلب
+tayyi | طیئ
+kindah | کندہ
+hamdan | ہمدان
+al-azd | ازد
+al-ash-ariyyun | اشعری قبیلہ | اشعری
+abd-al-qays | عبد القیس
+banu-lihyan | بنو لحیان | لحیان
+adal | عضل
+al-qarah | قارہ
+fazarah | فزارہ
+ashja | اشجع
+bajilah | بجیلہ
+lakhm | لخم
+judham | جذام
+quda-ah | قضاعہ
+udhrah | عذرہ
+banu-amir-ibn-sa-sa-ah | بنو عامر بن صعصعہ | عامر بن صعصعہ
+banu-al-harith-ibn-ka-b | بنو حارث بن کعب | حارث بن کعب
+madhhij | مذحج
+muharib | محارب
+bali | بَلی (قبیلہ)
+khath-am | خثعم
+banu-damrah | بنو ضمرہ | ضمرہ
+banu-mudlij | بنو مدلج | مدلج
+taghlib | تغلب
+banu-nasr | بنو نصر | نصر
+banu-al-najjar | بنو نجار | نجار
+banu-abd-al-ashhal | بنو عبد الاشہل | عبد الاشہل
+banu-sa-idah | بنو ساعدہ | ساعدہ
+banu-salimah | بنو سلمہ | سلمہ
+banu-amr-ibn-awf | بنو عمرو بن عوف | عمرو بن عوف
+banu-jusham | بنو جشم | جشم
+murad | مراد
+zubayd | زبید
+bariq | بارق
+banu-al-dil | بنو دیل | دیل
+near:
+Banu Isra'il | بنی اسرائیل; بنو اسرائیل | یہ عرب میں نبی ﷺ کے زمانے کا کوئی قبیلہ نہیں۔
+
+=== prophets-musa-story
+prompt: قرآن میں موسیٰؑ کے قصے کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+stopwords: موسیٰ
+answers:
+musa-firawn | فرعون
+musa-harun | حضرت ہارونؑ | ہارون
+musa-staff | لاٹھی | عصا; عصائے موسیٰ
+musa-sea | سمندر کا پھٹنا | دریا کا پھٹنا; بحیرہ احمر; سمندر
+musa-calf | بچھڑا | سونے کا بچھڑا
+musa-tur | کوہ طور | طور; طور سینا; سینا; کوہ سینا; پہاڑ
+musa-bani-israil | بنی اسرائیل
+musa-haman | ہامان
+musa-qarun | قارون
+musa-magicians | فرعون کے جادوگر | جادوگر
+musa-hand | سفید ہاتھ | ید بیضا
+musa-tablets | تختیاں | الواح; تورات کی تختیاں
+musa-manna | من و سلویٰ | من; سلویٰ
+musa-cow | بنی اسرائیل کی گائے | گائے
+musa-samiri | سامری
+musa-mother | حضرت موسیٰؑ کی والدہ | ام موسیٰ; موسیٰ کی ماں; موسیٰ کی والدہ; ماں
+musa-madyan | مدین
+musa-fire | آگ | آگ جو حضرت موسیٰؑ نے دیکھی; درخت
+musa-tuwa | وادی طویٰ | طویٰ; مقدس وادی
+musa-khidr | حضرت خضرؑ | خضر; اللہ کا بندہ
+musa-sister | حضرت موسیٰؑ کی بہن | موسیٰ کی بہن; بہن
+musa-asiyah | فرعون کی بیوی | آسیہ
+musa-springs | بارہ چشمے | چشمے
+musa-flood | طوفان
+musa-locusts | ٹڈیاں | ٹڈی
+musa-lice | جوئیں
+musa-frogs | مینڈک
+musa-blood | خون
+musa-believer | آل فرعون کا مومن | مومن آل فرعون
+musa-man-running | شہر کے کنارے سے دوڑتا ہوا آنے والا آدمی | شہر کی پرلی طرف سے آنے والا آدمی
+musa-two-women | مدین کی دو عورتیں | دو لڑکیاں
+musa-old-man | ان عورتوں کے بوڑھے باپ | بوڑھے والد; بوڑھا; باپ
+musa-fata | حضرت یوشعؑ | موسیٰ کے شاگرد; نوجوان ساتھی; یوشع; حضرت یوشع بن نون
+musa-fish | مچھلی
+musa-majma | دو دریاؤں کے ملنے کی جگہ | مجمع البحرین; دو سمندروں کا سنگم; مجمع البحرین وملتقیٰ النیرین
+musa-ship | کشتی | خضر کی توڑی ہوئی کشتی; بھری ہوئی کشتی
+musa-boy | لڑکا | خضر کا قتل کیا ہوا لڑکا
+musa-wall | دیوار | خضر کی بنائی ہوئی دیوار
+musa-egyptian | وہ آدمی جسے حضرت موسیٰؑ نے مکا مارا | قبطی; وہ آدمی جسے موسیٰ نے مکا مارا
+musa-serpent | سانپ | اژدہا
+musa-nine-signs | نو نشانیاں
+musa-seventy | ستر آدمی
+musa-holy-land | ارض مقدس | مقدس سرزمین
+musa-wandering | چالیس سال بھٹکنا | وادی تیہ; میدان تیہ; چالیس برس
+musa-chest | صندوق | تابوت; ٹوکری
+musa-river | دریا | نیل
+musa-mountain-raised | بنی اسرائیل پر اٹھایا گیا پہاڑ
+musa-crumbled | ریزہ ریزہ ہونے والا پہاڑ | پہاڑ کا ریزہ ریزہ ہونا
+musa-thunderbolt | بجلی | کڑک; صاعقہ
+musa-ropes | جادوگروں کی رسیاں اور لاٹھیاں | رسی
+musa-tower | ہامان کا محل | اونچا محل; بلند عمارت
+musa-body | فرعون کا جسم | فرعون کی لاش
+musa-forty-nights | چالیس راتیں
+musa-hut-forgot | چٹان | پتھر کے پاس مچھلی بھولنا
+near:
+Shu'ayb | شعیب | قرآن نے مدین کی دو عورتوں کے والد کا نام نہیں بتایا؛ ان کے شعیبؑ ہونے میں اختلاف ہے۔ اس کی جگہ "دو عورتوں کے بوڑھے والد" لکھیں۔
+
+=== prophets-yusuf-story
+prompt: سورۂ یوسف میں یوسفؑ کے قصے کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+stopwords: یوسف
+answers:
+yusuf-yaqub | حضرت یعقوبؑ | یعقوب
+yusuf-brothers | حضرت یوسفؑ کے بھائی | برادران یوسف; یوسف کے بھائی; بھائی
+yusuf-well | کنواں
+yusuf-wolf | بھیڑیا
+yusuf-shirt-blood | جھوٹے خون والی قمیص | خون آلود قمیص; کرتا
+yusuf-aziz | عزیز مصر | عزیز
+yusuf-wife | عزیز مصر کی بیوی | زلیخا
+yusuf-king | بادشاہ | مصر کا بادشاہ
+yusuf-prison | قید خانہ | جیل; قید
+yusuf-binyamin | بنیامین | یوسف کا بھائی
+yusuf-caravan | قافلہ | مسافر
+yusuf-bucket | ڈول
+yusuf-dirhams | چند درہم | تھوڑی سی قیمت; درہم; چاندی کا سکہ
+yusuf-women | شہر کی عورتیں | زنان مصر; عورتیں
+yusuf-knives | چھریاں | چھری
+yusuf-two-prisoners | دو قیدی جوان | قید کے ساتھی; دو قیدی
+yusuf-fat-cows | سات موٹی گائیں
+yusuf-stars | گیارہ ستارے | خواب
+yusuf-sun-moon | سورج اور چاند کا سجدہ کرنا | سورج اور چاند; سورج; چاند
+yusuf-cup | بنیامین کے سامان میں پیالہ | پیالہ; پانی پینے کا پیالہ
+yusuf-witness | عورت کے خاندان کا گواہ | گواہ
+yusuf-torn | پیچھے سے پھٹی ہوئی قمیص
+yusuf-egypt | مصر
+yusuf-blind | حضرت یعقوبؑ کی بینائی جانا | یعقوب کا نابینا ہونا; یعقوب کی بینائی جانا; اندھا پن
+yusuf-shirt-face | باپ کے چہرے پر ڈالی گئی قمیص | قمیص یوسف; بینائی کا لوٹ آنا
+yusuf-storehouses | زمین کے خزانے | ملک کے خزانے; خزانے; بیت المال
+yusuf-lean-cows | سات دبلی گائیں
+yusuf-ears | سات سبز بالیاں | سات ہری بالیاں; گندم کی بالیاں
+yusuf-wine | شراب نچوڑنے کا خواب | شراب
+yusuf-bread | سر پر روٹیوں کا خواب جنہیں پرندے کھاتے ہیں | روٹیوں کا خواب; روٹی
+yusuf-measure | شاہی پیمانہ | بادشاہ کا پیالہ; شاہی; سواع
+yusuf-camel-load | ایک اونٹ کا بوجھ | بار شتر
+yusuf-throne | تخت
+yusuf-eldest | بڑا بھائی جو پیچھے رہ گیا | سب سے بڑا بھائی
+yusuf-scent | حضرت یوسفؑ کی خوشبو | یوسف کی خوشبو
+yusuf-seven-hard | قحط کے سات سال | سات سخت سال; قحط
+yusuf-year-relief | بارش کا سال | خوش حالی کا سال
+yusuf-merchandise | ان کی پونجی جو واپس کر دی گئی | واپس کی گئی پونجی
+yusuf-water-drawer | قافلے کا سقا | پانی بھرنے والا
+yusuf-badw | صحرا | گاؤں; دیہات; گاؤں کی زندگی
+yusuf-caravan-ir | بھائیوں کا قافلہ
+yusuf-cushioned | دعوت کی محفل | تکیوں والی مجلس; ضیافت; گاؤ تکیے
+yusuf-burhan | اپنے رب کی برہان | رب کی نشانی; برہان
+near:
+Yusuf's coat of many colours | یوسف کا رنگ برنگا کرتا | یہ بات بائبل میں ہے، قرآن میں نہیں۔
+
+=== prophets-ibrahim-story
+prompt: قرآن میں ابراہیمؑ کے قصے کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+stopwords: ابراہیم
+answers:
+azar-his-father | آزر | باپ
+the-idols | بت | مجسمے
+the-fire-made-cool | ٹھنڈی ہو جانے والی آگ | آتش نمرود; آگ
+isma-il-his-son | حضرت اسماعیلؑ | اسماعیل
+ishaq-his-son | حضرت اسحاقؑ | اسحاق
+the-sacrifice-of-his-son | بیٹے کی قربانی | اسماعیل کی قربانی; قربانی
+the-ka-bah | خانہ کعبہ | کعبہ; بیت اللہ; گھر; کعبہ شریف
+lut | حضرت لوطؑ | لوط
+the-ram | مینڈھا | دنبہ; ذبح عظیم; بھیڑ
+nimrod | نمرود
+the-four-birds | چار پرندے
+the-guests | مہمان | ابراہیم کے مہمان; فرشتے; قاصد
+the-roasted-calf | بھنا ہوا بچھڑا | بچھڑا
+his-wife | حضرت سارہؑ | ابراہیم کی بیوی; سارہ; بیوی
+ya-qub-his-grandson | حضرت یعقوبؑ | یعقوب
+maqam-ibrahim | مقام ابراہیم | مقام
+makkah-the-secure-city | مکہ | بکہ; امن والا شہر; یہ شہر
+khalil | خلیل اللہ | خلیل
+the-star | ستارہ
+the-moon | چاند
+the-sun | سورج
+the-biggest-idol | سب سے بڑا بت | بڑا بت
+the-valley-without-cultivation | بے آب و گیاہ وادی | بن کھیتی کی وادی; وادی
+the-call-to-hajj | حج کا اعلان | حج کی ندا; حج
+the-scrolls-of-ibrahim | حضرت ابراہیمؑ کے صحیفے | صحف ابراہیم; ابراہیم کے صحیفے; صحیفے
+millat-ibrahim | ملت ابراہیم | دین ابراہیم
+his-prayer-of-forgiveness-for-his-father | باپ کے لیے مغفرت کی دعا
+the-rites | مناسک | حج کے مناسک
+the-young-man-called-ibrahim | ابراہیم نامی نوجوان
+looking-at-the-stars | ستاروں پر نظر ڈالنا | میں بیمار ہوں
+his-emigration-to-the-blessed-land | بابرکت سرزمین کی طرف ہجرت | ہجرت
+pleading-for-the-people-of-lut | قوم لوط کے لیے سفارش | قوم لوط کے بارے میں بحث; قومِ لوط
+the-commands-he-was-tried-with | وہ باتیں جن سے آزمایا گیا | کلمات
+his-prayer-for-a-messenger-from-among-them | ایک رسول کی بعثت کی دعا
+the-structure-built-to-burn-him | آگ کے لیے بنائی گئی عمارت
+the-sound-heart | قلب سلیم | پاک دل
+his-bequest-to-his-sons | بیٹوں کو وصیت | وصیت
+the-threat-to-stone-him | سنگسار کرنے کی دھمکی | رمی جمار
+the-realm-of-the-heavens-and-the-earth | آسمانوں اور زمین کی بادشاہت | ملکوت
+near:
+Hajar | ہاجرہ | ان کا نام اور قصہ حدیث میں ہے (صحیح بخاری 3364)۔ قرآن میں صرف اس اولاد کا ذکر ہے جسے ابراہیمؑ نے وادی میں بسایا (14:37)۔
+The axe | کلہاڑی; کلہاڑا | قرآن میں کلہاڑی کا ذکر نہیں: اس میں ہے کہ انہوں نے بت ٹکڑے ٹکڑے کر دیے (21:58)۔ بڑے بت پر کلہاڑی لٹکانا مفسرین کی بات ہے۔ اس کی جگہ "بڑا بت" یا "بت" لکھیں۔
+Zamzam | زمزم | زمزم کا ذکر حدیث میں ہے، قرآن کے قصۂ ابراہیمؑ میں نہیں۔
+Safa and Marwah | صفا و مروہ; صفا اور مروہ; صفا; مروہ | قرآن میں ان کا نام ہے (2:158) مگر ابراہیمؑ کے قصے میں نہیں؛ ان کے درمیان ہاجرہؑ کا دوڑنا حدیث میں ہے۔
+
+=== prophets-isa-maryam-story
+prompt: قرآن میں مریمؑ اور عیسیٰؑ کے قصے کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+stopwords: عیسیٰ, مریم
+answers:
+jibril | حضرت جبریلؑ | جبرائیل; روح الامین; جبریل; جبریل امین; روح القدس
+zakariyya | حضرت زکریاؑ | زکریا
+yahya | حضرت یحییٰؑ | یحییٰ
+the-palm-tree-and-its-dates | کھجور کا درخت اور تازہ کھجوریں | کھجور کا تنا; کھجور کا درخت; کھجور
+speaking-in-the-cradle | گہوارے میں بولنا | گود میں کلام کرنا
+the-virgin-birth | بغیر باپ کے پیدائش
+the-injil | انجیل
+the-table-spread | دسترخوان | مائدہ; آسمانی خوان
+the-disciples | حواری | حواریین
+raised-up-to-allah | آسمان پر اٹھایا جانا | اللہ کی طرف اٹھایا جانا
+the-wife-of-imran | عمران کی بیوی | حنہ; مریم کی والدہ
+imran-maryam-s-father | عمران
+the-mother-s-vow-of-her-unborn-child | پیٹ کے بچے کی نذر | نذر
+the-mihrab | محراب
+the-provision-found-with-her | حضرت مریمؑ کے پاس رزق | بے موسم کے پھل; مریم کے پاس رزق; پھل
+the-casting-of-the-pens | قلم ڈالنا | قلموں کا قرعہ; قلم; قرعہ ڈالنا
+the-stream-beneath-her | چشمہ
+the-vow-of-silence | چپ کا روزہ | خاموشی کا روزہ
+sister-of-harun | حضرت ہارونؑ کی بہن | ہارون کی بہن; ہارون; حضرت ہارونؑ
+the-clay-birds | مٹی کے پرندے
+healing-the-blind | اندھے کو ٹھیک کرنا | مادر زاد اندھے کو شفا دینا
+healing-the-leper | کوڑھی کو شفا دینا | برص والے کو ٹھیک کرنا; برص; جذام
+raising-the-dead | مردوں کو زندہ کرنا
+the-glad-tidings-of-ahmad | احمد کی بشارت | احمد کی خوش خبری; احمد
+the-one-made-to-resemble-him | وہ جسے ان کے مشابہ بنا دیا گیا | ہم شکل
+al-masih | مسیح
+chosen-above-the-women-of-the-worlds | تمام جہانوں کی عورتوں پر فضیلت
+a-word-from-allah | کلمۃ اللہ | اللہ کا کلمہ; کلمۃ
+like-adam | حضرت آدمؑ کی طرح | آدم کی مثال; آدم کی طرح; آدم; حضرت آدمؑ
+zakariyya-s-barren-wife | حضرت زکریاؑ کی بانجھ بیوی | زکریا کی بیوی; زکریا کی بانجھ بیوی; بانجھ بیوی; حضرت زکریاؑ کی بیوی
+zakariyya-s-sign-three-days-without-speaking | حضرت زکریاؑ کی نشانی: تین دن بات نہ کرنا | زکریا کی نشانی: تین دن بات نہ کرنا
+the-torah-confirmed | تورات
+take-me-and-my-mother-as-gods | کیا تم نے لوگوں سے کہا تھا کہ مجھے اور میری ماں کو معبود بنا لو
+do-not-say-three | تین نہ کہو | تثلیث کی نفی
+telling-what-they-eat-and-store | یہ بتانا کہ لوگ کیا کھاتے اور کیا جمع کرتے ہیں
+the-children-of-israel | بنی اسرائیل
+the-slander-against-maryam | حضرت مریمؑ پر بہتان | بہتان; مریم پر بہتان; تہمت
+a-place-toward-the-east | مشرق کی طرف جگہ | مشرقی جگہ
+the-screen | پردہ
+the-high-ground-with-flowing-water | بہتے پانی والی اونچی جگہ | ربوہ; الی; ٹیلا
+monasticism | رہبانیت | راہب
+a-sign-of-the-hour | قیامت کی نشانی | حضرت عیسیٰؑ کا نزول
+seeking-refuge-for-her-from-satan | حضرت مریمؑ کے لیے شیطان سے پناہ مانگنا | مریم کے لیے شیطان سے پناہ مانگنا
+the-male-is-not-like-the-female | لڑکا لڑکی کی طرح نہیں
+peace-on-the-day-he-was-born | پیدائش کے دن سلامتی
+the-mubahalah | مباہلہ
+making-lawful-some-of-what-was-forbidden | بعض حرام چیزوں کو حلال کرنا
+they-both-ate-food | دونوں کھانا کھاتے تھے
+believing-in-him-before-his-death | ان کی موت سے پہلے ان پر ایمان لانا
+cursed-by-the-tongue-of-isa | حضرت عیسیٰؑ کی زبان سے لعنت | عیسیٰ کی زبان سے لعنت
+near:
+The cross | صلیب | قرآن کہتا ہے کہ انہیں سولی نہیں دی گئی (4:157)۔ اس کی جگہ "جسے ان کا ہم شکل بنایا گیا" لکھیں۔
+The manger | چرنی; اصطبل | چرنی کا ذکر انجیلوں میں ہے، قرآن میں نہیں؛ قرآن میں کھجور کے درخت کا ذکر ہے۔
+The three wise men | تین دانا آدمی; تین مجوسی | ان کا ذکر انجیلوں میں ہے، قرآن میں نہیں۔
+
+=== prophets-dawud-sulayman-story
+prompt: قرآن میں داؤدؑ اور سلیمانؑ کے قصوں کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+stopwords: داؤد, سلیمان
+answers:
+jalut | جالوت
+talut | طالوت
+the-hoopoe | ہدہد
+the-ant | چیونٹی | چیونٹیاں; چیونٹیوں کی وادی
+the-queen-of-sheba | ملکہ سبا | بلقیس
+the-jinn-working-for-him | جنات | جن
+the-wind | ہوا
+the-zabur | زبور
+iron-made-soft | لوہے کا نرم ہونا | لوہا
+the-queen-s-throne | ملکہ کا تخت | تخت بلقیس; تخت; بلقیس کا تخت
+saba | سبا
+the-ifrit | عفریت | قوی ہیکل جن
+the-one-with-knowledge-of-the-book | کتاب کا علم رکھنے والا | آصف; آصف بن برخیا
+the-palace-of-glass | شیشے کا محل
+the-letter-to-the-queen | ملکہ کے نام خط | سلیمان کا خط
+the-two-disputants-and-the-ninety-nine-ewes | دو جھگڑنے والے اور ننانوے دنبیاں | ننانوے دنبیاں
+the-field-and-the-sheep | کھیتی اور بکریاں | کھیتی کا مقدمہ; بھیڑ
+the-coats-of-mail | زرہیں | زرہ
+the-mountains-glorifying-with-him | پہاڑوں کا تسبیح کرنا | پہاڑ
+the-birds-glorifying-with-him | پرندوں کا تسبیح کرنا
+the-language-of-the-birds | پرندوں کی بولی
+the-ark | تابوت | تابوت سکینہ; صندوق; سکینہ
+the-river-test | نہر سے آزمائش | نہر; دریا
+the-staff-and-the-creature-of-the-earth | لاٹھی اور گھن کا کیڑا | دیمک; لاٹھی
+the-gift-of-the-queen | ملکہ کا تحفہ | ملکہ کے تحفے
+the-horses | گھوڑے | خاصے کے گھوڑے
+the-spring-of-molten-copper | پگھلے ہوئے تانبے کا چشمہ | تانبے کا چشمہ; پگھلا ہوا تانبا
+the-army-of-jinn-men-and-birds | جنوں اور انسانوں اور پرندوں کا لشکر | سلیمان کا لشکر; سپاہی
+harut-and-marut | ہاروت اور ماروت | ہاروت; ماروت
+the-devils-magic-in-sulayman-s-reign | حضرت سلیمانؑ کے عہد میں شیطانوں کا جادو | جادو; سلیمان کے عہد میں شیطانوں کا جادو
+the-mihrabs | قلعے | محرابیں; اونچی عمارتیں
+the-statues | مجسمے
+the-divers | غوطہ خور | غواص
+the-body-placed-on-his-throne | تخت پر ڈالا گیا دھڑ
+a-kingdom-like-none-after-him | ایسی بادشاہی جو کسی اور کو نہ ملے | بے مثال بادشاہت
+the-basins-like-reservoirs | تالاب جیسے لگن | بڑے بڑے لگن; لگن; پیالہ
+the-cauldrons-fixed-in-place | جمی ہوئی دیگیں | دیگیں
+the-builders | معمار | عمارت بنانے والے
+the-devils-bound-in-chains | زنجیروں میں جکڑے ہوئے شیطان | طوق
+babylon | بابل
+the-prophet-of-the-children-of-israel | بنی اسرائیل کے نبی | شموئیل
+sulayman-inherited-dawud | حضرت سلیمانؑ کا حضرت داؤدؑ کا وارث ہونا | سلیمان کا داؤد کا وارث ہونا; وراثت
+worship-of-the-sun-in-saba | سبا میں سورج کی پوجا | سورج
+khalifah-upon-the-earth | زمین میں خلیفہ | خلیفہ
+work-o-family-of-dawud-in-gratitude | اے آل داؤد شکر کرو | شکر
+dawud-s-repentance | حضرت داؤدؑ کی توبہ | داؤد کی توبہ; سجدہ; توبہ
+the-queen-s-council-of-chiefs | ملکہ کے دربار کے سردار | اہل دربار; سردار
+the-land-which-we-blessed | بابرکت سرزمین
+decisive-speech | فیصلہ کن بات | فصل الخطاب
+how-many-a-small-company-has-overcome-a-large-company | کتنی ہی چھوٹی جماعتیں بڑی جماعتوں پر غالب آئیں
+cursed-by-the-tongue-of-dawud | حضرت داؤدؑ کی زبان سے لعنت | داؤد کی زبان سے لعنت
+near:
+The Temple | ہیکل; ہیکلِ سلیمانی | قرآن میں سلیمانؑ کے ہیکل بنانے کا ذکر نہیں۔
+The slingshot | غلیل; گوپھن | قرآن میں ہے کہ داؤدؑ نے جالوت کو قتل کیا (2:251) مگر غلیل کا ذکر نہیں۔ اس کی جگہ "جالوت" لکھیں۔
+Samson | شمشون; سیمسن | شمشون کا ذکر قرآن میں نہیں ہے۔
+
+=== prophets-delegations
+prompt: کسی ایسے قبیلے یا قوم کا نام بتائیں جس نے نبی ﷺ کے پاس وفد بھیجا
+stopwords: بنو, بنی, قبیلہ, وفد
+answers:
+thaqif | ثقیف
+the-christians-of-najran | نجران کے عیسائی | نصاریٰ نجران; نجران
+banu-tamim | بنو تمیم | تمیم
+abd-al-qays | عبد القیس
+banu-hanifah | بنو حنیفہ | حنیفہ
+tayy | طیئ
+hawazin | ہوازن
+daws | دوس
+the-ash-ariyyun | اشعری قبیلہ | اشعری
+kindah | کندہ
+hamdan | ہمدان
+banu-sa-d-ibn-bakr | بنو سعد بن بکر | سعد بن بکر; بنو سعد
+banu-amir-ibn-sa-sa-ah | بنو عامر بن صعصعہ | عامر بن صعصعہ; بنو عامر
+muzaynah | مزینہ
+banu-asad | بنو اسد | اسد
+al-azd | ازد
+himyar | حمیر
+bajilah | بجیلہ
+hadramawt | حضرموت
+murad | مراد
+zubayd | زبید
+banu-al-harith-ibn-ka-b | بنو حارث بن کعب | حارث بن کعب; بنو حارث
+judham | جذام
+fazarah | فزارہ
+sulaym | سلیم
+ashja | اشجع
+juhaynah | جہینہ
+kinanah | کنانہ
+the-dariyyun | داری قبیلہ | داریین; داری
+al-nakha | نخع
+kalb | کلب
+ghassan | غسان
+aslam | اسلم
+murrah | مرہ
+muharib | محارب
+tha-labah | ثعلبہ
+abs | عبس
+bakr-ibn-wa-il | بکر بن وائل
+taghlib | تغلب
+shayban | شیبان
+khawlan | خولان
+tujib | تجیب
+suda | صداء
+bali | بَلی (قبیلہ)
+udhrah | عذرہ
+bahra | بہراء
+ghamid | غامد
+khath-am | خثعم
+mahrah | مہرہ
+bahilah | باہلہ
+banu-kilab | بنو کلاب | کلاب
+ju-fi | جعفی
+uqayl-ibn-ka-b | عقیل بن کعب | عقیل
+ja-dah | جعدہ
+qushayr-ibn-ka-b | قشیر بن کعب | قشیر
+banu-al-bakka | بنو بکاء | بکاء
+banu-abd-ibn-adi | بنو عبد بن عدی | عبد بن عدی
+hilal-ibn-amir | ہلال بن عامر | ہلال; بنو ہلال
+al-sadif | صدف
+khushayn | خشین
+sa-d-hudhaym | سعد ہذیم
+salaman | سلامان
+jarm | جرم
+sa-d-al-ashirah | سعد العشیرہ | سعد عشیرہ
+ans | عنس
+the-ruhawiyyun | رہاوی قبیلہ | رہاوی
+azd-uman | ازدِ عمان | عمان کے ازد
+ghafiq | غافق
+bariq | بارق
+thumalah-and-al-huddan | ثمالہ اور حدان | ثمالہ; حدان
+jurash | اہلِ جرش | جرش
+ru-as-ibn-kilab | رؤاس بن کلاب | رؤاس
+jayshan | جیشان
+near:
+The jinn of Nasibin | نصیبین کے جن; جن; نصیبین | ابن ہشام انہیں وفد کہتے ہیں، مگر وہ جن تھے جنہوں نے قرآن سنا، انسانوں کا قبیلہ نہیں۔
+
+=== prophets-shamail
+prompt: نبی ﷺ کے اخلاق کی کوئی خوبی یا حلیہ مبارک کی کوئی بات بتائیں
+answers:
+honest | سچائی | سچے; صادق; سچا
+trustworthy | امانت داری | امین
+kind | مہربانی | مہربان; شفقت
+merciful | رحم دلی | رحمت; رحم دل
+patient | صبر | صابر
+generous | سخاوت | سخی
+humble | عاجزی | انکساری; تواضع
+brave | بہادری | شجاعت; بہادر
+forgiving | معاف کرنا | درگزر; مغفرت
+just | عدل | انصاف
+smiling | مسکرانا | مسکراہٹ
+modest | حیا | شرم و حیا; شرم
+beautiful-face | خوبصورت چہرہ | حسین چہرہ
+black-hair | کالے بال | سیاہ بال
+thick-beard | گھنی داڑھی | داڑھی
+seal-of-prophethood | مہرِ نبوت
+loved-children | بچوں سے محبت
+worshipful | کثرتِ عبادت | عبادت گزار; تہجد
+medium-height | درمیانہ قد
+wavy-hair | ہلکے گھنگریالے بال | لہر دار بال
+broad-shoulders | چوڑے کندھے
+sweet-smelling | خوشبودار بدن | خوشبو
+fair-reddish-skin | سرخی مائل گورا رنگ
+large-dark-eyes | بڑی سیاہ آنکھیں
+long-eyelashes | لمبی پلکیں | پلکیں
+clear-speech | فصاحت | صاف گفتگو
+simple-living | سادگی | سادہ زندگی; زہد
+wise | حکمت | دانائی
+good-to-his-family | گھر والوں سے حسنِ سلوک
+forbearing | بردباری | حلم
+kept-promises | وعدہ پورا کرنا | وفا
+thankful | شکر گزاری | شکر
+firm-in-the-truth | حق پر ثابت قدمی | ثابت قدمی
+joked-truthfully | سچا مزاح | خوش طبعی; مذاق کرنا
+never-insulted-anyone | کسی کو برا نہ کہنا | گالی نہ دینا
+never-struck-a-servant | خادم کو کبھی نہ مارنا
+never-criticised-food | کھانے میں عیب نہ نکالنا
+consulted-his-companions | صحابہ سے مشورہ کرنا | مشورہ
+walked-briskly | تیز چلنا
+soft-hands | نرم ہاتھ | نرم ہتھیلیاں
+few-white-hairs | چند سفید بال | بہت کم سفید بال
+wide-mouth | کشادہ منہ | کشادہ دہن
+gap-between-the-front-teeth | سامنے کے دانتوں میں خلا
+turned-with-his-whole-body | پورے بدن سے مڑنا
+cared-for-the-poor | غریبوں کا خیال رکھنا | مسکینوں کی خبر گیری
+clean | صفائی | پاکیزگی
+mended-his-own-sandals | اپنے جوتے خود سینا | جوتے گانٹھنا
+long-silence | زیادہ خاموش رہنا | طویل خاموشی
+spoke-slowly-and-repeated | ٹھہر ٹھہر کر بولنا | بات دہرانا
+long-fine-nose | لمبی باریک ناک | اونچی ناک
+arched-eyebrows | خم دار بھنویں | کمان جیسی بھنویں; بھنویں
+large-joints | مضبوط جوڑ | بڑے جوڑ
+wide-forehead | کشادہ پیشانی | پیشانی
+thick-palms-and-feet | بھری ہوئی ہتھیلیاں اور پاؤں
+line-of-hair-from-chest-to-navel | سینے سے ناف تک بالوں کی لکیر
+neck-like-silver | چاندی جیسی گردن | گردن
+wept-in-prayer | نماز میں رونا | اللہ کے خوف سے رونا
+chose-the-easier-of-two-things | دو کاموں میں آسان کو چننا | آسانی اختیار کرنا
+redness-in-the-whites-of-the-eyes | آنکھوں کی سفیدی میں سرخی
+lean-heels | پتلی ایڑیاں | ایڑیوں پر کم گوشت
+flat-stomach | ہموار پیٹ | پیٹ اور سینہ برابر ہونا
+a-vein-between-the-eyebrows | بھنووں کے درمیان رگ
+oval-face-not-fully-round | ہلکا بیضوی چہرہ | چہرہ بالکل گول نہ ہونا
+slept-with-his-eyes-not-his-heart | آنکھیں سوتی تھیں دل جاگتا تھا | سوتے میں دل کا جاگنا
+reflective | غور و فکر | ہمیشہ سوچ میں رہنا
+
+=== prophets-makkan-life
+prompt: ہجرت سے پہلے نبی ﷺ کی مکی زندگی کے کسی شخص، جگہ یا واقعے کا نام بتائیں
+stopwords: واقعہ
+answers:
+khadijah | خدیجہؓ | خدیجۃ الکبریٰ; خدیجہ بنت خویلد
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+abu-talib | ابو طالب
+the-cave-of-hira | غار حرا | حرا; جبل نور
+the-first-revelation | پہلی وحی | وحی کا نزول
+ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+isra-and-mi-raj | اسراء و معراج | معراج; اسراء
+abu-lahab | ابو لہب
+abu-jahl | ابو جہل
+bilal-ibn-rabah | بلال بن رباحؓ | بلال حبشی; بلال
+abd-al-muttalib | عبد المطلب
+halimah-al-sa-diyyah | حلیمہ سعدیہ | حلیمہ
+aminah | آمنہ بنت وہب | آمنہ
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+hamzah-ibn-abd-al-muttalib | حمزہ بن عبد المطلبؓ | حمزہ; حمزہ بن عبدالمطلبؓ; امیر حمزہ; سید الشہداء حمزہ
+the-year-of-sorrow | عام الحزن | غم کا سال
+ta-if | طائف | سفرِ طائف
+the-year-of-the-elephant | عام الفیل | ہاتھیوں کا سال; ہاتھی
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+the-boycott | شعبِ ابی طالب کا محاصرہ | بائیکاٹ; شعبِ ابی طالب
+emigration-to-abyssinia | ہجرتِ حبشہ | حبشہ
+zayd-ibn-harithah | زید بن حارثہؓ
+waraqah-ibn-nawfal | ورقہ بن نوفل | ورقہ
+dar-al-arqam | دار ارقم | ارقم
+mount-safa | کوہِ صفا | صفا
+placing-the-black-stone | حجرِ اسود رکھنا | حجر اسود
+marriage-to-khadijah | خدیجہؓ سے نکاح
+the-splitting-of-the-moon | چاند کے دو ٹکڑے ہونا | شق القمر; شق قمر
+umm-jamil | ام جمیل
+sumayyah-bint-khayyat | سمیہؓ | سمیہ بنت خیاط; سمیہ ام عمار
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
+the-pledges-of-aqabah | بیعتِ عقبہ | عقبہ
+the-opening-of-the-chest | شقِ صدر | سینہ چاک کیا جانا
+buraq | براق
+the-negus | نجاشی
+umm-ayman | ام ایمنؓ
+jibril | حضرت جبریلؑ | جبرائیل; روح الامین; جبریل; جبریل امین; روح القدس
+hilf-al-fudul | حلف الفضول
+bahira | بحیرا راہب | بحیرا
+the-trade-journey-to-al-sham | شام کا تجارتی سفر | شام کا سفر
+the-fijar-war | حربِ فجار | جنگِ فجار; فجار
+al-walid-ibn-al-mughirah | ولید بن مغیرہ
+uqbah-ibn-abi-mu-ayt | عقبہ بن ابی معیط
+umayyah-ibn-khalaf | امیہ بن خلف | امیہ
+al-mut-im-ibn-adi | مطعم بن عدی
+addas | عداس
+ja-far-ibn-abi-talib | جعفر بن ابی طالبؓ | جعفر; جعفر طیار
+herding-sheep | بکریاں چرانا | چرواہا
+dar-al-nadwah | دار الندوہ
+abdullah-ibn-abd-al-muttalib | عبد اللہ بن عبد المطلب | عبد اللہ
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ | سعد
+suq-ukaz | عکاظ کا بازار | سوقِ عکاظ; عکاظ
+maysarah | میسرہ
+al-nadr-ibn-al-harith | نضر بن حارث
+utbah-ibn-rabi-ah | عتبہ بن ربیعہ | عتبہ
+the-true-dream | سچے خواب | سچا خواب
+al-abwa | ابواء
+nakhlah | نخلہ | جن
+mus-ab-s-mission-to-madinah | مصعب بن عمیرؓ کو مدینہ بھیجنا | مصعب بن عمیر
+thuwaybah | ثویبہ
+shaybah-ibn-rabi-ah | شیبہ بن ربیعہ | شیبہ
+al-as-ibn-wa-il | عاص بن وائل | ابن وائل
+banu-hashim | بنو ہاشم | ہاشم; ہاشم بن عبد مناف
+sawdah-bint-zam-ah | سودہ بنت زمعہؓ | سودہ
+al-shayma | شیماء
+the-eating-of-the-document-by-termites | دیمک کا معاہدہ چاٹ جانا | دیمک کا صحیفہ کھانا; صحیفہ
+utaybah-ibn-abi-lahab | عتیبہ بن ابی لہب | عتیبہ
+nufaysah-bint-munyah | نفیسہ بنت منیہ | نفیسہ
+rukanah | رکانہ
+ajyad | اجیاد
+near:
+Badr | بدر; غزوۂ بدر | یہ ہجرت کے بعد 2 ہجری میں ہوئی۔
+Abu Ayyub al-Ansari | ابو ایوب انصاری; ابو ایوب | انہوں نے ہجرت کے بعد مدینہ میں نبی ﷺ کی میزبانی کی۔
+
+=== prophets-madinan-life
+prompt: نبی ﷺ کے مدینہ کے سالوں کے کسی شخص، جگہ، جنگ یا واقعے کا نام بتائیں
+stopwords: واقعہ, غزوہ, جنگ
+answers:
+badr | بدر | غزوۂ بدر; جنگ بدر
+uhud | احد | کوہِ احد; غزوۂ احد; جنگ احد
+conquest-of-makkah | فتحِ مکہ
+the-prophet-s-mosque | مسجد نبوی | مسجد النبی; مسجد نبوی شریف
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+aishah-bint-abi-bakr | عائشہؓ | عائشہ صدیقہ; عائشہ بنت ابی بکر; اماں عائشہ
+the-trench | خندق | غزوۂ خندق; احزاب
+hudaybiyah | حدیبیہ | صلحِ حدیبیہ
+farewell-pilgrimage | حجۃ الوداع
+quba | قبا | مسجد قبا
+khaybar | خیبر
+hunayn | حنین
+tabuk | تبوک
+change-of-the-qiblah | تحویلِ قبلہ | مسجد قبلتین
+bilal-s-adhan | بلالؓ کی اذان | اذان; بلال
+death-of-the-prophet | وفاتِ نبوی | نبی ﷺ کی وفات; نبی ﷺ کا وصال
+abu-ayyub-al-ansari | ابو ایوب انصاریؓ | ابو ایوب; ابو ایوب خالد بن زیدؓ
+salman-al-farisi | سلمان فارسیؓ | سلمان
+the-ansar | انصار
+brotherhood-of-the-muhajirun-and-ansar | مواخات | مواخاتِ مدینہ; بھائی چارہ
+abdullah-ibn-ubayy | عبد اللہ بن ابی | عبد اللہ بن ابی ابن سلول
+mu-tah | موتہ
+banu-qurayzah | بنو قریظہ
+banu-al-nadir | بنو نضیر
+banu-qaynuqa | بنو قینقاع
+the-slander-of-aishah | واقعۂ افک | افک
+pledge-of-al-ridwan | بیعتِ رضوان
+constitution-of-madinah | میثاقِ مدینہ
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ خالد بن ولید
+hamzah-s-martyrdom | حمزہؓ کی شہادت | شہادتِ حمزہ; حمزہ; حمزہ بن عبدالمطلبؓ
+letters-to-the-kings | بادشاہوں کو خطوط
+fasting-ramadan-prescribed | رمضان کے روزوں کی فرضیت
+marriage-of-ali-and-fatimah | علیؓ اور فاطمہؓ کا نکاح
+al-baqi | بقیع | جنت البقیع
+suffah | صفہ
+year-of-delegations | عام الوفود | وفود کا سال
+masjid-al-dirar | مسجدِ ضرار
+dhat-al-riqa | غزوۂ ذات الرقاع | ذات الرقاع
+banu-al-mustaliq | غزوۂ بنو مصطلق | بنو مصطلق; مصطلق
+bi-r-ma-unah | واقعۂ بئر معونہ | بئر معونہ
+al-raji | واقعۂ رجیع | رجیع
+umrat-al-qada | عمرۃ القضاء | عمرۂ قضا
+ibrahim-son-of-the-prophet | نبی ﷺ کے بیٹے ابراہیمؓ | ابراہیم بن محمد
+mariyah-al-qibtiyyah | ماریہ قبطیہؓ | ماریہ
+ta-if-siege | محاصرۂ طائف | طائف
+suhayl-ibn-amr | سہیل بن عمروؓ | سہیل
+sa-d-ibn-mu-adh | سعد بن معاذؓ
+safiyyah-bint-huyayy | صفیہ بنت حییؓ | صفیہ
+zayd-ibn-thabit | زید بن ثابتؓ
+ka-b-ibn-malik | کعب بن مالکؓ
+ka-b-ibn-al-ashraf | کعب بن اشرف
+hatib-s-letter | حاطبؓ کا خط | حاطب بن ابی بلتعہؓ
+thaniyyat-al-wada | ثنیۃ الوداع | طلع البدر علینا
+bi-r-rumah | بئر رومہ | رومہ
+verse-of-tayammum | آیتِ تیمم
+usamah-s-army | لشکرِ اسامہ | اسامہ بن زیدؓ
+najran-delegation | وفدِ نجران | نجران کے عیسائی; مباہلہ
+dhu-qarad | غزوۂ ذی قرد | ذی قرد
+hamra-al-asad | غزوۂ حمراء الاسد | حمراء الاسد
+poisoned-sheep-of-khaybar | خیبر کی زہر آلود بکری
+al-qaswa | قصواء
+ghadir-khumm | غدیرِ خم
+musaylimah | مسیلمہ کذاب | مسیلمہ
+batn-nakhlah | سریۂ نخلہ | بطنِ نخلہ
+dumat-al-jandal | دومۃ الجندل
+banu-lihyan | بنو لحیان | لحیان
+al-sawiq | غزوۂ سویق | سویق
+buwat | غزوۂ بواط | بواط
+al-ushayrah | غزوۂ عشیرہ | عشیرہ
+thumamah-s-capture | ثمامہؓ کی گرفتاری | ثمامہ بن اثالؓ
+near:
+Hira' | حرا; غارِ حرا | پہلی وحی مکہ میں آئی، ہجرت سے تیرہ سال پہلے۔
+
+=== prophets-adam-nuh-story
+prompt: قرآن میں آدمؑ اور نوحؑ کے قصوں کے کسی شخص، چیز، جگہ یا واقعے کا نام بتائیں
+answers:
+adam | حضرت آدمؑ | آدم
+iblis | ابلیس | شیطان
+nuh | حضرت نوحؑ | نوح
+the-ark | کشتی | نوح کی کشتی; بھری ہوئی کشتی
+the-flood | طوفان
+the-forbidden-tree | ممنوعہ درخت | شجرِ ممنوعہ; درخت
+hawwa | حضرت حواؑ | حوا
+the-angels | فرشتے
+paradise | جنت | بہشت; باغ
+the-prostration-of-the-angels | فرشتوں کا سجدہ
+clay | مٹی | گارا
+iblis-s-refusal | ابلیس کا انکار | تکبر
+coming-down-to-earth | زمین پر اترنا
+nuh-s-son | حضرت نوحؑ کا بیٹا | نوح کا بیٹا; کنعان
+animals-in-pairs | جانوروں کے جوڑے | ہر جانور کا جوڑا
+nine-hundred-and-fifty-years | ساڑھے نو سو سال | نو سو پچاس سال
+mount-judi | کوہ جودی | جودی
+repentance-of-adam | حضرت آدمؑ کی توبہ | آدم کی توبہ; توبہ
+teaching-the-names | نام سکھانا | چیزوں کے نام سکھانا
+qabil | قابیل
+habil | ہابیل
+the-crow | کوا
+the-vicegerent-on-earth | زمین پر خلیفہ | خلیفہ
+fire | آگ
+nuh-s-wife | حضرت نوحؑ کی بیوی | نوح کی بیوی
+the-leaves-of-paradise | جنت کے پتے
+the-mountain-nuh-s-son-climbed | پہاڑ جس پر حضرت نوحؑ کا بیٹا چڑھا | پہاڑ جس پر نوح کا بیٹا چڑھا; پہاڑ
+the-oven | تنور
+rain-from-the-sky | آسمان سے بارش | موسلا دھار بارش; بارش
+the-mocking-chiefs | مذاق اڑانے والے سردار | سردار
+the-two-offerings | دو قربانیاں | قربانی
+the-first-murder | پہلا قتل | قتل
+the-people-of-nuh | قومِ نوح
+planks-and-nails | تختے اور کیلیں
+wadd | ود
+suwa | سواع
+yaghuth | یغوث
+ya-uq | یعوق
+nasr | نسر
+the-oath-of-iblis-to-mislead | گمراہ کرنے کی ابلیس کی قسم
+satan-s-whispering | شیطان کا وسوسہ | وسوسہ
+sending-of-springs-from-the-earth | زمین سے چشمے پھوٹنا | چشمے
+salvation-of-the-believers | ایمان والوں کی نجات
+drowning-of-the-disbelievers | کافروں کا غرق ہونا
+allah-s-covenant-with-adam | حضرت آدمؑ سے اللہ کا عہد | آدم سے اللہ کا عہد
+the-breath-of-spirit | روح پھونکنا | روح; نفس
+black-smooth-mud | سیاہ گارا | کالا گارا
+fingers-in-their-ears | کانوں میں انگلیاں ڈالنا
+earth-swallow-your-water | اے زمین اپنا پانی نگل جا
+nuh-s-prayer-against-the-disbelievers | کافروں کے خلاف حضرت نوحؑ کی دعا | نوح کی بددعا; کافروں کے خلاف نوح کی دعا
+forgiveness-and-rain-promised | استغفار پر بارش کا وعدہ | استغفار
+remorse-of-the-killer | قاتل کی ندامت | ندامت
+whoever-kills-a-soul | جس نے ایک جان کو قتل کیا
+the-clothing-of-adam-and-his-wife-stripped | حضرت آدمؑ اور حضرت حواؑ کا لباس اترنا | آدم اور حوا کا لباس اترنا
+the-waves-like-mountains | پہاڑوں جیسی موجیں | پہاڑ جیسی لہریں
+the-blessed-landing | مبارک جگہ اترنا
+bismillah-majraha | بسم اللہ مجریہا
+the-lowest-of-the-people-followed-him | ادنیٰ لوگوں کی پیروی | نچلے لوگوں کا ایمان لانا
+no-hunger-nakedness-thirst-or-heat | جنت میں نہ بھوک نہ پیاس نہ دھوپ
+the-ark-kept-as-a-sign | کشتی کو نشانی بنانا
+
+=== prophets-hud-salih-lut-shuayb
+prompt: قرآن میں ہودؑ، صالحؑ، لوطؑ یا شعیبؑ کے قصوں کے کسی شخص، چیز، جگہ یا واقعے کا نام بتائیں
+stopwords: قوم
+answers:
+hud | حضرت ہودؑ | ہود
+salih | حضرت صالحؑ | صالح
+lut | حضرت لوطؑ | لوط
+shu-ayb | حضرت شعیبؑ | شعیب
+the-she-camel | اونٹنی | اللہ کی اونٹنی; اونٹ
+ad | عاد
+thamud | ثمود
+madyan | مدین
+lut-s-wife | حضرت لوطؑ کی بیوی | لوط کی بیوی
+the-violent-wind | تیز آندھی | بانجھ ہوا; آندھی; ہوا
+killing-the-she-camel | اونٹنی کو مارنا | اونٹنی کی کونچیں کاٹنا
+the-angels-who-came-as-guests | فرشتے جو مہمان بن کر آئے | مہمان فرشتے; فرشتے; مہمان
+cheating-in-weights | ناپ تول میں کمی | ترازو
+houses-carved-in-mountains | پہاڑوں میں تراشے ہوئے گھر
+homosexual-acts | لواطت | ہم جنسی; مردوں سے بدفعلی
+rain-of-stones | پتھروں کی بارش | پکی مٹی کے پتھر; پتھر
+the-cry | چیخ | چنگھاڑ
+the-earthquake | زلزلہ
+iram-of-the-pillars | ستونوں والا ارم | ارم ذات العماد; ارم; ستون
+the-overturned-cities | الٹی ہوئی بستیاں | سدوم
+al-hijr | حجر | مدائن صالح
+al-ahqaf | احقاف
+people-of-the-thicket | اصحاب الایکہ | ایکہ والے; الایکہ
+lut-s-daughters | حضرت لوطؑ کی بیٹیاں | لوط کی بیٹیاں
+the-day-of-the-shadow | سائبان والے دن کا عذاب | یوم الظلہ; الظلہ
+seven-nights-and-eight-days | سات راتیں اور آٹھ دن
+three-days-warning | تین دن کی مہلت | تین دن
+sharing-the-water | پانی کی باری | پانی کی تقسیم
+leaving-by-night | رات کو نکل جانا
+hollow-palm-trunks | کھجور کے کھوکھلے تنے
+the-most-wretched-of-them | قوم کا سب سے بدبخت آدمی
+nine-men-of-the-city | شہر کے نو آدمی
+pride-in-strength | طاقت پر گھمنڈ | طاقت کا غرور
+highway-robbery | راستوں پر ڈاکا | رہزنی
+the-cloud-they-thought-was-rain | بادل جسے بارش سمجھے
+ibrahim-pleading-for-them | قومِ لوط کے لیے حضرت ابراہیمؑ کی سفارش | ابراہیم کا جھگڑنا; قومِ لوط کے لیے ابراہیم کی سفارش
+buildings-on-every-high-place | ہر اونچی جگہ عمارت
+fortresses | مضبوط محل | قلعے; محل
+the-road-still-travelled | سڑک جو اب بھی چلتی ہے | راستہ
+threat-of-expulsion | شہر سے نکالنے کی دھمکی
+threat-of-stoning | سنگسار کرنے کی دھمکی | رمی جمار
+the-bitter-cold-roaring-wind | سخت ٹھنڈی آندھی | بادِ صرصر; صرصر
+the-thunderbolt | بجلی | کڑک; صاعقہ
+the-blinded-eyes | آنکھیں مٹا دینا | اندھا کر دینا
+shu-ayb-s-clan | حضرت شعیبؑ کا قبیلہ | شعیب کا قبیلہ
+a-strong-support | مضبوط سہارا
+the-gushing-overwhelming | حد سے بڑھی ہوئی آواز | طاغیہ
+gardens-and-springs | باغات اور چشمے | باغ; چشمے
+one-house-of-muslims | مسلمانوں کا ایک گھر
+marked-stones | نشان لگے ہوئے پتھر
+dry-stubble | روندی ہوئی سوکھی باڑ | سوکھا چورا
+mocking-his-prayer | نماز کا مذاق اڑانا
+gathering-evil-in-their-assemblies | مجلسوں میں برا کام
+of-those-who-keep-pure | پاک بننے والے لوگ | پاکیزگی
+husum | لگاتار دن
+plotting-an-oath-by-night | رات کو حملے کی قسم
+what-allah-leaves-you | اللہ کا دیا ہوا بچا ہوا مال | بقیۃ اللہ
+
+=== prophets-hijrah-story
+prompt: نبی ﷺ کی مدینہ ہجرت کے واقعے کے کسی شخص، جگہ، چیز یا بات کا نام بتائیں
+answers:
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+the-cave-of-thawr | غار ثور | ثور
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+madinah | مدینہ | مدینہ منورہ; یثرب; مدینہ شریف; مدینہ طیبہ; مدینۃ النبی
+quraysh | قریش
+asma-bint-abi-bakr | اسماء بنت ابی بکرؓ
+suraqah-ibn-malik | سراقہ بن مالک | سراقہ
+quba | قبا | مسجد قبا
+abu-ayyub-al-ansari | ابو ایوب انصاریؓ | ابو ایوب; ابو ایوب خالد بن زیدؓ
+the-she-camel-al-qaswa | اونٹنی قصواء | قصواء; اونٹ
+the-ansar | انصار
+ali-sleeping-in-his-bed | علیؓ کا بستر پر سونا
+tala-a-al-badru-alayna | طلع البدر علینا | طلع البدر
+the-spider-s-web | مکڑی کا جالا | مکڑی
+the-two-doves | دو کبوتر | کبوتر
+the-plot-to-kill-him | قتل کی سازش
+abu-jahl | ابو جہل
+abdullah-ibn-abi-bakr | عبد اللہ بن ابی بکرؓ
+amir-ibn-fuhayrah | عامر بن فہیرہؓ
+abdullah-ibn-urayqit | عبد اللہ بن اریقط | ابن اریقط; ہدایت دینے والا
+umm-ma-bad | ام معبدؓ
+dar-al-nadwah | دار الندوہ
+a-hundred-camels-reward | سو اونٹوں کا انعام
+the-prophet-s-mosque-built | مسجدِ نبوی کی تعمیر | مسجدِ نبوی
+dhat-al-nitaqayn | ذات النطاقین
+three-nights-in-the-cave | غار میں تین راتیں | تین دن
+do-not-grieve-allah-is-with-us | غم نہ کرو اللہ ہمارے ساتھ ہے | لا تحزن ان اللہ معنا; لا تحزن; اللہ ہمارے ساتھ ہے
+aishah-bint-abi-bakr | عائشہؓ | عائشہ بنت ابی بکر; اماں عائشہ
+the-first-friday-prayer | پہلا جمعہ | جمعہ کی پہلی نماز
+the-horse-sinking-into-the-sand | گھوڑے کا ریت میں دھنسنا
+the-trusts-returned-by-ali | علیؓ کا امانتیں لوٹانا
+the-two-orphans-land | دو یتیموں کی زمین | یتیم
+kulthum-ibn-al-hidm | کلثوم بن ہدمؓ
+two-camels-prepared-by-abu-bakr | ابوبکرؓ کی دو اونٹنیاں
+monday | پیر | سوموار
+the-month-of-rabi-al-awwal | ربیع اول
+thaniyyat-al-wada | ثنیۃ الوداع
+kisra-s-bracelets-promised-to-suraqah | سراقہؓ کے لیے کسریٰ کے کنگن | کسریٰ کے کنگن; کنگن
+dust-on-their-heads | ان کے سروں پر خاک ڈالنا | یٰسین
+jibril | حضرت جبریلؑ | جبرائیل; روح الامین; جبریل; جبریل امین; روح القدس
+sheep-of-amir-covering-the-tracks | عامرؓ کی بکریاں | بکریوں سے نشان مٹانا; بھیڑ; بکری
+the-young-men-of-every-clan | ہر قبیلے کا ایک جوان
+umm-ma-bad-s-sheep-milked | ام معبدؓ کی بکری کا دودھ | دودھ
+abdullah-ibn-salam | عبد اللہ بن سلامؓ | ابن سلام
+al-zubayr-meeting-him-with-white-clothes | زبیرؓ کے سفید کپڑے | زبیر بن عوامؓ
+buraydah-al-aslami | بریدہ اسلمیؓ | بریدہ بن حصیب
+abu-quhafah | ابو قحافہؓ
+abu-bakr-s-five-thousand-dirhams | ابوبکرؓ کے پانچ ہزار درہم
+the-coastal-road | ساحلی راستہ
+banu-amr-ibn-awf | بنو عمرو بن عوف
+the-jewish-man-who-saw-him-first | یہودی جس نے سب سے پہلے دیکھا
+al-harrah | حرہ
+you-are-the-most-beloved-land-to-me | مکہ سب سے محبوب شہر | تو مجھے سب سے پیاری زمین ہے; حزورہ
+the-hole-abu-bakr-covered | سوراخ جو ابوبکر نے بند کیا | سانپ; بچھو
+the-hijri-calendar | ہجری تقویم | ہجری کیلنڈر; سنِ ہجری
+asma-putting-stones-for-abu-quhafah | اسماءؓ کا ابو قحافہؓ کے لیے پتھر رکھنا
+qudayd | قدید
+usfan | عسفان
+al-juhfah | جحفہ
+suraqah-s-letter-of-safety | سراقہؓ کا امان نامہ
+the-hadrami-green-cloak | سبز حضرمی چادر | چادر
+
+=== prophets-badr-story
+prompt: غزوۂ بدر کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+answers:
+abu-jahl | ابو جہل
+hamzah-ibn-abd-al-muttalib | حمزہ بن عبد المطلبؓ | حمزہ; حمزہ بن عبدالمطلبؓ; امیر حمزہ; سید الشہداء حمزہ
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+the-angels | فرشتے
+the-wells-of-badr | بدر کے کنویں | کنواں; پانی
+313-men | تین سو تیرہ | 313; تین سو
+abu-sufyan-s-caravan | ابو سفیانؓ کا قافلہ | ابو سفیان; قافلہ
+ramadan | رمضان
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+bilal-ibn-rabah | بلال بن رباحؓ | بلال حبشی; بلال
+umayyah-ibn-khalaf | امیہ بن خلف | امیہ
+quraysh | قریش
+surat-al-anfal | سورۂ انفال | انفال
+the-prisoners | قیدی | جنگی قیدی
+jibril | حضرت جبریلؑ | جبرائیل; روح الامین; جبریل; جبریل امین; روح القدس
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+teaching-reading-as-ransom | فدیے میں پڑھنا لکھنا سکھانا
+the-rain | بارش | مینہ
+utbah-ibn-rabi-ah | عتبہ بن ربیعہ | عتبہ
+shaybah-ibn-rabi-ah | شیبہ بن ربیعہ | شیبہ
+al-walid-ibn-utbah | ولید بن عتبہ
+ubaydah-ibn-al-harith | عبیدہ بن حارثؓ | عبیدہ
+the-three-duels | تین مقابلے | مبارزت
+al-hubab-ibn-al-mundhir | حباب بن منذرؓ
+al-miqdad-ibn-al-aswad | مقداد بن اسودؓ | مقداد
+sa-d-ibn-mu-adh | سعد بن معاذؓ
+mu-adh-ibn-amr-ibn-al-jamuh | معاذ بن عمرو بن جموحؓ | معاذ بن عمرو
+mu-awwidh-ibn-afra | معوذ بن عفراءؓ | معوذ
+abdullah-ibn-mas-ud | عبد اللہ بن مسعودؓ | ابن مسعود
+the-handful-of-dust | مٹھی بھر مٹی | مٹھی بھر خاک; ریت
+the-prophet-s-long-du-a | نبی ﷺ کی لمبی دعا | بدر کی دعا; دعا
+the-booty | مالِ غنیمت | غنیمت
+the-day-of-criterion | یوم الفرقان | فیصلے کا دن; الفرقان
+al-abbas-ibn-abd-al-muttalib | عباس بن عبد المطلبؓ | عباس; عباس بن عبدالمطلبؓ
+umayr-ibn-al-humam | عمیر بن حمامؓ
+uqbah-ibn-abi-mu-ayt | عقبہ بن ابی معیط
+al-nadr-ibn-al-harith | نضر بن حارث
+the-seventy-killed | ستر مقتول
+fourteen-martyrs | چودہ شہید
+the-booth-of-palm-leaves | کھجور کی شاخوں کا چھپر | عریش
+two-horses | دو گھوڑے | گھوڑے
+seventy-camels | ستر اونٹ
+the-well-where-the-dead-were-thrown | کنواں جس میں لاشیں ڈالی گئیں | قلیب
+ruqayyah-s-illness | رقیہؓ کی بیماری | رقیہ
+abu-al-as-ibn-al-rabi | ابو العاص بن ربیعؓ | ابو العاص; ابن ربیع
+zaynab-s-necklace | زینبؓ کا ہار | زینب; ہار
+mus-ab-ibn-umayr | مصعب بن عمیرؓ | مصعب
+damdam-al-ghifari | ضمضم غفاری | ضمضم بن عمرو; ضمضم
+sawad-ibn-ghaziyyah | سواد بن غزیہ | سواد; سواد عراق
+the-drowsiness | اونگھ | نیند
+ukkashah-s-sword | عکاشہؓ کی تلوار | عکاشہ بن محصنؓ
+abu-hudhayfah-ibn-utbah | ابو حذیفہ بن عتبہؓ | ابو حذیفہ
+al-aswad-ibn-abd-al-asad | اسود بن عبد الاسد | اسود مخزومی
+dhafiran-valley | وادیِ ذفران | ذفران
+zayd-ibn-harithah-bringing-the-news | زید بن حارثہؓ کا خوش خبری لانا
+suhayl-ibn-amr | سہیل بن عمروؓ | سہیل
+al-akhnas-ibn-shariq | اخنس بن شریق
+harithah-ibn-suraqah | حارثہ بن سراقہؓ
+al-udwah-al-dunya-and-al-quswa | عدوۂ دنیا اور عدوۂ قصویٰ | قریب اور دور کا کنارہ
+atikah-s-dream | عاتکہ کا خواب | عاتکہ
+dhu-al-faqar | ذو الفقار | تلوار
+al-rawha | روحاء
+al-safra | صفراء
+hakim-ibn-hizam | حکیم بن حزامؓ
+abu-al-bakhtari-ibn-hisham | ابو البختری بن ہشام | ابو البختری
+mihja | مہجع
+near:
+Khalid ibn al-Walid | خالد بن ولید | وہ بدر میں نہیں تھے؛ ایک سال بعد احد میں قریش کے گھڑ سواروں کی قیادت کی۔
+Wahshi | وحشی; وحشی بن حرب | اس نے حمزہؓ کو احد میں شہید کیا، بدر میں نہیں۔
+
+=== prophets-kahf-stories
+prompt: سورۂ کہف کے قصوں کے کسی شخص، چیز یا واقعے کا نام بتائیں
+answers:
+the-cave | غار | کہف
+the-dog | کتا
+musa | حضرت موسیٰؑ | موسیٰ
+al-khidr | حضرت خضرؑ | خضر
+dhu-al-qarnayn | ذوالقرنین
+ya-juj-and-ma-juj | یاجوج ماجوج | یاجوج; ماجوج
+the-young-men | نوجوان | غار والے نوجوان
+the-boat | کشتی | بھری ہوئی کشتی
+the-boy-who-was-killed | لڑکا جسے قتل کیا گیا | لڑکا
+the-wall | دیوار
+the-fish | مچھلی | وہیل
+the-barrier | ذو القرنین کی دیوار | سدِ ذو القرنین; بند
+the-two-gardens | دو باغ | باغ
+the-long-sleep | لمبی نیند | نیند
+309-years | تین سو نو سال | 309 سال
+the-treasure | خزانہ
+the-sun | سورج | غروبِ آفتاب; طلوعِ آفتاب
+iblis | ابلیس | شیطان
+iron | لوہا
+the-two-orphans | دو یتیم لڑکے | دو یتیم; یتیم
+musa-s-young-companion | حضرت موسیٰؑ کا شاگرد | یوشع بن نون; موسیٰ کا شاگرد; یوشع; حضرت یوشع بن نون
+meeting-of-the-two-seas | دو دریاؤں کے ملنے کی جگہ | مجمع البحرین; دو دریا; مجمع البحرین وملتقیٰ النیرین
+the-wealthy-owner-s-pride | باغ والے کا تکبر | مالدار کا غرور; تکبر
+the-silver-coin | چاندی کا سکہ
+the-city | شہر | بستی; بازار
+the-rock | چٹان
+the-king-who-seized-boats | کشتیاں چھیننے والا بادشاہ | ظالم بادشاہ; بادشاہ
+the-poor-boatmen | غریب کشتی والے | مسکین ملاح; غریب لوگ; ملاح
+molten-copper | پگھلا ہوا تانبا | پگھلا ہوا پیتل
+the-place-of-sunset | سورج ڈوبنے کی جگہ | کیچڑ کا چشمہ
+the-mosque-over-them | ان پر مسجد بنانا | مسجد
+patience | صبر
+the-entrance | غار کی چوکھٹ | غار کا دہانہ
+turning-right-and-left | دائیں بائیں کروٹ بدلنا | کروٹ بدلنا
+grapes | انگور | انگور کا باغ
+palm-trees | کھجور کے درخت | کھجوریں
+the-river-between-the-gardens | باغوں کے درمیان نہر | نہر; دریا
+saying-if-allah-wills | ان شاء اللہ کہنا | ان شاء اللہ
+pure-food | پاکیزہ کھانا | کھانا
+the-people-who-refused-hospitality | بستی والے جنہوں نے مہمان نوازی نہ کی | بستی والے
+the-righteous-father | نیک باپ
+their-unjust-people | ان کی ظالم قوم | مشرک قوم
+the-place-of-sunrise | سورج نکلنے کی جگہ
+between-the-two-mountains | دو پہاڑوں کے درمیان | دو پہاڑ
+their-number | ان کی تعداد | تین; پانچ; سات
+crying-of-ma-sha-allah | ما شاء اللہ کہنا | ما شاء اللہ
+al-raqim | رقیم
+the-tribute-offered | خراج کی پیشکش | خراج
+the-bellows | دھونکنی | آگ دھونکنا
+making-the-hole-in-the-boat | کشتی میں سوراخ کرنا
+the-believing-parents | مومن والدین | ماں باپ
+a-better-child-in-exchange | بدلے میں بہتر بچہ
+following-the-road | راستے پر چلنا | سبب
+wringing-his-hands | ہاتھ ملتا رہ جانا | کفِ افسوس ملنا; ندامت
+the-debate-of-the-two-friends | دو ساتھیوں کی گفتگو | دو ساتھیوں کی بحث
+the-barrier-levelled | دیوار کا ریزہ ریزہ ہونا
+this-is-the-parting | یہ میری اور تمہاری جدائی ہے | جدائی
+the-day-the-trumpet-is-blown | صور پھونکے جانے کا دن | صور پھونکنا; صور
+the-open-space-of-the-cave | غار کا کھلا حصہ
+shatat | شطط | حد سے بڑھی ہوئی بات
+mercy-from-allah | اللہ کی رحمت | رحمت
+knowledge-from-allah | علمِ لدنی | اللہ کا دیا ہوا علم; علم
+a-people-without-shelter-from-the-sun | قوم جس کے پاس سورج سے آڑ نہ تھی
+the-crops-between | درمیان کی کھیتی | کھیتی; فصل اور پھل
+
+=== prophets-yunus-ayyub-zakariyya
+prompt: یونسؑ، ایوبؑ، زکریاؑ، یحییٰؑ یا الیاسؑ کے قصوں کے کسی شخص، چیز یا واقعے کا نام بتائیں
+answers:
+yunus | حضرت یونسؑ | یونس
+ayyub | حضرت ایوبؑ | ایوب
+zakariyya | حضرت زکریاؑ | زکریا
+yahya | حضرت یحییٰؑ | یحییٰ
+the-whale | وہیل | بڑی مچھلی; مچھلی
+ilyas | حضرت الیاسؑ | الیاس
+maryam | حضرت مریمؑ | مریم
+the-ship | بھری ہوئی کشتی | کشتی
+the-belly-of-the-whale | مچھلی کا پیٹ
+la-ilaha-illa-anta-subhanaka | لا الہ الا انت سبحانک | آیتِ کریمہ; لا الہ الا انت
+ayyub-s-patience | حضرت ایوبؑ کا صبر | ایوب کا صبر; صبر
+ayyub-s-illness | حضرت ایوبؑ کی بیماری | ایوب کی بیماری; بیماری
+old-age | بڑھاپا | بوڑھا; سفید بال
+the-barren-wife | بانجھ بیوی | حضرت زکریاؑ کی بیوی
+the-prayer-for-a-child | اولاد کی دعا | زکریا کی دعا
+the-mihrab | محراب
+the-gourd-plant | کدو کی بیل | کدو کا پودا; کدو
+drawing-lots | قرعہ ڈالنا | قرعہ اندازی
+a-hundred-thousand-people | ایک لاکھ لوگ | لاکھ یا زیادہ لوگ; ایک لاکھ
+the-darknesses | اندھیرے | تاریکیاں
+three-nights-without-speaking | تین راتیں بات نہ کرنا | تین دن
+the-cool-spring | ٹھنڈا چشمہ | نہانے کا ٹھنڈا پانی; پانی; چشمہ
+striking-the-ground-with-his-foot | زمین پر پاؤں مارنا | قدم
+ayyub-s-family-restored | حضرت ایوبؑ کا خاندان واپس ملنا | ایوب کا خاندان واپس ملنا
+the-angels-good-news | فرشتوں کی خوش خبری | بشارت; فرشتے
+maryam-s-provision | حضرت مریمؑ کا رزق | مریم کا رزق; پھل
+baal | بعل
+wisdom-as-a-child | بچپن میں حکمت | حکمت
+his-people-believed | قوم کا ایمان لانا
+the-bundle-of-grass | تنکوں کا مٹھا | گھاس کا مٹھا; گھاس
+ayyub-s-wife | حضرت ایوبؑ کی بیوی | ایوب کی بیوی; رحمت
+leaving-in-anger | غصے میں چلے جانا | غصے کے وقت
+the-open-shore | چٹیل میدان | کھلا ساحل; ساحل
+a-name-never-given-before | نام جو پہلے کسی کا نہ تھا
+the-book-held-firmly | کتاب کو مضبوطی سے تھامنا | کتاب; تورات
+kindness-to-his-parents | ماں باپ سے حسنِ سلوک | والدین سے نیکی; والدین کا فرمانبردار
+weak-bones | کمزور ہڈیاں | ہڈی
+the-secret-call | چپکے سے پکارنا | آہستہ دعا
+purity | پاکیزگی | تقویٰ; پاک دامنی
+the-guardianship-of-maryam | حضرت مریمؑ کی کفالت | مریم کی کفالت
+the-pens | قلم
+an-heir | وارث | وراثت
+satan-s-touch | شیطان کی ایذا | شیطان کا چھونا; شیطان
+glorify-morning-and-evening | صبح شام تسبیح
+relief-for-whoever-believes | مومنوں کی نجات
+an-excellent-servant | بہترین بندہ | کیا خوب بندہ; خادم
+peace-upon-ilyas | حضرت الیاسؑ پر سلام | سلام علیٰ ال یاسین; الیاس پر سلام; ال یاسین; سلام
+al-yasa | حضرت الیسعؑ | الیسع
+the-wife-made-well | بیوی کو تندرست کرنا
+hastening-to-good | نیکیوں میں جلدی
+hope-and-fear | امید اور خوف
+peace-on-the-day-he-was-born | پیدائش کے دن سلامتی
+blameworthy | ملامت کے لائق
+until-the-day-they-are-raised | قیامت تک | دوبارہ اٹھائے جانے کے دن تک
+a-word-from-allah-confirmed | اللہ کے کلمے کی تصدیق | کلمے
+tenderness-from-allah | اللہ کی طرف سے شفقت | نرم دلی
+not-breaking-the-oath | قسم نہ توڑنا
+
+=== prophets-uhud-story
+prompt: غزوۂ احد کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+answers:
+hamzah-ibn-abd-al-muttalib | حمزہ بن عبد المطلبؓ | حمزہ; حمزہ بن عبدالمطلبؓ; امیر حمزہ; سید الشہداء حمزہ
+the-archers | تیر انداز | جبل رماۃ
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ خالد بن ولید
+wahshi-ibn-harb | وحشی بن حربؓ | وحشی
+abu-sufyan-ibn-harb | ابو سفیان بن حربؓ | ابو سفیان
+mount-uhud | جبل احد | احد پہاڑ; پہاڑ
+hind-bint-utbah | ہند بنت عتبہؓ | ہند
+mus-ab-ibn-umayr | مصعب بن عمیرؓ | مصعب
+abdullah-ibn-jubayr | عبد اللہ بن جبیرؓ
+abu-dujanah | ابو دجانہؓ
+talhah-ibn-ubaydillah | طلحہ بن عبید اللہؓ | طلحہ
+umm-umarah | ام عمارہؓ | نسیبہ بنت کعبؓ
+abdullah-ibn-ubayy | عبد اللہ بن ابی | عبد اللہ بن ابی ابن سلول
+seventy-martyrs | ستر شہید | ستر
+hanzalah-ibn-abi-amir | حنظلہ بن ابی عامرؓ | حنظلہ
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ | سعد
+the-prophet-s-broken-tooth | نبی ﷺ کا دانت شہید ہونا | دندانِ مبارک
+the-rumour-of-his-death | نبی ﷺ کی شہادت کی افواہ
+anas-ibn-al-nadr | انس بن نضرؓ
+amr-ibn-al-jamuh | عمرو بن جموحؓ
+abdullah-ibn-jahsh | عبد اللہ بن جحشؓ
+sa-d-ibn-al-rabi | سعد بن ربیعؓ
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+fatimah-al-zahra | فاطمہ زہراؓ | فاطمہ; سیدہ فاطمہ; فاطمہ بنت محمد
+leaving-the-hill-for-the-booty | غنیمت کے لیے پہاڑی چھوڑنا
+a-thousand-men | ایک ہزار آدمی | ہزار
+three-thousand-makkans | تین ہزار مشرک | تین ہزار مکی; تین ہزار
+the-banner | جھنڈا | پرچم
+shawwal-3-ah | شوال تین ہجری | شوال
+abdullah-ibn-amr-ibn-haram | عبد اللہ بن عمرو بن حرامؓ
+the-sword-of-abu-dujanah | ابو دجانہؓ کی تلوار | تلوار
+umm-sulaym | ام سلیمؓ
+samurah-ibn-jundub | سمرہ بن جندبؓ | سمرہ
+ubayy-ibn-khalaf | ابی بن خلف
+al-usayrim | اصیرم عمرو بن ثابت | اصیرم; عمرو بن ثابت; عمرو بن ثابت اصیرمؓ
+ibn-qami-ah | ابن قمئہ
+rafi-ibn-khadij | رافع بن خدیجؓ
+abu-ubaydah-ibn-al-jarrah | ابو عبیدہ بن جراحؓ | ابو عبیدہ
+al-yaman-father-of-hudhayfah | حذیفہؓ کے والد یمان | یمان
+safiyyah-bint-abd-al-muttalib | صفیہ بنت عبد المطلبؓ
+hamra-al-asad | حمراء الاسد
+quzman | قزمان
+hubal-be-exalted | ہبل سربلند ہو | اعل ہبل; ہبل
+the-helmet-rings-in-his-cheeks | رخسار میں خود کی کڑیاں | خود
+qatadah-s-eye | قتادہؓ کی آنکھ | قتادہ بن نعمانؓ
+malik-ibn-sinan | مالک بن سنانؓ
+umm-ayman | ام ایمنؓ
+the-two-coats-of-mail | دو زرہیں | زرہ
+jubayr-ibn-mut-im | جبیر بن مطعمؓ
+tu-aymah-ibn-adi | طعیمہ بن عدی | طعیمہ
+ka-b-ibn-malik | کعب بن مالکؓ
+talhah-ibn-abi-talhah | طلحہ بن ابی طلحہ
+abu-amir-the-monk | ابو عامر راہب
+al-mihras | مہراس
+the-pit | گڑھا
+al-shawt | شوط
+khaythamah-ibn-al-harith | خیثمہ بن حارثؓ
+mukhayriq | مخیریق
+banu-salimah-and-banu-harithah | بنو سلمہ اور بنو حارثہ
+drowsiness | اونگھ | نیند
+sahl-ibn-hunayf | سہل بن حنیفؓ
+abu-talhah-al-ansari | ابو طلحہ انصاریؓ | ابو طلحہ
+al-hulays-ibn-zabban | حلیس بن زبان | حلیس; حلیس بن علقمہ
+wadi-qanat | وادیِ قناۃ
+aynayn-hill | جبلِ عینین
+amrah-bint-alqamah | عمرہ بنت علقمہ
+ziyad-ibn-al-sakan | زیاد بن سکنؓ
+shurayh-ibn-qariz | شریح بن قارظ
+
+=== prophets-scribes-staff
+prompt: کسی ایسے شخص کا نام بتائیں جس نے نبی ﷺ کے لیے لکھا، پہرا دیا، اذان دی، حکومت کی یا کوئی اور کام کیا
+answers:
+bilal-ibn-rabah | بلال بن رباحؓ | بلال حبشی; بلال
+zayd-ibn-thabit | زید بن ثابتؓ
+anas-ibn-malik | انس بن مالکؓ | انس
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | معاویہ; امیر معاویہ
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
+ubayy-ibn-ka-b | ابی بن کعبؓ
+abdullah-ibn-umm-maktum | عبد اللہ بن ام مکتومؓ | ابن ام مکتوم
+mu-adh-ibn-jabal | معاذ بن جبلؓ | معاذ
+zayd-ibn-harithah | زید بن حارثہؓ
+abdullah-ibn-mas-ud | عبد اللہ بن مسعودؓ | ابن مسعود
+al-zubayr-ibn-al-awwam | زبیر بن عوامؓ | زبیر
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ خالد بن ولید
+hassan-ibn-thabit | حسان بن ثابتؓ | حسان
+amr-ibn-al-as | عمرو بن عاصؓ | عمرو
+amir-ibn-fuhayrah | عامر بن فہیرہؓ
+thabit-ibn-qays | ثابت بن قیسؓ | ثابت بن قیس بن شماسؓ
+hanzalah-ibn-al-rabi | حنظلہ کاتبؓ
+abu-mahdhurah | ابو محذورہؓ
+sa-d-al-qaraz | سعد قرظؓ
+abu-musa-al-ash-ari | ابو موسیٰ اشعریؓ | ابو موسیٰ
+muhammad-ibn-maslamah | محمد بن مسلمہؓ
+sa-d-ibn-mu-adh | سعد بن معاذؓ
+dihyah-al-kalbi | دحیہ کلبیؓ | دحیہ
+hudhayfah-ibn-al-yaman | حذیفہ بن یمانؓ | حذیفہ
+al-mughirah-ibn-shu-bah | مغیرہ بن شعبہؓ | مغیرہ
+usamah-ibn-zayd | اسامہ بن زیدؓ | اسامہ
+rabi-ah-ibn-ka-b | ربیعہ بن کعب اسلمیؓ | ربیعہ بن کعب
+attab-ibn-asid | عتاب بن اسیدؓ | عتاب
+khalid-ibn-sa-id-ibn-al-as | خالد بن سعید بن عاصؓ | خالد بن سعید
+abdullah-ibn-rawahah | عبد اللہ بن رواحہؓ | ابن رواحہ
+shurahbil-ibn-hasanah | شرحبیل بن حسنہؓ | شرحبیل
+al-ala-ibn-al-hadrami | علاء بن حضرمیؓ
+al-arqam-ibn-abi-al-arqam | ارقم بن ابی الارقمؓ | ارقم
+abdullah-ibn-al-arqam | عبد اللہ بن ارقمؓ
+uqbah-ibn-amir | عقبہ بن عامرؓ
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ | سعد
+dhakwan-ibn-abd-qays | ذکوان بن عبد قیسؓ
+abu-rafi | ابو رافعؓ | ابو رافع مولیٰ النبی
+safinah | سفینہؓ
+thawban | ثوبانؓ
+al-muhajir-ibn-abi-umayyah | مہاجر بن ابی امیہؓ | مہاجر
+ziyad-ibn-labid | زیاد بن لبیدؓ
+uthman-ibn-abi-al-as | عثمان بن ابی العاصؓ
+abu-ayyub-al-ansari | ابو ایوب انصاریؓ | ابو ایوب; ابو ایوب خالد بن زیدؓ
+aban-ibn-sa-id | ابان بن سعید بن عاصؓ | ابان بن سعید
+abdullah-ibn-zayd-ibn-abd-rabbihi | عبد اللہ بن زید بن عبد ربہؓ | عبد اللہ بن زید
+abdullah-ibn-sa-d-ibn-abi-sarh | عبد اللہ بن سعد بن ابی السرح | ابن ابی السرح
+mu-ayqib-ibn-abi-fatimah | معیقیب بن ابی فاطمہؓ | معیقیب
+anjashah | انجشہؓ
+amir-ibn-al-akwa | عامر بن اکوعؓ
+shuqran | شقرانؓ
+badhan | باذان
+amr-ibn-hazm | عمرو بن حزمؓ
+yazid-ibn-abi-sufyan | یزید بن ابی سفیانؓ | یزید
+abu-sufyan-ibn-harb | ابو سفیان بن حربؓ | ابو سفیان
+abbad-ibn-bishr | عباد بن بشرؓ
+najiyah-ibn-jundub | ناجیہ بن جندبؓ | ناجیہ
+rabah-al-aswad | رباح
+ayman-ibn-umm-ayman | ایمن بن ام ایمن | ایمن بن عبیدؓ
+mid-am | مدعم
+kirkirah | کرکرہ
+yasar-the-shepherd | یسار چرواہاؓ | یسار راعی
+abu-al-samh | ابو السمح
+al-ala-ibn-uqbah | علاء بن عقبہ
+juhaym-ibn-al-salt | جہیم بن صلت
+
+=== prophets-stories-things
+prompt: محمد ﷺ سے پہلے کے نبیوں کے قصوں کی کسی چیز، جانور یا پودے کا نام بتائیں
+answers:
+the-ark-of-nuh | حضرت نوحؑ کی کشتی | کشتی نوح; نوح کی کشتی; بھری ہوئی کشتی
+the-staff-of-musa | حضرت موسیٰؑ کا عصا | عصائے موسیٰ; موسیٰ کا عصا; لاٹھی
+the-whale-of-yunus | حضرت یونسؑ کی مچھلی | یونس کی مچھلی; وہیل; مچھلی
+the-she-camel-of-salih | حضرت صالحؑ کی اونٹنی | ناقہ صالح; صالح کی اونٹنی; اونٹ; اونٹنی
+the-shirt-of-yusuf | حضرت یوسفؑ کی قمیص | یوسف کا کرتا; یوسف کی قمیص; کرتا
+the-fire-of-ibrahim | حضرت ابراہیمؑ کی آگ | آتشِ نمرود; ابراہیم کی آگ; آگ
+the-ram-of-isma-il | حضرت اسماعیلؑ کا دنبہ | دنبہ; مینڈھا; اسماعیل کا دنبہ; بھیڑ
+the-hoopoe | ہدہد
+the-ants | چیونٹیاں | چیونٹی
+the-well-of-yusuf | حضرت یوسفؑ کا کنواں | یوسف کا کنواں; کنواں
+the-wolf | بھیڑیا
+the-forbidden-tree | شجرِ ممنوعہ | ممنوعہ درخت; درخت
+the-golden-calf | سونے کا بچھڑا | بچھڑے کی پوجا; بچھڑا
+the-tablets | تختیاں | الواح; تورات کی تختیاں
+the-idols | بت
+zamzam | زمزم کا کنواں | چاہ زمزم
+ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+the-basket-on-the-river | دریا میں صندوق | موسیٰ کی ٹوکری; ٹوکری
+the-throne-of-bilqis | بلقیس کا تخت | تختِ بلقیس; تخت
+the-snake | سانپ | اژدہا
+seven-fat-cows | سات موٹی گائیں | گائے
+ears-of-corn | گندم کی بالیاں | اناج کی بالیاں; سات بالیں; اناج
+the-king-s-measuring-cup | بادشاہ کا پیالہ | شاہی پیمانہ; شاہی; پیالہ; سواع
+the-axe | کلہاڑی
+the-crow | کوا
+manna | من
+quails | سلویٰ | بٹیر
+twelve-springs | بارہ چشمے | چشمے; چٹان
+the-wind-of-sulayman | حضرت سلیمانؑ کی ہوا | سلیمان کی ہوا; ہوا
+david-s-armour | حضرت داؤدؑ کی زرہ | داؤد کی زرہ; زرہیں; زرہ; لوہا
+the-psalms | زبور
+torah | تورات
+gospel | انجیل
+the-clay-bird-of-isa | حضرت عیسیٰؑ کا مٹی کا پرندہ | عیسیٰ کا مٹی کا پرندہ
+the-table-from-heaven | آسمانی دسترخوان | خوان; مائدہ
+the-palm-tree-of-maryam | حضرت مریمؑ کی کھجور | کھجور کا درخت; مریم کی کھجور
+the-gourd-plant | کدو کی بیل | کدو
+four-birds | چار پرندے | چار جانور; پرندے
+the-roasted-calf | بھنا ہوا بچھڑا
+the-knife | چھری | چاقو
+talut-s-ark | طالوت کا تابوت | تابوتِ سکینہ
+the-sling-of-dawud | حضرت داؤدؑ کی غلیل | گوپھن; داؤد کی غلیل; پتھر; منجنیق
+the-seal-ring-of-sulayman | حضرت سلیمانؑ کی انگوٹھی | سلیمان کی انگوٹھی; انگوٹھی
+frogs | مینڈک
+locusts | ٹڈیاں | ٹڈی
+the-burning-bush | آگ جو حضرت موسیٰؑ نے دیکھی | جلتی جھاڑی; آگ جو موسیٰ نے دیکھی
+the-boat-of-al-khidr | حضرت خضرؑ کی کشتی | خضر کی کشتی; کشتی
+the-glass-palace | شیشے کا محل | محل
+horses-of-sulayman | حضرت سلیمانؑ کے گھوڑے | سلیمان کے گھوڑے; گھوڑے
+the-dirhams-yusuf-was-sold-for | درہم جن میں حضرت یوسفؑ بکے | چند درہم; درہم جن میں یوسف بکے; چاندی کا سکہ
+stones-of-baked-clay | پکی مٹی کے پتھر | کنکر
+the-scales-of-shu-ayb-s-people | قومِ شعیب کا ترازو | ترازو; پیمانہ
+the-donkey-of-uzayr | حضرت عزیرؑ کا گدھا | عزیر کا گدھا; گدھا
+wadd-and-suwa | ود اور سواع | ود
+planks-and-nails | تختے اور کیلیں
+leaves-of-paradise | جنت کے پتے
+lice | جوئیں | جوں
+blood | خون | لہو
+the-woodworm | دیمک | کیڑا
+the-banquet-knives | دعوت کی چھریاں | عورتوں کی چھریاں; مالٹے
+ayyub-s-bundle-of-grass | حضرت ایوبؑ کا تنکوں کا مٹھا | ایوب کا تنکوں کا مٹھا; تنکوں کا مٹھا
+molten-copper | پگھلا ہوا تانبا
+basins-like-reservoirs | تالاب جیسے لگن | بڑے بڑے لگن; دیگیں
+the-sheep-of-the-dispute | جھگڑے والی دنبی | جھگڑے والی بھیڑ
+the-oven | تنور
+sandals-of-musa | حضرت موسیٰؑ کے جوتے | موسیٰ کے جوتے; جوتے
+letter-to-bilqis | بلقیس کو خط | سلیمان کا خط
+the-pens-cast-for-maryam | حضرت مریمؑ کے لیے ڈالے گئے قلم | مریم کے لیے ڈالے گئے قلم; قلم
+baal | بعل
+garlic-onions-and-lentils | لہسن پیاز اور مسور | مسور; پیاز; لہسن
+samiri-s-handful-of-dust | سامری کی مٹھی بھر مٹی | مٹھی بھر مٹی
+the-wall-of-the-orphans | یتیموں کی دیوار | دیوار
+the-mountain-raised-over-them | بنی اسرائیل پر اٹھایا گیا پہاڑ | کوہ طور
+near:
+Buraq | براق | اس نے ہمارے نبی ﷺ کو معراج کی رات سوار کیا، اس لیے یہ بعد کا واقعہ ہے۔
+
+=== prophets-women-children
+prompt: آدمؑ سے محمد ﷺ تک نبیوں کے قصوں میں سے کسی عورت، بچے یا رشتہ دار کا نام بتائیں
+answers:
+hawwa | حضرت حواؑ | حوا
+maryam | حضرت مریمؑ | مریم
+hajar | حضرت ہاجرہؑ | ہاجرہ
+sarah | حضرت سارہؑ | سارہ
+asiyah | آسیہ | آسیہ بنت مزاحم; فرعون کی بیوی
+khadijah | خدیجہؓ | خدیجۃ الکبریٰ; خدیجہ بنت خویلد
+fatimah-al-zahra | فاطمہ زہراؓ | فاطمہ; سیدہ فاطمہ; فاطمہ بنت محمد
+isma-il | حضرت اسماعیلؑ | اسماعیل
+the-mother-of-musa | حضرت موسیٰؑ کی والدہ | موسیٰ کی ماں; موسیٰ کی والدہ
+aminah | آمنہ بنت وہب | آمنہ
+bilqis | بلقیس | ملکۂ سبا
+halimah-al-sa-diyyah | حلیمہ سعدیہ | حلیمہ
+aishah-bint-abi-bakr | عائشہؓ | عائشہ صدیقہ; عائشہ بنت ابی بکر; اماں عائشہ
+qabil | قابیل
+habil | ہابیل
+zulaykha | زلیخا | عزیز مصر کی بیوی
+al-hasan-ibn-ali | حسن بن علیؓ | حسن; امام حسن
+al-husayn-ibn-ali | حسین بن علیؓ | حسین; امام حسین
+ishaq | حضرت اسحاقؑ | اسحاق
+harun | حضرت ہارونؑ | ہارون
+binyamin | بنیامین
+the-wife-of-lut | حضرت لوطؑ کی بیوی | لوط کی بیوی
+the-wife-of-nuh | حضرت نوحؑ کی بیوی | نوح کی بیوی
+the-son-of-nuh | حضرت نوحؑ کا بیٹا | نوح کا بیٹا; کنعان
+the-sister-of-musa | حضرت موسیٰؑ کی بہن | موسیٰ کی بہن
+the-wife-of-imran | عمران کی بیوی | حنہ; مریم کی والدہ
+azar | آزر
+yahya | حضرت یحییٰؑ | یحییٰ
+ya-qub | حضرت یعقوبؑ | یعقوب
+abu-talib | ابو طالب
+abd-al-muttalib | عبد المطلب
+hamzah-ibn-abd-al-muttalib | حمزہ بن عبد المطلبؓ | حمزہ; حمزہ بن عبدالمطلبؓ; امیر حمزہ; سید الشہداء حمزہ
+umm-ayman | ام ایمنؓ
+ruqayyah | رقیہؓ
+zaynab-bint-muhammad | زینب بنت محمدؓ
+umm-kulthum-bint-muhammad | ام کلثومؓ
+ibrahim-son-of-the-prophet | نبی ﷺ کے بیٹے ابراہیمؓ | ابراہیم بن محمد
+the-daughters-of-shu-ayb | حضرت شعیبؑ کی بیٹیاں | شیخِ مدین کی بیٹیاں; شعیب کی بیٹیاں; مدین کی دو عورتیں
+sulayman-son-of-dawud | حضرت سلیمانؑ | داؤد کے بیٹے سلیمان; سلیمان
+the-wife-of-zakariyya | حضرت زکریاؑ کی بیوی | زکریا کی بیوی
+the-wife-of-ayyub | حضرت ایوبؑ کی بیوی | ایوب کی بیوی; رحمت
+al-qasim | قاسم بن محمد | قاسم
+yahudha | یہودا | یہوذا
+rubil | روبیل
+sham | سام
+ham | حام
+yafith | یافث
+shith | حضرت شیثؑ | شیث
+mariyah-al-qibtiyyah | ماریہ قبطیہؓ | ماریہ
+al-shayma | شیماء
+thuwaybah | ثویبہ
+umm-jamil | ام جمیل
+abdullah-ibn-abd-al-muttalib | عبد اللہ بن عبد المطلب
+the-daughters-of-lut | حضرت لوطؑ کی بیٹیاں | لوط کی بیٹیاں
+al-abbas-ibn-abd-al-muttalib | عباس بن عبد المطلبؓ | عباس; عباس بن عبدالمطلبؓ
+imran | عمران
+rahil | راحیل
+umamah-bint-abi-al-as | امامہ بنت ابی العاصؓ | امامہ
+safiyyah-bint-abd-al-muttalib | صفیہ بنت عبد المطلبؓ
+abdullah-son-of-the-prophet | نبی ﷺ کے بیٹے عبد اللہ | عبد اللہ بن محمد; الطیب
+lut-nephew-of-ibrahim | حضرت ابراہیمؑ کے بھتیجے حضرت لوطؑ | لوط; ابراہیم کے بھتیجے لوط
+yusha-ibn-nun | حضرت یوشع بن نون | یوشع بن نون
+iqlima | اقلیما
+the-boy-killed-by-al-khidr | لڑکا جسے حضرت خضرؑ نے قتل کیا | لڑکا جسے خضر نے قتل کیا
+the-hairdresser-of-pharaoh-s-daughter | فرعون کی بیٹی کی کنگھی کرنے والی
+fatimah-bint-asad | فاطمہ بنت اسدؓ
+lawi | لاوی
+sham-un | شمعون
+atikah-bint-abd-al-muttalib | عاتکہ بنت عبد المطلب | عاتکہ
+qaturah | قطورہ
+liya | لیا | لیاہ
+qaydar | قیدار
+nabit | نابت
+isma-il-s-wife-from-jurhum | حضرت اسماعیلؑ کی جرہمی بیوی | اسماعیل کی جرہمی بیوی
+umm-habib-al-bayda | ام حکیم بیضاء | ام حبیب بیضاء
+
+=== prophets-expeditions
+prompt: نبی ﷺ کے بھیجے ہوئے کسی سریے کے امیر، رکن، جگہ، قبیلے یا ہدف کا نام بتائیں
+stopwords: سریہ
+answers:
+mu-tah | موتہ
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ خالد بن ولید
+usamah-ibn-zayd | اسامہ بن زیدؓ | اسامہ
+zayd-ibn-harithah | زید بن حارثہؓ
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+hamzah-ibn-abd-al-muttalib | حمزہ بن عبد المطلبؓ | حمزہ; حمزہ بن عبدالمطلبؓ; امیر حمزہ; سید الشہداء حمزہ
+ja-far-ibn-abi-talib | جعفر بن ابی طالبؓ | جعفر; جعفر طیار
+abdullah-ibn-rawahah | عبد اللہ بن رواحہؓ | ابن رواحہ
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+amr-ibn-al-as | عمرو بن عاصؓ | عمرو
+abu-ubaydah-ibn-al-jarrah | ابو عبیدہ بن جراحؓ | ابو عبیدہ
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ | سعد
+abd-al-rahman-ibn-awf | عبد الرحمٰن بن عوفؓ
+abdullah-ibn-jahsh | عبد اللہ بن جحشؓ
+yemen | یمن
+bi-r-ma-unah | واقعۂ بئر معونہ | بئر معونہ
+al-raji | واقعۂ رجیع | رجیع
+dhat-al-salasil | ذات السلاسل
+nakhlah | نخلہ | سریۂ نخلہ
+ubaydah-ibn-al-harith | عبیدہ بن حارثؓ | عبیدہ
+asim-ibn-thabit | عاصم بن ثابتؓ | عاصم
+al-mundhir-ibn-amr | منذر بن عمرو ساعدیؓ | منذر بن عمرو
+muhammad-ibn-maslamah | محمد بن مسلمہؓ
+dumat-al-jandal | دومۃ الجندل
+banu-jadhimah | بنو جذیمہ | جذیمہ
+ka-b-ibn-al-ashraf | کعب بن اشرف
+khubayb-ibn-adi | خبیب بن عدیؓ | خبیب
+abu-qatadah-al-ansari | ابو قتادہ انصاریؓ | ابو قتادہ
+abu-salamah | ابو سلمہؓ
+abdullah-ibn-atik | عبد اللہ بن عتیکؓ
+ghalib-ibn-abdullah-al-laythi | غالب بن عبد اللہ لیثیؓ | غالب بن عبد اللہ
+bashir-ibn-sa-d | بشیر بن سعدؓ
+ukkashah-ibn-mihsan | عکاشہ بن محصنؓ | عکاشہ
+marthad-ibn-abi-marthad | مرثد بن ابی مرثد غنویؓ | مرثد بن ابی مرثد; مرثد
+abdullah-ibn-unays | عبد اللہ بن انیسؓ | ابن انیس
+al-khabat | سریۃ الخبط | الخبط
+sif-al-bahr | سیف البحر
+dhu-al-qassah | ذو القصہ
+qatan | قطن
+najd | نجد
+fadak | فدک
+al-tufayl-ibn-amr | طفیل بن عمرو دوسیؓ | طفیل بن عمرو
+jarir-ibn-abdullah-al-bajali | جریر بن عبد اللہ بجلیؓ | جریر
+dhu-al-khalasah | ذو الخلصہ
+alqamah-ibn-mujazziz | علقمہ بن مجززؓ
+al-is | عیص
+al-jamum | جموم
+hisma | حسمیٰ
+wadi-al-qura | وادی القریٰ
+umm-qirfah | ام قرفہ
+al-turaf | طرف
+turabah | تربہ
+al-mayfa-ah | میفعہ
+banu-al-mulawwih | بنو ملوح
+kurz-ibn-jabir | کرز بن جابر فہریؓ | کرز بن جابر
+amr-ibn-umayyah-al-damri | عمرو بن امیہ ضمریؓ | عمرو بن امیہ
+ka-b-ibn-umayr-al-ghifari | کعب بن عمیر غفاریؓ
+uyaynah-ibn-hisn | عیینہ بن حصنؓ
+shuja-ibn-wahb | شجاع بن وہبؓ
+al-dahhak-ibn-sufyan | ضحاک بن سفیان کلابیؓ | ضحاک بن سفیان
+al-kharrar | خرار
+rabigh | رابغ
+al-ghamr | غمر
+dhat-atlah | ذات اطلاح
+batn-idam | بطن اضم | اضم
+al-kadid | کدید
+al-qurata | قرطاء
+ibn-abi-al-awja-al-sulami | ابن ابی العوجاء سلمیؓ
+qutbah-ibn-amir | قطبہ بن عامرؓ
+
+=== prophets-khandaq-hudaybiyah
+prompt: غزوۂ خندق سے خیبر تک (5 سے 7 ہجری) کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+answers:
+the-trench | خندق
+salman-al-farisi | سلمان فارسیؓ | سلمان
+khaybar | خیبر
+treaty-of-hudaybiyah | صلحِ حدیبیہ | حدیبیہ
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+quraysh | قریش
+pledge-of-ridwan | بیعتِ رضوان
+suhayl-ibn-amr | سہیل بن عمروؓ | سہیل
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
+banu-qurayzah | بنو قریظہ | قریظہ
+al-ahzab | احزاب | غزوۂ احزاب
+sa-d-ibn-mu-adh | سعد بن معاذؓ
+hudhayfah-ibn-al-yaman | حذیفہ بن یمانؓ | حذیفہ
+abu-sufyan-ibn-harb | ابو سفیان بن حربؓ | ابو سفیان
+hunger-and-stones-on-the-belly | پیٹ پر پتھر باندھنا | بھوک اور پیٹ پر پتھر
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+umm-salamah | ام سلمہؓ
+nu-aym-ibn-mas-ud | نعیم بن مسعودؓ
+amr-ibn-abd-wudd | عمرو بن عبد ود
+banu-al-nadir | بنو نضیر
+ghatafan | غطفان
+marhab | مرحب
+abu-jandal-ibn-suhayl | ابو جندل بن سہیلؓ | ابو جندل
+abu-basir | ابو بصیر
+huyayy-ibn-akhtab | حیی بن اخطب
+safiyyah-bint-huyayy | صفیہ بنت حییؓ | صفیہ
+the-cold-wind | ٹھنڈی ہوا | سرد آندھی; آندھی; ہوا
+jabir-s-feast | جابرؓ کی دعوت | جابر بن عبد اللہؓ
+letters-to-kings | بادشاہوں کو خطوط
+the-rock-that-shattered | چٹان کا ٹوٹنا | چٹان
+the-poisoned-sheep | زہر آلود بکری | زہریلی بکری
+ja-far-ibn-abi-talib | جعفر بن ابی طالبؓ | جعفر طیار
+surat-al-fath | سورۂ فتح
+urwah-ibn-mas-ud-al-thaqafi | عروہ بن مسعود ثقفیؓ | عروہ بن مسعود
+al-qamus | قلعۂ قموص | قموص
+the-banner-given-to-ali | علیؓ کو جھنڈا دینا | جھنڈا
+the-ten-year-truce | دس سال کی صلح | دس سال کا معاہدہ
+zaynab-bint-al-harith | زینب بنت حارث
+fadak | فدک
+shaving-the-head-and-sacrificing | سر منڈانا اور قربانی
+the-well-that-filled-with-water | حدیبیہ کا کنواں پانی سے بھرنا | حدیبیہ کا کنواں
+banu-al-mustaliq | بنو مصطلق | مصطلق
+dhu-qarad | ذی قرد | ذو قرد
+salamah-ibn-al-akwa | سلمہ بن اکوعؓ
+amir-ibn-al-akwa | عامر بن اکوعؓ
+rufaydah-al-aslamiyyah | رفیدہ اسلمیہؓ | رفیدہ
+kinanah-ibn-al-rabi | کنانہ بن ربیع | کنانہ
+khuza-ah | خزاعہ | بنو خزاعہ
+budayl-ibn-warqa | بدیل بن ورقاءؓ
+mount-sal | جبلِ سلع | کوہِ سلع; سلع
+ka-b-ibn-asad | کعب بن اسد
+nawfal-ibn-abdullah | نوفل بن عبد اللہ مخزومی | نوفل بن عبد اللہ
+ikrimah-ibn-abi-jahl | عکرمہ بن ابی جہلؓ | عکرمہ
+al-qaswa-kneeling | قصواء کا بیٹھ جانا | قصواء
+uyaynah-ibn-hisn | عیینہ بن حصنؓ
+al-hulays | حلیس بن علقمہ | حلیس
+mikraz-ibn-hafs | مکرز بن حفص
+al-watih-and-al-sulalim | وطیح اور سلالم | وطیح; سلالم
+na-im-fort | قلعۂ ناعم | ناعم
+bishr-ibn-al-bara | بشر بن براءؓ
+hibban-ibn-al-ariqah | حبان بن عرقہ | حبان
+abu-lubabah | ابو لبابہؓ | ابو لبابہ بن عبد المنذر
+umm-kulthum-bint-uqbah | ام کلثوم بنت عقبہؓ
+khirash-ibn-umayyah | خراش بن امیہؓ
+asma-bint-umays | اسماء بنت عمیسؓ
+al-sahba | صہباء
+safiyyah-bint-abd-al-muttalib | صفیہ بنت عبد المطلبؓ
+rayhanah-bint-zayd | ریحانہ بنت زید | ریحانہ
+nizar-fort | قلعۂ نزار | نزار
+al-sa-b-ibn-mu-adh-fort | قلعۂ صعب بن معاذ
+thaniyyat-al-murar | ثنیۃ المرار
+dhubab-hill | جبلِ ذباب | کوہِ ذباب; ذباب
+sallam-ibn-mishkam | سلام بن مشکم
+
+=== prophets-conquest-tabuk
+prompt: فتحِ مکہ، حنین، طائف یا تبوک (8 سے 9 ہجری) کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+answers:
+abu-sufyan-ibn-harb | ابو سفیان بن حربؓ | ابو سفیان
+ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+bilal-ibn-rabah | بلال بن رباحؓ | بلال حبشی; بلال; بلالؓ کی اذان
+idols | بت
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ خالد بن ولید
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+ten-thousand-men | دس ہزار
+general-pardon | عام معافی | مغفرت
+hunayn | حنین
+al-ta-if | طائف
+tabuk | تبوک
+ka-b-ibn-malik | کعب بن مالکؓ
+hind-bint-utbah | ہند بنت عتبہؓ | ہند
+ikrimah-ibn-abi-jahl | عکرمہ بن ابی جہلؓ | عکرمہ
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان غنی; عثمان ذو النورین
+ramadan-8-ah | رمضان آٹھ ہجری | رمضان
+hubal | ہبل
+abu-quhafah | ابو قحافہؓ
+hatib-ibn-abi-balta-ah | حاطب بن ابی بلتعہؓ | حاطب
+al-abbas-ibn-abd-al-muttalib | عباس بن عبد المطلبؓ | عباس; عباس بن عبدالمطلبؓ
+safwan-ibn-umayyah | صفوان بن امیہؓ | صفوان
+umm-hani | ام ہانئؓ
+uthman-ibn-talhah | عثمان بن طلحہؓ
+hawazin | ہوازن
+thaqif | ثقیف
+malik-ibn-awf | مالک بن عوف نصریؓ | مالک بن عوف
+the-byzantines | رومی | اہلِ روم; ہرقل
+masjid-al-dirar | مسجدِ ضرار
+the-three-left-behind | پیچھے رہ جانے والے تین
+the-hypocrites | منافق | منافقین
+abu-dharr-al-ghifari | ابو ذر غفاریؓ | ابو ذر
+khuza-ah | خزاعہ
+banu-bakr | بنو بکر
+the-ansar | انصار
+spoils-of-hunayn | حنین کا مالِ غنیمت
+al-shayma | شیماء
+mararah-ibn-al-rabi | مرارہ بن ربیعؓ
+hilal-ibn-umayyah | ہلال بن امیہؓ
+the-army-of-hardship | جیشِ عسرہ | تنگی کا لشکر; عسرہ
+al-uzza | عزیٰ
+al-lat | لات | اللات
+manat | مناۃ
+al-ji-ranah | جعرانہ
+ibn-khatal | ابن خطل
+attab-ibn-asid | عتاب بن اسیدؓ | عتاب
+marr-al-zahran | مر الظہران
+catapult | منجنیق
+al-hijr-of-thamud | حجرِ ثمود | حجر; مدائن صالح
+suhayl-ibn-amr | سہیل بن عمروؓ | سہیل
+amr-ibn-salim-al-khuza-i | عمرو بن سالم خزاعیؓ
+duldul-the-white-mule | سفید خچر دلدل | دلدل; خچر
+umm-sulaym | ام سلیمؓ
+the-key-of-the-ka-bah | کعبے کی چابی | کلیدِ کعبہ
+awtas | اوطاس
+abu-amir-al-ash-ari | ابو عامر اشعریؓ
+durayd-ibn-al-simmah | درید بن صمہ
+dumat-al-jandal | دومۃ الجندل
+ukaydir | اکیدر
+aylah | ایلہ | عقبہ
+al-jarba-and-adhruh | جرباء اور اذرح | جرباء; اذرح
+abu-khaythamah | ابو خیثمہ
+dhu-al-bijadayn | عبد اللہ ذو البجادینؓ | ذو البجادین
+fadalah-ibn-umayr | فضالہ بن عمیرؓ
+al-jadd-ibn-qays | جد بن قیس
+al-khandamah | خندمہ
+dhu-tuwa | ذی طویٰ
+al-hajun | حجون
+rawdat-khakh | روضۂ خاخ
+uyaynah-ibn-hisn | عیینہ بن حصنؓ
+kada | کداء
+shaybah-ibn-uthman | شیبہ بن عثمانؓ
+dhat-anwat | ذات انواط
+miqyas-ibn-subabah | مقیس بن صبابہ
+kurz-ibn-jabir | کرز بن جابر فہریؓ | کرز بن جابر
+sarah-the-messenger | سارہ نامی قاصدہ | خط لے جانے والی سارہ; سارہ; حضرت سارہؑ
+the-bakka-un | بکاؤون | رونے والے صحابہ
+al-mukhashshin-ibn-humayyir | مخشی بن حمیر
+
+=== prophets-lands-places
+prompt: قرآن، حدیث یا تاریخ میں محمد ﷺ سے پہلے کے کسی نبی سے جڑی ہوئی جگہ کا نام بتائیں
+stopwords: شہر
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+egypt | مصر
+jerusalem | بیت المقدس | القدس; یروشلم
+ka-bah | کعبہ | خانہ کعبہ; کعبہ شریف; بیت اللہ
+paradise | جنت | بہشت
+mount-sinai | کوہ سینا | کوہ طور; سینا
+palestine | فلسطین
+bethlehem | بیت لحم
+hebron | الخلیل
+the-nile | دریائے نیل | نیل
+the-red-sea | بحیرہ احمر
+al-aqsa | مسجدِ اقصیٰ | اقصیٰ
+iraq | عراق
+zamzam | زمزم کا کنواں | چاہ زمزم
+safa-and-marwah | صفا اور مروہ | صفا مروہ; صفا; مروہ
+yemen | یمن
+al-sham | شام
+arafat | عرفات
+madyan | مدین
+nineveh | نینویٰ
+babylon | بابل
+mount-judi | کوہ جودی | جودی
+sodom | سدوم
+al-hijr | حجر | مدائن صالح
+al-ahqaf | احقاف
+canaan | کنعان
+saba | سبا
+the-dead-sea | بحیرہ مردار
+mina | منیٰ
+tuwa-valley | وادیِ طویٰ | طویٰ
+the-jordan-river | دریائے اردن | اردن
+nazareth | ناصرہ
+the-prison | قید خانہ | جیل; قید
+the-well | کنواں | حضرت یوسفؑ کا کنواں
+damascus | دمشق
+sri-lanka | سری لنکا | سراندیپ; بھارت
+harran | حران
+ur | اُر | شہر ار
+mosul | موصل
+maqam-ibrahim | مقام ابراہیم
+hijr-isma-il | حجر اسماعیل | حطیم
+the-mihrab-of-maryam | حضرت مریمؑ کی محراب | محراب; مریم کی محراب
+the-wilderness | میدانِ تیہ | تیہ
+the-right-side-of-the-mountain | کوہِ طور کی دائیں جانب
+jericho | اریحا
+valley-of-the-ants | چیونٹیوں کی وادی | وادی نمل
+the-junction-of-the-two-seas | دو دریاؤں کے ملنے کی جگہ | مجمع البحرین; دو سمندروں کا سنگم; مجمع البحرین وملتقیٰ النیرین
+mount-ararat | کوہِ ارارات | ارارات
+iram | ارم | ارم ذات العماد
+ba-labakk | بعلبک
+gaza | غزہ
+muzdalifah | مزدلفہ
+jeddah | جدہ
+the-heavens | آسمان
+white-minaret-in-damascus | دمشق کا سفید مینار | سفید مینار
+hadramawt | حضرموت
+kufa | کوفہ
+mount-nebo | جبل نیبو | نبی موسیٰ
+ayla | ایلہ
+mount-qasiyun | جبلِ قاسیون | قاسیون
+sanliurfa | شانلی اورفہ | اورفہ; الرہا
+the-cave-of-machpelah | غارِ مکفیلہ | مسجد ابراہیمی
+tiberias | طبریہ
+salt | سلط
+zoar | صوغر
+sabastiyah | سبسطیہ
+hittin | حطین
+the-euphrates | دریائے فرات | فرات
+goshen | جاسان | گوشن
+mount-moriah | کوہِ موریا | موریا
+aleppo | حلب
+ludd | لد | بابِ لد
+kawtha | کوثیٰ
+al-rass | الرس
+hawran | حوران
+dothan | دوتان | دوثان
+halhul | حلحول
+al-karak | کرک
+
+=== prophets-farewell
+prompt: نبی ﷺ کے حجۃ الوداع، آخری بیماری اور وفات کی کوئی تعلیم، جگہ، عمل یا شخص بتائیں
+answers:
+arafat | عرفات | جبل رحمت
+lives-and-property-are-sacred | جان و مال کی حرمت
+treat-women-well | عورتوں سے اچھا سلوک | عورتوں کے حقوق
+aishah-bint-abi-bakr | عائشہؓ | عائشہ صدیقہ; عائشہ بنت ابی بکر; اماں عائشہ
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+the-qur-an | قرآن | کتاب اللہ; قرآن پاک; قرآن شریف; قرآن کریم
+no-arab-is-better-than-a-non-arab | کسی عربی کو عجمی پر فضیلت نہیں
+usury-is-abolished | سود کا خاتمہ | سود
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر فاروق; فاروق اعظم
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+fatimah-al-zahra | فاطمہ زہراؓ | فاطمہ; سیدہ فاطمہ; فاطمہ بنت محمد
+prayer | نماز
+muslims-are-brothers | مسلمان بھائی بھائی ہیں | بھائی چارہ
+today-i-have-perfected-your-religion | آج میں نے تمہارا دین مکمل کر دیا | دین کی تکمیل
+fever | بخار | سر درد; بیماری
+al-qaswa | قصواء
+mina | منیٰ
+muzdalifah | مزدلفہ
+blood-feuds-abolished | جاہلیت کے خون معاف | خون کے بدلے ختم
+let-those-present-tell-the-absent | حاضر غائب کو پہنچا دے
+the-siwak | مسواک
+usamah-ibn-zayd | اسامہ بن زیدؓ
+al-abbas-ibn-abd-al-muttalib | عباس بن عبد المطلبؓ
+ghadir-khumm | غدیرِ خم
+slaves-and-servants | غلاموں اور خادموں سے اچھا سلوک | غلام
+jabir-ibn-abdullah | جابر بن عبد اللہؓ
+rabi-al-awwal | ربیع اول | پیر
+dhu-al-hulayfah | ذوالحلیفہ | ابیار علی; میقات
+talbiyah | تلبیہ | لبیک
+tawaf | طواف
+sixty-three-years-old | تریسٹھ سال کی عمر | 63 سال
+the-highest-companion | رفیقِ اعلیٰ
+bilal-ibn-rabah | بلال بن رباحؓ | بلال حبشی; بلال
+his-room-by-the-mosque | عائشہؓ کا حجرہ | حجرۂ عائشہ
+shaving-the-head | سر منڈانا | حلق
+asma-bint-umays | اسماء بنت عمیسؓ
+al-fadl-ibn-al-abbas | فضل بن عباسؓ
+rabi-ah-ibn-umayyah | ربیعہ بن امیہ
+sixty-three-camels | تریسٹھ اونٹ | 63 اونٹ
+take-your-rites-from-me | مجھ سے حج کے طریقے سیکھ لو | خذوا عنی مناسککم
+the-saqifah | سقیفہ بنی ساعدہ | سقیفہ
+trusts-returned | امانتیں ادا کرنا | امانت
+do-not-return-to-disbelief-killing-each-other | میرے بعد کافر نہ ہو جانا | ایک دوسرے کو قتل نہ کرنا
+seven-waterskins | سات مشکیزے پانی | سات مشکیں
+visit-to-al-baqi | بقیع کی زیارت | بقیع
+umm-al-fadl | ام الفضلؓ | ام الفضل بنت حارث
+abd-al-rahman-ibn-abi-bakr | عبد الرحمٰن بن ابی بکرؓ
+do-not-make-graves-mosques | قبروں کو مسجد نہ بنانا
+the-child-belongs-to-the-bed | بچہ بستر والے کا ہے | نسب
+namirah | نمرہ | وادیِ نمرہ
+stoning-the-jamrah | جمرے کو کنکریاں مارنا | جمرات کی رمی; جمرات; رمی جمار
+muhammad-ibn-abi-bakr | محمد بن ابی بکر
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ
+uranah-valley | وادیِ عرنہ | عرنہ
+the-months-are-twelve | مہینے بارہ ہیں | حرمت والے مہینے
+no-bequest-to-an-heir | وارث کے لیے وصیت نہیں | وصیت
+abu-talhah-al-ansari | ابو طلحہ انصاریؓ
+qutham-ibn-al-abbas | قثم بن عباسؓ | قثم
+shuqran | شقرانؓ
+three-white-yemeni-sheets | تین سفید یمنی چادریں | کفن کی تین چادریں; کفن
+satan-has-despaired | شیطان مایوس ہو گیا
+al-khayf | مسجدِ خیف | خیف
+tawaf-al-wada | طواف وداع | الوداعی طواف
+al-muhassab | محصب
+seven-dinars-given-away | سات دینار صدقہ کرنا
+his-armour-pawned | زرہ گروی رکھنا | زرہ رہن ہونا
+the-request-for-pen-and-paper | کاغذ قلم مانگنا | واقعۂ قرطاس; جمعرات
+umm-ayman | ام ایمنؓ
+safiyyah-bint-huyayy | صفیہ بنت حییؓ
+moving-the-lips-death-has-pangs | موت کی سختیاں ہیں
+aws-ibn-khawli | اوس بن خولیؓ
+the-well-of-ghars | بئر غرس | غرس
+sarif | سرف
+ma-mar-ibn-abdullah | معمر بن عبد اللہ
+al-sunh | سنح
+the-red-cloth-under-him | سرخ چادر | سرخ کپڑا
+
+=== prophets-qualities
+prompt: کوئی ایسی صفت، لقب یا نعمت بتائیں جو قرآن نے ایک یا زیادہ نبیوں کے لیے بیان کی
+answers:
+patient | صبر کرنے والا | صابر; صبر
+truthful | سچا | صدیق; سچائی
+mercy-to-the-worlds | جہانوں کے لیے رحمت | رحمۃ للعالمین; رحمۃ; رحمت
+messenger | رسول | پیغمبر
+khalil | خلیل | خلیل اللہ; اللہ کا دوست
+wise | حکمت والا | دانا; حکمت
+chosen | چنا ہوا | برگزیدہ; مصطفیٰ
+righteous | نیک | صالح لوگوں میں سے; صالح; حضرت صالحؑ
+seal-of-the-prophets | خاتم النبیین | آخری نبی; خاتم
+grateful | شکر گزار | شکر گزاری
+trustworthy | امانت دار | امین
+servant-of-allah | اللہ کا بندہ | عبد اللہ
+great-character | عظیم اخلاق | بلند اخلاق; اچھا اخلاق
+king | بادشاہ
+strong | طاقتور | قوی
+merciful | رحم دل | مہربان; رحم; مہربانی
+good-example | بہترین نمونہ | اسوۂ حسنہ
+miracles | معجزے | نشانیاں; نو نشانیاں
+warner | ڈرانے والا | نذیر
+bearer-of-good-news | خوش خبری دینے والا | بشیر
+lamp-giving-light | روشن چراغ | سراجِ منیر; چراغ
+caliph | خلیفہ
+forbearing | بردبار | حلیم
+imam | امام | پیشوا
+dutiful-to-parents | والدین کا فرمانبردار
+humble | عاجزی کرنے والے | خشوع والے; خشوع
+a-book | کتاب
+knowledge | علم
+true-to-his-promise | وعدے کا سچا | صادق الوعد
+muslim | مسلم | حنیف
+blessed | بابرکت | مبارک
+interpreter-of-dreams | خوابوں کی تعبیر | خواب
+guided | ہدایت یافتہ | ہدایت
+spoken-to-by-allah | کلیم اللہ | اللہ سے ہم کلام
+raised-to-a-high-place | بلند مقام
+turning-often-to-allah | رجوع کرنے والا | اواب; توبہ کرنا
+tender-hearted | نرم دل | اواہ
+honoured-with-allah | اللہ کے ہاں عزت والا | وجیہ
+word-from-allah | کلمۃ اللہ | اللہ کا کلمہ; کلمۃ
+spirit-from-him | روح اللہ | اللہ کی طرف سے روح; روح
+noble | سردار | سید
+resolute | اولو العزم | پختہ عزم والا; العزم
+sincere | مخلص | خالص
+language-of-the-birds | پرندوں کی بولی | پرندے
+good-doer | نیکی کرنے والا | محسن
+preferred-over-the-worlds | جہان والوں پر فضیلت
+judge | فیصلہ کرنے والا | قاضی
+pure | پاکیزہ | زکی; پاکیزگی
+purified-in-heart | قلبِ سلیم | پاک دل
+the-holy-spirit-s-support | روح القدس کی مدد
+asking-forgiveness | بخشش مانگنے والا | استغفار کرنے والا; استغفار
+made-to-master-iron | لوہا نرم کیا جانا | لوہا
+man-of-strength-and-vision | قوت اور بصیرت والے
+mindful-guardian | حفاظت کرنے والا اور جاننے والا | حفیظ و علیم; حفیظ
+unlettered | امی
+witness | گواہ | شاہد
+a-nation-in-himself | اپنی ذات میں ایک امت | امت
+hearing-prayers-answered | دعا قبول ہونا
+wrapped-in-his-cloak | کپڑے میں لپٹنے والا | مزمل; مدثر
+good-looking | خوبصورت | حسین; معزز فرشتہ
+eloquent-speech | فیصلہ کن بات | فصل الخطاب
+abundance | کوثر | خیرِ کثیر
+fulfiller | وفا کرنے والا | جس نے وفا کی; وفا
+tenderness-from-us | ہماری طرف سے شفقت | شفقت
+a-name-never-given-before | نام جو پہلے کسی کا نہ تھا
+welcoming-gracious | خاص مہربانی کرنے والا
+reward-in-this-world | دنیا میں اجر
+peace-upon-him-the-day-he-is-born | پیدائش کے دن سلامتی
+
+=== prophets-prophecies
+prompt: مسلمانوں یا دنیا کے مستقبل کے بارے میں نبی ﷺ کی کوئی پیش گوئی بتائیں
+answers:
+conquest-of-constantinople | قسطنطنیہ کی فتح | استنبول
+the-dajjal | دجال | مسیح دجال; کانا دجال
+return-of-isa | حضرت عیسیٰؑ کا نزول | نزولِ عیسیٰ; عیسیٰ کا نزول; عیسیٰ; حضرت عیسیٰؑ; حضرت عیسیٰ کی آمد; عیسیٰ کا آنا
+the-mahdi | مہدی | امام مہدی
+yajuj-and-majuj | یاجوج ماجوج
+tall-buildings | اونچی عمارتیں
+fall-of-persia | فارس کا زوال | کسریٰ کی ہلاکت; کسریٰ; فارس
+fall-of-byzantium | روم کا زوال | قیصر کی ہلاکت; قیصر
+conquest-of-egypt | فتحِ مصر | مصر
+conquest-of-syria | فتحِ شام | شام
+conquest-of-yemen | فتحِ یمن | یمن
+martyrdom-of-umar | عمرؓ کی شہادت | عمر
+martyrdom-of-uthman | عثمانؓ کی شہادت | عثمان
+martyrdom-of-ali | علیؓ کی شہادت | علی
+conquest-of-makkah | فتحِ مکہ | مکہ
+sun-rising-from-the-west | سورج کا مغرب سے نکلنا
+killing-will-spread | قتل کا عام ہونا | قتل
+knowledge-will-be-lifted | علم کا اٹھ جانا
+the-smoke | دھواں
+seventy-three-sects | تہتر فرقے
+al-hasan-making-peace | حسنؓ کا صلح کرانا | حسن
+ammar-killed-by-the-rebel-group | عمارؓ کا باغی گروہ کے ہاتھوں قتل | عمار
+death-of-al-husayn | حسینؓ کی شہادت | حسین; کربلا
+fatimah-joining-him-first | فاطمہؓ کا سب سے پہلے ملنا | فاطمہ
+thirty-liars-claiming-prophethood | نبوت کے تیس جھوٹے دعویدار | تیس کذاب; مسیلمہ کذاب
+the-khawarij | خوارج
+caliphate-of-thirty-years | تیس سال خلافت
+wealth-will-overflow | مال کی کثرت | مال
+usury-everywhere | سود کا عام ہونا | سود
+earthquakes-increasing | زلزلوں کی کثرت | زلزلہ
+time-passing-quickly | وقت کا تیزی سے گزرنا
+nations-gathering-against-muslims | قوموں کا مسلمانوں پر ٹوٹ پڑنا
+wine-under-another-name | شراب کا نام بدلنا | شراب
+conquest-of-khaybar | فتحِ خیبر | خیبر
+kisra-s-bracelets-for-suraqah | سراقہؓ کے لیے کسریٰ کے کنگن
+the-beast | دابۃ الارض | زمین کا جانور
+safe-travel-from-yemen-to-makkah | یمن سے مکہ تک پرامن سفر
+al-najashi-s-death | نجاشی کی وفات
+deaths-at-mu-tah | موتہ کے سرداروں کی شہادت | موتہ کے شہدا; موتہ
+umm-haram-on-the-sea | ام حرامؓ کا سمندری سفر | ام حرام; قبرص
+plague-of-amwas | طاعونِ عمواس | عمواس; طاعون
+conquest-of-jerusalem | بیت المقدس کی فتح | بیت المقدس
+war-with-the-turks | ترکوں سے جنگ | ترک
+fire-from-the-hijaz | حجاز کی آگ
+euphrates-uncovering-gold | فرات سے سونے کا پہاڑ نکلنا
+slave-girl-giving-birth-to-her-mistress | لونڈی کا اپنی مالکہ کو جننا
+barefoot-shepherds-becoming-leaders | ننگے پاؤں چرواہوں کا سردار بننا
+mosques-decorated-for-pride | مسجدوں کی سجاوٹ پر فخر
+trust-will-be-lost | امانت کا ضائع ہونا | امانت
+following-earlier-nations | پچھلی قوموں کی پیروی
+uways-al-qarani | اویس قرنی | اویس
+a-renewer-every-century | ہر صدی کا مجدد | مجدد
+longest-armed-wife-dying-first | لمبے ہاتھ والی بیوی کی پہلے وفات | زینب بنت جحشؓ
+three-landslides | زمین کا تین جگہ دھنسنا
+arabia-turning-green | عرب کا سرسبز ہونا
+islam-starting-and-ending-strange | اسلام کا اجنبی شروع ہونا اور اجنبی ہو جانا
+a-group-always-on-the-truth | حق پر قائم رہنے والا گروہ
+dogs-of-al-haw-ab | حوأب کے کتے
+thaqif-s-liar-and-destroyer | ثقیف کا کذاب اور ہلاک کرنے والا | مختار
+a-tyrant-king-phase | کاٹ کھانے والی بادشاہت | ظالم بادشاہت; بادشاہ
+ka-bah-destroyed-by-dhu-al-suwayqatayn | ذو السویقتین کا کعبہ ڈھانا | کعبے کا گرایا جانا
+abu-dharr-s-lonely-death | ابو ذرؓ کی تنہا وفات | ابو ذر
+women-outnumbering-men | عورتوں کی کثرت
+animals-speaking | جانوروں کا بات کرنا
+conquest-of-rome | شہرِ روم کی فتح
+the-gentle-wind | پاکیزہ ہوا | نرم ہوا
+conquest-of-al-hirah | فتحِ حیرہ | حیرہ
+writing-spreading | لکھنا عام ہونا | قلم کا عام ہونا; قلم
+markets-close-together | بازاروں کا قریب ہونا | بازار
+twelve-caliphs | بارہ خلفا
+musaylimah-and-al-aswad-as-two-bracelets | سونے کے دو کنگن | مسیلمہ اور اسود کے دو کنگن; اسود عنسی
+al-malhamah | ملحمہ | ملحمۂ کبریٰ; بڑی جنگ; دابق
+jahjah | جہجاہ
+al-qahtani | قحطانی
+a-single-prostration-dearer-than-the-world | ایک سجدہ دنیا سے بہتر ہونا
+
+=== prophets-special-gifts
+prompt: نبی ﷺ کی کوئی خصوصیت بتائیں: وہ اعزاز، نعمت یا حکم جو اللہ نے آپ کو یا آپ کی امت کو دیا
+answers:
+the-qur-an | قرآن | قرآن مجید; قرآن پاک; قرآن شریف; قرآن کریم
+seal-of-the-prophets | خاتم النبیین | آخری نبی
+al-isra-wa-al-mi-raj | اسراء و معراج | معراج; اسراء
+splitting-of-the-moon | چاند کے دو ٹکڑے ہونا | شق القمر; شق قمر
+sent-to-all-people | تمام لوگوں کی طرف بھیجا جانا
+friday | جمعہ
+intercession | شفاعت
+al-kawthar | کوثر
+laylat-al-qadr | شب قدر | لیلۃ القدر; قدر کی رات
+five-prayers | پانچ نمازیں | نماز
+al-fatihah | سورۂ فاتحہ | فاتحہ
+leading-the-prophets-in-prayer | انبیا کی امامت
+sending-salawat-on-him | ان پر درود بھیجنا | درود
+mercy-to-the-worlds | جہانوں کے لیے رحمت | رحمۃ للعالمین; رحمت
+first-to-enter-paradise | جنت میں سب سے پہلے داخلہ
+seeing-him-in-a-dream-is-true | خواب میں دیدار سچا ہونا | خواب
+his-mosque | مسجدِ نبوی
+more-than-four-wives | چار سے زیادہ بیویاں | بیوی
+water-from-his-fingers | انگلیوں سے پانی پھوٹنا
+the-earth-made-a-mosque | زمین کو مسجد بنایا جانا
+tayammum | تیمم
+war-booty-made-lawful | مالِ غنیمت حلال ہونا | مالِ غنیمت
+helped-by-fear-a-month-away | رعب سے مدد | خوف; ہیبت; خشیت
+few-words-vast-meanings | جوامع الکلم
+his-wives-are-mothers-of-the-believers | ازواجِ مطہرات مومنوں کی مائیں | امہات المومنین
+no-charity-for-his-family | آل پر صدقہ حرام ہونا
+eyes-sleep-heart-awake | آنکھیں سوئیں دل جاگے
+seal-between-his-shoulders | مہرِ نبوت
+praised-station | مقامِ محمود
+continuous-fasting | مسلسل روزہ | صومِ وصال
+last-verses-of-al-baqarah | سورۂ بقرہ کی آخری آیات
+rows-like-the-angels | فرشتوں جیسی صفیں
+best-of-nations | بہترین امت | خیرِ امت
+ayat-al-kursi | آیت الکرسی
+tears-of-the-tree-trunk | کھجور کے تنے کا رونا
+satan-cannot-take-his-form | شیطان ان کی شکل نہیں بنا سکتا
+al-wasilah | وسیلہ
+the-basin | حوضِ کوثر | حوض
+banner-of-praise | حمد کا جھنڈا | لواء الحمد
+his-sweat-scented | خوشبودار پسینہ | پسینہ
+his-past-and-future-forgiven | اگلا پچھلا سب معاف ہونا
+not-inherited-from | وراثت نہ ہونا
+his-widows-not-to-remarry | ازواج سے بعد میں نکاح حرام
+seeing-behind-him | پیچھے دیکھنا
+keys-of-the-earth-s-treasures | زمین کے خزانوں کی کنجیاں
+chest-opened | شقِ صدر
+adhan-with-his-name | اذان میں نام
+allah-swore-by-his-life | اللہ کا ان کی زندگی کی قسم کھانا
+his-name-written-in-earlier-books | پہلی کتابوں میں ذکر
+zamzam-washing | دل کا زمزم سے دھویا جانا | زمزم
+night-prayer-required-of-him | تہجد کا فرض ہونا
+his-jinn-became-muslim | ان کے جن کا مسلمان ہونا
+sent-to-the-jinn | جنوں کی طرف بھیجا جانا | جنوں; جن
+raising-the-voice-before-him-forbidden | ان کے سامنے آواز اونچی کرنا منع
+seventy-thousand-without-reckoning | ستر ہزار لوگ جو بے حساب جنت میں جائیں گے
+garden-between-house-and-pulpit | ریاض الجنۃ | گھر اور منبر کے درمیان کا باغ; ریاض; روضہ
+earth-does-not-consume-his-body | زمین کا جسم کو نہ کھانا
+first-to-rise-from-the-grave | سب سے پہلے قبر سے اٹھنا
+salam-conveyed-to-him | سلام کا پہنچایا جانا
+marriage-gift-without-dowry | بغیر مہر کے نکاح
+fighting-in-makkah-for-an-hour | مکہ میں ایک گھڑی لڑائی کی اجازت
+errors-and-forgetting-forgiven | بھول چوک کی معافی
+never-agreeing-on-error | امت کا گمراہی پر جمع نہ ہونا
+suhur | سحری
+the-lahd-grave | لحد والی قبر | لحد
+the-chains-of-narration | اسناد | سندِ حدیث
+preserved-book | قرآن کی حفاظت | محفوظ کتاب
+witnesses-over-nations | امتوں پر گواہ
+testing-by-choice-to-his-wives | ازواج کو اختیار دینا | آیتِ تخییر
+saying-amin | آمین کہنا | آمین
+khumus-share | خمس کا حصہ | خمس; فے
+safiyy | صفی | مالِ صفی
+his-spittle-healing | لعابِ مبارک سے شفا
+bright-limbs-from-wudu | وضو کے اعضا کا چمکنا | غرہ
+speech-with-the-dead-at-badr | بدر کے مردوں سے خطاب
+
+=== prophets-words
+prompt: کوئی ایسی بات بتائیں جو قرآن میں کسی نبی نے مانگی، سکھائی یا اپنی قوم سے کہی
+answers:
+worship-allah-alone | صرف اللہ کی عبادت کرو | توحید
+forgiveness | مغفرت | بخشش
+fear-allah | اللہ سے ڈرو | تقویٰ
+be-patient | صبر کرو | صبر
+children | اولاد | بچہ; بیٹا
+prayer | نماز | نماز قائم کرنا
+increase-in-knowledge | علم میں اضافہ | رب زدنی علما; علم
+leave-idols | بتوں کو چھوڑ دو | بت
+a-kingdom-like-no-other | بے مثال بادشاہت
+safety-for-makkah | مکہ کے لیے امن
+bring-us-fruits | پھلوں کا رزق | پھل
+give-full-measure | ناپ تول پورا کرو | پورا ناپو
+obey-me | میری اطاعت کرو | میری بات مانو
+zakat | زکوٰۃ | زکات; زکوۃ دینا
+trust-allah | اللہ پر بھروسا کرو | توکل
+goodness-in-this-world-and-the-next | دنیا اور آخرت کی بھلائی
+death-as-a-muslim | مسلمان ہو کر مرنا
+open-my-chest | میرا سینہ کھول دے | رب اشرح لی صدری
+untie-my-tongue | میری زبان کی گرہ کھول دے
+harun-as-a-helper | حضرت ہارونؑ کو مددگار بنا دے | ہارون کو مددگار بنا دے; ہارون; حضرت ہارونؑ; مددگار
+harm-has-touched-me | مجھے تکلیف پہنچی ہے | شفا
+glory-be-to-you-i-did-wrong | تو پاک ہے میں ہی قصوروار ہوں | لا الہ الا انت سبحانک; لا الہ الا انت
+do-not-leave-me-alone | مجھے اکیلا نہ چھوڑ
+show-me-yourself | مجھے اپنا دیدار کرا
+how-you-give-life-to-the-dead | تو مردوں کو کیسے زندہ کرتا ہے
+table-from-heaven | آسمان سے دسترخوان | مائدہ
+send-a-messenger-among-them | ان میں ایک رسول بھیج | رسول
+news-of-ahmad | احمد کی بشارت | احمد
+prison-is-dearer | مجھے قید زیادہ پسند ہے | قید خانہ
+do-not-despair | مایوس نہ ہو | امید
+release-the-children-of-israel | بنی اسرائیل کو چھوڑ دو | بنی اسرائیل
+i-ask-no-payment | میں کوئی اجرت نہیں مانگتا
+i-am-the-servant-of-allah | میں اللہ کا بندہ ہوں | اللہ کا بندہ
+righteousness | نیک اولاد
+drown-the-disbelievers | کافروں کو غرق کر دے
+destroy-pharaoh-s-wealth | فرعون کا مال برباد کر دے
+a-good-landing | بابرکت جگہ اتارنا | مبارک جگہ اترنا
+sail-in-allah-s-name | اللہ کے نام سے چلو | بسم اللہ مجریہا; بسم اللہ
+enter-the-holy-land | مقدس سرزمین میں داخل ہو | ارض مقدس
+slaughter-a-cow | گائے ذبح کرو | گائے
+do-not-harm-the-she-camel | اونٹنی کو تکلیف نہ دو | اونٹنی
+gratefulness | شکر کی توفیق | شکر ادا کرنا; شکر; شکر گزاری
+good-name-among-later-people | بعد والوں میں نیک نامی
+forgive-my-parents | میرے والدین کو بخش دے | ماں باپ
+do-not-disgrace-me-on-the-day | قیامت کے دن رسوا نہ کرنا
+no-blame-today | آج تم پر کوئی ملامت نہیں | لا تثریب علیکم الیوم
+accept-it-from-us | ہم سے قبول فرما | ربنا تقبل منا
+any-good-you-send-me | جو بھلائی تو اتارے میں اس کا محتاج ہوں
+a-sign | نشانی | آیت
+leave-indecency | بے حیائی چھوڑ دو
+guidance-to-the-right-way | سیدھے راستے کی ہدایت
+allah-is-with-us | اللہ ہمارے ساتھ ہے
+not-to-ask-without-knowledge | بغیر علم کے سوال نہ کرنا
+judgement-in-truth | حق کے ساتھ فیصلہ
+i-love-not-things-that-set | میں ڈوبنے والوں کو پسند نہیں کرتا
+enter-by-different-gates | الگ الگ دروازوں سے داخل ہونا | جدا جدا دروازے
+do-not-tell-your-dream | اپنا خواب نہ بتانا
+put-me-over-the-storehouses | مجھے خزانوں پر مقرر کر دو | خزانے; خزانچی
+help-me-against-corrupt-people | فسادی قوم کے خلاف مدد
+follow-the-monotheism-of-ibrahim | ملتِ ابراہیم کی پیروی
+peace-on-me | مجھ پر سلام
+truth-of-entry | سچائی کے ساتھ داخل کر
+remembrance-much | کثرت سے ذکر | اللہ کا زیادہ ذکر
+separate-us-from-them | ہمیں ان سے الگ کر دے
+confirm-the-torah | تورات کی تصدیق | تورات
+make-lawful-some-things | کچھ چیزیں حلال کرنا
+bear-witness | گواہ رہو | گواہ
+
+=== prophets-family-tree
+prompt: نبی ﷺ کے کسی رشتہ دار یا جد کا نام بتائیں، خون، نکاح یا رضاعت کے رشتے سے
+answers:
+abdullah-ibn-abd-al-muttalib | عبد اللہ بن عبد المطلب | عبد اللہ
+aminah | آمنہ بنت وہب | آمنہ
+khadijah | خدیجہؓ | خدیجۃ الکبریٰ; خدیجہ بنت خویلد
+fatimah-al-zahra | فاطمہ زہراؓ | فاطمہ; سیدہ فاطمہ; فاطمہ بنت محمد
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی المرتضیٰ; مولا علی; حیدر کرار
+abu-talib | ابو طالب
+abd-al-muttalib | عبد المطلب
+aishah-bint-abi-bakr | عائشہؓ | عائشہ صدیقہ; عائشہ بنت ابی بکر; اماں عائشہ
+hamzah-ibn-abd-al-muttalib | حمزہ بن عبد المطلبؓ | امیر حمزہ; سید الشہداء حمزہ
+al-abbas-ibn-abd-al-muttalib | عباس بن عبد المطلبؓ
+abu-lahab | ابو لہب
+al-hasan-ibn-ali | حسن بن علیؓ | حسن; امام حسن
+al-husayn-ibn-ali | حسین بن علیؓ | حسین; امام حسین
+al-qasim | قاسم بن محمد | قاسم
+zaynab-bint-muhammad | زینب بنت محمدؓ
+ruqayyah | رقیہؓ
+umm-kulthum-bint-muhammad | ام کلثومؓ
+ibrahim-son-of-the-prophet | نبی ﷺ کے بیٹے ابراہیمؓ | ابراہیم بن محمد
+abdullah-son-of-the-prophet | نبی ﷺ کے بیٹے عبد اللہ | عبد اللہ بن محمد; الطیب
+hafsah-bint-umar | حفصہ بنت عمرؓ
+umm-salamah | ام سلمہؓ
+zaynab-bint-jahsh | زینب بنت جحشؓ
+sawdah-bint-zam-ah | سودہ بنت زمعہؓ
+safiyyah-bint-huyayy | صفیہ بنت حییؓ
+juwayriyah-bint-al-harith | جویریہ بنت حارثؓ
+umm-habibah | ام حبیبہ رملہ بنت ابی سفیانؓ | ام حبیبہ
+maymunah-bint-al-harith | میمونہ بنت حارثؓ | میمونہ
+zaynab-bint-khuzaymah | زینب بنت خزیمہؓ
+ja-far-al-sadiq | جعفر صادق | امام جعفر صادق; امام جعفر
+muhammad-al-baqir | محمد باقر | باقر; امام باقر
+hashim | ہاشم بن عبد مناف | ہاشم
+isma-il | حضرت اسماعیلؑ | اسماعیل
+ibrahim | حضرت ابراہیمؑ | ابراہیم
+halimah-al-sa-diyyah | حلیمہ سعدیہ | حلیمہ
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
+zayn-al-abidin | زین العابدین
+quraysh | فہر | قریش
+qusayy | قصی بن کلاب | قصی
+abd-manaf | عبد مناف
+safiyyah-bint-abd-al-muttalib | صفیہ بنت عبد المطلبؓ
+al-shayma | شیماء
+thuwaybah | ثویبہ
+ja-far-ibn-abi-talib | جعفر بن ابی طالبؓ | جعفر; جعفر طیار
+abdullah-ibn-abbas | عبد اللہ بن عباسؓ | ابن عباس
+al-zubayr-ibn-al-awwam | زبیر بن عوامؓ | زبیر
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+abu-al-as-ibn-al-rabi | ابو العاص بن ربیعؓ | ابو العاص; ابن ربیع
+adnan | عدنان
+kilab | کلاب بن مرہ | کلاب
+murrah | مرہ بن کعب | مرہ
+ka-b-ibn-lu-ayy | کعب بن لؤی | کعب
+lu-ayy | لؤی بن غالب | لؤی
+ghalib | غالب بن فہر | غالب
+al-nadr-ibn-kinanah | نضر بن کنانہ | نضر
+kinanah | کنانہ بن خزیمہ | کنانہ
+mudar | مضر بن نزار | مضر
+wahb-ibn-abd-manaf | وہب بن عبد مناف | وہب
+fatimah-bint-amr | فاطمہ بنت عمرو
+al-harith-ibn-abd-al-muttalib | حارث بن عبد المطلب
+al-zubayr-ibn-abd-al-muttalib | زبیر بن عبد المطلب
+aqil-ibn-abi-talib | عقیل بن ابی طالبؓ | عقیل
+abu-sufyan-ibn-al-harith | ابو سفیان بن حارثؓ
+umm-hani | ام ہانئؓ
+umamah-bint-abi-al-as | امامہ بنت ابی العاصؓ | امامہ
+zaynab-bint-ali | زینب بنت علیؓ
+mariyah-al-qibtiyyah | ماریہ قبطیہؓ | ماریہ
+fatimah-bint-asad | فاطمہ بنت اسدؓ
+abu-salamah | ابو سلمہؓ
+al-fadl-ibn-al-abbas | فضل بن عباسؓ
+ubaydah-ibn-al-harith | عبیدہ بن حارثؓ | عبیدہ
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ
+malik-ibn-al-nadr | مالک بن نضر
+khuzaymah | خزیمہ بن مدرکہ | خزیمہ
+mudrikah | مدرکہ بن الیاس | مدرکہ
+ilyas-ibn-mudar | الیاس بن مضر
+nizar | نزار بن معد | نزار
+ma-add | معد بن عدنان | معد
+barrah-bint-abd-al-uzza | برہ بنت عبد العزیٰ
+salma-bint-amr | سلمیٰ بنت عمرو نجاریہ | سلمیٰ بنت عمرو
+atikah-bint-abd-al-muttalib | عاتکہ بنت عبد المطلب
+umaymah-bint-abd-al-muttalib | امیمہ بنت عبد المطلب
+arwa-bint-abd-al-muttalib | ارویٰ بنت عبد المطلب
+umm-hakim-al-bayda | ام حکیم بیضاء | بیضاء
+utbah-ibn-abi-lahab | عتبہ بن ابی لہبؓ
+abdullah-ibn-ja-far | عبد اللہ بن جعفرؓ | ابن جعفر
+muhsin-ibn-ali | محسن بن علی
+abdullah-ibn-uthman | عبد اللہ بن عثمان
+abdullah-ibn-al-harith | عبد اللہ بن حارث سعدی | عبد اللہ بن حارث
+al-harith-ibn-abd-al-uzza | حارث بن عبد العزیٰ
+abdullah-ibn-jahsh | عبد اللہ بن جحشؓ
+dirar-ibn-abd-al-muttalib | ضرار بن عبد المطلب
+talib-ibn-abi-talib | طالب بن ابی طالب | طالب
+al-muqawwim | مقوم بن عبد المطلب | مقوم
+hajl | حجل بن عبد المطلب | حجل
+qutham-ibn-abd-al-muttalib | قثم بن عبد المطلب | قثم
+hubba-bint-hulayl | حبیٰ بنت حلیل
+atikah-bint-murrah | عاتکہ بنت مرہ
+barrah-bint-abd-al-muttalib | برہ بنت عبد المطلب
+fatimah-bint-sa-d | فاطمہ بنت سعد
+near:
+Abu Jahl | ابو جہل; عمرو بن ہشام | آپ کا چچا نہیں تھا: ابو جہل بنو مخزوم سے تھا، بنو ہاشم سے نہیں۔ مخالفت کرنے والا چچا ابو لہب تھا۔
+
+=== prophets-tests
+prompt: قرآن میں نبیوں کو پیش آنے والی کوئی مشکل، الزام یا آزمائش بتائیں
+answers:
+thrown-in-the-fire | آگ میں ڈالا جانا | آگ
+swallowed-by-the-whale | مچھلی کا نگلنا | وہیل; مچھلی
+prison | قید خانہ | جیل; قید
+thrown-in-a-well | کنویں میں ڈالا جانا | کنواں
+illness | بیماری | حضرت ایوبؑ کی بیماری
+mocked | مذاق اڑایا جانا | مذاق
+called-a-liar | جھوٹا کہا جانا | جھٹلایا جانا
+called-a-magician | جادوگر کہا جانا | جادو
+called-mad | دیوانہ کہا جانا | پاگل کہا جانا; پاگل
+called-a-poet | شاعر کہا جانا
+told-to-sacrifice-his-son | بیٹے کی قربانی کا حکم
+losing-a-son | بیٹے کی جدائی | بیٹے کا کھو جانا
+driven-from-home | گھر سے نکالا جانا | وطن سے نکالا جانا
+plots-to-kill-him | قتل کی سازش
+chased-by-pharaoh | فرعون کا تعاقب | فرعون کا پیچھا کرنا
+childlessness | بے اولادی
+separated-from-his-family | گھر والوں سے جدائی | صحرا
+put-in-the-river-as-a-baby | بچپن میں دریا میں ڈالا جانا | دریا; ٹوکری
+blindness-from-grief | غم سے نابینا ہونا | بینائی چلی جانا; اندھا پن
+killed | قتل کیا جانا | قتل
+false-accusation-of-a-woman | عورت کا جھوٹا الزام
+brothers-jealousy | بھائیوں کا حسد | حسد
+a-wife-who-disbelieved | کافر بیوی
+a-son-who-disbelieved | کافر بیٹا
+a-father-who-worshipped-idols | بت پرست باپ
+people-asking-for-more-signs | قوم کا نشانیاں مانگنا
+satan-s-whisper | شیطان کا وسوسہ
+sent-down-from-paradise | جنت سے اتارا جانا
+threatened-with-stoning | سنگسار کرنے کی دھمکی | رمی جمار
+their-people-worshipped-a-calf | قوم کا بچھڑے کی پوجا کرنا | بچھڑا; سونے کا بچھڑا
+called-only-a-man-like-us | صرف ہم جیسا انسان کہا جانا
+orphaned | یتیمی
+poverty | تنگ دستی | غریبی
+grief-for-his-people | قوم کا غم | غم
+sold-as-a-slave | غلام بنا کر بیچا جانا
+wounded-in-battle | جنگ میں زخمی ہونا | احد
+slander-of-his-family | گھر والوں پر بہتان | واقعۂ افک; افک
+a-body-on-his-throne | تخت پر ایک جسم
+the-disputants-test | جھگڑنے والوں کی آزمائش
+mother-accused | ماں پر الزام
+attempted-crucifixion | سولی کی کوشش
+fear-of-the-snakes | سانپوں کا خوف | سانپ; خوف
+reproached-about-a-blind-man | نابینا کے معاملے پر عتاب | تیوری چڑھانا
+killing-a-man-by-mistake | غلطی سے آدمی کا قتل
+travelling-hungry-and-alone | بھوکا اور اکیلا سفر
+guests-endangered | مہمانوں کا خطرے میں ہونا
+his-people-s-plan-against-his-house-at-night | رات کو گھر پر حملے کا منصوبہ
+their-camel-killed | اونٹنی کا مارا جانا
+called-bewitched | جادو زدہ کہا جانا
+speech-difficulty | زبان کی لکنت
+revelation-paused | وحی کا رک جانا
+long-years-without-followers | لمبے عرصے تک کم پیروکار
+disobeyed-at-the-holy-land | مقدس سرزمین پر نافرمانی
+called-foolish | بے وقوف کہا جانا
+called-misguided | گمراہ کہا جانا
+called-possessed-by-a-god | آسیب زدہ کہا جانا
+taunted-for-poor-followers | غریب پیروکاروں کا طعنہ
+told-a-man-had-taught-him | کسی آدمی سے سیکھنے کا الزام
+called-cut-off | ابتر کہا جانا
+test-by-words | کلمات کے ذریعے آزمائش
+accused-of-wanting-power | اقتدار چاہنے کا الزام
+hurt-by-bani-israil-s-talk | بنی اسرائیل کی باتوں سے تکلیف
+asked-for-a-treasure-or-garden | خزانہ یا باغ مانگا جانا | خزانہ
+constrained-heart | سینے کی تنگی | دل کی تنگی
+kept-from-makkah | مکہ سے روکا جانا | حدیبیہ
+lots-drawn-against-him | قرعہ میں نام نکلنا | قرعہ ڈالنا
+a-furnace-built-for-him | ان کے لیے آگ کا الاؤ بنانا
+called-weak | کمزور کہا جانا | کہا
+his-head-pulled-by-his-brother | بھائی کا سر پکڑ کر کھینچنا
+sleep-on-journey-losing-the-fish | سفر میں مچھلی بھول جانا

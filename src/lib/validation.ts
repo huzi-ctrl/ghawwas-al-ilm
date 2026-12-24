@@ -12,6 +12,11 @@
 //   4. close     – a small typo (edit distance scaled to the length of the name)
 // When one input matches several answers, the best-known one is awarded. Grades and points
 // come from rarity.ts.
+//
+// Once a question has its Urdu (addUrdu in urdu.ts: in the browser for players who chose Urdu, and
+// always on the server), its Urdu forms are matched in the same passes, and an answer in Arabic
+// letters gets one more after the exact one (urduMatches): the same words without a title before
+// the name ("حضرت"), link words ("کا", "کی"), a closing verb ("زکوٰۃ دینا" for "زکوٰۃ") or a plural ending.
 
 import type { Answer, NearMiss, Question } from "./questions";
 import type { GradeId } from "./grades";
@@ -33,6 +38,11 @@ export const MAX_ANSWER_LENGTH = 80;
 export function answerNamed(question: Question, name: string): Answer | null {
   const found = validateAnswer(question, name);
   return found.status === "accepted" && (found.method === "exact" || found.method === "spelling") ? found.answer : null;
+}
+
+/** Whether two names are the same word or words, whatever their marks, article or Arabic or Urdu letters: "صهيل", "صہیل". */
+export function sameWords(a: string, b: string): boolean {
+  return canonicalKey(tokenize(a)) === canonicalKey(tokenize(b));
 }
 
 const ARABIC = /[؀-ۿ]/;
@@ -75,10 +85,10 @@ function baseNormalize(input: string): string {
     .replace(/\p{M}/gu, "") // Latin diacritics, Arabic harakat and hamza seats
     .toLowerCase()
     .replace(/ٱ/g, "ا")
-    .replace(/[ةۃ]/g, "ه")
-    .replace(/ہ/g, "ه")
-    .replace(/[ىی]/g, "ي")
+    .replace(/[ةۃہھ]/g, "ه")
+    .replace(/[ىیے]/g, "ي")
     .replace(/ک/g, "ك")
+    .replace(/ں/g, "ن")
     .replace(/ـ/g, "")
     .replace(APOSTROPHES, "")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
@@ -87,8 +97,8 @@ function baseNormalize(input: string): string {
 
 function arabicToken(token: string): string {
   if (!ARABIC.test(token)) return token;
-  let t = token;
-  if (t.startsWith("عبدال")) t = "عبد" + t.slice(5);
+  // The article joined to the word before it: "عبدالرحمن", "ذوالنورين", "ابوالقاسم", "دارالسلام".
+  let t = token.replace(/^(عبد|ذو|ابو|دار)ال(?=.{2})/u, "$1");
   if (t.length >= 4 && t.startsWith("ال")) t = t.slice(2);
   if (t.length > 1) t = t.replace(/ء+$/u, "");
   return t;
@@ -230,12 +240,26 @@ function allowedEdits(key: string): number {
   return 3;
 }
 
+/**
+ * The same for an Urdu name. Urdu leaves its short vowels out, so its words are shorter and more
+ * alike: "انصاف" (justice) and "انصات" (listening), "ابوبکر" and "ابوبکرہ" are different answers.
+ */
+function allowedUrduEdits(key: string): number {
+  const len = key.replace(/^(ابن|ابو|ابي|ام|بنت|عبد)/, "").length;
+  if (len <= 5) return 0;
+  if (len <= 9) return 1;
+  if (len <= 14) return 2;
+  return 3;
+}
+
 function digits(s: string): string {
   return s.replace(/\D/g, "");
 }
 
 interface Entry<T> {
   target: T;
+  /** One of its Urdu names. */
+  urdu: boolean;
   verbatim: string;
   canonical: string;
   loose: string;
@@ -254,19 +278,41 @@ interface QuestionIndex {
   nearMisses: Entry<NearMiss>[];
   answerKeywords: KeywordEntry<Answer>[];
   nearMissKeywords: KeywordEntry<NearMiss>[];
+  /** For an answer in Arabic letters, once the question has its Urdu. */
+  urdu: { stopwords: Set<string>; answers: UrduEntry<Answer>[]; nearMisses: UrduEntry<NearMiss>[] } | null;
 }
 
-const indexCache = new WeakMap<Question, QuestionIndex>();
+/**
+ * The letters an answer is typed in. A name in Arabic letters can only match an answer in Arabic
+ * letters, and one in Latin letters only an answer in Latin letters, so a question is indexed for
+ * the letters it is asked about ("any": an answer that mixes the two). Most answers have more
+ * names in one script than the other, and the server has little time for each request.
+ */
+type Script = "latin" | "arabic" | "any";
+const LATIN = /[a-z]/i;
 
-function entriesFor<T>(target: T, forms: readonly (string | null)[], stop: Set<string>): Entry<T>[] {
+function scriptOf(text: string): Script {
+  if (!ARABIC.test(text)) return "latin";
+  return LATIN.test(text) ? "any" : "arabic";
+}
+
+function inScript(form: string, script: Script): boolean {
+  const own = scriptOf(form);
+  return script === "any" || own === "any" || own === script || !(ARABIC.test(form) || LATIN.test(form));
+}
+
+const indexCache = new WeakMap<Question, Partial<Record<Script, QuestionIndex>>>();
+
+function entriesFor<T extends Answer | NearMiss>(target: T, forms: readonly (string | null)[], stop: Set<string>, script: Script): Entry<T>[] {
   const out: Entry<T>[] = [];
-  for (const form of forms) {
-    if (!form) continue;
+  const add = (form: string | null, urdu: boolean) => {
+    if (!form || !inScript(form, script)) return;
     const tokens = tokenize(form, stop);
     const canonical = canonicalKey(tokens);
-    if (!canonical) continue;
-    out.push({ target, verbatim: verbatimKey(form), canonical, loose: looseKey(tokens), tokens });
-  }
+    if (canonical) out.push({ target, urdu, verbatim: verbatimKey(form), canonical, loose: looseKey(tokens), tokens });
+  };
+  for (const form of forms) add(form, false);
+  for (const form of urduForms(target)) add(form, true);
   return out;
 }
 
@@ -284,19 +330,125 @@ function keywordEntries<T extends { keywords?: string[][] }>(targets: readonly T
     .filter((e) => e.groups.length > 0);
 }
 
-export function indexQuestion(question: Question): QuestionIndex {
-  const cached = indexCache.get(question);
-  if (cached) return cached;
-  const stopwords = stopwordSet(question.stopwords);
+export function indexQuestion(question: Question, script: Script = "any"): QuestionIndex {
+  const cached = indexCache.get(question) ?? {};
+  const known = cached[script];
+  if (known) return known;
+  // Stopwords and keywords are the same for every script.
+  const { stopwords, answerKeywords, nearMissKeywords } = cached.any ??
+    cached.latin ??
+    cached.arabic ?? {
+      stopwords: stopwordSet(question.stopwords),
+      answerKeywords: keywordEntries(question.answers),
+      nearMissKeywords: keywordEntries(question.nearMisses),
+    };
   const index: QuestionIndex = {
     stopwords,
-    answers: question.answers.flatMap((a) => entriesFor(a, [a.text, a.textAr, ...a.aliases], stopwords)),
-    nearMisses: question.nearMisses.flatMap((n) => entriesFor(n, [n.text, ...n.aliases], stopwords)),
-    answerKeywords: keywordEntries(question.answers),
-    nearMissKeywords: keywordEntries(question.nearMisses),
+    answers: question.answers.flatMap((a) => entriesFor(a, [a.text, a.textAr, ...a.aliases], stopwords, script)),
+    nearMisses: question.nearMisses.flatMap((n) => entriesFor(n, [n.text, ...n.aliases], stopwords, script)),
+    answerKeywords,
+    nearMissKeywords,
+    urdu: script !== "latin" && question.promptUr ? indexUrdu(question) : null,
   };
-  indexCache.set(question, index);
+  indexCache.set(question, { ...cached, [script]: index });
   return index;
+}
+
+/** Forgets a question's index, after its answers were given their Urdu in place (addUrdu). */
+export function clearIndex(question: Question): void {
+  indexCache.delete(question);
+}
+
+// ── Urdu ──
+
+/** Letters that Urdu writes and Arabic does not (Arabic has ي ك ه where Urdu has ی ک ہ). */
+const URDU_LETTERS = /[ٹڈڑںہھےۓیکگچپژۂۃ]/;
+/** Titles said before a name in Urdu, never part of an answer. */
+const URDU_TITLES = stopwordSet(["حضرت", "سیدنا", "سیدہ", "جناب"]);
+/** Link words that carry no meaning of their own in an answer: "شعیب کی بیٹیاں", "شعیب بیٹیاں". */
+const URDU_LINKS = stopwordSet(["کا", "کی", "کے", "کو", "سے", "میں", "پر", "نے", "اور", "و", "والا", "والی", "والے", "ہے", "ہیں", "تھا", "تھی", "تھے", "ہی", "بھی"]);
+/** Verbs that close a phrase naming an act: "زکوٰۃ دینا" is zakat, "روزہ رکھنا" the fast. */
+const URDU_VERBS = stopwordSet(["کرنا", "کرنے", "رکھنا", "رکھنے", "دینا", "دینے", "لینا", "لینے", "ہونا", "ہونے", "پڑھنا", "پڑھنے", "کہنا", "کہنے", "بولنا", "بولنے", "لانا", "لانے", "ادا"]);
+
+function urduForms(target: Answer | NearMiss): string[] {
+  return target.textUr ? [target.textUr, ...(target.aliasesUr ?? [])] : [];
+}
+
+/** An Urdu text as keys to compare: its words, and (where there is one) without its closing verb. */
+interface UrduKeys {
+  /** Titles, blessings and link words left out; also with the last word made singular. */
+  plain: Set<string>;
+  /** The same without a closing verb; empty when there is no verb to leave out. */
+  bare: Set<string>;
+}
+
+interface UrduEntry<T> extends UrduKeys {
+  target: T;
+}
+
+/** An Urdu word without its plural ending: "کھجوریں" → "کھجور", "بلیاں" → "بلی", "گھوڑے" → "گھوڑا", "گھوڑہ". */
+function urduSingulars(word: string): string[] {
+  if (word.length < 4) return [];
+  if (word.endsWith("یاں")) return [word.slice(0, -2)];
+  if (word.endsWith("ئیں")) return [word.slice(0, -3)];
+  if (word.endsWith("یں")) return [word.slice(0, -2)];
+  if (word.endsWith("یوں")) return [word.slice(0, -2), word.slice(0, -3)];
+  if (word.endsWith("وں")) return [word.slice(0, -2), `${word.slice(0, -2)}ا`, `${word.slice(0, -2)}ہ`];
+  if (word.endsWith("ے")) return [`${word.slice(0, -1)}ا`, `${word.slice(0, -1)}ہ`];
+  return [];
+}
+
+/**
+ * An Urdu answer's words without the question's own words, titles and blessings: "حضرت عمر رضی اللہ عنہ"
+ * is "عمر". Titles stay after "ابن" (ابن سیدہ), and the words are left whole when hardly anything
+ * would remain of them (بے شہر, where the question is about a شہر).
+ */
+function urduWords(text: string, stop: Set<string>): string[] {
+  const all = withoutHonorifics(tokenizeWords(text.replace(/بی بی\s/g, " "))).map((w) => w.token);
+  const kept = all.filter((w, i) => !stop.has(w) && !(URDU_TITLES.has(w) && all[i - 1] !== "ابن" && all[i - 1] !== "بن"));
+  return kept.join("").length < 3 ? all : kept;
+}
+
+function urduKeys(text: string, stop: Set<string>): UrduKeys {
+  const plain = new Set<string>();
+  const bare = new Set<string>();
+  const written = text.replace(/\([^)]*\)/g, " ").trim().replace(/[\p{M}\p{P}\s]+$/gu, "");
+  const last = /[^\p{P}\s]+$/u.exec(written)?.[0] ?? "";
+  const lead = written.slice(0, written.length - last.length);
+  const forms = [written, ...urduSingulars(last.replace(/\p{M}/gu, "")).map((s) => lead + s)];
+  // The small alif may be written as a full one: "رحمٰن", "رحمان"; "زکوٰۃ", "زکاۃ".
+  if (/\u0670\p{L}/u.test(written)) forms.push(written.replace(/و?\u0670(?=\p{L})/gu, "ا"));
+  for (const form of forms) {
+    const kept = urduWords(form, stop).filter((w) => !URDU_LINKS.has(w));
+    if (!kept.length) continue;
+    plain.add(kept.join(""));
+    let end = kept.length;
+    while (end > 1 && URDU_VERBS.has(kept[end - 1])) end--;
+    if (end < kept.length) bare.add(kept.slice(0, end).join(""));
+  }
+  return { plain, bare };
+}
+
+function urduEntries<T extends Answer | NearMiss>(targets: readonly T[], stop: Set<string>): UrduEntry<T>[] {
+  return targets.flatMap((target) => urduForms(target).map((form) => ({ target, ...urduKeys(form, stop) })));
+}
+
+function indexUrdu(question: Question): NonNullable<QuestionIndex["urdu"]> {
+  const stopwords = stopwordSet([...question.stopwords, ...(question.stopwordsUr ?? [])]);
+  return { stopwords, answers: urduEntries(question.answers, stopwords), nearMisses: urduEntries(question.nearMisses, stopwords) };
+}
+
+const overlap = (a: Set<string>, b: Set<string>) => [...a].some((k) => b.has(k));
+
+/**
+ * The answers whose Urdu says the same as the input. With `verbs`, one of the two may also leave
+ * out the other's closing verb, but two different verbs never match: "قرض لینا" (borrowing) is not
+ * "قرض ادا کرنا" (paying a debt).
+ */
+function urduMatches<T>(entries: readonly UrduEntry<T>[], input: UrduKeys, verbs: boolean): T[] {
+  const same = (e: UrduEntry<T>) =>
+    verbs ? overlap(e.bare, input.plain) || (e.bare.size === 0 && overlap(e.plain, input.bare)) : overlap(e.plain, input.plain);
+  return [...new Set(entries.filter(same).map((e) => e.target))];
 }
 
 interface Probe {
@@ -305,6 +457,8 @@ interface Probe {
   loose: string;
   singulars: { canonical: string; loose: string }[];
   arabic: boolean;
+  /** Typed with letters that only Urdu has. */
+  urdu: boolean;
   tokens: string[];
 }
 
@@ -340,6 +494,7 @@ function makeProbe(input: string, tokens: string[]): Probe {
     loose: looseKey(tokens),
     singulars: singularsOf(tokens).map((t) => ({ canonical: canonicalKey(t), loose: looseKey(t) })),
     arabic: ARABIC.test(input),
+    urdu: URDU_LETTERS.test(input),
     tokens,
   };
 }
@@ -406,8 +561,8 @@ function closeMatches<T>(entries: Entry<T>[], probe: Probe): T[] {
   let targets: T[] = [];
   for (const e of entries) {
     if (digits(e.loose) !== inputDigits) continue;
-    if (ARABIC.test(e.loose) !== probe.arabic) continue;
-    const max = allowedEdits(e.loose);
+    if (ARABIC.test(e.loose) !== probe.arabic || (e.urdu && !probe.urdu)) continue;
+    const max = e.urdu ? allowedUrduEdits(e.loose) : allowedEdits(e.loose);
     if (max === 0) continue;
     if (!wordsAreClose(probe.tokens, e.tokens)) continue;
     const d = editDistance(probe.loose, e.loose, max);
@@ -478,6 +633,8 @@ const BLESSINGS = [
   "may allah be pleased with him", "may allah have mercy on him",
   "رضي الله عنه", "رضي الله عنها", "رضي الله عنهم", "رحمه الله", "رحمها الله", "عليه السلام", "عليها السلام",
   "صلى الله عليه وسلم", "تعالى",
+  "رضي الله تعالى عنه", "رضي الله تعالى عنها", "رضي الله تعالى عنهم", "رحمة الله عليه", "رحمة الله تعالى عليه", "رحمتہ اللہ علیہ",
+  "رحمت اللہ علیہ", "عليه الصلاة والسلام", "علیہ الصلوٰۃ والسلام", "کرم اللہ وجہہ",
 ].map((phrase) => tokenize(phrase));
 /** Words that begin the rest of a long book title: "Al-Hawi al-Kabir fi Fiqh Madhhab al-Imam al-Shafi'i". */
 const TITLE_TAIL_STARTS = new Set(["fi", "fee", "wa", "ala", "li", "sharh", "في", "على", "شرح"]);
@@ -615,11 +772,18 @@ function accepted(question: Question, answers: Answer[], method: MatchMethod): V
 export function validateAnswer(question: Question, input: string): ValidationResult {
   const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
   if (!text) return { status: "empty" };
-  const index = indexQuestion(question);
+  const index = indexQuestion(question, scriptOf(text));
   const strict = question.strictSpelling;
   const probes = probesFor(text, index.stopwords);
   if (!probes[0].canonical) return { status: "rejected", nearMiss: null };
   if (strict) probes.length = 1;
+  const urdu = strict ? null : index.urdu;
+  if (urdu) {
+    const bare = urduWords(text, urdu.stopwords);
+    if (bare.length && canonicalKey(bare) !== probes[0].canonical) probes.push({ ...makeProbe(text, bare), verbatim: "" });
+  }
+  // An Arabic answer is not looked at more loosely for the question having its Urdu.
+  const closeProbes = urdu && !probes[0].urdu ? probesFor(text, index.stopwords) : probes;
 
   for (const singular of [false, true]) {
     for (const probe of probes) {
@@ -632,6 +796,17 @@ export function validateAnswer(question: Question, input: string): ValidationRes
       if (near) return { status: "rejected", nearMiss: near.targets[0] };
     }
   }
+  if (urdu) {
+    const keys = urduKeys(text, urdu.stopwords);
+    for (const verbs of [false, true]) {
+      const said = urduMatches(urdu.answers, keys, verbs);
+      if (said.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: said };
+      if (said.length === 1 || (said.length && !verbs)) return accepted(question, said, "spelling");
+      if (said.length) break; // The verb left out would have told them apart.
+      const near = urduMatches(urdu.nearMisses, keys, verbs);
+      if (near.length) return { status: "rejected", nearMiss: near[0] };
+    }
+  }
   if (!strict && (index.answerKeywords.length || index.nearMissKeywords.length)) {
     const tokens = keywordTokens(text);
     const qualified = keywordMatches(index.nearMissKeywords, tokens);
@@ -640,11 +815,11 @@ export function validateAnswer(question: Question, input: string): ValidationRes
     if (described.length) return accepted(question, described, "keyword");
   }
   if (!strict) {
-    for (const probe of probes) {
+    for (const probe of closeProbes) {
       const close = closeMatches(index.answers, probe);
       if (close.length) return accepted(question, close, "close");
     }
-    for (const probe of probes) {
+    for (const probe of closeProbes) {
       const closeNear = closeMatches(index.nearMisses, probe);
       if (closeNear.length) return { status: "rejected", nearMiss: closeNear[0] };
     }
@@ -726,7 +901,7 @@ function wordwiseEdits(typed: readonly string[], listed: readonly string[]): num
 export function suggestAnswer(question: Question, input: string): Answer | null {
   const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
   if (!text || question.strictSpelling) return null;
-  const index = indexQuestion(question);
+  const index = indexQuestion(question, scriptOf(text));
   const typed = tokenize(text, index.stopwords).map(withoutGluedArticle).map(foldToken);
   if (typed.length < 2) return null;
   let best = Infinity;
