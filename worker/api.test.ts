@@ -150,7 +150,7 @@ describe("answers from live rooms", () => {
 
 describe("an accepted answer its question has listed since", () => {
   it("is scored as the listed answer", async () => {
-    const question = getQuestion("quran-surahs")!;
+    const question = getQuestion("quran-makki-surahs")!;
     const listed = question.answers.at(-1)!;
     await check(question.id, "Wxyzzy Qqqq", { deps: deps(fakeVerifier(verdict({ canonical: "Wxyzzy Qqqq", familiarity: 1 }))) });
     db.raw.prepare("UPDATE archive_answers SET canonical = ?").run(listed.text);
@@ -183,7 +183,7 @@ describe("whether a live room exists", () => {
 
 describe("an answer accepted under a listed name", () => {
   it("scores the listed answer, not a second copy at the checker's level", async () => {
-    const question = getQuestion("quran-surahs")!;
+    const question = getQuestion("quran-makki-surahs")!;
     const listed = question.answers.at(-1)!;
     const v = fakeVerifier(verdict({ canonical: listed.text, familiarity: 6 }));
     const r = await check(question.id, "Wxyzzy Qqqq", { deps: deps(v) });

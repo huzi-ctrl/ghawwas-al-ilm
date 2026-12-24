@@ -5,6 +5,7 @@ import { gameReducer, initialGameState, timeLeft, EASY_ANSWER_MS, EASY_PREVIEW_M
 import { QUESTIONS } from "./questions";
 import { dailyStreak } from "./stats";
 import schedule from "../data/daily-schedule.json";
+import { diveNumberAt } from "./dailyDeal";
 
 describe("easy mode", () => {
   it("asks only questions with many common answers, never the specialist subjects", () => {
@@ -24,8 +25,8 @@ describe("easy mode", () => {
     const s = schedule as { dives: string[][]; easy: string[][] };
     expect(s.easy.length).toBeGreaterThanOrEqual(s.dives.length);
     const easy = new Set(EASY_QUESTIONS.map((q) => q.id));
-    const today = 5;
-    for (const ids of s.easy.slice(today - 1)) for (const id of ids) expect(easy.has(id), id).toBe(true);
+    // From tomorrow on: a question retired today is still asked today.
+    for (const ids of s.easy.slice(diveNumberAt(Date.now()))) for (const id of ids) expect(easy.has(id), id).toBe(true);
   });
 
   it("gives longer to read and a longer breath", () => {

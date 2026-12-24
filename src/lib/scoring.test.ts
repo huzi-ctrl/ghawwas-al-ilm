@@ -119,8 +119,8 @@ describe("depth stages and pearls", () => {
     expect(stageFor(1500).id).toBe("reefs");
     expect(stageFor(2499).id).toBe("reefs");
     expect(stageFor(2500).id).toBe("deep");
-    expect(stageFor(3249).id).toBe("deep");
-    expect(stageFor(3250).id).toBe("darkness");
+    expect(stageFor(3499).id).toBe("deep");
+    expect(stageFor(3500).id).toBe("darkness");
     expect(stageFor(4249).id).toBe("darkness");
     expect(stageFor(4250).id).toBe("darkness");
     expect(stageFor(5999).id).toBe("darkness");
@@ -139,18 +139,18 @@ describe("depth stages and pearls", () => {
   it("gives one pearl per dive, decided by the total score", () => {
     const at = (points: number) => pearlFor(calculateDepth(points), points).id;
     expect(pearlFor(0, 0)).toBe(EMPTY_SHELL);
-    expect([5, 59, 60, 149, 150, 249, 250, 324, 325, 599, 600, 700].map(at)).toEqual([
+    expect([5, 59, 60, 149, 150, 249, 250, 349, 350, 599, 600, 700].map(at)).toEqual([
       "majhulah", "majhulah", "badlah", "badlah", "qulwah", "qulwah", "jiwan", "jiwan", "danah", "danah", "durrah", "durrah",
     ]);
-    expect(STAGES.map(pearlMinPoints)).toEqual([0, 60, 150, 250, 325, 600]);
+    expect(STAGES.map(pearlMinPoints)).toEqual([0, 60, 150, 250, 350, 600]);
     expect(pearlMinPoints(STAGES.find((s) => s.id === "deep")!)).toBe(250);
-    expect(pearlMinPoints(STAGES.find((s) => s.id === "darkness")!)).toBe(325);
+    expect(pearlMinPoints(STAGES.find((s) => s.id === "darkness")!)).toBe(350);
   });
 
   it("says how many points the next pearl needs", () => {
     expect(nextPearl(0)).toMatchObject({ pearl: { id: "majhulah" }, needed: 1 });
     expect(nextPearl(20)).toMatchObject({ pearl: { id: "badlah" }, needed: 40 });
-    expect(nextPearl(310)).toMatchObject({ pearl: { id: "danah" }, needed: 15 });
+    expect(nextPearl(310)).toMatchObject({ pearl: { id: "danah" }, needed: 40 });
     expect(nextPearl(599)).toMatchObject({ pearl: { id: "durrah" }, needed: 1 });
     expect(nextPearl(600)).toBeNull();
   });
