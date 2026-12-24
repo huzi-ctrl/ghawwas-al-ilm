@@ -1978,3 +1978,336 @@ Bitter fruit (khamt) | الخمط | Khamt |  | Qur'an 34:16
 Tamarisk (athl) | الأثل | Athl; Tamarisk |  | Qur'an 34:16
 Pressed juice | ما يعصرون | Juice; Asir; Pressing |  | Qur'an 12:49
 Animal fat | الشحوم | Fat; Shuhum; Suet |  | Qur'an 6:146
+
+=== quran-believers-qualities
+prompt: Name a quality or deed for which the Qur'an praises the believers
+ar: اذكر صفة أو عملًا مدح به القرآن المؤمنين
+difficulty: easy
+source: The verse given with each answer
+stopwords: the, a, of, being, they, who, their, in, to
+answers:
+level: 1
+Praying | إقامة الصلاة | Prayer; Salah; Establishing prayer |  | Qur'an 2:3
+Giving charity | الإنفاق | Charity; Spending; Generosity; Sadaqah |  | Qur'an 2:3
+Patience | الصبر | Patient; Sabr |  | Qur'an 2:177
+Faith | الإيمان | Belief; Iman; Believing in the unseen |  | Qur'an 2:3
+Fasting | الصوم | Fasting men and women; Sawm |  | Qur'an 33:35
+Honesty | الصدق | Truthful; Truthfulness |  | Qur'an 33:35
+level: 2
+Fearing Allah | الخوف من الله | Taqwa; Fear; God-fearing; Khashyah |  | Qur'an 8:2
+Trusting Allah | التوكل على الله | Tawakkul; Reliance |  | Qur'an 8:2
+Humility in prayer | الخشوع في الصلاة | Khushu; Humble |  | Qur'an 23:2
+Giving zakat | إيتاء الزكاة | Zakat |  | Qur'an 23:4
+Forgiving people | العفو عن الناس | Forgiveness; Pardoning |  | Qur'an 3:134
+Controlling anger | كظم الغيظ | Holding back anger; Not getting angry |  | Qur'an 3:134
+Repenting | التوبة | Repentance; Tawbah; Tawwabin |  | Qur'an 9:112
+Remembering Allah | ذكر الله | Dhikr; Remembrance |  | Qur'an 33:35
+Chastity | حفظ الفروج | Guarding private parts; Modesty |  | Qur'an 23:5
+Keeping promises | الوفاء بالعهد | Fulfilling promises; Keeping covenants |  | Qur'an 23:8
+Good deeds | عمل الصالحات | Righteous deeds; Doing good |  | Qur'an 2:25
+level: 3
+Praying at night | قيام الليل | Tahajjud; Night prayer |  | Qur'an 32:16
+Enjoining good | الأمر بالمعروف | Forbidding evil; Commanding good |  | Qur'an 9:71
+Seeking forgiveness before dawn | الاستغفار بالأسحار | Istighfar; Asking forgiveness |  | Qur'an 3:17
+Walking humbly | المشي هونا | Humility; Humbleness; Walking gently |  | Qur'an 25:63
+Striving in Allah's way | الجهاد في سبيل الله | Jihad; Fighting for Allah |  | Qur'an 49:15
+Keeping trusts | رعاية الأمانة | Amanah; Trustworthy |  | Qur'an 23:8
+Thankfulness | الشكر | Shukr; Grateful |  | Qur'an 31:31
+Consulting each other | الشورى | Shura; Consultation |  | Qur'an 42:38
+Feeding the poor | إطعام الطعام | Feeding others; Feeding orphans; Giving food |  | Qur'an 76:8
+Obeying Allah and His Messenger | طاعة الله ورسوله | Obedience |  | Qur'an 9:71
+Turning away from idle talk | الإعراض عن اللغو | Avoiding vain talk; Avoiding idle talk; Laghw |  | Qur'an 23:3
+Love of Allah | حب الله | Loving Allah |  | Qur'an 2:165
+Moderation in spending | الاعتدال في الإنفاق | Not wasteful; Balance; Moderation |  | Qur'an 25:67
+level: 4
+Bowing and prostrating | الركوع والسجود | Sujud; Ruku; Prostration |  | Qur'an 9:112
+Emigrating | الهجرة | Hijrah; Migration |  | Qur'an 8:74
+Preferring others over themselves | الإيثار | Ithar; Selflessness |  | Qur'an 59:9
+Joining what Allah commanded to be joined | صلة ما أمر الله به أن يوصل | Family ties; Keeping ties |  | Qur'an 13:21
+Saying "Peace" to the ignorant | قول السلام للجاهلين | Saying salam; Peace |  | Qur'an 25:63
+Reflecting on creation | التفكر في الخلق | Tafakkur; Thinking; Pondering |  | Qur'an 3:191
+Weeping when verses are recited | البكاء عند التلاوة | Crying; Weeping |  | Qur'an 17:109
+Certainty of the Hereafter | اليقين بالآخرة | Yaqin; Belief in the Last Day |  | Qur'an 2:4
+Brotherhood | الأخوة | Brothers; Being brothers |  | Qur'an 49:10
+Trembling hearts | وجل القلوب | Hearts tremble; Hearts fear |  | Qur'an 8:2
+Mercy among themselves | الرحمة بينهم | Kindness; Merciful; Compassion |  | Qur'an 48:29
+Firmness against the disbelievers | الشدة على الكفار | Strong; Strict with disbelievers |  | Qur'an 48:29
+Repelling evil with good | درء السيئة بالحسنة | Returning good for evil |  | Qur'an 13:22
+Hearts at rest with Allah's remembrance | طمأنينة القلوب | Peace of heart; Tuma'ninah; Content hearts |  | Qur'an 13:28
+level: 5
+Standing firm in their testimony | القيام بالشهادات | Truthful witness; Upright testimony |  | Qur'an 70:33
+Not bearing false witness | لا يشهدون الزور | No false testimony |  | Qur'an 25:72
+Asking for a good family | هب لنا من أزواجنا وذرياتنا | Dua for spouses and children; Rabbana hab lana |  | Qur'an 25:74
+Devout obedience | القنوت | Qunut; Qanitin; Devout |  | Qur'an 33:35
+Defending themselves from tyranny | الانتصار من البغي | Standing up to oppression |  | Qur'an 42:39
+Hastening to good | المسارعة في الخيرات | Racing in good deeds |  | Qur'an 23:61
+Travelling or fasting (sa'ihun) | السائحون | Saihun; Journeying |  | Qur'an 9:112
+Keeping Allah's limits | حفظ حدود الله | Hudud; Observing the limits |  | Qur'an 9:112
+Fearing the Reckoning | خوف سوء الحساب | Fear of judgement; Fear of the reckoning |  | Qur'an 13:21
+Not associating partners with Allah | عدم الشرك | Tawhid; No shirk |  | Qur'an 23:59
+Praising Allah | الحمد | Hamidun; Hamd |  | Qur'an 9:112
+Harmony of hearts | تأليف القلوب | United hearts; Unity |  | Qur'an 8:63
+level: 6
+Marks on their faces from prostration | سيماهم في وجوههم | Mark of sujud; Prostration mark |  | Qur'an 48:29
+Fulfilling vows | الوفاء بالنذر | Vows; Nadhr |  | Qur'an 76:7
+A sound heart | القلب السليم | Qalb salim |  | Qur'an 26:89
+Not fearing blame | لا يخافون لومة لائم | Not afraid of blame |  | Qur'an 5:54
+Calling to Allah | الدعوة إلى الله | Dawah; Inviting to Allah |  | Qur'an 41:33
+
+=== quran-attributes-blamed
+prompt: Name a trait or deed for which the Qur'an blames the disbelievers or the hypocrites
+ar: اذكر صفة أو فعلًا ذمّ به القرآن الكافرين أو المنافقين
+difficulty: medium
+source: The verse given with each answer
+stopwords: the, a, of, being, they, their, to, in
+answers:
+level: 1
+Lying | الكذب | Lies; Liars |  | Qur'an 63:1
+Arrogance | الاستكبار | Pride; Kibr |  | Qur'an 63:5
+Shirk | الشرك | Associating partners with Allah; Idol worship |  | Qur'an 4:48
+Disbelief | الكفر | Kufr; Denying Allah |  | Qur'an 2:6
+Laziness in prayer | الكسل في الصلاة | Lazy; Lazy to pray |  | Qur'an 4:142
+level: 2
+Showing off | الرياء | Riya |  | Qur'an 4:142
+Mocking the believers | الاستهزاء بالمؤمنين | Mockery; Mocking; Making fun |  | Qur'an 2:14
+Oppression | الظلم | Injustice; Zulm; Wrongdoing |  | Qur'an 42:42
+Denying the Hereafter | التكذيب بالآخرة | Denying the Day of Judgement; Denying resurrection |  | Qur'an 83:11
+Stinginess | البخل | Miserliness; Greed; Not spending |  | Qur'an 9:67
+Corruption on earth | الإفساد في الأرض | Spreading corruption; Fasad |  | Qur'an 2:11
+Two-facedness | لقاء كل بوجه | Two faces; Saying one thing to each; Hypocrisy |  | Qur'an 2:14
+Killing prophets | قتل الأنبياء | Killing the prophets |  | Qur'an 2:61
+Little remembrance of Allah | قلة ذكر الله | Not remembering Allah; Forgetting Allah |  | Qur'an 4:142
+Trying to deceive Allah | المخادعة | Deception; Cheating; Deceiving |  | Qur'an 2:9
+Love of this world | حب الدنيا | Loving dunya; Worldly life |  | Qur'an 16:107
+level: 3
+Following their forefathers | اتباع الآباء | Blind following; Following fathers; Taqlid |  | Qur'an 2:170
+Following desires | اتباع الهوى | Desires; Hawa |  | Qur'an 47:14
+Breaking promises | إخلاف الوعد | Not keeping promises; Breaking covenants |  | Qur'an 9:77
+Hearts sealed | ختم القلوب | Sealed hearts; Hard hearts |  | Qur'an 2:7
+Disease in the heart | مرض القلب | Sick hearts; Diseased hearts |  | Qur'an 2:10
+Turning away from the Reminder | الإعراض عن الذكر | Turning away; Ignoring the Quran |  | Qur'an 20:124
+Blocking the way of Allah | الصد عن سبيل الله | Stopping others from Islam; Preventing people |  | Qur'an 47:1
+Ingratitude | كفر النعمة | Ungrateful; Unthankful |  | Qur'an 14:28
+Heedlessness | الغفلة | Ghaflah; Careless |  | Qur'an 7:179
+Forbidding good | الأمر بالمنكر | Commanding evil; Enjoining evil |  | Qur'an 9:67
+Not feeding the poor | ترك إطعام المسكين | Neglecting the poor |  | Qur'an 74:44
+Hatred of the believers | الغيظ على المؤمنين | Hatred; Biting their fingers in rage; Anger |  | Qur'an 3:119
+Taking disbelievers as allies | موالاة الكافرين | Allies; Befriending enemies |  | Qur'an 4:139
+Calling the Prophet ﷺ a liar | تكذيب الرسول | Denying the Messenger; Calling him a liar |  | Qur'an 35:25
+level: 4
+Calling the Qur'an fables | أساطير الأولين | Legends of the ancients; Fables |  | Qur'an 6:25
+Calling the Prophet ﷺ a magician or poet | قولهم ساحر أو شاعر | Magician; Poet; Madman |  | Qur'an 37:36
+Denying the angels' nature: calling them daughters | جعل الملائكة إناثا | Angels as females; Daughters of Allah |  | Qur'an 43:19
+Burying daughters alive | وأد البنات | Killing daughters; Female infanticide |  | Qur'an 81:8
+Shame at the birth of a girl | كراهية البنات | Sad at a girl's birth; Darkened face |  | Qur'an 16:58
+Pushing away the orphan | دع اليتيم | Mistreating the orphan; Orphans |  | Qur'an 107:2
+Cowardice | الجبن | Fear of battle; Afraid; Every shout is against them |  | Qur'an 63:4
+Staying behind from battle | التخلف عن الجهاد | Not going to fight; Excuses |  | Qur'an 9:81
+Wavering | التذبذب | Neither here nor there; Mudhabdhab |  | Qur'an 4:143
+Refusing the Prophet's ﷺ judgement | التحاكم إلى الطاغوت | Taghut; Seeking judgement elsewhere |  | Qur'an 4:60
+Deafness to truth | الصمم عن الحق | Deaf dumb and blind; Deaf; Blind |  | Qur'an 2:18
+Haste for the punishment | استعجال العذاب | Asking for the punishment |  | Qur'an 22:47
+Boasting of wealth and children | التفاخر بالمال والولد | Pride in wealth; Boasting |  | Qur'an 34:35
+Swearing false oaths | الأيمان الكاذبة | False oaths; Oaths as a shield |  | Qur'an 63:2
+level: 5
+Building a mosque to cause harm | مسجد الضرار | Dirar; Masjid al-Dirar |  | Qur'an 9:107
+Spreading slander | الإفك | Ifk; Slander of Aishah |  | Qur'an 24:11
+Quarrelling | الخصومة | Arguing; Disputing; Khasim |  | Qur'an 43:58
+Making noise at the Qur'an | اللغو في القرآن | Talking over the Quran; Laghw |  | Qur'an 41:26
+Whistling and clapping at the Ka'bah | المكاء والتصدية | Whistling; Clapping |  | Qur'an 8:35
+Changing Allah's words | تحريف الكلم | Distorting scripture; Tahrif |  | Qur'an 4:46
+Rejoicing at the believers' harm | الفرح بمصيبة المؤمنين | Happy at others' misfortune; Joy at harm |  | Qur'an 3:120
+Making the believers' alms a joke | لمز المطوعين | Criticising charity; Defaming givers |  | Qur'an 9:79
+Withholding small kindnesses | منع الماعون | Maun |  | Qur'an 107:7
+Attractive bodies like propped timber | خشب مسندة | Like propped-up wood; Timber |  | Qur'an 63:4
+Hopelessness | اليأس من روح الله | Despair |  | Qur'an 12:87
+Racing into sin | المسارعة في الإثم | Hastening to sin; Sin |  | Qur'an 5:62
+level: 6
+Calling "Send us stones from the sky" | أمطر علينا حجارة | Asking for stones |  | Qur'an 8:32
+Changing the sacred months | النسيء | Nasi; Postponing the sacred months |  | Qur'an 9:37
+Setting aside crops for idols | نصيب الأصنام من الحرث | Share for idols; Cattle for idols |  | Qur'an 6:136
+Bahirah and Sa'ibah | البحيرة والسائبة | Bahirah; Saibah; Freed camels for idols |  | Qur'an 5:103
+
+=== quran-family-people
+prompt: Name a person or kind of person the Qur'an speaks of: a relative, a worker, a ruler or a role in life
+ar: اذكر صنفًا من الناس ذكره القرآن: قريبًا أو صاحب عمل أو حاكمًا أو صاحب حال
+difficulty: medium
+source: The verse given with each answer
+note: Roles and relations, not personal names.
+stopwords: the, a, of, person, people, man, woman
+answers:
+level: 1
+Mother | الأم | Umm; Mothers |  | Qur'an 28:7
+Father | الأب | Ab; Fathers |  | Qur'an 12:4
+Orphan | اليتيم | Yatim; Orphans |  | Qur'an 93:9
+King | الملك | Malik; Kings |  | Qur'an 12:43
+Prophet | النبي | Messenger; Rasul; Prophets |  | Qur'an 33:40
+Child | الولد | Children; Kids |  | Qur'an 64:15
+Wife | الزوجة | Wives; Spouse |  | Qur'an 66:10
+level: 2
+Husband | البعل | Husbands; Bal |  | Qur'an 11:72
+Brother | الأخ | Brothers; Akh |  | Qur'an 49:10
+Sister | الأخت | Ukht; Sisters |  | Qur'an 28:11
+Son | الابن | Sons; Ibn |  | Qur'an 31:13
+Daughter | البنت | Daughters; Bint |  | Qur'an 28:27
+The poor | الفقير والمسكين | Poor person; Needy; Miskin; Faqir |  | Qur'an 9:60
+Traveller | ابن السبيل | Wayfarer; Ibn al-sabil |  | Qur'an 2:177
+Neighbour | الجار | Neighbours; Jar |  | Qur'an 4:36
+Slave | العبد | Slaves; Servant; Abd |  | Qur'an 2:221
+Scholar | العلماء | Scholars; Ulama |  | Qur'an 35:28
+Soldier | الجنود | Army; Troops; Soldiers |  | Qur'an 27:18
+Magician | الساحر | Magicians; Sorcerer |  | Qur'an 7:112
+Poet | الشاعر | Poets; Shuara |  | Qur'an 26:224
+level: 3
+Beggar | السائل | Sail; Asker |  | Qur'an 93:10
+Prisoner | السجين والأسير | Captive; Prisoners |  | Qur'an 12:36
+Uncle | العم | Uncles; Amm; Paternal uncle |  | Qur'an 33:50
+Aunt | الخالة والعمة | Aunts; Khalah; Ammah |  | Qur'an 33:50
+Old man | الشيخ الكبير | Elderly; Old person; Shaykh |  | Qur'an 28:23
+Widow | المتوفى عنها زوجها | Widows |  | Qur'an 2:234
+Divorced woman | المطلقات | Divorced women; Divorcee |  | Qur'an 2:228
+Guest | الضيف | Guests; Dayf |  | Qur'an 51:24
+Blind man | الأعمى | Blind; Ama |  | Qur'an 80:2
+Sick person | المريض | Ill; Patient; Marid |  | Qur'an 24:61
+Baby | الرضيع والصبي | Infant; Child in the cradle |  | Qur'an 19:29
+Merchant | التاجر | Trader; Tradesmen; Trade |  | Qur'an 24:37
+Monk | الرهبان | Monks; Ruhban |  | Qur'an 9:34
+Martyr | الشهداء | Martyrs; Shahid |  | Qur'an 4:69
+Debtor | الغارم | Debtors; Gharim |  | Qur'an 9:60
+Virgin | البكر | Virgins; Maiden |  | Qur'an 66:5
+level: 4
+Rabbi | الأحبار | Rabbis; Ahbar |  | Qur'an 9:34
+Priest | القسيسون | Priests; Qissis |  | Qur'an 5:82
+Leader | الإمام | Imam; Leaders |  | Qur'an 25:74
+Caliph | الخليفة | Khalifah; Successor; Vicegerent |  | Qur'an 2:30
+Grandson | الحفدة | Grandchildren; Hafadah |  | Qur'an 16:72
+Breastfeeding mother | المرضعة | Nursing mother; Foster mother |  | Qur'an 22:2
+Shepherd | الرعاء | Shepherds; Ria |  | Qur'an 28:23
+Builder and diver | البناء والغواص | Diver; Builder; Divers |  | Qur'an 38:37
+Judge | الحاكم | Judges; Hakim |  | Qur'an 2:188
+Farmer | الزراع | Farmers; Sowers |  | Qur'an 48:29
+Thief | السارق | Thieves; Sariq |  | Qur'an 5:38
+Fortune-teller | الكاهن | Soothsayer; Kahin |  | Qur'an 52:29
+Scribe | الكاتب | Writer; Katib |  | Qur'an 2:282
+Lame man | الأعرج | Lame; Disabled |  | Qur'an 24:61
+In-law | الصهر | In-laws; Sihr |  | Qur'an 25:54
+Barren woman | العقيم | Barren; Infertile; Aqim |  | Qur'an 42:50
+level: 5
+Witness | الشاهد | Witnesses |  | Qur'an 2:282
+Heir | الوارث | Heirs; Warith |  | Qur'an 2:233
+Cup-bearer | الساقي | Wine server; Water carrier; Warid |  | Qur'an 12:41
+Hired worker | المستأجر | Employee; Worker; Hired hand |  | Qur'an 28:26
+Emigrant | المهاجر | Emigrants; Muhajirun |  | Qur'an 59:8
+Helper | الناصر والحواري | Ansar; Disciples; Hawariyyun |  | Qur'an 61:14
+Chief | السيد | Sayyid; Master |  | Qur'an 33:67
+Gatekeeper of Hell | الخزنة | Keepers; Khazanah |  | Qur'an 39:71
+Treasurer | خزائن الأرض | Storekeeper; Keeper of the storehouses |  | Qur'an 12:55
+Dumb man | الأبكم | Mute; Abkam |  | Qur'an 16:76
+Herald | المؤذن | Caller; Announcer; Muadhdhin |  | Qur'an 12:70
+Hypocrite | المنافق | Hypocrites |  | Qur'an 63:1
+Middle-aged man | الكهل | Kahl; Mature man |  | Qur'an 3:46
+level: 6
+Twelve chiefs | النقباء | Naqib; Nuqaba |  | Qur'an 5:12
+Informer | السماعون | Spies; Listeners |  | Qur'an 5:41
+Arbitrator | الحكم | Hakam; Mediator |  | Qur'an 4:35
+Wood-carrier | حمالة الحطب | Firewood carrier; Hammalat al-hatab |  | Qur'an 111:4
+Stepdaughter | الربيبة | Stepdaughters; Rabaib |  | Qur'an 4:23
+Desert Arab | الأعراب | Bedouin; Bedouins; Arabs of the desert |  | Qur'an 49:14
+Slanderer | الهمزة | Humazah; Lumazah; Backbiter |  | Qur'an 104:1
+
+=== quran-juz-amma-words
+prompt: Name a thing, creature or person mentioned in Juz' 'Amma (surahs 78 to 114)
+ar: اذكر شيئًا أو مخلوقًا أو شخصًا ورد ذكره في جزء عمّ
+difficulty: medium
+source: The verse given with each answer
+stopwords: the, a, of
+answers:
+level: 1
+Sun | الشمس | Shams |  | Qur'an 91:1
+Moon | القمر | Qamar |  | Qur'an 91:2
+Night | الليل | Layl |  | Qur'an 92:1
+Elephant | الفيل | Fil |  | Qur'an 105:1
+Heaven | السماء | Sky; Sama |  | Qur'an 85:1
+People | الناس | Mankind; Nas |  | Qur'an 114:1
+Fire | النار | Nar; Hellfire |  | Qur'an 85:5
+Fig | التين | Tin; Figs |  | Qur'an 95:1
+level: 2
+Olive | الزيتون | Olives; Zaytun |  | Qur'an 95:1
+Mountains | الجبال | Mountain |  | Qur'an 78:7
+Stars | النجوم | Star; Najm |  | Qur'an 86:3
+Earth | الأرض | Ard |  | Qur'an 99:1
+Day | النهار | Nahar |  | Qur'an 91:3
+Fir'awn | فرعون | Pharaoh |  | Qur'an 79:17
+Musa | موسى | Moses |  | Qur'an 79:15
+Orphan | اليتيم | Yatim |  | Qur'an 93:6
+Birds | الطير | Ababil; Bird |  | Qur'an 105:3
+Quraysh | قريش |  |  | Qur'an 106:1
+Camels | الإبل | Camel; Ibil |  | Qur'an 88:17
+Abu Lahab | أبو لهب |  |  | Qur'an 111:1
+Angels | الملائكة | Angel; Malaikah |  | Qur'an 97:4
+Pen | القلم | Qalam |  | Qur'an 96:4
+Dawn | الفجر | Fajr; Falaq; Daybreak |  | Qur'an 89:1
+Moths | الفراش | Moth; Butterflies; Farash |  | Qur'an 101:4
+level: 3
+Kawthar | الكوثر |  |  | Qur'an 108:1
+Thamud | ثمود |  |  | Qur'an 91:11
+'Ad | عاد | Aad |  | Qur'an 89:6
+She-camel | ناقة الله | Camel of Salih; Naqah |  | Qur'an 91:13
+Seas | البحار | Sea; Bihar |  | Qur'an 81:6
+Garden | الجنة | Paradise; Jannah; Gardens |  | Qur'an 88:10
+Trumpet | الصور | Sur |  | Qur'an 78:18
+Scales | الموازين | Scale; Balance; Mawazin |  | Qur'an 101:6
+Wool | العهن | Ihn; Coloured wool |  | Qur'an 101:5
+Stones | حجارة من سجيل | Stone; Sijjil; Baked clay |  | Qur'an 105:4
+Books or scrolls | الصحف | Scrolls; Suhuf; Pages |  | Qur'an 87:18
+Ibrahim | إبراهيم | Abraham |  | Qur'an 87:19
+Knots | العقد | Knot; Uqad |  | Qur'an 113:4
+House of the Ka'bah | البيت | House; Kabah; Bayt |  | Qur'an 106:3
+Firewood | الحطب | Wood; Hatab |  | Qur'an 111:4
+Rope | الحبل من مسد | Palm-fibre rope; Masad; Habl |  | Qur'an 111:5
+Blind man | الأعمى | Abdullah ibn Umm Maktum; Blind |  | Qur'an 80:2
+level: 4
+Horses that charge | العاديات | Horses; Chargers; Adiyat |  | Qur'an 100:1
+Graves | القبور | Grave; Maqabir |  | Qur'an 100:9
+Grapes | الأعناب | Grape; Inab |  | Qur'an 80:28
+Palm trees | النخل | Date palms |  | Qur'an 80:29
+Tablet | اللوح المحفوظ | Lawh; Preserved Tablet |  | Qur'an 85:22
+Mount Sinai | طور سينين | Tur Sinin; Sinai |  | Qur'an 95:2
+Eyes | العينان | Eye |  | Qur'an 90:8
+Tongue and lips | اللسان والشفتان | Lips; Tongue |  | Qur'an 90:9
+Forelock | الناصية | Nasiyah |  | Qur'an 96:15
+Cushions | النمارق | Namariq |  | Qur'an 88:15
+Goblets | الأكواب | Cups; Akwab |  | Qur'an 88:14
+Wind-borne clouds | المعصرات | Rain clouds; Musirat |  | Qur'an 78:14
+Lamp | السراج | Siraj; Blazing lamp |  | Qur'an 78:13
+Trench | الأخدود | Ukhdud; Ditch |  | Qur'an 85:4
+Iram | إرم |  |  | Qur'an 89:7
+Musk | المسك | Misk |  | Qur'an 83:26
+Two highways | النجدان | Najdayn; Two ways |  | Qur'an 90:10
+level: 5
+Tasnim | التسنيم |  |  | Qur'an 83:27
+Sijjin | سجين |  |  | Qur'an 83:7
+'Illiyyun | عليون | Illiyyin |  | Qur'an 83:18
+Dari' | ضريع | Thorny plant; Dari |  | Qur'an 88:6
+Zabaniyah | الزبانية | Zabaniya; Angels of punishment |  | Qur'an 96:18
+Carpets | الزرابي | Rugs; Zarabi |  | Qur'an 88:16
+Atom's weight | مثقال ذرة | Atom; Dharrah |  | Qur'an 99:7
+Clay-coloured straw | العصف | Eaten straw; Asf |  | Qur'an 105:5
+Pegs | الأوتاد | Stakes; Awtad |  | Qur'an 78:7
+Sealed wine | رحيق مختوم | Rahiq; Nectar |  | Qur'an 83:25
+Couches | الأرائك | Thrones; Araik |  | Qur'an 83:23
+Wild beasts | الوحوش | Beasts; Wuhush |  | Qur'an 81:5
+Pregnant camels | العشار | Ishar |  | Qur'an 81:4
+Twilight | الشفق | Shafaq |  | Qur'an 84:16
+Backbone and ribs | الصلب والترائب | Ribs; Backbone |  | Qur'an 86:7
+Clot | العلق | Alaq; Clinging clot |  | Qur'an 96:2
+Piercing star | الطارق | Tariq; Night-comer |  | Qur'an 86:1
+Buried girl | الموءودة | Girl buried alive |  | Qur'an 81:8
+level: 6
+Fodder (abb) | الأب | Abb; Grass |  | Qur'an 80:31
+Clover (qadb) | القضب | Qadb; Vegetables |  | Qur'an 80:28
+Dense gardens | الحدائق الغلب | Hadaiq; Thick gardens |  | Qur'an 80:30
+Hawiyah | الهاوية | Abyss |  | Qur'an 101:9
+Hutamah | الحطمة | Crusher |  | Qur'an 104:4
+Columns | العمد | Pillars; Amad |  | Qur'an 104:9
+Buruj | البروج | Constellations |  | Qur'an 85:1

@@ -1390,3 +1390,315 @@ Maqsurah | المقصورة | Royal enclosure; Maqsura
 Iwan | الإيوان | Vaulted hall; Eyvan
 Not carrying out punishments there | ترك إقامة الحدود | Hudud in mosque
 Ablution pool | البركة | Hawd; Pool
+
+=== fiqh-impure-things
+prompt: Name something ruled impure (najis) in at least one of the four schools
+ar: اذكر شيئًا حُكم بنجاسته في أحد المذاهب الأربعة على الأقل
+difficulty: medium
+source: Check in: Ibn Rushd, Bidayat al-Mujtahid (Kitab al-Taharah min al-Najas); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 1
+note: The schools differ on several of these; one school is enough.
+stopwords: the, a, of
+answers:
+level: 1
+Urine | البول | Pee; Human urine
+Stool | الغائط | Faeces; Excrement; Poo
+Blood | الدم | Flowing blood
+Pig | الخنزير | Pork; Swine
+Dog | الكلب | Dogs
+Alcohol | الخمر | Wine; Khamr
+level: 2
+Dog saliva | لعاب الكلب | Saliva of a dog
+Vomit | القيء | Vomiting
+Dead animals | الميتة | Carrion; Dead animal; Maytah
+Menstrual blood | دم الحيض | Period blood; Hayd
+Pus | القيح
+Animal dung | الروث | Dung; Manure; Droppings
+Meat of unlawful animals | لحم ما لا يؤكل | Haram meat
+Semen | المني | Mani | Impure in the Hanafi and Maliki schools
+Madhy | المذي | Pre-seminal fluid
+level: 3
+Wady | الودي
+Dirty water changed by filth | الماء المتنجس | Impure water; Water mixed with najasah
+Baby boy's urine | بول الصبي | Baby urine | Washed lightly by sprinkling
+Blood of childbirth | دم النفاس | Nifas; Postnatal blood
+Saliva of a pig | لعاب الخنزير
+Donkey dung | روث الحمار | Donkey; Donkey droppings
+Chicken droppings | ذرق الدجاج | Hen droppings
+Untanned hide of a dead animal | جلد الميتة | Skin of dead animals; Hide
+Pig hair | شعر الخنزير | Bristles
+Pig fat | شحم الخنزير | Lard; Gelatine; Gelatin
+Milk of a donkey | لبن الأتان | Milk of unlawful animals
+Leftover water of a dog | سؤر الكلب | Suur al-kalb; Dog's leftover
+level: 4
+Cat urine | بول الهرة | Urine of a cat; Cat droppings
+Mouse droppings | خرء الفأر | Mouse; Rat droppings
+Urine of animals not eaten | بول ما لا يؤكل لحمه | Animal urine
+Limb cut from a living animal | ما أبين من حي | Part cut from a living animal
+Beer and nabidh that intoxicate | النبيذ المسكر | Beer; Nabidh
+Bile | المرارة | Gall bladder contents
+Watery pus | الصديد | Sadid
+Istihadah blood | دم الاستحاضة | Irregular bleeding
+Urine of camels and cattle | بول الإبل والبقر | Cow urine; Camel urine | Impure in the Hanafi and Shafi'i schools
+Pigeon droppings | ذرق الحمام | Bird droppings | Impure in the Shafi'i school
+Predators' saliva | لعاب السباع | Saliva of lions; Lion; Wild beasts
+A clot in an egg | البيضة المذرة | Bad egg; Rotten egg
+level: 5
+Elephant ivory | عظم الفيل | Ivory; Tusk | Impure in the Shafi'i school, as from a dead animal
+Cud | الجرة | Stomach contents; Cud of animals
+Bones of dead animals | عظام الميتة | Bones
+Hair of dead animals | شعر الميتة | Wool of dead animals | Impure in the Shafi'i school
+Snake skin | جلد الحية | Snake; Snake venom; Venom
+Leeches and lice blood | دم البراغيث | Flea blood; Mosquito blood; Lice | Excused, though counted blood
+Wax from a filthy fire's soot | دخان النجاسة | Smoke of filth; Ash of filth
+Oil in which a mouse died | الدهن المتنجس | Oil with a dead mouse; Contaminated oil
+Milk of a dead animal | لبن الميتة
+Rennet from a dead animal | إنفحة الميتة | Rennet; Cheese with rennet
+Cannabis and opium | الحشيش | Drugs; Hashish | Impure in one view in the Hanbali school
+level: 6
+Moisture of the private part | رطوبة الفرج | Vaginal discharge; Discharge
+Body of a dead human | جسد الميت | Dead body; Corpse | One Hanafi view; most say it is pure
+Mule's sweat | عرق البغل | Mule; Sweat of a donkey
+Fluid of a blister | ماء القروح | Blister water
+Placenta | المشيمة | Afterbirth
+Alaqah (clot) | العلقة | Embryo clot
+
+=== fiqh-haram-things
+prompt: Name something forbidden (haram) in Islamic law
+ar: اذكر شيئًا محرّمًا في الشريعة الإسلامية
+difficulty: easy
+source: Check in: al-Dhahabi, al-Kaba'ir; Ibn Hajar al-Haytami, al-Zawajir 'an Iqtiraf al-Kaba'ir
+stopwords: the, a, of, doing, being, making
+answers:
+level: 1
+Alcohol | الخمر | Wine; Drinking; Khamr
+Pork | لحم الخنزير | Pig; Bacon; Ham
+Usury | الربا | Interest; Riba
+Adultery | الزنا | Zina; Fornication
+Murder | القتل | Killing
+Stealing | السرقة | Theft
+Gambling | القمار | Betting; Lottery; Maysir
+level: 2
+Lying | الكذب | Lies
+Backbiting | الغيبة | Ghibah; Gossip
+Shirk | الشرك | Idolatry; Worshipping idols
+Magic | السحر | Sorcery; Black magic
+Bribery | الرشوة | Bribes
+Drugs | المخدرات | Narcotics; Weed
+Carrion | الميتة | Dead meat; Non-halal meat
+Blood | الدم | Drinking blood
+Suicide | الانتحار | Killing oneself
+Disrespecting parents | عقوق الوالدين | Disobeying parents
+Cheating | الغش | Fraud; Deception
+Oppression | الظلم | Injustice
+Pornography | المواد الإباحية | Looking at the forbidden; Porn
+level: 3
+Slander | القذف | Qadhf; False accusation; Buhtan
+False testimony | شهادة الزور | False witness; Perjury
+Consuming orphans' wealth | أكل مال اليتيم | Orphans' wealth
+Fortune-telling | الكهانة | Astrology; Horoscopes; Fortune teller
+Silk for men | الحرير للرجال | Silk; Men wearing silk
+Gold for men | الذهب للرجال | Men wearing gold; Gold ring
+Tale-bearing | النميمة | Namimah
+Breaking family ties | قطيعة الرحم | Cutting ties of kinship
+Homosexual acts | اللواط | Sodomy; Liwat
+Arrogance | الكبر | Pride
+Spying | التجسس
+Wine selling | بيع الخمر | Selling alcohol
+Mocking religion | الاستهزاء بالدين | Mockery; Insulting religion
+Abandoning prayer | ترك الصلاة | Missing prayer; Not praying
+Eating in Ramadan without excuse | الفطر في رمضان | Breaking the fast on purpose
+Tattoos | الوشم | Tattoo
+level: 4
+Hoarding goods | الاحتكار | Hoarding; Monopoly
+Eating from gold and silver vessels | آنية الذهب والفضة | Gold plates; Silver vessels; Gold cutlery
+Fleeing the battlefield | الفرار من الزحف | Desertion
+Marrying a mahram | نكاح المحارم | Incest; Marrying one's sister
+Highway robbery | الحرابة | Hirabah; Banditry
+Predators' meat | أكل السباع | Lion meat; Eating dogs; Beasts with fangs
+Mut'ah marriage | نكاح المتعة | Mutah; Temporary marriage
+Seclusion with a non-mahram | الخلوة | Khalwah; Being alone
+Wailing over the dead | النياحة | Niyahah; Wailing
+False oath | اليمين الغموس | Lying oath; Yamin ghamus
+Imitating the other sex | التشبه بالجنس الآخر | Men dressing like women; Cross-dressing
+Betraying a trust | الخيانة | Betrayal; Khiyanah
+Torturing animals | تعذيب الحيوان | Animal cruelty
+Hair extensions | وصل الشعر | Wasl; Wigs
+Consuming others' wealth unjustly | أكل أموال الناس بالباطل | Taking wealth unjustly; Extortion
+level: 5
+Tahlil marriage | نكاح التحليل | Halala; Tahlil
+Shighar marriage | نكاح الشغار | Shighar; Exchange marriage
+Plucking eyebrows | النمص | Nams; Eyebrows
+Zihar | الظهار
+Intercourse in menstruation | وطء الحائض | Sex during periods
+Selling what one doesn't own | بيع ما لا يملك | Selling what you do not own
+Usurping land | الغصب | Ghasb; Taking land; Land theft
+Proposing over another's proposal | الخطبة على الخطبة | Proposal upon a proposal
+Making statues | صنع التماثيل | Statues; Idols; Images of living beings
+Swearing by other than Allah | الحلف بغير الله | Oath by other than Allah
+Eating donkey meat | لحم الحمر الأهلية | Donkey meat
+Fasting on Eid | صوم يوم العيد | Eid fasting
+Hiding the defects of goods | كتمان عيب السلعة | Hiding defects
+level: 6
+Najsh | النجش | False bidding; Fake bidding
+Tasriyah | التصرية | Leaving milk in the udder to deceive
+Filing the teeth | التفليج | Tafalluj; Teeth filing
+Marriage in the 'iddah | نكاح المعتدة | Proposing to a woman in iddah
+Ila' beyond four months | الإيلاء | Ila
+Walking away from the ranks of the community (baghy) | البغي | Baghy; Rebellion
+Wisal fasting | صوم الوصال | Wisal; Fasting without breaking
+
+=== fiqh-invalid-sales
+prompt: Name a sale, deal or trade practice that Islamic law forbids, or a fault that spoils a sale
+ar: اذكر بيعًا أو معاملة نُهي عنها في الشريعة، أو عيبًا يفسد البيع
+difficulty: hard
+source: Check in: Ibn Rushd, Bidayat al-Mujtahid (Kitab al-Buyu'); al-Nawawi, Sharh Sahih Muslim (Kitab al-Buyu')
+stopwords: the, a, sale, of, selling, bay, deal
+answers:
+level: 1
+Riba | الربا | Interest; Usury
+Selling wine | بيع الخمر | Selling alcohol; Alcohol
+Selling pigs | بيع الخنزير | Selling pork; Pork
+Gambling | القمار | Maysir; Betting; Lottery
+Stolen goods | بيع المسروق | Selling stolen goods; Theft
+level: 2
+Gharar | الغرر | Uncertainty; Risk; Ambiguity
+Cheating | الغش | Fraud; Deception
+Short measure | التطفيف | Cheating in weight; Tatfif; False scales
+Hoarding | الاحتكار | Ihtikar; Monopoly
+Hiding defects | كتمان العيب | Hidden faults; Not telling the defect
+Selling what you don't own | بيع ما لا يملك | Selling what you do not have
+Fish in the sea | بيع السمك في الماء | Fish in water
+Birds in the air | بيع الطير في الهواء | Bird in the sky
+Trading at the Friday call | البيع وقت نداء الجمعة | Trade during Jumuah; Friday prayer time
+False oaths to sell | الحلف الكاذب في البيع | Swearing falsely; Lying to sell
+Selling idols | بيع الأصنام | Idols; Statues
+level: 3
+Najsh | النجش | False bidding; Shill bidding
+Outbidding your brother | بيع الرجل على بيع أخيه | Selling over your brother's sale; Undercutting a deal
+Selling carrion | بيع الميتة | Dead animals
+Unripe fruit | بيع الثمر قبل بدو صلاحه | Fruit before it ripens; Unripe dates
+Two sales in one | بيعتان في بيعة | Two deals in one
+Selling before possession | البيع قبل القبض | Not in possession; Before qabd
+Selling dogs | ثمن الكلب | Dogs; Price of a dog
+Riba al-fadl | ربا الفضل | Unequal exchange; Extra in exchange
+Riba al-nasi'ah | ربا النسيئة | Delay interest; Late payment interest
+Selling blood | بيع الدم | Blood
+Debt for debt | بيع الدين بالدين | Kali bil-kali; Selling debt
+A free person | بيع الحر | Selling a free man; Human trafficking
+Unknown price | جهالة الثمن | Price not known; No price agreed
+Unborn animals | بيع الجنين في بطن أمه | Foetus; Animal in the womb
+Force | الإكراه | Coercion; Forced sale
+level: 4
+Mulamasah | الملامسة | Touch sale
+Munabadhah | المنابذة | Throwing sale
+Muzabanah | المزابنة | Fresh dates for dry dates
+Muhaqalah | المحاقلة | Grain in the ear for wheat
+Habal al-habalah | حبل الحبلة | Offspring of the offspring
+Pebble sale | بيع الحصاة | Hasat; Bay al-hasah
+Meeting the caravans | تلقي الركبان | Talaqqi al-rukban; Meeting riders
+A townsman selling for a Bedouin | بيع حاضر لباد | Hadir li-bad
+Bay' al-'inah | بيع العينة | Inah; Buy-back sale
+Tasriyah | التصرية | Tying the udder; Musarrat
+Conditional loan | قرض جر نفعا | Loan with benefit; A loan that brings a benefit
+Selling milk in the udder | بيع اللبن في الضرع | Milk in the udder
+Runaway slave | بيع الآبق | Escaped slave; Runaway animal; Stray animal
+Insurance with gharar | التأمين التجاري | Commercial insurance; Conventional insurance
+level: 5
+Stud fees | عسب الفحل | Asb al-fahl; Hiring a stallion
+Mukhabarah | المخابرة | Crop-sharing for a set plot
+Thunya | الثنيا | Unknown exception
+Mu'awamah | المعاومة | Selling fruit years ahead; Bay al-sinin
+Surplus water | بيع فضل الماء | Selling extra water; Water
+Madamin and malaqih | المضامين والملاقيح | Madamin; Malaqih
+'Urbun | بيع العربون | Deposit sale; Non-refundable deposit | The Hanbalis allow it
+Tawarruq | التورق | Tawarruq munazzam; Organised tawarruq | Disputed; many councils forbid the organised kind
+Wool on the sheep's back | الصوف على الظهر | Wool on the animal
+Futures | العقود المستقبلية | Futures contracts; Short selling; Options
+Grapes to a winemaker | بيع العنب لمن يعصره خمرا | Selling grapes for wine
+Weapons in civil strife | بيع السلاح في الفتنة | Selling weapons; Arms in fitnah
+Separating mother and child | التفريق بين الأم وولدها | Separating a mother from her child
+Selling waqf | بيع الوقف | Endowment; Selling a mosque
+level: 6
+Meat for a live animal | بيع اللحم بالحيوان | Meat for animals
+Istighlal of the desperate | بيع المضطر | Exploiting need; Sale of the needy
+The diver's catch | ضربة الغائص | Diver's one dive; Pearl diver's dive
+Tawliyah lied about | الكذب في المرابحة | Lying about the cost price
+Sale by a child | بيع الصبي | Child's sale; Minor; Insane person's sale
+Doubling a debt for delay | أنظرني أزدك | Late fee; Ribah al-jahiliyyah
+near:
+Murabahah | Cost-plus sale is allowed when it is done truthfully. | Murabaha
+Salam | Paying in advance for described goods is allowed by the Sunnah. | Salaf
+
+=== fiqh-travel-illness
+prompt: Name a concession (rukhsah) or rule for the traveller, the sick or someone in need
+ar: اذكر رخصة أو حكمًا للمسافر أو المريض أو المضطر
+difficulty: medium
+source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vols 1-3; al-Suyuti, al-Ashbah wa al-Naza'ir (hardship brings ease)
+note: Some are allowed by only some of the schools; one school is enough.
+stopwords: the, a, of, for, in, when, while, to, prayer
+answers:
+level: 1
+Shortening the prayer | قصر الصلاة | Qasr; Two rakahs instead of four
+Combining prayers | جمع الصلاتين | Jam; Joining prayers
+Not fasting in Ramadan | الفطر في رمضان | Breaking the fast; Missing fasts
+Tayammum | التيمم | Dry ablution
+Praying sitting | الصلاة قاعدا | Sitting in prayer; Praying on a chair
+level: 2
+Wiping over the khuffs | المسح على الخفين | Khuff; Masah; Wiping over socks
+Making up fasts later | قضاء الصوم | Qada; Making up missed fasts
+Praying lying down | الصلاة مضطجعا | Lying down prayer
+Missing Friday prayer | ترك الجمعة | No Jumuah
+Eating forbidden food to survive | أكل الميتة للمضطر | Eating carrion; Eating pork if starving; Haram food in need
+Fidyah | الفدية | Feeding the poor for each fast
+Praying in a vehicle | الصلاة في المركوب | Praying on a plane; Praying in a car; Praying on a train
+Missing the congregation | ترك الجماعة | Praying at home
+Travel du'a | دعاء السفر | Dua for travelling; Subhanalladhi sakhkhara
+Pregnant women not fasting | فطر الحامل | Pregnant woman; Breastfeeding mother not fasting
+Children exempt | إسقاط التكليف عن الصبي | Children
+level: 3
+Praying by gestures | الصلاة بالإيماء | Gesturing; Nodding; Praying with the eyes
+Wiping over a cast or bandage | المسح على الجبيرة | Bandage; Cast; Jabirah
+Three days of wiping for the traveller | ثلاثة أيام للمسافر | Three days and nights; Wiping for three days
+Voluntary prayer on a mount | النافلة على الراحلة | Praying on an animal; Nafl while riding
+Menstruating women don't pray | سقوط الصلاة عن الحائض | No prayer in periods; Menstruation
+Rain: combining prayers | الجمع للمطر | Combining for rain; Rain
+Someone performing Hajj for you | الحج عن الغير | Hajj by proxy; Hajj badal
+Prayer of fear | صلاة الخوف | Salat al-khawf
+Carrying in tawaf | الطواف محمولا | Wheelchair; Tawaf riding
+Medical uncovering | كشف العورة للتداوي | Doctor seeing awrah; Showing the doctor
+A woman's mahram for travel | المحرم في السفر | Mahram
+Old people not fasting | فطر الشيخ الكبير | Elderly not fasting
+Injury: washing only what one can | غسل الصحيح والتيمم عن الجريح | Partial wudu
+level: 4
+Appointing an amir | تأمير أمير | Leader of the journey; Choosing a leader
+Silk for skin disease | لبس الحرير للحكة | Silk for itching
+Sending others to stone | الإنابة في الرمي | Someone else throwing the pebbles
+Leaving Mina at night | ترك المبيت بمنى | Not staying in Mina
+Shaving in ihram for lice | الحلق للأذى | Shaving for harm
+Going home by night from Muzdalifah | الدفع من مزدلفة ليلا | Leaving Muzdalifah early
+Wudu for every prayer with incontinence | وضوء صاحب السلس | Incontinence; Salas al-bawl; Constant wind
+Saying unbelief under force | النطق بالكفر مكرها | Ikrah; Saying kufr under threat
+Delaying Hajj if unable | سقوط الحج عن العاجز | Hajj only if able
+Praying two rak'ahs on return | صلاة القدوم من السفر | Two rakahs after travel
+The farewell tawaf dropped for menstruation | سقوط طواف الوداع | No farewell tawaf in menses
+Zakat for the stranded traveller | زكاة ابن السبيل | Ibn al-sabil; Wayfarer
+Pawn on a journey | الرهن في السفر | Rahn; Pledge; Collateral
+Dropping the regular sunnahs | ترك الرواتب | Leaving sunnah prayers
+level: 5
+Combining for illness | الجمع للمرض | Combining when sick
+Gold tooth or nose | الأنف من ذهب | Gold nose; Gold teeth
+Drinking wine for choking | شرب الخمر للغصة | Choking
+Non-Muslim witnesses to a will on a journey | شهادة غير المسلم في الوصية | Non-Muslim witness
+Praying without purification if neither is found | فاقد الطهورين | Neither water nor earth
+Praying in whatever direction | سقوط الاستقبال | Any direction; Not facing qiblah
+Praying undressed if nothing is found | صلاة العريان | Praying without clothes
+Exposing the feet of the man in ihram without sandals | لبس الخفين للمحرم | Khuffs in ihram; Trousers in ihram
+Delaying the punishment for the sick | تأخير الحد عن المريض | Delaying hadd
+Fasting ten days instead of a sacrifice | صيام عشرة أيام | Ten days fasting
+Ihsar: leaving ihram when blocked | التحلل للمحصر | Ihsar; Prevented from Hajj
+level: 6
+Dividing the washing | التفريق في الوضوء | Interrupting wudu
+'Araya sale | بيع العرايا | Araya
+Four days of staying ends travel | مدة الإقامة | Fifteen days; Four days
+Gift in the last illness limited to a third | تبرع المريض مرض الموت | Maradh al-mawt; One third
+Saying the adhan in one's place on a journey | الأذان في السفر | Adhan when travelling

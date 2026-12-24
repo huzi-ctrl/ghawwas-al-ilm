@@ -1729,3 +1729,352 @@ Gourd vessel | الدباء | Hantam; Muzaffat; Naqir; Dubba
 Velvet cloth (qatifah) | القطيفة | Velvet; Qatifah; Qatifa; Khamilah
 Cupping tool | المحجم | Mihjam; Cupping blade; Hijama tool
 Straw prayer mat (khumrah) | الخمرة | Khumrah; Khumra
+
+=== hadith-opening-words
+prompt: Give the opening or best-known words of a famous hadith, in Arabic or English
+ar: اذكر مطلع حديث مشهور أو أشهر ألفاظه
+difficulty: easy
+source: The collection given with each answer
+note: The hadith need not be given word for word. Only hadith found in a collection of standing count.
+stopwords: the, a, prophet, said, hadith, of
+answers:
+level: 1
+Actions are by intentions | إنما الأعمال بالنيات | Innamal amalu bin niyyat; Intentions |  | Al-Bukhari 1; Muslim 1907
+None of you believes until he loves for his brother what he loves for himself | لا يؤمن أحدكم حتى يحب لأخيه | Love for your brother; La yuminu ahadukum |  | Al-Bukhari 13; Muslim 45
+The strong man is the one who controls his anger | ليس الشديد بالصرعة | Strong man; Controlling anger; Laysa al-shadid |  | Al-Bukhari 6114; Muslim 2609
+The best of you learn the Qur'an and teach it | خيركم من تعلم القرآن وعلمه | Khayrukum man taallamal Quran; Best of you learn Quran |  | Al-Bukhari 5027
+Smiling at your brother is charity | تبسمك في وجه أخيك صدقة | Smiling is charity; Smile is sadaqah |  | Al-Tirmidhi 1956
+Cleanliness is half of faith | الطهور شطر الإيمان | Purity is half of faith; At-tuhuru shatrul iman |  | Muslim 223
+level: 2
+Islam is built on five | بني الإسلام على خمس | Five pillars; Buniyal Islam |  | Al-Bukhari 8; Muslim 16
+Religion is sincere advice | الدين النصيحة | Ad-dinun nasihah; Religion is sincerity |  | Muslim 55
+Speak good or be silent | من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت | Say good or keep silent; Whoever believes in Allah and the Last Day |  | Al-Bukhari 6018; Muslim 47
+Do not be angry | لا تغضب | La taghdab; Dont get angry |  | Al-Bukhari 6116
+Whoever shows no mercy is shown no mercy | من لا يرحم لا يرحم | No mercy; Man la yarham |  | Al-Bukhari 5997; Muslim 2318
+The best of you are the best to their families | خيركم خيركم لأهله | Best to your wives; Best to family |  | Al-Tirmidhi 3895
+Seeking knowledge is an obligation | طلب العلم فريضة | Seek knowledge; Talabul ilmi faridah |  | Ibn Majah 224
+Your mother, your mother, your mother | أمك ثم أمك ثم أمك | Your mother three times; Ummuka |  | Al-Bukhari 5971; Muslim 2548
+The one who cheats us is not one of us | من غشنا فليس منا | Whoever cheats; Cheating |  | Muslim 101
+Modesty is part of faith | الحياء من الإيمان | Haya; Modesty; Shyness is faith |  | Al-Bukhari 24; Muslim 36
+The upper hand is better than the lower hand | اليد العليا خير من اليد السفلى | Giving hand; Upper hand |  | Al-Bukhari 1429; Muslim 1033
+level: 3
+A Muslim is one from whose tongue and hand people are safe | المسلم من سلم المسلمون من لسانه ويده | Safe from tongue and hand; Al-Muslimu man salima |  | Al-Bukhari 10; Muslim 40
+Pray as you have seen me pray | صلوا كما رأيتموني أصلي | Sallu kama raaytumuni usalli |  | Al-Bukhari 631
+Leave what makes you doubt | دع ما يريبك إلى ما لا يريبك | Leave doubt; Da ma yaribuk |  | Al-Tirmidhi 2518
+Fear Allah wherever you are | اتق الله حيثما كنت | Ittaqillah haythuma kunt; Follow a bad deed with a good one |  | Al-Tirmidhi 1987
+The lawful is clear and the unlawful is clear | الحلال بين والحرام بين | Halal is clear; Halal and haram clear |  | Al-Bukhari 52; Muslim 1599
+Allah is beautiful and loves beauty | إن الله جميل يحب الجمال | Allah loves beauty; Innallaha jamil |  | Muslim 91
+No harm and no returning harm | لا ضرر ولا ضرار | La darar wa la dirar; No harm |  | Ibn Majah 2340
+Be in this world like a stranger | كن في الدنيا كأنك غريب | Stranger or traveller; Kun fid dunya |  | Al-Bukhari 6416
+Every innovation is misguidance | كل بدعة ضلالة | Innovation; Kullu bidatin dalalah |  | Muslim 867
+Make things easy and not hard | يسروا ولا تعسروا | Make it easy; Yassiru wala tuassiru |  | Al-Bukhari 69; Muslim 1734
+Convey from me, even one verse | بلغوا عني ولو آية | Convey even an ayah; Ballighu anni |  | Al-Bukhari 3461
+Two words light on the tongue | كلمتان خفيفتان على اللسان | Subhanallahi wa bihamdihi; Heavy on the scale |  | Al-Bukhari 6406; Muslim 2694
+Whoever lies about me on purpose | من كذب علي متعمدا | Seat in the Fire; Lying about the Prophet |  | Al-Bukhari 107; Muslim 3
+Every one of you is a shepherd | كلكم راع | Kullukum rain; Shepherd; Responsible for flock |  | Al-Bukhari 893; Muslim 1829
+Tie it and trust in Allah | اعقلها وتوكل | Tie your camel |  | Al-Tirmidhi 2517
+level: 4
+The believers are like one body | مثل المؤمنين في توادهم | One body; Believers like a body |  | Al-Bukhari 6011; Muslim 2586
+The deeds most loved by Allah are the regular ones | أحب الأعمال إلى الله أدومها وإن قل | Consistent deeds; Small but regular |  | Al-Bukhari 6464; Muslim 783
+Allah doesn't look at your forms | إن الله لا ينظر إلى صوركم | Looks at your hearts; Hearts and deeds |  | Muslim 2564
+Gentleness beautifies everything | إن الرفق لا يكون في شيء إلا زانه | Gentleness; Rifq |  | Muslim 2594
+The world is a prison for the believer | الدنيا سجن المؤمن | Dunya is a prison |  | Muslim 2956
+Whoever travels a path seeking knowledge | من سلك طريقا يلتمس فيه علما | Path of knowledge; Path to Paradise |  | Muslim 2699
+When a person dies, his deeds end except three | إذا مات الإنسان انقطع عمله | Three things after death; Ongoing charity |  | Muslim 1631
+Charity does not decrease wealth | ما نقصت صدقة من مال | Charity never reduces wealth |  | Muslim 2588
+Whoever does not thank people | من لا يشكر الناس لا يشكر الله | Thank people |  | Al-Tirmidhi 1954
+Leaving what does not concern you | من حسن إسلام المرء تركه ما لا يعنيه | Min husni islamil mar; What doesnt concern him |  | Al-Tirmidhi 2317
+Amazing is the affair of the believer | عجبا لأمر المؤمن | Ajaban li amril mumin; Wonder of the believer |  | Muslim 2999
+Take advantage of five before five | اغتنم خمسا قبل خمس | Five before five; Youth before old age |  | Al-Hakim, al-Mustadrak
+The signs of a hypocrite are three | آية المنافق ثلاث | Three signs of a hypocrite; Hypocrite |  | Al-Bukhari 33; Muslim 59
+Be mindful of Allah and He will protect you | احفظ الله يحفظك | Ihfazillah yahfazk |  | Al-Tirmidhi 2516
+level: 5
+There is healing in the black seed | الحبة السوداء شفاء | Black seed; Habbatus sauda |  | Al-Bukhari 5688; Muslim 2215
+Paradise is surrounded by hardships | حفت الجنة بالمكاره | Paradise surrounded by difficulties |  | Muslim 2822
+Whoever sees an evil, let him change it | من رأى منكم منكرا | Change with the hand; Evil |  | Muslim 49
+A man follows the religion of his friend | الرجل على دين خليله | Religion of his friend; Friend |  | Abu Dawud 4833
+Give the worker his wage before his sweat dries | أعطوا الأجير أجره | Pay the worker |  | Ibn Majah 2443
+Souls are recruited troops | الأرواح جنود مجندة | Souls; Arwah |  | Muslim 2638
+Visit the graves | زوروا القبور | Visiting graves |  | Muslim 976
+Exchange gifts and you will love one another | تهادوا تحابوا | Give gifts; Tahadu tahabbu |  | Al-Bukhari, al-Adab al-Mufrad 594
+Mention often the destroyer of pleasures | أكثروا ذكر هاذم اللذات | Remember death |  | Al-Tirmidhi 2307
+Help your brother, whether oppressor or oppressed | انصر أخاك ظالما أو مظلوما | Help your brother |  | Al-Bukhari 2444
+Beware of envy | إياكم والحسد | Envy eats good deeds |  | Abu Dawud 4903
+level: 6
+The merciful are shown mercy by the Most Merciful | الراحمون يرحمهم الرحمن | Ar-rahimuna; Be merciful to those on earth |  | Al-Tirmidhi 1924
+Allah has prescribed excellence in everything | إن الله كتب الإحسان على كل شيء | Ihsan in everything |  | Muslim 1955
+Consult your heart | استفت قلبك | Istafti qalbak |  | Ahmad 18001
+War is deception | الحرب خدعة | Al-harbu khudah |  | Al-Bukhari 3029; Muslim 1739
+A believer is not stung twice from the same hole | لا يلدغ المؤمن من جحر مرتين | Stung twice; Bitten twice |  | Al-Bukhari 6133; Muslim 2998
+Be restrained in worldly things | ازهد في الدنيا يحبك الله | Izhad fid dunya; Zuhd |  | Ibn Majah 4102
+
+=== hadith-places
+prompt: Name a place mentioned in the hadith
+ar: اذكر مكانًا ورد ذكره في الحديث
+difficulty: easy
+source: Check in: Yaqut, Mu'jam al-Buldan; al-Bukhari and Muslim (indexes of places)
+note: Places of this world and the next both count.
+stopwords: the, city, of, mount
+answers:
+level: 1
+Makkah | مكة | Mecca
+Madinah | المدينة | Medina; Yathrib
+Ka'bah | الكعبة | Kaaba
+Jerusalem | بيت المقدس | Al-Aqsa; Masjid al-Aqsa; Al-Quds
+Paradise | الجنة | Jannah
+Hell | النار | Jahannam; Hellfire
+level: 2
+'Arafah | عرفة | Arafat
+Mina | منى
+Muzdalifah | المزدلفة
+Uhud | أحد
+Badr | بدر
+Quba' | قباء | Masjid Quba
+The Prophet's Mosque | المسجد النبوي | Masjid al-Nabawi
+Al-Sham | الشام | Syria; Sham
+Yemen | اليمن | Yaman
+Constantinople | القسطنطينية | Istanbul
+Zamzam | زمزم | Well of Zamzam
+Safa | الصفا
+Marwah | المروة
+level: 3
+Hira' | حراء | Cave of Hira
+Khaybar | خيبر
+Rome | رومية | Romiyah
+Ta'if | الطائف
+Tabuk | تبوك
+Hudaybiyah | الحديبية
+Damascus | دمشق
+Egypt | مصر
+Iraq | العراق
+Persia | فارس | Iran
+Abyssinia | الحبشة | Ethiopia; Habashah
+Dhu al-Hulayfah | ذو الحليفة
+Al-Baqi' | البقيع | Baqi
+The Rawdah | الروضة | Rawdah; Garden of Paradise; Riyad al-Jannah
+Hunayn | حنين
+level: 4
+Al-Juhfah | الجحفة
+Yalamlam | يلملم
+Qarn al-Manazil | قرن المنازل | Qarn
+Dhat 'Irq | ذات عرق
+Najd | نجد
+The Euphrates | الفرات | Furat
+The Nile | النيل
+Bahrain | البحرين
+Najran | نجران
+Al-Hawd | الحوض | The Prophet's basin; Basin; Kawthar
+The Sirat | الصراط | Bridge over Hell
+Sidrat al-Muntaha | سدرة المنتهى | Lote tree
+Al-Abwa' | الأبواء
+Khorasan | خراسان | Khurasan
+The valley of al-'Aqiq | العقيق | Aqiq
+Al-Hijr | الحجر | Dwellings of Thamud
+Lake Tiberias | بحيرة طبرية | Tiberias; Sea of Galilee
+Al-Firdaws | الفردوس | Firdaus
+level: 5
+Ludd | لد | Lod; Gate of Ludd
+Al-A'maq and Dabiq | الأعماق ودابق | Dabiq; Amaq
+The white minaret | المنارة البيضاء | White minaret of Damascus
+Bi'r Ruma | بئر رومة | Rumah
+Bi'r Ha' | بيرحاء | Bayruha; Bayraha
+Suq 'Ukaz | سوق عكاظ | Ukaz
+Tan'im | التنعيم | Masjid Aishah
+Dhu al-Khalasah | ذو الخلصة
+Dhu Tuwa | ذو طوى
+Basra | البصرة
+Hadramawt | حضرموت
+San'a' | صنعاء | Sanaa
+'Adan | عدن | Aden
+Aylah | أيلة | Eilat; Ayla
+'Ayr and Thawr | عير وثور | Thawr; Ayr
+Al-Muhassab | المحصب
+Jabal al-Tur | الطور | Mount Sinai; Tur
+Al-Khandaq | الخندق | The trench
+Bab al-Rayyan | باب الريان | Rayyan; Gate of Rayyan
+level: 6
+Al-Hazwarah | الحزورة
+Nahr Kirman | كرمان وخوز | Khuz and Kirman; Kirman
+Al-Bayda' | البيداء | Bayda
+Sayhan and Jayhan | سيحان وجيحان | Sayhan; Jayhan
+Busra | بصرى | Bosra
+Sarif | سرف
+Wadi Muhassir | وادي محسر | Muhassir
+
+=== hadith-health
+prompt: Name an illness, cure, or health habit mentioned in the hadith
+ar: اذكر مرضًا أو دواءً أو عادة صحية وردت في الحديث
+difficulty: easy
+source: Check in: Ibn al-Qayyim, al-Tibb al-Nabawi; al-Bukhari, Kitab al-Tibb (book 76); Muslim, Kitab al-Salam
+stopwords: the, a, of, for, using
+answers:
+level: 1
+Honey | العسل | Asal
+Black seed | الحبة السوداء | Habbat al-sawda; Kalonji; Nigella
+Zamzam water | ماء زمزم | Zamzam
+Fever | الحمى | Fevers; Humma
+Dates | التمر | Ajwah; Ajwa
+Plague | الطاعون | Epidemic
+Cupping | الحجامة | Hijamah; Hijama
+level: 2
+Miswak | السواك | Siwak; Brushing teeth
+Ruqyah | الرقية | Reciting over the sick; Quran as healing
+Washing hands | غسل اليدين | Handwashing
+Headache | الصداع | Migraine
+The evil eye | العين | Ayn; Nazar
+Quarantine | عدم الدخول إلى بلد الوباء | Not entering a land of plague; Isolation
+Olive oil | زيت الزيتون
+Fasting | الصيام
+Not overeating | ترك الشبع | One third food; A third for food; Eating little
+Leprosy | الجذام | Leper
+Vinegar | الخل
+Wudu before sleep | الوضوء قبل النوم | Wudu before bed
+Milk | اللبن
+level: 3
+Senna | السنا | Sana
+Truffles | الكمأة | Kamah; Mushroom; Desert truffle
+Henna | الحناء
+Kohl (ithmid) | الإثمد | Ithmid; Antimony; Surma; Kohl
+Talbinah | التلبينة | Talbina; Barley porridge
+Indian costus | القسط الهندي | Qust; Costus
+Cautery | الكي | Cauterising; Branding
+Visiting the sick | عيادة المريض | Visiting a sick person
+Magic | السحر | Sihr
+Sneezing | العطاس | Covering a sneeze; Saying alhamdulillah
+Cooling fever with water | إبراد الحمى بالماء | Water for fever; Cold water
+Covering food and water | تغطية الإناء | Covering vessels
+Sleeping on the right side | النوم على الشق الأيمن | Right side sleep
+Circumcision | الختان | Khitan
+Stomach ache | وجع البطن | Stomach pain; Diarrhoea
+level: 4
+Camel milk | ألبان الإبل | Camel urine and milk
+Eye infection | الرمد | Ophthalmia; Eye disease; Sore eyes
+Scorpion sting | لدغة العقرب | Scorpion; Snake bite
+Trimming nails | تقليم الأظفار | Cutting nails
+Not breathing into the cup | ترك التنفس في الإناء | Breathing in the vessel
+Drinking in three breaths | الشرب ثلاثا | Three sips
+Dipping the fly | غمس الذباب | Fly
+Epilepsy | الصرع | Seizures; Black woman with epilepsy
+Every disease has a cure | لكل داء دواء | Cure for every disease
+Blood from a wound stopped with ash | رماد الحصير | Ash; Burnt mat
+Placing the hand on the pain | وضع اليد على موضع الألم | Hand on the pain; Saying bismillah three times
+Barley | الشعير
+Gourd | الدباء | Pumpkin
+Swimming | السباحة
+Shaving body hair | الاستحداد | Removing body hair
+Worms | الدود
+Depression and grief | الهم والحزن | Sadness; Anxiety; Worry
+level: 5
+Pleurisy | ذات الجنب | Dhat al-janb
+Tonsil pain (udhrah) | العذرة | Udhrah; Throat pain; Tonsillitis
+Dropsy or belly illness | المبطون | Belly disease; Stomach disease
+Sheep's tail fat for sciatica | ألية شاة | Sciatica; Sheep tail
+Smallpox and wounds bandaged | الجبيرة | Bandage; Splint
+Ajwah against poison | العجوة من السم | Poison; Poisoned sheep
+Leucoderma | البرص | Vitiligo; White patches; Baras
+Baldness | القرع | Bald man
+Blindness | العمى | Blind man
+Not urinating in still water | ترك البول في الماء الراكد | Still water
+Closing doors and putting out lamps | إغلاق الأبواب | Putting out lamps
+Al-Mu'awwidhat blown over the body | النفث بالمعوذات | Blowing; Muawwidhat; Falaq and Nas
+Lying flat on the stomach | النوم على البطن | Sleeping on the stomach
+Nosebleed | الرعاف
+level: 6
+Aloe | الصبر | Sabir; Aloes
+Wars (memecylon) | الورس | Wars; Yellow dye
+Haemorrhoids | البواسير | Piles
+Foot pain treated with henna | وجع الرجلين | Foot pain
+Nose drops (sa'ut) | السعوط | Saut; Nose drops; Snuff
+Ladud | اللدود | Laddud
+Drinking poison | شرب السم | Harmful medicine; Wine as medicine; Alcohol as medicine
+
+=== hadith-early-narrators
+prompt: Name a hadith narrator from the two generations after the Companions
+ar: اذكر راويًا للحديث من الجيلين بعد الصحابة
+difficulty: medium
+source: Check in: al-Dhahabi, Tadhkirat al-Huffaz, vol. 1; al-Mizzi, Tahdhib al-Kamal
+stopwords: imam, the
+answers:
+level: 1
+Al-Hasan al-Basri | الحسن البصري | Hasan Basri
+Malik ibn Anas | مالك بن أنس | Imam Malik; Malik
+Sa'id ibn al-Musayyib | سعيد بن المسيب | Said ibn al-Musayyib
+Abu Hanifah | أبو حنيفة النعمان | Imam Abu Hanifa | He saw Anas ibn Malik, by the common view
+Muhammad ibn Sirin | محمد بن سيرين | Ibn Sirin
+Ibn Shihab al-Zuhri | ابن شهاب الزهري | Al-Zuhri; Zuhri
+level: 2
+'Umar ibn 'Abd al-'Aziz | عمر بن عبد العزيز | Umar II
+'Urwah ibn al-Zubayr | عروة بن الزبير | Urwa
+Nafi' mawla Ibn 'Umar | نافع مولى ابن عمر | Nafi
+Mujahid ibn Jabr | مجاهد بن جبر | Mujahid
+Sa'id ibn Jubayr | سعيد بن جبير | Said ibn Jubair
+'Ata' ibn Abi Rabah | عطاء بن أبي رباح | Ata ibn Abi Rabah; Ata
+Qatadah ibn Di'amah | قتادة بن دعامة | Qatadah
+Al-Qasim ibn Muhammad | القاسم بن محمد | Qasim ibn Muhammad
+Sufyan al-Thawri | سفيان الثوري
+'Abdullah ibn al-Mubarak | عبد الله بن المبارك | Ibn al-Mubarak
+Ja'far al-Sadiq | جعفر الصادق
+level: 3
+'Ikrimah mawla Ibn 'Abbas | عكرمة مولى ابن عباس | Ikrimah
+Tawus ibn Kaysan | طاووس بن كيسان | Tawus; Taus
+Al-Sha'bi | الشعبي | Amir al-Sha'bi; Ash-Sha'bi
+Ibrahim al-Nakha'i | إبراهيم النخعي | Al-Nakhai
+Al-A'mash | الأعمش | Sulayman al-A'mash
+Salim ibn 'Abdullah ibn 'Umar | سالم بن عبد الله بن عمر | Salim ibn Abdullah
+'Ali ibn al-Husayn Zayn al-'Abidin | علي بن الحسين زين العابدين | Zayn al-Abidin; Ali ibn al-Husayn
+Muhammad al-Baqir | محمد الباقر | Al-Baqir
+Masruq ibn al-Ajda' | مسروق بن الأجدع | Masruq
+'Alqamah ibn Qays | علقمة بن قيس | Alqama
+'Amrah bint 'Abd al-Rahman | عمرة بنت عبد الرحمن | Amra bint Abd al-Rahman
+Hisham ibn 'Urwah | هشام بن عروة | Hisham ibn Urwa
+Makhul al-Shami | مكحول الشامي | Makhul
+Sufyan ibn 'Uyaynah | سفيان بن عيينة | Ibn Uyaynah
+Shu'bah ibn al-Hajjaj | شعبة بن الحجاج | Shubah
+Al-Awza'i | الأوزاعي
+Al-Layth ibn Sa'd | الليث بن سعد | Layth ibn Saad
+level: 4
+Thabit al-Bunani | ثابت البناني | Thabit
+Abu Salih al-Samman | أبو صالح السمان | Dhakwan; Abu Salih
+Al-A'raj | الأعرج عبد الرحمن بن هرمز | Abd al-Rahman ibn Hurmuz; Araj
+Hammam ibn Munabbih | همام بن منبه
+Wahb ibn Munabbih | وهب بن منبه
+Abu Salamah ibn 'Abd al-Rahman | أبو سلمة بن عبد الرحمن
+Abu Bakr ibn 'Abd al-Rahman | أبو بكر بن عبد الرحمن بن الحارث
+Sulayman ibn Yasar | سليمان بن يسار
+'Ubaydullah ibn 'Abdullah ibn 'Utbah | عبيد الله بن عبد الله بن عتبة | Ubaydullah ibn Abdullah
+Kharijah ibn Zayd ibn Thabit | خارجة بن زيد بن ثابت
+Ayyub al-Sakhtiyani | أيوب السختياني
+Al-Aswad ibn Yazid | الأسود بن يزيد
+Muhammad ibn al-Munkadir | محمد بن المنكدر
+'Amr ibn Dinar | عمرو بن دينار
+Hafsah bint Sirin | حفصة بنت سيرين
+Hammad ibn Zayd | حماد بن زيد
+Hammad ibn Salamah | حماد بن سلمة
+Waki' ibn al-Jarrah | وكيع بن الجراح | Waki
+Yahya ibn Sa'id al-Qattan | يحيى بن سعيد القطان
+'Abd al-Rahman ibn Mahdi | عبد الرحمن بن مهدي | Ibn Mahdi
+Ibn Jurayj | ابن جريج
+Ma'mar ibn Rashid | معمر بن راشد | Mamar
+level: 5
+Yahya ibn Sa'id al-Ansari | يحيى بن سعيد الأنصاري
+Abu al-Zubayr al-Makki | أبو الزبير المكي
+Abu Ishaq al-Sabi'i | أبو إسحاق السبيعي
+Mansur ibn al-Mu'tamir | منصور بن المعتمر
+Abu Qilabah | أبو قلابة الجرمي | Abu Qilabah al-Jarmi
+Abu al-'Aliyah | أبو العالية الرياحي | Abu al-Aliya
+Abu Wa'il Shaqiq ibn Salamah | أبو وائل شقيق بن سلمة | Abu Wail; Shaqiq
+'Abidah al-Salmani | عبيدة السلماني | Ubaydah al-Salmani
+Zirr ibn Hubaysh | زر بن حبيش
+Zayd ibn Aslam | زيد بن أسلم
+Yahya ibn Abi Kathir | يحيى بن أبي كثير
+Rabi'ah al-Ra'y | ربيعة الرأي | Rabiah ibn Abi Abd al-Rahman
+Humayd al-Tawil | حميد الطويل
+Abu Idris al-Khawlani | أبو إدريس الخولاني
+Abu 'Uthman al-Nahdi | أبو عثمان النهدي
+level: 6
+Sa'id al-Maqburi | سعيد المقبري | Al-Maqburi
+Abu Hazim Salamah ibn Dinar | أبو حازم سلمة بن دينار | Abu Hazim
+Raja' ibn Haywah | رجاء بن حيوة
+'Abd al-Rahman ibn al-Qasim | عبد الرحمن بن القاسم بن محمد
+Bukayr ibn al-Ashajj | بكير بن الأشج
+Mu'adhah al-'Adawiyyah | معاذة العدوية
