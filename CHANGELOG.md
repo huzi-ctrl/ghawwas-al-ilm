@@ -1,5 +1,14 @@
 # Changelog
 
+## 24 December 2026: Siyar is its own fiqh chapter, with two more; milk brother regraded
+
+- **`fiqh-chapters`: Siyar added** (level 4). "Siyar" was taken as a misspelling of Siyam and scored as
+  Sawm; it is a separate chapter, on war and treaties (reported by an owner from a dive). Two more
+  chapters were misread the same way and are added: Sariqah (taken as Sharikah; level 4) and Ikrah
+  (taken as Iqrar; level 5).
+- **`arabic-family`: Akh min al-rada'ah (milk brother) 6 → 2** (owner). It was the
+  only level 6 answer, and every question needs one: Zi'r (a wet nurse, or her husband) is added.
+
 ## 23 December 2026: 40 new questions (batch 5 of 5)
 
 - **40 new questions with 3,349 answers**: Companions of the conquests and the Suffah, women known as Umm, and families of Companions; prophecies, special gifts, words, trials and the Prophet's family tree; offices and titles, North Africa, the Seljuks and Safavids, and Southeast Asia; manners, narrators and short sayings in hadith; charity, modern issues, 'Id, family and court terms in fiqh; popular surahs, roles, groups and what Allah does in the Qur'an; North Africa, the Gulf, Central Asia and the Levant; Arabic verbal nouns, trade, doers and travel.
