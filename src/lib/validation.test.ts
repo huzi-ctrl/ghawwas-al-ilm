@@ -81,6 +81,9 @@ describe("transliteration and script variants", () => {
     expect(accepted("quran-surahs", "Nuh")).toBe("Nuh");
     expect(accepted("quran-surahs", "Nun")).toBe("Al-Qalam");
     expect(accepted("fiqh-chapters", "Siyar")).toBe("Siyar");
+    expect(accepted("prophets-family", "Imam Jafar Sadiq")).toBe("Ja'far al-Sadiq");
+    expect(accepted("prophets-family", "Talib")).toBe("Talib ibn Abi Talib");
+    for (const q of ["prophets-family", "prophets-family-tree"]) expect(validateAnswer(getQuestion(q)!, "Abu Jahl").status).toBe("rejected");
     expect(accepted("arabic-family", "ظئر")).toBe("Zi'r (foster parent through nursing)");
     expect(accepted("arabic-family", "Sihr")).toBe("Sihr (in-law)");
     expect(accepted("arabic-family", "صهر")).toBe("Sihr (in-law)");
