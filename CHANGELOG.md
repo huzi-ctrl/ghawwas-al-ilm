@@ -1,5 +1,14 @@
 # Changelog
 
+## 24 December 2026: the Prophet's ﷺ family, wider and re-ranked
+
+- **`prophets-family`** (owner): his parents, grandfather, wives, children, al-Hasan and al-Husayn,
+  the uncles Abu Talib, Hamzah, al-'Abbas and Abu Lahab, and Ja'far al-Sadiq and Muhammad al-Baqir are
+  all level 1. The question now also covers descendants, grandparents and cousins, with 42 more
+  people ranked from level 2 (Zayn al-'Abidin) to 6 (Jumanah bint Abi Talib).
+- **`prophets-family-tree`**: the same people are level 1 there, so the two questions agree.
+- **Abu Jahl is not accepted** in either, with a note saying why: he was of Banu Makhzum, not an uncle.
+
 ## 24 December 2026: Siyar is its own fiqh chapter, with two more; milk brother regraded
 
 - **`fiqh-chapters`: Siyar added** (level 4). "Siyar" was taken as a misspelling of Siyam and scored as

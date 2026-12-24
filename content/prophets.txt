@@ -192,8 +192,8 @@ Ghadir Khumm | غدير خم | Ghadir |  |  | ghadir
 level: 6
 The Mubahalah with the Christians of Najran | المباهلة | Mubahala; Najran |  |  | mubahalah; mubahala; najran
 === prophets-family
-prompt: Name a member of the Prophet's ﷺ family (wife, child, grandchild, parent, uncle, aunt or son-in-law) or one of his nurses
-ar: اذكر أحدًا من آل النبي ﷺ: زوجة أو ولدًا أو حفيدًا أو والدًا أو عمًا أو عمة أو صهرًا، أو إحدى مرضعاته
+prompt: Name a member of the Prophet's ﷺ family (wife, child, descendant, parent, grandparent, uncle, aunt, cousin or son-in-law) or one of his nurses
+ar: اذكر أحدًا من أهل النبي ﷺ: زوجة أو ولدًا أو من ذريته أو والدًا أو جدًّا أو عمًا أو عمة أو ابن عم أو صهرًا، أو إحدى مرضعاته
 difficulty: medium
 source: Ibn Hisham, al-Sirah al-Nabawiyyah; Ibn Sa'd, al-Tabaqat al-Kubra; Ibn al-Qayyim, Zad al-Ma'ad (his wives, children, uncles and aunts)
 answers:
@@ -201,54 +201,97 @@ level: 1
 Khadijah | خديجة | Khadija bint Khuwaylid | His first wife
 Fatimah | فاطمة | Fatima; Fatimah al-Zahra' | His daughter
 'A'ishah | عائشة | Aisha; Ayesha | His wife
-'Ali ibn Abi Talib | علي بن أبي طالب | Ali | His cousin and son-in-law
-Al-Hasan ibn 'Ali | الحسن بن علي | Hasan | His grandson
-Al-Husayn ibn 'Ali | الحسين بن علي | Husayn; Hussain | His grandson
-Zaynab | زينب بنت محمد | Zainab bint Muhammad | His eldest daughter
-Ruqayyah | رقية | Ruqayya | His daughter
-Umm Kulthum | أم كلثوم | Umm Kulthum bint Muhammad | His daughter
-Al-Qasim | القاسم | Qasim | His first son, who died in infancy
-Ibrahim | إبراهيم بن محمد | Ibrahim ibn Muhammad | His son by Mariyah, who died as a baby
-level: 2
-Aminah bint Wahb | آمنة بنت وهب | Amina | His mother
+'Ali ibn Abi Talib | علي بن أبي طالب | Ali; علي | His cousin and son-in-law
+Al-Hasan ibn 'Ali | الحسن بن علي | Hasan; الحسن; Hassan | His grandson
+Al-Husayn ibn 'Ali | الحسين بن علي | Husayn; Hussain; الحسين; Husain; Hussein | His grandson
+Aminah bint Wahb | آمنة بنت وهب | Amina; آمنة; Aminah | His mother
 'Abdullah ibn 'Abd al-Muttalib | عبد الله بن عبد المطلب | Abdullah | His father, who died before he was born
 'Abd al-Muttalib | عبد المطلب | Shaybah | His grandfather and guardian
 Abu Talib | أبو طالب | Abu Taleb | His uncle and protector
-Hamzah | حمزة بن عبد المطلب | Hamza | His uncle
-Al-'Abbas | العباس بن عبد المطلب | Abbas | His uncle
+Hamzah | حمزة بن عبد المطلب | Hamza; حمزة | His uncle
+Al-'Abbas | العباس بن عبد المطلب | Abbas; العباس | His uncle
 Abu Lahab | أبو لهب | 'Abd al-'Uzza | His uncle and enemy
-level: 3
+Zaynab | زينب بنت محمد | Zainab bint Muhammad; زينب; Zainab | His eldest daughter
+Ruqayyah | رقية | Ruqayya | His daughter
+Umm Kulthum | أم كلثوم | Umm Kulthum bint Muhammad | His daughter
+Al-Qasim | القاسم | Qasim | His first son, who died in infancy
+Ibrahim | إبراهيم بن محمد | Ibrahim ibn Muhammad; إبراهيم | His son by Mariyah, who died as a baby
+'Abdullah ibn Muhammad | عبد الله بن محمد | Al-Tayyib; Al-Tahir | His son, who died in infancy
 Hafsah | حفصة | Hafsa | His wife
 Umm Salamah | أم سلمة | Umm Salama | His wife
 Sawdah | سودة | Sawda bint Zam'ah | His wife
 Zaynab bint Jahsh | زينب بنت جحش | Zainab bint Jahsh | His wife
-Halimah al-Sa'diyyah | حليمة السعدية | Halima | His wet nurse among Banu Sa'd
-'Uthman ibn 'Affan | عثمان بن عفان | Uthman | Married his daughters Ruqayyah and Umm Kulthum
-level: 4
-Maymunah | ميمونة | Maimuna | His wife
 Safiyyah bint Huyayy | صفية بنت حيي | Safiyya | His wife
+Maymunah | ميمونة | Maimuna | His wife
 Juwayriyah | جويرية | Juwayriya | His wife
 Umm Habibah | أم حبيبة | Ramlah bint Abi Sufyan | His wife
 Zaynab bint Khuzaymah | زينب بنت خزيمة | Umm al-Masakin | His wife
-Mariyah al-Qibtiyyah | مارية القبطية | Maria the Copt | Mother of his son Ibrahim
-'Abdullah ibn Muhammad | عبد الله بن محمد | Al-Tayyib; Al-Tahir | His son, who died in infancy
-Umm Ayman | أم أيمن | Barakah | His nurse and carer
+Ja'far al-Sadiq | جعفر الصادق | Jafar as-Sadiq; Ja'far ibn Muhammad; Jafar Sadiq; Imam Jafar Sadiq; Imam Ja'far | A descendant through al-Husayn, son of Muhammad al-Baqir (d. 148 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
+Muhammad al-Baqir | محمد الباقر | Al-Baqir; Baqir; Muhammad ibn 'Ali ibn al-Husayn; Imam Baqir; Imam al-Baqir | A descendant through al-Husayn, who was his grandfather (d. c. 114 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
+level: 2
+Halimah al-Sa'diyyah | حليمة السعدية | Halima | His wet nurse among Banu Sa'd
+'Uthman ibn 'Affan | عثمان بن عفان | Uthman | Married his daughters Ruqayyah and Umm Kulthum
+Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar ibn Abi Talib; Ja'far al-Tayyar; Jafar; Ja'far; جعفر | His cousin, martyred at Mu'tah
+'Abdullah ibn 'Abbas | عبد الله بن عباس | Ibn Abbas; Abdullah bin Abbas | His cousin, son of al-'Abbas
+Al-Zubayr ibn al-'Awwam | الزبير بن العوام | Zubayr ibn al-Awwam; Zubair ibn Awwam; Zubayr; Zubair; الزبير | His cousin, son of his aunt Safiyyah
+Zayn al-'Abidin | زين العابدين | 'Ali ibn al-Husayn; Zain ul Abidin; Al-Sajjad | A descendant: son of al-Husayn (d. 94 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
 Zaynab bint 'Ali | زينب بنت علي | Zainab bint Ali | His granddaughter
-level: 5
-Abu al-'As ibn al-Rabi' | أبو العاص بن الربيع | Abul As | Husband of his daughter Zaynab
-Thuwaybah | ثويبة | Thuwaiba | Nursed him in his first days
+level: 3
+Mariyah al-Qibtiyyah | مارية القبطية | Maria the Copt; Maria; Mariyah; Mariya | Mother of his son Ibrahim
+Umm Ayman | أم أيمن | Barakah | His nurse and carer
 Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب | Safiyya bint Abd al-Muttalib | His aunt, mother of al-Zubayr
 Umm Kulthum bint 'Ali | أم كلثوم بنت علي | Umm Kulthum bint Ali | His granddaughter
 Umamah bint Abi al-'As | أمامة بنت أبي العاص | Umama | His granddaughter, whom he carried in prayer
+Musa al-Kazim | موسى الكاظم | Musa al-Kadhim; Musa ibn Ja'far; Al-Kazim | A descendant: son of Ja'far al-Sadiq (d. 183 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
+'Aqil ibn Abi Talib | عقيل بن أبي طالب | Aqil; Aqeel | His cousin, brother of 'Ali
+Umm Hani' | أم هانئ | Umm Hani; Fakhitah bint Abi Talib | His cousin, sister of 'Ali
+'Ali al-Rida | علي الرضا | Ali al-Ridha; Ali Raza; Imam Raza; Imam Rida; 'Ali ibn Musa | A descendant: son of Musa al-Kazim (d. 203 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
+level: 4
+Thuwaybah | ثويبة | Thuwaiba | Nursed him in his first days
+Abu al-'As ibn al-Rabi' | أبو العاص بن الربيع | Abul As | Husband of his daughter Zaynab
 Al-Harith ibn 'Abd al-Muttalib | الحارث بن عبد المطلب | Harith | His eldest uncle
-level: 6
-Al-Zubayr ibn 'Abd al-Muttalib | الزبير بن عبد المطلب | Zubayr ibn Abd al-Muttalib | His uncle
 'Atikah bint 'Abd al-Muttalib | عاتكة بنت عبد المطلب | Atika | His aunt, who dreamt of Badr
+Al-Fadl ibn al-'Abbas | الفضل بن العباس | Fadl ibn Abbas; Al-Fazl ibn Abbas | His cousin, who rode behind him on the Farewell Hajj
+Zayd ibn 'Ali | زيد بن علي | Zaid ibn Ali | A descendant: grandson of al-Husayn (d. 122 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
+Nafisah bint al-Hasan | نفيسة بنت الحسن | Sayyidah Nafisah; Nafisa; Nafeesah | A descendant through al-Hasan, buried in Cairo (d. 208 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
+Sukaynah bint al-Husayn | سكينة بنت الحسين | Sakinah bint al-Husayn; Sukayna; Sakina | A descendant: daughter of al-Husayn | Al-Dhahabi, Siyar A'lam al-Nubala'
+Abu Sufyan ibn al-Harith | أبو سفيان بن الحارث | Abu Sufyan ibn Harith | His cousin and milk brother, not Abu Sufyan ibn Harb
+'Abdullah ibn Jahsh | عبد الله بن جحش | Abdullah bin Jahsh | His cousin, son of his aunt Umaymah
+Muhammad al-Nafs al-Zakiyyah | محمد النفس الزكية | Nafs al-Zakiyyah; Muhammad ibn 'Abdullah ibn al-Hasan | A descendant through al-Hasan (d. 145 AH) | Al-Dhahabi, Siyar A'lam al-Nubala'
+level: 5
+Al-Zubayr ibn 'Abd al-Muttalib | الزبير بن عبد المطلب | Zubayr ibn Abd al-Muttalib | His uncle
 Arwa bint 'Abd al-Muttalib | أروى بنت عبد المطلب | Arwa | His aunt
 Umaymah bint 'Abd al-Muttalib | أميمة بنت عبد المطلب | Umayma | His aunt, mother of Zaynab bint Jahsh
+Umm Hakim al-Bayda' | أم حكيم البيضاء | Umm Hakim bint 'Abd al-Muttalib; Al-Bayda | His aunt, his father's twin | Ibn al-Qayyim, Zad al-Ma'ad, on his uncles and aunts
+Al-Muqawwim | المقوم بن عبد المطلب | Muqawwim ibn 'Abd al-Muttalib | His uncle | Ibn al-Qayyim, Zad al-Ma'ad, on his uncles and aunts
+Hajl | حجل بن عبد المطلب | Hajl ibn 'Abd al-Muttalib; Al-Ghaydaq | His uncle; some say al-Ghaydaq was the same man, others a brother | Ibn al-Qayyim, Zad al-Ma'ad, on his uncles and aunts
+Dirar ibn 'Abd al-Muttalib | ضرار بن عبد المطلب | Dirar | His uncle, full brother of al-'Abbas | Ibn al-Qayyim, Zad al-Ma'ad, on his uncles and aunts
+Fatimah bint 'Amr | فاطمة بنت عمرو | Fatimah bint 'Amr al-Makhzumiyyah | His grandmother, mother of his father 'Abdullah
+Wahb ibn 'Abd Manaf | وهب بن عبد مناف | Wahb | His mother's father
+Al-Hasan ibn al-Hasan | الحسن بن الحسن بن علي | Al-Hasan al-Muthanna; Hasan al-Muthanna | A descendant: son of al-Hasan | Al-Dhahabi, Siyar A'lam al-Nubala'
+'Ali al-Akbar | علي الأكبر بن الحسين | Ali Akbar; 'Ali al-Akbar ibn al-Husayn | A descendant: son of al-Husayn, killed with him at Karbala'
+Fatimah bint al-Husayn | فاطمة بنت الحسين | Fatima bint Husayn | A descendant: daughter of al-Husayn | Al-Dhahabi, Siyar A'lam al-Nubala'
+Hamnah bint Jahsh | حمنة بنت جحش | Hamnah; Hamna | His cousin, daughter of his aunt Umaymah
+Talib ibn Abi Talib | طالب بن أبي طالب | Talib bin Abi Talib; Talib | His cousin, eldest brother of 'Ali | Ibn Sa'd, al-Tabaqat al-Kubra
+Nawfal ibn al-Harith | نوفل بن الحارث | Nawfal; Naufal ibn Harith | His cousin | Ibn Sa'd, al-Tabaqat al-Kubra
+'Ubaydullah ibn al-'Abbas | عبيد الله بن العباس | Ubaydullah ibn Abbas | His cousin | Ibn Sa'd, al-Tabaqat al-Kubra
+'Utbah ibn Abi Lahab | عتبة بن أبي لهب | Utbah ibn Abi Lahab | His cousin | Ibn Sa'd, al-Tabaqat al-Kubra
+Duba'ah bint al-Zubayr | ضباعة بنت الزبير | Dubaah; Dubaa bint Zubayr | His cousin, of the hadith on making a condition in ihram | Sahih al-Bukhari 5089; Sahih Muslim 1207
+Durrah bint Abi Lahab | درة بنت أبي لهب | Durrah; Durra | His cousin, a Companion | Ibn Sa'd, al-Tabaqat al-Kubra
+Muhsin ibn 'Ali | محسن بن علي | Muhassin ibn 'Ali | His grandson, who died in infancy
 'Ali ibn Abi al-'As | علي بن أبي العاص | | His grandson, son of Zaynab
 'Abdullah ibn 'Uthman | عبد الله بن عثمان | | His grandson, son of Ruqayyah
+level: 6
+Qutham ibn 'Abd al-Muttalib | قثم بن عبد المطلب | Qutham | His uncle, who died young | Ibn al-Qayyim, Zad al-Ma'ad, on his uncles and aunts
+'Abd al-Ka'bah | عبد الكعبة بن عبد المطلب | Abd al-Kabah ibn Abd al-Muttalib | His uncle, who died young | Ibn al-Qayyim, Zad al-Ma'ad, on his uncles and aunts
+Barrah bint 'Abd al-Muttalib | برة بنت عبد المطلب | Barrah | His aunt, mother of Abu Salamah | Ibn al-Qayyim, Zad al-Ma'ad, on his uncles and aunts
+Qutham ibn al-'Abbas | قثم بن العباس | Qutham ibn Abbas | His cousin | Ibn Sa'd, al-Tabaqat al-Kubra
+Jumanah bint Abi Talib | جمانة بنت أبي طالب | Jumanah; Jumana | His cousin, sister of 'Ali | Ibn Sa'd, al-Tabaqat al-Kubra
+Umamah bint Hamzah | أمامة بنت حمزة | Umama bint Hamza | His cousin, daughter of Hamzah | Ibn Sa'd, al-Tabaqat al-Kubra
+Zayd ibn al-Hasan | زيد بن الحسن بن علي | Zaid ibn Hasan | A descendant: son of al-Hasan | Al-Dhahabi, Siyar A'lam al-Nubala'
+Barrah bint 'Abd al-'Uzza | برة بنت عبد العزى | | His mother's mother
 near:
+Abu Jahl | Not one of his uncles: Abu Jahl was from Banu Makhzum, not Banu Hashim. The uncle who opposed him was Abu Lahab. | 'Amr ibn Hisham; Abu Jahal; Abu Jehl; أبو جهل
 Hajar | The mother of Isma'il, an ancestor of the Prophet ﷺ many generations back. | Hagar
 
 === prophets-names-and-titles
@@ -3089,45 +3132,49 @@ level: 1
 Aminah | آمنة بنت وهب | Aminah bint Wahb
 Khadijah | خديجة | Khadija bint Khuwaylid
 Fatimah al-Zahra' | فاطمة الزهراء | Fatimah bint Muhammad; Fatima
-'Ali ibn Abi Talib | علي بن أبي طالب | Ali
+'Ali ibn Abi Talib | علي بن أبي طالب | Ali; علي
 Abu Talib | أبو طالب
 'Abd al-Muttalib | عبد المطلب
-level: 2
 'Aishah bint Abi Bakr | عائشة | Aisha; Aishah; Ayesha
-Hamzah ibn 'Abd al-Muttalib | حمزة بن عبد المطلب | Hamza; Hamzah
-Al-'Abbas ibn 'Abd al-Muttalib | العباس بن عبد المطلب | Al-Abbas
+Hamzah ibn 'Abd al-Muttalib | حمزة بن عبد المطلب | Hamza; Hamzah; حمزة
+Al-'Abbas ibn 'Abd al-Muttalib | العباس بن عبد المطلب | Al-Abbas; Abbas; العباس
 Abu Lahab | أبو لهب
-Al-Hasan ibn 'Ali | الحسن بن علي | Hasan
-Al-Husayn ibn 'Ali | الحسين بن علي | Husayn; Hussain
+Al-Hasan ibn 'Ali | الحسن بن علي | Hasan; الحسن; Hassan
+Al-Husayn ibn 'Ali | الحسين بن علي | Husayn; Hussain; الحسين; Husain; Hussein
+Al-Qasim | القاسم بن محمد
+Zaynab bint Muhammad | زينب بنت محمد | Zainab bint Muhammad; Zaynab; Zainab; زينب
+Ruqayyah | رقية | Ruqayya
+Umm Kulthum bint Muhammad | أم كلثوم | Umm Kulthum bint Muhammad; Umm Kulthum
+Ibrahim, son of the Prophet ﷺ | إبراهيم ابن النبي | Ibrahim ibn Muhammad
+'Abdullah, son of the Prophet ﷺ | عبد الله ابن النبي | Al-Tayyib; Al-Tahir
+Hafsah bint 'Umar | حفصة بنت عمر | Hafsah; Hafsa; حفصة
+Umm Salamah | أم سلمة | Umm Salama
+Zaynab bint Jahsh | زينب بنت جحش
+Sawdah bint Zam'ah | سودة بنت زمعة | Sawdah; Sawda; سودة
+Safiyyah bint Huyayy | صفية بنت حيي | Safiyyah; Safiyya; صفية
+Juwayriyah bint al-Harith | جويرية بنت الحارث | Juwayriyah; Juwayriya; جويرية
+Umm Habibah | أم حبيبة رملة بنت أبي سفيان
+Maymunah bint al-Harith | ميمونة بنت الحارث | Maymunah
+Zaynab bint Khuzaymah | زينب بنت خزيمة
+Ja'far al-Sadiq | جعفر الصادق | Jafar as-Sadiq; Ja'far ibn Muhammad; Jafar Sadiq; Imam Jafar Sadiq; Imam Ja'far | A descendant through al-Husayn
+Muhammad al-Baqir | محمد الباقر | Al-Baqir; Muhammad ibn 'Ali ibn al-Husayn; Baqir; Imam Baqir; Imam al-Baqir | A descendant through al-Husayn
+level: 2
 Hashim | هاشم بن عبد مناف
 Isma'il | إسماعيل | Ishmael
 Ibrahim | إبراهيم | Abraham
 Halimah al-Sa'diyyah | حليمة السعدية | Halimah
-Al-Qasim | القاسم بن محمد
-Zaynab bint Muhammad | زينب بنت محمد | Zainab bint Muhammad
-Ruqayyah | رقية | Ruqayya
-Umm Kulthum bint Muhammad | أم كلثوم | Umm Kulthum bint Muhammad
-Ibrahim, son of the Prophet ﷺ | إبراهيم ابن النبي | Ibrahim ibn Muhammad
 'Uthman ibn 'Affan | عثمان بن عفان | Uthman
+Zayn al-'Abidin | زين العابدين | 'Ali ibn al-Husayn; Zain ul Abidin | A descendant: son of al-Husayn
 level: 3
 Quraysh (Fihr) | فهر | Fihr; Quraysh
 Qusayy | قصي بن كلاب | Qusayy ibn Kilab
 'Abd Manaf | عبد مناف
 Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب | Safiyya bint Abd al-Muttalib
-'Abdullah, son of the Prophet ﷺ | عبد الله ابن النبي | Al-Tayyib; Al-Tahir
 Al-Shayma' | الشيماء | Shayma
 Thuwaybah | ثويبة
 Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar; Jafar ibn Abi Talib; Ja'far al-Tayyar
 'Abdullah ibn 'Abbas | عبد الله بن عباس | Ibn Abbas; Abdullah bin Abbas
 Al-Zubayr ibn al-'Awwam | الزبير بن العوام | Zubayr; Zubair
-Hafsah bint 'Umar | حفصة بنت عمر
-Umm Salamah | أم سلمة | Umm Salama
-Zaynab bint Jahsh | زينب بنت جحش
-Sawdah bint Zam'ah | سودة بنت زمعة
-Safiyyah bint Huyayy | صفية بنت حيي
-Juwayriyah bint al-Harith | جويرية بنت الحارث
-Umm Habibah | أم حبيبة رملة بنت أبي سفيان
-Maymunah bint al-Harith | ميمونة بنت الحارث | Maymunah
 Abu Bakr al-Siddiq | أبو بكر الصديق | Abu Bakr; Abdullah ibn Abi Quhafah
 Abu al-'As ibn al-Rabi' | أبو العاص بن الربيع | Abu al-As
 level: 4
@@ -3144,17 +3191,16 @@ Wahb ibn 'Abd Manaf | وهب بن عبد مناف | Wahb
 Fatimah bint 'Amr | فاطمة بنت عمرو | Fatimah bint Amr al-Makhzumiyyah
 Al-Harith ibn 'Abd al-Muttalib | الحارث بن عبد المطلب
 Al-Zubayr ibn 'Abd al-Muttalib | الزبير بن عبد المطلب
-'Aqil ibn Abi Talib | عقيل بن أبي طالب
+'Aqil ibn Abi Talib | عقيل بن أبي طالب | Aqil; Aqeel
 Abu Sufyan ibn al-Harith | أبو سفيان بن الحارث | Abu Sufyan ibn al-Harith ibn 'Abd al-Muttalib
 Umm Hani' | أم هانئ | Umm Hani; Fakhitah bint Abi Talib
 Umamah bint Abi al-'As | أمامة بنت أبي العاص
 Zaynab bint 'Ali | زينب بنت علي | Zainab bint Ali
-Mariyah al-Qibtiyyah | مارية القبطية
+Mariyah al-Qibtiyyah | مارية القبطية | Mariyah; Mariya; Maria the Copt
 Fatimah bint Asad | فاطمة بنت أسد | Fatima bint Asad
 Abu Salamah | أبو سلمة | 'Abdullah ibn 'Abd al-Asad; Abdullah ibn Abdul Asad; Abu Salama
 Al-Fadl ibn al-'Abbas | الفضل بن العباس | Fadl ibn Abbas; Al-Fazl ibn Abbas
 'Ubaydah ibn al-Harith | عبيدة بن الحارث | Ubaydah; Ubaidah ibn al-Harith
-Zaynab bint Khuzaymah | زينب بنت خزيمة
 Sa'd ibn Abi Waqqas | سعد بن أبي وقاص | Maternal relative
 level: 5
 Malik ibn al-Nadr | مالك بن النضر
@@ -3177,15 +3223,17 @@ Muhsin ibn 'Ali | محسن بن علي
 Al-Harith ibn 'Abd al-'Uzza | الحارث بن عبد العزى | Husband of Halimah
 'Abdullah ibn Jahsh | عبد الله بن جحش | Abdullah bin Jahsh
 Dirar ibn 'Abd al-Muttalib | ضرار بن عبد المطلب
+Talib ibn Abi Talib | طالب بن أبي طالب | Talib | His cousin, eldest brother of 'Ali
 level: 6
 Al-Muqawwim | المقوم بن عبد المطلب
 Hajl | حجل بن عبد المطلب
-Qutham ibn 'Abd al-Muttalib | قثم بن عبد المطلب
+Qutham ibn 'Abd al-Muttalib | قثم بن عبد المطلب | Qutham
 Hubba bint Hulayl | حبى بنت حليل
 'Atikah bint Murrah | عاتكة بنت مرة
 Barrah bint 'Abd al-Muttalib | برة بنت عبد المطلب
 Fatimah bint Sa'd | فاطمة بنت سعد | Mother of Qusayy
-
+near:
+Abu Jahl | Not one of his uncles: Abu Jahl was from Banu Makhzum, not Banu Hashim. The uncle who opposed him was Abu Lahab. | 'Amr ibn Hisham; Abu Jahal; Abu Jehl; أبو جهل
 === prophets-tests
 prompt: Name a hardship, accusation or test that prophets met in the Qur'an
 ar: اذكر ابتلاءً أو تهمة أو أذى لقيه الأنبياء في القرآن
