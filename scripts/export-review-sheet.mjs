@@ -24,7 +24,7 @@ for (const q of questions) {
   if (q.retired) continue;
   for (const a of q.answers) {
     rows.push([q.id, q.category, q.prompt, q.promptUr ?? "", q.status, a.from ? `answer (borrowed from ${a.from})` : a.review ? "answer (flagged)" : "answer", a.id, a.text, a.textAr ?? "", a.textUr ?? "",
-      a.level, grade[a.level], a.aliases.join(" | "), urduAliases(a), keywords(a), a.source ?? "", a.note ?? "", "", "", "", ""]);
+      a.level, grade[a.level], a.aliases.join(" | "), urduAliases(a), keywords(a), a.source ?? "", a.note ?? "", a.noteUr ?? "", "", "", ""]);
   }
   for (const n of q.nearMisses) {
     rows.push([q.id, q.category, q.prompt, q.promptUr ?? "", q.status, "near-miss (not accepted)", "", n.text, "", n.textUr ?? "", "", "",

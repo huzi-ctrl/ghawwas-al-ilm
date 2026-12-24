@@ -8,6 +8,7 @@
 import type { ReactNode } from "react";
 import type { Messages } from "./messages";
 import { reasonInUrdu } from "./reasons";
+import { sourceUr } from "./sourceUr";
 
 const num = (n: number) => n.toLocaleString("en-GB");
 const dives = (n: number) => `${num(n)} ${n === 1 ? "غوطہ" : "غوطے"}`;
@@ -15,6 +16,15 @@ const questions = (n: number) => `${num(n)} ${n === 1 ? "سوال" : "سوالا
 
 /** Pending reasons that only repeat what the "not on our list yet" notice already says. */
 const GENERIC_PENDING_REASONS = new Set(["Saved for a reviewer to check.", "Could not be confirmed: saved for a reviewer."]);
+
+function SourceInUrdu({ source }: { source: string }) {
+  const { before, names, after } = sourceUr(source);
+  return (
+    <>
+      حوالہ: {before} {names && <bdi dir="ltr">{names}</bdi>} {after}
+    </>
+  );
+}
 
 export const ur: Messages = {
   lang: "ur",
@@ -305,11 +315,7 @@ export const ur: Messages = {
   verdictAiRejected: "اسے خودکار پروگرام (اے آئی) نے رد کیا ہے۔",
   moreAboutAnswer: "اس جواب کے بارے میں مزید",
   answersThatWouldHaveCounted: "وہ جوابات جو چل جاتے",
-  source: (s: string): ReactNode => (
-    <>
-      حوالہ: <bdi>{s}</bdi>
-    </>
-  ),
+  source: (s: string): ReactNode => <SourceInUrdu source={s} />,
   flaggedAnswer: "اس جواب پر نشان ہے کہ بھروسا کرنے سے پہلے کوئی اس کی نظرثانی کرے۔",
   rarerDeeper: "کم مشہور جوابات جو آپ کو اور گہرا لے جاتے:",
   wouldHaveCountedColon: "وہ جوابات جو چل جاتے:",
@@ -455,7 +461,7 @@ export const ur: Messages = {
   about5:
     "یہ موتی خلیج کی موتیوں کی تجارت کی اصلی قسمیں ہیں، سوائے دُرّۃ العلم کے، جو اس کھیل کے لیے بنایا گیا افسانوی موتی ہے۔ نایاب جواب والا انداز روزانہ کے لفظی غوطے والے کھیلوں سے متاثر ہے؛ تصویریں، سوالات اور کوڈ یہاں کے اپنے ہیں۔",
   about6:
-    "سوالات اور جوابات اصل میں انگریزی اور عربی میں لکھے گئے ہیں۔ اردو ان کا ترجمہ ہے، جس پر اردو جاننے والے علما کی نظرثانی باقی ہے؛ درست جواب، درجے اور پوائنٹ ہر زبان میں ایک جیسے ہیں۔ جوابات کی تفصیلی باتیں ابھی انگریزی میں ہیں۔",
+    "سوالات اور جوابات اصل میں انگریزی اور عربی میں لکھے گئے ہیں۔ اردو ان کا ترجمہ ہے، جس پر اردو جاننے والے علما کی نظرثانی باقی ہے؛ درست جواب، درجے اور پوائنٹ ہر زبان میں ایک جیسے ہیں۔ حوالوں میں کتابوں اور ویب سائٹوں کے نام انگریزی میں ہیں تاکہ آپ انہیں ڈھونڈ سکیں۔",
 
   replayNumber: (n: number) => `غوطہ نمبر ${n} دوبارہ`,
   everyoneOnDive: (n: number) => `غوطہ نمبر ${n} میں سب لوگ`,

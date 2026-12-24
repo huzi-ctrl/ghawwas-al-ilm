@@ -10,7 +10,7 @@ import { questionRarity } from "@/lib/rarity";
 import { calculateDepth } from "@/lib/scoring";
 import { stageProgress } from "@/lib/sea";
 import { nearMissNoteUr } from "@/lib/urdu";
-import { categoryName, StageName, stageText, tipText, useT } from "@/i18n";
+import { answerNote, categoryName, StageName, stageText, tipText, useT } from "@/i18n";
 import { MAX_ANSWER_LENGTH, sameWords } from "@/lib/validation";
 import { PixelNumber, Sprite } from "../pixel/PixelArt";
 import { GRADE_SPRITE } from "../pixel/sprites";
@@ -511,7 +511,7 @@ export function Reveal({
     (check.verdict === "ai_accepted" || check.verdict === "verified" || check.verdict === "ai_rejected" || check.verdict === "reviewer_rejected");
   const wide = useMedia("(min-width: 1100px)");
   // An archive answer's note is the checker's reason, so it is shown in the player's language.
-  const note = full?.note && full.note !== check?.reason ? (full.archive ? t.reason(full.note, full.archive.reasonAr, "accepted", full.archive.reasonUr) : full.note) : null;
+  const note = full?.note && full.note !== check?.reason ? (full.archive ? t.reason(full.note, full.archive.reasonAr, "accepted", full.archive.reasonUr) : answerNote(t, full)) : null;
   const checkReason = check ? t.reason(check.reason, check.reasonAr, reasonKind(check.verdict), check.reasonUr) : null;
   const source = full?.source && !full.archive ? full.source : null;
   const flagged = full?.review === "flagged";
@@ -562,7 +562,7 @@ export function Reveal({
         {hasMore && (
           <details className="reveal-more" open={wide}>
             <summary>{result.outcome === "accepted" ? t.moreAboutAnswer : t.answersThatWouldHaveCounted}</summary>
-            {note && <p className="reveal-small">{note}</p>}
+            {note && <p className="reveal-small" dir="auto">{note}</p>}
             {source && <p className="reveal-source">{t.source(source)}</p>}
             {flagged && <p className="reveal-small reveal-flag">{t.flaggedAnswer}</p>}
             {examples.length > 0 && (

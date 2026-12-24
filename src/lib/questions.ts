@@ -45,9 +45,10 @@ export interface Answer {
   from?: string;
   /** Set for answers added from the answer archive rather than the curated list. */
   archive?: ArchiveInfo;
-  /** The answer in Urdu and its other Urdu forms (content/urdu/), once addUrdu has added them. */
+  /** The answer in Urdu, its other Urdu forms and its note (empty: none to show), once addUrdu has added them (content/urdu/). */
   textUr?: string | null;
   aliasesUr?: string[];
+  noteUr?: string;
 }
 
 /** How an answer outside the curated list came to be accepted. */

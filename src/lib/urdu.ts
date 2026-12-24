@@ -1,5 +1,5 @@
-// The Urdu of the questions: their prompts, the names of the answers, and the notes on wrong
-// answers. It is built from content/urdu/ into its own file (src/data/questions.ur.json) and
+// The Urdu of the questions: their prompts, the names of the answers, and the notes on right
+// and wrong answers. It is built from content/urdu/ into its own file (src/data/questions.ur.json) and
 // fetched only by players who chose Urdu, so nobody else downloads it.
 //
 // The Urdu is added to the question bank in place, by question and answer id. Everything that is
@@ -14,6 +14,8 @@ export interface UrduQuestion {
   stopwords?: string[];
   /** Answer id → the Urdu shown to players, then its other Urdu forms. */
   answers: Record<string, string[]>;
+  /** Answer id → its note; empty when the Urdu name already says what the note does. */
+  notes?: Record<string, string>;
   /** Near miss, by its English text → its note, then its Urdu forms. */
   near?: Record<string, string[]>;
 }
@@ -35,8 +37,11 @@ export function addUrdu(questions: readonly Question[], urdu: UrduBank): void {
     q.promptUr = own.prompt || null;
     if (own.stopwords) q.stopwordsUr = own.stopwords;
     for (const a of q.answers) {
-      const forms = (a.from ? urdu.questions[a.from] : own)?.answers[a.id];
+      const source = a.from ? urdu.questions[a.from] : own;
+      const forms = source?.answers[a.id];
       if (forms?.length) addForms(a, forms);
+      const note = source?.notes?.[a.id];
+      if (note !== undefined) a.noteUr = note;
     }
     for (const m of q.nearMisses) {
       const near = own.near?.[m.text];
@@ -59,7 +64,8 @@ export function withUrdu(question: Question): Question {
     ...(listed.stopwordsUr ? { stopwordsUr: listed.stopwordsUr } : {}),
     answers: question.answers.map((a) => {
       const from = a.textUr ? undefined : urdu.get(a.id);
-      return from?.textUr ? { ...a, textUr: from.textUr, ...(from.aliasesUr ? { aliasesUr: from.aliasesUr } : {}) } : a;
+      if (!from?.textUr) return a;
+      return { ...a, textUr: from.textUr, ...(from.aliasesUr ? { aliasesUr: from.aliasesUr } : {}), ...(from.noteUr !== undefined ? { noteUr: from.noteUr } : {}) };
     }),
     nearMisses: listed.nearMisses,
   };

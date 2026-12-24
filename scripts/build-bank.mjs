@@ -50,6 +50,7 @@ if (unjudged.length) console.log(`${unjudged.length} questions still have provis
 const untranslated = [
   [missing.prompts, "questions"],
   [missing.answers, "answers"],
+  [missing.notes, "notes on right answers"],
   [missing.near, "near misses"],
 ].filter(([items]) => items.length);
 if (untranslated.length) {

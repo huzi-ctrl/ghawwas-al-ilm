@@ -806,6 +806,34 @@ test("Urdu on the first visit: the interface, the questions and the answers are 
   await expect(page.getByRole("dialog", { name: /Choose your language/ })).toHaveCount(0);
 });
 
+test("the note and the source of a right answer are in Urdu, in the dive and in the report", async ({ page }) => {
+  await fakeApi(page, { language: "ur", todayQuestionIds: ["scholars-laqabs", "history-ghazawat", "fiqh-measures", "arabic-nature", "sahabah-badr", "quran-plants", "hadith-collections"] });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await begin(page, /غوطہ شروع کریں/);
+  const more = page.locator(".reveal-more");
+  const notes: string[] = [];
+  for (let i = 0; i < 7; i++) {
+    const question = await currentUrduQuestion(page);
+    const answer = question.answers.find((a) => (question.id === "arabic-nature" ? a.text === "Shams" : a.note && !a.from && URDU[question.id].notes?.[a.id])) ?? answerOfLevel(question, 1);
+    const note = URDU[question.id].notes?.[answer.id];
+    await openAnswers(page);
+    await submitUrdu(page, answer.text);
+    await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "accepted");
+    if (!(await more.getAttribute("open")) && (await more.count())) await more.evaluate((d) => ((d as HTMLDetailsElement).open = true));
+    if (note) {
+      await expect(more).toContainText(note);
+      notes.push(note);
+    }
+    // "شمس (سورج)" already says what the English note ("Sun") does.
+    if (answer.text === "Shams") await expect(more).not.toContainText("Sun");
+    if (/^Qur'an \d+:\d+$/.test(answer.source ?? "")) await expect(more).toContainText(answer.source!.replace("Qur'an", "حوالہ: قرآن").trim());
+    await next(page);
+  }
+  expect(notes.length).toBeGreaterThan(3);
+  for (const note of notes) await expect(page.locator(".log")).toContainText(note);
+});
+
 test("a wrong answer in Urdu mode gets its reason in Urdu, and the question stays open", async ({ page }) => {
   await open(page, { language: "ur", todayQuestionIds: ABDULLAH }, /غوطہ شروع کریں/);
   await begin(page, /غوطہ شروع کریں/);

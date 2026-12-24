@@ -4,20 +4,26 @@
 
 - **A third language, اردو** (owner), in the first-visit choice and in Settings: menus, rules, sheets, live
   rooms, ranks, tips, the shared result, and, unlike Arabic mode, **the questions, the answers' names and the
-  notes on wrong answers** as well (414 questions, 26,983 answers, 635 notes). The Arabic question still shows
-  below when "Arabic prompts" is on.
+  notes on right and wrong answers** as well (414 questions, 26,983 answers, 635 notes on wrong answers). The
+  Arabic question still shows below when "Arabic prompts" is on.
 - **Answers count in Urdu, Arabic or English, for the same points**, in dives and in live rooms. Urdu may be
   typed with or without titles and blessings (حضرت، رضی اللہ عنہ), on an Arabic keyboard, joined or apart, and with
   a closing verb (زکوٰۃ دینا). Every English and Arabic name in the bank is judged as before; a few shorter names in
   Arabic script now count too, because Urdu uses them.
 - **Every bit of the Urdu is a draft written with AI assistance** and needs an Urdu-speaking reviewer: the
   interface (`src/i18n/ur.tsx`, `tipsUr.ts`) and the questions (`content/urdu/`, described in `content/README.md`).
-  Notes and sources on right answers stay in English, as in Arabic mode.
+- **The notes on right answers are in Urdu too** (owner, 25 December): 8,166 different notes, in `content/urdu/notes.txt`, one
+  line each, found by their English. For 1,200 or so Arabic words the Urdu name already gives the meaning, so no note is
+  shown. In sources, verse and hadith numbers are written in Urdu; the names of books and websites stay in English letters so
+  players can find them. The wording was checked by program: every number, verse and year is the one in the English (a unit
+  test keeps it so), and every Urdu word was looked for in three dictionaries; the 315 they do not have, nearly all names and
+  plurals, were read, and so were the names of authors and books. Quotations of verses and hadith in these notes are
+  our own plain Urdu, not a published translation, so a scholar should read them first.
 - **The meanings of the Arabic words were checked against dictionaries**: all 1,646 in the `arabic-*` questions, in two typed
   Arabic-Urdu dictionaries, then Hans Wehr and Lisan al-'Arab for those not found there; Gulf pearling and dress words
   online. The translated answers of the other questions were compared by program with these and two English-Urdu lists, and
   the short ones that differed were read. 22 were corrected.
-- **The Urdu of the questions is its own file** (`questions.ur.json`, 450 KB compressed) and so are the two Urdu
+- **The Urdu of the questions is its own file** (`questions.ur.json`, 660 KB compressed) and so are the two Urdu
   fonts (Noto Nastaliq Urdu for reading, Baloo Bhaijaan 2 for buttons and labels; both under the SIL Open Font
   Licence). Only players who choose Urdu fetch the questions and the Nastaliq font; the small label font (38 KB)
   also draws the word اردو on the language buttons. Everyone's app grows by about 20 KB compressed.

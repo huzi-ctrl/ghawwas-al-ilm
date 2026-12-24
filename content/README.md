@@ -125,6 +125,12 @@ Cat | بلی | بلی کا ذکر حدیث میں ہے، قرآن میں نہی�
   and Companions `عمر بن خطابؓ`.
 - **One Urdu name, one answer.** A form that is already another answer's name is left out, and a unit test fails if
   an Urdu name counts for the wrong answer.
+- **The notes on right answers are in `urdu/notes.txt`**, one line per note: `Lives of the Companions | صحابہ کے حالات`. The
+  English is the key, so a note used by many answers is translated once, and a note that is reworded loses its Urdu
+  until that is redone. `=` for the Urdu means the answer's Urdu name already says it (`شمس (سورج)`), and no note is
+  shown. `@arabic-clothing ` before the English makes the line count for that question only.
+- **Sources** need nothing: the game writes verse and hadith numbers in Urdu (`src/i18n/sourceUr.ts`) and leaves books and
+  web addresses in English letters, so players can find them.
 - **Missing Urdu never fails the check.** `npm run bank` lists what has none; the game shows its English and Arabic.
 - **For a reviewer**, `npm run review:export` puts the Urdu beside the English and Arabic in one spreadsheet.
 

@@ -76,6 +76,24 @@ export function addUrduAnswers(text, qid, names) {
   return lines.join("\n");
 }
 
+/**
+ * Parses urdu/notes.txt, the Urdu of the notes on right answers: `English note | Urdu`, or `@question-id English note | Urdu`
+ * for one question only. The English is the key, so a note that is reworded loses its Urdu until that is redone.
+ */
+export function parseUrduNotes(text, file = "urdu/notes.txt") {
+  const notes = new Map();
+  const errors = [];
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) return;
+    const fields = line.split("|").map((f) => f.trim());
+    if (fields.length !== 2 || !fields[0] || !fields[1]) errors.push(`${file}:${i + 1}: a note needs its English and its Urdu`);
+    else if (notes.has(fields[0])) errors.push(`${file}:${i + 1}: "${fields[0]}" is here twice`);
+    else notes.set(fields[0], fields[1]);
+  });
+  return { notes, errors };
+}
+
 /** Letters only, with the letters Urdu and Arabic write differently made one, and no article: for spotting the same Urdu twice. */
 export function urduKey(text) {
   return text
@@ -93,7 +111,7 @@ export function urduKey(text) {
 }
 
 /**
- * The Urdu bank for the questions in `bank`: { questions: { id: { prompt, stopwords?, answers, near? } } }.
+ * The Urdu bank for the questions in `bank`: { questions: { id: { prompt, stopwords?, answers, notes?, near? } } }.
  *
  * `errors` are lines the files should not have. Two lists are only for information, so that a change to
  * a question in English or Arabic is never held up by its Urdu: `missing` is what has no Urdu yet (the
@@ -103,8 +121,11 @@ export function urduKey(text) {
 export function buildUrdu(bank, readText) {
   const errors = [];
   const unused = [];
-  const missing = { prompts: [], answers: [], near: [] };
+  const missing = { prompts: [], answers: [], notes: [], near: [] };
   const files = {};
+  const { notes: noteLines, errors: noteErrors } = parseUrduNotes(readText("urdu/notes.txt"));
+  errors.push(...noteErrors);
+  const notesUsed = new Set();
   for (const c of bank.categories) {
     let text;
     try {
@@ -162,6 +183,19 @@ export function buildUrdu(bank, readText) {
         answers[a.id].push(other);
       }
     }
+    const notes = {};
+    for (const a of own) {
+      if (!a.note) continue;
+      const line = [`@${q.id} ${a.note}`, a.note].find((l) => noteLines.has(l));
+      if (line === undefined) {
+        if (!q.retired) missing.notes.push(`${q.id}/${a.id}`);
+        continue;
+      }
+      notesUsed.add(line);
+      // "=": the answer's Urdu name already says it, so its note is empty and none is shown.
+      const urdu = noteLines.get(line);
+      notes[a.id] = urdu === "=" ? "" : urdu;
+    }
     const texts = new Set(q.nearMisses.map((m) => m.text));
     for (const t of Object.keys(u.near)) if (!texts.has(t)) unused.push(`${q.id}/${t} (no such near miss)`);
     const near = {};
@@ -174,9 +208,11 @@ export function buildUrdu(bank, readText) {
       prompt: u.prompt,
       ...(u.stopwords.length ? { stopwords: u.stopwords } : {}),
       answers,
+      ...(Object.keys(notes).length ? { notes } : {}),
       ...(Object.keys(near).length ? { near } : {}),
     };
   }
+  for (const line of noteLines.keys()) if (!notesUsed.has(line)) unused.push(`note "${line}" (no such note)`);
   return { urdu: { questions }, errors, missing, unused };
 }
 
@@ -190,7 +226,11 @@ export function withUrdu(questions, urdu) {
       ...q,
       promptUr: own.prompt || null,
       ...(own.stopwords ? { stopwordsUr: own.stopwords } : {}),
-      answers: q.answers.map((a) => forms(a, (a.from ? urdu.questions[a.from] : own)?.answers[a.id])),
+      answers: q.answers.map((a) => {
+        const source = a.from ? urdu.questions[a.from] : own;
+        const note = source?.notes?.[a.id];
+        return { ...forms(a, source?.answers[a.id]), ...(note !== undefined ? { noteUr: note } : {}) };
+      }),
       nearMisses: q.nearMisses.map((m) => {
         const [note, ...names] = own.near?.[m.text] ?? [];
         return note ? { ...forms(m, names), noteUr: note } : m;

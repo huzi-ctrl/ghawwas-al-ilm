@@ -38,6 +38,11 @@ export function promptText(t: Messages, question: Pick<Question, "prompt" | "pro
   return (t.lang === "ar" ? question.promptAr : t.lang === "ur" ? question.promptUr : null) ?? question.prompt;
 }
 
+/** The note on a right answer in the player's language: null when there is none, or when its Urdu name already says it. */
+export function answerNote(t: Messages, answer: Pick<Answer, "note" | "noteUr">): string | null {
+  return (t.lang === "ur" ? (answer.noteUr ?? answer.note) : answer.note) || null;
+}
+
 /** An answer's name in the interface language: as the question list has it if there is no Arabic or Urdu. */
 export function answerText(t: Messages, answer: Pick<Answer, "text" | "textAr" | "textUr">): string {
   return (t.lang === "ar" ? answer.textAr : t.lang === "ur" ? answer.textUr : null) ?? answer.text;

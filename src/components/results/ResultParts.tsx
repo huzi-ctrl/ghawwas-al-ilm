@@ -9,7 +9,7 @@ import { columnsOf, compareWithCrowd, MIN_REAL_PLAYS, placeAmong } from "@/lib/c
 import { msUntilNextDive } from "@/lib/daily";
 import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
-import { answerText, categoryName, pearlText, promptText, StageName, stageText, useT } from "@/i18n";
+import { answerNote, answerText, categoryName, pearlText, promptText, StageName, stageText, useT } from "@/i18n";
 import { MESSAGES } from "@/i18n/messages";
 import { deeperAnswers, getAnswer, type Question } from "@/lib/questions";
 import { questionRarity } from "@/lib/rarity";
@@ -414,6 +414,12 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
         const rarer = deeperAnswers(question, r.grade, 2);
         const kept = (t.lang === "ur" && r.answerTextUr) || r.answerText;
         const label = answer ? answerText(t, answer) : kept ? kept : r.input ? r.input : t.noAnswer;
+        const note =
+          answer?.note && answer.note !== r.check?.reason
+            ? answer.archive
+              ? t.reason(answer.note, answer.archive.reasonAr, "accepted", answer.archive.reasonUr)
+              : answerNote(t, answer)
+            : null;
         const checkReason = r.check ? t.reason(r.check.reason, r.check.reasonAr, reasonKind(r.check.verdict), r.check.reasonUr) : null;
         return (
           <li key={question.id} className="log-row" data-grade={r.grade ?? undefined} data-outcome={r.outcome}>
@@ -459,7 +465,7 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
                 {r.nearMiss && <p>{t.nearMissNote(r.nearMiss.note, nearMissNoteUr(question.id, r.nearMiss))}</p>}
                 {checkReason && <p dir="auto">{checkReason}</p>}
                 {r.check && <SourceLinks sources={r.check.sources} />}
-                {answer?.note && answer.note !== r.check?.reason && <p dir="auto">{answer.archive ? t.reason(answer.note, answer.archive.reasonAr, "accepted", answer.archive.reasonUr) : answer.note}</p>}
+                {note && <p dir="auto">{note}</p>}
                 {answer?.source && !answer.archive && <p className="log-source">{t.source(answer.source)}</p>}
                 {rarer.length > 0 && (
                   <p>

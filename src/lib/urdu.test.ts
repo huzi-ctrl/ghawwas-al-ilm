@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import urduFile from "@/data/questions.ur.json";
-import { withUrdu as withUrduOnServer } from "../../scripts/bank/urdu.mjs";
+import { parseUrduNotes, withUrdu as withUrduOnServer } from "../../scripts/bank/urdu.mjs";
 import { getQuestion, QUESTION_BANK, type Answer, type NearMiss, type Question } from "./questions";
 import { addUrdu, loadUrdu, nearMissNoteUr, withUrdu, type UrduBank } from "./urdu";
 import { sameWords, validateAnswer } from "./validation";
@@ -26,11 +26,32 @@ describe("the questions in Urdu", () => {
     expect(bank).toEqual(withUrduOnServer(plain, urdu));
   });
 
-  it("covers nearly every question, answer and note on a wrong answer (`npm run bank` lists the rest)", () => {
+  it("covers nearly every question, answer and note (`npm run bank` lists the rest)", () => {
     const share = <T>(all: T[], done: (t: T) => boolean) => all.filter(done).length / all.length;
     expect(share(played, (q) => !!q.promptUr)).toBeGreaterThan(0.97);
     expect(share(played.flatMap((q) => q.answers), (a) => !!a.textUr)).toBeGreaterThan(0.97);
+    expect(share(played.flatMap((q) => q.answers).filter((a) => a.note), (a) => a.noteUr !== undefined)).toBeGreaterThan(0.97);
     expect(share(played.flatMap((q) => q.nearMisses), (m) => !!m.noteUr)).toBeGreaterThan(0.97);
+  });
+
+  it("keeps every verse, year and number of a note on a right answer", () => {
+    // Numbers the Urdu writes as a word ("تیسری صدی" for the 3rd century), and dates of our own checks.
+    const WORDS = [/\b[345](?:rd|th)(?=[ –])/g, /\(17 December\)/g];
+    const numbers = (text: string) => (text.match(/\d+/g) ?? []).sort().join(" ");
+    const wrong = new Set<string>();
+    for (const a of played.flatMap((q) => q.answers)) {
+      if (!a.note || !a.noteUr) continue;
+      const english = [a.note, WORDS.reduce((s, w) => s.replace(w, ""), a.note)].map(numbers);
+      if (!english.includes(numbers(a.noteUr))) wrong.add(`${a.note} → ${a.noteUr}`);
+    }
+    expect([...wrong]).toEqual([]);
+  });
+
+  it("leaves a note out only for a word whose Urdu name already gives its meaning", () => {
+    const empty = played.filter((q) => q.answers.some((a) => a.noteUr === "")).map((q) => q.id);
+    expect(empty.filter((id) => !id.startsWith("arabic-"))).toEqual([]);
+    const sun = find("arabic-nature").answers.find((a) => a.text === "Shams");
+    expect(sun).toMatchObject({ note: "Sun", textUr: "شمس (سورج)", noteUr: "" });
   });
 
   it("changes nothing that is scored or saved: ids, levels, English and Arabic", () => {
@@ -91,6 +112,20 @@ describe("the questions in Urdu", () => {
         expect(new Set(labels).size, `${q.id}: ${labels.join(" / ")}`).toBe(labels.length);
       }
     }
+  });
+});
+
+describe("the file of notes in Urdu", () => {
+  it("reads one note per line, for every question or for one, and reports a bad line", () => {
+    const { notes, errors } = parseUrduNotes("# a comment\n\nFez | فاس\n@arabic-clothing Fez | =\nCreed |\nFez | ٹوپی\n");
+    expect([...notes]).toEqual([
+      ["Fez", "فاس"],
+      ["@arabic-clothing Fez", "="],
+    ]);
+    expect(errors).toHaveLength(2);
+    // The city's note, and none for the hat, whose Urdu name says what it is.
+    expect(find("geography-monuments").answers.find((a) => a.note === "Fez")?.noteUr).toBe("فاس");
+    expect(find("arabic-clothing").answers.find((a) => a.note === "Fez")?.noteUr).toBe("");
   });
 });
 
