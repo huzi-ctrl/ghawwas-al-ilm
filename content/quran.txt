@@ -1680,3 +1680,301 @@ near:
 Ayat al-Rajm | Its recitation was abrogated: it is not in the mushaf (Sahih al-Bukhari 6830). | Verse of stoning; Rajm
 Ayat al-Sajdah | Not one verse: the name of each of the verses of prostration. | Sajdah verse; Verse of prostration; Verses of sajdah
 Ayat al-Ahkam | The verses of rulings as a whole, not one verse. | Verses of rulings; Ahkam
+
+=== quran-commands
+prompt: Name something the Qur'an commands or encourages
+ar: اذكر أمرًا أمر به القرآن أو رغّب فيه
+difficulty: easy
+source: The verse given with each answer
+stopwords: act, doing, giving, being, making, the, a, to, for, with, your, one's
+answers:
+level: 1
+Prayer | الصلاة | Salah; Praying; Establishing prayer |  | Qur'an 2:43
+Zakat | الزكاة | Zakah; Alms-tax |  | Qur'an 2:43
+Fasting | الصيام | Sawm; Siyam; Fasting Ramadan |  | Qur'an 2:183
+Hajj | الحج | Pilgrimage |  | Qur'an 3:97
+Patience | الصبر | Sabr; Being patient |  | Qur'an 2:153
+Kindness to parents | الإحسان إلى الوالدين | Honouring parents; Good to parents; Obeying parents |  | Qur'an 17:23
+level: 2
+Charity | الإنفاق | Sadaqah; Spending in charity; Spending in the way of Allah; Infaq |  | Qur'an 2:261
+Justice | العدل | Adl; Fairness; Being just |  | Qur'an 16:90
+Honesty | الصدق | Truthfulness; Telling the truth; Sidq |  | Qur'an 9:119
+Forgiveness | العفو | Forgiving others; Pardoning |  | Qur'an 24:22
+Repentance | التوبة | Tawbah; Repenting |  | Qur'an 66:8
+Remembering Allah | ذكر الله | Dhikr; Zikr |  | Qur'an 33:41
+Du'a | الدعاء | Supplication; Calling on Allah |  | Qur'an 40:60
+Reading | القراءة | Read; Iqra; Reciting |  | Qur'an 96:1
+Wudu | الوضوء | Ablution; Washing before prayer |  | Qur'an 5:6
+Taqwa | التقوى | God-consciousness; Fearing Allah; Piety |  | Qur'an 3:102
+Gratitude | الشكر | Shukr; Thankfulness; Being thankful |  | Qur'an 14:7
+Belief in Allah | الإيمان بالله | Iman; Faith; Worshipping Allah alone; Tawhid |  | Qur'an 4:136
+level: 3
+Trust in Allah | التوكل | Tawakkul; Relying on Allah |  | Qur'an 65:3
+Jihad | الجهاد | Striving in Allah's way; Fighting in the way of Allah |  | Qur'an 9:41
+Seeking forgiveness | الاستغفار | Istighfar; Asking forgiveness |  | Qur'an 71:10
+Lowering the gaze | غض البصر | Lower the gaze; Guarding the eyes |  | Qur'an 24:30
+Hijab | الحجاب | Khimar; Modest dress; Jilbab; Covering |  | Qur'an 24:31
+Keeping promises | الوفاء بالعهد | Fulfilling promises; Keeping covenants |  | Qur'an 17:34
+Consultation | الشورى | Shura; Consulting others |  | Qur'an 42:38
+Caring for orphans | الإحسان إلى اليتامى | Kindness to orphans; Orphans |  | Qur'an 4:36
+Reflection | التفكر | Tafakkur; Thinking; Pondering creation |  | Qur'an 3:191
+Enjoining good | الأمر بالمعروف | Forbidding evil; Amr bil maruf; Commanding good |  | Qur'an 3:104
+Friday prayer | صلاة الجمعة | Jumuah; Jummah |  | Qur'an 62:9
+Travelling and looking at the past | السير في الأرض | Travel through the earth; Travelling |  | Qur'an 29:20
+Obeying the Messenger ﷺ | طاعة الرسول | Obeying the Prophet; Following the Prophet |  | Qur'an 4:59
+level: 4
+Returning greetings | رد التحية | Greeting back; Replying to salam |  | Qur'an 4:86
+Writing down debts | كتابة الدين | Recording debts; Debt contract |  | Qur'an 2:282
+Full measure and weight | إيفاء الكيل | Fair measure; Honest weighing; Fair scales |  | Qur'an 17:35
+Reconciling people | الإصلاح بين الناس | Making peace; Islah |  | Qur'an 49:10
+Verifying news | التبين | Checking news; Tabayyun |  | Qur'an 49:6
+Keeping family ties | صلة الأرحام | Family ties; Ties of kinship |  | Qur'an 4:1
+Humility | التواضع | Walking humbly; Khushu |  | Qur'an 25:63
+Sending salawat on the Prophet ﷺ | الصلاة على النبي | Salawat; Durood |  | Qur'an 33:56
+Asking permission to enter | الاستئذان | Istidhan; Seeking permission |  | Qur'an 24:27
+Night prayer | قيام الليل | Tahajjud; Qiyam |  | Qur'an 17:79
+Seeking refuge with Allah | الاستعاذة | Taawwudh; Audhu billah |  | Qur'an 16:98
+level: 5
+Returning trusts | أداء الأمانة | Amanah; Giving back trusts |  | Qur'an 4:58
+Holding fast together | الاعتصام بحبل الله | Unity; The rope of Allah; Not being divided |  | Qur'an 3:103
+Tasbih | التسبيح | Glorifying Allah; Subhanallah |  | Qur'an 33:42
+Bearing true witness | إقامة الشهادة | Testimony; Giving witness |  | Qur'an 65:2
+Competing in good | استباق الخيرات | Racing to good deeds; Hastening to good |  | Qur'an 2:148
+Moderation in spending | الاعتدال في الإنفاق | Balanced spending; Moderation |  | Qur'an 25:67
+Contemplating the Qur'an | تدبر القرآن | Tadabbur; Pondering the Quran |  | Qur'an 47:24
+Speaking kindly | القول الحسن | Good speech; Kind words |  | Qur'an 2:83
+Repelling evil with good | دفع السيئة بالحسنة | Responding with what is better |  | Qur'an 41:34
+Migration for Allah's sake | الهجرة في سبيل الله | Hijrah; Emigration |  | Qur'an 4:100
+level: 6
+Freeing slaves | فك الرقبة | Manumission; Freeing a slave |  | Qur'an 90:13
+Paying the bride's mahr | إيتاء الصداق | Mahr; Dowry |  | Qur'an 4:4
+Listening when the Qur'an is recited | الإنصات للقرآن | Listening to the Quran; Silence for the Quran |  | Qur'an 7:204
+Lowering the voice | غض الصوت | Lower your voice; Speaking softly |  | Qur'an 31:19
+Giving relief to a debtor in hardship | إنظار المعسر | Respite to debtors; Giving debtors time |  | Qur'an 2:280
+Leaving a bequest | الوصية | Wasiyyah; Making a will |  | Qur'an 2:180
+
+=== quran-prohibitions
+prompt: Name something the Qur'an forbids or condemns
+ar: اذكر شيئًا نهى عنه القرآن أو ذمّه
+difficulty: easy
+source: The verse given with each answer
+stopwords: act, doing, being, making, the, a, to, for, with, your, one's, sin
+answers:
+level: 1
+Shirk | الشرك | Associating partners with Allah; Idol worship; Idolatry |  | Qur'an 4:48
+Alcohol | الخمر | Wine; Khamr; Drinking; Intoxicants |  | Qur'an 5:90
+Pork | لحم الخنزير | Pig meat; Pig; Swine; Eating pork |  | Qur'an 2:173
+Adultery | الزنا | Zina; Fornication |  | Qur'an 17:32
+Murder | قتل النفس | Killing; Killing a soul |  | Qur'an 17:33
+Usury | الربا | Riba; Interest |  | Qur'an 2:275
+level: 2
+Stealing | السرقة | Theft; Sariqah |  | Qur'an 5:38
+Lying | الكذب | Lies; Falsehood; Kadhib |  | Qur'an 16:105
+Gambling | الميسر | Maysir; Betting; Games of chance |  | Qur'an 5:90
+Backbiting | الغيبة | Ghibah; Gossip |  | Qur'an 49:12
+Arrogance | الكبر | Pride; Kibr; Being proud |  | Qur'an 31:18
+Oppression | الظلم | Zulm; Injustice; Wrongdoing |  | Qur'an 42:42
+Mocking others | السخرية | Making fun of people; Ridicule; Mockery |  | Qur'an 49:11
+Magic | السحر | Sihr; Sorcery |  | Qur'an 2:102
+Disbelief | الكفر | Kufr |  | Qur'an 2:6
+Hypocrisy | النفاق | Nifaq; Being a hypocrite |  | Qur'an 4:145
+Killing one's children | قتل الأولاد | Infanticide; Burying daughters alive; Killing daughters |  | Qur'an 17:31
+level: 3
+Suspicion | سوء الظن | Bad assumptions; Zann |  | Qur'an 49:12
+Spying | التجسس | Tajassus |  | Qur'an 49:12
+Eating dead animals | الميتة | Carrion; Dead meat; Maytah |  | Qur'an 5:3
+Blood | الدم | Drinking blood; Eating blood |  | Qur'an 5:3
+Extravagance | الإسراف | Wastefulness; Israf; Waste |  | Qur'an 7:31
+Miserliness | البخل | Stinginess; Bukhl; Greed |  | Qur'an 3:180
+Consuming orphans' wealth | أكل مال اليتيم | Eating the property of orphans |  | Qur'an 4:10
+Slandering chaste women | قذف المحصنات | Slander; Qadhf; False accusation |  | Qur'an 24:4
+Envy | الحسد | Hasad; Jealousy |  | Qur'an 113:5
+Insulting nicknames | التنابز بالألقاب | Name-calling; Nicknames; Bad nicknames |  | Qur'an 49:11
+Bribery | الرشوة | Bribes; Consuming wealth unjustly |  | Qur'an 2:188
+Harshness to parents | عقوق الوالدين | Saying uff to parents; Disrespecting parents |  | Qur'an 17:23
+level: 4
+Cheating in weights | التطفيف | Giving short measure; Tatfif; Cheating in trade |  | Qur'an 83:1
+Homosexual acts | إتيان الذكور | Sin of the people of Lut; Sodomy |  | Qur'an 7:81
+Following desires | اتباع الهوى | Hawa; Following one's whims |  | Qur'an 45:23
+Breaking oaths | نقض الأيمان | Breaking promises; Breaking covenants |  | Qur'an 16:91
+Fleeing from battle | التولي يوم الزحف | Turning back in battle |  | Qur'an 8:15
+Meat slaughtered to idols | ما أهل لغير الله به | Meat dedicated to other than Allah; Sacrifice to idols |  | Qur'an 2:173
+Spreading corruption | الإفساد في الأرض | Fasad; Corruption on earth |  | Qur'an 2:205
+Repelling the orphan | قهر اليتيم | Mistreating orphans; Pushing away the orphan |  | Qur'an 93:9
+Despair of Allah's mercy | القنوط من رحمة الله | Losing hope; Despair |  | Qur'an 39:53
+Hoarding gold and silver | كنز الذهب والفضة | Hoarding wealth; Kanz |  | Qur'an 9:34
+Boasting | الفخر | Showing pride; Bragging; Vanity |  | Qur'an 31:18
+Hiding testimony | كتمان الشهادة | Concealing evidence; Hiding witness |  | Qur'an 2:283
+level: 5
+Showing off | الرياء | Riya |  | Qur'an 107:6
+Divining arrows | الأزلام | Azlam; Divination with arrows |  | Qur'an 5:90
+Tale-bearing | النميمة | Namimah; Spreading gossip |  | Qur'an 68:11
+Betraying trusts | خيانة الأمانة | Khiyanah; Betrayal |  | Qur'an 8:27
+Turning away beggars harshly | نهر السائل | Scolding the beggar |  | Qur'an 93:10
+Spoiling charity with reminders | المن والأذى | Mann; Reminding of charity |  | Qur'an 2:264
+Speaking without knowledge | القول بغير علم | Following what you have no knowledge of |  | Qur'an 17:36
+Marrying one's close relatives | نكاح المحارم | Marrying mahrams; Incest |  | Qur'an 4:23
+Relations during menstruation | إتيان الحائض | Intercourse in menstruation |  | Qur'an 2:222
+Raising voices above the Prophet's ﷺ voice | رفع الصوت فوق صوت النبي | Shouting at the Prophet |  | Qur'an 49:2
+Spreading indecency | إشاعة الفاحشة | Fahishah; Indecency; Obscenity |  | Qur'an 24:19
+Killing game in ihram | قتل الصيد في الإحرام | Hunting in ihram |  | Qur'an 5:95
+level: 6
+Suicide | قتل النفس بيد صاحبها | Killing oneself |  | Qur'an 4:29
+Trading at the call to Friday prayer | البيع وقت نداء الجمعة | Trade during Jumuah; Selling at Friday prayer |  | Qur'an 62:9
+Zihar | الظهار | Dhihar; Calling a wife one's mother's back |  | Qur'an 58:2
+Refusing small kindnesses | منع الماعون | Withholding small kindnesses; Maun |  | Qur'an 107:7
+Insulting others' gods | سب آلهة المشركين | Insulting idols |  | Qur'an 6:108
+Hiding knowledge | كتمان العلم | Concealing revelation; Hiding the truth |  | Qur'an 2:159
+Arguing about Allah without knowledge | الجدال في الله بغير علم | Arguing without knowledge; Disputing |  | Qur'an 22:3
+
+=== quran-creation-signs
+prompt: Name something in the natural world that the Qur'an mentions as Allah's creation, sign or blessing
+ar: اذكر شيئًا من عالم الطبيعة ذكره القرآن في خلق الله وآياته ونعمه
+difficulty: easy
+source: The verse given with each answer
+stopwords: the, a, creation, of
+answers:
+level: 1
+Sun | الشمس | Shams; The sun |  | Qur'an 36:38
+Moon | القمر | Qamar |  | Qur'an 36:39
+Stars | النجوم | Star; Najm; Nujum |  | Qur'an 6:97
+Sky | السماء | Heavens; Seven heavens; Sama |  | Qur'an 50:6
+Earth | الأرض | Ard; Land |  | Qur'an 51:48
+Mountains | الجبال | Mountain; Jibal |  | Qur'an 78:7
+Sea | البحر | Ocean; Seas; Bahr |  | Qur'an 16:14
+Rain | المطر | Water from the sky; Ghayth; Matar |  | Qur'an 42:28
+level: 2
+Night | الليل | Layl; Night and day |  | Qur'an 78:10
+Day | النهار | Nahar; Daytime |  | Qur'an 78:11
+Animals | الدواب | Beasts; Creatures; Dabbah |  | Qur'an 24:45
+Humans | الإنسان | Mankind; Human being; People; Insan |  | Qur'an 95:4
+Rivers | الأنهار | River; Anhar |  | Qur'an 13:3
+Clouds | السحاب | Cloud; Sahab |  | Qur'an 24:43
+Wind | الرياح | Winds; Rih; Riyah |  | Qur'an 30:46
+Trees | الشجر | Tree; Shajar |  | Qur'an 55:6
+Water | الماء | Maa |  | Qur'an 21:30
+Fruits | الثمرات | Fruit; Thamarat |  | Qur'an 16:11
+Lightning | البرق | Barq |  | Qur'an 13:12
+Camel | الإبل | Camels; Ibil |  | Qur'an 88:17
+Bee | النحل | Bees; Nahl; Honey bee |  | Qur'an 16:68
+level: 3
+Thunder | الرعد | Rad |  | Qur'an 13:13
+Birds | الطير | Bird; Tayr |  | Qur'an 67:19
+Fire | النار | Nar; Fire from green trees |  | Qur'an 56:71
+Sleep | النوم | Nawm |  | Qur'an 30:23
+Spouses | الأزواج | Pairs; Husband and wife; Marriage |  | Qur'an 30:21
+Languages | اختلاف الألسنة | Tongues; Different languages |  | Qur'an 30:22
+Colours of people | اختلاف الألوان | Skin colours; Colours; Races |  | Qur'an 30:22
+Iron | الحديد | Hadid |  | Qur'an 57:25
+Honey | العسل | Asal |  | Qur'an 16:69
+Milk | اللبن | Laban |  | Qur'an 16:66
+Horses | الخيل | Horse; Khayl |  | Qur'an 16:8
+Ships | الفلك | Boats; Fulk; Ship |  | Qur'an 42:32
+Shade | الظل | Shadow; Shadows; Zill |  | Qur'an 25:45
+Grain | الحب | Crops; Seeds; Hubb; Corn |  | Qur'an 36:33
+level: 4
+Hail | البرد | Barad |  | Qur'an 24:43
+Two seas meeting | مرج البحرين | Barrier between two seas; Barzakh; Fresh and salt water |  | Qur'an 55:19
+Pearls | اللؤلؤ | Pearl; Lulu |  | Qur'an 55:22
+Coral | المرجان | Marjan |  | Qur'an 55:22
+Hearing | السمع | Ears; Sam |  | Qur'an 16:78
+Sight | البصر | Eyes; Vision; Basar |  | Qur'an 16:78
+Orbits | الفلك المدار | Orbit; Falak |  | Qur'an 21:33
+Constellations | البروج | Buruj; Zodiac |  | Qur'an 15:16
+Springs | العيون | Spring; Uyun; Fountains |  | Qur'an 36:34
+Date palms | النخيل | Palm tree; Nakhl; Dates |  | Qur'an 16:67
+Olives | الزيتون | Olive; Zaytun |  | Qur'an 16:11
+Dawn | الفجر | Fajr; Falaq; Daybreak |  | Qur'an 6:96
+The womb | الرحم | Embryo; Stages in the womb; Foetus |  | Qur'an 23:13
+Mule | البغال | Mules; Donkey; Donkeys |  | Qur'an 16:8
+level: 5
+Clay | الطين | Tin; Man from clay; Soil |  | Qur'an 32:7
+A drop of fluid | النطفة | Nutfah; Sperm drop; Drop |  | Qur'an 16:4
+Clinging clot | العلقة | Alaqah; Clot; Clinging thing |  | Qur'an 96:2
+Fingertips | البنان | Banan; Fingerprints |  | Qur'an 75:4
+Smoke | الدخان | Dukhan; Heaven as smoke |  | Qur'an 41:11
+Valleys | الأودية | Valley; Awdiyah |  | Qur'an 13:17
+Fresh meat from the sea | اللحم الطري | Fish; Seafood |  | Qur'an 16:14
+Ornaments from the sea | الحلية | Jewellery; Hilyah |  | Qur'an 16:14
+Twilight | الشفق | Shafaq; Evening glow |  | Qur'an 84:16
+Wool and fur | الأصواف والأوبار | Wool; Hides; Fur; Hair |  | Qur'an 16:80
+Mosquito | البعوضة | Gnat; Baudah |  | Qur'an 2:26
+Jinn | الجن | Jinns |  | Qur'an 55:15
+level: 6
+Coloured streaks in mountains | الجدد في الجبال | Judad; White and red streaks |  | Qur'an 35:27
+Pollinating winds | الرياح اللواقح | Lawaqih; Fertilising winds |  | Qur'an 15:22
+The shooting flame | الشهاب | Shihab; Meteor; Shooting star |  | Qur'an 37:10
+Tongue and lips | اللسان والشفتان | Tongue; Lips |  | Qur'an 90:9
+Neighbouring plots of land | القطع المتجاورات | Plots of land; Qita mutajawirat |  | Qur'an 13:4
+Tariq, the night-comer | الطارق | Tariq; Night star; Piercing star |  | Qur'an 86:1
+The returning sky | السماء ذات الرجع | Raj; Dhat al-raj |  | Qur'an 86:11
+
+=== quran-food
+prompt: Name a food or drink mentioned in the Qur'an, of this world or the next
+ar: اذكر طعامًا أو شرابًا ورد ذكره في القرآن، في الدنيا أو الآخرة
+difficulty: easy
+source: The verse given with each answer
+stopwords: the, a, food, drink
+answers:
+level: 1
+Dates | التمر والنخيل | Date; Palm dates; Tamr; Nakhl |  | Qur'an 16:67
+Honey | العسل | Asal |  | Qur'an 47:15
+Milk | اللبن | Laban |  | Qur'an 16:66
+Water | الماء | Maa |  | Qur'an 25:48
+Olives | الزيتون | Olive; Zaytun |  | Qur'an 95:1
+Figs | التين | Fig; Tin |  | Qur'an 95:1
+Grapes | الأعناب | Grape; Inab |  | Qur'an 16:67
+Pomegranate | الرمان | Pomegranates; Rumman |  | Qur'an 55:68
+level: 2
+Wine | الخمر | Khamr; Alcohol; Wine of Paradise |  | Qur'an 47:15
+Meat | اللحم | Lahm; Flesh |  | Qur'an 52:22
+Pork | لحم الخنزير | Pig; Swine |  | Qur'an 2:173
+Bread | الخبز | Khubz |  | Qur'an 12:36
+Fish | الحوت | Whale; Hut; Seafood |  | Qur'an 18:61
+Fruit | الفاكهة | Fruits; Fakihah |  | Qur'an 55:68
+Onion | البصل | Onions; Basal |  | Qur'an 2:61
+Lentils | العدس | Lentil; Adas; Daal |  | Qur'an 2:61
+Garlic | الثوم | Fum; Thum |  | Qur'an 2:61
+Cucumber | القثاء | Cucumbers; Qiththa |  | Qur'an 2:61
+Manna | المن | Mann |  | Qur'an 2:57
+Quail | السلوى | Quails; Salwa |  | Qur'an 2:57
+Zaqqum | الزقوم | Zaqqoom; Tree of Zaqqum |  | Qur'an 44:43
+level: 3
+Ginger | الزنجبيل | Zanjabil |  | Qur'an 76:17
+Olive oil | زيت الزيتون | Oil; Zayt; Duhn |  | Qur'an 23:20
+Grain | الحب | Corn; Wheat; Habb; Ear of corn |  | Qur'an 36:33
+Bird meat | لحم الطير | Fowl; Poultry; Flesh of birds |  | Qur'an 56:21
+Boiling water | الحميم | Hamim; Scalding water |  | Qur'an 47:15
+Bananas | الطلح | Banana; Talh |  | Qur'an 56:29
+Lote fruit | السدر | Sidr; Lote tree |  | Qur'an 56:28
+Gourd | اليقطين | Pumpkin; Yaqtin; Squash |  | Qur'an 37:146
+Fresh dates | الرطب | Rutab; Ripe dates |  | Qur'an 19:25
+Roasted calf | العجل الحنيذ | Calf; Veal; Ibrahim's calf; Beef |  | Qur'an 11:69
+Mustard seed | الخردل | Mustard; Khardal |  | Qur'an 21:47
+Dari' | الضريع | Dari thorny plant; Dari; Thorns |  | Qur'an 88:6
+level: 4
+Pus (ghassaq) | الغساق | Ghassaq; Ghassaaq |  | Qur'an 38:57
+Ghislin | الغسلين | Ghisleen; Discharge of wounds |  | Qur'an 69:36
+Camphor drink | الكافور | Kafur; Camphor |  | Qur'an 76:5
+Salsabil | السلسبيل | Salsabeel |  | Qur'an 76:18
+Tasnim | التسنيم | Tasneem |  | Qur'an 83:27
+Sealed nectar (rahiq) | الرحيق المختوم | Raheeq; Rahiq makhtum; Al-Rahiq al-Makhtum |  | Qur'an 83:25
+Carrion | الميتة | Dead meat; Maytah |  | Qur'an 5:3
+Blood | الدم | Dam |  | Qur'an 5:3
+Game | الصيد | Hunted meat; Sayd |  | Qur'an 5:96
+Cattle meat | لحم الأنعام | Livestock; Anam; Camel meat; Sheep |  | Qur'an 5:1
+Green herbs | البقل | Herbs; Baql; Vegetables |  | Qur'an 2:61
+level: 5
+Festering water (sadid) | الصديد | Sadid; Pus water |  | Qur'an 14:16
+Molten water (muhl) | المهل | Muhl; Oil dregs |  | Qur'an 18:29
+The table from heaven | المائدة | Maidah; Table spread |  | Qur'an 5:114
+Pure flowing drink (ma'in) | المعين | Main; Flowing spring drink |  | Qur'an 37:45
+Kawthar | الكوثر | Al-Kawthar |  | Qur'an 108:1
+Fodder herbage (abb) | الأب | Abb |  | Qur'an 80:31
+Fresh vegetation (qadb) | القضب | Qadb; Clover |  | Qur'an 80:28
+Sweet basil (rayhan) | الريحان | Rayhan; Basil |  | Qur'an 55:12
+level: 6
+Bitter fruit (khamt) | الخمط | Khamt |  | Qur'an 34:16
+Tamarisk (athl) | الأثل | Athl; Tamarisk |  | Qur'an 34:16
+Pressed juice | ما يعصرون | Juice; Asir; Pressing |  | Qur'an 12:49
+Animal fat | الشحوم | Fat; Shuhum; Suet |  | Qur'an 6:146

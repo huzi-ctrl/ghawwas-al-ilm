@@ -34,6 +34,9 @@ export const EASY_EXCLUDED = new Set([
   "quran-ulum-terms",
 ]);
 
+/** Questions about when someone lived are for players who know the dates, however famous the answers. */
+const DATED = /^(scholars-died|books-century)-/;
+
 interface EasyCandidate {
   id: string;
   retired?: boolean;
@@ -42,7 +45,7 @@ interface EasyCandidate {
 
 /** Whether a question belongs to easy mode: by rule, so new questions join when they qualify. */
 export function isEasyQuestion(q: EasyCandidate): boolean {
-  if (q.retired || EASY_EXCLUDED.has(q.id)) return false;
+  if (q.retired || EASY_EXCLUDED.has(q.id) || DATED.test(q.id)) return false;
   return q.answers.filter((a) => !a.archive && a.level <= 2).length >= EASY_MIN_COMMON_ANSWERS;
 }
 
