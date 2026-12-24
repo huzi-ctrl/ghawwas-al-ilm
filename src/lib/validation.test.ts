@@ -80,6 +80,13 @@ describe("transliteration and script variants", () => {
     expect(accepted("scholars-hanbali", "Ibn Baz")).toBe("'Abd al-'Aziz ibn Baz");
     expect(accepted("quran-surahs", "Nuh")).toBe("Nuh");
     expect(accepted("quran-surahs", "Nun")).toBe("Al-Qalam");
+    expect(accepted("fiqh-chapters", "Siyar")).toBe("Siyar");
+    expect(accepted("fiqh-chapters", "السير")).toBe("Siyar");
+    expect(accepted("fiqh-chapters", "Siyam")).toBe("Sawm");
+    expect(accepted("fiqh-chapters", "Sariqah")).toBe("Sariqah");
+    expect(accepted("fiqh-chapters", "Sharikah")).toBe("Sharikah");
+    expect(accepted("fiqh-chapters", "Ikrah")).toBe("Ikrah");
+    expect(accepted("fiqh-chapters", "Iqrar")).toBe("Iqrar");
     expect(accepted("quran-surahs", "An-Nas")).toBe("An-Nas");
     expect(accepted("quran-surahs", "An-Nisa")).toBe("An-Nisa");
   });

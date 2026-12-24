@@ -1,5 +1,14 @@
 # Changelog
 
+## 24 December 2026: Siyar is its own fiqh chapter, with two more; milk brother regraded
+
+- **`fiqh-chapters`: Siyar added** (level 4). "Siyar" was taken as a misspelling of Siyam and scored as
+  Sawm; it is a separate chapter, on war and treaties (reported by an owner from a dive). Two more
+  chapters were misread the same way and are added: Sariqah (taken as Sharikah; level 4) and Ikrah
+  (taken as Iqrar; level 5).
+- **`arabic-family`: Akh min al-rada'ah (milk brother) 6 → 2** (owner). It was the
+  only level 6 answer, and every question needs one: Ikhwah li-'allat (half-siblings by the father) is added.
+
 ## 23 December 2026: smaller fixes from the review
 
 - **Halaqa**: an answer the checker can't confirm is no longer called wrong (it still uses one of the three tries, as
