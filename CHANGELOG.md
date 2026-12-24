@@ -7,7 +7,7 @@
   chapters were misread the same way and are added: Sariqah (taken as Sharikah; level 4) and Ikrah
   (taken as Iqrar; level 5).
 - **`arabic-family`: Akh min al-rada'ah (milk brother) 6 → 2** (owner). It was the
-  only level 6 answer, and every question needs one: Ikhwah li-'allat (half-siblings by the father) is added.
+  only level 6 answer, and every question needs one: Zi'r (a wet nurse, or her husband) is added.
 
 ## 23 December 2026: smaller fixes from the review
 

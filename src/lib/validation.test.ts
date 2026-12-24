@@ -81,6 +81,9 @@ describe("transliteration and script variants", () => {
     expect(accepted("quran-surahs", "Nuh")).toBe("Nuh");
     expect(accepted("quran-surahs", "Nun")).toBe("Al-Qalam");
     expect(accepted("fiqh-chapters", "Siyar")).toBe("Siyar");
+    expect(accepted("arabic-family", "ظئر")).toBe("Zi'r (foster parent through nursing)");
+    expect(accepted("arabic-family", "Sihr")).toBe("Sihr (in-law)");
+    expect(accepted("arabic-family", "صهر")).toBe("Sihr (in-law)");
     expect(accepted("fiqh-chapters", "السير")).toBe("Siyar");
     expect(accepted("fiqh-chapters", "Siyam")).toBe("Sawm");
     expect(accepted("fiqh-chapters", "Sariqah")).toBe("Sariqah");
