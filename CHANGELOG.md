@@ -9,6 +9,20 @@
 - **`arabic-family`: Akh min al-rada'ah (milk brother) 6 → 2** (owner). It was the
   only level 6 answer, and every question needs one: Zi'r (a wet nurse, or her husband) is added.
 
+## 24 December 2026: Danah at 350, the Prophet's ﷺ family, three surah questions retired
+
+- **Danah now needs 350 points (3,500 m)**, up from 325 (owner). Jiwan stays at 250 and Durrat al-ʿIlm at 600.
+- **`prophets-family` levels** (owner): his well-known children (Zaynab, Ruqayyah, Umm Kulthum,
+  al-Qasim and Ibrahim, with Fatimah already there) are level 1, beside al-Hasan and al-Husayn.
+  Maymunah, Safiyyah, Juwayriyah, Umm Habibah, Zaynab bint Khuzaymah and Mariyah move 3 → 4, and
+  Abu al-'As and Thuwaybah 4 → 5.
+- **`quran-short-surahs`, `quran-surahs` and `quran-juz-amma` retired** (owner): a player who knows
+  the surahs can name any of them, so there are no fair common and rare answers. Dive 10
+  (23 December) keeps `quran-short-surahs`.
+- **`npm run schedule` now swaps only the retired question** on a later day, for the one of its
+  category used furthest from that day. It used to deal the whole day again, which could repeat
+  other questions within a few days. Its check no longer fails on today's dive.
+
 ## 23 December 2026: 40 new questions (batch 5 of 5)
 
 - **40 new questions with 3,349 answers**: Companions of the conquests and the Suffah, women known as Umm, and families of Companions; prophecies, special gifts, words, trials and the Prophet's family tree; offices and titles, North Africa, the Seljuks and Safavids, and Southeast Asia; manners, narrators and short sayings in hadith; charity, modern issues, 'Id, family and court terms in fiqh; popular surahs, roles, groups and what Allah does in the Qur'an; North Africa, the Gulf, Central Asia and the Levant; Arabic verbal nouns, trade, doers and travel.
