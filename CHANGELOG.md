@@ -21,8 +21,8 @@
   our own plain Urdu, not a published translation, so a scholar should read them first.
 - **The meanings of the Arabic words were checked against dictionaries**: all 1,646 in the `arabic-*` questions, in two typed
   Arabic-Urdu dictionaries, then Hans Wehr and Lisan al-'Arab for those not found there; Gulf pearling and dress words
-  online. The translated answers of the other questions were compared by program with these and two English-Urdu lists, and
-  the short ones that differed were read. 22 were corrected.
+  online. The translated answers of the other questions were compared by program with these and two English-Urdu lists;
+  the short ones that differed, and all 2,269 longer phrases, were read. 26 were corrected.
 - **The Urdu of the questions is its own file** (`questions.ur.json`, 660 KB compressed) and so are the two Urdu
   fonts (Noto Nastaliq Urdu for reading, Baloo Bhaijaan 2 for buttons and labels; both under the SIL Open Font
   Licence). Only players who choose Urdu fetch the questions and the Nastaliq font; the small label font (38 KB)
