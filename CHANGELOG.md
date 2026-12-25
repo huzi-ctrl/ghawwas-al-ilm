@@ -1,5 +1,12 @@
 # Changelog
 
+## 25 December 2026: daily dives go from easy to hard
+
+- From dive 20 (2 January), the seven questions of a daily dive are asked from the easiest to the hardest (an owner's call), in easy
+  mode too. Every day keeps the same seven questions; only their order changes. Dives up to 1 January stay exactly as they were.
+- The order comes from the `difficulty:` line in the content files, then from how many well-known answers (levels 1 and 2) a question
+  has (`easierFirst` in `src/lib/dailyDeal.ts`). `npm run schedule` applies it to the days it deals.
+
 ## 25 December 2026: the names of Allah question retired
 
 - `quran-names-of-allah` ("Name one of the names of Allah") is no longer asked (an owner's call). Past dives that used it still show
