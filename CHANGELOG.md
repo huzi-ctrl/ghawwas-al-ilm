@@ -49,6 +49,9 @@
 - Three Kandhlawi scholars had CE years marked AH: now 1402, 1394 and 1384 AH.
 - "Zahir al-Din al-Kabir" is the father, 'Ali ibn 'Abd al-'Aziz al-Marghinani, not his son al-Hasan
   (al-Fawa'id al-Bahiyya).
+- **Al-Sighnaqi died in 714 AH** in every question; three said 711 (owner). A note by his student al-Itqani gives 714, most
+  editors of his books prefer it, and 711 may come from a meeting he had in Aleppo that year (R. Yaran, "Siğnâkî", TDV
+  İslâm Ansiklopedisi 37; the note is reported in the edition of *al-Nihayah*, 1:21, by way of shamela.ws/author/2768).
 - "Leeches and lice blood" (دم البراغيث) is **flea** and lice blood.
 - *Bidayat al-Mujtahid* was both a right and a wrong answer in the Maliki books question: it is right. Midhat Pasha's
   death year is 1884 in both questions.
