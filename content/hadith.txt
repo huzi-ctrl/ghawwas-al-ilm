@@ -108,8 +108,8 @@ Al-Afrad of al-Daraqutni | الأفراد للدارقطني |  | By al-Daraqutn
 Al-Mukhallisiyyat | المخلصيات |  | By Abu Tahir al-Mukhallis (d. 393) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Al-Arba'un of al-Ajurri | الأربعون حديثا للآجري |  | By al-Ajurri (d. 360) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 near:
-Sahih Sittah | The Six Books (al-Kutub al-Sittah) is a group of collections. Name one of them. | Kutub al-Sittah; Six Books; Sihah Sittah
-Fiqh al-Sunnah | A fiqh manual by Sayyid Sabiq, not a hadith collection. | Fiqh us Sunnah
+Sahih Sittah | The Six Books (al-Kutub al-Sittah) is a group of collections. Name one of them. | Kutub al-Sittah; Six Books; Sihah Sittah |  | «الكتب الستة» مجموعة من كتب الحديث. اذكر واحدًا منها.
+Fiqh al-Sunnah | A fiqh manual by Sayyid Sabiq, not a hadith collection. | Fiqh us Sunnah |  | كتاب في الفقه لسيد سابق، وليس من كتب الحديث.
 
 === hadith-terms
 prompt: Name a term used to classify or grade a hadith
@@ -178,8 +178,8 @@ Mursal khafi | مرسل خفي | Mursal khafiy; Hidden mursal | Narrating from a
 @isnad-ali-high-chain Isnad 'ali (high chain) | عالٍ | High chain; Ali chain; Isnad aali; Ali isnad; عالي | A chain with fewer narrators to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 @isnad-nazil-low-chain Isnad nazil (low chain) | نازل | Nazil; Naazil; Low chain | A chain with more narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 near:
-Isnad | The chain of narrators itself, not a grade. | Sanad; Chain
-Matn | The text of a hadith, not a grade. | Text
+Isnad | The chain of narrators itself, not a grade. | Sanad; Chain |  | هو سلسلة الرواة نفسها، لا درجة للحديث.
+Matn | The text of a hadith, not a grade. | Text |  | هو نص الحديث، لا درجة له.
 
 === hadith-commentaries
 prompt: Name a famous commentary (sharh) on a hadith collection
@@ -282,12 +282,12 @@ Tawfiq al-Rabb al-Mun'im | توفيق الرب المنعم بشرح صحيح ا
 Lami' al-Darari | لامع الدراري | Lami al-Darari; Lamiud Darari | Rashid Ahmad Gangohi's lessons on al-Bukhari, edited by Muhammad Zakariyya Kandhlawi | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Al-Kawkab al-Durri | الكوكب الدري | Al-Kawkab ad-Durri | Rashid Ahmad Gangohi's lessons on al-Tirmidhi, edited by Muhammad Zakariyya Kandhlawi | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 near:
-Sahih al-Bukhari | The collection itself, not a commentary on it. | Bukhari
-Riyad as-Salihin | An anthology of hadith, not a commentary. | Riyadh us Saliheen
-Ta'wil Mukhtalif al-Hadith | Ibn Qutaybah's book on hadiths that seem to conflict, not a commentary on a collection. | Tawil Mukhtalif al-Hadith
-Ikhtilaf al-Hadith | Al-Shafi'i's book on hadiths that seem to conflict, not a commentary on a collection.
-Mushkil al-Hadith wa Bayanuh | Ibn Furak's book on difficult hadiths, not a commentary on a collection. | Mushkil al-Hadith
-Al-Taqassi | Ibn 'Abd al-Barr's arranged list of the hadiths in the Muwatta'; his commentary on it is al-Tamhid. | Al-Taqassi li-ma fi al-Muwatta'
+Sahih al-Bukhari | The collection itself, not a commentary on it. | Bukhari |  | هو كتاب الحديث نفسه، لا شرح له.
+Riyad as-Salihin | An anthology of hadith, not a commentary. | Riyadh us Saliheen |  | مختارات من الحديث، لا شرح.
+Ta'wil Mukhtalif al-Hadith | Ibn Qutaybah's book on hadiths that seem to conflict, not a commentary on a collection. | Tawil Mukhtalif al-Hadith |  | كتاب ابن قتيبة في الأحاديث التي ظاهرها التعارض، وليس شرحًا لكتاب من كتب الحديث.
+Ikhtilaf al-Hadith | Al-Shafi'i's book on hadiths that seem to conflict, not a commentary on a collection. |  |  | كتاب الشافعي في الأحاديث التي ظاهرها التعارض، وليس شرحًا لكتاب من كتب الحديث.
+Mushkil al-Hadith wa Bayanuh | Ibn Furak's book on difficult hadiths, not a commentary on a collection. | Mushkil al-Hadith |  | كتاب ابن فورك في الأحاديث المشكلة، وليس شرحًا لكتاب من كتب الحديث.
+Al-Taqassi | Ibn 'Abd al-Barr's arranged list of the hadiths in the Muwatta'; his commentary on it is al-Tamhid. | Al-Taqassi li-ma fi al-Muwatta' |  | جمع فيه ابن عبد البر أحاديث الموطأ مرتبةً؛ أما شرحه للموطأ فهو «التمهيد».
 
 === hadith-book-genres
 prompt: Name a genre of hadith book (how a collection is arranged or what it gathers)
@@ -416,8 +416,8 @@ The man from Qahtan | خروج رجل من قحطان | Qahtani; The Qahtani; Ma
 The Romans becoming most numerous | الروم أكثر الناس | Romans the majority; Rome most numerous |  | Muslim 2898 | romans+most; romans+majority; rome+numerous; romans+numerous
 The rule of al-Jahjah | ملك الجهجاه | Jahjah; Al-Jahjah |  | Muslim 2911 | jahjah
 near:
-The blowing of the Trumpet | That is the Hour itself, not a sign before it. | Trumpet; Sur; Blowing of the trumpet; The horn
-The Day of Judgement | That is the Hour itself, not one of its signs. | Qiyamah; Day of Resurrection; Judgement Day
+The blowing of the Trumpet | That is the Hour itself, not a sign before it. | Trumpet; Sur; Blowing of the trumpet; The horn |  | هذه هي الساعة نفسها، لا علامة قبلها.
+The Day of Judgement | That is the Hour itself, not one of its signs. | Qiyamah; Day of Resurrection; Judgement Day |  | هذه هي الساعة نفسها، لا علامة من علاماتها.
 
 === hadith-jarh-wa-tadil
 prompt: Name a term used to praise or criticise a hadith narrator (al-jarh wa al-ta'dil)
@@ -485,8 +485,8 @@ Saduq yahim | صدوق يهم | Truthful but errs | Ibn Hajar's fifth level
 Yu'tabaru bihi | يعتبر به | Considered for support | Usable only as corroboration
 Mudtarib al-hadith | مضطرب الحديث | Inconsistent | Criticism
 near:
-Sahih | A grade for a hadith, not a term for a narrator. | Saheeh
-Hasan | A grade for a hadith, not a term for a narrator. | Hassan
+Sahih | A grade for a hadith, not a term for a narrator. | Saheeh |  | درجة للحديث، لا لفظ يوصف به الراوي.
+Hasan | A grade for a hadith, not a term for a narrator. | Hassan |  | درجة للحديث، لا لفظ يوصف به الراوي.
 
 === hadith-women-narrators
 prompt: Name a woman narrator found in the books of hadith (a female Companion or a later narrator)
@@ -553,12 +553,12 @@ Safiyyah bint Shaybah | صفية بنت شيبة | Safiyya bint Shayba |
 Umm Hisham bint Harithah | أم هشام بنت حارثة | Umm Hisham bint Haritha | Learned Surah Qaf from the Prophet's Friday sermons
 Khansa' bint Khidham | خنساء بنت خذام | Khansa bint Khidam | Married off without her consent; the Prophet annulled it
 near:
-Karimah al-Marwaziyyah | She taught Sahih al-Bukhari centuries later (d. 463); the compilers do not narrate from her. | Karima al-Marwaziyya
-Shuhdah al-Katibah | She taught hadith in Baghdad centuries later (d. 574); the compilers do not narrate from her. | Shuhdah bint al-Ibari
-Sitt al-Wuzara' | She taught Sahih al-Bukhari centuries later (d. 716); the compilers do not narrate from her. | Wazirah bint 'Umar
-Zaynab bint al-Kamal | She taught hadith in Damascus centuries later (d. 740); the compilers do not narrate from her. | Zainab bint al-Kamal
-'A'ishah bint 'Abd al-Hadi | She taught hadith centuries later (d. 816), Ibn Hajar among her students; the compilers do not narrate from her. | Aisha bint Abd al-Hadi
-Rabi'ah al-'Adawiyyah | Famous for her devotion, not known for narrating hadith. | Rabia al-Adawiyya; Rabia Basri
+Karimah al-Marwaziyyah | She taught Sahih al-Bukhari centuries later (d. 463); the compilers do not narrate from her. | Karima al-Marwaziyya |  | درّست صحيح البخاري بعد ذلك بقرون (ت 463 هـ)، ولا يروي عنها أصحاب كتب الحديث.
+Shuhdah al-Katibah | She taught hadith in Baghdad centuries later (d. 574); the compilers do not narrate from her. | Shuhdah bint al-Ibari |  | درّست الحديث في بغداد بعد ذلك بقرون (ت 574 هـ)، ولا يروي عنها أصحاب كتب الحديث.
+Sitt al-Wuzara' | She taught Sahih al-Bukhari centuries later (d. 716); the compilers do not narrate from her. | Wazirah bint 'Umar |  | درّست صحيح البخاري بعد ذلك بقرون (ت 716 هـ)، ولا يروي عنها أصحاب كتب الحديث.
+Zaynab bint al-Kamal | She taught hadith in Damascus centuries later (d. 740); the compilers do not narrate from her. | Zainab bint al-Kamal |  | درّست الحديث في دمشق بعد ذلك بقرون (ت 740 هـ)، ولا يروي عنها أصحاب كتب الحديث.
+'A'ishah bint 'Abd al-Hadi | She taught hadith centuries later (d. 816), Ibn Hajar among her students; the compilers do not narrate from her. | Aisha bint Abd al-Hadi |  | درّست الحديث بعد ذلك بقرون (ت 816 هـ)، ومن تلاميذها ابن حجر؛ ولا يروي عنها أصحاب كتب الحديث.
+Rabi'ah al-'Adawiyyah | Famous for her devotion, not known for narrating hadith. | Rabia al-Adawiyya; Rabia Basri |  | اشتهرت بالعبادة، ولم تُعرف برواية الحديث.
 
 === hadith-named
 prompt: Name a hadith known by its own name (like "the hadith of Jibril")
@@ -681,7 +681,7 @@ Musalsal | المسلسل | Chain with a shared feature | Every narrator repeats
 Mushafahah | المشافهة | Face to face | Receiving directly by word of mouth
 Musnid | المسند | Holder of chains | One who narrates hadith with their chains
 near:
-Tawatur | A grade of transmission (mass transmission), counted among the classifications of hadith. | Mutawatir
+Tawatur | A grade of transmission (mass transmission), counted among the classifications of hadith. | Mutawatir |  | درجة من درجات النقل (رواية الجمع الكثير)، وتُعدّ من أقسام الحديث.
 
 === hadith-nawawi-forty
 prompt: Name a hadith from al-Nawawi's Forty (say its well-known words or theme)
@@ -850,8 +850,8 @@ level: 6
 @bukhari-book-20 Fadl al-Salah fi Masjid Makkah wa al-Madinah | فضل الصلاة في مسجد مكة والمدينة | Virtues of prayer at Masjid Makkah and Madinah | Book 20 of Sahih al-Bukhari | sunnah.com/bukhari/20
 @bukhari-book-95 Akhbar al-Ahad | أخبار الآحاد | Accepting information given by a truthful person; Khabar al-Wahid; Akhbar al-Aahaad | Book 95 of Sahih al-Bukhari | sunnah.com/bukhari/95
 near:
-Al-Shama'il | A separate book by al-Tirmidhi, not a book of Sahih al-Bukhari. | Shamail
-Al-Adab al-Mufrad | A separate book by al-Bukhari, not part of the Sahih. | Adab al-Mufrad
+Al-Shama'il | A separate book by al-Tirmidhi, not a book of Sahih al-Bukhari. | Shamail |  | كتاب مستقل للترمذي، وليس من كتب صحيح البخاري.
+Al-Adab al-Mufrad | A separate book by al-Bukhari, not part of the Sahih. | Adab al-Mufrad |  | كتاب مستقل للبخاري، وليس من الصحيح.
 
 === hadith-muslim-books
 prompt: Name a book (kitab) of Sahih Muslim, the 56 parts the collection is divided into
@@ -925,8 +925,8 @@ level: 5
 level: 6
 @muslim-book-40 Al-Alfaz min al-Adab wa Ghayriha | الألفاظ من الأدب وغيرها | Correct use of words; Alfaz; Use of correct words; Words | Book 40 of Sahih Muslim | sunnah.com/muslim/40
 near:
-Al-Adab al-Mufrad | A separate book by al-Bukhari, not part of Sahih Muslim. | Adab al-Mufrad
-Al-Tamyiz | A separate book by Imam Muslim on hidden defects, not part of the Sahih. | Tamyiz
+Al-Adab al-Mufrad | A separate book by al-Bukhari, not part of Sahih Muslim. | Adab al-Mufrad |  | كتاب مستقل للبخاري، وليس من صحيح مسلم.
+Al-Tamyiz | A separate book by Imam Muslim on hidden defects, not part of the Sahih. | Tamyiz |  | كتاب مستقل للإمام مسلم في العلل، وليس من الصحيح.
 
 === hadith-muwatta-books
 prompt: Name a book (kitab) of Imam Malik's al-Muwatta'
@@ -1063,7 +1063,7 @@ level: 5
 level: 6
 @abudawud-book-32 Al-Huruf wa al-Qira'at | الحروف والقراءات | Dialects and readings of the Qur'an; Huruf; Qiraat; Readings of the Qur'an | Book 32 of Sunan Abi Dawud | sunnah.com/abudawud/32
 near:
-Al-Marasil | A separate book by Abu Dawud (hadith with the Companion missing), not a book of the Sunan. | Marasil; Kitab al-Marasil
+Al-Marasil | A separate book by Abu Dawud (hadith with the Companion missing), not a book of the Sunan. | Marasil; Kitab al-Marasil |  | كتاب مستقل لأبي داود (في الأحاديث التي لم يُذكر فيها الصحابي)، وليس من كتب سنن أبي داود.
 
 === hadith-tirmidhi-books
 prompt: Name a book (kitab) of Jami' al-Tirmidhi, the 49 books the collection is divided into
@@ -1129,7 +1129,7 @@ level: 5
 level: 6
 @tirmidhi-book-31 Al-Wala' wa al-Hibah | الولاء والهبة | Wala' and gifts; Wala; Gifts; Hibah | Book 31 of Jami' al-Tirmidhi | sunnah.com/tirmidhi/31
 near:
-Al-Shama'il al-Muhammadiyyah | A separate book by al-Tirmidhi on the Prophet's description, not a book of the Jami'. | Shamail; Shama'il; Shamail Muhammadiyyah
+Al-Shama'il al-Muhammadiyyah | A separate book by al-Tirmidhi on the Prophet's description, not a book of the Jami'. | Shamail; Shama'il; Shamail Muhammadiyyah |  | كتاب مستقل للترمذي في صفة النبي ﷺ، وليس من كتب جامع الترمذي.
 
 === hadith-nasai-books
 prompt: Name a book (kitab) of Sunan al-Nasa'i
@@ -1198,8 +1198,8 @@ level: 6
 @nasai-book-33 Al-Ruqba | الرقبى | Ruqba; Ruqbah; Ruqba life grant | Book 33 of Sunan al-Nasa'i: a grant of property that goes to whichever of the two outlives the other | sunnah.com/nasai/33
 @nasai-book-34 Life grants (al-'Umra) | العمرى | Al-Umra life grant; Umra life grant; Life grant; Life grants; Life tenancy | Book 34 of Sunan al-Nasa'i: al-'Umra (العمرى), a grant of property for a person's lifetime. Not the 'umrah pilgrimage, so a bare "Umra" is not taken as this answer. | sunnah.com/nasai/34
 near:
-'Amal al-Yawm wa al-Laylah | A book by al-Nasa'i (also part of his al-Sunan al-Kubra), not a book of the Sunan al-Sughra. | Amal al-Yawm wa al-Laylah; Amal al-Yawm wal-Laylah
-Al-'Umrah (the pilgrimage) | The 'umrah pilgrimage falls under the Book of Hajj (Manasik al-Hajj, Book 24). Book 34, al-'Umra, is about life grants of property. | Umrah; Umra; Omra; Minor pilgrimage
+'Amal al-Yawm wa al-Laylah | A book by al-Nasa'i (also part of his al-Sunan al-Kubra), not a book of the Sunan al-Sughra. | Amal al-Yawm wa al-Laylah; Amal al-Yawm wal-Laylah |  | كتاب للنسائي (وهو أيضًا ضمن سننه الكبرى)، وليس من كتب السنن الصغرى.
+Al-'Umrah (the pilgrimage) | The 'umrah pilgrimage falls under the Book of Hajj (Manasik al-Hajj, Book 24). Book 34, al-'Umra, is about life grants of property. | Umrah; Umra; Omra; Minor pilgrimage |  | نُسك العمرة داخل في كتاب الحج (مناسك الحج، الكتاب 24). أما الكتاب 34، «العُمْرى»، فهو في هبة المال مدة العمر.
 
 === hadith-ibn-majah-books
 prompt: Name a book (kitab) of Sunan Ibn Majah, the Introduction and the 37 books after it
@@ -1334,9 +1334,9 @@ Muhammad ibn Sinan | محمد بن سنان | Muhammad bin Sinan | | sunnah.com/
 Mu'adh ibn Fadalah | معاذ بن فضالة |  |  | Sahih al-Bukhari 153
 Muhammad ibn al-Sabbah | محمد بن الصباح |  |  | Sahih al-Bukhari 2118
 near:
-Malik ibn Anas | Malik died in 179, before al-Bukhari was born (194); al-Bukhari narrates his hadith through shaykhs such as 'Abdullah ibn Yusuf and Isma'il ibn Abi Uways. | Imam Malik; Malik
-Sufyan ibn 'Uyaynah | He died in 198, when al-Bukhari was a boy; al-Bukhari narrates from him through al-Humaydi, 'Ali ibn al-Madini and others. | Sufyan ibn Uyaynah; Ibn Uyaynah
-Muslim ibn al-Hajjaj | Imam Muslim was al-Bukhari's student, not his teacher. | Imam Muslim; Muslim
+Malik ibn Anas | Malik died in 179, before al-Bukhari was born (194); al-Bukhari narrates his hadith through shaykhs such as 'Abdullah ibn Yusuf and Isma'il ibn Abi Uways. | Imam Malik; Malik |  | توفي مالك سنة 179 هـ، قبل مولد البخاري (194 هـ)؛ ويروي البخاري حديثه عن شيوخ مثل عبد الله بن يوسف التنيسي وإسماعيل بن أبي أويس.
+Sufyan ibn 'Uyaynah | He died in 198, when al-Bukhari was a boy; al-Bukhari narrates from him through al-Humaydi, 'Ali ibn al-Madini and others. | Sufyan ibn Uyaynah; Ibn Uyaynah |  | توفي سنة 198 هـ والبخاري صبي؛ ويروي عنه البخاري بواسطة الحميدي وعلي بن المديني وغيرهما.
+Muslim ibn al-Hajjaj | Imam Muslim was al-Bukhari's student, not his teacher. | Imam Muslim; Muslim |  | كان الإمام مسلم تلميذ البخاري، لا شيخه.
 
 === hadith-rewarded-deeds
 prompt: Name a good deed that a hadith praises or promises a reward for
@@ -1665,9 +1665,9 @@ Date wine (fadikh) | الفضيخ | Fadikh; Fadeekh
 Quince | السفرجل | Safarjal
 Horse meat | لحم الخيل | Horse
 near:
-Coffee | It reached Arabia about eight centuries later. | Qahwah
-Potato | It came from the Americas, nine centuries later. | Potatoes
-Tomato | It came from the Americas, nine centuries later. | Tomatoes
+Coffee | It reached Arabia about eight centuries later. | Qahwah |  | وصلت إلى جزيرة العرب بعد ذلك بنحو ثمانية قرون.
+Potato | It came from the Americas, nine centuries later. | Potatoes |  | جاءت من الأمريكتين بعد ذلك بتسعة قرون.
+Tomato | It came from the Americas, nine centuries later. | Tomatoes |  | جاءت من الأمريكتين بعد ذلك بتسعة قرون.
 
 === hadith-daily-sunnahs
 prompt: Name a sunnah or good manner of daily life (eating, sleeping, dressing, greeting, the home…)
@@ -3691,7 +3691,7 @@ level: 5
 level: 6
 ? @mishkat-book-26 Al-Riqaq | الرقاق | Softening of hearts; Riqaq | Book 26: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
 near:
-Muqaddimah | The author's introduction is not one of the books | Introduction; Author's introduction
+Muqaddimah | The author's introduction is not one of the books | Introduction; Author's introduction |  | مقدمة المؤلف ليست كتابًا من كتب المشكاة.
 
 === hadith-qudsi
 prompt: Give a hadith qudsi (in which the Prophet ﷺ tells what Allah said), by its words or its theme
@@ -3832,8 +3832,8 @@ Bad character | منكرات الأخلاق | Bad manners; Evil morals |  | Jami
 The trial of the heart | فتنة الصدر | Fitnat al-sadr; Doubts in the chest |  | Sunan an-Nasa'i 5443
 Standing in distress on the Day of Rising | ضيق المقام يوم القيامة | The hard standing on Judgement Day |  | Sunan Abi Dawud 766
 near:
-Ghosts | Not in the hadith; the du'as name the jinn and the devils. | Ghost; Zombies
-Friday the 13th | The Prophet ﷺ said there are no bad omens (Sahih al-Bukhari 5757). | Bad luck; Black cats
+Ghosts | Not in the hadith; the du'as name the jinn and the devils. | Ghost; Zombies |  | لم ترد في الحديث؛ والأدعية تذكر الجن والشياطين.
+Friday the 13th | The Prophet ﷺ said there are no bad omens (Sahih al-Bukhari 5757). | Bad luck; Black cats |  | قال النبي ﷺ إنه لا طِيَرة، أي لا تشاؤم (صحيح البخاري 5757).
 
 === hadith-parables
 prompt: Name something the Prophet ﷺ used in a comparison (like the perfume seller, who is like a good friend)
@@ -3918,9 +3918,9 @@ A white hair on a black ox | الشعرة البيضاء في جلد الثور 
 A canopy over the head | الظلة | Cloud over the head; Shade cloud | Faith leaving a person while he commits zina | Sunan Abi Dawud 4690
 A calf born whole | البهيمة الجمعاء | Animal born whole; Newborn animal | Every child is born on the fitrah | Sahih al-Bukhari 1385; Sahih Muslim 2658
 near:
-Spider's web | That is a parable in the Qur'an (29:41), not a hadith. | Spider; Web
-Donkey carrying books | That is a parable in the Qur'an (62:5). | Donkey
-The teeth of a comb | "People are equal like the teeth of a comb" is widely quoted, but its chains are weak. | Comb
+Spider's web | That is a parable in the Qur'an (29:41), not a hadith. | Spider; Web |  | هذا مثل في القرآن (29:41)، لا في الحديث.
+Donkey carrying books | That is a parable in the Qur'an (62:5). | Donkey |  | هذا مثل في القرآن (62:5).
+The teeth of a comb | "People are equal like the teeth of a comb" is widely quoted, but its chains are weak. | Comb |  | «الناس سواسية كأسنان المشط» مشهور على الألسنة، لكن أسانيده ضعيفة.
 
 === hadith-best-things
 prompt: Name a person, deed or thing that a hadith calls the best, or the most beloved to Allah or to His Messenger ﷺ
@@ -4006,8 +4006,8 @@ A black horse with a white blaze | الأدهم الأقرح الأرثم | Blac
 A wide gathering | أوسع المجالس | Roomy gathering; Spacious gathering; Spacious sitting | The best of gatherings | Sunan Abi Dawud 4820
 Sheep on the mountain tops | غنم يتبع بها شعف الجبال | Sheep; Flock of sheep | The best wealth of a Muslim in times of trial | Sahih al-Bukhari 19
 near:
-Paradise under the mother's feet | It praises serving one's mother, but does not call anything "the best". | Mother's feet
-Markets | The places most disliked by Allah (Sahih Muslim 671). | The market; Bazaar
+Paradise under the mother's feet | It praises serving one's mother, but does not call anything "the best". | Mother's feet |  | فيه ثناء على خدمة الأم، لكنه لا يصف شيئًا بأنه «الأفضل».
+Markets | The places most disliked by Allah (Sahih Muslim 671). | The market; Bazaar |  | هي أبغض البلاد إلى الله (صحيح مسلم 671).
 
 === hadith-numbers
 prompt: Say a number from a famous hadith (like five, the pillars of Islam) and see which hadith it is
@@ -4072,6 +4072,6 @@ level: 6
 @hnum-960000 Eighty banners of twelve thousand | ثمانون غاية تحت كل غاية اثنا عشر ألفا | 960000; 960,000; Eighty flags | The army that comes against the Muslims after the last truce | Sahih al-Bukhari 3176
 @hnum-18 Eighteen | ثماني عشرة | 18; 18th of Ramadan | Eighteen days of Ramadan had passed when he saw a man being cupped | Sunan Abi Dawud 2369
 near:
-Seventy-two | "Seventy-two virgins" is in Jami' at-Tirmidhi 1663, for the martyr; the seventy-three groups are the better-known hadith. | 72
-786 | A number used for the Basmalah by adding up letters; it is not in any hadith. | Seven hundred and eighty-six
-19 | That is in the Qur'an (74:30). | Nineteen
+Seventy-two | "Seventy-two virgins" is in Jami' at-Tirmidhi 1663, for the martyr; the seventy-three groups are the better-known hadith. | 72 |  | ذِكر اثنتين وسبعين من الحور العين في جامع الترمذي 1663، وهو للشهيد؛ والأشهر حديث الفرق الثلاث والسبعين.
+786 | A number used for the Basmalah by adding up letters; it is not in any hadith. | Seven hundred and eighty-six |  | عدد يُستعمل للبسملة بجمع قيم حروفها، ولم يرد في أي حديث.
+19 | That is in the Qur'an (74:30). | Nineteen |  | هذا في القرآن (74:30).

@@ -87,9 +87,9 @@ level: 6
 @wafayat-al-ayan Wafayat al-A'yan | وفيات الأعيان |  |  | Ibn Khallikan
 @mujam-al-buldan Mu'jam al-Buldan | معجم البلدان |  |  | Yaqut al-Hamawi
 near:
-Sahih al-Bukhari | A hadith collection; this question asks for other books. | Bukhari
-Riyad as-Salihin | A hadith collection; this question asks for other books. | Riyadh us Saliheen
-One Thousand and One Nights | A collection of folk tales, not a work of Islamic scholarship. | Arabian Nights; Alf Layla wa Layla
+Sahih al-Bukhari | A hadith collection; this question asks for other books. | Bukhari |  | من كتب الحديث، والسؤال عن غيرها من الكتب.
+Riyad as-Salihin | A hadith collection; this question asks for other books. | Riyadh us Saliheen |  | من كتب الحديث، والسؤال عن غيرها من الكتب.
+One Thousand and One Nights | A collection of folk tales, not a work of Islamic scholarship. | Arabian Nights; Alf Layla wa Layla |  | مجموعة حكايات شعبية، وليست من كتب العلم الإسلامي.
 
 === books-tafsir
 prompt: Name a tafsir (commentary on the Qur'an) by its title
@@ -239,7 +239,7 @@ Hada'iq al-Ruh wa al-Rayhan | حدائق الروح والريحان |  | By Muh
 Al-Tafsir al-Wasit of al-Zuhayli | التفسير الوسيط للزحيلي |  | By Wahbah al-Zuhayli (d. 1436) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Ma'arif al-Qur'an of Idris Kandhlawi | معارف القرآن للكاندهلوي | Maarif al-Quran Kandhlawi | By Muhammad Idris Kandhlawi (d. 1974), in Urdu | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 near:
-Sahih al-Bukhari | A hadith collection, though it has a book of tafsir within it. | Bukhari
+Sahih al-Bukhari | A hadith collection, though it has a book of tafsir within it. | Bukhari |  | من كتب الحديث، وإن كان فيه كتاب للتفسير.
 
 === books-fiqh
 prompt: Name a classic book of fiqh (Islamic law) by its title
@@ -353,7 +353,7 @@ level: 6
 Latif al-Qawl fi Ahkam Shara'i' al-Islam | لطيف القول في أحكام شرائع الإسلام | Latif al-Qawl; Al-Latif of al-Tabari | By Ibn Jarir al-Tabari (d. 310), his large book setting out his own fiqh (the Jariri school), of about eighty-three chapters; lost, known through his own references to it and his abridgement al-Khafif | Hitit Ilahiyat Dergisi, article on al-Tabari's Latif al-Qawl (dergipark.org.tr/tr/pub/hid/issue/85845/1436786); Alukah, Hawla Musannafat wa Athar al-Imam Ibn Jarir al-Tabari, part 8; Alukah, Kutub al-Imam al-Tabari wa Atharuh
 
 near:
-Bulugh al-Maram | A collection of legal hadith rather than a book of fiqh. | Bulugh
+Bulugh al-Maram | A collection of legal hadith rather than a book of fiqh. | Bulugh |  | كتاب يجمع أحاديث الأحكام، لا كتاب فقه.
 
 === books-usul
 prompt: Name a book of usul al-fiqh (the principles of jurisprudence)
@@ -713,12 +713,12 @@ Ghayat al-Sul fi Sirat al-Rasul | غاية السول في سيرة الرسول
 Nihayat al-Ijaz fi Sirat Sakin al-Hijaz | نهاية الإيجاز في سيرة ساكن الحجاز |  | By Rifa'ah al-Tahtawi (d. 1290) | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
 Al-Jami' al-Sahih li-al-Sirah al-Nabawiyyah | الجامع الصحيح للسيرة النبوية |  | By Sa'd al-Mursafi (d. 1439) | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
 near:
-Al-Burdah | A famous poem in praise of the Prophet ﷺ by al-Busiri, not a book of sirah. | Burda; Qasidat al-Burdah
-Dala'il al-Khayrat | A book of blessings on the Prophet ﷺ by al-Jazuli, not a book of sirah. | Dalail al-Khayrat
-Al-Maghazi | Several early books are called al-Maghazi, by Musa ibn 'Uqbah, Ibn Ishaq and al-Waqidi among others: say whose. | Maghazi; Kitab al-Maghazi
-Al-Sirah | That is the kind of book: name one, such as Sirat Ibn Hisham or al-Rahiq al-Makhtum. | Sirah; Seerah; Al-Sirah al-Nabawiyyah; Sirah Nabawiyyah
-Mishkat al-Masabih | A hadith collection by al-Khatib al-Tabrizi, not a book of sirah. | Mishkat; Mishkaat; Mishkat ul Masabih
-Hadith | Hadith books collect the Prophet's ﷺ sayings; name a book of his life (sirah), such as Sirat Ibn Hisham. | Ahadith; Hadeeth
+Al-Burdah | A famous poem in praise of the Prophet ﷺ by al-Busiri, not a book of sirah. | Burda; Qasidat al-Burdah |  | قصيدة مشهورة للبوصيري في مدح النبي ﷺ، وليست من كتب السيرة.
+Dala'il al-Khayrat | A book of blessings on the Prophet ﷺ by al-Jazuli, not a book of sirah. | Dalail al-Khayrat |  | كتاب للجزولي في الصلاة على النبي ﷺ، وليس من كتب السيرة.
+Al-Maghazi | Several early books are called al-Maghazi, by Musa ibn 'Uqbah, Ibn Ishaq and al-Waqidi among others: say whose. | Maghazi; Kitab al-Maghazi |  | عدة كتب قديمة اسمها «المغازي»، منها كتب موسى بن عقبة وابن إسحاق والواقدي: اذكر المؤلف.
+Al-Sirah | That is the kind of book: name one, such as Sirat Ibn Hisham or al-Rahiq al-Makhtum. | Sirah; Seerah; Al-Sirah al-Nabawiyyah; Sirah Nabawiyyah |  | هذا نوع من الكتب: اذكر كتابًا منه، مثل سيرة ابن هشام أو الرحيق المختوم.
+Mishkat al-Masabih | A hadith collection by al-Khatib al-Tabrizi, not a book of sirah. | Mishkat; Mishkaat; Mishkat ul Masabih |  | كتاب حديث للخطيب التبريزي، وليس من كتب السيرة.
+Hadith | Hadith books collect the Prophet's ﷺ sayings; name a book of his life (sirah), such as Sirat Ibn Hisham. | Ahadith; Hadeeth |  | كتب الحديث تجمع أقوال النبي ﷺ؛ اذكر كتابًا في حياته (السيرة)، مثل سيرة ابن هشام.
 
 === books-history
 prompt: Name a classic work of Islamic history or biography
@@ -956,7 +956,7 @@ Al-Taqyid li-Ma'rifat Ruwat al-Sunan wa al-Masanid | التقييد لمعرفة
 Takmilat al-Ikmal | تكملة الإكمال |  | By Ibn Nuqtah (d. 629) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Al-Mu'lim bi-Shuyukh al-Bukhari wa Muslim | المعلم بشيوخ البخاري ومسلم |  | By Ibn Khalfun (d. 636) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 near:
-Sahih al-Bukhari | A collection of hadith, not a book about narrators; al-Bukhari's book on narrators is al-Tarikh al-Kabir. | Bukhari
+Sahih al-Bukhari | A collection of hadith, not a book about narrators; al-Bukhari's book on narrators is al-Tarikh al-Kabir. | Bukhari |  | كتاب حديث، لا كتاب في الرواة؛ وكتاب البخاري في الرواة هو التاريخ الكبير.
 
 === books-spirituality
 prompt: Name a classic book on spirituality, character or purifying the soul
@@ -1077,7 +1077,7 @@ Adab al-Majalasah wa Hamd al-Lisan | أدب المجالسة وحمد اللسا
 Al-Mustaghithin bi-Allah | المستغيثين بالله |  | By Ibn Bashkuwal (d. 578) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-Tawakkul of Abu Ya'la | التوكل لأبي يعلى |  | By al-Qadi Abu Ya'la (d. 458) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 near:
-Riyad al-Salihin | Al-Nawawi's anthology of hadith on character, counted here as a hadith collection. | Riyadh as-Saliheen
+Riyad al-Salihin | Al-Nawawi's anthology of hadith on character, counted here as a hadith collection. | Riyadh as-Saliheen |  | مختارات النووي من أحاديث الأخلاق، ويُعدّ هنا من كتب الحديث.
 
 === books-matns
 prompt: Name a short text (matn) or teaching poem that students commit to memory
@@ -1156,7 +1156,7 @@ level: 6
 Talkhis al-Miftah | تلخيص المفتاح | Talkhis | Rhetoric, by al-Khatib al-Qazwini
 Manzumat Misbah al-Rawi | منظومة مصباح الراوي في علم الحديث | Misbah al-Rawi | By 'Abdullah ibn Fudi (d. 1245) | OpenITI 1245CabdAllahIbnFudi.ManzumatMisbahRawi
 near:
-Sahih al-Bukhari | A full hadith collection, not a short matn. | Bukhari
+Sahih al-Bukhari | A full hadith collection, not a short matn. | Bukhari |  | كتاب حديث كامل، لا متن مختصر.
 
 === books-ghazali
 prompt: Name a book by Abu Hamid al-Ghazali
@@ -1217,8 +1217,8 @@ Risalat al-Tayr | رسالة الطير | Al-Tayr | By al-Ghazali (d. 505) | al-
 Yaqut al-Ta'wil | ياقوت التأويل في تفسير التنزيل |  | A lost tafsir attributed to al-Ghazali (d. 505), named on his author page | al-Maktaba al-Shamela, author page of al-Ghazali (shamela.ws/author/619)
 Al-Waqf wa al-Ibtida' of al-Ghazali | الوقف والابتداء للغزالي |  | Named among al-Ghazali's works (d. 505) | al-Maktaba al-Shamela, author page of al-Ghazali (shamela.ws/author/619)
 near:
-Tahafut al-Tahafut | Ibn Rushd's reply to al-Ghazali. | Incoherence of the Incoherence
-Al-Shifa | Ibn Sina's encyclopaedia, or al-Qadi 'Iyad's book on the Prophet ﷺ. | Kitab al-Shifa
+Tahafut al-Tahafut | Ibn Rushd's reply to al-Ghazali. | Incoherence of the Incoherence |  | ردّ ابن رشد على الغزالي.
+Al-Shifa | Ibn Sina's encyclopaedia, or al-Qadi 'Iyad's book on the Prophet ﷺ. | Kitab al-Shifa |  | موسوعة ابن سينا، أو كتاب القاضي عياض عن النبي ﷺ.
 
 === books-ibn-taymiyyah-and-ibn-al-qayyim
 prompt: Name a book by Ibn Taymiyyah or by his student Ibn al-Qayyim
@@ -1337,7 +1337,7 @@ Sifat al-Munafiqin | صفات المنافقين |  | Attributed to Ibn al-Qayyi
 Sigh al-Hamd | صيغ الحمد |  | By Ibn al-Qayyim (d. 751) | al-Maktaba al-Shamela, author page of Ibn al-Qayyim (shamela.ws/author/14)
 Fa'idah Jalilah fi Qawa'id al-Asma' al-Husna | فائدة جليلة في قواعد الأسماء الحسنى |  | By Ibn al-Qayyim (d. 751) | al-Maktaba al-Shamela, author page of Ibn al-Qayyim (shamela.ws/author/14)
 near:
-Al-Bidayah wa al-Nihayah | By their contemporary Ibn Kathir, another student of Ibn Taymiyyah. | Bidaya wan Nihaya
+Al-Bidayah wa al-Nihayah | By their contemporary Ibn Kathir, another student of Ibn Taymiyyah. | Bidaya wan Nihaya |  | هو لابن كثير، وقد عاصرهما وكان هو أيضًا تلميذًا لابن تيمية.
 
 === books-suyuti
 prompt: Name a book by Jalal al-Din al-Suyuti
@@ -1453,7 +1453,7 @@ Nur al-Lum'ah fi Khasa'is al-Jumu'ah | نور اللمعة في خصائص ال�
 Mu'jam Maqalid al-'Ulum | معجم مقاليد العلوم في الحدود والرسوم |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, author page of al-Suyuti (shamela.ws/author/7)
 Tamhid al-Farsh | تمهيد الفرش في الخصال الموجبة لظل العرش |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, author page of al-Suyuti (shamela.ws/author/7)
 near:
-Tafsir Ibn Kathir | By Ibn Kathir, not al-Suyuti. | Ibn Kathir
+Tafsir Ibn Kathir | By Ibn Kathir, not al-Suyuti. | Ibn Kathir |  | هو لابن كثير، لا للسيوطي.
 
 === books-hanafi
 prompt: Name a book of Hanafi fiqh
@@ -1645,9 +1645,9 @@ level: 6
 Mukhtasar al-Karkhi | مختصر الكرخي | Al-Mukhtasar of al-Karkhi; Mukhtasar Abi al-Hasan al-Karkhi | By Abu al-Hasan al-Karkhi (d. 340), an early Hanafi abridgment, explained by al-Quduri and al-Jassas | O. Ençakar, "Mukhtasar al-Karkhi", Islam Arastirmalari Dergisi 37 (2017); Hajji Khalifah, Kashf al-Zunun; al-Karkhi's Mukhtasar as quoted in an edited Hanafi text on al-Maktaba al-Shamela (shamela.ws/book/985)
 
 near:
-Al-Fiqh al-Akbar | Attributed to Abu Hanifah, but a book of creed ('aqidah), not of fiqh in the legal sense. | Fiqh Akbar
-Al-Muhalla | By Ibn Hazm, a Zahiri, not a Hanafi. | Muhalla
-Al-Mughni | By Ibn Qudamah, a Hanbali. | Mughni
+Al-Fiqh al-Akbar | Attributed to Abu Hanifah, but a book of creed ('aqidah), not of fiqh in the legal sense. | Fiqh Akbar |  | يُنسب إلى أبي حنيفة، لكنه كتاب في العقيدة، لا في الفقه بمعنى الأحكام.
+Al-Muhalla | By Ibn Hazm, a Zahiri, not a Hanafi. | Muhalla |  | هو لابن حزم، وكان ظاهريًّا لا حنفيًّا.
+Al-Mughni | By Ibn Qudamah, a Hanbali. | Mughni |  | هو لابن قدامة، وكان حنبليًّا.
 
 === books-maliki
 prompt: Name a book of Maliki fiqh
@@ -1777,7 +1777,7 @@ Al-Wadihah | الواضحة | | By 'Abd al-Malik ibn Habib (d. 238), known from 
 Al-'Utbiyyah | العتبية | Al-Mustakhrajah | By Muhammad al-'Utbi (d. 255)
 
 near:
-Al-Umm | By al-Shafi'i. | Kitab al-Umm
+Al-Umm | By al-Shafi'i. | Kitab al-Umm |  | هو للشافعي.
 
 === books-shafii
 prompt: Name a book of Shafi'i fiqh
@@ -1910,8 +1910,8 @@ level: 6
 Al-Hujjah of al-Shafi'i | الحجة للشافعي | Kitab al-Hujjah of al-Shafi'i; Al-Hujjah fi al-Madhhab al-Qadim; Al-Hujjah; Al-Hujja | By al-Shafi'i (d. 204), his old (Baghdad) school, transmitted by al-Za'farani; it has not reached us | Alukah, al-Ta'rif bi al-Shafi'iyyah wa Mu'allafatihim (alukah.net/sharia/0/6202); Durriyah al-'Aytah, Fiqh al-'Ibadat 'ala al-Madhhab al-Shafi'i, vol. 1, p. 13; Arabic Wikipedia, al-Shafi'iyyah
 
 near:
-Al-Risalah of al-Shafi'i | By al-Shafi'i, but a founding book of usul al-fiqh (legal theory), not of fiqh rulings. | Risalah of Shafii
-Ihya' 'Ulum al-Din | By al-Ghazali, but a book of spirituality and ethics rather than Shafi'i fiqh. | Ihya
+Al-Risalah of al-Shafi'i | By al-Shafi'i, but a founding book of usul al-fiqh (legal theory), not of fiqh rulings. | Risalah of Shafii |  | هو للشافعي، لكنه كتاب تأسيسي في أصول الفقه، لا في الأحكام الفقهية.
+Ihya' 'Ulum al-Din | By al-Ghazali, but a book of spirituality and ethics rather than Shafi'i fiqh. | Ihya |  | هو للغزالي، لكنه كتاب في التزكية والأخلاق، لا في الفقه الشافعي.
 
 === books-hanbali
 prompt: Name a book of Hanbali fiqh
@@ -2021,8 +2021,8 @@ Al-Shafi of Ghulam al-Khallal | الشافي لغلام الخلال | Al-Shafi 
 Al-Jami' of al-Khallal | الجامع لعلوم الإمام أحمد | Al-Jami' li-'Ulum al-Imam Ahmad | Ahmad's rulings gathered by Abu Bakr al-Khallal (d. 311)
 
 near:
-Al-Muhalla | By Ibn Hazm, a Zahiri, not a Hanbali. | Muhalla
-Bulugh al-Maram | A collection of legal hadith by Ibn Hajar, a Shafi'i, not a book of Hanbali fiqh. | Bulugh
+Al-Muhalla | By Ibn Hazm, a Zahiri, not a Hanbali. | Muhalla |  | هو لابن حزم، وكان ظاهريًّا لا حنبليًّا.
+Bulugh al-Maram | A collection of legal hadith by Ibn Hajar, a Shafi'i, not a book of Hanbali fiqh. | Bulugh |  | كتاب في أحاديث الأحكام لابن حجر، وكان شافعيًّا، وليس من كتب الفقه الحنبلي.
 
 === books-quran-sciences
 prompt: Name a book on the sciences of the Qur'an or on its readings and recitation (not a tafsir)
@@ -2127,9 +2127,9 @@ Tadhkirat al-Arib fi Tafsir al-Gharib | تذكرة الأريب في تفسير 
 'Umdat al-Huffaz | عمدة الحفاظ في تفسير أشرف الألفاظ |  | By al-Samin al-Halabi (d. 756) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Milak al-Ta'wil | ملاك التأويل |  | By Ibn al-Zubayr al-Gharnati (d. 708) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 near:
-Tafsir Ibn Kathir | A tafsir: tafsirs have their own question. | Tafsir al-Jalalayn; Tafsir al-Tabari
-Sahih al-Bukhari | A hadith collection, not a book on the Qur'an. | Bukhari
-Tafsir | The question leaves out tafsirs. Give a book on another science of the Qur'an.
+Tafsir Ibn Kathir | A tafsir: tafsirs have their own question. | Tafsir al-Jalalayn; Tafsir al-Tabari |  | هذا تفسير، ولكتب التفسير سؤال خاص بها.
+Sahih al-Bukhari | A hadith collection, not a book on the Qur'an. | Bukhari |  | كتاب حديث، لا كتاب عن القرآن.
+Tafsir | The question leaves out tafsirs. Give a book on another science of the Qur'an. |  |  | السؤال يستثني كتب التفسير. اذكر كتابًا في علم آخر من علوم القرآن.
 
 === books-hadith-sciences
 prompt: Name a book on the sciences of hadith (mustalah al-hadith), its terms and its methods
@@ -2207,8 +2207,8 @@ Bulghat al-Hathith ila 'Ilm al-Hadith | بلغة الحثيث إلى علم ال
 Manzumat Misbah al-Rawi | منظومة مصباح الراوي في علم الحديث | Misbah al-Rawi | By 'Abdullah ibn Fudi (d. 1245) | OpenITI 1245CabdAllahIbnFudi.ManzumatMisbahRawi
 Al-Makhzun fi 'Ilm al-Hadith | المخزون في علم الحديث | Al-Makhzun | By Abu al-Fath al-Azdi (d. 374) | OpenITI 0374IbnHusaynAzdi.Makhzun
 near:
-Sahih al-Bukhari | A hadith collection: those have their own question. | Bukhari; Sahih Muslim
-Tahdhib al-Kamal | A book of narrators (rijal): those have their own question. | Taqrib al-Tahdhib; Mizan al-I'tidal
+Sahih al-Bukhari | A hadith collection: those have their own question. | Bukhari; Sahih Muslim |  | كتاب حديث، ولكتب الحديث سؤال خاص بها.
+Tahdhib al-Kamal | A book of narrators (rijal): those have their own question. | Taqrib al-Tahdhib; Mizan al-I'tidal |  | كتاب في الرواة (الرجال)، ولكتب الرجال سؤال خاص بها.
 
 === books-adab
 prompt: Name a classic book of Arabic literature (adab): prose, anthologies, proverbs, maqamat or literary criticism
@@ -2302,8 +2302,8 @@ Al-Mudhish | المدهش | Al-Mudhish | By Ibn al-Jawzi (d. 597) | OpenITI 0597
 Akhbar al-Hamqa wa al-Mughaffalin | أخبار الحمقى والمغفلين | Akhbar al-Hamqa | Tales of fools, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.AkhbarHamqaWaMughaffalin
 Kitab al-Adhkiya' | كتاب الأذكياء | Al-Adhkiya | Tales of clever people, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.Adhkiya
 near:
-Diwan al-Mutanabbi | A poet's own diwan: the poets have their own question. | Diwan al-Mutanabbi
-Alf Laylah wa Laylah | The Thousand and One Nights is folk storytelling with no single author, not counted here. | One Thousand and One Nights; Arabian Nights; Alf Layla wa Layla
+Diwan al-Mutanabbi | A poet's own diwan: the poets have their own question. | Diwan al-Mutanabbi |  | ديوان لشاعر واحد، وللشعراء سؤال خاص بهم.
+Alf Laylah wa Laylah | The Thousand and One Nights is folk storytelling with no single author, not counted here. | One Thousand and One Nights; Arabian Nights; Alf Layla wa Layla |  | «ألف ليلة وليلة» حكايات شعبية ليس لها مؤلف واحد، ولا تُحتسب هنا.
 
 === books-ibn-hajar
 prompt: Name a book by Ibn Hajar al-'Asqalani
@@ -2376,11 +2376,11 @@ level: 6
 @hajar-asma-husna Takhrij Ahadith al-Asma' al-Husna | تخريج أحاديث الأسماء الحسنى | Takhrij Hadith al-Asma al-Husna |  | shamela.ws/book/30718
 @hajar-ushariyyah Al-Ahadith al-'Asharah al-'Ushariyyah | الأحاديث العشرة العشارية | Al-Ahadith al-Asharah al-Ushariyyah; Al-Ushariyyat |  | shamela.ws/book/21489
 near:
-Sharh Sahih Muslim | That commentary is al-Nawawi's; Ibn Hajar's great commentary is on al-Bukhari. | Sharh Muslim
-'Umdat al-Qari | Al-'Ayni's commentary on al-Bukhari, which Ibn Hajar answered. | Umdat al-Qari
-Tuhfat al-Muhtaj | By Ibn Hajar al-Haytami (d. 974), not al-'Asqalani. | Tuhfat al-Muhtaj fi Sharh al-Minhaj; Tuhfah
-Al-Fatawa al-Hadithiyyah | By Ibn Hajar al-Haytami, not al-'Asqalani. | Fatawa Hadithiyyah
-Al-Sawa'iq al-Muhriqah | By Ibn Hajar al-Haytami, not al-'Asqalani. | Sawaiq al-Muhriqah
+Sharh Sahih Muslim | That commentary is al-Nawawi's; Ibn Hajar's great commentary is on al-Bukhari. | Sharh Muslim |  | هذا الشرح للنووي؛ أما شرح ابن حجر الكبير فعلى البخاري.
+'Umdat al-Qari | Al-'Ayni's commentary on al-Bukhari, which Ibn Hajar answered. | Umdat al-Qari |  | شرح العيني على البخاري، وقد ردّ عليه ابن حجر.
+Tuhfat al-Muhtaj | By Ibn Hajar al-Haytami (d. 974), not al-'Asqalani. | Tuhfat al-Muhtaj fi Sharh al-Minhaj; Tuhfah |  | هو لابن حجر الهيتمي (ت 974 هـ)، لا للعسقلاني.
+Al-Fatawa al-Hadithiyyah | By Ibn Hajar al-Haytami, not al-'Asqalani. | Fatawa Hadithiyyah |  | هو لابن حجر الهيتمي، لا للعسقلاني.
+Al-Sawa'iq al-Muhriqah | By Ibn Hajar al-Haytami, not al-'Asqalani. | Sawaiq al-Muhriqah |  | هو لابن حجر الهيتمي، لا للعسقلاني.
 
 === books-dhahabi
 prompt: Name a book by al-Dhahabi
@@ -2448,8 +2448,8 @@ level: 6
 @dhahabi-man-kuntu Turuq Hadith "Man Kuntu Mawlah" | طرق حديث من كنت مولاه فعلي مولاه | Turuq Hadith Man Kuntu Mawlah; Man Kuntu Mawlahu |  | shamela.ws/book/2582
 @dhahabi-jawraqani Ahadith Mukhtarah min Mawdu'at al-Jawraqani wa Ibn al-Jawzi | أحاديث مختارة من موضوعات الجورقاني وابن الجوزي | Ahadith Mukhtarah min Mawduat al-Jawraqani |  | shamela.ws/book/6071
 near:
-Mukhtasar al-'Uluw | Al-Albani's abridgement of al-Dhahabi's al-'Uluw, not al-Dhahabi's own. | Mukhtasar al-Uluw
-Tahdhib al-Kamal | By al-Mizzi, al-Dhahabi's teacher; al-Dhahabi wrote its abridgements (Tadhhib, al-Kashif). | Tahdheeb al-Kamal
+Mukhtasar al-'Uluw | Al-Albani's abridgement of al-Dhahabi's al-'Uluw, not al-Dhahabi's own. | Mukhtasar al-Uluw |  | اختصار الألباني لكتاب الذهبي «العلو للعلي الغفار»، وليس من تأليف الذهبي نفسه.
+Tahdhib al-Kamal | By al-Mizzi, al-Dhahabi's teacher; al-Dhahabi wrote its abridgements (Tadhhib, al-Kashif). | Tahdheeb al-Kamal |  | هو للمزي شيخ الذهبي؛ وألّف الذهبي مختصراته («تذهيب تهذيب الكمال» و«الكاشف»).
 
 === books-ibn-al-jawzi
 prompt: Name a book by Ibn al-Jawzi
@@ -2525,8 +2525,8 @@ level: 6
 @jawzi-mujtaba Al-Mujtaba min al-Mujtana | المجتبى من المجتنى | Al-Mujtaba |  | shamela.ws/book/122409
 @jawzi-akhbar-nisa Akhbar al-Nisa' | أخبار النساء | Akhbar al-Nisa | Printed under his name; the attribution has been questioned | shamela.ws/book/21563
 near:
-Mukhtasar Minhaj al-Qasidin | The abridgement is by Ibn Qudamah al-Maqdisi (d. 689 AH); Ibn al-Jawzi wrote Minhaj al-Qasidin itself. | Mukhtasar Minhaj al-Qasideen
-Ihya' 'Ulum al-Din | By al-Ghazali; Ibn al-Jawzi wrote Minhaj al-Qasidin as a reworking of it. | Ihya Ulum al-Din; Ihya
+Mukhtasar Minhaj al-Qasidin | The abridgement is by Ibn Qudamah al-Maqdisi (d. 689 AH); Ibn al-Jawzi wrote Minhaj al-Qasidin itself. | Mukhtasar Minhaj al-Qasideen |  | هذا المختصر لابن قدامة المقدسي (ت 689 هـ)؛ أما ابن الجوزي فألّف «منهاج القاصدين» نفسه.
+Ihya' 'Ulum al-Din | By al-Ghazali; Ibn al-Jawzi wrote Minhaj al-Qasidin as a reworking of it. | Ihya Ulum al-Din; Ihya |  | هو للغزالي؛ وألّف ابن الجوزي «منهاج القاصدين» إعادةَ صياغة له.
 
 
 
@@ -2576,9 +2576,9 @@ Tabaqat al-Fuqaha' al-Shafi'iyyah | طبقات الفقهاء الشافعية |
 Hizb al-Nawawi | حزب الإمام النووي | Hizb an-Nawawi; Hizb al-Imam al-Nawawi | A short litany of supplications attributed to him | Printed as Hizb al-Imam al-Nawawi in many editions
 Al-Maqasid | المقاصد في بيان ما يجب معرفته من الدين | Maqasid al-Nawawi; Maqasid an-Nawawi; Al-Maqasid fi al-Tawhid wa al-'Ibadah | A short primer (tawhid, worship, Sufism) printed under his name; some researchers question the attribution | Al-Maqasid: Nawawi's Manual of Islam, tr. Nuh Ha Mim Keller
 near:
-Fath al-Bari | Ibn Hajar al-'Asqalani's commentary on al-Bukhari; al-Nawawi's great commentary is on Muslim. | Fath ul Bari; Fathul Bari
-Bulugh al-Maram | By Ibn Hajar al-'Asqalani, not al-Nawawi. | Bulughul Maram; Bulugh ul Maram
-'Umdat al-Ahkam | By 'Abd al-Ghani al-Maqdisi, not al-Nawawi. | Umdat al-Ahkam; Umdatul Ahkam
+Fath al-Bari | Ibn Hajar al-'Asqalani's commentary on al-Bukhari; al-Nawawi's great commentary is on Muslim. | Fath ul Bari; Fathul Bari |  | شرح ابن حجر العسقلاني على البخاري؛ أما شرح النووي الكبير فعلى مسلم.
+Bulugh al-Maram | By Ibn Hajar al-'Asqalani, not al-Nawawi. | Bulughul Maram; Bulugh ul Maram |  | هو لابن حجر العسقلاني، لا للنووي.
+'Umdat al-Ahkam | By 'Abd al-Ghani al-Maqdisi, not al-Nawawi. | Umdat al-Ahkam; Umdatul Ahkam |  | هو لعبد الغني المقدسي، لا للنووي.
 
 === books-ibn-rajab
 prompt: Name a book by Ibn Rajab al-Hanbali
@@ -2641,8 +2641,8 @@ Qa'idah fi Ikhraj al-Zakah 'ala al-Fawr | قاعدة في إخراج الزكا�
 Mukhtasar fi Mu'amalat al-Zalim al-Sariq | مختصر في معاملة الظالم السارق | Muamalat al-Zalim al-Sariq; Mu'amalat az-Zalim as-Sariq |  | shamela.ws/book/151135
 Muqaddimah fi anna Jami' al-Rusul kana Dinuhum al-Islam | مقدمة تشتمل على أن جميع الرسل كان دينهم الإسلام | Jami al-Rusul Dinuhum al-Islam; Anna Jami' al-Rusul kana Dinuhum al-Islam |  | shamela.ws/book/151130
 near:
-Tabaqat al-Hanabilah | By Ibn Abi Ya'la; Ibn Rajab wrote its continuation, Dhayl Tabaqat al-Hanabilah. | Tabaqat al-Hanabila
-Zad al-Ma'ad | By Ibn al-Qayyim, Ibn Rajab's teacher. | Zad al-Maad; Zad ul Maad
+Tabaqat al-Hanabilah | By Ibn Abi Ya'la; Ibn Rajab wrote its continuation, Dhayl Tabaqat al-Hanabilah. | Tabaqat al-Hanabila |  | هو لابن أبي يعلى؛ وألّف ابن رجب تكملته «ذيل طبقات الحنابلة».
+Zad al-Ma'ad | By Ibn al-Qayyim, Ibn Rajab's teacher. | Zad al-Maad; Zad ul Maad |  | هو لابن القيم، شيخ ابن رجب.
 
 === books-ibn-abi-al-dunya
 prompt: Name a book by Ibn Abi al-Dunya
@@ -2748,7 +2748,7 @@ Al-Fatwa | الفتوى |  |  | Al-Dhahabi, Siyar A'lam al-Nubala', 13/401-404
 Al-Ruhban | الرهبان | Monks |  | Al-Dhahabi, Siyar A'lam al-Nubala', 13/401-404
 Al-Tawa'in | الطواعين | Plagues |  | Al-Dhahabi, Siyar A'lam al-Nubala', 13/401-404
 near:
-Ihya' 'Ulum al-Din | By al-Ghazali, who quotes Ibn Abi al-Dunya often. | Ihya Ulum al-Din; Ihya
+Ihya' 'Ulum al-Din | By al-Ghazali, who quotes Ibn Abi al-Dunya often. | Ihya Ulum al-Din; Ihya |  | هو للغزالي، وهو يكثر النقل عن ابن أبي الدنيا.
 
 === books-ibn-hazm
 prompt: Name a book by Ibn Hazm al-Andalusi
@@ -2815,9 +2815,9 @@ Fasl fi Ma'rifat al-Nafs bi-Ghayriha wa Jahliha bi-Dhatiha | فصل في معر�
 Ghazawat al-Mansur ibn Abi 'Amir | غزوات المنصور بن أبي عامر |  |  | Al-Dhahabi, Siyar A'lam al-Nubala', 18/194-198
 Mas'alah fi al-Ruh | مسألة في الروح |  |  | Al-Dhahabi, Siyar A'lam al-Nubala', 18/194-198
 near:
-Al-Nasikh wa al-Mansukh | Printed under his name, but its opening names Abu 'Abdullah Muhammad ibn Hazm, a different scholar. | An-Nasikh wal-Mansukh; الناسخ والمنسوخ; Al-Nasikh wa al-Mansukh li Ibn Hazm
-Bidayat al-Mujtahid | By Ibn Rushd, not Ibn Hazm. | Bidayat al-Mujtahid wa Nihayat al-Muqtasid
-Al-Milal wa al-Nihal | Al-Shahrastani's book; Ibn Hazm's book on religions and sects is al-Fisal. | Milal wa Nihal
+Al-Nasikh wa al-Mansukh | Printed under his name, but its opening names Abu 'Abdullah Muhammad ibn Hazm, a different scholar. | An-Nasikh wal-Mansukh; الناسخ والمنسوخ; Al-Nasikh wa al-Mansukh li Ibn Hazm |  | طُبع باسمه، لكن أوله يذكر أبا عبد الله محمد بن حزم، وهو عالم آخر.
+Bidayat al-Mujtahid | By Ibn Rushd, not Ibn Hazm. | Bidayat al-Mujtahid wa Nihayat al-Muqtasid |  | هو لابن رشد، لا لابن حزم.
+Al-Milal wa al-Nihal | Al-Shahrastani's book; Ibn Hazm's book on religions and sects is al-Fisal. | Milal wa Nihal |  | كتاب الشهرستاني؛ أما كتاب ابن حزم في الأديان والفرق فهو «الفصل في الملل والأهواء والنحل».
 
 === books-century-14
 prompt: Name an Islamic or Arabic book by an author who died after 1300 AH (1883 CE)
@@ -3189,8 +3189,8 @@ Al-Ghayah fi Sharh al-Hidayah fi 'Ilm al-Riwayah | الغاية في شرح ال
 Simt al-La'ali | سمط اللآلي في شرح أمالي القالي | Al-La'ali fi Sharh Amali al-Qali | Commentary on al-Qali's Amali, by Abu 'Ubayd al-Bakri (d. 487) | OpenITI 0487AbuCubaydBakri.SimtLaaliFiSharhAmali
 Tamhid al-Qawa'id | تمهيد القواعد بشرح تسهيل الفوائد |  | By Nazir al-Jaysh (d. 778) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 near:
-Sharh al-Sunnah of al-Barbahari | It sets out the creed of Ahl al-Sunnah itself; it is not a commentary on another book. | Sharh al-Sunnah of al-Muzani; Sharh Usul I'tiqad Ahl al-Sunnah; شرح السنة للبربهاري; شرح السنة للمزني; شرح أصول اعتقاد أهل السنة
-Sharh al-Sudur | Al-Suyuti's book on death and the grave, not a commentary on another book.
+Sharh al-Sunnah of al-Barbahari | It sets out the creed of Ahl al-Sunnah itself; it is not a commentary on another book. | Sharh al-Sunnah of al-Muzani; Sharh Usul I'tiqad Ahl al-Sunnah; شرح السنة للبربهاري; شرح السنة للمزني; شرح أصول اعتقاد أهل السنة |  | يعرض عقيدة أهل السنة نفسها، وليس شرحًا لكتاب آخر.
+Sharh al-Sudur | Al-Suyuti's book on death and the grave, not a commentary on another book. |  |  | كتاب السيوطي عن الموت والقبر، وليس شرحًا لكتاب آخر.
 
 === books-treasure-titles
 prompt: Name a book whose title has something of the sea, sky, gardens or treasure in it (pearls, stars, light, rivers, gold…)
@@ -4048,7 +4048,7 @@ Al-Talkhis fi Ma'rifat Asma' al-Ashya' | التلخيص في معرفة أسما
 Al-Muntakhab min Gharib Kalam al-'Arab | المنتخب من غريب كلام العرب |  | By Kura' al-Naml (d. after 309) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Mukhtasar Qiyam al-Layl | مختصر قيام الليل |  | By Muhammad ibn Nasr al-Marwazi (d. 294), abridged by al-Maqrizi | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 near:
-Mukhtasar | That is one of the words in the question. Give the whole title of a book. | Talkhis; Talkhees; Tahdhib; مختصر; المختصر; تلخيص; التلخيص; تهذيب; التهذيب
+Mukhtasar | That is one of the words in the question. Give the whole title of a book. | Talkhis; Talkhees; Tahdhib; مختصر; المختصر; تلخيص; التلخيص; تهذيب; التهذيب |  | هذه كلمة من كلمات السؤال. اذكر عنوان كتاب كاملًا.
 
 === books-century-6
 prompt: Name an Islamic or Arabic book by an author who died in the sixth century AH (1107–1204 CE)
@@ -4843,7 +4843,7 @@ Kifayat al-Mutahaffiz | كفاية المتحفظ |  | By Ibn al-Ajdabi (d. c. 4
 Tamhid al-Qawa'id | تمهيد القواعد بشرح تسهيل الفوائد |  | By Nazir al-Jaysh (d. 778) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Dalil al-Talibin li-Kalam al-Nahwiyyin | دليل الطالبين لكلام النحويين |  | By Mar'i al-Karmi (d. 1033) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 near:
-Bidayah | That is one of the words in the question. Give the whole title of a book. | Nihayah; Al-Nihayah; Ghayah; Miftah; Kifayah; Al-Kifayah; Asas; البداية; الأساس; الطريق; الغاية; المفتاح; الإرشاد; الكفاية
+Bidayah | That is one of the words in the question. Give the whole title of a book. | Nihayah; Al-Nihayah; Ghayah; Miftah; Kifayah; Al-Kifayah; Asas; البداية; الأساس; الطريق; الغاية; المفتاح; الإرشاد; الكفاية |  | هذه كلمة من كلمات السؤال. اذكر عنوان كتاب كاملًا.
 
 === books-century-9
 prompt: Name an Islamic or Arabic book by an author who died in the ninth century AH (1398–1495 CE)
@@ -5380,7 +5380,7 @@ Dhikr al-Jahr bi al-Basmalah | ذكر الجهر بالبسملة | Al-Jahr bil-
 Hadith al-Sittah min al-Tabi'in | حديث الستة من التابعين | The six Tabi'un | Al-Khatib | shamela.ws/book/5673
 Mu'jam al-Ruwah 'an Shu'bah | معجم الرواة عن شعبة |  | By al-Khatib | Al-Dhahabi, Siyar A'lam al-Nubala', 18/290-293
 near:
-Al-Sunan al-Kubra (al-Nasa'i) | Al-Nasa'i's al-Sunan al-Kubra has the same name; al-Bayhaqi's is the larger book | Sunan al-Nasai al-Kubra
+Al-Sunan al-Kubra (al-Nasa'i) | Al-Nasa'i's al-Sunan al-Kubra has the same name; al-Bayhaqi's is the larger book | Sunan al-Nasai al-Kubra |  | للنسائي أيضًا كتاب اسمه «السنن الكبرى»؛ وكتاب البيهقي أكبر منه.
 
 === books-fatawa
 prompt: Name a collection of fatwas
@@ -5452,8 +5452,8 @@ Al-Fatawa al-Ghiyathiyyah | الفتاوى الغياثية | Ghiyathiyya | Hana
 Fatawa al-Khalili | فتاوى الخليلي | Khalili's fatwas | Shafi'i, by Muhammad al-Khalili of Jerusalem (d. 1147)
 Mukhtasar al-Fatawa al-Misriyyah | مختصر الفتاوى المصرية | Al-Fatawa al-Misriyyah | Ibn Taymiyyah's Egyptian fatwas, abridged by al-Ba'li (d. 778)
 near:
-Al-Hidayah | A manual of Hanafi law, not a book of fatwas. | Hidayah
-Sahih al-Bukhari | A hadith collection. | Bukhari
+Al-Hidayah | A manual of Hanafi law, not a book of fatwas. | Hidayah |  | كتاب في الفقه الحنفي، لا كتاب فتاوى.
+Sahih al-Bukhari | A hadith collection. | Bukhari |  | من كتب الحديث.
 
 === books-modern
 prompt: Name an Islamic book written since about 1900, in any language (like The Sealed Nectar)
@@ -5534,9 +5534,9 @@ Mir'at al-Mafatih | مرعاة المفاتيح | Mir'aat ul Mafateeh; Mirat al-
 Al-Madkhal al-Fiqhi al-'Amm | المدخل الفقهي العام | Madkhal Fiqhi | By Mustafa al-Zarqa
 Maqasid al-Shari'ah al-Islamiyyah | مقاصد الشريعة الإسلامية | Maqasid of Ibn Ashur | By al-Tahir ibn 'Ashur
 near:
-Riyad al-Salihin | By al-Nawawi, who died in 676 AH (1277). | Riyadh us Saliheen; Riyad as-Salihin
-Ihya' 'Ulum al-Din | By al-Ghazali, who died in 505 AH (1111). | Ihya; Ihya Ulum al-Din
-Tafsir Ibn Kathir | By Ibn Kathir, who died in 774 AH (1373). | Ibn Kathir
+Riyad al-Salihin | By al-Nawawi, who died in 676 AH (1277). | Riyadh us Saliheen; Riyad as-Salihin |  | هو للنووي، المتوفى سنة 676 هـ (1277 م).
+Ihya' 'Ulum al-Din | By al-Ghazali, who died in 505 AH (1111). | Ihya; Ihya Ulum al-Din |  | هو للغزالي، المتوفى سنة 505 هـ (1111 م).
+Tafsir Ibn Kathir | By Ibn Kathir, who died in 774 AH (1373). | Ibn Kathir |  | هو لابن كثير، المتوفى سنة 774 هـ (1373 م).
 
 === books-subcontinent
 prompt: Name an Islamic book by a scholar of the Indian subcontinent, from any century
@@ -5616,5 +5616,5 @@ Sawati' al-Ilham | سواطع الإلهام | Sawatiul Ilham | Tafsir without a
 Al-Shams al-Bazighah | الشمس البازغة | Shams al-Bazigha | Philosophy, by Mahmud Jawnpuri (d. 1062)
 Majma' Bihar al-Anwar | مجمع بحار الأنوار | Majma Bihar al-Anwar | Rare words of hadith, by Muhammad Tahir al-Fattani (d. 986)
 near:
-Fi Zilal al-Qur'an | By Sayyid Qutb of Egypt. | In the Shade of the Quran
-Al-Hidayah | By al-Marghinani of Farghanah. | Hidayah
+Fi Zilal al-Qur'an | By Sayyid Qutb of Egypt. | In the Shade of the Quran |  | هو لسيد قطب من مصر.
+Al-Hidayah | By al-Marghinani of Farghanah. | Hidayah |  | هو للمرغيناني من فرغانة.

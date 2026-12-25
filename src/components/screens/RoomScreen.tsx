@@ -385,7 +385,7 @@ function Asking({ view, now, onType, onAnswer }: { view: RoomView; now: number; 
         lastWrong && (
           <p className={lastWrong.unsure || lastWrong.tooSlow ? "answer-notice" : "answer-notice answer-wrong"} role="alert" dir="auto">
             {lastWrong.tooSlow ? t.room.tooSlow(lastWrong.text) : lastWrong.unsure ? t.room.unsure(lastWrong.text) : t.room.wrongTry(lastWrong.text)}{" "}
-            {lastWrong.nearMiss ? t.nearMissNote(lastWrong.reason, lastWrong.reasonUr) : lastWrong.reason ? t.reason(lastWrong.reason, lastWrong.reasonAr, "rejected", lastWrong.reasonUr) : null} {t.room.triesLeft(ROOM_TRIES - mine.wrong.length)}
+            {lastWrong.nearMiss ? t.nearMissNote(lastWrong.reason, lastWrong.reasonAr, lastWrong.reasonUr) : lastWrong.reason ? t.reason(lastWrong.reason, lastWrong.reasonAr, "rejected", lastWrong.reasonUr) : null} {t.room.triesLeft(ROOM_TRIES - mine.wrong.length)}
           </p>
         )
       )}

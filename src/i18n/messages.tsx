@@ -244,8 +244,8 @@ export const en = {
   /** Why an answer was or wasn't accepted, in this language (see reasonInArabic). */
   // English shows the checker's own sentence; the Arabic version translates (see reasonInArabic).
   reason: (...[reason]: ReasonArgs): string | null => reason ?? null,
-  /** A near miss's note from the question files: written in English, with an Urdu version (content/urdu/). */
-  nearMissNote: (...[note]: [note: string, noteUr?: string | null]): ReactNode => note,
+  /** A near miss's note from the question files: written in English, with Arabic and Urdu versions. */
+  nearMissNote: (...[note]: [note: string, noteAr?: string | null, noteUr?: string | null]): ReactNode => note,
   ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
     <>
       {typed} could be more than one book: {books}. Be more specific about the author.
@@ -846,15 +846,19 @@ export const ar: Messages = {
   typeYourAnswer: "اكتب إجابتك",
   answer: "أجب",
   reason: reasonInArabic,
-  // The question files' near-miss notes are English only: an Arabic line, then the English hint.
-  nearMissNote: (note: string): ReactNode => (
-    <>
-      {reasonInArabic(note, null, "nearMiss")}{" "}
-      <span dir="ltr" lang="en">
-        {note}
-      </span>
-    </>
-  ),
+  // The question files' near-miss notes have an Arabic version. One without it (a new near miss that has
+  // none yet) shows an Arabic line, then the English note.
+  nearMissNote: (note: string, noteAr?: string | null): ReactNode =>
+    noteAr ? (
+      <span dir="auto">{noteAr}</span>
+    ) : (
+      <>
+        {reasonInArabic(note, null, "nearMiss")}{" "}
+        <span dir="ltr" lang="en">
+          {note}
+        </span>
+      </>
+    ),
   ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
     <>
       {typed} قد يعني أكثر من كتاب: <span dir="auto">{books}</span>. <strong>حدّد المؤلف في إجابتك.</strong>

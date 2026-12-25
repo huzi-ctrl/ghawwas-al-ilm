@@ -46,11 +46,11 @@ Al-Aykah | الأيكة | Aykah; Ayka; Ashab al-Aykah; The Wood | The thicket of
 level: 6
 The overturned cities (al-Mu'tafikah) | المؤتفكة | Al-Mu'tafikah; Al-Mu'tafikat; Mutafikat; Cities of Lut | The towns of Lut's people | Al-Najm 53:53; Al-Tawbah 9:70
 near:
-Jerusalem | Not named directly; the Qur'an mentions al-Masjid al-Aqsa (17:1) and the Holy Land (5:21). | Al-Quds; Quds; Bayt al-Maqdis
-Muzdalifah | Not named; al-Mash'ar al-Haram (2:198) lies within it. | Muzdalifa
-Mina | Not named in the Qur'an.
-Sodom | Not named; the Qur'an speaks of the people of Lut. | Sodom and Gomorrah
-Jannah | Not an earthly place. | Paradise; Firdaws; Jahannam; Hell
+Jerusalem | Not named directly; the Qur'an mentions al-Masjid al-Aqsa (17:1) and the Holy Land (5:21). | Al-Quds; Quds; Bayt al-Maqdis |  | لم تُذكر باسمها صراحةً؛ ويذكر القرآن المسجد الأقصى (17:1) والأرض المقدسة (5:21).
+Muzdalifah | Not named; al-Mash'ar al-Haram (2:198) lies within it. | Muzdalifa |  | لم تُذكر باسمها؛ والمشعر الحرام (2:198) فيها.
+Mina | Not named in the Qur'an. |  |  | لم يُذكر اسمها في القرآن.
+Sodom | Not named; the Qur'an speaks of the people of Lut. | Sodom and Gomorrah |  | لم تُذكر باسمها؛ ويتحدث القرآن عن قوم لوط.
+Jannah | Not an earthly place. | Paradise; Firdaws; Jahannam; Hell |  | ليست مكانًا على الأرض.
 
 === geography-caliphate-capitals
 prompt: Name a city that was the capital of a caliphate, sultanate or other Muslim state before 1924
@@ -147,8 +147,8 @@ Hamdallahi | حمد الله | Hamdullahi; Hamdallaye |  | Capital of the Massin
 Sarai | سراي | Sarai Batu; New Sarai | Capital of the Golden Horde
 Aghmat | أغمات |  | Almoravid capital before Marrakesh
 near:
-Jerusalem | Sacred to Muslims, but it did not serve as the capital of a Muslim state. | Al-Quds; Quds; Bayt al-Maqdis
-Ankara | The capital of the Turkish Republic, founded after the Ottoman sultanate ended. | Angora
+Jerusalem | Sacred to Muslims, but it did not serve as the capital of a Muslim state. | Al-Quds; Quds; Bayt al-Maqdis |  | مقدسة عند المسلمين، لكنها لم تكن عاصمة لدولة إسلامية.
+Ankara | The capital of the Turkish Republic, founded after the Ottoman sultanate ended. | Angora |  | عاصمة الجمهورية التركية، التي تأسست بعد نهاية السلطنة العثمانية.
 
 === geography-mosques
 prompt: Name a famous mosque
@@ -255,8 +255,8 @@ Great Mosque of Kilwa | جامع كلوة الكبير | Kilwa
 Mosque of Companions, Massawa | مسجد الصحابة بمصوع | Masjid al-Sahabah | Eritrea
 Tarikhaneh Mosque | مسجد تاريخانه | Tarikhane | Damghan, Iran
 near:
-The Ka'bah | The Ka'bah stands inside Masjid al-Haram; it is not itself a mosque. | Kaaba; Kabah
-Taj Mahal | A mausoleum, though it has a mosque beside it.
+The Ka'bah | The Ka'bah stands inside Masjid al-Haram; it is not itself a mosque. | Kaaba; Kabah |  | تقع الكعبة داخل المسجد الحرام، وليست هي نفسها مسجدًا.
+Taj Mahal | A mausoleum, though it has a mosque beside it. |  |  | ضريح، وإن كان بجانبه مسجد.
 
 === geography-oic-members
 prompt: Name a member state of the Organisation of Islamic Cooperation (OIC)
@@ -329,13 +329,13 @@ Mozambique | موزمبيق |  |  | OIC member state
 Guyana | غيانا |  |  | OIC member state
 Suriname | سورينام | Surinam |  | OIC member state
 near:
-Bosnia and Herzegovina | An observer state, not a member. | Bosnia
-Russia | An observer state, not a member.
-Thailand | An observer state, not a member.
-Central African Republic | An observer state, not a member. | CAR
-India | Not a member of the OIC.
-Ethiopia | Not a member of the OIC.
-Eritrea | Not a member of the OIC.
+Bosnia and Herzegovina | An observer state, not a member. | Bosnia |  | دولة مراقِبة، وليست عضوًا.
+Russia | An observer state, not a member. |  |  | دولة مراقِبة، وليست عضوًا.
+Thailand | An observer state, not a member. |  |  | دولة مراقِبة، وليست عضوًا.
+Central African Republic | An observer state, not a member. | CAR |  | دولة مراقِبة، وليست عضوًا.
+India | Not a member of the OIC. |  |  | ليست عضوًا في منظمة التعاون الإسلامي.
+Ethiopia | Not a member of the OIC. |  |  | ليست عضوًا في منظمة التعاون الإسلامي.
+Eritrea | Not a member of the OIC. |  |  | ليست عضوًا في منظمة التعاون الإسلامي.
 
 === geography-hajj-places
 prompt: Name a place or landmark visited during Hajj or 'Umrah
@@ -401,7 +401,7 @@ level: 6
 Dhat 'Irq | ذات عرق | Dhat Irq
 Al-Ma'zimayn | المأزمان | Ma'zimayn | The pass between 'Arafah and Muzdalifah
 near:
-Jerusalem | Al-Aqsa is the third holiest mosque, but visiting it is not part of Hajj or 'Umrah. | Al-Quds; Al-Aqsa; Bayt al-Maqdis
+Jerusalem | Al-Aqsa is the third holiest mosque, but visiting it is not part of Hajj or 'Umrah. | Al-Quds; Al-Aqsa; Bayt al-Maqdis |  | المسجد الأقصى ثالث أقدس المساجد، لكن زيارته ليست من الحج ولا من العمرة.
 
 === geography-andalus
 prompt: Name a city of al-Andalus (Muslim Spain and Portugal)
@@ -483,9 +483,9 @@ level: 6
 Barbastro (Barbashtar) | بربشتر | Barbastro; Barbashtar
 Albarracín (Shantamariyyat al-Sharq) | شنتمرية الشرق | Albarracin; Banu Razin
 near:
-Paris | Never part of al-Andalus.
-Rome | Never part of al-Andalus.
-Narbonne | Held by the Muslims in the 8th century, but in France, beyond al-Andalus proper. | Arbunah
+Paris | Never part of al-Andalus. |  |  | لم تكن قط جزءًا من الأندلس.
+Rome | Never part of al-Andalus. |  |  | لم تكن قط جزءًا من الأندلس.
+Narbonne | Held by the Muslims in the 8th century, but in France, beyond al-Andalus proper. | Arbunah |  | حكمها المسلمون في القرن الثامن الميلادي، لكنها في فرنسا، خارج الأندلس نفسها.
 
 === geography-centres-of-learning
 prompt: Name a famous Islamic centre of learning (university or madrasa)
@@ -765,9 +765,9 @@ Al-Zubayr | الزبير | Zubair
 Kaskar | كسكر
 Baraz al-Ruz | براز الروز | Balad Ruz
 near:
-Damascus | In Syria, not Iraq.
-Tehran | In Iran, not Iraq.
-Aleppo | In Syria, not Iraq.
+Damascus | In Syria, not Iraq. |  |  | في سوريا، لا في العراق.
+Tehran | In Iran, not Iraq. |  |  | في إيران، لا في العراق.
+Aleppo | In Syria, not Iraq. |  |  | في سوريا، لا في العراق.
 
 === geography-levant-cities
 prompt: Name a city or town of the Levant (Bilad al-Sham)
@@ -857,8 +857,8 @@ Salamiyah | السلمية | Salamiyya | Syria
 Adhruh | أذرح | Udhruh | Jordan
 Buza'ah | بزاعة | Al-Bab | Syria
 near:
-Baghdad | In Iraq, not the Levant. |
-Cairo | In Egypt, not the Levant. |
+Baghdad | In Iraq, not the Levant. |  |  | في العراق، لا في بلاد الشام.
+Cairo | In Egypt, not the Levant. |  |  | في مصر، لا في بلاد الشام.
 
 === geography-north-africa-cities
 prompt: Name a city of Egypt or North Africa
@@ -959,7 +959,7 @@ Oujda | وجدة | Wajdah | Morocco
 Chinguetti | شنقيط | Shinqit | Mauritania, the city behind the name al-Shinqiti
 Tamentit | تمنطيط |  | Algeria, in Touat
 near:
-Khartoum | In Sudan, usually counted outside North Africa's Maghrib and Egypt. | Khartum
+Khartoum | In Sudan, usually counted outside North Africa's Maghrib and Egypt. | Khartum |  | في السودان، الذي يُعدّ عادةً خارج مصر وبلاد المغرب.
 
 === geography-iran-central-asia-cities
 prompt: Name a city of Iran, Afghanistan or Central Asia
@@ -1052,8 +1052,8 @@ Shahrisabz | شهر سبز | Kesh | Uzbekistan, Timur's birthplace
 Abiward | أبيورد |  | Turkmenistan
 Paykend | بيكند | Baykand | Uzbekistan, near Bukhara
 near:
-Baghdad | In Iraq. |
-Lahore | In Pakistan. |
+Baghdad | In Iraq. |  |  | في العراق.
+Lahore | In Pakistan. |  |  | في باكستان.
 
 === geography-arabia-cities
 prompt: Name a city or town of the Arabian Peninsula
@@ -1150,8 +1150,8 @@ Tarim | تريم | Tarim | Yemen, a centre of learning in Hadramawt
 Julfar | جلفار |  | Old port near Ras al-Khaimah
 Hajr al-Yamamah | حجر اليمامة | Hajr | Old town where Riyadh stands
 near:
-Baghdad | In Iraq. |
-Amman | In Jordan, in the Levant. |
+Baghdad | In Iraq. |  |  | في العراق.
+Amman | In Jordan, in the Levant. |  |  | في الأردن، من بلاد الشام.
 
 === geography-africa-cities
 prompt: Name a city of sub-Saharan Africa with a long Muslim history
@@ -1258,8 +1258,8 @@ Massenya | ماسينيا | Massenya | Chad, capital of the Bagirmi sultanate | 
 Ouara | وارا | Wara | Chad, old capital of Wadai
 Shanga | شانغا |  | Kenya, in ruins
 near:
-Cairo | In North Africa. |
-Nairobi | Kenya's capital, a modern city without a long Muslim history. |
+Cairo | In North Africa. |  |  | في شمال أفريقيا.
+Nairobi | Kenya's capital, a modern city without a long Muslim history. |  |  | عاصمة كينيا، وهي مدينة حديثة ليس لها تاريخ إسلامي طويل.
 
 === geography-turkey-balkans-cities
 prompt: Name a city of Turkey or the Balkans with an Ottoman or Islamic heritage
@@ -1444,7 +1444,7 @@ Gaur | گور | Lakhnauti | India, an old capital of Bengal
 Khuldabad | خلد آباد | Rauza | India, grave of Aurangzeb
 Mansurah of Sindh | المنصورة بالسند | Mansura; Al-Mansurah | Pakistan, Arab capital of Sindh
 near:
-Kabul | In Afghanistan. |
+Kabul | In Afghanistan. |  |  | في أفغانستان.
 
 === geography-asia-east
 prompt: Name a city or region of South-East or East Asia with a significant Muslim population or heritage
@@ -1624,8 +1624,8 @@ Karun | كارون | Karun | Iran
 Chott el Djerid | شط الجريد |  | Salt lake in Tunisia
 Lake Balkhash | بحيرة بلخش |  | Kazakhstan
 near:
-Amazon | In South America. |
-Thames | In England. |
+Amazon | In South America. |  |  | في أمريكا الجنوبية.
+Thames | In England. |  |  | في إنجلترا.
 
 === geography-monuments
 prompt: Name a famous Islamic monument that is not a mosque
@@ -1724,7 +1724,7 @@ Ribat of Monastir | رباط المنستير | Ribat Monastir | Tunisia, a fort
 Khirbat al-Minya | خربة المنية | Khirbat al-Minyah | Palestine, Umayyad
 Radkan Tower | برج رادكان |  | Iran
 near:
-Hagia Sophia | Long a mosque, and one again since 2020. | Ayasofya
+Hagia Sophia | Long a mosque, and one again since 2020. | Ayasofya |  | كانت مسجدًا زمنًا طويلًا، وعادت مسجدًا منذ سنة 2020.
 
 === geography-islands
 prompt: Name an island (or island group) with a Muslim majority today or a long period of Muslim rule in the past
@@ -1833,8 +1833,8 @@ level: 6
 Abd al-Kuri | عبد الكوري | Abd al Kuri | Yemen, in the Socotra archipelago
 Sai | صاي |  | In the Nile, Sudan
 near:
-Sri Lanka | Muslims are a minority there and it was never under Muslim rule. | Ceylon; Serendib; Sarandib
-Madagascar | Muslims are a minority; it was not under Muslim rule. | Madagascar
+Sri Lanka | Muslims are a minority there and it was never under Muslim rule. | Ceylon; Serendib; Sarandib |  | المسلمون فيها أقلية، ولم تكن قط تحت حكم المسلمين.
+Madagascar | Muslims are a minority; it was not under Muslim rule. | Madagascar |  | المسلمون فيها أقلية؛ ولم تكن تحت حكم المسلمين.
 
 === geography-regions
 prompt: Name a historic region or province of the classical Muslim world (like Khurasan or al-Hijaz)
@@ -2139,21 +2139,21 @@ level: 6
 Paramaribo | باراماريبو | Paramaribo | Suriname
 Georgetown | جورج تاون | Georgetown Guyana | Guyana
 near:
-Abidjan | The largest city and economic centre of Côte d'Ivoire; its capital is Yamoussoukro. | Abijan
-Almaty | Kazakhstan's capital until 1997; the capital is now Astana. | Alma-Ata; Alma Ata
-Karachi | Pakistan's first capital; the capital is now Islamabad. |
-Lagos | Nigeria's capital until 1991; the capital is now Abuja. |
-Istanbul | Turkey's largest city; the capital is Ankara. | Constantinople
-Dubai | The UAE's largest city; the capital is Abu Dhabi. |
-Jeddah | Saudi Arabia's main port and the OIC's headquarters; the capital is Riyadh. | Jiddah; Jedda
-Makkah | The holiest city of Islam; Saudi Arabia's capital is Riyadh. | Mecca; Makka
-Casablanca | Morocco's largest city; the capital is Rabat. |
-Port Sudan | Sudan's wartime seat of government (2023–2026); the capital is Khartoum. |
-Nusantara | Indonesia's planned future capital; Jakarta is still the capital. | IKN
-Sarajevo | Capital of Bosnia and Herzegovina, an OIC observer, not a member. |
-Moscow | Capital of Russia, an OIC observer, not a member. |
-Bangkok | Capital of Thailand, an OIC observer, not a member. |
-Bangui | Capital of the Central African Republic, an OIC observer, not a member. |
+Abidjan | The largest city and economic centre of Côte d'Ivoire; its capital is Yamoussoukro. | Abijan |  | أكبر مدن ساحل العاج ومركزها الاقتصادي؛ والعاصمة ياموسوكرو.
+Almaty | Kazakhstan's capital until 1997; the capital is now Astana. | Alma-Ata; Alma Ata |  | عاصمة كازاخستان حتى سنة 1997؛ والعاصمة الآن أستانا.
+Karachi | Pakistan's first capital; the capital is now Islamabad. |  |  | أول عاصمة لباكستان؛ والعاصمة الآن إسلام آباد.
+Lagos | Nigeria's capital until 1991; the capital is now Abuja. |  |  | عاصمة نيجيريا حتى سنة 1991؛ والعاصمة الآن أبوجا.
+Istanbul | Turkey's largest city; the capital is Ankara. | Constantinople |  | أكبر مدن تركيا؛ والعاصمة أنقرة.
+Dubai | The UAE's largest city; the capital is Abu Dhabi. |  |  | أكبر مدن الإمارات؛ والعاصمة أبو ظبي.
+Jeddah | Saudi Arabia's main port and the OIC's headquarters; the capital is Riyadh. | Jiddah; Jedda |  | الميناء الرئيسي للسعودية ومقر منظمة التعاون الإسلامي؛ والعاصمة الرياض.
+Makkah | The holiest city of Islam; Saudi Arabia's capital is Riyadh. | Mecca; Makka |  | أقدس مدن الإسلام؛ وعاصمة السعودية هي الرياض.
+Casablanca | Morocco's largest city; the capital is Rabat. |  |  | أكبر مدن المغرب؛ والعاصمة الرباط.
+Port Sudan | Sudan's wartime seat of government (2023–2026); the capital is Khartoum. |  |  | مقر الحكومة السودانية زمن الحرب (2023–2026)؛ والعاصمة الخرطوم.
+Nusantara | Indonesia's planned future capital; Jakarta is still the capital. | IKN |  | العاصمة المستقبلية المخطط لها في إندونيسيا؛ ولا تزال جاكرتا هي العاصمة.
+Sarajevo | Capital of Bosnia and Herzegovina, an OIC observer, not a member. |  |  | عاصمة البوسنة والهرسك، وهي دولة مراقِبة في منظمة التعاون الإسلامي، لا عضو.
+Moscow | Capital of Russia, an OIC observer, not a member. |  |  | عاصمة روسيا، وهي دولة مراقِبة في منظمة التعاون الإسلامي، لا عضو.
+Bangkok | Capital of Thailand, an OIC observer, not a member. |  |  | عاصمة تايلاند، وهي دولة مراقِبة في منظمة التعاون الإسلامي، لا عضو.
+Bangui | Capital of the Central African Republic, an OIC observer, not a member. |  |  | عاصمة جمهورية أفريقيا الوسطى، وهي دولة مراقِبة في منظمة التعاون الإسلامي، لا عضو.
 
 === geography-caucasus-volga
 prompt: Name a city, town or village of the Caucasus, the Volga–Ural region or Crimea with a long Muslim history
@@ -2237,7 +2237,7 @@ Yerevan | يريفان | Erivan; Iravan; Irevan | Armenia: capital of the Muslim
 Balanjar | بلنجر |  | Khazar town of the early conquests
 Samandar | سمندر | Samandar of the Khazars | Khazar town in Dagestan
 near:
-Elista | Capital of Kalmykia, whose people are mainly Buddhist. |
+Elista | Capital of Kalmykia, whose people are mainly Buddhist. |  |  | عاصمة كالميكيا، وأغلب سكانها بوذيون.
 
 === geography-muslim-peoples
 prompt: Name a people or ethnic group that is mostly Muslim, or has a large Muslim community
@@ -2921,17 +2921,17 @@ South Sudan | جنوب السودان
 level: 6
 Mongolia | منغوليا |  | The Kazakhs of Bayan-Ölgii
 near:
-Brazil | About 40,000 Muslims, by Pew's estimate for 2020.
-Venezuela | About 10,000 Muslims, by Pew's estimate for 2020.
-Mexico | Fewer than 10,000 Muslims, by Pew's estimate for 2020.
-Vietnam | Fewer than 100,000 Muslims, by Pew's estimate for 2020.
-Zimbabwe | Fewer than 100,000 Muslims, by Pew's estimate for 2020.
-Trinidad and Tobago | About 66,000 Muslims in the census of 2011. | Trinidad
-Suriname | The largest share of Muslims in the Americas, but only about 75,000 people in the census of 2012.
-Eritrea | About half its people are Muslim (51.7% by Pew's estimate for 2020), so they are not a minority.
-Guinea-Bissau | More than half its people are Muslim (56% by Pew's estimate for 2020), so they are not a minority.
-Hong Kong | It has a large Muslim community, but it is a region of China, not a country.
-Réunion | It is a region of France, not a country, and has fewer than 100,000 Muslims. | Reunion
+Brazil | About 40,000 Muslims, by Pew's estimate for 2020. |  |  | نحو 40,000 مسلم، بحسب تقدير مركز بيو لسنة 2020.
+Venezuela | About 10,000 Muslims, by Pew's estimate for 2020. |  |  | نحو 10,000 مسلم، بحسب تقدير مركز بيو لسنة 2020.
+Mexico | Fewer than 10,000 Muslims, by Pew's estimate for 2020. |  |  | أقل من 10,000 مسلم، بحسب تقدير مركز بيو لسنة 2020.
+Vietnam | Fewer than 100,000 Muslims, by Pew's estimate for 2020. |  |  | أقل من 100,000 مسلم، بحسب تقدير مركز بيو لسنة 2020.
+Zimbabwe | Fewer than 100,000 Muslims, by Pew's estimate for 2020. |  |  | أقل من 100,000 مسلم، بحسب تقدير مركز بيو لسنة 2020.
+Trinidad and Tobago | About 66,000 Muslims in the census of 2011. | Trinidad |  | نحو 66,000 مسلم في تعداد سنة 2011.
+Suriname | The largest share of Muslims in the Americas, but only about 75,000 people in the census of 2012. |  |  | فيها أعلى نسبة من المسلمين في الأمريكتين، لكن عددهم نحو 75,000 فقط في تعداد سنة 2012.
+Eritrea | About half its people are Muslim (51.7% by Pew's estimate for 2020), so they are not a minority. |  |  | نحو نصف سكانها مسلمون (51.7% بحسب تقدير مركز بيو لسنة 2020)، فليسوا أقلية.
+Guinea-Bissau | More than half its people are Muslim (56% by Pew's estimate for 2020), so they are not a minority. |  |  | أكثر من نصف سكانها مسلمون (56% بحسب تقدير مركز بيو لسنة 2020)، فليسوا أقلية.
+Hong Kong | It has a large Muslim community, but it is a region of China, not a country. |  |  | فيها جماعة مسلمة كبيرة، لكنها إقليم تابع للصين، لا دولة.
+Réunion | It is a region of France, not a country, and has fewer than 100,000 Muslims. | Reunion |  | إقليم تابع لفرنسا، لا دولة، وفيه أقل من 100,000 مسلم.
 
 === geography-egypt
 prompt: Name a city, place or landmark in Egypt
@@ -4846,10 +4846,10 @@ Madrasa al-Is'ardiyya | المدرسة الإسعردية | Is'ardiyyah; Isardiy
 Al-Buraq Mosque | مسجد البراق | Masjid al-Buraq | Inside the western wall, near Bab al-Maghariba | Check in: Mujir al-Din, al-Uns al-Jalil; the Jerusalem Islamic Waqf
 Mihrab of Dawud | محراب داود |  | In the southern wall
 near:
-Damascus Gate | A gate of the Old City walls (Bab al-'Amud), not of the sanctuary | Bab al-Amud
-Jaffa Gate | A gate of the Old City walls (Bab al-Khalil), not of the sanctuary | Bab al-Khalil
-Church of the Holy Sepulchre | In the Christian quarter of the Old City, outside the sanctuary | Holy Sepulchre
-Mount of Olives | East of the Old City, outside the sanctuary | Jabal al-Zaytun; Tur Zayta
+Damascus Gate | A gate of the Old City walls (Bab al-'Amud), not of the sanctuary | Bab al-Amud |  | من أبواب سور البلدة القديمة (باب العمود)، لا من أبواب المسجد الأقصى.
+Jaffa Gate | A gate of the Old City walls (Bab al-Khalil), not of the sanctuary | Bab al-Khalil |  | من أبواب سور البلدة القديمة (باب الخليل)، لا من أبواب المسجد الأقصى.
+Church of the Holy Sepulchre | In the Christian quarter of the Old City, outside the sanctuary | Holy Sepulchre |  | في حارة النصارى بالبلدة القديمة، خارج المسجد الأقصى.
+Mount of Olives | East of the Old City, outside the sanctuary | Jabal al-Zaytun; Tur Zayta |  | شرق البلدة القديمة، خارج المسجد الأقصى.
 
 === geography-mountains
 prompt: Name a mountain famous in Islamic history
@@ -4926,8 +4926,8 @@ level: 6
 Quarantana | جبل قرنطل | Mount of Temptation | Above Jericho
 Hadan | جبل حضن |  | Najd begins where it is seen
 near:
-Mount Qaf | A mountain of legend, not a real place. | Qaf
-Everest | Not part of Islamic history. | Everest
+Mount Qaf | A mountain of legend, not a real place. | Qaf |  | جبل أسطوري، لا مكان حقيقي.
+Everest | Not part of Islamic history. | Everest |  | ليس من التاريخ الإسلامي.
 
 === geography-money
 prompt: Name a currency, or a small coin of a currency, used in a Muslim-majority country today
@@ -4990,9 +4990,9 @@ Khoums | خمس أوقية | Khums coin | A fifth of the Mauritanian ouguiya
 Toman | تومان | Tuman; Iranian toman | Ten Iranian rials, in everyday speech
 Tenesi | تينيسي | Tennesi; Teňňe; Tenge of Turkmenistan | A hundredth of the Turkmen manat
 near:
-Yen | The currency of Japan.
-Yuan | The currency of China. | Renminbi
-Bitcoin | Not the currency of any Muslim-majority country. | Crypto
+Yen | The currency of Japan. |  |  | عملة اليابان.
+Yuan | The currency of China. | Renminbi |  | عملة الصين.
+Bitcoin | Not the currency of any Muslim-majority country. | Crypto |  | ليست عملة أي بلد أغلبه مسلمون.
 
 === geography-old-names
 prompt: Give an old name, or another name, of a city or land of the Muslim world (like Yathrib for Madinah)
@@ -5111,6 +5111,6 @@ Tiflis | تفليس | Taflis | Tbilisi
 Al-Bab | باب الأبواب | Bab al-Abwab; Bab al-Abwab Derbent | Derbent, Dagestan
 Khanbaliq | خان بالق | Khanbalik; Cambaluc | Beijing, China
 near:
-Istanbul | That is today's name; give its old one.
-Madinah | That is today's name; give an old one. | Medina
-Atlantis | A legend, not a city of the Muslim world.
+Istanbul | That is today's name; give its old one. |  |  | هذا اسمها اليوم؛ اذكر اسمها القديم.
+Madinah | That is today's name; give an old one. | Medina |  | هذا اسمها اليوم؛ اذكر اسمًا قديمًا لها.
+Atlantis | A legend, not a city of the Muslim world. |  |  | أسطورة، وليست من مدن العالم الإسلامي.

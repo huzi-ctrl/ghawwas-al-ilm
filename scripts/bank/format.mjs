@@ -104,7 +104,7 @@ export function parseCategoryFile(text, category, file = `${category}.txt`) {
       q.answers.push({ id, text: first, ar: fields[1], aliases: fields[2], note: fields[3], source: fields[4], kw: fields[5], flagged, line: n, level: q.level });
     } else if (section === "near") {
       if (!fields[0] || !fields[1]) return fail(n, "a near miss needs text and a note");
-      q.near.push({ text: fields[0], note: fields[1], aliases: fields[2], kw: fields[3] });
+      q.near.push({ text: fields[0], note: fields[1], aliases: fields[2], kw: fields[3], noteAr: fields[4] });
     }
   });
 
@@ -136,6 +136,7 @@ export function parseCategoryFile(text, category, file = `${category}.txt`) {
     });
     const nearMisses = q.near.map((m) => {
       const near = { text: m.text, aliases: list(m.aliases, ";"), note: m.note };
+      if (m.noteAr) near.noteAr = m.noteAr;
       const kw = keywords(m.kw);
       if (kw.length) near.keywords = kw;
       return near;

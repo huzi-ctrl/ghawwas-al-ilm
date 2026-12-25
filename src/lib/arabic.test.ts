@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cleanArabicName } from "./arabic";
+import { cleanArabicName, cleanArabicText } from "./arabic";
 
 describe("Arabic names from the answer checker", () => {
   it("keeps a name written in Arabic script", () => {
@@ -17,5 +17,19 @@ describe("Arabic names from the answer checker", () => {
     expect(cleanArabicName(null)).toBeNull();
     expect(cleanArabicName("  ")).toBeNull();
     expect(cleanArabicName("()-.")).toBeNull();
+  });
+});
+
+describe("cleanArabicText", () => {
+  it("keeps an explanation in Arabic, with Hijri years and names in Latin letters", () => {
+    expect(cleanArabicText(" توفي سنة 463 هـ. ")).toBe("توفي سنة 463 هـ.");
+    expect(cleanArabicText("كلمة safari من العربية.")).toBe("كلمة safari من العربية.");
+  });
+
+  it("drops one with letters of another script, or with no Arabic", () => {
+    expect(cleanArabicText("كتاب ভবিষ্যতের احمد")).toBeNull();
+    expect(cleanArabicText("Died in 463 AH.")).toBeNull();
+    expect(cleanArabicText("")).toBeNull();
+    expect(cleanArabicText(null)).toBeNull();
   });
 });

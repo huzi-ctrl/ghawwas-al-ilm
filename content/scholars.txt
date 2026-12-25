@@ -113,12 +113,12 @@ Ibn Tamim al-Harrani | ابن تميم الحراني | Ibn Tamim | Mukhtasar Ib
 Taqi al-Din al-Zarirani | تقي الدين الزريراني | Al-Zarirani | d. 729 AH
 Hasan al-Shatti | حسن الشطي | Al-Shatti | d. 1274 AH
 near:
-Ibn Kathir | Ibn Kathir was a Shafi'i scholar. | Ibn Katheer
-Al-Dhahabi | Al-Dhahabi was a Shafi'i scholar. | Dhahabi; Zahabi
-Ibn Hajar al-'Asqalani | Ibn Hajar was a Shafi'i scholar. | Ibn Hajar; Asqalani
-Al-Nawawi | Al-Nawawi was a Shafi'i scholar. | Nawawi; Imam Nawawi
-Ibn Hazm | Ibn Hazm was the great scholar of the Zahiri school. | Ibn Hazam
-Al-Albani | Al-Albani did not adhere to a madhhab; he was raised in the Hanafi school. | Albani; Nasir al-Din al-Albani
+Ibn Kathir | Ibn Kathir was a Shafi'i scholar. | Ibn Katheer |  | كان ابن كثير عالمًا شافعيًّا.
+Al-Dhahabi | Al-Dhahabi was a Shafi'i scholar. | Dhahabi; Zahabi |  | كان الذهبي عالمًا شافعيًّا.
+Ibn Hajar al-'Asqalani | Ibn Hajar was a Shafi'i scholar. | Ibn Hajar; Asqalani |  | كان ابن حجر عالمًا شافعيًّا.
+Al-Nawawi | Al-Nawawi was a Shafi'i scholar. | Nawawi; Imam Nawawi |  | كان النووي عالمًا شافعيًّا.
+Ibn Hazm | Ibn Hazm was the great scholar of the Zahiri school. | Ibn Hazam |  | كان ابن حزم العالم الكبير للمذهب الظاهري.
+Al-Albani | Al-Albani did not adhere to a madhhab; he was raised in the Hanafi school. | Albani; Nasir al-Din al-Albani |  | لم يلتزم الألباني مذهبًا بعينه؛ وقد نشأ على المذهب الحنفي.
 
 === scholars-tafsir
 prompt: Name a scholar who wrote a famous tafsir (Qur'an commentary)
@@ -228,8 +228,8 @@ Sahl al-Tustari | سهل التستري | Tustari |  | Scholars and masters know
 'Abd ibn Humayd | عبد بن حميد |  | His tafsir is quoted by al-Suyuti; d. 249 AH
 Al-Mahdawi | أبو العباس المهدوي | Abu al-'Abbas al-Mahdawi | Al-Tafsil
 near:
-Ibn 'Abbas | The foremost early exegete, but he wrote no tafsir book; Tanwir al-Miqbas is a later compilation attributed to him. | Ibn Abbas; Tanwir al-Miqbas
-Ibn Taymiyyah | Wrote on the principles of tafsir and on many verses, but no complete tafsir. | Ibn Taimiyya
+Ibn 'Abbas | The foremost early exegete, but he wrote no tafsir book; Tanwir al-Miqbas is a later compilation attributed to him. | Ibn Abbas; Tanwir al-Miqbas |  | إمام المفسرين الأوائل، لكنه لم يؤلف كتابًا في التفسير؛ و«تنوير المقباس» جُمع بعد ذلك ونُسب إليه.
+Ibn Taymiyyah | Wrote on the principles of tafsir and on many verses, but no complete tafsir. | Ibn Taimiyya |  | كتب في أصول التفسير وفي آيات كثيرة، لكنه لم يؤلف تفسيرًا كاملًا.
 
 === scholars-muhaddithun
 prompt: Name a great scholar of hadith (muhaddith)
@@ -496,12 +496,12 @@ Muhammad ibn Sulayman al-Kurdi | محمد بن سليمان الكردي | Al-Ku
 Ibn al-Haddad al-Misri | ابن الحداد المصري
 Nasr al-Maqdisi | نصر المقدسي | Abu al-Fath Nasr al-Maqdisi | d. 490 AH
 near:
-Ibn Taymiyyah | Ibn Taymiyyah was a Hanbali scholar. | Ibn Taimiyya
-Ibn al-Qayyim | Ibn al-Qayyim was a Hanbali scholar. | Ibn Qayyim
-Ibn Hazm | Ibn Hazm was the great scholar of the Zahiri school.
-Abu Hanifah | The founder of the Hanafi school. | Abu Hanifa
-Al-Tahawi | A Hanafi scholar (he left the Shafi'i school of his uncle al-Muzani). | Tahawi
-Ibn Rushd | A Maliki scholar. | Averroes
+Ibn Taymiyyah | Ibn Taymiyyah was a Hanbali scholar. | Ibn Taimiyya |  | كان ابن تيمية عالمًا حنبليًّا.
+Ibn al-Qayyim | Ibn al-Qayyim was a Hanbali scholar. | Ibn Qayyim |  | كان ابن القيم عالمًا حنبليًّا.
+Ibn Hazm | Ibn Hazm was the great scholar of the Zahiri school. |  |  | كان ابن حزم العالم الكبير للمذهب الظاهري.
+Abu Hanifah | The founder of the Hanafi school. | Abu Hanifa |  | مؤسس المذهب الحنفي.
+Al-Tahawi | A Hanafi scholar (he left the Shafi'i school of his uncle al-Muzani). | Tahawi |  | عالم حنفي (ترك المذهب الشافعي الذي كان عليه خاله المزني).
+Ibn Rushd | A Maliki scholar. | Averroes |  | عالم مالكي.
 
 === scholars-hanafi
 prompt: Name a Hanafi scholar
@@ -1120,10 +1120,10 @@ Khalil Khalili | خليل الشهير بخليلي | Mawla Khalili |  | al-Kafa
 ? Shams al-Din al-Khatib | شمس الدين الخطيب | Shams al-Din al-Khatib al-Dihlawi | Teacher of Siraj al-Din al-Hindi; check his nisba, printed الدلري | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 409 (shamela.ws/book/30081/1509)
 ? Rukn al-Din al-Bada'uni | ركن الدين البدواني | Rukn al-Din al-Badawani; Rukn al-Din Badayuni; ركن الدين البداوني | Teacher of Siraj al-Din al-Hindi; check his nisba, printed البدواني | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 411 (shamela.ws/book/30081/1511)
 near:
-Al-Shafi'i | The founder of the Shafi'i school. | Shafii
-Malik ibn Anas | The founder of the Maliki school. | Imam Malik
-Al-Ghazali | A Shafi'i scholar. | Ghazali
-Ibn Taymiyyah | A Hanbali scholar.
+Al-Shafi'i | The founder of the Shafi'i school. | Shafii |  | مؤسس المذهب الشافعي.
+Malik ibn Anas | The founder of the Maliki school. | Imam Malik |  | مؤسس المذهب المالكي.
+Al-Ghazali | A Shafi'i scholar. | Ghazali |  | عالم شافعي.
+Ibn Taymiyyah | A Hanbali scholar. |  |  | عالم حنبلي.
 
 === scholars-maliki
 prompt: Name a Maliki scholar
@@ -1224,9 +1224,9 @@ Ibn Shas | ابن شاس
 Al-Rahuni | الرهوني |  | d. 1230 AH
 Al-Manjur | المنجور | Ahmad al-Manjur | d. 995 AH
 near:
-Ibn 'Arabi | Muhyi al-Din Ibn 'Arabi the Sufi was not a Maliki jurist. For the Maliki judge, type Abu Bakr ibn al-'Arabi. | Ibn Arabi; Ibn al-Arabi; Muhyiddin Ibn Arabi
-Ibn Taymiyyah | A Hanbali scholar.
-Al-Nawawi | A Shafi'i scholar. | Nawawi
+Ibn 'Arabi | Muhyi al-Din Ibn 'Arabi the Sufi was not a Maliki jurist. For the Maliki judge, type Abu Bakr ibn al-'Arabi. | Ibn Arabi; Ibn al-Arabi; Muhyiddin Ibn Arabi |  | لم يكن محيي الدين ابن عربي الصوفي فقيهًا مالكيًّا. إن أردت القاضي المالكي فاكتب «أبو بكر بن العربي».
+Ibn Taymiyyah | A Hanbali scholar. |  |  | عالم حنبلي.
+Al-Nawawi | A Shafi'i scholar. | Nawawi |  | عالم شافعي.
 
 === scholars-creed
 prompt: Name a scholar known for a classic book on Islamic creed ('aqidah)
@@ -1568,11 +1568,11 @@ Fatimah bint al-Mundhir | فاطمة بنت المنذر |  |  | Check in: Moham
 'Abdullah ibn Muhayriz | عبد الله بن محيريز | Ibn Muhayriz | Of Palestine
 Murrah al-Tayyib | مرة الطيب | Murrah al-Hamdani | Of Kufa
 near:
-Malik ibn Anas | Of the generation after the Tabi'un (the Tabi' al-Tabi'in). | Imam Malik
-Al-Shafi'i | Born long after the Tabi'un's era. | Shafii
-Ahmad ibn Hanbal | Born long after the Tabi'un's era. | Imam Ahmad
-'Abdullah ibn 'Abbas | A Companion, not a Tabi'i. | Ibn Abbas
-Anas ibn Malik | A Companion, not a Tabi'i. | Anas
+Malik ibn Anas | Of the generation after the Tabi'un (the Tabi' al-Tabi'in). | Imam Malik |  | من الجيل الذي بعد التابعين (أتباع التابعين).
+Al-Shafi'i | Born long after the Tabi'un's era. | Shafii |  | وُلد بعد عصر التابعين.
+Ahmad ibn Hanbal | Born long after the Tabi'un's era. | Imam Ahmad |  | وُلد بعد عصر التابعين.
+'Abdullah ibn 'Abbas | A Companion, not a Tabi'i. | Ibn Abbas |  | صحابي، لا تابعي.
+Anas ibn Malik | A Companion, not a Tabi'i. | Anas |  | صحابي، لا تابعي.
 
 === scholars-modern
 prompt: Name a prominent Muslim scholar or thinker who died after 1900
@@ -1694,7 +1694,7 @@ level: 6
 Kifayatullah Dehlawi | كفاية الله الدهلوي | Mufti Kifayatullah; Kifayat Allah Dihlawi | Author of Kifayat al-Mufti (d. 1952) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Sarfraz Khan Safdar | سرفراز خان صفدر | Sarfaraz Khan Safdar | (d. 2009) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 near:
-Al-Ghazali | Abu Hamid al-Ghazali died in 505 AH (1111 CE). | Abu Hamid al-Ghazali; Imam Ghazali
+Al-Ghazali | Abu Hamid al-Ghazali died in 505 AH (1111 CE). | Abu Hamid al-Ghazali; Imam Ghazali |  | توفي أبو حامد الغزالي سنة 505 هـ (1111 م).
 
 === scholars-subcontinent
 prompt: Name a scholar from the Indian subcontinent
@@ -2264,7 +2264,7 @@ Siraj al-Din al-Bulqini | سراج الدين البلقيني | Al-Bulqini | Of
 Ibn Abi Usaybi'ah | ابن أبي أصيبعة | Ibn Abi Usaibia | 'Uyun al-Anba', lives of physicians (d. 668) | Franz Rosenthal, A History of Muslim Historiography; al-Sakhawi, al-I'lan bil-Tawbikh
 Raja' ibn Haywah | رجاء بن حيوة |  |  | Ibn Sa'd, al-Tabaqat al-Kubra; al-Dhahabi, Siyar A'lam al-Nubala'
 near:
-Al-Laythi | Usually Yahya ibn Yahya al-Laythi, who taught in al-Andalus. Did you mean al-Layth ibn Sa'd, the jurist of Egypt? | Laythi; Yahya al-Laythi
+Al-Laythi | Usually Yahya ibn Yahya al-Laythi, who taught in al-Andalus. Did you mean al-Layth ibn Sa'd, the jurist of Egypt? | Laythi; Yahya al-Laythi |  | يُقصد به عادةً يحيى بن يحيى الليثي، الذي درّس في الأندلس. هل تقصد الليث بن سعد، فقيه مصر؟
 
 === scholars-historians
 prompt: Name a Muslim historian or biographer of the classical era
@@ -2714,8 +2714,8 @@ Abu Talib al-Mushkani | أبو طالب المشكاني | Abu Talib | Ahmad's s
 Al-Hasan ibn Thawab | الحسن بن ثواب |  | Ahmad's student (d. 268)
 Al-Muthanna ibn Jami' | المثنى بن جامع الأنباري |  | Ahmad's student from al-Anbar
 near:
-Ja'far al-Sadiq | A teacher of Abu Hanifah and Malik, not their student. | Jafar as-Sadiq
-Al-Bukhari | Studied with Ahmad's generation and met him, but is not counted among Ahmad's students in fiqh. | Bukhari
+Ja'far al-Sadiq | A teacher of Abu Hanifah and Malik, not their student. | Jafar as-Sadiq |  | شيخ أبي حنيفة ومالك، لا تلميذهما.
+Al-Bukhari | Studied with Ahmad's generation and met him, but is not counted among Ahmad's students in fiqh. | Bukhari |  | أخذ العلم عن أهل طبقة أحمد ولقيه، لكنه لا يُعدّ من تلاميذ أحمد في الفقه.
 
 === scholars-iraq
 prompt: Name a scholar who lived and taught in Iraq (Baghdad, Kufa, Basra or another city of Iraq)
@@ -2857,8 +2857,8 @@ Ibn al-Qassar | ابن القصار | Ibn al-Qassar | Maliki judge of Baghdad (d
 'Isa ibn Aban | عيسى بن أبان |  |  | Scholars of the Hanafi school; al-Laknawi, al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya (Cairo, 1324 AH; OpenITI text of Shamela 132617)
 Ibn al-Sikkit | ابن السكيت |  | d. 244 AH | Death years as given for each scholar in this bank's other questions, after al-Dhahabi, Siyar A'lam al-Nubala'; Ibn Khallikan, Wafayat al-A'yan; al-Zirikli, al-A'lam
 near:
-'Ali ibn Abi Talib | A Companion and caliph who ruled from Kufa; this question asks for later scholars. | Ali
-'Abdullah ibn Mas'ud | A Companion who taught in Kufa; this question asks for later scholars. | Ibn Masud; Abdullah ibn Masud
+'Ali ibn Abi Talib | A Companion and caliph who ruled from Kufa; this question asks for later scholars. | Ali |  | صحابي وخليفة حكم من الكوفة؛ والسؤال عن العلماء بعد عصر الصحابة.
+'Abdullah ibn Mas'ud | A Companion who taught in Kufa; this question asks for later scholars. | Ibn Masud; Abdullah ibn Masud |  | صحابي درّس في الكوفة؛ والسؤال عن العلماء بعد عصر الصحابة.
 
 === scholars-arabia
 prompt: Name a scholar who lived and taught in Arabia (Makkah, Madinah, Yemen, Najd or elsewhere in the Peninsula)
@@ -3178,9 +3178,9 @@ level: 6
 Ibn Abi 'Asim | ابن أبي عاصم | Ibn Abi Asim; Abu Bakr ibn Abi 'Asim | Hadith master, author of al-Sunnah; qadi of Isfahan for some years (d. 287 AH) | Check in: al-Dhahabi, Siyar A'lam al-Nubala'; Abu Nu'aym, Tarikh Isbahan
 Al-Qadi al-Jurjani | القاضي الجرجاني | 'Ali ibn 'Abd al-'Aziz al-Jurjani; Qadi Jurjani | Literary critic (al-Wasatah); chief judge of Rayy (d. 392 AH); not 'Abd al-Qahir al-Jurjani | Check in: Yaqut, Mu'jam al-Udaba'; al-Subki, Tabaqat al-Shafi'iyyah al-Kubra
 near:
-Abu Hanifah | Abu Hanifah refused the office of judge, even under punishment from the caliph al-Mansur. His student Abu Yusuf did become chief judge. | Abu Hanifa; Imam Abu Hanifah
-Sufyan al-Thawri | Sufyan al-Thawri refused to serve as judge and went into hiding rather than accept. | Sufyan Thawri; al-Thawri
-Ibn 'Arabi | The Sufi Muhyi al-Din Ibn 'Arabi was not a judge; the qadi of Seville was the Maliki Abu Bakr ibn al-'Arabi. | Ibn Arabi; Muhyi al-Din ibn Arabi
+Abu Hanifah | Abu Hanifah refused the office of judge, even under punishment from the caliph al-Mansur. His student Abu Yusuf did become chief judge. | Abu Hanifa; Imam Abu Hanifah |  | رفض أبو حنيفة تولي القضاء، حتى مع معاقبة الخليفة المنصور له. أما تلميذه أبو يوسف فقد صار قاضي القضاة.
+Sufyan al-Thawri | Sufyan al-Thawri refused to serve as judge and went into hiding rather than accept. | Sufyan Thawri; al-Thawri |  | رفض سفيان الثوري تولي القضاء، واختفى حتى لا يقبله.
+Ibn 'Arabi | The Sufi Muhyi al-Din Ibn 'Arabi was not a judge; the qadi of Seville was the Maliki Abu Bakr ibn al-'Arabi. | Ibn Arabi; Muhyi al-Din ibn Arabi |  | لم يكن محيي الدين ابن عربي الصوفي قاضيًا؛ وقاضي إشبيلية هو أبو بكر بن العربي المالكي.
 
 === scholars-laqabs
 prompt: Name a scholar best known by a nickname (laqab), like al-A'mash or Sibawayh
@@ -3266,10 +3266,10 @@ Sajjadah | سجادة | Sajjada; al-Hasan ibn Hammad al-Hadrami | "Prayer mat": 
 Al-A'lam al-Shantamari | الأعلم الشنتمري | al-A'lam; al-Alam al-Shantamari; Yusuf ibn Sulayman al-Shantamari | "Split-lipped": Yusuf ibn Sulayman of Santa Maria (al-Andalus), grammarian (d. 476 AH) | Check in: al-Suyuti, Bughyat al-Wu'at
 Zunayj | زنيج | Muhammad ibn 'Amr al-Razi | Muhammad ibn 'Amr of Rayy, a shaykh of Muslim (d. 240 AH)
 near:
-Al-Bukhari | Al-Bukhari is a nisbah (to the city of Bukhara), not a laqab. | Bukhari; Imam Bukhari
-Al-Nawawi | Al-Nawawi is a nisbah (to the village of Nawa), not a laqab. | Nawawi; Imam Nawawi
-Shaykh al-Islam | A title given to many scholars, not the laqab of one man. | Shaykh ul Islam; Shaikh al-Islam
-Hujjat al-Islam | A title given to al-Ghazali and others; it is not one man's nickname. | Hujjatul Islam
+Al-Bukhari | Al-Bukhari is a nisbah (to the city of Bukhara), not a laqab. | Bukhari; Imam Bukhari |  | «البخاري» نسبة (إلى مدينة بخارى)، لا لقب.
+Al-Nawawi | Al-Nawawi is a nisbah (to the village of Nawa), not a laqab. | Nawawi; Imam Nawawi |  | «النووي» نسبة (إلى قرية نوى)، لا لقب.
+Shaykh al-Islam | A title given to many scholars, not the laqab of one man. | Shaykh ul Islam; Shaikh al-Islam |  | لقب أُطلق على علماء كثيرين، لا على رجل واحد.
+Hujjat al-Islam | A title given to al-Ghazali and others; it is not one man's nickname. | Hujjatul Islam |  | لقب أُطلق على الغزالي وغيره؛ فليس لقبًا لرجل واحد.
 
 === scholars-died-2
 prompt: Name a scholar who died before 200 AH (816 CE)
@@ -5755,9 +5755,9 @@ Mutarrif ibn Mazin | مطرف بن مازن | Mutarrif | Al-Shafi'i, in Yemen
 Sa'id ibn Salim al-Qaddah | سعيد بن سالم القداح | Al-Qaddah | Al-Shafi'i, in Makkah
 Ishaq al-Azraq | إسحاق الأزرق | Ishaq ibn Yusuf al-Azraq | Teacher of Ahmad, of Wasit (d. 195)
 near:
-Abu Hanifah | He taught none of the other three imams himself; his student Muhammad ibn al-Hasan taught al-Shafi'i | Imam Abu Hanifah; Nu'man ibn Thabit
-Sufyan al-Thawri | He died in 161, three years before Ahmad was born, and is not counted among al-Shafi'i's or Malik's teachers | Al-Thawri
-'Abd Allah ibn al-Mubarak | Ahmad set out to hear him but did not meet him | Ibn al-Mubarak
+Abu Hanifah | He taught none of the other three imams himself; his student Muhammad ibn al-Hasan taught al-Shafi'i | Imam Abu Hanifah; Nu'man ibn Thabit |  | لم يدرّس بنفسه أحدًا من الأئمة الثلاثة الآخرين؛ وتلميذه محمد بن الحسن الشيباني هو الذي درّس الشافعي.
+Sufyan al-Thawri | He died in 161, three years before Ahmad was born, and is not counted among al-Shafi'i's or Malik's teachers | Al-Thawri |  | توفي سنة 161 هـ، قبل مولد أحمد بثلاث سنوات، ولا يُعدّ من شيوخ الشافعي ولا مالك.
+'Abd Allah ibn al-Mubarak | Ahmad set out to hear him but did not meet him | Ibn al-Mubarak |  | خرج أحمد ليسمع منه، لكنه لم يلقه.
 
 === scholars-women
 prompt: Name a woman renowned as a scholar in Islamic history
@@ -5829,7 +5829,7 @@ level: 6
 Amat al-Wahid bint al-Mahamili | أمة الواحد بنت الحسين المحاملي | Amat al-Wahid; Sutaytah | Shafi'i jurist of Baghdad who gave fatwas, d. 377 AH | Check in: al-Khatib al-Baghdadi, Tarikh Baghdad
 ? Asma' bint Asad ibn al-Furat | أسماء بنت أسد بن الفرات | Asma bint Asad | Daughter of the qadi of Qayrawan, said to have studied fiqh with him; check the report | Check in: al-Qadi 'Iyad, Tartib al-Madarik
 near:
-Fatimah al-Fihri | Founded al-Qarawiyyin in Fez; she is not known as a scholar herself. | Fatima al-Fihri
+Fatimah al-Fihri | Founded al-Qarawiyyin in Fez; she is not known as a scholar herself. | Fatima al-Fihri |  | أسست جامع القرويين في فاس، ولم تُعرف هي نفسها بالعلم.
 
 === scholars-blind
 prompt: Name a well-known blind person of Islamic history: a Companion, scholar, reciter or poet
@@ -5910,8 +5910,8 @@ Hisham al-Darir | هشام بن معاوية الضرير | Hisham ibn Muawiyah 
 Al-Bandaniji | البندنيجي | Muhammad ibn Hibat Allah; Abu Nasr al-Bandaniji | Shafi'i jurist who settled in Makkah, d. 495
 Ibn Khabbaz | ابن الخباز النحوي | Ibn al-Khabbaz | Grammarian of Mosul, d. about 639
 near:
-Al-A'mash | His nickname means weak-eyed, but he could see. | Amash
-Al-Zamakhshari | He was lame, not blind. | Zamakhshari
+Al-A'mash | His nickname means weak-eyed, but he could see. | Amash |  | معنى لقبه ضعيف البصر، لكنه كان يبصر.
+Al-Zamakhshari | He was lame, not blind. | Zamakhshari |  | كان أعرج، لا أعمى.
 
 === scholars-tested
 prompt: Name a scholar who was jailed, beaten, exiled or killed because of his knowledge, his views or his stand
@@ -6004,7 +6004,7 @@ Al-Hakim al-Shahid | الحاكم الشهيد المروزي | Hakim al-Shahid;
 Sahl al-Tustari | سهل التستري | Tustari | Driven from Tustar to Basra | Scholars and masters known for tazkiyah (purifying the soul), most of them from the history of tasawwuf
 Ibn al-Sikkit | ابن السكيت |  | Killed by order of al-Mutawakkil (d. 244) | Death years as given for each scholar in this bank's other questions, after al-Dhahabi, Siyar A'lam al-Nubala'; Ibn Khallikan, Wafayat al-A'yan; al-Zirikli, al-A'lam
 near:
-Ibn Kathir | He was tested over a fatwa on divorce, but his fame is for his tafsir and history.
+Ibn Kathir | He was tested over a fatwa on divorce, but his fame is for his tafsir and history. |  |  | امتُحن بسبب فتوى في الطلاق، لكن شهرته بتفسيره وتاريخه.
 
 === scholars-families
 prompt: Name a scholar whose father, son or brother was also a well-known scholar
@@ -6121,7 +6121,7 @@ Ibn Abi Ya'la | ابن أبي يعلى | Ibn Abi Yala | Son of al-Qadi Abu Ya'la
 Ibn Rushd al-Jadd | ابن رشد الجد | Ibn Rushd the grandfather | Author of al-Muqaddimat; grandfather of the philosopher
 'Abd al-Halim Ibn Taymiyyah | عبد الحليم ابن تيمية | Shihab al-Din Ibn Taymiyyah; Ibn Taymiyyah's father | Father of Taqi al-Din
 near:
-Al-Nawawi | He never married, and his father kept a shop. | Imam Nawawi
+Al-Nawawi | He never married, and his father kept a shop. | Imam Nawawi |  | لم يتزوج قط، وكان أبوه صاحب دكان.
 
 === scholars-poets-persian-urdu
 prompt: Name a Muslim poet who wrote in Persian, Urdu, Turkish, Punjabi or another language besides Arabic
@@ -6244,6 +6244,6 @@ Alaol | علاول | Syed Alaol; Alaul | Bengali
 Raja Ali Haji | راجا علي حاجي | Ali Haji | Malay
 Ahmad Yasawi | أحمد اليسوي | Ahmed Yesevi; Yasawi; Khoja Ahmad Yasawi | Turkic wisdom verses
 near:
-Al-Mutanabbi | He wrote in Arabic. | Mutanabbi
-Hassan ibn Thabit | He wrote in Arabic. | Hassan
-Rabindranath Tagore | A Bengali poet, but not a Muslim. | Tagore
+Al-Mutanabbi | He wrote in Arabic. | Mutanabbi |  | كتب بالعربية.
+Hassan ibn Thabit | He wrote in Arabic. | Hassan |  | كتب بالعربية.
+Rabindranath Tagore | A Bengali poet, but not a Muslim. | Tagore |  | شاعر بنغالي، لكنه ليس مسلمًا.
