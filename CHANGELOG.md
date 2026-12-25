@@ -4,6 +4,7 @@
 
 - `quran-names-of-allah` ("Name one of the names of Allah") is no longer asked (an owner's call). Past dives that used it still show
   their results, and today's dive is unchanged. 461 questions are in play.
+- Shah 'Abd al-Rahim Dihlawi moves from level 4 to 3 in `scholars-subcontinent` (an owner's call).
 
 ## 25 December 2026: more answers for 422 of the 462 questions
 
