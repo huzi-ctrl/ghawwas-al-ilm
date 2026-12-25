@@ -1281,6 +1281,8 @@ Abbas the Great | عباس الصفوي | Shah Abbas; Abbas I
 Orhan | أورخان | Orhan Ghazi; Orhan Gazi
 Sher Shah Suri | شير شاه سوري | Sher Shah
 Qutb al-Din Aybak | قطب الدين أيبك | Qutbuddin Aibak
+Tughril Beg | طغرل بك | Tughril
+Kilij Arslan | قلج أرسلان | Kilij Arslan I
 level: 5
 Al-Mu'tamid ibn 'Abbad | المعتمد بن عباد | Al-Mutamid
 Ahmad ibn Tulun | أحمد بن طولون | Ibn Tulun
@@ -1296,10 +1298,8 @@ Ya'qub al-Mansur | يعقوب المنصور الموحدي | Abu Yusuf Yaqub al
 Shah Rukh | شاه رخ | Shahrukh
 Mahmud Begada | محمود بيكرا | Mahmud Begra
 level: 6
-Kilij Arslan | قلج أرسلان | Kilij Arslan I
 Ziyadat Allah I | زيادة الله الأغلبي | Ziyadatullah
 Ibrahim 'Adil Shah II | إبراهيم عادل شاه | Ibrahim Adil Shah
-Tughril Beg | طغرل بك | Tughril
 Iskandar Muda | إسكندر مودا | Sultan Iskandar Muda
 Mansur Shah of Malacca | منصور شاه
 Ahmad al-Mansur al-Sa'di | أحمد المنصور السعدي | Ahmad al-Mansur al-Dhahabi
@@ -1445,6 +1445,7 @@ Paediatrics and childbirth | طب الأطفال | Paediatrics; Midwifery
 Ophthalmology | طب العيون | Eye medicine; Kahhalah; Eye surgery
 Sociology | علم العمران | Umran; Social science
 Arithmetic | الحساب | Hisab; Numbers; Decimals
+Qur'an recitation | القراءات | Qiraat; Tajwid
 level: 4
 Translation | الترجمة | Tarjamah; Translating Greek books
 Clockmaking | صناعة الساعات | Clocks; Water clocks
@@ -1460,6 +1461,7 @@ Ethics | الأخلاق | Akhlaq
 Economics | الأموال | Finance; Kharaj; Trade
 Travel writing | أدب الرحلات | Rihlah; Travelogues
 Psychology | علم النفس | Mental health; Nafs
+Geology | علم الأرض | Rocks; Earth science
 level: 5
 Mineralogy | علم المعادن والأحجار | Gemology; Gems; Precious stones
 Automata | الآلات ذاتية الحركة | Robots; Automatic machines
@@ -1471,11 +1473,9 @@ Politics | السياسة الشرعية | Government; Siyasah; Statecraft
 Medical ethics | أدب الطبيب | Adab al-tabib
 Bookbinding | التجليد | Tajlid; Bookmaking
 Comparative religion | الملل والنحل | Milal wal-nihal; Religions
-Qur'an recitation | القراءات | Qiraat; Tajwid
 Rhetoric | البلاغة | Balaghah
 level: 6
 Inheritance shares | علم الفرائض | Faraid; Inheritance
-Geology | علم الأرض | Rocks; Earth science
 Meteorology | الآثار العلوية | Weather; Anwa
 Falconry | البيزرة | Bayzarah; Hunting birds
 Perfumery | صناعة العطور | Distillation; Perfume; Rose water
@@ -1724,6 +1724,8 @@ Cotton | القطن
 Oranges and lemons | الحمضيات | Citrus; Lemons; Oranges
 Anaesthetic sponge | التخدير | Anaesthesia; Anesthesia
 Teaching licences | الإجازة | Ijazah; Degrees
+Scientific method | المنهج التجريبي | Experiments; Experimental method
+Elephant clock | ساعة الفيل | Al-Jazari's clock
 level: 5
 Trebuchet | المنجنيق | Catapult; Counterweight trebuchet; Manjaniq
 Rockets and torpedoes | الصواريخ | Rockets; Torpedo; Gunpowder
@@ -1740,8 +1742,6 @@ Encyclopaedias | الموسوعات | Encyclopedia
 Marbled paper | الإبرو | Ebru; Paper marbling
 Geared mills | الطواحين المسننة | Gears; Gear
 level: 6
-Elephant clock | ساعة الفيل | Al-Jazari's clock
-Scientific method | المنهج التجريبي | Experiments; Experimental method
 Spherical astrolabe | الأسطرلاب الكروي
 Armillary sphere | ذات الحلق
 Suction pump | المضخة الماصة | Double-acting pump
@@ -1791,6 +1791,7 @@ Abul Kalam Azad | أبو الكلام آزاد | Maulana Azad
 Hajji Amin al-Husayni | أمين الحسيني | Amin al-Husseini; Grand Mufti of Jerusalem
 Liaquat Ali Khan | لياقت علي خان
 Muhammad 'Ali Pasha | محمد علي باشا | Mehmed Ali
+Hasan al-Banna | حسن البنا | Hassan al-Banna
 level: 4
 Dipo Negoro | ديبونيغورو | Diponegoro; Prince Diponegoro
 Sayyid Ahmad Barelvi | أحمد بن عرفان الشهيد | Syed Ahmad Shaheed; Sayyid Ahmad Shahid
@@ -1818,7 +1819,6 @@ Shaykh Mansur | الشيخ منصور | Sheikh Mansur of Chechnya; Imam Mansur
 Amadou Bamba | أحمدو بمبا | Ahmadu Bamba
 Shukri al-Quwatli | شكري القوتلي
 Ahmad Yasin | أحمد ياسين | Ahmed Yassin
-Hasan al-Banna | حسن البنا | Hassan al-Banna
 'Allal al-Fasi | علال الفاسي
 Teuku Umar | تيوكو عمر
 Cut Nyak Dhien | تجوت نياك ضين | Cut Nyak Dien
