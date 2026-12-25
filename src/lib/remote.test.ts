@@ -94,6 +94,20 @@ describe("the game without its API", () => {
     expect(await apiHealth()).toEqual({ checker: true, database: true, checkerService: null, checkerSearches: null });
   });
 
+  it("asks again for the API after a failed try, and only once it is there keeps the reply", async () => {
+    let up = false;
+    serve(() => {
+      if (!up) throw new TypeError("Failed to fetch");
+      return ok({ ok: true, checker: true, database: true });
+    });
+    expect(await apiHealth()).toBeNull();
+    up = true;
+    expect((await apiHealth())?.checker).toBe(true);
+    const asked = requests.length;
+    await apiHealth();
+    expect(requests).toHaveLength(asked);
+  });
+
   it("keeps an answer for review on this device when the checker cannot be reached", async () => {
     serve(() => {
       throw new TypeError("Network down");

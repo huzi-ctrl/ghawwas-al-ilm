@@ -1,5 +1,40 @@
 # Changelog
 
+## 25 December 2026: a check of the whole game, and what it found
+
+**Wrong answers taken out or put right**
+
+- **"Name a scholar who died before 200 AH" and "… in the third century AH" accepted eleven modern scholars**, their
+  years having lost a digit: Sayyid Qutb was "d. 196 AH" (he died in 1966), with Abul A'la Maududi, Mufti Muhammad
+  Shafi', al-Sha'rawi, Ibn 'Ashur, Rashid Rida, Muhammad 'Abduh, Ashraf 'Ali Thanwi, Tabataba'i, Islahi and Wahbah
+  al-Zuhayli. All eleven are gone from those two questions (they stay where they belong). A new test compares every
+  scholar in the century questions with the year the rest of the bank gives.
+- The *Gulistan* was credited to 'Abd al-Rahman al-Sa'di (d. 1376 AH); it is by Sa'di of Shiraz (d. 691 AH).
+- *Mukhtasar Minhaj al-Qasidin* is by Ahmad ibn 'Abd al-Rahman ibn Qudamah (d. 689 AH), and now says so; the name of a
+  book by the other Ibn Qudamah no longer counts for him.
+- Three Kandhlawi scholars had CE years marked AH: now 1402, 1394 and 1384 AH.
+- "Zahir al-Din al-Kabir" is the father, 'Ali ibn 'Abd al-'Aziz al-Marghinani, not his son al-Hasan
+  (al-Fawa'id al-Bahiyya).
+- "Leeches and lice blood" (دم البراغيث) is **flea** and lice blood.
+- *Bidayat al-Mujtahid* was both a right and a wrong answer in the Maliki books question: it is right. Midhat Pasha's
+  death year is 1884 in both questions.
+- **A wrong answer could count as a right one spelt nearly the same**: كان (a verb) as كأنّ (a particle), "Arab" as
+  "A'rab" (the Bedouins), "Al-Shifa" as al-Ghazali's *Shifa' al-Ghalil*. A known wrong answer, typed exactly, is now
+  wrong (`spelledAsNearMiss` in `src/lib/validation.ts`).
+
+**Bugs fixed**
+
+- **Halaqa could stick for good** when everyone dropped out and only one player came back: the absent player was still
+  the host. Whoever is there becomes the host.
+- **Halaqa no longer asks the questions of today's daily dives** (normal or easy), which gave away their answers.
+- Coming back to a Halaqa under another player's name no longer gives two players the same name.
+- **If the site's server was slow to reply when the page opened, the answer checker, Halaqa and friends' groups were
+  missing until the page was reloaded.** The game now asks again every 15 seconds.
+- **A lot of practice could shorten the daily streak**: only the last 365 dives were kept, practice included. Practice
+  and daily dives are now kept apart (365 and 1,100).
+- Easy mode: the report and the list of past dives now say "Easy dive", past dives show only easy replays, and "Each
+  question" gives easy mode's 5 and 40 seconds.
+
 ## 24 December 2026: the Prophet's ﷺ family, wider and re-ranked
 
 - **`prophets-family`** (owner): his parents, grandfather, wives, children, al-Hasan and al-Husayn,

@@ -11,6 +11,7 @@ import {
   next,
   nextWake,
   rematch,
+  roomQuestions,
   ROOM_CHECK_CAP_MS,
   ROOM_REVEAL_MS,
   ROOM_TRIES,
@@ -167,6 +168,34 @@ describe("live multiplayer room (Halaqa)", () => {
     s = stateOf(submit(s, "a", answerOf(1).text, Q, NOW + 1_000));
     s = disconnect(s, "b", NOW + 2_000);
     expect(s.phase).toBe("reveal");
+  });
+
+  it("gives the room a host who is there when everyone had dropped out", () => {
+    let s = tick(started(2), NOW + 60_000);
+    expect(s.phase).toBe("reveal");
+    s = disconnect(s, "a", NOW + 60_000);
+    s = disconnect(s, "b", NOW + 60_000); // the last to go keeps the room, but may not be the one who returns
+    const back = join(s, "a", "Amina").state;
+    expect(back.hostId).toBe("a");
+    expect(next(back, "a", NOW + 60_000).phase).toBe("question");
+    // A host who is still there keeps the room.
+    expect(join(disconnect(started(3), "b", NOW), "b", "Bilal").state.hostId).toBe("a");
+  });
+
+  it("keeps names apart when a player comes back under another player's name", () => {
+    const s = join(started(3), "b", "Amina").state;
+    expect(s.players.map((p) => p.name)).toEqual(["Amina", "Amina 2", "Ciya"]);
+    expect(join(s, "a", "Amina").state.players[0].name).toBe("Amina");
+  });
+
+  it("is never asked a question of today's daily dives", () => {
+    const schedule = { dives: [["a", "b"], ["c", "d"], ["e", "c"]], easy: [["b"], ["e"], ["a", "f"]] };
+    // Nothing new is left after today's "c", "d" and "e": earlier days fill the game.
+    expect(roomQuestions(schedule, 2, false).sort()).toEqual(["a", "b"]);
+    expect(roomQuestions(schedule, 1, false).sort()).toEqual(["c", "d", "e"]);
+    expect(roomQuestions(schedule, 2, true).sort()).toEqual(["a", "f"]);
+    // Past the end of the schedule there is still a game.
+    expect(roomQuestions(schedule, 9, false).sort()).toEqual(["a", "b", "c", "d", "e"]);
   });
 
   it("never shows the questions still to come", () => {

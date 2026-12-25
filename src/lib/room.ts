@@ -46,6 +46,18 @@ export function defaultSettings(easy = false): RoomSettings {
   return { questions: 10, seconds: easy ? 45 : 30, easy };
 }
 
+/**
+ * The questions a room can be asked: those of the schedule's days still to come, without the ones
+ * in today's daily dives, normal or easy, whose answers a room would give away.
+ */
+export function roomQuestions(schedule: { dives: string[][]; easy?: string[][] }, today: number, easy: boolean): string[] {
+  const days = easy && schedule.easy?.length ? schedule.easy : schedule.dives;
+  const open = new Set([...(schedule.dives[today - 1] ?? []), ...(schedule.easy?.[today - 1] ?? [])]);
+  const pool = (from: string[][]) => [...new Set(from.flat())].filter((id) => !open.has(id));
+  const ahead = pool(days.slice(today));
+  return ahead.length ? ahead : pool(days);
+}
+
 /** Settings as sent by a player, made safe: anything not offered falls back to the current value. */
 export function cleanSettings(raw: unknown, current: RoomSettings): RoomSettings {
   const r = (raw ?? {}) as Partial<Record<keyof RoomSettings, unknown>>;
@@ -158,18 +170,22 @@ export const cleanName = (name: unknown): string => cleanChosenName(name, NAME_M
 /** A player joins (or comes back). Only in the lobby can a new player join. */
 export function join(s: RoomState, id: string, name: string): { state: RoomState; error?: "full" | "started" | "no_name" } {
   const existing = s.players.find((p) => p.id === id);
+  // Two players may not share a name: the second gets a number.
+  const taken = (n: string) => s.players.some((p) => p.id !== id && p.name.toLowerCase() === n.toLowerCase());
+  let unique = name;
+  for (let n = 2; unique && taken(unique); n++) unique = `${name.slice(0, NAME_MAX - 3)} ${n}`;
+  // A host who has dropped out cannot move the game on: whoever is here takes the room over.
+  const hostHere = s.players.some((p) => p.id === s.hostId && p.connected);
+  const hostId = hostHere ? s.hostId : id;
   if (existing) {
-    const players = s.players.map((p) => (p.id === id ? { ...p, connected: true, name: name || p.name } : p));
-    return { state: bump(s, { players, hostId: s.hostId ?? id }) };
+    const players = s.players.map((p) => (p.id === id ? { ...p, connected: true, name: unique || p.name } : p));
+    return { state: bump(s, { players, hostId }) };
   }
   if (!name) return { state: s, error: "no_name" };
   if (s.phase !== "lobby") return { state: s, error: "started" };
   if (s.players.length >= ROOM_MAX_PLAYERS) return { state: s, error: "full" };
-  // Two players may not share a name: the second gets a number.
-  let unique = name;
-  for (let n = 2; s.players.some((p) => p.name.toLowerCase() === unique.toLowerCase()); n++) unique = `${name.slice(0, NAME_MAX - 3)} ${n}`;
   const player: RoomPlayer = { id, name: unique, points: 0, connected: true };
-  return { state: bump(s, { players: [...s.players, player], hostId: s.hostId ?? id }) };
+  return { state: bump(s, { players: [...s.players, player], hostId }) };
 }
 
 /** A player's connection dropped (they may come back during a game) or they left the lobby. */
