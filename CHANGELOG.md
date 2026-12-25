@@ -17,12 +17,7 @@ detail.
 
 ## 22 December 2026: compilers of the Fatawa 'Alamgiri
 
-- `scholars-subcontinent` (owner's request): 25 scholars who worked on the Fatawa 'Alamgiri (al-Fatawa
-  al-Hindiyyah). All are at level 4 (Mufti; an owner's call of
-  25 December) except Shah 'Abd al-Rahim Dehlawi, better known, at level 3 (Scholar): a mufti who studies the book would know who worked on it. Checked against 'Abd al-Hayy al-Hasani's Nuzhat al-Khawatir and the
-  lists published by Bayyinat (Banuri Town) and al-Da'i (Deoband).
-- Left out for weak evidence: 'Inayat Allah Mungeri, Ghulam Muhammad, Abu al-Farah, Muhammad Fa'iq and
-  Diya' al-Din.
+- The compilers of the Fatawa 'Alamgiri moved to pull request #49.
 - Rahmatullah Kairanawi moves from level 6 to 4.
 
 ## 22 December 2026: Abu Turab al-Zahiri
