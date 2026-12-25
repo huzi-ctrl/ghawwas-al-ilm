@@ -6,7 +6,7 @@ and 25 seconds of breath to answer it. The rarer your correct answer, the higher
 the deeper the diver sinks. Where the dive ends decides the one pearl you bring up.
 
 - A **daily dive**, numbered, the same seven questions for everyone that day, played once.
-- **Practice dives**, as many as you like, from all 211 questions or from one subject.
+- **Practice dives**, as many as you like, from more than 400 questions or from one subject.
 - **Challenge links**: send a friend a link to dive the same questions and try to beat your score.
 - In **English, Arabic or Urdu**; answers count in any of them.
 - Original retro pixel art: the dhow, the diver, six stages of the sea, real Gulf pearl grades.
@@ -174,10 +174,9 @@ the code. A challenge link carries only question ids and a score.
 
 ## Content status
 
-211 questions in ten categories (plus 44 retired ones kept so old results still display),
-7,024 answers written for them (30 to 148 per question) and 7,457 accepted in all once the general
-questions take in their narrower ones' answers (51.1 per question on average), with 437 explained
-near misses. Every answer has a source and a rarity level fixed once by hand. The book questions
+More than 400 questions in ten categories (plus the retired ones, kept so old results still display),
+most with dozens of accepted answers, and explained near misses. A general question also takes in its
+narrower ones' answers. `npm run bank` prints the current totals. Every answer has a source and a rarity level fixed once by hand. The book questions
 were checked against and extended from the al-Maktaba al-Shamela and Turath library catalogues.
 Twenty entries are flagged for particular care.
 

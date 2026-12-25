@@ -18,6 +18,14 @@ Maktabat al-Irshad, 2017; shamela.ws/book/30081). No game code changed, and ever
 - **For a qualified reviewer:** six new answers are marked `?` with what to check (who he is, his school, or a misprinted nisba). The
   Urdu has not been read by an Urdu reader.
 
+## 25 December 2026: old Urdu is not kept after an update
+
+- A phone that opened the site in the middle of an update could be given the old Urdu file under the new address and keep it for up to
+  a year. Browsers now keep that file for ten minutes, then only ask whether it has changed, as they do for `questions.json`.
+- The README no longer gives old totals (211 questions, 7,457 answers).
+- The test that tries every answer's own name has more time, as the bank keeps growing.
+- *Matn Abi Shuja'* is out of the fifth-century books question again. Its author died after 500 AH, so it belongs only in the sixth-century one.
+
 ## 25 December 2026: near-miss notes in Arabic
 
 - **Players who chose Arabic now read, in Arabic, why a near miss is not an answer**: in the notice after a wrong answer, on the reveal,
