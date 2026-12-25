@@ -746,6 +746,7 @@ source: Al-Khatib al-Qazwini, Talkhis al-Miftah; Ahmad al-Hashimi, Jawahir al-Ba
 answers:
 level: 1
 Tashbih | التشبيه | Simile |
+Balaghah | البلاغة | Balagha; Rhetoric |
 level: 2
 Isti'arah | الاستعارة | Istiara; Metaphor |
 Kinayah | الكناية | Kinaya; Metonymy |
@@ -758,7 +759,6 @@ Ma'ani | علم المعاني | Ilm al-Ma'ani | The science of meanings
 Bayan | علم البيان | Ilm al-Bayan | The science of figurative expression
 Badi' | علم البديع | Ilm al-Badi | The science of embellishment
 Fasahah | الفصاحة | Fasaha; Eloquence |
-Balaghah | البلاغة | Balagha; Rhetoric |
 Haqiqah | الحقيقة | Literal meaning |
 Majaz mursal | المجاز المرسل | Unrestricted metonymy |
 Muqabalah | المقابلة | Parallel contrast |
@@ -798,6 +798,7 @@ source: Al-Khalil ibn Ahmad's system as set out in al-Khatib al-Tabrizi, al-Kafi
 answers:
 level: 1
 Qasidah | القصيدة | Qasida; Ode |
+'Arud | العروض | Arud; Prosody | The science of metre, founded by al-Khalil; also the last foot of the first half-line
 level: 2
 Al-Tawil | الطويل | Tawil | A metre
 Al-Kamil | الكامل | Kamil | A metre
@@ -810,7 +811,6 @@ Al-Wafir | الوافر | Wafir | A metre
 Al-Khafif | الخفيف | Khafif | A metre
 Al-Ramal | الرمل | Ramal | A metre
 Al-Mutaqarib | المتقارب | Mutaqarib | A metre
-'Arud | العروض | Arud; Prosody | The science of metre, founded by al-Khalil; also the last foot of the first half-line
 level: 4
 Al-Sari' | السريع | Sari | A metre
 Al-Madid | المديد | Madid | A metre
@@ -1204,6 +1204,7 @@ Imam | إمام | Emam | Imam, prayer leader
 Tajir | تاجر | Tajer; Taajir | Merchant
 Fallah | فلاح | Fallaah; Fellah | Farmer
 Shurti | شرطي | Shurtiy; Shurta | Policeman
+Qaffal | قفال | Qafal; Qaffaal | Locksmith (al-Qaffal al-Marwazi, the Shafi'i)
 level: 2
 Najjar | نجار | Najar; Najjaar | Carpenter
 Khabbaz | خباز | Khabaz; Khabbaaz | Baker
@@ -1251,7 +1252,6 @@ Jammal | جمال | Jamal; Jammaal | Camel driver
 Samsar | سمسار | Simsar | Broker
 Fakhkhari | فخاري | Fakhari | Potter
 Bazzaz | بزاز | Bazaz; Bazzaaz | Cloth seller (al-Bazzaz)
-Qaffal | قفال | Qafal; Qaffaal | Locksmith (al-Qaffal al-Marwazi, the Shafi'i)
 Zajjaj | زجاج | Zajaj; Zajjaaj | Glassmaker (al-Zajjaj, the grammarian)
 Sabbagh | صباغ | Sabagh; Sabbaagh | Dyer (Ibn al-Sabbagh, the Shafi'i)
 level: 5
@@ -1269,7 +1269,7 @@ Talib | A student, not a job. | Taalib; طالب
 
 === arabic-clothing
 prompt: Name an item of clothing, a head covering or footwear in Arabic
-ar: اذكر قطعة من الملابس أو غطاء للرأس أو حذاءً بالعربية
+ar: اذكر بالعربية قطعة من الملابس أو غطاء للرأس أو ما يُلبس في القدم
 difficulty: easy
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; al-Mu'jam al-Wasit; Ibn al-Qayyim, Zad al-Ma'ad, vol. 1, chapter on the Prophet's clothing (فصل في ملابسه, OpenITI 0751IbnQayyimJawziyya.ZadMacad)
 note: Answers are Arabic words; the English meaning is shown after the answer. Gulf and other regional words count.
@@ -1397,13 +1397,13 @@ Majarrah | مجرة | Majarra | Galaxy, the Milky Way
 Shalal | شلال | Shallal | Waterfall
 Ghadir | غدير | Ghadeer | Pond, pool
 Saqi' | صقيع | Saqi | Frost
+Shafaq | شفق | Shafaq | Twilight glow
 level: 5
 Ghubar | غبار | Ghubaar | Dust in the air
 Sumum | سموم | Samum; Simoom | Hot desert wind
 Wabil | وابل | Waabil | Heavy rain (a Qur'anic word, 2:264-265)
-Hasba' | حصباء | Hasba | Pebbles
 level: 6
-Shafaq | شفق | Shafaq | Twilight glow
+Hasba' | حصباء | Hasba | Pebbles
 near:
 Rain | Give the Arabic word, such as matar. | Sun; Moon; Snow
 
@@ -1781,13 +1781,14 @@ Ila | إلى | Ilaa | A preposition: to, until
 'Ala | على | Ala; Alaa; 'Alaa | A preposition: on, against (Ibn Hisham: also a noun when it means "above")
 Inna | إنّ | Innah; Inna wa akhawatuha; إن المكسورة المشددة | Emphasis, governing the noun in the accusative; the head of "inna and its sisters"
 La | لا | Laa; La al-nafiyah; La al-nahiyah; La al-nafiyah li al-jins | Negation and prohibition
+Lam | لم | Lam al-jazimah; Lam al-nafiyah | Negates the past, putting the verb in the jussive
+The letter lam | اللام | Laam; Li; Lam al-jarr; Lam al-ta'lil; Lam al-amr; Lam al-ibtida'; ل | The lam: the preposition li-, the lam of command and the lam of emphasis
 level: 2
 'An | عن | 3an | A preposition: from, about
 The letter waw | الواو | Waw; Wa; Waaw; Waw al-'atf; Waw al-qasam; Waw al-hal; و | The conjunction "and", the waw of oath and others (Ibn Hisham counts fifteen kinds)
 The letter ba' | الباء | Ba; Ba'; Baa; Bi; Ba al-jarr; ب | The preposition bi-: with, by, in (Ibn Hisham gives it fourteen meanings)
 Ya | يا | Yaa; Ya al-nida' | The vocative particle, the most used of them
 Hal | هل | Hal al-istifhamiyyah | Question asking for yes or no
-Lam | لم | Lam al-jazimah; Lam al-nafiyah | Negates the past, putting the verb in the jussive
 Lan | لن | Lan al-nasibah | Negates the future, putting the verb in the subjunctive
 Anna | أنّ المفتوحة المشددة | Annah; أنّ المفتوحة | "That": emphasis, governing like inna (one of inna's sisters)
 Thumma | ثمّ | Thuma; Thumm; Summa | "Then": conjunction with sequence and delay
@@ -1800,7 +1801,6 @@ Na'am | نعم | Naam; Na'm | "Yes": confirming what was said
 Bal | بل | Bal al-idrabiyyah | "Rather": turning from one statement to another
 Law | لو | Lau | "If" (of what did not or cannot happen)
 level: 3
-The letter lam | اللام | Laam; Li; Lam al-jarr; Lam al-ta'lil; Lam al-amr; Lam al-ibtida'; ل | The lam: the preposition li-, the lam of command and the lam of emphasis
 The letter kaf | الكاف | Kaf; Kaaf; Ka; Kaf al-tashbih; ك | The preposition ka-: like
 The letter fa' | الفاء | Fa; Fa'; Faa; Fa al-'atf; Fa al-sababiyyah; ف | The fa: "and so", "then"
 The letter sin | السين | Sin; Seen; Sa; Sin al-tanfis; س | The sa- of the future: "will" (soon)
@@ -1862,10 +1862,10 @@ Faras | فرس | Afras; أفراس | A horse, male or female | Lisan al-'Arab, r
 Hisan | حصان | Hisaan; Hesan | A stallion | Lisan al-'Arab, root ح ص ن
 Khayl | خيل | Khail; Kheil; Khuyul; خيول | Horses (the collective word) | Lisan al-'Arab, root خ ي ل
 Muhr | مهر | Mohr; Muhur | A foal, from its birth
+Kumayt | كميت | Kumait; Kumeit | A bay: red mixed with black
 level: 2
 Muhrah | مهرة | Muhra; Mohra | A filly | Lisan al-'Arab, root م ه ر
 Jawad | جواد | Jawaad; Jiyad; جياد | A fine, swift horse (plural jiyad, as in Qur'an 38:31)
-Kumayt | كميت | Kumait; Kumeit | A bay: red mixed with black
 Adham | أدهم |  | A black horse
 Ashqar | أشقر | Ashkar | A chestnut: red without black
 Ashhab | أشهب |  | A grey: white mixed with a little black
@@ -1932,7 +1932,7 @@ Baghl | A mule, not a horse. | Bighal; بغل
 
 === arabic-learning
 prompt: Name an Arabic word from the world of study and books (like qalam, kitab, madrasah or ijazah)
-ar: اذكر كلمة عربية من عالم العلم والكتب (مثل القلم والكتاب والمدرسة والإجازة)
+ar: اذكر كلمة عربية تتعلق بطلب العلم والكتب (مثل القلم والكتاب والمدرسة والإجازة)
 difficulty: medium
 source: Ibn Manzur, Lisan al-'Arab (OpenITI 0711IbnManzurIfriqi.LisanCarab.Shamela0001687), under the root named in each answer; for modern senses, Check in: Hans Wehr, A Dictionary of Modern Written Arabic; for the ways of receiving hadith, Check in: Ibn al-Salah, Muqaddimah (the 24th kind, on hearing and receiving hadith).
 note: Answers are Arabic words; the English meaning is shown after the answer.
@@ -1946,6 +1946,7 @@ Mu'allim | معلم | Muallim; Mualim | A teacher | Check in: Hans Wehr, root ع
 Talib | طالب | Taalib; Tullab; Talib al-'ilm; طالب العلم; طلاب | A student; talib al-'ilm, a student of knowledge | Check in: Hans Wehr, root ط ل ب
 Dars | درس | Duroos; Durus; دروس | A lesson | Lisan al-'Arab, root د ر س (درس الكتاب يدرسه درسا)
 Maktabah | مكتبة | Maktaba | A library, a bookshop | Check in: Hans Wehr, root ك ت ب
+Ijazah | إجازة | Ijaza; Ijazat | A teacher's licence to transmit a book or teach | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
 level: 2
 Daftar | دفتر | Dafter; Dafatir; دفاتر | A notebook, gathered sheets | Lisan al-'Arab, root د ف ت ر
 Waraqah | ورقة | Waraqa; Waraq; Awraq; أوراق | A sheet of paper, a leaf of a book | Lisan al-'Arab, root و ر ق
@@ -1959,7 +1960,6 @@ Shaykh | شيخ | Shaikh; Sheikh; Mashayikh; مشايخ | A teacher of the relig
 Tilmidh | تلميذ | Tilmiz; Talamidh; Talamiz; تلاميذ | A pupil (in Lisan: a follower, an attendant) | Lisan al-'Arab, root ت ل م ذ; Check in: Hans Wehr
 Jami'ah | جامعة | Jamia; Jamiah; Jaami'ah | A university | Check in: Hans Wehr, root ج م ع
 Kuttab | الكتاتيب | Kutab; Katatib; Maktab; مكتب | A school where children learned to read, write and recite the Qur'an (plural katatib) | Lisan al-'Arab, root ك ت ب (والمكتب والكتّاب: موضع تعليم الكتاب)
-Ijazah | إجازة | Ijaza; Ijazat | A teacher's licence to transmit a book or teach | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
 'Ilm | علم | Ilm; Elm; 'Ulum; علوم | Knowledge | Lisan al-'Arab, root ع ل م
 Hifz | حفظ | Hifdh; Hifth | Learning by heart | Lisan al-'Arab, root ح ف ظ
 Imtihan | امتحان | Imtihaan | An examination | Check in: Hans Wehr, root م ح ن
@@ -2167,7 +2167,7 @@ Fadil | فاضل | Fadilah | Virtuous
 Mashhur | مشهور | Mashhurah; Mashhoor | Famous
 Qabih | قبيح | Qabihah; Qabeeh | Ugly
 level: 5
-'Ariid | عريض | Aridah; Areed | Broad
+@ariid 'Arid | عريض | Aridah; Areed; Ariid | Broad
 'Amiq | عميق | Amiqah; Ameeq | Deep
 Latif | لطيف | Latifah; Lateef | Gentle
 Ratb | رطب | Ratbah | Moist
@@ -2399,7 +2399,7 @@ Lamis | لميس | Lamees | Soft to the touch
 
 === arabic-feelings-words
 prompt: Give an Arabic word for a feeling, wish or state of mind
-ar: اذكر كلمة عربية تدل على شعور أو رغبة أو حال نفسية
+ar: اذكر كلمة عربية تدل على شعور أو أمنية أو حال نفسية
 difficulty: medium
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; al-Tha'alibi, Fiqh al-Lughah (the degrees of love, anger and joy)
 stopwords: al, the
@@ -2487,7 +2487,7 @@ Tarah | ترح | Tarah | Sorrow, the opposite of farah
 
 === arabic-city-words
 prompt: Give an Arabic word for a place or thing in a town: a building, shop, road or means of travel
-ar: اذكر كلمة عربية لمكان أو شيء في المدينة: مبنى أو متجر أو طريق أو وسيلة سفر
+ar: اذكر كلمة عربية لمكان في المدينة أو شيء فيها، من الأبنية والأسواق والطرقات ووسائل النقل
 difficulty: easy
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
 stopwords: al, the
@@ -2670,6 +2670,8 @@ Huffaz | حفاظ | Huffaaz | Memorisers (hafiz)
 Tujjar | تجار | Tujjaar | Merchants (tajir)
 Qurra' | قراء | Qurra | Reciters (qari')
 Aghniya' | أغنياء | Aghniya | Rich people (ghani)
+near:
+Kitab | That is the singular. Give the plural. | muslim; masjid; walad; rasul; nabi; bayt; 'alim; bab; yawm; bint; rajul; imra'ah; mu'min; qalb; surah; ayah; malak; qalam; bahr; jabal; najm; nahr; akh; sadiq; madinah; balad; shajarah; lughah; dawlah; malik; 'amal; din; talib; dars; ism; hadith; hadd; sunnah; fatwa; madrasah; lawn; nasir; waqt; ruh; shahid; faqir; sayf; 'ayn; yad; hajj; kafir; sha'b; qabilah; miftah; kalb; asad; tariq; jumlah; harf; isba'; lu'lu'ah; khalifah; wazir; ustadh; shaykh; da'i; qadi; ghazwah; faridah; wasi; 'ifrit; sultan; hafiz; tajir; qari'; ghani; كتاب; مسلم; مسجد; ولد; رسول; نبي; بيت; عالم; باب; يوم; بنت; رجل; امرأة; مؤمن; قلب; سورة; آية; ملك; قلم; بحر; جبل; نجم; نهر; أخ; صديق; مدينة; بلد; شجرة; لغة; دولة; عمل; دين; طالب; درس; اسم; حديث; حد; سنة; فتوى; مدرسة; لون; ناصر; نصير; وقت; روح; شهيد; فقير; سيف; عين; يد; حاج; كافر; شعب; قبيلة; مفتاح; كلب; طريق; جملة; حرف; إصبع; لؤلؤة; شيخ
 
 === arabic-opposites
 prompt: Give an Arabic word from a common pair of opposites (such as "big" and "small")
@@ -2719,6 +2721,8 @@ Qawi | قوي | Qawiyy | Strong (opposite of da'if)
 Da'if | ضعيف | Daif; Daeef | Weak (opposite of qawi)
 Sidq | صدق |  | Truthfulness (opposite of kadhib)
 Kadhib | كذب |  | Lying (opposite of sidq)
+Khafif | خفيف | Khafeef | Light in weight (opposite of thaqil)
+Thaqil | ثقيل | Thaqeel | Heavy (opposite of khafif)
 level: 4
 Sahl | سهل |  | Easy (opposite of sa'b)
 Sa'b | صعب | Saab | Hard (opposite of sahl)
@@ -2755,8 +2759,6 @@ Hulw | حلو | Halw | Sweet (opposite of murr)
 Murr | مر |  | Bitter (opposite of hulw)
 level: 6
 'Amiq | عميق | Ameeq | Deep (opposite of dahl)
-Khafif | خفيف | Khafeef | Light in weight (opposite of thaqil)
-Thaqil | ثقيل | Thaqeel | Heavy (opposite of khafif)
 Ratb | رطب |  | Moist (opposite of yabis)
 Yabis | يابس |  | Dry (opposite of ratb)
 Muqbil | مقبل |  | Coming (opposite of mudbir)
@@ -3052,7 +3054,7 @@ Khilafah | خلافة | Khilafa | Succeeding someone
 
 === arabic-money-trade
 prompt: Give an Arabic word to do with money, buying, selling or measuring
-ar: اذكر كلمة عربية تتعلق بالمال أو البيع والشراء أو الكيل والوزن
+ar: اذكر كلمة عربية تتعلق بالأموال أو الأسواق أو المقادير
 difficulty: medium
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
 stopwords: al, the
@@ -3248,7 +3250,7 @@ Mustawdi' | مستودع | Mustawdi | One who leaves a deposit
 
 === arabic-travel-directions
 prompt: Give an Arabic word to do with travel, distance, direction or place
-ar: اذكر كلمة عربية تتعلق بالسفر أو المسافة أو الجهات أو المكان
+ar: اذكر كلمة عربية تتعلق بالأسفار أو الأبعاد أو الجهات أو المواضع
 difficulty: easy
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
 stopwords: al, the

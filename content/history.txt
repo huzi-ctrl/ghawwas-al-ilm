@@ -1650,7 +1650,7 @@ Montgisard | تل الجزر | Tell Jezer; Tal al-Jazar
 Arsuf | أرسوف
 Ibn Iyas | ابن إياس
 Al-Qalqashandi | القلقشندي
-Diya' Khatun | ضيفة خاتون | Dayfa Khatun
+@diya-khatun Dayfa Khatun | ضيفة خاتون | Diya' Khatun; Daifa Khatun
 level: 6
 Tankiz | تنكز | Tankiz al-Nasiri
 Jaqmaq | الظاهر جقمق
@@ -1996,6 +1996,7 @@ Albania | ألبانيا
 Romania | رومانيا
 Cyprus | قبرص
 Kenya | كينيا | Pate; Mombasa
+Israel | إسرائيل |  | Its land was ruled by many Muslim dynasties
 level: 5
 Mauritania | موريتانيا
 Guinea | غينيا | Futa Jallon
@@ -2020,7 +2021,6 @@ Cambodia | كمبوديا | Ibrahim I | King Ramathipadi I became Muslim as Ibra
 Madagascar | مدغشقر | Boina | The Antalaotra towns of the north-west
 Benin | بنين | Borgu
 Moldova | مولدوفا
-Israel | إسرائيل |  | Its land was ruled by many Muslim dynasties
 
 === history-india-rulers
 prompt: Name a Muslim ruler of the Indian subcontinent, from any dynasty
@@ -2124,7 +2124,7 @@ level: 1
 Mu'awiyah ibn Abi Sufyan | معاوية بن أبي سفيان | Muawiyah
 Damascus | دمشق
 Karbala | كربلاء | Battle of Karbala
-Al-Husayn ibn 'Ali | حسين بن علي باي تونس | Husayn Bey
+Al-Husayn ibn 'Ali | الحسين بن علي | Husayn; Hussain; Imam Husayn
 'Umar ibn 'Abd al-'Aziz | عمر بن عبد العزيز | Umar II
 Dome of the Rock | قبة الصخرة
 Andalus | الأندلس | Conquest of Spain; Spain
@@ -2740,6 +2740,7 @@ Lebanese Civil War | الحرب الأهلية اللبنانية
 Muslim League | الرابطة الإسلامية
 Kosovo War | حرب كوسوفو | Kosovo
 Kashmir conflict | قضية كشمير | Kashmir
+Treaty of Lausanne | معاهدة لوزان
 level: 4
 Al-Aqsa arson | حريق المسجد الأقصى | 1969
 Oslo Accords | اتفاقية أوسلو
@@ -2761,7 +2762,6 @@ Lahore Resolution | قرار لاهور | Pakistan Resolution
 South Sudan separation | انفصال جنوب السودان | South Sudan
 level: 5
 Sanusi movement | الحركة السنوسية | Sanusiyyah
-Treaty of Lausanne | معاهدة لوزان
 Aligarh Movement | حركة عليكرة | Aligarh
 United Arab Republic | الجمهورية العربية المتحدة | Union of Egypt and Syria
 Yemen unification | الوحدة اليمنية | Yemen
@@ -3014,8 +3014,8 @@ Nishapur | نيسابور
 Tabriz | تبريز
 Sultanate of Rum | سلاجقة الروم | Seljuks of Rum
 Nizamiyyah | المدرسة النظامية | Nizamiyya
-level: 3
 Seljuk | سلجوق | Saljuq
+level: 3
 Chaghri Beg | جغري بك | Chaghri
 Sanjar | سنجر | Ahmad Sanjar
 Hasan-i Sabbah | حسن الصباح | Hasan al-Sabbah

@@ -64,6 +64,20 @@ rmSync(cssFile);
 // questions.json: the bank with one question per line, so changes read as line diffs.
 const bank = JSON.parse(readFileSync(join(root, "src/data/questions.json"), "utf8"));
 const { questions, ...meta } = bank;
+
+// Names that look like a typing slip of an answer but are something else (src/lib/others.ts), worked
+// out here so that neither players' phones nor the Worker have to. It takes 10 to 20 seconds.
+const othersJs = await build({
+  entryPoints: [join(root, "src/lib/others.ts")],
+  bundle: true,
+  format: "esm",
+  platform: "node",
+  write: false,
+  logLevel: "warning",
+});
+const { namesOfOthers } = await import(`data:text/javascript;base64,${Buffer.from(othersJs.outputFiles[0].contents).toString("base64")}`);
+for (const [id, names] of namesOfOthers(questions)) questions.find((q) => q.id === id).others = names;
+
 const bankText = `${JSON.stringify(meta).slice(0, -1)},"questions":[\n${questions.map((q) => JSON.stringify(q)).join(",\n")}\n]}\n`;
 JSON.parse(bankText);
 writeFileSync(join(outDir, "questions.json"), bankText);

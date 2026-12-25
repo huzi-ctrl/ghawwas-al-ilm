@@ -113,6 +113,35 @@ describe("question bank integrity", () => {
     }
   });
 
+  it("pays at most level 2 for a word copied from the question itself", () => {
+    // Words that are also the name of an answer somewhere: Ur, the measure mann (and manna), a water fountain (sabil).
+    const homographs = new Set(["or", "من", "سبيل"]);
+    for (const q of QUESTIONS) {
+      const tried = new Set<string>();
+      for (const part of `${q.prompt} ; ${q.promptAr ?? ""}`.split(/[,،.:;؛()…]|\s-\s/)) {
+        const words = part.trim().split(/\s+/).filter((w) => w && !homographs.has(w));
+        for (let i = 0; i < words.length; i++) {
+          for (let n = 1; n <= 3 && i + n <= words.length; n++) {
+            const copied = words.slice(i, i + n).join(" ");
+            if (tried.has(copied)) continue;
+            tried.add(copied);
+            const r = validateAnswer(q, copied);
+            if (r.status !== "accepted" || (r.method !== "exact" && r.method !== "spelling")) continue;
+            expect(r.answer.level, `${q.id}: "${copied}" is in the question → ${r.answer.text}`).toBeLessThanOrEqual(2);
+          }
+        }
+      }
+    }
+  });
+
+  it("knows the best-known commentaries, and that a singular is not a plural", () => {
+    const sharh = QUESTIONS.find((q) => q.id === "books-sharh")!;
+    for (const book of ["Fath al-Bari", "Fath al-Qadir", "Al-Mughni", "Nayl al-Awtar"]) expect(validateAnswer(sharh, book), book).toMatchObject({ status: "accepted" });
+    const plurals = QUESTIONS.find((q) => q.id === "arabic-plurals")!;
+    expect(validateAnswer(plurals, "masajid")).toMatchObject({ status: "accepted", answer: { text: "Masajid" } });
+    for (const word of ["masjid", "kitab", "hadith", "شيخ"]) expect(validateAnswer(plurals, word), word).toMatchObject({ status: "rejected" });
+  });
+
   it("does not take an answer for another that differs only in an apostrophe or a hamza", () => {
     const particles = QUESTIONS.find((q) => q.id === "arabic-particles")!;
     expect(validateAnswer(particles, "كان")).toMatchObject({ status: "rejected", nearMiss: { text: "Kana" } });
@@ -351,8 +380,8 @@ describe("answers borrowed from other questions (include lines)", () => {
   it("makes borrowed answers rare in the question that borrows them, and marks where they came from", () => {
     for (const q of QUESTIONS) {
       for (const a of q.answers.filter((x) => x.from)) {
-        // books-fiqh grades each borrowed book itself (`@id=level` in its include).
-        if (q.id !== "books-fiqh") expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
+        // These two grade each borrowed book themselves (`@id=level` in their include).
+        if (!["books-fiqh", "books-sharh"].includes(q.id)) expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
         expect(getQuestion(a.from!)?.answers.some((s) => s.id === a.id), `${q.id}/${a.id} from ${a.from}`).toBe(true);
       }
     }

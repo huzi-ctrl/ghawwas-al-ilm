@@ -509,7 +509,7 @@ Musinnah | المسنة | Musinna | A cow in her third year
 Waqas | الوقص | Awqas | The range between two levels on which nothing more is due
 Ta'jil al-zakah | تعجيل الزكاة | Paying zakat early |
 level: 6
-Khirs | الخرص | Estimation | Estimating a crop of dates or grapes before harvest
+@khirs Khars | الخرص | Estimation; Khirs | Estimating a crop of dates or grapes before harvest
 Khultah | الخلطة | Mixing of herds | Herds kept together counted as one
 near:
 Jizyah | A tax on non-Muslim subjects, not zakat. | Jizya
@@ -953,6 +953,8 @@ level: 5
 Shafrah | شفرة | Blade; Knife; Shafra | "Let him sharpen his blade" (Sahih Muslim)
 level: 6
 Istiqsam bi al-Azlam | الاستقسام بالأزلام | Azlam; Divining arrows; Istiqsam; Seeking decisions by arrows | Dividing by divining arrows, named with the forbidden meats in Qur'an 5:3
+near:
+At'imah | That is the chapter on foods, named in the question. Give a term from it. | Dhaba'ih
 
 
 === fiqh-qada
@@ -1064,7 +1066,7 @@ Tafalluj | تفلج | Tafaluj; Filing the teeth; Mutafallijat; المتفلجا�
 Qaza' | قزع | Qaza; Qazaa; Shaving part of the head | Shaving part of a boy's head and leaving part, forbidden | Sahih al-Bukhari 5920, 5921; Sahih Muslim 2120
 Khidab | خضاب | Khizab; Khidaab; Sabgh; صبغ; Dyeing the hair | Dyeing grey hair, to differ from the Jews and Christians | Sahih al-Bukhari 5899; Sunan Abi Dawud, chapter "fi al-khidab" (hadith 4202 onwards)
 Ihfa' al-shawarib | إحفاء الشوارب | Ihfa al-shawarib; Ihfa; Trimming the moustache short | Trimming the moustache very short | Sahih Muslim 259; Sahih al-Bukhari 5892
-Ghasl al-baraajim | غسل البراجم | Ghasl al-barajim; Barajim; Washing the knuckles; البراجم | Washing the folds of the knuckles, of the fitrah | Sahih Muslim 261
+@ghasl-al-baraajim Ghasl al-barajim | غسل البراجم | Ghasl al-barajim; Barajim; Washing the knuckles; البراجم | Washing the folds of the knuckles, of the fitrah | Sahih Muslim 261
 Ithmid | إثمد | Ismid; Ithmed; Antimony | Antimony kohl, "the best of your kohls" | Sunan Abi Dawud 4061, 3878
 Khuyala' | خيلاء | Khuyala; Khayala; Pride; Arrogance | Pride, for which trailing the garment is condemned | Sahih al-Bukhari 3665, 5783, 5784
 Libas al-shuhrah | لباس الشهرة | Libas ash-shuhrah; Thawb shuhrah; Thawb al-shuhrah; Garment of fame; ثوب شهرة | Clothing worn to be noticed | Sunan Abi Dawud 4029; Sunan Ibn Majah 3606
@@ -1695,7 +1697,7 @@ Non-Muslim witnesses to a will on a journey | شهادة غير المسلم ف�
 Praying without purification if neither is found | فاقد الطهورين | Neither water nor earth
 Praying in whatever direction | سقوط الاستقبال | Any direction; Not facing qiblah
 Praying undressed if nothing is found | صلاة العريان | Praying without clothes
-Exposing the feet of the man in ihram without sandals | لبس الخفين للمحرم | Khuffs in ihram; Trousers in ihram
+@exposing-the-feet-of-the-man-in-ihram-without-sandals Wearing leather socks in ihram when one has no sandals | لبس الخفين للمحرم | Khuffs in ihram; Trousers in ihram
 Delaying the punishment for the sick | تأخير الحد عن المريض | Delaying hadd
 Fasting ten days instead of a sacrifice | صيام عشرة أيام | Ten days fasting
 Ihsar: leaving ihram when blocked | التحلل للمحصر | Ihsar; Prevented from Hajj
@@ -1812,7 +1814,7 @@ level: 2
 Duck | البط
 Turkey | الديك الرومي
 Rabbit | الأرنب | Hare
-Deer | الغزال | Venison; Stag
+Deer | الغزال | Venison; Stag; الأيل
 Buffalo | الجاموس | Water buffalo
 Pigeon | الحمام | Dove
 Goose | الإوز | Geese
@@ -1858,10 +1860,11 @@ Crow of the fields | غراب الزرع | Rook; Field crow
 Hedgehog | القنفذ |  | Halal in the Maliki and Shafi'i schools
 Fox | الثعلب |  | Halal in the Shafi'i school
 Parrot | الببغاء |  | The Hanafis allow it
-Moose | الأيل | Elk; Reindeer
+Moose | الموظ | Elk
 Sea bream | الدنيس | Bream
 Mackerel | الإسقمري
 Yak | الياك
+Reindeer | الرنة | Caribou
 level: 5
 Squirrel | السنجاب |  | Halal in the Shafi'i school
 Sable or marten | السمور | Sable; Marten | Halal in the Shafi'i school
@@ -1885,8 +1888,9 @@ Mountain goat (tahr) | التيس الجبلي | Tahr
 Snipe | الشنقب
 Francolin | الدراج
 Emu | الإيمو
-Hartebeest | اليحمور | Gnu; Wildebeest
+Hartebeest | الثيتل
 Stingray | اللخمة | Ray
+Wildebeest | النو | Gnu
 
 === fiqh-haram-animals
 prompt: Name an animal whose meat is forbidden in at least one of the four schools
@@ -1981,7 +1985,7 @@ Buzzard | الحميمق
 
 === fiqh-marriage-people
 prompt: Name a person involved in marriage, divorce, care or inheritance rules, or a woman a man may never marry
-ar: اذكر شخصًا له حكم في أبواب النكاح أو الطلاق أو الحضانة أو الميراث، أو امرأة يحرم نكاحها
+ar: اذكر شخصًا يُذكر في أبواب النكاح أو الطلاق أو الحضانة أو الميراث، أو امرأة يحرم نكاحها
 difficulty: medium
 source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vols 9-10; Qur'an 4:11-12, 4:22-24, 4:176
 stopwords: the, a, one's, of, person
@@ -2233,7 +2237,7 @@ Water not less than a mudd | ألا ينقص عن مد | Mudd; Sa for ghusl
 
 === fiqh-hajj-ihram
 prompt: Name something done, avoided or paid for during Hajj, 'Umrah or ihram
-ar: اذكر شيئًا يُفعل أو يُجتنب أو تجب به الفدية في الحج أو العمرة أو الإحرام
+ar: اذكر شيئًا يُفعل أو يُجتنب أو يُدفع في الحج أو العمرة أو الإحرام
 difficulty: medium
 source: Check in: Ibn Qudamah, al-Mughni (Kitab al-Hajj); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 3
 stopwords: the, a, in, of, ihram, hajj
@@ -2746,7 +2750,7 @@ Not cutting hair and nails | الإمساك عن الشعر والأظفار | H
 Forbidden to fast | تحريم صوم العيد | No fasting
 Takbirs of tashriq | تكبيرات التشريق | Tashriq
 Extra takbirs | التكبيرات الزوائد | Six takbirs; Twelve takbirs
-Blind animal | العوراء | One-eyed animal; Blind
+@blind-animal One-eyed animal | العوراء | Blind animal; Blind; One-eyed
 Lame animal | العرجاء | Limping animal; Lame
 Sick animal | المريضة | Diseased animal
 Thin animal | العجفاء | Skinny animal
@@ -2786,7 +2790,7 @@ Storing the meat over three days | ادخار اللحوم | Storing meat
 
 === fiqh-children-family
 prompt: Name a right, duty or rule between parents and children, or between husband and wife
-ar: اذكر حقًّا أو واجبًا أو حكمًا بين الوالدين والأولاد أو بين الزوجين
+ar: اذكر حقًّا أو واجبًا بين الوالدين والأولاد أو بين الزوجين
 difficulty: medium
 source: Check in: Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vols 9-10; Ibn al-Qayyim, Tuhfat al-Mawdud
 stopwords: the, a, of, to, for, their, each, other

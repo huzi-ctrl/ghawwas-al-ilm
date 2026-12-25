@@ -83,6 +83,11 @@ export interface Question {
   strictSpelling: boolean;
   answers: Answer[];
   nearMisses: NearMiss[];
+  /**
+   * Folded names that look like a typing slip of an answer here but are the right name of something
+   * else in the bank ("Zambia" beside The Gambia). Added when the site is built (lib/others.ts).
+   */
+  others?: string[];
   /** No longer asked, but kept so results of earlier dives still show. */
   retired?: boolean;
 }

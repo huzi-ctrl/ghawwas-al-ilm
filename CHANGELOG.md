@@ -1,5 +1,45 @@
 # Changelog
 
+## 25 December 2026: every answer read again, and the rarity levels
+
+All 27,241 answers of the 411 questions were read in English and Arabic, and compared by program with the texts they come
+from: the Qur'an, the hadith collections, the books on the Companions (*al-Isabah*, *Usd al-Ghabah*, *al-Isti'ab*), *al-A'lam*
+and the catalogues of books. No verse or hadith reference was wrong. What was wrong:
+
+**Answers taken out or put right**
+
+- Al-Husayn ibn 'Ali had the Arabic name of a Bey of Tunis in the Umayyad question.
+- "Name a book written before about 300 AH" accepted Martin Lings' life of the Prophet ﷺ (1983). Akmal al-Din al-Babarti died
+  in 786 AH, not 686. *Matn Abi Shuja'* is a sixth-century book, and Ma'ruf al-Karkhi (d. 200) not a third-century scholar.
+- Companions: 'Imran ibn Husayn was not at Hudaybiyah (he accepted Islam the year after), and al-Hutay'ah, Abu Dhu'ayb al-Hudhali
+  and Badhan are not counted as Companions. Umm Kulthum bint Abi Bakr was born after the Prophet ﷺ died. Each now has a note.
+- **Countries with a Muslim minority of 100,000**, checked against Pew's figures for 2020 (November 2026): Brazil, Venezuela,
+  Mexico, Vietnam, Zimbabwe, Trinidad and Suriname have fewer, Eritrea and Guinea-Bissau have a Muslim majority, and Hong Kong
+  and Réunion are not countries. Each has a note.
+- Hadith: safe travel is from San'a' to Hadramawt (al-Bukhari 3612), not from Yemen to Makkah; "Nahr Kirman" is Khuz and Kirman
+  (3590); "Rebel ruler" is the unjust ruler. "Hafiyy" (19:47) is said of Allah, so it is no longer a quality of a prophet.
+- Names and meanings: Sheer khurma was called Payesh (which is kheer); Dayfa Khatun, Huyayy ibn Jariyah, *Bushra al-Karim* and
+  others were misspelt; the one-eyed animal was "blind"; three Arabic words meant something else (النهي عن المعروف, الوحدة, الموظ).
+- **"Name a commentary" did not know *Fath al-Bari***, nor *al-Mughni*, *Fath al-Qadir* and 210 more. It does now.
+- "Titles with something of the sea, sky, gardens or treasure" took al-Sama' (listening) for the sky. The question on titles that
+  promise a guide now also says "foundation" and "path", which is what many of its answers mean.
+
+**A wrong answer could count as a right one**
+
+- **A name typed exactly right is no longer taken for a misspelling of another.** "Zambia" counted as The Gambia (50 points),
+  "Uthman ibn Affan" as 'Uthman ibn Abi al-'As (75) and "al-Tabari" as al-Tabarsi (100). The site build now lists, for each
+  question, the names in the rest of the bank that could be mistaken for one of its answers (`src/lib/others.ts`); such an answer
+  goes to the answer checker like any other that is not listed. Real slips ("Gambya") still count.
+- "His son" in the story of Ibrahim counted as the sun, and "sheep" as "ship": plain English words keep their spelling.
+- Five answers were found by one loose word: "Hudaybiyah" alone was a miracle worth 100 points, "tablets" the table from heaven.
+- A singular counted as its plural ("hadith" for *ahadith*).
+- **A word copied from the question never pays more than level 2**: قفال, *'arud* and *ijazah* are printed in their questions, some
+  Arabic questions printed an answer, and "Miftah" or "Talkhis" alone counted as a whole book title. A new test keeps it so.
+
+**Rarity levels**: 79 answers moved, only where the level was plainly wrong for how well known the answer is. For example, al-Husayn
+as a martyr 2 → 1, Alif Lam Mim 6 → 2, Musaylimah and al-Qaswa' 5 → 3, Sa'd ibn al-Rabi' and al-Mukhtar 6 → 3, and the other way
+'Umayr ibn al-Humam and Zayd ibn al-Khattab 1 → 3. Every question still has a level 1 and a level 6 answer.
+
 ## 25 December 2026: a check of the whole game, and what it found
 
 **Wrong answers taken out or put right**
