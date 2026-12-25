@@ -1,5 +1,27 @@
 # Changelog
 
+## 25 December 2026: more answers for 422 of the 462 questions
+
+The bank grows from 30,122 answers to **43,190** (65 to 93 a question). Every new answer has Arabic, Urdu and a level. No game code
+changed, and every answer that was there before keeps its id and its level (compared by program).
+
+- **Where they come from:** about 10,400 were written for this update. The rest are answers one question now borrows from another
+  (`include:` in the content files), so that "Name a Companion of al-Aws" and "Name a Companion of the Ansar" accept the same people.
+- **40 questions did not grow, most because the list is complete:** the letters of the alphabet, the names of Allah, the ten readers,
+  Makki and Madani surahs, the chapters of the hadith books, Nawawi's Forty, the members of the OIC, the caliphs and sultans, the
+  lands of the Ottomans, the delegations. A few are long already or need a careful reader first (`sahabah-occasions`,
+  `scholars-hanafi`, `hadith-numbers`).
+- **Checked by program:** every verse (wording and number) and nearly every hadith reference (the text of each was printed and read);
+  death years of scholars against *al-A'lam*, *Siyar A'lam al-Nubala'* and *Taqrib al-Tahdhib*; Companions against *al-Isabah*;
+  those who served the Prophet ﷺ against *Zad al-Ma'ad*; the books of Ibn Abi al-Dunya, Ibn Hazm, al-Bayhaqi and al-Khatib against
+  the lists in *Siyar A'lam al-Nubala'*; the "firsts" against *al-Awa'il* and *al-A'lam*. No two answers of a question share a spelling
+  that was not shared before.
+- **Not opened for each answer, so worth a reviewer's eye:** place names and their notes, definitions of fiqh terms, the maxims of the
+  *Majallah*, dates of battles, treaties and dynasties, authors of later fiqh books, and the levels, which are judgements. The Urdu has
+  not been read by an Urdu reader.
+- **Left alone:** the Barelvi entries (see the open pull request on them); *Fatawa Ridawiyyah* was not added for the same reason.
+- `questions.json` is now about 11.4 MB (2.0 MB compressed, 1.3 MB before). Browsers keep it and only ask whether it changed.
+
 ## 25 December 2026: 30 new questions, and Urdu for the weekly ones
 
 **30 new questions with 1,566 answers**, each in English, Arabic and Urdu, with a level and a source for every answer. They join
