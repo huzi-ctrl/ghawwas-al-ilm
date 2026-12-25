@@ -4,9 +4,12 @@
 // that the rule would mistake for one of its answers. The site build writes them into the question
 // (`others`), and validateAnswer then leaves them to the answer checker like any answer not listed.
 // So are the question's own words: "Qur'an" is one letter from marjan (coral).
+//
+// The Urdu names are worked out apart ("زیمبیا" beside گیمبیا), once the questions have their Urdu, and
+// go with the Urdu (`othersUr`), so only the players who chose it download them.
 
 import type { Answer, CategoryId, Question } from "./questions";
-import { allowedEdits, indexQuestion, looseKey, slipKeys, tokenize, validateAnswer } from "./validation";
+import { allowedEdits, indexQuestion, looseKey, slipKeys, tokenize, urduWords, validateAnswer } from "./validation";
 
 /** Names a player might type in a question of this category also come from these categories. */
 const NEIGHBOURS: Partial<Record<CategoryId, readonly CategoryId[]>> = {
@@ -20,6 +23,7 @@ const NEIGHBOURS: Partial<Record<CategoryId, readonly CategoryId[]>> = {
 };
 
 const ARABIC = /[؀-ۿ]/;
+const NONE = new Set<string>();
 /** The most edits allowedEdits gives, for the longest names. */
 const MOST_EDITS = 3;
 
@@ -57,10 +61,11 @@ interface Name {
   things: Thing[];
 }
 
-const formsOf = (a: Answer) => [a.text, a.textAr, ...a.aliases].filter((f): f is string => !!f);
+/** The names an answer goes by in English and Arabic, or in Urdu. */
+const formsOf = (a: Answer, urdu: boolean) => (urdu ? [a.textUr, ...(a.aliasesUr ?? [])] : [a.text, a.textAr, ...a.aliases]).filter((f): f is string => !!f);
 
 function thingOf(question: string, a: Answer): Thing {
-  const forms = formsOf(a);
+  const forms = [...formsOf(a, false), ...formsOf(a, true)];
   return {
     question,
     id: a.id,
@@ -173,7 +178,7 @@ function within(first: string, second: string, max: number): boolean {
 /** The words of a question, one to four at a time, as a player might copy them. */
 export function printedWords(prompt: string | null | undefined): string[] {
   const out = new Set<string>();
-  for (const part of (prompt ?? "").split(/[,،.:;؛()…]|\s-\s/)) {
+  for (const part of (prompt ?? "").split(/[,،.۔:;؛()…]|\s-\s/)) {
     const words = part.trim().split(/\s+/).filter(Boolean);
     for (let i = 0; i < words.length; i++) {
       for (let n = 1; n <= 4 && i + n <= words.length; n++) out.add(words.slice(i, i + n).join(" "));
@@ -182,8 +187,11 @@ export function printedWords(prompt: string | null | undefined): string[] {
   return [...out];
 }
 
-/** For each question, the folded names of other things that would pass as a typing slip of its answers. */
-export function namesOfOthers(questions: readonly Question[]): Map<string, string[]> {
+/**
+ * For each question, the folded names of other things that would pass as a typing slip of its answers:
+ * the English and Arabic names, or with `urdu` the Urdu ones (of questions that have their Urdu).
+ */
+export function namesOfOthers(questions: readonly Question[], urdu = false): Map<string, string[]> {
   const byCategory = new Map<CategoryId, Map<string, Name>>();
   for (const q of questions) {
     if (q.retired) continue;
@@ -192,8 +200,8 @@ export function namesOfOthers(questions: readonly Question[]): Map<string, strin
     for (const a of q.answers) {
       if (a.from) continue;
       const thing = thingOf(q.id, a);
-      for (const form of formsOf(a)) {
-        const tokens = tokenize(form);
+      for (const form of formsOf(a, urdu)) {
+        const tokens = urdu ? urduWords(form, NONE) : tokenize(form);
         const folded = tokens.map((t) => looseKey([t]));
         const key = folded.join(" ");
         const name = names.get(key);
@@ -206,7 +214,10 @@ export function namesOfOthers(questions: readonly Question[]): Map<string, strin
   const out = new Map<string, string[]>();
   for (const q of questions) {
     if (q.retired || q.strictSpelling) continue;
-    const { answers: entries, stopwords } = indexQuestion(q);
+    const index = indexQuestion(q);
+    if (urdu && !index.urdu) continue;
+    const entries = index.answers;
+    const stopwords = urdu && index.urdu ? index.urdu.stopwords : index.stopwords;
     const listed = new Set(entries.map((e) => e.loose));
     const targets = new Targets(listed);
     const found = new Set<string>();
@@ -223,7 +234,7 @@ export function namesOfOthers(questions: readonly Question[]): Map<string, strin
         if (!name.things.some((thing) => sameThing(thing, taken))) add(name.form);
       }
     }
-    for (const words of [q.prompt, q.promptAr].flatMap(printedWords)) {
+    for (const words of (urdu ? [q.promptUr] : [q.prompt, q.promptAr]).flatMap(printedWords)) {
       if (!slipKeys(q, words).some((key) => targets.near(key, ARABIC.test(key)))) continue;
       const result = validateAnswer(q, words);
       if (result.status === "accepted" && result.method === "close") add(words);

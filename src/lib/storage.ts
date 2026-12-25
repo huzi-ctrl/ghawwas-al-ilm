@@ -84,7 +84,7 @@ export interface Settings {
   scanlines: boolean;
   arabic: boolean;
   /** The interface language; null until the player has chosen (they are asked once). */
-  language: "en" | "ar" | null;
+  language: "en" | "ar" | "ur" | null;
   /** Easy mode (src/lib/easy.ts): the daily dive and practice switch to their easy versions. */
   easy: boolean;
 }
@@ -122,6 +122,7 @@ function savedCheck(v: unknown): CheckInfo | null {
     verdict: v.verdict as CheckInfo["verdict"],
     reason: typeof v.reason === "string" ? v.reason : null,
     ...(typeof v.reasonAr === "string" ? { reasonAr: v.reasonAr } : {}),
+    ...(typeof v.reasonUr === "string" ? { reasonUr: v.reasonUr } : {}),
     sources,
     ref: typeof v.ref === "string" ? v.ref : null,
   };
@@ -140,6 +141,7 @@ export function savedRound(v: unknown): RoundResult | null {
     outcome: v.outcome as Outcome,
     answerId: typeof v.answerId === "string" ? v.answerId : null,
     answerText: typeof v.answerText === "string" ? v.answerText : null,
+    ...(typeof v.answerTextUr === "string" ? { answerTextUr: v.answerTextUr } : {}),
     grade,
     points: v.points,
     method: typeof v.method === "string" ? (v.method as RoundResult["method"]) : null,
@@ -298,7 +300,7 @@ export function loadSettings(): Settings {
     sound: typeof v.sound === "boolean" ? v.sound : DEFAULT_SETTINGS.sound,
     scanlines: typeof v.scanlines === "boolean" ? v.scanlines : DEFAULT_SETTINGS.scanlines,
     arabic: typeof v.arabic === "boolean" ? v.arabic : DEFAULT_SETTINGS.arabic,
-    language: v.language === "en" || v.language === "ar" ? v.language : DEFAULT_SETTINGS.language,
+    language: v.language === "en" || v.language === "ar" || v.language === "ur" ? v.language : DEFAULT_SETTINGS.language,
     easy: typeof v.easy === "boolean" ? v.easy : DEFAULT_SETTINGS.easy,
   };
 }

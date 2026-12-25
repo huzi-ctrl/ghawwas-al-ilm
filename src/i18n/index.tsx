@@ -1,17 +1,19 @@
 "use client";
 
 // The interface language: one central place for every screen's text (messages.tsx), the hook
-// that reads it, the first-visit choice, and the page's lang/dir. The language changes only
-// the interface: questions, answers, matching, scoring and progress are the same in both.
+// that reads it, the first-visit choice, and the page's lang/dir. Levels, scoring and progress are
+// the same in every language. Urdu also has the questions and answers in Urdu (src/lib/urdu.ts).
 
 import { useContext, useEffect } from "react";
 import { DEPTH_MARKERS, DIVE_TIPS } from "@/data/tips";
-import { getCategory } from "@/lib/questions";
+import { getCategory, type Answer, type Question } from "@/lib/questions";
 import type { Pearl, Stage } from "@/lib/sea";
 import { useGame } from "@/components/GameProvider";
 import { LanguageContext } from "./context";
 import { MESSAGES, type Lang, type Messages } from "./messages";
+import { inLanguage, LANGUAGES, type Named } from "./names";
 import { MARKERS_AR, TIPS_AR } from "./tipsAr";
+import { MARKERS_UR, TIPS_UR } from "./tipsUr";
 
 export type { Lang, Messages };
 export { MESSAGES };
@@ -28,24 +30,38 @@ export function useT(): Messages {
 
 /** A category's name in the interface language. */
 export function categoryName(t: Messages, id: string): string {
-  const c = getCategory(id as Parameters<typeof getCategory>[0]);
-  return t.lang === "ar" ? (c.nameAr ?? c.name) : c.name;
+  return inLanguage(t.lang, getCategory(id as Parameters<typeof getCategory>[0]));
+}
+
+/** A question's text in the interface language: English unless it has an Arabic or Urdu version. */
+export function promptText(t: Messages, question: Pick<Question, "prompt" | "promptAr" | "promptUr">): string {
+  return (t.lang === "ar" ? question.promptAr : t.lang === "ur" ? question.promptUr : null) ?? question.prompt;
+}
+
+/** The note on a right answer in the player's language: null when there is none, or when its Urdu name already says it. */
+export function answerNote(t: Messages, answer: Pick<Answer, "note" | "noteUr">): string | null {
+  return (t.lang === "ur" ? (answer.noteUr ?? answer.note) : answer.note) || null;
+}
+
+/** An answer's name in the interface language: as the question list has it if there is no Arabic or Urdu. */
+export function answerText(t: Messages, answer: Pick<Answer, "text" | "textAr" | "textUr">): string {
+  return (t.lang === "ar" ? answer.textAr : t.lang === "ur" ? answer.textUr : null) ?? answer.text;
 }
 
 /** A diver's-log line in the interface language. */
 export function tipText(t: Messages, tip: (typeof DIVE_TIPS)[number]): string {
-  return t.lang === "ar" ? (TIPS_AR[tip.id] ?? tip.text) : tip.text;
+  return (t.lang === "ar" ? TIPS_AR : t.lang === "ur" ? TIPS_UR : null)?.[tip.id] ?? tip.text;
 }
 
 /** A real-depth marker's label and fact in the interface language. */
 export function markerText(t: Messages, marker: (typeof DEPTH_MARKERS)[number]): { label: string; text: string } {
-  return t.lang === "ar" ? (MARKERS_AR[marker.metres] ?? marker) : marker;
+  return (t.lang === "ar" ? MARKERS_AR : t.lang === "ur" ? MARKERS_UR : null)?.[marker.metres] ?? marker;
 }
 
-/** A stage's name: English with its Arabic beside it, or the Arabic alone. */
-export function StageName({ stage }: { stage: Pick<Stage, "name" | "nameAr"> }) {
+/** A stage's name: English with its Arabic beside it, or the Arabic or Urdu alone. */
+export function StageName({ stage }: { stage: Pick<Stage, keyof Named> }) {
   const t = useT();
-  if (t.lang === "ar") return <span lang="ar">{stage.nameAr}</span>;
+  if (t.lang !== "en") return <span lang={t.lang}>{inLanguage(t.lang, stage)}</span>;
   return (
     <>
       {stage.name} <span lang="ar">{stage.nameAr}</span>
@@ -54,13 +70,13 @@ export function StageName({ stage }: { stage: Pick<Stage, "name" | "nameAr"> }) 
 }
 
 /** A stage's name as plain text, for sentences and labels. */
-export function stageText(t: Messages, stage: Pick<Stage, "name" | "nameAr">): string {
-  return t.lang === "ar" ? stage.nameAr : stage.name;
+export function stageText(t: Messages, stage: Pick<Stage, keyof Named>): string {
+  return inLanguage(t.lang, stage);
 }
 
 /** A pearl's name as plain text. */
-export function pearlText(t: Messages, pearl: Pick<Pearl, "name" | "nameAr">): string {
-  return t.lang === "ar" ? pearl.nameAr : pearl.name;
+export function pearlText(t: Messages, pearl: Pick<Pearl, keyof Named>): string {
+  return inLanguage(t.lang, pearl);
 }
 
 /** Keeps the page's lang and direction in step with the chosen language. */
@@ -75,8 +91,8 @@ export function DocumentLanguage() {
 }
 
 /**
- * The first thing a new player sees: English or العربية. Shown once, until a choice is saved;
- * the choice can be changed later in Settings. Questions stay bilingual either way.
+ * The first thing a new player sees: English, العربية or اردو. Shown once, until a choice is
+ * saved; the choice can be changed later in Settings.
  */
 export function LanguageGate() {
   const { settings, settingsLoaded, updateSettings } = useGame();
@@ -85,33 +101,30 @@ export function LanguageGate() {
     <div className="lang-gate" role="dialog" aria-modal="true" aria-labelledby="lang-gate-title">
       <div className="lang-gate-box panel">
         <h2 id="lang-gate-title" className="lang-gate-title">
-          <span lang="en" dir="ltr">
-            Choose your language
-          </span>
-          <span lang="ar" dir="rtl">
-            اختر لغتك
-          </span>
+          {LANGUAGES.map(({ id }) => (
+            <span key={id} lang={id} dir={MESSAGES[id].dir}>
+              {MESSAGES[id].chooseTitle}
+            </span>
+          ))}
         </h2>
         <div className="lang-gate-choices">
-          <button type="button" className="px-btn lang-choice" lang="en" dir="ltr" onClick={() => updateSettings({ language: "en" })}>
-            English
-          </button>
-          <button type="button" className="px-btn lang-choice" lang="ar" dir="rtl" onClick={() => updateSettings({ language: "ar" })}>
-            العربية
-          </button>
+          {LANGUAGES.map(({ id, name }) => (
+            <button key={id} type="button" className="px-btn lang-choice" lang={id} dir={MESSAGES[id].dir} onClick={() => updateSettings({ language: id })}>
+              {name}
+            </button>
+          ))}
         </div>
-        <p className="lang-gate-hint" lang="en" dir="ltr">
-          {MESSAGES.en.chooseHint}
-        </p>
-        <p className="lang-gate-hint" lang="ar" dir="rtl">
-          {MESSAGES.ar.chooseHint}
-        </p>
+        {LANGUAGES.map(({ id }) => (
+          <p key={id} className="lang-gate-hint" lang={id} dir={MESSAGES[id].dir}>
+            {MESSAGES[id].chooseHint}
+          </p>
+        ))}
       </div>
     </div>
   );
 }
 
-/** English / العربية as two buttons, for Settings. */
+/** English / العربية / اردو as buttons, for Settings. */
 export function LanguagePicker() {
   const { settings, updateSettings } = useGame();
   const t = useT();
@@ -123,18 +136,18 @@ export function LanguagePicker() {
       </p>
       <p className="toggle-hint">{t.languageHint}</p>
       <div className="lang-picker" role="radiogroup" aria-labelledby="language-label">
-        {(["en", "ar"] as const).map((l) => (
+        {LANGUAGES.map(({ id, name }) => (
           <button
-            key={l}
+            key={id}
             type="button"
             role="radio"
-            aria-checked={current === l}
+            aria-checked={current === id}
             className="px-btn px-btn-ghost lang-pick"
-            lang={l}
-            dir={MESSAGES[l].dir}
-            onClick={() => updateSettings({ language: l })}
+            lang={id}
+            dir={MESSAGES[id].dir}
+            onClick={() => updateSettings({ language: id })}
           >
-            {l === "en" ? "English" : "العربية"}
+            {name}
           </button>
         ))}
       </div>

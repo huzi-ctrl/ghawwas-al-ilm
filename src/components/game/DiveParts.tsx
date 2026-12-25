@@ -9,8 +9,9 @@ import { commonestAnswer, deeperAnswers, getAnswer, type Answer, type Question }
 import { questionRarity } from "@/lib/rarity";
 import { calculateDepth } from "@/lib/scoring";
 import { stageProgress } from "@/lib/sea";
-import { categoryName, StageName, stageText, tipText, useT } from "@/i18n";
-import { MAX_ANSWER_LENGTH } from "@/lib/validation";
+import { nearMissNoteUr } from "@/lib/urdu";
+import { answerNote, categoryName, StageName, stageText, tipText, useT } from "@/i18n";
+import { MAX_ANSWER_LENGTH, sameWords } from "@/lib/validation";
 import { PixelNumber, Sprite } from "../pixel/PixelArt";
 import { GRADE_SPRITE } from "../pixel/sprites";
 
@@ -143,9 +144,15 @@ export function QuestionCard({
           {round + 1}/{total}
         </span>
       </p>
-      <h1 id="question-prompt" className="qcard-prompt" lang="en" dir="ltr">
-        {question.prompt}
-      </h1>
+      {t.lang === "ur" && question.promptUr ? (
+        <h1 id="question-prompt" className="qcard-prompt" lang="ur" dir="rtl">
+          {question.promptUr}
+        </h1>
+      ) : (
+        <h1 id="question-prompt" className="qcard-prompt" lang="en" dir="ltr">
+          {question.prompt}
+        </h1>
+      )}
       {arabic && question.promptAr && (
         <p className="qcard-prompt-ar" lang="ar" dir="rtl">
           {question.promptAr}
@@ -285,7 +292,7 @@ export function AnswerBox({
       </form>
       {notice?.suggestion ? (
         <div className="answer-notice answer-suggest" role="status">
-          <p>{t.suggestNotice(<Typed text={notice.input} />, <strong dir="auto">{notice.suggestion.text}</strong>)}</p>
+          <p>{t.suggestNotice(<Typed text={notice.input} />, <strong dir="auto">{(t.lang === "ur" && notice.suggestion.textUr) || notice.suggestion.text}</strong>)}</p>
           <div className="suggest-actions">
             <button type="button" className="px-btn" disabled={disabled} onClick={onAcceptSuggestion}>
               {t.suggestYes}
@@ -297,15 +304,15 @@ export function AnswerBox({
         </div>
       ) : notice?.ambiguous ? (
         <div className="answer-notice" role="status">
-          <p>{t.ambiguousNotice(<Typed text={notice.input} />, notice.ambiguous.join("; "))}</p>
+          <p>{t.ambiguousNotice(<Typed text={notice.input} />, ((t.lang === "ur" && notice.ambiguousUr) || notice.ambiguous).join(t.lang === "ur" ? "؛ " : "; "))}</p>
         </div>
       ) : notice?.wrong ? (
         <div className="answer-notice answer-wrong" role="status">
-          <p>{t.wrongNotice(<Typed text={notice.input} />, notice.nearMiss && notice.reason ? t.nearMissNote(notice.reason) : t.reason(notice.reason, notice.reasonAr, "rejected"))}</p>
+          <p>{t.wrongNotice(<Typed text={notice.input} />, notice.nearMiss && notice.reason ? t.nearMissNote(notice.reason, notice.reasonUr) : t.reason(notice.reason, notice.reasonAr, "rejected", notice.reasonUr))}</p>
         </div>
       ) : notice && (
         <div className="answer-notice" role="status">
-          <p>{t.notOnListNotice(<Typed text={notice.input} />, t.reason(notice.reason, notice.reasonAr, "pending"), online)}</p>
+          <p>{t.notOnListNotice(<Typed text={notice.input} />, t.reason(notice.reason, notice.reasonAr, "pending", notice.reasonUr), online)}</p>
         </div>
       )}
     </>
@@ -377,9 +384,28 @@ function SayArabic({ text }: { text: string }) {
   );
 }
 
-function AnswerName({ answer, speak = false }: { answer: Pick<Answer, "text" | "textAr">; speak?: boolean }) {
+function AnswerName({ answer, speak = false }: { answer: Pick<Answer, "text" | "textAr" | "textUr">; speak?: boolean }) {
   const t = useT();
   const say = speak && answer.textAr ? <SayArabic text={answer.textAr} /> : null;
+  // In Urdu: the Urdu name, with the Arabic beside it where that is a different word.
+  if (t.lang === "ur" && answer.textUr) {
+    return (
+      <>
+        <span lang="ur" dir="rtl">
+          {answer.textUr}
+        </span>
+        {answer.textAr && !sameWords(answer.textUr, answer.textAr) && (
+          <>
+            {" "}
+            <span className="ar-inline" lang="ar" dir="rtl">
+              {answer.textAr}
+            </span>
+          </>
+        )}
+        {say}
+      </>
+    );
+  }
   // Both forms, in the reading order of the interface.
   if (t.lang === "ar" && answer.textAr) {
     return (
@@ -474,8 +500,9 @@ export function Reveal({
     const timer = window.setTimeout(() => setReady(true), REVEAL_GUARD_MS);
     return () => window.clearTimeout(timer);
   }, []);
-  const answer = getAnswer(question, result.answerId) ?? (result.answerText ? { text: result.answerText, textAr: null } : undefined);
+  const answer = getAnswer(question, result.answerId) ?? (result.answerText ? { text: result.answerText, textAr: null, textUr: result.answerTextUr } : undefined);
   const full = getAnswer(question, result.answerId);
+  const typedAsShown = answer?.text === result.input || (t.lang === "ur" && !!answer?.textUr && !!result.input && sameWords(answer.textUr, result.input));
   const metres = calculateDepth(result.points);
   const examples = exampleAnswers(question, result);
   const check = result.check;
@@ -484,8 +511,8 @@ export function Reveal({
     (check.verdict === "ai_accepted" || check.verdict === "verified" || check.verdict === "ai_rejected" || check.verdict === "reviewer_rejected");
   const wide = useMedia("(min-width: 1100px)");
   // An archive answer's note is the checker's reason, so it is shown in the player's language.
-  const note = full?.note && full.note !== check?.reason ? (full.archive ? t.reason(full.note, full.archive.reasonAr, "accepted") : full.note) : null;
-  const checkReason = check ? t.reason(check.reason, check.reasonAr, reasonKind(check.verdict)) : null;
+  const note = full?.note && full.note !== check?.reason ? (full.archive ? t.reason(full.note, full.archive.reasonAr, "accepted", full.archive.reasonUr) : answerNote(t, full)) : null;
+  const checkReason = check ? t.reason(check.reason, check.reasonAr, reasonKind(check.verdict), check.reasonUr) : null;
   const source = full?.source && !full.archive ? full.source : null;
   const flagged = full?.review === "flagged";
   const hasMore = !!(note || source || flagged || examples.length);
@@ -508,7 +535,7 @@ export function Reveal({
         {result.grade && (
           <p className="reveal-small">{t.gradeLine(t.gradeDescriptions[result.grade], gradePoints(result.grade), t.metres(metres))}</p>
         )}
-        {result.input && (result.outcome !== "accepted" || (answer && answer.text !== result.input)) && (
+        {result.input && (result.outcome !== "accepted" || (answer && !typedAsShown)) && (
           <p className="reveal-small">{t.youTyped(<Typed text={result.input} />, result.method)}</p>
         )}
         {result.outcome === "pending" && (
@@ -516,7 +543,7 @@ export function Reveal({
             {online ? t.pendingOnline : t.pendingOffline}
           </p>
         )}
-        {result.nearMiss && <p className="reveal-small reveal-nearmiss">{t.nearMissNote(result.nearMiss.note)}</p>}
+        {result.nearMiss && <p className="reveal-small reveal-nearmiss">{t.nearMissNote(result.nearMiss.note, nearMissNoteUr(question.id, result.nearMiss))}</p>}
         {fromChecker && (
           <div className="reveal-check" data-verdict={check!.verdict}>
             <p className="reveal-small">
@@ -535,7 +562,7 @@ export function Reveal({
         {hasMore && (
           <details className="reveal-more" open={wide}>
             <summary>{result.outcome === "accepted" ? t.moreAboutAnswer : t.answersThatWouldHaveCounted}</summary>
-            {note && <p className="reveal-small">{note}</p>}
+            {note && <p className="reveal-small" dir="auto">{note}</p>}
             {source && <p className="reveal-source">{t.source(source)}</p>}
             {flagged && <p className="reveal-small reveal-flag">{t.flaggedAnswer}</p>}
             {examples.length > 0 && (

@@ -19,6 +19,8 @@ import {
   type GameState,
 } from "./game";
 import { getQuestion, type Question } from "./questions";
+import urdu from "@/data/questions.ur.json";
+import { addUrdu, type UrduBank } from "./urdu";
 import { validateAnswer } from "./validation";
 
 const ids = [
@@ -506,5 +508,51 @@ describe("did you mean", () => {
     const s = atTenPromised();
     expect(run(s, { type: "acceptSuggestion", now: T0 + 10 })).toBe(s);
     expect(run(s, { type: "declineSuggestion", now: T0 + 10 })).toBe(s);
+  });
+});
+
+describe("a dive in Urdu", () => {
+  const dive = structuredClone(["quran-animals", "books-fiqh", "sahabah-badr", ...ids.slice(0, 4)].map((id) => getQuestion(id) as Question));
+  addUrdu(dive, urdu as unknown as UrduBank);
+  /** The dive with question `round` open for answers. */
+  const at = (round: number, checkAvailable = false): GameState => ({
+    ...run(initialGameState, { type: "start", questions: dive, now: T0, checkAvailable }),
+    round,
+    phase: "answering",
+    phaseEndsAt: T0 + ANSWER_MS,
+    now: T0,
+  });
+
+  it("scores the same answer the same in Urdu, Arabic and English", () => {
+    const [english, arabic, inUrdu] = ["Bee", "نحل", "شہد کی مکھی"].map((input) => run(at(0), { type: "submit", input, now: T0 + 1000 }).results[0]);
+    expect(inUrdu).toMatchObject({ outcome: "accepted", answerId: english.answerId, grade: english.grade, points: english.points });
+    expect(arabic.answerId).toBe(english.answerId);
+  });
+
+  it("explains a wrong answer in Urdu, with the English note kept beside it", () => {
+    const s = run(at(0), { type: "submit", input: "بلی", now: T0 + 1000 });
+    expect(s.notice).toMatchObject({ wrong: true, nearMiss: true });
+    expect(s.notice?.reason).toMatch(/cat/i);
+    expect(s.notice?.reasonUr).toMatch(/بلی/);
+  });
+
+  it("names the books in Urdu when it asks which one is meant, and the answer in 'Did you mean …?'", () => {
+    const books = run(at(1), { type: "submit", input: "al-Mabsut", now: T0 + 1000 }).notice;
+    expect(books?.ambiguousUr).toHaveLength(books!.ambiguous!.length);
+    for (const name of books!.ambiguousUr!) expect(name).toMatch(/\(امام .+\)/); // each with its author
+    const suggestion = run(at(2), { type: "submit", input: "Umar Khatab", now: T0 + 1000 }).notice?.suggestion;
+    expect(suggestion).toMatchObject({ text: "'Umar ibn al-Khattab", textUr: expect.stringMatching(/عمر/) });
+  });
+
+  it("keeps the Urdu name of an answer the checker accepted", () => {
+    const answer = { ...dive[0].answers[0], id: "arc-1", text: "Ostrich", textAr: "نعامة", textUr: "شتر مرغ", aliases: [], archive: { status: "ai_accepted" as const, sources: [], reason: "test" } };
+    const checking = run(at(0, true), { type: "submit", input: "Zzyx Qqwv", now: T0 + 1000 });
+    expect(checking.phase).toBe("checking");
+    const s = run(checking, {
+      type: "checkResult",
+      now: T0 + 2000,
+      result: { kind: "accepted", answer, question: { ...dive[0], answers: [...dive[0].answers, answer] }, check: { verdict: "ai_accepted", reason: "test", sources: [], ref: "arc-1" } },
+    });
+    expect(s.results[0]).toMatchObject({ outcome: "accepted", answerText: "Ostrich", answerTextUr: "شتر مرغ" });
   });
 });

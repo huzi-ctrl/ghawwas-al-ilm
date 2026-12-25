@@ -14,6 +14,11 @@
      and vowel marks. Reem Kufi is a display face, kept for short titles only. */
   --font-arabic: "Readex Pro Variable", "Readex Pro", "Segoe UI", "Noto Naskh Arabic", sans-serif;
   --font-arabic-display: "Reem Kufi Variable", "Reem Kufi", "Readex Pro Variable", "Readex Pro", sans-serif;
+  /* Urdu needs faces of its own: Readex Pro lacks its letters (ٹ گ ہ ے …) and Reem Kufi draws them
+     as Arabic ones. Nastaliq for reading, Baloo Bhaijaan for labels and buttons; both are separate
+     files, downloaded only when text is set in them (scripts/build-web.mjs). */
+  --font-urdu: "Noto Nastaliq Urdu Variable", "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", "Readex Pro Variable", "Readex Pro", serif;
+  --font-urdu-label: "Baloo Bhaijaan 2 Variable", "Baloo Bhaijaan 2", "Noto Nastaliq Urdu Variable", "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", sans-serif;
 }
 
 :root {
@@ -57,7 +62,7 @@
 /* The pixel faces' optional ligatures ("fi") draw wrongly in the subsets shipped, so they are
    switched off; Arabic keeps its own. !important because every "font:" shorthand resets them. */
 * { font-variant-ligatures: no-common-ligatures !important; }
-:lang(ar) { font-variant-ligatures: normal !important; }
+:lang(ar), :lang(ur) { font-variant-ligatures: normal !important; }
 
 html {
   background: var(--sea-4);
@@ -85,9 +90,12 @@ body {
 button { font: inherit; color: inherit; }
 
 [lang="ar"] { font-family: var(--font-arabic); }
+/* Urdu shown while another language is chosen (the language buttons): the label face, whose file is
+   small, so players who choose another language never download Nastaliq. */
+html:not([lang="ur"]) [lang="ur"] { font-family: var(--font-urdu-label); }
 /* Arabic letters join: any letter spacing (inherited from the pixel labels) breaks the joins,
    and upper-casing or pixel fonts do nothing useful to it. Typed text may be Arabic too. */
-[lang="ar"], [dir="rtl"], bdi, .answer-input {
+[lang="ar"], [lang="ur"], [dir="rtl"], bdi, .answer-input {
   letter-spacing: normal !important;
   word-spacing: normal;
   text-transform: none;
@@ -384,7 +392,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 
 /* ── Score chart ── */
 .chart { margin: 0; display: grid; gap: 10px; }
-.chart-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart-svg { display: block; width: 100%; height: auto; overflow: visible; direction: ltr; }
 .chart-bar { fill: #3d6fae; }
 .chart-axis { fill: var(--ink-faint); }
 .chart-band { fill: var(--grade); opacity: 0.85; }
@@ -696,7 +704,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 }
 .grades-emblem { justify-self: center; }
 .grades-name { font: 600 18px/1.2 var(--font-pixel); color: var(--grade); }
-.grades-name [lang="ar"] { font-size: 20px; }
+.grades-name :is([lang="ar"], [lang="ur"]) { font-size: 20px; }
 .grades-desc { display: block; margin-top: 2px; color: var(--ink-soft); font: 400 13px/1.25 var(--font-read); }
 .grades-points { font: 16px var(--font-label); color: var(--gold); text-align: end; }
 .grades-depth { font: 16px var(--font-label); color: var(--cyan); text-align: end; min-width: 7ch; }
@@ -833,7 +841,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   font: 13px/1.2 var(--font-label);
   text-shadow: 1px 1px 0 rgb(0 0 0 / 0.6);
 }
-.world-stage-name [lang="ar"] { margin-left: 6px; font-size: 15px; }
+.world-stage-name :is([lang="ar"], [lang="ur"]) { margin-left: 6px; font-size: 15px; }
 .world-stage-depth { margin-right: 6px; color: var(--cyan); }
 .world-marker {
   position: absolute;
@@ -878,7 +886,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   font: 12px/1.2 var(--font-label);
   white-space: nowrap;
 }
-.world-grade-label [lang="ar"] { font-size: 14px; }
+.world-grade-label :is([lang="ar"], [lang="ur"]) { font-size: 14px; }
 
 .world-diver {
   position: absolute;
@@ -1026,7 +1034,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   font: 12px/1.2 var(--font-label);
 }
 .hud-stage-name { color: var(--nacre); }
-.hud-stage-name [lang="ar"] { margin-inline-start: 4px; font-size: 14px; color: var(--ink-soft); }
+.hud-stage-name :is([lang="ar"], [lang="ur"]) { margin-inline-start: 4px; font-size: 14px; color: var(--ink-soft); }
 .hud-stage-bar { height: 8px; background: rgb(255 255 255 / 0.1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.2); }
 .hud-stage-bar > span { display: block; height: 100%; background: var(--cyan); }
 .hud-stage-next { color: var(--ink-soft); text-align: end; }
@@ -1110,7 +1118,7 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
 .reveal-text { display: grid; gap: 8px; align-content: start; }
 .reveal-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; margin: 0; }
 .reveal-grade { display: inline-flex; align-items: center; gap: 10px; color: var(--grade); font: 700 24px/1.2 var(--font-pixel); }
-.reveal-grade [lang="ar"] { font-size: 28px; }
+.reveal-grade :is([lang="ar"], [lang="ur"]) { font-size: 28px; }
 .reveal[data-outcome]:not([data-outcome="accepted"]) .reveal-grade { color: var(--ink-soft); }
 .reveal[data-outcome="pending"] .reveal-grade { color: var(--gold); }
 .reveal-points { color: var(--gold); font: 700 24px/1 var(--font-label); }
@@ -1183,7 +1191,7 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
 .stage-banner p { margin: 0; }
 .stage-banner-kicker { color: var(--ink-soft); font: 12px var(--font-label); }
 .stage-banner-name { color: var(--cyan); font: 700 26px/1.2 var(--font-pixel); }
-.stage-banner-name [lang="ar"] { display: block; color: var(--nacre); font-size: 26px; }
+.stage-banner-name :is([lang="ar"], [lang="ur"]) { display: block; color: var(--nacre); font-size: 26px; }
 .stage-banner-line { color: var(--ink); font-size: 14px; }
 
 /* The on-screen keyboard is up: keep the question, the box and its buttons above it. */
@@ -1222,7 +1230,7 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
 .pearl-hero[data-pearl="durrah"] .pearl-hero-sprite { filter: drop-shadow(0 0 28px rgb(255 211 92 / 0.6)); }
 .pearl-hero-kicker { margin: 0; color: var(--ink-soft); font: 13px var(--font-label); }
 .pearl-hero-name { margin: 0; color: var(--nacre); font: 700 34px/1.15 var(--font-pixel); }
-.pearl-hero-name [lang="ar"] { display: block; color: var(--gold); font-size: 30px; }
+.pearl-hero-name :is([lang="ar"], [lang="ur"]) { display: block; color: var(--gold); font-size: 30px; }
 .pearl-hero-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 2px 0; }
 .pearl-tag { padding: 4px 8px 3px; background: rgb(255 255 255 / 0.08); color: var(--ink); font: 12px var(--font-label); }
 .pearl-tag[data-kind="legend"] { background: rgb(255 211 92 / 0.16); color: var(--gold); }
@@ -1232,14 +1240,14 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
 
 .report-rank { display: flex; align-items: center; gap: 14px; margin: 0; }
 .report-rank-title { display: grid; color: var(--grade); font: 700 32px/1.1 var(--font-pixel); }
-.report-rank-title [lang="ar"] { font-size: 34px; }
+.report-rank-title :is([lang="ar"], [lang="ur"]) { font-size: 34px; }
 .report-rank-ar { color: var(--ink-soft); font: 600 20px/1.55 var(--font-arabic); }
 .report-rank-emblem { flex: none; padding: 6px; background: rgb(0 0 0 / 0.3); box-shadow: inset 0 0 0 2px var(--grade); box-sizing: content-box; }
 .rank-scale { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; margin: 0; padding: 0; list-style: none; }
 .rank-scale li { display: grid; gap: 4px; padding: 7px 4px; background: rgb(255 255 255 / 0.05); box-shadow: inset 0 3px 0 var(--grade); text-align: center; }
 .rank-scale li[data-current] { background: color-mix(in srgb, var(--grade) 20%, transparent); box-shadow: inset 0 0 0 2px var(--grade); }
 .rank-scale-name { color: var(--grade); font: 600 12px/1.2 var(--font-pixel); }
-.rank-scale-name [lang="ar"] { font-size: 13px; }
+.rank-scale-name :is([lang="ar"], [lang="ur"]) { font-size: 13px; }
 .rank-scale-min { color: var(--ink-soft); font: 11px var(--font-label); }
 @media (min-width: 640px) { .rank-scale { grid-template-columns: repeat(6, 1fr); } }
 .pearl-scale { margin-top: 10px; text-align: start; }
@@ -1253,7 +1261,7 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
 .grade-table thead th { color: var(--ink-soft); font: 12px var(--font-label); }
 .grade-table th:first-child { text-align: start; }
 .grade-table tbody th { color: var(--grade); font: 600 16px/1.2 var(--font-pixel); }
-.grade-table tbody th [lang="ar"] { font-size: 18px; }
+.grade-table tbody th :is([lang="ar"], [lang="ur"]) { font-size: 18px; }
 .grade-table tbody td { font: 16px var(--font-label); }
 .grade-table tbody tr[data-empty] { opacity: 0.55; }
 .grade-table-emblem { vertical-align: middle; margin-inline-end: 8px; }
@@ -1416,22 +1424,47 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
    pixel fonts (Latin only) fall back to an Arabic face. */
 .switch { direction: ltr; }
 .world, .sky-art { direction: ltr; }
-:lang(ar) { letter-spacing: 0 !important; text-transform: none !important; }
+:lang(ar), :lang(ur) { letter-spacing: 0 !important; text-transform: none !important; }
 html[lang="ar"] {
   --font-label: "Silkscreen", "Readex Pro Variable", "Readex Pro", ui-monospace, monospace;
   --font-pixel: "Pixelify Sans Variable", "Pixelify Sans", "Readex Pro Variable", "Readex Pro", ui-monospace, monospace;
 }
-html[lang="ar"] .label,
-html[lang="ar"] .hud-cap,
-html[lang="ar"] .breath-label,
-html[lang="ar"] .qcard-meta,
-html[lang="ar"] .plaque-label { font-weight: 600; font-size: 15px; }
-html[lang="ar"] .px-btn,
-html[lang="ar"] .menu-item { font-weight: 600; letter-spacing: 0; }
+html:is([lang="ar"], [lang="ur"]) :is(.label, .hud-cap, .breath-label, .qcard-meta, .plaque-label) { font-weight: 600; font-size: 15px; }
+html:is([lang="ar"], [lang="ur"]) :is(.px-btn, .menu-item) { font-weight: 600; letter-spacing: 0; }
 html[dir="rtl"] .world-labels,
 html[dir="rtl"] .world-pressure { direction: rtl; }
 /* Mixed text: an English or Arabic run inside the other keeps its own direction. */
 q, [dir="auto"] { unicode-bidi: plaintext; }
+/* An empty box has no text to set its direction, so its hint starts on the right like the page. */
+html[dir="rtl"] :is(.answer-input, .px-input):placeholder-shown { direction: rtl; unicode-bidi: normal; }
+
+/* ── Urdu interface (html[lang="ur"]) ──
+   Questions, answers and reading text are in Nastaliq, the hand Urdu is read in. Its words slope
+   and stack, so lines need about twice the height of the other scripts, and small text a little
+   more size. Labels, buttons and the dive's readouts are in Baloo Bhaijaan, which sits on a flat
+   line and fits a narrow row. Digits and Latin letters keep the pixel fonts. */
+html[lang="ur"] {
+  --font-label: "Silkscreen", var(--font-urdu-label);
+  --font-pixel: "Pixelify Sans Variable", "Pixelify Sans", var(--font-urdu-label);
+  --font-read: var(--font-urdu);
+}
+html[lang="ur"] body { font-size: 17px; line-height: 2; }
+html[lang="ur"] :is(.plaque-title, .plaque-next-title, .rank-step-title, .rankup-title, .report-rank-ar) { font-family: var(--font-urdu-label); }
+html[lang="ur"] :is(.tagline, .share-box, .log-answer, .res-sub, .grades-desc, .reveal-answer, .reveal-examples li,
+  .divelog-tip p, .pearl-hero-where, .room-player-name, .room-player-stats, .room-final, .room-results, .log-prompt,
+  .answer-notice, .stages-ar) { line-height: 2; }
+html[lang="ur"] :is(.section-text, .card-note, .draft-note, .sheet-note, .toggle-hint, .plaque-next, .readout-text,
+  .answer-notice, .reveal-small, .stage-banner-line, .log-more, .log-prompt, .achievements li, .divelog-tip p,
+  .pearl-hero-where, .share-box, .board-best) { font-size: 16px; }
+html[lang="ur"] :is(.grades-desc, .log-status, .log-source, .reveal-source, .sources, .facts-row dt, .fine, .chart-basis,
+  .pearl-hero-source, .archive-date, .room-tag) { font-size: 15px; }
+html[lang="ur"] .qcard-prompt { font-size: clamp(20px, 5.4vw, 27px); line-height: 1.95; }
+html[lang="ur"] .qcard-prompt-ar { margin-top: -4px; font-size: 18px; }
+html[lang="ur"] .toggle-hint { margin-top: 6px; }
+html[lang="ur"] .stages-row { grid-template-columns: 11ch 1fr auto; }
+/* Boxes to type in clip what is taller than their line, as stacked Nastaliq is: the label face. */
+html[lang="ur"] :is(.answer-input, .px-input, .px-select) { font-family: var(--font-urdu-label); }
+html[lang="ur"] .answer-input { font-size: 19px; }
 
 /* ── First visit: choose a language ── */
 .lang-gate {
@@ -1440,19 +1473,25 @@ q, [dir="auto"] { unicode-bidi: plaintext; }
   z-index: 60;
   display: grid;
   place-items: center;
+  place-items: safe center; /* on a very short screen it scrolls from its top */
+  overflow-y: auto;
   padding: 20px;
   background: rgb(8 6 30 / 0.88);
 }
 .lang-gate-box { width: min(420px, 100%); display: grid; gap: 14px; padding: 22px 20px; text-align: center; }
 .lang-gate-title { display: grid; gap: 6px; margin: 0; color: var(--gold); font: 700 20px/1.3 var(--font-pixel); }
-.lang-gate-title [lang="ar"] { font: 700 24px/1.4 var(--font-read); }
-.lang-gate-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.lang-choice { min-height: 56px; font-size: 18px; }
-.lang-choice[lang="ar"] { font: 700 21px/1.2 var(--font-read); }
+.lang-gate-title [lang="ar"] { font: 700 24px/1.4 var(--font-arabic); }
+.lang-gate-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.lang-choice { min-height: 56px; padding-inline: 4px; font-size: clamp(12px, 3.6vw, 18px); letter-spacing: 0; }
+.lang-choice[lang="ar"] { font: 700 21px/1.2 var(--font-arabic); }
 .lang-gate-hint { margin: 0; color: var(--ink-soft); font: 14px/1.5 var(--font-read); }
+.lang-gate-title [lang="ur"] { font: 700 24px/1.4 var(--font-urdu-label); }
+.lang-choice[lang="ur"] { font: 700 21px/1.2 var(--font-urdu-label); }
+.lang-gate-hint[lang="ur"] { font: 16px/1.5 var(--font-urdu-label); }
 .lang-picker { display: flex; gap: 10px; flex-wrap: wrap; }
 .lang-pick[aria-checked="true"] { box-shadow: inset 0 0 0 2px var(--gold); color: var(--gold); }
-.lang-pick[lang="ar"] { font-family: var(--font-read); font-size: 17px; }
+.lang-pick[lang="ar"] { font-family: var(--font-arabic); font-size: 17px; }
+.lang-pick[lang="ur"] { font-size: 18px; }
 
 /* ── Live rooms (RoomScreen): make or join, lobby, turns, feed. ── */
 .room { display: grid; gap: 12px; }

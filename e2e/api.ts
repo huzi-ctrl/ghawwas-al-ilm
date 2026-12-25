@@ -16,7 +16,7 @@ export interface FakeApi {
   /** Today's questions, in place of the frozen schedule's (to play a chosen question). */
   todayQuestionIds?: string[];
   /** The interface language already chosen (default "en"); null for a first visit, which asks. */
-  language?: "en" | "ar" | null;
+  language?: "en" | "ar" | "ur" | null;
   /** Everyone's totals for the daily dive: [points, plays] pairs (default none). */
   histogram?: [number, number][];
   /** Every request the page sent to /api/check and /api/record. */
@@ -27,7 +27,7 @@ const json = (route: Route, body: unknown, status = 200) =>
   route.fulfill({ status, contentType: "application/json", body: JSON.stringify(body) });
 
 /** Saves an interface language before the page loads, as if the player had chosen it on an earlier visit. */
-export async function presetLanguage(page: Page, language: "en" | "ar" | null): Promise<void> {
+export async function presetLanguage(page: Page, language: "en" | "ar" | "ur" | null): Promise<void> {
   if (language === null) return;
   await page.addInitScript((lang) => {
     const key = "islamic-krillion.settings.v1";

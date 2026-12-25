@@ -97,7 +97,9 @@ Steps 2–3 take a few minutes and cost nothing.
    and `npm run deploy`. To share the Console: **Settings** → **Members** → **Invite** → role
    **Admin**. Without the checker, unlisted answers wait for a reviewer instead.
 
-6. **Content review** by qualified reviewers, including the 20 answers flagged `?`.
+6. **Content review** by qualified reviewers, including the 20 answers flagged `?`. **The Urdu** (interface and
+   questions, added 24 December 2026) needs a reviewer who reads it well: `src/i18n/ur.tsx`, `src/i18n/tipsUr.ts` and
+   `content/urdu/`.
 
 7. **Privacy contact:** done. `privacy@ghawwas-al-ilm.co.uk` is in the Privacy sheet. Cloudflare Email Routing sends it
    to the Worker, which forwards it to every address in the `MAIL_FORWARD_TO` secret (both owners). Each address must be

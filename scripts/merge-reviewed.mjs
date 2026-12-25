@@ -6,11 +6,13 @@
 //
 // The file is the one "Download reviewed answers" saves. Each verified answer is added to its
 // question at the rarity its reviewer gave it, with its spellings, reason and first source; an
-// answer the question already has under any spelling is skipped. Then run `npm run bank`.
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+// answer the question already has under any spelling is skipped. Its Urdu name, if it has one, goes
+// into content/urdu/. Then run `npm run bank`.
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { applyJudgement } from "./bank/judge.mjs";
+import { addUrduAnswers } from "./bank/urdu.mjs";
 
 /** One field of a content line: no "|" (the field separator) and no line breaks. */
 function field(value) {
@@ -20,10 +22,14 @@ function field(value) {
     .trim();
 }
 
-/** The "add" lines (`level | text | Arabic | aliases | note | source`) for each question in an export. */
+/**
+ * The "add" lines (`level | text | Arabic | aliases | note | source`) for each question in an export,
+ * and in `urdu` the Urdu name to go with a line, for the answers that have one.
+ */
 export function judgementsFromExport(exported) {
   const out = {};
   for (const [qid, q] of Object.entries(exported?.questions ?? {})) {
+    const urdu = {};
     const add = (q.entries ?? []).map((e) => {
       const level = Number.isInteger(e.level) && e.level >= 1 && e.level <= 6 ? e.level : 5;
       const aliases = (e.aliases ?? []).map((a) => field(a).replace(/;/g, ",")).filter(Boolean).join("; ");
@@ -31,9 +37,11 @@ export function judgementsFromExport(exported) {
       // Never the reviewer's name or sign-in address: the content files are public. Who verified
       // what stays in the database.
       const note = field(e.reviewedBy ? `${e.reason ?? ""} Verified by a reviewer.` : e.reason);
-      return [level, field(e.text), field(e.textAr), aliases, note, source].join(" | ");
+      const line = [level, field(e.text), field(e.textAr), aliases, note, source].join(" | ");
+      if (e.textUr) urdu[line] = field(e.textUr).replace(/;/g, "،");
+      return line;
     });
-    if (add.length) out[qid] = { add };
+    if (add.length) out[qid] = { add, urdu };
   }
   return out;
 }
@@ -59,7 +67,11 @@ if (process.argv[1] && process.argv[1].endsWith("merge-reviewed.mjs")) {
     const r = applyJudgement(readFileSync(path, "utf8"), qid, judgement);
     added += r.added;
     console.log(`${qid}: ${r.added} added, ${r.skipped} already there`);
-    if (!dryRun && r.added) writeFileSync(path, r.text);
+    if (dryRun || !r.added) continue;
+    writeFileSync(path, r.text);
+    const urduPath = join(content, "urdu", name);
+    const names = Object.fromEntries(Object.entries(judgement.urdu).flatMap(([line, urdu]) => (r.ids[line] ? [[r.ids[line], urdu]] : [])));
+    if (existsSync(urduPath)) writeFileSync(urduPath, addUrduAnswers(readFileSync(urduPath, "utf8"), qid, names));
   }
   console.log(dryRun ? `Dry run: ${added} answer(s) would be added.` : `${added} answer(s) added. Now run: npm run bank`);
 }

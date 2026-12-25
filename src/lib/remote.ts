@@ -15,12 +15,14 @@ export interface ArchiveAnswerDto {
   id: string;
   text: string;
   textAr: string | null;
+  textUr?: string | null;
   aliases: string[];
   level: number;
   status: "ai_accepted" | "verified";
   reason: string | null;
   /** The checker's reason in Arabic, when it gave one. */
   reasonAr?: string | null;
+  reasonUr?: string | null;
   sources: { title: string; url: string }[];
 }
 
@@ -176,11 +178,12 @@ export function archiveAnswer(dto: ArchiveAnswerDto): Answer {
     id: dto.id,
     text: dto.text,
     textAr: cleanArabicName(dto.textAr),
+    ...(cleanArabicName(dto.textUr) ? { textUr: cleanArabicName(dto.textUr) } : {}),
     level: isLevel(dto.level) ? dto.level : NEW_ANSWER_DEFAULT_LEVEL,
     aliases: Array.isArray(dto.aliases) ? dto.aliases.filter((a) => typeof a === "string") : [],
     source: sources[0]?.title ?? null,
     note: dto.reason ?? null,
-    archive: { status: dto.status === "verified" ? "verified" : "ai_accepted", sources, reason: dto.reason ?? null, reasonAr: cleanArabicText(dto.reasonAr) },
+    archive: { status: dto.status === "verified" ? "verified" : "ai_accepted", sources, reason: dto.reason ?? null, reasonAr: cleanArabicText(dto.reasonAr), reasonUr: cleanArabicText(dto.reasonUr) },
   };
 }
 
@@ -198,7 +201,7 @@ export function withArchiveAnswers(question: Question, dtos: readonly ArchiveAns
     if (!listed) added.push(answer);
     else {
       // Only spellings the list does not know: one may be another answer's name.
-      const extra = [answer.textAr, ...answer.aliases].filter((s): s is string => {
+      const extra = [answer.textAr, answer.textUr, ...answer.aliases].filter((s): s is string => {
         const known = s ? validateAnswer(question, s) : null;
         return known?.status === "rejected" && !known.nearMiss;
       });
@@ -242,8 +245,8 @@ const TOO_MANY: CheckInfo = {
 type CheckReply =
   | { status: "listed"; answerId: string; reason: string | null }
   | { status: "accepted"; answer: ArchiveAnswerDto; verdict: "ai_accepted" | "verified" }
-  | { status: "rejected"; reason: string; reasonAr?: string | null; verdict: string; sources?: { title: string; url: string }[] }
-  | { status: "pending"; reason: string; reasonAr?: string | null };
+  | { status: "rejected"; reason: string; reasonAr?: string | null; reasonUr?: string | null; verdict: string; sources?: { title: string; url: string }[] }
+  | { status: "pending"; reason: string; reasonAr?: string | null; reasonUr?: string | null };
 
 /** Sends an answer that is not on the question's list to the answer checker. */
 export async function checkAnswerRemotely(question: Question, input: string, signal?: AbortSignal): Promise<CheckOutcome> {
@@ -279,7 +282,14 @@ export async function checkAnswerRemotely(question: Question, input: string, sig
         kind: "accepted",
         answer,
         question: withArchiveAnswers(question, [reply.answer]),
-        check: { verdict: reply.verdict === "verified" ? "verified" : "ai_accepted", reason: answer.archive?.reason ?? null, reasonAr: answer.archive?.reasonAr ?? null, sources, ref: answer.id },
+        check: {
+          verdict: reply.verdict === "verified" ? "verified" : "ai_accepted",
+          reason: answer.archive?.reason ?? null,
+          reasonAr: answer.archive?.reasonAr ?? null,
+          reasonUr: answer.archive?.reasonUr ?? null,
+          sources,
+          ref: answer.id,
+        },
       };
     }
     case "rejected":
@@ -289,12 +299,23 @@ export async function checkAnswerRemotely(question: Question, input: string, sig
           verdict: reply.verdict === "reviewer_rejected" ? "reviewer_rejected" : "ai_rejected",
           reason: reply.reason,
           reasonAr: cleanArabicText(reply.reasonAr),
+          reasonUr: cleanArabicText(reply.reasonUr),
           sources: Array.isArray(reply.sources) ? reply.sources : [],
           ref: null,
         },
       };
     default:
-      return { kind: "unverified", check: { verdict: "pending", reason: reply.reason ?? "Saved for a reviewer to check.", reasonAr: cleanArabicText(reply.reasonAr), sources: [], ref: null } };
+      return {
+        kind: "unverified",
+        check: {
+          verdict: "pending",
+          reason: reply.reason ?? "Saved for a reviewer to check.",
+          reasonAr: cleanArabicText(reply.reasonAr),
+          reasonUr: cleanArabicText(reply.reasonUr),
+          sources: [],
+          ref: null,
+        },
+      };
   }
 }
 

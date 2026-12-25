@@ -4,6 +4,8 @@ import "@fontsource/silkscreen/700.css";
 import "@fontsource-variable/pixelify-sans";
 import "@fontsource-variable/readex-pro";
 import "@fontsource-variable/reem-kufi";
+import "@fontsource-variable/baloo-bhaijaan-2";
+import "@fontsource-variable/noto-nastaliq-urdu";
 import "./globals.css";
 import { Providers } from "./providers";
 

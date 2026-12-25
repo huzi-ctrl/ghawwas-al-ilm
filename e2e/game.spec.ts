@@ -1,8 +1,10 @@
 import { expect, test, type Page } from "@playwright/test";
 import bank from "../src/data/questions.json";
+import urdu from "../src/data/questions.ur.json";
 import { DIVE_INTRO_MS } from "../src/config/rules";
 import { gradePoints } from "../src/lib/grades";
 import type { Question } from "../src/lib/questions";
+import type { UrduBank } from "../src/lib/urdu";
 import { validateAnswer } from "../src/lib/validation";
 import { fakeApi, SERVER_NOW } from "./api";
 import schedule from "../src/data/daily-schedule.json";
@@ -742,5 +744,155 @@ test("the Arabic interface fits a small iPhone: no sideways scrolling on the boa
     if (last) break;
   }
   await expect(page.getByRole("heading", { name: "تقرير الغوص" })).toBeVisible();
+  await noSidewaysScroll(page);
+});
+
+// ── اردو ──
+
+const URDU = (urdu as unknown as UrduBank).questions;
+
+/** The question on screen, by its Urdu. */
+async function currentUrduQuestion(page: Page): Promise<Question> {
+  await expect(page.locator("#question-prompt")).toHaveAttribute("lang", "ur");
+  const prompt = (await page.locator("#question-prompt").textContent())?.trim();
+  const question = QUESTIONS.find((q) => URDU[q.id]?.prompt === prompt);
+  if (!question) throw new Error(`Unknown Urdu prompt on screen: ${prompt}`);
+  return question;
+}
+
+/** The Urdu name of a well-known answer to the question. */
+function urduAnswer(question: Question): string {
+  const right = answerOfLevel(question, 1);
+  return URDU[question.id].answers[question.answers.find((a) => a.text === right.text)!.id][0];
+}
+
+async function submitUrdu(page: Page, text: string) {
+  await page.locator("#answer-input").fill(text);
+  await page.getByRole("button", { name: "جواب", exact: true }).click();
+}
+
+test("Urdu on the first visit: the interface, the questions and the answers are in Urdu, and any of the three languages counts", async ({ page }) => {
+  const fetched: string[] = [];
+  page.on("request", (r) => fetched.push(new URL(r.url()).pathname));
+  await fakeApi(page, { language: null, todayQuestionIds: ["quran-animals", "books-fiqh", "sahabah-badr", "fiqh-madhhabs", "history-ghazawat", "quran-plants", "hadith-collections"] });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  const gate = page.getByRole("dialog", { name: /Choose your language/ });
+  await expect(gate.getByRole("button", { name: "اردو" })).toBeVisible();
+  // Nobody downloads the questions' Urdu, or its reading font, before choosing Urdu.
+  expect(fetched.filter((path) => /questions\.ur|nastaliq/.test(path))).toEqual([]);
+  await gate.getByRole("button", { name: "اردو" }).click();
+  await expect(page.locator("html")).toHaveAttribute("lang", "ur");
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect.poll(() => fetched.filter((path) => /questions\.ur|nastaliq/.test(path)).length).toBe(2);
+  await expect(page.getByRole("heading", { name: "غوطہ نمبر 1" })).toBeVisible();
+  await begin(page, /غوطہ شروع کریں/);
+
+  // Urdu, English, Arabic: the same answer has the same points, and its Urdu name is shown.
+  for (const language of ["ur", "en", "ar"] as const) {
+    const question = await currentUrduQuestion(page);
+    const right = answerOfLevel(question, 1);
+    await openAnswers(page);
+    await submitUrdu(page, language === "ur" ? urduAnswer(question) : language === "en" ? right.text : right.textAr!);
+    await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "accepted");
+    await expect(page.locator(".reveal-points")).toHaveText(`+${right.points}`);
+    await expect(page.locator(".reveal-answer")).toContainText(urduAnswer(question));
+    await next(page);
+  }
+
+  // The choice is remembered, and the dive under way goes on in Urdu.
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("lang", "ur");
+  await expect(page.getByRole("dialog", { name: /Choose your language/ })).toHaveCount(0);
+});
+
+test("the note and the source of a right answer are in Urdu, in the dive and in the report", async ({ page }) => {
+  await fakeApi(page, { language: "ur", todayQuestionIds: ["scholars-laqabs", "history-ghazawat", "fiqh-measures", "arabic-nature", "sahabah-badr", "quran-plants", "hadith-collections"] });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await begin(page, /غوطہ شروع کریں/);
+  const more = page.locator(".reveal-more");
+  const notes: string[] = [];
+  for (let i = 0; i < 7; i++) {
+    const question = await currentUrduQuestion(page);
+    const answer = question.answers.find((a) => (question.id === "arabic-nature" ? a.text === "Shams" : a.note && !a.from && URDU[question.id].notes?.[a.id]))!;
+    const note = URDU[question.id].notes?.[answer.id];
+    await openAnswers(page);
+    await submitUrdu(page, answer.text);
+    await expect(page.locator(".reveal")).toHaveAttribute("data-outcome", "accepted");
+    if (!(await more.getAttribute("open")) && (await more.count())) await more.evaluate((d) => ((d as HTMLDetailsElement).open = true));
+    if (note) {
+      await expect(more).toContainText(note);
+      notes.push(note);
+    }
+    // "شمس (سورج)" already says what the English note ("Sun") does.
+    if (answer.text === "Shams") await expect(more).not.toContainText("Sun");
+    if (/^Qur'an \d+:\d+$/.test(answer.source ?? "")) await expect(more).toContainText(answer.source!.replace("Qur'an", "حوالہ: قرآن").trim());
+    await next(page);
+  }
+  expect(notes.length).toBeGreaterThan(3);
+  for (const note of notes) await expect(page.locator(".log")).toContainText(note);
+});
+
+test("a wrong answer in Urdu mode gets its reason in Urdu, and the question stays open", async ({ page }) => {
+  await open(page, { language: "ur", todayQuestionIds: ABDULLAH }, /غوطہ شروع کریں/);
+  await begin(page, /غوطہ شروع کریں/);
+  await openAnswers(page);
+  await submitUrdu(page, "Abdullah Ibn Ubayy");
+  const wrong = page.locator(".answer-wrong");
+  await expect(wrong).toContainText("درست نہیں");
+  await expect(wrong).toContainText("منافق");
+  await expect(wrong).not.toContainText("hypocrites");
+  await expect(page.locator(".reveal")).toHaveCount(0);
+  await expect(page.locator("#answer-input")).toBeEnabled();
+});
+
+test("changing to Urdu in the middle of a dive turns the question to Urdu and keeps the points", async ({ page }) => {
+  await open(page);
+  await begin(page);
+  const question = await currentQuestion(page);
+  await openAnswers(page);
+  await submit(page, answerOfLevel(question, 1).text);
+  await expect(page.locator(".reveal")).toBeVisible();
+  const points = await page.getByTestId("points").textContent();
+  await page.getByRole("button", { name: "Settings" }).click();
+  await page.getByRole("radio", { name: "اردو" }).click();
+  await page.getByRole("button", { name: "بند کریں" }).click();
+  await expect(page.locator(".hud-q")).toHaveText("سوال 1 از 7");
+  await expect(page.getByTestId("points")).toHaveText(points!);
+  expect((await currentUrduQuestion(page)).id).toBe(question.id);
+  await page.getByRole("button", { name: "سیٹنگز" }).click();
+  await page.getByRole("radio", { name: "English" }).click();
+  await page.getByRole("button", { name: "Close" }).click();
+  await expect(page.locator("#question-prompt")).toHaveText(question.prompt);
+});
+
+test("the Urdu interface fits a small iPhone, with the keyboard open too", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page, { language: "ur" }, /غوطہ شروع کریں/);
+  await noSidewaysScroll(page);
+  await begin(page, /غوطہ شروع کریں/);
+  await noSidewaysScroll(page);
+  for (let round = 0; ; round++) {
+    const question = await currentUrduQuestion(page);
+    await openAnswers(page);
+    if (round === 0) {
+      // The keyboard leaves about 300 px of an iPhone SE's screen.
+      await page.locator("#answer-input").focus();
+      await page.setViewportSize({ width: 375, height: 300 });
+      await expect(page.locator(".dive")).toHaveAttribute("data-compact", "true");
+      for (const target of [page.locator("#question-prompt"), page.locator("#answer-input")]) {
+        const box = (await target.boundingBox())!;
+        expect(box.y, "not above the screen").toBeGreaterThanOrEqual(0);
+        expect(box.y + box.height, "not under the keyboard").toBeLessThanOrEqual(300);
+      }
+      await page.setViewportSize({ width: 375, height: 553 });
+    }
+    await submitUrdu(page, urduAnswer(question));
+    const last = (await page.locator(".reveal-next").textContent())?.includes("اوپر آئیں");
+    await next(page);
+    if (last) break;
+  }
+  await expect(page.getByRole("heading", { name: "غوطے کی رپورٹ" })).toBeVisible();
   await noSidewaysScroll(page);
 });

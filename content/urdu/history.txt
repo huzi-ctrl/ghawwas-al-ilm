@@ -1,0 +1,2874 @@
+# The Urdu for the questions in ../history.txt. See "Urdu" in ../README.md for the format.
+# answer-id | Urdu shown to players | other Urdu forms that count ; ...
+
+
+=== history-maghrib-andalus-rulers
+prompt: مغرب یا اندلس کے کسی ایسے حکمران کا نام بتائیں جو اموی نہیں تھا
+stopwords: سلطان, امیر
+answers:
+yusuf-ibn-tashfin | یوسف بن تاشفین | ابن تاشفین
+muhammad-xii | ابو عبد اللہ الصغیر | ابو عبد اللہ محمد; بوعبدل
+al-mansur-ibn-abi-amir | منصور بن ابی عامر | المنصور
+ya-qub-al-mansur | یعقوب المنصور | یعقوب منصور موحدی
+ibn-tumart | ابن تومرت
+abd-al-mu-min | عبد المؤمن بن علی | عبد المؤمن
+muhammad-i-ibn-al-ahmar | محمد بن الاحمر | ابن الاحمر
+idris-i | ادریس اول
+mawlay-isma-il | مولائی اسماعیل | مولیٰ اسماعیل
+al-mu-tamid-ibn-abbad | معتمد بن عباد | معتمد
+ahmad-al-mansur-al-dhahabi | احمد المنصور | احمد منصور ذہبی
+idris-ii | ادریس دوم | ادریس ثانی
+yusuf-i | یوسف اول
+muhammad-v-of-granada | محمد پنجم | محمد خامس; الغنی باللہ
+abu-inan-faris | ابو عنان فارس | ابو عنان
+ibrahim-ibn-al-aghlab | ابراہیم بن اغلب
+abu-bakr-ibn-umar | ابوبکر بن عمر لمتونی | ابوبکر بن عمر
+ali-ibn-yusuf | علی بن یوسف بن تاشفین | علی بن یوسف
+abu-ya-qub-yusuf | ابو یعقوب یوسف
+muhammad-al-nasir | محمد الناصر | محمد ناصر موحدی; الناصر
+abu-yusuf-ya-qub-al-marini | ابو یوسف یعقوب مرینی
+tashfin-ibn-ali | تاشفین بن علی | تاشفین
+abu-al-hasan-ali-of-granada | ابو الحسن علی نصری
+abu-al-hasan-al-marini | ابو الحسن مرینی
+abu-zakariyya-yahya | ابو زکریا یحییٰ حفصی | ابو زکریا یحییٰ
+al-mustansir-al-hafsi | مستنصر حفصی
+ziyadat-allah-i | زیادت اللہ اول
+abd-al-rahman-ibn-rustam | عبد الرحمٰن بن رستم | ابن رستم
+buluggin-ibn-ziri | بلکین بن زیری
+al-mu-izz-ibn-badis | معز بن بادیس
+muhammad-al-shaykh | محمد الشیخ سعدی | محمد الشیخ
+mawlay-al-rashid | مولائی رشید | مولیٰ رشید
+sidi-muhammad-ibn-abdullah | محمد بن عبد اللہ علوی
+mawlay-al-hasan-i | مولائی حسن اول | حسن اول
+al-mu-tadid-ibn-abbad | معتضد بن عباد | معتضد
+al-muqtadir-ibn-hud | مقتدر بن ہود
+yaghmurasan-ibn-zayyan | یغمراسن بن زیان | یغمراسن
+husayn-ibn-ali | حسین بن علی بے | حسین بن علی
+near:
+'Abd al-Rahman al-Dakhil | عبد الرحمٰن الداخل; عبد الرحمٰن اول | اموی تھا، قرطبہ کی امارت کا بانی۔
+Tariq ibn Ziyad | طارق بن زیاد; طارق | سپہ سالار کے طور پر اندلس فتح کیا (711)، حکمران کے طور پر نہیں۔
+
+=== history-dynasties
+prompt: کسی مسلمان خاندان، خلافت یا سلطنت کا نام بتائیں
+stopwords: خلافت, سلطنت, دولت, خاندان, حکومت, امارت, بادشاہت
+answers:
+ottoman | سلطنتِ عثمانیہ | عثمانی; خلافتِ عثمانیہ; عثمانیہ
+umayyad | خلافتِ امویہ | بنو امیہ; اموی; امویہ
+abbasid | خلافتِ عباسیہ | بنو عباس; عباسی; عباسیہ
+rashidun | خلافتِ راشدہ | خلفائے راشدین; راشدین
+mughal | مغلیہ سلطنت | مغل; مغلیہ
+fatimid | فاطمی خلافت | فاطمی; خلافتِ فاطمیہ; فاطمیہ
+ayyubid | ایوبی سلطنت | ایوبی; ایوبیہ
+mamluk | مملوک | ممالیک; مملوک سلطنت
+seljuk | سلجوقی سلطنت | سلجوقی; سلاجقہ; سلجوق
+safavid | صفوی سلطنت | صفوی; صفویہ
+almoravid | مرابطین | مرابطون; مرابطی
+almohad | موحدین | موحدون
+nasrid | بنو نصر | بنو الاحمر; نصری; غرناطہ
+delhi-sultanate | سلطنتِ دہلی | دہلی سلطنت; دہلی
+timurid | تیموری سلطنت | تیموری; تیموریہ
+caliphate-of-cordoba | خلافتِ قرطبہ | قرطبہ
+ghaznavid | غزنوی سلطنت | غزنوی; غزنویہ
+mali-empire | سلطنتِ مالی | مالی سلطنت; مالی
+songhai-empire | سلطنتِ سونگھائی | سونگھائی
+sokoto-caliphate | خلافتِ سوکوتو | سوکوتو
+aghlabid | اغالبہ | اغلبی; بنو اغلب
+idrisid | ادارسہ | ادریسی; بنو ادریس
+tulunid | طولونی | بنو طولون; طولونیہ
+buyid | آلِ بویہ | بنو بویہ; بویہی; بویہیہ
+samanid | سامانی سلطنت | سامانی; سامانیہ
+hafsid | حفصی | بنو حفص; حفصیہ
+marinid | مرینی | بنو مرین; مرینیہ
+qajar | قاجار | قاجاری; قاجاریہ
+khwarazmian | خوارزم شاہی سلطنت | خوارزم شاہی; خوارزمیہ
+zengid | زنگی سلطنت | زنگی; زنکیہ
+ghurid | غوری سلطنت | غوری; غوریہ
+alaouite-morocco | علوی خاندان | علوی; علویہ
+hashemite | ہاشمی خاندان | ہاشمی; ہاشمیہ
+bahmani | بہمنی سلطنت | بہمنی; بہمنیہ
+bengal-sultanate | سلطنتِ بنگال | بنگال سلطنت; بنگال
+ikhshidid | اخشیدی | اخشیدیہ
+hamdanid | حمدانی | بنو حمدان; حمدانیہ
+saffarid | صفاری | صفاریہ
+tahirid | طاہری | طاہریہ
+zirid | زیری | بنو زیری; زیریہ
+hammadid | حمادی | بنو حماد; حمادیہ
+rustamid | رستمی | بنو رستم; رستمیہ
+saadi-saadian | سعدی | سعدیہ
+wattasid | وطاسی | بنو وطاس; وطاسیہ
+kanem-bornu | کانم بورنو | کانم برنو; کانم; بورنو
+adal-sultanate | سلطنتِ عدل | عدل
+malacca-sultanate | سلطنتِ ملاکا | ملاکا
+aceh-sultanate | سلطنتِ آچے | آچے
+brunei-sultanate | سلطنتِ برونائی | برونائی
+afsharid | افشار | افشاری; افشاریہ
+khalji | خلجی | خلجیہ
+tughluq | تغلق | تغلقیہ
+lodi | لودھی | لودی
+durrani | درانی سلطنت | درانی; درانیہ
+qarakhanid | قراخانی | قرہ خانی; قراخانیہ
+rasulid | رسولی | بنو رسول; رسولیہ
+aq-qoyunlu | آق قویونلو
+qara-qoyunlu | قرہ قویونلو | قرا قویونلو
+shaybanid | شیبانی | شیبانیہ
+qutb-shahi | قطب شاہی | قطب شاہیہ; گولکنڈہ
+adil-shahi | عادل شاہی | عادل شاہیہ; بیجاپور
+asaf-jahi | آصف جاہی | آصفیہ; نظام
+sulayhid | صلیحی | بنو صلیح; صلیحیہ
+ziyadid | زیادی | بنو زیاد; زیادیہ
+kilwa-sultanate | سلطنتِ کلوہ | کلوہ
+funj-sultanate | سلطنتِ فونج | فونج; سنار
+sulu-sultanate | سلطنتِ سولو | سولو
+ternate-sultanate | سلطنتِ ترناتے | ترناتے
+abbadid | بنو عباد | عباد
+hudid | بنو ہود | ہود
+dhu-al-nunid | بنو ذی النون
+aftasid | بنو افطس
+shirvanshah | شروان شاہ
+muzaffarid | آلِ مظفر | مظفری
+kart | آلِ کرت | کرت
+sarbadar | سربداران | سربدار
+hotaki | ہوتکی | ہوتک خاندان
+busaidi | آلِ بو سعید | بوسعیدی; سعید
+near:
+Mongols | منگول; منگول سلطنت | منگول سلطنت شروع میں مسلمان نہیں تھی؛ اس کی شاخ ایلخانی بعد میں مسلمان ہوئی۔
+Byzantine | بازنطینی; بازنطینی سلطنت; روم | بازنطینی سلطنت عیسائی تھی۔
+
+=== history-umayyad-caliphs
+prompt: دمشق یا قرطبہ کے کسی اموی خلیفہ یا امیر کا نام بتائیں
+stopwords: خلیفہ, امیر
+answers:
+muawiyah-i | معاویہ بن ابی سفیانؓ | معاویہ; امیر معاویہ
+umar-ibn-abd-al-aziz | عمر بن عبد العزیز | عمر ثانی
+yazid-i | یزید بن معاویہ | یزید
+abd-al-malik | عبد الملک بن مروان | عبد الملک
+abd-al-rahman-i | عبد الرحمٰن الداخل | عبد الرحمٰن اول
+marwan-i | مروان بن حکم | مروان
+al-walid-i | ولید بن عبد الملک | ولید
+hisham | ہشام بن عبد الملک | ہشام
+abd-al-rahman-iii | عبد الرحمٰن الناصر | عبد الرحمٰن سوم; عبد الرحمٰن ثالث
+sulayman | سلیمان بن عبد الملک | سلیمان
+muawiyah-ii | معاویہ بن یزید
+yazid-ii | یزید بن عبد الملک
+al-hakam-ii | الحکم المستنصر | حکم دوم; حکم ثانی
+al-walid-ii | ولید بن یزید
+marwan-ii | مروان بن محمد
+yazid-iii | یزید بن ولید
+ibrahim-ibn-al-walid | ابراہیم بن ولید | ابراہیم
+hisham-ii | ہشام المؤید | ہشام دوم; ہشام ثانی
+abd-al-rahman-ii | عبد الرحمٰن الاوسط | عبد الرحمٰن دوم; عبد الرحمٰن ثانی
+al-hakam-i | حکم بن ہشام | حکم اول
+hisham-i-of-cordoba | ہشام بن عبد الرحمٰن | ہشام اول; ہشام الرضا
+muhammad-i-of-cordoba | محمد بن عبد الرحمٰن | محمد اول
+al-mundhir | منذر بن محمد | منذر
+abdullah-ibn-muhammad | عبد اللہ بن محمد
+muhammad-ii | محمد المہدی | محمد دوم
+sulayman-al-musta-in | سلیمان المستعین | المستعین
+abd-al-rahman-iv | عبد الرحمٰن المرتضیٰ | عبد الرحمٰن چہارم; المرتضیٰ
+abd-al-rahman-v | عبد الرحمٰن المستظہر | عبد الرحمٰن پنجم; المستظہر
+muhammad-iii | محمد المستکفی | محمد سوم; المستکفی
+hisham-iii | ہشام المعتد باللہ | ہشام سوم; المعتد
+near:
+'Umar ibn al-Khattab | عمر بن خطاب; عمر فاروق; عمر | خلفائے راشدین میں سے ہیں، اموی نہیں۔
+'Uthman ibn 'Affan | عثمان بن عفان; عثمان غنی; عثمان | بنو امیہ کے خاندان سے تھے، مگر خلفائے راشدین میں شمار ہوتے ہیں، اموی خلفا میں نہیں۔
+Harun al-Rashid | ہارون الرشید; ہارون | عباسی خلیفہ۔
+Al-Mansur ibn Abi 'Amir | منصور بن ابی عامر; المنصور; ابن ابی عامر | قرطبہ کا سب سے طاقتور حاجب، مگر خلیفہ کبھی نہیں رہا۔
+
+=== history-scientists
+prompt: قرونِ وسطیٰ کی اسلامی دنیا کے کسی سائنس دان، طبیب، فلسفی یا سیاح کا نام بتائیں
+stopwords: حکیم, امام, شیخ, علامہ, حافظ, مفتی, مولانا, قاضی
+answers:
+ibn-sina-avicenna | ابن سینا | بو علی سینا; شیخ الرئیس ابن سینا
+al-khwarizmi | خوارزمی
+ibn-al-haytham-alhazen | ابن الہیثم
+ibn-rushd-averroes | ابن رشد | ابن رشد حفید
+abu-bakr-al-razi-rhazes | زکریا رازی | ابوبکر رازی; رازی
+al-biruni | بیرونی
+al-farabi | فارابی
+al-kindi | کندی
+ibn-khaldun | ابن خلدون
+ibn-battuta | ابن بطوطہ | بطوطہ
+jabir-ibn-hayyan | جابر بن حیان
+umar-al-khayyam | عمر خیام | خیام
+al-zahrawi-albucasis | زہراوی
+ibn-al-nafis | ابن النفیس
+nasir-al-din-al-tusi | نصیر الدین طوسی | طوسی
+al-idrisi | ادریسی
+abbas-ibn-firnas | عباس بن فرناس | ابن فرناس
+al-jazari | جزری
+al-battani | بتانی
+piri-reis | پیری رئیس
+banu-musa | بنو موسیٰ
+al-farghani | فرغانی
+ibn-tufayl | ابن طفیل
+ibn-bajjah-avempace | ابن باجہ
+abd-al-rahman-al-sufi | عبد الرحمٰن صوفی | صوفی
+ulugh-beg | الغ بیگ
+ibn-al-shatir | ابن الشاطر
+al-masudi | مسعودی
+al-zarqali-arzachel | زرقالی
+al-khazini | خازنی
+taqi-al-din-al-rasid | تقی الدین راصد | تقی الدین
+kamal-al-din-al-farisi | کمال الدین فارسی
+maslama-al-majriti | مسلمہ مجریطی | مجریطی
+ibn-zuhr-avenzoar | ابن زہر
+ibn-al-baytar | ابن البیطار
+al-qalasadi | قلصادی
+al-karaji | کرجی
+abu-al-wafa-al-buzjani | ابو الوفاء بوزجانی | ابو الوفاء
+ibn-yunus | ابن یونس
+hasan-al-rammah | حسن رماح
+ahmad-ibn-majid | احمد بن ماجد | ابن ماجد
+al-muqaddasi | مقدسی
+yaqut-al-hamawi | یاقوت حموی | یاقوت
+ibn-jubayr | ابن جبیر
+ibn-fadlan | ابن فضلان
+maryam-al-ijliya | مریم الاسطرلابیہ | مریم اسطرلابی
+sutayta-al-mahamali | ستیتہ محاملی
+al-uqlidisi | اقلیدسی
+al-samawal-al-maghribi | سموال مغربی | سموال
+ibn-sahl | ابن سہل
+kushyar-ibn-labban | کوشیار بن لبان
+al-khujandi | خجندی
+jamshid-al-kashi | جمشید کاشی | کاشی
+qadi-zada-al-rumi | قاضی زادہ رومی
+ali-qushji | علی قوشجی
+near:
+Thabit ibn Qurrah | ثابت بن قرہ | حران کا صابی جو عباسی دربار میں کام کرتا تھا؛ وہ مسلمان نہیں تھا۔
+Hunayn ibn Ishaq | حنین بن اسحاق; حنین | عباسی دربار کا عیسائی مترجم۔
+Maimonides | موسیٰ بن میمون; ابن میمون | اندلس اور مصر کا یہودی فلسفی۔
+Fibonacci | فبوناچی | اطالوی ریاضی دان جس نے عربی کتابوں سے سیکھا۔
+Aristotle | ارسطو; جالینوس; بطلیموس; افلاطون | یونانی فلسفی جس کی کتابیں عربی میں ترجمہ ہوئیں۔
+
+=== history-abbasid-caliphs
+prompt: بغداد کے کسی عباسی خلیفہ کا نام بتائیں (750 تا 1258)
+stopwords: خلیفہ
+answers:
+harun-al-rashid | ہارون الرشید | ہارون رشید; ہارون; الرشید; حضرت ہارونؑ
+al-mansur | المنصور | ابو جعفر منصور
+al-mamun | المامون | مامون الرشید
+al-saffah | السفاح | ابو العباس السفاح
+al-mutasim | المعتصم باللہ | المعتصم
+al-mutawakkil | المتوکل علی اللہ | المتوکل
+al-mahdi | المہدی
+al-amin | الامین
+al-wathiq | الواثق باللہ | الواثق
+al-mustasim | المستعصم باللہ | المستعصم
+al-hadi | الہادی
+al-mutamid | المعتمد علی اللہ | المعتمد
+al-mutadid | المعتضد باللہ | المعتضد
+al-muqtadir | المقتدر باللہ | المقتدر
+al-qadir | القادر باللہ | القادر
+al-nasir-li-din-allah | الناصر لدین اللہ | الناصر
+al-muntasir | المنتصر باللہ | المنتصر
+al-mustain | المستعین باللہ | المستعین
+al-mutazz | المعتز باللہ | المعتز
+al-muhtadi | المہتدی باللہ | المہتدی
+al-muktafi | المکتفی باللہ | المکتفی
+al-qahir | القاہر باللہ | القاہر
+al-radi | الراضی باللہ | الراضی
+al-muttaqi | المتقی للہ | المتقی
+al-mustakfi | المستکفی باللہ | المستکفی
+al-muti | المطیع للہ | المطیع
+al-tai | الطائع للہ | الطائع
+al-qaim | القائم بامر اللہ | القائم
+al-muqtadi | المقتدی بامر اللہ | المقتدی
+al-mustazhir | المستظہر باللہ | المستظہر
+al-mustarshid | المسترشد باللہ | المسترشد
+al-rashid-billah | الراشد باللہ | الراشد
+al-muqtafi | المقتفی لامر اللہ | المقتفی
+al-mustanjid | المستنجد باللہ | المستنجد
+al-mustadi | المستضیء بامر اللہ | المستضیء
+al-zahir | الظاہر بامر اللہ | الظاہر
+al-mustansir | المستنصر باللہ | المستنصر
+near:
+Mu'awiyah | معاویہ; امیر معاویہ | اموی خلیفہ۔
+Salah al-Din | صلاح الدین ایوبی; صلاح الدین | ایوبی سلطان، خلیفہ نہیں۔
+
+=== history-battles
+prompt: نبی ﷺ کی زندگی کے بعد لڑی جانے والی کسی جنگ کا نام بتائیں
+stopwords: جنگ, معرکہ, محاصرہ, فتح
+answers:
+yarmuk | جنگِ یرموک | یرموک
+qadisiyyah | قادسیہ
+karbala | کربلا | سانحہ کربلا; واقعہ کربلا
+hattin | جنگِ حطین | حطین
+siffin | جنگِ صفین | صفین
+the-camel-al-jamal | جنگِ جمل | جمل
+tours-poitiers | معرکۂ بلاط الشہداء | بلاط الشہداء; جنگِ ٹورز
+ayn-jalut | عین جالوت
+manzikert | جنگِ ملازکرد | ملازکرد; ملازگرد
+nahawand | جنگِ نہاوند | نہاوند
+conquest-of-constantinople | قسطنطنیہ کی فتح | فتحِ قسطنطنیہ; استنبول
+talas | جنگِ تلاس | تلاس; تالاس
+zallaqah-sagrajas | جنگِ زلاقہ | زلاقہ
+yamamah | یمامہ
+siege-of-vienna | محاصرۂ ویانا | ویانا
+mohacs | جنگِ موہاچ | موہاچ
+chaldiran | جنگِ چالدران | چالدران
+first-battle-of-panipat | پانی پت کی پہلی جنگ | پانی پت; جنگ پانی پت
+nicopolis | جنگِ نکوپولس | نکوپولس
+kosovo | جنگِ کوسووو | کوسووو
+varna | جنگِ وارنا | وارنا
+lepanto | لیپانٹو | جنگِ لیپانٹو
+ajnadayn | جنگِ اجنادین | اجنادین
+battle-of-the-masts-dhat-al-sawari | جنگِ ذات الصواری | ذات الصواری
+nahrawan | جنگِ نہروان | نہروان
+guadalete | جنگِ وادیِ لکہ | وادیِ لکہ; جنگِ گواڈالیٹ; گواڈالیٹ
+ankara | انقرہ
+dandanaqan | جنگِ دندانقان | دندانقان
+al-harrah | حرہ
+mansurah | جنگِ منصورہ | منصورہ
+las-navas-de-tolosa-al-iqab | جنگِ عقاب | معرکۂ عقاب
+marj-dabiq | مرج دابق
+the-zab | جنگِ زاب | زاب; زاب کبیر
+the-bridge-al-jisr | جنگِ جسر | پل کی جنگ
+buwayb | جنگِ بویب | بویب
+jalula | جلولاء
+fihl-pella | جنگِ فحل | فحل
+marj-rahit | جنگِ مرج راہط | مرج راہط
+qatwan | جنگِ قطوان | قطوان
+ridaniyya | جنگِ ریدانیہ | ریدانیہ
+dhat-al-salasil-chains | ذات السلاسل
+walaja | جنگِ ولجہ | ولجہ
+myriokephalon | جنگِ میریوکیفالون | میریوکیفالون
+covadonga | جنگِ کووادونگا | کووادونگا
+alarcos-al-arak | جنگِ ارک | ارک
+ullais | جنگِ الیس | الیس
+firaz | جنگِ فراض | فراض
+ayn-al-tamr | عین التمر | جنگِ عین التمر
+near:
+Badr | بدر; غزوۂ بدر | نبی ﷺ کی زندگی میں لڑی گئی۔
+Uhud | احد; غزوۂ احد | نبی ﷺ کی زندگی میں لڑی گئی۔
+The Trench | خندق; غزوۂ خندق | نبی ﷺ کی زندگی میں لڑی گئی۔
+Khaybar | خیبر; غزوۂ خیبر | نبی ﷺ کی زندگی میں لڑی گئی۔
+Hunayn | حنین; غزوۂ حنین | نبی ﷺ کی زندگی میں لڑی گئی۔
+Mu'tah | موتہ; جنگِ موتہ | نبی ﷺ کی زندگی میں لڑی گئی۔
+Tabuk | تبوک; غزوۂ تبوک | نبی ﷺ کی زندگی میں لڑی گئی۔
+The Crusades | صلیبی جنگیں; صلیبی جنگ | یہ کئی جنگوں کا سلسلہ ہے، ایک جنگ نہیں۔
+
+=== history-mughal-emperors
+prompt: برصغیر پر حکومت کرنے والے کسی مسلمان سلطان، بادشاہ یا نواب کا نام بتائیں
+stopwords: بادشاہ, سلطان, نواب
+answers:
+akbar | اکبر | جلال الدین اکبر; اکبر اعظم
+shah-jahan | شاہ جہاں | شاہجہان
+babur | بابر | ظہیر الدین بابر
+aurangzeb | اورنگزیب عالمگیر | اورنگزیب; عالمگیر
+humayun | ہمایوں
+jahangir | جہانگیر
+tipu-sultan | ٹیپو سلطان | ٹیپو
+mahmud-of-ghazni | محمود غزنوی
+sher-shah-suri | شیر شاہ سوری | شیر شاہ
+bahadur-shah-zafar | بہادر شاہ ظفر | ظفر; بہادر شاہ
+muhammad-of-ghor | محمد غوری | شہاب الدین غوری
+qutb-al-din-aybak | قطب الدین ایبک | ایبک
+raziyya-sultan | رضیہ سلطانہ | رضیہ سلطان; رضیہ
+ala-al-din-khalji | علاء الدین خلجی
+iltutmish | شمس الدین التتمش | التتمش
+muhammad-ibn-tughluq | محمد بن تغلق
+ibrahim-lodi | ابراہیم لودھی | ابراہیم لودی
+hyder-ali | حیدر علی
+firuz-shah-tughluq | فیروز شاہ تغلق
+siraj-ud-daulah | سراج الدولہ
+ghiyath-al-din-balban | غیاث الدین بلبن | بلبن
+sikandar-lodi | سکندر لودھی | سکندر لودی
+bahlul-lodi | بہلول لودھی | بہلول لودی
+bahadur-shah-i | بہادر شاہ اول
+mir-osman-ali-khan | میر عثمان علی خان | عثمان علی خان
+muhammad-shah | محمد شاہ
+farrukhsiyar | فرخ سیر
+jalal-al-din-khalji | جلال الدین خلجی
+ghiyath-al-din-tughluq | غیاث الدین تغلق
+shah-alam-ii | شاہ عالم ثانی | شاہ عالم
+islam-shah-suri | اسلام شاہ سوری | اسلام شاہ
+asaf-jah-i | آصف جاہ اول
+muhammad-quli-qutb-shah | محمد قلی قطب شاہ | قلی قطب شاہ
+ibrahim-adil-shah-ii | ابراہیم عادل شاہ دوم | ابراہیم عادل شاہ ثانی; ابراہیم عادل شاہ
+mahmud-begada | محمود بیگڑا | محمود بیگڑہ
+ahmad-shah-i-of-gujarat | احمد شاہ اول
+ala-al-din-bahman-shah | علاء الدین بہمن شاہ | بہمن شاہ
+jahandar-shah | جہاندار شاہ
+rafi-ud-darajat | رفیع الدرجات
+shah-jahan-ii | شاہ جہاں ثانی | شاہ جہاں دوم; رفیع الدولہ
+ahmad-shah-bahadur | احمد شاہ بہادر
+alamgir-ii | عالمگیر ثانی
+shah-jahan-iii | شاہ جہاں ثالث | شاہ جہاں سوم
+akbar-ii | اکبر شاہ ثانی | اکبر ثانی; اکبر دوم
+near:
+Timur | تیمور; امیر تیمور; تیمور لنگ | تیمور نے 1398 میں دہلی لوٹی مگر ہندوستان پر حکومت نہیں کی؛ اس کی نسل سے بابر نے مغل سلطنت قائم کی۔
+Mumtaz Mahal | ممتاز محل; ممتاز | شاہ جہاں کی بیوی، جس کے لیے تاج محل بنا؛ اس نے حکومت نہیں کی۔
+Nur Jahan | نور جہاں | جہانگیر کی بیوی اور تخت کے پیچھے کی طاقت، مگر نام کی حکمران کبھی نہیں رہی۔
+Ranjit Singh | رنجیت سنگھ; مہاراجا رنجیت سنگھ | سکھ سلطنت کا حکمران، مسلمان حکمران نہیں۔
+Shivaji | شیواجی | مرہٹہ ریاست کا بانی، مسلمان حکمران نہیں۔
+
+=== history-ottoman-sultans
+prompt: کسی عثمانی سلطان کا نام بتائیں
+stopwords: سلطان, خان
+answers:
+mehmed-ii | سلطان محمد فاتح | محمد فاتح; محمد دوم; محمد ثانی; فاتح; محمد; محمد المہدی; سلطان فاتح
+suleiman-i | سلیمان اعظم | سلیمان قانونی; سلیمان عالیشان; سلیمان اول; سلیمان; قانونی
+osman-i | عثمان اول | عثمان
+selim-i | سلیم اول | یاوز سلیم; یاوز; سلیم
+abdulhamid-ii | عبد الحمید دوم | عبد الحمید ثانی; عبد الحمید; سلطان عبد الحمید
+orhan | اورخان
+bayezid-i | بایزید اول | بایزید یلدرم; یلدرم; بایزید
+murad-i | مراد اول | مراد
+murad-ii | مراد دوم | مراد ثانی
+bayezid-ii | بایزید دوم | بایزید ثانی
+ahmed-i | احمد اول | احمد
+murad-iv | مراد چہارم | مراد رابع
+selim-iii | سلیم سوم | سلیم ثالث
+mahmud-ii | محمود دوم | محمود ثانی; محمود
+mehmed-i | محمد اول
+selim-ii | سلیم دوم | سلیم ثانی
+murad-iii | مراد سوم | مراد ثالث
+mehmed-iii | محمد سوم | محمد ثالث
+osman-ii | عثمان دوم | عثمان ثانی
+ibrahim | سلطان ابراہیم | ابراہیم; ابراہیم اول
+mehmed-iv | محمد چہارم | محمد رابع
+ahmed-iii | احمد سوم | احمد ثالث
+abdulmejid-i | عبد المجید اول | عبد المجید
+abdulaziz | عبد العزیز
+mehmed-v | محمد پنجم | محمد خامس
+mehmed-vi | محمد ششم | محمد سادس
+mustafa-i | مصطفیٰ اول | مصطفیٰ
+suleiman-ii | سلیمان دوم | سلیمان ثانی
+ahmed-ii | احمد دوم | احمد ثانی
+mustafa-ii | مصطفیٰ دوم | مصطفیٰ ثانی
+mahmud-i | محمود اول
+osman-iii | عثمان سوم | عثمان ثالث
+mustafa-iii | مصطفیٰ سوم | مصطفیٰ ثالث
+abdulhamid-i | عبد الحمید اول
+mustafa-iv | مصطفیٰ چہارم | مصطفیٰ رابع
+murad-v | مراد پنجم | مراد خامس
+near:
+Abdulmejid II | عبد المجید دوم; عبد المجید ثانی | آخری عثمانی خلیفہ (1922 تا 1924)، مگر سلطان کبھی نہیں۔
+Ertugrul | ارطغرل; ارطغرل غازی | عثمان کے والد؛ انہوں نے سلطان کے طور پر حکومت نہیں کی۔
+Atatürk | اتاترک; مصطفیٰ کمال | جمہوریہ ترکی کا بانی۔
+Hürrem Sultan | حورم سلطان; خرم سلطان; حورم | سلیمان کی بیوی: "سلطان" ان کا لقب تھا، حکومت نہیں۔
+Kösem Sultan | کوسم سلطان; کوسم | طاقتور والدہ سلطان، مگر خود حکمران نہیں۔
+
+=== history-commanders
+prompt: کسی مشہور مسلمان سپہ سالار کا نام بتائیں
+stopwords: سلطان, جنرل
+answers:
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ; سیف اللہ خالد بن ولید
+salah-al-din | صلاح الدین ایوبی | صلاح الدین; سلطان صلاح الدین ایوبی
+tariq-ibn-ziyad | طارق بن زیاد | طارق
+sad-ibn-abi-waqqas | سعد بن ابی وقاصؓ
+amr-ibn-al-as | عمرو بن عاصؓ
+abu-ubaydah-ibn-al-jarrah | ابو عبیدہؓ
+muhammad-ibn-al-qasim | محمد بن قاسم
+baybars | رکن الدین بیبرس | بیبرس
+qutuz | سیف الدین قطز | قطز
+uqbah-ibn-nafi | عقبہ بن نافع
+musa-ibn-nusayr | موسیٰ بن نصیر
+alp-arslan | الب ارسلان
+mahmud-of-ghazni | محمود غزنوی
+nur-al-din-zengi | نور الدین زنکی | نور الدین
+usamah-ibn-zayd | اسامہ بن زیدؓ
+al-muthanna-ibn-harithah | مثنیٰ بن حارثہ | مثنیٰ
+al-qaqa-ibn-amr | قعقاع بن عمرو | قعقاع
+qutaybah-ibn-muslim | قتیبہ بن مسلم | قتیبہ
+yusuf-ibn-tashfin | یوسف بن تاشفین
+abd-al-rahman-al-ghafiqi | عبد الرحمٰن غافقی | غافقی
+al-mansur-ibn-abi-amir-almanzor | منصور بن ابی عامر | المنصور; ابن ابی عامر
+imad-al-din-zengi | عماد الدین زنکی
+zayd-ibn-harithah | زید بن حارثہؓ
+jafar-ibn-abi-talib | جعفر بن ابی طالبؓ | جعفر; جعفر طیار
+shurahbil-ibn-hasanah | شرحبیل بن حسنہؓ
+yazid-ibn-abi-sufyan | یزید بن ابی سفیانؓ
+hayreddin-barbarossa | خیر الدین بارباروسا | خیر الدین بربروس; بارباروسا; خیر الدین
+abu-musa-al-ashari | ابو موسیٰ اشعریؓ
+iyad-ibn-ghanm | عیاض بن غنمؓ
+al-numan-ibn-muqarrin | نعمان بن مقرنؓ
+maslamah-ibn-abd-al-malik | مسلمہ بن عبد الملک
+hassan-ibn-al-numan | حسان بن نعمان
+tughril-beg | طغرل بیگ
+shirkuh | شیرکوہ
+abdullah-ibn-sad-ibn-abi-sarh | عبد اللہ بن سعد بن ابی سرحؓ
+al-ahnaf-ibn-qays | احنف بن قیس
+utbah-ibn-ghazwan | عتبہ بن غزوانؓ
+turgut-reis | طورغود رئیس | درغوت رئیس; ترغوت رئیس; درغوت
+near:
+Genghis Khan | چنگیز خان | منگول فاتح، مسلمان نہیں۔
+Hulagu | ہلاکو; ہلاکو خان | منگول جس نے بغداد تباہ کیا؛ مسلمان نہیں۔
+Richard the Lionheart | رچرڈ شیر دل; رچرڈ | صلیبی بادشاہ۔
+
+=== history-ottoman-figures
+prompt: کسی ایسی مشہور عثمانی شخصیت کا نام بتائیں جو سلطان نہیں تھی
+stopwords: پاشا, افندی, رئیس
+answers:
+mimar-sinan | معمار سنان | سنان
+hayreddin-barbarossa | خیر الدین بارباروسا | خیر الدین بربروس; بارباروسا; خیر الدین
+hurrem-sultan | حورم سلطان | خرم سلطان; حورم
+piri-reis | پیری رئیس | پیری
+evliya-celebi | اولیا چلبی
+ertugrul-ghazi | ارطغرل غازی | ارطغرل
+pargal-ibrahim-pasha | ابراہیم پاشا | پرغالی ابراہیم پاشا; پرغالی ابراہیم
+sokollu-mehmed-pasha | صوقوللو محمد پاشا | صوقللی محمد پاشا; صوقوللو; صوقوللو محمد
+kosem-sultan | کوسم سلطان | کوسم
+ebussuud-efendi | ابو السعود افندی | ابو السعود; ابو السعود عمادی
+katip-celebi | کاتب چلبی
+turgut-reis | طورغود رئیس | درغوت رئیس; ترغوت رئیس; درغوت; ترغوت
+kara-mustafa-pasha | قرہ مصطفیٰ پاشا | قرہ مصطفیٰ
+koprulu-mehmed-pasha | کوپرولو محمد پاشا | کوپریلی محمد پاشا; کوپرولو محمد
+muhammad-ali-pasha | محمد علی پاشا | محمد علی
+mihrimah-sultan | مہرماہ سلطان | مہرماہ
+enver-pasha | انور پاشا | انور
+koprulu-faz-l-ahmed-pasha | فاضل احمد پاشا
+aksemseddin | آق شمس الدین
+molla-gurani | ملا گورانی | ملا کورانی
+candarl-halil-pasha | چاندارلی خلیل پاشا
+kemal-reis | کمال رئیس
+matrakc-nasuh | مطراقچی نصوح
+taqi-al-din-ibn-ma-ruf | تقی الدین راصد | تقی الدین
+ali-qushji | علی قوشجی
+lala-mustafa-pasha | لالا مصطفیٰ پاشا | لالا مصطفیٰ
+kemalpasazade | ابن کمال پاشا | ابن کمال
+talat-pasha | طلعت پاشا
+gazi-osman-pasha | غازی عثمان پاشا
+ahmed-cevdet-pasha | احمد جودت پاشا
+midhat-pasha | مدحت پاشا
+mustafa-resid-pasha | مصطفیٰ رشید پاشا | رشید پاشا
+nam-k-kemal | نامق کمال
+fuzuli | فضولی
+baki | باقی
+nedim | ندیم
+nevsehirli-damat-ibrahim-pasha | داماد ابراہیم پاشا
+haf-z-osman | حافظ عثمان
+seyh-hamdullah | شیخ حمد اللہ
+near:
+Süleyman the Magnificent | سلیمان اعظم; سلیمان قانونی; سلیمان; قانونی | عثمانی سلطان۔
+Mehmed the Conqueror | محمد فاتح; سلطان محمد فاتح; فاتح | عثمانی سلطان۔
+Mustafa Kemal Atatürk | مصطفیٰ کمال اتاترک; اتاترک | جمہوریہ ترکی کا بانی، جو عثمانی ریاست کے بعد بنی۔
+
+=== history-egypt-rulers
+prompt: کسی فاطمی خلیفہ، ایوبی سلطان یا مملوک سلطان کا نام بتائیں
+stopwords: سلطان, خلیفہ, ملک
+answers:
+salah-al-din | صلاح الدین ایوبی | صلاح الدین; سلطان صلاح الدین ایوبی
+qutuz | سیف الدین قطز | قطز
+baybars | رکن الدین بیبرس | ظاہر بیبرس; بیبرس
+shajar-al-durr | شجرۃ الدر | شجر الدر
+al-hakim-bi-amr-allah | الحاکم بامر اللہ | الحاکم
+al-mu-izz-li-din-allah | المعز لدین اللہ | المعز
+qalawun | قلاوون | منصور قلاوون
+al-kamil | ملک کامل | الکامل محمد; کامل
+al-nasir-muhammad | ناصر محمد بن قلاوون | ناصر محمد
+qaytbay | قایتبای
+al-adil-i | ملک عادل | العادل ابوبکر; عادل اول
+al-mustansir | مستنصر باللہ | مستنصر
+al-ashraf-khalil | اشرف خلیل
+al-salih-ayyub | صالح ایوب | نجم الدین ایوب
+al-mahdi-ubaydullah | عبید اللہ مہدی | مہدی
+barquq | برقوق
+qansuh-al-ghawri | قانصوہ غوری | غوری
+tumanbay | طومان بے | طومان بای
+aybak | معز ایبک | ایبک
+barsbay | اشرف برسبای | برسبای
+al-aziz-bi-allah | عزیز باللہ | عزیز
+al-qa-im-bi-amr-allah | قائم بامر اللہ فاطمی | قائم بامر اللہ; قائم
+al-mansur-bi-allah | منصور باللہ فاطمی | منصور باللہ; منصور
+al-zahir-li-i-zaz-din-allah | الظاہر لاعزاز دین اللہ | الظاہر; الظاہر بامر اللہ
+al-musta-li | مستعلی باللہ | مستعلی
+al-amir-bi-ahkam-allah | الآمر باحکام اللہ | الآمر
+al-hafiz | حافظ لدین اللہ | حافظ
+al-zafir | ظافر باعداء اللہ | ظافر
+al-fa-iz | فائز بنصر اللہ | فائز
+al-adid | عاضد لدین اللہ | عاضد
+al-aziz-uthman | عزیز عثمان
+al-mansur-muhammad-ibn-al-aziz | منصور محمد بن عزیز | منصور محمد
+al-adil-ii | عادل دوم | عادل ثانی
+turanshah | توران شاہ | معظم توران شاہ
+faraj-ibn-barquq | فرج بن برقوق
+al-mu-ayyad-shaykh | مؤید شیخ
+jaqmaq | ظاہر جقمق | جقمق
+near:
+Muhammad 'Ali Pasha | محمد علی پاشا; محمد علی | 1805 سے عثمانیوں کی طرف سے مصر پر حکومت کی، مملوک سلطنت کے بہت بعد۔
+Ahmad ibn Tulun | احمد بن طولون; ابن طولون | طولونی ریاست (868 تا 905) کا بانی، فاطمیوں سے پہلے۔
+
+=== history-institutions
+prompt: پرانی اسلامی ریاست یا معاشرے کے کسی عہدے یا ادارے کا نام بتائیں
+answers:
+caliph | خلیفہ
+sultan | سلطان | سلطنت
+qadi | قاضی | جج
+wazir | وزیر | وزارت
+madrasah | مدرسہ
+waqf | وقف
+bayt-al-mal | بیت المال
+mufti | مفتی
+amir | امیر
+jizyah | جزیہ
+bimaristan | بیمارستان | شفا خانہ; ہسپتال
+diwan | دیوان
+shaykh-al-islam | شیخ الاسلام
+grand-vizier | وزیرِ اعظم | صدرِ اعظم
+janissaries | ینی چری | جاں نثاری
+wali | والی | گورنر; صوبے دار
+muhtasib | محتسب
+kharaj | خراج
+qadi-al-qudat | قاضی القضاۃ
+bayt-al-hikmah | بیت الحکمت
+mamluk | مملوک | ممالیک; مملوک سلطنت
+barid | برید | ڈاک کا نظام
+shurtah | شرطہ | پولیس
+mazalim | مظالم | ظلم
+hajib | حاجب
+katib | کاتب | منشی
+ribat | رباط | سرحدی چوکی
+khan | خان | سرائے
+kuttab | مکتب
+khanqah | خانقاہ
+iqta | اقطاع | جاگیر
+devshirme | دیوشیرمہ
+millet | ملت
+ushr | عشر | دسواں حصہ
+atabeg | اتابک
+timar | تیمار
+naqib-al-ashraf | نقیب الاشراف | نقیب
+dar-al-adl | دار العدل
+dar-al-darb | دار الضرب | ٹکسال
+qadi-askar | قاضی عسکر
+near:
+Parliament | پارلیمنٹ; مجلس | یہ جدید ادارہ ہے۔
+
+=== history-cities-founded
+prompt: مسلمانوں کے بسائے ہوئے کسی شہر کا نام بتائیں
+stopwords: شہر
+answers:
+baghdad | بغداد
+cairo | قاہرہ
+kufah | کوفہ
+basrah | بصرہ
+fustat | فسطاط
+kairouan | قیروان
+samarra | سامرا
+fez | فاس
+marrakesh | مراکش
+wasit | واسط
+ramla | رملہ
+mahdia | مہدیہ
+madinat-al-zahra | مدینۃ الزہراء
+rabat | رباط
+algiers | الجزائر شہر | الجزائر
+madrid | میڈرڈ | مجریط
+sarajevo | سرائیوو
+islamabad | اسلام آباد
+murcia | مرسیہ
+almeria | المریہ
+fatehpur-sikri | فتح پور سیکری | فتح پور
+ahmedabad | احمد آباد
+hyderabad | حیدرآباد
+shahjahanabad | شاہ جہاں آباد | شاہجہان آباد
+sokoto | سوکوٹو
+oran | وہران
+chefchaouen | شفشاون
+touba | طوبیٰ
+oujda | وجدہ
+jaunpur | جون پور
+ahmednagar | احمد نگر
+essaouira | صویرہ
+aurangabad | اورنگ آباد
+khartoum | خرطوم
+mansoura | مصر کا منصورہ | منصورہ
+mansura-in-sindh | سندھ کا منصورہ | منصورہ سندھ
+sijilmasa | سجلماسہ
+tahert | تاہرت
+raqqada | رقادہ
+al-mansuriyya | منصوریہ
+meknes | مکناس
+zabid | زبید
+badajoz | بطلیوس
+qal-at-bani-hammad | قلعہ بنی حماد
+al-rafiqah | رافقہ
+tughlaqabad | تغلق آباد
+tirana | تیرانا
+al-qata-i | قطائع
+al-hashimiyyah | ہاشمیہ | انبار
+calatayud | قلعہ ایوب
+al-askar | عسکر
+al-ja-fariyya | جعفریہ
+hamdallahi | حمداللہی
+near:
+Makkah | مکہ | اسلام سے بہت پہلے کا شہر۔
+Damascus | دمشق | دنیا کے سب سے پرانے شہروں میں سے، مسلمانوں نے 634 میں فتح کیا۔
+Jerusalem | یروشلم; بیت المقدس; القدس | قدیم شہر، مسلمانوں نے 637 میں فتح کیا۔
+
+=== history-crusades-figures
+prompt: صلیبی جنگوں کے دور کی، کسی بھی طرف کی، کسی شخصیت کا نام بتائیں
+answers:
+salah-al-din | صلاح الدین ایوبی | صلاح الدین; سلطان صلاح الدین ایوبی
+richard-the-lionheart | رچرڈ شیر دل | رچرڈ اول
+nur-al-din-zangi | نور الدین زنکی | نور الدین
+baybars | رکن الدین بیبرس | ظاہر بیبرس; بیبرس
+imad-al-din-zangi | عماد الدین زنکی
+godfrey-of-bouillon | گاڈفری | گاڈفرے آف بوئیلون
+pope-urban-ii | پوپ اربن دوم | اربن ثانی
+shirkuh | اسد الدین شیرکوہ | شیرکوہ
+baldwin-iv | بالڈون چہارم
+reynald-of-chatillon | ریجینالڈ | ارناط
+guy-of-lusignan | گائی آف لوزینان | گائی
+balian-of-ibelin | بیلین | بالیان
+qalawun | قلاوون | منصور قلاوون
+al-ashraf-khalil | اشرف خلیل
+louis-ix | لوئی نہم | لوئس نہم
+frederick-barbarossa | فریڈرک باربروسا | فریڈرک اول
+philip-ii-augustus | فلپ آگسٹس | فلپ دوم
+al-kamil | ملک کامل | الکامل
+frederick-ii | فریڈرک دوم | فریڈرک ثانی
+al-adil | ملک عادل | العادل
+usamah-ibn-munqidh | اسامہ بن منقذ
+al-qadi-al-fadil | قاضی فاضل
+imad-al-din-al-isfahani | عماد الدین اصفہانی | عماد الدین
+baha-al-din-ibn-shaddad | بہاء الدین بن شداد | ابن شداد
+kilij-arslan-i | قلیچ ارسلان اول | قلج ارسلان
+bohemond | بوہیمنڈ
+qutuz | سیف الدین قطز | قطز
+shajar-al-durr | شجرۃ الدر | شجر الدر
+peter-the-hermit | پیٹر راہب | پیٹر دی ہرمٹ
+tancred | ٹینکرڈ
+raymond-of-toulouse | ریمنڈ آف ٹولوز
+baldwin-i | بالڈون اول
+raymond-iii-of-tripoli | ریمنڈ سوم
+conrad-of-montferrat | کونریڈ آف مونفیراٹ | کونریڈ
+bernard-of-clairvaux | برنارڈ آف کلیرواکس | برنارڈ
+mawdud-of-mosul | مودود
+ilghazi | ایلغازی
+tughtakin | طغتکین
+al-afdal-shahanshah | افضل شاہنشاہ | افضل
+turanshah | توران شاہ
+near:
+Hulagu Khan | ہلاکو خان; ہلاکو | منگول جس نے بغداد تباہ کیا (1258)؛ وہ منگول تھا، صلیبی نہیں۔
+Tariq ibn Ziyad | طارق بن زیاد; طارق | 711 میں اندلس فتح کیا، صلیبی جنگوں سے بہت پہلے۔
+
+=== history-travellers
+prompt: کسی مسلمان سیاح یا جغرافیہ دان کا نام بتائیں
+answers:
+ibn-battutah | ابن بطوطہ
+al-idrisi | ادریسی
+ibn-jubayr | ابن جبیر
+ibn-fadlan | ابن فضلان
+al-mas-udi | مسعودی
+ibn-khaldun | ابن خلدون
+yaqut-al-hamawi | یاقوت حموی | یاقوت
+al-biruni | بیرونی
+ibn-majid | ابن ماجد | احمد بن ماجد
+piri-reis | پیری رئیس | پیری
+evliya-celebi | اولیا چلبی
+zheng-he | ژینگ ہی | زینگ ہی
+al-muqaddasi | مقدسی
+ibn-hawqal | ابن حوقل
+al-istakhri | اصطخری
+nasir-khusraw | ناصر خسرو
+al-bakri | ابو عبید البکری | البکری
+leo-africanus | حسن الوزان | لیو افریقی
+abu-al-fida | ابو الفداء
+al-qazwini | قزوینی
+al-ya-qubi | یعقوبی
+ibn-khurradadhbih | ابن خرداذبہ
+ibn-rustah | ابن رستہ
+ibn-al-faqih | ابن الفقیہ
+qudamah-ibn-ja-far | قدامہ بن جعفر | قدامہ
+sulayman-al-tajir | سلیمان تاجر
+buzurg-ibn-shahriyar | بزرگ بن شہریار | بزرگ
+ibn-sa-id-al-maghribi | ابن سعید مغربی | ابن سعید
+al-abdari | عبدری
+al-tijani | تجانی
+abu-hamid-al-gharnati | ابو حامد غرناطی | غرناطی
+katip-celebi | کاتب چلبی
+ibn-rushayd | ابن رشید
+al-ayyashi | عیاشی
+sidi-ali-reis | سیدی علی رئیس
+ali-al-harawi | علی ہروی | ہروی
+near:
+Marco Polo | مارکو پولو; پولو | وینس کا رہنے والا، مسلمان سیاح نہیں۔
+
+=== history-viziers
+prompt: کسی مسلمان ریاست کے مشہور وزیر کا نام بتائیں
+stopwords: وزیر, پاشا
+answers:
+nizam-al-mulk | نظام الملک
+ja-far-al-barmaki | جعفر برمکی
+yahya-ibn-khalid-al-barmaki | یحییٰ بن خالد برمکی | یحییٰ بن خالد
+sokollu-mehmed-pasha | صوقوللو محمد پاشا | صوقللی محمد پاشا; صوقوللو; صوقوللو محمد
+khalid-ibn-barmak | خالد بن برمک
+al-fadl-ibn-yahya-al-barmaki | فضل بن یحییٰ برمکی | فضل بن یحییٰ
+al-fadl-ibn-sahl | فضل بن سہل
+ibn-muqlah | ابن مقلہ
+pargal-ibrahim-pasha | ابراہیم پاشا | پرغالی ابراہیم پاشا; پرغالی ابراہیم
+koprulu-mehmed-pasha | کوپرولو محمد پاشا | کوپریلی محمد پاشا; کوپرولو محمد
+kara-mustafa-pasha | قرہ مصطفیٰ پاشا | قرہ مصطفیٰ
+rustem-pasha | رستم پاشا
+salah-al-din | صلاح الدین ایوبی | صلاح الدین; سلطان صلاح الدین ایوبی
+badr-al-jamali | بدر جمالی
+rashid-al-din-fadl-allah | رشید الدین فضل اللہ ہمذانی | رشید الدین فضل اللہ; رشید الدین
+al-mansur-ibn-abi-amir | منصور بن ابی عامر | المنصور; ابن ابی عامر
+shirkuh | اسد الدین شیرکوہ | شیرکوہ
+abu-salamah-al-khallal | ابو سلمہ خلال
+al-rabi-ibn-yunus | ربیع بن یونس
+ibn-al-zayyat | ابن الزیات
+ibn-al-furat | ابن الفرات
+ali-ibn-isa | علی بن عیسیٰ بن جراح | علی بن عیسیٰ
+ibn-al-amid | ابن العمید
+al-sahib-ibn-abbad | صاحب بن عباد | ابن عباد
+ibn-hubayrah | ابن ہبیرہ
+ibn-al-alqami | ابن العلقمی
+ya-qub-ibn-killis | یعقوب بن کلس | ابن کلس
+al-afdal-shahanshah | افضل شاہنشاہ | افضل
+shawar | شاور سعدی | شاور
+lisan-al-din-ibn-al-khatib | لسان الدین بن خطیب | ابن خطیب; لسان الدین; لسان الدین ابن الخطیب
+ibn-zaydun | ابن زیدون
+koprulu-faz-l-ahmed-pasha | فاضل احمد پاشا
+nevsehirli-damat-ibrahim-pasha | داماد ابراہیم پاشا
+midhat-pasha | مدحت پاشا
+candarl-halil-pasha | چاندارلی خلیل پاشا
+mahmud-gawan | محمود گاواں
+al-fadl-ibn-al-rabi | فضل بن ربیع
+al-hasan-ibn-sahl | حسن بن سہل
+ubaydullah-ibn-yahya-ibn-khaqan | عبید اللہ بن یحییٰ بن خاقان
+ubaydullah-ibn-sulayman | عبید اللہ بن سلیمان بن وہب | عبید اللہ بن سلیمان
+hamid-ibn-al-abbas | حامد بن عباس
+abu-al-fadl-al-bal-ami | ابو الفضل بلعمی
+abu-ali-al-bal-ami | ابو علی بلعمی
+al-jayhani | جیہانی
+al-muhallabi | مہلبی
+amid-al-mulk-al-kunduri | عمید الملک کندری | کندری; عمید الملک
+abu-shuja-al-rudhrawari | ابو شجاع روذراوری
+ibn-al-muslimah | ابن المسلمہ | رئیس الرؤساء
+fakhr-al-dawlah-ibn-jahir | فخر الدولہ بن جہیر | ابن جہیر
+al-yazuri | یازوری
+shams-al-din-juwayni | شمس الدین جوینی
+gedik-ahmed-pasha | گدیک احمد پاشا | گدیک احمد
+mahmud-pasha-angelovic | محمود پاشا
+ibn-ammar | ابن عمار
+ibn-sa-dan | ابن سعدان
+anushirvan-ibn-khalid | انوشروان بن خالد
+taj-al-mulk | تاج الملک
+al-qasim-ibn-ubaydullah | قاسم بن عبید اللہ
+al-khasibi | خصیبی
+
+=== history-treaties
+prompt: کسی مسلمان حکمران یا ریاست کے کیے ہوئے معاہدے یا صلح کا نام بتائیں (1950 سے پہلے)
+stopwords: معاہدہ, صلح
+answers:
+treaty-of-hudaybiyyah | صلحِ حدیبیہ | حدیبیہ
+constitution-of-madinah | میثاقِ مدینہ
+the-covenant-of-umar | عہدۂ عمریہ | معاہدۂ عمر
+treaty-of-ramla | صلحِ رملہ | معاہدۂ رملہ; رملہ
+treaty-of-lausanne | معاہدۂ لوزان
+treaty-of-karlowitz | معاہدۂ کارلووٹز | کارلووٹز
+treaty-of-kucuk-kaynarca | معاہدۂ کوچک قینارجہ | کوچک قینارجہ
+treaty-of-sevres | معاہدۂ سیورے
+treaty-of-jaffa | معاہدۂ یافا | صلحِ یافا; یافا
+treaty-of-granada | معاہدۂ غرناطہ | غرناطہ
+peace-of-amasya | معاہدۂ اماسیہ | صلحِ اماسیہ; اماسیہ
+treaty-of-zuhab | معاہدۂ ذہاب | معاہدۂ قصرِ شیریں; ذہاب; قصرِ شیریں
+peace-of-al-hasan | صلحِ حسن | حسن اور معاویہ کی صلح
+the-arbitration-after-siffin | تحکیم | صفین کی تحکیم
+treaty-with-the-christians-of-najran | معاہدۂ نجران | صلحِ نجران; نجران
+treaty-of-ayla | معاہدۂ ایلہ | صلحِ ایلہ; ایلہ
+treaty-of-khaybar | معاہدۂ خیبر | صلحِ خیبر; خیبر
+treaty-of-tudmir | معاہدۂ تدمیر | تدمیر
+the-baqt-with-nubia | معاہدۂ بقط | بقط
+treaty-of-passarowitz | معاہدۂ پساروفچہ
+treaty-of-belgrade | معاہدۂ بلغراد | بلغراد
+peace-of-zsitvatorok | معاہدۂ ژیتوا توروک | ژیتوا توروک
+treaty-of-adrianople | معاہدۂ ادرنہ | ادرنہ
+treaty-of-bucharest | معاہدۂ بخارسٹ
+treaty-of-jassy | معاہدۂ یاش | یاش
+treaty-of-paris | معاہدۂ پیرس | پیرس
+treaty-of-berlin | معاہدۂ برلن | برلن; برلن کانگریس
+treaty-of-san-stefano | معاہدۂ سان اسٹیفانو | سان اسٹیفانو
+treaty-of-szeged | معاہدۂ سیگد
+treaty-of-hunkar-iskelesi | معاہدۂ خنکار اسکلہ سی
+convention-of-kutahya | معاہدۂ کوتاہیہ | کوتاہیہ
+treaty-of-erzurum | معاہدۂ ارض روم | ارض روم
+treaty-of-gulistan | معاہدۂ گلستان | گلستان
+treaty-of-turkmenchay | معاہدۂ ترکمانچای | ترکمانچای
+treaty-of-gandamak | معاہدۂ گندمک | گندمک
+treaty-of-tafna | معاہدۂ تافنہ | تافنہ
+desmichels-treaty | معاہدۂ دی مشیل
+treaty-of-fez | معاہدۂ فاس | فاس
+treaty-of-bardo | معاہدۂ باردو | باردو
+treaty-of-wad-ras | معاہدۂ واد راس | اد راس
+treaty-of-allahabad | معاہدۂ الہ آباد | الہ آباد
+treaty-of-seringapatam | معاہدۂ سرنگاپٹم | سرنگاپٹم
+treaty-of-mangalore | معاہدۂ منگلور | منگلور
+armistice-of-mudros | معاہدۂ مدروس | مدروس
+treaty-of-darin | معاہدۂ دارین | دارین
+treaty-of-jeddah | معاہدۂ جدہ | جدہ
+treaty-of-ta-if | معاہدۂ طائف | طائف
+anglo-egyptian-treaty | اینگلو مصری معاہدہ | مصر برطانیہ معاہدہ
+treaty-of-kars | معاہدۂ قارص | قارص
+treaty-of-constantinople | معاہدۂ قسطنطنیہ | فتحِ قسطنطنیہ; استنبول
+treaty-of-dumat-al-jandal | معاہدۂ دومۃ الجندل | دومۃ الجندل; اکیدر
+treaty-of-hira | معاہدۂ حیرہ | صلحِ حیرہ; حیرہ
+treaty-of-alexandria | معاہدۂ اسکندریہ | اسکندریہ
+treaty-of-ankara | معاہدۂ انقرہ | انقرہ
+near:
+Treaty of Versailles | معاہدۂ ورسائی; ورسائی | 1919 میں جرمنی کے ساتھ ہوا؛ عثمانیوں کا معاہدہ سیورے اور پھر لوزان تھا۔
+Sykes-Picot Agreement | سائیکس پیکو معاہدہ; سائیکس پیکو | برطانیہ اور فرانس کا خفیہ معاہدہ (1916)؛ کوئی مسلمان ریاست اس میں شامل نہیں تھی۔
+Balfour Declaration | اعلانِ بالفور; بالفور | برطانیہ کا اعلان (1917)، کسی مسلمان ریاست سے معاہدہ نہیں۔
+
+=== history-iran-rulers
+prompt: ایران، افغانستان یا وسطی ایشیا کے کسی مسلمان خاندان کے حکمران کا نام بتائیں (1900 سے پہلے)
+stopwords: سلطان, امیر, خان
+answers:
+nadir-shah | نادر شاہ
+abbas-i | شاہ عباس اول | شاہ عباس; عباس اعظم; عباس صفوی
+mahmud-of-ghazni | محمود غزنوی
+timur | امیر تیمور | تیمور; تیمور لنگ
+isma-il-i | شاہ اسماعیل اول | شاہ اسماعیل صفوی
+alp-arslan | الب ارسلان
+malik-shah-i | ملک شاہ
+tughril-beg | طغرل بیگ | طغرل
+ahmad-shah-durrani | احمد شاہ ابدالی | احمد شاہ درانی
+karim-khan-zand | کریم خان زند | کریم خان
+ulugh-beg | الغ بیگ
+shah-rukh | شاہ رخ
+naser-al-din-shah | ناصر الدین شاہ
+isma-il-samani | اسماعیل بن احمد سامانی | اسماعیل بن احمد
+ya-qub-ibn-al-layth | یعقوب بن لیث صفار | یعقوب بن لیث
+tahmasp-i | شاہ طہماسب اول | شاہ طہماسب; طہماسب
+sanjar | سنجر
+jalal-al-din-mangburni | جلال الدین خوارزم شاہ | جلال الدین منگبرتی; جلال الدین خوارزم
+muhammad-ii-of-khwarazm | علاء الدین خوارزم شاہ | محمد خوارزم شاہ
+ghazan | غازان خان | غازان
+husayn-bayqara | حسین بایقرا
+adud-al-dawla | عضد الدولہ
+fath-ali-shah | فتح علی شاہ
+agha-mohammad-khan | آغا محمد خان قاجار | آغا محمد خان
+muhammad-shaybani | محمد شیبانی خان | محمد شیبانی; شیبانی خان
+sebuktigin | سبکتگین
+muhammad-of-ghor | محمد غوری | شہاب الدین غوری
+abbas-ii | شاہ عباس دوم | شاہ عباس ثانی
+lotf-ali-khan-zand | لطف علی خان زند | لطف علی خان
+timur-shah-durrani | تیمور شاہ درانی | تیمور شاہ
+shah-shuja-durrani | شاہ شجاع درانی | شاہ شجاع
+mas-ud-i-of-ghazni | مسعود غزنوی
+zaman-shah-durrani | زمان شاہ درانی | زمان شاہ
+qabus-ibn-wushmgir | قابوس بن وشمگیر | قابوس
+tahir-ibn-al-husayn | طاہر بن حسین
+abdallah-ibn-tahir | عبد اللہ بن طاہر
+amr-ibn-al-layth | عمرو بن لیث
+mu-izz-al-dawla | معز الدولہ
+imad-al-dawla | عماد الدولہ
+rukn-al-dawla | رکن الدولہ
+oljaitu | اولجائتو | الجایتو
+abu-sa-id-bahadur-khan | ابو سعید بہادر خان | ابو سعید بہادر
+tekish | علاء الدین تکش | تکش
+ghiyath-al-din-muhammad-of-ghor | غیاث الدین محمد غوری | غیاث الدین محمد
+abu-sa-id-mirza | ابو سعید مرزا
+mozaffar-al-din-shah | مظفر الدین شاہ
+mohammad-shah-qajar | محمد شاہ قاجار | محمد شاہ
+shah-sultan-husayn | شاہ سلطان حسین
+nasr-ii | نصر بن احمد بن اسماعیل سامانی
+ala-al-din-husayn-jahansuz | علاء الدین حسین جہاں سوز | جہاں سوز; علاء الدین حسین
+mardavij | مرداویج
+shahrokh-shah | شاہ رخ افشار
+abdallah-khan-ii | عبد اللہ خان دوم | عبد اللہ خان ثانی
+barkiyaruq | برکیاروق
+atsiz | اتسز
+ibrahim-of-ghazna | ابراہیم غزنوی
+tekuder | احمد تکودار | تکودار
+khalaf-ibn-ahmad | خلف بن احمد
+keikavus | کیکاؤس بن سکندر | کیکاؤس
+near:
+Babur | بابر; ظہیر الدین بابر | بابر نے ہندوستان فتح کرنے سے پہلے کابل پر حکومت کی، مگر وہ مغل بادشاہوں میں شمار ہوتا ہے (دوسرا سوال)۔
+Genghis Khan | چنگیز خان | چنگیز خان نے ایران اور وسطی ایشیا فتح کیے مگر مسلمان نہیں تھا۔ ایلخانی تکودار اور غازان کے ساتھ مسلمان ہوئے۔
+Hulagu | ہلاکو; ہلاکو خان | ہلاکو جس نے 1258 میں بغداد تباہ کیا مسلمان نہیں تھا؛ پہلا مسلمان ایلخان تکودار (احمد) تھا۔
+
+=== history-royal-women
+prompt: تاریخ کی کسی مسلمان ملکہ، سلطانہ یا شاہی خاتون کا نام بتائیں (صحابیات کے بعد)
+stopwords: ملکہ, سلطانہ, سلطان, بیگم
+answers:
+zubaydah | زبیدہ بنت جعفر | زبیدہ
+shajar-al-durr | شجرۃ الدر | شجر الدر
+hurrem-sultan | حورم سلطان | خرم سلطان; حورم
+mumtaz-mahal | ممتاز محل
+nur-jahan | نور جہاں
+raziyya-sultana | رضیہ سلطانہ | رضیہ سلطان; رضیہ
+al-khayzuran | خیزران
+kosem-sultan | کوسم سلطان | کوسم
+arwa-al-sulayhiyyah | ملکہ ارویٰ صلیحی | ارویٰ صلیحی
+jahanara-begum | جہاں آرا بیگم | جہاں آرا
+zeb-un-nissa | زیب النساء
+mihrimah-sultan | مہرماہ سلطان | مہرماہ
+gawhar-shad | گوہر شاد
+chand-bibi | چاند بی بی
+sayyida-al-hurra | سیدہ حرہ
+sitt-al-mulk | ست الملک
+turhan-sultan | تورخان سلطان
+nurbanu-sultan | نوربانو سلطان | نوربانو
+gulbadan-begum | گلبدن بیگم | گلبدن
+fatimah-bint-abd-al-malik | فاطمہ بنت عبد الملک
+safiye-sultan | صفیہ سلطان | صفیہ
+hafsa-sultan | حفصہ سلطان
+subh | صبح البشکنجیہ | صبح
+qatr-al-nada | قطر الندیٰ
+buran | بوران بنت حسن | بوران
+zaynab-al-nafzawiyyah | زینب نفزاویہ
+taj-al-alam | تاج العالم صفیۃ الدین | تاج العالم
+khadijah-of-the-maldives | سلطانہ خدیجہ
+terken-khatun-seljuk | ملک شاہ کی بیوی ترکان خاتون
+ismat-al-din-khatun | عصمت الدین خاتون | عصمت الدین
+hamida-banu-begum | حمیدہ بانو بیگم | حمیدہ بانو
+shah-jahan-begum | شاہ جہاں بیگم
+sultan-jahan-begum | سلطان جہاں بیگم | سلطان جہاں
+shaghab | شغب
+terken-khatun-khwarazm | خوارزم شاہ کی والدہ ترکان خاتون
+dayfa-khatun | ضیفہ خاتون
+abish-khatun | آبش خاتون
+qutlugh-terken-khatun | قتلغ ترکان خاتون | قتلغ ترکان
+asma-bint-shihab | اسماء بنت شہاب
+soyembika | سیوم بیکہ
+qudsia-begum | قدسیہ بیگم
+sikandar-begum | سکندر بیگم
+pari-khan-khanum | پری خان خانم
+bezmialem-sultan | بزم عالم سلطان
+khayr-al-nisa-begum | خیر النساء بیگم | خیر النساء
+nur-al-alam-naqiyyat-al-din | نور العالم نقیۃ الدین
+inayat-zakiyyat-al-din | عنایت زکیۃ الدین
+kamalat-zaynat-al-din | کمالات زینت الدین
+near:
+Bilqis | بلقیس; ملکۂ سبا | ملکۂ سبا اسلام سے بہت پہلے تھیں، یہاں شمار نہیں ہوتیں۔
+
+=== history-ottoman-lands
+prompt: آج کے کسی ایسے ملک کا نام بتائیں جس کی زمین پوری یا کچھ عثمانی حکومت میں تھی
+stopwords: جمہوریہ
+answers:
+turkey | ترکی | ترکیہ
+egypt | مصر
+saudi-arabia | سعودی عرب | سعودی
+iraq | عراق
+syria | شام
+palestine | فلسطین | غزہ
+greece | یونان
+lebanon | لبنان
+jordan | اردن
+bulgaria | بلغاریہ
+bosnia-and-herzegovina | بوسنیا و ہرزیگووینا | بوسنیا
+libya | لیبیا
+tunisia | تونس
+algeria | الجزائر
+yemen | یمن
+serbia | سربیا
+albania | البانیا | البانیہ
+hungary | ہنگری
+israel | اسرائیل
+romania | رومانیہ
+cyprus | قبرص
+kuwait | کویت
+kosovo | کوسووو
+north-macedonia | شمالی مقدونیہ | مقدونیہ
+croatia | کروشیا
+ukraine | یوکرین
+georgia | جارجیا
+armenia | آرمینیا
+sudan | سوڈان
+qatar | قطر
+montenegro | مونٹینیگرو
+moldova | مالدووا
+azerbaijan | آذربائیجان
+iran | ایران | فارس
+eritrea | اریٹیریا | مصوع
+slovakia | سلوواکیہ
+russia | روس
+somalia | صومالیہ | زیلع
+djibouti | جبوتی
+bahrain | بحرین
+ethiopia | ایتھوپیا
+italy | اٹلی
+south-sudan | جنوبی سوڈان
+oman | عمان | مسقط
+kenya | کینیا | ممباسا; لامو
+uganda | یوگنڈا
+chad | چاڈ
+near:
+Morocco | مراکش | عثمانی اس کی سرحد تک پہنچے، مگر سعدیوں نے اسے آزاد رکھا۔
+Spain | سپین; اسپین; اندلس | عثمانیوں نے موریسکوؤں کی مدد کی اور ساحلوں پر حملے کیے، مگر حکومت کبھی نہیں کی۔
+India | ہندوستان; بھارت; انڈیا | یہ مغلوں اور دوسروں کے ماتحت تھا، عثمانیوں کے نہیں۔
+
+=== history-muslim-rulers
+prompt: تاریخ کے کسی مسلمان حکمران کا نام بتائیں: خلیفہ، سلطان، بادشاہ، امیر یا شاہ
+stopwords: سلطان, خلیفہ, بادشاہ, امیر, شاہ
+answers:
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر; عمر فاروق; فاروق اعظم
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+salah-al-din-al-ayyubi | صلاح الدین ایوبی | صلاح الدین; سلطان صلاح الدین ایوبی
+mehmed-the-conqueror | سلطان محمد فاتح | محمد فاتح; محمد دوم; محمد ثانی; فاتح; سلطان فاتح
+suleiman-the-magnificent | سلیمان اعظم | سلیمان قانونی; سلیمان عالیشان; سلیمان اول; سلیمان
+harun-al-rashid | ہارون الرشید | ہارون رشید
+mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | معاویہ; امیر معاویہ
+umar-ibn-abd-al-aziz | عمر بن عبد العزیز | عمر ثانی
+aurangzeb | اورنگزیب عالمگیر | اورنگزیب; عالمگیر
+akbar | اکبر | جلال الدین اکبر; اکبر اعظم
+shah-jahan | شاہ جہاں | شاہجہان
+babur | بابر | ظہیر الدین بابر
+tipu-sultan | ٹیپو سلطان | ٹیپو
+osman-i | عثمان اول
+selim-i | سلیم اول | یاوز سلیم
+abdulhamid-ii | عبد الحمید دوم | عبد الحمید ثانی; عبد الحمید; سلطان عبد الحمید
+baybars | رکن الدین بیبرس | ظاہر بیبرس; بیبرس
+al-ma-mun | مامون الرشید | مامون
+mansa-musa | منسا موسیٰ
+abd-al-malik-ibn-marwan | عبد الملک بن مروان | عبد الملک
+al-mansur | ابو جعفر منصور | منصور
+al-mu-tasim | معتصم باللہ | معتصم
+al-walid-ibn-abd-al-malik | ولید بن عبد الملک | ولید
+yazid-ibn-mu-awiyah | یزید بن معاویہ | یزید
+nur-al-din-zengi | نور الدین زنکی
+timur | امیر تیمور | تیمور; تیمور لنگ
+humayun | ہمایوں
+jahangir | جہانگیر
+qutuz | سیف الدین قطز | مظفر قطز; قطز
+abd-al-rahman-al-dakhil | عبد الرحمٰن الداخل | عبد الرحمٰن اول
+alp-arslan | الب ارسلان
+murad-ii | مراد دوم | مراد ثانی
+mahmud-of-ghazna | محمود غزنوی
+bayezid-i | بایزید اول | بایزید یلدرم; بایزید
+abd-al-rahman-al-nasir | عبد الرحمٰن الناصر | عبد الرحمٰن سوم; عبد الرحمٰن ثالث
+yusuf-ibn-tashfin | یوسف بن تاشفین
+malik-shah-i | ملک شاہ
+imad-al-din-zengi | عماد الدین زنکی
+al-nasir-muhammad-ibn-qalawun | ناصر محمد بن قلاوون | ناصر محمد
+abu-al-abbas-al-saffah | ابو العباس السفاح | سفاح
+razia-sultana | رضیہ سلطانہ | رضیہ سلطان
+shajar-al-durr | شجرۃ الدر | شجر الدر
+ala-al-din-khalji | علاء الدین خلجی
+ismail-i | اسماعیل صفوی | شاہ اسماعیل صفوی
+abbas-the-great | عباس صفوی | شاہ عباس; شاہ عباس اول
+orhan | اورخان
+sher-shah-suri | شیر شاہ سوری | شیر شاہ
+qutb-al-din-aybak | قطب الدین ایبک
+al-mu-tamid-ibn-abbad | معتمد بن عباد | معتمد
+ahmad-ibn-tulun | احمد بن طولون | ابن طولون; ابن طولون دمشقی
+askia-muhammad | اسکیا محمد
+ulugh-beg | الغ بیگ
+al-kamil | ملک کامل | کامل
+idris-i | ادریس اول
+usman-dan-fodio | عثمان بن فودی
+sayf-al-dawlah | سیف الدولہ حمدانی | سیف الدولہ
+muhammad-ibn-tughluq | محمد بن تغلق
+berke-khan | برکہ خان | برکہ
+ya-qub-al-mansur | یعقوب المنصور | یعقوب منصور موحدی
+shah-rukh | شاہ رخ
+mahmud-begada | محمود بیگڑا | محمود بیگڑہ
+kilij-arslan | قلیچ ارسلان | قلج ارسلان; قلیچ ارسلان اول
+ziyadat-allah-i | زیادت اللہ اغلبی | زیادت اللہ
+ibrahim-adil-shah-ii | ابراہیم عادل شاہ
+tughril-beg | طغرل بیگ | طغرل
+iskandar-muda | اسکندر مودا
+mansur-shah-of-malacca | منصور شاہ
+ahmad-al-mansur-al-sa-di | احمد المنصور سعدی | احمد المنصور
+muzaffar-al-din-gokbori | مظفر الدین کوکبری | کوکبری
+near:
+Genghis Khan | چنگیز خان | وہ مسلمان نہیں تھا؛ اس کا پوتا برکہ خاندان کا پہلا مسلمان حکمران تھا۔
+Hulagu | ہلاکو; ہلاکو خان | وہ مسلمان نہیں تھا: اس نے 1258 میں بغداد تباہ کیا۔
+
+=== history-early-conquests
+prompt: کسی ایسے شہر کا نام بتائیں جو ہجرت کے تقریباً سو سال کے اندر (750ء تک) مسلمانوں کے زیرِ حکومت آیا
+stopwords: شہر
+answers:
+makkah | مکہ | مکہ مکرمہ; مکہ معظمہ; مکہ شریف
+jerusalem | بیت المقدس | القدس; یروشلم
+damascus | دمشق
+cordoba | قرطبہ
+alexandria | اسکندریہ
+aleppo | حلب
+toledo | طلیطلہ
+seville | اشبیلیہ
+granada | غرناطہ
+samarkand | سمرقند
+bukhara | بخارا
+tripoli | طرابلس
+gaza | غزہ
+homs | حمص
+ctesiphon | مدائن
+khaybar | خیبر
+ta-if | طائف
+isfahan | اصفہان
+nishapur | نیشاپور
+merv | مرو
+herat | ہرات
+hamadan | ہمدان
+antioch | انطاکیہ
+caesarea | قیساریہ
+acre | عکا
+ascalon | عسقلان
+balkh | بلخ
+multan | ملتان
+daybul | دیبل
+carthage | قرطاجنہ
+malaga | مالقہ
+mosul | موصل | نینویٰ
+hama | حماہ
+baalbek | بعلبک
+beirut | بیروت
+sidon | صیدا
+tyre | صور
+jaffa | یافا
+ramhormoz | رامہرمز
+shushtar | شوشتر
+al-hirah | حیرہ
+edessa | الرہا | اڈیسا
+harran | حران
+zaragoza | سرقسطہ
+lisbon | لزبن | لشبونہ
+tangier | طنجہ
+rayy | رے
+babylon-fortress | قلعۂ بابلیون | بابلیون
+laodicea | لاذقیہ
+nihavand | نہاوند
+istakhr | اصطخر
+khwarazm | خوارزم
+tashkent | شاش | تاشقند
+kabul | کابل
+derbent | دربند
+tiflis | تبلیسی | تفلیس
+dvin | دبیل
+barqah | برقہ
+narbonne | ناربون | اربونہ
+barcelona | بارسلونا | برشلونہ
+merida | ماردہ
+busra | بصریٰ
+tabriz | تبریز
+nisibis | نصیبین
+dumat-al-jandal | دومۃ الجندل
+sufetula | سبیطلہ
+brahmanabad | برہمن آباد
+tirmidh | ترمذ
+carcassonne | کارکاسون | قرقشونہ
+gundishapur | جندی شاپور | جندیسابور
+amida | آمد | دیار بکر
+oxyrhynchus | بہنسا
+alor | اروڑ | الرور
+near:
+Constantinople | قسطنطنیہ; استنبول | امویوں نے اس کا محاصرہ کیا، مگر اسے 1453 میں عثمانیوں نے فتح کیا۔
+Rome | روم | 846 میں اس پر حملہ ہوا مگر مسلمانوں کی حکومت کبھی نہیں رہی۔
+Baghdad | بغداد | اسے مسلمانوں نے خود 762 میں بسایا۔
+
+=== history-knowledge-fields
+prompt: کسی ایسے علم، ہنر یا فن کا نام بتائیں جو پرانی اسلامی دنیا میں خوب پھلا پھولا
+stopwords: علم, فن
+answers:
+medicine | طب | علاج; میڈیسن
+mathematics | ریاضی
+astronomy | فلکیات | علمِ فلکیات; علمِ ہیئت; ستارے
+algebra | الجبرا
+chemistry | کیمیا | کیمسٹری
+philosophy | فلسفہ
+architecture | فنِ تعمیر | تعمیرات
+geography | جغرافیہ
+optics | بصریات | علمِ مناظر; مناظر; نور
+surgery | جراحی | سرجری
+calligraphy | خطاطی | خوش نویسی
+physics | طبیعیات | فزکس
+law | فقہ | قانون
+hadith | حدیث | علم حدیث
+tafsir | تفسیر | تشریح
+geometry | ہندسہ | جیومیٹری
+engineering | انجینئرنگ | مشین سازی
+history | تاریخ
+poetry | شاعری
+literature | ادب
+grammar | نحو | گرامر
+pharmacy | دوا سازی | فارمیسی; منشیات
+trigonometry | مثلثات | ٹرگنومیٹری
+map-making | نقشہ سازی | نقشے
+navigation | جہاز رانی
+botany | نباتیات
+logic | منطق
+theology | علمِ کلام | کلام; عقیدہ
+papermaking | کاغذ سازی | کاغذ
+agriculture | زراعت | کاشتکاری
+music | موسیقی
+paediatrics-and-childbirth | بچوں کا علاج اور زچگی | طبِ اطفال
+ophthalmology | امراضِ چشم | آنکھوں کا علاج
+sociology | سماجیات | عمرانیات
+arithmetic | حساب
+translation | ترجمہ
+clockmaking | گھڑی سازی | گھڑیاں
+irrigation | آبپاشی
+zoology | حیوانیات | جانور
+veterinary-medicine | جانوروں کا علاج | بیطاری
+textiles | پارچہ بافی | کپڑا سازی; قالین
+ceramics | ظروف سازی | کوزہ گری; ٹھیکری
+metalwork | دھات کاری | دمشقی فولاد
+glassmaking | شیشہ سازی | شیشہ
+lexicography | لغت نویسی | لغت
+ethics | اخلاقیات
+economics | معاشیات | خراج; خرید و فروخت
+travel-writing | سفر نامہ نگاری | سفر نامے
+psychology | نفسیات
+mineralogy | معدنیات
+automata | خودکار مشینیں
+astrolabe-making | اصطرلاب سازی | اصطرلاب
+cryptography | رمز نگاری | کرپٹوگرافی; خفیہ تحریر پڑھنا
+dentistry | دندان سازی | دانتوں کا علاج; دانت
+timekeeping | وقت شناسی | علمِ میقات; میقات
+politics | سیاسیات | سیاست
+medical-ethics | طبی اخلاقیات
+bookbinding | جلد سازی
+comparative-religion | تقابلِ ادیان
+qur-an-recitation | قراءت | علمِ قراءت; تجوید
+rhetoric | بلاغت
+inheritance-shares | علمِ فرائض | علمِ میراث; فرائض; وراثت
+geology | ارضیات | چٹان
+meteorology | موسمیات
+falconry | شکرہ بازی | باز داری
+perfumery | عطر سازی | عملِ کشید; عطر; عرقِ گلاب
+number-magic-squares | وفق کے مربعے | وفق
+weights-and-balances | اوزان و موازین | ناپ تول
+prosody | عروض | علمِ عروض
+
+=== history-rashidun-era
+prompt: خلفائے راشدین کے زمانے (632 تا 661) کے کسی شخص، جگہ، جنگ یا واقعے کا نام بتائیں
+stopwords: جنگ, معرکہ, فتح
+answers:
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر; صدیق اکبر
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر; عمر فاروق; فاروق اعظم
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد; سیف اللہ; سیف اللہ خالد بن ولید
+the-ridda-wars | فتنۂ ارتداد کی جنگیں | جنگِ ارتداد; مرتدین سے جنگ; ارتداد
+yarmouk | یرموک
+al-qadisiyyah | قادسیہ
+jerusalem | بیت المقدس | القدس; یروشلم
+the-battle-of-the-camel | جنگِ جمل | جمل
+siffin | جنگِ صفین | صفین
+the-compiling-of-the-qur-an | جمعِ قرآن | قرآن کا جمع کرنا; مصحف
+mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | معاویہ; امیر معاویہ
+aishah-bint-abi-bakr | عائشہؓ | عائشہ صدیقہ; عائشہ بنت ابی بکر; اماں عائشہ
+musaylimah | مسیلمہ کذاب | مسیلمہ
+al-yamamah | یمامہ
+the-khawarij | خوارج
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ
+abu-ubaydah-ibn-al-jarrah | ابو عبیدہؓ
+amr-ibn-al-as | عمرو بن عاصؓ
+the-hijri-calendar | ہجری تقویم | ہجری کیلنڈر; سنِ ہجری
+nahrawan | جنگِ نہروان | نہروان
+the-plague-of-amwas | طاعونِ عمواس | عمواس; طاعون
+saqifah | سقیفہ بنی ساعدہ | سقیفہ
+nihavand | جنگِ نہاوند | نہاوند
+al-mada-in | مدائن
+abu-lu-lu-ah | ابو لؤلؤ مجوسی | ابو لؤلؤ فیروز; ابو لؤلؤ
+yazdegerd-iii | یزدگرد سوم | یزدجرد; یزدگرد
+heraclius | ہرقل
+rustam | رستم
+zayd-ibn-thabit | زید بن ثابتؓ
+al-zubayr-ibn-al-awwam | زبیر بن عوامؓ | زبیر
+talhah-ibn-ubaydillah | طلحہ بن عبید اللہؓ | طلحہ
+ibn-muljam | ابن ملجم
+the-arbitration | تحکیم | صفین کی تحکیم
+ajnadayn | جنگِ اجنادین | اجنادین
+dhat-al-sawari | جنگِ ذات الصواری | ذات الصواری
+egypt | مصر | فتحِ مصر
+damascus | دمشق
+the-year-of-ashes | عام الرمادہ | قحط کا سال; قحط
+the-council-of-six | شوریٰ
+usamah-ibn-zayd | اسامہ بن زیدؓ
+al-muthanna-ibn-harithah | مثنیٰ بن حارثہ | مثنیٰ
+tulayhah-ibn-khuwaylid | طلیحہ اسدیؓ | طلیحہ
+sajah | سجاح
+abu-musa-al-ash-ari | ابو موسیٰ اشعریؓ
+the-bridge | جنگِ جسر | پل کی جنگ; جسر
+kufa | کوفہ
+basra | بصرہ
+al-hasan-ibn-ali | حسن بن علیؓ | حسن; امام حسن
+chains | ذات السلاسل
+buzakhah | جنگِ بزاخہ | بزاخہ
+al-hurmuzan | ہرمزان
+marwan-ibn-al-hakam | مروان بن حکم | مروان
+abdullah-ibn-saba | عبد اللہ بن سبا | ابن سبا
+al-ashtar-al-nakha-i | مالک اشتر | اشتر نخعی; اشتر
+malik-ibn-nuwayrah | مالک بن نویرہ
+cyprus | قبرص
+jalula | جلولاء
+fihl | جنگِ فحل | فحل
+marj-al-suffar | جنگِ مرج الصفر | مرج الصفر
+babylon-fortress | قلعۂ بابلیون | بابلیون
+abdullah-ibn-sa-d-ibn-abi-sarh | عبد اللہ بن سعد بن ابی سرحؓ
+al-muqawqis | مقوقس
+shurayh-al-qadi | شریح قاضی
+the-diwan | دیوان
+expanding-the-prophet-s-mosque | مسجدِ نبوی کی توسیع
+al-walajah | جنگِ ولجہ | ولجہ
+ullays | جنگِ الیس | الیس
+sufetula | سبیطلہ
+al-firad | جنگِ فراض | فراض
+mahan | باہان
+sophronius | صفرونیوس
+al-jabiyah | جابیہ
+al-buwayb | جنگِ بویب | بویب
+near:
+Badr | بدر; غزوۂ بدر | یہ نبی ﷺ کی زندگی میں 2 ہجری میں لڑی گئی۔
+Karbala | کربلا | یہ بعد میں، 61 ہجری میں یزید کے زمانے میں ہوا۔
+
+=== history-ayyubid-mamluk
+prompt: ایوبی اور مملوک دور (1171 تا 1517) کے کسی شخص، جگہ یا جنگ کا نام بتائیں
+stopwords: سلطان, ملک, جنگ
+answers:
+salah-al-din-al-ayyubi | صلاح الدین ایوبی | صلاح الدین; سلطان صلاح الدین ایوبی
+hattin | جنگِ حطین | حطین
+jerusalem | بیت المقدس | القدس; یروشلم
+ayn-jalut | عین جالوت
+cairo | قاہرہ
+baybars | رکن الدین بیبرس | ظاہر بیبرس; بیبرس
+qutuz | سیف الدین قطز | مظفر قطز; قطز
+damascus | دمشق
+egypt | مصر
+syria | شام
+the-crusaders | صلیبی | صلیبی جنگجو
+the-mongols | منگول | تاتاری; تاتار
+richard-the-lionheart | رچرڈ شیر دل | رچرڈ اول
+ibn-taymiyyah | ابن تیمیہ | امام ابن تیمیہ; شیخ الاسلام ابن تیمیہ
+shajar-al-durr | شجرۃ الدر | شجر الدر
+the-citadel-of-cairo | قاہرہ کا قلعہ | قلعہ صلاح الدین
+aleppo | حلب
+ibn-khaldun | ابن خلدون
+al-azhar | جامعہ ازہر | الازہر
+al-kamil | ملک کامل | کامل
+al-adil | ملک عادل | عادل
+al-nasir-muhammad-ibn-qalawun | ناصر محمد بن قلاوون | ناصر محمد
+qalawun | منصور قلاوون | قلاوون
+al-salih-ayyub | صالح ایوب | نجم الدین ایوب
+acre | عکا
+al-mansurah | جنگِ منصورہ | منصورہ
+louis-ix | لوئی نہم | لوئس نہم
+al-izz-ibn-abd-al-salam | عز بن عبد السلام
+marj-dabiq | مرج دابق
+ibn-kathir | ابن کثیر | حافظ ابن کثیر
+ibn-hajar-al-asqalani | ابن حجر عسقلانی | ابن حجر
+al-nawawi | نووی | امام نووی
+timur | امیر تیمور | تیمور; تیمور لنگ
+kitbugha | کتبغا
+aybak | عز الدین ایبک | ایبک
+turanshah | توران شاہ
+barquq | ظاہر برقوق | برقوق
+barsbay | اشرف برسبای | برسبای
+qaytbay | اشرف قایتبای | قایتبای
+qansuh-al-ghawri | قانصوہ غوری | غوری
+tuman-bay-ii | طومان بے | طومان بای
+al-raydaniyyah | جنگِ ریدانیہ | ریدانیہ
+al-ashraf-khalil | اشرف خلیل
+damietta | دمیاط
+homs | حمص
+shaqhab | شقحب | جنگِ مرج الصفر
+al-karak | کرک
+al-maqrizi | مقریزی
+al-suyuti | سیوطی
+the-bahri-mamluks | بحری مملوک | بحری
+sultan-hasan-mosque | مسجد سلطان حسن | سلطان حسن
+the-burji-mamluks | برجی مملوک | برجی
+la-forbie | جنگِ حربیہ | حربیہ
+al-mu-azzam-isa | معظم عیسیٰ
+al-ashraf-musa | اشرف موسیٰ
+al-afdal-ibn-salah-al-din | افضل بن صلاح الدین | افضل
+al-zahir-ghazi | ظاہر غازی
+safad | صفد
+krak-des-chevaliers | حصن الاکراد | قلعۃ الحصن
+montgisard | تل الجزر
+arsuf | ارسوف
+ibn-iyas | ابن ایاس
+al-qalqashandi | قلقشندی
+diya-khatun | ضیفہ خاتون
+tankiz | تنکز
+jaqmaq | ظاہر جقمق | جقمق
+inal | اشرف اینال | اینال
+khushqadam | ظاہر خشقدم | خشقدم
+al-mu-ayyad-shaykh | مؤید شیخ
+lajin | منصور لاجین | لاجین
+baraka-khan-ibn-baybars | سعید برکہ
+
+=== history-inventions
+prompt: کوئی ایسی چیز، خیال یا طریقہ بتائیں جسے پرانے مسلمانوں نے ایجاد کیا، بہتر بنایا یا پھیلایا
+stopwords: ایجاد
+answers:
+algebra | الجبرا
+coffee | کافی | قہوہ
+hospitals | ہسپتال | شفا خانے; بیمارستان
+the-number-zero | صفر
+universities | یونیورسٹیاں | جامعات
+paper | کاغذ | کاغذ سازی
+clocks | گھڑیاں | گھڑی
+astrolabe | اصطرلاب
+surgery | جراحی | سرجری
+soap | صابن
+camera-obscura | کیمرہ آبسکیورا | تاریک کمرہ; کیمرہ
+maps | نقشے
+perfume | عطر | خوشبو; عرقِ گلاب
+observatories | رصد گاہیں | رصد گاہ
+sugar | چینی | شکر
+chess | شطرنج
+windmills | پون چکیاں | پون چکی
+libraries | کتب خانے | لائبریریاں; بیت الحکمت
+flying-attempts | اڑنے کی کوششیں | اڑان
+compass | قطب نما
+carpets | قالین
+algorithms | الگورتھم
+distillation | عملِ کشید | کشید
+pharmacies | دوا خانے | فارمیسی; دوا سازی
+optics | بصریات
+trigonometry | مثلثات | ٹرگنومیٹری
+crankshaft | کرینک شافٹ | کرینک
+fountains | فوارے
+automatic-machines | خودکار مشینیں
+water-wheels | رہٹ | پن چکیاں
+pointed-arches | نوک دار محرابیں
+toothpaste | ٹوتھ پیسٹ | منجن; مسواک
+cheques | چیک
+three-course-meals | تین کورس کا کھانا | زریاب
+guitar-s-ancestor-the-lute | عود
+pumps | پمپ
+decimal-fractions | اعشاری کسور | اعشاریہ
+code-breaking | خفیہ تحریر پڑھنا | کوڈ توڑنا; رمز نگاری
+fountain-pen | فاؤنٹین پین | پین; قلم
+vaccination | چیچک کا ٹیکا | ویکسین
+quarantine | قرنطینہ
+catgut-stitches | آنت کے ٹانکے
+combination-lock | نمبروں والا تالا
+glazed-tiles | کاشی کاری | روغنی ٹائلیں; ظروف سازی
+irrigation-canals | آبپاشی کی نہریں | نہریں; آبپاشی
+endowments | اوقاف | وقف
+bookshops | کتابوں کی دکانیں
+postal-service | ڈاک کا نظام | ڈاک
+cotton | کپاس | روئی
+oranges-and-lemons | مالٹے اور لیموں | لیموں; مالٹے
+anaesthetic-sponge | بے ہوشی کا اسفنج | بے ہوشی کی دوا
+teaching-licences | تدریس کی اجازت | اجازت نامہ
+trebuchet | منجنیق
+rockets-and-torpedoes | راکٹ اور تارپیڈو | راکٹ; تارپیڈو
+lateen-sail | تکونا بادبان
+kerosene-lamp | مٹی کے تیل کا چراغ
+street-lighting | سڑکوں کی روشنی
+cataract-surgery | موتیا کا آپریشن
+damascus-steel | دمشقی فولاد | تلواریں
+quadrant | ربع مجیب
+clinical-notes-and-trials | طبی تجربات | علاج کے مشاہدات
+checking-hadith-chains | اسناد کی جانچ | نقدِ اسناد; اسناد
+coffee-houses | قہوہ خانے
+encyclopaedias | دائرۃ المعارف | انسائیکلوپیڈیا
+marbled-paper | ابری کاغذ
+geared-mills | دندانے دار چکیاں
+elephant-clock | ہاتھی گھڑی
+scientific-method | سائنسی طریقہ
+spherical-astrolabe | کروی اصطرلاب
+armillary-sphere | ذات الحلق
+suction-pump | چوسنے والا پمپ
+hisbah-market-inspection | حسبہ | بازار کی نگرانی
+law-of-refraction | انعطاف کا قانون | ابن سہل
+tidal-mills | مدوجزر کی چکیاں
+
+=== history-independence-leaders
+prompt: تقریباً 1750 کے بعد مزاحمت، اصلاح یا آزادی کے کسی مسلمان رہنما کا نام بتائیں
+stopwords: سلطان, امام, شیخ, صدر
+answers:
+umar-al-mukhtar | عمر مختار
+muhammad-ali-jinnah | محمد علی جناح | جناح; قائد اعظم; قائد اعظم محمد علی جناح
+tipu-sultan | ٹیپو سلطان | ٹیپو
+malcolm-x | میلکم ایکس | مالکم ایکس
+allama-iqbal | محمد اقبال | اقبال; علامہ اقبال; ڈاکٹر اقبال; علامہ محمد اقبال
+mustafa-kemal-ataturk | مصطفیٰ کمال اتاترک | اتاترک; مصطفیٰ کمال
+imam-shamil | امام شامل | شامل
+abd-al-qadir-al-jaza-iri | عبد القادر جزائری | عبد القادر; امیر عبد القادر
+usman-dan-fodio | عثمان بن فودی
+gamal-abdel-nasser | جمال عبد الناصر | الناصر
+yasser-arafat | یاسر عرفات | عرفات
+king-faisal | فیصل بن عبد العزیز
+ibn-saud | عبد العزیز آل سعود
+sukarno | سوئیکارنو | سکارنو
+izz-al-din-al-qassam | عز الدین قسام
+alija-izetbegovic | علی عزت بیگووچ
+sheikh-mujibur-rahman | مجیب الرحمٰن | مجیب
+muhammad-ahmad-al-mahdi | محمد احمد المہدی | مہدی سوڈانی
+jamal-al-din-al-afghani | جمال الدین افغانی | افغانی
+muhammad-abduh | محمد عبدہ
+muhammad-ibn-abd-al-wahhab | محمد بن عبد الوہاب | ابن عبد الوہاب
+siraj-ud-daulah | سراج الدولہ
+bahadur-shah-zafar | بہادر شاہ ظفر | بہادر شاہ
+muhammad-abd-al-karim-al-khattabi | محمد بن عبد الکریم خطابی | عبد الکریم; عبد الکریم خطابی
+ahmed-ben-bella | احمد بن بیلا | ابن بیلا
+tunku-abdul-rahman | تنکو عبد الرحمٰن | تنکو
+sayyid-ahmad-khan | سر سید احمد خان | سید احمد خان; سر سید
+abul-kalam-azad | ابو الکلام آزاد | مولانا آزاد; مولانا ابو الکلام آزاد
+hajji-amin-al-husayni | امین حسینی
+liaquat-ali-khan | لیاقت علی خان
+muhammad-ali-pasha | محمد علی پاشا | محمد علی
+dipo-negoro | دیپونیگورو
+sayyid-ahmad-barelvi | سید احمد شہید | احمد بن عرفان
+shah-isma-il-dihlawi | شاہ اسماعیل شہید | شاہ اسماعیل دہلوی
+titu-mir | تیتو میر
+hajji-shari-atullah | حاجی شریعت اللہ
+muhammad-ali-jauhar | محمد علی جوہر | مولانا محمد علی جوہر; مولانا جوہر
+habib-bourguiba | حبیب بورقیبہ
+muhammad-v-of-morocco | محمد پنجم | محمد خامس
+houari-boumediene | ہواری بومدین | بومدین
+abd-al-hamid-ibn-badis | عبد الحمید بن بادیس | ابن بادیس
+samory-toure | ساموری طورے | ساموری توری
+el-hadj-umar-tall | حاج عمر تال | عمر تال; حاج عمر
+sayyid-muhammad-abdullah-hassan | محمد عبد اللہ حسن
+sa-d-zaghlul | سعد زغلول
+khan-abdul-ghaffar-khan | خان عبد الغفار خان | باچا خان
+mohammad-mosaddegh | محمد مصدق | مصدق
+idris-of-libya | ادریس سنوسی
+muhammad-ibn-ali-al-sanusi | محمد بن علی سنوسی | سنوسی
+ahmad-al-sharif-al-sanusi | احمد شریف سنوسی
+ahmad-urabi | احمد عرابی
+yusuf-al-azmah | یوسف عظمہ
+shaykh-mansur | شیخ منصور | منصور
+amadou-bamba | احمدو بمبا
+shukri-al-quwatli | شکری قوتلی
+ahmad-yasin | احمد یاسین
+hasan-al-banna | حسن البنا
+allal-al-fasi | علال فاسی
+teuku-umar | تیوکو عمر
+cut-nyak-dhien | چوت نیاک ضین
+mohammad-hatta | محمد حتیٰ | محمد حتا; حتیٰ; حتا
+tuanku-imam-bonjol | امام بونجول
+seku-amadu | سیکو احمدو
+abd-al-rahman-al-mahdi | عبد الرحمٰن مہدی
+modibbo-adama | مودبو آدم
+uthman-digna | عثمان دقنہ
+ghazi-muhammad-of-dagestan | غازی محمد
+hajji-murad | حاج مراد
+muhammad-al-muqrani | محمد مقرانی | مقرانی
+
+=== history-crops-goods
+prompt: پرانی اسلامی دنیا میں اگائی یا بیچی جانے والی کسی چیز، فصل یا ہنر کا نام بتائیں
+stopwords: تجارت
+answers:
+silk | ریشم
+spices | مسالے | مصالحے
+gold | سونا | زر
+sugar | چینی | شکر
+dates | کھجوریں | کھجور
+cotton | کپاس | روئی
+perfume | عطر | خوشبو
+pearls | موتی
+silver | چاندی
+salt | نمک
+rice | چاول
+carpets | قالین
+coffee | کافی | قہوہ
+wheat | گندم | گیہوں; اناج
+pepper | کالی مرچ | مرچ
+books | کتابیں | کاغذ
+horses | گھوڑے | گھوڑا
+ivory | ہاتھی دانت
+glass | شیشہ
+leather | چمڑا | کھالیں; کھال
+olive-oil | زیتون کا تیل | روغنِ زیتون; زیتون
+camels | اونٹ
+cinnamon | دار چینی
+saffron | زعفران
+musk | مشک | کستوری
+frankincense | لوبان
+porcelain | چینی کے برتن | چین; ظروف سازی; ٹھیکری
+swords | تلواریں
+lemons | لیموں
+oranges | مالٹے | نارنگی; سنگترے
+slaves | غلام
+indigo | نیل
+cloves | لونگ
+ginger | ادرک | سونٹھ; زنجبیل
+tea | چائے
+wool | اون
+ambergris | عنبر
+furs | سمور | پوستین
+linen | کتان | لینن
+copper | تانبا
+iron | لوہا
+aloeswood | عود | اگر کی لکڑی
+sandalwood | صندل
+camphor | کافور
+aubergine | بینگن
+spinach | پالک
+bananas | کیلے | کیلا
+rubies | یاقوت | لعل
+henna | مہندی | حنا
+rose-water | عرقِ گلاب
+myrrh | مُر
+nutmeg | جائفل
+cardamom | الائچی
+watermelon | تربوز
+soap | صابن
+honey | شہد
+teak-wood | ساگوان | لکڑی
+turquoise | فیروزہ
+kola-nuts | کولا نٹ | کولا
+sorghum | جوار
+lapis-lazuli | لاجورد
+coral | مرجان | مونگا
+tortoiseshell | کچھوے کا خول
+ebony | آبنوس
+tin | قلعی | ٹن
+mangoes | آم
+coconuts | ناریل
+artichokes | ہاتھی چک | آرٹی چوک
+brocade | دیبا | زربفت
+damask | دمشقی کپڑا | دمشقی
+muslin | ململ
+alum | پھٹکری
+gum-arabic | عربی گوند | گوند
+falcons | شکرے | باز
+cowrie-shells | کوڑیاں
+civet | زباد
+mercury | پارہ
+ostrich-feathers | شتر مرغ کے پر
+attabi-cloth | عتابی کپڑا
+lac | لاکھ
+tamarind | املی
+carnelian | عقیق
+
+=== history-dynasty-lands
+prompt: آج کے کسی ایسے ملک کا نام بتائیں جس کے پورے یا کچھ حصے پر کبھی کسی مسلمان خاندان یا سلطنت نے حکومت کی
+stopwords: جمہوریہ
+answers:
+turkey | ترکی | ترکیہ
+egypt | مصر
+spain | اسپین | ہسپانیہ; اندلس
+india | ہندوستان | بھارت; انڈیا
+iran | ایران | فارس
+iraq | عراق
+saudi-arabia | سعودی عرب | سعودی
+morocco | مراکش
+syria | شام
+pakistan | پاکستان
+bangladesh | بنگلہ دیش
+afghanistan | افغانستان
+tunisia | تونس
+algeria | الجزائر
+yemen | یمن
+indonesia | انڈونیشیا
+malaysia | ملائیشیا | ملائشیا
+palestine | فلسطین
+libya | لیبیا
+portugal | پرتگال
+mali | مالی
+uzbekistan | ازبکستان
+nigeria | نائجیریا | سوکوٹو; کانو
+greece | یونان
+bulgaria | بلغاریہ
+bosnia-and-herzegovina | بوسنیا و ہرزیگووینا | بوسنیا
+oman | عمان
+jordan | اردن
+lebanon | لبنان
+sudan | سوڈان | سلطنتِ فونج; دارفور
+somalia | صومالیہ | سلطنتِ اجوران; سلطنتِ عدل
+kuwait | کویت
+bahrain | بحرین
+qatar | قطر
+united-arab-emirates | متحدہ عرب امارات | امارات
+brunei | برونائی
+serbia | سربیا
+hungary | ہنگری
+senegal | سینیگال
+niger | نائجر | اگادیز
+chad | چاڈ | سلطنتِ ودائی
+tanzania | تنزانیہ | زنجبار; کلوہ
+azerbaijan | آذربائیجان
+turkmenistan | ترکمانستان
+tajikistan | تاجکستان
+kazakhstan | قازقستان
+kyrgyzstan | کرغزستان
+russia | روس | قازان; اردوئے زریں
+ukraine | یوکرین
+italy | اٹلی | صقلیہ
+philippines | فلپائن | سولو; ماگنداناؤ
+maldives | مالدیپ
+albania | البانیا | البانیہ
+romania | رومانیہ
+cyprus | قبرص
+kenya | کینیا | پاتے; ممباسا
+mauritania | موریتانیہ
+guinea | گنی | فوتا جالون
+burkina-faso | برکینا فاسو
+ethiopia | ایتھوپیا | ہرر; سلطنتِ ایفات
+eritrea | اریٹیریا
+djibouti | جبوتی
+comoros | کوموروس | جزائر قمر
+mozambique | موزمبیق
+malta | مالٹا
+france | فرانس | ناربون
+georgia | جارجیا | تبلیسی
+armenia | آرمینیا
+china | چین | یارقند; کاشغر
+thailand | تھائی لینڈ | سلطنتِ پتانی
+singapore | سنگاپور | سلطنتِ جوہور
+croatia | کروشیا
+gambia | گیمبیا
+cameroon | کیمرون
+cambodia | کمبوڈیا
+madagascar | مڈغاسکر
+benin | بینن
+moldova | مالدووا
+israel | اسرائیل
+
+=== history-india-rulers
+prompt: برصغیر کے کسی بھی خاندان کے مسلمان حکمران کا نام بتائیں
+stopwords: سلطان, بادشاہ, شاہ, نواب
+answers:
+akbar | اکبر | جلال الدین اکبر; اکبر اعظم
+shah-jahan | شاہ جہاں | شاہجہان
+aurangzeb | اورنگزیب عالمگیر | اورنگزیب; عالمگیر
+babur | بابر | ظہیر الدین بابر
+humayun | ہمایوں
+jahangir | جہانگیر
+tipu-sultan | ٹیپو سلطان | ٹیپو
+ala-al-din-khalji | علاء الدین خلجی
+razia-sultana | رضیہ سلطانہ | رضیہ سلطان
+qutb-al-din-aybak | قطب الدین ایبک
+iltutmish | التتمش
+sher-shah-suri | شیر شاہ سوری | شیر شاہ
+muhammad-ibn-tughluq | محمد بن تغلق
+mahmud-of-ghazna | محمود غزنوی
+muhammad-of-ghur | محمد غوری | شہاب الدین غوری
+bahadur-shah-zafar | بہادر شاہ ظفر
+hyder-ali | حیدر علی
+firuz-shah-tughluq | فیروز شاہ تغلق
+balban | غیاث الدین بلبن | بلبن
+ibrahim-lodi | ابراہیم لودھی | ابراہیم لودی
+sikandar-lodi | سکندر لودھی | اسکندر لودی
+ghiyas-al-din-tughluq | غیاث الدین تغلق
+bahlul-lodi | بہلول لودھی | بہلول لودی
+siraj-ud-daulah | سراج الدولہ
+bahadur-shah-i | بہادر شاہ اول
+muhammad-shah | محمد شاہ
+shah-alam-ii | شاہ عالم ثانی
+jalal-al-din-khalji | جلال الدین خلجی
+muhammad-ibn-al-qasim | محمد بن قاسم ثقفی | محمد بن قاسم
+chand-bibi | چاند بی بی
+islam-shah-suri | اسلام شاہ سوری
+farrukhsiyar | فرخ سیر
+jahandar-shah | جہاندار شاہ
+akbar-ii | اکبر شاہ ثانی | اکبر ثانی; اکبر دوم
+alamgir-ii | عالمگیر ثانی
+mahmud-begada | محمود بیگڑا | محمود بیگڑہ
+ahmad-shah-i-of-gujarat | احمد شاہ اول
+bahadur-shah-of-gujarat | بہادر شاہ گجراتی
+zayn-al-abidin-of-kashmir | زین العابدین کشمیری
+ibrahim-adil-shah-ii | ابراہیم عادل شاہ دوم | ابراہیم عادل شاہ ثانی; ابراہیم عادل شاہ
+muhammad-adil-shah | محمد عادل شاہ
+muhammad-quli-qutb-shah | محمد قلی قطب شاہ | قلی قطب شاہ
+asaf-jah-i | آصف جاہ اول
+osman-ali-khan | میر عثمان علی خان | عثمان علی خان
+wajid-ali-shah | واجد علی شاہ
+ala-al-din-husayn-shah | علاء الدین حسین شاہ
+ala-al-din-bahman-shah | علاء الدین بہمن شاہ
+khizr-khan | خضر خان
+qutb-al-din-mubarak-shah | قطب الدین مبارک شاہ
+nasir-al-din-mahmud | ناصر الدین محمود
+shams-al-din-ilyas-shah | شمس الدین الیاس شاہ
+sikandar-shah-of-bengal | سکندر شاہ بنگالی | سکندر شاہ
+ghiyath-al-din-a-zam-shah | غیاث الدین اعظم شاہ | اعظم شاہ
+hoshang-shah | ہوشنگ شاہ
+mahmud-khalji-of-malwa | محمود خلجی
+baz-bahadur | باز بہادر
+sikandar-butshikan | سکندر بت شکن
+shah-mir | شاہ میر
+ibrahim-sharqi | ابراہیم شاہ شرقی
+husayn-shah-sharqi | حسین شاہ شرقی
+yusuf-adil-shah | یوسف عادل شاہ
+ahmad-nizam-shah | احمد نظام شاہ
+abu-al-hasan-qutb-shah | ابو الحسن قطب شاہ
+alivardi-khan | علی وردی خان
+mir-jafar | میر جعفر
+mir-qasim | میر قاسم
+shuja-al-dawlah | شجاع الدولہ
+kayqubad | کیقباد
+sultan-jahan-of-bhopal | سلطان جہاں بیگم
+aram-shah | آرام شاہ
+rukn-al-din-firuz | رکن الدین فیروز
+bahram-shah | بہرام شاہ
+rafi-al-darajat | رفیع الدرجات
+mubarak-shah-sayyid | مبارک شاہ
+firuz-shah-bahmani | فیروز شاہ بہمنی
+fakhr-al-din-mubarak-shah-of-sonargaon | فخر الدین مبارک شاہ
+shah-jahan-ii | شاہ جہاں ثانی | شاہ جہاں دوم; رفیع الدولہ
+
+=== history-umayyad-era
+prompt: دمشق کی اموی خلافت (661 تا 750) کے کسی شخص، جگہ، عمارت یا واقعے کا نام بتائیں
+stopwords: جنگ, فتح
+answers:
+mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | معاویہ; امیر معاویہ
+damascus | دمشق
+karbala | کربلا | سانحہ کربلا; واقعہ کربلا
+al-husayn-ibn-ali | حسین بن علیؓ | امام حسین; حسین
+umar-ibn-abd-al-aziz | عمر بن عبد العزیز | عمر ثانی
+dome-of-the-rock | قبۃ الصخرہ
+andalus | اندلس | اسپین
+abd-al-malik-ibn-marwan | عبد الملک بن مروان | عبد الملک
+yazid-ibn-mu-awiyah | یزید بن معاویہ | یزید
+al-hajjaj-ibn-yusuf | حجاج بن یوسف | حجاج
+tariq-ibn-ziyad | طارق بن زیاد
+umayyad-mosque | جامع اموی | مسجد اموی
+al-walid-ibn-abd-al-malik | ولید بن عبد الملک | ولید
+abdullah-ibn-al-zubayr | عبد اللہ بن زبیرؓ | ابن زبیر
+musa-ibn-nusayr | موسیٰ بن نصیر
+muhammad-ibn-al-qasim | محمد بن قاسم ثقفی | محمد بن قاسم
+kairouan | قیروان
+al-hasan-al-basri | حسن بصری | خواجہ حسن بصری
+qutaybah-ibn-muslim | قتیبہ بن مسلم
+poitiers | معرکۂ بلاط الشہداء | بلاط الشہداء; جنگِ ٹورز
+marwan-ibn-al-hakam | مروان بن حکم
+sulayman-ibn-abd-al-malik | سلیمان بن عبد الملک | سلیمان
+hisham-ibn-abd-al-malik | ہشام بن عبد الملک | ہشام
+marwan-ii | مروان بن محمد
+uqbah-ibn-nafi | عقبہ بن نافع
+zaynab-bint-ali | زینب بنت علیؓ | زینب
+ubaydullah-ibn-ziyad | عبید اللہ بن زیاد | ابن زیاد
+al-harrah | واقعۂ حرہ | حرہ
+siege-of-constantinople | قسطنطنیہ کا محاصرہ | فتحِ قسطنطنیہ
+the-zab | جنگِ زاب | زاب
+arabic-coins | عربی سکے | سکوں کی عربی سازی
+zayd-ibn-ali | زید بن علی
+al-mukhtar-al-thaqafi | مختار ثقفی | مختار
+sa-id-ibn-jubayr | سعید بن جبیر
+abu-muslim-al-khurasani | ابو مسلم خراسانی | ابو مسلم
+ibn-shihab-al-zuhri | ابن شہاب زہری | زہری
+al-aqsa-mosque | مسجد اقصیٰ | اقصیٰ
+arabic-made-the-language-of-offices | دفاتر کی زبان عربی کرنا | دواوین کی عربی سازی
+abd-al-rahman-al-ghafiqi | عبد الرحمٰن غافقی | غافقی
+maslamah-ibn-abd-al-malik | مسلمہ بن عبد الملک | مسلمہ
+ziyad-ibn-abihi | زیاد بن ابیہ | زیاد
+sindh | سندھ
+samarkand | سمرقند
+jarir | جریر
+al-farazdaq | فرزدق
+al-akhtal | اخطل
+yazid-ii | یزید بن عبد الملک
+khalid-ibn-yazid | خالد بن یزید
+marj-rahit | جنگِ مرج راہط | مرج راہط
+the-penitents | توابین | توابون; سلیمان بن صردؓ
+qusayr-amra | قصیر عمرہ
+wasit | واسط
+guadalete | جنگِ وادیِ لکہ | وادیِ لکہ; جنگِ گواڈالیٹ; گواڈالیٹ
+barid-postal-service | ڈاک کا نظام | برید
+shabib-al-shaybani | شبیب بن یزید شیبانی
+dayr-al-jamajim | دیر الجماجم
+ibn-al-ash-ath | ابن الاشعث
+hisham-s-palace | قصر ہشام | خربۃ المفجر
+mus-ab-ibn-al-zubayr | مصعب بن زبیر
+al-muhallab-ibn-abi-sufrah | مہلب بن ابی صفرہ | مہلب
+nasr-ibn-sayyar | نصر بن سیار
+khalid-al-qasri | خالد قسری
+anjar | عنجر
+battle-of-the-defile | جنگِ شعب
+abd-al-hamid-al-katib | عبد الحمید کاتب
+al-walid-ii | ولید بن یزید
+hassan-ibn-al-nu-man | حسان بن نعمان
+al-kahina | کاہنہ
+hujr-ibn-adi | حجر بن عدی
+khazir | خازر
+mu-awiyah-ii | معاویہ بن یزید
+al-azariqah | ازارقہ
+qasr-al-hayr | قصر الحیر | قصر الحیر الشرقی
+raja-ibn-haywah | رجاء بن حیوہ
+mshatta | قصر مشتیٰ | مشتیٰ
+
+=== history-abbasid-era
+prompt: عباسی دور (750 تا 1258) کے کسی شخص، جگہ، ادارے یا واقعے کا نام بتائیں
+stopwords: جنگ, خلیفہ
+answers:
+baghdad | بغداد
+harun-al-rashid | ہارون الرشید | ہارون رشید
+house-of-wisdom | بیت الحکمت
+al-ma-mun | مامون الرشید | مامون
+imam-ahmad-ibn-hanbal | احمد بن حنبل | امام احمد; امام احمد بن حنبل
+the-mongols | منگول | تاتاری
+al-khwarizmi | خوارزمی
+al-mansur | ابو جعفر منصور | منصور
+al-mu-tasim | معتصم باللہ | معتصم
+hulagu | ہلاکو خان | ہلاکو
+abu-hanifah | ابو حنیفہ نعمان | ابو حنیفہ; امام ابو حنیفہ; امام اعظم; امام اعظم ابو حنیفہ; نعمان بن ثابت
+al-shafi-i | امام شافعی | شافعی
+malik-ibn-anas | مالک بن انس | امام مالک
+samarra | سامرا
+the-mihnah | خلقِ قرآن کا فتنہ | فتنۂ خلقِ قرآن
+the-translation-movement | ترجمے کی تحریک | تحریکِ ترجمہ; ترجمہ
+al-bukhari | بخاری | امام بخاری; محمد بن اسماعیل بخاری
+ibn-sina | ابن سینا | بو علی سینا; شیخ الرئیس ابن سینا
+al-ghazali | غزالی | امام غزالی
+zubaydah | زبیدہ
+one-thousand-and-one-nights | الف لیلہ | الف لیلہ و لیلہ
+seljuks | سلجوقی سلطنت | سلجوقی; سلاجقہ; سلجوق
+al-mutawakkil | متوکل علی اللہ | متوکل
+al-mahdi | مہدی | امام مہدی
+al-amin | امین | امانت دار
+abu-al-abbas-al-saffah | ابو العباس السفاح | سفاح
+al-musta-sim | مستعصم باللہ | مستعصم
+the-barmakids | برامکہ
+al-kindi | کندی
+al-razi | رازی
+al-jahiz | جاحظ
+abu-nuwas | ابو نواس
+al-mutanabbi | متنبی
+the-nizamiyyah | مدرسہ نظامیہ | نظامیہ
+nizam-al-mulk | نظام الملک
+abu-muslim-al-khurasani | ابو مسلم خراسانی
+talas | جنگِ تلاس | تلاس
+ammuriyah | عموریہ
+the-buyids | آلِ بویہ | بویہی
+al-nasir-li-din-allah | ناصر لدین اللہ | ناصر
+abu-yusuf | ابو یوسف قاضی | ابو یوسف
+the-zanj-revolt | زنج کی بغاوت | زنج
+the-qaramitah | قرامطہ
+hunayn-ibn-ishaq | حنین بن اسحاق
+banu-musa | بنو موسیٰ
+ja-far-al-barmaki | جعفر برمکی
+al-mu-tadid | معتضد
+al-radi | راضی
+al-muqtadir | مقتدر
+al-qadir | قادر باللہ | قادر
+al-hallaj | حلاج
+spiral-minaret-of-samarra | ملویہ مینار | سامرا کا مینار
+the-mustansiriyyah | مستنصریہ
+al-ash-ari | ابو الحسن اشعری | اشعری
+the-mu-tazilah | معتزلہ
+round-city | گول شہر | مدور بغداد
+abu-al-atahiyah | ابو العتاہیہ
+bashshar-ibn-burd | بشار بن برد
+ibn-al-muqaffa | ابن المقفع
+khayzuran | خیزران
+tughril-beg | طغرل بیگ | طغرل
+manzikert | جنگِ ملازکرد | ملازکرد
+al-fadl-ibn-sahl | فضل بن سہل
+babak-al-khurrami | بابک خرمی | بابک
+al-afshin | افشین
+al-wathiq | واثق
+al-muhtadi | مہتدی
+ibn-al-alqami | ابن العلقمی
+ibn-muqlah | ابن مقلہ
+muhammad-al-nafs-al-zakiyyah | محمد نفس زکیہ | نفس زکیہ
+sahib-al-zanj | صاحب الزنج
+uraib | عریب مامونیہ | عریب
+ishaq-al-mawsili | اسحاق موصلی
+al-fath-ibn-khaqan | فتح بن خاقان
+al-rusafah | رصافہ
+al-karkh | کرخ
+al-muqtafi | مقتفی
+the-ayyarun | عیار | عیارون
+tahir-ibn-al-husayn | طاہر بن حسین
+al-fadl-ibn-al-rabi | فضل بن ربیع
+adud-al-dawlah | عضد الدولہ
+adudi-hospital | بیمارستان عضدی
+al-basasiri | بساسیری
+al-musta-in | مستعین
+al-mu-tazz | معتز
+al-qahir | قاہر
+ibn-al-zayyat | ابن الزیات
+al-rawandiyyah | راوندیہ
+al-muqanna | مقنع
+ukhaidir | اخیضر
+
+=== history-andalus-era
+prompt: اندلس کی تاریخ (711 تا 1614) کے کسی شخص، جگہ، عمارت یا واقعے کا نام بتائیں
+stopwords: جنگ
+answers:
+tariq-ibn-ziyad | طارق بن زیاد
+cordoba | قرطبہ
+granada | غرناطہ
+alhambra | الحمرا
+gibraltar | جبل الطارق | جبل طارق
+seville | اشبیلیہ
+mosque-of-cordoba | مسجدِ قرطبہ | جامع قرطبہ
+ibn-rushd | ابن رشد | ابن رشد حفید
+toledo | طلیطلہ
+abd-al-rahman-al-dakhil | عبد الرحمٰن الداخل | عبد الرحمٰن اول
+abd-al-rahman-al-nasir | عبد الرحمٰن الناصر | عبد الرحمٰن سوم; عبد الرحمٰن ثالث
+musa-ibn-nusayr | موسیٰ بن نصیر
+fall-of-granada | سقوطِ غرناطہ
+ibn-hazm | ابن حزم
+yusuf-ibn-tashfin | یوسف بن تاشفین
+al-qurtubi | قرطبی | امام قرطبی
+abu-abdullah-al-saghir | ابو عبد اللہ الصغیر | ابو عبد اللہ محمد; بوعبدل
+al-zahrawi | زہراوی
+ferdinand-and-isabella | فرڈیننڈ اور ازابیلا | فرڈیننڈ
+al-zahra | مدینۃ الزہراء | الزہراء
+al-mansur-ibn-abi-amir | منصور بن ابی عامر | المنصور
+ziryab | زریاب
+abbas-ibn-firnas | عباس بن فرناس | ابن فرناس
+the-moriscos | موریسکو | موریسکی
+the-almoravids | مرابطین | مرابطون; مرابطی
+the-almohads | موحدین | موحدون
+zallaqah | جنگِ زلاقہ | زلاقہ
+las-navas-de-tolosa | جنگِ عقاب | معرکۂ عقاب
+party-kings | ملوک الطوائف | طوائف الملوکی
+valencia | بلنسیہ
+zaragoza | سرقسطہ
+lisbon | لزبن | لشبونہ
+malaga | مالقہ
+almeria | المریہ | المیریا
+poitiers | معرکۂ بلاط الشہداء | بلاط الشہداء; جنگِ ٹورز
+the-inquisition | احتسابی عدالتیں | انکویزیشن
+al-mu-tamid-ibn-abbad | معتمد بن عباد
+ibn-zaydun | ابن زیدون
+wallada | ولادہ بنت مستکفی | ولادہ
+ibn-abd-al-barr | ابن عبد البر
+ibn-tufayl | ابن طفیل
+ibn-al-khatib | لسان الدین ابن الخطیب | ابن الخطیب; لسان الدین بن خطیب
+ibn-zuhr | ابن زہر
+ibn-arabi | ابن عربی
+al-hakam-ii | الحکم المستنصر | حکم دوم; حکم ثانی
+hisham-i | ہشام الرضا | ہشام اول
+giralda | جیرالڈا | خیرالدا
+el-cid | ایل سڈ | السید القنبیطور
+alarcos | جنگِ ارک | ارک
+rodrigo | راڈرک | لذریق
+guadalete | جنگِ وادیِ لکہ | وادیِ لکہ; جنگِ گواڈالیٹ; گواڈالیٹ
+generalife | جنت العریف
+banu-al-ahmar | بنو الاحمر | بنو نصر
+murcia | مرسیہ
+jaen | جیان
+badajoz | بطلیوس
+the-alpujarras-revolt | البشرات کی بغاوت
+yahya-ibn-yahya-al-laythi | یحییٰ بن یحییٰ لیثی
+the-reservoir-revolt | ربض کی بغاوت | ربض کا ہنگامہ; ربض
+umar-ibn-hafsun | عمر بن حفصون | ابن حفصون
+barbastro | بربشتر
+ucles | اقلیش
+aghmat | اغمات
+al-amiriyyah | عامریہ
+subh | صبح البشکنشیہ | صبح
+pelayo | پیلایو | بلای; جنگِ کووادونگا
+aljaferia | قصر جعفریہ | جعفریہ
+yusuf-al-fihri | یوسف فہری
+musa-ibn-abi-al-ghassan | موسیٰ بن ابی الغسان
+hasday-ibn-shaprut | حسدای بن شبروط
+al-turtushi | طرطوشی
+abu-al-baqa-al-rundi | ابو البقاء رندی
+ronda | رندہ
+denia | دانیہ
+ibn-bajjah | ابن باجہ
+al-mundhir-ibn-sa-id | منذر بن سعید بلوطی | منذر بن سعید
+ibn-mardanish | ابن مردنیش
+munuza | منوسہ
+tarif-ibn-malik | طریف بن مالک | طریف
+ibn-hud | ابن ہود
+ibn-humeya | محمد بن امیہ | ابن امیہ
+fraxinetum | فراکسینیتوم
+samuel-ibn-naghrillah | سموئیل بن نغریلہ
+
+=== history-mongol-timurid
+prompt: منگول اور تیموری دور (تقریباً 1200 تا 1500) کے کسی شخص، ریاست، جگہ یا جنگ کا نام بتائیں
+stopwords: جنگ, خان, محاصرہ
+answers:
+genghis-khan | چنگیز خان
+hulagu | ہلاکو خان | ہلاکو
+baghdad | بغداد
+timur | تیمور لنگ | امیر تیمور; تیمور
+ayn-jalut | عین جالوت
+baybars | رکن الدین بیبرس | ظاہر بیبرس; بیبرس
+qutuz | سیف الدین قطز | قطز
+samarkand | سمرقند
+bukhara | بخارا
+al-musta-sim | مستعصم باللہ | مستعصم
+berke | برکہ خان | برکہ
+golden-horde | اردوئے زریں | آلتین اردو; گولڈن ہورڈ
+damascus | دمشق
+ibn-taymiyyah | ابن تیمیہ | امام ابن تیمیہ; شیخ الاسلام ابن تیمیہ
+bayezid-i | بایزید اول | بایزید یلدرم
+mongolia | منگولیا
+ulugh-beg | الغ بیگ
+kublai-khan | قبلائی خان | قبلائی
+ghazan | غازان خان | غازان
+the-ilkhanate | ایلخانی سلطنت | ایلخانی
+khwarazm | خوارزم
+jalal-al-din-mangubirni | جلال الدین خوارزم شاہ | جلال الدین منگبرتی
+alamut | الموت | قلعہ الموت
+the-assassins | حشاشین | باطنی فدائی
+nasir-al-din-al-tusi | نصیر الدین طوسی
+ankara | جنگِ انقرہ | انقرہ
+aleppo | حلب
+herat | ہرات
+shah-rukh | شاہ رخ
+chagatai | چغتائی خان | چغتائی
+kitbuqa | کتبغا
+merv | مرو
+nishapur | نیشاپور
+rashid-al-din | رشید الدین فضل اللہ | رشید الدین
+husayn-bayqara | حسین بایقرا
+the-mamluks | مملوک سلطنت | مملوک; ممالیک
+muhammad-ii-khwarazmshah | علاء الدین خوارزم شاہ | محمد خوارزم شاہ
+oljeitu | اولجائتو | الجایتو
+abu-sa-id | ابو سعید بہادر | ابو سعید
+batu | باتو خان | باتو
+ozbeg | اوزبک خان
+tokhtamysh | توختمش | توقتمش
+homs | جنگِ حمص | حمص
+shaqhab | شقحب
+wadi-al-khaznadar | جنگِ وادی الخزندار | وادی الخزندار
+maragha | مراغہ | رصد گاہِ مراغہ
+tabriz | تبریز
+al-mansur-qalawun | منصور قلاوون | قلاوون
+al-nasir-muhammad | ناصر محمد بن قلاوون | ناصر محمد
+gohar-shad | گوہر شاد
+ali-shir-nava-i | علی شیر نوائی | نوائی
+jami | عبد الرحمٰن جامی | جامی
+behzad | کمال الدین بہزاد | بہزاد
+otrar | اترار
+arghun | ارغون
+ahmad-teguder | احمد تکودار
+ibn-khaldun | ابن خلدون
+juvayni | جوینی
+sarai | سرائے
+abaqa | اباقا
+mongke | منگو خان | مونگکے خان; مونگکے
+ogedei | اوگتائی خان | اوکتائی خان
+tolui | تولوئی خان | تولی خان
+jochi | جوچی خان | جوجی خان
+pir-muhammad | پیر محمد
+jahan-shah | جہاں شاہ
+uzun-hasan | اوزون حسن
+qara-qoyunlu | قرہ قویونلو | قرا قویونلو
+aq-qoyunlu | آق قویونلو
+the-yasa | یاسا | چنگیزی قانون
+soltaniyeh | سلطانیہ
+gur-e-amir | گور امیر
+bibi-khanym | بی بی خانم
+shah-i-zinda | شاہ زندہ
+edigu | ادیگو
+tughluq-timur | تغلق تیمور
+jalayirids | آلِ جلائر | جلائری
+muzaffarids | آلِ مظفر | مظفری
+inalchuq | ینال خان | غائر خان
+baiju | بائیجو نویان | بایجو
+kose-dag | جنگِ کوسہ داغ | کوسہ داغ
+parwan | جنگِ پروان | پروان
+tarmashirin | طرمشیرین
+nogai | نوغائی
+
+=== history-african-states
+prompt: مغرب کے جنوب میں افریقہ کی مسلم تاریخ کے کسی حکمران، ریاست، شہر، عالم یا تحریک کا نام بتائیں
+stopwords: سلطنت, بادشاہ, شہر
+answers:
+mansa-musa | منسا موسیٰ
+mali | مالی
+timbuktu | ٹمبکٹو
+somalia | صومالیہ
+sudan | سوڈان
+al-najashi | نجاشی
+songhai | سلطنتِ سونگھائی | سونگھائی
+ghana | گھانا
+usman-dan-fodio | عثمان بن فودی
+askia-muhammad | اسکیا محمد
+zanzibar | زنجبار
+sokoto | سوکوٹو | خلافتِ سوکوتو
+kano | کانو
+mogadishu | موغادیشو
+djenne | جینے | جنی; جینے کی جامع مسجد
+nigeria | نائجیریا
+senegal | سینیگال
+sundiata-keita | سوندیاتا کیتا
+kilwa | کلوہ
+mahdi-of-sudan | مہدی سوڈانی | محمد احمد المہدی; محمد احمد
+sankore | سنکورے | ٹمبکٹو کی سنکورے یونیورسٹی
+harar | ہرر
+kanem-bornu | کانم بورنو | کانم برنو; بورنو; کانم
+sunni-ali | سنی علی
+mombasa | ممباسا
+umar-tall | حاج عمر تال | عمر تال
+gao | گاؤ
+muhammad-bello | محمد بلو
+nana-asma-u | نانا اسماء
+ahmadu-bamba | احمدو بمبا
+ibn-battuta | ابن بطوطہ
+samori-ture | ساموری طورے | ساموری توری
+omdurman | ام درمان
+khartoum | خرطوم
+the-swahili-coast | ساحل سواحلی | ساحل; سواحلی
+adal | سلطنتِ عدل | عدل
+ahmad-gragn | احمد گرانے | احمد غازی
+agadez | اگادیز
+katsina | کاتسینا
+mansa-sulayman | منسا سلیمان
+ahmad-baba | احمد بابا تنبکتی | احمد بابا
+mai-idris-alooma | ادریس الوما
+funj | سلطنتِ فونج | فونج; سنار
+darfur | دارفور
+lamu | لامو
+sayyid-said | سعید بن سلطان
+al-kanemi | محمد امین کانمی | کانمی
+ifat | سلطنتِ ایفات | ایفات
+ajuran | سلطنتِ اجوران | اجوران
+futa-jallon | فوتا جالون
+massina | ماسینا
+seku-amadu | سیکو احمدو
+queen-amina | ملکہ امینہ | امینہ
+zaria | زاریا
+sayyid-muhammad-abdullah-hassan | محمد عبد اللہ حسن
+takrur | تکرور
+futa-toro | فوتا تورو
+sofala | سفالہ
+pate | پاتے
+malindi | مالندی
+awdaghust | اودغست
+kumbi-saleh | کومبی صالح
+zeila | زیلع
+barawa | براوہ
+comoros | کوموروس | جزائر قمر
+al-sa-di | عبد الرحمٰن سعدی | سعدی
+mahmud-kati | محمود کعت
+khalifa-abdullahi | عبد اللہ تعایشی
+rabih-al-zubayr | رابح زبیر
+abdullahi-dan-fodio | عبد اللہ بن فودی
+tondibi | توندیبی
+al-maghili | مغیلی
+wadai | سلطنتِ ودائی | ودائی
+kong | کونگ
+abu-bakr-ii | ابوبکر دوم | ابوبکر ثانی
+gobir | غوبیر
+bagirmi | باگرمی
+karamokho-alfa | کاراموکو الفا
+nasir-al-din-of-mauritania | ناصر الدین
+malik-sy | مالک سی
+shanga | شانگا
+dawaro | دوارو
+
+=== history-ottoman-events
+prompt: عثمانی تاریخ کی کسی جنگ، فتح، معاہدے، اصلاح یا واقعے کا نام بتائیں
+stopwords: جنگ, معاہدہ, محاصرہ, فتح
+answers:
+constantinople | فتحِ قسطنطنیہ | قسطنطنیہ کی فتح; فتح; قسطنطنیہ
+world-war-i | پہلی جنگِ عظیم
+gallipoli | گیلی پولی | چناق قلعہ; درہ دانیال
+vienna | ویانا کا محاصرہ | ویانا; محاصرۂ ویانا
+end-of-the-caliphate | خلافت کا خاتمہ
+conquest-of-egypt | فتحِ مصر | مصر
+kosovo | جنگِ کوسووو | کوسووو
+mohacs | جنگِ موہاچ | موہاچ
+ankara | جنگِ انقرہ | انقرہ
+chaldiran | جنگِ چالدران | چالدران
+marj-dabiq | مرج دابق
+lepanto | لیپانٹو | جنگِ لیپانٹو
+belgrade | فتحِ بلغراد | بلغراد
+nicopolis | نکوپولس | جنگِ نکوپولس
+the-balkan-wars | بلقان کی جنگیں | جنگِ بلقان
+crimean-war | کریمیا کی جنگ | جنگِ کریمیا
+tanzimat | تنظیمات
+bursa | فتحِ بورصہ | بورصہ
+rhodes | فتحِ روڈس | روڈس
+varna | جنگِ وارنا | وارنا
+preveza | جنگِ پریویزا | پریویزا
+edirne | فتحِ ادرنہ | ادرنہ
+karlowitz | معاہدۂ کارلووٹز | کارلووٹز
+lausanne | معاہدۂ لوزان | لوزان
+sevres | معاہدۂ سیورے | سیورے
+the-arab-revolt | عرب بغاوت
+hejaz-railway | حجاز ریلوے
+the-young-turks | نوجوانانِ ترک | ینگ ترک
+malta | مالٹا کا محاصرہ | مالٹا
+cyprus | فتحِ قبرص | قبرص
+baghdad | فتحِ بغداد | بغداد
+trebizond | فتحِ طرابزون | طرابزون
+kut | کوت کا محاصرہ | کوت
+the-tulip-era | دورِ لالہ | لالہ کا دور
+end-of-the-janissaries | ینی چری کا خاتمہ
+greek-war-of-independence | یونان کی جنگِ آزادی
+sykes-picot | سائیکس پیکو
+mudros | معاہدۂ مدروس | مدروس
+pruth | پروت | جنگِ پروت
+kucuk-kaynarca | معاہدۂ کوچک قینارجہ | کوچک قینارجہ
+plevna | پلیونا | پلیونا کا محاصرہ
+tripolitania-war | طرابلس کی جنگ | جنگِ طرابلس; لیبیا
+constitution-of-1876 | 1876 کا آئین
+hatt-i-sharif-of-gulhane | خطِ شریف گلخانہ
+russo-turkish-war | روس ترک جنگ | روسی عثمانی جنگ
+congress-of-berlin | برلن کانگریس | مؤتمرِ برلن; معاہدۂ برلن
+san-stefano | معاہدۂ سان اسٹیفانو | سان اسٹیفانو
+navarino | ناوارینو
+djerba | جنگِ جربہ | جربہ
+tunis | فتحِ تیونس | تیونس
+algiers | الجزائر شہر | الجزائر
+crete | فتحِ کریٹ | کریٹ; قندیہ
+zenta | زینٹا | جنگِ زینٹا
+szigetvar | سیگتوار
+interregnum | دورِ فترت
+the-celali-revolts | جلالی بغاوتیں
+sarikamish | ساری قامش
+buda | فتحِ بودا | بودا
+suez-canal-attack | نہرِ سویز پر حملہ
+maritsa | ماریتسا | جنگِ ماریتسا
+bapheus | بافیوس
+otlukbeli | اوتلق بیلی
+keresztes | حاچ اووا | کیریستیش
+st-gotthard | سینٹ گوتھارڈ
+passarowitz | معاہدۂ پساروفچہ | پساروفچہ
+zsitvatorok | ژیتوا توروک
+amasya | معاہدۂ اماسیہ | اماسیہ
+zuhab | معاہدۂ ذہاب | معاہدۂ قصرِ شیریں; ذہاب; قصرِ شیریں
+khotyn | خوتین | جنگِ خوتین
+patrona-halil-revolt | پترونا خلیل کی بغاوت
+cesme | چشمہ | جنگِ چشمہ
+nizam-i-jedid | نظامِ جدید
+nizip | نزیب | جنگِ نزیب
+the-bab-i-ali-coup | بابِ عالی کی بغاوت
+31-march-incident | 31 مارچ کا واقعہ
+unkiar-skelessi | معاہدۂ خنکار اسکلہ سی
+edict-of-1856 | 1856 کا فرمان | خطِ ہمایوں
+megiddo | مجدو | جنگِ نابلس
+pelekanon | پیلیکانون
+sheikh-bedreddin-s-revolt | شیخ بدر الدین کی بغاوت | شیخ بدر الدین
+vasvar | واشوار
+jassy | معاہدۂ یاش | یاش
+kruje | کرویا
+dumlupinar | دملوپینار
+
+=== history-modern-muslim-world
+prompt: 1900 کے بعد مسلم دنیا پر اثر ڈالنے والے کسی واقعے، تحریک، تنظیم یا ریاست کا نام بتائیں
+stopwords: جنگ, آزادی, انقلاب
+answers:
+partition-of-india | تقسیمِ ہند
+the-nakba | نکبہ
+end-of-the-caliphate | خلافت کا خاتمہ
+world-war-i | پہلی جنگِ عظیم
+iraq-war | عراق جنگ
+arab-spring | عرب بہار
+world-war-ii | دوسری جنگِ عظیم
+iranian-revolution | ایرانی انقلاب | انقلابِ ایران
+bosnian-war | بوسنیا کی جنگ | بوسنیا
+six-day-war | چھ روزہ جنگ
+bangladesh-independence | بنگلہ دیش کی آزادی
+gulf-war | خلیجی جنگ
+soviet-war-in-afghanistan | افغانستان میں سوویت جنگ | افغانستان
+algerian-war | الجزائر کی جنگِ آزادی
+oic | او آئی سی | اسلامی تعاون تنظیم
+saudi-arabia-founded | سعودی عرب کا قیام | سعودی عرب
+discovery-of-oil | تیل کی دریافت | تیل
+republic-of-turkey | جمہوریہ ترکی | ترکی
+arab-league | عرب لیگ
+balfour-declaration | اعلانِ بالفور
+sykes-picot | سائیکس پیکو
+the-arab-revolt | عرب بغاوت
+muslim-brotherhood | اخوان المسلمون
+tablighi-jamaat | تبلیغی جماعت
+khilafat-movement | تحریکِ خلافت
+suez-crisis | سویز بحران | نہرِ سویز کا بحران; سویز
+october-war | اکتوبر کی جنگ | جنگِ رمضان
+intifada | انتفاضہ
+indonesian-independence | انڈونیشیا کی آزادی | انڈونیشیا
+syrian-war | شام کی جنگ | شام
+iran-iraq-war | ایران عراق جنگ
+lebanese-civil-war | لبنان کی خانہ جنگی
+muslim-league | مسلم لیگ
+kosovo-war | کوسووو کی جنگ | کوسووو; جنگِ کوسووو
+kashmir-conflict | مسئلۂ کشمیر | تنازعۂ کشمیر; کشمیر
+al-aqsa-arson | مسجدِ اقصیٰ میں آتش زنی
+oslo-accords | اوسلو معاہدہ
+camp-david | کیمپ ڈیوڈ
+united-arab-emirates-founded | متحدہ عرب امارات کا قیام
+muslim-world-league | رابطۂ عالمِ اسلامی
+jamaat-e-islami | جماعتِ اسلامی
+nahdlatul-ulama | نہضۃ العلماء
+muhammadiyah | محمدیہ
+rif-war | ریف کی جنگ
+libyan-resistance | لیبیا کی مزاحمت | عمر مختار
+malaysian-independence | ملائیشیا کی آزادی
+break-up-of-the-soviet-union | سوویت یونین کا ٹوٹنا
+chechen-wars | چیچنیا کی جنگیں | چیچنیا
+rohingya-expulsion | روہنگیا کی بے دخلی | روہنگیا
+grand-mosque-seizure | مسجدِ حرام پر قبضہ
+opec | اوپیک
+lahore-resolution | قراردادِ لاہور | قراردادِ پاکستان
+south-sudan-separation | جنوبی سوڈان کی علیحدگی | جنوبی سوڈان
+sanusi-movement | سنوسی تحریک | سنوسی
+treaty-of-lausanne | معاہدۂ لوزان
+aligarh-movement | تحریکِ علی گڑھ | علی گڑھ تحریک; علی گڑھ
+united-arab-republic | متحدہ عرب جمہوریہ
+yemen-unification | یمن کا اتحاد | یمن
+islamic-development-bank | اسلامی ترقیاتی بینک
+egyptian-revolution-of-1919 | 1919 کا مصری انقلاب
+free-officers | آزاد افسران
+moro-conflict | مورو تنازع | مورو
+black-september | سیاہ ستمبر
+anglo-afghan-war-of-1919 | تیسری افغان جنگ
+constitutional-revolution-of-iran | ایران کا آئینی انقلاب
+palestinian-authority | فلسطینی اتھارٹی
+deir-yassin | دیر یاسین
+sabra-and-shatila | صبرا اور شتیلا
+east-turkestan-republic | مشرقی ترکستان جمہوریہ | ایغور
+basmachi | بسماچی تحریک | بسماچی
+round-table-conferences | گول میز کانفرنسیں
+objectives-resolution | قراردادِ مقاصد
+the-adhan-in-turkish | ترکی زبان میں اذان
+d-8 | ڈی ایٹ
+sarekat-islam | سریکت اسلام
+
+=== history-offices-titles
+prompt: مسلمان ریاستوں میں استعمال ہونے والے کسی عہدے، رتبے یا لقب کا نام بتائیں
+answers:
+sultan | سلطان
+caliph | خلیفہ
+amir | امیر
+imam | امام
+king | بادشاہ
+qadi | قاضی | جج
+wazir | وزیر
+mufti | مفتی
+shah | شاہ
+pasha | پاشا
+amir-al-mu-minin | امیر المومنین
+shaykh-al-islam | شیخ الاسلام
+khan | خان
+bey | بے | بیگ
+janissary | ینی چری
+governor | والی | گورنر
+nawab | نواب
+muezzin | مؤذن
+mujahid | مجاہد
+hajib | حاجب
+muhtasib | محتسب
+grand-vizier | وزیرِ اعظم | صدرِ اعظم
+atabeg | اتابک
+nizam | نظام
+mirza | مرزا
+agha | آغا
+begum | بیگم
+valide-sultan | والدہ سلطان
+sharif | شریف
+khedive | خدیو
+mamluk | مملوک
+katib | کاتب
+qadi-al-qudat | قاضی القضاۃ
+dey | دے | دای
+hafiz | حافظ
+sayyid | سید
+khatib | خطیب
+mansa | منسا
+padishah | پادشاہ
+sipahi | سپاہی
+beylerbey | بیلر بے
+kadiasker | قاضی عسکر
+mudarris | مدرس
+naqib-al-ashraf | نقیب الاشراف | نقیب
+defterdar | دفتر دار
+kapudan-pasha | کپودان پاشا
+subahdar | صوبے دار
+sadr | صدر
+khaqan | خاقان
+amir-al-umara | امیر الامراء
+amir-al-hajj | امیر الحج | امیرِ حج
+sahib-al-shurtah | صاحب الشرطہ
+sahib-al-barid | صاحب البرید
+na-ib | نائب
+reis | رئیس
+qa-id | قائد
+ustadh-al-dar | استاد الدار
+mai | مائی
+askia | اسکیا
+shaykh-of-the-tariqah | شیخِ طریقت | شیخ
+chief-physician | رئیس الاطباء
+dawadar | دوادار
+silahdar | سلاح دار
+amir-akhur | امیر آخور
+ispahsalar | سپہ سالار | اسفہسالار
+marzuban | مرزبان
+na-ib-al-saltanah | نائب السلطنت
+jashnigir | جاشنی گیر
+nishanci | نشانچی
+reis-ul-kuttab | رئیس الکتاب
+bakhshi | بخشی
+zamindar | زمیندار
+mansabdar | منصب دار
+jagirdar | جاگیر دار
+faujdar | فوج دار
+kotwal | کوتوال
+ghulam | غلام
+qizilbash | قزلباش
+sahib-al-mazalim | صاحب المظالم
+chelebi | چلبی
+ra-is-al-ru-asa | رئیس الرؤساء
+muqta | مقطع
+jamdar | جامہ دار
+tawashi | طواشی
+ra-s-nawbah | راس نوبہ
+subasi | صوباشی
+wali-al-ahd | ولی عہد | وارث
+
+=== history-maghrib-era
+prompt: مصر کے مغرب میں شمالی افریقہ کی مسلم تاریخ کے کسی شخص، ریاست، شہر یا جنگ کا نام بتائیں
+stopwords: جنگ, معرکہ
+answers:
+morocco | مراکش
+algeria | الجزائر
+tunisia | تونس
+libya | لیبیا
+omar-mukhtar | عمر مختار
+tariq-ibn-ziyad | طارق بن زیاد
+kairouan | قیروان
+fez | فاس
+marrakesh | شہرِ مراکش | مراکش شہر
+uqbah-ibn-nafi | عقبہ بن نافع
+ibn-khaldun | ابن خلدون
+ibn-battuta | ابن بطوطہ
+al-qarawiyyin | قرویین | جامعہ قرویین
+yusuf-ibn-tashfin | یوسف بن تاشفین
+almoravids | مرابطین | مرابطون; مرابطی
+almohads | موحدین | موحدون
+emir-abdelkader | امیر عبد القادر | عبد القادر جزائری
+fatimids | فاطمی | فاطمی خلافت
+berbers | بربر
+musa-ibn-nusayr | موسیٰ بن نصیر
+fatima-al-fihri | فاطمہ فہریہ
+idrisids | ادارسہ | ادریسی; بنو ادریس
+aghlabids | اغالبہ | اغلبی; بنو اغلب
+idris-i | ادریس اول
+sahnun | سحنون
+tripoli | طرابلس
+zaytuna | جامع زیتونہ | مسجد زیتونہ; زیتونہ
+ibn-tumart | ابن تومرت
+abd-al-mu-min | عبد المؤمن بن علی | عبد المؤمن
+barbarossa | خیر الدین بارباروسا | خیر الدین بربروس; بارباروسا
+marinids | مرینی | بنو مرین
+hafsids | حفصی | بنو حفص
+saadis | سعدی
+alawis | علوی خاندان | علوی; علویہ
+three-kings | جنگِ وادی المخازن | وادی المخازن; تین بادشاہوں کی جنگ
+ahmad-al-mansur | احمد المنصور | احمد منصور ذہبی
+meknes | مکناس
+tlemcen | تلمسان
+rabat | رباط
+abd-el-krim | عبد الکریم خطابی | عبد الکریم
+zirids | زیری | بنو زیری
+hammadids | حمادی | بنو حماد
+rustamids | رستمی | بنو رستم
+tahert | تاہرت
+mawlay-isma-il | مولائی اسماعیل | مولیٰ اسماعیل
+ya-qub-al-mansur | یعقوب المنصور | یعقوب منصور
+mahdia | مہدیہ
+al-kahina | کاہنہ
+hassan-ibn-al-nu-man | حسان بن نعمان
+oruc-reis | عروج بارباروسا | عروج رئیس
+ibn-badis | عبد الحمید بن بادیس | ابن بادیس
+sijilmasa | سجلماسہ
+bejaia | بجایہ
+zayyanids | زیانی | بنو زیان
+husaynids-of-tunis | حسینی خاندان | حسینی
+karamanlis | قرہ مانلی | قرمانلی
+sanusis | سنوسی تحریک | سنوسیہ
+banu-hilal | بنو ہلال
+hassan-tower | برج حسان | مینار حسان
+ibn-yasin | عبد اللہ بن یاسین | ابن یاسین
+idris-ii | ادریس دوم | ادریس ثانی
+lalla-fatma-n-soumer | لالہ فاطمہ نسومر
+kusaylah | کسیلہ
+zuhayr-ibn-qays | زہیر بن قیس بلوی | زہیر بن قیس
+abu-al-muhajir-dinar | ابو المہاجر دینار
+asad-ibn-al-furat | اسد بن فرات
+yahya-ibn-ibrahim | یحییٰ بن ابراہیم
+zaynab-al-nafzawiyyah | زینب نفزاویہ
+abu-al-hasan-al-marini | ابو الحسن مرینی
+turgut-reis | درغوت رئیس | طورغود رئیس; درغوت
+bulukkin-ibn-ziri | بلکین بن زیری
+al-mu-izz-ibn-badis | معز بن بادیس
+qal-at-bani-hammad | قلعہ بنی حماد
+isly | جنگِ ایسلی | ایسلی
+anwal | جنگِ انوال | انوال
+al-mokrani-revolt | مقرانی کی بغاوت | مقرانی
+khayr-al-din-al-tunisi | خیر الدین تونسی
+abu-yazid | ابو یزید مخلد بن کیداد | ابو یزید
+barghawata | برغواطہ
+sale | سلا
+ahmad-bey | احمد بے | احمد بای
+midrarids | مدراری | بنو مدرار
+aghmat | اغمات
+tinmel | تینمل
+wattasids | وطاسی | بنو وطاس
+barqah | برقہ
+abu-hammu-musa-ii | ابو حمو موسیٰ دوم | ابو حمو موسیٰ ثانی
+bu-himara | بو حمارہ
+
+=== history-seljuk-safavid
+prompt: سلجوقی اور صفوی علاقوں کی تاریخ کے کسی شخص، ریاست، جگہ یا جنگ کا نام بتائیں
+stopwords: جنگ, شاہ, سلطان
+answers:
+alp-arslan | الب ارسلان
+isfahan | اصفہان
+rumi | جلال الدین رومی | رومی; مولانا روم; مولانا رومی; مولانا جلال الدین رومی; مولوی
+al-ghazali | غزالی | امام غزالی
+konya | قونیہ
+baghdad | بغداد
+nizam-al-mulk | نظام الملک
+malik-shah | ملک شاہ
+manzikert | جنگِ ملازکرد | ملازکرد
+tughril-beg | طغرل بیگ | طغرل
+shah-ismail | شاہ اسماعیل صفوی | شاہ اسماعیل
+shah-abbas | شاہ عباس | شاہ عباس اول; عباس صفوی
+chaldiran | جنگِ چالدران | چالدران
+omar-khayyam | عمر خیام
+nishapur | نیشاپور
+tabriz | تبریز
+sultanate-of-rum | سلاجقۂ روم | سلجوقیانِ روم
+nizamiyyah | مدرسہ نظامیہ | نظامیہ
+seljuk | سلجوق
+chaghri-beg | چغری بیگ | چغری
+sanjar | سنجر
+hasan-i-sabbah | حسن صباح
+alamut | الموت | قلعہ الموت
+dandanqan | جنگِ دندانقان | دندانقان
+ghaznavids | غزنوی | غزنوی سلطنت
+romanos-diogenes | رومانوس چہارم | رومانوس
+kose-dag | جنگِ کوسہ داغ | کوسہ داغ
+myriokephalon | جنگِ میریوکیفالون | میریوکیفالون
+kilij-arslan | قلیچ ارسلان | قلج ارسلان
+tahmasp | طہماسب | شاہ طہماسب اول
+qizilbash | قزلباش
+qazvin | قزوین
+naqsh-e-jahan | میدانِ نقشِ جہاں | نقشِ جہاں
+ardabil | اردبیل
+merv | مرو
+zangids | زنگی | زنگی سلطنت; عماد الدین زنکی
+kayqubad | علاء الدین کیقباد | کیقباد
+al-juwayni | جوینی | امام الحرمین
+suleiman-ibn-qutalmish | سلیمان بن قتلمش
+berkyaruq | برکیاروق
+muhammad-tapar | محمد تاپر
+terken-khatun | ترکان خاتون
+artuqids | آلِ ارتق | ارتقی
+danishmendids | آلِ دانشمند | دانشمندی
+khwarazmshahs | خوارزم شاہی سلطنت | خوارزم شاہی
+qara-khitai | قراخطائی | قرہ خطائی
+qatwan | جنگِ قطوان | قطوان
+artuk-bey | ارتق بیگ
+safi-al-din-ardabili | صفی الدین اردبیلی
+shah-safi | شاہ صفی
+abbas-ii | عباس دوم | عباس ثانی
+sultan-husayn | شاہ سلطان حسین
+nader-shah | نادر شاہ
+mahmud-hotak | محمود ہوتکی | محمود ہوتک
+al-karaki | محقق کرکی | کرکی
+mir-damad | میرداماد
+mulla-sadra | ملا صدرا
+al-majlisi | محمد باقر مجلسی | مجلسی
+siyasatnama | سیاست نامہ
+kaykhusraw | کیخسرو
+mas-ud-of-ghazna | مسعود غزنوی
+israil-ibn-seljuk | اسرائیل بن سلجوق
+tutush | تتش
+ridwan-of-aleppo | رضوان بن تتش
+duqaq | دقاق
+al-kunduri | کندری
+qavurt | قاورد
+muhammad-shaybani | محمد شیبانی
+haydar | حیدر صفوی | حیدر
+junayd-safavi | جنید صفوی
+allahverdi-khan | اللہ وردی خان
+farahabad | فرح آباد
+chehel-sotoun | چہل ستون
+ali-qapu | عالی قاپو
+si-o-se-pol | سی و سہ پل
+new-julfa | نیا جلفا | جلفا
+gulnabad | جنگِ گلناباد | گلناباد
+reza-abbasi | رضا عباسی
+pervane | معین الدین پروانہ | پروانہ
+izz-al-din-kaykaus | عز الدین کیکاؤس
+mu-izzi | معزی
+eldiguzids | اتابکانِ آذربائیجان | ایلدگزی
+hormuz | ہرمز
+saltukids | آلِ سلتوق | سلتوقی
+mengujekids | آلِ منگوجک | منگوجکی
+isma-il-ii | اسماعیل دوم | اسماعیل ثانی
+muhammad-khodabanda | محمد خدابندہ
+gevher-nesibe | گوہر نسیبہ
+
+=== history-southeast-asia
+prompt: جنوب مشرقی ایشیا یا چین میں اسلام کی تاریخ کے کسی شخص، سلطنت، جگہ یا تنظیم کا نام بتائیں
+stopwords: سلطنت, سلطان
+answers:
+indonesia | انڈونیشیا
+malaysia | ملائیشیا | ملائشیا
+china | چین
+brunei | برونائی
+aceh | آچے
+java | جاوا
+malacca | ملاکا
+sumatra | سماٹرا
+zheng-he | ژینگ ہی | زینگ ہی
+philippines | فلپائن
+mindanao | منڈاناؤ
+johor | سلطنتِ جوہور | جوہور
+sukarno | سوئیکارنو | سکارنو
+traders | مسلمان تاجر | تاجر; سوداگر
+xinjiang | سنکیانگ | شنجیانگ
+uyghurs | ایغور
+wali-songo | نو اولیاء | والی سونگو
+hui | ہوئی
+xi-an-mosque | شیان کی جامع مسجد | مسجدِ شیان
+pasai | پاسائی
+demak | سلطنتِ دیماک | دیماک; دیمک
+mataram | سلطنتِ ماتارام | ماتارام
+diponegoro | دیپونیگورو
+sunan-kalijaga | سونان کالیجاگا
+sunan-ampel | سونان امبیل
+sulu | سولو
+patani | سلطنتِ پتانی | پتانی
+banten | بانتین
+ternate | ترناتے
+nahdlatul-ulama | نہضۃ العلماء
+muhammadiyah | محمدیہ
+java-war | جنگِ جاوا
+aceh-war | جنگِ آچے | آچے کی جنگ
+iskandar-muda | اسکندر مودا
+parameswara | پرمیشورا
+tunku-abdul-rahman | تنکو عبد الرحمٰن
+hassanal-bolkiah | سلطان حسن البلقیہ | حسن البلقیہ
+quanzhou | چوانژو
+guangzhou | گوانگژو | ہوائی شینگ مسجد
+hang-tuah | ہانگ تواہ
+sultan-agung | سلطان اگونگ
+sultan-hasanuddin | سلطان حسن الدین
+tidore | تیدورے
+makassar | مکاسر
+kedah | کیداہ
+perak | پیراک
+kelantan | کیلنتان
+terengganu-stone | کتبۂ ترنگانو | ترنگانو کا پتھر
+cut-nyak-dhien | چوت نیاک ضین
+teuku-umar | تیوکو عمر
+ahmad-dahlan | احمد دحلان
+hasyim-asy-ari | ہاشم اشعری
+padri-war | جنگِ پادری
+sultan-kudarat | سلطان قدرت
+hamzah-fansuri | حمزہ فنصوری
+al-raniri | نور الدین رانیری | رانیری
+al-sinkili | عبد الرؤف سنکیلی | سنکیلی; عبد الرؤف
+hamka | ہمکا | حمکا
+ma-huan | ما ہوان
+kashgar | کاشغر
+champa | چمپا
+rohingya | روہنگیا
+arakan | اراکان
+sarekat-islam | سریکت اسلام
+sunan-gunung-jati | سونان گونونگ جاتی
+sunan-giri | سونان گیری
+sunan-kudus | سونان قدس
+maulana-malik-ibrahim | مولانا مالک ابراہیم
+mansur-shah | منصور شاہ
+tun-perak | تون پیراک
+raden-patah | رادین فتاح
+sultan-trenggana | سلطان ترنگانا | ترنگانا
+sharif-kabungsuwan | شریف کابونگسوان
+sharif-ul-hashim | شریف ہاشم
+maguindanao | ماگنداناؤ
+cirebon | سیریبون
+du-wenxiu | دو وین شیو
+yaqub-beg | یعقوب بیگ
+liu-zhi | لیو ژی
+ma-zhu | ما ژو
+hu-dengzhou | ہو دینگ ژو
+ma-bufang | ما بوفانگ
+ajall-shams-al-din | سید اجل شمس الدین | اجل شمس الدین; سید اجل
+trunajaya | ترونوجویو
+fatimah-bint-maymun | فاطمہ بنت میمون
+malik-al-salih | ملک صالح
+peureulak | سلطنتِ پرلاک | پرلاک
+nahrasiyah | نہرسیہ
+snouck-hurgronje | سنوک ہرخرونیے
+ahmad-al-fatani | احمد الفطانی | احمد پتانی
+dawud-al-fatani | داؤد الفطانی | داؤد پتانی

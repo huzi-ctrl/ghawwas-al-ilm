@@ -13,15 +13,17 @@ export interface Title {
   label: string;
   /** The title in Arabic script. */
   ar: string;
+  /** The title in Urdu. */
+  ur: string;
 }
 
 export const TITLES: Record<TitleId, Title> = {
-  layman: { id: "layman", label: "Layman", ar: "العامّي" },
-  talib: { id: "talib", label: "Student of Knowledge", ar: "طالب العلم" },
-  alim: { id: "alim", label: "Scholar", ar: "العالم" },
-  mufti: { id: "mufti", label: "Mufti", ar: "المفتي" },
-  muftiAmm: { id: "muftiAmm", label: "Grand Mufti", ar: "المفتي العام" },
-  shaykhAlIslam: { id: "shaykhAlIslam", label: "Shaykh al-Islam", ar: "شيخ الإسلام" },
+  layman: { id: "layman", label: "Layman", ar: "العامّي", ur: "عامی" },
+  talib: { id: "talib", label: "Student of Knowledge", ar: "طالب العلم", ur: "طالبِ علم" },
+  alim: { id: "alim", label: "Scholar", ar: "العالم", ur: "عالم" },
+  mufti: { id: "mufti", label: "Mufti", ar: "المفتي", ur: "مفتی" },
+  muftiAmm: { id: "muftiAmm", label: "Grand Mufti", ar: "المفتي العام", ur: "مفتیِ اعظم" },
+  shaykhAlIslam: { id: "shaykhAlIslam", label: "Shaykh al-Islam", ar: "شيخ الإسلام", ur: "شیخ الاسلام" },
 };
 
 export function isTitleId(value: unknown): value is TitleId {

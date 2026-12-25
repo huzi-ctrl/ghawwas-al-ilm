@@ -7,6 +7,9 @@
 //   node scripts/build-web.mjs standalone  → dist/standalone: one index.html with everything
 //                                            inlined, plus questions.json (for a single-page host).
 //
+// The Urdu for the questions (questions.ur.json) and the Urdu fonts are files of their own, which
+// only the players who chose Urdu download.
+//
 // Both use the same React screens as the Next.js app (src/standalone/main.tsx swaps them in
 // place instead of by URL). Nothing loads from other hosts.
 import { build } from "esbuild";
@@ -15,6 +18,7 @@ import { execFileSync } from "node:child_process";
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { serializeUrdu, withUrdu } from "./bank/urdu.mjs";
 
 const mode = process.argv[2] === "site" ? "site" : "standalone";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -27,8 +31,10 @@ const TITLE = "Ghawwas al-Ilm · غوّاص العلم";
 const DESCRIPTION =
   "Ghawwas al-Ilm (غوّاص العلم) is a pearl-diving game of Islamic knowledge: seven questions with many right answers. The rarer your answer, the deeper you dive and the finer the pearl you bring up.";
 const BANK_GLOBAL = "__GHAWWAS_AL_ILM_BANK__";
+const hash = (data) => createHash("sha256").update(data).digest("hex").slice(0, 10);
 
-// The bank is read from a global that the page sets after fetching questions.json.
+// The bank is read from a global that the page sets after fetching questions.json. Its Urdu is
+// fetched by the game itself (src/lib/urdu.ts), never bundled.
 const bankFromGlobal = {
   name: "bank-from-global",
   setup(b) {
@@ -36,8 +42,27 @@ const bankFromGlobal = {
       contents: `export default globalThis.${BANK_GLOBAL};`,
       loader: "js",
     }));
+    b.onLoad({ filter: /[\\/]src[\\/]data[\\/]questions\.ur\.json$/ }, () => ({ contents: "export default null;", loader: "js" }));
   },
 };
+const bank = JSON.parse(readFileSync(join(root, "src/data/questions.json"), "utf8"));
+const { questions, ...meta } = bank;
+const urdu = JSON.parse(readFileSync(join(root, "src/data/questions.ur.json"), "utf8"));
+
+// Names that look like a typing slip of an answer but are something else (src/lib/others.ts), worked
+// out here so that neither players' phones nor the Worker have to. It takes 20 to 40 seconds.
+const othersJs = await build({
+  entryPoints: [join(root, "src/lib/others.ts")],
+  bundle: true,
+  format: "esm",
+  platform: "node",
+  write: false,
+  logLevel: "warning",
+});
+const { namesOfOthers } = await import(`data:text/javascript;base64,${Buffer.from(othersJs.outputFiles[0].contents).toString("base64")}`);
+for (const [id, names] of namesOfOthers(questions)) questions.find((q) => q.id === id).others = names;
+for (const [id, names] of namesOfOthers(withUrdu(questions, urdu), true)) urdu.questions[id].others = names;
+const urduText = serializeUrdu(urdu);
 
 const js = await build({
   entryPoints: [join(root, "src/standalone/main.tsx")],
@@ -49,7 +74,13 @@ const js = await build({
   write: false,
   logLevel: "warning",
   plugins: [bankFromGlobal],
-  define: { "process.env.NODE_ENV": '"production"', "process.env.STANDALONE": '"1"', "process.env.GHAWWAS_BUILD": JSON.stringify(mode) },
+  define: {
+    "process.env.NODE_ENV": '"production"',
+    "process.env.STANDALONE": '"1"',
+    "process.env.GHAWWAS_BUILD": JSON.stringify(mode),
+    // The address changes with the content, so browsers can keep the file until it does.
+    "process.env.GHAWWAS_URDU": JSON.stringify(`questions.ur.json?v=${hash(urduText)}`),
+  },
 });
 
 const cssFile = join(outDir, "tmp-styles.css");
@@ -62,25 +93,10 @@ const css = readFileSync(cssFile, "utf8");
 rmSync(cssFile);
 
 // questions.json: the bank with one question per line, so changes read as line diffs.
-const bank = JSON.parse(readFileSync(join(root, "src/data/questions.json"), "utf8"));
-const { questions, ...meta } = bank;
-
-// Names that look like a typing slip of an answer but are something else (src/lib/others.ts), worked
-// out here so that neither players' phones nor the Worker have to. It takes 10 to 20 seconds.
-const othersJs = await build({
-  entryPoints: [join(root, "src/lib/others.ts")],
-  bundle: true,
-  format: "esm",
-  platform: "node",
-  write: false,
-  logLevel: "warning",
-});
-const { namesOfOthers } = await import(`data:text/javascript;base64,${Buffer.from(othersJs.outputFiles[0].contents).toString("base64")}`);
-for (const [id, names] of namesOfOthers(questions)) questions.find((q) => q.id === id).others = names;
-
 const bankText = `${JSON.stringify(meta).slice(0, -1)},"questions":[\n${questions.map((q) => JSON.stringify(q)).join(",\n")}\n]}\n`;
 JSON.parse(bankText);
 writeFileSync(join(outDir, "questions.json"), bankText);
+writeFileSync(join(outDir, "questions.ur.json"), urduText);
 
 /** A Fontsource stylesheet with its woff2 files inlined (Latin, Latin Extended and Arabic subsets only). */
 function inlineFonts(cssPath) {
@@ -105,6 +121,24 @@ const fonts = [
   .map((f) => inlineFonts(join(root, "node_modules", f)))
   .join("\n");
 const icon = readFileSync(join(root, "src/app/icon.svg"), "utf8").trim();
+
+/**
+ * The Urdu fonts, as files beside the page rather than inlined like the others: browsers fetch one
+ * only when text is set in it. Their Arabic-script subsets only; Latin letters use the other fonts.
+ */
+const urduFonts = ["baloo-bhaijaan-2", "noto-nastaliq-urdu"].map((font) => {
+  const dir = join(root, "node_modules/@fontsource-variable", font);
+  const file = `${font}-arabic-wght-normal.woff2`;
+  const data = readFileSync(join(dir, "files", file));
+  const name = `${font}.${hash(data)}.woff2`;
+  const face = readFileSync(join(dir, "index.css"), "utf8")
+    .match(/@font-face\s*{[^}]*}/g)
+    .find((block) => block.includes(`/${file}`))
+    .replace(/src:[^;]+;/, `src: url(${name}) format("woff2");`)
+    .replace(/\s+/g, " ");
+  return { name, data, face };
+});
+const urduFaces = urduFonts.map((f) => f.face).join("\n");
 
 /** Fetches questions.json (showing progress), sets the bank, then starts the game. */
 const boot = (bundle) => `
@@ -155,7 +189,8 @@ if (mode === "standalone") {
 <head>
 ${head(`<meta name="claude:search" content="${NAME} (غوّاص العلم), an Islamic knowledge pearl-diving game in a retro 8-bit pixel style: seven timed questions on the Qur'an, hadith, the Sahabah, prophets, scholars, books, history, fiqh, Arabic and geography. Rarer correct answers earn higher grades (طالب العلم, Scholar, Mufti, Grand Mufti, Shaykh al-Islam) and sink the diver deeper from a dhow through six stages of the sea, ending with a real Gulf pearl grade or the legendary Durrat al-Ilm. Daily dive, practice dives, career ranks, diving report.">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(icon)}">`)}
-<style>${fonts}</style>
+<style>${fonts}
+${urduFaces}</style>
 <style>${css}</style>
 </head>
 <body>
@@ -165,21 +200,23 @@ ${bootMessage}
 </html>
 `;
   writeFileSync(join(outDir, "index.html"), html);
-  console.log(`dist/standalone/index.html      ${kb(html)}`);
-  console.log(`dist/standalone/questions.json  ${kb(bankText)} (${questions.length} questions)`);
+  for (const f of urduFonts) writeFileSync(join(outDir, f.name), f.data);
+  console.log(`dist/standalone/index.html         ${kb(html)}`);
+  console.log(`dist/standalone/questions.json     ${kb(bankText)} (${questions.length} questions)`);
+  console.log(`dist/standalone/questions.ur.json  ${kb(urduText)}`);
 } else {
-  const hash = (text) => createHash("sha256").update(text).digest("hex").slice(0, 10);
   const appJs = boot(js.outputFiles[0].text);
-  const appCss = `${fonts}\n${css}`;
+  const appCss = `${fonts}\n${urduFaces}\n${css}`;
   const jsName = `assets/app.${hash(appJs)}.js`;
   const cssName = `assets/app.${hash(appCss)}.css`;
   mkdirSync(join(outDir, "assets"), { recursive: true });
   writeFileSync(join(outDir, jsName), appJs);
   writeFileSync(join(outDir, cssName), appCss);
+  for (const f of urduFonts) writeFileSync(join(outDir, "assets", f.name), f.data);
 
-  // One small file per question, which the API reads to check answers.
+  // One small file per question, with its Urdu, which the API and the live rooms read to check answers.
   mkdirSync(join(outDir, "q"), { recursive: true });
-  for (const q of questions) writeFileSync(join(outDir, "q", `${q.id}.json`), JSON.stringify(q));
+  for (const q of withUrdu(questions, urdu)) writeFileSync(join(outDir, "q", `${q.id}.json`), JSON.stringify(q));
 
   writeFileSync(join(outDir, "icon.svg"), `${icon}\n`);
   if (existsSync(join(root, "public"))) cpSync(join(root, "public"), outDir, { recursive: true });
@@ -258,6 +295,8 @@ ${bootMessage}
   Cache-Control: public, max-age=31536000, immutable
 /questions.json
   Cache-Control: public, max-age=600
+/questions.ur.json
+  Cache-Control: public, max-age=31536000, immutable
 /q/*
   Cache-Control: public, max-age=600
 /review/*
@@ -272,4 +311,5 @@ ${bootMessage}
   console.log(`dist/site/${jsName}  ${kb(appJs)}`);
   console.log(`dist/site/${cssName} ${kb(appCss)}`);
   console.log(`dist/site/questions.json     ${kb(bankText)} (${questions.length} questions, one file each in q/)`);
+  console.log(`dist/site/questions.ur.json  ${kb(urduText)} (fetched only in Urdu, with ${kb(Buffer.concat(urduFonts.map((f) => f.data)))} of fonts)`);
 }
