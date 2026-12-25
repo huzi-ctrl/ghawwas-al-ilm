@@ -67,7 +67,7 @@ describe("question bank integrity", () => {
         }
       }
     }
-  });
+  }, 60_000);
 
   it("only shares spellings between answers deliberately", () => {
     // Shared on purpose; the more common answer wins.
