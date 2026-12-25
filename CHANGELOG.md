@@ -1,5 +1,37 @@
 # Changelog
 
+## 25 December 2026: weekly content update (18 new questions, 3 back from retirement, 1,072 answers)
+
+- **18 new questions, 952 answers** (content files only; no game code changed):
+  - Hadith: `hadith-shamail-chapters` (the chapters of al-Tirmidhi's al-Shama'il, 56),
+    `hadith-adab-mufrad-books` (57) and `hadith-mishkat-books` (30), from the sunnah.com indexes;
+    `hadith-qudsi` (the Forty Hadith Qudsi of sunnah.com/qudsi40, by words or theme, 40).
+  - Qur'an: `quran-called-upon` (who or what is called on with "O…", 62) and `quran-hour-events`
+    (what happens when the Hour comes, 60). Every verse was looked up in the quran-json package.
+  - Arabic: `arabic-star-names` (stars with Arabic names, 87, from Wikipedia's List of Arabic star
+    names) and `arabic-spanish-loanwords` (78, from Wikipedia's list in Influence of Arabic on Spanish).
+  - Books: `books-bayhaqi-khatib` (52, from the Shamela author pages 74 and 246).
+  - Fiqh: `fiqh-oaths-vows` (47), `fiqh-siyar` (jihad, treaties and relations with other states, 45),
+    `fiqh-waqf-wills-gifts` (36).
+  - Scholars: `scholars-died-12` (died 1100–1300 AH, 60), `scholars-teachers-of-the-imams` (59).
+  - History: `history-libraries` (41), `history-science-books` (53). Places: `geography-al-aqsa`
+    (gates, domes, minarets and other landmarks of the sanctuary, 45). Prophets: `prophets-isra-miraj` (44).
+- **Back from retirement, with more answers** (old answer ids kept): `arabic-colours` 20 → 43,
+  `geography-mountains` 16 → 31, `scholars-women` 15 → 35. Their old tiers became levels as before,
+  except that the best-known answers moved to level 1, which every question needs.
+- **Grown** (62 answers): `scholars-hanbali` 34 → 58, `arabic-prosody` 35 → 61 (terms of rhyme and
+  the changes to the feet), `fiqh-voluntary-prayers` 34 → 42, `fiqh-measures` 34 → 38. Existing
+  answers and levels unchanged.
+- **Flagged "?" for a reviewer** (8): books 25 and 26 of Mishkat al-Masabih (not on sunnah.com's
+  index), Bab al-Tawbah, two reports of the Isra' whose grading should be checked (the hairdresser of
+  Pharaoh's daughter; the angels' advice on cupping), Jabal Thawr of Madinah, Asma' bint Asad ibn
+  al-Furat, and Salat al-Zawal. `hadith-mishkat-books` and `geography-mountains` would go under 30
+  without their flagged answers.
+- References marked "Check in" name a standard work to check; they have not been opened for each
+  answer. Web pages were read through a summarising tool; parts of the Al-Aqsa page and hadith 21–40
+  of the qudsi page were read only as summaries.
+- The daily dives are dealt again to include them (`npm run schedule`). No new migration.
+
 ## 25 December 2026: every answer read again, and the rarity levels
 
 All 27,241 answers of the 411 questions were read in English and Arabic, and compared by program with the texts they come

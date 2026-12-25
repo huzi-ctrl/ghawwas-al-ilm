@@ -3101,3 +3101,248 @@ level: 6
 The oath is by what your companion believes | اليمين على نية المستحلف | Oath
 The one with a right may speak | إن لصاحب الحق مقالا | Right to speak
 Proof lies on the claimant | البينة على المدعي | Burden of proof
+
+=== hadith-shamail-chapters
+prompt: Name a chapter of al-Tirmidhi's al-Shama'il al-Muhammadiyyah, the book on the Prophet's ﷺ looks and ways (like his hair, his ring or his laughter)
+ar: اذكر بابًا من أبواب الشمائل المحمدية للترمذي (مثل شعره أو خاتمه أو ضحكه ﷺ)
+difficulty: hard
+source: Al-Tirmidhi, al-Shama'il al-Muhammadiyyah, chapters as numbered on sunnah.com/shamail (56 chapters and 8b, read 25 December 2026); each answer gives its chapter there.
+note: The subject of the chapter is enough ("his hair", "his ring"). Chapters 8b and 52 share one title (his way of living) and count once.
+stopwords: bab, chapter, the, his, of, prophet, rasulullah, messenger, al, ma, ja, fi, باب, ما, جاء, في, رسول, الله
+answers:
+level: 1
+@shamail-3 His hair | شعر رسول الله ﷺ | Hair; Sha'r; Shar; The hair of the Prophet | Chapter 3 | sunnah.com/shamail/3
+@shamail-11 His ring | خاتم رسول الله ﷺ | Ring; Khatam; Signet ring | Chapter 11 | sunnah.com/shamail/11
+@shamail-13 His sword | سيف رسول الله ﷺ | Sword; Sayf; Saif | Chapter 13 | sunnah.com/shamail/13
+@shamail-1 His appearance (khalq) | صفة خلق رسول الله ﷺ | Appearance; Features; Physical description; Description of the Prophet; Khalq; Noble features | Chapter 1 | sunnah.com/shamail/1
+@shamail-48 His character (khuluq) | أخلاق رسول الله ﷺ | Character; Manners; Akhlaq; Khuluq; Noble character | Chapter 48 | sunnah.com/shamail/48
+@shamail-8 His clothes | لباس رسول الله ﷺ | Clothes; Clothing; Dress; Libas | Chapter 8 | sunnah.com/shamail/8
+@shamail-23 His eating | أكل رسول الله ﷺ | Eating; How he ate; Akl | Chapter 23 | sunnah.com/shamail/23
+@shamail-51 His names | أسماء رسول الله ﷺ | Names; Asma'; Names of the Prophet | Chapter 51 | sunnah.com/shamail/51
+level: 2
+@shamail-2 The seal of prophethood | خاتم النبوة | Seal of prophethood; Khatam al-nubuwwah; Khatam an-nubuwwa; Seal of nubuwwah | Chapter 2 | sunnah.com/shamail/2
+@shamail-34 His laughter | ضحك رسول الله ﷺ | Laughter; Laughing; Smiling; Dahik | Chapter 34 | sunnah.com/shamail/34
+@shamail-35 His joking | مزاح رسول الله ﷺ | Joking; Jokes; Jesting; Humour; Mizah; Muzah | Chapter 35 | sunnah.com/shamail/35
+@shamail-39 His sleep | نوم رسول الله ﷺ | Sleep; Sleeping; Nawm | Chapter 39 | sunnah.com/shamail/39
+@shamail-40 His worship | عبادة النبي ﷺ | Worship; Devotion; Ibadah | Chapter 40 | sunnah.com/shamail/40
+@shamail-47 His humility | تواضع رسول الله ﷺ | Humility; Humbleness; Tawadu' | Chapter 47 | sunnah.com/shamail/47
+@shamail-54 His death | وفاة رسول الله ﷺ | Death; Passing away; Wafat | Chapter 54 | sunnah.com/shamail/54
+@shamail-10 His sandals | نعل رسول الله ﷺ | Sandals; Shoes; Na'l; Nal; Footwear | Chapter 10 | sunnah.com/shamail/10
+@shamail-16 His turban | عمامة رسول الله ﷺ | Turban; Imamah; Amamah | Chapter 16 | sunnah.com/shamail/16
+@shamail-7 His kohl | كحل رسول الله ﷺ | Kohl; Kuhl; Surma; Antimony | Chapter 7 | sunnah.com/shamail/7
+@shamail-43 His fasting | صوم رسول الله ﷺ | Fasting; Sawm; Siyam | Chapter 43 | sunnah.com/shamail/43
+@shamail-32 His perfume | تعطر رسول الله ﷺ | Perfume; Scent; 'Itr; Itr; Fragrance | Chapter 32 | sunnah.com/shamail/32
+level: 3
+@shamail-33 His speech | كلام رسول الله ﷺ | Speech; How he spoke; Kalam; Way of speaking | Chapter 33 | sunnah.com/shamail/33
+@shamail-44 His recitation | قراءة رسول الله ﷺ | Recitation; Recital; Qira'ah; Reading the Qur'an | Chapter 44 | sunnah.com/shamail/44
+@shamail-45 His weeping | بكاء رسول الله ﷺ | Weeping; Crying; Tears; Buka' | Chapter 45 | sunnah.com/shamail/45
+@shamail-49 His modesty | حياء رسول الله ﷺ | Modesty; Shyness; Haya' | Chapter 49 | sunnah.com/shamail/49
+@shamail-50 His cupping | حجامة رسول الله ﷺ | Cupping; Hijamah; Hijama | Chapter 50 | sunnah.com/shamail/50
+@shamail-53 His age | سن رسول الله ﷺ | Age; How old he was; Sinn | Chapter 53 | sunnah.com/shamail/53
+@shamail-24 His bread | خبز رسول الله ﷺ | Bread; Khubz | Chapter 24 | sunnah.com/shamail/24
+@shamail-29 His fruit | فاكهة رسول الله ﷺ | Fruit; Fruits; Fakihah | Chapter 29 | sunnah.com/shamail/29
+@shamail-56 Seeing him in a dream | رؤية رسول الله ﷺ في المنام | Dream; Seeing the Prophet in a dream; Ru'yah | Chapter 56 | sunnah.com/shamail/56
+@shamail-14 His armour | درع رسول الله ﷺ | Armour; Armor; Coat of mail; Dir' | Chapter 14 | sunnah.com/shamail/14
+@shamail-15 His helmet | مغفر رسول الله ﷺ | Helmet; Mighfar | Chapter 15 | sunnah.com/shamail/15
+@shamail-5 His grey hair | شيب رسول الله ﷺ | Grey hair; Gray hair; White hair; Shayb | Chapter 5 | sunnah.com/shamail/5
+@shamail-38 The hadith of Umm Zar' | حديث أم زرع | Umm Zar'; Umm Zar; Umm Zara | Chapter 38 | sunnah.com/shamail/38
+level: 4
+@shamail-4 Combing his hair | ترجل رسول الله ﷺ | Combing; Combing the hair; Tarajjul; Grooming | Chapter 4 | sunnah.com/shamail/4
+@shamail-6 His dye | خضاب رسول الله ﷺ | Dye; Dyeing; Hair dye; Khidab; Henna | Chapter 6 | sunnah.com/shamail/6
+@shamail-9 His leather socks | خف رسول الله ﷺ | Khuff; Khuffs; Leather socks; Leather slippers | Chapter 9 | sunnah.com/shamail/9
+@shamail-12 Wearing the ring on his right hand | تختم رسول الله ﷺ | Wearing the ring; Takhattum; Ring on the right hand | Chapter 12 | sunnah.com/shamail/12
+@shamail-17 His lower garment | إزار رسول الله ﷺ | Izar; Lower garment; Lungi; Waist wrap | Chapter 17 | sunnah.com/shamail/17
+@shamail-18 His walk | مشية رسول الله ﷺ | Walk; Walking; Gait; Mishyah | Chapter 18 | sunnah.com/shamail/18
+@shamail-20 His sitting | جلسة رسول الله ﷺ | Sitting; How he sat; Jilsah | Chapter 20 | sunnah.com/shamail/20
+@shamail-28 His cup | قدح رسول الله ﷺ | Cup; Drinking cup; Qadah | Chapter 28 | sunnah.com/shamail/28
+@shamail-30 His drinks | شراب رسول الله ﷺ | Drinks; What he drank; Sharab | Chapter 30 | sunnah.com/shamail/30
+@shamail-36 His words on poetry | كلام رسول الله ﷺ في الشعر | Poetry; Poems; Shi'r | Chapter 36 | sunnah.com/shamail/36
+@shamail-41 The Duha prayer | صلاة الضحى | Duha; Salat al-Duha; Chasht; Forenoon prayer | Chapter 41 | sunnah.com/shamail/41
+@shamail-46 His bed | فراش رسول الله ﷺ | Bed; Bedding; Mattress; Firash | Chapter 46 | sunnah.com/shamail/46
+@shamail-52 His way of living | عيش رسول الله ﷺ | Way of living; Standard of living; Living; 'Aysh; Livelihood | Chapters 8b and 52 | sunnah.com/shamail/52
+@shamail-55 His legacy | ميراث رسول الله ﷺ | Legacy; Inheritance; What he left; Mirath | Chapter 55 | sunnah.com/shamail/55
+level: 5
+@shamail-19 Covering his head (qina') | تقنع رسول الله ﷺ | Qina'; Qina; Taqannu'; Head cover; Covering the head | Chapter 19 | sunnah.com/shamail/19
+@shamail-21 His pillow | تكأة رسول الله ﷺ | Pillow; Cushion; Tuka'ah | Chapter 21 | sunnah.com/shamail/21
+@shamail-25 What he ate with bread (idam) | إدام رسول الله ﷺ | Idam; Condiments; What he ate with bread | Chapter 25 | sunnah.com/shamail/25
+@shamail-27 His words before and after eating | قول رسول الله ﷺ قبل الطعام وبعد الفراغ منه | Words before eating; Dua before eating; Saying before and after food | Chapter 27 | sunnah.com/shamail/27
+@shamail-31 How he drank | شرب رسول الله ﷺ | How he drank; Drinking; Manner of drinking | Chapter 31 | sunnah.com/shamail/31
+@shamail-37 His talk at night (samar) | كلام رسول الله ﷺ في السمر | Samar; Night talk; Storytelling at night | Chapter 37 | sunnah.com/shamail/37
+@shamail-42 Voluntary prayer at home | صلاة التطوع في البيت | Nafl at home; Voluntary prayer at home; Nawafil at home | Chapter 42 | sunnah.com/shamail/42
+level: 6
+@shamail-22 Leaning on something other than a pillow | اتكاء رسول الله ﷺ | Leaning; Ittika' | Chapter 22 | sunnah.com/shamail/22
+@shamail-26 Wudu at mealtimes | وضوء رسول الله ﷺ عند الطعام | Wudu at eating; Washing hands before food; Wudu before food | Chapter 26 | sunnah.com/shamail/26
+
+=== hadith-adab-mufrad-books
+prompt: Name a book (kitab) of al-Bukhari's al-Adab al-Mufrad, the 57 books it is divided into on sunnah.com
+ar: اذكر كتابًا من كتب الأدب المفرد للبخاري (كتبه السبعة والخمسين في موقع sunnah.com)
+difficulty: hard
+source: Al-Bukhari, al-Adab al-Mufrad, books as numbered on sunnah.com/adab (57 books, read 25 December 2026); each answer gives its book number there. The book divisions are sunnah.com's: the original is arranged in chapters (abwab).
+note: Book titles only, in Arabic or English; the chapters (bab) inside each book are not counted.
+stopwords: kitab, book, of, the, al, كتاب
+answers:
+level: 1
+@adab-book-1 Parents | الوالدين | Parents; Al-Walidayn; Walidain; Kindness to parents | Book 1 | sunnah.com/adab/1
+@adab-book-6 Neighbours | الجار | Neighbours; Neighbors; Neighbour; Al-Jar | Book 6 | sunnah.com/adab/6
+@adab-book-2 Ties of kinship | صلة الرحم | Ties of kinship; Silat al-rahim; Kinship; Relatives | Book 2 | sunnah.com/adab/2
+@adab-book-42 Greetings | السلام | Greetings; Greeting; Salam; Salaam | Book 42 | sunnah.com/adab/42
+@adab-book-57 Anger | الغضب | Anger; Al-Ghadab | Book 57 | sunnah.com/adab/57
+@adab-book-31 Supplication | الدعاء | Supplication; Du'a; Dua; Duaa | Book 31 | sunnah.com/adab/31
+level: 2
+@adab-book-14 Good character | حسن الخلق | Good character; Excellence in character; Husn al-khuluq | Book 14 | sunnah.com/adab/14
+@adab-book-20 Mercy | الرحمة | Mercy; Rahmah | Book 20 | sunnah.com/adab/20
+@adab-book-29 Visiting the sick | عيادة المرضى | Visiting the sick; Visiting the ill; 'Iyadat al-marda | Book 29 | sunnah.com/adab/29
+@adab-book-43 Asking permission | الاستئذان | Asking permission; Seeking permission; Isti'dhan | Book 43 | sunnah.com/adab/43
+@adab-book-40 Sneezing and yawning | العطاس والتثاؤب | Sneezing; Yawning; 'Utas | Book 40 | sunnah.com/adab/40
+@adab-book-34 Names | الأسماء | Names; Asma' | Book 34 | sunnah.com/adab/34
+@adab-book-32 Guests and spending | الضيف والنفقة | Guests; Guest; Hospitality; Dayf | Book 32 | sunnah.com/adab/32
+@adab-book-28 Injustice | الظلم | Injustice; Oppression; Zulm | Book 28 | sunnah.com/adab/28
+@adab-book-19 Children | الصغير | Children; The young; Al-Saghir | Book 19 | sunnah.com/adab/19
+@adab-book-18 The elderly | الأكابر | The elderly; Elders; Al-Akabir | Book 18 | sunnah.com/adab/18
+level: 3
+@adab-book-36 Poetry | الشعر | Poetry; Shi'r | Book 36 | sunnah.com/adab/36
+@adab-book-15 Cursing | اللعن | Cursing; La'n | Book 15 | sunnah.com/adab/15
+@adab-book-16 Praise | المدح | Praise; Praising people; Madh | Book 16 | sunnah.com/adab/16
+@adab-book-13 Consultation | المشورة | Consultation; Mashwarah; Shura | Book 13 | sunnah.com/adab/13
+@adab-book-26 Gentleness | الرفق | Gentleness; Compassion; Rifq | Book 26 | sunnah.com/adab/26
+@adab-book-17 Visiting | الزيارة | Visiting; Visitation; Ziyarah | Book 17 | sunnah.com/adab/17
+@adab-book-35 Kunyas | الكنية | Kunyas; Kunya; Kunyah | Book 35 | sunnah.com/adab/35
+@adab-book-39 Omens | الطيرة | Omens; Bad omens; Tiyarah; Superstition | Book 39 | sunnah.com/adab/39
+@adab-book-44 The People of the Book | أهل الكتاب | People of the Book; Ahl al-kitab | Book 44 | sunnah.com/adab/44
+@adab-book-46 Gatherings | المجالس | Gatherings; Sittings; Majalis | Book 46 | sunnah.com/adab/46
+@adab-book-49 Mornings and evenings | الصباح والمساء | Mornings and evenings; Morning and evening | Book 49 | sunnah.com/adab/49
+@adab-book-50 Sleep and night lodging | النوم والمبيت | Sleep; Sleeping; Nawm | Book 50 | sunnah.com/adab/50
+@adab-book-51 Animals | البهائم | Animals; Livestock; Baha'im | Book 51 | sunnah.com/adab/51
+@adab-book-53 Circumcision | الختان | Circumcision; Khitan | Book 53 | sunnah.com/adab/53
+@adab-book-7 Generosity and orphans | الكرم واليتيم | Generosity; Orphans; Orphan; Karam | Book 7 | sunnah.com/adab/7
+level: 4
+@adab-book-4 Looking after girls | عول البنات | Looking after girls; Daughters; Raising daughters | Book 4 | sunnah.com/adab/4
+@adab-book-5 Looking after children | رعاية الأولاد | Looking after children; Raising children | Book 5 | sunnah.com/adab/5
+@adab-book-8 The death of children | موت الأولاد | Death of children; Children's death; Losing a child | Book 8 | sunnah.com/adab/8
+@adab-book-11 Good conduct (ma'ruf) | المعروف | Ma'ruf; Good conduct; Kindness | Book 11 | sunnah.com/adab/11
+@adab-book-12 Cheerfulness towards people | الانبساط إلى الناس | Cheerfulness; Cheerfulness towards people; Inbisat | Book 12 | sunnah.com/adab/12
+@adab-book-22 Abandonment (hajr) | الهجر | Abandonment; Shunning; Hajr; Boycotting | Book 22 | sunnah.com/adab/22
+@adab-book-24 Insulting (sibab) | السباب | Insulting; Disparaging; Abuse; Sibab | Book 24 | sunnah.com/adab/24
+@adab-book-25 Extravagance in building | السرف في البناء | Extravagance in building; Building; Saraf | Book 25 | sunnah.com/adab/25
+@adab-book-45 Letters | الرسائل | Letters; Rasa'il; Correspondence | Book 45 | sunnah.com/adab/45
+@adab-book-48 Sitting and lying down | الجلوس والاستلقاء | Sitting; Lying down; Julus | Book 48 | sunnah.com/adab/48
+@adab-book-52 Midday naps | القائلة | Midday nap; Naps; Qaylulah; Siesta; Qa'ilah | Book 52 | sunnah.com/adab/52
+@adab-book-54 Gambling and similar pastimes | القمار ونحوه | Gambling; Betting; Qimar | Book 54 | sunnah.com/adab/54
+@adab-book-3 Freed slaves (mawali) | موالي | Mawali; Mawlas; Clients; Freed slaves | Book 3 | sunnah.com/adab/3
+level: 5
+@adab-book-9 Being a master | الملكة | Being a master; Owners; Malakah | Book 9 | sunnah.com/adab/9
+@adab-book-10 Supervision (ri'ayah) | الرعاية | Supervision; Ri'ayah; Responsibility | Book 10 | sunnah.com/adab/10
+@adab-book-21 Social relations (dhat al-bayn) | ذات البين | Dhat al-bayn; Social behaviour; Relations between people | Book 21 | sunnah.com/adab/21
+@adab-book-23 Advising (ishārah) | الإشارة | Advising; Ishara; Isharah | Book 23 | sunnah.com/adab/23
+@adab-book-27 Attending to this world | الاعتناء بالدنيا | Attending to this world; Worldly life; Dunya | Book 27 | sunnah.com/adab/27
+@adab-book-38 Consequences | عاقبة الأمور | Consequences; Outcome of affairs | Book 38 | sunnah.com/adab/38
+@adab-book-41 Gestures | الحركات | Gestures; Movements; Harakat | Book 41 | sunnah.com/adab/41
+@adab-book-56 Meddling and harshness | الفضول والجفاء | Meddling; Harshness; Fudul; Jafa' | Book 56 | sunnah.com/adab/56
+level: 6
+@adab-book-30 General behaviour | التصرف العام | General behaviour; General behavior; Tasarruf | Book 30 | sunnah.com/adab/30
+@adab-book-33 Sayings | الأقوال | Sayings; Aqwal | Book 33 | sunnah.com/adab/33
+@adab-book-37 Words | الكلام | Words; Speech; Kalam | Book 37 | sunnah.com/adab/37
+@adab-book-47 Dealing with people | تعامل الناس | Behaviour with people; Dealing with people; Ta'amul | Book 47 | sunnah.com/adab/47
+@adab-book-55 Recognition (ma'rifah) | المعرفة | Recognition; Ma'rifah; Knowing people | Book 55 | sunnah.com/adab/55
+
+=== hadith-mishkat-books
+prompt: Name a book (kitab) of al-Tabrizi's Mishkat al-Masabih
+ar: اذكر كتابًا من كتب مشكاة المصابيح للتبريزي
+difficulty: hard
+source: Al-Khatib al-Tabrizi, Mishkat al-Masabih, books as numbered on sunnah.com/mishkat (read 25 December 2026); each answer gives its book number there.
+note: Book titles only, in Arabic or English; the chapters (bab) inside each book are not counted. Kitab al-Iman (faith, book 1) and Kitab al-Ayman wa al-Nudhur (oaths and vows, book 15) are different books.
+stopwords: kitab, book, of, the, al, كتاب
+answers:
+level: 1
+@mishkat-book-4 Al-Salat | الصلاة | Prayer; Salah; Salat | Book 4 | sunnah.com/mishkat/4
+@mishkat-book-7 Al-Sawm | الصوم | Fasting; Sawm; Siyam | Book 7 | sunnah.com/mishkat/7
+@mishkat-book-6 Al-Zakat | الزكاة | Zakat; Zakah | Book 6 | sunnah.com/mishkat/6
+@mishkat-book-3 Al-Taharah | الطهارة | Purification; Purity; Taharah | Book 3 | sunnah.com/mishkat/3
+@mishkat-book-1 Al-Iman | الإيمان | Faith; Iman; Belief | Book 1 | sunnah.com/mishkat/1
+level: 2
+@mishkat-book-2 Al-'Ilm | العلم | Knowledge; 'Ilm; Ilm | Book 2 | sunnah.com/mishkat/2
+@mishkat-book-13 Al-Nikah | النكاح | Marriage; Nikah | Book 13 | sunnah.com/mishkat/13
+@mishkat-book-10 Al-Manasik | المناسك | Rites of pilgrimage; Hajj; Manasik; Pilgrimage | Book 10 | sunnah.com/mishkat/10
+@mishkat-book-5 Al-Jana'iz | الجنائز | Funerals; Jana'iz; Janaiz | Book 5 | sunnah.com/mishkat/5
+@mishkat-book-9 Al-Da'awat | الدعوات | Supplications; Du'a; Da'awat; Dua | Book 9 | sunnah.com/mishkat/9
+@mishkat-book-11 Al-Buyu' | البيوع | Business transactions; Sales; Trade; Buyu' | Book 11 | sunnah.com/mishkat/11
+level: 3
+@mishkat-book-8 Fada'il al-Qur'an | فضائل القرآن | Excellent qualities of the Qur'an; Virtues of the Quran; Fadail al-Quran | Book 8 | sunnah.com/mishkat/8
+@mishkat-book-19 Al-Jihad | الجهاد | Jihad | Book 19 | sunnah.com/mishkat/19
+@mishkat-book-22 Al-Libas | اللباس | Clothing; Dress; Libas | Book 22 | sunnah.com/mishkat/22
+@mishkat-book-21 Al-At'imah | الأطعمة | Foods; Food; At'imah | Book 21 | sunnah.com/mishkat/21
+@mishkat-book-27 Al-Fitan | الفتن | Fitan; Trials; Tribulations | Book 27 | sunnah.com/mishkat/27
+@mishkat-book-29 Al-Fada'il wa al-Shama'il | الفضائل والشمائل | Excellent qualities and description of the Prophet; Shama'il; Fada'il and Shama'il | Book 29 | sunnah.com/mishkat/29
+@mishkat-book-30 Al-Manaqib | المناقب | Fine qualities; Manaqib; Virtues of the Companions | Book 30 | sunnah.com/mishkat/30
+level: 4
+@mishkat-book-12 Al-Fara'id wa al-Wasaya | الفرائض والوصايا | Inheritance and wills; Inheritance; Wills; Fara'id; Wasaya | Book 12 | sunnah.com/mishkat/12
+@mishkat-book-14 Al-'Itq | العتق | Emancipation; Freeing slaves; 'Itq | Book 14 | sunnah.com/mishkat/14
+@mishkat-book-15 Al-Ayman wa al-Nudhur | الأيمان والنذور | Oaths and vows; Oaths; Vows; Ayman; Nudhur | Book 15 | sunnah.com/mishkat/15
+@mishkat-book-16 Al-Qisas | القصاص | Retaliation; Qisas | Book 16 | sunnah.com/mishkat/16
+@mishkat-book-17 Al-Hudud | الحدود | Prescribed punishments; Hudud | Book 17 | sunnah.com/mishkat/17
+@mishkat-book-23 Al-Tibb wa al-Ruqa | الطب والرقى | Medicine and spells; Medicine; Ruqyah; Tibb | Book 23 | sunnah.com/mishkat/23
+@mishkat-book-24 Al-Ru'ya | الرؤيا | Visions; Dreams; Ru'ya | Book 24 | sunnah.com/mishkat/24
+level: 5
+@mishkat-book-18 Al-Imarah wa al-Qada' | الإمارة والقضاء | Offices of commander and qadi; Leadership and judgeship; Imarah; Qada | Book 18 | sunnah.com/mishkat/18
+@mishkat-book-20 Al-Sayd wa al-Dhaba'ih | الصيد والذبائح | Game and slaughter; Hunting; Slaughtering; Sayd; Dhaba'ih | Book 20 | sunnah.com/mishkat/20
+@mishkat-book-28 Ahwal al-Qiyamah wa Bad' al-Khalq | أحوال القيامة وبدء الخلق | Day of Resurrection and the beginning of creation; Qiyamah; Beginning of creation | Book 28 | sunnah.com/mishkat/28
+? @mishkat-book-25 Al-Adab | الآداب | Manners; Etiquette; Adab | Book 25: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
+level: 6
+? @mishkat-book-26 Al-Riqaq | الرقاق | Softening of hearts; Riqaq | Book 26: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
+near:
+Muqaddimah | The author's introduction is not one of the books | Introduction; Author's introduction
+
+=== hadith-qudsi
+prompt: Give a hadith qudsi (in which the Prophet ﷺ tells what Allah said), by its words or its theme
+ar: اذكر حديثًا قدسيًا بلفظه أو بمعناه
+difficulty: medium
+source: Al-Nawawi's and others' collection of Forty Hadith Qudsi as numbered on sunnah.com/qudsi40 (read 25 December 2026; hadith 21 to 40 read through a summarising tool); each answer names its number there and the main collections it gives.
+note: The words need not be exact; the theme is enough when it is clear. Only the forty hadith of this collection are listed.
+stopwords: the, a, of, allah, said, says, hadith, qudsi, my, i, am, o
+answers:
+level: 1
+@qudsi-15 I am as My servant thinks of Me | أنا عند ظن عبدي بي | Ana inda zanni abdi bi; As my servant thinks of me; Draw near a hand span | No. 15 | sunnah.com/qudsi40/15; al-Bukhari, Muslim | servant+thinks; zann+abdi; draws+near
+@qudsi-1 My mercy prevails over My wrath | إن رحمتي تغلب غضبي | Rahmati taghlibu ghadabi; Mercy overcomes wrath | No. 1 | sunnah.com/qudsi40/1; Muslim, al-Bukhari | mercy+wrath; mercy+anger; rahmati
+@qudsi-10 Fasting is for Me and I reward it | الصوم لي وأنا أجزي به | Al-sawmu li; Fasting is for me | No. 10 | sunnah.com/qudsi40/10; al-Bukhari, Muslim | fasting+reward; sawm+li
+@qudsi-17 O My servants, I have forbidden injustice for Myself | يا عبادي إني حرمت الظلم على نفسي | Ya ibadi inni harramtu al-zulm; Forbidden oppression; Hadith Abu Dharr | No. 17 | sunnah.com/qudsi40/17; Muslim | forbidden+injustice; forbidden+oppression; harramtu+zulm
+@qudsi-35 Our Lord descends every night to the lowest heaven | ينزل ربنا كل ليلة إلى السماء الدنيا | Descends to the lowest heaven; Last third of the night; Who will call upon me | No. 35 | sunnah.com/qudsi40/35; al-Bukhari, Muslim | descends+heaven; last+third+night; yanzilu
+@qudsi-25 Whoever shows enmity to a friend (wali) of Mine, I declare war on him | من عادى لي وليا فقد آذنته بالحرب | Man ada li waliyyan; Declare war; Hadith of the wali | No. 25 | sunnah.com/qudsi40/25; al-Bukhari | wali+war; enmity+friend; ada+waliyyan
+level: 2
+@qudsi-8 I have divided the prayer between Myself and My servant | قسمت الصلاة بيني وبين عبدي نصفين | Qasamtu al-salah; Divided the prayer; Fatihah divided | No. 8 | sunnah.com/qudsi40/8; Muslim | divided+prayer; qasamtu
+@qudsi-37 I have prepared for My righteous servants what no eye has seen | أعددت لعبادي الصالحين ما لا عين رأت | No eye has seen; No ear has heard; A'dadtu li-ibadi | No. 37 | sunnah.com/qudsi40/37; al-Bukhari, Muslim | eye+seen; ear+heard; prepared+righteous
+@qudsi-11 Spend, O son of Adam, and I shall spend on you | أنفق يا ابن آدم أنفق عليك | Anfiq unfiq alayk; Spend and I will spend on you | No. 11 | sunnah.com/qudsi40/11; al-Bukhari, Muslim | spend+son+adam; anfiq
+@qudsi-34 O son of Adam, so long as you call on Me and hope in Me, I forgive you | يا ابن آدم إنك ما دعوتني ورجوتني غفرت لك | Sins up to the clouds of the sky; Earth full of sins; Son of Adam I will forgive | No. 34 | sunnah.com/qudsi40/34; al-Tirmidhi | earth+full+sins; clouds+sky+sins; call+hope+forgive
+@qudsi-18 O son of Adam, I was ill and you did not visit Me | يا ابن آدم مرضت فلم تعدني | I was sick and you did not visit me; Hungry and you did not feed me | No. 18 | sunnah.com/qudsi40/18; Muslim | sick+visit; ill+visit; hungry+feed
+@qudsi-19 Pride is My cloak and greatness My robe | الكبرياء ردائي والعظمة إزاري | Al-kibriya'u rida'i; Pride is my cloak | No. 19 | sunnah.com/qudsi40/19; Abu Dawud, Ibn Majah | pride+cloak; kibriya
+@qudsi-4 The son of Adam insults time, and I am time | يسب بنو آدم الدهر وأنا الدهر | Do not curse time; Ana al-dahr; I am time | No. 4 | sunnah.com/qudsi40/4; al-Bukhari, Muslim | time+dahr; curse+time; insults+time; ana+dahr
+@qudsi-5 I am the most free of need of partners | أنا أغنى الشركاء عن الشرك | Ana aghna al-shuraka'; Showing off; Riya | No. 5 | sunnah.com/qudsi40/5; Muslim | partners+need; aghna+shuraka; shirk+partner
+@qudsi-24 When Allah loves a servant He calls Jibril | إن الله إذا أحب عبدا دعا جبريل | Allah loves a servant and calls Jibril; Acceptance on earth | No. 24 | sunnah.com/qudsi40/24; Muslim, al-Bukhari | loves+jibril; loves+gabriel
+level: 3
+@qudsi-23 Where are those who love one another for My glory? | أين المتحابون بجلالي | Ayna al-mutahabbuna bi-jalali; I will shade them in My shade | No. 23 | sunnah.com/qudsi40/23; al-Bukhari (as given), Malik | love+one+another+glory; mutahabbun; shade+love
+@qudsi-16 Allah has written down good and bad deeds | إن الله كتب الحسنات والسيئات | Intends a good deed; Ten times to seven hundred | No. 16 | sunnah.com/qudsi40/16; al-Bukhari, Muslim | good+deed+intends; ten+seven+hundred; hasanat+sayyi'at
+@qudsi-6 The first to be judged: the martyr, the scholar and the giver who did it to be seen | كذبت | Three judged first; Martyr scholar and generous man; You lied | No. 6 | sunnah.com/qudsi40/6; Muslim | martyr+scholar; martyr+generous; you+lied
+@qudsi-3 This morning some of My servants believe in Me and some disbelieve (after rain) | أصبح من عبادي مؤمن بي وكافر | Rain by the stars; Believer in me and disbeliever | No. 3 | sunnah.com/qudsi40/3; al-Bukhari | rain+stars; believer+disbeliever+rain
+@qudsi-2 The son of Adam denied Me and insulted Me | كذبني ابن آدم وشتمني | Kadhdhabani ibn Adam; Son of Adam denied me | No. 2 | sunnah.com/qudsi40/2; al-Bukhari | denied+insulted; kadhdhabani; denied+reviled
+@qudsi-14 The angels who seek out gatherings of remembrance | من أين جئتم | Angels seek gatherings of dhikr; Circles of remembrance | No. 14 | sunnah.com/qudsi40/14; Muslim, al-Bukhari | angels+dhikr; angels+remembrance; gatherings+remembrance
+@qudsi-33 My servant sinned and knew he has a Lord who forgives: do what you will, I have forgiven you | اعمل ما شئت فقد غفرت لك | Sinned and repented again and again; Do what you will I have forgiven | No. 33 | sunnah.com/qudsi40/33; Muslim, al-Bukhari | sinned+forgives+lord; do+what+you+will
+@qudsi-38 Paradise is surrounded by hardships and Hell by desires | حفت الجنة بالمكاره وحفت النار بالشهوات | Huffat al-jannah bil-makarih; Surrounded by hardships | No. 38 | sunnah.com/qudsi40/38; al-Tirmidhi, Abu Dawud, al-Nasa'i | surrounded+hardships; surrounded+desires; huffat
+@qudsi-30 Whoever loves to meet Me, I love to meet him | إذا أحب عبدي لقائي أحببت لقاءه | Loves to meet Allah; Liqa' | No. 30 | sunnah.com/qudsi40/30; al-Bukhari, Malik | loves+meet
+level: 4
+@qudsi-21 There are three whose opponent I shall be on the Day of Resurrection | ثلاثة أنا خصمهم يوم القيامة | Three I will be adversary to; Withheld a worker's wage; Sold a free man | No. 21 | sunnah.com/qudsi40/21; al-Bukhari | three+opponent; three+adversary; khasmuhum; worker+wage
+@qudsi-39 Paradise and Hell argued | احتجت الجنة والنار | Paradise and the Fire disputed; Jannah and Nar argued | No. 39 | sunnah.com/qudsi40/39; Muslim, al-Bukhari | paradise+hell+argued; paradise+fire+disputed; ihtajjat
+@qudsi-40 I bestow My good pleasure on you, and shall never be displeased with you after it | أحل عليكم رضواني | Are you content, people of Paradise; Ridwan | No. 40 | sunnah.com/qudsi40/40; al-Bukhari, Muslim | content+paradise; pleasure+never+displeased; ridwani
+@qudsi-32 The man who told his sons to burn his body for fear of Allah | خشيتك يا رب | Burn me and scatter my ashes; Man who feared Allah | No. 32 | sunnah.com/qudsi40/32; Muslim, al-Bukhari | burn+scatter; burn+ashes; burned+body
+@qudsi-31 Who is he who swears by Me that I will not forgive so-and-so? | من ذا الذي يتألى علي | Swore Allah would not forgive; Yata'alla | No. 31 | sunnah.com/qudsi40/31; Muslim | swears+not+forgive
+@qudsi-36 The intercession: raise your head, ask and you will be given | ارفع رأسك وسل تعطه | Great intercession; Shafa'ah; Raise your head | No. 36 | sunnah.com/qudsi40/36; al-Bukhari, Muslim | raise+head+ask; intercession; shafa'ah
+@qudsi-27 The souls of the martyrs are inside green birds | أرواحهم في جوف طير خضر | Martyrs in green birds; Green birds | No. 27 | sunnah.com/qudsi40/27; Muslim | green+birds; martyrs+birds
+@qudsi-29 My believing servant whose dearest one I take, and who is patient, has no reward but Paradise | إذا قبضت صفيه | Patience at the loss of a loved one; Safiyy | No. 29 | sunnah.com/qudsi40/29; al-Bukhari | loved+one+paradise; dearest+patient
+level: 5
+@qudsi-9 The first deed for which a servant is reckoned is his prayer | إن أول ما يحاسب به العبد يوم القيامة من عمله صلاته | Prayer is the first thing reckoned; Look at my servant's voluntary prayers | No. 9 | sunnah.com/qudsi40/9; al-Tirmidhi, Abu Dawud | first+reckoned+prayer; first+judged+prayer
+@qudsi-12 We are more worthy of that than you: pass over him (the man who let debtors off) | نحن أحق بذلك منك تجاوزوا عنه | Forgave his debtors; Let off those in difficulty | No. 12 | sunnah.com/qudsi40/12; Muslim | debtors+forgave; debts+overlook
+@qudsi-13 Did I not give you wealth? (the reckoning of the rich man) | ألم أوتك مالا | Didn't I give you wealth | No. 13 | sunnah.com/qudsi40/13; al-Bukhari | give+you+wealth
+@qudsi-20 Delay these two until they make peace (the gates of Paradise on Monday and Thursday) | أنظروا هذين حتى يصطلحا | Gates of Paradise open Monday and Thursday; Two who are at odds | No. 20 | sunnah.com/qudsi40/20; Muslim | monday+thursday; delay+reconcile; until+make+peace
+@qudsi-28 My servant hastened to Me with his own life: I have forbidden Paradise to him | بادرني عبدي بنفسه حرمت عليه الجنة | The wounded man who killed himself; Hastened to me | No. 28 | sunnah.com/qudsi40/28; al-Bukhari | killed+himself; hastened+himself
+@qudsi-22 Let none of you belittle himself | لا يحقر أحدكم نفسه | Fear of people; I was more deserving to be feared | No. 22 | sunnah.com/qudsi40/22; Ibn Majah | belittle+himself; deserving+feared
+level: 6
+@qudsi-7 Look at this servant of Mine: the shepherd who calls the adhan on a mountain | انظروا إلى عبدي هذا | Shepherd on a mountain top; Adhan in the mountains | No. 7 | sunnah.com/qudsi40/7; al-Nasa'i | shepherd+mountain; shepherd+adhan
+@qudsi-26 The most enviable of My friends to Me is a believer of light means | إن أغبط أوليائي عندي | Aghbat awliya'i; Unknown among people | No. 26 | sunnah.com/qudsi40/26; al-Tirmidhi | enviable+friends; aghbat
