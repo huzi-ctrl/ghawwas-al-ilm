@@ -1,5 +1,10 @@
 # Changelog
 
+## 25 December 2026: the names of Allah question retired
+
+- `quran-names-of-allah` ("Name one of the names of Allah") is no longer asked (an owner's call). Past dives that used it still show
+  their results, and today's dive is unchanged. 461 questions are in play.
+
 ## 25 December 2026: more answers for 422 of the 462 questions
 
 The bank grows from 30,122 answers to **43,190** (65 to 93 a question). Every new answer has Arabic, Urdu and a level. No game code
