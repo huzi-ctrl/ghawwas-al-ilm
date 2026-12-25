@@ -58,7 +58,7 @@ al-milal-wa-al-nihal | الملل والنحل
 tadhkirat-al-huffaz | تذکرۃ الحفاظ
 mizan-al-itidal | میزان الاعتدال
 lisan-al-arab | لسان العرب
-al-kitab-sibawayh | الکتاب لسیبویہ | الکتاب
+al-kitab-sibawayh | الکتاب لسیبویہ | سیبویہ کی کتاب; کتاب سیبویہ
 alfiyyat-ibn-malik | الفیۃ ابن مالک
 tuhfat-al-atfal | تحفۃ الاطفال
 tahdhib-al-kamal | تہذیب الکمال
@@ -1793,7 +1793,7 @@ Sahih al-Bukhari | صحیح بخاری; بخاری; صحیح مسلم | حدیث
 Tahdhib al-Kamal | تہذیب الکمال; تقریب التہذیب; میزان الاعتدال | راویوں (رجال) کی کتاب ہے: ان کا الگ سوال ہے۔
 
 === books-adab
-prompt: عربی ادب کی کسی مشہور کتاب کا نام بتائیں: نثر، انتخاب، امثال، مقامات یا تنقید
+prompt: عربی ادب کی کسی مشہور کتاب کا نام بتائیں: نثر، انتخاب، کہاوتیں، مقامات یا تنقید
 stopwords: کتاب
 answers:
 kalila-wa-dimna | کلیلۃ ودمنہ

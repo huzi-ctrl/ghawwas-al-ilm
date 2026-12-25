@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import urduFile from "@/data/questions.ur.json";
 import { parseUrduNotes, withUrdu as withUrduOnServer } from "../../scripts/bank/urdu.mjs";
+import { printedWords } from "./others";
 import { getQuestion, QUESTION_BANK, type Answer, type NearMiss, type Question } from "./questions";
 import { addUrdu, loadUrdu, nearMissNoteUr, withUrdu, type UrduBank } from "./urdu";
 import { sameWords, validateAnswer } from "./validation";
@@ -75,6 +76,21 @@ describe("the questions in Urdu", () => {
     // To fix one: change or remove that name in content/urdu/, then `npm run bank`.
     expect(wrong).toEqual([]);
   }, 120_000);
+
+  it("pays at most level 2 for a word copied from the Urdu question itself", () => {
+    // Words of a sentence that are also an answer's name: "or" and the letter ya, "of" and cautery (kayy).
+    const homographs = new Set(["یا", "کی"]);
+    const paid: string[] = [];
+    for (const q of played) {
+      for (const copied of printedWords(q.promptUr)) {
+        if (homographs.has(copied)) continue;
+        const verdict = validateAnswer(q, copied);
+        // A near spelling of an answer is dealt with when the site is built (others.ts).
+        if (verdict.status === "accepted" && verdict.method !== "close" && verdict.answer.level > 2) paid.push(`${q.id}: "${copied}" → ${verdict.answer.text}`);
+      }
+    }
+    expect(paid).toEqual([]);
+  }, 60_000);
 
   it("never counts a wrong answer's Urdu name as right, unless its English or Arabic name already is", () => {
     const wrong: string[] = [];

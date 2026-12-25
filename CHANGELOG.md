@@ -41,8 +41,8 @@ and the catalogues of books. No verse or hadith reference was wrong. What was wr
 
 - The Urdu of every answer was compared with its English and Arabic. 17 names said something else: the tiger was a lion (ببر شیر),
   the stork a crane, millet was maize, the expedition of al-Sawiq was the flour it is named after, and hearing and sight were "ear"
-  and "eyes". Two questions printed one of their own answers in Urdu (غرور, خلاصہ) and are reworded. The answers and notes that moved
-  or are new have their Urdu.
+  and "eyes". The answers and notes that moved or are new have their Urdu.
+- Nine questions printed one of their own rarer answers in Urdu (غرور, خلاصہ, امثال, لباس…) and are reworded. A test keeps it so.
 - An Urdu name typed exactly right is no longer taken for another's either: "زیمبیا" (Zambia) counted as گیمبیا.
 
 **Rarity levels: 257 answers in 96 questions moved**, only where the level was plainly wrong for how well known the answer is
