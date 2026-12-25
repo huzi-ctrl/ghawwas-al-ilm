@@ -78,8 +78,10 @@ build finds those (`src/lib/others.ts`), so they are never taken for a typing sl
 book of fiqh") accepts everything its narrower questions list ("name a Hanafi book…"). Included
 answers keep their own ids and sources and are level 5 or rarer there (an answer the general
 question should rank higher must be listed in it), unless a level follows the question's id:
-`include: quran-qurra=4` puts every included answer at level 4 exactly, and `@answer-id=3` after a
-question's id puts that one included answer at level 3 (`include: books-hanafi @nur-al-idah=1`).
+`include: quran-qurra=4` puts every included answer at level 4 exactly; `include: sahabah-aws=own+1`,
+for a wider question of the same kind (a Companion from the Ansar, and one from al-Aws), puts
+each one level rarer than in its own question, though never at a new level 6, and `=own` leaves
+it at the same level; `@answer-id=3` after a question's id puts that one included answer at level 3 (`include: books-hanafi @nur-al-idah=1`).
 Includes do not chain.
 
 **Book lists from the catalogues.** The answers to the book questions (books of a school or a

@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../scholars.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === scholars-hanbali
 prompt: کسی حنبلی عالم کا نام بتائیں
 stopwords: حنبلی, امام, شیخ, علامہ, حافظ, مفتی
@@ -40,6 +39,70 @@ salih-ibn-ahmad-ibn-hanbal | صالح بن احمد بن حنبل | صالح ب�
 al-saffarini | سفارینی
 mari-al-karmi | مرعی کرمی | کرمی
 ibn-badran | ابن بدران
+ibrahim-al-harbi | ابراہیم حربی
+ibn-battah-al-ukbari | ابن بطہ عکبری
+al-barbahari | بربہاری
+abu-bakr-al-marrudhi | ابو بکر مروذی
+diya-al-din-al-maqdisi | ضیاء دین مقدسی
+shams-al-din-ibn-abi-umar-al-maqdisi | شمس الدین ابن ابی عمر مقدسی
+bakr-abu-zayd | بکر ابو زید
+abd-allah-ibn-jibrin | عبداللہ بن جبرین
+abu-bakr-al-athram | ابو بکر اثرم
+harb-al-kirmani | حرب کرمانی
+ishaq-ibn-mansur-al-kawsaj | اسحاق بن منصور کوسج
+ibn-hamdan-al-harrani | ابن حمدان حرانی
+ibn-al-lahham | ابن لحام
+shams-al-din-al-zarkashi-al-hanbali | شمس الدین زرکشی حنبلی
+ibn-al-zaghuni | ابن زاغونی
+burhan-al-din-ibn-muflih | برہان دین ابن مفلح
+yusuf-ibn-abd-al-hadi | یوسف بن عبدالہادی | ابن المبرد
+mustafa-al-ruhaybani | مصطفیٰ رحیبانی
+abd-al-rahman-ibn-hasan-al-al-shaykh | عبدالرحمٰن بن حسن آل الشیخ
+sulayman-ibn-abdullah-al-al-shaykh | سلیمان بن عبداللہ آل الشیخ
+abd-allah-aba-butayn | عبداللہ ابا بطین
+uthman-ibn-qa-id-al-najdi | عثمان بن قائد نجدی
+ibn-humayd-al-najdi | ابن حمید نجدی
+hamad-ibn-atiq | حمد بن عتیق
+hanbal-ibn-ishaq | حنبل بن اسحاق | حنبل
+abu-talib-al-mushkani | ابو طالب مشکانی | ابو طالب
+salih-al-fawzan | صالح الفوزان
+abd-al-aziz-al-al-shaykh | عبد العزیز آل الشیخ
+muhammad-ibn-ibrahim-al-al-shaykh | محمد بن ابراہیم آل الشیخ
+ibn-al-qasim-al-asimi | عبد الرحمن بن قاسم عاصمی
+baha-al-din-al-maqdisi | بہاء الدین مقدسی
+ibn-balban | ابن بلبان
+ibn-duwayyan | ابن ضویان
+abu-bakr-al-najjad | ابو بکر نجاد
+ibn-shihab-al-ukbari | ابن شہاب عکبری
+ibn-abi-musa-al-hashimi | ابن ابی موسیٰ ہاشمی
+abu-ishaq-ibn-shaqilla | ابو اسحاق بن شاقلا
+abu-hafs-al-ukbari | ابو حفص عکبری
+al-sharif-abu-ja-far | شریف ابو جعفر
+ibn-al-banna | ابن البناء
+rizq-allah-al-tamimi | رزق اللہ تمیمی
+abu-al-faraj-al-shirazi | ابو الفرج شیرازی
+ibn-al-manni | ابن المنّی
+nasih-al-din-ibn-al-hanbali | ناصح الدین ابن الحنبلی
+muhyi-al-din-ibn-al-jawzi | محی الدین ابن الجوزی
+ibn-al-munajja | ابن المنجیٰ
+al-dujayli | دجیلی
+safi-al-din-al-baghdadi | صفی الدین بغدادی
+ibn-qadi-al-jabal | ابن قاضی الجبل
+jamal-al-din-al-mardawi | جمال الدین مرداوی
+shams-al-din-al-ba-li | شمس الدین بعلی
+imad-al-din-al-wasiti | عماد الدین واسطی
+uthman-ibn-al-marzuq | عثمان بن مرزوق
+al-khalwati | محمد خلوتی
+abd-al-qadir-al-taghlibi | عبد القادر تغلبی
+abd-al-rahman-al-ba-li | عبد الرحمن بعلی
+sulayman-ibn-sahman | سلیمان بن سحمان
+faysal-al-mubarak | فیصل آل مبارک
+ibn-mani | ابن مانع
+abdullah-ibn-humayd | عبد اللہ بن حمید
+abdullah-ibn-aqil | عبد اللہ بن عقیل
+ibn-tamim-al-harrani | ابن تمیم حرانی
+taqi-al-din-al-zarirani | تقی الدین زریرانی
+hasan-al-shatti | حسن شطی
 near:
 Ibn Kathir | ابن کثیر | ابن کثیر شافعی عالم تھے۔
 Al-Dhahabi | ذہبی; امام ذہبی | امام ذہبی شافعی عالم تھے۔
@@ -93,6 +156,59 @@ shabbir-ahmad-uthmani | شبیر احمد عثمانی
 al-khazin | خازن
 al-tabarsi | طبرسی
 muhammad-idris-kandhlawi | محمد ادریس کاندھلوی
+abd-al-razzaq-al-san-ani | عبد الرزاق صنعانی | عبد الرزاق
+shah-abd-al-aziz-al-dihlawi | شاہ عبدالعزیز دہلوی | شاہ عبدالعزیز
+al-nasa-i | نسائی
+mujahid-ibn-jabr | مجاہد بن جبر | مجاہد
+abu-mansur-al-maturidi | ابو منصور ماتریدی | ماتریدی
+abu-bakr-ibn-al-arabi | ابوبکر بن عربی
+al-qushayri | قشیری
+al-izz-ibn-abd-al-salam | عز بن عبد السلام
+mulla-jiwan | ملا جیون
+bint-al-shati | بنت شاطئ
+al-farra | فراء
+zaynab-al-ghazali | زینب غزالی
+ahmad-al-sawi | احمد صاوی
+abu-al-layth-al-samarqandi | ابو اللیث سمرقندی
+al-jassas | جصاص
+sufyan-al-thawri | سفیان ثوری | ثوری
+al-raghib-al-isfahani | راغب اصفہانی | راغب
+siddiq-hasan-khan | صدیق حسن خان
+jamal-al-din-al-qasimi | جمال الدین قاسمی | قاسمی
+al-khatib-al-shirbini | خطیب شربینی | شربینی
+al-zajjaj | زجاج
+ibn-ajibah | ابن عجیبہ
+ibn-arafah | ابن عرفہ
+sulayman-al-jamal | سلیمان جمل
+sahl-al-tustari | سہل تستری | تستری
+muhammad-ali-al-sabuni | محمد علی صابونی
+abu-bakr-al-jaza-iri | ابو بکر جزائری
+muhammad-sayyid-tantawi | محمد سید طنطاوی
+al-maraghi | مراغی
+abu-al-muzaffar-al-sam-ani | ابو المظفر سمعانی
+al-tha-alibi | عبد الرحمن ثعالبی
+thana-allah-panipati | قاضی ثناء اللہ پانی پتی
+abul-kalam-azad | ابو الکلام آزاد
+abd-al-majid-daryabadi | عبد الماجد دریابادی
+israr-ahmad | ڈاکٹر اسرار احمد
+tantawi-jawhari | طنطاوی جوہری
+sa-id-hawwa | سعید حویٰ
+muhammad-abu-zahrah | محمد ابو زہرہ
+al-dahhak-ibn-muzahim | ضحاک بن مزاحم
+al-suddi | سُدّی
+yahya-ibn-sallam | یحییٰ بن سلام
+ibn-al-mundhir | ابن المنذر
+abu-ja-far-al-nahhas | ابو جعفر نحاس
+ibn-abi-zamanin | ابن ابی زمنین
+makki-ibn-abi-talib | مکی بن ابی طالب
+al-kiya-al-harrasi | الکیا ہراسی
+nizam-al-din-al-naysaburi | نظام الدین نیشاپوری
+ibn-adil-al-hanbali | ابن عادل حنبلی
+al-tabarani | طبرانی
+hamid-al-din-farahi | حمید الدین فراہی
+ahmad-sa-id-dihlawi | احمد سعید دہلوی
+abd-ibn-humayd | عبد بن حمید
+al-mahdawi | مہدوی
 near:
 Ibn 'Abbas | ابن عباس; عبد اللہ بن عباس | تفسیر کے سب سے بڑے ابتدائی عالم، مگر انہوں نے کوئی کتاب نہیں لکھی؛ تنویر المقباس بعد میں جمع کر کے ان سے منسوب کی گئی۔
 Ibn Taymiyyah | ابن تیمیہ | اصولِ تفسیر اور بہت سی آیتوں پر لکھا، مگر مکمل تفسیر نہیں لکھی۔
@@ -166,6 +282,85 @@ khalil-ahmad-saharanpuri | خلیل احمد سہارنپوری | سہارنپو
 zafar-ahmad-uthmani | ظفر احمد عثمانی
 habib-al-rahman-al-a-zami | حبیب الرحمٰن اعظمی | اعظمی
 muhammad-yusuf-banuri | محمد یوسف بنوری | بنوری
+al-tahawi | طحاوی | امام طحاوی
+ma-mar-ibn-rashid | معمر بن راشد
+al-awza-i | اوزاعی
+yazid-ibn-harun | یزید بن ہارون
+abdullah-ibn-wahb | عبد اللہ بن وہب | ابن وہب
+abd-al-ghani-al-maqdisi | عبد الغنی مقدسی
+al-baghawi | بغوی
+bundar | بندار
+ghundar | غندر
+al-sha-bi | شعبی
+hisham-ibn-urwah | ہشام بن عروہ
+qatadah-ibn-di-amah | قتادہ بن دعامہ | قتادہ
+al-a-mash | اعمش
+al-layth-ibn-sa-d | لیث بن سعد | لیث
+hammad-ibn-zayd | حماد بن زید
+hammad-ibn-salamah | حماد بن سلمہ
+ibn-jurayj | ابن جریج
+ayyub-al-sakhtiyani | ایوب سختیانی
+baqi-ibn-makhlad | بقی بن مخلد | بقی
+diya-al-din-al-maqdisi | ضیاء دین مقدسی
+ibn-daqiq-al-id | ابن دقیق العید | ابن دقیق
+ibn-abd-al-hadi | ابن عبد الہادی
+al-khattabi | خطابی
+al-bazzar | بزار
+ishaq-ibn-mansur-al-kawsaj | اسحاق بن منصور کوسج
+nu-aym-ibn-hammad | نعیم بن حماد
+abd-al-haqq-al-ishbili | عبدالحق اشبیلی
+abu-zur-ah-al-iraqi | ابو زرعہ عراقی | ولی الدین عراقی
+al-qastallani | قسطلانی
+shams-al-haqq-azimabadi | شمس الحق عظیم آبادی | عظیم آبادی
+abd-al-rahman-mubarakpuri | عبد الرحمٰن مبارکپوری | مبارکپوری
+muqbil-ibn-hadi-al-wadi-i | مقبل بن ہادی وادعی | مقبل
+karimah-al-marwaziyyah | کریمہ مروزیہ
+abd-al-haqq-muhaddith-dehlawi | عبد الحق محدث دہلوی
+salah-al-din-al-ala-i | صلاح الدین علائی
+ibn-al-mundhir | ابن المنذر
+abu-al-abbas-al-asamm | ابو العباس اصم
+khalifah-ibn-khayyat | خلیفہ بن خیاط
+ibn-abi-asim | ابن ابی عاصم
+al-sam-ani | سمعانی
+abu-ya-la-al-mawsili | ابو یعلیٰ موصلی
+sa-id-ibn-mansur | سعید بن منصور
+abd-al-muhsin-al-abbad | عبد المحسن العباد
+muhammad-mustafa-al-a-zami | محمد مصطفیٰ اعظمی
+al-munawi | مناوی
+muhammad-al-zurqani | محمد زرقانی
+al-mu-allimi-al-yamani | معلمی یمانی
+musaddad-ibn-musarhad | مسدد بن مسرہد
+qutaybah-ibn-sa-id | قتیبہ بن سعید
+muhammad-ibn-yahya-al-dhuhli | محمد بن یحییٰ ذہلی
+ibn-al-qattan-al-fasi | ابن القطان فاسی
+ibn-sayyid-al-nas | ابن سید الناس
+shihab-al-din-al-busiri | شہاب الدین بوصیری
+abd-ibn-humayd | عبد بن حمید
+ibn-al-jarud | ابن الجارود
+abu-khaythamah | ابو خیثمہ
+ibn-abi-khaythamah | ابن ابی خیثمہ
+hannad-ibn-al-sari | ہناد بن السری
+abu-kurayb | ابو کریب
+amr-ibn-ali-al-fallas | عمرو بن علی فلاس
+ya-qub-al-fasawi | یعقوب فسوی
+al-juzajani | ابراہیم جوزجانی
+al-harith-ibn-abi-usamah | حارث بن ابی اسامہ
+ja-far-al-firyabi | جعفر فریابی
+al-isma-ili | ابو بکر اسماعیلی
+ibn-shahin | ابن شاہین
+ibn-makula | ابن ماکولا
+al-silafi | ابو طاہر سلفی
+ibn-nuqtah | ابن نقطہ
+al-dimyati | شرف الدین دمیاطی
+alam-al-din-al-birzali | علم الدین برزالی
+ala-al-din-mughultay | علاء الدین مغلطائی
+abu-al-hasan-al-sindi | ابو الحسن سندھی
+muhammad-ibn-ja-far-al-kattani | محمد بن جعفر کتانی
+abd-al-hayy-al-kattani | عبد الحی کتانی
+ahmad-al-ghumari | احمد غماری
+muhammad-awwamah | محمد عوامہ
+abu-bakr-al-shafi-i | ابو بکر شافعی، صاحبِ غیلانیات
+ibn-rushayd-al-sabti | ابن رُشید سبتی
 
 === scholars-shafii
 prompt: کسی شافعی عالم کا نام بتائیں
@@ -215,6 +410,56 @@ ibn-qasim-al-ghazzi | ابن قاسم غزی
 al-rabi-ibn-sulayman | ربیع بن سلیمان
 ibn-surayj | ابن سریج
 ibn-al-mulaqqin | ابن الملقن
+ibn-khallikan | ابن خلکان
+al-samhudi | سمہودی
+al-za-farani | زعفرانی
+al-karabisi | کرابیسی
+harmalah-ibn-yahya | حرملہ بن یحییٰ | حرملہ
+abu-muhammad-al-juwayni | ابو محمد جوینی
+ibn-daqiq-al-id | ابن دقیق العید | ابن دقیق
+abu-shamah | ابو شامہ
+badr-al-din-ibn-jama-ah | بدر الدین بن جماعہ
+abdullah-al-sharqawi | عبداللہ شرقاوی
+abu-zur-ah-al-iraqi | ابو زرعہ عراقی | ولی الدین عراقی
+abu-thawr | ابو ثور
+yunus-ibn-abd-al-a-la | یونس بن عبد الاعلیٰ | یونس
+al-khattabi | خطابی
+al-mundhiri | منذری
+abu-hamid-al-isfara-ini | ابو حامد اسفرایینی
+muhammad-ibn-sulayman-al-kurdi | محمد بن سلیمان کردی
+ibn-al-rif-ah | ابن الرفعہ
+al-adhra-i | اذرعی
+badr-al-din-al-zarkashi | بدر الدین زرکشی
+al-damiri | دمیری
+taqi-al-din-al-hisni | تقی الدین حصنی
+al-mutawalli | متولی
+ibn-al-sabbagh | ابن الصباغ
+abu-al-tayyib-al-tabari | ابو الطیب طبری
+al-ruyani | رویانی
+al-imrani | عمرانی
+ibn-raslan | ابن رسلان
+al-qalyubi | قلیوبی
+al-bujayrimi | بجیرمی
+zayn-al-din-al-malibari | زین الدین ملیباری
+ibn-al-qass | ابن القاص
+abu-ishaq-al-marwazi | ابو اسحاق مروزی
+al-istakhri | اصطخری
+ibn-khayran | ابن خیران
+ibn-abi-hurayrah | ابن ابی ہریرہ
+al-mahamili | محاملی
+al-qadi-husayn | قاضی حسین
+al-furani | فورانی
+abd-al-ghaffar-al-qazwini | عبد الغفار قزوینی
+al-qamuli | قمولی
+salah-al-din-al-ala-i | صلاح الدین علائی
+ibn-al-muqri | ابن المقری
+ibn-qadi-shuhbah | ابن قاضی شہبہ
+amirah-al-burullusi | عمیرہ برلسی
+ibn-qasim-al-abbadi | ابن قاسم عبادی
+al-shabramallisi | شبراملسی
+al-bakri-al-dimyati | بکری دمیاطی
+ibn-al-haddad-al-misri | ابن الحداد مصری
+nasr-al-maqdisi | نصر مقدسی
 near:
 Ibn Taymiyyah | ابن تیمیہ | ابن تیمیہ حنبلی عالم تھے۔
 Ibn al-Qayyim | ابن القیم; ابن قیم | ابن القیم حنبلی عالم تھے۔
@@ -800,6 +1045,51 @@ al-sawi | صاوی
 ibn-al-majishun | ابن الماجشون
 abd-al-malik-ibn-habib | عبد الملک بن حبیب | ابن حبیب
 ibn-shas | ابن شاس
+ibn-battutah | ابن بطوطہ
+al-suhayli | سہیلی | امام سہیلی
+muhammad-ibn-sahnun | محمد بن سحنون | ابن سحنون
+al-turtushi | طرطوشی
+al-qabisi | قابسی
+ibn-arafah | ابن عرفہ
+ali-al-sa-idi-al-adawi | علی صعیدی عدوی
+muhammad-al-amir-al-kabir | محمد امیر کبیر
+mayyara | میارہ
+isma-il-al-qadi | اسماعیل قاضی
+ibn-atiyyah | ابن عطیہ
+al-akhdari | اخضری
+asbagh-ibn-al-faraj | اصبغ بن الفرج
+ibn-al-mawwaz | ابن المواز
+al-utbi | عتبی
+ibn-al-jallab | ابن الجلاب
+ibn-battal | ابن بطال
+al-mawwaq | المواق
+al-nafrawi | نفراوی
+abd-allah-ibn-bayyah | عبد اللہ بن بیہ
+ibn-abdus | ابن عبدوس
+muhammad-ibn-abd-al-hakam | محمد بن عبد الحکم
+ibn-lubabah | ابن لبابہ
+al-baradhi-i | براذعی
+ibn-khuwayz-mindad | ابن خویز منداد
+abu-imran-al-fasi | ابو عمران فاسی
+ibn-yunus-al-siqilli | ابن یونس صقلی
+sanad-ibn-inan | سند بن عنان
+abu-al-abbas-al-qurtubi | ابو العباس قرطبی
+ibn-al-munayyir | ابن المنیر
+abu-al-hasan-al-saghir | ابو الحسن صغیر
+ibn-askar | ابن عسکر بغدادی
+ibn-al-hajj-al-abdari | ابن الحاج عبدری
+ibn-abd-al-salam-al-hawwari | ابن عبد السلام ہواری
+bahram-al-damiri | بہرام دمیری
+al-ubbi | الأبّی
+ibn-naji | ابن ناجی
+al-burzuli | برزلی
+al-tata-i | تتائی
+al-ajhuri | علی اجہوری
+abd-al-baqi-al-zurqani | عبد الباقی زرقانی
+al-tasuli | تسولی
+al-mahdi-al-wazzani | مہدی وزانی
+al-rahuni | رہونی
+al-manjur | المنجور
 near:
 Ibn 'Arabi | ابن عربی; محی الدین ابن عربی | صوفی محی الدین ابن عربی مالکی فقیہ نہیں تھے۔ مالکی قاضی کے لیے "ابوبکر ابن العربی" لکھیں۔
 Ibn Taymiyyah | ابن تیمیہ | حنبلی عالم۔
@@ -856,6 +1146,49 @@ abu-al-muzaffar-al-isfara-ini | ابو المظفر اسفرایینی | اسف�
 al-humaydi | حمیدی
 abd-al-qahir-al-baghdadi | عبد القاہر بغدادی
 uthman-ibn-said-al-darimi | عثمان بن سعید دارمی | دارمی
+abu-uthman-al-sabuni | ابو عثمان صابونی
+ibn-uthaymin | ابن عثیمین
+salih-al-fawzan | صالح الفوزان
+ibn-baz | ابن باز
+al-sa-di | سعدی
+ibn-abi-zayd-al-qayrawani | ابن ابی زید قیروانی
+shah-waliullah-al-dihlawi | شاہ ولی اللہ دہلوی
+shah-isma-il-dihlawi | شاہ اسماعیل دہلوی
+umar-sulayman-al-ashqar | عمر سلیمان اشقر
+sayyid-sabiq | سید سابق
+muhammad-khalil-harras | محمد خلیل ہراس
+khalil-ahmad-saharanpuri | خلیل احمد سہارنپوری
+abd-al-ghani-al-maqdisi | عبد الغنی مقدسی
+al-sharif-al-jurjani | شریف جرجانی
+abu-al-mu-in-al-nasafi | ابو المعین نسفی
+abu-al-yusr-al-bazdawi | ابو الیسر بزدوی
+nur-al-din-al-sabuni | نور الدین صابونی
+al-hakim-al-samarqandi | حکیم سمرقندی
+siraj-al-din-al-ushi | سراج الدین اوشی
+ibn-al-humam | ابن الہمام
+al-qadi-abu-ya-la | قاضی ابو یعلیٰ
+ibn-abi-ya-la | ابن ابی یعلیٰ
+ibn-al-zaghuni | ابن الزاغونی
+ibn-furak | ابن فورک
+ibn-abi-shaybah | ابن ابی شیبہ
+abu-ubayd-al-qasim-ibn-sallam | ابو عبید قاسم بن سلام
+al-bukhari | بخاری
+al-muzani | مزنی
+ibn-abi-zamanin | ابن ابی زمنین
+al-isma-ili | ابو بکر اسماعیلی
+al-daraqutni | دارقطنی
+yahya-al-imrani | یحییٰ عمرانی
+al-shawkani | شوکانی
+al-amir-al-san-ani | امیر صنعانی
+siddiq-hasan-khan | صدیق حسن خان
+mar-i-al-karmi | مرعی کرمی
+al-dawani | جلال الدین دوانی
+mulla-ali-al-qari | ملا علی قاری
+al-maqrizi | مقریزی
+ibn-al-wazir | ابن الوزیر
+abu-nasr-al-sijzi | ابو نصر سجزی
+ibn-al-banna | ابن البناء
+harb-al-kirmani | حرب کرمانی
 
 === scholars-sufis
 prompt: تزکیہ (نفس کی پاکیزگی) میں مشہور کسی عالم کا نام بتائیں
@@ -907,6 +1240,60 @@ sahl-al-tustari | سہل تستری | تستری
 ahmad-al-alawi | احمد علوی
 ibn-abbad-al-rundi | ابن عباد رندی | ابن عباد
 mawlay-al-arabi-al-darqawi | مولای عربی درقاوی | درقاوی
+al-jazuli | جزولی
+ibn-al-qayyim | ابن قیم جوزیہ | علامہ ابن قیم
+ibn-rajab | ابن رجب حنبلی | ابن رجب
+ibn-al-jawzi | ابن الجوزی
+sa-id-nursi | سعید نورسی
+ibn-qudamah | ابن قدامہ مقدسی | ابن قدامہ
+khalid-al-naqshbandi | خالد نقشبندی
+ahmad-ibn-idris | احمد بن ادریس
+ashraf-ali-thanawi | اشرف علی تھانوی
+abdullah-ibn-alawi-al-haddad | عبد اللہ بن علوی حداد | حداد
+dawud-al-ta-i | داؤد طائی
+ahmad-al-ghazali | احمد غزالی
+muhammad-ibn-ali-al-sanusi | محمد بن علی سنوسی
+abd-al-salam-ibn-mashish | عبد السلام بن مشیش | ابن مشیش
+muhammad-zakariyya-kandhlawi | محمد زکریا کاندھلوی | شیخ الحدیث زکریا; مولانا زکریا; زکریا کاندھلوی; شیخ زکریا
+abu-isma-il-al-harawi | ابو اسماعیل ہروی | ہروی
+abu-sa-id-abu-al-khayr | ابو سعید ابو الخیر
+abdullah-ibn-al-mubarak | عبد اللہ بن مبارک | ابن مبارک
+abu-nu-aym-al-isfahani | ابو نعیم اصفہانی | ابو نعیم
+mustafa-al-bakri | مصطفیٰ بکری
+mirza-mazhar-jan-i-janan | مرزا مظہر جان جاناں | مظہر جان جاناں
+ibn-abi-al-dunya | ابن ابی الدنیا
+malik-ibn-dinar | مالک بن دینار
+hatim-al-asamm | حاتم اصم
+shaqiq-al-balkhi | شقیق بلخی
+abu-sulayman-al-darani | ابو سلیمان دارانی
+yahya-ibn-mu-adh-al-razi | یحییٰ بن معاذ رازی
+baba-farid-ganjshakar | بابا فرید گنج شکر
+qutb-al-din-bakhtiyar-kaki | قطب الدین بختیار کاکی
+baha-al-din-zakariyya | بہاء الدین زکریا ملتانی
+abu-madyan | ابو مدین
+ahmad-al-badawi | احمد بدوی
+ibrahim-al-dasuqi | ابراہیم دسوقی
+abu-al-abbas-al-mursi | ابو العباس مرسی
+imdad-allah-muhajir-makki | حاجی امداد اللہ مہاجر مکی
+imam-birgivi | امام برکوی
+hamdun-al-qassar | حمدون قصار
+abu-turab-al-nakhshabi | ابو تراب نخشبی
+abu-al-husayn-al-nuri | ابو الحسین نوری
+ibrahim-al-khawwas | ابراہیم خواص
+ruwaym-ibn-ahmad | رویم بن احمد
+abu-uthman-al-hiri | ابو عثمان حیری
+abu-ali-al-rudhbari | ابو علی روذباری
+ibn-khafif | ابن خفیف
+abu-ali-al-daqqaq | ابو علی دقاق
+abu-al-hasan-al-kharaqani | ابو الحسن خرقانی
+abu-al-najib-al-suhrawardi | ابو نجیب سہروردی
+abd-al-khaliq-al-ghijduwani | عبد الخالق غجدوانی
+sadr-al-din-al-qunawi | صدر الدین قونوی
+ala-al-dawlah-al-simnani | علاء الدولہ سمنانی
+nasir-al-din-chiragh-dihlawi | نصیر الدین چراغ دہلوی
+sayyid-ali-hamadani | سید علی ہمدانی
+baqi-billah | خواجہ باقی باللہ
+abu-nasr-al-sarraj | ابو نصر سراج
 
 === scholars-tabiun
 prompt: تابعین یعنی صحابہ کے بعد کی نسل کے کسی عالم کا نام بتائیں
@@ -955,6 +1342,73 @@ abidah-al-salmani | عبیدہ سلمانی
 mutarrif-ibn-abdullah | مطرف بن عبد اللہ
 al-rabi-ibn-khuthaym | ربیع بن خثیم
 raja-ibn-haywah | رجاء بن حیوہ
+iyas-ibn-mu-awiyah | ایاس بن معاویہ
+hisham-ibn-urwah | ہشام بن عروہ
+umm-al-darda-the-younger | ام الدرداء | ام درداء صغری
+shurayh-al-qadi | شریح قاضی | شریح
+al-a-mash | اعمش
+amr-ibn-dinar | عمرو بن دینار
+muhammad-ibn-al-munkadir | محمد بن منکدر | ابن منکدر
+ayyub-al-sakhtiyani | ایوب سختیانی
+yahya-ibn-sa-id-al-ansari | یحییٰ بن سعید انصاری
+abu-ishaq-al-sabi-i | ابو اسحاق سبیعی
+salamah-ibn-kuhayl | سلمہ بن کہیل
+adi-ibn-thabit | عدی بن ثابت
+safwan-ibn-sulaym | صفوان بن سلیم
+abu-al-aswad-al-du-ali | ابو الاسود دؤلی | ابو الاسود
+mu-adhah-al-adawiyyah | معاذہ عدویہ
+abu-al-zinad | ابو الزناد
+humayd-al-tawil | حمید طویل
+simak-ibn-harb | سماک بن حرب | سماک
+al-dahhak-ibn-muzahim | ضحاک بن مزاحم
+hammad-ibn-abi-sulayman | حماد بن ابی سلیمان
+abu-hazim-salamah-ibn-dinar | ابو حازم سلمہ بن دینار
+abdullah-ibn-dinar | عبد اللہ بن دینار
+fatimah-bint-al-husayn | فاطمہ بنت حسین
+a-ishah-bint-sa-d-ibn-abi-waqqas | عائشہ بنت سعد بن ابی وقاص
+sa-id-al-maqburi | سعید مقبری
+ibrahim-al-taymi | ابراہیم تیمی
+ka-b-ibn-sur | کعب بن سور
+abu-ja-far-al-madani | ابو جعفر مدنی | ابو جعفر
+ibn-kathir-al-makki | ابن کثیر مکی
+ibn-amir | ابن عامر شامی
+abd-al-rahman-ibn-hurmuz-al-a-raj | عبدالرحمٰن بن ہرمز اعرج
+fatimah-bint-al-mundhir | فاطمہ بنت منذر
+ka-b-al-ahbar | کعب احبار
+muhammad-ibn-al-hanafiyyah | محمد بن حنفیہ
+al-ahnaf-ibn-qays | احنف بن قیس
+thabit-al-bunani | ثابت بنانی
+abu-qilabah-al-jarmi | ابو قلابہ جرمی
+ata-ibn-yasar | عطاء بن یسار
+jabir-ibn-zayd | جابر بن زید
+maymun-ibn-mihran | میمون بن مہران
+abd-al-rahman-ibn-abi-layla | عبد الرحمن بن ابی لیلیٰ
+abu-muslim-al-khawlani | ابو مسلم خولانی
+muhammad-ibn-wasi | محمد بن واسع
+muhammad-ibn-ka-b-al-qurazi | محمد بن کعب قرظی
+abu-idris-al-khawlani | ابو ادریس خولانی
+yazid-ibn-abi-habib | یزید بن ابی حبیب
+al-hakam-ibn-utaybah | حکم بن عتیبہ
+yahya-ibn-abi-kathir | یحییٰ بن ابی کثیر
+yahya-ibn-ya-mar | یحییٰ بن یعمر
+abu-uthman-al-nahdi | ابو عثمان نہدی
+abu-raja-al-utaridi | ابو رجاء عطاردی
+abu-burdah-ibn-abi-musa | ابو بردہ بن ابی موسیٰ
+qays-ibn-abi-hazim | قیس بن ابی حازم
+bakr-al-muzani | بکر بن عبد اللہ مزنی
+sulayman-al-taymi | سلیمان تیمی
+abu-al-zubayr-al-makki | ابو الزبیر مکی
+abu-salih-al-samman | ابو صالح سمان
+amr-ibn-maymun | عمرو بن میمون
+khalid-ibn-ma-dan | خالد بن معدان
+shahr-ibn-hawshab | شہر بن حوشب
+ubayd-ibn-umayr | عبید بن عمیر
+zayd-ibn-ali | زید بن علی
+a-ishah-bint-talhah | عائشہ بنت طلحہ
+amr-ibn-shu-ayb | عمرو بن شعیب
+abdullah-ibn-muhayriz | عبد اللہ بن محیریز
+murrah-al-tayyib | مرہ طیب
+malik-ibn-dinar | مالک بن دینار
 near:
 Malik ibn Anas | مالک بن انس; امام مالک | تابعین کے بعد کی نسل (تبع تابعین) سے تھے۔
 Al-Shafi'i | شافعی; امام شافعی | تابعین کے زمانے کے بہت بعد پیدا ہوئے۔
@@ -1016,6 +1470,62 @@ mahmud-hasan-gangohi | محمود حسن گنگوہی
 muhammad-yusuf-ludhianvi | محمد یوسف لدھیانوی
 kifayatullah-dehlawi | کفایت اللہ دہلوی
 sarfraz-khan-safdar | سرفراز خان صفدر
+sayyid-sabiq | سید سابق
+abd-al-aziz-al-al-shaykh | عبد العزیز آل الشیخ
+shibli-nu-mani | شبلی نعمانی
+israr-ahmad | ڈاکٹر اسرار احمد
+muhammad-ilyas-kandhlawi | محمد الیاس کاندھلوی
+safi-al-rahman-mubarakpuri | صفی الرحمن مبارک پوری
+abdullah-ibn-jibrin | عبد اللہ بن جبرین
+bakr-abu-zayd | بکر ابو زید
+abd-al-razzaq-afifi | عبد الرزاق عفیفی
+muhammad-ali-al-sabuni | محمد علی صابونی
+mustafa-al-zarqa | مصطفیٰ زرقا
+ali-al-tantawi | علی طنطاوی
+muhammad-sayyid-tantawi | محمد سید طنطاوی
+mahmud-hasan-deobandi | محمود حسن دیوبندی
+rashid-ahmad-gangohi | رشید احمد گنگوہی
+khalil-ahmad-saharanpuri | خلیل احمد سہارنپوری
+shabbir-ahmad-uthmani | شبیر احمد عثمانی
+zafar-ahmad-uthmani | ظفر احمد عثمانی
+muhammad-yusuf-banuri | محمد یوسف بنوری
+abul-kalam-azad | ابو الکلام آزاد
+sulayman-nadwi | سلیمان ندوی
+amin-ahsan-islahi | امین احسن اصلاحی
+hamka | حمکا
+muhammad-alawi-al-maliki | محمد علوی مالکی
+shu-ayb-al-arna-ut | شعیب ارناؤوط
+jamal-al-din-al-qasimi | جمال الدین قاسمی
+hammud-al-tuwayjiri | حمود تویجری
+muhammad-hamid-al-fiqi | محمد حامد فقی
+abd-al-rahman-al-mu-allimi | عبد الرحمن معلمی
+taqi-al-din-al-hilali | تقی الدین ہلالی
+muhammad-mustafa-al-a-zami | محمد مصطفیٰ اعظمی
+habib-al-rahman-al-a-zami | حبیب الرحمن اعظمی
+jad-al-haqq-ali-jad-al-haqq | جاد الحق علی جاد الحق
+muhammad-al-khidr-husayn | محمد خضر حسین
+muhammad-mustafa-al-maraghi | محمد مصطفیٰ مراغی
+abd-al-hayy-al-kattani | عبد الحی کتانی
+abd-al-karim-zaydan | عبد الکریم زیدان
+abd-al-wahhab-khallaf | عبد الوہاب خلاف
+muhammad-abdullah-draz | محمد عبد اللہ دراز
+bint-al-shati | بنت الشاطی
+elmal-l-hamdi-yaz-r | المالیلی حمدی یازر
+omer-nasuhi-bilmen | عمر نصوحی بیلمن
+hamid-al-din-farahi | حمید الدین فراہی
+fazlur-rahman | فضل الرحمٰن (مفکر)
+hasyim-asy-ari | ہاشم اشعری
+ahmad-dahlan | احمد دحلان
+sana-ullah-amritsari | ثناء اللہ امرتسری
+abd-al-rahman-mubarakpuri | عبد الرحمن مبارک پوری
+shams-al-haqq-azimabadi | شمس الحق عظیم آبادی
+ubaydullah-mubarakpuri | عبید اللہ مبارک پوری
+muhammad-bakhit-al-muti-i | محمد بخیت مطیعی
+ahmad-al-zarqa | احمد زرقا
+ali-al-khafif | علی الخفیف
+abdullah-siraj-al-din | عبد اللہ سراج الدین
+muhammad-ibn-ja-far-al-kattani | محمد بن جعفر کتانی
+muhammad-yunus-jaunpuri | محمد یونس جونپوری
 near:
 Al-Ghazali | غزالی; امام غزالی | امام ابو حامد غزالی 505 ہجری (1111ء) میں فوت ہوئے۔
 
@@ -1076,6 +1586,80 @@ ali-al-muttaqi-al-hindi | علی متقی ہندی | متقی ہندی
 muhammad-tahir-patni | محمد طاہر پٹنی
 rahmatullah-kairanawi | رحمت اللہ کیرانوی
 sarfraz-khan-safdar | سرفراز خان صفدر
+shah-rafi-al-din-al-dihlawi | شاہ رفیع الدین دہلوی | شاہ رفیع الدین
+shah-abd-al-qadir-al-dihlawi | شاہ عبدالقادر دہلوی | شاہ عبدالقادر
+mulla-jiwan | ملا جیون
+bahr-al-ulum-abd-al-ali-al-lakhnawi | بحر العلوم عبدالعلی لکھنوی | بحر العلوم
+muhammad-hashim-al-thattawi | محمد ہاشم ٹھٹوی | مخدوم ہاشم ٹھٹوی
+muhammad-hayat-al-sindi | محمد حیات سندھی
+abu-al-hasan-al-sindi | ابو الحسن سندھی
+thana-allah-panipati | قاضی ثناء اللہ پانی پتی
+abul-kalam-azad | ابو الکلام آزاد
+abd-al-majid-daryabadi | عبد الماجد دریابادی
+hamid-al-din-farahi | حمید الدین فراہی
+amin-ahsan-islahi | امین احسن اصلاحی | اصلاحی
+israr-ahmad | ڈاکٹر اسرار احمد
+mamluk-ali-nanautawi | مملوک علی نانوتوی
+fadl-i-haqq-khayrabadi | فضل حق خیرآبادی
+haji-shari-atullah | حاجی شریعت اللہ
+shah-muhammad-ishaq-al-dihlawi | شاہ محمد اسحاق دہلوی | شاہ محمد اسحاق
+mirza-mazhar-jan-i-janan | مرزا مظہر جان جاناں | مظہر جان جاناں
+muhammad-hamidullah | محمد حمید اللہ
+ihsan-ilahi-zahir | احسان الٰہی ظہیر
+khalid-sayfullah-rahmani | خالد سیف اللہ رحمانی
+nizam-al-din-sihalawi | ملا نظام الدین سہالوی
+thana-ullah-amritsari | ثناء اللہ امرتسری
+manazir-ahsan-gilani | مناظر احسن گیلانی
+ata-ullah-shah-bukhari | عطاء اللہ شاہ بخاری
+hifz-al-rahman-sewharwi | حفظ الرحمن سیوہاروی
+mufti-mahmud | مفتی محمود
+sa-id-ahmad-palanpuri | سعید احمد پالن پوری
+rabi-hasani-nadwi | محمد رابع حسنی ندوی
+wahiduddin-khan | وحید الدین خان
+ahmad-ali-saharanpuri | احمد علی سہارنپوری
+i-zaz-ali-amrohi | اعزاز علی امروہوی
+radi-al-din-al-saghani | رضی الدین صغانی
+shah-abd-al-rahim-dihlawi | شاہ عبد الرحیم دہلوی
+sayyid-muhammad-gesu-daraz | سید محمد گیسو دراز
+abd-al-hakim-siyalkoti | عبد الحکیم سیالکوٹی
+muhibb-allah-al-bihari | محب اللہ بہاری
+abd-al-rashid-nu-mani | عبد الرشید نعمانی
+muhammad-miyan-deobandi | محمد میاں دیوبندی
+fakhr-al-din-ahmad-muradabadi | فخر الدین احمد مرادآبادی
+mujahid-al-islam-qasimi | مجاہد الاسلام قاسمی
+habib-al-rahman-ludhianvi | حبیب الرحمن لدھیانوی
+abdul-hayy-al-hasani | عبد الحی حسنی
+imdad-allah-muhajir-makki | حاجی امداد اللہ مہاجر مکی
+qutb-al-din-bakhtiyar-kaki | قطب الدین بختیار کاکی
+baba-farid-ganjshakar | بابا فرید گنج شکر
+baha-al-din-zakariyya | بہاء الدین زکریا ملتانی
+nasir-al-din-chiragh-dihlawi | نصیر الدین چراغ دہلوی
+sayyid-ali-hamadani | سید علی ہمدانی
+baqi-billah | خواجہ باقی باللہ
+shaykh-nizam-burhanpuri | شیخ نظام برہانپوری | ملا نظام; نظام الدین برہانپوری
+ali-akbar-allahabadi | علی اکبر الٰہ آبادی | قاضی علی اکبر
+muhammad-husayn-jaunpuri | محمد حسین جونپوری | قاضی محمد حسین جونپوری
+hamid-jaunpuri | حامد جونپوری | ملا حامد جونپوری
+muhammad-akram-lahori | محمد اکرم لاہوری | مفتی محمد اکرم لاہوری
+wajih-al-din-gopamawi | وجیہ الدین گوپاموی | مفتی وجیہ الدین گوپاموی
+jalal-al-din-machhlishahri | جلال الدین مچھلی شہری
+nizam-al-din-thattawi | نظام الدین ٹھٹوی | نظام الدین سندھی
+abu-al-khayr-thattawi | ابو الخیر ٹھٹوی | ابو الخیر سندھی
+abu-al-wa-iz-hargami | ابو الواعظ ہرگامی
+radi-al-din-bhagalpuri | رضی الدین بھاگلپوری
+abu-al-barakat-dehlawi | ابو البرکات دہلوی | مفتی ابو البرکات
+ahmad-ibn-abi-al-mansur-gopamawi | احمد بن ابی المنصور گوپاموی | شیخ احمد گوپاموی
+abd-al-samad-jaunpuri | عبد الصمد جونپوری | قاضی عبد الصمد جونپوری
+abd-al-fattah-samdani | عبد الفتاح صمدانی
+ismat-allah-lakhnawi | عصمت اللہ لکھنوی | قاضی عصمت اللہ لکھنوی
+muhammad-ibn-muhammad-qannawji | محمد بن محمد قنوجی | سید محمد قنوجی
+muhammad-jamil-jaunpuri | محمد جمیل جونپوری | ملا محمد جمیل
+muhammad-dawlat-fatehpuri | محمد دولت فتحپوری | دولت فتحپوری
+muhammad-sa-id-sihalawi | محمد سعید سہالوی
+muhammad-ghawth-kakorawi | محمد غوث کاکوروی | ملا غوث کاکوروی
+fasih-al-din-phulwarwi | فصیح الدین پھلواروی | ملا فصیح الدین
+muhammad-shafi-sirhindi | محمد شفیع سرہندی
+wajih-al-rabb | وجیہ الرب | ملا وجیہ الرب
 
 === scholars-andalus
 prompt: اندلس کے کسی عالم، سائنس دان یا شاعر کا نام بتائیں
@@ -1119,6 +1703,51 @@ ibn-khafajah | ابن خفاجہ
 ibn-rushd-al-jadd | ابن رشد جد
 ibn-al-qutiyyah | ابن القوطیہ
 ibn-sidah | ابن سیدہ
+abd-al-haqq-al-ishbili | عبدالحق اشبیلی
+al-suhayli | سہیلی | امام سہیلی
+mundhir-ibn-sa-id-al-balluti | منذر بن سعید بلوطی | منذر بن سعید
+makki-ibn-abi-talib | مکی بن ابی طالب
+ibn-battal | ابن بطال
+al-mawwaq | المواق
+ibn-abi-zamanin | ابن ابی زمنین
+abu-al-abbas-al-qurtubi | ابو العباس قرطبی
+al-a-lam-al-shantamari | اعلم شنتمری | اعلم
+ibn-abbad-al-rundi | ابن عباد رندی | ابن عباد
+ibn-usfur | ابن عصفور
+abu-amr-al-dani | ابو عمرو دانی
+al-zarqali | زرقالی
+abu-al-baqa-al-rundi | ابو البقاء رندی
+al-bakri | ابو عبید بکری
+maslamah-al-majriti | مسلمہ مجریطی
+ibn-al-faradi | ابن الفرضی
+ibn-al-abbar | ابن الابار
+ibn-sa-id-al-maghribi | ابن سعید مغربی
+ibn-bassam-al-shantarini | ابن بسام شنترینی
+abu-ali-al-qali | ابو علی قالی
+al-ghafiqi | غافقی
+al-bitruji | بطروجی
+jabir-ibn-aflah | جابر بن افلح
+hafsah-al-rukuniyyah | حفصہ رکونیہ
+al-zubaydi | ابو بکر زبیدی
+ibn-zamrak | ابن زمرک
+ibn-al-sid-al-batalyawsi | ابن السید بطلیوسی
+ibn-al-awwam | ابن العوام اشبیلی
+ibn-juljul | ابن جلجل
+ibn-wafid | ابن وافد
+ibn-waddah | ابن وضاح
+sa-id-al-andalusi | صاعد اندلسی
+ibn-shuhayd | ابن شہید
+yahya-al-ghazal | یحییٰ غزال
+ibn-khayr-al-ishbili | ابن خیر اشبیلی
+ibn-mada-al-qurtubi | ابن مضاء قرطبی
+ibn-asim-al-gharnati | ابن عاصم غرناطی
+al-qalasadi | قلصادی
+ibn-al-zubayr-al-gharnati | ابن الزبیر غرناطی
+ibn-khatimah | ابن خاتمہ
+ibn-al-arif | ابن العریف
+ibn-barrajan | ابن برجان
+al-kala-i | ابو الربیع کلاعی
+abu-al-salt-al-dani | ابو الصلت دانی
 
 === scholars-maghrib-west-africa
 prompt: شمالی افریقہ (مغرب) یا مغربی افریقہ کے کسی عالم کا نام بتائیں
@@ -1162,6 +1791,55 @@ muhammad-ibn-ali-al-sanusi | محمد بن علی سنوسی
 mayyara | میارہ
 sidi-abdullah-ibn-al-hajj-ibrahim | سیدی عبد اللہ بن حاج ابراہیم علوی
 ibn-rashiq | ابن رشیق
+abd-al-qadir-al-jaza-iri | عبد القادر جزائری | عبد القادر; امیر عبد القادر
+umar-al-mukhtar | عمر مختار
+al-akhdari | اخضری
+asad-ibn-al-furat | اسد بن فرات
+muhammad-ibn-sahnun | محمد بن سحنون | ابن سحنون
+al-burzuli | برزلی
+ibn-naji | ابن ناجی
+abu-imran-al-fasi | ابو عمران فاسی
+abu-madyan | ابو مدین
+al-maqqari | مقری
+ibn-idhari | ابن عذاری
+ibn-al-qattan-al-fasi | ابن القطان فاسی
+muhammad-ibn-ja-far-al-kattani | محمد بن جعفر کتانی
+abd-al-hayy-al-kattani | عبد الحی کتانی
+ahmad-al-ghumari | احمد غماری
+abd-allah-ibn-bayyah | عبد اللہ بن بیہ
+al-husri-al-qayrawani | حصری قیروانی | حصری
+ibn-abd-al-salam-al-hawwari | ابن عبد السلام ہواری
+al-mahdi-al-wazzani | مہدی وزانی
+al-tasuli | تسولی
+al-tha-alibi | عبد الرحمن ثعالبی
+abu-al-hasan-al-saghir | ابو الحسن صغیر
+ahmad-al-alawi | احمد علوی
+mawlay-al-arabi-al-darqawi | مولای عربی درقاوی | درقاوی
+ibn-rushayd-al-sabti | ابن رُشید سبتی
+al-manjur | المنجور
+al-idrisi | ادریسی
+taqi-al-din-al-hilali | تقی الدین ہلالی
+ibn-al-banna-al-marrakushi | ابن البناء مراکشی
+al-sa-di-of-timbuktu | عبد الرحمن سعدی تمبکتی
+mahmud-ka-ti | محمود کعت
+ibn-al-jazzar | ابن الجزار
+el-hadj-malick-sy | الحاج مالک سی
+al-kanemi | محمد امین کانمی
+abubakar-gumi | ابو بکر گومی
+muhammad-al-khidr-husayn | محمد خضر حسین
+allal-al-fassi | علال فاسی
+muhammad-baghayogho | محمد بغیغ
+ibn-ghazi-al-miknasi | ابن غازی مکناسی
+al-sharif-al-tilimsani | شریف تلمسانی
+ibn-marzuq-al-khatib | ابن مرزوق خطیب
+abd-al-wahid-al-marrakushi | عبد الواحد مراکشی
+ibn-abi-zar | ابن ابی زرع
+al-mukhtar-al-susi | مختار سوسی
+abdullah-guennoun | عبد اللہ کنون
+al-fadil-ibn-ashur | محمد فاضل بن عاشور
+tierno-bokar | تیرنو بوکار
+al-hajj-salim-suwari | الحاج سالم سواری
+al-bashir-al-ibrahimi | بشیر ابراہیمی
 
 === scholars-persia-central-asia
 prompt: فارس، خراسان یا وسطی ایشیا کے کسی عالم کا نام بتائیں
@@ -1208,6 +1886,60 @@ al-khattabi | خطابی
 al-raghib-al-isfahani | راغب اصفہانی | راغب
 abu-nu-aym-al-isfahani | ابو نعیم اصفہانی | ابو نعیم
 al-sam-ani | سمعانی
+abd-al-qadir-al-jilani | عبد القادر جیلانی | جیلانی; شیخ عبد القادر جیلانی; غوث اعظم; عبد القادر گیلانی
+umar-khayyam | عمر خیام | خیام
+al-darimi | دارمی
+al-fayruzabadi | فیروزآبادی
+abu-yazid-al-bistami | ابو یزید بسطامی | بسطامی
+farid-al-din-attar | فرید الدین عطار | عطار
+abu-zur-ah-al-razi | ابو زرعہ رازی | ابو زرعہ
+abu-hatim-al-razi | ابو حاتم رازی | ابو حاتم
+ibn-abi-hatim | ابن ابی حاتم
+ishaq-ibn-rahwayh | اسحاق بن راہویہ | ابن راہویہ
+abdullah-ibn-al-mubarak | عبد اللہ بن مبارک | ابن مبارک
+abu-al-layth-al-samarqandi | ابو اللیث سمرقندی
+al-tha-labi | ثعلبی
+al-wahidi | واحدی
+miskawayh | مسکویہ
+al-shahrastani | شہرستانی
+abu-isma-il-al-harawi | ابو اسماعیل ہروی | ہروی
+al-dabusi | دبوسی
+muhammad-ibn-yahya-al-dhuhli | محمد بن یحییٰ ذہلی
+adud-al-din-al-iji | عضد الدین ایجی | ایجی
+al-dawani | جلال الدین دوانی
+al-isma-ili | ابو بکر اسماعیلی
+ibn-mandah | ابن مندہ
+ibn-faris | ابن فارس
+al-hujwiri | ہجویری
+ahmad-yasawi | احمد یسوی | یسوی
+abu-ali-al-farisi | ابو علی فارسی | فارسی
+al-sakkaki | سکاکی
+sa-di-of-shiraz | شیخ سعدی شیرازی | سعدی شیرازی; شیخ سعدی; سعدی
+qutaybah-ibn-sa-id | قتیبہ بن سعید
+al-juzajani | ابراہیم جوزجانی
+al-lalika-i | لالکائی
+abu-uthman-al-sabuni | ابو عثمان صابونی
+siraj-al-din-al-ushi | سراج الدین اوشی
+abu-al-hasan-al-kharaqani | ابو الحسن خرقانی
+ibn-khafif | ابن خفیف
+shihab-al-din-umar-al-suhrawardi | شہاب الدین سہروردی | سہروردی
+al-ruyani | رویانی
+abd-al-ghaffar-al-qazwini | عبد الغفار قزوینی
+shaqiq-al-balkhi | شقیق بلخی
+hatim-al-asamm | حاتم اصم
+abd-ibn-humayd | عبد بن حمید
+sahl-al-tustari | سہل تستری | تستری
+abu-bakr-al-razi | ابو بکر رازی، طبیب
+ulugh-beg | الغ بیگ
+nasir-al-din-al-tusi | نصیر الدین طوسی
+al-kashi | جمشید کاشی
+al-buzjani | ابو الوفاء بوزجانی
+al-farghani | فرغانی
+ali-al-qushji | علی قوشجی
+abu-mansur-al-tha-alibi | ابو منصور ثعالبی
+abu-zayd-al-balkhi | ابو زید بلخی
+shams-al-din-al-kirmani | شمس الدین کرمانی
+abu-mansur-al-azhari | ابو منصور ازہری
 
 === scholars-egypt-levant
 prompt: کسی ایسے عالم کا نام بتائیں جو مصر یا شام میں رہے اور پڑھایا
@@ -1262,6 +1994,67 @@ al-dardir | دردیر
 abd-al-qadir-al-arna-ut | عبد القادر ارناؤوط
 ibn-tulun | ابن طولون دمشقی | ابن طولون
 siraj-al-din-al-bulqini | سراج الدین بلقینی | بلقینی
+hasan-al-banna | حسن البنا
+sayyid-qutb | سید قطب | قطب
+al-muzani | مزنی
+ibn-wahb | ابن وہب
+ibn-al-qasim | ابن القاسم
+ashhab | اشہب
+al-kasani | کاسانی
+ibn-nujaym | ابن نجیم
+mansur-al-buhuti | منصور بہوتی | بہوتی
+rifa-a-al-tahtawi | رفاعہ طہطاوی
+muhammad-al-ghazali-al-saqqa | محمد الغزالی
+muhammad-ali-al-sabuni | محمد علی صابونی
+muhammad-sayyid-tantawi | محمد سید طنطاوی
+al-mundhiri | منذری
+al-munawi | مناوی
+al-dasuqi | دسوقی
+ibn-khallikan | ابن خلکان
+al-buwayti | بویطی
+ibn-al-humam | ابن الہمام
+al-shurunbulali | شرنبلالی
+ibn-al-adim | ابن العدیم
+abu-shamah | ابو شامہ
+al-safadi | صفدی
+alam-al-din-al-birzali | علم الدین برزالی
+badr-al-din-ibn-jama-ah | بدر الدین بن جماعہ
+badr-al-din-al-zarkashi | بدر الدین زرکشی
+al-damiri | دمیری
+mar-i-al-karmi | مرعی کرمی
+musa-al-hajjawi | موسیٰ حجاوی | حجاوی
+al-saffarini | سفارینی
+rashid-rida | محمد رشید رضا | رشید رضا
+sayyid-sabiq | سید سابق
+muhammad-abu-zahrah | محمد ابو زہرہ
+wahbah-al-zuhayli | وہبہ زحیلی | زحیلی
+makhul | مکحول
+abu-mus-hir | ابو مسہر | عبدالاعلی بن مسہر
+ibn-abd-al-hadi | ابن عبد الہادی
+al-harith-ibn-miskin | حارث بن مسکین
+abu-ja-far-al-nahhas | ابو جعفر نحاس
+ibn-al-rif-ah | ابن الرفعہ
+al-adhra-i | اذرعی
+taqi-al-din-al-hisni | تقی الدین حصنی
+sa-id-hawwa | سعید حویٰ
+al-maraghi | مراغی
+abd-al-hamid-kishk | عبد الحمید کشک
+baha-al-din-al-maqdisi | بہاء الدین مقدسی
+ibn-qadi-shuhbah | ابن قاضی شہبہ
+shams-al-din-al-ba-li | شمس الدین بعلی
+yazid-ibn-abi-habib | یزید بن ابی حبیب
+asbagh-ibn-al-faraj | اصبغ بن الفرج
+al-turtushi | طرطوشی
+abu-sulayman-al-darani | ابو سلیمان دارانی
+ahmad-al-badawi | احمد بدوی
+ibn-abi-usaybi-ah | ابن ابی اصیبعہ
+raja-ibn-haywah | رجاء بن حیوہ
+yusuf-al-qaradawi | یوسف قرضاوی
+abd-al-halim-mahmud | عبد الحلیم محمود
+ahmad-al-tayyib | احمد الطیب
+ali-jumu-ah | علی جمعہ
+nur-al-din-itr | نور الدین عتر
+muhammad-awwamah | محمد عوامہ
 near:
 Al-Laythi | لیثی | عموماً یحییٰ بن یحییٰ لیثی، جو اندلس میں پڑھاتے تھے۔ کیا آپ کی مراد مصر کے فقیہ لیث بن سعد ہیں؟
 
@@ -1308,6 +2101,72 @@ hamzah-al-isfahani | حمزہ اصفہانی
 al-utbi | عتبی
 ata-malik-juwayni | عطا ملک جوینی | جوینی
 ibn-abi-usaybi-ah | ابن ابی اصیبعہ
+al-shawkani | شوکانی
+ibn-qadi-shuhbah | ابن قاضی شہبہ
+alam-al-din-al-birzali | علم الدین برزالی
+al-azraqi | ازرقی
+al-fakihi | فاکہی
+taqi-al-din-al-fasi | تقی الدین فاسی | فاسی
+badr-al-din-al-ayni | بدر الدین عینی | عینی
+al-samhudi | سمہودی
+musa-ibn-uqbah | موسیٰ بن عقبہ
+ibn-al-faradi | ابن الفرضی
+ibn-bashkuwal | ابن بشکوال
+ibn-al-abbar | ابن الابار
+ibn-sa-id-al-maghribi | ابن سعید مغربی
+abd-al-wahid-al-marrakushi | عبد الواحد مراکشی
+ibn-abi-zar | ابن ابی زرع
+al-sa-di-of-timbuktu | عبد الرحمن سعدی تمبکتی
+ibn-al-adim | ابن العدیم
+ibn-bassam-al-shantarini | ابن بسام شنترینی
+sa-id-al-andalusi | صاعد اندلسی
+abu-nu-aym-al-isfahani | ابو نعیم اصفہانی | ابو نعیم
+ya-qub-al-fasawi | یعقوب فسوی
+abu-mansur-al-tha-alibi | ابو منصور ثعالبی
+al-qalqashandi | قلقشندی
+ibn-abi-khaythamah | ابن ابی خیثمہ
+ibn-tulun | ابن طولون دمشقی | ابن طولون
+al-sam-ani | سمعانی
+ibn-al-nadim | ابن الندیم
+abu-al-faraj-al-isfahani | ابو الفرج اصفہانی
+hajji-khalifah | حاجی خلیفہ
+usamah-ibn-munqidh | اسامہ بن منقذ
+ibn-al-imad-al-hanbali | ابن العماد حنبلی
+ibn-shakir-al-kutubi | ابن شاکر کتبی
+ibn-abd-al-hakam | ابن عبد الحکم
+al-zubayr-ibn-bakkar | زبیر بن بکار
+ibn-shabbah | ابن شبہ
+ibn-fadl-allah-al-umari | ابن فضل اللہ عمری
+ibn-al-qalanisi | ابن القلانسی
+al-qifti | قفطی
+al-mada-ini | مدائنی
+ibn-al-kalbi | ابن الکلبی
+minhaj-al-din-al-juzjani | منہاج الدین جوزجانی
+ziya-al-din-barani | ضیاء الدین برنی
+al-muhibbi | محبّی
+ibn-al-najjar-al-baghdadi | ابن النجار بغدادی
+ibn-al-dubaythi | ابن الدبیثی
+ibn-wasil | ابن واصل
+ibn-al-fuwati | ابن الفوطی
+al-quda-i | قضاعی
+muhammad-ibn-yusuf-al-kindi | محمد بن یوسف کندی
+ibn-yunus-al-misri | ابن یونس مصری
+muhammad-ibn-habib | محمد بن حبیب
+al-hamdani | ہمدانی، صاحبِ اکلیل
+umarah-al-yamani | عمارہ یمنی
+al-khazraji | علی خزرجی
+al-narshakhi | نرشخی
+abu-al-fadl-al-bayhaqi | ابو الفضل بیہقی
+hamzah-al-sahmi | حمزہ سہمی
+al-muradi | مرادی
+mujir-al-din-al-ulaymi | مجیر الدین علیمی
+al-nu-aymi | عبد القادر نعیمی
+ibn-al-furat | ابن الفرات، مؤرخ
+qutb-al-din-al-yunini | قطب الدین یونینی
+baybars-al-mansuri | بیبرس منصوری
+ibn-abd-al-zahir | ابن عبد الظاہر
+nasr-ibn-muzahim | نصر بن مزاحم
+ibn-duqmaq | ابن دقماق
 
 === scholars-ibn-names
 prompt: کسی ایسے عالم کا نام بتائیں جو "ابن …" کے نام سے مشہور ہیں (جیسے ابن کثیر)
@@ -1357,6 +2216,190 @@ ibn-qutaybah | ابن قتیبہ
 ibn-uyaynah | ابن عیینہ
 ibn-jurayj | ابن جریج
 ibn-juzayy | ابن جزی
+ibn-kathir-al-makki | ابن کثیر مکی
+ibn-amir | ابن عامر شامی
+ibn-muflih | ابن مفلح
+ibn-hajar-al-haytami | ابن حجر ہیتمی | ہیتمی
+ibn-al-qasim | ابن القاسم
+ibn-abi-zayd-al-qayrawani | ابن ابی زید قیروانی | ابن ابی زید; قیروانی
+ibn-wahb | ابن وہب
+ibn-abi-al-izz | ابن ابی العز
+ibn-tufayl | ابن طفیل
+ibn-bajjah | ابن باجہ
+ibn-zuhr | ابن زہر
+ibn-al-baytar | ابن البیطار
+ibn-abd-rabbih | ابن عبد ربہ
+ibn-ajurrum | ابن آجروم
+ibn-dhakwan | ابن ذکوان
+ibn-wardan | ابن وردان
+ibn-jammaz | ابن جماز
+ibn-abi-dhi-b | ابن ابی ذئب
+ibn-tumart | ابن تومرت
+ibn-aqil | ابن عقیل
+ibn-hamid | ابن حامد
+ibn-abi-yala | ابن ابی یعلیٰ
+ibn-hubayrah | ابن ہبیرہ
+ibn-abd-al-hadi | ابن عبد الہادی
+ibn-al-najjar-al-futuhi | ابن النجار فتوحی | فتوحی; ابن النجار
+ibn-hamdan-al-harrani | ابن حمدان حرانی
+ibn-al-lahham | ابن لحام
+ibn-al-zaghuni | ابن زاغونی
+ibn-atiyyah | ابن عطیہ
+ibn-mandah | ابن مندہ
+ibn-naqib-al-misri | ابن النقیب مصری | ابن النقیب
+ibn-qasim-al-ghazzi | ابن قاسم غزی
+ibn-al-sa-ati | ابن الساعاتی
+ibn-malak | ابن ملک
+ibn-wahban | ابن وہبان
+ibn-al-adim | ابن العدیم
+ibn-shuja-al-thalji | ابن شجاع ثلجی
+ibn-abi-za-idah | یحییٰ بن زکریا بن ابی زائدہ | ابن ابی زائدہ
+ibn-kamal-pasha | ابن کمال پاشا
+ibn-al-zarkashi-al-hanafi | ابن الزرکشی
+ibn-al-fasih | ابن الفصیح
+ibn-ashir | ابن عاشر
+ibn-farhun | ابن فرحون
+ibn-al-hajib | ابن الحاجب
+ibn-rushd-al-jadd | ابن رشد جد
+ibn-abi-asim | ابن ابی عاصم
+ibn-jarir-al-tabari | ابن جریر طبری | طبری
+ibn-battah | ابن بطہ
+ibn-ajibah | ابن عجیبہ
+ibn-bashkuwal | ابن بشکوال
+ibn-jubayr | ابن جبیر
+ibn-sab-in | ابن سبعین
+ibn-hayyan | ابن حیان
+ibn-arafah | ابن عرفہ
+ibn-hisham-al-ansari | ابن ہشام انصاری
+ibn-taghribirdi | ابن تغری بردی
+ibn-iyas | ابن ایاس
+ibn-idhari | ابن عذاری
+ibn-abi-al-dunya | ابن ابی الدنیا
+ibn-mujahid | ابن مجاہد
+ibn-abi-dawud | ابن ابی داؤد
+ibn-abi-layla | ابن ابی لیلیٰ
+ibn-al-anbari | ابن الانباری
+ibn-durayd | ابن درید
+ibn-shubrumah | ابن شبرمہ
+ibn-al-wazir | ابن الوزیر
+ibn-abi-umar-al-adani | ابن ابی عمر عدنی | ابن ابی عمر
+ibn-abi-hazim | ابن ابی حازم
+ibn-fahd-al-makki | ابن فہد مکی | ابن فہد
+ibn-lahi-ah | ابن لہیعہ
+ibn-al-sarraj | ابن السراج
+ibn-faris | ابن فارس
+ibn-ya-ish | ابن یعیش
+ibn-mu-ti | ابن معط
+ibn-muhaysin | ابن محیصن
+ibn-ulayyah | اسماعیل ابن علیہ | ابن علیہ
+ibn-badran | ابن بدران
+ibn-humayd-al-najdi | ابن حمید نجدی
+ibn-al-mulaqqin | ابن الملقن
+ibn-surayj | ابن سریج
+ibn-al-majishun | ابن الماجشون
+ibn-shas | ابن شاس
+ibn-abbad-al-rundi | ابن عباد رندی | ابن عباد
+ibn-al-qutiyyah | ابن القوطیہ
+ibn-sidah | ابن سیدہ
+ibn-rashiq | ابن رشیق
+ibn-tulun | ابن طولون دمشقی | ابن طولون
+ibn-abi-usaybi-ah | ابن ابی اصیبعہ
+ibn-al-qassar | ابن القصار
+ibn-al-sikkit | ابن السکیت
+ibn-khalawayh | ابن خالویہ
+ibn-usfur | ابن عصفور
+ibn-khabbaz | ابن الخباز
+ibn-al-nadim | ابن الندیم
+ibn-balban | ابن بلبان
+ibn-duwayyan | ابن ضویان
+ibn-al-mawwaz | ابن المواز
+ibn-al-jallab | ابن الجلاب
+ibn-battal | ابن بطال
+ibn-al-rif-ah | ابن الرفعہ
+ibn-al-sabbagh | ابن الصباغ
+ibn-raslan | ابن رسلان
+ibn-al-qattan-al-fasi | ابن القطان فاسی
+ibn-sayyid-al-nas | ابن سید الناس
+ibn-al-jarud | ابن الجارود
+ibn-al-imad-al-hanbali | ابن العماد حنبلی
+ibn-shakir-al-kutubi | ابن شاکر کتبی
+ibn-abd-al-hakam | ابن عبد الحکم
+ibn-shabbah | ابن شبہ
+ibn-fadl-allah-al-umari | ابن فضل اللہ عمری
+ibn-al-qalanisi | ابن القلانسی
+ibn-al-kalbi | ابن الکلبی
+ibn-al-faradi | ابن الفرضی
+ibn-al-abbar | ابن الابار
+ibn-sa-id-al-maghribi | ابن سعید مغربی
+ibn-bassam-al-shantarini | ابن بسام شنترینی
+ibn-zamrak | ابن زمرک
+ibn-al-sid-al-batalyawsi | ابن السید بطلیوسی
+ibn-tawus | ابن طاؤس
+ibn-al-banna-al-marrakushi | ابن البناء مراکشی
+ibn-al-jazzar | ابن الجزار
+ibn-shihab-al-ukbari | ابن شہاب عکبری
+ibn-abi-musa-al-hashimi | ابن ابی موسیٰ ہاشمی
+ibn-al-banna | ابن البناء
+ibn-al-manni | ابن المنّی
+ibn-al-munajja | ابن المنجیٰ
+ibn-qadi-al-jabal | ابن قاضی الجبل
+ibn-mani | ابن مانع
+ibn-tamim-al-harrani | ابن تمیم حرانی
+ibn-al-mundhir | ابن المنذر
+ibn-abi-zamanin | ابن ابی زمنین
+ibn-adil-al-hanbali | ابن عادل حنبلی
+ibn-abdus | ابن عبدوس
+ibn-lubabah | ابن لبابہ
+ibn-khuwayz-mindad | ابن خویز منداد
+ibn-yunus-al-siqilli | ابن یونس صقلی
+ibn-al-munayyir | ابن المنیر
+ibn-askar | ابن عسکر بغدادی
+ibn-al-hajj-al-abdari | ابن الحاج عبدری
+ibn-abd-al-salam-al-hawwari | ابن عبد السلام ہواری
+ibn-naji | ابن ناجی
+ibn-al-qass | ابن القاص
+ibn-khayran | ابن خیران
+ibn-abi-hurayrah | ابن ابی ہریرہ
+ibn-al-muqri | ابن المقری
+ibn-qadi-shuhbah | ابن قاضی شہبہ
+ibn-qasim-al-abbadi | ابن قاسم عبادی
+ibn-furak | ابن فورک
+ibn-abi-khaythamah | ابن ابی خیثمہ
+ibn-shahin | ابن شاہین
+ibn-makula | ابن ماکولا
+ibn-nuqtah | ابن نقطہ
+ibn-khafif | ابن خفیف
+ibn-abi-zar | ابن ابی زرع
+ibn-al-najjar-al-baghdadi | ابن النجار بغدادی
+ibn-al-dubaythi | ابن الدبیثی
+ibn-wasil | ابن واصل
+ibn-al-fuwati | ابن الفوطی
+ibn-yunus-al-misri | ابن یونس مصری
+ibn-al-furat | ابن الفرات، مؤرخ
+ibn-abd-al-zahir | ابن عبد الظاہر
+ibn-al-awwam | ابن العوام اشبیلی
+ibn-juljul | ابن جلجل
+ibn-wafid | ابن وافد
+ibn-waddah | ابن وضاح
+ibn-shuhayd | ابن شہید
+ibn-khayr-al-ishbili | ابن خیر اشبیلی
+ibn-mada-al-qurtubi | ابن مضاء قرطبی
+ibn-asim-al-gharnati | ابن عاصم غرناطی
+ibn-al-zubayr-al-gharnati | ابن الزبیر غرناطی
+ibn-khatimah | ابن خاتمہ
+ibn-al-arif | ابن العریف
+ibn-barrajan | ابن برجان
+ibn-burhan | ابن برہان
+ibn-amir-al-hajj | ابن امیر الحاج
+ibn-al-qaysarani | ابن القیسرانی
+ibn-ghanim | ابن غانم
+ibn-sa-dan | ابن سعدان
+ibn-abd-al-da-im | ابن عبد الدائم
+ibn-ghazi-al-miknasi | ابن غازی مکناسی
+ibn-marzuq-al-khatib | ابن مرزوق خطیب
+ibn-al-haddad-al-misri | ابن الحداد مصری
+ibn-rushayd-al-sabti | ابن رُشید سبتی
+ibn-duqmaq | ابن دقماق
 
 === scholars-students-of-the-imams
 prompt: چار اماموں (ابو حنیفہ، مالک، شافعی یا احمد) میں سے کسی کے شاگرد کا نام بتائیں
@@ -1401,6 +2444,42 @@ harb-al-kirmani | حرب کرمانی | حرب
 ibrahim-al-harbi | ابراہیم حربی | حربی
 hanbal-ibn-ishaq | حنبل بن اسحاق | حنبل
 abu-talib-al-mushkani | ابو طالب مشکانی | ابو طالب
+waki-ibn-al-jarrah | وکیع بن جراح | وکیع
+hafs-ibn-ghiyath | حفص بن غیاث
+hammad-ibn-abi-hanifah | حماد بن ابی حنیفہ
+yusuf-ibn-khalid-al-samti | یوسف بن خالد سمتی
+ibn-abi-za-idah | یحییٰ بن زکریا بن ابی زائدہ | ابن ابی زائدہ
+al-humaydi | حمیدی
+baqi-ibn-makhlad | بقی بن مخلد | بقی
+abu-ubayd-al-qasim-ibn-sallam | ابو عبید قاسم بن سلام
+qutaybah-ibn-sa-id | قتیبہ بن سعید
+suwayd-ibn-sa-id | سوید بن سعید
+ibn-abi-hazim | ابن ابی حازم
+muhammad-ibn-abd-al-hakam | محمد بن عبد الحکم
+ibn-abi-khaythamah | ابن ابی خیثمہ
+yahya-ibn-yahya-al-tamimi | یحییٰ بن یحییٰ تمیمی
+abdullah-ibn-abd-al-hakam | عبد اللہ بن عبد الحکم
+isma-il-ibn-abi-uways | اسماعیل بن ابی اویس
+al-maymuni | میمونی
+asad-ibn-amr | اسد بن عمرو
+afiyah-ibn-yazid | عافیہ بن یزید
+nuh-ibn-abi-maryam | نوح بن ابی مریم
+al-qasim-ibn-ma-n | قاسم بن معن
+makki-ibn-ibrahim | مکی بن ابراہیم
+abu-asim-al-nabil | ابو عاصم نبیل
+ziyad-shabtun | زیاد شبطون
+al-ghazi-ibn-qays | غازی بن قیس
+ali-ibn-ziyad-al-tunisi | علی بن زیاد تونسی
+uthman-ibn-kinanah | ابن کنانہ
+al-darawardi | دراوردی
+bahr-ibn-nasr | بحر بن نصر
+musa-ibn-abi-al-jarud | موسیٰ بن ابی الجارود
+muhanna-ibn-yahya | مہنا بن یحییٰ
+ishaq-ibn-hani | اسحاق بن ہانی
+abu-zur-ah-al-dimashqi | ابو زرعہ دمشقی
+al-fadl-ibn-ziyad | فضل بن زیاد
+al-hasan-ibn-thawab | حسن بن ثواب
+al-muthanna-ibn-jami | مثنیٰ بن جامع
 near:
 Ja'far al-Sadiq | جعفر صادق; امام جعفر صادق | ابو حنیفہ اور مالک کے استاد تھے، شاگرد نہیں۔
 Al-Bukhari | بخاری; امام بخاری | امام احمد کے زمانے کے لوگوں سے پڑھا اور ان سے ملے، مگر فقہ میں ان کے شاگردوں میں شمار نہیں ہوتے۔
@@ -1495,6 +2574,45 @@ ibn-hamid | ابن حامد
 al-barbahari | بربہاری
 al-abhari | ابہری
 ibn-al-qassar | ابن القصار
+zufar-ibn-al-hudhayl | زفر بن ہذیل | زفر
+al-kindi | کندی
+al-waqidi | واقدی
+hamzah-al-zayyat | حمزہ زیات | حمزہ
+al-akhfash | اخفش
+al-hallaj | حلاج
+ibn-al-nadim | ابن الندیم
+ibn-sa-d | ابن سعد
+hasan-ibn-ziyad | حسن بن زیاد
+al-hakam-ibn-utaybah | حکم بن عتیبہ
+shihab-al-din-umar-al-suhrawardi | شہاب الدین سہروردی | سہروردی
+al-za-farani | زعفرانی
+al-karabisi | کرابیسی
+muhammad-ibn-wasi | محمد بن واسع
+thabit-al-bunani | ثابت بنانی
+malik-ibn-dinar | مالک بن دینار
+jabir-ibn-zayd | جابر بن زید
+abd-al-rahman-ibn-abi-layla | عبد الرحمن بن ابی لیلیٰ
+hafsah-bint-sirin | حفصہ بنت سیرین
+mu-adhah-al-adawiyyah | معاذہ عدویہ
+abu-uthman-al-nahdi | ابو عثمان نہدی
+sulayman-al-taymi | سلیمان تیمی
+asim-ibn-abi-al-najud | عاصم بن ابی النجود
+al-duri | دوری
+al-saymari | صیمری
+muhammad-ibn-sama-ah | محمد بن سماعہ | ابن سماعہ
+ibn-al-najjar-al-baghdadi | ابن النجار بغدادی
+ibn-al-dubaythi | ابن الدبیثی
+ibn-al-fuwati | ابن الفوطی
+abu-al-tayyib-al-tabari | ابو الطیب طبری
+ibn-al-sabbagh | ابن الصباغ
+al-mahamili | محاملی
+al-mada-ini | مدائنی
+ahmad-al-rifai | احمد رفاعی | رفاعی
+amr-ibn-ali-al-fallas | عمرو بن علی فلاس
+musaddad-ibn-musarhad | مسدد بن مسرہد
+qays-ibn-abi-hazim | قیس بن ابی حازم
+isa-ibn-aban | عیسیٰ بن ابان
+ibn-al-sikkit | ابن السکیت
 near:
 'Ali ibn Abi Talib | علی بن ابی طالب; حضرت علی; علی | صحابی اور خلیفہ جنہوں نے کوفہ سے حکومت کی؛ یہاں بعد کے علما کے نام پوچھے گئے ہیں۔
 'Abdullah ibn Mas'ud | عبد اللہ بن مسعود; ابن مسعود | صحابی جو کوفہ میں پڑھاتے تھے؛ یہاں بعد کے علما کے نام پوچھے گئے ہیں۔
@@ -1563,6 +2681,37 @@ hamad-ibn-atiq | حمد بن عتیق
 abd-al-rahman-ibn-hasan-al-al-shaykh | عبد الرحمٰن بن حسن آل الشیخ | عبد الرحمٰن بن حسن
 sulayman-ibn-abdullah-al-al-shaykh | سلیمان بن عبد اللہ آل الشیخ | سلیمان بن عبد اللہ
 abd-al-rahman-ibn-ziyad-al-zabidi | عبد الرحمٰن بن زیاد زبیدی | ابن زیاد
+salih-al-fawzan | صالح الفوزان
+abu-bakr-al-jaza-iri | ابو بکر جزائری
+abd-al-muhsin-al-abbad | عبد المحسن العباد
+abd-al-aziz-al-al-shaykh | عبد العزیز آل الشیخ
+muhammad-ibn-ibrahim-al-al-shaykh | محمد بن ابراہیم آل الشیخ
+ibn-kathir-al-makki | ابن کثیر مکی
+abu-ja-far-al-madani | ابو جعفر مدنی | ابو جعفر
+al-mu-allimi-al-yamani | معلمی یمانی
+abu-al-zubayr-al-makki | ابو الزبیر مکی
+ubayd-ibn-umayr | عبید بن عمیر
+muhammad-ibn-ka-b-al-qurazi | محمد بن کعب قرظی
+ata-ibn-yasar | عطاء بن یسار
+abu-salih-al-samman | ابو صالح سمان
+a-ishah-bint-talhah | عائشہ بنت طلحہ
+al-hamdani | ہمدانی، صاحبِ اکلیل
+al-khazraji | علی خزرجی
+yahya-al-imrani | یحییٰ عمرانی
+ibn-al-muqri | ابن المقری
+abu-suhayl-nafi-ibn-malik | ابو سہیل نافع بن مالک
+isma-il-ibn-abi-uways | اسماعیل بن ابی اویس
+al-darawardi | دراوردی
+al-zubayr-ibn-bakkar | زبیر بن بکار
+musa-ibn-uqbah | موسیٰ بن عقبہ
+ibn-al-qasim-al-asimi | عبد الرحمن بن قاسم عاصمی
+sulayman-ibn-sahman | سلیمان بن سحمان
+bakr-abu-zayd | بکر ابو زید
+abu-bakr-ibn-hazm | ابو بکر بن حزم
+safwan-ibn-sulaym | صفوان بن سلیم
+zaynab-bint-abi-salamah | زینب بنت ابی سلمہؓ
+ibn-duwayyan | ابن ضویان
+safiyyah-bint-shaybah | صفیہ بنت شیبہ
 
 === scholars-sciences
 prompt: اسلامی یا عربی علوم میں سے کسی علم کا نام بتائیں (جیسے تفسیر یا نحو)
@@ -1623,6 +2772,39 @@ takhrij-al-furu-ala-al-usul | تخریج فروع علی الاصول | تخری
 al-hisab | حساب | ریاضی
 ilm-al-wad | علم وضع | وضع
 al-tawjih | توجیہ قراءات | توجیہ
+i-jaz-al-qur-an | اعجاز القرآن
+shama-il | علمِ شمائل
+al-akhlaq | علم الاخلاق
+al-falak | علمِ فلکیات
+al-tibb | علمِ طب
+al-khatt | علم الخط
+gharib-al-qur-an | غریب القرآن
+al-makki-wa-al-madani | مکی اور مدنی کا علم
+al-munasabat | علمِ مناسبات
+amthal-al-qur-an | امثال القرآن
+aqsam-al-qur-an | اقسام القرآن
+fada-il-al-qur-an | فضائل القرآن
+asbab-wurud-al-hadith | اسبابِ ورودِ حدیث
+al-maghazi | علمِ مغازی
+dala-il-al-nubuwwah | دلائلِ نبوت
+al-milal-wa-al-nihal | علمِ ملل و نحل
+ta-bir-al-ru-ya | تعبیرِ رؤیا
+al-jabr | علمِ جبر و مقابلہ
+al-handasah | علمِ ہندسہ
+al-insha | علمِ انشاء
+al-fatwa | علمِ فتویٰ
+al-qada | علمِ قضا
+al-hisbah | علمِ احتساب
+al-shurut-wa-al-sijillat | علمِ شروط و سجلات
+al-nawazil | فقہ النوازل
+mushkil-al-qur-an | مشکل القرآن
+mutashabih-al-qur-an | متشابہ القرآن
+makharij-al-huruf | مخارجِ حروف
+al-hay-ah | علمِ ہیئت
+al-mawa-iz | علمِ مواعظ
+al-adhkar | علمِ ادعیہ و اوراد
+al-muhadarat | علمِ محاضرات
+al-alghaz | علمِ الغاز
 
 === scholars-qadis
 prompt: اسلامی تاریخ کے کسی مشہور قاضی کا نام بتائیں
@@ -1676,6 +2858,51 @@ yahya-ibn-sa-id-al-ansari | یحییٰ بن سعید انصاری
 al-baydawi | بیضاوی
 ibn-abi-asim | ابن ابی عاصم
 al-qadi-al-jurjani | قاضی جرجانی
+qadikhan | قاضی خان
+abu-khazim-al-qadi | ابو خازم قاضی | ابو خازم
+qadi-al-haramayn | قاضی الحرمین
+taqi-al-din-al-fasi | تقی الدین فاسی | فاسی
+bakkar-ibn-qutaybah | بکار بن قتیبہ
+al-waqidi | واقدی
+shams-al-din-al-fanari | شمس الدین فناری | فناری
+afiyah-ibn-yazid | عافیہ بن یزید
+al-qasim-ibn-ma-n | قاسم بن معن
+nuh-ibn-abi-maryam | نوح بن ابی مریم
+asad-ibn-al-furat | اسد بن فرات
+al-saymari | صیمری
+yahya-ibn-ya-mar | یحییٰ بن یعمر
+abu-burdah-ibn-abi-musa | ابو بردہ بن ابی موسیٰ
+muharib-ibn-dithar | محارب بن دثار
+sulayman-ibn-harb | سلیمان بن حرب
+mu-adh-ibn-mu-adh-al-anbari | معاذ بن معاذ عنبری
+ibn-farhun | ابن فرحون
+abu-al-tayyib-al-tabari | ابو الطیب طبری
+ibn-abd-al-salam-al-hawwari | ابن عبد السلام ہواری
+khidr-bey | خضر بیگ
+molla-khusraw | ملا خسرو
+al-harith-ibn-miskin | حارث بن مسکین
+ibn-qadi-shuhbah | ابن قاضی شہبہ
+sa-id-al-andalusi | صاعد اندلسی
+ibn-al-faradi | ابن الفرضی
+al-ruyani | رویانی
+isma-il-ibn-hammad | اسماعیل بن حماد
+ibn-wahban | ابن وہبان
+siraj-al-din-al-hindi | سراج الدین ہندی
+burhan-al-din-ibn-muflih | برہان دین ابن مفلح
+ibn-qadi-al-jabal | ابن قاضی الجبل
+umar-ibn-al-khattab | عمر بن خطاب
+abu-musa-al-ash-ari | ابو موسیٰ اشعری
+zayd-ibn-thabit | زید بن ثابت
+fadalah-ibn-ubayd | فضالہ بن عبید
+imran-ibn-husayn | عمران بن حصین
+salman-ibn-rabi-ah | سلمان بن ربیعہ
+ubaydullah-al-anbari | عبید اللہ عنبری
+sawwar-ibn-abdullah | سوار بن عبد اللہ
+isa-ibn-aban | عیسیٰ بن ابان
+bishr-ibn-al-walid | بشر بن ولید
+al-hasan-ibn-umarah | حسن بن عمارہ
+abu-bakr-ibn-hazm | ابو بکر بن حزم
+ibn-ghanim | ابن غانم
 near:
 Abu Hanifah | ابو حنیفہ; امام ابو حنیفہ | امام ابو حنیفہ نے خلیفہ منصور کی سزا کے باوجود قاضی بننے سے انکار کیا۔ ان کے شاگرد ابو یوسف چیف جسٹس بنے۔
 Sufyan al-Thawri | سفیان ثوری; ثوری | سفیان ثوری نے قاضی بننے سے انکار کیا اور اس سے بچنے کے لیے چھپ گئے۔
@@ -1733,6 +2960,27 @@ abu-al-abbas-al-asamm | ابو العباس اصم
 ghulam-al-khallal | غلام خلال
 sajjadah | سجادہ
 al-a-lam-al-shantamari | اعلم شنتمری | اعلم
+al-hakim | حاکم
+bishr-al-hafi | بشر حافی
+dhu-al-nun-al-misri | ذو النون مصری
+muhyi-al-sunnah | محی السنہ
+imam-al-a-immah | امام الائمہ
+shams-al-a-immah | شمس الائمہ
+malik-al-ulama | ملک العلماء
+zarruq | زرّوق
+al-nabil | نبیل
+fakhr-al-islam | فخر الاسلام
+sadr-al-shari-ah | صدر الشریعہ
+al-kiya-al-harrasi | الکیا ہراسی
+qiwam-al-sunnah | قوام السنہ
+al-sadr-al-shahid | صدر شہید
+bahr-al-ulum | بحر العلوم
+al-kawsaj | کوسج
+al-hadhdha | حذّاء
+luwayn | لُوَین
+shadhan | شاذان
+kurra-al-naml | کراع النمل
+zunayj | زُنَیج
 near:
 Al-Bukhari | بخاری; امام بخاری | بخاری نسبت ہے (شہر بخارا کی طرف)، لقب نہیں۔
 Al-Nawawi | نووی; امام نووی | نووی نسبت ہے (گاؤں نویٰ کی طرف)، لقب نہیں۔
@@ -1840,6 +3088,44 @@ ibn-jammaz | ابن جماز
 yunus-ibn-habib | یونس بن حبیب | یونس
 isa-ibn-umar-al-thaqafi | عیسیٰ بن عمر ثقفی | عیسیٰ بن عمر
 ibn-muhaysin | ابن محیصن
+abu-amr-al-basri | ابو عمرو بصری
+abu-mu-awiyah-al-darir | ابو معاویہ ضریر | محمد بن خازم
+ibn-abi-za-idah | یحییٰ بن زکریا بن ابی زائدہ | ابن ابی زائدہ
+yusuf-ibn-khalid-al-samti | یوسف بن خالد سمتی
+maruf-al-karkhi | معروف کرخی
+mughirah-ibn-miqsam | مغیرہ بن مقسم | مغیرہ ضبی
+simak-ibn-harb | سماک بن حرب | سماک
+fatimah-bint-al-husayn | فاطمہ بنت حسین
+shaqiq-al-balkhi | شقیق بلخی
+maymun-ibn-mihran | میمون بن مہران
+muhammad-ibn-wasi | محمد بن واسع
+musa-al-kazim | موسیٰ کاظم
+ibn-tawus | ابن طاؤس
+al-dahhak-ibn-muzahim | ضحاک بن مزاحم
+al-suddi | سُدّی
+yahya-ibn-sallam | یحییٰ بن سلام
+mu-adhah-al-adawiyyah | معاذہ عدویہ
+abu-idris-al-khawlani | ابو ادریس خولانی
+yazid-ibn-abi-habib | یزید بن ابی حبیب
+sulayman-al-taymi | سلیمان تیمی
+abu-al-zubayr-al-makki | ابو الزبیر مکی
+abu-salih-al-samman | ابو صالح سمان
+zayd-ibn-ali | زید بن علی
+amr-ibn-shu-ayb | عمرو بن شعیب
+nuh-ibn-abi-maryam | نوح بن ابی مریم
+al-qasim-ibn-ma-n | قاسم بن معن
+al-ghazi-ibn-qays | غازی بن قیس
+ali-ibn-ziyad-al-tunisi | علی بن زیاد تونسی
+dawud-ibn-al-husayn | داؤد بن الحصین
+thawr-ibn-zayd | ثور بن زید
+yazid-ibn-ruman | یزید بن رومان
+mansur-ibn-al-mu-tamir | منصور بن معتمر
+mu-adh-ibn-mu-adh-al-anbari | معاذ بن معاذ عنبری
+al-mu-afa-ibn-imran | معافیٰ بن عمران
+ubaydullah-al-anbari | عبید اللہ عنبری
+al-hasan-ibn-umarah | حسن بن عمارہ
+ibn-ghanim | ابن غانم
+ishaq-al-azraq | اسحاق ازرق
 
 === scholars-died-3
 prompt: کسی ایسے عالم کا نام بتائیں جو تیسری صدی ہجری (816 تا 913ء) میں فوت ہوئے
@@ -1945,6 +3231,76 @@ rawh | روح
 ishaq-al-warraq | اسحاق وراق
 idris-al-haddad | ادریس حداد
 al-yazidi | یحییٰ یزیدی
+muhammad-ibn-abd-allah-al-ansari | محمد بن عبد اللہ انصاری | انصاری
+ali-ibn-al-ja-d | علی بن جعد
+isma-il-ibn-hammad | اسماعیل بن حماد
+bishr-al-marisi | بشر مریسی
+bakkar-ibn-qutaybah | بکار بن قتیبہ
+abu-khazim-al-qadi | ابو خازم قاضی | ابو خازم
+muhammad-ibn-sama-ah | محمد بن سماعہ | ابن سماعہ
+ibn-shuja-al-thalji | ابن شجاع ثلجی
+hilal-al-ra-y | ہلال رای
+muhammad-ibn-nasr-al-marwazi | محمد بن نصر مروزی | مروزی; ابن نصر مروزی
+suwayd-ibn-sa-id | سوید بن سعید
+abu-al-ayna | ابو العیناء
+mu-alla-ibn-mansur | معلیٰ بن منصور
+sa-id-ibn-mansur | سعید بن منصور
+abd-ibn-humayd | عبد بن حمید
+asbagh-ibn-al-faraj | اصبغ بن الفرج
+ibn-al-mawwaz | ابن المواز
+al-utbi | عتبی
+musaddad-ibn-musarhad | مسدد بن مسرہد
+qutaybah-ibn-sa-id | قتیبہ بن سعید
+muhammad-ibn-yahya-al-dhuhli | محمد بن یحییٰ ذہلی
+hatim-al-asamm | حاتم اصم
+abu-sulayman-al-darani | ابو سلیمان دارانی
+yahya-ibn-mu-adh-al-razi | یحییٰ بن معاذ رازی
+ibn-abd-al-hakam | ابن عبد الحکم
+al-zubayr-ibn-bakkar | زبیر بن بکار
+ibn-shabbah | ابن شبہ
+ibn-al-kalbi | ابن الکلبی
+yahya-ibn-yahya-al-tamimi | یحییٰ بن یحییٰ تمیمی
+abdullah-ibn-abd-al-hakam | عبد اللہ بن عبد الحکم
+isma-il-ibn-abi-uways | اسماعیل بن ابی اویس
+al-maymuni | میمونی
+rawh-ibn-ubadah | روح بن عبادہ
+yahya-ibn-adam | یحییٰ بن آدم
+ibn-abdus | ابن عبدوس
+muhammad-ibn-abd-al-hakam | محمد بن عبد الحکم
+abu-khaythamah | ابو خیثمہ
+ibn-abi-khaythamah | ابن ابی خیثمہ
+hannad-ibn-al-sari | ہناد بن السری
+abu-kurayb | ابو کریب
+amr-ibn-ali-al-fallas | عمرو بن علی فلاس
+ya-qub-al-fasawi | یعقوب فسوی
+al-juzajani | ابراہیم جوزجانی
+al-harith-ibn-abi-usamah | حارث بن ابی اسامہ
+hamdun-al-qassar | حمدون قصار
+abu-turab-al-nakhshabi | ابو تراب نخشبی
+abu-al-husayn-al-nuri | ابو الحسین نوری
+ibrahim-al-khawwas | ابراہیم خواص
+abu-uthman-al-hiri | ابو عثمان حیری
+muhammad-ibn-habib | محمد بن حبیب
+makki-ibn-ibrahim | مکی بن ابراہیم
+abu-asim-al-nabil | ابو عاصم نبیل
+bahr-ibn-nasr | بحر بن نصر
+ishaq-ibn-hani | اسحاق بن ہانی
+abu-zur-ah-al-dimashqi | ابو زرعہ دمشقی
+affan-ibn-muslim | عفان بن مسلم | عفان
+yahya-ibn-hassan-al-tinnisi | یحییٰ بن حسان تنیسی
+sulayman-ibn-harb | سلیمان بن حرب
+hashim-ibn-al-qasim | ہاشم بن قاسم
+abu-al-walid-al-tayalisi | ابو الولید طیالسی
+al-harith-ibn-miskin | حارث بن مسکین
+ibn-waddah | ابن وضاح
+yahya-al-ghazal | یحییٰ غزال
+al-ijli | عجلی
+asad-ibn-musa | اسد بن موسیٰ
+isa-ibn-aban | عیسیٰ بن ابان
+bishr-ibn-al-walid | بشر بن ولید
+ibn-sa-dan | ابن سعدان
+nasr-ibn-muzahim | نصر بن مزاحم
+al-hasan-ibn-thawab | حسن بن ثواب
 
 === scholars-abu
 prompt: کسی ایسے عالم کا نام بتائیں جو کنیت سے مشہور ہیں، یعنی نام "ابو" سے شروع ہوتا ہے
@@ -2115,6 +3471,75 @@ abu-hamid-al-isfara-ini | ابو حامد اسفرایینی
 abu-zayd-al-ansari | ابو زید انصاری | ابو زید
 abu-amr-ibn-al-ala | ابو عمرو بن علاء
 abu-al-barakat-al-anbari | ابو البرکات انباری | انباری
+abu-bakr-ibn-abi-shaybah | ابوبکر بن ابی شیبہ
+abu-nu-aym-al-fadl-ibn-dukayn | ابو نعیم فضل بن دکین | فضل بن دکین
+abu-al-ala-al-ma-arri | ابو العلاء معری | معری
+abu-al-hasan-al-sindi | ابو الحسن سندھی
+abu-mus-hir | ابو مسہر | عبدالاعلی بن مسہر
+abu-muhammad-al-juwayni | ابو محمد جوینی
+abu-zur-ah-al-iraqi | ابو زرعہ عراقی | ولی الدین عراقی
+abu-ishaq-al-sabi-i | ابو اسحاق سبیعی
+abu-sa-id-al-khadimi | ابو سعید خادمی
+abu-al-ayna | ابو العیناء
+abu-umar-ibn-qudamah | ابو عمر ابن قدامہ
+abu-sa-id-abu-al-khayr | ابو سعید ابو الخیر
+abu-mu-awiyah-al-darir | ابو معاویہ ضریر
+abu-bakr-al-jaza-iri | ابو بکر جزائری
+abu-ya-la-al-mawsili | ابو یعلیٰ موصلی
+abu-al-faraj-al-isfahani | ابو الفرج اصفہانی
+abu-amr-al-dani | ابو عمرو دانی
+abu-al-baqa-al-rundi | ابو البقاء رندی
+abu-bakr-al-razi | ابو بکر رازی، طبیب
+abu-musa-al-ash-ari | ابو موسیٰ اشعری
+abu-al-muzaffar-al-sam-ani | ابو المظفر سمعانی
+abul-kalam-azad | ابو الکلام آزاد
+abu-al-tayyib-al-tabari | ابو الطیب طبری
+abu-uthman-al-sabuni | ابو عثمان صابونی
+abu-sulayman-al-darani | ابو سلیمان دارانی
+abu-madyan | ابو مدین
+abu-al-abbas-al-mursi | ابو العباس مرسی
+abu-nasr-al-sarraj | ابو نصر سراج
+abu-qilabah-al-jarmi | ابو قلابہ جرمی
+abu-muslim-al-khawlani | ابو مسلم خولانی
+abu-mansur-al-tha-alibi | ابو منصور ثعالبی
+abu-suhayl-nafi-ibn-malik | ابو سہیل نافع بن مالک
+abu-ali-al-qali | ابو علی قالی
+abu-al-husayn-al-basri | ابو الحسین بصری
+abu-usayd-al-sa-idi | ابو اسید ساعدی
+abu-bakr-al-najjad | ابو بکر نجاد
+abu-ishaq-ibn-shaqilla | ابو اسحاق بن شاقلا
+abu-hafs-al-ukbari | ابو حفص عکبری
+abu-al-faraj-al-shirazi | ابو الفرج شیرازی
+abu-ja-far-al-nahhas | ابو جعفر نحاس
+abu-imran-al-fasi | ابو عمران فاسی
+abu-al-abbas-al-qurtubi | ابو العباس قرطبی
+abu-al-hasan-al-saghir | ابو الحسن صغیر
+abu-ishaq-al-marwazi | ابو اسحاق مروزی
+abu-nasr-al-sijzi | ابو نصر سجزی
+abu-khaythamah | ابو خیثمہ
+abu-kurayb | ابو کریب
+abu-bakr-al-shafi-i | ابو بکر شافعی، صاحبِ غیلانیات
+abu-turab-al-nakhshabi | ابو تراب نخشبی
+abu-al-husayn-al-nuri | ابو الحسین نوری
+abu-uthman-al-hiri | ابو عثمان حیری
+abu-ali-al-rudhbari | ابو علی روذباری
+abu-al-hasan-al-kharaqani | ابو الحسن خرقانی
+abu-al-najib-al-suhrawardi | ابو نجیب سہروردی
+abu-idris-al-khawlani | ابو ادریس خولانی
+abu-uthman-al-nahdi | ابو عثمان نہدی
+abu-raja-al-utaridi | ابو رجاء عطاردی
+abu-burdah-ibn-abi-musa | ابو بردہ بن ابی موسیٰ
+abu-al-zubayr-al-makki | ابو الزبیر مکی
+abu-salih-al-samman | ابو صالح سمان
+abu-al-fadl-al-bayhaqi | ابو الفضل بیہقی
+abu-asim-al-nabil | ابو عاصم نبیل
+abu-zur-ah-al-dimashqi | ابو زرعہ دمشقی
+abu-al-walid-al-tayalisi | ابو الولید طیالسی
+abu-al-salt-al-dani | ابو الصلت دانی
+abu-zayd-al-balkhi | ابو زید بلخی
+abu-mansur-al-azhari | ابو منصور ازہری
+abu-shuhbah | ابو شہبہ
+abu-bakr-ibn-hazm | ابو بکر بن حزم
 
 === scholars-fiqh-authors
 prompt: چار مذاہب میں سے کسی کی فقہ کی کتاب لکھنے والے عالم کا نام بتائیں
@@ -2246,6 +3671,36 @@ al-abhari | ابہری
 ibn-al-qassar | ابن القصار
 ibn-al-mulaqqin | ابن الملقن
 ishaq-ibn-mansur-al-kawsaj | اسحاق بن منصور کوسج | کوسج
+salih-al-fawzan | صالح الفوزان
+al-akhdari | اخضری
+baha-al-din-al-maqdisi | بہاء الدین مقدسی
+ibn-balban | ابن بلبان
+ibn-duwayyan | ابن ضویان
+ibn-al-mawwaz | ابن المواز
+al-utbi | عتبی
+ibn-al-jallab | ابن الجلاب
+al-mawwaq | المواق
+al-nafrawi | نفراوی
+taqi-al-din-al-hisni | تقی الدین حصنی
+ibn-al-sabbagh | ابن الصباغ
+al-ruyani | رویانی
+al-imrani | عمرانی
+ibn-raslan | ابن رسلان
+zayn-al-din-al-malibari | زین الدین ملیباری
+ibn-abi-musa-al-hashimi | ابن ابی موسیٰ ہاشمی
+ibn-al-munajja | ابن المنجیٰ
+al-dujayli | دجیلی
+abd-al-qadir-al-taghlibi | عبد القادر تغلبی
+abd-al-rahman-al-ba-li | عبد الرحمن بعلی
+al-baradhi-i | براذعی
+sanad-ibn-inan | سند بن عنان
+ibn-askar | ابن عسکر بغدادی
+al-tasuli | تسولی
+al-mahamili | محاملی
+al-furani | فورانی
+abd-al-ghaffar-al-qazwini | عبد الغفار قزوینی
+ibn-al-muqri | ابن المقری
+al-bakri-al-dimyati | بکری دمیاطی
 
 === scholars-usul-authors
 prompt: اصولِ فقہ پر کتاب لکھنے والے کسی عالم کا نام بتائیں
@@ -2300,6 +3755,42 @@ al-tufi | طوفی
 al-dabusi | دبوسی
 ala-al-din-al-samarqandi | علاء الدین سمرقندی
 ibn-al-qassar | ابن القصار
+badr-al-din-al-zarkashi | بدر الدین زرکشی
+al-isnawi | اسنوی
+zakariyya-al-ansari | زکریا انصاری
+mulla-jiwan | ملا جیون
+al-shashi | شاشی
+abd-al-wahhab-khallaf | عبد الوہاب خلاف
+muhammad-abu-zahrah | محمد ابو زہرہ
+abd-al-karim-zaydan | عبد الکریم زیدان
+wahbah-al-zuhayli | وہبہ زحیلی
+muhibb-allah-al-bihari | محب اللہ بہاری
+abu-al-husayn-al-basri | ابو الحسین بصری
+al-qadi-abd-al-jabbar | قاضی عبد الجبار
+abu-al-muzaffar-al-sam-ani | ابو المظفر سمعانی
+ibn-burhan | ابن برہان
+husam-al-din-al-akhsikathi | حسام الدین اخسیکثی
+taj-al-din-al-urmawi | تاج الدین ارموی
+siraj-al-din-al-urmawi | سراج الدین ارموی
+safi-al-din-al-hindi | صفی الدین ہندی
+al-maziri | مازری
+al-sharif-al-tilimsani | شریف تلمسانی
+ibn-asim-al-gharnati | ابن عاصم غرناطی
+salah-al-din-al-ala-i | صلاح الدین علائی
+ibn-nujaym | ابن نجیم
+ibn-amir-al-hajj | ابن امیر الحاج
+amir-badshah | امیر بادشاہ
+akmal-al-din-al-babarti | اکمل الدین بابرتی
+ibn-qasim-al-abbadi | ابن قاسم عبادی
+hasan-al-attar | حسن عطار
+al-bannani | بنانی
+bahr-al-ulum-al-lakhnawi | بحر العلوم لکھنوی
+al-amir-al-san-ani | امیر صنعانی
+siddiq-hasan-khan | صدیق حسن خان
+muhammad-al-khudari | محمد خضری
+ibn-badran | ابن بدران
+al-abyari | ابیاری
+hululu | حلولو
 
 === scholars-died-5
 prompt: کسی ایسے عالم کا نام بتائیں جو پانچویں صدی ہجری (1010 تا 1107ء) میں فوت ہوئے
@@ -2356,6 +3847,44 @@ miskawayh | مسکویہ
 al-utbi | عتبی
 abu-hamid-al-isfara-ini | ابو حامد اسفرایینی
 al-a-lam-al-shantamari | اعلم شنتمری | اعلم
+abu-al-ala-al-ma-arri | ابو العلاء معری | معری
+al-hujwiri | ہجویری
+abu-abd-al-rahman-al-sulami | ابو عبد الرحمٰن سلمی | سلمی
+al-dabusi | دبوسی
+al-husri-al-qayrawani | حصری قیروانی | حصری
+al-qabisi | ابو الحسن قابسی | قابسی
+al-bandaniji | بندنیجی | ابو نصر بندنیجی
+abu-amr-al-dani | ابو عمرو دانی
+abu-al-muzaffar-al-sam-ani | ابو المظفر سمعانی
+ibn-battal | ابن بطال
+al-mutawalli | متولی
+ibn-al-sabbagh | ابن الصباغ
+abu-al-tayyib-al-tabari | ابو الطیب طبری
+abu-isma-il-al-harawi | ابو اسماعیل ہروی | ہروی
+ibn-al-faradi | ابن الفرضی
+abu-mansur-al-tha-alibi | ابو منصور ثعالبی
+al-bakri | ابو عبید بکری
+abu-al-husayn-al-basri | ابو الحسین بصری
+ibn-shihab-al-ukbari | ابن شہاب عکبری
+ibn-abi-musa-al-hashimi | ابن ابی موسیٰ ہاشمی
+al-sharif-abu-ja-far | شریف ابو جعفر
+ibn-al-banna | ابن البناء
+rizq-allah-al-tamimi | رزق اللہ تمیمی
+abu-al-faraj-al-shirazi | ابو الفرج شیرازی
+makki-ibn-abi-talib | مکی بن ابی طالب
+abu-imran-al-fasi | ابو عمران فاسی
+ibn-yunus-al-siqilli | ابن یونس صقلی
+al-mahamili | محاملی
+al-qadi-husayn | قاضی حسین
+al-furani | فورانی
+abu-al-hasan-al-kharaqani | ابو الحسن خرقانی
+sa-id-al-andalusi | صاعد اندلسی
+al-quda-i | قضاعی
+abu-al-fadl-al-bayhaqi | ابو الفضل بیہقی
+hamzah-al-sahmi | حمزہ سہمی
+ibn-wafid | ابن وافد
+ibn-shuhayd | ابن شہید
+nasr-al-maqdisi | نصر مقدسی
 
 === scholars-died-4
 prompt: کسی ایسے عالم کا نام بتائیں جو چوتھی صدی ہجری (913 تا 1010ء) میں فوت ہوئے
@@ -2419,6 +3948,47 @@ al-abhari | ابہری
 ibn-al-qassar | ابن القصار
 al-qadi-al-jurjani | قاضی جرجانی
 ibn-khalawayh | ابن خالویہ
+al-hakim-al-kabir | حاکم کبیر | ابو احمد حاکم
+al-uqayli | عقیلی
+ibn-mandah | ابن مندہ
+abu-al-layth-al-samarqandi | ابو اللیث سمرقندی
+amat-al-wahid-bint-al-mahamili | امۃ الواحد بنت محاملی
+abu-ya-la-al-mawsili | ابو یعلیٰ موصلی
+abu-al-faraj-al-isfahani | ابو الفرج اصفہانی
+abu-bakr-al-razi | ابو بکر رازی، طبیب
+ibn-al-jallab | ابن الجلاب
+ibn-al-jarud | ابن الجارود
+abu-nasr-al-sarraj | ابو نصر سراج
+abu-ali-al-qali | ابو علی قالی
+al-zubaydi | ابو بکر زبیدی
+al-buzjani | ابو الوفاء بوزجانی
+al-ramahurmuzi | رامہرمزی
+abu-bakr-al-najjad | ابو بکر نجاد
+abu-ishaq-ibn-shaqilla | ابو اسحاق بن شاقلا
+abu-hafs-al-ukbari | ابو حفص عکبری
+ibn-al-mundhir | ابن المنذر
+abu-ja-far-al-nahhas | ابو جعفر نحاس
+ibn-abi-zamanin | ابن ابی زمنین
+ibn-lubabah | ابن لبابہ
+ibn-al-qass | ابن القاص
+abu-ishaq-al-marwazi | ابو اسحاق مروزی
+al-istakhri | اصطخری
+ibn-khayran | ابن خیران
+ibn-abi-hurayrah | ابن ابی ہریرہ
+al-isma-ili | ابو بکر اسماعیلی
+ja-far-al-firyabi | جعفر فریابی
+ibn-shahin | ابن شاہین
+abu-bakr-al-shafi-i | ابو بکر شافعی، صاحبِ غیلانیات
+ruwaym-ibn-ahmad | رویم بن احمد
+abu-ali-al-rudhbari | ابو علی روذباری
+ibn-khafif | ابن خفیف
+muhammad-ibn-yusuf-al-kindi | محمد بن یوسف کندی
+ibn-yunus-al-misri | ابن یونس مصری
+al-hamdani | ہمدانی، صاحبِ اکلیل
+al-narshakhi | نرشخی
+abu-zayd-al-balkhi | ابو زید بلخی
+al-dulabi | دولابی
+al-khara-iti | خرائطی
 
 === scholars-died-6
 prompt: کسی ایسے عالم کا نام بتائیں جو چھٹی صدی ہجری (1107 تا 1204ء) میں فوت ہوئے
@@ -2474,6 +4044,40 @@ al-raghib-al-isfahani | راغب اصفہانی | راغب
 al-tabarsi | طبرسی
 al-sam-ani | سمعانی
 abu-al-barakat-al-anbari | ابو البرکات انباری | انباری
+al-kasani | کاسانی
+najm-al-din-umar-al-nasafi | نجم الدین عمر نسفی
+al-suhayli | سہیلی | امام سہیلی
+ala-al-din-al-samarqandi | علاء الدین سمرقندی
+fatimah-al-juzdaniyyah | فاطمہ جوزدانیہ
+fatimah-bint-sa-d-al-khayr | فاطمہ بنت سعد خیر
+al-ruyani | رویانی
+al-imrani | عمرانی
+abu-madyan | ابو مدین
+usamah-ibn-munqidh | اسامہ بن منقذ
+ibn-al-qalanisi | ابن القلانسی
+ibn-bassam-al-shantarini | ابن بسام شنترینی
+ibn-al-sid-al-batalyawsi | ابن السید بطلیوسی
+ibn-al-manni | ابن المنّی
+uthman-ibn-al-marzuq | عثمان بن مرزوق
+al-kiya-al-harrasi | الکیا ہراسی
+sanad-ibn-inan | سند بن عنان
+al-silafi | ابو طاہر سلفی
+ahmad-al-ghazali | احمد غزالی
+abu-al-najib-al-suhrawardi | ابو نجیب سہروردی
+abd-al-khaliq-al-ghijduwani | عبد الخالق غجدوانی
+umarah-al-yamani | عمارہ یمنی
+ibn-khayr-al-ishbili | ابن خیر اشبیلی
+ibn-mada-al-qurtubi | ابن مضاء قرطبی
+ibn-al-arif | ابن العریف
+ibn-barrajan | ابن برجان
+ibn-burhan | ابن برہان
+al-maziri | مازری
+ibn-al-qaysarani | ابن القیسرانی
+al-hazimi | حازمی
+tajanni-al-wahbaniyyah | تجنّی وہبانیہ
+al-a-ma-al-tutili | اعمیٰ تطیلی
+al-qasim-ibn-asakir | قاسم ابن عساکر
+abu-al-salt-al-dani | ابو الصلت دانی
 
 === scholars-nisbahs
 prompt: کسی ایسے عالم کا نام بتائیں جو ایک ہی لفظ یعنی نسبت سے مشہور ہیں، جو "ی" پر ختم ہوتی ہے (جیسے بخاری)
@@ -2620,6 +4224,75 @@ al-bazzi | بزی
 al-tabarsi | طبرسی
 al-sam-ani | سمعانی
 al-utbi | عتبی
+al-akhdari | اخضری
+al-zarqali | زرقالی
+al-kindi | کندی
+al-idrisi | ادریسی
+al-maraghi | مراغی
+al-tha-alibi | عبد الرحمن ثعالبی
+al-suhayli | سہیلی | امام سہیلی
+al-nafrawi | نفراوی
+al-adhra-i | اذرعی
+al-damiri | دمیری
+al-mutawalli | متولی
+al-ruyani | رویانی
+al-imrani | عمرانی
+al-qalyubi | قلیوبی
+al-bujayrimi | بجیرمی
+al-sa-di | سعدی
+al-munawi | مناوی
+al-qifti | قفطی
+al-mada-ini | مدائنی
+al-muhibbi | محبّی
+al-maymuni | میمونی
+al-bakri | ابو عبید بکری
+al-ghafiqi | غافقی
+al-bitruji | بطروجی
+al-zubaydi | ابو بکر زبیدی
+al-kashi | جمشید کاشی
+al-buzjani | ابو الوفاء بوزجانی
+al-farghani | فرغانی
+al-shashi | شاشی
+al-ramahurmuzi | رامہرمزی
+al-bayquni | بیقونی
+al-kanemi | محمد امین کانمی
+al-dujayli | دجیلی
+al-khalwati | محمد خلوتی
+al-suddi | سُدّی
+al-baradhi-i | براذعی
+al-ubbi | الأبّی
+al-burzuli | برزلی
+al-tata-i | تتائی
+al-ajhuri | علی اجہوری
+al-tasuli | تسولی
+al-istakhri | اصطخری
+al-mahamili | محاملی
+al-furani | فورانی
+al-qamuli | قمولی
+al-shabramallisi | شبراملسی
+al-isma-ili | ابو بکر اسماعیلی
+al-dawani | جلال الدین دوانی
+al-juzajani | ابراہیم جوزجانی
+al-silafi | ابو طاہر سلفی
+al-dimyati | شرف الدین دمیاطی
+al-quda-i | قضاعی
+al-hamdani | ہمدانی، صاحبِ اکلیل
+al-khazraji | علی خزرجی
+al-narshakhi | نرشخی
+al-muradi | مرادی
+al-nu-aymi | عبد القادر نعیمی
+al-darawardi | دراوردی
+al-qalasadi | قلصادی
+al-bannani | بنانی
+al-ijli | عجلی
+al-dulabi | دولابی
+al-hazimi | حازمی
+al-tibi | طیبی
+al-khara-iti | خرائطی
+al-mahdawi | مہدوی
+al-rahuni | رہونی
+al-kala-i | ابو الربیع کلاعی
+al-abyari | ابیاری
 
 === scholars-died-7
 prompt: کسی ایسے عالم کا نام بتائیں جو ساتویں صدی ہجری (1204 تا 1301ء) میں فوت ہوئے
@@ -2677,6 +4350,48 @@ ibn-mu-ti | ابن معط
 ata-malik-juwayni | عطا ملک جوینی | جوینی
 ibn-abi-usaybi-ah | ابن ابی اصیبعہ
 ibn-usfur | ابن عصفور
+al-rafii | رافعی
+farid-al-din-attar | فرید الدین عطار | عطار
+al-busiri | بوصیری
+sa-di-of-shiraz | شیخ سعدی شیرازی | سعدی شیرازی; شیخ سعدی; سعدی
+al-ukbari | ابو البقاء عکبری | عکبری
+sayf-al-din-al-amidi | سیف الدین آمدی | آمدی
+zaynab-bint-makki | زینب بنت مکی
+zaynab-bint-al-sha-ri | زینب بنت شعری
+ibn-khabbaz | ابن الخباز
+abu-al-baqa-al-rundi | ابو البقاء رندی
+baha-al-din-al-maqdisi | بہاء الدین مقدسی
+ibn-al-qattan-al-fasi | ابن القطان فاسی
+qutb-al-din-bakhtiyar-kaki | قطب الدین بختیار کاکی
+ahmad-al-badawi | احمد بدوی
+ibrahim-al-dasuqi | ابراہیم دسوقی
+abu-al-abbas-al-mursi | ابو العباس مرسی
+al-qifti | قفطی
+ibn-al-abbar | ابن الابار
+ibn-sa-id-al-maghribi | ابن سعید مغربی
+nasir-al-din-al-tusi | نصیر الدین طوسی
+shihab-al-din-umar-al-suhrawardi | شہاب الدین عمر سہروردی
+nasih-al-din-ibn-al-hanbali | ناصح الدین ابن الحنبلی
+muhyi-al-din-ibn-al-jawzi | محی الدین ابن الجوزی
+ibn-al-munajja | ابن المنجیٰ
+abu-al-abbas-al-qurtubi | ابو العباس قرطبی
+ibn-al-munayyir | ابن المنیر
+abd-al-ghaffar-al-qazwini | عبد الغفار قزوینی
+ibn-nuqtah | ابن نقطہ
+sadr-al-din-al-qunawi | صدر الدین قونوی
+ibn-al-najjar-al-baghdadi | ابن النجار بغدادی
+ibn-al-dubaythi | ابن الدبیثی
+ibn-wasil | ابن واصل
+ibn-abd-al-zahir | ابن عبد الظاہر
+taj-al-din-al-urmawi | تاج الدین ارموی
+siraj-al-din-al-urmawi | سراج الدین ارموی
+karimah-bint-abd-al-wahhab | کریمہ بنت عبد الوہاب
+ajibah-al-baqdariyyah | عجیبہ باقداریہ
+al-wajih-ibn-al-dahhan | وجیہ ابن الدہان
+ibn-abd-al-da-im | ابن عبد الدائم
+fakhr-al-din-ibn-asakir | فخر الدین ابن عساکر
+al-kala-i | ابو الربیع کلاعی
+al-abyari | ابیاری
 
 === scholars-died-8
 prompt: کسی ایسے عالم کا نام بتائیں جو آٹھویں صدی ہجری (1301 تا 1398ء) میں فوت ہوئے
@@ -2744,6 +4459,48 @@ al-safadi | صفدی
 rashid-al-din-fadlullah | رشید الدین فضل اللہ | رشید الدین
 al-khazin | خازن
 akmal-al-din-al-babarti | اکمل الدین بابرتی | بابرتی
+khalil-ibn-ishaq | خلیل بن اسحاق | خلیل
+ibn-naqib-al-misri | ابن النقیب مصری | ابن النقیب
+adud-al-din-al-iji | عضد الدین ایجی | ایجی
+abu-hayyan-al-gharnati | ابو حیان غرناطی
+fatimah-bint-abbas-al-baghdadiyyah | فاطمہ بنت عباس بغدادیہ
+ibn-al-rif-ah | ابن الرفعہ
+al-adhra-i | اذرعی
+badr-al-din-al-zarkashi | بدر الدین زرکشی
+ibn-sayyid-al-nas | ابن سید الناس
+ibn-shakir-al-kutubi | ابن شاکر کتبی
+ibn-fadl-allah-al-umari | ابن فضل اللہ عمری
+al-isnawi | اسنوی
+al-dujayli | دجیلی
+safi-al-din-al-baghdadi | صفی الدین بغدادی
+ibn-qadi-al-jabal | ابن قاضی الجبل
+jamal-al-din-al-mardawi | جمال الدین مرداوی
+shams-al-din-al-ba-li | شمس الدین بعلی
+imad-al-din-al-wasiti | عماد الدین واسطی
+abu-al-hasan-al-saghir | ابو الحسن صغیر
+ibn-askar | ابن عسکر بغدادی
+ibn-al-hajj-al-abdari | ابن الحاج عبدری
+ibn-abd-al-salam-al-hawwari | ابن عبد السلام ہواری
+al-qamuli | قمولی
+salah-al-din-al-ala-i | صلاح الدین علائی
+al-dimyati | شرف الدین دمیاطی
+alam-al-din-al-birzali | علم الدین برزالی
+ala-al-din-mughultay | علاء الدین مغلطائی
+ala-al-dawlah-al-simnani | علاء الدولہ سمنانی
+nasir-al-din-chiragh-dihlawi | نصیر الدین چراغ دہلوی
+sayyid-ali-hamadani | سید علی ہمدانی
+ibn-al-fuwati | ابن الفوطی
+qutb-al-din-al-yunini | قطب الدین یونینی
+baybars-al-mansuri | بیبرس منصوری
+ibn-al-zubayr-al-gharnati | ابن الزبیر غرناطی
+ibn-khatimah | ابن خاتمہ
+shams-al-din-al-kirmani | شمس الدین کرمانی
+safi-al-din-al-hindi | صفی الدین ہندی
+al-sharif-al-tilimsani | شریف تلمسانی
+al-tibi | طیبی
+juwayriyah-al-hakkariyyah | جویریہ ہکاریہ
+taqi-al-din-al-zarirani | تقی الدین زریرانی
+ibn-rushayd-al-sabti | ابن رُشید سبتی
 
 === scholars-hadith-science-authors
 prompt: حدیث کے راویوں یا علومِ حدیث پر لکھنے والے کسی عالم کا نام بتائیں
@@ -2791,6 +4548,45 @@ al-khattabi | خطابی
 al-sam-ani | سمعانی
 ibn-al-mulaqqin | ابن الملقن
 abd-al-hayy-al-laknawi | عبد الحی لکھنوی | لکھنوی
+al-qadi-iyad | قاضی عیاض
+muhammad-nasir-al-din-al-albani | محمد ناصر الدین البانی
+ibn-kathir | ابن کثیر
+al-tirmidhi | ترمذی
+al-ramahurmuzi | رامہرمزی
+mahmud-al-tahhan | محمود طحان
+nur-al-din-itr | نور الدین عتر
+subhi-al-salih | صبحی صالح
+ahmad-shakir | احمد شاکر
+al-bayquni | بیقونی
+mulla-ali-al-qari | ملا علی قاری
+zafar-ahmad-uthmani | ظفر احمد عثمانی
+yahya-ibn-ma-in | یحییٰ بن معین
+ali-ibn-al-madini | علی بن مدینی
+al-mu-allimi-al-yamani | معلمی یمانی
+muhammad-ibn-ja-far-al-kattani | محمد بن جعفر کتانی
+al-ijli | عجلی
+al-juzajani | ابراہیم جوزجانی
+ibn-abi-khaythamah | ابن ابی خیثمہ
+ya-qub-al-fasawi | یعقوب فسوی
+al-dulabi | دولابی
+ibn-shahin | ابن شاہین
+ibn-makula | ابن ماکولا
+ibn-al-qaysarani | ابن القیسرانی
+al-hazimi | حازمی
+ibn-nuqtah | ابن نقطہ
+ibn-al-qattan-al-fasi | ابن القطان فاسی
+salah-al-din-al-ala-i | صلاح الدین علائی
+ala-al-din-mughultay | علاء الدین مغلطائی
+al-tibi | طیبی
+badr-al-din-al-zarkashi | بدر الدین زرکشی
+sibt-ibn-al-ajami | سبط ابن العجمی
+abu-zur-ah-al-iraqi | ابو زرعہ عراقی
+ibn-al-wazir | ابن الوزیر
+al-amir-al-san-ani | امیر صنعانی
+al-munawi | مناوی
+muhammad-al-zurqani | محمد زرقانی
+abu-shuhbah | ابو شہبہ
+safi-al-din-al-khazraji | صفی الدین خزرجی
 
 === scholars-died-10
 prompt: کسی ایسے عالم کا نام بتائیں جو 800 سے 1100 ہجری (1397 تا 1689ء) کے درمیان فوت ہوئے
@@ -2850,6 +4646,67 @@ mar-i-al-karmi | مرعی کرمی | کرمی
 ibn-tulun | ابن طولون دمشقی | ابن طولون
 siraj-al-din-al-bulqini | سراج الدین بلقینی | بلقینی
 abd-al-rahman-ibn-ziyad-al-zabidi | عبد الرحمٰن بن زیاد زبیدی | ابن زیاد
+al-jazuli | جزولی
+mulla-ali-al-qari | ملا علی قاری | علی قاری
+zayn-al-din-al-iraqi | زین الدین عراقی | عراقی
+al-khatib-al-shirbini | خطیب شربینی | شربینی
+al-haskafi | حصکفی
+al-shurunbulali | شرنبلالی
+ahmad-zarruq | احمد زروق | زروق
+al-hattab | حطاب
+al-qastallani | قسطلانی
+ibn-qasim-al-ghazzi | ابن قاسم غزی
+ibn-kamal-pasha | ابن کمال پاشا
+molla-khusraw | ملا خسرو
+ibrahim-al-halabi | ابراہیم حلبی
+al-wansharisi | ونشریسی
+umm-hani-maryam-al-hurayniyyah | ام ہانی ہورینیہ
+a-ishah-bint-muhammad-ibn-abd-al-hadi | عائشہ بنت محمد بن عبدالہادی
+ibn-al-mulaqqin | ابن الملقن
+al-akhdari | اخضری
+hajji-khalifah | حاجی خلیفہ
+ulugh-beg | الغ بیگ
+ibn-balban | ابن بلبان
+al-tha-alibi | عبد الرحمن ثعالبی
+al-mawwaq | المواق
+al-damiri | دمیری
+taqi-al-din-al-hisni | تقی الدین حصنی
+ibn-raslan | ابن رسلان
+al-qalyubi | قلیوبی
+al-munawi | مناوی
+shihab-al-din-al-busiri | شہاب الدین بوصیری
+imam-birgivi | امام برکوی
+ibn-al-imad-al-hanbali | ابن العماد حنبلی
+al-kashi | جمشید کاشی
+ali-al-qushji | علی قوشجی
+ahmad-sirhindi | احمد سرہندی
+abd-al-wahhab-al-sha-rani | عبد الوہاب شعرانی
+al-khalwati | محمد خلوتی
+bahram-al-damiri | بہرام دمیری
+al-ubbi | الأبّی
+ibn-naji | ابن ناجی
+al-burzuli | برزلی
+al-tata-i | تتائی
+al-ajhuri | علی اجہوری
+abd-al-baqi-al-zurqani | عبد الباقی زرقانی
+abu-zur-ah-al-iraqi | ابو زرعہ عراقی | ولی الدین عراقی
+ibn-al-muqri | ابن المقری
+ibn-qadi-shuhbah | ابن قاضی شہبہ
+amirah-al-burullusi | عمیرہ برلسی
+ibn-qasim-al-abbadi | ابن قاسم عبادی
+al-shabramallisi | شبراملسی
+baqi-billah | خواجہ باقی باللہ
+al-khazraji | علی خزرجی
+mujir-al-din-al-ulaymi | مجیر الدین علیمی
+al-nu-aymi | عبد القادر نعیمی
+ibn-al-furat | ابن الفرات، مؤرخ
+ibn-asim-al-gharnati | ابن عاصم غرناطی
+al-qalasadi | قلصادی
+ibn-amir-al-hajj | ابن امیر الحاج
+sibt-ibn-al-ajami | سبط ابن العجمی
+al-manjur | المنجور
+ibn-duqmaq | ابن دقماق
+hululu | حلولو
 
 === scholars-tazkiyah-authors
 prompt: تزکیۂ نفس، زہد یا اچھے اخلاق پر لکھنے والے کسی عالم کا نام بتائیں
@@ -2896,6 +4753,35 @@ al-raghib-al-isfahani | راغب اصفہانی | راغب
 miskawayh | مسکویہ
 al-hakim-al-tirmidhi | حکیم ترمذی
 al-khattabi | خطابی
+ibn-rajab | ابن رجب
+al-nawawi | نووی
+ashraf-ali-thanawi | اشرف علی تھانوی
+ibn-abi-al-dunya | ابن ابی الدنیا
+muhammad-al-ghazali-al-saqqa | محمد غزالی السقا
+shihab-al-din-umar-al-suhrawardi | شہاب الدین عمر سہروردی
+abu-isma-il-al-harawi | ابو اسماعیل ہروی
+abu-nasr-al-sarraj | ابو نصر سراج
+imam-birgivi | امام برکوی
+ahmad-sirhindi | احمد سرہندی
+abdullah-ibn-alawi-al-haddad | عبد اللہ بن علوی حداد
+ibn-taymiyyah | ابن تیمیہ
+abd-al-wahhab-al-sha-rani | عبد الوہاب شعرانی
+sa-id-hawwa | سعید حویٰ
+shah-waliullah-al-dihlawi | شاہ ولی اللہ دہلوی
+al-khara-iti | خرائطی
+hannad-ibn-al-sari | ہناد بن السری
+asad-ibn-musa | اسد بن موسیٰ
+al-mu-afa-ibn-imran | معافیٰ بن عمران
+abu-dawud | ابو داؤد
+al-izz-ibn-abd-al-salam | عز بن عبد السلام
+ibn-muflih | ابن مفلح
+ibn-ajibah | ابن عجیبہ
+ahmad-zarruq | احمد زروق
+al-saffarini | سفارینی
+najm-al-din-kubra | نجم الدین کبریٰ
+ahmad-al-ghazali | احمد غزالی
+abu-sa-id-al-kharraz | ابو سعید خراز
+ibn-al-arif | ابن العریف
 
 === scholars-sirah-history-authors
 prompt: سیرت یا تاریخ کی کتاب لکھنے والے کسی عالم کا نام بتائیں
@@ -2971,6 +4857,35 @@ al-safadi | صفدی
 ibn-hayyan | ابن حیان
 al-sam-ani | سمعانی
 abu-al-barakat-al-anbari | ابو البرکات انباری | انباری
+al-suhayli | سہیلی
+ibn-sayyid-al-nas | ابن سید الناس
+shibli-nu-mani | شبلی نعمانی
+abu-al-hasan-ali-nadwi | ابو الحسن علی ندوی
+muhammad-abu-zahrah | محمد ابو زہرہ
+al-salihi | صالحی
+burhan-al-din-al-halabi | برہان الدین حلبی
+al-zurqani | زرقانی
+musa-ibn-uqbah | موسیٰ بن عقبہ
+al-samhudi | سمہودی
+al-azraqi | ازرقی
+ibn-shabbah | ابن شبہ
+ibn-al-imad | ابن العماد
+ibn-iyas | ابن ایاس
+al-ayni | عینی
+ibn-abd-al-hakam | ابن عبد الحکم
+abd-al-haqq-al-dihlawi | عبد الحق محدث دہلوی
+al-yafi-i | یافعی
+al-nuwayri | نویری
+al-qifti | قفطی
+al-kala-i | کلاعی
+ibn-faris | ابن فارس
+taqi-al-din-al-fasi | تقی الدین فاسی
+al-fasawi | فسوی
+abu-zur-ah-al-dimashqi | ابو زرعہ دمشقی
+ibn-al-abbar | ابن الابار
+abd-al-wahid-al-marrakushi | عبد الواحد مراکشی
+al-narshakhi | نرشخی
+abu-umar-al-kindi | ابو عمر کندی
 
 === scholars-al-din
 prompt: کسی ایسے عالم کا نام بتائیں جو "الدین" والے لقب سے مشہور ہیں (تقی الدین، جلال الدین، بدر الدین…)
@@ -3148,3 +5063,676 @@ taj-al-din-mahmud-ibn-abid | محمود بن عابد
 burhan-al-din-al-tarjumani | برہان الدین ترجمانی
 burhan-al-din-mahmud-ibn-shuja | محمود بن شجاع اموی
 muslih-al-din-mustafa-ibn-ibrahim | مصطفیٰ بن ابراہیم
+shah-rafi-al-din-al-dihlawi | شاہ رفیع الدین دہلوی | شاہ رفیع الدین
+izz-al-din-ibn-al-athir | عز الدین ابن الاثیر | ابن الاثیر; ابن اثیر
+diya-al-din-al-maqdisi | ضیاء دین مقدسی
+shams-al-din-ibn-abi-umar-al-maqdisi | شمس الدین ابن ابی عمر مقدسی
+majd-al-din-ibn-al-athir | مجد الدین ابن الاثیر
+shams-al-din-al-zarkashi-al-hanbali | شمس الدین زرکشی حنبلی
+burhan-al-din-ibn-muflih | برہان دین ابن مفلح
+baha-al-din-al-subki | بہاء الدین سبکی
+diya-al-din-ibn-al-athir | ضیاء الدین ابن الاثیر
+shihab-al-din-al-ramli | شہاب الدین رملی
+alam-al-din-al-bulqini | علم الدین بلقینی
+taqi-al-din-al-hilali | تقی الدین ہلالی
+baha-al-din-al-maqdisi | بہاء الدین مقدسی
+badr-al-din-al-zarkashi | بدر الدین زرکشی
+taqi-al-din-al-hisni | تقی الدین حصنی
+zayn-al-din-al-malibari | زین الدین ملیباری
+shihab-al-din-al-busiri | شہاب الدین بوصیری
+qutb-al-din-bakhtiyar-kaki | قطب الدین بختیار کاکی
+baha-al-din-zakariyya | بہاء الدین زکریا ملتانی
+minhaj-al-din-al-juzjani | منہاج الدین جوزجانی
+ziya-al-din-barani | ضیاء الدین برنی
+nur-al-din-itr | نور الدین عتر
+nasir-al-din-al-tusi | نصیر الدین طوسی
+jalal-al-din-al-bulqini | جلال الدین بلقینی
+nizam-al-din-sihalawi | ملا نظام الدین سہالوی
+radi-al-din-al-saghani | رضی الدین صغانی
+nasih-al-din-ibn-al-hanbali | ناصح الدین ابن الحنبلی
+muhyi-al-din-ibn-al-jawzi | محی الدین ابن الجوزی
+safi-al-din-al-baghdadi | صفی الدین بغدادی
+jamal-al-din-al-mardawi | جمال الدین مرداوی
+shams-al-din-al-ba-li | شمس الدین بعلی
+imad-al-din-al-wasiti | عماد الدین واسطی
+taqi-al-din-al-zarirani | تقی الدین زریرانی
+nizam-al-din-al-naysaburi | نظام الدین نیشاپوری
+hamid-al-din-farahi | حمید الدین فراہی
+salah-al-din-al-ala-i | صلاح الدین علائی
+siraj-al-din-al-ushi | سراج الدین اوشی
+alam-al-din-al-birzali | علم الدین برزالی
+ala-al-din-mughultay | علاء الدین مغلطائی
+sadr-al-din-al-qunawi | صدر الدین قونوی
+nasir-al-din-chiragh-dihlawi | نصیر الدین چراغ دہلوی
+mujir-al-din-al-ulaymi | مجیر الدین علیمی
+qutb-al-din-al-yunini | قطب الدین یونینی
+shams-al-din-al-kirmani | شمس الدین کرمانی
+taj-al-din-al-urmawi | تاج الدین ارموی
+siraj-al-din-al-urmawi | سراج الدین ارموی
+safi-al-din-al-hindi | صفی الدین ہندی
+fakhr-al-din-ibn-asakir | فخر الدین ابن عساکر
+fakhr-al-din-ahmad-muradabadi | فخر الدین احمد مرادآبادی
+safi-al-din-al-khazraji | صفی الدین خزرجی
+
+=== scholars-blind
+prompt: اسلامی تاریخ کی کسی مشہور نابینا شخصیت کا نام بتائیں: صحابی، عالم، قاری یا شاعر
+stopwords: امام, شیخ, حضرت
+answers:
+abdullah-ibn-umm-maktum | عبداللہ بن ام مکتومؓ | ابن ام مکتوم
+al-tirmidhi | امام ترمذی | ترمذی
+abd-al-aziz-ibn-baz | عبدالعزیز بن باز | ابن باز; شیخ بن باز
+abdullah-ibn-abbas | عبداللہ بن عباسؓ | ابن عباس
+al-shatibi | امام شاطبی | شاطبی; قاسم بن فیرہ
+abu-al-ala-al-ma-arri | ابو العلاء معری | معری
+jabir-ibn-abdullah | جابر بن عبداللہؓ | جابر
+hassan-ibn-thabit | حسان بن ثابتؓ | حسان
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ
+qatadah | قتادہ | قتادہ بن دعامہ
+al-abbas-ibn-abd-al-muttalib | عباس بن عبدالمطلبؓ | عباس
+abu-quhafah | ابو قحافہؓ | ابوبکر کے والد
+abu-sufyan-ibn-harb | ابو سفیان بن حربؓ | ابوسفیان
+abdullah-ibn-umar | عبداللہ بن عمرؓ | ابن عمر
+itban-ibn-malik | عتبان بن مالکؓ | عتبان
+al-bara-ibn-azib | براء بن عازبؓ
+ka-b-ibn-malik | کعب بن مالکؓ
+ata-ibn-abi-rabah | عطاء بن ابی رباح | عطاء
+bashshar-ibn-burd | بشار بن برد | بشار
+al-suhayli | سہیلی | امام سہیلی
+ibn-sidah | ابن سیدہ
+abd-al-razzaq-al-san-ani | عبدالرزاق صنعانی | عبدالرزاق
+abu-al-hasan-al-shadhili | ابو الحسن شاذلی | شاذلی
+al-ukbari | ابو البقاء عکبری | عکبری
+abu-mu-awiyah-al-darir | ابو معاویہ ضریر | محمد بن خازم
+al-duri | دوری | حفص بن عمر دوری
+hammad-ibn-zayd | حماد بن زید
+abu-al-abbas-al-asamm | ابو العباس اصم | اصم
+mughirah-ibn-miqsam | مغیرہ بن مقسم | مغیرہ ضبی
+abu-abd-al-rahman-al-sulami | ابو عبدالرحمٰن سلمی | عبداللہ بن حبیب
+abu-bakr-ibn-abd-al-rahman | ابو بکر بن عبدالرحمٰن
+al-qasim-ibn-muhammad | قاسم بن محمد
+ubaydullah-ibn-abdullah-ibn-utbah | عبیداللہ بن عبداللہ بن عتبہ
+aqil-ibn-abi-talib | عقیل بن ابی طالبؓ | عقیل
+al-hakim-al-kabir | حاکم کبیر | ابو احمد حاکم
+ibn-manzur | ابن منظور | محمد بن مکرم
+badr-al-din-ibn-jama-ah | بدر الدین بن جماعہ | ابن جماعہ
+suwayd-ibn-sa-id | سوید بن سعید
+simak-ibn-harb | سماک بن حرب | سماک
+abu-al-ayna | ابو العیناء
+sibt-ibn-al-ta-awidhi | سبط ابن التعاویذی
+al-husri-al-qayrawani | حصری قیروانی | حصری
+al-qabisi | ابو الحسن قابسی | قابسی
+ya-qub-ibn-dawud | یعقوب بن داؤد
+mansur-al-tamimi | منصور بن اسماعیل تمیمی | منصور فقیہ
+hisham-al-darir | ہشام بن معاویہ ضریر
+al-bandaniji | بندنیجی | ابو نصر بندنیجی
+ibn-khabbaz | ابن الخباز
+taha-husayn | طہٰ حسین
+abd-al-hamid-kishk | عبد الحمید کشک
+abd-al-aziz-al-al-shaykh | عبد العزیز آل الشیخ
+muhammad-rif-at | محمد رفعت
+rudaki | رودکی
+abdullah-ibn-abi-awfa | عبد اللہ بن ابی اوفیٰ
+abu-usayd-al-sa-idi | ابو اسید ساعدی
+makhramah-ibn-nawfal | مخرمہ بن نوفل
+yazid-ibn-harun | یزید بن ہارون
+muhammad-ibn-ibrahim-al-al-shaykh | محمد بن ابراہیم آل الشیخ
+abdullah-ibn-humayd | عبد اللہ بن حمید
+abdullah-al-baraduni | عبد اللہ بردونی
+al-a-ma-al-tutili | اعمیٰ تطیلی
+al-wajih-ibn-al-dahhan | وجیہ ابن الدہان
+ibn-sa-dan | ابن سعدان
+ibn-abd-al-da-im | ابن عبد الدائم
+near:
+Al-A'mash | اعمش | اس لقب کے معنی کمزور نظر والے کے ہیں، مگر وہ دیکھ سکتے تھے۔
+Al-Zamakhshari | زمخشری | وہ لنگڑے تھے، نابینا نہیں۔
+
+=== scholars-tested
+prompt: کسی ایسے عالم کا نام بتائیں جنہیں ان کے علم، رائے یا مؤقف کی وجہ سے قید، مارا پیٹا، جلاوطن یا قتل کیا گیا
+stopwords: امام, شیخ, مولانا
+answers:
+ahmad-ibn-hanbal | احمد بن حنبل | امام احمد; امام احمد بن حنبل
+abu-hanifah | ابو حنیفہ | امام ابوحنیفہ; امام اعظم
+ibn-taymiyyah | ابن تیمیہ
+malik-ibn-anas | مالک بن انس | امام مالک
+al-shafi-i | شافعی | امام شافعی
+al-bukhari | بخاری | امام بخاری
+ibn-al-qayyim | ابن القیم | ابن قیم
+sayyid-qutb | سید قطب
+sa-id-ibn-jubayr | سعید بن جبیر
+abul-a-la-mawdudi | ابو الاعلیٰ مودودی | مودودی
+al-sarakhsi | سرخسی | شمس الائمہ سرخسی
+sa-id-ibn-al-musayyib | سعید بن مسیب
+sufyan-al-thawri | سفیان ثوری
+al-hallaj | حلاج | منصور حلاج
+al-nasa-i | نسائی | امام نسائی
+ibn-hazm | ابن حزم
+ibn-rushd | ابن رشد
+ibn-al-jawzi | ابن الجوزی | ابن جوزی
+al-tabari | طبری | ابن جریر طبری
+al-izz-ibn-abd-al-salam | عز بن عبدالسلام | سلطان العلماء
+said-nursi | سعید نورسی | بدیع الزمان نورسی
+ahmad-sirhindi | احمد سرہندی | مجدد الف ثانی
+mahmud-hasan-deobandi | محمود حسن دیوبندی | شیخ الہند
+husayn-ahmad-madani | حسین احمد مدنی | حسین احمد
+al-buwayti | بویطی | یوسف بویطی
+ahmad-ibn-nasr-al-khuza-i | احمد بن نصر خزاعی | احمد بن نصر
+nu-aym-ibn-hammad | نعیم بن حماد
+muhammad-ibn-nuh | محمد بن نوح
+abu-mus-hir | ابو مسہر | عبدالاعلی بن مسہر
+affan-ibn-muslim | عفان بن مسلم | عفان
+al-suhrawardi-al-maqtul | سہروردی مقتول | شہاب الدین سہروردی
+abd-al-ghani-al-maqdisi | عبدالغنی مقدسی
+al-harawi | ہروی | خواجہ عبداللہ انصاری
+qadi-iyad | قاضی عیاض
+baqi-ibn-makhlad | بقی بن مخلد | بقی
+ibn-khaldun | ابن خلدون
+fazl-i-haqq-khairabadi | فضل حق خیرآبادی | فضل حق
+ibrahim-al-taymi | ابراہیم تیمی
+taj-al-din-al-subki | تاج الدین سبکی | سبکی
+sahnun | سحنون
+lisan-al-din-ibn-al-khatib | لسان الدین بن الخطیب | ابن الخطیب
+abd-al-haqq-al-ishbili | عبدالحق اشبیلی
+al-harith-ibn-miskin | حارث بن مسکین
+al-hakim-al-shahid | حاکم شہید | حاکم شہید مروزی
+imam-al-haramayn-al-juwayni | امام الحرمین جوینی | جوینی
+al-albani | البانی
+ihsan-ilahi-zahir | احسان الٰہی ظہیر
+ahmad-baba-al-tinbukti | احمد بابا تنبکتی | احمد بابا
+mujahid-ibn-jabr | مجاہد بن جبر | مجاہد
+ibn-abi-al-izz | ابن ابی العز
+ibn-aqil | ابن عقیل
+al-tufi | طوفی
+al-mizzi | مزی
+amadou-bamba | احمد بمبا
+al-turtushi | طرطوشی
+al-qushayri | قشیری
+al-hakim-al-tirmidhi | حکیم ترمذی
+zaynab-al-ghazali | زینب غزالی
+sulayman-ibn-abdullah-al-al-shaykh | سلیمان بن عبداللہ آل الشیخ
+muhammad-abduh | محمد عبدہ | عبدہ
+kifayatullah-dehlawi | کفایت اللہ دہلوی
+ubayd-allah-sindhi | عبید اللہ سندھی
+zayd-ibn-ali | زید بن علی
+ata-ullah-shah-bukhari | عطاء اللہ شاہ بخاری
+sahl-al-tustari | سہل تستری | تستری
+ibn-al-sikkit | ابن السکیت
+hasan-al-banna | حسن البنا
+musa-al-kazim | موسیٰ کاظم
+abd-al-qadir-al-jaza-iri | امیر عبد القادر جزائری
+umar-al-mukhtar | عمر المختار
+abd-al-hamid-kishk | عبد الحمید کشک
+iskilipli-atif-hoca | عاطف خوجہ
+abd-al-qadir-awdah | عبد القادر عودہ
+al-bashir-al-ibrahimi | بشیر ابراہیمی
+ja-far-thanesari | جعفر تھانیسری
+sa-id-ramadan-al-buti | سعید رمضان بوطی
+abul-kalam-azad | ابو الکلام آزاد
+near:
+Ibn Kathir | ابن کثیر | طلاق کے ایک فتوے پر آزمائے گئے، مگر شہرت تفسیر اور تاریخ سے ہے۔
+
+=== scholars-families
+prompt: کسی ایسے عالم کا نام بتائیں جن کے والد، بیٹے یا بھائی بھی مشہور عالم تھے
+stopwords: امام, شیخ, مولانا, مفتی
+answers:
+ahmad-ibn-hanbal | احمد بن حنبل | امام احمد
+shah-waliullah-dehlawi | شاہ ولی اللہ دہلوی | شاہ ولی اللہ
+ibn-taymiyyah | ابن تیمیہ
+muhammad-taqi-usmani | محمد تقی عثمانی | تقی عثمانی
+abu-hanifah | ابو حنیفہ | امام ابوحنیفہ
+al-ghazali | غزالی | امام غزالی
+taqi-al-din-al-subki | تقی الدین سبکی | سبکی
+ibn-qudamah | ابن قدامہ | موفق الدین ابن قدامہ
+muhammad-shafi-uthmani | محمد شفیع عثمانی | مفتی محمد شفیع
+shah-abd-al-aziz-dehlawi | شاہ عبدالعزیز دہلوی | شاہ عبدالعزیز
+ibn-rushd | ابن رشد
+imam-al-haramayn-al-juwayni | امام الحرمین جوینی | جوینی
+taj-al-din-al-subki | تاج الدین سبکی
+abdullah-ibn-ahmad-ibn-hanbal | عبداللہ بن احمد بن حنبل | عبداللہ بن احمد
+abu-hatim-al-razi | ابو حاتم رازی | ابوحاتم
+ibn-abi-hatim | ابن ابی حاتم
+majd-al-din-ibn-taymiyyah | مجد الدین ابن تیمیہ
+zayn-al-din-al-iraqi | زین الدین عراقی | حافظ عراقی
+ibn-daqiq-al-id | ابن دقیق العید
+izz-al-din-ibn-al-athir | عز الدین ابن الاثیر | ابن الاثیر; ابن اثیر
+muhammad-ilyas-kandhlawi | محمد الیاس کاندھلوی | مولانا الیاس
+muhammad-yusuf-kandhlawi | محمد یوسف کاندھلوی | مولانا یوسف
+ibn-abidin | ابن عابدین | علامہ شامی
+shah-rafi-al-din-dehlawi | شاہ رفیع الدین دہلوی | شاہ رفیع الدین
+abu-muhammad-al-juwayni | ابو محمد جوینی
+abu-zur-ah-al-iraqi | ابو زرعہ عراقی | ولی الدین عراقی
+majd-al-din-ibn-al-athir | مجد الدین ابن الاثیر
+sahnun | سحنون
+al-qadi-abu-ya-la | قاضی ابو یعلیٰ | ابویعلی
+abu-bakr-ibn-abi-shaybah | ابو بکر بن ابی شیبہ | ابن ابی شیبہ
+siraj-al-din-al-bulqini | سراج الدین بلقینی | بلقینی
+shams-al-din-al-ramli | شمس الدین رملی | رملی
+badr-al-din-ibn-jama-ah | بدر الدین ابن جماعہ | ابن جماعہ
+abd-al-hayy-al-lakhnawi | عبدالحی لکھنوی
+ibn-asakir | ابن عساکر
+ahmad-al-ghazali | احمد غزالی
+hammad-ibn-abi-hanifah | حماد بن ابی حنیفہ | حماد
+baha-al-din-al-subki | بہاء الدین سبکی
+diya-al-din-ibn-al-athir | ضیاء الدین ابن الاثیر
+abu-umar-ibn-qudamah | ابو عمر ابن قدامہ
+muhammad-ibn-sahnun | محمد بن سحنون | ابن سحنون
+shihab-al-din-al-ramli | شہاب الدین رملی
+salih-ibn-ahmad-ibn-hanbal | صالح بن احمد بن حنبل | صالح بن احمد
+al-sadr-al-shahid | صدر شہید
+ibn-abi-ya-la | ابن ابی یعلیٰ
+uthman-ibn-abi-shaybah | عثمان بن ابی شیبہ
+alam-al-din-al-bulqini | علم الدین بلقینی
+ibn-rushd-al-jadd | ابن رشد الجد
+abd-al-halim-ibn-taymiyyah | عبدالحلیم ابن تیمیہ
+shah-abd-al-rahim-dihlawi | شاہ عبد الرحیم دہلوی
+ja-far-al-sadiq | جعفر صادق | امام جعفر صادق
+abu-dawud | ابو داؤد | امام ابو داؤد
+uthman-dan-fodio | عثمان بن فودی
+muhammad-ibn-abd-al-wahhab | محمد بن عبد الوہاب | ابن عبد الوہاب; عبد الوہاب
+ibn-al-jawzi | ابن الجوزی
+muhammad-ibn-sirin | محمد بن سیرین | ابن سیرین
+al-marghinani | مرغینانی
+abu-yusuf | ابو یوسف
+muhammad-qasim-nanautawi | محمد قاسم نانوتوی | نانوتوی
+zayn-al-abidin | زین العابدین
+salim-ibn-abdullah-ibn-umar | سالم بن عبد اللہ بن عمر | سالم بن عبد اللہ
+urwah-ibn-al-zubayr | عروہ بن زبیر | عروہ
+muhammad-al-tahir-ibn-ashur | محمد طاہر بن عاشور | ابن عاشور
+abu-al-yusr-al-bazdawi | ابو الیسر بزدوی
+muhammad-rafi-uthmani | محمد رفیع عثمانی | رفیع عثمانی
+shah-abd-al-qadir-al-dihlawi | شاہ عبدالقادر دہلوی | شاہ عبدالقادر
+muhammad-al-baqir | محمد باقر | باقر
+hisham-ibn-urwah | ہشام بن عروہ
+ibn-abi-dawud | ابن ابی داؤد
+ibn-abi-layla | ابن ابی لیلیٰ
+nana-asma-u | نانا اسماء
+muhammad-bello | محمد بلو | بلو
+abdullahi-dan-fodio | عبد اللہ بن فودی
+sulayman-ibn-abdullah-al-al-shaykh | سلیمان بن عبداللہ آل الشیخ
+abd-al-rahman-ibn-hasan-al-al-shaykh | عبدالرحمٰن بن حسن آل الشیخ
+ahmad-shakir | احمد شاکر | شاکر
+ahmad-al-ghumari | احمد غماری
+al-fadil-ibn-ashur | محمد فاضل بن عاشور
+muhyi-al-din-ibn-al-jawzi | محی الدین ابن الجوزی
+fakhr-al-islam-al-bazdawi | بزدوی
+abdullah-ibn-abd-al-hakam | عبد اللہ بن عبد الحکم
+muhammad-ibn-abd-al-hakam | محمد بن عبد الحکم
+ata-ibn-yasar | عطاء بن یسار
+sulayman-ibn-yasar | سلیمان بن یسار
+hafsah-bint-sirin | حفصہ بنت سیرین
+abu-suhayl-nafi-ibn-malik | ابو سہیل نافع بن مالک
+isma-il-ibn-hammad | اسماعیل بن حماد
+jamal-al-din-ibn-al-turkmani | جمال الدین ترکمانی
+ala-al-din-ibn-al-turkmani | علاء الدین بن ترکمانی | ابن ترکمانی
+abu-al-muzaffar-al-sam-ani | ابو المظفر سمعانی
+ibn-mandah | ابن مندہ
+qari-muhammad-tayyib | محمد طیب قاسمی
+husayn-ahmad-madani | حسین احمد مدنی
+jalal-al-din-al-bulqini | جلال الدین بلقینی
+mahmud-shakir | محمود محمد شاکر
+abdullah-ibn-muhammad-ibn-abd-al-wahhab | عبد اللہ بن محمد بن عبد الوہاب
+abdullah-al-ghumari | عبد اللہ غماری
+azhar-shah-kashmiri | ازہر شاہ کشمیری
+ibn-tawus | ابن طاؤس
+al-qasim-ibn-asakir | قاسم ابن عساکر
+fakhr-al-din-ibn-asakir | فخر الدین ابن عساکر
+near:
+Al-Nawawi | نووی; امام نووی | انہوں نے شادی نہیں کی، اور والد دکان دار تھے۔
+
+=== scholars-poets-persian-urdu
+prompt: کسی ایسے مسلمان شاعر کا نام بتائیں جس نے فارسی، اردو، ترکی، پنجابی یا عربی کے سوا کسی اور زبان میں لکھا
+stopwords: حضرت, خواجہ, مولانا, علامہ, مرزا, شاعر
+answers:
+rumi | رومی | مولانا روم; جلال الدین رومی
+muhammad-iqbal | محمد اقبال | اقبال; علامہ اقبال
+ghalib | غالب | مرزا غالب; اسداللہ خان غالب
+sa-di | سعدی | شیخ سعدی; سعدی شیرازی
+hafez | حافظ شیرازی | حافظ
+umar-khayyam | عمر خیام | خیام
+bulleh-shah | بلھے شاہ | بابا بلھے شاہ
+firdawsi | فردوسی
+amir-khusrow | امیر خسرو | خسرو
+mir-taqi-mir | میر تقی میر | میر
+altaf-husayn-hali | الطاف حسین حالی | حالی; مسدس حالی
+faiz-ahmad-faiz | فیض احمد فیض | فیض
+yunus-emre | یونس ایمرے | یونس امرے
+farid-al-din-attar | فرید الدین عطار | عطار
+jami | جامی | ملا جامی; عبدالرحمٰن جامی
+nizami-ganjavi | نظامی گنجوی | نظامی
+bahadur-shah-zafar | بہادر شاہ ظفر | ظفر
+waris-shah | وارث شاہ | پیر وارث شاہ
+sultan-bahu | سلطان باہو | باہو
+shah-abd-al-latif-bhittai | شاہ عبداللطیف بھٹائی | بھٹائی; شاہ لطیف
+khushal-khan-khattak | خوشحال خان خٹک | خوشحال خٹک
+rahman-baba | رحمٰن بابا | عبدالرحمٰن بابا
+kazi-nazrul-islam | قاضی نذر الاسلام | نذر الاسلام
+mehmet-akif-ersoy | محمد عاکف ارصوی | محمد عاکف
+akbar-allahabadi | اکبر الٰہ آبادی | اکبر
+hafeez-jalandhari | حفیظ جالندھری | حفیظ
+sana-i | سنائی | حکیم سنائی; سنائی غزنوی
+rudaki | رودکی
+fuzuli | فضولی | فضولی بغدادی
+ali-shir-nava-i | علی شیر نوائی | نوائی
+nasir-khusraw | ناصر خسرو
+bedil | بیدل | بیدل دہلوی; مرزا بیدل
+momin-khan-momin | مومن خان مومن | مومن
+dagh-dehlvi | داغ دہلوی | داغ
+wali-dakhani | ولی دکنی | ولی
+zauq | ذوق | ابراہیم ذوق
+baki | باقی
+nana-asma-u | نانا اسماء
+abu-sa-id-abu-al-khayr | ابو سعید ابو الخیر
+baba-tahir | بابا طاہر
+khaqani | خاقانی | خاقانی شروانی
+anvari | انوری
+sa-ib-tabrizi | صائب تبریزی | صائب
+magtymguly | مختوم قلی | مخدوم قلی
+abai-qunanbaiuly | ابائی قونان بائی | ابائی
+hamzah-fansuri | حمزہ فنصوری | فنصوری
+nedim | ندیم
+parvin-e-tesami | پروین اعتصامی | پروین
+mwana-kupona | موانا کوپونا
+alaol | علاول | سید علاول
+raja-ali-haji | راجا علی حاجی
+ahmad-yasawi | احمد یسوی | یسوی
+ahmad-faraz | احمد فراز
+parveen-shakir | پروین شاکر
+habib-jalib | حبیب جالب
+josh-malihabadi | جوش ملیح آبادی
+jigar-moradabadi | جگر مراد آبادی
+mir-anis | میر انیس
+jaun-elia | جون ایلیا
+mirza-dabir | مرزا دبیر
+nazir-akbarabadi | نظیر اکبر آبادی
+sauda | مرزا رفیع سودا
+khwaja-mir-dard | خواجہ میر درد
+hasrat-mohani | حسرت موہانی
+nasir-kazmi | ناصر کاظمی
+munir-niazi | منیر نیازی
+ahmad-nadeem-qasmi | احمد ندیم قاسمی
+ibn-e-insha | ابنِ انشا
+sahir-ludhianvi | ساحر لدھیانوی
+kaifi-azmi | کیفی اعظمی
+zafar-ali-khan | مولانا ظفر علی خان
+mahir-al-qadri | ماہر القادری
+mian-muhammad-bakhsh | میاں محمد بخش
+shah-hussain | شاہ حسین
+khwaja-ghulam-farid | خواجہ غلام فرید
+baba-farid-ganjshakar | بابا فرید گنج شکر
+sachal-sarmast | سچل سرمست
+ghani-khan | غنی خان
+jasimuddin | جسیم الدین
+unsuri | عنصری
+farrukhi-sistani | فرخی سیستانی
+mahmud-shabistari | محمود شبستری
+sheikh-galip | شیخ غالب
+necip-fazil-kisakurek | نجیب فاضل
+yahya-kemal-beyatli | یحییٰ کمال
+mas-ud-sa-d-salman | مسعود سعد سلمان
+manuchehri | منوچہری
+mahsati-ganjavi | مہستی گنجوی
+rabi-ah-balkhi | رابعہ بلخی
+salman-savaji | سلمان ساوجی
+vahshi-bafqi | وحشی بافقی
+urfi-shirazi | عرفی شیرازی
+naziri-nishapuri | نظیری نیشاپوری
+kalim-kashani | کلیم کاشانی
+talib-amuli | طالب آملی
+nef-i | نفعی
+nabi | نابی
+namik-kemal | نامق کمال
+karacaoglan | قرہ جہ اوغلان
+syed-sultan | سید سلطان
+shah-muhammad-sagir | شاہ محمد صغیر
+nund-rishi | نند ریشی
+habba-khatoon | حبہ خاتون
+ahmad-khani | احمد خانی
+melaye-ciziri | ملا جزیری
+sayyid-muhammad-abdullah-hassan | سید محمد عبد اللہ حسن
+sayyid-abdallah-ibn-nasir | سید عبد اللہ بن ناصر
+near:
+Al-Mutanabbi | متنبی | انہوں نے عربی میں لکھا۔
+Hassan ibn Thabit | حسان بن ثابت | انہوں نے عربی میں لکھا۔
+Rabindranath Tagore | ٹیگور; رابندر ناتھ ٹیگور | بنگالی شاعر، مگر مسلمان نہیں تھے۔
+
+=== scholars-died-12
+prompt: کسی ایسے عالم کا نام بتائیں جن کی وفات 1100 اور 1300 ھ (1689–1883 ء) کے درمیان ہوئی
+answers:
+shah-waliullah-al-dihlawi | شاہ ولی اللہ دہلوی | شاہ ولی اللہ
+muhammad-ibn-abd-al-wahhab | محمد بن عبدالوہاب
+al-shawkani | شوکانی | امام شوکانی
+ibn-abidin | ابن عابدین | علامہ شامی
+usman-dan-fodio | عثمان دان فودیو | عثمان بن فودی
+mahmud-al-alusi | محمود آلوسی | آلوسی
+murtada-al-zabidi | مرتضیٰ زبیدی | زبیدی
+al-amir-al-san-ani | امیر صنعانی
+al-saffarini | سفارینی
+ahmad-al-dardir | احمد دردیر
+ibrahim-al-bajuri | ابراہیم باجوری | باجوری
+abd-al-ghani-al-nabulusi | عبدالغنی نابلسی
+shah-abd-al-aziz-al-dihlawi | شاہ عبدالعزیز دہلوی | شاہ عبدالعزیز
+shah-isma-il-shahid | شاہ اسماعیل شہید
+ahmad-al-tijani | احمد تجانی
+abd-al-rahman-al-jabarti | عبدالرحمٰن جبرتی
+sayyid-ahmad-barelvi | سید احمد شہید | سید احمد بریلوی
+muhammad-arafah-al-dasuqi | محمد عرفہ دسوقی
+ahmad-al-sawi | احمد صاوی
+isma-il-haqqi-bursawi | اسماعیل حقی بروسوی | اسماعیل حقی
+shah-rafi-al-din-al-dihlawi | شاہ رفیع الدین دہلوی | شاہ رفیع الدین
+shah-abd-al-qadir-al-dihlawi | شاہ عبدالقادر دہلوی | شاہ عبدالقادر
+muhammad-bello | محمد بیلو
+nana-asma-u | نانا اسماء
+ahmad-ibn-idris | احمد بن ادریس
+muhammad-ibn-ali-al-sanusi | محمد بن علی سنوسی
+mawlay-al-arabi-al-darqawi | مولائے العربی درقاوی
+ahmad-ibn-ajibah | احمد ابن عجیبہ | ابن عجیبہ
+mulla-jiwan | ملا جیون
+khalid-al-naqshbandi | خالد نقشبندی
+rifa-a-al-tahtawi | رفاعہ طہطاوی
+muhammad-al-zurqani | محمد زرقانی | زرقانی
+isma-il-al-ajluni | اسماعیل عجلونی | عجلونی
+bahr-al-ulum-abd-al-ali-al-lakhnawi | بحر العلوم عبدالعلی لکھنوی | بحر العلوم
+mirza-mazhar-jan-i-janan | مرزا مظہر جان جاناں | مظہر جان جاناں
+fadl-i-haqq-khayrabadi | فضل حق خیرآبادی
+shah-muhammad-ishaq-al-dihlawi | شاہ محمد اسحاق دہلوی | شاہ محمد اسحاق
+muhammad-hayat-al-sindi | محمد حیات سندھی
+abu-al-hasan-al-sindi | ابو الحسن سندھی
+muhammad-ibn-ali-al-sabban | محمد بن علی صبان
+muhammad-al-amir-al-kabir | محمد امیر کبیر
+hasan-al-attar | حسن عطار
+mustafa-al-bakri | مصطفیٰ بکری
+muhammad-ilish | محمد علیش
+abdullah-dan-fodio | عبداللہ دان فودیو
+abd-al-rahman-ibn-hasan-al-al-shaykh | عبدالرحمٰن بن حسن آل الشیخ
+sulayman-ibn-abdullah-al-al-shaykh | سلیمان بن عبداللہ آل الشیخ
+haji-shari-atullah | حاجی شریعت اللہ
+muhammad-al-kharashi | محمد خرشی
+muhammad-hashim-al-thattawi | محمد ہاشم ٹھٹوی | مخدوم ہاشم ٹھٹوی
+ali-al-sa-idi-al-adawi | علی صعیدی عدوی
+abdullah-al-sharqawi | عبداللہ شرقاوی
+mustafa-al-ruhaybani | مصطفیٰ رحیبانی
+sidi-abdullah-ibn-al-hajj-ibrahim-al-alawi | سیدی عبداللہ بن الحاج ابراہیم علوی
+ibn-humayd-al-najdi | ابن حمید نجدی
+mamluk-ali-nanautawi | مملوک علی نانوتوی
+sulayman-al-jamal | سلیمان جمل
+abu-sa-id-al-khadimi | ابو سعید خادمی
+ahmad-al-tahtawi | احمد طحطاوی
+muhammad-ibn-sulayman-al-kurdi | محمد بن سلیمان کردی
+abdullah-ibn-alawi-al-haddad | عبد اللہ بن علوی حداد | حداد
+al-muqbili | مقبلی
+thana-allah-panipati | قاضی ثناء اللہ پانی پتی
+al-nafrawi | نفراوی
+al-bujayrimi | بجیرمی
+al-muhibbi | محبّی
+muhibb-allah-al-bihari | محب اللہ بہاری
+abd-al-qadir-al-taghlibi | عبد القادر تغلبی
+abd-al-rahman-al-ba-li | عبد الرحمن بعلی
+al-tasuli | تسولی
+al-muradi | مرادی
+bahr-al-ulum-al-lakhnawi | بحر العلوم لکھنوی
+quraysh-al-tabariyyah | قریش طبریہ
+fatimah-al-fudayliyyah | فاطمہ فضیلیہ
+hasan-al-shatti | حسن شطی
+al-rahuni | رہونی
+
+=== scholars-teachers-of-the-imams
+prompt: چار اماموں (ابو حنیفہ، مالک، شافعی یا احمد بن حنبل) میں سے کسی کے استاد کا نام بتائیں
+answers:
+hammad-ibn-abi-sulayman | حماد بن ابی سلیمان
+malik-ibn-anas | مالک بن انس | امام مالک
+al-shafi-i | شافعی | امام شافعی
+ja-far-al-sadiq | جعفر صادق | امام جعفر صادق
+nafi-mawla-ibn-umar | نافع مولیٰ ابن عمر | نافع
+ibn-shihab-al-zuhri | ابن شہاب زہری | زہری
+rabi-at-al-ra-y | ربیعۃ الرائے
+sufyan-ibn-uyaynah | سفیان بن عیینہ
+muhammad-ibn-al-hasan-al-shaybani | محمد بن حسن شیبانی | محمد شیبانی
+waki-ibn-al-jarrah | وکیع بن جراح
+abu-yusuf | ابو یوسف
+ata-ibn-abi-rabah | عطاء بن ابی رباح | عطاء
+muslim-ibn-khalid-al-zanji | مسلم بن خالد زنجی
+abd-al-razzaq-al-san-ani | عبدالرزاق صنعانی | عبدالرزاق
+hushaym-ibn-bashir | ہشیم بن بشیر
+abd-al-rahman-ibn-mahdi | عبدالرحمٰن بن مہدی
+yahya-ibn-sa-id-al-qattan | یحییٰ بن سعید قطان
+yazid-ibn-harun | یزید بن ہارون
+yahya-ibn-sa-id-al-ansari | یحییٰ بن سعید انصاری
+hisham-ibn-urwah | ہشام بن عروہ
+muhammad-ibn-al-munkadir | محمد بن منکدر
+abu-al-zinad | ابو زناد
+zayd-ibn-aslam | زید بن اسلم
+abu-ja-far-al-baqir | ابو جعفر محمد الباقر | امام باقر; محمد باقر
+qatadah | قتادہ
+amr-ibn-dinar | عمرو بن دینار
+ikrimah-mawla-ibn-abbas | عکرمہ مولیٰ ابن عباس | عکرمہ
+isma-il-ibn-ulayyah | اسماعیل بن علیہ
+abd-allah-ibn-dinar | عبداللہ بن دینار
+sa-id-al-maqburi | سعید مقبری
+abu-bakr-ibn-hurmuz | ابو بکر بن ہرمز
+ayyub-al-sakhtiyani | ایوب سختیانی
+humayd-al-tawil | حمید طویل
+ibrahim-ibn-sa-d | ابراہیم بن سعد
+ibrahim-ibn-abi-yahya-al-aslami | ابراہیم بن ابی یحییٰ اسلمی
+jarir-ibn-abd-al-hamid | جریر بن عبدالحمید
+mu-tamir-ibn-sulayman | معتمر بن سلیمان
+ghundar | غندر
+abu-dawud-al-tayalisi | ابو داود طیالسی
+abu-nu-aym-al-fadl-ibn-dukayn | ابو نعیم فضل بن دکین
+atiyyah-al-awfi | عطیہ عوفی
+abd-al-rahman-ibn-hurmuz-al-a-raj | عبدالرحمٰن بن ہرمز اعرج
+salamah-ibn-kuhayl | سلمہ بن کہیل
+adi-ibn-thabit | عدی بن ثابت
+abu-ishaq-al-sabi-i | ابو اسحاق سبیعی
+sumayy-mawla-abi-bakr | سمی مولیٰ ابی بکر
+salim-abu-al-nadr | سالم ابو نضر
+ishaq-ibn-abd-allah-ibn-abi-talhah | اسحاق بن عبداللہ بن ابی طلحہ
+abd-allah-ibn-abi-bakr-ibn-hazm | عبداللہ بن ابی بکر بن حزم
+safwan-ibn-sulaym | صفوان بن سلیم
+dawud-ibn-abd-al-rahman-al-attar | داود بن عبدالرحمٰن عطار
+abd-al-majid-ibn-abi-rawwad | عبدالمجید بن ابی رواد
+hisham-ibn-yusuf-al-san-ani | ہشام بن یوسف صنعانی
+abd-al-wahhab-al-thaqafi | عبدالوہاب ثقفی
+bishr-ibn-al-mufaddal | بشر بن مفضل
+hafs-ibn-ghiyath | حفص بن غیاث
+abd-allah-ibn-numayr | عبداللہ بن نمیر
+mutarrif-ibn-mazin | مطرف بن مازن
+sa-id-ibn-salim-al-qaddah | سعید بن سالم قداح
+simak-ibn-harb | سماک بن حرب | سماک
+al-a-mash | اعمش
+musa-ibn-uqbah | موسیٰ بن عقبہ
+al-hakam-ibn-utaybah | حکم بن عتیبہ
+zayd-ibn-ali | زید بن علی
+al-sha-bi | شعبی
+abu-al-zubayr-al-makki | ابو الزبیر مکی
+abu-hazim-salamah-ibn-dinar | ابو حازم سلمہ بن دینار
+affan-ibn-muslim | عفان بن مسلم | عفان
+asim-ibn-abi-al-najud | عاصم بن ابی النجود
+abu-suhayl-nafi-ibn-malik | ابو سہیل نافع بن مالک
+al-ala-ibn-abd-al-rahman | علاء بن عبد الرحمن
+suhayl-ibn-abi-salih | سہیل بن ابی صالح
+rawh-ibn-ubadah | روح بن عبادہ
+yahya-ibn-adam | یحییٰ بن آدم
+amir-ibn-abdullah-ibn-al-zubayr | عامر بن عبد اللہ بن زبیر
+dawud-ibn-al-husayn | داؤد بن الحصین
+thawr-ibn-zayd | ثور بن زید
+yazid-ibn-ruman | یزید بن رومان
+nu-aym-al-mujmir | نعیم مجمر
+alqamah-ibn-abi-alqamah | علقمہ بن ابی علقمہ
+muharib-ibn-dithar | محارب بن دثار
+alqamah-ibn-marthad | علقمہ بن مرثد
+ziyad-ibn-ilaqah | زیاد بن علاقہ
+mansur-ibn-al-mu-tamir | منصور بن معتمر
+muhammad-ibn-khalid-al-janadi | محمد بن خالد جندی
+attaf-ibn-khalid | عطاف بن خالد
+yahya-ibn-hassan-al-tinnisi | یحییٰ بن حسان تنیسی
+amr-ibn-abi-salamah-al-tinnisi | عمرو بن ابی سلمہ تنیسی
+sulayman-ibn-harb | سلیمان بن حرب
+hashim-ibn-al-qasim | ہاشم بن قاسم
+bahz-ibn-asad | بہز بن اسد
+mu-adh-ibn-mu-adh-al-anbari | معاذ بن معاذ عنبری
+abu-al-walid-al-tayalisi | ابو الولید طیالسی
+ishaq-al-azraq | اسحاق ازرق
+near:
+Abu Hanifah | ابو حنیفہ; امام ابوحنیفہ | انہوں نے باقی تین اماموں میں سے کسی کو خود نہیں پڑھایا؛ ان کے شاگرد محمد بن حسن نے شافعی کو پڑھایا
+Sufyan al-Thawri | سفیان ثوری | ان کی وفات 161 میں ہوئی، احمد کی پیدائش سے تین سال پہلے، اور وہ شافعی یا مالک کے اساتذہ میں شمار نہیں
+'Abd Allah ibn al-Mubarak | عبداللہ بن مبارک | احمد ان سے سننے نکلے مگر ملاقات نہ ہو سکی
+
+=== scholars-women
+prompt: اسلامی تاریخ کی کسی ایسی خاتون کا نام بتائیں جو علم میں مشہور ہوں
+answers:
+aishah-bint-abi-bakr | عائشہ بنت ابی بکرؓ | حضرت عائشہ; عائشہ
+rabiah-al-adawiyyah | رابعہ عدویہ | رابعہ بصری
+umm-salamah | ام سلمہؓ
+nana-asma-u | نانا اسماء
+nafisah-bint-al-hasan | نفیسہ بنت حسن | سیدہ نفیسہ
+hafsah-bint-sirin | حفصہ بنت سیرین
+umm-al-darda-the-younger | ام الدرداء | ام درداء صغری
+amrah-bint-abd-al-rahman | عمرہ بنت عبدالرحمٰن
+zaynab-al-ghazali | زینب غزالی
+bint-al-shati | بنت شاطئ
+hafsah-bint-umar | حفصہ بنت عمرؓ | حضرت حفصہ
+karimah-al-marwaziyyah | کریمہ مروزیہ
+fatimah-al-samarqandiyyah | فاطمہ سمرقندیہ
+shuhdah-al-katibah | شہدہ کاتبہ
+zaynab-bint-al-kamal | زینب بنت کمال
+muadhah-al-adawiyyah | معاذہ عدویہ
+al-shifa-bint-abd-allah | شفاء بنت عبداللہؓ
+a-ishah-bint-sa-d-ibn-abi-waqqas | عائشہ بنت سعد بن ابی وقاص
+fatimah-bint-abbas-al-baghdadiyyah | فاطمہ بنت عباس بغدادیہ
+umm-atiyyah-al-ansariyyah | ام عطیہ انصاریہؓ
+aishah-al-bauniyyah | عائشہ باعونیہ
+umm-hani-maryam-al-hurayniyyah | ام ہانی ہورینیہ
+zaynab-bint-makki | زینب بنت مکی
+fatimah-al-juzdaniyyah | فاطمہ جوزدانیہ
+zaynab-bint-al-sha-ri | زینب بنت شعری
+a-ishah-bint-muhammad-ibn-abd-al-hadi | عائشہ بنت محمد بن عبدالہادی
+khadijah-bint-sahnun | خدیجہ بنت سحنون
+asma-bint-yazid-ibn-al-sakan | اسماء بنت یزید بن سکنؓ
+al-rubayyi-bint-mu-awwidh | ربیع بنت معوذؓ
+fatimah-bint-al-husayn | فاطمہ بنت حسین
+fatimah-bint-sa-d-al-khayr | فاطمہ بنت سعد خیر
+fatimah-bint-al-mundhir | فاطمہ بنت منذر
+sitt-al-wuzara | ست وزراء
+amat-al-wahid-bint-al-mahamili | امۃ الواحد بنت محاملی
+asma-bint-asad-ibn-al-furat | اسماء بنت اسد بن فرات
+a-ishah-bint-talhah | عائشہ بنت طلحہ
+asma-bint-abi-bakr | اسماء بنت ابی بکر
+maymunah-bint-al-harith | میمونہ بنت الحارث
+fatimah-bint-qays | فاطمہ بنت قیس
+farhat-hashmi | فرحت ہاشمی
+maryam-jameelah | مریم جمیلہ
+zaynab-bint-abi-salamah | زینب بنت ابی سلمہ
+safiyyah-bint-shaybah | صفیہ بنت شیبہ
+umm-al-darda-the-elder | ام الدرداء کبریٰ
+umm-waraqah | ام ورقہ
+sukaynah-bint-al-husayn | سکینہ بنت حسین
+daughter-of-sa-id-ibn-al-musayyib | سعید بن مسیب کی بیٹی
+fatimah-bint-malik | فاطمہ بنت مالک
+karimah-bint-abd-al-wahhab | کریمہ بنت عبد الوہاب
+ajibah-al-baqdariyyah | عجیبہ باقداریہ
+juwayriyah-al-hakkariyyah | جویریہ ہکاریہ
+tajanni-al-wahbaniyyah | تجنّی وہبانیہ
+quraysh-al-tabariyyah | قریش طبریہ
+fatimah-al-fudayliyyah | فاطمہ فضیلیہ
+a-ishah-wife-of-al-mizzi | مزی کی اہلیہ عائشہ
+near:
+Fatimah al-Fihri | فاطمہ فہری; فاطمہ الفہری | فاس میں جامعہ قرویین کی بانی؛ خود عالمہ کے طور پر معروف نہیں۔
