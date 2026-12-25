@@ -1,12 +1,14 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parseCategoryFile, readBank, serializeBank } from "../../scripts/bank/format.mjs";
+import { cleanArabicText } from "./arabic";
 import { dailyQuestions } from "./daily";
 import { printedWords } from "./others";
 import {
   CATEGORIES,
   deeperAnswers,
   getQuestion,
+  nearMissNoteAr,
   pickGameQuestions,
   QUESTION_BANK,
   QUESTIONS,
@@ -112,6 +114,31 @@ describe("question bank integrity", () => {
         }
       }
     }
+  });
+
+  it("writes every near miss's Arabic note in Arabic, with the numbers of the English one", () => {
+    const numbers = (text: string) => (text.match(/\d+/g) ?? []).sort().join(" ");
+    // Numbers the Arabic writes as words, and years it writes in full.
+    const asInArabic = (note: string) => note.replace(/\b(25 prophets|8th century)/, "").replace("1922–24", "1922–1924");
+    for (const q of QUESTION_BANK.questions) {
+      for (const m of q.nearMisses) {
+        if (m.noteAr === undefined) continue;
+        expect(cleanArabicText(m.noteAr), `${q.id}: ${m.text}`).toBe(m.noteAr);
+        // Arabic's own letters, not the Urdu ones that look like them.
+        expect(m.noteAr, `${q.id}: ${m.text}`).not.toMatch(/[یکہے]/);
+        expect(numbers(m.noteAr!), `${q.id}: ${m.text}: ${m.noteAr}`).toBe(numbers(asInArabic(m.note)));
+      }
+    }
+  });
+
+  it("finds the Arabic note of a near miss saved before it had one", () => {
+    const { nearMisses } = getQuestion("quran-animals")!;
+    const cat = nearMisses.find((m) => m.text === "Cat")!;
+    expect(cat.noteAr).toMatch(/القطة/);
+    expect(nearMissNoteAr("quran-animals", { text: "Cat" })).toBe(cat.noteAr);
+    expect(nearMissNoteAr("quran-animals", { text: "Cat", noteAr: "كما حُفظت" })).toBe("كما حُفظت");
+    expect(nearMissNoteAr("quran-animals", { text: "No such near miss" })).toBeNull();
+    expect(nearMissNoteAr("no-such-question", { text: "Cat" })).toBeNull();
   });
 
   it("pays at most level 2 for a word copied from the question itself", () => {
@@ -266,6 +293,28 @@ describe("the expanded bank", () => {
     expect(errors.join("\n")).toMatch(/duplicate answer id/);
   });
 
+  it("reads a near miss with its Arabic note, and one without it as before", () => {
+    const text = [
+      "=== test-question",
+      "prompt: Name a test answer",
+      "answers:",
+      "Alpha | ألف",
+      "near:",
+      "Beta | Not an alpha. | Bita; Veeta | second+letter; b | ليست ألفًا.",
+      "Gamma | Not one either. |  |  | ولا هذه.",
+      "Delta | Nor this. | Dalta | fourth",
+      "Epsilon | Nor that.",
+    ].join("\n");
+    const { questions, errors } = parseCategoryFile(text, "quran", "test.txt");
+    expect(errors).toEqual([]);
+    expect(questions[0].nearMisses).toEqual([
+      { text: "Beta", aliases: ["Bita", "Veeta"], note: "Not an alpha.", noteAr: "ليست ألفًا.", keywords: [["second", "letter"], ["b"]] },
+      { text: "Gamma", aliases: [], note: "Not one either.", noteAr: "ولا هذه." },
+      { text: "Delta", aliases: ["Dalta"], note: "Nor this.", keywords: [["fourth"]] },
+      { text: "Epsilon", aliases: [], note: "Nor that." },
+    ]);
+  });
+
   it("accepts Arabic script, transliterations, kunyas, nisbahs and other names", () => {
     const answerOf = (id: string, input: string) => {
       const r = validateAnswer(getQuestion(id)!, input);
@@ -372,11 +421,18 @@ describe("answers borrowed from other questions (include lines)", () => {
   });
 
   it("makes borrowed answers rare in the question that borrows them, and marks where they came from", () => {
+    const content = import.meta.glob("../../content/*.txt", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+    const sameKind = new Set(Object.values(content).flatMap((text) => text.split(/^=== /m).slice(1).filter((q) => /^include:.*=own/m.test(q)).map((q) => q.split("\n", 1)[0].trim())));
+    expect(sameKind.size).toBeGreaterThan(20);
     for (const q of QUESTIONS) {
       for (const a of q.answers.filter((x) => x.from)) {
+        const source = getQuestion(a.from!)?.answers.find((s) => s.id === a.id);
+        expect(source, `${q.id}/${a.id} from ${a.from}`).toBeDefined();
         // These two grade each borrowed book themselves (`@id=level` in their include).
-        if (!["books-fiqh", "books-sharh"].includes(q.id)) expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
-        expect(getQuestion(a.from!)?.answers.some((s) => s.id === a.id), `${q.id}/${a.id} from ${a.from}`).toBe(true);
+        if (["books-fiqh", "books-sharh"].includes(q.id)) continue;
+        // A wider question of the same kind (`=own`, `=own+1`) keeps the source's level or goes one rarer.
+        if (sameKind.has(q.id)) expect(a.level === 2 || [0, 1].includes(a.level - source!.level) || a.level >= 5, `${q.id}/${a.id}: ${a.level} from ${source!.level}`).toBe(true);
+        else expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
       }
     }
     const reciters = getQuestion("quran-reciters")!;

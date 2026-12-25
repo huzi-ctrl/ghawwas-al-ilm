@@ -37,7 +37,7 @@ answers:
 Sahih al-Bukhari | صحيح البخاري | Bukhari; Sahih Bukhari | note | source | keywords
 ? Al-Mufhim | المفهم | Mufhim | Check the attribution | Abu al-'Abbas al-Qurtubi
 near:
-Riyad as-Salihin | An anthology, not … | Riyadh us Saliheen | keywords
+Riyad as-Salihin | An anthology, not … | Riyadh us Saliheen | keywords | the note in Arabic
 ```
 
 **Answers**, one per line: `text | Arabic | aliases | note | source | keywords`. Trailing
@@ -68,8 +68,12 @@ fields can be left out; an empty source means the question's source.
   should check it with particular care (the note says why where it helps).
 - `@id` before the text keeps an existing answer id (saved results refer to answer ids).
 
-**Near misses**, one per line: `text | note shown to the player | aliases | keywords`. These
-are plausible wrong answers that get an explanation instead of points. A name that only looks like an answer
+**Near misses**, one per line: `text | note shown to the player | aliases | keywords | note in Arabic`.
+These are plausible wrong answers that get an explanation instead of points. Players who chose Arabic see
+the Arabic note. It says what the English note says and no more, and it is written in Arabic script
+(a unit test checks the script and the numbers); the aliases and keywords before it may be empty
+(`Mother | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.`). A line may leave it out: those
+players then see a general Arabic line and the English note, and `npm run bank` lists it. A name that only looks like an answer
 ("Zambia" beside The Gambia) needs no near miss if it is an answer to another question: the site
 build finds those (`src/lib/others.ts`), so they are never taken for a typing slip.
 
@@ -78,8 +82,10 @@ build finds those (`src/lib/others.ts`), so they are never taken for a typing sl
 book of fiqh") accepts everything its narrower questions list ("name a Hanafi book…"). Included
 answers keep their own ids and sources and are level 5 or rarer there (an answer the general
 question should rank higher must be listed in it), unless a level follows the question's id:
-`include: quran-qurra=4` puts every included answer at level 4 exactly, and `@answer-id=3` after a
-question's id puts that one included answer at level 3 (`include: books-hanafi @nur-al-idah=1`).
+`include: quran-qurra=4` puts every included answer at level 4 exactly; `include: sahabah-aws=own+1`,
+for a wider question of the same kind (a Companion from the Ansar, and one from al-Aws), puts
+each one level rarer than in its own question, though never at a new level 6, and `=own` leaves
+it at the same level; `@answer-id=3` after a question's id puts that one included answer at level 3 (`include: books-hanafi @nur-al-idah=1`).
 Includes do not chain.
 
 **Book lists from the catalogues.** The answers to the book questions (books of a school or a
@@ -134,7 +140,7 @@ Cat | بلی | بلی کا ذکر حدیث میں ہے، قرآن میں نہی�
 - **Sources** need nothing: the game writes verse and hadith numbers in Urdu (`src/i18n/sourceUr.ts`) and leaves books and
   web addresses in English letters, so players can find them.
 - **Missing Urdu never fails the check.** `npm run bank` lists what has none; the game shows its English and Arabic.
-- **For a reviewer**, `npm run review:export` puts the Urdu beside the English and Arabic in one spreadsheet.
+- **For a reviewer**, `npm run review:export` puts the Urdu beside the English and Arabic in one spreadsheet (near-miss notes too).
 
 Everything here is a draft written with AI assistance. Nothing is marked verified: a
 qualified reviewer must check every question, answer, rarity and source before release.

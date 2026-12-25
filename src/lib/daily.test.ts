@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { dailyQuestions, diveNumberAt, msUntilNextDive, nextDiveAt, todayFromDevice } from "./daily";
-import { dealDailyQuestions, dealSchedule, weekStartDive } from "./dailyDeal";
+import { dealDailyQuestions, dealSchedule, EASIER_FIRST_FROM, easierFirst, weekStartDive } from "./dailyDeal";
 import { CATEGORIES, QUESTIONS } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 import { dailyStreak, dailyStreakInfo, deeperThanShare, scoreCurve } from "./stats";
@@ -126,6 +126,41 @@ describe("the frozen schedule", () => {
 
   it("gives the same schedule whatever order the bank is in", () => {
     expect(dealSchedule(previous, [...pool].reverse(), options)).toEqual(dealSchedule(previous, pool, options));
+  });
+});
+
+describe("the order of a dive", () => {
+  const answers = (common: number) => [
+    ...Array.from({ length: common }, () => ({ level: 1 })),
+    { level: 6 },
+    { level: 1, archive: "old" },
+  ];
+
+  it("goes from easy to hard, and by well-known answers within a difficulty", () => {
+    const questions = [
+      { id: "hard", difficulty: "hard" as const, answers: answers(30) },
+      { id: "medium-few", difficulty: "medium" as const, answers: answers(5) },
+      { id: "easy", difficulty: "easy" as const, answers: answers(3) },
+      { id: "medium-many", difficulty: "medium" as const, answers: answers(12) },
+    ];
+    expect(easierFirst(questions).map((q) => q.id)).toEqual(["easy", "medium-many", "medium-few", "hard"]);
+    expect(questions[0].id).toBe("hard"); // the list given is left alone
+  });
+
+  it("holds for every dive the game deals itself, from the day it starts", () => {
+    for (let n = EASIER_FIRST_FROM; n < EASIER_FIRST_FROM + 60; n++) {
+      const dive = dailyQuestions(n);
+      expect(dive.map((q) => q.id), `dive ${n}`).toEqual(easierFirst(dive).map((q) => q.id));
+    }
+  });
+
+  it("holds for newly dealt days of the schedule, and leaves the kept days as they were", () => {
+    const levels = ["hard", "medium", "easy"] as const;
+    const pool = levels.flatMap((difficulty) => Array.from({ length: 4 }, (_, i) => ({ id: `${difficulty}${i}`, category: difficulty, difficulty })));
+    const previous = Array.from({ length: 6 }, () => ["hard0", "medium0", "easy0"]);
+    const dives = dealSchedule(previous, pool, { today: 2, keep: 4, until: 30, count: 3, categoryOf: (id) => id.slice(0, -1) });
+    expect(dives.slice(0, 4)).toEqual(previous.slice(0, 4));
+    for (const ids of dives.slice(4)) expect(ids.map((id) => id.slice(0, -1))).toEqual(["easy", "medium", "hard"]);
   });
 });
 

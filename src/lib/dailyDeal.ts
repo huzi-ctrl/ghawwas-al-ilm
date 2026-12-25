@@ -5,6 +5,7 @@
 // Categories are taken in a fixed scrambled order, seven at a time, so each dive covers seven
 // different categories and every category comes round equally often. Within a category the
 // schedule (dealSchedule) prefers questions not asked yet, then the ones that have waited longest.
+// The seven questions of a dive are then asked from the easiest to the hardest (easierFirst).
 
 /** Seeded PRNG (mulberry32) for repeatable selections in tests and shared dives. */
 export function seededRandom(seed: number): () => number {
@@ -38,8 +39,33 @@ function seededShuffle<T>(items: readonly T[], key: string): T[] {
   return out;
 }
 
+/** What the order of a dive looks at. */
+interface Graded {
+  difficulty?: "easy" | "medium" | "hard";
+  answers?: readonly { level: number; archive?: unknown }[];
+}
+
+const DIFFICULTY_ORDER = { easy: 0, medium: 1, hard: 2 };
+
+/** How many of a question's answers most players could give: Layman or Student of Knowledge. */
+function commonAnswers(q: Graded): number {
+  return (q.answers ?? []).filter((a) => !a.archive && a.level <= 2).length;
+}
+
+/**
+ * The same questions, easiest first: by the difficulty written in the content files, and within
+ * one difficulty the question with more well-known answers first. Ties keep their order.
+ */
+export function easierFirst<Q extends Graded>(questions: readonly Q[]): Q[] {
+  const rank = (q: Q) => DIFFICULTY_ORDER[q.difficulty ?? "medium"];
+  return [...questions].sort((a, b) => rank(a) - rank(b) || commonAnswers(b) - commonAnswers(a));
+}
+
+/** The first dive asked from easy to hard (2 January 2027); the ones before were already dealt. */
+export const EASIER_FIRST_FROM = 20;
+
 /** The questions of daily dive `diveNumber` dealt from `pool`, in the order they are asked. */
-export function dealDailyQuestions<Q extends { id: string; category: string }>(diveNumber: number, pool: readonly Q[], count: number): Q[] {
+export function dealDailyQuestions<Q extends { id: string; category: string } & Graded>(diveNumber: number, pool: readonly Q[], count: number): Q[] {
   const byCategory = new Map<string, Q[]>();
   for (const q of pool) byCategory.set(q.category, [...(byCategory.get(q.category) ?? []), q]);
   if (byCategory.size === 0) return [];
@@ -60,7 +86,8 @@ export function dealDailyQuestions<Q extends { id: string; category: string }>(d
     const question = deck[use % list.length];
     if (!picked.includes(question)) picked.push(question);
   }
-  return seededShuffle(picked, `islamic-krillion/dive/${n}`);
+  const shuffled = seededShuffle(picked, `islamic-krillion/dive/${n}`);
+  return n >= EASIER_FIRST_FROM ? easierFirst(shuffled) : shuffled;
 }
 
 /** What the scheduler knows of a question already dealt: the last dive that used it. */
@@ -81,9 +108,10 @@ function pickRested<Q extends { id: string }>(list: readonly Q[], last: LastUsed
 /**
  * The schedule from dive 1 to `until`. Dives up to `keep` stay as `previous` has them, except
  * that after `today` a question that can no longer be asked is swapped for another of its
- * category. Every dive after `keep` is dealt from the whole pool, so new questions join on their own.
+ * category. Every dive after `keep` is dealt from the whole pool, so new questions join on their own,
+ * and asked from easy to hard.
  */
-export function dealSchedule<Q extends { id: string; category: string }>(
+export function dealSchedule<Q extends { id: string; category: string } & Graded>(
   previous: readonly (readonly string[])[],
   pool: readonly Q[],
   options: { today: number; keep: number; until: number; count: number; categoryOf: (id: string) => string | undefined }
@@ -92,7 +120,7 @@ export function dealSchedule<Q extends { id: string; category: string }>(
   const byCategory = new Map<string, Q[]>();
   for (const q of pool) byCategory.set(q.category, [...(byCategory.get(q.category) ?? []), q]);
   const categories = seededShuffle([...byCategory.keys()].sort(), "islamic-krillion/categories");
-  const usable = new Set(pool.map((q) => q.id));
+  const byId = new Map(pool.map((q) => [q.id, q]));
   const last: LastUsed = new Map();
   const dives: string[][] = [];
   for (let n = 1; n <= until; n++) {
@@ -103,7 +131,7 @@ export function dealSchedule<Q extends { id: string; category: string }>(
     } else if (n <= keep && existing?.length === count) {
       ids = [...existing];
       ids.forEach((id, i) => {
-        if (usable.has(id)) return;
+        if (byId.has(id)) return;
         const free = (byCategory.get(categoryOf(id) ?? "") ?? pool).filter((q) => !ids.includes(q.id));
         ids[i] = (pickRested(free, last, n) ?? pickRested(pool.filter((q) => !ids.includes(q.id)), last, n))!.id;
       });
@@ -114,7 +142,7 @@ export function dealSchedule<Q extends { id: string; category: string }>(
         const q = pickRested(list.filter((x) => !ids.includes(x.id)), last, n);
         if (q) ids.push(q.id);
       }
-      ids = seededShuffle(ids, `islamic-krillion/dive/${n}`);
+      ids = easierFirst(seededShuffle(ids, `islamic-krillion/dive/${n}`).map((id) => byId.get(id)!)).map((q) => q.id);
     }
     for (const id of ids) last.set(id, n);
     dives.push(ids);

@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../arabic.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === arabic-letters
 prompt: عربی حروفِ تہجی کا کوئی حرف بتائیں، یا حروف کے ساتھ لکھی جانے والی کوئی علامت جیسے زبر زیر
 stopwords: حرف
@@ -138,6 +137,35 @@ natron | نیٹرون (نطرون) | نطرون
 tare | ٹیئر (خالی برتن کا وزن) | خالی برتن کا وزن
 alembic | الیمبک (انبیق) | انبیق
 saluki | سلوقی
+couscous | کسکس | کسکسی
+sahara | صحارا | صحرا
+ottoman | آٹومن (عثمانی) | عثمانی
+bedouin | بدو | بدوی
+souk | سوق (بازار) | سوق
+wadi | وادی
+aubergine | اوبرجین (بینگن) | بینگن
+mocha | موکا (کافی) | موکا
+kaftan | قفطان
+halva | حلوہ | حلوا
+kasbah | قصبہ (قلعہ) | قصبہ
+racket | ریکٹ
+tangerine | ٹینجرین (نارنگی)
+azure | ایزور (آسمانی نیلا)
+betelgeuse | بیٹل جوز (ستارہ) | بیٹل جوز
+altair | آلٹائر (ستارہ) | النسر الطائر
+carob | کیرب (خرنوب) | خرنوب
+caraway | کیراوے (کالا زیرہ) | کالا زیرہ
+alfalfa | الفالفا (لوسن) | لوسن
+borax | بوریکس (سہاگا) | سہاگا
+garble | گاربل (گڈمڈ کرنا)
+macrame | میکرامے (گرہ دار بُنائی)
+sirocco | سیروکو (گرم ہوا)
+kismet | قسمت
+tabla | طبلہ
+average | ایوریج (اوسط) | اوسط
+popinjay | پاپنجے (طوطا)
+dragoman | ڈریگومین (ترجمان) | ترجمان
+realgar | ریئلگر (معدن) | رہج الغار
 near:
 Safari park | سفاری پارک | صرف "سفاری" کافی ہے۔
 Check / checkmate | چیک میٹ; شہ مات; شطرنج | فارسی "شاہ مات" سے ہے؛ عام طور پر فارسی مانا جاتا ہے، عربی نہیں۔
@@ -210,6 +238,35 @@ tarkhim | ترخیم
 nudbah | ندبہ
 ighra | اغراء
 tahdhir | تحذیر
+fi-l-lazim | فعلِ لازم
+fi-l-muta-addi | فعلِ متعدی
+mudaf-ilayh | مضاف الیہ
+mufrad | مفرد
+muthanna | مثنیٰ
+jam | جمع
+jam-taksir | جمع تکسیر
+jam-mudhakkar-salim | جمع مذکر سالم
+jam-mu-annath-salim | جمع مؤنث سالم
+ma-rifah | معرفہ
+nakirah | نکرہ
+muttasil | ضمیرِ متصل
+munfasil | ضمیرِ منفصل
+af-al-al-khamsah | افعالِ خمسہ
+asma-al-khamsah | اسمائے خمسہ
+majhul | فعلِ مجہول
+tasghir | تصغیر
+nisbah | نسبت
+i-lal | اعلال
+ibdal | ابدال
+idgham | ادغام
+mizan-sarfi | میزانِ صرفی
+mujarrad | فعلِ مجرد
+mazid-fih | فعلِ مزید فیہ
+sighat-al-mubalaghah | صیغۂ مبالغہ
+silat-al-mawsul | صلۂ موصول
+ta-liq | تعلیق
+ikhtisas | اختصاص
+istighathah | استغاثہ
 
 === arabic-numbers
 prompt: عربی میں کوئی عدد بتائیں: گنتی، ترتیب والا عدد یا کسر
@@ -251,6 +308,24 @@ khums | خمس (پانچواں حصہ)
 sudus | سدس (چھٹا حصہ)
 thumun | ثمن (آٹھواں حصہ)
 ushr | عشر (دسواں حصہ)
+thalathata-ashar | ثلاثۃ عشر (13)
+mi-atan | مئتان (200)
+arba-ata-ashar | اربعۃ عشر (14)
+khamsata-ashar | خمسۃ عشر (15)
+sittata-ashar | ستۃ عشر (16)
+sab-ata-ashar | سبعۃ عشر (17)
+thamaniyata-ashar | ثمانیۃ عشر (18)
+tis-ata-ashar | تسعۃ عشر (19)
+sadis | سادس (چھٹا)
+sabi | سابع (ساتواں)
+thamin | ثامن (آٹھواں)
+tasi | تاسع (نواں)
+alfan | الفان (2,000)
+thalathumi-ah | ثلاثمئہ (300)
+khamsumi-ah | خمسمئہ (500)
+milyar | ملیار (ایک ارب)
+bid | بضع (تین سے نو تک)
+nayyif | نیّف (دہائی سے کچھ اوپر)
 near:
 One | ایک | اسے عربی میں بتائیں۔
 Two | دو | اسے عربی میں بتائیں۔
@@ -302,6 +377,24 @@ ibn-al-ukht | ابن الاخت (بھانجا)
 murdi-ah | مرضعہ (دودھ پلانے والی)
 ibn-al-khal | ابن الخال (ماموں زاد بھائی)
 zi-r | ظئر (رضاعی ماں یا باپ)
+bint-al-akh | بنت الاخ (بھتیجی)
+bint-al-ukht | بنت الاخت (بھانجی)
+ibn-al-khalah | ابن الخالہ (خالہ زاد بھائی)
+a-ilah | عائلہ (کنبہ)
+ahl | اہل (گھر والے)
+aqarib | اقارب (رشتہ دار)
+bint-al-khal | بنت الخال (ماموں زاد بہن)
+yatim | یتیم
+aris | عریس (دولہا)
+arus | عروس (دلہن)
+armalah | ارملہ (بیوہ)
+bikr | بِکر (پہلوٹا)
+silf | سلف (ہم زلف)
+dhurriyyah | ذریت (اولاد)
+ashirah | عشیرہ (خاندان)
+darrah | ضرہ (سوکن)
+ahfad | احفاد (پوتے نواسے)
+kalalah | کلالہ (جس کا نہ والد ہو نہ اولاد)
 near:
 Mother | ماں; والدہ | اسے عربی میں بتائیں۔
 Father | باپ | اسے عربی میں بتائیں۔
@@ -373,6 +466,22 @@ ya-muqallib-al-qulub-thabbit-qalbi-ala-dinik | یا مقلب القلوب ثبت
 la-ilaha-illa-anta-subhanaka-inni-kuntu-min-al-zalimin | لا الہ الا انت سبحانک انی کنت من الظالمین
 ahsan-allahu-aza-akum | احسن اللہ عزاءکم
 subbuhun-quddus | سبوح قدوس
+allahumma-barik | اللہم بارک
+sadaqa-allahu-al-azim | صدق اللہ العظیم
+la-ilaha-illa-allah-wahdahu-la-sharika-lah | لا الٰہ الا اللہ وحدہ لا شریک لہ
+labbayk-allahumma-labbayk | لبیک اللہم لبیک
+jumu-ah-mubarakah | جمعہ مبارک
+rahmatullahi-wa-barakatuh | ورحمۃ اللہ وبرکاتہ
+allahumma-inni-as-aluka-al-jannah | اللہم انی اسالک الجنۃ
+ahlan-wa-sahlan | اہلاً وسہلاً
+kull-am-wa-antum-bi-khayr | کل عام وانتم بخیر
+rabbi-ighfir-li | رب اغفر لی
+ghufranak | غفرانک
+ma-adh-allah | معاذ اللہ
+karrama-allahu-wajhah | کرم اللہ وجہہ
+na-udhu-billah | نعوذ باللہ
+allahumma-ajirni-min-al-nar | اللہم اجرنی من النار
+quddisa-sirruh | قدس سرہ
 
 === arabic-animals
 prompt: عربی میں کسی جانور کا نام بتائیں
@@ -429,6 +538,37 @@ hirba-chameleon | حرباء (گرگٹ)
 nawras-seagull | نورس (سمندری بگلا)
 burghuth-flea | برغوث (پسو)
 qunfudh-hedgehog | قنفذ (خارپشت)
+shah | شاۃ (بکری یا بھیڑ)
+jamus | جاموس (بھینس)
+dubb-al-qutb | الدب القطبی (قطبی ریچھ)
+baghl | بغل (خچر)
+fahd | فہد (چیتا)
+dafda | ضفدع (مینڈک)
+dhubabah | ذبابہ (مکھی)
+ba-udah | بعوضہ (مچھر)
+wahid-al-qarn | وحید القرن (گینڈا)
+faras-al-nahr | فرس النہر (دریائی گھوڑا)
+himar-wahshi | حمار وحشی (زیبرا)
+dabu | ضبع (بجو)
+dudah | دودہ (کیڑا)
+thawr | ثور (بیل)
+ijl | عجل (بچھڑا)
+tays | تیس (بکرا)
+hamal | حمل (دنبے کا بچہ)
+fuqmah | فقمہ (سیل)
+sahliyyah | سحلیہ (چھپکلی)
+ibn-irs | ابن عرس (نیولا)
+ibn-awa | ابن آوی (گیدڑ)
+saratan | سرطان البحر (کیکڑا)
+wa-l | وعل (پہاڑی بکرا)
+maha | مہا (نیل گائے جیسی ہرن)
+nims | نمس (نیولے کی قسم)
+khunfusa | خنفساء (بھونرا)
+sarsur | صرصور (کاکروچ)
+qamlah | قملہ (جوں)
+khuld | خلد (چھچھوندر)
+yarbu | یربوع (جربوع)
+wabr | وبر (پہاڑی خرگوش نما)
 near:
 Cat | بلی | اسے عربی میں بتائیں۔
 Dog | کتا | اسے عربی میں بتائیں۔
@@ -487,6 +627,22 @@ abu-al-barakat-al-anbari | ابو البرکات انباری
 ibn-al-sikkit | ابن السکیت
 ibn-usfur | ابن عصفور
 ibn-khalawayh | ابن خالویہ
+al-suyuti | سیوطی
+al-shalawbin | شلوبین
+ibn-babshadh | ابن بابشاذ
+al-radi-al-astarabadhi | رضی استراباذی
+ibn-madda-al-qurtubi | ابن مضاء قرطبی
+al-mazini | مازنی
+al-jarmi | جرمی
+ibn-kaysan | ابن کیسان
+ibn-barhan-al-ukbari | ابن برہان عکبری
+al-ukbari | ابو البقاء عکبری
+ibn-al-khashshab | ابن الخشاب
+al-muradi | مرادی
+mu-adh-al-harra | معاذ ہرّاء
+nasr-ibn-asim-al-laythi | نصر بن عاصم لیثی
+ibn-kharuf | ابن خروف
+khalid-al-azhari | خالد ازہری
 
 === arabic-dictionaries
 prompt: عربی زبان کی کسی پرانی یا نئی لغت کا نام بتائیں
@@ -562,6 +718,16 @@ al-muntakhab-min-gharib-kalam-al-arab | المنتخب من غریب کلام ا
 al-taqfiyah-fi-al-lughah | التقفیۃ فی اللغہ
 tafsir-gharib-ma-fi-al-sahihayn | تفسیر غریب ما فی الصحیحین
 tuhfat-al-arib-bima-fi-al-qur-an-min-al-gharib | تحفۃ الاریب بما فی القرآن من الغریب
+al-ra-id | الرائد
+al-mu-jam-al-wajiz | المعجم الوجیز
+al-mawrid | المورد
+misbah-al-lughat | مصباح اللغات
+al-qamus-al-jadid | القاموس الجدید
+al-takmilah-wa-al-dhayl-wa-al-silah | التکملۃ والذیل والصلۃ
+mu-jam-al-lughah-al-arabiyyah-al-mu-asirah | معجم اللغۃ العربیۃ المعاصرۃ
+supplement-aux-dictionnaires-arabes | تکملۃ المعاجم العربیۃ
+majma-bihar-al-anwar | مجمع بحار الانوار
+lughat-al-qur-an | لغات القرآن
 
 === arabic-grammar-books
 prompt: عربی گرامر (نحو یا صرف) کی کسی کتاب کا نام بتائیں
@@ -647,6 +813,17 @@ fath-al-aqfal-wa-hall-al-ishkal | فتح الاقفال وحل الاشکال
 dalil-al-talibin-li-kalam-al-nahwiyyin | دلیل الطالبین لکلام النحویین
 sharh-abyat-mughni-al-labib | شرح ابیات مغنی اللبیب
 al-nahw-al-musaffa | النحو المصفیٰ
+hidayat-al-nahw | ہدایۃ النحو
+sharh-mi-at-amil | شرح مائۃ عامل
+al-awamil-al-mi-ah | العوامل المائۃ
+ilm-al-sighah | علم الصیغہ
+mizan-al-sarf | میزان الصرف
+al-fawa-id-al-diya-iyyah | الفوائد الضیائیہ
+al-tuhfah-al-saniyyah | التحفۃ السنیۃ
+al-maqsud | المقصود
+marah-al-arwah | مراح الارواح
+fusul-i-akbari | فصولِ اکبری
+al-izzi-fi-al-tasrif | تصریف العزی
 near:
 Lisan al-'Arab | لسان العرب | یہ لغت ہے، گرامر نہیں۔
 
@@ -693,6 +870,22 @@ tajahul-al-arif | تجاہلِ عارفانہ | تجاہل العارف
 al-laff-wa-al-nashr | لف و نشر
 ta-kid-al-madh-bima-yushbih-al-dhamm | تاکید المدح بما یشبہ الذم
 isti-arah-tamthiliyyah | استعارۂ تمثیلیہ
+al-mushabbah | مشبہ
+al-mushabbah-bihi | مشبہ بہ
+wajh-al-shabah | وجہِ شبہ
+adat-al-tashbih | حرفِ تشبیہ
+jinas-tamm | جناسِ تام
+tashbih-tamthil | تشبیہِ تمثیل
+isti-arah-makniyyah | استعارہ مکنیہ
+isti-arah-tasrihiyyah | استعارہ تصریحیہ
+tashbih-maqlub | تشبیہِ مقلوب
+mura-at-al-nazir | مراعاۃ النظیر
+amr | امر
+nahy | نہی
+bara-at-al-istihlal | براعتِ استہلال
+luzum-ma-la-yalzam | لزوم ما لا یلزم
+istikhdam | استخدام
+al-uslub-al-hakim | اسلوبِ حکیم
 
 === arabic-prosody
 prompt: پرانی عربی شاعری کی کسی بحر یا علمِ عروض کی کسی اصطلاح کا نام بتائیں
@@ -733,6 +926,48 @@ watad | وتد
 sabab | سبب
 urjuzah | ارجوزہ
 al-muqtadab | بحرِ مقتضب | مقتضب
+bahr | بحر
+wazn | وزن
+nazm | نظم
+hashw | حشو
+tasri | تصریع
+al-dawa-ir | دوائر عروضیہ | دائرے
+fasilah | فاصلہ
+majzu | مجزوء
+mashtur | مشطور
+tadwir | تدویر
+ridf | ردف
+ta-sis | تاسیس
+wasl | وصل
+iqwa | اقواء
+ita | ایطاء
+tadmin | تضمین
+khabn | خبن
+qabd | قبض
+idmar | اضمار
+tayy | طی
+kaff | کف
+manhuk | منہوک
+khuruj | خروج
+sinad | سناد
+ikfa | اکفاء
+dakhil | دخیل
+bayt-al-qasid | بیت القصید
+diwan | دیوان
+mu-allaqah | معلقہ
+ghazal | غزل
+hija | ہجو
+madih | مدح
+ritha | مرثیہ
+mawaliya | موالیا
+muzdawij | مزدوج
+khazl | خزل
+batr | بتر
+tarfil | ترفیل
+tadhyil | تذییل
+qat | قطع
+hadhf | حذف
+tawjih | توجیہ
 near:
 Nathr | نثر | نثر شعر کا الٹ ہے: اس میں بحر نہیں ہوتی، اس لیے یہ عروض کی اصطلاح نہیں۔
 
@@ -783,6 +1018,30 @@ al-sharif-al-radi | شریف رضی
 ibn-zaydun | ابن زیدون
 muhammad-mahdi-al-jawahiri | محمد مہدی جواہری
 ibn-al-farid | ابن الفارض
+ibn-nubatah-al-misri | ابن نباتہ مصری
+khalil-mutran | خلیل مطران
+khalil-gibran | خلیل جبران
+layla-al-akhyaliyyah | لیلیٰ اخیلیہ
+abu-dhu-ayb-al-hudhali | ابو ذؤیب ہذلی
+kuthayyir-azzah | کثیر عزہ
+abid-ibn-al-abras | عبید بن ابرص
+hatim-al-ta-i | حاتم طائی
+al-samaw-al | سموأل
+umayyah-ibn-abi-al-salt | امیہ بن ابی الصلت
+al-muhalhil | مہلہل
+ilya-abu-madi | ایلیا ابو ماضی
+fadwa-tuqan | فدویٰ طوقان
+samih-al-qasim | سمیح القاسم
+durayd-ibn-al-simmah | درید بن صمہ
+al-mutalammis | متلمس
+abbas-ibn-al-ahnaf | عباس بن احنف
+muslim-ibn-al-walid | مسلم بن ولید
+ibn-hani-al-andalusi | ابن ہانی اندلسی
+ibn-khafajah | ابن خفاجہ
+usamah-ibn-munqidh | اسامہ بن منقذ
+safi-al-din-al-hilli | صفی الدین حلی
+baha-al-din-zuhayr | بہاء الدین زہیر
+ma-ruf-al-rusafi | معروف رصافی
 near:
 Rumi | رومی; مولانا رومی; جلال الدین رومی | زیادہ تر فارسی میں لکھا۔
 Hafez | حافظ شیرازی; حافظ | فارسی میں لکھا۔
@@ -828,6 +1087,16 @@ mir-imad | میر عماد | میر عماد حسنی
 ahmed-karahisari | احمد قرہ حصاری
 sami-efendi | سامی آفندی
 muhammad-shawqi | محمد شوقی
+nabataean-script | نبطی خط
+muallah | خط معلیٰ
+siyaqat | خط سیاقت
+al-dahhak-ibn-ajlan | ضحاک بن عجلان
+musnad | خط مسند
+zuhdi-effendi | عبد اللہ زہدی
+uthman-taha | عثمان طٰہٰ
+seyyid-kasim-gubari | سید قاسم غباری
+mehmed-es-ad-yesari | محمد اسعد یساری
+muhammad-husayn-kashmiri | محمد حسین کشمیری
 
 === arabic-body-parts
 prompt: عربی میں جسم کے کسی حصے کا نام بتائیں
@@ -874,6 +1143,31 @@ fakhidh | فخذ (ران)
 dimagh | دماغ
 ka-b | کعب (ٹخنہ)
 zufr | ظفر (ناخن)
+ibham | ابہام (انگوٹھا)
+halq | حلق
+dulu | ضلوع (پسلیاں)
+surrah | سرہ (ناف)
+rimsh | رمش (پلک)
+jafn | جفن (پپوٹا)
+sharib | شارب (مونچھ)
+lithah | لثہ (مسوڑھے)
+hanjarah | حنجرہ (نرخرہ)
+adalah | عضلہ (پٹھا)
+irq | عِرق (رگ)
+amud-faqri | عمود فقری (ریڑھ کی ہڈی)
+mi-sam | معصم (کلائی)
+am-a | امعاء (آنتیں)
+jabhah | جبہہ (پیشانی)
+tihal | طحال (تلی)
+khinsir | خنصر (چھنگلی)
+binsir | بنصر (چھنگلی کے ساتھ کی انگلی)
+sabbabah | سبابہ (شہادت کی انگلی)
+nasiyah | ناصیہ (پیشانی کے بال)
+mararah | مرارہ (پتا)
+warik | ورک (کولہا)
+hadaqah | حدقہ (آنکھ کی پتلی)
+tarquwah | ترقوہ (ہنسلی)
+nukha | نخاع (گودا)
 near:
 Hand | ہاتھ | اسے عربی میں بتائیں: ید۔
 Head | سر | اسے عربی میں بتائیں: راس۔
@@ -924,6 +1218,30 @@ asir | عصیر (رس)
 kabsah | کبسہ
 mansaf | منسف
 tharid | ثرید
+halwa | حلویٰ (مٹھائی)
+shawarma | شاورما
+falafel | فلافل
+kunafah | کنافہ
+fatirah | فطیرہ (پیسٹری)
+mandi | مندی
+tahinah | طحینہ (تل کا پیسٹ)
+khall | خل (سرکہ)
+sawiq | سویق (ستو)
+ajin | عجین (گوندھا آٹا)
+daqiq | دقیق (آٹا)
+hisa | حساء (شوربہ)
+kibbah | کبہ
+kuskus | کسکس
+qishtah | قشطہ (بالائی)
+harisah | ہریسہ
+aqit | اقط (خشک پنیر)
+hays | حیس (کھجور، پنیر اور گھی)
+talbinah | تلبینہ (جو کا دلیہ)
+muluhiyyah | ملوخیہ
+samn | سمن (گھی)
+dibs | دبس (کھجور کا شیرہ)
+jarish | جریش (دلیا)
+khazirah | خزیرہ (گوشت اور آٹے کا سالن)
 near:
 Bread | روٹی | اسے عربی میں بتائیں: خبز۔
 Water | پانی | اسے عربی میں بتائیں: ماء۔
@@ -972,6 +1290,27 @@ al-qaffal | القفال (موسم کے آخر کی واپسی)
 dayyin | دیین (سیپ کی ٹوکری)
 hajar | حجر الغوص (غوطے کا پتھر)
 al-dashsha | الدشہ (موسم کے شروع کی روانگی)
+samak | سمک (مچھلی)
+muhit | محیط (سمندر)
+shabakah | شبکہ (جال)
+bawsalah | بوصلہ (قطب نما)
+manarah | منارہ (روشنی کا مینار)
+daw | داؤ (بادبانی کشتی)
+habl | حبل (رسی)
+sakhrah | صخرہ (چٹان)
+ghub | غبہ (گہرا پانی)
+sayf | سِیف (خلیجی ساحل)
+tayyar | تیار (سمندری رَو)
+duldul | دلفین (ڈولفن)
+qirsh | قرش (شارک)
+ghariq | غریق (ڈوبا ہوا)
+safar | سفر (بحری سفر)
+battil | بتیل
+shu-i | شوعی
+baqqarah | بقارہ
+radif | رضیف
+tabbab | تباب
+qumashah | قماشہ
 
 === arabic-time-words
 prompt: عربی میں وقت کا کوئی لفظ بتائیں: دن کا کوئی حصہ، دن، مہینہ یا رُت
@@ -1022,6 +1361,16 @@ shafaq | شفق
 istiwa | استواء (ٹھیک دوپہر)
 zawal | زوال (سورج ڈھلنے کا وقت)
 ghasaq | غسق (رات کا اندھیرا)
+al-an | الآن (ابھی)
+yanayir | ینایر (جنوری)
+barihah | بارحہ (گزشتہ رات)
+muntasaf-al-layl | منتصف اللیل (آدھی رات)
+fibrayir | فبرایر (فروری)
+aghustus | اگست
+disambir | دیسمبر (دسمبر)
+id | عید
+ashiyy | عشی (شام)
+qaylulah | قیلولہ
 near:
 Sanah (year) | سنہ; سال | یہ وقت کی لمبائی ہے؛ یہاں دن کا کوئی حصہ، دن، مہینہ یا موسم پوچھا گیا ہے۔
 Usbu' (week) | اسبوع | یہ وقت کی لمبائی ہے؛ یہاں دن کا کوئی حصہ، دن، مہینہ یا موسم پوچھا گیا ہے۔
@@ -1098,6 +1447,38 @@ hajjam | حجام (پچھنے لگانے والا)
 kahhal | کحال (آنکھوں کا ڈاکٹر)
 muhtasib | محتسب (بازار کا نگران)
 dallal | دلال (نیلام کرنے والا)
+muharrir | محرر (ایڈیٹر)
+rassam | رسام (مصور)
+mudir | مدیر (منتظم)
+sikritir | سکریٹری
+itfa-i | اطفائی (فائر مین)
+musawwir | مصور (فوٹوگرافر)
+safir | سفیر
+mudhi | مذیع (اناؤنسر)
+mizayyin | مزین (نائی)
+dabit | ضابط (افسر)
+mikaniki | میکانیکی (مستری)
+kahraba-i | کہربائی (الیکٹریشن)
+sabbak | سباک (پلمبر)
+bustani | بستانی (مالی)
+nahhas | نحاس (تانبے کا کاریگر)
+dabbagh | دباغ (چمڑا رنگنے والا)
+labban | لبان (دودھ والا)
+zayyat | زیات (تیل والا)
+khashshab | خشاب (لکڑی کا تاجر)
+nahhat | نحات (سنگ تراش)
+khallal | خلال (سرکہ فروش)
+farra | فرّاء (پوستین والا)
+baytar | بیطار (جانوروں کا معالج)
+khassaf | خصاف (جوتے گانٹھنے والا)
+hannat | حناط (گندم فروش)
+labbad | لباد (نمدہ ساز)
+qattan | قطان (روئی والا)
+bazzar | بزار (بیجوں کا تیل بیچنے والا)
+tahhan | طحان (چکی والا)
+haffar | حفار (گورکن)
+sarraj | سراج (زین ساز)
+rassas | رصاص (سیسے کا کاریگر)
 near:
 Teacher | استاد; ڈاکٹر; انجینئر; کسان | عربی لفظ بتائیں، جیسے معلم۔
 Talib | طالب; طالبِ علم | پڑھنے والا، یہ کوئی پیشہ نہیں۔
@@ -1153,6 +1534,23 @@ farruj | فروج (پیچھے سے کھلی قبا)
 raytah | ریطہ (باریک چادر)
 lifa-ah | لفافہ (لپیٹنے کی چادر)
 mi-zar | مئزر (تہبند)
+qubba-ah | قبعہ (ہیٹ)
+bantalun | بنطلون (پتلون)
+fustan | فستان (لباس)
+quffaz | قفاز (دستانہ)
+jallabiyyah | جلابیہ (لمبا کرتا)
+rabtat-unuq | ربطۂ عنق (ٹائی)
+tannurah | تنورہ (اسکرٹ)
+burnus | برنس (ٹوپی والا چوغہ)
+jallabah | جلابہ (مراکشی چوغہ)
+ghilalah | غلالہ (اندر کا باریک کپڑا)
+qabqab | قبقاب (کھڑاؤں)
+taylasan | طیلسان (علما کی چادر)
+na-layn | نعلین
+hibarah | حبرہ (دھاری دار یمنی چادر)
+durra-ah | دراعہ (سامنے سے کھلا کرتا)
+mi-jar | معجر (عورت کا سربند)
+khulqan | خلقان (پرانے کپڑے)
 near:
 Shirt | دوپٹہ; کرتا | عربی لفظ بتائیں، جیسے قمیص۔
 Sari | ساڑھی; ساڑی | عربی لفظ نہیں ہے۔
@@ -1219,6 +1617,33 @@ sumum | سموم (لو)
 wabil | وابل (موسلا دھار بارش)
 hasba | حصباء (کنکریاں)
 shafaq | شفق (شام کی سرخی)
+buhayrah | بحیرہ (جھیل)
+hajar-karim | حجر کریم (قیمتی پتھر)
+tin | طین (گارا)
+fada | فضاء (خلا)
+jaww | جو (فضا، موسم)
+sahl | سہل (میدان)
+hadabah | ہضبہ (سطح مرتفع)
+kahf | کہف (غار)
+rabwah | ربوہ (ٹیلہ)
+ghusn | غصن (شاخ)
+jidhr | جذر (جڑ)
+badhrah | بذرہ (بیج)
+nakhlah | نخلہ (کھجور کا درخت)
+faydan | فیضان (سیلاب)
+jafaf | جفاف (خشک سالی)
+hararah | حرارہ (گرمی)
+rutubah | رطوبہ (نمی)
+i-sar | اعصار (بگولا)
+nasim | نسیم (ہلکی ہوا)
+muzn | مزن (بارش کے بادل)
+wadq | ودق (بارش کی بوندیں)
+ghayth | غیث (رحمت کی بارش)
+dimah | دیمہ (دیر تک رہنے والی ہلکی بارش)
+zamharir | زمہریر (سخت سردی)
+rawdah | روضہ (باغیچہ)
+hajirah | ہاجرہ (دوپہر کی تپش)
+kisf | کسف (بادل کے ٹکڑے)
 near:
 Rain | بارش; سورج; چاند; برف | عربی لفظ بتائیں، جیسے مطر۔
 
@@ -1291,6 +1716,31 @@ kuwwah | کُوَّہ (روشن دان)
 mishkat | مشکاۃ (طاق)
 namariq | نمارق (گاؤ تکیے)
 zarabi | زرابی (قالین)
+tabaq | طبق (پلیٹ)
+furn | فرن (تنور)
+thallajah | ثلاجہ (فریج)
+ghassalah | غسالہ (کپڑے دھونے کی مشین)
+tilfaz | تلفاز (ٹیلی وژن)
+sa-at-al-ha-it | ساعۃ الحائط (دیوار گھڑی)
+sham-ah | شمعہ (موم بتی)
+maktab | مکتب (میز)
+shurfah | شرفہ (بالکونی)
+mirwahah | مروحہ (پنکھا)
+midfa-ah | مدفأہ (ہیٹر)
+raha | رحیٰ (چکی)
+dulab | دولاب (الماری)
+raff | رف (طاق، شیلف)
+hawd | حوض
+bi-r | بئر (کنواں)
+hujrah | حجرہ (کمرہ)
+qabw | قبو (تہ خانہ)
+midkhanah | مدخنہ (چمنی)
+halqat-al-bab | حلقۃ الباب (دروازے کا کڑا)
+mizab | میزاب (پرنالہ)
+riwaq | رواق (برآمدہ)
+amud | عمود (ستون)
+hawsh | حوش (آنگن)
+malqaf | ملقف (ہوادان)
 near:
 Door | دروازہ; کھڑکی | عربی لفظ بتائیں، جیسے باب۔
 
@@ -1362,6 +1812,29 @@ tawaddud | تودد (محبت سے پیش آنا)
 mudahanah | مداہنہ (چاپلوسی)
 shamatah | شماتہ (دوسروں کی مصیبت پر خوشی)
 mudarah | مداراۃ (خاطر داری)
+ta-awun | تعاون
+ihtiqar | احتقار (حقارت)
+zulm | ظلم
+hazm | حزم (پختگی)
+waqar | وقار
+adawah | عداوت
+qaswah | قسوت (سخت دلی)
+fudul | فضول (بے جا تجسس)
+ajalah | عجلت (جلد بازی)
+ta-anni | تأنی (اطمینان سے کام لینا)
+nasihah | نصیحت (خیر خواہی)
+hikmah | حکمت
+birr | بِر (نیکی)
+satr | ستر (پردہ پوشی)
+izzat-al-nafs | عزتِ نفس
+tajassus | تجسس (ٹوہ لینا)
+tanabuz | تنابز (برے القاب)
+lamz | لمز (عیب لگانا)
+khuyala | خیلاء (اترانا)
+batar | بطر (اترا جانا)
+futuwwah | فتوت (جواں مردی)
+mujun | مجون (بے حیائی)
+ghibtah | غبطہ (رشک)
 near:
 Patience | شکر گزاری; ایمانداری; جلن | عربی لفظ بتائیں، جیسے صبر۔
 
@@ -1408,6 +1881,22 @@ qahr | قحر (بوڑھا اونٹ)
 thilb | ثلب (بوڑھا دانت ٹوٹا اونٹ)
 kahkah | کحکح (نہایت بوڑھا اونٹ)
 majj | ماج (بوڑھا رال ٹپکاتا اونٹ)
+matiyyah | مطیہ (سواری کا اونٹ)
+hashiyah | حاشیہ (چھوٹے اونٹ)
+bukht | بخت (دو کوہان والے اونٹ)
+irab | عِراب (عربی اونٹ)
+jazur | جزور (ذبح کا اونٹ)
+sa-ibah | سائبہ (بتوں کے نام پر چھوڑی اونٹنی)
+bahirah | بحیرہ (کان چیری ہوئی اونٹنی)
+ham | حام (آزاد چھوڑا گیا سانڈ اونٹ)
+shimlal | شملال (تیز اونٹنی)
+dulul | ذلول (سدھایا ہوا اونٹ)
+nadih | ناضح (پانی کھینچنے والا اونٹ)
+hajmah | ہجمہ (تقریباً سو اونٹوں کا ریوڑ)
+sirmah | صِرمہ (چھوٹا ریوڑ)
+hunaydah | ہنیدہ (سو اونٹ)
+harf | حرف (دبلی اونٹنی)
+wajna | وجناء (مضبوط اونٹنی)
 near:
 Faras | فرس; گھوڑا | یہ گھوڑا ہے، اونٹ نہیں۔
 Himar | حمار; گدھا | یہ گدھا ہے، اونٹ نہیں۔
@@ -1457,6 +1946,24 @@ amud | عمود (گرز)
 sabighah | سابغہ (لمبی زرہ)
 yamani | یمانی (یمنی تلوار)
 mitrad | مطرد (چھوٹا نیزہ)
+sikkin | سکین (چھری)
+bunduqiyyah | بندوقیہ (بندوق)
+midfa | مدفع (توپ)
+musaddas | مسدس (پستول)
+dhu-al-faqar | ذوالفقار
+jawshan | جوشن (سینے کی زرہ)
+miqma-ah | مقمعہ (لوہے کا گرز)
+baltah | بلطہ (جنگی کلہاڑا)
+zujj | زج (نیزے کا نچلا سرا)
+himalah | حمالہ (تلوار کی پیٹی)
+hindi | ہندی (ہندی تلوار)
+qadib | قضیب (پتلی تلوار)
+makhdham | مِخذم (کاٹنے والی تلوار)
+faysal | فیصل (فیصلہ کن تلوار)
+arradah | عرادہ (چھوٹی منجنیق)
+naft | نفط (آتش گیر تیل)
+murhaf | مرہف (تیز پتلی تلوار)
+dilas | دِلاص (چمکتی زرہ)
 
 === arabic-sounds
 prompt: عربی میں کسی جانور کی آواز یا کسی اور آواز کا لفظ بتائیں (جیسے صہیل یعنی گھوڑے کا ہنہنانا)
@@ -1525,6 +2032,24 @@ qahqa | قہقاع (ریچھ کی آواز)
 hatrashah | حترشہ (ٹڈی کے کھانے کی آواز)
 kalhabah | کلحبہ (آگ بھڑکنے کی چٹخ)
 nashnashah | نشنشہ (کڑاہی میں تلنے کی آواز)
+dajij | ضجیج (ہجوم کا شور)
+tasfiq | تصفیق (تالی)
+sada | صدیٰ (بازگشت)
+hams | ہمس (سرگوشی)
+sarkhah | صرخہ (چیخ)
+utas | عطاس (چھینک)
+ranin | رنین (گھنٹی کی آواز)
+ghina | غناء (گانا)
+taghrid | تغرید (پرندوں کا چہچہانا)
+anin | انین (کراہنا)
+shahiq | شہیق (سانس اندر کھینچنے کی آواز)
+zafir | زفیر (سانس باہر نکالنے کی آواز)
+salsalah | صلصلہ (لوہے کی جھنکار)
+khashkhashah | خشخشہ (سرسراہٹ)
+qarqa-ah | قعقعہ (کھڑکھڑاہٹ)
+rikz | رِکز (ہلکی سی آواز)
+dawi | دوی (گونج)
+hashrajah | حشرجہ (نزع کے وقت کی آواز)
 
 === arabic-particles
 prompt: عربی کا کوئی حرف (جیسے من، ان یا لام) بتائیں
@@ -1590,6 +2115,11 @@ the-letter-nun | نون (تاکید کے لیے)
 aya | ایا (اے)
 jayr | جیر (ہاں)
 haya | ہیا (اے)
+al-lam-al-muzahlaqah | لامِ مزحلقہ
+mudh | مذ
+ada | عدا
+idh-ma | اذ ما
+an-al-mukhaffafah | ان مخففہ
 near:
 Ma'a | مع | یہ اسم ہے، حرف نہیں: ابن ہشام نے اس کی تنوین (معاً) اور "ذہبت من معہ" سے ثابت کیا ہے۔
 'Inda | عند | جگہ اور وقت کا اسم ہے، حرف نہیں (ابن ہشام)۔
@@ -1662,6 +2192,16 @@ shikal | شکال (ایک اگلے اور دوسری طرف کے پچھلے پا
 ihmaj | اہماج (پوری طاقت کی دوڑ)
 sinnabi | صنابی (سرمئی گھوڑا جس میں سرخی ہو)
 mudannar | مدنر (ابرش سے بڑے دھبوں والا گھوڑا)
+kura | کُراع (گھوڑوں کا گروہ)
+ribat-al-khayl | رباط الخیل (تیار بندھے گھوڑے)
+adiyat | عادیات (دوڑنے والے گھوڑے)
+asil | اصیل (خالص نسل کا)
+jamuh | جموح (سرکش گھوڑا)
+tirf | طِرف (اعلیٰ نسل کا گھوڑا)
+kawdan | کودن (بھاری بوجھ والا گھوڑا)
+ajrad | اجرد (چھوٹے بالوں والا)
+yabub | یعبوب (تیز رفتار گھوڑا)
+hadr | حُضر (تیز دوڑ)
 near:
 Mahr | حق مہر; نکاح کا مہر | مہر (زبر کے ساتھ) نکاح کا مہر ہے؛ گھوڑے کا بچہ مُہر (پیش کے ساتھ) ہے۔
 Horse | گھوڑا; گھوڑی; بچھیرا | عربی لفظ بتائیں، جیسے فرس۔
@@ -1733,6 +2273,31 @@ wijadah | وجادہ (لکھی ہوئی کتاب پا لینا)
 mashyakhah | مشیخہ (اساتذہ کی فہرست)
 tirs | طرس (مٹا کر لکھا ہوا ورق)
 kaghad | کاغد (کاغذ)
+talib-jami-i | طالب جامعی (یونیورسٹی کا طالب علم)
+sabburah | سبورہ (تختہ سیاہ)
+fasl | فصل (کلاس، باب)
+shahadah | شہادہ (سند)
+wajib | واجب (ہوم ورک)
+kulliyyah | کلیہ (کالج)
+mustalah | مصطلح (اصطلاح)
+bab | باب
+muqaddimah | مقدمہ
+mu-allif | مؤلف (مصنف)
+makhtut | مخطوطہ (قلمی نسخہ)
+tahqiq | تحقیق (متن کی تصحیح)
+bahth | بحث (تحقیقی کام)
+mu-jam | معجم (لغت)
+tab-ah | طبعہ (ایڈیشن)
+minhaj | منہاج (نصاب)
+khizanah | خزانہ (کتب خانہ)
+ta-liqah | تعلیقہ (سبق کے نوٹس)
+mu-id | مُعید (سبق دہرانے والا)
+tasnif | تصنیف
+mubahathah | مباحثہ
+mu-aradah | معارضہ (نسخوں کا مقابلہ)
+miqlamah | مقلمہ (قلم دان)
+mibrah | مبراۃ (قلم تراش)
+balagh | بلاغ (کہاں تک پڑھا گیا، اس کا نشان)
 near:
 Book | شاگرد; پڑھائی | عربی لفظ بتائیں، جیسے کتاب۔
 Da'wah | دعوت | دعوت بلانے کو کہتے ہیں؛ سیاہی والی دوات الگ لفظ ہے۔
@@ -1813,6 +2378,38 @@ itma-anna | اطمأن (مطمئن ہونا)
 iqsha-arra | اقشعر (رونگٹے کھڑے ہونا)
 laysa | لیس (نہیں ہے)
 tafa | طاف (طواف کرنا)
+laqiya | لقی (ملنا)
+fahima | فہم (سمجھنا)
+asha | عاش (جینا)
+mata | مات (مرنا)
+wasala | وصل (پہنچنا)
+takallama | تکلم (بولنا)
+sa-ada | ساعد (مدد کرنا)
+arsala | ارسل (بھیجنا)
+sallama | سلم (سلام کرنا)
+salla | صلی (نماز پڑھنا)
+sama | صام (روزہ رکھنا)
+aghlaqa | اغلق (بند کرنا)
+haraba | ہرب (بھاگنا)
+waqa-a | وقع (گرنا)
+khasira | خسر (ہارنا)
+faza | فاز (کامیاب ہونا)
+hajja | حج (حج کرنا)
+dafa-a | دفع (ادا کرنا)
+istayqaza | استیقظ (جاگنا)
+fakkara | فکر (سوچنا)
+hawala | حاول (کوشش کرنا)
+istama-a | استمع (غور سے سننا)
+ada-a | اضاع (کھو دینا)
+aslama | اسلم (اسلام لانا)
+istata-a | استطاع (کر سکنا)
+aqama | اقام (قائم کرنا)
+tawadda-a | توضأ (وضو کرنا)
+zara | زار (ملنے جانا)
+istaslama | استسلم (ہتھیار ڈالنا)
+tadahraja | تدحرج (لڑھکنا)
+ihmarra | احمر (سرخ ہونا)
+ightanama | اغتنم (موقع سے فائدہ اٹھانا)
 
 === arabic-adjectives
 prompt: عربی کی کوئی عام صفت بتائیں
@@ -1896,6 +2493,32 @@ wasim | وسیم (خوبرو)
 asmar | اسمر (سانولا)
 raqiq | رقیق (پتلا)
 hadd | حاد (تیز دھار)
+ghadib | غاضب (ناراض)
+mumtaz | ممتاز (بہترین)
+musta-jil | مستعجل (جلدی میں)
+mashghul | مشغول (مصروف)
+muhimm | مہم (اہم)
+maftuh | مفتوح (کھلا)
+mughlaq | مغلق (بند)
+nashit | نشیط (چست)
+aziz | عزیز
+mukhtalif | مختلف
+hadi | ہادئ (پرسکون)
+mumill | ممل (اکتا دینے والا)
+mufid | مفید
+mudhish | مدہش (حیران کن)
+khatir | خطیر (خطرناک)
+ahmaq | احمق (بے وقوف)
+muhadhdhab | مہذب (با ادب)
+mutawadi | متواضع (عاجز)
+mutakabbir | متکبر (مغرور)
+shamikh | شامخ (بلند)
+rahb | رحب (کشادہ)
+na-im | ناعم (نرم)
+khashin | خشن (کھردرا)
+fasih | فصیح
+jaff | جاف (خشک)
+rasikh | راسخ (پختہ)
 
 === arabic-boys-names
 prompt: لڑکے کا کوئی عربی نام بتائیں اور اس کا مطلب جانیں
@@ -1991,6 +2614,38 @@ mundhir | منذر
 rabah | رباح
 burhan | برہان
 labid | لبید
+yunus | یونس
+ayyub | ایوب
+ishaq | اسحاق
+ya-qub | یعقوب
+umair | عمیر
+rida | رضا
+habib | حبیب
+jawad | جواد
+bakr | بکر
+adil | عادل
+akram | اکرم
+mansur | منصور
+khalil | خلیل
+wasim | وسیم
+nabil | نبیل
+sufyan | سفیان
+mas-ud | مسعود
+hasib | حسیب
+anwar | انور
+ashraf | اشرف
+basim | باسم
+taha | طٰہٰ
+khuzaymah | خزیمہ
+abbad | عباد
+zuhayr | زہیر
+miqdad | مقداد
+safwan | صفوان
+qatadah | قتادہ
+iyas | ایاس
+adnan | عدنان
+hammad | حماد
+shurahbil | شرحبیل
 
 === arabic-girls-names
 prompt: لڑکی کا کوئی عربی نام بتائیں اور اس کا مطلب جانیں
@@ -2082,6 +2737,35 @@ afnan | افنان
 tasnim | تسنیم
 barakah | برکہ
 lamis | لمیس
+sakinah | سکینہ
+zahrah | زہرہ
+habibah | حبیبہ
+bushra | بشریٰ
+sofia | صوفیہ
+qurrat-al-ayn | قرۃ العین
+bilqis | بلقیس
+asiyah | آسیہ
+afaf | عفاف
+afra | عفراء
+rabab | رباب
+sahar | سحر
+ibtisam | ابتسام
+inas | ایناس
+manal | منال
+maha | مہا
+naimah | نعیمہ
+raja | رجاء
+samiyah | سامیہ
+sawsan | سوسن
+thurayya | ثریا
+aliyah | عالیہ
+najah | نجاح
+zubaydah | زبیدہ
+hamnah | حمنہ
+shaqa-iq | شقائق
+razan | رزان
+sahlah | سہلہ
+mawiyah | ماویہ
 
 === arabic-feelings-words
 prompt: عربی میں کسی احساس، خواہش یا دل کی کیفیت کا لفظ بتائیں
@@ -2160,6 +2844,29 @@ hanaq | حنق (سخت غصہ)
 jadhal | جذل (خوشی)
 wajd | وجد (عشق یا غم کا غلبہ)
 tarah | ترح (غم)
+ihbat | احباط (مایوسی)
+hassasiyyah | حساسیت
+i-jab | اعجاب (پسندیدگی)
+fudul | فضول (تجسس)
+hamas | حماس (جوش)
+thiqah | ثقہ (اعتماد)
+wahdah | وحدہ (تنہائی)
+ihtiram | احترام
+imtinan | امتنان (شکرگزاری)
+tawattur | توتر (تناؤ)
+tafa-ul | تفاؤل (اچھی امید)
+tasha-um | تشاؤم (بدشگونی)
+amn | امن
+istighrab | استغراب (تعجب)
+shajan | شجن (غم)
+wala | ولاء (وفاداری)
+shamatah | شماتہ (دوسرے کی مصیبت پر خوشی)
+inkisar | انکسار (دل کا ٹوٹنا)
+wujum | وجوم (غم کی خاموشی)
+kurbah | کربہ (سخت پریشانی)
+ghibtah | غبطہ (رشک)
+bahjah | بہجہ (شادمانی)
+law-ah | لوعہ (محبت کی جلن)
 
 === arabic-city-words
 prompt: عربی میں شہر کی کسی جگہ یا چیز کا لفظ بتائیں: عمارت، دکان، سڑک یا سواری
@@ -2244,6 +2951,34 @@ bimaristan | بیمارستان (شفا خانہ)
 sabil | سبیل (پانی کی سبیل)
 murabba-ah | مربعہ (چوراہا)
 takiyyah | تکیہ (خانقاہ)
+tariq-sari | طریق سریع (موٹروے)
+sinama | سینما
+masbah | مسبح (تیراکی کا تالاب)
+shaqqah | شقہ (فلیٹ)
+taksi | ٹیکسی
+istad | اسٹیڈیم
+mutanazzah | متنزہ (پارک)
+rawdat-atfal | روضۃ الاطفال (نرسری)
+mirab | مرآب (گیراج)
+mughsalah | مغسلہ (لانڈری)
+malja | ملجأ (پناہ گاہ)
+kanisah | کنیسہ (گرجا)
+ma-rid | معرض (نمائش گاہ)
+midkhal | مدخل (داخلی راستہ)
+makhraj | مخرج (باہر کا راستہ)
+nafurah | نافورہ (فوارہ)
+timthal | تمثال (مجسمہ)
+markaz-al-shurtah | مرکز الشرطہ (تھانہ)
+mazra-ah | مزرعہ (فارم)
+dawwar | دوار (گول چکر)
+sikkat-hadid | سکہ حدید (ریلوے)
+tram | ٹرام
+zawiyah | زاویہ (خانقاہ)
+suwayqah | سویقہ (چھوٹا بازار)
+rabad | ربض (مضافات)
+dar-al-diyafah | دار الضیافہ (مہمان خانہ)
+qantarah | قنطرہ (محراب دار پل)
+rahbah | رحبہ (کھلا میدان)
 
 === arabic-plurals
 prompt: کسی عربی لفظ کی جمع بتائیں (مثلاً کتاب کی جمع)
@@ -2326,6 +3061,40 @@ huffaz | حفاظ (حافظ)
 tujjar | تجار (تاجر)
 qurra | قراء (قاری)
 aghniya | اغنیاء (مال دار لوگ)
+sahabah | صحابہ
+hayawanat | حیوانات
+sayyarat | سیارات
+aba | آباء
+abna | ابناء
+akhawat | اخوات
+ummahat | امہات
+arkan | ارکان
+ahkam | احکام
+af-al | افعال
+afkar | افکار
+akhbar | اخبار
+amwal | اموال
+karasi | کراسی
+afwah | افواہ
+ajdad | اجداد
+ghuraba | غرباء
+ahzan | احزان
+jawasis | جواسیس
+junud | جنود
+kunuz | کنوز
+madhahib | مذاہب
+manazil | منازل
+tafasir | تفاسیر
+sufun | سفن
+riyah | ریاح
+miyah | میاہ
+ahillah | اہلہ
+a-immah | ائمہ
+asliha | اسلحہ
+qawafil | قوافل
+awani | اوانی
+ibar | ابر
+niyaq | نیاق
 near:
 Kitab | کتاب; مسجد; مسلم; حدیث; قلم; باب; عالم; نبی; رسول | یہ واحد ہے۔ اس کی جمع بتائیں۔
 
@@ -2408,6 +3177,42 @@ thaqil | ثقیل (بھاری)
 ratb | رطب (گیلا)
 yabis | یابس (خشک)
 muqbil | مقبل (آنے والا)
+jamil | جمیل (خوبصورت)
+qabih | قبیح (بدصورت)
+abyad | ابیض (سفید)
+aswad | اسود (کالا)
+sayf | صیف (گرمی)
+shita | شتاء (سردی)
+sharq | شرق (مشرق)
+gharb | غرب (مغرب)
+janub | جنوب
+farah | فرح (خوشی)
+huzn | حزن (غم)
+hubb | حب (محبت)
+karahiyyah | کراہیہ (نفرت)
+nazif | نظیف (صاف)
+wasikh | وسخ (گندا)
+maftuh | مفتوح (کھلا)
+mughlaq | مغلق (بند)
+mali | ملیء (بھرا ہوا)
+farigh | فارغ (خالی)
+dhahab | ذہاب (جانا)
+iyab | ایاب (واپسی)
+bidayah | بدایہ (ابتدا)
+nihayah | نہایہ (انتہا)
+sadiq | صدیق (دوست)
+aduww | عدو (دشمن)
+najah | نجاح (کامیابی)
+fashal | فشل (ناکامی)
+rakhis | رخیص (سستا)
+ghali | غالی (مہنگا)
+mudbir | مدبر (پیٹھ پھیرنے والا)
+sihhah | صحہ (صحت)
+marad | مرض (بیماری)
+muttasil | متصل (ملا ہوا)
+munfasil | منفصل (الگ)
+mutlaq | مطلق
+muqayyad | مقید
 
 === arabic-home-kitchen
 prompt: عربی میں گھر، باورچی خانے یا کارخانے کی کسی چیز کا لفظ بتائیں
@@ -2497,6 +3302,28 @@ kammashah | کماشہ (پلاس، زنبور)
 izmil | ازمیل (چھینی)
 qirbah | قربہ (مشک)
 jarrah | جرہ (گھڑا)
+hasub | حاسوب (کمپیوٹر)
+kub | کوب (مگ)
+mil-aqat-shay | ملعقۃ شای (چائے کا چمچ)
+sakhkhan | سخان (گیزر)
+khallat | خلاط (بلینڈر)
+mukayyif | مکیف (اے سی)
+sallah | سلہ (ٹوکری)
+isfanj | اسفنج
+minshafah | منشفہ (تولیہ)
+ghurbal | غربال (چھلنی)
+kis | کیس (تھیلی)
+zirr | زر (بٹن)
+lawhah | لوحہ (تصویر، تختی)
+tawilat-al-kayy | طاولۃ الکی (استری کی میز)
+alat-khiyatah | آلۃ خیاطہ (سلائی مشین)
+mighrafah | مغرفہ (ڈوئی)
+mibsharah | مبشرہ (کدوکش)
+mirjal | مِرجل (دیگ)
+mithqab | مثقاب (ڈرل)
+mifakk | مفک (پیچ کس)
+mijrafah | مجرفہ (بیلچہ)
+sindan | سندان (اہرن)
 
 === arabic-health-words
 prompt: عربی میں صحت، بیماری، دوا یا صفائی کا کوئی لفظ بتائیں
@@ -2579,6 +3406,35 @@ kayy | کَیّ (داغنا)
 ramad | رمد (آشوبِ چشم)
 zamanah | زمانہ (دیرینہ بیماری)
 shaqiqah | شقیقہ (آدھے سر کا درد)
+hassat-al-shamm | حاسۃ الشم (سونگھنے کی حس)
+hammam | حمام
+is-af | اسعاف (ابتدائی طبی امداد)
+zayt-al-habbah-al-sawda | زیت الحبۃ السوداء (کلونجی کا تیل)
+asal | عسل (شہد)
+wudu | وضوء (وضو)
+siwak | سواک (مسواک)
+kummamah | کمامہ (ماسک)
+fahs | فحص (معائنہ)
+wasfah | وصفہ (نسخہ)
+dawkhah | دوخہ (چکر)
+qalaq | قلق (بے چینی)
+araq | ارق (بے خوابی)
+imsak | امساک (قبض)
+hasa-al-kula | حصی الکلیٰ (گردے کی پتھری)
+daght-al-dam | ضغط الدم (بلڈ پریشر)
+ilaj-nafsi | علاجِ نفسی (نفسیاتی علاج)
+tabib-asnan | طبیب اسنان (دانتوں کا ڈاکٹر)
+qabilah | قابلہ (دائی)
+rijim | رجیم (ڈائٹ)
+qatrah | قطرہ (قطرے کی دوا)
+iltihab | التہاب (سوزش)
+shalal-al-atfal | شلل الاطفال (پولیو)
+qarhah | قرحہ (زخم، السر)
+faqr-al-dam | فقر الدم (خون کی کمی)
+sar | صرع (مرگی)
+yaraqan | یرقان
+kulira | کولیرا (ہیضہ)
+aqar | عقار (دوا)
 
 === arabic-masdars
 prompt: عربی کا کوئی مصدر بتائیں، یعنی کسی کام کا نام جیسے "پڑھنا" یا "جانا"
@@ -2667,6 +3523,36 @@ waswasah | وسوسہ (وسوسہ ڈالنا)
 itmi-nan | اطمئنان
 dahrajah | دحرجہ (لڑھکانا)
 khilafah | خلافہ (جانشینی)
+ziyarah | زیارہ (ملنے جانا)
+sidq | صدق (سچ بولنا)
+shukr | شکر
+sabr | صبر
+hubb | حب (محبت کرنا)
+mawt | موت
+zawaj | زواج (شادی)
+fath | فتح (کھولنا)
+da-wah | دعوہ (دعوت دینا)
+ibtisam | ابتسام (مسکرانا)
+tahajjud | تہجد
+taharah | طہارہ (پاکی)
+istislam | استسلام (ہتھیار ڈالنا)
+imtihan | امتحان
+iktisab | اکتساب (کمانا)
+tarbiyah | تربیہ (تربیت)
+tasbih | تسبیح
+taghyir | تغییر (بدلنا)
+munaqashah | مناقشہ (بحث کرنا)
+muhawalah | محاولہ (کوشش کرنا)
+musafahah | مصافحہ
+iman | ایمان
+islam | اسلام
+ihsan | احسان
+ihtijaj | احتجاج
+takalluf | تکلف
+taqallub | تقلب (الٹ پلٹ ہونا)
+tawahhum | توہم (وہم کرنا)
+iqshi-rar | اقشعرار (رونگٹے کھڑے ہونا)
+ikhdirar | اخضرار (سبز ہونا)
 
 === arabic-money-trade
 prompt: عربی میں پیسے، خرید و فروخت یا ناپ تول کا کوئی لفظ بتائیں
@@ -2753,6 +3639,36 @@ suftajah | سفتجہ (ہنڈی)
 danaq | دانق (درہم کا چھٹا حصہ)
 wasq | وسق (ساٹھ صاع)
 maks | مکس (بازار کا ٹیکس)
+si-r-al-sarf | سعر الصرف (شرحِ تبادلہ)
+bitaqah | بطاقہ (کارڈ)
+amil | عامل (مزدور)
+mata | متاع (سامان)
+faqir | فقیر
+ghani | غنی (مالدار)
+junayh | جنیہ (پاؤنڈ)
+dular | دولار (ڈالر)
+tawfir | توفیر (بچت)
+umulah | عمولہ (کمیشن)
+ta-min | تامین (بیمہ)
+mizaniyyah | میزانیہ (بجٹ)
+infaq | انفاق (خرچ کرنا)
+muqayadah | مقایضہ (چیز کے بدلے چیز)
+taswiq | تسویق (مارکیٹنگ)
+istirad | استیراد (درآمد)
+tasdir | تصدیر (برآمد)
+tharwah | ثروہ (دولت)
+nafaqah | نفقہ (خرچہ)
+diyah | دیت
+mahr | مہر
+waqf | وقف
+hawalah | حوالہ
+mudarabah | مضاربہ (مضاربت)
+salam | سلم (پیشگی ادائیگی)
+urbun | عربون (بیعانہ)
+ihtikar | احتکار (ذخیرہ اندوزی)
+najsh | نجش (جھوٹی بولی)
+ghabn | غبن (قیمت میں دھوکا)
+dhira | ذراع (ہاتھ بھر لمبائی)
 
 === arabic-doers
 prompt: عربی میں کوئی کام کرنے والے شخص کا لفظ بتائیں، جیسے "لکھنے والا" یا "مسافر"
@@ -2843,6 +3759,33 @@ attar | عطار (عطر فروش)
 rahhalah | رحالہ (سیاح)
 hajib | حاجب (دربان)
 mustawdi | مستودع (امانت رکھوانے والا)
+nabi | نبی
+rasul | رسول
+malik | مَلِک (بادشاہ)
+ra-is | رئیس (صدر)
+muwazzaf | موظف (ملازم)
+amil | عامل (مزدور)
+tabi | تابع (پیروکار)
+musa-id | مساعد (مددگار)
+muqri | مقرئ (قراءت سکھانے والا)
+dhakir | ذاکر
+hamid | حامد (حمد کرنے والا)
+ta-ib | تائب (توبہ کرنے والا)
+qani | قانع (قناعت کرنے والا)
+mukhtari | مخترع (موجد)
+muktashif | مکتشف (دریافت کرنے والا)
+muwatin | مواطن (شہری)
+jasus | جاسوس
+mufakkir | مفکر
+naqid | ناقد (نقاد)
+tahi | طاہی (باورچی)
+mustafti | مستفتی
+muqawil | مقاول (ٹھیکیدار)
+mustaghfir | مستغفر (استغفار کرنے والا)
+mutahajjid | متہجد (تہجد گزار)
+ghassal | غسال (غسل دینے والا)
+nassabah | نسابہ (نسب کا ماہر)
+musahharati | مسحراتی (سحری کے لیے جگانے والا)
 
 === arabic-travel-directions
 prompt: عربی میں سفر، فاصلے، سمت یا جگہ کا کوئی لفظ بتائیں
@@ -2929,3 +3872,825 @@ tarhal | ترحال (بہت سفر کرنا)
 dhahab-wa-iyab | ذہاب وایاب (آنا جانا)
 sura | سریٰ (رات کا سفر)
 idlaj | ادلاج (رات کو سفر پر نکلنا)
+shari | شارع (سڑک)
+hafilah | حافلہ (بس)
+mina | میناء (بندرگاہ)
+jisr | جسر (پل)
+darrajah | دراجہ (سائیکل)
+madinah | مدینہ (شہر)
+qaryah | قریہ (گاؤں)
+huna | ہنا (یہاں)
+hunaka | ہناک (وہاں)
+taqatu | تقاطع (چوراہا)
+khatt | خط (لائن، راستہ)
+wusul | وصول (پہنچنا)
+mughadarah | مغادرہ (روانگی)
+ta-akhkhur | تاخر (دیر)
+siyahah | سیاحہ (سیاحت)
+unwan | عنوان (پتا)
+tilqa | تلقاء (طرف)
+nahwa | نحو (کی طرف)
+bayna | بین (درمیان)
+hawla | حول (ارد گرد)
+khalfa | خلف (پیچھے)
+mazar | مزار (زیارت کی جگہ)
+shimal-sharqi | شمال شرقی (شمال مشرق)
+janub-gharbi | جنوب غربی (جنوب مغرب)
+barzakh | برزخ (خاکنائے)
+khatt-al-istiwa | خط الاستواء (خطِ استوا)
+mizwad | مِزود (توشہ دان)
+hadi | حادی (اونٹوں کو گا کر ہانکنے والا)
+
+=== arabic-lion-names
+prompt: عربی میں شیر، اس کے بچے یا شیرنی کا کوئی نام بتائیں (سینکڑوں ہیں، جیسے اسد)
+answers:
+asad | اسد
+layth | لیث
+usamah | اسامہ
+hamzah | حمزہ
+haydar | حیدر | حیدرہ
+abbas | عباس
+ghadanfar | غضنفر
+dirgham | ضرغام | ضرغامہ
+shibl | شبل
+qaswarah | قسورہ
+labu-ah | لبوہ
+daygham | ضیغم
+hizabr | ہزبر
+abu-al-harith | ابو الحارث | حارث
+basil | باسل
+hasur | ہصور
+anbasah | عنبسہ | عنبس
+ri-bal | رئبال | ریبال
+ward | ورد
+aghlab | اغلب
+humam | ہمام
+ashja | اشجع
+sa-idah | ساعدہ
+khadir | خادر
+dalhamas | دلہمس
+furafisah | فرافصہ | فرافص
+hirmas | ہرماس
+bayhas | بیہس
+dirwas | درواس
+zahdam | زہدم
+simmah | صمہ
+jahdam | جہضم
+hawwas | ہواس
+firnas | فرناس
+nahham | نہام
+fadawkas | فدوکس
+dubarim | ضبارم
+khuba-thinah | خبعثنہ
+arandas | عرندس
+athamtham | عثمثم
+daytham | ضیثم
+afarna | عفرنی
+harthamah | ہرثمہ
+awf | عوف
+marthad | مرثد
+kahmas | کہمس
+halbas | حلبس
+hamus | ہموس
+haysam | ہیصم
+qasqas | قصقاص
+shabik | شابک
+aghdaf | اغضف
+khawwan | خوان
+dirak | ضراک
+dawkas | دوکس
+near:
+Lion | شیر; ببر شیر | اسے عربی میں بتائیں۔
+Namir | نمر; چیتا | یہ چیتا ہے۔
+Fahd | فہد | یہ تیندوا نما جانور (چیتا) ہے۔
+Dhi'b | ذئب; بھیڑیا | یہ بھیڑیا ہے۔
+
+=== arabic-birds
+prompt: عربی میں کسی پرندے کا نام بتائیں
+stopwords: پرندہ
+answers:
+ghurab | غراب (کوا)
+hamamah | حمامہ (کبوتر) | حمام
+dajajah | دجاجہ (مرغی) | دجاج
+usfur | عصفور (چڑیا)
+hudhud | ہدہد
+nasr | نسر (گدھ)
+saqr | صقر (شکرا، شاہین)
+dik | دیک (مرغا)
+tawus | طاووس (مور)
+babgha | ببغاء (طوطا)
+bumah | بومہ (الو) | بوم
+battah | بطہ (بطخ) | بط
+bulbul | بلبل
+na-amah | نعامہ (شتر مرغ) | نعام
+shahin | شاہین
+uqab | عقاب
+bazi | باز | بازی
+salwa | سلویٰ (بٹیر)
+hida-ah | حدأہ (چیل) | حداہ
+iwazzah | اوزہ (ہنس) | اوز
+khuffash | خفاش (چمگادڑ) | وطواط
+laqlaq | لقلق (لم ڈھینگ)
+qumri | قمری
+hubara | حباری (تلور)
+kurki | کرکی (کونج)
+hajal | حجل (چکور)
+qata | قطا (بھٹ تیتر) | قطاہ
+nawras | نورس (بگلا)
+khuttaf | خطاف (ابابیل) | سنونو
+andalib | عندلیب
+zurzur | زرزور (مینا)
+bashiq | باشق (شکرہ)
+farkh | فرخ (چوزہ)
+baja-ah | بجعہ (حواصل) | بجع
+rakhamah | رخمہ (سفید گدھ) | رخم
+surad | صرد (لٹورا)
+karawan | کروان
+durraj | دراج (تیتر)
+fakhitah | فاختہ
+sumana | سمانی (بٹیر) | سمان
+aq-aq | عقعق (نیل کنٹھ جیسا پرندہ)
+shahrur | شحرور (کالی چڑیا)
+nuham | نحام (راج ہنس)
+abu-qirdan | ابو قردان (سفید بگلا)
+warashan | ورشان (جنگلی کبوتر)
+subad | سبد
+bughath | بغاث | ابغث
+sa-wah | صعوہ (ممولا)
+yu-yu | یؤیؤ
+titawa | طیطوی (ٹٹیری)
+bitriq | بطریق (پینگوئن)
+fulaminghu | فلامنگو
+kanari | کناری (کینری)
+dik-rumi | دیک رومی (ٹرکی مرغ)
+hassun | حسون
+naqqar-al-khashab | نقار الخشب (ہدہد نما کھٹ بڑھئی)
+tannan | طنان (شکر خورہ)
+qubbarah | قبرہ (چنڈول)
+malik-al-hazin | مالک الحزین (بگلا)
+gharnuq | غرنوق (سارس)
+hazar | ہزار (خوش آواز بلبل)
+shiqraq | شقراق (نیل کنٹھ)
+tudruj | تدرج (تیتر جیسا رنگین پرندہ)
+abu-al-hinna | ابو الحناء (رابن)
+hawsal | حوصل (پیلیکن)
+birqish | برقش (چھوٹا رنگ برنگا پرندہ)
+near:
+Crow | کوا | اسے عربی میں بتائیں۔
+Eagle | گدھ | اسے عربی میں بتائیں۔
+Parrot | طوطا | اسے عربی میں بتائیں۔
+Owl | الو | اسے عربی میں بتائیں۔
+Sparrow | چڑیا | اسے عربی میں بتائیں۔
+Peacock | مور | اسے عربی میں بتائیں۔
+
+=== arabic-countries
+prompt: کسی ملک کا عربی نام بتائیں (جیسے Egypt کو مصر کہتے ہیں)
+answers:
+misr | مصر
+al-sa-udiyyah | السعودیہ | سعودی عرب; سعودیہ
+filastin | فلسطین
+suriya | سوریا | شام; سوریہ
+al-iraq | العراق | عراق
+al-hind | الہند | ہند; ہندوستان; بھارت
+al-maghrib | المغرب | مغرب; مراکش
+al-urdun | الاردن | اردن
+al-yaman | الیمن | یمن
+turkiya | ترکیا | ترکی; ترکیہ
+lubnan | لبنان
+bakistan | باکستان | پاکستان
+amrika | امریکا | امریکہ; الولایات المتحدہ
+al-kuwayt | الکویت | کویت
+qatar | قطر
+faransa | فرنسا | فرانس
+al-sin | الصین | چین; صین
+britaniya | بریطانیا | برطانیہ; انجلترا
+al-jaza-ir | الجزائر | جزائر
+tunis | تونس | تیونس
+al-bahrayn | البحرین | بحرین
+al-imarat | الامارات | امارات
+uman | عُمان | عمان
+al-sudan | السودان | سوڈان
+libya | لیبیا
+isbaniya | اسبانیا | سپین; ہسپانیہ
+almaniya | المانیا | جرمنی; المانیہ
+rusiya | روسیا | روس
+italiya | ایطالیا | اٹلی; اطالیہ
+al-yaban | الیابان | جاپان; یابان
+iran | ایران
+al-yunan | الیونان | یونان
+al-barazil | البرازیل | برازیل
+hulanda | ہولندا | ہالینڈ; نیدرلینڈز
+al-habashah | الحبشہ | حبشہ; اثیوبیا; ایتھوپیا
+al-burtughal | البرتغال | پرتگال
+swisra | سویسرا | سوئٹزرلینڈ
+al-nimsa | النمسا | آسٹریا; نمسا
+ustraliya | استرالیا | آسٹریلیا
+kanada | کندا | کینیڈا
+al-majar | المجر | ہنگری; مجر
+baljika | بلجیکا | بیلجیم
+afghanistan | افغانستان
+mali | مالی
+qubrus | قبرص
+rumaniya | رومانیا | رومانیہ
+bulanda | بولندا | پولینڈ
+al-suwayd | السوید | سویڈن
+finlanda | فنلندا | فن لینڈ
+al-danimark | الدنمارک | ڈنمارک
+mawritaniya | موریتانیا | موریطانیہ; شنقیط
+tashad | تشاد | چاڈ
+al-jabal-al-aswad | الجبل الاسود
+al-ra-s-al-akhdar | الراس الاخضر
+sahil-al-aj | ساحل العاج | آئیوری کوسٹ
+juzur-al-qamar | جزر القمر | قمری جزائر
+tayland | تایلاند (تھائی لینڈ)
+kuriya-al-janubiyyah | کوریا الجنوبیہ (جنوبی کوریا)
+kuba | کوبا (کیوبا)
+al-miksik | المکسیک (میکسیکو)
+al-arjantin | الارجنتین (ارجنٹینا)
+al-nurwij | النرویج (ناروے)
+irlanda | ایرلندا (آئرلینڈ)
+janub-ifriqiya | جنوب افریقیا (جنوبی افریقہ)
+al-tshik | التشیک (چیک جمہوریہ)
+kurwatiya | کرواتیا (کروشیا)
+al-busnah-wa-al-harsak | البوسنہ والہرسک (بوسنیا)
+al-sinighal | السنغال (سینیگال)
+irtiriya | اریتریا
+jibuti | جیبوتی (جبوتی)
+al-sumal | الصومال (صومالیہ)
+nayjiriya | نیجیریا (نائجیریا)
+malizya | مالیزیا (ملائشیا)
+banghladish | بنغلادیش (بنگلہ دیش)
+nyuzilanda | نیوزیلندا (نیوزی لینڈ)
+luksamburgh | لوکسمبورغ (لکسمبرگ)
+tshili | تشیلی (چلی)
+bilarusiya | بیلاروسیا (بیلاروس)
+jurjiya | جورجیا
+al-ghabun | الغابون (گیبون)
+madaghashqar | مدغشقر (مڈغاسکر)
+kambudiya | کمبودیا
+near:
+Egypt | ایجپٹ | اس کا عربی نام بتائیں۔
+Morocco | موروکو | اس کا عربی نام بتائیں۔
+Germany | جرمن | اس کا عربی نام بتائیں۔
+Greece | گریس | اس کا عربی نام بتائیں۔
+Austria | آسٹرین | اس کا عربی نام بتائیں۔
+Algeria | الجیریا | اس کا عربی نام بتائیں۔
+
+=== arabic-fruit-veg
+prompt: عربی میں کسی پھل، سبزی، میوے، جڑی بوٹی یا مسالے کا نام بتائیں
+stopwords: پھل, سبزی
+answers:
+tamr | تمر (کھجور)
+tuffah | تفاح (سیب)
+mawz | موز (کیلا)
+inab | عنب (انگور)
+burtuqal | برتقال (مالٹا)
+zaytun | زیتون
+tin | تین (انجیر)
+rumman | رمان (انار)
+basal | بصل (پیاز)
+thum | ثوم (لہسن)
+batatis | بطاطس (آلو) | بطاطا
+tamatim | طماطم (ٹماٹر) | بندورہ
+battikh | بطیخ (تربوز)
+mangu | مانجو (آم)
+laymun | لیمون (لیموں)
+khiyar | خیار (کھیرا)
+jazar | جزر (گاجر)
+zanjabil | زنجبیل (ادرک)
+filfil | فلفل (مرچ)
+farawlah | فراولہ (اسٹرابیری)
+ananas | اناناس
+na-na | نعناع (پودینہ)
+lawz | لوز (بادام)
+khawkh | خوخ (آڑو)
+mishmish | مشمش (خوبانی)
+dhurah | ذرہ (مکئی)
+badhinjan | باذنجان (بینگن)
+kammun | کمون (زیرہ)
+khass | خس (سلاد پتا)
+kurkum | کرکم (ہلدی)
+qirfah | قرفہ (دار چینی)
+za-faran | زعفران
+hayl | ہیل (الائچی)
+qaranful | قرنفل (لونگ)
+kuzbarah | کزبرہ (دھنیا)
+sabanikh | سبانخ (پالک)
+qar | قرع (کدو) | یقطین; دباء
+kummathra | کمثریٰ (ناشپاتی)
+jawafah | جوافہ (امرود)
+fustuq | فستق (پستہ)
+jawz | جوز (اخروٹ)
+tut | توت (شہتوت)
+malfuf | ملفوف (بند گوبھی) | کرنب
+bamiyah | بامیہ (بھنڈی)
+ful | فول (باقلا)
+adas | عدس (مسور)
+safarjal | سفرجل (بہی)
+shamandar | شمندر (چقندر) | بنجر
+fijl | فجل (مولی)
+baqdunis | بقدونس (اجمود)
+rayhan | ریحان (نازبو)
+karaz | کرز (چیری)
+shammam | شمام (خربوزہ)
+bunduq | بندق (فندق)
+qarnabit | قرنبیط (پھول گوبھی)
+khurshuf | خرشوف (ہاتھی چک)
+sidr | سدر (بیر) | نبق
+kabbad | کباد
+hilyawn | ہلیون (مارچوبہ)
+bazilla | بازلاء (مٹر)
+kusa | کوسا (توری)
+jawz-al-hind | جوز الہند (ناریل)
+sumsum | سمسم (تل)
+zabib | زبیب (کشمش)
+hummus | حمص (چنے)
+barquq | برقوق (آلو بخارا)
+fasulya | فاصولیا (لوبیا)
+karafs | کرفس (اجمود)
+jarjir | جرجیر (تارامیرا)
+kurrath | کراث (گندنا)
+shibitt | شبت (سویا)
+za-tar | زعتر
+summaq | سماق
+yansun | یانسون (انیسون)
+hulbah | حلبہ (میتھی)
+khardal | خردل (رائی)
+habbat-al-barakah | حبۃ البرکہ (کلونجی)
+tamr-hindi | تمر ہندی (املی)
+lift | لفت (شلجم)
+yusufi | یوسفی (کینو)
+kaju | کاجو
+kastana | کستناء (شاہ بلوط)
+sanawbar | صنوبر (چلغوزہ)
+unnab | عناب
+kharrub | خروب (خرنوب)
+kam-ah | کمأہ (کھمبی)
+near:
+Apple | سیب | اسے عربی میں بتائیں۔
+Banana | کیلا | اسے عربی میں بتائیں۔
+Onion | پیاز | اسے عربی میں بتائیں۔
+Dates | کھجور | اسے عربی میں بتائیں۔
+Grapes | انگور | اسے عربی میں بتائیں۔
+Potato | آلو | اسے عربی میں بتائیں۔
+
+=== arabic-urdu-words
+prompt: اردو یا ہندی کا کوئی ایسا لفظ بتائیں جو عربی سے آیا ہو (جیسے کتاب یا دنیا)
+stopwords: لفظ
+answers:
+kitab | کتاب
+duniya | دنیا
+waqt | وقت
+qalam | قلم
+mushkil | مشکل
+insan | انسان
+haqiqat | حقیقت
+muhabbat | محبت
+sabr | صبر
+khabar | خبر
+jawab | جواب
+sawal | سوال
+aql | عقل
+ilm | علم
+hisab | حساب
+shukriyah | شکریہ | شکر
+dawa | دوا | دوائی
+hukumat | حکومت
+izzat | عزت
+taqat | طاقت
+imtihan | امتحان
+madad | مدد
+safar | سفر
+qismat | قسمت
+maqsad | مقصد
+masjid | مسجد
+tarikh | تاریخ
+ishq | عشق
+fikr | فکر
+ghusl | غسل
+haram | حرام
+inqilab | انقلاب
+adalat | عدالت
+wazir | وزیر
+tijarat | تجارت
+khidmat | خدمت
+ghalat | غلط
+akhbar | اخبار
+isti-mal | استعمال
+intizar | انتظار
+mausam | موسم
+sahib | صاحب
+tasvir | تصویر
+mulaqat | ملاقات
+zaroorat | ضرورت
+ijazat | اجازت
+khatarnak | خطرناک | خطرہ; خطر
+taklif | تکلیف
+jahaz | جہاز
+taraqqi | ترقی
+iqtisadi | اقتصادی
+tahqiq | تحقیق
+shikayat | شکایت
+tahrik | تحریک
+musafir | مسافر
+raqam | رقم
+istifa | استعفیٰ
+mazaq | مذاق
+gharib | غریب
+tamashah | تماشا
+haq | حق
+aulad | اولاد
+khat | خط
+shart | شرط
+qanoon | قانون
+matlab | مطلب
+jism | جسم
+hawa | ہوا
+mehnat | محنت
+yaqeen | یقین
+tajurba | تجربہ
+mahfooz | محفوظ
+maloom | معلوم
+muqabla | مقابلہ
+tareef | تعریف
+jamhooriyat | جمہوریت
+zulm | ظلم
+maidan | میدان
+mazmoon | مضمون
+ittefaq | اتفاق
+nateeja | نتیجہ
+ghussa | غصہ
+fursat | فرصت
+mustaqeem | مستقیم
+hasrat | حسرت
+imarat | عمارت
+khasara | خسارہ
+taleem | تعلیم
+ghilaf | غلاف
+near:
+Pani | پانی | سنسکرت سے ہے، عربی سے نہیں۔
+Dost | دوست; دوستی | فارسی سے ہے۔
+Ghar | گھر | سنسکرت سے ہے۔
+Shehr | شہر | فارسی سے ہے۔
+Khuda | خدا | فارسی سے ہے۔
+Namaz | نماز | فارسی سے ہے؛ عربی میں صلاۃ کہتے ہیں۔
+Begum | بیگم | ترکی سے ہے۔
+
+=== arabic-pronouns
+prompt: عربی کی کوئی ضمیر، اسم اشارہ، اسم موصول یا سوالیہ لفظ بتائیں (جیسے ہو، ہذا یا من)
+answers:
+huwa | ہُوَ (وہ، مرد)
+hiya | ہِیَ (وہ، عورت)
+ana | انا (میں)
+anta | انت (تو)
+hadha | ہٰذا (یہ، مذکر)
+man | مَن (کون)
+nahnu | نحن (ہم)
+hum | ہُم (وہ سب، مرد)
+hadhihi | ہٰذہ (یہ، مؤنث)
+dhalika | ذٰلک (وہ، مذکر)
+ma | ما (کیا) | ماذا
+kayfa | کیف (کیسے)
+ayna | این (کہاں)
+mata | متیٰ (کب)
+antum | انتم (تم سب، مرد)
+tilka | تلک (وہ، مؤنث)
+alladhi | الذی (جو، مذکر)
+allati | التی (جو، مؤنث)
+kam | کم (کتنے)
+hunna | ہُنَّ (وہ سب، عورتیں)
+alladhina | الذین (جو سب، مذکر)
+ha-ula-i | ہٰؤلاء (یہ سب)
+ula-ika | اولٰئک (وہ سب)
+huna | ہنا (یہاں)
+hunaka | ہناک (وہاں)
+li-madha | لماذا (کیوں)
+huma | ہما (وہ دو)
+antuma | انتما (تم دو)
+antunna | انتنّ (تم سب، عورتیں)
+iyyaka | ایاک (تجھی کو)
+ayy | ایّ (کون سا)
+dha | ذا (یہ، مختصر صورت)
+thamma | ثَمَّ (وہاں)
+alladhani | اللذان (وہ دو جو، مذکر)
+allatani | اللتان (وہ دو جو، مؤنث)
+hadhani | ہٰذان (یہ دو، مذکر)
+hatani | ہاتان (یہ دو، مؤنث)
+allawati | اللواتی (جو سب، عورتیں) | اللاتی
+ayyana | ایّان (کب، بڑے واقعات کے لیے)
+alla-i | اللائی (جو سب، عورتیں)
+dhanika | ذانک (وہ دو، مذکر)
+al-ula | الاُلیٰ (جو سب، پرانی صورت)
+kadha | کذا
+kayta | کیت
+mahma | مہما
+haythuma | حیثما
+aynama | اینما
+kulluma | کلما
+hahuna | ہاہنا
+anna | انّیٰ
+haythu | حیث
+near:
+He | وہ | اسے عربی میں بتائیں۔
+Fi | فی | یہ حرف جر ہے، ضمیر نہیں۔
+Hal | ہل | یہ حرف استفہام ہے، اسم نہیں۔
+
+=== arabic-colours
+prompt: عربی میں کسی رنگ کا نام بتائیں
+answers:
+ahmar-red | احمر (سرخ)
+abyad-white | ابیض (سفید)
+aswad-black | اسود (سیاہ)
+akhdar-green | اخضر (سبز)
+azraq-blue | ازرق (نیلا)
+asfar-yellow | اصفر (زرد)
+asmar | اسمر (گندمی)
+burtuqali-orange | برتقالی (نارنجی)
+wardi-pink | وردی (گلابی)
+bunni-brown | بنی (بھورا)
+rumadi-grey | رمادی (سرمئی)
+ashqar | اشقر (سنہری بالوں والا)
+qahwi | قہوی (کافی جیسا)
+nili | نیلی (گہرا نیلا)
+turabi | ترابی (مٹیالا)
+dhahabi-gold | ذہبی (سنہری)
+fiddi-silver | فضی (چاندی جیسا)
+banafsaji-violet | بنفسجی (بنفشی)
+urjuwani-purple | ارجوانی (جامنی)
+fayruzi | فیروزی
+zumurrudi | زمردی
+khamri | خمری (شرابی سرخ)
+annabi | عنابی
+ashhab | اشہب (سفید و سیاہ ملا)
+aghbar | اغبر (غبار آلود)
+adham | ادہم (گہرا سیاہ)
+murjani | مرجانی (مونگے جیسا)
+samai-sky-blue | سماوی (آسمانی)
+kuhli-navy | کحلی (گہرا نیلا، نیوی)
+zaytuni-olive | زیتونی
+fusduqi-pistachio | فستقی (پستئی)
+lazawardi | لازوردی
+za-farani | زعفرانی
+laymuni | لیمونی
+mishmishi | مشمشی (خوبانی جیسا)
+aji | عاجی (ہاتھی دانت جیسا)
+fahmi | فحمی (کوئلے جیسا)
+nuhasi | نحاسی (تانبے جیسا)
+faqi | فاقع (چمکیلا خالص زرد)
+qirmizi-crimson | قرمزی
+laylaki-lilac | لیلکی (ہلکا جامنی)
+ahwa | احویٰ (گہرا سبز مائل سیاہ) | احوی
+gharabib | غرابیب (گہرا کالا)
+qurunfuli | قرنفلی (لونگ کے پھول جیسا گلابی)
+tibni | تِبنی (بھوسے جیسا زرد)
+hinna-i | حنائی (مہندی جیسا)
+nabidhi | نبیذی (گہرا سرخ)
+bayj | بیج (بادامی)
+asali | عسلی (شہد جیسا)
+ramli | رملی (ریت جیسا)
+ablaq | ابلق (سیاہ و سفید)
+azhar | ازہر (چمکدار سفید)
+kumayt | کمیت (گہرا سرخ مائل بھورا)
+qani | قانی (گہرا سرخ)
+nasi | ناصع (خالص سفید)
+halik | حالک (نہایت کالا)
+asda | اصدأ (زنگ جیسا)
+near:
+Red | سرخ; لال | اسے عربی میں بتائیں۔
+Blue | نیلا | اسے عربی میں بتائیں۔
+Green | سبز; ہرا | اسے عربی میں بتائیں۔
+Yellow | پیلا; زرد | اسے عربی میں بتائیں۔
+Black | کالا; سیاہ | اسے عربی میں بتائیں۔
+White | سفید | اسے عربی میں بتائیں۔
+Orange | نارنجی | اسے عربی میں بتائیں۔
+Pink | گلابی | اسے عربی میں بتائیں۔
+Purple | جامنی | اسے عربی میں بتائیں۔
+Brown | بھورا | اسے عربی میں بتائیں۔
+
+=== arabic-star-names
+prompt: کسی ایسے ستارے کا نام بتائیں جس کا آج کا نام عربی سے آیا ہے (جیسے Aldebaran یعنی الدبران، یا Vega)
+answers:
+aldebaran | الدبران
+betelgeuse | ید الجوزاء
+rigel | رجل الجبار
+vega | النسر الواقع | نسر واقع; ویگا
+altair | النسر الطائر | نسر طائر
+deneb | ذنب الدجاجہ
+algol | راس الغول
+fomalhaut | فم الحوت
+mizar | المئزر
+alcor | الخوار
+alnitak | النطاق
+alnilam | النظم
+mintaka | المنطقہ
+dubhe | الدب
+achernar | آخر النہر
+denebola | ذنب الاسد
+merak | المراق
+megrez | المغرز
+alioth | الجون
+alkaid | القائد
+saiph | السیف
+thuban | الثعبان
+alphard | الفرد
+hamal | الحمل
+mirach | میراخ
+alpheratz | سرۃ الفرس
+enif | الانف
+markab | مرکب الفرس
+algieba | الجبہہ
+mirfak | مرفق الثریا
+kochab | الکوکب
+shaula | الشولہ
+rasalhague | راس الحواء
+zubenelgenubi | الزبانیٰ الجنوبی
+zubeneschamali | الزبانیٰ الشمالی
+scheat | الساعد
+algenib | الجنب
+almach | عناق الارض
+rasalgethi | راس الجاثی
+eltanin | التنین
+rastaban | راس الثعبان
+alhena | الہنعہ
+alphecca | نیر الفکہ
+menkalinan | منکب ذی العنان
+unukalhai | عنق الحیہ
+alderamin | الذراع الیمین
+caph | الکف الخضیب
+schedar | الصدر
+ankaa | العنقاء
+sadalmelik | سعد الملک
+sadalsuud | سعد السعود
+diphda | الضفدع الثانی
+menkar | المنخر
+pherkad | الفرقد
+suhail | سہیل
+arneb | الارنب
+wezen | الوزن
+adhara | العذاریٰ
+aludra | العذرہ
+furud | الفرود
+gomeisa | الغمیصاء
+nihal | النہال
+baten-kaitos | بطن قیطس
+kaus-australis | القوس
+rigil-kentaurus | رجل قنطورس
+menkent | منکب قنطورس
+sadr | صدر الدجاجہ
+sulafat | السلحفاہ
+sheliak | الشلیاق
+algorab | الغراب
+gienah | الجناح
+alkes | الکاس
+zavijava | زاویۃ العواء
+sabik | السابق
+cursa | کرسی الجوزاء
+zaurak | الزورق
+acamar | اکامار
+sheratan | الشرطان
+skat | الساق
+acrab | العقرب
+alya | الالیہ
+alrescha | الرشاء
+nashira | سعد ناشرہ
+dabih | سعد الذابح
+rukbat | رکبۃ الرامی
+muphrid | مفرد الرامح
+nekkar | البقار
+alnair | النیر
+ras-elased | راس الاسد
+alfirk | الفرق
+errai | الراعی
+edasich | الذیخ
+alsafi | الاثافی
+okab | العقاب
+alshain | الشاہین
+albali | البالع
+homam | سعد الہمام
+matar | سعد مطر
+biham | سعد البہام
+minkar | المنقار
+azha | ادحی النعام
+botein | البطین
+tania-borealis | الثانیہ
+alula-borealis | القفزۃ الاولیٰ
+near:
+Sirius | سیریس; شعری | یونانی نام ہے؛ عرب اسے الشعریٰ (الشعرى) کہتے تھے، جس کا نام قرآن میں ہے (53:49)
+Canopus | کینوپس | یونانی نام ہے؛ عربی میں سہیل کہتے ہیں
+Polaris | قطبی ستارہ; پولارس | لاطینی نام ہے: «قطب کا ستارہ»
+Arcturus | آرکٹورس | یونانی نام ہے: «ریچھ کا نگہبان»
+Antares | انٹاریس | یونانی نام ہے: «مریخ کا حریف»
+Spica | سپیکا | لاطینی نام ہے: «گندم کی بالی» (عربی میں السماک الاعزل)
+Regulus | ریگولس | لاطینی نام ہے: «چھوٹا بادشاہ»
+Capella | کیپیلا | لاطینی نام ہے: «چھوٹی بکری»
+Procyon | پروسیون | یونانی نام ہے: «کتے سے پہلے»
+Al-Thurayya | ثریا | ستاروں کے جھرمٹ Pleiades کا عربی نام؛ آج اس کے ستاروں کے نام یونانی ہیں
+
+=== arabic-spanish-loanwords
+prompt: ہسپانوی (سپینش) کا کوئی ایسا لفظ بتائیں جو عربی سے آیا ہو (جیسے ojalá یا aceite)
+answers:
+ojala | Ojalá (لو شاء اللہ)
+azucar | Azúcar (السکر)
+aceite | Aceite (الزیت)
+algebra | Álgebra (الجبر)
+alcohol | Alcohol (الکحل)
+arroz | Arroz (الارز)
+aceituna | Aceituna (الزیتون)
+alcalde | Alcalde (القاضی)
+alcazar | Alcázar (القصر)
+almacen | Almacén (المخزن)
+azul | Azul (لازورد)
+barrio | Barrio (بری)
+limon | Limón (لیمون)
+naranja | Naranja (نارنجہ)
+taza | Taza (طاسہ)
+zanahoria | Zanahoria (سفناریہ)
+ajedrez | Ajedrez (الشطرنج)
+algodon | Algodón (القطن)
+algoritmo | Algoritmo (الخوارزمی)
+aduana | Aduana (الدیوان)
+hasta | Hasta (حتیٰ)
+almohada | Almohada (المخدہ)
+acequia | Acequia (الساقیہ)
+adobe | Adobe (الطوب)
+aldea | Aldea (الضیعہ)
+albondiga | Albóndiga (البندقہ)
+alcachofa | Alcachofa (الخرشوف)
+azafran | Azafrán (الزعفران)
+azulejo | Azulejo (الزلیج)
+jarra | Jarra (جرہ)
+jarabe | Jarabe (شراب)
+laud | Laúd (العود)
+noria | Noria (ناعورہ)
+sandia | Sandía (سندیہ)
+tarea | Tarea (طریحہ)
+alquimia | Alquimia (الکیمیاء)
+almanaque | Almanaque (المناخ)
+alubia | Alubia (لوبیاء)
+rehen | Rehén (رہین)
+alcoba | Alcoba (القبہ)
+albahaca | Albahaca (الحبق)
+alacran | Alacrán (العقرب)
+berenjena | Berenjena (باذنجان)
+alfombra | Alfombra (الخمرہ)
+albanil | Albañil (البناء)
+alfarero | Alfarero (الفخار)
+alforja | Alforja (الخرج)
+alguacil | Alguacil (الوزیر)
+alhaja | Alhaja (الحاجہ)
+aljibe | Aljibe (الجب)
+alquiler | Alquiler (الکراء)
+azotea | Azotea (السطیحہ)
+fulano | Fulano (فلان)
+mazmorra | Mazmorra (مطمورہ)
+quilate | Quilate (قیراط)
+zaguan | Zaguán (اسطوان)
+zoco | Zoco (السوق)
+albornoz | Albornoz (البرنس)
+alcancia | Alcancía (الکنز)
+alambique | Alambique (الانبیق)
+alcaide | Alcaide (القائد)
+acelga | Acelga (السلق)
+alfil | Alfil (الفیل)
+algarabia | Algarabía (العربیہ)
+adalid | Adalid (الدلیل)
+albufera | Albufera (البحیرہ)
+alberca | Alberca (البرکہ)
+albricias | Albricias (البشریٰ)
+alboroto | Alboroto (البروز)
+alazan | Alazán (اصہب)
+achacar | Achacar (تشکیٰ)
+acena | Aceña (السانیہ)
+alfalfa | Alfalfa (الفصفصہ)
+acibar | Acíbar (الصبر)
+alfeizar | Alféizar (الحیزر)
+acemila | Acémila (الزاملہ)
+alarife | Alarife (العریف)
+acicalar | Acicalar (الصقل)
+almirante | Almirante (الامیر)
+alquitran | Alquitrán (القطران)
+aljofar | Aljófar (الجوہر)
+alferez | Alférez (الفارس)
+alcanfor | Alcanfor (الکافور)
+jazmin | Jazmín (یاسمین)
+marfil | Marfil (عظم الفیل)
+mezquita | Mezquita (مسجد)
+sultan | Sultán (سلطان)
+gacela | Gacela (غزال)
+espinaca | Espinaca (اسبانخ)
+azucena | Azucena (السوسنۃ)
+ataud | Ataúd (التابوت)
+alfiler | Alfiler (الخلال)
+tahona | Tahona (طاحونہ)
+tabique | Tabique (تشبیک)
+rambla | Rambla (رملہ)
+zagal | Zagal (زغلول)
+hazana | Hazaña (حسنہ)
+mezquino | Mezquino (مسکین)
+cenit | Cenit (سمت الراس)
+cifra | Cifra (صفر)
+azufaifa | Azufaifa (الزفیزفہ)
+almibar | Almíbar (المیبہ)
+near:
+Hola | اولا | RAE اسے محض ایک آواز کا لفظ کہتی ہے؛ کوئی عربی اصل نہیں دیتی، اور «اللہ» سے نکلنے والی کہانی کی کوئی بنیاد نہیں
+Gazpacho | گازپاچو | RAE کے مطابق عربی اصل کا نہیں

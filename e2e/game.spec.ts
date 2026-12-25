@@ -684,12 +684,16 @@ test("a wrong answer in Arabic mode gets Arabic feedback and the question stays 
     await page.locator("#answer-input").fill("Abdullah Ibn Ubayy");
     await page.getByRole("button", { name: "أجب", exact: true }).click();
     await expect(page.locator(".answer-wrong")).toContainText("غير مقبولة");
-    // The near miss's note is English only in the question files: an Arabic line, then the hint.
-    await expect(page.locator(".answer-wrong")).toContainText("قريبة، لكنها ليست إجابة هذا السؤال.");
-    await expect(page.locator(".answer-wrong")).toContainText("hypocrites");
+    // The near miss's own note, in Arabic: no general line, and no English.
+    await expect(page.locator(".answer-wrong")).toContainText("رأس المنافقين في المدينة، ولا يُعدّ من الصحابة.");
+    await expect(page.locator(".answer-wrong")).not.toContainText("قريبة، لكنها ليست إجابة هذا السؤال.");
+    await expect(page.locator(".answer-wrong")).not.toContainText("hypocrites");
     await expect(page.locator(".reveal")).toHaveCount(0);
     await expect(page.locator("#answer-input")).toBeEnabled();
   }
+  await page.locator("#answer-input").fill("Abdullah Ibn Ubayy");
+  await page.getByRole("button", { name: "أجب", exact: true }).click();
+  await expect(page.locator(".reveal-nearmiss")).toHaveText("رأس المنافقين في المدينة، ولا يُعدّ من الصحابة.");
 });
 
 test("an Arabic answer counts in English mode, with the same points", async ({ page }) => {

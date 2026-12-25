@@ -45,14 +45,16 @@ level: 5
 Lice | قمل | Louse; Qummal; Vermin |  | Qur'an 7:133
 Moth | فراش | Moths; Butterfly; Butterflies; Farash |  | Qur'an 101:4
 Termite / woodworm | دابة الأرض | Termite; Termites; Woodworm; Dabbat al-Ard | The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm. | Qur'an 34:14
+Trained hunting animals (al-jawarih) | الجوارح | Jawarih; Birds of prey; Hunting animals |  | Qur'an 5:4
 level: 6
 Beast of prey (sabu') | سبع | Beast of prey; Predator; Wild beast; Sabu' | "What a wild beast has eaten" is forbidden | Qur'an 5:3
+Bahirah, sa'ibah, wasilah and ham | بحيرة | Bahirah; Saibah; Wasilah; Ham |  | Qur'an 5:103
 near:
-Cat | Cats appear in hadith (e.g. the hadith of the woman and the cat), not in the Qur'an. | Cats; Kitten
-Ram | Qur'an 37:107 speaks of 'a great sacrifice' without naming the animal. | Sheep ram
-Pigeon | The pigeons at the cave of Thawr come from sirah reports, not the Qur'an. | Dove; Doves; Pigeons
-Scorpion | Scorpions appear in hadith, not the Qur'an. | Scorpions
-Lizard | The lizard (dabb) appears in hadith, not the Qur'an. | Lizards; Dabb
+Cat | Cats appear in hadith (e.g. the hadith of the woman and the cat), not in the Qur'an. | Cats; Kitten |  | ذُكرت القطة في الحديث (كحديث المرأة والهرة)، لا في القرآن.
+Ram | Qur'an 37:107 speaks of 'a great sacrifice' without naming the animal. | Sheep ram |  | جاء في القرآن (37:107) «بذبح عظيم» دون تسمية الحيوان.
+Pigeon | The pigeons at the cave of Thawr come from sirah reports, not the Qur'an. | Dove; Doves; Pigeons |  | حمام غار ثور ورد في روايات السيرة، لا في القرآن.
+Scorpion | Scorpions appear in hadith, not the Qur'an. | Scorpions |  | ذُكرت العقرب في الحديث، لا في القرآن.
+Lizard | The lizard (dabb) appears in hadith, not the Qur'an. | Lizards; Dabb |  | ذُكر الضب في الحديث، لا في القرآن.
 
 === quran-plants
 prompt: Name a plant, food or drink mentioned in the Qur'an
@@ -60,6 +62,7 @@ ar: اذكر نباتًا أو طعامًا أو شرابًا ذُكر في ال
 difficulty: medium
 source: Verse references for each plant.
 stopwords: a, an, tree, trees, seed, seeds, of, fruit, plant, plants
+include: quran-food=own -fruit -fresh-vegetation -lote-fruit -fresh-dates -green-herbs -pus -sweet-basil -tamarisk -camphor-drink -fodder-herbage
 answers:
 level: 1
 @dates-date-palm Dates (date palm) | نخل | Dates; Date; Date palm; Palm; Palm tree; Nakhl; Rutab; Tamr; تمر; رطب |  | Qur'an 55:68; 19:25
@@ -108,10 +111,10 @@ Fodder (abb) | أبّ | Abb; Pasture; Grass |  | 'Abasa 80:31
 Fresh fodder (qadb) | قضب | Qadb; Qadban; Clover; Alfalfa |  | 'Abasa 80:28
 Husk and straw ('asf) | عصف | Asf; 'Asf; Straw; Husk; Chaff |  | Al-Rahman 55:12; Al-Fil 105:5
 near:
-Apple | The apple is not named in the Qur'an. | Apples
-Orange | Not named in the Qur'an. | Oranges
-Rice | Not named in the Qur'an.
-Barley | Barley appears in hadith, not by name in the Qur'an.
+Apple | The apple is not named in the Qur'an. | Apples |  | لم يُذكر التفاح باسمه في القرآن.
+Orange | Not named in the Qur'an. | Oranges |  | لم يُذكر باسمه في القرآن.
+Rice | Not named in the Qur'an. |  |  | لم يُذكر باسمه في القرآن.
+Barley | Barley appears in hadith, not by name in the Qur'an. |  |  | ذُكر الشعير في الحديث، ولم يُذكر باسمه في القرآن.
 
 === quran-peoples
 prompt: Name a people or group the Qur'an mentions by name or description
@@ -147,6 +150,10 @@ Sabians | الصابئون | Sabi'un; Sabi'een; Sabeans; Al-Sabi'un |  | Al-Baqa
 Magians | المجوس | Majus; Majoos; Zoroastrians |  | Al-Hajj 22:17
 People of Saba' | سبأ | Saba; Sheba; People of Sheba; Sabaeans | Their dam burst after they turned away | Saba' 34:15-19
 Bedouins | الأعراب | A'rab; Al-A'rab; Desert Arabs |  | Al-Tawbah 9:97; Al-Hujurat 49:14
+Children of Adam | بنو آدم | Bani Adam; Banu Adam |  | Qur'an 7:26
+The jinn | الجن | Jinn; Al-Jinn |  | Qur'an 72:1
+The household of the Prophet ﷺ | أهل البيت | Ahl al-Bayt; Ahlul bayt |  | Qur'an 33:33
+The Muslims | المسلمون | Muslims |  | Qur'an 22:78
 level: 4
 The Disciples | الحواريون | Hawariyyun; Hawariyoon; Disciples of Jesus; Apostles | The disciples of 'Isa | Al 'Imran 3:52; Al-Saff 61:14
 People of the Ditch | أصحاب الأخدود | Ashab al-Ukhdud; Makers of the Ditch; Companions of the Trench; People of the Trench |  | Al-Buruj 85:4
@@ -159,17 +166,23 @@ Companions of the Right | أصحاب اليمين | Ashab al-Yamin; Ashab al-May
 Companions of the Left | أصحاب الشمال | Ashab al-Shimal; Ashab al-Mash'amah; People of the left hand |  | Al-Waqi'ah 56:9, 41
 The Foremost | السابقون | Al-Sabiqun; Sabiqun; Those foremost |  | Al-Waqi'ah 56:10
 People of the Heights | أصحاب الأعراف | Ashab al-A'raf; People of al-A'raf; Companions of the Heights |  | Al-A'raf 7:46
+The family of 'Imran | آل عمران | Al Imran; Aal Imran |  | Qur'an 3:33
+The people of Yathrib | أهل يثرب | Ahl Yathrib; People of Madinah |  | Qur'an 33:13
+Those who earned anger | المغضوب عليهم | Al-maghdubi alayhim |  | Qur'an 1:7
+Those who went astray | الضالون | Al-dallin; Dallin |  | Qur'an 1:7
 level: 5
 The Tribes (al-Asbat) | الأسباط | Asbat; Al-Asbat; Twelve tribes | The tribes descended from Ya'qub | Al-Baqarah 2:136
 People of Tubba' | قوم تبع | Qawm Tubba'; Tubba; People of Tubba |  | Al-Dukhan 44:37; Qaf 50:14
 Owners of the orchard | أصحاب البستان | Owners of the garden; Owners of the orchard in Surah al-Qalam | The owners who meant to keep the harvest from the poor | Al-Qalam 68:17
 People of the town in Ya-Sin | أصحاب القرية | Ashab al-Qaryah; Companions of the town; People of the town |  | Ya-Sin 36:13
+The family of Ya'qub | آل يعقوب | Al Yaqub |  | Qur'an 12:6
+The family of Dawud | آل داود | Al Dawud |  | Qur'an 34:13
 level: 6
 People of al-Rass | أصحاب الرس | Ashab al-Rass; Companions of the Well; People of the Rass |  | Al-Furqan 25:38; Qaf 50:12
 near:
-Qarun | Qarun was one man, not a people (Al-Qasas 28:76). | Korah
-Arabs | The Qur'an names the Bedouins (al-A'rab), not the Arabs as a people. | Al-Arab; Arab
-Turks | The Turks are not named in the Qur'an. | Turk; Turkic
+Qarun | Qarun was one man, not a people (Al-Qasas 28:76). | Korah |  | قارون رجل واحد، لا قوم (القصص 28:76).
+Arabs | The Qur'an names the Bedouins (al-A'rab), not the Arabs as a people. | Al-Arab; Arab |  | ذكر القرآن الأعراب، وهم أهل البادية، ولم يذكر العرب بوصفهم قومًا.
+Turks | The Turks are not named in the Qur'an. | Turk; Turkic |  | لم يُذكر الترك باسمهم في القرآن.
 
 === quran-qurra
 prompt: Name one of the canonical readers of the Qur'an (qurra') or one of their transmitters (ruwat)
@@ -217,9 +230,9 @@ Ibn Muhaysin | ابن محيصن | Muhammad ibn Muhaysin | One of the four furth
 Al-Yazidi | يحيى اليزيدي | Yahya al-Yazidi | One of the four further readers (d. 202)
 Al-A'mash | الأعمش | Sulayman al-A'mash | One of the four further readers, of Kufa (d. 148)
 near:
-Ibn al-Jazari | The great master of the readings who wrote al-Nashr, not one of the readers or their transmitters. | Ibn Jazari
-Al-Shatibi | Author of the famous poem on the seven readings, not one of the readers. | Shatibi; Imam al-Shatibi
-'Abd al-Basit 'Abd al-Samad | A celebrated modern reciter, not one of the canonical readers. | Abdul Basit
+Ibn al-Jazari | The great master of the readings who wrote al-Nashr, not one of the readers or their transmitters. | Ibn Jazari |  | إمام القراءات الكبير ومؤلف «النشر»، وليس من القراء ولا من رواتهم.
+Al-Shatibi | Author of the famous poem on the seven readings, not one of the readers. | Shatibi; Imam al-Shatibi |  | ناظم القصيدة المشهورة في القراءات السبع، وليس من القراء.
+'Abd al-Basit 'Abd al-Samad | A celebrated modern reciter, not one of the canonical readers. | Abdul Basit |  | قارئ مشهور من العصر الحديث، وليس من القراء العشرة.
 
 === quran-ulum-terms
 prompt: Name a term from the sciences of the Qur'an ('ulum al-Qur'an)
@@ -255,6 +268,10 @@ Jam' al-Qur'an | جمع القرآن | Compilation of the Qur'an; Collection of 
 Waqf | الوقف | Stopping; Waqf signs | Where a reciter may pause
 Sajdat al-tilawah | سجدة التلاوة | Prostration of recitation; Sajdah verses | The fifteen places of prostration
 Manzil | منزل | Manazil | One of seven parts for completing the Qur'an in a week
+Nuzul al-Qur'an | نزول القرآن | Nuzul | The sending down of the Qur'an
+Tilawah | التلاوة | Tilawat | Reciting the Qur'an
+Rub' al-hizb | ربع الحزب | Rub; Quarter of a hizb | A quarter of a hizb
+Tartil | الترتيل | Tarteel | Slow, measured recitation
 level: 4
 Tafsir bil-ma'thur | التفسير بالمأثور | Tafsir bil-riwayah; Transmitted tafsir | Explaining by the Qur'an, the Sunnah and early reports
 Tafsir bil-ra'y | التفسير بالرأي | Tafsir bil-dirayah | Explaining by reasoned interpretation
@@ -264,17 +281,34 @@ Munasabat | المناسبات | Munasabah; Coherence | The links between verses
 Amthal al-Qur'an | أمثال القرآن | Parables of the Qur'an |
 Aqsam al-Qur'an | أقسام القرآن | Oaths of the Qur'an |
 Qasas al-Qur'an | قصص القرآن | Stories of the Qur'an |
+'Amm and khass | العام والخاص | Al-Amm wa al-khass | General and specific wording
+Mutlaq and muqayyad | المطلق والمقيد | Al-Mutlaq wa al-muqayyad | Unrestricted and restricted wording
+Mujmal and mubayyan | المجمل والمبين | Al-Mujmal wa al-mubayyan | What is brief and what is explained
+Tartib al-suwar | ترتيب السور | Tartib al-suwar wa al-ayat; Tawqifi | The order of the surahs
+Fada'il al-Qur'an | فضائل القرآن | Fadail | The virtues of the Qur'an
+Tadabbur | التدبر | Tadabbur al-Quran | Reflecting on the Qur'an
+Al-Qira'at al-'ashr | القراءات العشر | Ashr qiraat; The ten readings | The ten readings
+Awwal ma nazal | أول ما نزل | Awwal ma nazala | What came down first
+Akhir ma nazal | آخر ما نزل | Akhir ma nazala | What came down last
 level: 5
 Fawatih al-suwar | فواتح السور | Openings of the surahs |
 I'rab al-Qur'an | إعراب القرآن | Grammatical analysis of the Qur'an |
 Mutawatir reading | القراءة المتواترة | Mutawatir; Mass-transmitted reading | A reading transmitted by so many that error is ruled out
 Shadhdh reading | القراءة الشاذة | Shadhdh; Shadh; Irregular reading | A reading outside the canonical ones
+Hadari and safari | الحضري والسفري | Safari | Revealed at home or on a journey
+Layli and nahari | النهاري والليلي | Layli; Nahari | Revealed by night or by day
+Mubhamat al-Qur'an | مبهمات القرآن | Mubhamat | Who is meant where no name is given
+Mantuq and mafhum | المنطوق والمفهوم | Mafhum | What is said and what is understood
+Al-Mi'un | المئون | Al-Miin; Miun | Surahs of about a hundred verses
+Al-Mathani | المثاني | Mathani | The surahs shorter than al-Mi'un
+Dabt al-mushaf | ضبط المصحف | Dabt | The vowel signs of the mushaf
 level: 6
 Al-wujuh wa al-naza'ir | الوجوه والنظائر | Wujuh and naza'ir | Words with several senses in the Qur'an
 Al-Mufassal | المفصل | Mufassal | The last seventh of the Qur'an, beginning with Qaf or al-Hujurat
 Al-Sab' al-Tiwal | السبع الطوال | The seven long surahs | Al-Baqarah to al-A'raf, with al-Anfal and al-Tawbah or Yunus
+Khawass al-Qur'an | خواص القرآن | Khawass | The special benefits of its verses
 near:
-Hadith qudsi | Words of Allah reported by the Prophet ﷺ, but not part of the Qur'an. | Hadith al-qudsi
+Hadith qudsi | Words of Allah reported by the Prophet ﷺ, but not part of the Qur'an. | Hadith al-qudsi |  | كلام الله الذي يرويه النبي ﷺ، لكنه ليس من القرآن.
 
 === quran-tajwid
 prompt: Name a rule or term of tajwid, the art of reciting the Qur'an
@@ -310,6 +344,13 @@ Sakt | السكت | Saktah; Pause without breath |
 Lam shamsiyyah | اللام الشمسية | Sun letters; Shamsiyyah | The lam of al- merged into the next letter
 Lam qamariyyah | اللام القمرية | Moon letters; Qamariyyah | The lam of al- pronounced clearly
 Lahn | لحن | Lahn; Lahn al-Jali; Lahn al-Khafi | Lahn refers to mistakes or errors in Qur'an recitation and is a fundamental concept taught in tajwid. Verified by Claude (for the owners).
+Tartil | الترتيل | Tarteel | Slow, measured reading
+Izhar halqi | الإظهار الحلقي | Izhar halqi | Clear nun before the throat letters
+Ikhfa' haqiqi | الإخفاء الحقيقي | Ikhfa haqiqi | Hiding the nun before fifteen letters
+Idgham bi-ghunnah | إدغام بغنة | Idgham with ghunnah; Idgham ma al-ghunnah | Merging with a nasal sound
+Idgham bila ghunnah | إدغام بغير غنة | Idgham bighayri ghunnah; Idgham without ghunnah | Merging without a nasal sound
+Nun sakinah | النون الساكنة | Noon sakinah; Nun sakin
+Mim sakinah | الميم الساكنة | Meem sakinah; Mim sakin
 level: 4
 Idgham shafawi | الإدغام الشفوي | Idgham mithlayn saghir | Mim sakinah merged into mim
 Ikhfa' shafawi | الإخفاء الشفوي | Shafawi ikhfa | Mim sakinah before ba'
@@ -318,6 +359,20 @@ Imalah | الإمالة | Imala; Inclination | Tilting a vowel towards i, as in 
 Ishmam | الإشمام | Ishmaam | Rounding the lips without sound
 Rawm | الروم | Rawm | Voicing part of a vowel when stopping
 Tashil | التسهيل | Tasheel; Easing | Softening a hamzah, as in Hafs's "a'a'jamiyy" (41:44)
+Qalqalah kubra | القلقلة الكبرى | Qalqala kubra | The stronger echo, when stopping
+Qalqalah sughra | القلقلة الصغرى | Qalqala sughra | The lighter echo, within a word
+Madd 'iwad | مد العوض | Madd iwad | An alif in place of tanwin when stopping
+Harakah | الحركة | Harakat | The beat by which a madd is counted
+Shiddah | الشدة | Shidda | The sound is held back
+Rakhawah | الرخاوة | Rakhawa | The sound flows on
+Infitah | الانفتاح |  | The tongue parts from the palate
+Hadr | الحدر |  | Fast reading that keeps the rules
+Tadwir | التدوير |  | Reading at a middle pace
+Al-Jawf | الجوف | Jawf | The empty space of the mouth and throat
+Al-Halq | الحلق | Halq; Throat letters | The throat, where six letters come from
+Al-Khayshum | الخيشوم | Khayshum | The nasal passage, where ghunnah comes from
+Hamzat al-wasl | همزة الوصل | Hamzatul wasl | The hamzah dropped in joined reading
+Waqf lazim | الوقف اللازم | Waqf lazim | A stop that must be made
 level: 5
 Hams | الهمس | Whisper | A quality of letters said with escaping breath
 Jahr | الجهر | Audibility |
@@ -325,12 +380,22 @@ Isti'la' | الاستعلاء | Isti'la; Elevation |
 Istifal | الاستفال | Lowering |
 Itbaq | الإطباق | Adhesion |
 Safir | الصفير | Whistling | The quality of sad, zay and sin
+Idgham mutamathilayn | إدغام المتماثلين | Mutamathilayn | Merging two of the same letter
+Idgham mutajanisayn | إدغام المتجانسين | Mutajanisayn | Merging letters from one place of articulation
+Idgham mutaqaribayn | إدغام المتقاربين | Mutaqaribayn | Merging letters that are close
+Izhar mutlaq | الإظهار المطلق | Izhar mutlaq | Clear nun within one word, as in dunya
+Madd farq | مد الفرق | Madd al-farq | The madd that marks a question
+Tawassut | التوسط | Bayniyyah | Between holding and flowing
+Idhlaq | الإذلاق | Dhalaqah | Letters that slip off easily
+Ismat | الإصمات |  | The opposite of idhlaq
+Inhiraf | الانحراف |  | The leaning of lam and ra'
+Naql | النقل |  | Passing the hamzah's vowel to the letter before
 level: 6
 Tafashshi | التفشي | Spreading | The quality of shin
 Istitalah | الاستطالة | Elongation of dad | The quality of dad
 Takrir | التكرير | Repetition; Trill | The quality of ra'
 near:
-Tarannum | The melodious style of a reciter, not a rule of tajwid. | Maqam; Maqamat
+Tarannum | The melodious style of a reciter, not a rule of tajwid. | Maqam; Maqamat |  | أسلوب القارئ في التنغيم، وليس حكمًا من أحكام التجويد.
 
 === quran-names-of-the-quran
 prompt: Name one of the names or descriptions the Qur'an gives itself
@@ -371,6 +436,11 @@ Al-Mutashabih | المتشابه | Consistent | Consistent in its parts | Al-Zum
 Al-Muhaymin | المهيمن | The Guardian over earlier scriptures |  | Al-Ma'idah 5:48
 Al-Bashir | البشير | Bearer of good news |  | Fussilat 41:4
 Al-Nadhir | النذير | The Warner |  | Fussilat 41:4
+Tadhkirah | تذكرة | Tadhkira; A reminder |  | Qur'an 69:48
+Sirat mustaqim | صراط | The straight path |  | Qur'an 6:153
+'Ilm | العلم | Ilm; Knowledge |  | Qur'an 2:120
+Balagh | بلاغ | A message |  | Qur'an 14:52
+Al-'Urwah al-wuthqa | العروة الوثقى | Urwat al-wuthqa; The firmest handhold |  | Qur'an 31:22
 level: 5
 Al-Basa'ir | البصائر | Insights |  | Al-A'raf 7:203; Al-Jathiyah 45:20
 Al-Qayyim | القيم | The Upright |  | Al-Kahf 18:2
@@ -380,14 +450,20 @@ Al-Hukm | الحكم | The Judgement | "a judgement in Arabic" | Al-Ra'd 13:37
 Al-Qawl al-Fasl | القول الفصل | The decisive word |  | Al-Tariq 86:13
 Al-Naba' al-'Azim | النبأ العظيم | The Great News |  | Sad 38:67
 Al-'Arabi | العربي | The Arabic Qur'an |  | Yusuf 12:2
+Amr Allah | أمر الله | Amr; The command of Allah |  | Qur'an 65:5
+'Adl | عدلا | Adl; Justice |  | Qur'an 6:115
+Qasas | القصص | Al-Qasas al-haqq; The true account |  | Qur'an 3:62
+Suhuf mukarramah | صحف مكرمة | Honoured pages; Suhuf |  | Qur'an 80:13
+Munadi | مناديا | A caller to faith |  | Qur'an 3:193
 level: 6
 Al-Sidq | الصدق | The truth brought | "he who brought the truth" | Al-Zumar 39:33
 Al-'Ajab | العجب | The Wondrous | Named so by the jinn: "a wondrous Qur'an" | Al-Jinn 72:1
 Al-Bushra | البشرى | Glad tidings |  | Al-Nahl 16:89
+Zabur | الزبور | Zabur |  | Qur'an 21:105
 near:
-Al-Mushaf | A name for a written copy, used by the Companions, not a name the Qur'an gives itself. | Mushaf
-Al-Tawrah | The scripture given to Musa. | Torah; Tawrat
-Al-Injil | The scripture given to 'Isa. | Gospel; Injeel
+Al-Mushaf | A name for a written copy, used by the Companions, not a name the Qur'an gives itself. | Mushaf |  | اسم للنسخة المكتوبة استعمله الصحابة، وليس اسمًا سمّى القرآن به نفسه.
+Al-Tawrah | The scripture given to Musa. | Torah; Tawrat |  | الكتاب الذي أوتيه موسى عليه السلام.
+Al-Injil | The scripture given to 'Isa. | Gospel; Injeel |  | الكتاب الذي أوتيه عيسى عليه السلام.
 
 === quran-paradise-and-hell
 prompt: Name a place, feature or being of Paradise or Hell named in the Qur'an
@@ -423,6 +499,10 @@ The gates of Paradise | أبواب الجنة | Eight gates | The Qur'an mention
 Rivers of milk, honey, wine and water | أنهار الجنة | Rivers of Paradise |  | Muhammad 47:15
 Sidrat al-Muntaha | سدرة المنتهى | The Lote Tree of the Boundary | Beside it is the Garden of Refuge | Al-Najm 53:14-15
 Al-A'raf | الأعراف | The Heights | Between Paradise and Hell | Al-A'raf 7:46
+Shade that never ends (zill mamdud) | ظل ممدود | Zill mamdud; Extended shade |  | Qur'an 56:30
+Lofty rooms (ghuraf) | غرف | Ghuraf; Ghurfah; Upper chambers |  | Qur'an 39:20
+Chains and shackles | السلاسل | Salasil; Aghlal; Chains |  | Qur'an 40:71
+Sealed nectar (rahiq makhtum) | رحيق مختوم | Rahiq; Rahiq makhtum |  | Qur'an 83:25
 level: 4
 Dar al-Salam | دار السلام | Abode of Peace |  | Yunus 10:25
 Jannat al-Na'im | جنات النعيم | Gardens of Bliss; Na'im |  | Luqman 31:8
@@ -430,6 +510,16 @@ Dar al-Muqamah | دار المقامة | Abode of Permanence |  | Fatir 35:35
 Dar al-Khuld | دار الخلد | Abode of Eternity | Used of Hell in 41:28 | Fussilat 41:28
 'Illiyyin | عليين | Illiyyun; Illiyin |  | Al-Mutaffifin 83:18-19
 Sijjin | سجين | Sijeen |  | Al-Mutaffifin 83:7-8
+The nineteen keepers of Hell | تسعة عشر | Nineteen angels; Tisat ashar |  | Qur'an 74:30
+Dari' (bitter thorns) | ضريع | Dari; Thorny plant |  | Qur'an 88:6
+Yahmum (black smoke) | يحموم | Black smoke |  | Qur'an 56:43
+Thornless lote trees | سدر مخضود | Sidr makhdud |  | Qur'an 56:28
+Clustered banana trees (talh) | طلح منضود | Talh mandud |  | Qur'an 56:29
+Goblets and jugs | أكواب وأباريق | Akwab; Abariq |  | Qur'an 56:18
+Pavilions (khiyam) | الخيام | Khiyam; Tents |  | Qur'an 55:72
+The spring of ginger | زنجبيلا | Zanjabil; Ginger |  | Qur'an 76:17
+The spring of camphor | كافورا | Kafur; Camphor |  | Qur'an 76:5
+Samum (scorching wind) | سموم | Scorching wind |  | Qur'an 56:42
 level: 5
 Ghislin | غسلين | Ghisleen | A food of Hell | Al-Haqqah 69:36
 Hamim | الحميم | Hameem; Boiling water | A drink of Hell | Muhammad 47:15
@@ -437,13 +527,20 @@ Ghassaq | غساق | Ghasaq | A drink of Hell | Sad 38:57
 Al-Muhl | المهل | Muhl; Molten brass | A drink of Hell | Al-Kahf 18:29
 Sundus and istabraq | السندس والإستبرق | Sundus; Istabraq; Silk and brocade | Garments of Paradise | Al-Kahf 18:31
 Al-Ara'ik | الأرائك | Couches; Araik |  | Al-Kahf 18:31
+Hooked iron rods (maqami') | مقامع | Maqami; Iron maces |  | Qur'an 22:21
+Sa'ud (the steep climb) | صعودا | Saud |  | Qur'an 74:17
+Ghayy | غيا | Al-Ghayy |  | Qur'an 19:59
+Dar al-Bawar | دار البوار | The house of ruin |  | Qur'an 14:28
+Dar al-Qarar | دار القرار | The lasting home |  | Qur'an 40:39
+Seat of truth (maq'ad sidq) | مقعد صدق | Maqad sidq |  | Qur'an 54:55
+'Abqari carpets | عبقري | Abqari |  | Qur'an 55:76
 level: 6
 Al-Namariq | النمارق | Cushions; Namariq |  | Al-Ghashiyah 88:15
 Al-Zarabi | الزرابي | Carpets; Zarabiy |  | Al-Ghashiyah 88:16
 Rafraf | رفرف | Green cushions |  | Al-Rahman 55:76
 near:
-Barzakh | The barrier between this life and the Hereafter, not part of Paradise or Hell. | Barzach
-Al-Sirat | The bridge over Hell is described in the hadith, not named in the Qur'an. | Sirat; Pul Sirat; The bridge
+Barzakh | The barrier between this life and the Hereafter, not part of Paradise or Hell. | Barzach |  | الحاجز بين الحياة الدنيا والآخرة، وليس من الجنة ولا من النار.
+Al-Sirat | The bridge over Hell is described in the hadith, not named in the Qur'an. | Sirat; Pul Sirat; The bridge |  | الجسر الذي فوق جهنم وُصف في الحديث، ولم يُذكر باسمه في القرآن.
 
 === quran-day-of-judgement
 prompt: Name one of the names or descriptions of the Day of Judgement in the Qur'an
@@ -475,6 +572,13 @@ Yawm al-Jam' | يوم الجمع | Day of Gathering |  | Al-Shura 42:7
 Yawm al-Hasrah | يوم الحسرة | Day of Regret |  | Maryam 19:39
 Yawm al-Talaq | يوم التلاق | Day of Meeting |  | Ghafir 40:15
 Yawm al-Tanad | يوم التناد | Day of Calling Out |  | Ghafir 40:32
+Al-Rajifah | الراجفة | Rajifah; The quaking |  | Qur'an 79:6
+Al-Radifah | الرادفة | Radifah; The one that follows |  | Qur'an 79:7
+Khafidah Rafi'ah | خافضة رافعة | Bringing low, raising high |  | Qur'an 56:3
+Yawm la Rayba Fih | يوم لا ريب فيه | A day in which there is no doubt; La rayba fih |  | Qur'an 3:9
+Yawm la Yanfa'u Mal | يوم لا ينفع مال ولا بنون | The day when neither wealth nor children help |  | Qur'an 26:88
+Yawm Yafirru al-Mar' | يوم يفر المرء | The day a man flees from his brother |  | Qur'an 80:34
+Yawm Tabyaddu Wujuh | يوم تبيض وجوه | The day faces turn white |  | Qur'an 3:106
 level: 5
 Yawm al-Khulud | يوم الخلود | Day of Eternity |  | Qaf 50:34
 Yawm al-Khuruj | يوم الخروج | Day of Coming Forth |  | Qaf 50:42
@@ -487,6 +591,14 @@ Yawm Yaqum al-Ashhad | يوم يقوم الأشهاد | The Day the witnesses st
 Yawm Tubla al-Sara'ir | يوم تبلى السرائر | The Day secrets are put on trial; Tubla al-Sarair |  | Al-Tariq 86:9
 Yawm Yaqum al-Nas li-Rabb al-'Alamin | يوم يقوم الناس لرب العالمين | The Day mankind stands before the Lord of the worlds |  | Al-Mutaffifin 83:6
 Yawm al-Fath | يوم الفتح | The Day of Victory; The Day of Opening | Many exegetes take it as the Day of Judgement, others as a victory in this world | Al-Sajdah 32:29
+Al-Wa'd al-Haqq | الوعد الحق | The true promise |  | Qur'an 21:97
+Yawm Yunfakhu fi al-Sur | يوم ينفخ في الصور | The day the trumpet is blown |  | Qur'an 6:73
+Yawm Tubaddalu al-Ard | يوم تبدل الأرض | The day the earth is changed |  | Qur'an 14:48
+Yawm la Bay' fih | يوم لا بيع فيه | The day of no trade and no friendship |  | Qur'an 14:31
+Al-Nash'ah al-Ukhra | النشأة الأخرى | The next creation |  | Qur'an 53:47
+Yawm Yad'u al-Da'i | يوم يدع الداع | The day the caller calls |  | Qur'an 54:6
+Yawm Tumur al-Sama' | يوم تمور السماء | The day the sky sways |  | Qur'an 52:9
+Yawm Tarjufu al-Ard | يوم ترجف الأرض | The day the earth quakes |  | Qur'an 73:14
 level: 6
 Yawm Kabir | يوم كبير | A Great Day |  | Hud 11:3
 Yawm Muhit | يوم محيط | An Encompassing Day |  | Hud 11:84
@@ -497,9 +609,9 @@ Yawm Thaqil | يوم ثقيل | A Heavy Day |  | Al-Insan 76:27
 Yawm la Tamliku Nafsun li-Nafsin Shay'a | يوم لا تملك نفس لنفس شيئا | The Day no soul will have power to do anything for another |  | Al-Infitar 82:19
 Al-Yawm al-'Aqim | اليوم العقيم | The Barren Day; Yawm Aqim | The Day of Resurrection according to many exegetes; others say the day of Badr | Al-Hajj 22:55
 near:
-Yawm al-Jumu'ah | Friday, not a name of the Day of Judgement. | Friday; Jumu'ah
-Al-Jahim | A name of Hellfire, not of the Day itself. | Jahim; Blazing Fire; Blazes of Fire; Hellfire; Jahannam; Sa'ir; Saeer
-Al-'Adhab | Punishment: the Qur'an speaks of "the punishment of a painful Day", but it is not a name of the Day. | Adhab; Azab; Punishment
+Yawm al-Jumu'ah | Friday, not a name of the Day of Judgement. | Friday; Jumu'ah |  | هو يوم الجمعة، وليس من أسماء يوم القيامة.
+Al-Jahim | A name of Hellfire, not of the Day itself. | Jahim; Blazing Fire; Blazes of Fire; Hellfire; Jahannam; Sa'ir; Saeer |  | من أسماء النار، لا من أسماء ذلك اليوم.
+Al-'Adhab | Punishment: the Qur'an speaks of "the punishment of a painful Day", but it is not a name of the Day. | Adhab; Azab; Punishment |  | ذكر القرآن «عذاب يوم أليم»، لكن العذاب ليس اسمًا لذلك اليوم.
 
 === quran-reciters
 prompt: Name a famous reciter (qari) of the Qur'an, from any era
@@ -553,6 +665,16 @@ Mansur al-Salimi | منصور السالمي | Mansour al-Salimi |
 'Abd al-Rashid Sufi | عبد الرشيد صوفي | Abdul Rashid Sufi | Somali reciter known for recording several readings
 Nourin Mohamed Siddig | نورين محمد صديق | Noreen Mohammad Siddiq | Sudanese reciter of the reading of al-Duri (d. 2020)
 Hazza al-Balushi | هزاع البلوشي | Hazza al-Balushi | Emirati reciter
+Adel al-Kalbani | عادل الكلباني | Adil al-Kalbani
+Kamil Yusuf al-Bahtimi | كامل يوسف البهتيمي | Al-Bahtimi
+Abdullah al-Matrood | عبد الله المطرود | Abdullah al-Matrud; Matrood
+Salih Al Talib | صالح آل طالب | Saleh al-Talib
+'Abd al-Muhsin al-Qasim | عبد المحسن القاسم | Abdul Muhsin al-Qasim
+Husayn Al al-Shaykh | حسين آل الشيخ | Hussain Al ash-Sheikh
+Wadi' al-Yamani | وديع اليمني | Wadee al-Yamani
+Tawfiq al-Sayigh | توفيق الصائغ | Tawfeeq as-Sayegh
+Islam Sobhi | إسلام صبحي | Islam Subhi
+Khalid al-Qahtani | خالد القحطاني
 level: 5
 Muhammad Mahmud al-Tablawi | محمد محمود الطبلاوي | Tablawi; Mohamed el-Tablawy | Egyptian reciter (d. 2020)
 Abu al-'Aynayn Shu'aysha' | أبو العينين شعيشع | Abul Ainain Shuaisha | Egyptian reciter (d. 2011)
@@ -561,138 +683,27 @@ Al-Hasan al-Basri | الحسن البصري | Hasan Basri | One of the four furt
 Ibn Muhaysin | ابن محيصن | Muhammad ibn Muhaysin | One of the four further, non-canonical (shadhdh) readers, of Makkah (d. 123)
 Al-Yazidi | يحيى اليزيدي | Yahya al-Yazidi | One of the four further, non-canonical (shadhdh) readers (d. 202)
 Al-A'mash | الأعمش | Sulayman al-A'mash | One of the four further, non-canonical (shadhdh) readers, of Kufa (d. 148)
+Taha al-Fashni | طه الفشني | Al-Fashni
+'Ali Mahmud | علي محمود
+'Abd al-Fattah al-Sha'sha'i | عبد الفتاح الشعشاعي | Al-Shashai
+Shahhat Muhammad Anwar | الشحات محمد أنور | Shahat Anwar
+Mahmud al-Shahhat Anwar | محمود الشحات أنور | Mahmoud Shahat
+Raghib Mustafa Ghalwash | راغب مصطفى غلوش | Ghalwash
+'Abdullah Khayyat | عبد الله خياط
+Usamah Khayyat | أسامة خياط
+Muhammad al-Muhaysini | محمد المحيسني | Al-Muhaysni
+Sahl Yasin | سهل ياسين | Sahl Yassin
+Ahmad Nada | أحمد ندا
+Zaki Daghistani | زكي داغستاني
+Muhammad 'Abd al-Karim | محمد عبد الكريم | Mohammed Abdul Kareem
+Omar Hisham al-Arabi | عمر هشام العربي | Omar Hisham
+Qari Khushi Muhammad | خوشي محمد
+Qari Sadaqat Ali | صداقت علي | Sadaqat Ali
+Qari Waheed Zafar Qasmi | وحيد ظفر قاسمي | Waheed Zafar Qasmi
 level: 6
 Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad bin Hanbal; Ibn Hanbal | Imam of the Hanbali school, who had his own chosen reading (ikhtiyar), read by his son 'Abdullah and taught to his students | Al-Hudhali, al-Kamil fi al-Qira'at; as cited by Dr Mustafa 'Alyan, lesson on the Hanbali usul al-fiqh
 Ibn al-Jazari | ابن الجزري | Shams al-Din Ibn al-Jazari; Muhammad ibn Muhammad al-Jazari | Master of the ten readings and author of al-Nashr and the Jazariyyah (d. 833 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 Al-Shatibi | الشاطبي | Imam al-Shatibi; Al-Qasim ibn Firruh al-Shatibi | Master reciter of al-Andalus and Cairo, author of the Shatibiyyah on the seven readings (d. 590 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
-=== quran-names-of-allah
-prompt: Name one of the names of Allah (al-Asma' al-Husna)
-ar: اذكر اسمًا من أسماء الله الحسنى
-difficulty: easy
-source: The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted
-note: Names that share one transliteration (al-Majid and al-Majid, al-Wali and al-Wali) count as one answer here.
-answers:
-level: 1
-Allah | الله | Allaah | The proper name of God
-Al-Rahman | الرحمن | Rahman; Ar-Rahman | The Most Merciful
-Al-Rahim | الرحيم | Rahim; Ar-Rahim; Raheem | The Especially Merciful
-Al-Karim | الكريم | Karim; Kareem | The Most Generous
-Al-Ghafur | الغفور | Ghafur; Ghafoor | The Forgiving
-Al-Hakim | الحكيم | Hakim; Hakeem | The Wise
-Al-'Alim | العليم | Alim; Aleem | The All-Knowing
-level: 2
-Al-Malik | الملك | Malik | The King
-Al-Quddus | القدوس | Quddus; Quddoos | The Holy
-Al-Salam | السلام | Salam; As-Salam | Peace, the Source of Peace
-Al-Wadud | الودود | Wadud; Wadood | The Loving
-Al-Haqq | الحق | Haqq | The Truth
-Al-Razzaq | الرزاق | Razzaq; Razaq | The Provider
-Al-Khaliq | الخالق | Khaliq | The Creator
-Al-Samad | الصمد | Samad; As-Samad | The Self-Sufficient, Eternal Refuge
-Al-Ahad | الأحد | Ahad | The One (in Surat al-Ikhlas)
-Al-'Aziz | العزيز | Aziz | The Almighty
-Al-Jabbar | الجبار | Jabbar | The Compeller
-Al-Hayy | الحي | Hayy | The Ever-Living
-Al-Qayyum | القيوم | Qayyum; Qayyoom | The Self-Subsisting Sustainer
-Al-Sami' | السميع | Sami; Sami'; Samee | The All-Hearing
-Al-Basir | البصير | Basir; Baseer | The All-Seeing
-Al-Latif | اللطيف | Latif; Lateef | The Subtle, the Kind
-Al-Wahhab | الوهاب | Wahhab; Wahab | The Bestower
-Al-Ghaffar | الغفار | Ghaffar | The Ever-Forgiving
-Al-Fattah | الفتاح | Fattah | The Opener, the Judge
-Al-Hadi | الهادي | Hadi | The Guide
-Al-Nur | النور | Nur; Noor | The Light
-Al-Rabb | الرب | Rabb | The Lord (from the Qur'an, not in al-Tirmidhi's list)
-Al-'Adl | العدل | Adl | The Just
-level: 3
-Al-Awwal | الأول | Awwal | The First
-Al-Akhir | الآخر | Akhir; Aakhir | The Last
-Al-Zahir | الظاهر | Zahir | The Manifest
-Al-Batin | الباطن | Batin | The Hidden
-Al-Tawwab | التواب | Tawwab | The Accepter of Repentance
-Al-'Afuw | العفو | Afuw; Afuww | The Pardoner
-Al-Halim | الحليم | Halim; Haleem | The Forbearing
-Al-Wakil | الوكيل | Wakil; Wakeel | The Trustee
-Al-Wali | الولي | Wali; الوالي; Al-Waali | The Protecting Friend; al-Wali (الوالي) is the Governor
-Al-Majid | المجيد | Majid; Majeed; الماجد; Al-Maajid | The Glorious; al-Majid (الماجد) is the Noble
-Al-Hamid | الحميد | Hamid; Hameed | The Praiseworthy
-Al-'Azim | العظيم | Azim; Azeem | The Magnificent
-Al-Kabir | الكبير | Kabir; Kabeer | The Great
-Al-'Ali | العلي | Ali; 'Aliyy | The Most High
-Al-Shakur | الشكور | Shakur; Shakoor | The Appreciative
-Al-Mu'min | المؤمن | Mumin; Mu'min | The Giver of Security
-Al-Muhaymin | المهيمن | Muhaymin | The Guardian
-Al-Mutakabbir | المتكبر | Mutakabbir | The Supreme in Greatness
-Al-Bari' | البارئ | Bari; Bari' | The Maker
-Al-Musawwir | المصور | Musawwir | The Fashioner
-Al-Qahhar | القهار | Qahhar | The Subduer
-Al-Qadir | القادر | Qadir | The All-Capable
-Al-Ghani | الغني | Ghani; Ghaniyy | The Self-Sufficient
-Al-Ra'uf | الرءوف | Rauf; Ra'uf; Raoof | The Most Kind
-Al-Barr | البر | Barr | The Source of Goodness
-Al-Mujib | المجيب | Mujib; Mujeeb | The Answerer of Prayers
-Al-Wasi' | الواسع | Wasi; Wasi' | The All-Encompassing
-Al-Hafiz | الحفيظ | Hafiz; Hafeez | The Preserver
-Al-Raqib | الرقيب | Raqib; Raqeeb | The Watchful
-Al-Shahid | الشهيد | Shahid; Shaheed | The Witness
-level: 4
-Al-Qawi | القوي | Qawi; Qawiyy | The Strong
-Al-Matin | المتين | Matin; Mateen | The Firm
-Al-Wahid | الواحد | Wahid | The One, the Unique
-Al-Baqi | الباقي | Baqi | The Everlasting
-Al-Warith | الوارث | Warith | The Inheritor
-Al-Sabur | الصبور | Sabur; Saboor | The Patient
-Al-Rashid | الرشيد | Rashid; Rasheed | The Guide to the Right Path
-Al-Badi' | البديع | Badi; Badee | The Originator
-Malik al-Mulk | مالك الملك | Maalik ul-Mulk | Owner of All Sovereignty
-Dhu al-Jalal wa al-Ikram | ذو الجلال والإكرام | Dhul Jalali wal Ikram; Zul Jalal wal Ikram | Lord of Majesty and Generosity
-Al-Jalil | الجليل | Jalil; Jaleel | The Majestic
-Al-Hasib | الحسيب | Hasib; Haseeb | The Reckoner
-Al-Muqit | المقيت | Muqit; Muqeet | The Nourisher
-Al-Khabir | الخبير | Khabir; Khabeer | The All-Aware
-Al-Hakam | الحكم | Hakam | The Judge
-Al-Qabid | القابض | Qabid; Qaabid | The Withholder
-Al-Basit | الباسط | Basit; Baasit | The Extender
-Al-Khafid | الخافض | Khafid | The Abaser
-Al-Rafi' | الرافع | Rafi; Raafi' | The Exalter
-Al-Mu'izz | المعز | Muizz; Mu'izz | The Bestower of Honour
-Al-Mawla | المولى | Mawla; Maula | The Patron (Al-Anfal 8:40)
-Al-Nasir | النصير | Nasir; Naseer | The Helper (Al-Anfal 8:40)
-Al-Qarib | القريب | Qarib; Qareeb | The Near (Al-Baqarah 2:186)
-Al-Jamil | الجميل | Jamil; Jameel | The Beautiful (Muslim 91)
-Al-Shafi | الشافي | Shafi | The Healer (al-Bukhari 5675)
-level: 5
-Al-Mudhill | المذل | Mudhill; Muzill | The Humiliator
-Al-Ba'ith | الباعث | Baith; Ba'ith | The Resurrector
-Al-Muhsi | المحصي | Muhsi | The Accounter
-Al-Mubdi' | المبدئ | Mubdi; Mubdi' | The Originator of creation
-Al-Mu'id | المعيد | Muid; Mu'eed | The Restorer
-Al-Muhyi | المحيي | Muhyi | The Giver of Life
-Al-Mumit | المميت | Mumit; Mumeet | The Bringer of Death
-Al-Wajid | الواجد | Wajid | The Finder
-Al-Muqtadir | المقتدر | Muqtadir | The All-Powerful
-Al-Muqaddim | المقدم | Muqaddim | The Expediter
-Al-Mu'akhkhir | المؤخر | Muakhkhir; Mu'akhir | The Delayer
-Al-Muta'ali | المتعالي | Mutaali; Muta'aal | The Most Exalted
-Al-Muntaqim | المنتقم | Muntaqim | The Avenger
-Al-Muqsit | المقسط | Muqsit | The Equitable
-Al-Jami' | الجامع | Jami; Jaami' | The Gatherer
-Al-Mughni | المغني | Mughni | The Enricher
-Al-Mani' | المانع | Mani; Maani' | The Preventer
-Al-Darr | الضار | Darr; Daarr | The Distresser
-Al-Nafi' | النافع | Nafi; Naafi' | The Benefactor
-Al-Ilah | الإله | Ilah; Ilaah | The God (from the Qur'an)
-Al-Qahir | القاهر | Qahir | The Irresistible (Al-An'am 6:18)
-Al-Muhit | المحيط | Muhit; Muheet | The Encompassing (Fussilat 41:54)
-Al-Khallaq | الخلاق | Khallaq | The Supreme Creator (Al-Hijr 15:86)
-Al-Witr | الوتر | Witr | The Odd, the One (al-Bukhari 6410)
-Al-Tayyib | الطيب | Tayyib | The Good, the Pure (Muslim 1015)
-level: 6
-Al-Akram | الأكرم | Akram | The Most Generous (Al-'Alaq 96:3)
-Al-Fatir | الفاطر | Fatir | The Originator of the heavens (Fatir 35:1)
-Al-Mubin | المبين | Mubin; Mubeen | The Manifest Truth (Al-Nur 24:25)
-Al-Rafiq | الرفيق | Rafiq; Rafeeq | The Gentle (al-Bukhari 6927)
-Al-Mannan | المنان | Mannan | The Bestower of Favours (Abu Dawud 1495)
 === quran-makki-surahs
 prompt: Name a Makki surah (revealed before the Hijrah)
 ar: اذكر سورة مكية
@@ -802,25 +813,25 @@ level: 6
 @surah-64 At-Taghabun | التغابن | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 @surah-61 As-Saff | الصف | Saff; Saf; The Ranks; The Row; The Battle Array | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 near:
-Al-Baqarah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Baqara; Baqra; The Cow; Cow
-Aal-Imran | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Al-Imran; Ali Imran; Al Imraan; Imran; The Family of Imran; Family of Imran
-An-Nisa | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nisa; Nisaa; The Women; Women
-Al-Ma'idah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Maidah; Maida; The Table Spread; The Table; Table Spread; The Repast
-An-Nur | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nur; Noor; The Light; Light
-Muhammad | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mohammed; Mohammad; Muhammed; Al-Qital; Qital
-Al-Hujurat | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hujurat; Hujuraat; The Rooms; The Chambers; The Private Apartments; The Inner Apartments; The Dwellings
-An-Nasr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nasr; Nasar; The Help; The Divine Support; Divine Support; Succour
-Al-Anfal | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Anfal; The Spoils of War; Spoils of War; The Spoils
-At-Tawbah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tawba; Taubah; Tauba; Towbah; Bara'ah; Baraah; The Repentance; Repentance
-Al-Ahzab | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies
-Al-Fath | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest
-Al-Jumu'ah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation
-Al-Hashr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hashr; The Exile; The Gathering; The Mustering; The Banishment
-Al-Munafiqun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites
-At-Talaq | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Talaq; Talaaq; Divorce; The Divorce
-At-Tahrim | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding
-Al-Mujadilah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading
-Al-Mumtahanah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined
+Al-Baqarah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Baqara; Baqra; The Cow; Cow |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Aal-Imran | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Al-Imran; Ali Imran; Al Imraan; Imran; The Family of Imran; Family of Imran |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+An-Nisa | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nisa; Nisaa; The Women; Women |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Ma'idah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Maidah; Maida; The Table Spread; The Table; Table Spread; The Repast |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+An-Nur | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nur; Noor; The Light; Light |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Muhammad | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mohammed; Mohammad; Muhammed; Al-Qital; Qital |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Hujurat | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hujurat; Hujuraat; The Rooms; The Chambers; The Private Apartments; The Inner Apartments; The Dwellings |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+An-Nasr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nasr; Nasar; The Help; The Divine Support; Divine Support; Succour |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Anfal | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Anfal; The Spoils of War; Spoils of War; The Spoils |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+At-Tawbah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tawba; Taubah; Tauba; Towbah; Bara'ah; Baraah; The Repentance; Repentance |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Ahzab | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Fath | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Jumu'ah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Hashr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hashr; The Exile; The Gathering; The Mustering; The Banishment |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Munafiqun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+At-Talaq | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Talaq; Talaaq; Divorce; The Divorce |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+At-Tahrim | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Mujadilah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Mumtahanah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
 
 === quran-oaths
 prompt: Name something Allah swears by in the Qur'an (like "By the sun")
@@ -883,11 +894,25 @@ level: 5
 @oath-returning-sky The sky that returns the rain | السماء ذات الرجع | Dhat al-Raj'; The returning sky; The sky which returns rain |  | Al-Tariq 86:11
 @oath-cracking-earth The earth that splits open | الأرض ذات الصدع | Dhat al-Sad'; The earth which cracks open; The cracking earth |  | Al-Tariq 86:12
 @oath-your-lord Your Lord ("fa-wa rabbik") | فوربك | By your Lord; Fa wa rabbik; Wa rabbik; Your Lord |  | Al-Nisa' 4:65; Maryam 19:68; Al-Hijr 15:92
+Those who drive back (al-zajirat) | الزاجرات | Zajirat |  | Qur'an 37:2
+Those who recite the Reminder (al-taliyat) | التاليات | Taliyat |  | Qur'an 37:3
+Those who draw out gently (al-nashitat) | الناشطات | Nashitat |  | Qur'an 79:2
+Those who swim along (al-sabihat) | السابحات | Sabihat |  | Qur'an 79:3
+Those who race ahead (al-sabiqat) | السابقات | Sabiqat |  | Qur'an 79:4
+Those who arrange the matter (al-mudabbirat) | المدبرات | Mudabbirat |  | Qur'an 79:5
+Those that blow violently (al-'asifat) | العاصفات | Asifat |  | Qur'an 77:2
+Those that carry a load (al-hamilat) | الحاملات | Hamilat |  | Qur'an 51:2
+Those that glide with ease (al-jariyat) | الجاريات | Jariyat |  | Qur'an 51:3
+Those that distribute (al-muqassimat) | المقسمات | Muqassimat |  | Qur'an 51:4
+The sky with its pathways (al-hubuk) | الحبك | Hubuk |  | Qur'an 51:7
+The raiders at dawn (al-mughirat) | المغيرات | Mughirat |  | Qur'an 100:3
 level: 6
 @oath-lord-heaven-earth The Lord of the heaven and the earth | رب السماء والأرض | Lord of the heaven and the earth; Rabb al-Sama wa al-Ard |  | Al-Dhariyat 51:23
+Those that strike sparks (al-muriyat) | الموريات | Muriyat |  | Qur'an 100:2
+What they write | يسطرون | Ma yasturun |  | Qur'an 68:1
 near:
-The Ka'bah | Not sworn by in the Qur'an. | Kaaba; Kabah
-The Prophet's grave | Not sworn by in the Qur'an. | Grave of the Prophet
+The Ka'bah | Not sworn by in the Qur'an. | Kaaba; Kabah |  | لم يُقسَم بها في القرآن.
+The Prophet's grave | Not sworn by in the Qur'an. | Grave of the Prophet |  | لم يُقسَم به في القرآن.
 
 === quran-numbers
 prompt: Name a number mentioned in the Qur'an (a whole number or a fraction)
@@ -944,8 +969,8 @@ level: 5
 level: 6
 @qnum-tenth A tenth | معشار | Tenth; Mi'shar; One tenth |  | Saba' 34:45 (not a tenth of what We gave them)
 near:
-Forty-five | Not in the Qur'an.
-Thirteen | Not said as a number in the Qur'an. | 13
+Forty-five | Not in the Qur'an. |  |  | لم يرد في القرآن.
+Thirteen | Not said as a number in the Qur'an. | 13 |  | لم يُذكر في القرآن بوصفه عددًا.
 
 === quran-body-parts
 prompt: Name a part of the body mentioned in the Qur'an
@@ -1003,6 +1028,10 @@ level: 4
 @qb-furuj Private parts | فرج | Private part; Furuj; Farj; Genitals |  | Qur'an 23:5; 21:91
 @qb-adud Upper arm ('adud) | عضد | Upper arm; Arm; 'Adud; Adud |  | Qur'an 28:35 ("We will strengthen your arm through your brother")
 @qb-fuad Fu'ad (the inner heart) | فؤاد | Fuad; Fu'ad; Af'idah |  | Qur'an 28:10; 17:36
+Claw or nail (zufur) | ظفر | Zufur; Nail; Claw |  | Qur'an 6:146
+Right hand (yamin) | يمينك | Yamin |  | Qur'an 20:17
+Left hand (shimal) | شماله | Shimal |  | Qur'an 69:25
+Lap (hujur) | حجوركم | Hujur |  | Qur'an 4:23
 level: 5
 @qb-taraqi Collarbones (al-taraqi) | التراقي | Collarbones; Collar bones; Taraqi; Collarbone |  | Qur'an 75:26
 @qb-watin Aorta (al-watin) | الوتين | Aorta; Watin; Artery of the heart; Life artery |  | Qur'an 69:46
@@ -1011,13 +1040,16 @@ level: 5
 @qb-anamil Anamil (finger ends) | أنامل | Anamil; Unmulah; Anmulah |  | Qur'an 3:119 ("they bite their fingertips at you in rage")
 @qb-khurtum Snout (khurtum) | خرطوم | Snout; Khurtum |  | Qur'an 68:16
 @qb-fat Fat | شحم | Shahm; Shuhum; Suet |  | Qur'an 6:146 (the fat of cattle and sheep)
+Entrails (hawaya) | الحوايا | Hawaya |  | Qur'an 6:146
+Scalp (al-shawa) | الشوى | Shawa; Skin of the head |  | Qur'an 70:16
+Lump of flesh (mudghah) | مضغة | Mudghah; Embryo |  | Qur'an 22:5
 level: 6
 @qb-jawf Jawf (the inside of the body) | جوف | Jawf; Body cavity |  | Qur'an 33:4 ("Allah has not made for a man two hearts in his interior")
 @qb-dhira Forelegs (dhira'ayn) | ذراعين | Forelegs; Forearm; Forearms; Dhira'; Dhira'ayn |  | Qur'an 18:18 (the dog of the Cave stretching its forelegs)
 near:
-Liver | Not mentioned in the Qur'an. | Kabid
-Knee | Not mentioned in the Qur'an as a part of the body. | Rukbah
-Shoulder | Not mentioned in the Qur'an. | Katif
+Liver | Not mentioned in the Qur'an. | Kabid |  | لم تُذكر في القرآن.
+Knee | Not mentioned in the Qur'an as a part of the body. | Rukbah |  | لم تُذكر في القرآن بوصفها عضوًا من أعضاء الجسم.
+Shoulder | Not mentioned in the Qur'an. | Katif |  | لم تُذكر في القرآن.
 
 === quran-objects
 prompt: Name a made object mentioned in the Qur'an (like the staff of Musa or the shirt of Yusuf)
@@ -1061,6 +1093,11 @@ level: 3
 @qo-jilbab Outer garments (jalabib) | جلابيب | Jilbab; Jalabib; Cloak; Outer garment |  | Qur'an 33:59
 @qo-bracelets Bracelets | أساور | Bracelet; Asawir |  | Qur'an 18:31; 22:23
 @qo-couches Couches (adorned) | أرائك | Couches; Couch; Ara'ik; Arikah |  | Qur'an 18:31; 76:13
+Door | الباب | Bab; Gate |  | Qur'an 12:25
+Table (ma'idah) | مائدة | Maidah; Table spread |  | Qur'an 5:112
+Clothes | ثيابك | Thiyab; Garments |  | Qur'an 74:4
+Weapons | أسلحتكم | Aslihah; Arms |  | Qur'an 4:102
+Cradle | المهد | Mahd |  | Qur'an 3:46
 level: 4
 @qo-suwa The king's measuring cup (suwa') | صواع | Suwa'; Suwa; King's cup; Measuring cup |  | Qur'an 12:72
 @qo-siqayah Drinking cup (siqayah) | سقاية | Siqayah; Siqaya; Drinking vessel |  | Qur'an 12:70 (put in Binyamin's bag)
@@ -1077,6 +1114,12 @@ level: 4
 @qo-whip Whip | سوط | Sawt; Scourge |  | Qur'an 89:13
 @qo-spears Spears | رماح | Spear; Rimah; Lances |  | Qur'an 5:94
 @qo-pillars Pillars | عمد | Columns; Pillar; 'Amad; Amad |  | Qur'an 13:2; 104:9
+Thread | الخيط الأبيض | Khayt; White thread |  | Qur'an 2:187
+The eye of a needle | سم الخياط | Needle; Khiyat |  | Qur'an 7:40
+Oven | التنور | Tannur |  | Qur'an 11:40
+Locks | أقفالها | Aqfal |  | Qur'an 47:24
+Vessels of silver | آنية من فضة | Aniyah |  | Qur'an 76:15
+Pegs | أوتادا | Awtad |  | Qur'an 78:7
 level: 5
 @qo-jifan Basins (jifan) | جفان | Basins; Bowls; Jifan; Jafnah |  | Qur'an 34:13 (made for Sulayman)
 @qo-qudur Cauldrons (qudur) | قدور | Cauldrons; Pots; Qudur |  | Qur'an 34:13 (made for Sulayman)
@@ -1086,13 +1129,16 @@ level: 5
 @qo-sihaf Platters (sihaf) | صحاف | Platters; Plates; Sihaf; Dishes |  | Qur'an 43:71
 @qo-qalaid Garlands (qala'id) | قلائد | Garlands; Qala'id; Qalaid |  | Qur'an 5:2; 5:97 (the garlanded sacrificial animals)
 @qo-qaws Bow (qaws) | قوس | Bow; Bows; Qaws; Two bows' length |  | Qur'an 53:9 ("two bow-lengths or nearer")
+Iron rods (maqami') | مقامع | Maqami |  | Qur'an 22:21
+Small household things (ma'un) | الماعون | Maun |  | Qur'an 107:7
+Adornment (rish) | ريشا | Rish |  | Qur'an 7:26
 level: 6
 @qo-dusur Nails (dusur) | دسر | Nails; Dusur; Fastenings |  | Qur'an 54:13 (the Ark "of planks and nails")
 @qo-measure Measure (kayl) | كيل | Kayl; Measure; Measuring |  | Qur'an 12:59; 7:85
 near:
-Sword | The word sayf (sword) does not occur in the Qur'an. | Sayf
-Ring | Not mentioned in the Qur'an.
-Mirror | Not mentioned in the Qur'an.
+Sword | The word sayf (sword) does not occur in the Qur'an. | Sayf |  | لم ترد كلمة «سيف» في القرآن.
+Ring | Not mentioned in the Qur'an. |  |  | لم يُذكر في القرآن.
+Mirror | Not mentioned in the Qur'an. |  |  | لم تُذكر في القرآن.
 
 === quran-materials
 prompt: Name a metal, gem, fabric or other material mentioned in the Qur'an
@@ -1137,11 +1183,18 @@ level: 4
 @qm-awbar Camel fur (awbar) | أوبار | Fur; Camel hair; Awbar |  | Qur'an 16:80
 @qm-tar Tar (qatiran) | قطران | Tar; Pitch; Qatiran |  | Qur'an 14:50 (garments of the people of Hell)
 @qm-nuhas Molten brass (nuhas) | نحاس | Nuhas; Smoke without flame |  | Qur'an 55:35
+Firewood | حطبا | Hatab |  | Qur'an 72:15
+Animal hair | أشعارها | Ashar; Hair |  | Qur'an 16:80
+Palm fibre | مسد | Masad |  | Qur'an 111:5
+Foam | الزبد | Zabad |  | Qur'an 13:17
+Carded wool ('ihn) | العهن | Ihn |  | Qur'an 101:5
 level: 5
 @qm-hama Black mud (hama') | حمأ | Black mud; Hama; Hama' masnun; Altered mud |  | Qur'an 15:26
 @qm-muhl Muhl (molten metal or oil dregs) | مهل | Muhl; Murky oil; Molten metal |  | Qur'an 18:29; 44:45
 @qm-sand Heaps of sand (kathib) | كثيب | Sand; Kathib; Sand dunes |  | Qur'an 73:14 ("the mountains will be a heap of sand")
 @qm-sparks Sparks | شرر | Sharar; Spark |  | Qur'an 77:32
+Planks | ألواح | Alwah |  | Qur'an 54:13
+Clods of earth (thara) | الثرى | Thara; Moist soil |  | Qur'an 20:6
 level: 6
 @qm-marble Smooth glass floor (sarh mumarrad) | صرح ممرد | Sarh; Mumarrad; Glass floor; Palace of glass |  | Qur'an 27:44 (Sulayman's palace floor, mistaken for water)
 
@@ -1192,6 +1245,8 @@ Rabbi adkhilni mudkhala sidqin wa akhrijni mukhraja sidq | رب أدخلني م�
 Rabbana isrif 'anna 'adhaba jahannam | ربنا اصرف عنا عذاب جهنم إن عذابها كان غراما | Rabbanasrif anna azaba jahannam; Rabbana isrif anna adhaba jahannam; Avert from us the punishment of Hell | The servants of the Most Merciful | Qur'an 25:65-66 | isrif; asrif; avert+hell
 Allahumma rabbana anzil 'alayna ma'idatan min al-sama' | اللهم ربنا أنزل علينا مائدة من السماء | Allahumma rabbana anzil alayna maidatan minas sama; Du'a of Isa; Isa; Jesus; Isa ibn Maryam; The table spread from heaven; عيسى | 'Isa (Jesus), when the disciples asked for a table from heaven | Qur'an 5:114 | isa; jesus; maidatan; maidah; table+heaven; table+sky
 Qul Allahumma malik al-mulk | قل اللهم مالك الملك تؤتي الملك من تشاء | Allahumma malikal mulk; Allahumma malik al-mulk tutil mulka man tasha; O Allah, Owner of sovereignty | Mostly praise, addressed to Allah | Qur'an 3:26 | malik+mulk; malikal+mulk; owner+sovereignty
+Subhana alladhi sakhkhara lana hadha | سبحان الذي سخر لنا هذا | Dua for travelling; Travel dua |  | Qur'an 43:13
+Bismillahi majraha wa mursaha | بسم الله مجراها ومرساها | Dua of the Ark |  | Qur'an 11:41
 level: 4
 Rabbi awzi'ni an ashkura ni'mataka, wa aslih li fi dhurriyyati | رب أوزعني أن أشكر نعمتك ... وأصلح لي في ذريتي | Rabbi awzini an ashkura nimatak wa aslih li fi zurriyati; The du'a' at forty years; Du'a at the age of forty | The one who reaches forty years | Qur'an 46:15 | aslih+dhurriyyati; aslih+zuriyati; forty+years; age+forty; forty
 Rabbana wab'ath fihim rasulan minhum | ربنا وابعث فيهم رسولا منهم | Rabbana wabath fihim rasulan minhum; Rabbana wab'ath fihim rasulan minhum yatlu alayhim ayatik; Send among them a messenger from themselves | Ibrahim and Isma'il; the commentators note that it was answered by the sending of the Prophet ﷺ | Qur'an 2:129; Check in: Ibn Kathir on 2:129 | wabath+rasulan; ibath+rasulan; send+messenger
@@ -1207,6 +1262,11 @@ Rabbi hab li hukman wa alhiqni bil-salihin | رب هب لي حكما وألحق�
 Rabbi hab li min al-salihin | رب هب لي من الصالحين | Rabbi hab li minas salihin; Rabbi hab li min as-salihin; My Lord, grant me a righteous child | Ibrahim, before the birth of Isma'il | Qur'an 37:100 | hab+min+salihin; righteous+child; righteous+son
 Rabbi al-sijnu ahabbu ilayya mimma yad'unani ilayh | رب السجن أحب إلي مما يدعونني إليه | Rabbis sijnu ahabbu ilayya; Rabbi al-sijnu ahabbu ilayya; Prison is dearer to me | Yusuf, invited to sin by the women of the city | Qur'an 12:33 | sijnu; sijn; prison+dearer; prison+liking
 Anni maghlubun fantasir | أني مغلوب فانتصر | Inni maghlubun fantasir; Rabbi inni maghlubun fantasir; Anni maghlubun fantasir; I am overpowered, so help | Nuh | Qur'an 54:10 | maghlubun; overpowered
+Rabbana innana sami'na munadiyan yunadi lil-iman | ربنا إننا سمعنا مناديا |  |  | Qur'an 3:193
+Rabbana ighfir li wa li-walidayya wa lil-mu'minin | ربنا اغفر لي ولوالدي وللمؤمنين | Rabbanaghfirli wa liwalidayya wa lil mumineen |  | Qur'an 14:41
+Hasbiya Allahu la ilaha illa huwa | حسبي الله لا إله إلا هو | Hasbiyallahu la ilaha illa huwa |  | Qur'an 9:129
+Rabbi arini kayfa tuhyi al-mawta | رب أرني كيف تحيي الموتى | Show me how You give life to the dead |  | Qur'an 2:260
+Rabbi arini anzur ilayk | رب أرني أنظر إليك | Show me, that I may look at You |  | Qur'an 7:143
 level: 5
 Rabbana amanna bima anzalta wattaba'na al-rasul faktubna ma'a al-shahidin | ربنا آمنا بما أنزلت واتبعنا الرسول فاكتبنا مع الشاهدين | Rabbana amanna bima anzalta; Rabbana amanna bima anzalta wattabana ar-rasula faktubna maash shahidin; Du'a of the disciples; Du'a of the Hawariyyun; Hawariyyun; Disciples of Isa | The disciples (al-Hawariyyun) of 'Isa | Qur'an 3:53 | hawariyyun; hawariyun; disciples+isa; disciples+jesus; anzalta+wattabana; anzalta+rasul
 Rabbana iftah baynana wa bayna qawmina bil-haqq | ربنا افتح بيننا وبين قومنا بالحق وأنت خير الفاتحين | Rabbanaftah baynana wa bayna qawmina bil haqq; Rabbana iftah baynana wa bayna qawmina bil haqqi wa anta khayrul fatihin; Du'a of Shu'ayb; Shuayb; Shoaib; Shuaib; شعيب | Shu'ayb and those who believed with him | Qur'an 7:89 | shuayb; shoaib; shuaib; baynana+qawmina; fatihin
@@ -1219,6 +1279,15 @@ Rabbana la taj'alna ma'a al-qawm al-zalimin | ربنا لا تجعلنا مع ا
 Rabbi unsurni 'ala al-qawm al-mufsidin | رب انصرني على القوم المفسدين | Rabbi unsurni alal qawmil mufsidin; Rabbi unsurni ala al-qawm al-mufsidin; Support me against the corrupting people | Lut | Qur'an 29:30 | unsurni+mufsidin; mufsidin
 Rabbana itmis 'ala amwalihim | ربنا اطمس على أموالهم واشدد على قلوبهم | Rabbana itmis ala amwalihim; Rabbanatmis ala amwalihim washdud ala qulubihim; Obliterate their wealth | Musa, against Pharaoh and his chiefs; Allah said "your du'a' (of the two of you) has been answered" (10:89) | Qur'an 10:88-89 | itmis; atmis; amwalihim; obliterate+wealth
 Rabbi unsurni bima kadhdhabun | رب انصرني بما كذبون | Rabbi unsurni bima kazzabun; Rabbi unsurni bima kadhabun; Support me because they have denied me | Nuh (23:26), and the messenger sent after him (23:39) | Qur'an 23:26; 23:39 | unsurni+kadhdhabun; unsurni+bima
+Wa la tukhzini yawma yub'athun | ولا تخزني يوم يبعثون | Do not disgrace me on the day they are raised |  | Qur'an 26:87
+Rabbi bima an'amta 'alayya | رب بما أنعمت علي | Rabbi bima anamta alayya |  | Qur'an 28:17
+'Asa rabbi an yahdiyani sawa' al-sabil | عسى ربي أن يهديني سواء السبيل | Asa rabbi an yahdiyani |  | Qur'an 28:22
+Rabbi ij'al li ayah | رب اجعل لي آية | Rabbi ijal li ayah |  | Qur'an 3:41
+Wa ufawwidu amri ila Allah | وأفوض أمري إلى الله | Ufawwidu amri ilallah |  | Qur'an 40:44
+Rabbana wa adkhilhum jannati 'adn | ربنا وأدخلهم جنات عدن | Rabbana wa adkhilhum jannati adn |  | Qur'an 40:8
+Rabbana ikshif 'anna al-'adhab | ربنا اكشف عنا العذاب | Rabbanakshif anna al-adhab |  | Qur'an 44:12
+Allahumma fatir al-samawati wa al-ard | اللهم فاطر السماوات والأرض | Allahumma fatira al-samawati wal ard |  | Qur'an 39:46
+Wa uktub lana fi hadhihi al-dunya hasanah | واكتب لنا في هذه الدنيا حسنة | Waktub lana fi hadhihi al-dunya hasanah |  | Qur'an 7:156
 level: 6
 Anta waliyyuna faghfir lana warhamna wa anta khayr al-ghafirin | أنت ولينا فاغفر لنا وارحمنا وأنت خير الغافرين | Anta waliyyuna faghfir lana warhamna; Anta waliyyuna faghfir lana warhamna wa anta khayrul ghafirin; Waktub lana fi hadhihi al-dunya hasanatan wa fil akhirah | Musa, at the appointment with the seventy men, when the earthquake seized them | Qur'an 7:155-156 | ghafirin; waliyyuna+faghfir; waktub+hasanah; seventy+men
 Rabbi inni la amliku illa nafsi wa akhi | رب إني لا أملك إلا نفسي وأخي فافرق بيننا وبين القوم الفاسقين | Rabbi inni la amliku illa nafsi wa akhi; Rabbi inni la amliku illa nafsi wa akhi fafruq baynana wa baynal qawmil fasiqin | Musa, when his people refused to enter the Holy Land | Qur'an 5:25 | amliku+nafsi; amliku+akhi; fafruq
@@ -1232,15 +1301,15 @@ Rabbi uhkum bil-haqq | رب احكم بالحق | Rabbi ihkum bil haqq; Rabbih k
 Rabbi inna qawmi kadhdhabun fa-ftah bayni wa baynahum fathan | رب إن قومي كذبون فافتح بيني وبينهم فتحا ونجني ومن معي من المؤمنين | Rabbi inna qawmi kazzabun; Faftah bayni wa baynahum fathan; Rabbi inna qawmi kadhdhabun faftah bayni wa baynahum fathan | Nuh | Qur'an 26:117-118 | qawmi+kadhdhabun; bayni+baynahum
 Rabbi inni zalamtu nafsi wa aslamtu ma'a Sulayman | رب إني ظلمت نفسي وأسلمت مع سليمان لله رب العالمين | Rabbi inni zalamtu nafsi wa aslamtu maa sulayman; Rabbi inni dhalamtu nafsi wa aslamtu maa sulaymana lillahi rabbil alamin; Du'a of Bilqis; Du'a of the Queen of Sheba; Bilqis; Queen of Sheba; Queen of Saba | The Queen of Saba' (the commentators name her Bilqis), on submitting to Allah | Qur'an 27:44 | bilqis; balqis; sheba; saba+queen; aslamtu+sulayman
 near:
-Du'a of Musa | Musa makes several du'a's in the Qur'an: give the words of the one you mean. | Musa; Moses; موسى
-Du'a of Ibrahim | Ibrahim makes several du'a's in the Qur'an: give the words of the one you mean. | Ibrahim; Abraham; إبراهيم
-Du'a of Nuh | Nuh makes several du'a's in the Qur'an: give the words of the one you mean. | Nuh; Noah; نوح
-Du'a of Zakariyya | Zakariyya's du'a' for a child is told three times in different words (3:38, 19:4-6, 21:89): give the words. | Zakariyya; Zakariya; Zakaria; Zechariah; زكريا
-Du'a of Ayyub | Ayyub calls on his Lord in two places, in different words (21:83, 38:41): give the words. | Ayyub; Job; أيوب
-Du'a of Sulayman | Sulayman makes two du'a's in the Qur'an (27:19, 38:35): give the words of the one you mean. | Sulayman; Solomon; سليمان
-Du'a of Lut | Lut makes two du'a's in the Qur'an (26:169, 29:30): give the words of the one you mean. | Lut; Lot; لوط
-Du'a of Yusuf | Yusuf makes two du'a's in the Qur'an (12:33, 12:101): give the words of the one you mean. | Yusuf; Joseph; يوسف
-Du'a of the Prophet | The Qur'an teaches the Prophet ﷺ several du'a's: give the words of the one you mean. | Du'a of Muhammad; Muhammad; The Prophet; Prophet Muhammad
+Du'a of Musa | Musa makes several du'a's in the Qur'an: give the words of the one you mean. | Musa; Moses; موسى |  | لموسى عليه السلام عدة أدعية في القرآن: اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Ibrahim | Ibrahim makes several du'a's in the Qur'an: give the words of the one you mean. | Ibrahim; Abraham; إبراهيم |  | لإبراهيم عليه السلام عدة أدعية في القرآن: اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Nuh | Nuh makes several du'a's in the Qur'an: give the words of the one you mean. | Nuh; Noah; نوح |  | لنوح عليه السلام عدة أدعية في القرآن: اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Zakariyya | Zakariyya's du'a' for a child is told three times in different words (3:38, 19:4-6, 21:89): give the words. | Zakariyya; Zakariya; Zakaria; Zechariah; زكريا |  | دعاء زكريا عليه السلام بالولد ورد ثلاث مرات بألفاظ مختلفة (3:38، 19:4-6، 21:89): اذكر ألفاظه.
+Du'a of Ayyub | Ayyub calls on his Lord in two places, in different words (21:83, 38:41): give the words. | Ayyub; Job; أيوب |  | نادى أيوب عليه السلام ربه في موضعين بألفاظ مختلفة (21:83، 38:41): اذكر الألفاظ.
+Du'a of Sulayman | Sulayman makes two du'a's in the Qur'an (27:19, 38:35): give the words of the one you mean. | Sulayman; Solomon; سليمان |  | لسليمان عليه السلام دعاءان في القرآن (27:19، 38:35): اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Lut | Lut makes two du'a's in the Qur'an (26:169, 29:30): give the words of the one you mean. | Lut; Lot; لوط |  | للوط عليه السلام دعاءان في القرآن (26:169، 29:30): اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Yusuf | Yusuf makes two du'a's in the Qur'an (12:33, 12:101): give the words of the one you mean. | Yusuf; Joseph; يوسف |  | ليوسف عليه السلام دعاءان في القرآن (12:33، 12:101): اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of the Prophet | The Qur'an teaches the Prophet ﷺ several du'a's: give the words of the one you mean. | Du'a of Muhammad; Muhammad; The Prophet; Prophet Muhammad |  | علّم القرآن النبي ﷺ عدة أدعية: اذكر ألفاظ الدعاء الذي تقصده.
 
 === quran-parables
 prompt: Name a parable (mathal) given in the Qur'an (like the house of the spider)
@@ -1299,14 +1368,20 @@ The good land and the bad land | والبلد الطيب يخرج نباته ب�
 The gnat | إن الله لا يستحيي أن يضرب مثلا ما بعوضة فما فوقها | Gnat; Mosquito; Ba'udah; Bauda | Allah is not shy to strike a parable even of a gnat | Qur'an 2:26 | gnat; mosquito; baudah
 The propped-up timbers | كأنهم خشب مسندة | Propped-up timber; Propped up wood; Khushub musannadah; Pieces of wood propped up | A likeness for the hypocrites | Qur'an 63:4 | timber; khushub; propped; wood+propped
 The frightened donkeys fleeing a lion | كأنهم حمر مستنفرة فرت من قسورة | Frightened donkeys; Alarmed donkeys; Donkeys fleeing a lion; Humur mustanfirah | A likeness for those who turn away from the reminder | Qur'an 74:49-51 | lion; qaswarah; fleeing+donkeys; frightened+donkeys; alarmed+donkeys
+The two seas, one sweet and one salty | البحران | Sweet and salt water; Two seas |  | Qur'an 35:12
+The one who walks fallen on his face, and the one who walks upright | مكبا على وجهه | Walking on his face; Mukibban ala wajhihi |  | Qur'an 67:22
+The one whom the devils lured, wandering bewildered | استهوته الشياطين | Bewildered by devils |  | Qur'an 6:71
+Hearts harder than stones | كالحجارة | Stones; Hearts like stones |  | Qur'an 2:74
+The chest tight as if climbing into the sky | كأنما يصعد في السماء | Climbing into the sky; Tight chest |  | Qur'an 6:125
+The camel through the eye of a needle | سم الخياط | Camel and the needle |  | Qur'an 7:40
 level: 6
 Those shortly before them | كمثل الذين من قبلهم قريبا ذاقوا وبال أمرهم | Those shortly before them; Those just before them | The commentators name the Quraysh at Badr or the Banu Qaynuqa' | Qur'an 59:15 | shortly+before; qariban
 The man who passed by a ruined town | أو كالذي مر على قرية وهي خاوية على عروشها | Man who slept a hundred years; Passed by a ruined town; Hundred years; The donkey and the hundred years | Introduced as a likeness ("or like the one who"); the commentators differ on who he was | Qur'an 2:259 | hundred+years; ruined+town
 The one who argued about rotten bones | وضرب لنا مثلا ونسي خلقه قال من يحيي العظام وهي رميم | Rotten bones; Who will revive bones; Decayed bones; Ramim | A comparison made by a disbeliever, answered in the verses after it | Qur'an 36:78-79 | bones; ramim
 The description of Paradise (mathal al-jannah) | مثل الجنة التي وعد المتقون | Mathal al-Jannah; Description of Paradise; Rivers of milk and honey; Rivers of water, milk, wine and honey | Many commentators read mathal here as "description" | Qur'an 13:35; 47:15 | rivers+milk; rivers+honey; description+paradise
 near:
-The cow of Bani Isra'il | A story told in Surat al-Baqarah, not given as a parable. | The cow; Baqarah
-The People of the Elephant | A story (Surat al-Fil), not given as a parable. | Ashab al-Fil; Elephant
+The cow of Bani Isra'il | A story told in Surat al-Baqarah, not given as a parable. | The cow; Baqarah |  | قصة وردت في سورة البقرة، ولم تُضرب مثلًا.
+The People of the Elephant | A story (Surat al-Fil), not given as a parable. | Ashab al-Fil; Elephant |  | قصة (سورة الفيل)، ولم تُضرب مثلًا.
 
 === quran-named-verses
 prompt: Name a verse of the Qur'an known by its own name (like Ayat al-Kursi)
@@ -1350,15 +1425,27 @@ Ayat al-Wasiyyah | آية الوصية | Verse of the bequest; Bequest verse; Wa
 Ayat al-Qisas | آية القصاص | Verse of retaliation; Qisas verse; Verse of retribution | 2:178 | Qur'an 2:178 | qisas; retaliation; retribution
 Ayat al-Khamr | آية الخمر | Verse of wine; Verse of the prohibition of wine; Ayat Tahrim al-Khamr; Khamr | 5:90-91, the final prohibition of wine | Qur'an 5:90-91 | khamr; wine; intoxicants; alcohol
 Ayat al-Muharramat | آية المحرمات | Verse of the women forbidden in marriage; Muharramat; Prohibited degrees | 4:23, the women a man may not marry | Qur'an 4:23 | muharramat; forbidden+marriage; prohibited+marriage
+Ayat al-Siyam | آية الصيام | Verse of fasting | "Fasting is prescribed for you" | Qur'an 2:183
+Ayat al-Shura | آية الشورى | Verse of consultation | "Their affair is by consultation among them" | Qur'an 42:38
+Ayat al-Sariqah | آية السرقة | Verse of theft | On the punishment of theft | Qur'an 5:38
+Ayat al-Umara' | آية الأمراء | Verse of trusts; Ayat al-Amanat | "Allah commands you to return trusts" | Qur'an 4:58
 level: 5
 Ayat al-Ridwan | آية الرضوان | Ayat al-Bay'ah; Verse of the pledge; Verse of Bay'at al-Ridwan; Pledge under the tree | 48:18, on the pledge under the tree | Qur'an 48:18 | ridwan; pledge+tree; bayah
 Ayat al-Istikhlaf | آية الاستخلاف | Verse of succession; Istikhlaf; Verse of vicegerency | 24:55, the promise of succession in the land | Qur'an 24:55 | istikhlaf; succession
+Ayat al-Amanah | آية الأمانة | Verse of the Trust | "We offered the Trust to the heavens and the earth" | Qur'an 33:72
+Ayat al-Fay' | آية الفيء | Ayat al-Fay | On what was gained without fighting | Qur'an 59:7
+Ayat al-Ila' | آية الإيلاء | Ayat al-Ila | On swearing off one's wife | Qur'an 2:226
+Ayat al-Khul' | آية الخلع | Ayat al-Khul | On the wife's release for a payment | Qur'an 2:229
+Ayat al-Imtihan | آية المحنة | Ayat al-Mihnah; Ayat al-Mahabbah | "If you love Allah, follow me" | Qur'an 3:31
+Ayat al-Qadhf | آية القذف | Verse of slander | On accusing chaste women | Qur'an 24:4
+Ayat al-Nushuz | آية النشوز | Verse of nushuz | On discord between husband and wife | Qur'an 4:34
+Ayat al-Rada' | آية الرضاع | Verse of breastfeeding | "Mothers nurse their children two full years" | Qur'an 2:233
 level: 6
 Ayat al-Idhn | آية الإذن | Ayat al-Isti'dhan; Verse of permission; Verse of asking permission; Idhn; Istidhan | 24:58, asking permission at three times; Ibn 'Abbas: most people do not act on it | Qur'an 24:58; Sunan Abi Dawud 5191 (Ibn 'Abbas: "ayat al-idhn"), surahquran.com/Hadith-36123.html | idhn; izn; istidhan; permission
 near:
-Ayat al-Rajm | Its recitation was abrogated: it is not in the mushaf (Sahih al-Bukhari 6830). | Verse of stoning; Rajm
-Ayat al-Sajdah | Not one verse: the name of each of the verses of prostration. | Sajdah verse; Verse of prostration; Verses of sajdah
-Ayat al-Ahkam | The verses of rulings as a whole, not one verse. | Verses of rulings; Ahkam
+Ayat al-Rajm | Its recitation was abrogated: it is not in the mushaf (Sahih al-Bukhari 6830). | Verse of stoning; Rajm |  | نُسخت تلاوتها، فليست في المصحف (صحيح البخاري 6830).
+Ayat al-Sajdah | Not one verse: the name of each of the verses of prostration. | Sajdah verse; Verse of prostration; Verses of sajdah |  | ليست آية واحدة، بل اسم لكل آية من آيات السجود.
+Ayat al-Ahkam | The verses of rulings as a whole, not one verse. | Verses of rulings; Ahkam |  | آيات الأحكام كلها، لا آية واحدة.
 
 === quran-commands
 prompt: Name something the Qur'an commands or encourages
@@ -1405,6 +1492,9 @@ Speaking kindly | القول الحسن | Good speech; Kind words |  | Qur'an 2:
 Tasbih | التسبيح | Glorifying Allah; Subhanallah |  | Qur'an 33:42
 Holding fast together | الاعتصام بحبل الله | Unity; The rope of Allah; Not being divided |  | Qur'an 3:103
 Paying the bride's mahr | إيتاء الصداق | Mahr; Dowry |  | Qur'an 4:4
+Feeding the poor | إطعام | Feeding people; Itam |  | Qur'an 90:14
+Cleanliness of clothes | وثيابك فطهر | Purifying your clothes |  | Qur'an 74:4
+Marrying off the single | وأنكحوا الأيامى | Marriage |  | Qur'an 24:32
 level: 4
 Returning greetings | رد التحية | Greeting back; Replying to salam |  | Qur'an 4:86
 Writing down debts | كتابة الدين | Recording debts; Debt contract |  | Qur'an 2:282
@@ -1420,6 +1510,15 @@ Seeking refuge with Allah | الاستعاذة | Taawwudh; Audhu billah |  | Qur
 Freeing slaves | فك الرقبة | Manumission; Freeing a slave |  | Qur'an 90:13
 Listening when the Qur'an is recited | الإنصات للقرآن | Listening to the Quran; Silence for the Quran |  | Qur'an 7:204
 Lowering the voice | غض الصوت | Lower your voice; Speaking softly |  | Qur'an 31:19
+Eating what is good and lawful | كلوا من طيبات | Halal food; Eating halal |  | Qur'an 2:172
+Asking those who know | فاسألوا أهل الذكر | Asking the people of knowledge |  | Qur'an 16:43
+Dressing well for prayer | خذوا زينتكم | Adornment at the mosque |  | Qur'an 7:31
+Kindness to neighbours | والجار | Good to neighbours |  | Qur'an 4:36
+Being with the truthful | وكونوا مع الصادقين | Keeping good company |  | Qur'an 9:119
+Saving yourselves and your families from the Fire | قوا أنفسكم وأهليكم | Protecting your family from Hell |  | Qur'an 66:6
+Giving the harvest its due | وآتوا حقه يوم حصاده | Zakat on crops |  | Qur'an 6:141
+Making room in gatherings | تفسحوا | Making space |  | Qur'an 58:11
+Saying what is best | يقولوا التي هي أحسن | Saying the best words |  | Qur'an 17:53
 level: 5
 Returning trusts | أداء الأمانة | Amanah; Giving back trusts |  | Qur'an 4:58
 Bearing true witness | إقامة الشهادة | Testimony; Giving witness |  | Qur'an 65:2
@@ -1428,6 +1527,10 @@ Moderation in spending | الاعتدال في الإنفاق | Balanced spendin
 Contemplating the Qur'an | تدبر القرآن | Tadabbur; Pondering the Quran |  | Qur'an 47:24
 Repelling evil with good | دفع السيئة بالحسنة | Responding with what is better |  | Qur'an 41:34
 Migration for Allah's sake | الهجرة في سبيل الله | Hijrah; Emigration |  | Qur'an 4:100
+Fasting for him who finds no sacrifice | فصيام ثلاثة أيام | Ten fasts in Hajj |  | Qur'an 2:196
+Preparing strength against the enemy | وأعدوا لهم | Preparing for defence |  | Qur'an 8:60
+Walking with ease on the earth | واقصد في مشيك | Moderate walk |  | Qur'an 31:19
+Giving relatives their due | وآت ذا القربى حقه | Rights of relatives |  | Qur'an 17:26
 level: 6
 Giving relief to a debtor in hardship | إنظار المعسر | Respite to debtors; Giving debtors time |  | Qur'an 2:280
 Leaving a bequest | الوصية | Wasiyyah; Making a will |  | Qur'an 2:180
@@ -1473,6 +1576,7 @@ Bribery | الرشوة | Bribes; Consuming wealth unjustly |  | Qur'an 2:188
 Harshness to parents | عقوق الوالدين | Saying uff to parents; Disrespecting parents |  | Qur'an 17:23
 Suicide | قتل النفس بيد صاحبها | Killing oneself |  | Qur'an 4:29
 Showing off | الرياء | Riya |  | Qur'an 107:6
+Praying while drunk | لا تقربوا الصلاة وأنتم سكارى | Prayer while drunk |  | Qur'an 4:43
 level: 4
 Cheating in weights | التطفيف | Giving short measure; Tatfif; Cheating in trade |  | Qur'an 83:1
 Homosexual acts | إتيان الذكور | Sin of the people of Lut; Sodomy |  | Qur'an 7:81
@@ -1486,6 +1590,14 @@ Despair of Allah's mercy | القنوط من رحمة الله | Losing hope; De
 Hoarding gold and silver | كنز الذهب والفضة | Hoarding wealth; Kanz |  | Qur'an 9:34
 Boasting | الفخر | Showing pride; Bragging; Vanity |  | Qur'an 31:18
 Hiding testimony | كتمان الشهادة | Concealing evidence; Hiding witness |  | Qur'an 2:283
+Entering houses without permission | لا تدخلوا بيوتا | Entering without permission |  | Qur'an 24:27
+Walking on the earth with conceit | ولا تمش في الأرض مرحا | Strutting |  | Qur'an 17:37
+Mixing truth with falsehood | ولا تلبسوا الحق بالباطل | Confusing truth and falsehood |  | Qur'an 2:42
+Eating up property wrongly | ولا تأكلوا أموالكم بينكم بالباطل | Taking property unjustly |  | Qur'an 2:188
+Using oaths as an excuse to avoid good | عرضة لأيمانكم |  |  | Qur'an 2:224
+Dividing into sects | ولا تفرقوا | Splitting up; Division |  | Qur'an 3:103
+Helping one another in sin | ولا تعاونوا على الإثم | Cooperating in sin |  | Qur'an 5:2
+Forbidding what Allah made lawful | لا تحرموا طيبات | Making halal haram |  | Qur'an 5:87
 level: 5
 Divining arrows | الأزلام | Azlam; Divination with arrows |  | Qur'an 5:90
 Tale-bearing | النميمة | Namimah; Spreading gossip |  | Qur'an 68:11
@@ -1498,6 +1610,11 @@ Relations during menstruation | إتيان الحائض | Intercourse in menstru
 Raising voices above the Prophet's ﷺ voice | رفع الصوت فوق صوت النبي | Shouting at the Prophet |  | Qur'an 49:2
 Spreading indecency | إشاعة الفاحشة | Fahishah; Indecency; Obscenity |  | Qur'an 24:19
 Killing game in ihram | قتل الصيد في الإحرام | Hunting in ihram |  | Qur'an 5:95
+Forcing girls into prostitution | ولا تكرهوا فتياتكم على البغاء | Prostitution |  | Qur'an 24:33
+Calling adopted sons by another's name | ادعوهم لآبائهم | Adoption that hides the father |  | Qur'an 33:5
+Leaving a wife hanging | كالمعلقة | Leaving a wife in suspense |  | Qur'an 4:129
+Preventing divorced women from remarrying | فلا تعضلوهن | Blocking remarriage |  | Qur'an 2:232
+Calling out from behind the chambers | ينادونك من وراء الحجرات | Shouting from behind the rooms |  | Qur'an 49:4
 level: 6
 Trading at the call to Friday prayer | البيع وقت نداء الجمعة | Trade during Jumuah; Selling at Friday prayer |  | Qur'an 62:9
 Zihar | الظهار | Dhihar; Calling a wife one's mother's back |  | Qur'an 58:2
@@ -1568,6 +1685,14 @@ Olives | الزيتون | Olive; Zaytun |  | Qur'an 16:11
 Dawn | الفجر | Fajr; Falaq; Daybreak |  | Qur'an 6:96
 The womb | الرحم | Embryo; Stages in the womb; Foetus |  | Qur'an 23:13
 Mule | البغال | Mules; Donkey; Donkeys |  | Qur'an 16:8
+Ants | النمل | Ant |  | Qur'an 27:18
+Spider | العنكبوت |  |  | Qur'an 29:41
+Dew or light rain | فطل | Tall; Drizzle |  | Qur'an 2:265
+The alternation of night and day | اختلاف الليل والنهار | Alternation of night and day |  | Qur'an 3:190
+Gardens | جنات | Orchards |  | Qur'an 6:141
+Grapes | أعناب | Vines |  | Qur'an 13:4
+Pomegranates | الرمان |  |  | Qur'an 6:99
+Two seas with a barrier | برزخا | Barrier between seas |  | Qur'an 25:53
 level: 5
 A drop of fluid | النطفة | Nutfah; Sperm drop; Drop |  | Qur'an 16:4
 Clinging clot | العلقة | Alaqah; Clot; Clinging thing |  | Qur'an 96:2
@@ -1579,6 +1704,10 @@ Ornaments from the sea | الحلية | Jewellery; Hilyah |  | Qur'an 16:14
 Twilight | الشفق | Shafaq; Evening glow |  | Qur'an 84:16
 Wool and fur | الأصواف والأوبار | Wool; Hides; Fur; Hair |  | Qur'an 16:80
 Mosquito | البعوضة | Gnat; Baudah |  | Qur'an 2:26
+The seven paths | سبع طرائق |  |  | Qur'an 23:17
+The flood and its foam | السيل | Flood |  | Qur'an 13:17
+Dry ringing clay | صلصال | Salsal |  | Qur'an 55:14
+Fire from the green tree | الشجر الأخضر | Green tree fire |  | Qur'an 36:80
 level: 6
 Coloured streaks in mountains | الجدد في الجبال | Judad; White and red streaks |  | Qur'an 35:27
 Pollinating winds | الرياح اللواقح | Lawaqih; Fertilising winds |  | Qur'an 15:22
@@ -1644,6 +1773,8 @@ Blood | الدم | Dam |  | Qur'an 5:3
 Game | الصيد | Hunted meat; Sayd |  | Qur'an 5:96
 Cattle meat | لحم الأنعام | Livestock; Anam; Camel meat; Sheep |  | Qur'an 5:1
 Green herbs | البقل | Herbs; Baql; Vegetables |  | Qur'an 2:61
+Sweet river water | عذب فرات | Sweet water; Fresh water |  | Qur'an 35:12
+Relish for bread (sibgh) | وصبغ للآكلين | Sibgh; Relish |  | Qur'an 23:20
 level: 5
 Festering water (sadid) | الصديد | Sadid; Pus water |  | Qur'an 14:16
 Molten water (muhl) | المهل | Muhl; Oil dregs |  | Qur'an 18:29
@@ -1652,6 +1783,9 @@ Pure flowing drink (ma'in) | المعين | Main; Flowing spring drink |  | Qur'
 Fodder herbage (abb) | الأب | Abb |  | Qur'an 80:31
 Fresh vegetation (qadb) | القضب | Qadb; Clover |  | Qur'an 80:28
 Sweet basil (rayhan) | الريحان | Rayhan; Basil |  | Qur'an 55:12
+Date clusters low and near | قنوان دانية | Qinwan; Date clusters |  | Qur'an 6:99
+Sheep and goats | الضأن | Mutton; Lamb |  | Qur'an 6:143
+Food of the People of the Book | طعام الذين أوتوا الكتاب | Food of Jews and Christians |  | Qur'an 5:5
 level: 6
 Bitter fruit (khamt) | الخمط | Khamt |  | Qur'an 34:16
 Tamarisk (athl) | الأثل | Athl; Tamarisk |  | Qur'an 34:16
@@ -1716,6 +1850,14 @@ Firmness against the disbelievers | الشدة على الكفار | Strong; Str
 Repelling evil with good | درء السيئة بالحسنة | Returning good for evil |  | Qur'an 13:22
 Hearts at rest with Allah's remembrance | طمأنينة القلوب | Peace of heart; Tuma'ninah; Content hearts |  | Qur'an 13:28
 Calling to Allah | الدعوة إلى الله | Dawah; Inviting to Allah |  | Qur'an 41:33
+Truthful testimony | بشهاداتهم قائمون | Honest witness |  | Qur'an 70:33
+Gentle speech | وقولوا للناس حسنا | Kind words |  | Qur'an 2:83
+Supporting the Prophet ﷺ | وعزروه ونصروه | Helping the Messenger |  | Qur'an 7:157
+Loving faith | حبب إليكم الإيمان | Love of faith |  | Qur'an 49:7
+Listening to the best of what is said | يستمعون القول فيتبعون أحسنه | Following the best |  | Qur'an 39:18
+Spending in ease and hardship | في السراء والضراء | Giving in good times and bad |  | Qur'an 3:134
+Building and tending mosques | يعمر مساجد الله | Maintaining mosques |  | Qur'an 9:18
+Following the first ones in goodness | اتبعوهم بإحسان | Following the Companions |  | Qur'an 9:100
 level: 5
 Standing firm in their testimony | القيام بالشهادات | Truthful witness; Upright testimony |  | Qur'an 70:33
 Not bearing false witness | لا يشهدون الزور | No false testimony |  | Qur'an 25:72
@@ -1727,6 +1869,10 @@ Travelling or fasting (sa'ihun) | السائحون | Saihun; Journeying |  | Qur
 Keeping Allah's limits | حفظ حدود الله | Hudud; Observing the limits |  | Qur'an 9:112
 Fearing the Reckoning | خوف سوء الحساب | Fear of judgement; Fear of the reckoning |  | Qur'an 13:21
 Harmony of hearts | تأليف القلوب | United hearts; Unity |  | Qur'an 8:63
+Purity | المتطهرين | Cleanliness; Purifying oneself |  | Qur'an 9:108
+Not persisting in sin | ولم يصروا على ما فعلوا | Not repeating sins |  | Qur'an 3:135
+Leaving their beds to pray | تتجافى جنوبهم عن المضاجع | Sides forsake their beds |  | Qur'an 32:16
+Saying "We hear and we obey" | سمعنا وأطعنا | Sami'na wa ata'na |  | Qur'an 24:51
 level: 6
 Marks on their faces from prostration | سيماهم في وجوههم | Mark of sujud; Prostration mark |  | Qur'an 48:29
 Fulfilling vows | الوفاء بالنذر | Vows; Nadhr |  | Qur'an 76:7
@@ -1789,6 +1935,12 @@ Deafness to truth | الصمم عن الحق | Deaf dumb and blind; Deaf; Blind 
 Haste for the punishment | استعجال العذاب | Asking for the punishment |  | Qur'an 22:47
 Boasting of wealth and children | التفاخر بالمال والولد | Pride in wealth; Boasting |  | Qur'an 34:35
 Swearing false oaths | الأيمان الكاذبة | False oaths; Oaths as a shield |  | Qur'an 63:2
+Envy | حسدا | Jealousy |  | Qur'an 2:109
+Taking desires as a god | إلهه هواه | Worshipping desire |  | Qur'an 45:23
+Saying "We only believe with our tongues" | بأفواههم ما ليس في قلوبهم | Saying what is not in the heart |  | Qur'an 3:167
+Fear of people more than Allah | يخشون الناس كخشية الله | Fearing people |  | Qur'an 4:77
+Sulking when given no share of charity | يسخطون | Anger over charity |  | Qur'an 9:58
+Coming to prayer only lazily | كسالى | Laziness |  | Qur'an 9:54
 level: 5
 Building a mosque to cause harm | مسجد الضرار | Dirar; Masjid al-Dirar |  | Qur'an 9:107
 Quarrelling | الخصومة | Arguing; Disputing; Khasim |  | Qur'an 43:58
@@ -1801,6 +1953,12 @@ Withholding small kindnesses | منع الماعون | Maun |  | Qur'an 107:7
 Attractive bodies like propped timber | خشب مسندة | Like propped-up wood; Timber |  | Qur'an 63:4
 Hopelessness | اليأس من روح الله | Despair |  | Qur'an 12:87
 Racing into sin | المسارعة في الإثم | Hastening to sin; Sin |  | Qur'an 5:62
+Turning their heads away in pride | لووا رءوسهم | Turning the head away |  | Qur'an 63:5
+Saying "The mightier will expel the weaker" | ليخرجن الأعز منها الأذل | Words of Ibn Ubayy |  | Qur'an 63:8
+Plotting by night | يبيتون | Night plotting |  | Qur'an 4:108
+Doubt | ريبهم | Being in doubt |  | Qur'an 9:45
+Hearts divided though they seem united | وقلوبهم شتى | Divided hearts |  | Qur'an 59:14
+Loving praise for what they have not done | يحمدوا بما لم يفعلوا | Wanting undeserved praise |  | Qur'an 3:188
 level: 6
 Calling "Send us stones from the sky" | أمطر علينا حجارة | Asking for stones |  | Qur'an 8:32
 Changing the sacred months | النسيء | Nasi; Postponing the sacred months |  | Qur'an 9:37
@@ -1858,6 +2016,9 @@ Debtor | الغارم | Debtors; Gharim |  | Qur'an 9:60
 Virgin | البكر | Virgins; Maiden |  | Qur'an 66:5
 Hypocrite | المنافق | Hypocrites |  | Qur'an 63:1
 Witness | الشاهد | Witnesses |  | Qur'an 2:282
+Friend | صديق | Sadiq |  | Qur'an 26:101
+Enemy | عدو | Aduww |  | Qur'an 2:98
+Parents | الوالدين | Walidayn |  | Qur'an 17:23
 level: 4
 Rabbi | الأحبار | Rabbis; Ahbar |  | Qur'an 9:34
 Priest | القسيسون | Priests; Qissis |  | Qur'an 5:82
@@ -1875,6 +2036,11 @@ Lame man | الأعرج | Lame; Disabled |  | Qur'an 24:61
 In-law | الصهر | In-laws; Sihr |  | Qur'an 25:54
 Barren woman | العقيم | Barren; Infertile; Aqim |  | Qur'an 42:50
 Slanderer | الهمزة | Humazah; Lumazah; Backbiter |  | Qur'an 104:1
+Pregnant woman | أولات الأحمال | Expectant mother |  | Qur'an 65:4
+Ancestor | آباؤكم | Forefathers; Aba |  | Qur'an 2:200
+Descendants | ذريتي | Dhurriyyah; Offspring |  | Qur'an 2:124
+Adopted son | أدعياءكم | Adiya |  | Qur'an 33:4
+Guardian | وليا | Wali |  | Qur'an 4:45
 level: 5
 Heir | الوارث | Heirs; Warith |  | Qur'an 2:233
 Cup-bearer | الساقي | Wine server; Water carrier; Warid |  | Qur'an 12:41
@@ -1886,6 +2052,10 @@ Treasurer | خزائن الأرض | Storekeeper; Keeper of the storehouses |  | 
 Dumb man | الأبكم | Mute; Abkam |  | Qur'an 16:76
 Herald | المؤذن | Caller; Announcer; Muadhdhin |  | Qur'an 12:70
 Middle-aged man | الكهل | Kahl; Mature man |  | Qur'an 3:46
+Partner | شركاء | Shuraka |  | Qur'an 39:29
+Close friend | خليلا | Khalil |  | Qur'an 4:125
+Deaf person | الأصم | Deaf man |  | Qur'an 11:24
+Sisters' and brothers' daughters | وبنات الأخ | Niece |  | Qur'an 4:23
 level: 6
 Twelve chiefs | النقباء | Naqib; Nuqaba |  | Qur'an 5:12
 Informer | السماعون | Spies; Listeners |  | Qur'an 5:41
@@ -1950,6 +2120,11 @@ Hutamah | الحطمة | Crusher |  | Qur'an 104:4
 Buruj | البروج | Constellations |  | Qur'an 85:1
 Clot | العلق | Alaq; Clinging clot |  | Qur'an 96:2
 Atom's weight | مثقال ذرة | Atom; Dharrah |  | Qur'an 99:7
+Messenger | رسول | Rasul |  | Qur'an 81:19
+Rain | ماء ثجاجا | Pouring water |  | Qur'an 78:14
+Mercy | المرحمة | Marhamah |  | Qur'an 90:17
+Slave freed | فك رقبة | Freeing a slave |  | Qur'an 90:13
+Poor man | المسكين | Miskin |  | Qur'an 107:3
 level: 4
 Horses that charge | العاديات | Horses; Chargers; Adiyat |  | Qur'an 100:1
 Graves | القبور | Grave; Maqabir |  | Qur'an 100:9
@@ -1968,6 +2143,15 @@ Trench | الأخدود | Ukhdud; Ditch |  | Qur'an 85:4
 Iram | إرم |  |  | Qur'an 89:7
 Musk | المسك | Misk |  | Qur'an 83:26
 Two highways | النجدان | Najdayn; Two ways |  | Qur'an 90:10
+Wealth | مالا | Mal |  | Qur'an 104:2
+Male and female | الذكر والأنثى |  |  | Qur'an 92:3
+Dust | غبرة | Ghabarah |  | Qur'an 80:40
+Springs | عين جارية | Flowing spring |  | Qur'an 88:12
+Winter and summer | الشتاء والصيف | Winter; Summer |  | Qur'an 106:2
+Hunger | جوع |  |  | Qur'an 106:4
+Whip of punishment | سوط عذاب | Whip |  | Qur'an 89:13
+Orchards and fruit | وفاكهة | Fruit |  | Qur'an 80:31
+Clay stones (sijjil) | سجيل |  |  | Qur'an 105:4
 level: 5
 Tasnim | التسنيم |  |  | Qur'an 83:27
 Sijjin | سجين |  |  | Qur'an 83:7
@@ -1985,6 +2169,11 @@ Twilight | الشفق | Shafaq |  | Qur'an 84:16
 Backbone and ribs | الصلب والترائب | Ribs; Backbone |  | Qur'an 86:7
 Piercing star | الطارق | Tariq; Night-comer |  | Qur'an 86:1
 Buried girl | الموءودة | Girl buried alive |  | Qur'an 81:8
+Humbled faces | وجوه يومئذ خاشعة | Faces |  | Qur'an 88:2
+A drop of fluid | نطفة | Nutfah |  | Qur'an 80:19
+Boiling water | حميما | Hamim |  | Qur'an 78:25
+The hosts (al-junud) | الجنود | Junud; Armies |  | Qur'an 85:17
+The whisperer who slinks back | الخناس | Khannas |  | Qur'an 114:4
 level: 6
 Fodder (abb) | الأب | Abb; Grass |  | Qur'an 80:31
 Clover (qadb) | القضب | Qadb; Vegetables |  | Qur'an 80:28
@@ -2042,6 +2231,11 @@ The Ka'bah built | رفع القواعد من البيت | Building the Kabah | 
 Fighting | القتال | Jihad |  | Qur'an 2:216
 Du'a at the end | ربنا لا تؤاخذنا | Last two verses; Rabbana la tuakhidhna |  | Qur'an 2:286
 'Umrah | العمرة | Umrah |  | Qur'an 2:196
+Every kind of animal | دابة | Animals |  | Qur'an 2:164
+The Day of Judgement | اليوم الآخر | Last Day |  | Qur'an 2:8
+Angels | للملائكة |  |  | Qur'an 2:30
+Zakat | الزكاة | Zakah |  | Qur'an 2:43
+Marriage | تنكحوا | Nikah |  | Qur'an 2:221
 level: 4
 Mikal | ميكال | Michael; Mikail |  | Qur'an 2:98
 The rock and twelve springs | اثنتا عشرة عينا | Twelve springs; Rock |  | Qur'an 2:60
@@ -2064,6 +2258,15 @@ Lentils and onions | العدس والبصل | Onions; Garlic; Lentils; Cucumber
 Taghut | الطاغوت | False gods |  | Qur'an 2:256
 Itikaf | عاكفون في المساجد | Itikaf; Retreat |  | Qur'an 2:187
 The river test | مبتليكم بنهر | River; Drinking from the river |  | Qur'an 2:249
+Mahr | فريضة | Dower |  | Qur'an 2:236
+Khul' | افتدت به | Khula |  | Qur'an 2:229
+Widows | ويذرون أزواجا | Widow |  | Qur'an 2:234
+The middle prayer | الصلاة الوسطى | Salat al-wusta |  | Qur'an 2:238
+The blind, deaf and dumb | صم بكم عمي | Deaf dumb blind |  | Qur'an 2:18
+Taking provision for the journey | وتزودوا | Provisions |  | Qur'an 2:197
+The covenant (mithaq) | ميثاقكم | Covenant; Mithaq |  | Qur'an 2:63
+Writing down a debt | فاكتبوه |  |  | Qur'an 2:282
+Loans to Allah | قرضا حسنا | Goodly loan; Qard hasan |  | Qur'an 2:245
 level: 5
 Babylon | بابل | Babel |  | Qur'an 2:102
 The mosquito | البعوضة | Gnat |  | Qur'an 2:26
@@ -2078,6 +2281,11 @@ Raising Mount Tur | رفع الطور | Mount Tur; Tur |  | Qur'an 2:63
 The fools among the people | السفهاء | Fools; Sufaha |  | Qur'an 2:142
 Witnesses | شهيدين | Two witnesses; Two women as witnesses |  | Qur'an 2:282
 Pledge (rihan) | رهان | Pawn; Collateral; Rahn |  | Qur'an 2:283
+Those who died in fear, by thousands | وهم ألوف | Thousands who fled death |  | Qur'an 2:243
+"Say unzurna, not ra'ina" | راعنا | Raina; Unzurna |  | Qur'an 2:104
+The thread of dawn | الخيط الأبيض | White thread and black thread |  | Qur'an 2:187
+The sea parted and Pharaoh's people drowned | وأغرقنا | Parting of the sea |  | Qur'an 2:50
+Shaving the head in Hajj | ولا تحلقوا رءوسكم | Shaving heads |  | Qur'an 2:196
 level: 6
 The sacred month | الشهر الحرام | Sacred months |  | Qur'an 2:217
 Pebbles harder than stone | أشد قسوة من الحجارة | Stones; Hard hearts |  | Qur'an 2:74
@@ -2136,6 +2344,11 @@ Asked about the vicegerent | أتجعل فيها | Asked Allah about Adam; Quest
 Escort revelation | رصدا | Guards around revelation |  | Qur'an 72:27
 Ask the dying "Where were you?" | قالوا فيم كنتم | Question the wrongdoers at death |  | Qur'an 4:97
 Severe and stern | غلاظ شداد | Harsh; Stern |  | Qur'an 66:6
+Brought good news to Maryam | إن الله يبشرك | Good news of Isa |  | Qur'an 3:45
+Were guests of Ibrahim | ضيف إبراهيم |  |  | Qur'an 51:24
+Write down every word | رقيب عتيد | Write every word |  | Qur'an 50:18
+Know only what Allah taught them | لا علم لنا إلا ما علمتنا | Said "We know only what You taught us" |  | Qur'an 2:32
+Believe in Allah | ويؤمنون به | Have faith |  | Qur'an 40:7
 level: 5
 Surround the Throne | حافين من حول العرش | Around the Throne |  | Qur'an 39:75
 Near ones (al-muqarrabun) | المقربون | Muqarrabun |  | Qur'an 4:172
@@ -2149,6 +2362,10 @@ The Highest Assembly | الملأ الأعلى | Al-mala al-ala |  | Qur'an 38:6
 Bring the punishment down | ينزل الملائكة بالحق | Come only with truth |  | Qur'an 15:8
 Mighty in power, taught him | شديد القوى | Strong; Taught the Prophet |  | Qur'an 53:5
 Never too proud to worship | لا يستكبرون | Not arrogant; Humble |  | Qur'an 7:206
+Will stand in rows, silent, with the Spirit | يقوم الروح والملائكة صفا | Stand silent in rows |  | Qur'an 78:38
+Make the believers firm in battle | فثبتوا | Strengthened the believers |  | Qur'an 8:12
+Pray for the parents and children of believers | ومن صلح من آبائهم | Pray for families of believers |  | Qur'an 40:8
+Enter upon the people of Paradise from every gate | يدخلون عليهم من كل باب | Enter from every gate |  | Qur'an 13:23
 level: 6
 Wrongly called female | إناثا | Called daughters; Females |  | Qur'an 43:19
 Swimming along | السابحات | Sabihat; Swim |  | Qur'an 79:3
@@ -2219,6 +2436,10 @@ Loss | الحسرة | Hasrah; Bitter regret |  | Qur'an 19:39
 Shivering skin | اقشعرار الجلد | Goosebumps; Skin shivering |  | Qur'an 39:23
 Awe | الخشية | Khashyah; Reverence |  | Qur'an 35:28
 Burden | الكبد | Hardship; Toil; Kabad |  | Qur'an 90:4
+Safety | الأمن | Security; Amn |  | Qur'an 6:82
+Wishing for others' fortune | تمنوا | Wishing |  | Qur'an 28:82
+Eagerness | حريص | Deep concern; Haris |  | Qur'an 9:128
+Annoyance | وضائق به صدرك |  |  | Qur'an 11:12
 level: 5
 Fright | الفزع | Faza; Terror of the Day |  | Qur'an 27:87
 Suppressed grief | الكظيم | Kazim |  | Qur'an 12:84
@@ -2233,6 +2454,10 @@ Resolve | العزم | Azm; Determination |  | Qur'an 3:159
 Vain hopes | الأماني | Wishful thinking; Amani |  | Qur'an 4:123
 Ease after hardship | اليسر | Yusr; Ease; Relief |  | Qur'an 94:5
 Empty heart of Musa's mother | الفؤاد الفارغ | Empty heart; Farigh |  | Qur'an 28:10
+Speechless despair | مبلسون | Mublisun |  | Qur'an 6:44
+Being dazzled or stunned | فتبهتهم | Dumbfounded |  | Qur'an 21:40
+Loving more than oneself | ويؤثرون | Ithar; Preferring others |  | Qur'an 59:9
+Boastful joy | فرح فخور | Exulting |  | Qur'an 11:10
 level: 6
 Suspicion | التوجس | Awjasa; Sensing fear |  | Qur'an 20:67
 Sighing | الأواه | Awwah; Tender-hearted |  | Qur'an 9:114
@@ -2288,6 +2513,10 @@ Menstruation | المحيض | Hayd; Periods |  | Qur'an 2:222
 Shortening prayer | قصر الصلاة | Travel prayer; Qasr |  | Qur'an 4:101
 Women forbidden in marriage | المحرمات من النساء | Mahrams; Forbidden women |  | Qur'an 4:23
 Jizyah | الجزية | Jizya |  | Qur'an 9:29
+Speaking the truth | قولا سديدا | Speaking the truth |  | Qur'an 33:70
+Four witnesses to adultery | بأربعة شهداء | Four witnesses |  | Qur'an 24:4
+Pork and carrion | الميتة والدم ولحم الخنزير | Forbidden meat |  | Qur'an 5:3
+Travel | على سفر | Journey |  | Qur'an 2:184
 level: 4
 Booty | الغنائم | Spoils; Khums; Anfal |  | Qur'an 8:41
 Prayer of fear | صلاة الخوف | Khawf prayer |  | Qur'an 4:102
@@ -2306,6 +2535,15 @@ Verifying news | التثبت من الأخبار | Checking news; Tabayyun |  |
 Judging with justice | الحكم بالعدل | Justice; Judges |  | Qur'an 4:58
 Weights and measures | الكيل والميزان | Scales; Fair measure |  | Qur'an 17:35
 Backbiting | الغيبة | Ghibah |  | Qur'an 49:12
+Kaffarah of an oath | كفارة أيمانكم | Expiation of an oath |  | Qur'an 5:89
+Half the mahr in divorce before consummation | فنصف ما فرضتم | Half mahr |  | Qur'an 2:237
+Arbiters between husband and wife | حكما من أهله |  |  | Qur'an 4:35
+Lodging the divorced woman | أسكنوهن | Housing during iddah |  | Qur'an 65:6
+Voluntary night prayer | نافلة لك | Tahajjud |  | Qur'an 17:79
+The sacred months | الأشهر الحرم | Sacred months |  | Qur'an 9:36
+Taking the property of orphans | أموال اليتامى | Orphans' wealth |  | Qur'an 4:10
+Prostration at recitation | واسجد واقترب | Sajdat al-tilawah |  | Qur'an 96:19
+Treaties | أوفوا بالعقود | Contracts; Agreements |  | Qur'an 5:1
 level: 5
 Ila' | الإيلاء | Oath of abstaining |  | Qur'an 2:226
 Marital discord | الشقاق والنشوز | Nushuz; Two arbiters; Arbitration |  | Qur'an 4:35
@@ -2320,6 +2558,10 @@ Fighting between believers | قتال البغاة | Two groups fighting; Reconc
 I'tikaf | الاعتكاف | Itikaf |  | Qur'an 2:187
 Sa'y | السعي | Sai; Safa and Marwah |  | Qur'an 2:158
 Remarriage of the triply divorced | حتى تنكح زوجا غيره | Third divorce; Halala |  | Qur'an 2:230
+The oath of two witnesses to a will | فيقسمان بالله | Witnesses to a will |  | Qur'an 5:106
+Shaving or shortening the hair in Hajj | محلقين رءوسكم | Halq and taqsir |  | Qur'an 48:27
+Hunting while in ihram | لا تقتلوا الصيد وأنتم حرم | Ihram |  | Qur'an 5:95
+Leaving after the meal as a guest | فإذا طعمتم فانتشروا | Manners of a guest |  | Qur'an 33:53
 level: 6
 Women past childbearing | القواعد من النساء | Old women's dress |  | Qur'an 24:60
 Test of emigrant women | امتحان المهاجرات | Emigrant women; Mumtahanah |  | Qur'an 60:10
@@ -2373,6 +2615,7 @@ The sight restored | ارتد بصيرا | Sight returned; Eyesight |  | Qur'an 
 Forgiveness | لا تثريب عليكم | Forgiving the brothers; No blame today |  | Qur'an 12:92
 Shaytan | الشيطان | Satan |  | Qur'an 12:5
 The best of stories | أحسن القصص | Ahsan al-qasas; Best stories |  | Qur'an 12:3
+Tears | يبكون | Weeping; Crying brothers |  | Qur'an 12:16
 level: 4
 Beautiful patience | صبر جميل | Sabr jamil; Patience |  | Qur'an 12:18
 The bucket | دلوه | Bucket; Water-drawer |  | Qur'an 12:19
@@ -2393,6 +2636,13 @@ Accusation of theft | إنكم لسارقون | Theft; Thieves |  | Qur'an 12:70
 A noble angel | ملك كريم | Angel |  | Qur'an 12:31
 Alif Lam Ra | الر | Alif Laam Ra |  | Qur'an 12:1
 Do not despair of Allah's mercy | لا تيأسوا من روح الله | Do not despair; Mercy of Allah |  | Qur'an 12:87
+The cup-bearer who was freed | ناج منهما | Freed prisoner |  | Qur'an 12:42
+The oath of the brothers | تالله | Swearing by Allah |  | Qur'an 12:73
+The parents raised on the throne | ورفع أبويه على العرش | Parents |  | Qur'an 12:100
+The brothers ask for charity | وتصدق علينا | Asking for charity |  | Qur'an 12:88
+The women cut their hands | وقطعن أيديهن | Cut hands |  | Qur'an 12:31
+"Are many lords better, or Allah?" | أأرباب متفرقون | Yusuf's call to Tawhid |  | Qur'an 12:39
+Interpretation in prison | بتأويله | Telling dreams in prison |  | Qur'an 12:36
 level: 5
 The banquet | متكأ | Feast; Couches; Cushions |  | Qur'an 12:31
 The soul that commands evil | النفس لأمارة بالسوء | Nafs ammarah; Nafs |  | Qur'an 12:53
@@ -2405,6 +2655,10 @@ The year of rain | عام فيه يغاث الناس | Rain; Year of rain |  | Q
 Grief to Allah alone | بثي وحزني | Grief; Complaint to Allah |  | Qur'an 12:86
 A lesson for people of understanding | عبرة لأولي الألباب | Lesson |  | Qur'an 12:111
 Dying as a Muslim | توفني مسلما | Dua of Yusuf; Die as a Muslim |  | Qur'an 12:101
+The proof of his Lord | برهان ربه | Burhan |  | Qur'an 12:24
+The one who made himself a guarantor (za'im) | زعيم | Zaim; Guarantor |  | Qur'an 12:72
+The path (sabil) of calling to Allah | هذه سبيلي | This is my way |  | Qur'an 12:108
+The strong group of brothers ('usbah) | عصبة | Usbah |  | Qur'an 12:8
 level: 6
 The pleasant playground | يرتع ويلعب | Playing; Playing and eating |  | Qur'an 12:12
 The race | نستبق | Racing |  | Qur'an 12:17
@@ -2477,6 +2731,9 @@ The festival day | يوم الزينة | Day of Zinah |  | Qur'an 20:59
 Nations' term | أجل | Ajal; Appointed term |  | Qur'an 7:34
 Hajj months | أشهر معلومات | Known months |  | Qur'an 2:197
 The appointed days | أيام معدودات | Days of tashriq |  | Qur'an 2:203
+Old age | ضعفا وشيبة | Old age |  | Qur'an 30:54
+Time of prayer | موقوتا | Prayer times |  | Qur'an 4:103
+Twelve months | اثنا عشر شهرا | Twelve months |  | Qur'an 9:36
 level: 5
 Eight years | ثماني حجج | Eight or ten years |  | Qur'an 28:27
 Day of the greater Hajj | يوم الحج الأكبر | Hajj al-akbar |  | Qur'an 9:3
@@ -2491,6 +2748,12 @@ Forever | أبدا | Abadan; Eternity |  | Qur'an 4:57
 An hour of a day | ساعة من نهار |  |  | Qur'an 46:35
 A long time | مليا | Maliyya |  | Qur'an 19:46
 Two days | يومين | Hastening in two days |  | Qur'an 2:203
+Harvest day | يوم حصاده | Yawm hasadih |  | Qur'an 6:141
+Three nights | ثلاث ليال |  |  | Qur'an 19:10
+Edges of the day | أطراف النهار | Atraf al-nahar |  | Qur'an 20:130
+Early hours (abkar) | والإبكار | Ibkar |  | Qur'an 3:41
+The setting of the stars | وإدبار النجوم | Idbar al-nujum |  | Qur'an 52:49
+After the prostrations | وأدبار السجود | Adbar al-sujud |  | Qur'an 50:40
 level: 6
 The interval between messengers | فترة من الرسل | Fatrah |  | Qur'an 5:19
 The first gathering | أول الحشر | Awwal al-hashr |  | Qur'an 59:2
@@ -2566,6 +2829,16 @@ The two sons of Adam | ابنا آدم | Habil; Qabil; Cain; Abel |  | Qur'an 5:
 The heavens and the earth | السماوات والأرض | Heaven and earth |  | Qur'an 41:11
 The Children of Israel | بنو إسرائيل | Bani Israil |  | Qur'an 2:61
 The old man of Madyan | شيخ مدين | Old man of Madyan |  | Qur'an 28:25
+Bilqis's advisers | نحن أولو قوة | Chiefs of Saba |  | Qur'an 27:33
+The people of Nuh | أنؤمن لك واتبعك الأرذلون | Nuh's people |  | Qur'an 26:111
+The people of 'Ad | من أشد منا قوة | Ad |  | Qur'an 41:15
+The people of Thamud | أبشرا منا واحدا نتبعه | Thamud |  | Qur'an 54:24
+The people of Lut | أخرجوا آل لوط | Lut's people |  | Qur'an 27:56
+The people of Ibrahim | حرقوه | Ibrahim's people |  | Qur'an 21:68
+Azar, father of Ibrahim | أراغب أنت عن آلهتي | Azar; Father of Ibrahim |  | Qur'an 19:46
+The Jews | عزير ابن الله | Jews |  | Qur'an 9:30
+The Christians | المسيح ابن الله | Christians |  | Qur'an 9:30
+The Muslims at the battle of the Confederates | هذا ما وعدنا الله ورسوله | Believers |  | Qur'an 33:22
 level: 5
 The man from the far end of the city | رجل من أقصى المدينة | Man of Ya Sin; Habib al-Najjar |  | Qur'an 36:20
 The owner of the two gardens | صاحب الجنتين | Man with two gardens |  | Qur'an 18:35
@@ -2582,6 +2855,12 @@ The Messenger ﷺ in the cave | لصاحبه لا تحزن | Prophet Muhammad | 
 The witness of Yusuf's innocence | شاهد من أهلها | Witness from her family |  | Qur'an 12:26
 The women of Egypt | نسوة المدينة | Women of the city |  | Qur'an 12:51
 The prisoners calling Malik | يا مالك | Malik |  | Qur'an 43:77
+The people of the town in Ya-Sin | إنا تطيرنا بكم | People of the town |  | Qur'an 36:18
+The three messengers of Ya-Sin | إنا إليكم مرسلون | Three messengers |  | Qur'an 36:14
+The worshippers of the calf | لن نبرح عليه عاكفين | Calf worshippers |  | Qur'an 20:91
+The believing friend of the owner of the garden | أكفرت بالذي خلقك | Believing companion of the garden |  | Qur'an 18:37
+Those who said "Build over the Cave" | ابنوا عليهم بنيانا | Those who said "Build over them" |  | Qur'an 18:21
+The people of knowledge in Qarun's time | ويلكم ثواب الله خير | People of knowledge |  | Qur'an 28:80
 level: 6
 The disputants before Dawud | الخصمان | Two disputants |  | Qur'an 38:22
 The eldest brother | كبيرهم |  |  | Qur'an 12:80
@@ -2636,6 +2915,9 @@ Love of Allah | يحبهم ويحبونه | Allah's love |  | Qur'an 5:54
 Couches | الأرائك | Thrones; Raised couches |  | Qur'an 18:31
 Sins turned to good deeds | يبدل الله سيئاتهم حسنات | Sins changed to good |  | Qur'an 25:70
 Eternal life | الخلود | Living forever; Khulud |  | Qur'an 98:8
+Success | الفوز العظيم | Great triumph; Fawz |  | Qur'an 9:72
+Gardens of Eden | جنات عدن | Adn; Eden |  | Qur'an 13:23
+Safety from the Fire | زحزح عن النار | Saved from Hell |  | Qur'an 3:185
 level: 4
 Houris | الحور العين | Hur |  | Qur'an 44:54
 Al-Kawthar | الكوثر | Kawthar |  | Qur'an 108:1
@@ -2655,6 +2937,14 @@ A light burden | لا يكلف الله نفسا إلا وسعها | Not burdene
 Healing | شفاء | Shifa; Cure |  | Qur'an 17:82
 Seven hundredfold | سبع سنابل | Seven hundred times; Ears of corn |  | Qur'an 2:261
 Book in the right hand | كتابه بيمينه | Right hand |  | Qur'an 84:7
+Gold plates and cups | بصحاف من ذهب | Gold dishes |  | Qur'an 43:71
+Reward without end | أجر غير ممنون | Ajr ghayru mamnun |  | Qur'an 95:6
+A great kingdom | ملكا كبيرا | Mulk |  | Qur'an 76:20
+The best home | عقبى الدار | Uqba al-dar |  | Qur'an 13:22
+Blessings from sky and earth | بركات من السماء والأرض | Barakat |  | Qur'an 7:96
+Reward without measure | بغير حساب | Bighayri hisab |  | Qur'an 39:10
+Rivers of clear water | ماء غير آسن | Rivers of water |  | Qur'an 47:15
+Whatever souls desire | ما تشتهيه الأنفس | All that you wish |  | Qur'an 43:71
 level: 5
 Ginger | زنجبيلا | Ginger drink |  | Qur'an 76:17
 Camphor | كافورا | Kafur |  | Qur'an 76:5
@@ -2670,6 +2960,9 @@ Greeting of angels | سلام عليكم بما صبرتم | Angels' greeting | 
 Grudges removed | نزعنا ما في صدورهم من غل | No hatred |  | Qur'an 7:43
 Honour | العزة | Izzah |  | Qur'an 63:8
 Beautiful mention | لسان صدق | Good name |  | Qur'an 26:84
+A sure foothold | قدم صدق | Qadam sidq |  | Qur'an 10:2
+Kept from evil deeds | وقهم السيئات | Protection from evil |  | Qur'an 40:9
+High ranks | درجات | Darajat |  | Qur'an 58:11
 level: 6
 Banana trees | طلح منضود | Bananas; Talh |  | Qur'an 56:29
 Thornless lote trees | سدر مخضود | Lote trees; Sidr |  | Qur'an 56:28
@@ -2743,6 +3036,13 @@ Ladder | سلما | Stairs |  | Qur'an 6:35
 Glass hall | صرح ممرد | Sarh; Glass palace |  | Qur'an 27:44
 The sidrah | سدرة المنتهى | Lote tree |  | Qur'an 53:14
 Threshing harvest | يوم حصاده | Harvest |  | Qur'an 6:141
+Hell's gates | أبواب جهنم | Gates of Hell |  | Qur'an 39:72
+Rooftops | سقفا من فضة | Roofs |  | Qur'an 43:33
+Maqam Ibrahim | مقام إبراهيم | Station of Ibrahim |  | Qur'an 2:125
+Safa and Marwah | الصفا والمروة | Safa; Marwah |  | Qur'an 2:158
+Mount Sinai | طور سيناء | Tur; Mount Tur |  | Qur'an 23:20
+Arafat | عرفات |  |  | Qur'an 2:198
+Egypt | مصر | Misr |  | Qur'an 12:21
 level: 5
 Hill-top landmarks | بكل ريع آية | Monuments of Ad |  | Qur'an 26:128
 Carved rock houses | تنحتون من الجبال بيوتا | Houses carved in mountains |  | Qur'an 26:149
@@ -2758,6 +3058,11 @@ Water tanks | جفان كالجواب | Reservoirs |  | Qur'an 34:13
 Spider's house | بيت العنكبوت | Spider web |  | Qur'an 29:41
 Beehives | من الجبال بيوتا ومن الشجر | Bee houses |  | Qur'an 16:68
 Deserted well and lofty palace | بئر معطلة | Abandoned well |  | Qur'an 22:45
+The gardens of Saba' | جنتين ذواتي أكل خمط | Gardens of Saba |  | Qur'an 34:16
+The road stations between towns | قرى ظاهرة | Visible towns |  | Qur'an 34:18
+Upper rooms (ghurufat) | الغرفات | Ghurufat; Upper rooms |  | Qur'an 34:37
+The sacred monument (al-Mash'ar al-Haram) | المشعر الحرام | Mashar al-Haram; Muzdalifah |  | Qur'an 2:198
+Watering place of Madyan | ماء مدين | Well of Madyan |  | Qur'an 28:23
 level: 6
 Sand heap | كثيبا مهيلا | Sand hill |  | Qur'an 73:14
 Mountain passes | فجاجا | Broad ways; Fijaj |  | Qur'an 71:20
@@ -2814,6 +3119,8 @@ Clay | صلصال كالفخار | Man created from clay |  | Qur'an 55:14
 Grain | الحب ذو العصف | Corn; Husks |  | Qur'an 55:12
 Cattle | أنعاما | Animals; Livestock |  | Qur'an 36:71
 A drop of sperm | نطفة | Sperm-drop |  | Qur'an 36:77
+The earth | والأرض وضعها | Earth |  | Qur'an 55:10
+The water you drink | الماء الذي تشربون | Drinking water |  | Qur'an 56:68
 level: 4
 Shining white like hidden pearls | اللؤلؤ المكنون | Hidden pearls |  | Qur'an 56:23
 Smokeless fire | مارج من نار | Jinn made from fire |  | Qur'an 55:15
@@ -2832,6 +3139,13 @@ A warner | نذير | Nadhir |  | Qur'an 67:8
 Serving youths | ولدان مخلدون | Boys; Youths |  | Qur'an 56:17
 Pavilions | الخيام | Tents |  | Qur'an 55:72
 The one shout | صيحة واحدة | Shout; Cry; Blast |  | Qur'an 36:29
+The spring of clean wine (ma'in) | وكأس من معين | Main; Cup of main |  | Qur'an 56:18
+"Did no warner come to you?" | ألم يأتكم نذير | Did no warner come to you |  | Qur'an 67:8
+Allah's Face remains | ويبقى وجه ربك | Wajhu Rabbik |  | Qur'an 55:27
+Every day He is in some matter | كل يوم هو في شأن | Every day He is in a matter |  | Qur'an 55:29
+The meat of birds | ولحم طير | Bird meat |  | Qur'an 56:21
+Goblets and jugs | بأكواب وأباريق | Akwab; Abariq |  | Qur'an 56:18
+No idle talk in Paradise | لا يسمعون فيها لغوا | No laghw |  | Qur'an 56:25
 level: 5
 Sowing seed | أأنتم تزرعونه | Crops; Farming; Seeds |  | Qur'an 56:64
 Positions of the stars | مواقع النجوم | Setting of the stars |  | Qur'an 56:75
@@ -2848,6 +3162,11 @@ Storm of stones | حاصبا | Stones from the sky |  | Qur'an 67:17
 Water sunk into the ground | ماؤكم غورا | Underground water |  | Qur'an 67:30
 Orbits | فلك يسبحون | Orbit; Swimming in orbits |  | Qur'an 36:40
 The clear register | إمام مبين | Register; Book of deeds |  | Qur'an 36:12
+The covenant not to worship Satan | ألم أعهد إليكم يا بني آدم | Covenant with the children of Adam |  | Qur'an 36:60
+The fire you kindle | أفرأيتم النار التي تورون | Fire you kindle |  | Qur'an 56:71
+Vision returning tired | ينقلب إليك البصر خاسئا | Look again, tired eyes |  | Qur'an 67:4
+Scorching wind and boiling water | في سموم وحميم | Samum |  | Qur'an 56:42
+Two of every fruit | من كل فاكهة زوجان | Fruits in pairs |  | Qur'an 55:52
 level: 6
 Dark green gardens | مدهامتان | Mudhammatan |  | Qur'an 55:64
 Two gushing springs | عينان نضاختان | Gushing springs |  | Qur'an 55:66
@@ -2921,6 +3240,14 @@ Pharaoh's gatherers | حاشرين | Gatherers; Recruiters |  | Qur'an 26:53
 Preacher or caller to Allah | داعيا إلى الله | Preacher; Dai |  | Qur'an 33:46
 Emigrant | مهاجر | Muhajir; Muhajirun |  | Qur'an 4:100
 Fighter | مجاهد | Mujahid |  | Qur'an 4:95
+Bread carrier | أحمل فوق رأسي خبزا | Bread carrier; Baker |  | Qur'an 12:36
+Caretaker of the home (qawwam) | قوامون على النساء | Qawwam; Provider |  | Qur'an 4:34
+Maker of the calf (al-Samiri) | السامري | Samiri; Calf maker |  | Qur'an 20:85
+Interpreter of dreams | تأويل الأحاديث | Dream interpreter |  | Qur'an 12:21
+Fisherman | لتأكلوا منه لحما طريا | Fisher |  | Qur'an 16:14
+Helper of Allah | أنصار الله | Ansar Allah |  | Qur'an 61:14
+Warner | نذير | Nadhir |  | Qur'an 35:24
+Bringer of good news | مبشرا | Bashir; Mubashshir |  | Qur'an 33:45
 level: 5
 Porter of loads | حمل بعير | Camel driver; Porter |  | Qur'an 12:72
 Bearer of the Ark | حمل التابوت | Ark bearer |  | Qur'an 2:248
@@ -2935,6 +3262,9 @@ Orphan's trustee | ولي اليتيم | Guardian of orphans |  | Qur'an 4:6
 Seeker of sacred knowledge | ليتفقهوا في الدين | Student |  | Qur'an 9:122
 Reciter | تلاوة الكتاب | Quran reciter |  | Qur'an 35:29
 Envoy with gifts | المرسلون | Envoys; Ambassador |  | Qur'an 27:35
+Guarantor (za'im) | زعيم | Zaim |  | Qur'an 12:72
+Trustee (wakil) | وكيلا | Wakil; Trustee |  | Qur'an 4:109
+Foster family | يكفلونه لكم | Foster family |  | Qur'an 28:12
 level: 6
 Tax or toll-taker king | يأخذ كل سفينة غصبا | Pirate king; Seizer of ships |  | Qur'an 18:79
 Knot-blower | النفاثات | Witch; Blowers on knots |  | Qur'an 113:4
@@ -2989,6 +3319,10 @@ Does not wrong anyone | لا يظلم الناس شيئا | No injustice; Never 
 Sends blessings on the Prophet ﷺ | يصلون على النبي | Salawat; Blessings |  | Qur'an 33:56
 Accepts repentance | يقبل التوبة | Tawbah |  | Qur'an 42:25
 Does not break a promise | لا يخلف الميعاد | Keeps His promise; Promise |  | Qur'an 3:9
+Hears the one who calls upon Him | أجيب دعوة الداع | Answers the caller; Is near |  | Qur'an 2:186
+Made the earth a resting place | جعل لكم الأرض مهدا | Spread the earth; Made the earth a cradle |  | Qur'an 20:53
+Taught the Qur'an | علم القرآن | Teaches the Quran |  | Qur'an 55:2
+Grows the crops | فأخرج به من الثمرات | Brings out fruits |  | Qur'an 2:22
 level: 4
 Turns night into day | يولج الليل في النهار | Night and day |  | Qur'an 3:27
 Sends the winds | يرسل الرياح | Winds; Wind |  | Qur'an 30:48
@@ -3009,6 +3343,18 @@ Knows every falling leaf | ما تسقط من ورقة إلا يعلمها | Lea
 Does not love the proud | لا يحب كل مختال فخور | Dislikes arrogance; Arrogant |  | Qur'an 31:18
 Does not love mischief | لا يحب الفساد | Dislikes corruption; Corruption |  | Qur'an 2:205
 Takes account swiftly | سريع الحساب | Swift reckoning; Reckoning |  | Qur'an 2:202
+Chose Adam, Nuh and the family of Ibrahim | اصطفى آدم | Chooses whom He wills |  | Qur'an 3:33
+Spoke to Musa | وكلم الله موسى | Speaks |  | Qur'an 4:164
+Took Ibrahim as a friend | واتخذ الله إبراهيم خليلا | Friend of Ibrahim |  | Qur'an 4:125
+Enriches and satisfies | هو أغنى وأقنى | Gives wealth |  | Qur'an 53:48
+Causes laughter and weeping | أضحك وأبكى | Makes laugh and cry |  | Qur'an 53:43
+Begins creation and repeats it | يبدأ الخلق ثم يعيده | Originates creation |  | Qur'an 30:27
+Gives daughters and sons | يهب لمن يشاء إناثا | Gives daughters or sons |  | Qur'an 42:49
+Is with the patient | إن الله مع الصابرين | With the patient |  | Qur'an 2:153
+Rose over the Throne | ثم استوى على العرش | Istawa ala al-arsh |  | Qur'an 7:54
+Commands justice and good | يأمر بالعدل والإحسان | Commands justice |  | Qur'an 16:90
+Wants ease for you | يريد الله بكم اليسر | Makes things easy |  | Qur'an 2:185
+Burdens no soul beyond its capacity | لا يكلف الله نفسا إلا وسعها | Does not overburden |  | Qur'an 2:286
 level: 5
 Swears by His creation | يقسم بخلقه | Oaths; Swears by the sun |  | Qur'an 91:1
 Lengthens the shadow | مد الظل | Shadow; Shade |  | Qur'an 25:45
@@ -3022,13 +3368,19 @@ Brings peace into hearts | أنزل السكينة | Calm; Tranquility; Sakinah 
 Turns bad deeds into good | يبدل سيئاتهم حسنات | Sins into good deeds |  | Qur'an 25:70
 Does not love traitors | لا يحب الخائنين | Dislikes traitors; Treachery |  | Qur'an 8:58
 Joins hearts | ألف بين قلوبهم | Unites hearts |  | Qur'an 8:63
+Is never forgetful | وما كان ربك نسيا | Never forgets |  | Qur'an 19:64
+Holds the birds in the sky | ما يمسكهن إلا الرحمن | Holds up the birds |  | Qur'an 67:19
+Draws out the living from the dead | يخرج الحي من الميت | Brings the living from the dead |  | Qur'an 30:19
+Hastens not the punishment | لعجل لهم العذاب | Gives respite; Delays punishment |  | Qur'an 18:58
+Leaves astray the wrongdoers | ويضل الله الظالمين | Lets wrongdoers stray |  | Qur'an 14:27
+Shows His signs on the horizons | سنريهم آياتنا في الآفاق | Shows signs |  | Qur'an 41:53
 level: 6
 Rolls up the heavens | نطوي السماء | Folds the sky |  | Qur'an 21:104
 Comes between a man and his heart | يحول بين المرء وقلبه | Man and his heart |  | Qur'an 8:24
 Makes the wind bear clouds | لواقح | Pollinating winds |  | Qur'an 15:22
 Wipes out or confirms what He wills | يمحو الله ما يشاء ويثبت | Erases and confirms |  | Qur'an 13:39
 near:
-Loves | Say what or whom, such as "loves those who do good". | Love; Gives; Knows
+Loves | Say what or whom, such as "loves those who do good". | Love; Gives; Knows |  | اذكر ماذا يحب أو من يحب، مثل «يحب المحسنين».
 
 === quran-groups-of-people
 prompt: Name a group of people the Qur'an speaks about or addresses
@@ -3036,6 +3388,7 @@ ar: اذكر فئة من الناس تحدث عنها القرآن أو خاطب
 difficulty: medium
 source: The verse given with each answer
 stopwords: the, a, of, people, those, who
+include: quran-peoples=own -the-muslims
 answers:
 level: 1
 Believers | المؤمنون | Muminun; Muslims |  | Qur'an 23:1
@@ -3114,3 +3467,497 @@ Diverters of sacred months | الذين يحلونه عاما | Postponers of mo
 Excuse-makers | المعذرون | Muadhdhirun |  | Qur'an 9:90
 The brought near | المقربون | Muqarrabun |  | Qur'an 56:11
 Men who love purity | رجال يحبون أن يتطهروا | People of Quba |  | Qur'an 9:108
+
+=== quran-called-upon
+prompt: Name someone or something called on with "O…" in the Qur'an (like "O you who believe" or "O fire, be cool")
+ar: اذكر من نودي أو ما نودي بـ«يا» في القرآن (مثل «يا أيها الذين آمنوا» أو «يا نار كوني بردًا»)
+difficulty: medium
+source: The Qur'an, the verse given with each answer (Uthmani text and Saheeh International translation, checked in the quran-json package).
+note: Say who or what is called on, in Arabic or English ("the believers", "ya Musa", "O mountains"). One verse is given for each, though most are called on in several.
+stopwords: o, ya, yaa, ayyuha, ayyatuha, you, the, يا, أيها, يأيها, يا أيها
+answers:
+level: 1
+O you who believe | يا أيها الذين آمنوا | Ya ayyuha alladhina amanu; Believers; The believers; Those who believe; O believers; Ayyuha al-mu'minun |  | Qur'an 2:104; 24:31 (ayyuha al-mu'minun)
+O mankind | يا أيها الناس | Ya ayyuha al-nas; Ya ayyuhan nas; People; Mankind; O people; Humanity |  | Qur'an 2:21
+O Children of Israel | يا بني إسرائيل | Ya bani Isra'il; Children of Israel; Bani Israel; Israelites |  | Qur'an 2:40
+O Children of Adam | يا بني آدم | Ya bani Adam; Children of Adam; Sons of Adam; Bani Adam |  | Qur'an 7:26
+O Prophet | يا أيها النبي | Ya ayyuha al-nabi; The Prophet; Ya ayyuhan nabiyy |  | Qur'an 8:64
+O People of the Book | يا أهل الكتاب | Ya ahl al-kitab; People of the Book; People of the Scripture; Ahl al-kitab |  | Qur'an 3:64
+O disbelievers | يا أيها الكافرون | Ya ayyuha al-kafirun; Disbelievers; The disbelievers; Kafirun; Kafiroon |  | Qur'an 109:1
+O Musa | يا موسى | Ya Musa; Musa; Moses |  | Qur'an 20:11
+O our Lord | ربنا | Rabbana; Our Lord; My Lord; Rabbi; Ya Rabb; Ya Rabbi | Believers and prophets call on Allah as Rabbana (our Lord) and Rabbi (my Lord) in many du'a's | Qur'an 7:23; 20:25; 25:30
+level: 2
+O Allah (Allahumma) | اللهم | Allahumma; O Allah | Called on in du'a's and by the disbelievers alike | Qur'an 3:26; 5:114; 8:32; 10:10; 39:46
+O you wrapped in garments (al-muzzammil) | يا أيها المزمل | Ya ayyuha al-muzzammil; Muzzammil; The one wrapped | The Prophet ﷺ | Qur'an 73:1
+O you who are covered (al-muddaththir) | يا أيها المدثر | Ya ayyuha al-muddaththir; Muddaththir; Muddathir; The one covered | The Prophet ﷺ | Qur'an 74:1
+O Messenger | يا أيها الرسول | Ya ayyuha al-rasul; The Messenger; Messenger | The Prophet ﷺ | Qur'an 5:41
+O Adam | يا آدم | Ya Adam; Adam |  | Qur'an 2:35
+O Iblis | يا إبليس | Ya Iblis; Iblis; Satan; Shaytan |  | Qur'an 15:32
+O Ibrahim | يا إبراهيم | Ya Ibrahim; Ibrahim; Abraham |  | Qur'an 11:76; 37:104
+O Nuh | يا نوح | Ya Nuh; Nuh; Noah |  | Qur'an 11:46
+O Maryam | يا مريم | Ya Maryam; Maryam; Mary |  | Qur'an 3:42
+O 'Isa son of Maryam | يا عيسى ابن مريم | Ya Isa; Isa; Jesus; Isa ibn Maryam |  | Qur'an 5:110
+O fire, be coolness and safety | يا نار كوني بردا وسلاما | Ya naru kuni bardan; Fire; O fire | Said by Allah when Ibrahim was thrown into the fire | Qur'an 21:69
+O ants | يا أيها النمل | Ya ayyuha al-naml; Ants; The ants | Said by an ant | Qur'an 27:18
+O reassured soul | يا أيتها النفس المطمئنة | Ya ayyatuha al-nafs al-mutma'innah; Soul at rest; The tranquil soul; Nafs mutmainnah |  | Qur'an 89:27
+O man (al-insan) | يا أيها الإنسان | Ya ayyuha al-insan; Insan; O man; Human being |  | Qur'an 82:6; 84:6
+O my son | يا بني | Ya bunayya; My son; Son | Said by Luqman, Nuh, Ya'qub and Ibrahim | Qur'an 31:13; 11:42; 12:5; 37:102
+O my father | يا أبت | Ya abati; My father; Father; Ya abana; O our father | Said by Yusuf, Ibrahim, Isma'il and the daughter in Madyan; "ya abana" by Yusuf's brothers | Qur'an 12:4; 19:42; 37:102; 28:26; 12:11
+level: 3
+O wives of the Prophet | يا نساء النبي | Ya nisa' al-nabi; Wives of the Prophet; Women of the Prophet |  | Qur'an 33:30
+O Dawud | يا داود | Ya Dawud; Dawud; David |  | Qur'an 38:26
+O Yahya | يا يحيى | Ya Yahya; Yahya; John |  | Qur'an 19:12
+O Zakariyya | يا زكريا | Ya Zakariyya; Zakariyya; Zakariya; Zechariah |  | Qur'an 19:7
+O Harun | يا هارون | Ya Harun; Harun; Aaron | Said by Musa | Qur'an 20:92
+O Yusuf | يوسف | Yusuf; Joseph; Ya Yusuf | Called on without "ya": "Yusufu a'rid 'an hadha", "Yusufu ayyuha al-siddiq" | Qur'an 12:29; 12:46
+O Lut | يا لوط | Ya Lut; Lut; Lot | Said by the angels | Qur'an 11:81
+O Hud | يا هود | Ya Hud; Hud | Said by his people | Qur'an 11:53
+O Salih | يا صالح | Ya Salih; Salih | Said by his people | Qur'an 11:62
+O Shu'ayb | يا شعيب | Ya Shuayb; Shuayb; Shu'aib; Jethro | Said by his people | Qur'an 11:87
+O Pharaoh | يا فرعون | Ya Fir'awn; Firawn; Pharaoh | Said by Musa | Qur'an 7:104
+O mountains, repeat praises with him | يا جبال أوبي معه | Ya jibalu awwibi; Mountains; O mountains | With Dawud, and the birds | Qur'an 34:10
+O earth, swallow your water | يا أرض ابلعي ماءك | Ya ardu ibla'i; Earth; O earth | At the end of the Flood | Qur'an 11:44
+O sky, withhold your rain | يا سماء أقلعي | Ya sama'u aqli'i; Sky; O sky; Heaven | At the end of the Flood | Qur'an 11:44
+O company of jinn and mankind | يا معشر الجن والإنس | Ya ma'shar al-jinn wa al-ins; Jinn and men; Jinn and mankind; Jinn |  | Qur'an 55:33; 6:130
+O my people | يا قوم | Ya qawmi; My people; Ya qawm | Said by many prophets to their peoples | Qur'an 2:54; 11:52
+O my servants who have transgressed against themselves | يا عبادي الذين أسرفوا على أنفسهم | Ya ibadi; My servants; O my servants |  | Qur'an 39:53
+level: 4
+O sister of Harun | يا أخت هارون | Ya ukhta Harun; Sister of Aaron; Ukht Harun | Maryam, by her people | Qur'an 19:28
+O people of Yathrib | يا أهل يثرب | Ya ahl Yathrib; People of Yathrib; Yathrib | Said by a party of the hypocrites at the Trench | Qur'an 33:13
+O chiefs (al-mala') | يا أيها الملأ | Ya ayyuha al-mala'; Chiefs; Eminent ones; Council; Mala' | Said by the Queen of Saba' and by the king in Yusuf's story | Qur'an 27:29; 12:43
+O 'Aziz | يا أيها العزيز | Ya ayyuha al-aziz; Aziz; Al-Aziz | Said by Yusuf's brothers | Qur'an 12:78
+O Haman | يا هامان | Ya Haman; Haman | Said by Pharaoh | Qur'an 40:36
+O my two companions of the prison | يا صاحبي السجن | Ya sahibayi al-sijn; Two prison companions; Fellow prisoners; Cellmates | Said by Yusuf | Qur'an 12:39
+O son of my mother | يا ابن أم | Ya ibna umma; Son of my mother | Said by Harun to Musa | Qur'an 20:94
+O Malik | يا مالك | Ya Malik; Malik; Keeper of Hell | Called on by the people of Hell | Qur'an 43:77
+O you who are Jews | يا أيها الذين هادوا | Ya ayyuha alladhina hadu; Jews; Those who are Jews |  | Qur'an 62:6
+O you who disbelieve | يا أيها الذين كفروا | Ya ayyuha alladhina kafaru; Those who disbelieve | On the Day of Judgement | Qur'an 66:7
+O messengers | يا أيها الرسل | Ya ayyuha al-rusul; Messengers; Rusul |  | Qur'an 23:51
+O people of understanding | يا أولي الألباب | Ya uli al-albab; People of understanding; Ulul albab |  | Qur'an 2:179
+O caravan | أيتها العير | Ayyatuha al-'ir; Caravan; O caravan | "O caravan, you are thieves", in Yusuf's story | Qur'an 12:70
+O earth and sky: "come, willingly or not" | ائتيا طوعا أو كرها | Heaven and earth |  | Qur'an 41:11
+O birds, with the mountains | والطير | O birds |  | Qur'an 34:10
+O Dhu al-Qarnayn | يا ذا القرنين | Ya Dhal Qarnayn |  | Qur'an 18:86
+level: 5
+O people of insight | يا أولي الأبصار | Ya uli al-absar; People of insight; Those with eyes; Ulil absar |  | Qur'an 59:2
+O magician | يا أيها الساحر | Ya ayyuha al-sahir; Magician; Sorcerer | Said to Musa by Pharaoh's people | Qur'an 43:49
+O Samiri | يا سامري | Ya Samiri; Samiri; Al-Samiri | Said by Musa | Qur'an 20:95
+O you two burdened ones (al-thaqalan) | أيها الثقلان | Ayyuha al-thaqalan; Thaqalan; The two weighty ones | The jinn and mankind | Qur'an 55:31
+O you upon whom the Reminder has been sent down | يا أيها الذي نزل عليه الذكر | Ya ayyuha alladhi nuzzila alayhi al-dhikr | Said by the disbelievers to the Prophet ﷺ, mocking | Qur'an 15:6
+O you who were given the Book | يا أيها الذين أوتوا الكتاب | Ya ayyuha alladhina utu al-kitab; Those given the Scripture |  | Qur'an 4:47
+O our people (the jinn) | يا قومنا | Ya qawmana |  | Qur'an 46:30
+level: 6
+O criminals, stand apart today | وامتازوا اليوم أيها المجرمون | Ayyuha al-mujrimun; Criminals; Sinners; The guilty | On the Day of Judgement | Qur'an 36:59
+near:
+Ya Sin | Ya Sin are two of the disjointed letters that open Surah 36, not a call to someone | Yasin; Yaseen |  | «يس» حرفان من الحروف المقطعة تُفتتح بهما السورة 36، وليسا نداءً لأحد.
+Ya Muhammad | The Qur'an never calls on the Prophet ﷺ by his name; it says "O Prophet" or "O Messenger" | Muhammad |  | لا ينادي القرآن النبي ﷺ باسمه أبدًا، بل يقول «يا أيها النبي» أو «يا أيها الرسول».
+Ya waylata | "Woe to me" is a cry of grief, not a call to someone | Ya wayla; Ya waylatana; Woe to me |  | «يا ويلتى» صيحة حزن، وليست نداءً لأحد.
+
+=== quran-hour-events
+prompt: Name something the Qur'an says will happen when the Hour comes or on the Day of Resurrection (like "the sky splits open")
+ar: اذكر شيئًا يقول القرآن إنه يكون عند قيام الساعة أو يوم القيامة (مثل «إذا السماء انشقت»)
+difficulty: medium
+source: The Qur'an, the verse given with each answer (Uthmani text and Saheeh International translation, checked in the quran-json package).
+note: Describe the event in your own words or in the words of the verse. Signs before the Hour that the Qur'an mentions (Ya'juj and Ma'juj, the beast, the smoke) count.
+stopwords: the, a, will, be, when, is, are, on, day, of, that, idha, it
+answers:
+level: 1
+The trumpet is blown | ونفخ في الصور | Trumpet; Horn; The horn is blown; Sur; Israfil blows the trumpet |  | Qur'an 39:68; 69:13; 36:51 | trumpet; horn; sur+blown
+The sky splits open | إذا السماء انشقت | Sky splits; Heaven splits; Idha al-sama'u inshaqqat; Sky cleft asunder; Sky breaks apart |  | Qur'an 84:1; 82:1; 69:16 | sky+split; sky+torn; heaven+split; sky+cleft
+The earth shakes with its quake | إذا زلزلت الأرض زلزالها | Earthquake; Idha zulzilat; The earth quakes; Zalzalah |  | Qur'an 99:1; 56:4; 22:1 | earth+shake; earth+quake; earthquake; zulzilat
+The mountains become like carded wool | وتكون الجبال كالعهن المنفوش | Mountains like wool; Mountains like fluffed wool; Kal-'ihn al-manfush |  | Qur'an 101:5; 70:9 | mountains+wool
+People become like scattered moths | يكون الناس كالفراش المبثوث | Scattered moths; People like moths; Kal-farash al-mabthuth |  | Qur'an 101:4 | moths; farash
+The sun is wrapped up | إذا الشمس كورت | Sun folded up; Sun rolled up; Idha al-shamsu kuwwirat; Sun loses its light |  | Qur'an 81:1 | sun+wrapped; sun+folded; sun+rolled; kuwwirat
+The dead rise from their graves | فإذا هم من الأجداث إلى ربهم ينسلون | Resurrection; Rising from the graves; The dead are raised | Like scattered locusts (54:7) | Qur'an 36:51; 54:7 | graves+rise; graves+emerge; dead+raised; locusts
+The deeds are weighed on the scales | ونضع الموازين القسط ليوم القيامة | Scales; Mizan; The balance; Weighing of deeds |  | Qur'an 21:47 | scales; mizan; balance; deeds+weighed
+Books of deeds are given in the right or left hand | فأما من أوتي كتابه بيمينه | Book in the right hand; Book in the left hand; Records given; Book of deeds | Some behind their backs (84:10) | Qur'an 69:19; 69:25; 84:10 | book+right+hand; book+left+hand; record+given; record+right; record+left
+level: 2
+The stars scatter | وإذا الكواكب انتثرت | Stars scattered; Idha al-kawakibu intatharat |  | Qur'an 82:2 | stars+scatter; stars+dispersed; intatharat
+The stars lose their light | وإذا النجوم انكدرت | Stars darken; Stars fall; Stars extinguished; Stars obliterated |  | Qur'an 81:2; 77:8 | stars+darken; stars+dim; stars+obliterated; stars+fall
+The seas are set aflame | وإذا البحار سجرت | Seas on fire; Seas filled with flame; Oceans boil; Sujjirat |  | Qur'an 81:6 | seas+flame; seas+fire; seas+blaze; oceans+fire
+The seas burst forth | وإذا البحار فجرت | Seas erupt; Seas overflow; Oceans burst; Fujjirat |  | Qur'an 82:3 | seas+burst; seas+erupt; seas+overflow
+The mountains are moved | وإذا الجبال سيرت | Mountains removed; Mountains set in motion; Mountains become a mirage |  | Qur'an 81:3; 78:20 | mountains+moved; mountains+mirage; mountains+removed
+The earth brings out its burdens | وأخرجت الأرض أثقالها | Earth throws out its load; Akhrajat al-ard athqalaha |  | Qur'an 99:2 | earth+burdens; earth+loads; athqalaha
+The earth tells its news | يومئذ تحدث أخبارها | Earth reports its news; Earth speaks; Tuhaddithu akhbaraha |  | Qur'an 99:4 | earth+news; earth+report; earth+speaks; akhbaraha
+The graves are overturned | وإذا القبور بعثرت | Graves turned over; Graves opened; Contents of the graves scattered |  | Qur'an 82:4; 100:9 | graves+overturned; graves+opened; graves+scattered; bu'thirat
+The buried baby girl is asked for what sin she was killed | وإذا الموءودة سئلت | Buried girl asked; Maw'udah; Girl buried alive |  | Qur'an 81:8-9 | buried+girl; maw'udah; girl+alive
+Limbs bear witness against their owners | يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم | Tongues, hands and feet testify; Skin speaks; Hands speak; Mouths sealed |  | Qur'an 24:24; 36:65; 41:20 | hands+witness; hands+speak; skin+testify; tongues+witness; mouths+sealed
+Faces turn white and faces turn black | يوم تبيض وجوه وتسود وجوه | Faces whitened; Faces blackened; Bright faces and dark faces |  | Qur'an 3:106 | faces+white; faces+black; faces+bright
+level: 3
+A man flees from his brother, mother, father, wife and children | يوم يفر المرء من أخيه | Fleeing from family; Man runs from his brother |  | Qur'an 80:34-36 | flee+brother; flees+mother; runs+brother
+Every nursing mother forgets her baby | تذهل كل مرضعة عما أرضعت | Nursing mother distracted; Mother forgets nursling |  | Qur'an 22:2 | nursing+mother; mother+baby; mother+forget
+Every pregnant woman miscarries | وتضع كل ذات حمل حملها | Pregnant woman delivers; Pregnant women abort |  | Qur'an 22:2 | pregnant
+People seem drunk though they are not | وترى الناس سكارى وما هم بسكارى | People drunk; People look intoxicated |  | Qur'an 22:2 | drunk; intoxicated
+The moon is eclipsed | وخسف القمر | Moon darkens; Moon loses its light; Khasafa al-qamar |  | Qur'an 75:8 | moon+eclipsed; moon+darkens; moon+dark
+The sun and moon are joined | وجمع الشمس والقمر | Sun and moon brought together |  | Qur'an 75:9 | sun+moon+joined; sun+moon+together
+Hell is set ablaze | وإذا الجحيم سعرت | Hellfire kindled; Jahim set alight |  | Qur'an 81:12 | hell+ablaze; hellfire+kindled; jahim
+Paradise is brought near | وإذا الجنة أزلفت | Jannah brought close |  | Qur'an 81:13; 50:31 | paradise+near; jannah+near; paradise+close
+Hell is brought forward | وجيء يومئذ بجهنم | Hell brought near; Jahannam is brought |  | Qur'an 89:23 | hell+brought; jahannam+brought
+The heaven is rolled up like a scroll | يوم نطوي السماء كطي السجل للكتب | Sky folded like a scroll; Heavens rolled up |  | Qur'an 21:104 | sky+scroll; heaven+scroll; sky+folded; heaven+rolled
+The earth is changed into another earth | يوم تبدل الأرض غير الأرض والسماوات | Earth replaced; Another earth and other heavens |  | Qur'an 14:48 | earth+replaced; another+earth; earth+changed
+The angels come down rank upon rank | والملك صفا صفا | Angels in rows; Angels descend; Angels in ranks |  | Qur'an 89:22; 25:25 | angels+rank; angels+rows; angels+descend; angels+sent+down
+Eight angels carry the Throne | ويحمل عرش ربك فوقهم يومئذ ثمانية | Throne carried by eight; Eight bearers of the Throne |  | Qur'an 69:17 | throne+eight; eight+carry
+The earth shines with the light of its Lord | وأشرقت الأرض بنور ربها | Earth lit by the light of its Lord |  | Qur'an 39:69 | earth+shine; earth+light+lord
+Everyone in the heavens and earth falls dead at the trumpet, but whom Allah wills | فصعق من في السماوات ومن في الأرض | Everyone swoons; All fall unconscious; Sa'iqah |  | Qur'an 39:68 | fall+dead; swoon; unconscious; sa'iq
+Gog and Magog are let loose | حتى إذا فتحت يأجوج ومأجوج | Ya'juj and Ma'juj; Yajuj Majuj; Gog Magog | A sign of the Hour | Qur'an 21:96 | gog; magog; yajuj; majuj
+level: 4
+The beast comes out of the earth | أخرجنا لهم دابة من الأرض تكلمهم | The beast; Dabbah; Dabbat al-ard; Creature from the earth | A sign of the Hour | Qur'an 27:82 | beast; dabbah; creature+earth
+The sky brings a visible smoke | يوم تأتي السماء بدخان مبين | Smoke; Dukhan | Some commentators take it as a sign of the Hour, others as the famine that struck Quraysh | Qur'an 44:10 | smoke; dukhan
+The moon split | اقتربت الساعة وانشق القمر | Splitting of the moon; Moon split in two; Inshaqqa al-qamar | Most scholars say this happened in the Prophet's ﷺ lifetime, as a sign that the Hour is near | Qur'an 54:1 | moon+split
+The she-camels ten months pregnant are left untended | وإذا العشار عطلت | Pregnant camels neglected; 'Ishar; Precious camels abandoned |  | Qur'an 81:4 | camels+neglected; camels+abandoned; camels+untended; ishar
+The wild beasts are gathered | وإذا الوحوش حشرت | Wild animals gathered; Beasts gathered; Wuhush |  | Qur'an 81:5 | beasts+gathered; animals+gathered; wuhush
+The souls are paired | وإذا النفوس زوجت | Souls joined; Souls united with bodies; Souls sorted |  | Qur'an 81:7 | souls+paired; souls+joined; souls+united
+The pages are spread open | وإذا الصحف نشرت | Records made public; Scrolls unrolled; Suhuf |  | Qur'an 81:10 | pages+spread; records+public; scrolls+open; suhuf
+The sky is stripped away | وإذا السماء كشطت | Sky removed; Sky torn away |  | Qur'an 81:11 | sky+stripped; sky+removed; kushitat
+The sky becomes like molten metal | يوم تكون السماء كالمهل | Sky like murky oil; Sky like molten brass; Muhl |  | Qur'an 70:8 | sky+molten; sky+oil; muhl
+The heaven is opened and becomes gateways | وفتحت السماء فكانت أبوابا | Sky becomes doors; Gates in the sky |  | Qur'an 78:19 | sky+doors; sky+gates; heaven+gateways
+The mountains pass like clouds | وهي تمر مر السحاب | Mountains move like clouds |  | Qur'an 27:88 | mountains+clouds
+The earth and mountains are crushed with one blow | فدكتا دكة واحدة | Earth crushed; Mountains levelled; Dakkah |  | Qur'an 69:14 | crushed+blow; earth+leveled; earth+crushed; mountains+crushed
+The earth is stretched flat and casts out what is in it | وإذا الأرض مدت وألقت ما فيها وتخلت | Earth extended; Earth spread out; Earth throws out what is inside |  | Qur'an 84:3-4 | earth+extended; earth+flat; earth+stretched; casts+out
+The sky splits open with clouds | ويوم تشقق السماء بالغمام | Sky bursts with clouds |  | Qur'an 25:25 | sky+clouds
+Hell is asked "Are you full?" and says "Are there more?" | يوم نقول لجهنم هل امتلأت وتقول هل من مزيد | Are there more; Hal min mazid; Hell asks for more |  | Qur'an 50:30 | are+you+full; hal+min+mazid; any+more; hell+full
+People are asked about their blessings | لتسألن يومئذ عن النعيم | Asked about blessings |  | Qur'an 102:8
+The wrongdoer bites his hands | يعض الظالم على يديه | Biting the hands in regret |  | Qur'an 25:27
+A witness is brought from every nation | من كل أمة بشهيد | Witness from every nation |  | Qur'an 4:41
+Believers' light runs before them | يسعى نورهم | Light of the believers |  | Qur'an 57:12
+Secrets are laid bare | تبلى السرائر | Secrets are exposed |  | Qur'an 86:9
+Friends become enemies, but for the God-fearing | الأخلاء يومئذ بعضهم لبعض عدو | Friends become enemies |  | Qur'an 43:67
+Eyes are dazzled | برق البصر | Sight is dazed |  | Qur'an 75:7
+The disbeliever says "I wish I were dust" | يا ليتني كنت ترابا | I wish I were dust |  | Qur'an 78:40
+level: 5
+Man asks "Where is the escape?" | يقول الإنسان يومئذ أين المفر | Ayna al-mafarr; Where to flee |  | Qur'an 75:10 | where+escape; ayna+mafar; where+flee
+The shin is laid bare | يوم يكشف عن ساق | Shin uncovered; Kashf al-saq; Called to prostrate and unable |  | Qur'an 68:42 | shin; saq
+Every nation is seen kneeling | وترى كل أمة جاثية | Nations kneeling; Jathiyah |  | Qur'an 45:28 | nation+kneeling; kneeling
+The sky sways to and fro | يوم تمور السماء مورا | Heaven shakes; Sky heaves |  | Qur'an 52:9 | sky+sway; sky+shakes; heaven+sway; tamuru
+The mountains become a heap of pouring sand | وكانت الجبال كثيبا مهيلا | Mountains like sand dunes; Mountains crumble to sand |  | Qur'an 73:14 | mountains+sand; kathib
+The mountains crumble into scattered dust | وبست الجبال بسا فكانت هباء منبثا | Mountains become dust; Haba' |  | Qur'an 56:5-6 | mountains+dust; haba
+The mountains are blown away | وإذا الجبال نسفت | Mountains scattered like dust; Nusifat |  | Qur'an 77:10 | mountains+blown; nusifat
+The guilty are known by their marks | يعرف المجرمون بسيماهم | Seized by forelocks and feet |  | Qur'an 55:41
+A wall with a gate is set up | فضرب بينهم بسور | Wall between hypocrites and believers |  | Qur'an 57:13
+Wealth is made into collars of fire | سيطوقون ما بخلوا به | Wealth hung round the neck |  | Qur'an 3:180
+Satan addresses his followers | وقال الشيطان لما قضي الأمر | Speech of Satan |  | Qur'an 14:22
+The guilty rise blue-eyed | يومئذ زرقا | Blue-eyed |  | Qur'an 20:102
+level: 6
+Children's hair turns grey | يوما يجعل الولدان شيبا | Children grey-haired; Children turn white-haired |  | Qur'an 73:17 | children+grey; children+gray; children+white; wildan+shib
+The sky becomes frail, with the angels at its edges | وانشقت السماء فهي يومئذ واهية | Sky weak; Sky frail; Wahiyah |  | Qur'an 69:16-17 | sky+frail; sky+weak; wahiyah
+near:
+The Sirat (bridge) | The bridge over Hell is described in the hadith; the Qur'an does not name it | Sirat; Bridge over hell |  | الجسر الذي فوق جهنم وُصف في الحديث، ولم يسمِّه القرآن.
+The Hawd (pool) | The Prophet's ﷺ pool is described in the hadith, not in the Qur'an | Hawd; Pool; Kawthar pool |  | حوض النبي ﷺ وُصف في الحديث، لا في القرآن.
+The Dajjal | The Dajjal is described in the hadith; the Qur'an does not name him | Dajjal; Antichrist |  | وُصف الدجال في الحديث، ولم يسمِّه القرآن.
+The sun rises from the west | This sign of the Hour is in the hadith; some see it in 6:158 ("some of the signs of your Lord"), which does not name it | Sun rising in the west; Sun rises from the west |  | هذه العلامة من علامات الساعة وردت في الحديث؛ ويراها بعضهم في 6:158 («بعض آيات ربك»)، ولا تسمّيها الآية.
+
+=== quran-other-surah-names
+prompt: Give another name of a surah, not the one printed at its head today (like "Umm al-Kitab" for al-Fatihah)
+ar: اذكر اسمًا آخر لسورة من القرآن غير اسمها المشهور في المصحف (مثل «أم الكتاب» للفاتحة)
+difficulty: hard
+source: Al-Suyuti, al-Itqan, type 17 (the names of the surahs)
+note: The answer shows which surah it is.
+stopwords: surah, surat, sura, the, سورة
+answers:
+level: 1
+Umm al-Kitab | أم الكتاب | Ummul Kitab; Mother of the Book | Al-Fatihah
+Umm al-Qur'an | أم القرآن | Ummul Quran; Mother of the Quran | Al-Fatihah
+Al-Sab' al-Mathani | السبع المثاني | Sab al-Mathani; Sabul Mathani; The seven oft-repeated; Seven repeated verses | Al-Fatihah
+Al-Hamd | سورة الحمد | Alhamdu; Surah Hamd | Al-Fatihah
+Tabarak | تبارك | Surah Tabarak; Tabaraka | Al-Mulk
+level: 2
+Bara'ah | براءة | Baraat; Bara'a | At-Tawbah
+Bani Isra'il | سورة بني إسرائيل | Banu Israil; Children of Israel | Al-Isra'
+Al-Mu'awwidhatayn | المعوذتان | Muawwidhatain; Muawwizatain; The two protecting surahs; Mu'awwidhatan | Al-Falaq and an-Nas together
+Al-Shifa' | الشفاء | Shifa; The Cure; Al-Shafiyah; Shafiyah | Al-Fatihah
+Heart of the Qur'an | قلب القرآن | Qalb al-Quran; Quran's heart | Ya-Sin
+Bride of the Qur'an | عروس القرآن | Arus al-Quran; Beauty of the Quran | Ar-Rahman
+Al-Qital | القتال | Qital; Fighting; Surah Qital | Muhammad
+level: 3
+Al-Mu'min | سورة المؤمن | Mumin; The Believer | Ghafir
+Al-Ruqyah | الرقية | Ruqyah; Ruqya | Al-Fatihah
+Al-Zahrawan | الزهراوان | Zahrawayn; Zahrawain; The two bright ones; The two lights | Al-Baqarah and Al 'Imran together | Al-Suyuti, al-Itqan, type 17; Sahih Muslim 804
+Al-Kanz | الكنز | Kanz; The Treasure | Al-Fatihah
+Al-Salah | سورة الصلاة | Surat as-Salah; The Prayer | Al-Fatihah
+Al-Qur'an al-'Azim | القرآن العظيم | Quran al-Azim; The great Quran | Al-Fatihah
+Al-Mani'ah | المانعة | Maniah; The Protector; The Preventer | Al-Mulk: it protects from the punishment of the grave
+Al-Munjiyah | المنجية | Munjiyah; The Rescuer; The Saviour | Al-Mulk: it saves from the punishment of the grave
+Al-Dahr | الدهر | Dahr; Time | Al-Jathiyah, says al-Kirmani; people also call al-Insan by this name
+Subhan | سورة سبحان | Surah Subhan | Al-Isra'
+Al-Mala'ikah | سورة الملائكة | Malaikah; The Angels | Fatir
+Al-Din | سورة الدين | Surat ad-Din; The Recompense | Al-Ma'un
+level: 4
+Al-Fadihah | الفاضحة | Fadihah; The Exposer; The one that exposes | At-Tawbah: it exposed the hypocrites
+Al-Kafiyah | الكافية | Kafiyah; The Sufficient | Al-Fatihah
+Al-Wafiyah | الوافية | Wafiyah; The Complete | Al-Fatihah
+Al-Asas | الأساس | Asas; The Foundation | Al-Fatihah; also al-Ikhlas
+Surat Badr | سورة بدر | Badr | Al-Anfal
+Al-Ni'am | سورة النعم | Niam; The Blessings | An-Nahl
+Surat Sulayman | سورة سليمان | Sulaiman; Solomon | An-Naml
+Surat Musa | سورة موسى | Musa; Moses; Al-Kalim; Surat al-Kalim; Al-Taklim | Taha
+Surat Dawud | سورة داود | Dawud; Dawood; David | Sad
+Banu al-Nadir | سورة بني النضير | Bani Nadir; Banu Nadhir | Al-Hashr | Al-Suyuti, al-Itqan, type 17; Sahih al-Bukhari 4882
+Al-Hawariyyun | سورة الحواريين | Hawariyyin; The Disciples | As-Saff
+Al-Ghuraf | سورة الغرف | Ghuraf; The Chambers | Az-Zumar
+Al-Shari'ah | الشريعة | Shariah; Sharia | Al-Jathiyah
+Al-'Uqud | العقود | Uqud; The Contracts | Al-Ma'idah
+Al-Tasa'ul | التساؤل | Tasaul; The Questioning; Amma | An-Naba'
+Ahl al-Kitab | سورة أهل الكتاب | People of the Book | Al-Bayyinah
+Al-'Adhab | سورة العذاب | Surat al-Adhab; The Punishment | At-Tawbah
+Sanam al-Qur'an | سنام القرآن | Peak of the Quran; Hump of the Quran | Al-Baqarah
+Al-Tawdi' | سورة التوديع | Tawdi; The Farewell | An-Nasr: it hinted at the Prophet's ﷺ death
+level: 5
+Al-Tawl | سورة الطول | Tawl; Tul | Ghafir
+Al-Masabih | سورة المصابيح | Masabih; The Lamps | Fussilat
+Al-Imtihan | سورة الامتحان | Imtihan; The Test | Al-Mumtahanah
+Al-Mawaddah | سورة المودة | Mawaddah; Affection | Al-Mumtahanah
+Al-Nisa' al-Qusra | سورة النساء القصرى | Shorter Surat an-Nisa; Nisa al-Qusra | At-Talaq | Al-Suyuti, al-Itqan, type 17; Sahih al-Bukhari 4910
+Al-Zihar | الظهار | Zihar | Al-Mujadilah, in Ubayy's mushaf
+Al-Madaji' | المضاجع | Madaji; The Beds | As-Sajdah
+Al-Jami'ah | سورة الجامعة | Jamiah; The Gatherer | Ash-Shu'ara'
+Al-Dhabih | سورة الذبيح | Dhabih; The Sacrificed | As-Saffat
+Al-Munajah | سورة المناجاة | Munajat; Private talk | Al-Fatihah
+Al-Tafwid | سورة التفويض | Tafwid; Entrusting | Al-Fatihah
+Al-Waqiyah | الواقية | Waqiyah; The Shield | Al-Mulk
+Al-'Ibadah | سورة العبادة | Ibadah; Worship | Al-Kafirun
+level: 6
+Al-Muqashqishah | المقشقشة | Muqashqishah; Muqashqisha | At-Tawbah; also al-Kafirun: it clears a person of hypocrisy
+Al-Munaqqirah | المنقرة | Munaqqirah; The Prober | At-Tawbah: it searched the hearts of the idolaters
+Al-Buhuth | البحوث | Buhuth; Bahuth; The Searcher | At-Tawbah
+Al-Hafirah | الحافرة | Hafirah; The Digger | At-Tawbah
+Al-Mudamdimah | المدمدمة | Mudamdimah | At-Tawbah
+Al-Munqidhah | المنقذة | Munqidhah | Al-Ma'idah
+Al-Basiqat | سورة الباسقات | Basiqat; The tall palms | Qaf
+Al-Mu'sirat | المعصرات | Musirat; The Rain Clouds | An-Naba'
+Fustat al-Qur'an | فسطاط القرآن | Fustat; Tent of the Quran | Al-Baqarah
+Al-Infikak | سورة الانفكاك | Infikak | Al-Bayyinah
+near:
+Al-Fatihah | That is its usual name; give one of its other names. | Fatihah; Fatiha |  | هذا اسمها المشهور؛ اذكر اسمًا آخر من أسمائها.
+Al-Mulk | That is the usual name; give another. | Mulk |  | هذا هو الاسم المشهور؛ اذكر اسمًا غيره.
+At-Tawbah | That is the usual name; give another. | Tawbah; Tawba |  | هذا هو الاسم المشهور؛ اذكر اسمًا غيره.
+Al-Ikhlas | That is the usual name; give another. | Ikhlas |  | هذا هو الاسم المشهور؛ اذكر اسمًا غيره.
+
+=== quran-questions
+prompt: Give a question asked in the Qur'an, by Allah or by anyone else (like "Do they not reflect upon the Qur'an?")
+ar: اذكر سؤالًا ورد في القرآن (مثل: أفلا يتدبرون القرآن)
+difficulty: medium
+source: The verse is given with each answer.
+note: In English, Arabic or Urdu; the main words are enough.
+stopwords: the, a, is, do, does, did, of, they, not, you, it, and, or, who, what, will, are, have, has, your, my, me, to
+answers:
+level: 1
+Which of your Lord's favours will you deny? | فبأي آلاء ربكما تكذبان | Fabi ayyi ala i rabbikuma tukadhiban; Which of the favours of your Lord will you deny; Favours of your Lord |  | Ar-Rahman 55:13
+Am I not your Lord? | ألست بربكم | Alastu bi rabbikum; Alast; Am I not your Rabb | To the children of Adam, who said yes | Al-A'raf 7:172
+Have you not seen what your Lord did with the people of the elephant? | ألم تر كيف فعل ربك بأصحاب الفيل | Alam tara kayfa; What your Lord did to the elephant people; People of the elephant |  | Al-Fil 105:1
+Have you seen the one who denies the religion? | أرأيت الذي يكذب بالدين | Araaytalladhi; One who denies the recompense; Denies the deen |  | Al-Ma'un 107:1
+What is the Night of Decree? | وما أدراك ما ليلة القدر | Wa ma adraka ma laylatul qadr; What will make you know what Laylatul Qadr is; Laylat al-Qadr |  | Al-Qadr 97:2
+level: 2
+Did We not open your chest for you? | ألم نشرح لك صدرك | Alam nashrah; Did We not expand your chest; Open your heart |  | Ash-Sharh 94:1
+Are those who know equal to those who do not know? | هل يستوي الذين يعلمون والذين لا يعلمون | Those who know and those who don't; Hal yastawi alladhina ya'lamun; Can the knowing be equal to the ignorant |  | Az-Zumar 39:9
+Who can intercede with Him except by His permission? | من ذا الذي يشفع عنده إلا بإذنه | Man dhalladhi yashfa'u; Who is it that can intercede | In Ayat al-Kursi | Al-Baqarah 2:255
+Is the reward of good anything but good? | هل جزاء الإحسان إلا الإحسان | Hal jaza ul ihsani illal ihsan; Reward for good; Reward of ihsan |  | Ar-Rahman 55:60
+Did He not find you an orphan and give you shelter? | ألم يجدك يتيما فآوى | Alam yajidka yatiman; Orphan; Find you an orphan | To the Prophet ﷺ | Ad-Duha 93:6
+Will You place in it one who causes corruption and sheds blood? | أتجعل فيها من يفسد فيها | Will You put on earth those who shed blood; Ataj'alu fiha; Sheds blood | The angels, about mankind | Al-Baqarah 2:30
+What do you worship after me? | ما تعبدون من بعدي | What will you worship after me; Yaqub's question to his sons | Ya'qub to his sons | Al-Baqarah 2:133
+What is that in your right hand, Musa? | وما تلك بيمينك يا موسى | What is in your hand Moses; The staff question; Wa ma tilka biyaminika | Allah to Musa, about his staff | Ta-Ha 20:17
+Is there any creator other than Allah? | هل من خالق غير الله | Hal min khaliqin ghayrullah; Creator besides Allah |  | Fatir 35:3
+level: 3
+O Maryam, where did you get this? | يا مريم أنى لك هذا | Where is this from Mary; Anna laki hadha; Where did this food come from | Zakariyya, on finding food with her | Al 'Imran 3:37
+Are you really Yusuf? | أإنك لأنت يوسف | Are you Joseph; Are you indeed Yusuf | His brothers in Egypt | Yusuf 12:90
+Would you like to eat the flesh of your dead brother? | أيحب أحدكم أن يأكل لحم أخيه ميتا | Eat his dead brother's flesh; Eating your brother's flesh; Backbiting question | About backbiting | Al-Hujurat 49:12
+Whose is the kingdom today? | لمن الملك اليوم | Limanil mulk al-yawm; To whom belongs the dominion today; Who owns all sovereignty today | On the Last Day | Ghafir 40:16
+Where are you going? | فأين تذهبون | Fa ayna tadhhabun; So where are you going |  | At-Takwir 81:26
+What deceived you about your generous Lord? | ما غرك بربك الكريم | Ma gharraka bi rabbikal karim; What deluded you about your Lord | To man | Al-Infitar 82:6
+Do they not look at the camels, how they were created? | أفلا ينظرون إلى الإبل كيف خلقت | Camels; How camels were created; Afala yanzuruna ilal ibil |  | Al-Ghashiyah 88:17
+Who are my helpers for Allah? | من أنصاري إلى الله | Man ansari ilallah; Who will be my supporters | 'Isa to his disciples | Al 'Imran 3:52; As-Saff 61:14
+When is the help of Allah? | متى نصر الله | Mata nasrullah; When will Allah's help come |  | Al-Baqarah 2:214
+Who will give life to bones when they have crumbled? | من يحيي العظام وهي رميم | Who will revive the bones; Bones; Man yuhyil izam | A man who denied the resurrection | Ya-Sin 36:78
+Do you order people to be good and forget yourselves? | أتأمرون الناس بالبر وتنسون أنفسكم | Ata'murunan nasa bil birr; Tell others to do good and forget yourself |  | Al-Baqarah 2:44
+Has the story of Musa reached you? | هل أتاك حديث موسى | Hal ataka hadithu Musa; Story of Moses |  | Ta-Ha 20:9; An-Nazi'at 79:15
+Do you not love that Allah should forgive you? | ألا تحبون أن يغفر الله لكم | Would you not like Allah to forgive you; Ala tuhibbuna an yaghfirallahu lakum | Abu Bakr answered: yes, by Allah | An-Nur 24:22; Sahih al-Bukhari 4750
+Did you create it or are We the Creator? | أأنتم تخلقونه أم نحن الخالقون | Are you the creators or are We; Do you create it |  | Al-Waqi'ah 56:59
+Will you not use reason? | أفلا تعقلون | Afala taqilun |  | Qur'an 2:44
+level: 4
+Where is the escape? | أين المفر | Aynal mafarr; Where to flee | Man, on the Last Day | Al-Qiyamah 75:10
+Is there more? | هل من مزيد | Hal min mazid; Are there any more | Hell, when asked if it is full | Qaf 50:30
+What put you into Saqar? | ما سلككم في سقر | Ma salakakum fi saqar; What brought you to Hell | The people of Paradise to the guilty | Al-Muddaththir 74:42
+What prevented you from bowing down? | ما منعك ألا تسجد | Why didn't you prostrate; What stopped you from prostrating | Allah to Iblis | Al-A'raf 7:12; Sad 38:75
+Did you say to people, take me and my mother as gods? | أأنت قلت للناس اتخذوني وأمي إلهين | Did you tell people to worship you; Question to Isa on the Last Day | Allah to 'Isa | Al-Ma'idah 5:116
+How will Allah bring this town back to life after its death? | أنى يحيي هذه الله بعد موتها | How will Allah revive this dead town; Dead town question | The man who then slept a hundred years | Al-Baqarah 2:259
+How will I have a child when no man has touched me? | أنى يكون لي ولد ولم يمسسني بشر | How can I have a son; Maryam's question | Maryam to the angel | Al 'Imran 3:47; Maryam 19:20
+Who did this to our gods, Ibrahim? | أأنت فعلت هذا بآلهتنا يا إبراهيم | Did you break our idols Abraham; Did you do this to our gods | His people, when their idols were broken | Al-Anbiya' 21:62
+How long did you stay? | كم لبثتم | Kam labithtum; How long have you remained; How long did you sleep | Among the people of the cave | Al-Kahf 18:19; Al-Mu'minun 23:112
+Who is better in speech than one who calls to Allah? | ومن أحسن قولا ممن دعا إلى الله | Wa man ahsanu qawlan; Better in speech |  | Fussilat 41:33
+Is Allah not enough for His servant? | أليس الله بكاف عبده | Alaysallahu bikafin abdah; Is not Allah sufficient for His servant |  | Az-Zumar 39:36
+Is Allah not the best of judges? | أليس الله بأحكم الحاكمين | Alaysallahu bi ahkamil hakimin; Is not Allah the most just of judges |  | At-Tin 95:8
+Is your throne like this? | أهكذا عرشك | Throne question to the Queen of Sheba; Is this your throne | To the Queen of Sheba | An-Naml 27:42
+Is there any doubt about Allah? | أفي الله شك | Doubt about Allah |  | Qur'an 14:10
+Which group is better in station? | أي الفريقين خير مقاما | Which of the two parties is better |  | Qur'an 19:73
+Do people think they will be left to say "We believe" and not be tested? | أحسب الناس أن يتركوا | Do people think they will not be tested |  | Qur'an 29:2
+Did you think that We created you without purpose? | أفحسبتم أنما خلقناكم عبثا | Created in vain |  | Qur'an 23:115
+Does man think that We will not gather his bones? | أيحسب الإنسان ألن نجمع عظامه | Gather his bones |  | Qur'an 75:3
+Who is more unjust than one who invents a lie about Allah? | ومن أظلم ممن افترى على الله كذبا | Who is more unjust |  | Qur'an 6:21
+If your water sank away, who would bring you flowing water? | فمن يأتيكم بماء معين | Who would bring you water |  | Qur'an 67:30
+Shall I seek a judge other than Allah? | أفغير الله أبتغي حكما | A judge other than Allah |  | Qur'an 6:114
+Has there not come upon man a time when he was not a thing mentioned? | هل أتى على الإنسان حين من الدهر | Hal ata ala al-insan |  | Qur'an 76:1
+Has the time not come for the believers' hearts to be humbled? | ألم يأن للذين آمنوا | Alam yani lilladhina amanu |  | Qur'an 57:16
+What are they asking one another about? | عم يتساءلون | Amma yatasaalun |  | Qur'an 78:1
+Where are My partners? | أين شركائي | Ayna shurakai |  | Qur'an 16:27
+level: 5
+Shall I show you the tree of eternity? | هل أدلك على شجرة الخلد | Tree of immortality; Shajarat al-khuld | Shaytan to Adam | Ta-Ha 20:120
+Who has woken us from our sleeping place? | من بعثنا من مرقدنا | Man ba'athana min marqadina; Who raised us from our beds | The dead on the Day of Rising | Ya-Sin 36:52
+For what sin was she killed? | بأي ذنب قتلت | Bi ayyi dhanbin qutilat; Buried baby girl question | The baby girl buried alive | At-Takwir 81:9
+Did no warner come to you? | ألم يأتكم نذير | Did a warner not come to you; Has no warner come | The keepers of Hell | Al-Mulk 67:8
+Do you argue with me about Allah when He has guided me? | أتحاجوني في الله وقد هدان | Do you dispute with me concerning Allah | Ibrahim to his people | Al-An'am 6:80
+Is there not among you one right-minded man? | أليس منكم رجل رشيد | Alaysa minkum rajulun rashid; A sensible man | Lut to his people | Hud 11:78
+Have you made a hole in it to drown its people? | أخرقتها لتغرق أهلها | Have you torn it open to drown its people; Musa's question about the boat | Musa to al-Khidr, about the boat | Al-Kahf 18:71
+Do they have feet to walk with? | ألهم أرجل يمشون بها | Do they have feet by which they walk; Question about the idols | About the idols | Al-A'raf 7:195
+How can you disbelieve in Allah when you were dead and He gave you life? | كيف تكفرون بالله | Kayfa takfuruna billah |  | Qur'an 2:28
+Are you harder to create, or the sky? | أأنتم أشد خلقا أم السماء | Harder to create |  | Qur'an 79:27
+Who will lend Allah a goodly loan? | من ذا الذي يقرض الله قرضا حسنا | A goodly loan |  | Qur'an 2:245
+Shall we follow a single man from among us? | أبشرا منا واحدا نتبعه | One man from among us |  | Qur'an 54:24
+level: 6
+Have I failed even to be like this crow? | أعجزت أن أكون مثل هذا الغراب | Like this crow; The crow question | Adam's son, over his brother's body | Al-Ma'idah 5:31
+Should I keep it in shame or bury it in the dust? | أيمسكه على هون أم يدسه في التراب | Bury it in the ground; Keep it in humiliation | A man of the Jahiliyyah on the birth of a daughter | An-Nahl 16:59
+Who told you this? | من أنبأك هذا | Man anba'aka hadha; Who informed you of this | One of the Prophet's ﷺ wives | At-Tahrim 66:3
+What thing is greatest as a witness? | أي شيء أكبر شهادة | Greatest in testimony; Ayyu shay'in akbaru shahadah |  | Al-An'am 6:19
+Have you no desire for my gods, Ibrahim? | أراغب أنت عن آلهتي يا إبراهيم | Do you turn away from my gods Abraham; Azar's question | His father | Maryam 19:46
+near:
+Who is your Lord, what is your religion, who is your Prophet? | The questions of the grave are in the hadith (Sunan Abi Dawud 4753), not the Qur'an. | Man rabbuka; Questions of the grave |  | أسئلة القبر وردت في الحديث (سنن أبي داود 4753)، لا في القرآن.
+
+=== quran-madani-surahs
+prompt: Name a Madani surah (revealed after the Hijrah)
+ar: اذكر سورة مدنية
+difficulty: medium
+source: The Makki and Madani headings of the Madinah mushaf (King Fahd Complex); surahs whose classing scholars differ on also count.
+stopwords: surah, surat, sura, soorah, surahs, chapter, سورة
+answers:
+level: 1
+@surah-2 Al-Baqarah | البقرة | Baqara; Baqra; The Cow; Cow |  | Surah 2
+@surah-3 Aal-Imran | آل عمران | Al-Imran; Ali Imran; Al Imraan; Imran; The Family of Imran; Family of Imran |  | Surah 3
+@surah-4 An-Nisa | النساء | Nisa; Nisaa; The Women; Women |  | Surah 4
+@surah-5 Al-Ma'idah | المائدة | Maidah; Maida; The Table Spread; The Table; Table Spread; The Repast |  | Surah 5
+level: 2
+@surah-9 At-Tawbah | التوبة | Tawba; Taubah; Tauba; Towbah; Bara'ah; Baraah; The Repentance; Repentance |  | Surah 9
+@surah-24 An-Nur | النور | Nur; Noor; The Light; Light |  | Surah 24
+@surah-47 Muhammad | محمد | Mohammed; Mohammad; Muhammed; Al-Qital; Qital |  | Surah 47
+@surah-48 Al-Fath | الفتح | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest |  | Surah 48
+@surah-62 Al-Jumu'ah | الجمعة | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation |  | Surah 62
+@surah-8 Al-Anfal | الأنفال | Anfal; The Spoils of War; Spoils of War; The Spoils |  | Surah 8
+@surah-49 Al-Hujurat | الحجرات | Hujurat; Hujuraat; The Rooms; The Chambers; The Private Apartments; The Inner Apartments; The Dwellings |  | Surah 49
+level: 3
+@surah-33 Al-Ahzab | الأحزاب | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies |  | Surah 33
+@surah-59 Al-Hashr | الحشر | Hashr; The Exile; The Gathering; The Mustering; The Banishment |  | Surah 59
+@surah-66 At-Tahrim | التحريم | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding |  | Surah 66
+@surah-65 At-Talaq | الطلاق | Talaq; Talaaq; Divorce; The Divorce |  | Surah 65
+@surah-63 Al-Munafiqun | المنافقون | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites |  | Surah 63
+@surah-110 An-Nasr | النصر | Nasr; Nasar; The Help; The Divine Support; Divine Support; Succour |  | Surah 110
+@surah-58 Al-Mujadilah | المجادلة | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading |  | Surah 58
+@surah-60 Al-Mumtahanah | الممتحنة | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined |  | Surah 60
+level: 4
+@surah-22 Al-Hajj | الحج | Hajj; Haj; The Pilgrimage; Pilgrimage | Scholars differ; many say it is partly Makki and partly Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-61 As-Saff | الصف | Saff; Saf; The Ranks; The Row; The Battle Array | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-99 Az-Zalzalah | الزلزلة | Zalzalah; Zalzala; Zilzal; Zilzaal; The Earthquake; Earthquake; The Quaking | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+level: 5
+@surah-57 Al-Hadid | الحديد | Hadid; Hadeed; The Iron; Iron | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-64 At-Taghabun | التغابن | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-98 Al-Bayyinah | البينة | Bayyinah; Bayyina; Bayinah; The Clear Proof; The Clear Evidence; The Evidence; Lam Yakun | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-76 Al-Insan | الإنسان | Insan; Insaan; Ad-Dahr; Dahr; Man; The Human; Human | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-13 Ar-Ra'd | الرعد | Rad; Raad; The Thunder; Thunder | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-55 Ar-Rahman | الرحمن | Rahman; Rahmaan; The Most Merciful; The Beneficent; The Most Gracious; The Merciful | Scholars differ: most say Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-114 An-Nas | الناس | Nas; Naas; Mankind; Humankind; The People | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-113 Al-Falaq | الفلق | Falaq; The Daybreak; Daybreak; The Rising Dawn | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-112 Al-Ikhlas | الإخلاص | Ikhlas; Ikhlaas; Sincerity; The Sincerity; Purity of Faith; The Purity; Qul Huwallahu Ahad; Tawhid; The Unity; Monotheism | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+level: 6
+@surah-108 Al-Kawthar | الكوثر | Kawthar; Kauthar; Kausar; Kawsar; Kowsar; Abundance; The Abundance; Plenty | Scholars differ: most say Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-97 Al-Qadr | القدر | Qadr; Qadar; Kadr; The Night of Power; The Night of Decree; Power; Laylat al-Qadr; Lailatul Qadr | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-83 Al-Mutaffifin | المطففين | Mutaffifin; Mutaffifeen; Mutaffifun; Tatfif; The Defrauders; The Cheats; Those Who Give Less | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-107 Al-Ma'un | الماعون | Maun; Ma'oon; Maoon; Small Kindnesses; The Small Kindnesses; Neighbourly Assistance; Almsgiving; Assistance | Scholars differ: most say Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-100 Al-'Adiyat | العاديات | Adiyat; Aadiyat; The Chargers; The Coursers; The War Horses; The Charging Steeds; The Runners | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+near:
+Al-Fatihah | Nearly all scholars say Makki; the view that it is Madani goes back to Mujahid and is counted a slip. | Fatiha; Fatihah; Faatiha; The Opening; Opening; Umm al-Kitab; Umm al-Quran; Sab al-Mathani |  | العلماء كلهم تقريبًا على أنها مكية؛ والقول بأنها مدنية منقول عن مجاهد، وعُدّ هفوة.
+Ya-Sin | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yasin; Yaseen; Ya Seen; Yaa Seen; Yasien |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Mulk | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mulk; The Sovereignty; The Dominion; The Kingdom; Tabarak; Tabaraka |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Kahf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kahf; Kahaf; The Cave; Cave |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Waqi'ah | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Waqiah; Waqia; Waqiyah; The Inevitable; The Event; The Inevitable Event |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Yusuf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yousuf; Yusof; Yousef; Yusef; Joseph |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Maryam | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mariam; Maryum; Mary |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Ta-Ha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Taha; Taa Haa |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Isra | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Isra; Israa; Bani Israil; Bani Israel; Bani Isra'il; The Night Journey; Night Journey |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-'Ankabut | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Ankabut; Ankaboot; The Spider; Spider |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Fil | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fil; Feel; The Elephant; Elephant |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-'Asr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Asr; Asar; Time; The Time; The Declining Day; The Afternoon; Afternoon; The Epoch |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Kafirun | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kafirun; Kafiroon; Kaafiroon; Kafiruun; The Disbelievers; Disbelievers; The Unbelievers |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-'Alaq | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Alaq; The Clot; The Clinging Clot; The Embryo; Iqra |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+An-Naba | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Naba; Naba'; Nabaa; The Tidings; The News; The Great News; The Announcement; Amma |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Fajr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fajr; Fajar; The Dawn; Dawn |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Ash-Shams | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Shams; The Sun; Sun |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Ad-Duha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Duha; Dhuha; Zuha; Doha; The Morning Hours; The Forenoon; The Morning Brightness; The Morning Light |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+
+=== quran-translators
+prompt: Name someone who translated the Qur'an into another language
+ar: اذكر اسم مترجم نقل معاني القرآن إلى لغة أخرى
+difficulty: medium
+source: Tanzil.net, list of translations; King Fahd Complex, translations of the meanings of the Qur'an; Wikipedia, "List of translations of the Quran" and "Quran translations into English" (December 2026)
+note: Any language, any time. Some translators were not Muslims; that does not mean their translation is recommended.
+stopwords: mufti, mawlana, maulana, shah, dr, professor, imam, shaykh, sheikh, muhammad, translation
+answers:
+level: 1
+'Abdullah Yusuf Ali | عبد الله يوسف علي | Yusuf Ali; Abdullah Yusuf Ali | English, 1934
+Marmaduke Pickthall | محمد مارمادوك بكثال | Pickthall; Pikthal; Marmaduke | English, 1930
+Abul A'la Mawdudi | أبو الأعلى المودودي | Maududi; Mawdudi; Maudoodi; Tafhim ul Quran | Urdu, in Tafhim al-Qur'an
+Ahmad Raza Khan | أحمد رضا خان | Ahmed Raza Khan; Ala Hazrat; Kanz ul Iman; Raza Khan | Urdu, Kanz al-Iman
+level: 2
+Muhammad Taqi Usmani | محمد تقي العثماني | Taqi Usmani; Mufti Taqi Usmani; Taqi Uthmani | English and Urdu
+Fateh Muhammad Jalandhari | فتح محمد جالندهري | Jalandhari; Jalandhry; Fateh Muhammad | Urdu
+Muhammad Junagarhi | محمد جوناكرهي | Junagarhi; Junagadhi; Maulana Junagarhi | Urdu, printed by the King Fahd Complex
+Shah Abdul Qadir Dehlawi | شاه عبد القادر الدهلوي | Shah Abdul Qadir; Muzih al-Quran; Abdul Qadir | Urdu, Muzih al-Qur'an
+Shah Waliullah Dehlawi | شاه ولي الله الدهلوي | Shah Waliullah; Waliullah; Fath al-Rahman | Persian, Fath al-Rahman
+Mustafa Khattab | مصطفى خطاب | The Clear Quran; Khattab | English, The Clear Quran, 2015
+Muhammad Muhsin Khan | محمد محسن خان | Muhsin Khan; Mohsin Khan; Hilali and Khan | English, with al-Hilali
+M.A.S. Abdel Haleem | محمد عبد الحليم | Abdel Haleem; Abdul Haleem; Abdel-Haleem | English, 2004
+level: 3
+Muhammad Asad | محمد أسد | Asad; Leopold Weiss; The Message of the Quran | English, The Message of the Qur'an, 1980
+Taqi al-Din al-Hilali | تقي الدين الهلالي | Al-Hilali; Hilali; Taqiuddin al-Hilali | English, with Muhsin Khan
+George Sale | جورج سيل | Sale | English, 1734; not a Muslim
+A. J. Arberry | آرثر آربري | Arberry; Arthur Arberry; Arthur John Arberry | English, 1955; not a Muslim
+Abdul Majid Daryabadi | عبد الماجد الدريابادي | Daryabadi; Abdul Majid | English and Urdu
+Muhammad Hamidullah | محمد حميد الله | Hamidullah; Hameedullah | French, 1959
+Saheeh International | صحيح إنترناشيونال | Sahih International; Umm Muhammad; Amatullah Bantley; Emily Assami | English, by three women, 1997
+Nazeer Ahmad Dehlvi | نذير أحمد الدهلوي | Deputy Nazir Ahmad; Nazir Ahmed; Nazeer Ahmed | Urdu, 1896
+Wahiduddin Khan | وحيد الدين خان | Waheeduddin Khan; Maulana Wahiduddin | English
+Safi al-Rahman al-Mubarakpuri | صفي الرحمن المباركفوري | Mubarakpuri; Safiur Rahman | English
+Elmalılı Hamdi Yazır | محمد حمدي يازر | Hamdi Yazir; Elmalili; Elmali Hamdi | Turkish
+level: 4
+Muhyiddin Khan | محيي الدين خان | Muhiuddin Khan; Mohiuddin Khan | Bengali
+Quraish Shihab | محمد قريش شهاب | Shihab; Muhammad Quraish Shihab | Indonesian
+Abu Bakr Mahmud Gumi | أبو بكر محمود جومي | Gumi; Abubakar Gumi; Abubakar Mahmud Gumi | Hausa
+Abdullah Basmeih | عبد الله محمد باسميه | Basmeih | Malay
+Laleh Bakhtiar | لاله بختيار | Bakhtiar | English, 2007
+Abdalhaqq and Aisha Bewley | عبد الحق وعائشة بيولي | Bewley; Aisha Bewley | English, 1999
+John Medows Rodwell | جون رودويل | Rodwell | English, 1861; not a Muslim
+E. H. Palmer | إدوارد هنري بالمر | Palmer; Edward Henry Palmer | English, 1880; not a Muslim
+N. J. Dawood | نسيم جوزيف داود | Dawood | English, 1956; not a Muslim
+Ma Jian | محمد مكين ما جيان | Muhammad Makin; Ma Jian Muhammad Makin | Chinese, 1981
+Besim Korkut | بسيم كركوت | Korkut | Bosnian
+Elmir Kuliev | إلمير كولييف | Kuliev | Russian
+Muhammad Sodiq Muhammad Yusuf | محمد صادق محمد يوسف | Muhammad Sodik | Uzbek
+Mahdi Elahi Ghomshei | مهدي إلهي قمشه إي | Ghomshei; Elahi Ghomshei | Persian
+Baha' al-Din Khorramshahi | بهاء الدين خرمشاهي | Khorramshahi; Bahaoddin Khorramshahi | Persian
+Nuh Ha Mim Keller | نوح حا ميم كلر | Nuh Keller; Keller | English, 2022
+Girish Chandra Sen | غريش شاندرا سين | Girish Sen | The first full Bengali translation, 1886; not a Muslim
+level: 5
+Robert of Ketton | روبرت الكيتوني | Ketton; Robertus Ketenensis | Latin, 1143; not a Muslim
+Alexander Ross | ألكسندر روس | Ross | English from the French, 1649; not a Muslim
+André du Ryer | أندريه دو ريير | Du Ryer; Andre du Ryer | French, 1647; not a Muslim
+Régis Blachère | ريجيس بلاشير | Blachere | French, 1950; not a Muslim
+Ignaty Krachkovsky | أغناطيوس كراتشكوفسكي | Krachkovsky | Russian; not a Muslim
+Hamza Roberto Piccardo | حمزة روبرتو بيكاردو | Piccardo; Hamza Piccardo | Italian
+Knut Bernström | محمد كنوت برنستروم | Bernstrom; Mohammed Knut Bernstrom | Swedish, 1998
+Ali Muhsin al-Barwani | علي محسن البرواني | Barwani; Al-Barwani | Swahili
+Taj Mahmud Amroti | تاج محمود الأمروتي | Amroti; Taj Mehmood Amroti | Sindhi
+Talal Itani | طلال عيتاني |  | English
+level: 6
+Mark of Toledo | مرقس الطليطلي | Marcus of Toledo | Latin, about 1210; not a Muslim
+Wang Jingzhai | وانغ جينغ تشاي | Jingzhai | Chinese, 1932
+Mirwaiz Muhammad Yusuf Shah | مير واعظ محمد يوسف شاه | Mirwaiz Yusuf Shah | Kashmiri
+Hamid Choi | حامد تشوي | Choi Young-gil | Korean
+Gordy Sablukov | غوردي سابلوكوف | Sablukov | Russian; not a Muslim
+near:
+Ibn Kathir | He wrote a tafsir in Arabic, not a translation. |  |  | ألّف تفسيرًا بالعربية، لا ترجمة.
+Rashad Khalifa | He claimed to be a messenger after the Prophet ﷺ, which Muslims reject; his version is not accepted here. |  |  | ادّعى أنه رسول بعد النبي ﷺ، وهو ما يرفضه المسلمون؛ ولا تُقبل ترجمته هنا.

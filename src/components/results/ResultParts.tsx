@@ -11,7 +11,7 @@ import type { DiveMode, RoundResult } from "@/lib/game";
 import { GRADES, gradePoints } from "@/lib/grades";
 import { answerNote, answerText, categoryName, pearlText, promptText, StageName, stageText, useT } from "@/i18n";
 import { MESSAGES } from "@/i18n/messages";
-import { deeperAnswers, getAnswer, type Question } from "@/lib/questions";
+import { deeperAnswers, getAnswer, nearMissNoteAr, type Question } from "@/lib/questions";
 import { questionRarity } from "@/lib/rarity";
 import { formatAverage, MAX_SCORE } from "@/lib/scoring";
 import { nextPearl, pearlMinPoints, STAGE_PEARLS, STAGES } from "@/lib/sea";
@@ -462,7 +462,7 @@ export function AnswerLog({ questions, results }: { questions: Question[]; resul
                     {answer.textAr}
                   </p>
                 )}
-                {r.nearMiss && <p>{t.nearMissNote(r.nearMiss.note, nearMissNoteUr(question.id, r.nearMiss))}</p>}
+                {r.nearMiss && <p>{t.nearMissNote(r.nearMiss.note, nearMissNoteAr(question.id, r.nearMiss), nearMissNoteUr(question.id, r.nearMiss))}</p>}
                 {checkReason && <p dir="auto">{checkReason}</p>}
                 {r.check && <SourceLinks sources={r.check.sources} />}
                 {note && <p dir="auto">{note}</p>}

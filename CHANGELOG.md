@@ -6,6 +6,114 @@
   a year. Browsers now keep that file for ten minutes, then only ask whether it has changed, as they do for `questions.json`.
 - The README no longer gives old totals (211 questions, 7,457 answers).
 - The test that tries every answer's own name has more time, as the bank keeps growing.
+- *Matn Abi Shuja'* is out of the fifth-century books question again. Its author died after 500 AH, so it belongs only in the sixth-century one.
+
+## 25 December 2026: near-miss notes in Arabic
+
+- **Players who chose Arabic now read, in Arabic, why a near miss is not an answer**: in the notice after a wrong answer, on the reveal,
+  in the results and in the Halaqa room. Before, they saw one general Arabic line and the English note. English and Urdu are unchanged.
+- The Arabic is the last field of a `near:` line: `text | note | aliases | keywords | note in Arabic` (see `content/README.md`). A line
+  without it works as before, and `npm run bank` lists it. `npm run review:export` has a new `note_arabic` column, for a reviewer.
+- 722 of the 723 near misses in play have one, and so do the 91 of the two retired questions that past dives still use. No English note
+  changed. The one without is `Barelvi` in `fiqh-madhhabs`: the Barelvi entries are left alone for now.
+- The Arabic was written with AI and **no Arabic reader has checked it**. A unit test checks that each note is in Arabic script and has
+  the same numbers as the English.
+- Fixed on the way: `cleanArabicText` threw away any Arabic explanation with a Hijri year in it (`463 هـ`), because the stretch mark in
+  `هـ` is not counted as an Arabic letter. The answer checker's Arabic reasons with such a year are now shown too.
+
+## 25 December 2026: daily dives go from easy to hard
+
+- From dive 20 (2 January), the seven questions of a daily dive are asked from the easiest to the hardest (an owner's call), in easy
+  mode too. Every day keeps the same seven questions; only their order changes. Dives up to 1 January stay exactly as they were.
+- The order comes from the `difficulty:` line in the content files, then from how many well-known answers (levels 1 and 2) a question
+  has (`easierFirst` in `src/lib/dailyDeal.ts`). `npm run schedule` applies it to the days it deals.
+
+## 25 December 2026: the names of Allah question retired
+
+- `quran-names-of-allah` ("Name one of the names of Allah") is no longer asked (an owner's call). Past dives that used it still show
+  their results, and today's dive is unchanged. 461 questions are in play.
+- Shah 'Abd al-Rahim Dihlawi moves from level 4 to 3 in `scholars-subcontinent` (an owner's call).
+- `scholars-subcontinent` gains 24 scholars who worked on the *Fatawa 'Alamgiri*, moved here from pull request #31 (now with Urdu). All
+  are at level 4 (Mufti; an owner's call): a mufti who studies the book would know who worked on it. Checked for that pull request
+  against *Nuzhat al-Khawatir* and the lists published by Bayyinat (Banuri Town) and al-Da'i (Deoband).
+
+## 25 December 2026: more answers for 422 of the 462 questions
+
+The bank grows from 30,122 answers to **43,190** (65 to 93 a question). Every new answer has Arabic, Urdu and a level. No game code
+changed, and every answer that was there before keeps its id and its level (compared by program).
+
+- **Where they come from:** about 10,400 were written for this update. The rest are answers one question now borrows from another
+  (`include:` in the content files), so that "Name a Companion of al-Aws" and "Name a Companion of the Ansar" accept the same people.
+- **40 questions did not grow, most because the list is complete:** the letters of the alphabet, the names of Allah, the ten readers,
+  Makki and Madani surahs, the chapters of the hadith books, Nawawi's Forty, the members of the OIC, the caliphs and sultans, the
+  lands of the Ottomans, the delegations. A few are long already or need a careful reader first (`sahabah-occasions`,
+  `scholars-hanafi`, `hadith-numbers`).
+- **Checked by program:** every verse (wording and number) and nearly every hadith reference (the text of each was printed and read);
+  death years of scholars against *al-A'lam*, *Siyar A'lam al-Nubala'* and *Taqrib al-Tahdhib*; Companions against *al-Isabah*;
+  those who served the Prophet ﷺ against *Zad al-Ma'ad*; the books of Ibn Abi al-Dunya, Ibn Hazm, al-Bayhaqi and al-Khatib against
+  the lists in *Siyar A'lam al-Nubala'*; the "firsts" against *al-Awa'il* and *al-A'lam*. No two answers of a question share a spelling
+  that was not shared before.
+- **Not opened for each answer, so worth a reviewer's eye:** place names and their notes, definitions of fiqh terms, the maxims of the
+  *Majallah*, dates of battles, treaties and dynasties, authors of later fiqh books, and the levels, which are judgements. The Urdu has
+  not been read by an Urdu reader.
+- **Left alone:** the Barelvi entries (see the open pull request on them); *Fatawa Ridawiyyah* was not added for the same reason.
+- `questions.json` is now about 11.4 MB (2.0 MB compressed, 1.3 MB before). Browsers keep it and only ask whether it changed.
+
+## 25 December 2026: 30 new questions, and Urdu for the weekly ones
+
+**30 new questions with 1,566 answers**, each in English, Arabic and Urdu, with a level and a source for every answer. They join
+the daily dives from 2 January; the days before keep their questions.
+
+- **Qur'an:** Madani surahs (the ones scholars differ over are the rarest, as in "Name a Makki surah"), other names of the surahs
+  (from *al-Itqan*, type 17), questions asked in the Qur'an, translators of the Qur'an.
+- **Hadith:** things the Prophet ﷺ sought refuge from, his comparisons, what a hadith calls the best, numbers in famous hadith.
+- **Companions and prophets:** Companions with a chapter of praise in al-Bukhari or Muslim, those alive after 60 AH, and the
+  Prophet's ﷺ letters.
+- **Fiqh:** matters on which the four schools differ (each answer gives every school's view in short), numbers that matter in fiqh.
+- **Scholars:** the blind, those jailed or killed for their stand, families of scholars, poets of Persian, Urdu, Turkish and others.
+- **Books:** collections of fatwas, Islamic books since 1900, books of the subcontinent.
+- **Arabic:** names of the lion, birds, countries, fruit and spices, Urdu words from Arabic, pronouns.
+- **History and geography:** people who were first to do something, Arabia before Islam, currencies, old names of cities.
+
+**How they were checked.** By program against the texts: every verse and hadith reference (wording and number), the names of the
+surahs and the disputed surahs (*al-Itqan*, *Zad al-Masir*), the "firsts" (*al-Awa'il* of al-'Askari), the letters (Ibn Sa'd), the
+blind (*Nakt al-Himyan*), the death years of the Companions (*Taqrib al-Tahdhib*) and the lion and bird names (*Lisan al-'Arab*).
+Translators were compared with the lists of Tanzil and the King Fahd Complex. The rest (schools' differences, books, poets, currencies)
+rests on the standard works named as sources and **should be read by a reviewer**.
+
+**The weekly update below now has its Urdu**: 21 questions and 1,124 answers. `fiqh-siyar` no longer prints one of its answers.
+
+## 25 December 2026: weekly content update (18 new questions, 3 back from retirement, 1,072 answers)
+
+- **18 new questions, 952 answers** (content files only; no game code changed):
+  - Hadith: `hadith-shamail-chapters` (the chapters of al-Tirmidhi's al-Shama'il, 56),
+    `hadith-adab-mufrad-books` (57) and `hadith-mishkat-books` (30), from the sunnah.com indexes;
+    `hadith-qudsi` (the Forty Hadith Qudsi of sunnah.com/qudsi40, by words or theme, 40).
+  - Qur'an: `quran-called-upon` (who or what is called on with "O…", 62) and `quran-hour-events`
+    (what happens when the Hour comes, 60). Every verse was looked up in the quran-json package.
+  - Arabic: `arabic-star-names` (stars with Arabic names, 87, from Wikipedia's List of Arabic star
+    names) and `arabic-spanish-loanwords` (78, from Wikipedia's list in Influence of Arabic on Spanish).
+  - Books: `books-bayhaqi-khatib` (52, from the Shamela author pages 74 and 246).
+  - Fiqh: `fiqh-oaths-vows` (47), `fiqh-siyar` (jihad, treaties and relations with other states, 45),
+    `fiqh-waqf-wills-gifts` (36).
+  - Scholars: `scholars-died-12` (died 1100–1300 AH, 60), `scholars-teachers-of-the-imams` (59).
+  - History: `history-libraries` (41), `history-science-books` (53). Places: `geography-al-aqsa`
+    (gates, domes, minarets and other landmarks of the sanctuary, 45). Prophets: `prophets-isra-miraj` (44).
+- **Back from retirement, with more answers** (old answer ids kept): `arabic-colours` 20 → 43,
+  `geography-mountains` 16 → 31, `scholars-women` 15 → 35. Their old tiers became levels as before,
+  except that the best-known answers moved to level 1, which every question needs.
+- **Grown** (62 answers): `scholars-hanbali` 34 → 58, `arabic-prosody` 35 → 61 (terms of rhyme and
+  the changes to the feet), `fiqh-voluntary-prayers` 34 → 42, `fiqh-measures` 34 → 38. Existing
+  answers and levels unchanged.
+- **Flagged "?" for a reviewer** (8): books 25 and 26 of Mishkat al-Masabih (not on sunnah.com's
+  index), Bab al-Tawbah, two reports of the Isra' whose grading should be checked (the hairdresser of
+  Pharaoh's daughter; the angels' advice on cupping), Jabal Thawr of Madinah, Asma' bint Asad ibn
+  al-Furat, and Salat al-Zawal. `hadith-mishkat-books` and `geography-mountains` would go under 30
+  without their flagged answers.
+- References marked "Check in" name a standard work to check; they have not been opened for each
+  answer. Web pages were read through a summarising tool; parts of the Al-Aqsa page and hadith 21–40
+  of the qudsi page were read only as summaries.
+- The daily dives are dealt again to include them (`npm run schedule`). No new migration.
 
 ## 25 December 2026: every answer read again, and the rarity levels
 

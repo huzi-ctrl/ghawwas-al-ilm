@@ -46,6 +46,13 @@ console.log(
 );
 if (unjudged.length) console.log(`${unjudged.length} questions still have provisional levels (no "level:" lines): ${unjudged.join(", ")}`);
 
+// Advisory: a near miss without an Arabic note shows a general line and its English note to players who chose Arabic.
+const withoutArabic = active.flatMap((q) => q.nearMisses.filter((m) => !m.noteAr).map((m) => `${q.id}/${m.text}`));
+if (withoutArabic.length) {
+  console.log(`Near misses without an Arabic note yet (see content/README.md): ${withoutArabic.length}`);
+  console.log(`  ${withoutArabic.slice(0, 12).join(", ")}${withoutArabic.length > 12 ? ", …" : ""}`);
+}
+
 // Advisory: a question, answer or near miss without Urdu shows in English and Arabic to players who chose Urdu.
 const untranslated = [
   [missing.prompts, "questions"],

@@ -8042,215 +8042,6 @@
   ]
  },
  {
-  "id": "scholars-women",
-  "category": "scholars",
-  "prompt": "Name a woman renowned as a scholar in Islamic history",
-  "promptAr": "اذكر امرأة اشتهرت بالعلم في التاريخ الإسلامي",
-  "difficulty": "hard",
-  "status": "draft",
-  "source": "Women celebrated as scholars and transmitters of knowledge.",
-  "note": null,
-  "stopwords": [
-   "imam",
-   "shaykh",
-   "sheikh",
-   "shaikh",
-   "allamah",
-   "hafiz",
-   "mufti",
-   "maulana",
-   "mawlana",
-   "qadi",
-   "al-imam",
-   "الإمام",
-   "الشيخ",
-   "شيخ",
-   "العلامة",
-   "sayyidah"
-  ],
-  "strictSpelling": false,
-  "answers": [
-   {
-    "id": "aishah-bint-abi-bakr",
-    "text": "'A'ishah bint Abi Bakr",
-    "textAr": "عائشة بنت أبي بكر",
-    "tier": "plankton",
-    "aliases": [
-     "Aisha",
-     "Aishah",
-     "Ayesha"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": "Among the most prolific narrators and jurists of the Companions."
-   },
-   {
-    "id": "rabiah-al-adawiyyah",
-    "text": "Rabi'ah al-'Adawiyyah",
-    "textAr": "رابعة العدوية",
-    "tier": "tooClever",
-    "aliases": [
-     "Rabia",
-     "Rabia Basri"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "umm-salamah",
-    "text": "Umm Salamah",
-    "textAr": "أم سلمة",
-    "tier": "tooClever",
-    "aliases": [
-     "Umm Salama"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "hafsah-bint-sirin",
-    "text": "Hafsah bint Sirin",
-    "textAr": "حفصة بنت سيرين",
-    "tier": "schooler",
-    "aliases": [
-     "Hafsa bint Sirin"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "nafisah-bint-al-hasan",
-    "text": "Nafisah bint al-Hasan",
-    "textAr": "نفيسة بنت الحسن",
-    "tier": "schooler",
-    "aliases": [
-     "Sayyidah Nafisah",
-     "Nafisa"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": "Al-Shafi'i attended her circle in Cairo."
-   },
-   {
-    "id": "umm-al-darda-the-younger",
-    "text": "Umm al-Darda' (the younger)",
-    "textAr": "أم الدرداء",
-    "tier": "schooler",
-    "aliases": [
-     "Umm al-Darda",
-     "Umm Darda"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "amrah-bint-abd-al-rahman",
-    "text": "'Amrah bint 'Abd al-Rahman",
-    "textAr": "عمرة بنت عبد الرحمن",
-    "tier": "schooler",
-    "aliases": [
-     "Amrah bint Abd al-Rahman",
-     "Amra"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "karimah-al-marwaziyyah",
-    "text": "Karimah al-Marwaziyyah",
-    "textAr": "كريمة المروزية",
-    "tier": "rare",
-    "aliases": [
-     "Karima al-Marwaziyya"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": "A celebrated transmitter of Sahih al-Bukhari."
-   },
-   {
-    "id": "fatimah-al-samarqandiyyah",
-    "text": "Fatimah al-Samarqandiyyah",
-    "textAr": "فاطمة السمرقندية",
-    "tier": "rare",
-    "aliases": [
-     "Fatima al-Samarqandi"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "shuhdah-al-katibah",
-    "text": "Shuhdah al-Katibah",
-    "textAr": "شهدة الكاتبة",
-    "tier": "rare",
-    "aliases": [
-     "Shuhda"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "zaynab-bint-al-kamal",
-    "text": "Zaynab bint al-Kamal",
-    "textAr": "زينب بنت الكمال",
-    "tier": "rare",
-    "aliases": [
-     "Zainab bint al-Kamal"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "muadhah-al-adawiyyah",
-    "text": "Mu'adhah al-'Adawiyyah",
-    "textAr": "معاذة العدوية",
-    "tier": "rare",
-    "aliases": [
-     "Muadha al-Adawiyya"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "aishah-al-bauniyyah",
-    "text": "'A'ishah al-Ba'uniyyah",
-    "textAr": "عائشة الباعونية",
-    "tier": "deepCut",
-    "aliases": [
-     "Aisha al-Bauniyya"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "fatimah-bint-al-mundhir",
-    "text": "Fatimah bint al-Mundhir",
-    "textAr": "فاطمة بنت المنذر",
-    "tier": "oneInAKrillion",
-    "aliases": [],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   },
-   {
-    "id": "sitt-al-wuzara",
-    "text": "Sitt al-Wuzara'",
-    "textAr": "ست الوزراء",
-    "tier": "oneInAKrillion",
-    "aliases": [
-     "Wazira bint Umar"
-    ],
-    "source": "Women celebrated as scholars and transmitters of knowledge.",
-    "note": null
-   }
-  ],
-  "nearMisses": [
-   {
-    "text": "Fatimah al-Fihri",
-    "aliases": [
-     "Fatima al-Fihri"
-    ],
-    "note": "Founded al-Qarawiyyin in Fez; she is not known as a scholar herself."
-   }
-  ]
- },
- {
   "id": "history-hijri-months",
   "category": "history",
   "prompt": "Name a month of the Islamic (Hijri) calendar",
@@ -9852,328 +9643,6 @@
   "nearMisses": []
  },
  {
-  "id": "arabic-colours",
-  "category": "arabic",
-  "prompt": "Name a colour in Arabic",
-  "promptAr": "اذكر لونًا بالعربية",
-  "difficulty": "easy",
-  "status": "draft",
-  "source": "Arabic colour words (masculine and feminine forms accepted).",
-  "note": null,
-  "stopwords": [
-   "lawn",
-   "colour",
-   "color"
-  ],
-  "strictSpelling": false,
-  "answers": [
-   {
-    "id": "ahmar-red",
-    "text": "Ahmar (red)",
-    "textAr": "أحمر",
-    "tier": "plankton",
-    "aliases": [
-     "Ahmar",
-     "Hamra",
-     "Hamraa",
-     "حمراء"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "abyad-white",
-    "text": "Abyad (white)",
-    "textAr": "أبيض",
-    "tier": "plankton",
-    "aliases": [
-     "Abyad",
-     "Abyadh",
-     "Bayda",
-     "Baida",
-     "بيضاء"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "aswad-black",
-    "text": "Aswad (black)",
-    "textAr": "أسود",
-    "tier": "plankton",
-    "aliases": [
-     "Aswad",
-     "Sawda",
-     "Sawdaa",
-     "سوداء"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "azraq-blue",
-    "text": "Azraq (blue)",
-    "textAr": "أزرق",
-    "tier": "tooClever",
-    "aliases": [
-     "Azraq",
-     "Zarqa",
-     "Zarqaa",
-     "زرقاء"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "akhdar-green",
-    "text": "Akhdar (green)",
-    "textAr": "أخضر",
-    "tier": "tooClever",
-    "aliases": [
-     "Akhdar",
-     "Akhdhar",
-     "Khadra",
-     "Khadraa",
-     "خضراء"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "asfar-yellow",
-    "text": "Asfar (yellow)",
-    "textAr": "أصفر",
-    "tier": "tooClever",
-    "aliases": [
-     "Asfar",
-     "Safra",
-     "Safraa",
-     "صفراء"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "burtuqali-orange",
-    "text": "Burtuqali (orange)",
-    "textAr": "برتقالي",
-    "tier": "schooler",
-    "aliases": [
-     "Burtuqali",
-     "Burtuqaali"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "wardi-pink",
-    "text": "Wardi (pink)",
-    "textAr": "وردي",
-    "tier": "schooler",
-    "aliases": [
-     "Wardi",
-     "Wardy"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "bunni-brown",
-    "text": "Bunni (brown)",
-    "textAr": "بني",
-    "tier": "schooler",
-    "aliases": [
-     "Bunni",
-     "Bunny"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "rumadi-grey",
-    "text": "Rumadi (grey)",
-    "textAr": "رمادي",
-    "tier": "schooler",
-    "aliases": [
-     "Rumadi",
-     "Ramadi"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "banafsaji-violet",
-    "text": "Banafsaji (violet)",
-    "textAr": "بنفسجي",
-    "tier": "rare",
-    "aliases": [
-     "Banafsaji",
-     "Banafsiji"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "urjuwani-purple",
-    "text": "Urjuwani (purple)",
-    "textAr": "أرجواني",
-    "tier": "rare",
-    "aliases": [
-     "Arjuwani",
-     "Urjuwani"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "dhahabi-gold",
-    "text": "Dhahabi (gold)",
-    "textAr": "ذهبي",
-    "tier": "rare",
-    "aliases": [
-     "Dhahabi",
-     "Zahabi"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "fiddi-silver",
-    "text": "Fiddi (silver)",
-    "textAr": "فضي",
-    "tier": "rare",
-    "aliases": [
-     "Fiddi",
-     "Fizzi"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "samai-sky-blue",
-    "text": "Sama'i (sky blue)",
-    "textAr": "سماوي",
-    "tier": "deepCut",
-    "aliases": [
-     "Samawi",
-     "Samaawi"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "kuhli-navy",
-    "text": "Kuhli (navy)",
-    "textAr": "كحلي",
-    "tier": "deepCut",
-    "aliases": [
-     "Kuhli"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "zaytuni-olive",
-    "text": "Zaytuni (olive)",
-    "textAr": "زيتوني",
-    "tier": "deepCut",
-    "aliases": [
-     "Zaytuni",
-     "Zaituni"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "fusduqi-pistachio",
-    "text": "Fusduqi (pistachio)",
-    "textAr": "فستقي",
-    "tier": "deepCut",
-    "aliases": [
-     "Fustuqi",
-     "Fusduqi"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "qirmizi-crimson",
-    "text": "Qirmizi (crimson)",
-    "textAr": "قرمزي",
-    "tier": "oneInAKrillion",
-    "aliases": [
-     "Qirmizi"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   },
-   {
-    "id": "laylaki-lilac",
-    "text": "Laylaki (lilac)",
-    "textAr": "ليلكي",
-    "tier": "oneInAKrillion",
-    "aliases": [
-     "Laylaki",
-     "Lilaki"
-    ],
-    "source": "Arabic colour words (masculine and feminine forms accepted).",
-    "note": null
-   }
-  ],
-  "nearMisses": [
-   {
-    "text": "Red",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Blue",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Green",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Yellow",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Black",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "White",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Orange",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Pink",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Purple",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   },
-   {
-    "text": "Brown",
-    "aliases": [],
-    "note": "Say it in Arabic."
-   }
-  ]
- },
- {
   "id": "arabic-sun-letters",
   "category": "arabic",
   "prompt": "Name one of the sun letters (al-huruf al-shamsiyyah)",
@@ -11596,243 +11065,6 @@
   ]
  },
  {
-  "id": "geography-mountains",
-  "category": "geography",
-  "prompt": "Name a mountain famous in Islamic history",
-  "promptAr": "اذكر جبلًا مشهورًا في التاريخ الإسلامي",
-  "difficulty": "medium",
-  "status": "draft",
-  "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-  "note": null,
-  "stopwords": [
-   "mount",
-   "mountain",
-   "jabal",
-   "jebel",
-   "the",
-   "of",
-   "hill",
-   "جبل"
-  ],
-  "strictSpelling": false,
-  "answers": [
-   {
-    "id": "mount-arafat-jabal-al-rahmah",
-    "text": "Mount 'Arafat (Jabal al-Rahmah)",
-    "textAr": "جبل عرفات",
-    "tier": "plankton",
-    "aliases": [
-     "Arafat",
-     "Arafah",
-     "Jabal al-Rahmah",
-     "Mount of Mercy"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "jabal-al-nur-cave-of-hira",
-    "text": "Jabal al-Nur (Cave of Hira')",
-    "textAr": "جبل النور",
-    "tier": "plankton",
-    "aliases": [
-     "Jabal al-Nur",
-     "Mount Hira",
-     "Hira",
-     "Cave of Hira",
-     "Jabal Noor"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "mount-uhud",
-    "text": "Mount Uhud",
-    "textAr": "جبل أحد",
-    "tier": "plankton",
-    "aliases": [
-     "Uhud",
-     "Ohud"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "jabal-thawr",
-    "text": "Jabal Thawr",
-    "textAr": "جبل ثور",
-    "tier": "tooClever",
-    "aliases": [
-     "Thawr",
-     "Thawr cave",
-     "Cave of Thawr"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "mount-sinai-al-tur",
-    "text": "Mount Sinai (al-Tur)",
-    "textAr": "طور سيناء",
-    "tier": "tooClever",
-    "aliases": [
-     "Sinai",
-     "Tur",
-     "Tur Sina",
-     "Jabal Musa",
-     "Mount Tur"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "safa",
-    "text": "Safa",
-    "textAr": "الصفا",
-    "tier": "tooClever",
-    "aliases": [
-     "Al-Safa"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "marwah",
-    "text": "Marwah",
-    "textAr": "المروة",
-    "tier": "tooClever",
-    "aliases": [
-     "Marwa"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "mount-judi",
-    "text": "Mount Judi",
-    "textAr": "الجودي",
-    "tier": "schooler",
-    "aliases": [
-     "Judi",
-     "Al-Judi",
-     "Cudi"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": "Where Nuh's ark came to rest (11:44)."
-   },
-   {
-    "id": "jabal-tariq-gibraltar",
-    "text": "Jabal Tariq (Gibraltar)",
-    "textAr": "جبل طارق",
-    "tier": "schooler",
-    "aliases": [
-     "Gibraltar",
-     "Jabal Tariq"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "jabal-abi-qubays",
-    "text": "Jabal Abi Qubays",
-    "textAr": "جبل أبي قبيس",
-    "tier": "schooler",
-    "aliases": [
-     "Abu Qubays",
-     "Abi Qubais"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "jabal-sal",
-    "text": "Jabal Sal'",
-    "textAr": "جبل سلع",
-    "tier": "schooler",
-    "aliases": [
-     "Sal",
-     "Mount Sala"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": "Overlooked the Trench in the Battle of the Ahzab."
-   },
-   {
-    "id": "jabal-al-rumah-archers-hill",
-    "text": "Jabal al-Rumah (Archers' Hill)",
-    "textAr": "جبل الرماة",
-    "tier": "rare",
-    "aliases": [
-     "Jabal al-Rumah",
-     "Archers' Hill",
-     "Jabal Aynayn"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "jabal-ayr",
-    "text": "Jabal 'Ayr",
-    "textAr": "جبل عير",
-    "tier": "rare",
-    "aliases": [
-     "Ayr",
-     "Jabal Eer"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": "The southern boundary of Madinah's sanctuary."
-   },
-   {
-    "id": "mount-qasiyun",
-    "text": "Mount Qasiyun",
-    "textAr": "جبل قاسيون",
-    "tier": "rare",
-    "aliases": [
-     "Qasiyun",
-     "Qassioun"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "mount-thabir",
-    "text": "Mount Thabir",
-    "textAr": "جبل ثبير",
-    "tier": "deepCut",
-    "aliases": [
-     "Thabir",
-     "Thabeer"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": null
-   },
-   {
-    "id": "quzah",
-    "text": "Quzah",
-    "textAr": "قزح",
-    "tier": "oneInAKrillion",
-    "aliases": [
-     "Jabal Quzah"
-    ],
-    "source": "Mountains named in the Qur'an, the sirah and Islamic history.",
-    "note": "The hill at Muzdalifah associated with al-Mash'ar al-Haram."
-   }
-  ],
-  "nearMisses": [
-   {
-    "text": "Mount Qaf",
-    "aliases": [
-     "Qaf"
-    ],
-    "note": "A mountain of legend, not a real place."
-   },
-   {
-    "text": "Everest",
-    "aliases": [],
-    "note": "Not part of Islamic history."
-   }
-  ]
- },
- {
   "id": "quran-destroyed-peoples",
   "category": "quran",
   "prompt": "Name a people the Qur'an says were destroyed or punished for their wrongdoing",
@@ -12642,7 +11874,8 @@
      "Balad",
      "The City"
     ],
-    "note": "Al-Balad has exactly 20 verses, so not fewer than 20."
+    "note": "Al-Balad has exactly 20 verses, so not fewer than 20.",
+    "noteAr": "آيات سورة البلد 20 آية بالتمام، فليست أقل من 20."
    },
    {
     "text": "Al-Muzzammil",
@@ -12652,7 +11885,8 @@
      "The Enshrouded One",
      "The Wrapped One"
     ],
-    "note": "Al-Muzzammil has exactly 20 verses, so not fewer than 20."
+    "note": "Al-Muzzammil has exactly 20 verses, so not fewer than 20.",
+    "noteAr": "آيات سورة المزمل 20 آية بالتمام، فليست أقل من 20."
    },
    {
     "text": "Al-Layl",
@@ -12661,7 +11895,8 @@
      "Lail",
      "The Night"
     ],
-    "note": "Al-Layl has 21 verses."
+    "note": "Al-Layl has 21 verses.",
+    "noteAr": "آيات سورة الليل 21 آية."
    },
    {
     "text": "Al-Buruj",
@@ -12671,7 +11906,8 @@
      "The Constellations",
      "The Mansions of the Stars"
     ],
-    "note": "Al-Buruj has 22 verses."
+    "note": "Al-Buruj has 22 verses.",
+    "noteAr": "آيات سورة البروج 22 آية."
    },
    {
     "text": "Al-Mujadilah",
@@ -12680,7 +11916,8 @@
      "Mujadila",
      "The Pleading Woman"
     ],
-    "note": "Al-Mujadilah has 22 verses."
+    "note": "Al-Mujadilah has 22 verses.",
+    "noteAr": "آيات سورة المجادلة 22 آية."
    },
    {
     "text": "Al-Hashr",
@@ -12689,7 +11926,8 @@
      "The Exile",
      "The Banishment"
     ],
-    "note": "Al-Hashr has 24 verses."
+    "note": "Al-Hashr has 24 verses.",
+    "noteAr": "آيات سورة الحشر 24 آية."
    },
    {
     "text": "Al-Ghashiyah",
@@ -12698,7 +11936,8 @@
      "Ghashiya",
      "The Overwhelming Event"
     ],
-    "note": "Al-Ghashiyah has 26 verses."
+    "note": "Al-Ghashiyah has 26 verses.",
+    "noteAr": "آيات سورة الغاشية 26 آية."
    },
    {
     "text": "Al-Fajr",
@@ -12706,7 +11945,8 @@
      "Fajr",
      "The Dawn"
     ],
-    "note": "Al-Fajr has 30 verses."
+    "note": "Al-Fajr has 30 verses.",
+    "noteAr": "آيات سورة الفجر 30 آية."
    },
    {
     "text": "Al-Mulk",
@@ -12716,7 +11956,8 @@
      "The Sovereignty",
      "The Dominion"
     ],
-    "note": "Al-Mulk has 30 verses."
+    "note": "Al-Mulk has 30 verses.",
+    "noteAr": "آيات سورة الملك 30 آية."
    },
    {
     "text": "An-Naba'",
@@ -12725,7 +11966,8 @@
      "The Tidings",
      "The Great News"
     ],
-    "note": "An-Naba' has 40 verses."
+    "note": "An-Naba' has 40 verses.",
+    "noteAr": "آيات سورة النبأ 40 آية."
    },
    {
     "text": "Ar-Rahman",
@@ -12734,7 +11976,8 @@
      "The Most Merciful",
      "The Beneficent"
     ],
-    "note": "Ar-Rahman has 78 verses."
+    "note": "Ar-Rahman has 78 verses.",
+    "noteAr": "آيات سورة الرحمن 78 آية."
    },
    {
     "text": "Ya-Sin",
@@ -12743,7 +11986,8 @@
      "Yaseen",
      "Ya Seen"
     ],
-    "note": "Ya-Sin has 83 verses."
+    "note": "Ya-Sin has 83 verses.",
+    "noteAr": "آيات سورة يس 83 آية."
    },
    {
     "text": "Al-Kahf",
@@ -12751,7 +11995,8 @@
      "Kahf",
      "The Cave"
     ],
-    "note": "Al-Kahf has 110 verses."
+    "note": "Al-Kahf has 110 verses.",
+    "noteAr": "آيات سورة الكهف 110 آيات."
    },
    {
     "text": "Al-Baqarah",
@@ -12760,7 +12005,8 @@
      "Baqra",
      "The Cow"
     ],
-    "note": "The longest surah, with 286 verses."
+    "note": "The longest surah, with 286 verses.",
+    "noteAr": "أطول سور القرآن، وآياتها 286 آية."
    }
   ]
  },
@@ -15163,7 +14409,8 @@
      "Sab al-Mathani",
      "الفاتحة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Baqarah",
@@ -15174,7 +14421,8 @@
      "Cow",
      "البقرة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Aal-Imran",
@@ -15187,7 +14435,8 @@
      "Family of Imran",
      "آل عمران"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "An-Nisa",
@@ -15198,7 +14447,8 @@
      "Women",
      "النساء"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Ma'idah",
@@ -15211,7 +14461,8 @@
      "The Repast",
      "المائدة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-An'am",
@@ -15223,7 +14474,8 @@
      "Livestock",
      "الأنعام"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-A'raf",
@@ -15234,7 +14486,8 @@
      "Heights",
      "الأعراف"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Anfal",
@@ -15245,7 +14498,8 @@
      "The Spoils",
      "الأنفال"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "At-Tawbah",
@@ -15260,7 +14514,8 @@
      "Repentance",
      "التوبة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Yunus",
@@ -15271,7 +14526,8 @@
      "Jonah",
      "يونس"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Hud",
@@ -15279,7 +14535,8 @@
      "Hood",
      "هود"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Yusuf",
@@ -15291,7 +14548,8 @@
      "Joseph",
      "يوسف"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ar-Ra'd",
@@ -15302,7 +14560,8 @@
      "Thunder",
      "الرعد"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ibrahim",
@@ -15312,7 +14571,8 @@
      "Abraham",
      "إبراهيم"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Hijr",
@@ -15323,7 +14583,8 @@
      "The Stoneland",
      "الحجر"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "An-Nahl",
@@ -15334,7 +14595,8 @@
      "Bee",
      "النحل"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Isra",
@@ -15348,7 +14610,8 @@
      "Night Journey",
      "الإسراء"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Kahf",
@@ -15359,7 +14622,8 @@
      "Cave",
      "الكهف"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Maryam",
@@ -15369,7 +14633,8 @@
      "Mary",
      "مريم"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ta-Ha",
@@ -15378,7 +14643,8 @@
      "Taa Haa",
      "طه"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Anbiya",
@@ -15389,7 +14655,8 @@
      "Prophets",
      "الأنبياء"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Hajj",
@@ -15400,7 +14667,8 @@
      "Pilgrimage",
      "الحج"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Mu'minun",
@@ -15412,7 +14680,8 @@
      "Believers",
      "المؤمنون"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "An-Nur",
@@ -15423,7 +14692,8 @@
      "Light",
      "النور"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Furqan",
@@ -15434,7 +14704,8 @@
      "Criterion",
      "الفرقان"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ash-Shu'ara",
@@ -15446,7 +14717,8 @@
      "Poets",
      "الشعراء"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "An-Naml",
@@ -15458,7 +14730,8 @@
      "Ant",
      "النمل"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Qasas",
@@ -15469,7 +14742,8 @@
      "Stories",
      "القصص"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-'Ankabut",
@@ -15480,7 +14754,8 @@
      "Spider",
      "العنكبوت"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ar-Rum",
@@ -15494,7 +14769,8 @@
      "Byzantines",
      "الروم"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Luqman",
@@ -15504,7 +14780,8 @@
      "Luqmaan",
      "لقمان"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "As-Sajdah",
@@ -15515,7 +14792,8 @@
      "Prostration",
      "السجدة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Ahzab",
@@ -15528,7 +14806,8 @@
      "The Allies",
      "الأحزاب"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Saba",
@@ -15537,7 +14816,8 @@
      "Sheba",
      "سبأ"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Fatir",
@@ -15550,7 +14830,8 @@
      "The Angels",
      "فاطر"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ya-Sin",
@@ -15562,7 +14843,8 @@
      "Yasien",
      "يس"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "As-Saffat",
@@ -15573,7 +14855,8 @@
      "Those Who Set the Ranks",
      "الصافات"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Sad",
@@ -15583,7 +14866,8 @@
      "Suad",
      "ص"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Az-Zumar",
@@ -15596,7 +14880,8 @@
      "The Crowds",
      "الزمر"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ghafir",
@@ -15609,7 +14894,8 @@
      "The Believer",
      "غافر"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Fussilat",
@@ -15622,7 +14908,8 @@
      "Ha-Mim As-Sajdah",
      "فصلت"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ash-Shura",
@@ -15633,7 +14920,8 @@
      "Consultation",
      "الشورى"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Az-Zukhruf",
@@ -15646,7 +14934,8 @@
      "The Ornaments",
      "الزخرف"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ad-Dukhan",
@@ -15657,7 +14946,8 @@
      "Smoke",
      "الدخان"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Jathiyah",
@@ -15669,7 +14959,8 @@
      "Kneeling",
      "الجاثية"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Ahqaf",
@@ -15682,7 +14973,8 @@
      "Sand Dunes",
      "الأحقاف"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Muhammad",
@@ -15694,7 +14986,8 @@
      "Qital",
      "محمد"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Fath",
@@ -15707,7 +15000,8 @@
      "The Conquest",
      "الفتح"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Hujurat",
@@ -15721,7 +15015,8 @@
      "The Dwellings",
      "الحجرات"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Qaf",
@@ -15729,7 +15024,8 @@
      "Qaaf",
      "ق"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Adh-Dhariyat",
@@ -15743,7 +15039,8 @@
      "The Scatterers",
      "الذاريات"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "At-Tur",
@@ -15755,7 +15052,8 @@
      "Mount",
      "الطور"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "An-Najm",
@@ -15765,7 +15063,8 @@
      "Star",
      "النجم"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Qamar",
@@ -15776,7 +15075,8 @@
      "Moon",
      "القمر"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Ar-Rahman",
@@ -15789,7 +15089,8 @@
      "The Merciful",
      "الرحمن"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Waqi'ah",
@@ -15802,7 +15103,8 @@
      "The Inevitable Event",
      "الواقعة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Hadid",
@@ -15813,7 +15115,8 @@
      "Iron",
      "الحديد"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Mujadilah",
@@ -15827,7 +15130,8 @@
      "The Pleading",
      "المجادلة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Hashr",
@@ -15839,7 +15143,8 @@
      "The Banishment",
      "الحشر"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Mumtahanah",
@@ -15852,7 +15157,8 @@
      "The Woman Examined",
      "الممتحنة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "As-Saff",
@@ -15864,7 +15170,8 @@
      "The Battle Array",
      "الصف"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Jumu'ah",
@@ -15879,7 +15186,8 @@
      "The Congregation",
      "الجمعة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Munafiqun",
@@ -15891,7 +15199,8 @@
      "Hypocrites",
      "المنافقون"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "At-Taghabun",
@@ -15904,7 +15213,8 @@
      "The Mutual Loss and Gain",
      "التغابن"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "At-Talaq",
@@ -15915,7 +15225,8 @@
      "The Divorce",
      "الطلاق"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "At-Tahrim",
@@ -15927,7 +15238,8 @@
      "The Forbidding",
      "التحريم"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Mulk",
@@ -15940,7 +15252,8 @@
      "Tabaraka",
      "الملك"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Qalam",
@@ -15953,7 +15266,8 @@
      "Nun wal Qalam",
      "القلم"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Haqqah",
@@ -15966,7 +15280,8 @@
      "The Inevitable Reality",
      "الحاقة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Ma'arij",
@@ -15978,7 +15293,8 @@
      "The Ascending Ways",
      "المعارج"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Nuh",
@@ -15987,7 +15303,8 @@
      "Noah",
      "نوح"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Jinn",
@@ -15997,7 +15314,8 @@
      "The Jinn",
      "الجن"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Muzzammil",
@@ -16010,7 +15328,8 @@
      "The Enwrapped One",
      "المزمل"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Muddaththir",
@@ -16025,7 +15344,8 @@
      "The Cloaked",
      "المدثر"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Qiyamah",
@@ -16037,7 +15357,8 @@
      "Resurrection",
      "القيامة"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Insan",
@@ -16051,7 +15372,8 @@
      "Human",
      "الإنسان"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    },
    {
     "text": "Al-Mursalat",
@@ -16063,8 +15385,1365 @@
      "Those Sent",
      "المرسلات"
     ],
-    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114."
+    "note": "This surah comes before Juz' 'Amma, which runs from surah 78 to 114.",
+    "noteAr": "هذه السورة قبل جزء عمّ، الذي يبدأ بالسورة 78 وينتهي بالسورة 114."
    }
   ]
+ },
+ {
+  "id": "quran-names-of-allah",
+  "category": "quran",
+  "prompt": "Name one of the names of Allah (al-Asma' al-Husna)",
+  "promptAr": "اذكر اسمًا من أسماء الله الحسنى",
+  "difficulty": "easy",
+  "status": "draft",
+  "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+  "note": "Names that share one transliteration (al-Majid and al-Majid, al-Wali and al-Wali) count as one answer here.",
+  "stopwords": [],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "allah",
+    "text": "Allah",
+    "textAr": "الله",
+    "level": 1,
+    "aliases": [
+     "Allaah"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The proper name of God"
+   },
+   {
+    "id": "al-rahman",
+    "text": "Al-Rahman",
+    "textAr": "الرحمن",
+    "level": 1,
+    "aliases": [
+     "Rahman",
+     "Ar-Rahman"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Most Merciful"
+   },
+   {
+    "id": "al-rahim",
+    "text": "Al-Rahim",
+    "textAr": "الرحيم",
+    "level": 1,
+    "aliases": [
+     "Rahim",
+     "Ar-Rahim",
+     "Raheem"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Especially Merciful"
+   },
+   {
+    "id": "al-karim",
+    "text": "Al-Karim",
+    "textAr": "الكريم",
+    "level": 1,
+    "aliases": [
+     "Karim",
+     "Kareem"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Most Generous"
+   },
+   {
+    "id": "al-ghafur",
+    "text": "Al-Ghafur",
+    "textAr": "الغفور",
+    "level": 1,
+    "aliases": [
+     "Ghafur",
+     "Ghafoor"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Forgiving"
+   },
+   {
+    "id": "al-hakim",
+    "text": "Al-Hakim",
+    "textAr": "الحكيم",
+    "level": 1,
+    "aliases": [
+     "Hakim",
+     "Hakeem"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Wise"
+   },
+   {
+    "id": "al-alim",
+    "text": "Al-'Alim",
+    "textAr": "العليم",
+    "level": 1,
+    "aliases": [
+     "Alim",
+     "Aleem"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The All-Knowing"
+   },
+   {
+    "id": "al-malik",
+    "text": "Al-Malik",
+    "textAr": "الملك",
+    "level": 2,
+    "aliases": [
+     "Malik"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The King"
+   },
+   {
+    "id": "al-quddus",
+    "text": "Al-Quddus",
+    "textAr": "القدوس",
+    "level": 2,
+    "aliases": [
+     "Quddus",
+     "Quddoos"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Holy"
+   },
+   {
+    "id": "al-salam",
+    "text": "Al-Salam",
+    "textAr": "السلام",
+    "level": 2,
+    "aliases": [
+     "Salam",
+     "As-Salam"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "Peace, the Source of Peace"
+   },
+   {
+    "id": "al-wadud",
+    "text": "Al-Wadud",
+    "textAr": "الودود",
+    "level": 2,
+    "aliases": [
+     "Wadud",
+     "Wadood"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Loving"
+   },
+   {
+    "id": "al-haqq",
+    "text": "Al-Haqq",
+    "textAr": "الحق",
+    "level": 2,
+    "aliases": [
+     "Haqq"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Truth"
+   },
+   {
+    "id": "al-razzaq",
+    "text": "Al-Razzaq",
+    "textAr": "الرزاق",
+    "level": 2,
+    "aliases": [
+     "Razzaq",
+     "Razaq"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Provider"
+   },
+   {
+    "id": "al-khaliq",
+    "text": "Al-Khaliq",
+    "textAr": "الخالق",
+    "level": 2,
+    "aliases": [
+     "Khaliq"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Creator"
+   },
+   {
+    "id": "al-samad",
+    "text": "Al-Samad",
+    "textAr": "الصمد",
+    "level": 2,
+    "aliases": [
+     "Samad",
+     "As-Samad"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Self-Sufficient, Eternal Refuge"
+   },
+   {
+    "id": "al-ahad",
+    "text": "Al-Ahad",
+    "textAr": "الأحد",
+    "level": 2,
+    "aliases": [
+     "Ahad"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The One (in Surat al-Ikhlas)"
+   },
+   {
+    "id": "al-aziz",
+    "text": "Al-'Aziz",
+    "textAr": "العزيز",
+    "level": 2,
+    "aliases": [
+     "Aziz"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Almighty"
+   },
+   {
+    "id": "al-jabbar",
+    "text": "Al-Jabbar",
+    "textAr": "الجبار",
+    "level": 2,
+    "aliases": [
+     "Jabbar"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Compeller"
+   },
+   {
+    "id": "al-hayy",
+    "text": "Al-Hayy",
+    "textAr": "الحي",
+    "level": 2,
+    "aliases": [
+     "Hayy"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Ever-Living"
+   },
+   {
+    "id": "al-qayyum",
+    "text": "Al-Qayyum",
+    "textAr": "القيوم",
+    "level": 2,
+    "aliases": [
+     "Qayyum",
+     "Qayyoom"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Self-Subsisting Sustainer"
+   },
+   {
+    "id": "al-sami",
+    "text": "Al-Sami'",
+    "textAr": "السميع",
+    "level": 2,
+    "aliases": [
+     "Sami",
+     "Sami'",
+     "Samee"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The All-Hearing"
+   },
+   {
+    "id": "al-basir",
+    "text": "Al-Basir",
+    "textAr": "البصير",
+    "level": 2,
+    "aliases": [
+     "Basir",
+     "Baseer"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The All-Seeing"
+   },
+   {
+    "id": "al-latif",
+    "text": "Al-Latif",
+    "textAr": "اللطيف",
+    "level": 2,
+    "aliases": [
+     "Latif",
+     "Lateef"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Subtle, the Kind"
+   },
+   {
+    "id": "al-wahhab",
+    "text": "Al-Wahhab",
+    "textAr": "الوهاب",
+    "level": 2,
+    "aliases": [
+     "Wahhab",
+     "Wahab"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Bestower"
+   },
+   {
+    "id": "al-ghaffar",
+    "text": "Al-Ghaffar",
+    "textAr": "الغفار",
+    "level": 2,
+    "aliases": [
+     "Ghaffar"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Ever-Forgiving"
+   },
+   {
+    "id": "al-fattah",
+    "text": "Al-Fattah",
+    "textAr": "الفتاح",
+    "level": 2,
+    "aliases": [
+     "Fattah"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Opener, the Judge"
+   },
+   {
+    "id": "al-hadi",
+    "text": "Al-Hadi",
+    "textAr": "الهادي",
+    "level": 2,
+    "aliases": [
+     "Hadi"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Guide"
+   },
+   {
+    "id": "al-nur",
+    "text": "Al-Nur",
+    "textAr": "النور",
+    "level": 2,
+    "aliases": [
+     "Nur",
+     "Noor"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Light"
+   },
+   {
+    "id": "al-rabb",
+    "text": "Al-Rabb",
+    "textAr": "الرب",
+    "level": 2,
+    "aliases": [
+     "Rabb"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Lord (from the Qur'an, not in al-Tirmidhi's list)"
+   },
+   {
+    "id": "al-adl",
+    "text": "Al-'Adl",
+    "textAr": "العدل",
+    "level": 2,
+    "aliases": [
+     "Adl"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Just"
+   },
+   {
+    "id": "al-awwal",
+    "text": "Al-Awwal",
+    "textAr": "الأول",
+    "level": 3,
+    "aliases": [
+     "Awwal"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The First"
+   },
+   {
+    "id": "al-akhir",
+    "text": "Al-Akhir",
+    "textAr": "الآخر",
+    "level": 3,
+    "aliases": [
+     "Akhir",
+     "Aakhir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Last"
+   },
+   {
+    "id": "al-zahir",
+    "text": "Al-Zahir",
+    "textAr": "الظاهر",
+    "level": 3,
+    "aliases": [
+     "Zahir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Manifest"
+   },
+   {
+    "id": "al-batin",
+    "text": "Al-Batin",
+    "textAr": "الباطن",
+    "level": 3,
+    "aliases": [
+     "Batin"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Hidden"
+   },
+   {
+    "id": "al-tawwab",
+    "text": "Al-Tawwab",
+    "textAr": "التواب",
+    "level": 3,
+    "aliases": [
+     "Tawwab"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Accepter of Repentance"
+   },
+   {
+    "id": "al-afuw",
+    "text": "Al-'Afuw",
+    "textAr": "العفو",
+    "level": 3,
+    "aliases": [
+     "Afuw",
+     "Afuww"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Pardoner"
+   },
+   {
+    "id": "al-halim",
+    "text": "Al-Halim",
+    "textAr": "الحليم",
+    "level": 3,
+    "aliases": [
+     "Halim",
+     "Haleem"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Forbearing"
+   },
+   {
+    "id": "al-wakil",
+    "text": "Al-Wakil",
+    "textAr": "الوكيل",
+    "level": 3,
+    "aliases": [
+     "Wakil",
+     "Wakeel"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Trustee"
+   },
+   {
+    "id": "al-wali",
+    "text": "Al-Wali",
+    "textAr": "الولي",
+    "level": 3,
+    "aliases": [
+     "Wali",
+     "الوالي",
+     "Al-Waali"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Protecting Friend; al-Wali (الوالي) is the Governor"
+   },
+   {
+    "id": "al-majid",
+    "text": "Al-Majid",
+    "textAr": "المجيد",
+    "level": 3,
+    "aliases": [
+     "Majid",
+     "Majeed",
+     "الماجد",
+     "Al-Maajid"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Glorious; al-Majid (الماجد) is the Noble"
+   },
+   {
+    "id": "al-hamid",
+    "text": "Al-Hamid",
+    "textAr": "الحميد",
+    "level": 3,
+    "aliases": [
+     "Hamid",
+     "Hameed"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Praiseworthy"
+   },
+   {
+    "id": "al-azim",
+    "text": "Al-'Azim",
+    "textAr": "العظيم",
+    "level": 3,
+    "aliases": [
+     "Azim",
+     "Azeem"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Magnificent"
+   },
+   {
+    "id": "al-kabir",
+    "text": "Al-Kabir",
+    "textAr": "الكبير",
+    "level": 3,
+    "aliases": [
+     "Kabir",
+     "Kabeer"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Great"
+   },
+   {
+    "id": "al-ali",
+    "text": "Al-'Ali",
+    "textAr": "العلي",
+    "level": 3,
+    "aliases": [
+     "Ali",
+     "'Aliyy"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Most High"
+   },
+   {
+    "id": "al-shakur",
+    "text": "Al-Shakur",
+    "textAr": "الشكور",
+    "level": 3,
+    "aliases": [
+     "Shakur",
+     "Shakoor"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Appreciative"
+   },
+   {
+    "id": "al-mu-min",
+    "text": "Al-Mu'min",
+    "textAr": "المؤمن",
+    "level": 3,
+    "aliases": [
+     "Mumin",
+     "Mu'min"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Giver of Security"
+   },
+   {
+    "id": "al-muhaymin",
+    "text": "Al-Muhaymin",
+    "textAr": "المهيمن",
+    "level": 3,
+    "aliases": [
+     "Muhaymin"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Guardian"
+   },
+   {
+    "id": "al-mutakabbir",
+    "text": "Al-Mutakabbir",
+    "textAr": "المتكبر",
+    "level": 3,
+    "aliases": [
+     "Mutakabbir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Supreme in Greatness"
+   },
+   {
+    "id": "al-bari",
+    "text": "Al-Bari'",
+    "textAr": "البارئ",
+    "level": 3,
+    "aliases": [
+     "Bari",
+     "Bari'"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Maker"
+   },
+   {
+    "id": "al-musawwir",
+    "text": "Al-Musawwir",
+    "textAr": "المصور",
+    "level": 3,
+    "aliases": [
+     "Musawwir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Fashioner"
+   },
+   {
+    "id": "al-qahhar",
+    "text": "Al-Qahhar",
+    "textAr": "القهار",
+    "level": 3,
+    "aliases": [
+     "Qahhar"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Subduer"
+   },
+   {
+    "id": "al-qadir",
+    "text": "Al-Qadir",
+    "textAr": "القادر",
+    "level": 3,
+    "aliases": [
+     "Qadir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The All-Capable"
+   },
+   {
+    "id": "al-ghani",
+    "text": "Al-Ghani",
+    "textAr": "الغني",
+    "level": 3,
+    "aliases": [
+     "Ghani",
+     "Ghaniyy"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Self-Sufficient"
+   },
+   {
+    "id": "al-ra-uf",
+    "text": "Al-Ra'uf",
+    "textAr": "الرءوف",
+    "level": 3,
+    "aliases": [
+     "Rauf",
+     "Ra'uf",
+     "Raoof"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Most Kind"
+   },
+   {
+    "id": "al-barr",
+    "text": "Al-Barr",
+    "textAr": "البر",
+    "level": 3,
+    "aliases": [
+     "Barr"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Source of Goodness"
+   },
+   {
+    "id": "al-mujib",
+    "text": "Al-Mujib",
+    "textAr": "المجيب",
+    "level": 3,
+    "aliases": [
+     "Mujib",
+     "Mujeeb"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Answerer of Prayers"
+   },
+   {
+    "id": "al-wasi",
+    "text": "Al-Wasi'",
+    "textAr": "الواسع",
+    "level": 3,
+    "aliases": [
+     "Wasi",
+     "Wasi'"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The All-Encompassing"
+   },
+   {
+    "id": "al-hafiz",
+    "text": "Al-Hafiz",
+    "textAr": "الحفيظ",
+    "level": 3,
+    "aliases": [
+     "Hafiz",
+     "Hafeez"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Preserver"
+   },
+   {
+    "id": "al-raqib",
+    "text": "Al-Raqib",
+    "textAr": "الرقيب",
+    "level": 3,
+    "aliases": [
+     "Raqib",
+     "Raqeeb"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Watchful"
+   },
+   {
+    "id": "al-shahid",
+    "text": "Al-Shahid",
+    "textAr": "الشهيد",
+    "level": 3,
+    "aliases": [
+     "Shahid",
+     "Shaheed"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Witness"
+   },
+   {
+    "id": "al-qawi",
+    "text": "Al-Qawi",
+    "textAr": "القوي",
+    "level": 4,
+    "aliases": [
+     "Qawi",
+     "Qawiyy"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Strong"
+   },
+   {
+    "id": "al-matin",
+    "text": "Al-Matin",
+    "textAr": "المتين",
+    "level": 4,
+    "aliases": [
+     "Matin",
+     "Mateen"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Firm"
+   },
+   {
+    "id": "al-wahid",
+    "text": "Al-Wahid",
+    "textAr": "الواحد",
+    "level": 4,
+    "aliases": [
+     "Wahid"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The One, the Unique"
+   },
+   {
+    "id": "al-baqi",
+    "text": "Al-Baqi",
+    "textAr": "الباقي",
+    "level": 4,
+    "aliases": [
+     "Baqi"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Everlasting"
+   },
+   {
+    "id": "al-warith",
+    "text": "Al-Warith",
+    "textAr": "الوارث",
+    "level": 4,
+    "aliases": [
+     "Warith"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Inheritor"
+   },
+   {
+    "id": "al-sabur",
+    "text": "Al-Sabur",
+    "textAr": "الصبور",
+    "level": 4,
+    "aliases": [
+     "Sabur",
+     "Saboor"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Patient"
+   },
+   {
+    "id": "al-rashid",
+    "text": "Al-Rashid",
+    "textAr": "الرشيد",
+    "level": 4,
+    "aliases": [
+     "Rashid",
+     "Rasheed"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Guide to the Right Path"
+   },
+   {
+    "id": "al-badi",
+    "text": "Al-Badi'",
+    "textAr": "البديع",
+    "level": 4,
+    "aliases": [
+     "Badi",
+     "Badee"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Originator"
+   },
+   {
+    "id": "malik-al-mulk",
+    "text": "Malik al-Mulk",
+    "textAr": "مالك الملك",
+    "level": 4,
+    "aliases": [
+     "Maalik ul-Mulk"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "Owner of All Sovereignty"
+   },
+   {
+    "id": "dhu-al-jalal-wa-al-ikram",
+    "text": "Dhu al-Jalal wa al-Ikram",
+    "textAr": "ذو الجلال والإكرام",
+    "level": 4,
+    "aliases": [
+     "Dhul Jalali wal Ikram",
+     "Zul Jalal wal Ikram"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "Lord of Majesty and Generosity"
+   },
+   {
+    "id": "al-jalil",
+    "text": "Al-Jalil",
+    "textAr": "الجليل",
+    "level": 4,
+    "aliases": [
+     "Jalil",
+     "Jaleel"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Majestic"
+   },
+   {
+    "id": "al-hasib",
+    "text": "Al-Hasib",
+    "textAr": "الحسيب",
+    "level": 4,
+    "aliases": [
+     "Hasib",
+     "Haseeb"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Reckoner"
+   },
+   {
+    "id": "al-muqit",
+    "text": "Al-Muqit",
+    "textAr": "المقيت",
+    "level": 4,
+    "aliases": [
+     "Muqit",
+     "Muqeet"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Nourisher"
+   },
+   {
+    "id": "al-khabir",
+    "text": "Al-Khabir",
+    "textAr": "الخبير",
+    "level": 4,
+    "aliases": [
+     "Khabir",
+     "Khabeer"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The All-Aware"
+   },
+   {
+    "id": "al-hakam",
+    "text": "Al-Hakam",
+    "textAr": "الحكم",
+    "level": 4,
+    "aliases": [
+     "Hakam"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Judge"
+   },
+   {
+    "id": "al-qabid",
+    "text": "Al-Qabid",
+    "textAr": "القابض",
+    "level": 4,
+    "aliases": [
+     "Qabid",
+     "Qaabid"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Withholder"
+   },
+   {
+    "id": "al-basit",
+    "text": "Al-Basit",
+    "textAr": "الباسط",
+    "level": 4,
+    "aliases": [
+     "Basit",
+     "Baasit"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Extender"
+   },
+   {
+    "id": "al-khafid",
+    "text": "Al-Khafid",
+    "textAr": "الخافض",
+    "level": 4,
+    "aliases": [
+     "Khafid"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Abaser"
+   },
+   {
+    "id": "al-rafi",
+    "text": "Al-Rafi'",
+    "textAr": "الرافع",
+    "level": 4,
+    "aliases": [
+     "Rafi",
+     "Raafi'"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Exalter"
+   },
+   {
+    "id": "al-mu-izz",
+    "text": "Al-Mu'izz",
+    "textAr": "المعز",
+    "level": 4,
+    "aliases": [
+     "Muizz",
+     "Mu'izz"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Bestower of Honour"
+   },
+   {
+    "id": "al-mawla",
+    "text": "Al-Mawla",
+    "textAr": "المولى",
+    "level": 4,
+    "aliases": [
+     "Mawla",
+     "Maula"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Patron (Al-Anfal 8:40)"
+   },
+   {
+    "id": "al-nasir",
+    "text": "Al-Nasir",
+    "textAr": "النصير",
+    "level": 4,
+    "aliases": [
+     "Nasir",
+     "Naseer"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Helper (Al-Anfal 8:40)"
+   },
+   {
+    "id": "al-qarib",
+    "text": "Al-Qarib",
+    "textAr": "القريب",
+    "level": 4,
+    "aliases": [
+     "Qarib",
+     "Qareeb"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Near (Al-Baqarah 2:186)"
+   },
+   {
+    "id": "al-jamil",
+    "text": "Al-Jamil",
+    "textAr": "الجميل",
+    "level": 4,
+    "aliases": [
+     "Jamil",
+     "Jameel"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Beautiful (Muslim 91)"
+   },
+   {
+    "id": "al-shafi",
+    "text": "Al-Shafi",
+    "textAr": "الشافي",
+    "level": 4,
+    "aliases": [
+     "Shafi"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Healer (al-Bukhari 5675)"
+   },
+   {
+    "id": "al-mudhill",
+    "text": "Al-Mudhill",
+    "textAr": "المذل",
+    "level": 5,
+    "aliases": [
+     "Mudhill",
+     "Muzill"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Humiliator"
+   },
+   {
+    "id": "al-ba-ith",
+    "text": "Al-Ba'ith",
+    "textAr": "الباعث",
+    "level": 5,
+    "aliases": [
+     "Baith",
+     "Ba'ith"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Resurrector"
+   },
+   {
+    "id": "al-muhsi",
+    "text": "Al-Muhsi",
+    "textAr": "المحصي",
+    "level": 5,
+    "aliases": [
+     "Muhsi"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Accounter"
+   },
+   {
+    "id": "al-mubdi",
+    "text": "Al-Mubdi'",
+    "textAr": "المبدئ",
+    "level": 5,
+    "aliases": [
+     "Mubdi",
+     "Mubdi'"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Originator of creation"
+   },
+   {
+    "id": "al-mu-id",
+    "text": "Al-Mu'id",
+    "textAr": "المعيد",
+    "level": 5,
+    "aliases": [
+     "Muid",
+     "Mu'eed"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Restorer"
+   },
+   {
+    "id": "al-muhyi",
+    "text": "Al-Muhyi",
+    "textAr": "المحيي",
+    "level": 5,
+    "aliases": [
+     "Muhyi"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Giver of Life"
+   },
+   {
+    "id": "al-mumit",
+    "text": "Al-Mumit",
+    "textAr": "المميت",
+    "level": 5,
+    "aliases": [
+     "Mumit",
+     "Mumeet"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Bringer of Death"
+   },
+   {
+    "id": "al-wajid",
+    "text": "Al-Wajid",
+    "textAr": "الواجد",
+    "level": 5,
+    "aliases": [
+     "Wajid"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Finder"
+   },
+   {
+    "id": "al-muqtadir",
+    "text": "Al-Muqtadir",
+    "textAr": "المقتدر",
+    "level": 5,
+    "aliases": [
+     "Muqtadir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The All-Powerful"
+   },
+   {
+    "id": "al-muqaddim",
+    "text": "Al-Muqaddim",
+    "textAr": "المقدم",
+    "level": 5,
+    "aliases": [
+     "Muqaddim"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Expediter"
+   },
+   {
+    "id": "al-mu-akhkhir",
+    "text": "Al-Mu'akhkhir",
+    "textAr": "المؤخر",
+    "level": 5,
+    "aliases": [
+     "Muakhkhir",
+     "Mu'akhir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Delayer"
+   },
+   {
+    "id": "al-muta-ali",
+    "text": "Al-Muta'ali",
+    "textAr": "المتعالي",
+    "level": 5,
+    "aliases": [
+     "Mutaali",
+     "Muta'aal"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Most Exalted"
+   },
+   {
+    "id": "al-muntaqim",
+    "text": "Al-Muntaqim",
+    "textAr": "المنتقم",
+    "level": 5,
+    "aliases": [
+     "Muntaqim"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Avenger"
+   },
+   {
+    "id": "al-muqsit",
+    "text": "Al-Muqsit",
+    "textAr": "المقسط",
+    "level": 5,
+    "aliases": [
+     "Muqsit"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Equitable"
+   },
+   {
+    "id": "al-jami",
+    "text": "Al-Jami'",
+    "textAr": "الجامع",
+    "level": 5,
+    "aliases": [
+     "Jami",
+     "Jaami'"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Gatherer"
+   },
+   {
+    "id": "al-mughni",
+    "text": "Al-Mughni",
+    "textAr": "المغني",
+    "level": 5,
+    "aliases": [
+     "Mughni"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Enricher"
+   },
+   {
+    "id": "al-mani",
+    "text": "Al-Mani'",
+    "textAr": "المانع",
+    "level": 5,
+    "aliases": [
+     "Mani",
+     "Maani'"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Preventer"
+   },
+   {
+    "id": "al-darr",
+    "text": "Al-Darr",
+    "textAr": "الضار",
+    "level": 5,
+    "aliases": [
+     "Darr",
+     "Daarr"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Distresser"
+   },
+   {
+    "id": "al-nafi",
+    "text": "Al-Nafi'",
+    "textAr": "النافع",
+    "level": 5,
+    "aliases": [
+     "Nafi",
+     "Naafi'"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Benefactor"
+   },
+   {
+    "id": "al-ilah",
+    "text": "Al-Ilah",
+    "textAr": "الإله",
+    "level": 5,
+    "aliases": [
+     "Ilah",
+     "Ilaah"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The God (from the Qur'an)"
+   },
+   {
+    "id": "al-qahir",
+    "text": "Al-Qahir",
+    "textAr": "القاهر",
+    "level": 5,
+    "aliases": [
+     "Qahir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Irresistible (Al-An'am 6:18)"
+   },
+   {
+    "id": "al-muhit",
+    "text": "Al-Muhit",
+    "textAr": "المحيط",
+    "level": 5,
+    "aliases": [
+     "Muhit",
+     "Muheet"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Encompassing (Fussilat 41:54)"
+   },
+   {
+    "id": "al-khallaq",
+    "text": "Al-Khallaq",
+    "textAr": "الخلاق",
+    "level": 5,
+    "aliases": [
+     "Khallaq"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Supreme Creator (Al-Hijr 15:86)"
+   },
+   {
+    "id": "al-witr",
+    "text": "Al-Witr",
+    "textAr": "الوتر",
+    "level": 5,
+    "aliases": [
+     "Witr"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Odd, the One (al-Bukhari 6410)"
+   },
+   {
+    "id": "al-tayyib",
+    "text": "Al-Tayyib",
+    "textAr": "الطيب",
+    "level": 5,
+    "aliases": [
+     "Tayyib"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Good, the Pure (Muslim 1015)"
+   },
+   {
+    "id": "al-akram",
+    "text": "Al-Akram",
+    "textAr": "الأكرم",
+    "level": 6,
+    "aliases": [
+     "Akram"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Most Generous (Al-'Alaq 96:3)"
+   },
+   {
+    "id": "al-fatir",
+    "text": "Al-Fatir",
+    "textAr": "الفاطر",
+    "level": 6,
+    "aliases": [
+     "Fatir"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Originator of the heavens (Fatir 35:1)"
+   },
+   {
+    "id": "al-mubin",
+    "text": "Al-Mubin",
+    "textAr": "المبين",
+    "level": 6,
+    "aliases": [
+     "Mubin",
+     "Mubeen"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Manifest Truth (Al-Nur 24:25)"
+   },
+   {
+    "id": "al-rafiq",
+    "text": "Al-Rafiq",
+    "textAr": "الرفيق",
+    "level": 6,
+    "aliases": [
+     "Rafiq",
+     "Rafeeq"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Gentle (al-Bukhari 6927)"
+   },
+   {
+    "id": "al-mannan",
+    "text": "Al-Mannan",
+    "textAr": "المنان",
+    "level": 6,
+    "aliases": [
+     "Mannan"
+    ],
+    "source": "The list of ninety-nine names in al-Tirmidhi 3507 (the number ninety-nine is in al-Bukhari 2736 and Muslim 2677; many critics grade the list's wording weak); further names from the Qur'an and authentic hadith as noted",
+    "note": "The Bestower of Favours (Abu Dawud 1495)"
+   }
+  ],
+  "nearMisses": []
  }
 ]

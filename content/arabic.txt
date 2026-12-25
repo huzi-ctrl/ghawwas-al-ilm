@@ -110,6 +110,10 @@ Kohl |  |  | From Arabic kuhl. | Standard etymological dictionaries (e.g. Oxford
 Muezzin |  | Muazzin | From Arabic mu'adhdhin. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Hookah |  | Huqqa | From Arabic huqqah, via Urdu. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Tabbouleh |  | Tabouli; Tabbouli | From Arabic tabbulah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Couscous |  | Kuskus | From Arabic kuskus, by way of French.
+Sahara |  | Sahara desert | From Arabic sahra', desert.
+Ottoman |  |  | From the Arabic name 'Uthman.
+Bedouin |  | Beduin; Badawi | From Arabic badawi, desert-dweller.
 level: 4
 Saffron |  |  | From Arabic za'faran. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Spinach |  |  | From Arabic isbanakh, from Persian. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
@@ -133,6 +137,13 @@ Carat |  |  | From Arabic qirat. | Standard etymological dictionaries (e.g. Oxfo
 Jar |  |  | From Arabic jarrah. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Hashish |  |  | From Arabic hashish, 'dry herb'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Mummy |  | Mumia | From Arabic mumiya', from Persian mum 'wax'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Souk |  | Souq; Suq | From Arabic suq, market.
+Wadi |  | Wady | From Arabic wadi, valley.
+Aubergine |  |  | From Arabic al-badhinjan.
+Mocha |  | Moka | From the port of al-Mukha in Yemen.
+Kaftan |  | Caftan | From Arabic and Persian qaftan.
+Halva |  | Halwa; Halvah | From Arabic halwa, a sweet.
+Kasbah |  | Casbah | From Arabic qasabah, a citadel.
 level: 5
 Crimson |  |  | From Arabic qirmizi. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Tamarind |  |  | From Arabic tamr hindi, 'Indian date'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
@@ -148,6 +159,21 @@ Mohair |  |  | From Arabic mukhayyar, 'choice cloth'. | Standard etymological di
 Muslin |  |  | From Arabic from Mawsil (Mosul). | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Sash |  |  | From Arabic shash, 'muslin'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Sequin |  |  | From Arabic sikkah, 'coin die', via Italian zecchino. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Racket |  | Racquet | From Arabic rahah, the palm of the hand.
+Tangerine |  |  | From the city of Tangier, Tanjah.
+Azure |  |  | From Arabic lazaward, lapis lazuli.
+Betelgeuse |  |  | From Arabic yad al-jawza', the hand of Orion.
+Altair |  |  | From Arabic al-nasr al-ta'ir, the flying eagle.
+Carob |  |  | From Arabic kharrub.
+Caraway |  |  | From Arabic karawiya.
+Alfalfa |  |  | From Arabic al-fisfisah.
+Borax |  |  | From Arabic bawraq.
+Garble |  |  | From Arabic gharbala, to sift.
+Macramé |  | Macrame | From Arabic miqramah, an embroidered cloth.
+Sirocco |  | Scirocco | From Arabic sharq, east.
+Kismet |  | Qismat | From Arabic qismah, a share.
+Tabla |  |  | From Arabic tabl, a drum.
+Average |  |  | Traced to Arabic 'awar, damage to goods.
 level: 6
 Jerboa |  |  | From Arabic yarbu'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Gerbil |  |  | From Arabic from yarbu' (jerboa). | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
@@ -157,10 +183,13 @@ Natron |  |  | From Arabic natrun. | Standard etymological dictionaries (e.g. Ox
 Tare |  |  | From Arabic tarhah, 'what is thrown away'. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Alembic |  |  | From Arabic al-anbiq. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
 Saluki |  | Saluki dog | From Arabic saluqi. | Standard etymological dictionaries (e.g. Oxford, Merriam-Webster)
+Popinjay |  |  | From Arabic babagha', a parrot.
+Dragoman |  |  | From Arabic tarjuman, an interpreter.
+Realgar |  |  | From Arabic rahj al-ghar, powder of the cave.
 near:
-Safari park | Just 'safari' will do.
-Check / checkmate | From Persian shah mat; usually traced to Persian rather than Arabic. | Check; Checkmate; Chess
-Hazard | Sometimes linked to Arabic al-zahr, but the etymology is uncertain.
+Safari park | Just 'safari' will do. |  |  | تكفي كلمة «safari» وحدها.
+Check / checkmate | From Persian shah mat; usually traced to Persian rather than Arabic. | Check; Checkmate; Chess |  | من الفارسية «شاه مات»؛ وتُردّ عادةً إلى الفارسية لا إلى العربية.
+Hazard | Sometimes linked to Arabic al-zahr, but the etymology is uncertain. |  |  | تُربط أحيانًا بكلمة «الزهر» العربية، لكن أصلها غير مؤكد.
 
 === arabic-grammar-terms
 prompt: Name a term from Arabic grammar (nahw or sarf)
@@ -206,6 +235,12 @@ Munada | منادى | Vocative
 Jumlah ismiyyah | جملة اسمية | Nominal sentence
 @jumlah-filiyyah Jumlah fi'liyyah | جملة فعلية | Verbal sentence
 Damir | ضمير | Pronoun; Dhamir
+Fi'l lazim | الفعل اللازم | Lazim; Intransitive verb | Intransitive verb
+Fi'l muta'addi | الفعل المتعدي | Mutaaddi; Transitive verb | Transitive verb
+Mudaf ilayh | المضاف إليه | Mudaf ilaih | The second part of an idafah, in the genitive
+Mufrad | المفرد | Singular | Singular
+Muthanna | المثنى | Dual | Dual
+Jam' | الجمع | Jama; Plural | Plural
 level: 4
 @murab Mu'rab | معرب | Murab; Declinable
 Mabni | مبني | Indeclinable
@@ -225,6 +260,16 @@ Masdar | مصدر | Verbal noun
 Istithna' | استثناء | Istithna; Exception; Mustathna
 Ism mawsul | اسم موصول | Relative pronoun
 Ism al-isharah | اسم الإشارة | Demonstrative
+Jam' taksir | جمع التكسير | Broken plural; Jam mukassar | The broken plural
+Jam' mudhakkar salim | جمع المذكر السالم | Sound masculine plural | The sound masculine plural
+Jam' mu'annath salim | جمع المؤنث السالم | Sound feminine plural | The sound feminine plural
+Ma'rifah | المعرفة | Definite noun | A definite noun
+Nakirah | النكرة | Nakira; Indefinite noun | An indefinite noun
+Muttasil | الضمير المتصل | Damir muttasil; Attached pronoun | An attached pronoun
+Munfasil | الضمير المنفصل | Damir munfasil; Detached pronoun | A detached pronoun
+Af'al al-khamsah | الأفعال الخمسة | Al-Afal al-khamsa; The five verbs | The five verb patterns that end in nun
+Asma' al-khamsah | الأسماء الخمسة | Al-Asma al-khamsa; Asma al-sittah; The five nouns | Abu, akhu, hamu, fu and dhu
+Majhul | المبني للمجهول | Fil majhul; Passive voice | The passive verb
 level: 5
 Mamnu' min al-sarf | ممنوع من الصرف | Diptote; Mamnu min al-sarf
 Sifah mushabbahah | صفة مشبهة
@@ -232,6 +277,17 @@ Ism al-tafdil | اسم التفضيل | Elative; Comparative
 Ism al-alah | اسم الآلة | Noun of instrument
 Ism al-makan | اسم المكان | Noun of place
 @ism-al-fil Ism al-fi'l | اسم الفعل
+Tasghir | التصغير | Diminutive | The diminutive
+Nisbah | النسب | Nasab; Nisba | The relative adjective in -i
+I'lal | الإعلال | Ilal | Change in a weak letter
+Ibdal | الإبدال |  | Putting one letter in place of another
+Idgham | الإدغام |  | Merging two letters into one
+Mizan sarfi | الميزان الصرفي | Wazn; Al-mizan al-sarfi | The fa'-'ayn-lam pattern for weighing words
+Mujarrad | الفعل المجرد |  | A verb of root letters only
+Mazid fih | الفعل المزيد | Mazid | A verb with added letters
+Sighat al-mubalaghah | صيغة المبالغة | Sighat mubalagha | The intensive form, like ghaffar
+Silat al-mawsul | صلة الموصول | Silah | The clause after a relative noun
+Ta'liq | التعليق |  | Suspending a verb's effect in wording but not in place
 level: 6
 Ishtighal | اشتغال
 Tanazu' | تنازع | Tanazu
@@ -239,6 +295,8 @@ Tarkhim | ترخيم
 Nudbah | ندبة
 Ighra' | إغراء | Ighra
 Tahdhir | تحذير
+Ikhtisas | الاختصاص |  | Naming whom a pronoun means, like "nahnu al-'arab"
+Istighathah | الاستغاثة | Istighatha | Calling for help with "ya la-"
 === arabic-numbers
 prompt: Say a number in Arabic: a counting number, an ordinal or a fraction
 ar: اذكر عددًا بالعربية: عددًا أصليًا أو ترتيبيًا أو كسرًا
@@ -258,6 +316,8 @@ level: 2
 @thamaniyah-8 Thamaniyah (8) | ثمانية | Thamaniya; Thamanya; Thamani; Tamanya; Thamaan; Thamania; ثمان; ثماني; ٨
 @tisah-9 Tis'ah (9) | تسعة | Tisa; Tis'a; Tesa; Tis; Tisah; تسع; ٩
 Sifr (0) | صفر | Sifir; Sefr | Zero; the word gave English "cipher"
+Thalathata 'ashar (13) | ثلاثة عشر | Thalathata ashar; Thalatha ashar
+Mi'atan (200) | مئتان | Miatan; Miatayn; مائتان
 level: 3
 Ahada 'ashar (11) | أحد عشر | Ahada ashar; Ahad ashar; Hdaashar; Hidashar | Eleven
 Ithna 'ashar (12) | اثنا عشر | Ithna ashar; Ithnay ashar; Itnashar; Itnash | Twelve
@@ -270,6 +330,14 @@ Alf (1,000) | ألف | Alf | A thousand
 Milyun (1,000,000) | مليون | Milyun; Malyun; Milyoon; Milyon | A million
 Awwal (first) | أول | Awwal; Awal; Ula; Al-Awwal | The ordinal "first"
 Nisf (half) | نصف | Nisf; Nusf; Nuss | A half
+Arba'ata 'ashar (14) | أربعة عشر | Arbaata ashar; Arbaa ashar
+Khamsata 'ashar (15) | خمسة عشر | Khamsata ashar; Khamsa ashar
+Sittata 'ashar (16) | ستة عشر | Sittata ashar; Sitta ashar
+Sab'ata 'ashar (17) | سبعة عشر | Sabata ashar; Saba ashar
+Thamaniyata 'ashar (18) | ثمانية عشر | Thamaniyata ashar; Thamaniya ashar
+Tis'ata 'ashar (19) | تسعة عشر | Tisata ashar; Tisa ashar
+Sadis (sixth) | سادس | Sadis; السادس
+Sabi' (seventh) | سابع | السابع
 level: 4
 Sittun (60) | ستون | Sittun; Sitteen; Sittin | Sixty
 Sab'un (70) | سبعون | Sabun; Sab'in; Sabeen; Sabin | Seventy
@@ -282,23 +350,31 @@ Khamis (fifth) | خامس | Khamis; Khaamis | The ordinal "fifth"
 'Ashir (tenth) | عاشر | Ashir; Aashir | The ordinal "tenth"
 Thulth (a third) | ثلث | Thulth; Thuluth; Tult | One third
 Rub' (a quarter) | ربع | Rub; Rubu'; Rubu | One quarter
+Thamin (eighth) | ثامن | الثامن
+Tasi' (ninth) | تاسع | التاسع
+Alfan (2,000) | ألفان | Alfayn
+Thalathumi'ah (300) | ثلاثمئة | Thalathu miah; Thalathumia; ثلاثمائة
+Khamsumi'ah (500) | خمسمئة | Khamsu miah; Khamsumia; خمسمائة
+Milyar (a billion) | مليار | Bilyun; بليون
 level: 5
 Khums (a fifth) | خمس | Khums; Khumus | One fifth
 Sudus (a sixth) | سدس | Suds; Sudus | One sixth
 Thumun (an eighth) | ثمن | Thumn; Thumun | One eighth
+Bid' (a few, three to nine) | بضع | Bida
 level: 6
 'Ushr (a tenth) | عشر | Ushr; Ushur | One tenth
+Nayyif (a little over, one to three) | نيف | Nayif
 near:
-One | Say it in Arabic.
-Two | Say it in Arabic.
-Three | Say it in Arabic.
-Four | Say it in Arabic.
-Five | Say it in Arabic.
-Six | Say it in Arabic.
-Seven | Say it in Arabic.
-Eight | Say it in Arabic.
-Nine | Say it in Arabic.
-Ten | Say it in Arabic.
+One | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Two | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Three | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Four | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Five | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Six | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Seven | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Eight | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Nine | Say it in Arabic. |  |  | اذكر العدد بالعربية.
+Ten | Say it in Arabic. |  |  | اذكر العدد بالعربية.
 
 === arabic-family
 prompt: Name a family member, relative or family word in Arabic
@@ -329,6 +405,11 @@ level: 3
 @hafidah-granddaughter Hafidah (granddaughter) | حفيدة | Hafidah; Hafeeda
 @ibn-al-amm-cousin Ibn al-'amm (cousin) | ابن العم | Ibn al-Amm; Cousin
 Taw'am (twin) | توأم | Tawam; Tau'am; Tawaam | Twin
+Bint al-akh (brother's daughter) | بنت الأخ | Bint akh; Niece
+Bint al-ukht (sister's daughter) | بنت الأخت | Bint ukht
+Ibn al-khalah (maternal aunt's son) | ابن الخالة | Ibn khalah
+'A'ilah (family) | عائلة | Aila; Ailah
+Ahl (family, household) | أهل
 level: 4
 @hamu-father-in-law Hamu (father-in-law) | حمو | Hamu; Hamw
 @sihr-in-law Sihr (in-law) | صهر | Sihr; Sahr
@@ -340,25 +421,38 @@ Rabib (stepson) | ربيب | Rabeeb | A wife's son by another husband
 Shaqiq (full brother) | شقيق | Shaqeeq | A brother by both parents
 Bint al-'amm (cousin) | بنت العم | Bint amm; Bint ammi | A paternal uncle's daughter
 Shaqiqah (full sister) | شقيقة | Shaqeeqah | A sister by both parents
+Aqarib (relatives) | أقارب | Qarib; Aqribaa
+Bint al-khal (maternal uncle's daughter) | بنت الخال | Bint khal
+Yatim (orphan) | يتيم | Orphan
+'Aris (bridegroom) | عريس | Arees; Groom
+'Arus (bride) | عروس | Aroos; Bride
+Armalah (widow) | أرملة | Armala; Widow
+Bikr (first-born) | بكر | First-born
 level: 5
 Rabibah (stepdaughter) | ربيبة | Rabeebah; Rabibah | Named in the Qur'an (4:23)
 Ibn al-akh (brother's son) | ابن الأخ | Ibn akh; Ibnul akh | Nephew through a brother
 Ibn al-ukht (sister's son) | ابن الأخت | Ibn ukht; Ibnul ukht | Nephew through a sister
 Murdi'ah (wet nurse) | مرضعة | Murdia; Murdi'a; Umm rada'ah; Milk mother | As Halimah was to the Prophet ﷺ
 Ibn al-khal (maternal cousin) | ابن الخال | Ibn khal; Ibnul khal | A maternal uncle's son
+Silf (wife's sister's husband) | سلف | Silf; Adil
+Dhurriyyah (offspring) | ذرية | Dhurriyya; Offspring
+'Ashirah (clan) | عشيرة | Ashira; Clan
+Darrah (co-wife) | ضرة | Dharra; Co-wife
+Ahfad (grandchildren) | أحفاد | Hafadah; Grandchildren
 level: 6
 Zi'r (foster parent through nursing) | ظئر | Dhi'r; Zhi'r; Thi'r; الظئر | The wet nurse of another's child, or her husband: Abu Sayf was the zi'r of Ibrahim, the Prophet's son ﷺ | Sahih al-Bukhari 1303; Ibn al-Athir, al-Nihayah (z-'-r)
+Kalalah (one who dies with no parent or child) | كلالة | Kalala
 near:
-Mother | Say it in Arabic.
-Father | Say it in Arabic.
-Brother | Say it in Arabic.
-Sister | Say it in Arabic.
-Son | Say it in Arabic.
-Daughter | Say it in Arabic.
-Uncle | Say it in Arabic.
-Aunt | Say it in Arabic.
-Grandmother | Say it in Arabic.
-Grandfather | Say it in Arabic.
+Mother | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Father | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Brother | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Sister | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Son | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Daughter | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Uncle | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Aunt | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Grandmother | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Grandfather | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
 
 === arabic-islamic-phrases
 prompt: Name a common Islamic phrase in Arabic
@@ -392,6 +486,9 @@ Ashhadu anna Muhammadan rasul Allah | أشهد أن محمدًا رسول الل
 Allahumma salli 'ala Muhammad | اللهم صل على محمد | Allahumma salli ala Muhammad
 Rabbana atina fi al-dunya hasanah | ربنا آتنا في الدنيا حسنة | Rabbana atina fid dunya hasanah | Al-Baqarah 2:201
 Rabbi zidni 'ilma | رب زدني علمًا | Rabbi zidni ilma | Ta-Ha 20:114
+Allahumma barik | اللهم بارك | Allahumma barik lahu; Allahumma baarik | Asking Allah to bless what one admires
+Sadaqa Allahu al-'azim | صدق الله العظيم | Sadaqallahul azeem; Sadaqallah | Said by many after reciting the Qur'an
+La ilaha illa Allah wahdahu la sharika lah | لا إله إلا الله وحده لا شريك له | La ilaha illallahu wahdahu la sharika lah; Fourth kalimah | "There is no god but Allah alone, with no partner"
 level: 3
 Subhan Allahi wa bihamdihi | سبحان الله وبحمده | Subhanallahi wa bihamdihi
 @hasbunallahu-wa-nima-al-wakil Hasbunallahu wa ni'ma al-wakil | حسبنا الله ونعم الوكيل | Hasbunallah; Hasbiyallah; Hasbunallahu wa nimal wakeel
@@ -410,6 +507,10 @@ Subhana rabbiya al-'azim | سبحان ربي العظيم | Subhana rabbiyal azi
 Subhana rabbiya al-a'la | سبحان ربي الأعلى | Subhana rabbiyal ala | Said in sujud | Check in: Sahih Muslim 772
 Subhanaka Allahumma wa bihamdik | سبحانك اللهم وبحمدك | Subhanakallahumma wa bihamdika; Kaffarat al-majlis | Begins the expiation of a gathering (and the opening supplication of the prayer) | sunnah.com/tirmidhi:3433
 La ilaha illa anta subhanaka inni kuntu min al-zalimin | لا إله إلا أنت سبحانك إني كنت من الظالمين | Dua of Yunus; La ilaha illa anta subhanaka | The supplication of Yunus | Al-Anbiya' 21:87
+Labbayk Allahumma labbayk | لبيك اللهم لبيك | Labbaik; Labbayk; Talbiyah | The talbiyah of Hajj and 'Umrah
+Jumu'ah mubarakah | جمعة مباركة | Jumma mubarak; Jumuah mubarak | A Friday greeting
+Rahmatullahi wa barakatuh | ورحمة الله وبركاته | Wa rahmatullahi wa barakatuh; Wa rahmatullah | The fuller end of the greeting
+Allahumma inni as'aluka al-jannah | اللهم إني أسألك الجنة | Allahumma inni asalukal jannah | "O Allah, I ask You for Paradise"
 level: 4
 Fi amanillah | في أمان الله | Fi amanillah
 Hayya 'ala al-salah | حي على الصلاة | Hayya alas salah
@@ -422,10 +523,19 @@ Allahu al-musta'an | الله المستعان | Allahul mustaan; Wallahul musta
 Shafakallah | شفاك الله | Shafak Allah; Shafakallahu | Said to someone who is ill
 Hafizahullah | حفظه الله | Hafidhahullah; Hafizahallah | Said after the name of a living scholar
 Jalla jalaluh | جل جلاله | Jalla jalaluhu | Said after the name of Allah
+Ahlan wa sahlan | أهلا وسهلا | Ahlan; Marhaba; Marhaban | A welcome
+Kull 'am wa antum bi-khayr | كل عام وأنتم بخير | Kullu am wa antum bikhair | An 'Eid greeting
+Rabbi ighfir li | رب اغفر لي | Rabbighfirli; Rabbi ighfirli | "My Lord, forgive me", said between the two prostrations
+Ghufranak | غفرانك | Ghufranaka | Said on leaving the toilet
+Ma'adh Allah | معاذ الله | Maazallah; Maadhallah | "Allah forbid"
+Karrama Allahu wajhah | كرم الله وجهه | Karramallahu wajhah | Said after the name of 'Ali
 level: 5
 La ba'sa tahurun in sha' Allah | لا بأس طهور إن شاء الله | La bas tahurun inshallah | Said when visiting the sick | sunnah.com/bukhari:3616
 Ya muqallib al-qulub thabbit qalbi 'ala dinik | يا مقلب القلوب ثبت قلبي على دينك | Ya muqallibal qulub | sunnah.com/tirmidhi:2140
 Ahsan Allahu 'aza'akum | أحسن الله عزاءكم | Ahsanallahu azaakum | A condolence
+Na'udhu billah | نعوذ بالله | Naudhubillah; Nauzubillah | "We seek refuge with Allah"
+Allahumma ajirni min al-nar | اللهم أجرني من النار | Allahumma ajirni minan nar | "O Allah, save me from the Fire"
+Quddisa sirruh | قدس سره | Quddisa sirruhu | Said after the name of a saintly scholar who has died
 level: 6
 Subbuhun quddus | سبوح قدوس | Subbuhun quddusun; Subbuh quddus; Subbuhun quddusun rabbul mala'ikati war-ruh | Said in ruku' and sujud: "Subbuhun quddusun, rabb al-mala'ikati wa al-ruh" | Sahih Muslim 487
 === arabic-animals
@@ -433,6 +543,7 @@ prompt: Name an animal in Arabic
 ar: اذكر حيوانًا بالعربية
 difficulty: easy
 source: Arabic animal names.
+include: arabic-birds=own+1 @na-amah=2, arabic-camels=own+1, arabic-horses, arabic-lion-names
 answers:
 level: 1
 @qitt-cat Qitt (cat) | قط | Qitt; Qittah; Qutta; Bisse; قطة
@@ -473,6 +584,14 @@ level: 3
 @hut-whale Hut (whale) | حوت | Hut; Hoot
 @khinzir-pig Khinzir (pig) | خنزير | Khinzir
 @hudhud-hoopoe Hudhud (hoopoe) | هدهد | Hudhud
+Shah (sheep, ewe) | شاة | Shat
+Jamus (buffalo) | جاموس | Jamoos
+Dubb al-qutb (polar bear) | الدب القطبي | Dubb qutbi
+Baghl (mule) | بغل | Baghal
+Fahd (cheetah) | فهد | Fahad
+Dafda' (frog) | ضفدع | Difda; Dafdaa
+Dhubabah (fly) | ذبابة | Dhubab
+Ba'udah (mosquito) | بعوضة | Baudah; Baud
 level: 4
 @bumah-owl Bumah (owl) | بومة | Bumah; Boomah
 @dalfin-dolphin Dalfin (dolphin) | دلفين | Dulfin; Dolfin
@@ -486,23 +605,46 @@ level: 4
 @babgha-parrot Babgha' (parrot) | ببغاء | Babgha; Babbagha
 @akhtabut-octopus Akhtabut (octopus) | أخطبوط | Akhtabut
 @dabb-lizard Dabb (lizard) | ضب | Dabb
+Wahid al-qarn (rhinoceros) | وحيد القرن | Karkaddan
+Faras al-nahr (hippopotamus) | فرس النهر | Faras an-nahr
+Himar wahshi (zebra) | حمار وحشي | Himar al-wahsh
+Dabu' (hyena) | ضبع | Dab; Dabaa
+Dudah (worm) | دودة | Dud
+Thawr (bull) | ثور | Thor
+'Ijl (calf) | عجل | Ijl
+Tays (he-goat) | تيس | Tais
+Hamal (lamb) | حمل
+Fuqmah (seal) | فقمة | Fuqma
+Sahliyyah (gecko, lizard) | سحلية | Sihliyyah
+Ibn 'Irs (weasel) | ابن عرس | Ibn irs
+Ibn Awa (jackal) | ابن آوى | Ibn Awaa
+Saratan (crab) | سرطان البحر | Sartan; Sultan al-bahr
 level: 5
 @hirba-chameleon Hirba' (chameleon) | حرباء | Hirba
 @nawras-seagull Nawras (seagull) | نورس | Nawras
 @burghuth-flea Burghuth (flea) | برغوث | Barghuth
+Wa'l (ibex) | وعل | Waal
+Maha (oryx) | مها | Mahah
+Nims (mongoose) | نمس | Nems
+Khunfusa' (beetle) | خنفساء | Khunfusa
+Sarsur (cockroach) | صرصور | Sarsoor
+Qamlah (louse) | قملة | Qaml
+Khuld (mole) | خلد
+Yarbu' (jerboa) | يربوع | Yarbu; Jarbu
+Wabr (hyrax) | وبر | Wabar
 level: 6
 @qunfudh-hedgehog Qunfudh (hedgehog) | قنفذ | Qunfudh; Qunfuz
 near:
-Cat | Say it in Arabic.
-Dog | Say it in Arabic.
-Lion | Say it in Arabic.
-Camel | Say it in Arabic.
-Horse | Say it in Arabic.
-Elephant | Say it in Arabic.
-Fish | Say it in Arabic.
-Bird | Say it in Arabic.
-Cow | Say it in Arabic.
-Rabbit | Say it in Arabic.
+Cat | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Dog | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Lion | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Camel | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Horse | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Elephant | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Fish | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Bird | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Cow | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Rabbit | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
 
 === arabic-grammarians
 prompt: Name a grammarian or lexicographer of Arabic
@@ -530,6 +672,7 @@ Al-Farra' | الفراء | Farra | Kufan grammarian (d. 207)
 Al-Mubarrad | المبرد | Mubarrad | Basran grammarian (d. 285)
 Al-Fayruzabadi | الفيروزآبادي | Firuzabadi | Author of al-Qamus al-Muhit (d. 817)
 Al-Jawhari | الجوهري | Jawhari | Author of al-Sihah (d. c. 393)
+Al-Suyuti | السيوطي | Jalal al-Din al-Suyuti | (d. 911)
 level: 5
 Tha'lab | ثعلب | Thalab | Kufan grammarian (d. 291)
 Al-Akhfash al-Awsat | الأخفش الأوسط | Al-Akhfash | Basran grammarian (d. 215)
@@ -549,6 +692,18 @@ Al-Ushmuni | الأشموني | Ushmuni | Commentator on the Alfiyyah (d. c. 900
 Ibn Mu'ti | ابن معط | Ibn Muti | Author of the first Alfiyyah (d. 628)
 Murtada al-Zabidi | مرتضى الزبيدي | Al-Zabidi | Author of Taj al-'Arus (d. 1205)
 Abu 'Ubaydah | أبو عبيدة معمر بن المثنى | Ma'mar ibn al-Muthanna | (d. 209)
+Al-Shalawbin | الشلوبين | Abu Ali al-Shalawbin | (d. 645)
+Ibn Babshadh | ابن بابشاذ | Ibn Babashadh | (d. 469)
+Al-Radi al-Astarabadhi | الرضي الأستراباذي | Radi al-Din al-Astarabadi | Commentator on al-Kafiyah (d. c. 686)
+Ibn Madda' al-Qurtubi | ابن مضاء القرطبي | Ibn Mada | (d. 592)
+Al-Mazini | المازني | Abu Uthman al-Mazini | (d. 249)
+Al-Jarmi | الجرمي | Abu Umar al-Jarmi | (d. 225)
+Ibn Kaysan | ابن كيسان |  | (d. 299)
+Ibn Barhan al-'Ukbari | ابن برهان العكبري |  | (d. 456)
+Al-'Ukbari | أبو البقاء العكبري | Abu al-Baqa al-Ukbari | (d. 616)
+Ibn al-Khashshab | ابن الخشاب |  | (d. 567)
+Al-Muradi | المرادي | Ibn Umm Qasim | (d. 749)
+Khalid al-Azhari | الشيخ خالد الأزهري |  | Author of Sharh al-Tasrih (d. 905)
 level: 6
 Abu Zayd al-Ansari | أبو زيد الأنصاري | Abu Zayd | (d. 215)
 Yunus ibn Habib | يونس بن حبيب | Yunus | Teacher of Sibawayh (d. 182)
@@ -559,6 +714,9 @@ Abu al-Barakat al-Anbari | أبو البركات الأنباري | Al-Anbari | 
 Ibn al-Sikkit | ابن السكيت | Ibn Sikkit | Author of Islah al-Mantiq (d. 244)
 Ibn 'Usfur | ابن عصفور | Ibn Usfur | Andalusi grammarian (d. 669)
 Ibn Khalawayh | ابن خالويه | Ibn Khalawayh | (d. 370)
+Mu'adh al-Harra' | معاذ الهراء | Muadh al-Harra | (d. 187)
+Nasr ibn 'Asim al-Laythi | نصر بن عاصم الليثي |  | Pupil of Abu al-Aswad (d. 89)
+Ibn Kharuf | ابن خروف |  | (d. 609)
 === arabic-dictionaries
 prompt: Name a dictionary of the Arabic language, classical or modern
 ar: اذكر معجمًا من معاجم اللغة العربية، قديمًا أو حديثًا
@@ -598,6 +756,11 @@ Al-Kulliyyat | الكليات | Kulliyyat | By Abu al-Baqa' al-Kafawi (d. 1094)
 Al-Ta'rifat | التعريفات | Tarifat | Definitions of terms, by al-Sharif al-Jurjani (d. 816)
 Muhit al-Muhit | محيط المحيط | Al-Bustani's dictionary | By Butrus al-Bustani
 Al-Furuq al-Lughawiyyah | الفروق اللغوية |  | By Abu Hilal al-'Askari (d. c. 395), on near-synonyms | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Ra'id | الرائد | Mujam al-Raid | By Jubran Mas'ud
+Al-Mu'jam al-Wajiz | المعجم الوجيز |  | By the Arabic Language Academy, Cairo
+Al-Mawrid | المورد | Al-Mawrid Arabic-English dictionary | By Munir and Rohi Baalbaki
+Misbah al-Lughat | مصباح اللغات |  | Arabic to Urdu, by 'Abd al-Hafiz Balyawi
+Al-Qamus al-Jadid | القاموس الجديد |  | Arabic and Urdu, by Wahid al-Zaman Kairanwi
 level: 5
 Al-Mu'arrab | المعرب | Muarrab | Words borrowed into Arabic, by al-Jawaliqi (d. 540)
 Al-Bari' | البارع | Bari | By Abu 'Ali al-Qali (d. 356)
@@ -622,6 +785,10 @@ Al-Fasih | الفصيح |  | By Tha'lab (d. 291) | al-Maktaba al-Shamela, gharib
 Kitab al-Addad of Ibn al-Anbari | الأضداد لابن الأنباري |  | By Abu Bakr Ibn al-Anbari (d. 328), on words with opposite meanings | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Kitab al-Alfaz of Ibn al-Sikkit | كتاب الألفاظ لابن السكيت |  | By Ibn al-Sikkit (d. 244) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Mu'jam al-Sawab al-Lughawi | معجم الصواب اللغوي |  | By Ahmad Mukhtar 'Umar (d. 1424) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Al-Takmilah wa al-Dhayl wa al-Silah | التكملة والذيل والصلة |  | By al-Saghani (d. 650), completing al-Sihah
+Mu'jam al-Lughah al-'Arabiyyah al-Mu'asirah | معجم اللغة العربية المعاصرة |  | By Ahmad Mukhtar 'Umar (d. 1424)
+Supplément aux dictionnaires arabes | تكملة المعاجم العربية | Takmilat al-Maajim al-Arabiyyah; Dozy | By Reinhart Dozy
+Majma' Bihar al-Anwar | مجمع بحار الأنوار |  | By Muhammad Tahir Patni (d. 986), on rare words of hadith
 level: 6
 Al-Majmu' al-Mughith | المجموع المغيث في غريبي القرآن والحديث |  | By Abu Musa al-Madini (d. 581) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Al-Zahir fi Ma'ani Kalimat al-Nas | الزاهر في معاني كلمات الناس |  | By Abu Bakr Ibn al-Anbari (d. 328) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
@@ -642,6 +809,7 @@ Al-Muntakhab min Gharib Kalam al-'Arab | المنتخب من غريب كلام �
 Al-Taqfiyah fi al-Lughah | التقفية في اللغة |  | By al-Bandaniji (d. 284) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Tafsir Gharib ma fi al-Sahihayn | تفسير غريب ما في الصحيحين |  | By al-Humaydi (d. 488) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Tuhfat al-Arib bima fi al-Qur'an min al-Gharib | تحفة الأريب بما في القرآن من الغريب |  | By Abu Hayyan al-Andalusi (d. 745) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
+Lughat al-Qur'an | لغات القرآن |  | Arabic and Urdu, by 'Abd al-Rashid Nu'mani
 === arabic-grammar-books
 prompt: Name a book of Arabic grammar or morphology (nahw or sarf)
 ar: اذكر كتابًا في النحو أو الصرف
@@ -692,6 +860,12 @@ Sharh Ibn al-Nazim | شرح ابن الناظم على ألفية ابن مال�
 Al-Jana al-Dani fi Huruf al-Ma'ani | الجنى الداني في حروف المعاني |  | By Ibn Umm Qasim al-Muradi (d. 749) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Nahw Mir | نحو مير |  | By al-Sayyid al-Sharif al-Jurjani (d. 816) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Al-Tatbiq al-Nahwi | التطبيق النحوي |  | By 'Abduh al-Rajihi | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Hidayat al-Nahw | هداية النحو | Hidayat an-Nahw | A textbook of the Dars-i Nizami, by Abu Hayyan or another
+Sharh Mi'at 'Amil | شرح مئة عامل | Sharh Miat Amil | A commentary on al-Jurjani's hundred governors
+Al-'Awamil al-Mi'ah | العوامل المئة | Miat Amil; Al-Awamil | By 'Abd al-Qahir al-Jurjani (d. 471)
+'Ilm al-Sighah | علم الصيغة | Ilmus Sigha | By 'Inayat Ahmad Kakorvi (d. 1279)
+Mizan al-Sarf | ميزان الصرف | Mizan us-Sarf; Mizan o Munsha'ib | A first book of sarf in the Dars-i Nizami
+Al-Fawa'id al-Diya'iyyah | الفوائد الضيائية | Sharh Mulla Jami; Sharh Jami | Jami's commentary on al-Kafiyah (d. 898)
 level: 5
 Al-Idah | الإيضاح | Idah | By Abu 'Ali al-Farisi
 Al-Muqarrab | المقرب | Muqarrab | By Ibn 'Usfur
@@ -721,6 +895,11 @@ Al-Tadhyil wa al-Takmil | التذييل والتكميل في شرح كتاب �
 Tawdih al-Maqasid wa al-Masalik | توضيح المقاصد والمسالك |  | By Ibn Umm Qasim al-Muradi (d. 749) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Al-Musa'id 'ala Tashil al-Fawa'id | المساعد على تسهيل الفوائد |  | By Ibn 'Aqil (d. 769) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Mawsil al-Tullab ila Qawa'id al-I'rab | موصل الطلاب إلى قواعد الإعراب |  | By Khalid al-Azhari (d. 905) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Tuhfah al-Saniyyah | التحفة السنية | Tuhfah Saniyyah | Commentary on al-Ajurrumiyyah, by Muhammad Muhyi al-Din 'Abd al-Hamid
+Al-Maqsud | المقصود |  | A matn of sarf, attributed to Abu Hanifah
+Marah al-Arwah | مراح الأرواح |  | By Ahmad ibn 'Ali ibn Mas'ud, on sarf
+Fusul-i Akbari | فصول أكبري | Fusul-e-Akbari | On sarf, by 'Ali Akbar Allahabadi
+Al-'Izzi fi al-Tasrif | تصريف العزي | Tasrif al-Izzi; Matn al-Izzi | By 'Izz al-Din al-Zanjani (d. c. 655)
 level: 6
 Al-Jumal fi al-Nahw of al-Khalil | الجمل في النحو المنسوب للخليل |  | Attributed to al-Khalil ibn Ahmad (d. 170) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Al-Intisar li-Sibawayh 'ala al-Mubarrad | الانتصار لسيبويه على المبرد |  | By Ibn Wallad (d. 332) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
@@ -736,7 +915,7 @@ Dalil al-Talibin li-Kalam al-Nahwiyyin | دليل الطالبين لكلام ا
 Sharh Abyat Mughni al-Labib | شرح أبيات مغني اللبيب |  | By 'Abd al-Qadir al-Baghdadi (d. 1093) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Al-Nahw al-Musaffa | النحو المصفى |  | By Muhammad 'Id | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 near:
-Lisan al-'Arab | A dictionary, not a grammar. | Lisan
+Lisan al-'Arab | A dictionary, not a grammar. | Lisan |  | معجم لغوي، لا كتاب نحو.
 
 === arabic-balaghah
 prompt: Name a term from Arabic rhetoric (balaghah)
@@ -776,6 +955,12 @@ Hadhf | الحذف | Ellipsis |
 Khabar | الخبر | Declarative |
 Insha' | الإنشاء | Non-declarative speech |
 Tashbih baligh | التشبيه البليغ | Eloquent simile | A simile without its particle or point of likeness
+Al-Mushabbah | المشبه | Mushabbah | What is compared in a simile
+Al-Mushabbah bihi | المشبه به | Mushabbah bih | What it is compared to
+Wajh al-shabah | وجه الشبه | Wajh al-shibh | The point of likeness
+Adat al-tashbih | أداة التشبيه |  | The word of comparison, like ka-
+Jinas tamm | الجناس التام | Jinas tam | Two words alike in sound with different meanings
+Tashbih tamthil | تشبيه التمثيل | Tashbih tamthili | A simile drawn from a whole scene
 level: 5
 Istifham | الاستفهام | Interrogative |
 Tamanni | التمني | Wishing |
@@ -784,12 +969,22 @@ Mubalaghah | المبالغة | Hyperbole |
 Husn al-ta'lil | حسن التعليل | Fanciful aetiology |
 Radd al-'ajuz 'ala al-sadr | رد العجز على الصدر | Epanadiplosis |
 Iqtibas | الاقتباس | Quotation from the Qur'an or hadith |
+Isti'arah makniyyah | الاستعارة المكنية | Istiara makniyya | A metaphor that hides what is compared to
+Isti'arah tasrihiyyah | الاستعارة التصريحية | Istiara tasrihiyya | A metaphor that names what is compared to
+Tashbih maqlub | التشبيه المقلوب |  | A simile turned round
+Mura'at al-nazir | مراعاة النظير | Muraat al-nazir | Bringing related things together
+Amr (command) | الأمر | Amr | A command
+Nahy | النهي |  | A prohibition
+Bara'at al-istihlal | براعة الاستهلال | Baraat al-istihlal | An opening that hints at the subject
+Luzum ma la yalzam | لزوم ما لا يلزم | Luzumiyyat | Rhyming on more letters than needed
 level: 6
 Tadmin | التضمين | Inclusion of a line by another poet |
 Tajahul al-'arif | تجاهل العارف | Feigned ignorance |
 Al-laff wa al-nashr | اللف والنشر | Involution and evolution |
 Ta'kid al-madh bima yushbih al-dhamm | تأكيد المدح بما يشبه الذم | Praise in the form of blame |
 Isti'arah tamthiliyyah | الاستعارة التمثيلية | Allegory |
+Istikhdam | الاستخدام |  | Using a word in one sense and its pronoun in another
+Al-uslub al-hakim | أسلوب الحكيم | Uslub al-hakim | Answering what should have been asked
 === arabic-prosody
 prompt: Name a metre of classical Arabic poetry or a term of prosody ('arud)
 ar: اذكر بحرًا من بحور الشعر العربي أو مصطلحًا من علم العروض
@@ -806,11 +1001,14 @@ Al-Basit | البسيط | Basit | A metre
 Al-Rajaz | الرجز | Rajaz | A metre
 Qafiyah | القافية | Qafiya; Rhyme |
 Bayt | البيت | Line; Verse |
+Bahr | بحر | Metre; Meter; Buhur | One of the sixteen metres | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
 level: 3
 Al-Wafir | الوافر | Wafir | A metre
 Al-Khafif | الخفيف | Khafif | A metre
 Al-Ramal | الرمل | Ramal | A metre
 Al-Mutaqarib | المتقارب | Mutaqarib | A metre
+Wazn | وزن | Measure; Metre pattern | The measure of a line | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Nazm | نظم | Versification; Verse composition | Speech set in metre and rhyme | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
 level: 4
 Al-Sari' | السريع | Sari | A metre
 Al-Madid | المديد | Madid | A metre
@@ -827,6 +1025,16 @@ Taqti' | التقطيع | Scansion |
 Qit'ah | القطعة | Qita; Short poem |
 Muwashshah | الموشح | Muwashshah | A strophic Andalusi form
 Zajal | الزجل | Zajal | A strophic form in colloquial Arabic
+Hashw | حشو | Hashw; Filling | The feet of a half-line other than its last | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Tasri' | تصريع | Tasri; Matching rhyme in the opening line | Making the 'arud rhyme with the darb in an opening line | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Al-Dawa'ir | الدوائر العروضية | Dawa'ir; Circles; Al-Khalil's circles | The five circles in which al-Khalil set the metres | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Bayt al-qasid | بيت القصيد |  | The finest line of a poem
+Diwan | الديوان |  | A poet's collected poems
+Mu'allaqah | المعلقة | Muallaqat; Muallaqa | One of the famous long odes before Islam
+Ghazal | الغزل |  | Love poetry
+Hija' | الهجاء | Hijaa | Satire in verse
+Madih | المديح | Madh | Praise poetry
+Ritha' | الرثاء | Rithaa; Marthiyah | Poetry for the dead
 level: 5
 Al-Mudari' | المضارع | Mudari | A metre
 Al-Mujtathth | المجتث | Mujtath | A metre
@@ -835,10 +1043,39 @@ Zihaf | الزحاف | Zihaf | A permitted change in a foot
 Watad | الوتد | Peg | A unit of three letters
 Sabab | السبب | Cord | A unit of two letters
 Urjuzah | الأرجوزة | Urjuza | A poem in rajaz
+Fasilah | فاصلة | Fasila; Fasilah sughra; Fasilah kubra | Three or four moving letters followed by a still one | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Majzu' | مجزوء | Majzu; Shortened line | A line that has lost the last foot of each half | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Mashtur | مشطور | Mashtur | A line that has lost one of its halves | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Tadwir | تدوير | Tadwir; Mudawwar | A word shared between the two halves of a line | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Ridf | ردف | Ridf | A long vowel just before the rawi | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Ta'sis | تأسيس | Tasis | An alif two letters before the rawi | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Wasl | وصل | Wasl | A letter of prolongation or a ha' after the rawi | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Iqwa' | إقواء | Iqwa | A rhyme fault: the vowel of the rawi changes | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Ita' | إيطاء | Ita; Itaa | A rhyme fault: the same rhyme word comes back too soon | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Tadmin | تضمين | Tadmin | A rhyme word whose sense needs the next line | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Khabn | خبن | Khabn | Dropping the second letter of a foot when it is still | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Qabd | قبض | Qabd | Dropping the fifth letter of a foot when it is still | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Idmar | إضمار | Idmar | Making the second letter of a foot still | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Mawaliya | المواليا | Mawwal | A folk verse form
+Muzdawij | المزدوج |  | Couplets that each have their own rhyme
+Khazl | الخزل |  | A double zihaf: idmar with tayy
+Batr | البتر |  | Dropping the last sabab and cutting the watad
+Tarfil | الترفيل |  | Adding a light sabab at the end
+Tadhyil | التذييل |  | Adding a still letter at the end
+Qat' | القطع | Qata | Cutting the end of a joined watad
+Hadhf | الحذف |  | Dropping the last light sabab
+Tawjih | التوجيه |  | The vowel before a still rawi
 level: 6
 Al-Muqtadab | المقتضب | Muqtadab | A metre
+Tayy | طي | Tayy; Tai | Dropping the fourth letter of a foot when it is still | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Kaff | كف | Kaff | Dropping the seventh letter of a foot when it is still | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Manhuk | منهوك | Manhuk | A line that has lost two-thirds of its feet | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Khuruj | خروج | Khuruj | The letter of prolongation after a ha' of wasl | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Sinad | سناد | Sinad | A rhyme fault in the letters before the rawi | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Ikfa' | إكفاء | Ikfa | A rhyme fault: the rawi changes to a letter close to it | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
+Dakhil | دخيل | Dakhil | The moving letter between the alif of ta'sis and the rawi | Check in: al-Khatib al-Tabrizi, al-Kafi fi al-Arud wa al-Qawafi
 near:
-Nathr | Nathr is prose, the opposite of verse: it has no metre, so it is not a term of prosody. | Prose; النثر
+Nathr | Nathr is prose, the opposite of verse: it has no metre, so it is not a term of prosody. | Prose; النثر |  | النثر ضد الشعر: لا وزن له، فليس من مصطلحات العروض.
 
 === arabic-poets
 prompt: Name a poet who wrote in Arabic
@@ -870,6 +1107,9 @@ Tarafah ibn al-'Abd | طرفة بن العبد | Tarafa | Pre-Islamic poet of th
 'Amr ibn Kulthum | عمرو بن كلثوم | Amr ibn Kulthum | Pre-Islamic poet of the Mu'allaqat
 Al-Nabighah al-Dhubyani | النابغة الذبياني | Nabigha | Pre-Islamic poet
 Majnun Layla | مجنون ليلى | Qays ibn al-Mulawwah; Majnun | Umayyad love poet
+Ibn Nubatah al-Misri | ابن نباتة المصري |  | (d. 768)
+Khalil Mutran | خليل مطران |  | "Poet of the two lands"
+Khalil Gibran | جبران خليل جبران | Gibran; Jibran Khalil Jibran; Kahlil Gibran | Lebanese writer in Arabic and English
 level: 4
 Al-Harith ibn Hillizah | الحارث بن حلزة | Harith ibn Hilliza | Pre-Islamic poet of the Mu'allaqat
 Al-A'sha | الأعشى | Al-Asha | Pre-Islamic poet
@@ -884,6 +1124,17 @@ Bashshar ibn Burd | بشار بن برد | Bashshar | Abbasid poet
 Hafiz Ibrahim | حافظ إبراهيم | Hafez Ibrahim | Egyptian poet, "Poet of the Nile"
 Badr Shakir al-Sayyab | بدر شاكر السياب | Al-Sayyab | Iraqi pioneer of free verse (d. 1964 CE)
 Abu al-Qasim al-Shabbi | أبو القاسم الشابي | Al-Shabbi | Tunisian poet (d. 1934 CE)
+Layla al-Akhyaliyyah | ليلى الأخيلية
+Abu Dhu'ayb al-Hudhali | أبو ذؤيب الهذلي
+Kuthayyir 'Azzah | كثير عزة | Kuthayyir
+'Abid ibn al-Abras | عبيد بن الأبرص | Abid ibn al-Abras
+Hatim al-Ta'i | حاتم الطائي | Hatim Tai; Hatim | Famous for generosity
+Al-Samaw'al | السموأل | Samuel ibn Adiya; Al-Samawal ibn Adiya | Famous for keeping faith
+Umayyah ibn Abi al-Salt | أمية بن أبي الصلت
+Al-Muhalhil | المهلهل بن ربيعة | Muhalhil ibn Rabiah; Al-Zir Salim
+Ilya Abu Madi | إيليا أبو ماضي | Elia Abu Madi
+Fadwa Tuqan | فدوى طوقان |  | A Palestinian woman poet
+Samih al-Qasim | سميح القاسم |  | Palestinian poet
 level: 5
 Abu al-'Atahiyah | أبو العتاهية | Abul Atahiya | Abbasid poet of asceticism
 Abu Tammam | أبو تمام | Abu Tammam | Abbasid poet and compiler of al-Hamasah
@@ -894,11 +1145,21 @@ Abu Firas al-Hamdani | أبو فراس الحمداني | Abu Firas | Hamdanid p
 Al-Sharif al-Radi | الشريف الرضي | Sharif Radi | Poet and compiler of Nahj al-Balaghah
 Ibn Zaydun | ابن زيدون | Ibn Zaidun | Andalusi poet
 Muhammad Mahdi al-Jawahiri | محمد مهدي الجواهري | Al-Jawahiri | Iraqi poet (d. 1997 CE)
+Durayd ibn al-Simmah | دريد بن الصمة
+Al-Mutalammis | المتلمس
+'Abbas ibn al-Ahnaf | العباس بن الأحنف
+Muslim ibn al-Walid | مسلم بن الوليد | Sari al-Ghawani
+Ibn Hani' al-Andalusi | ابن هانئ الأندلسي | Ibn Hani | (d. 362)
+Ibn Khafajah | ابن خفاجة |  | (d. 533)
+Usamah ibn Munqidh | أسامة بن منقذ |  | (d. 584)
+Safi al-Din al-Hilli | صفي الدين الحلي |  | (d. c. 750)
+Baha' al-Din Zuhayr | بهاء الدين زهير | Al-Baha Zuhayr | (d. 656)
+Ma'ruf al-Rusafi | معروف الرصافي
 level: 6
 Ibn al-Farid | ابن الفارض | Ibn Farid | Sufi poet of Cairo
 near:
-Rumi | Wrote mainly in Persian. | Jalal al-Din Rumi
-Hafez | Wrote in Persian. | Hafiz of Shiraz
+Rumi | Wrote mainly in Persian. | Jalal al-Din Rumi |  | كتب بالفارسية في الغالب.
+Hafez | Wrote in Persian. | Hafiz of Shiraz |  | كتب بالفارسية.
 
 === arabic-calligraphy
 prompt: Name a style of Arabic script or a famous calligrapher
@@ -934,6 +1195,9 @@ Ghubar | الغبار | Ghubari | A tiny script for pigeon post and miniature Qu
 Sini | الخط الصيني | Chinese Arabic script | Arabic as written in China
 Ibn Muqlah | ابن مقلة | Ibn Muqla | Systematised the proportions of the scripts (d. 940 CE)
 Ibn al-Bawwab | ابن البواب | Ibn Bawwab | Calligrapher of Baghdad (d. 1022 CE)
+Nabataean script | الخط النبطي | Nabati; Nabataean | The older script that Arabic writing grew from
+Muallah | المعلى | Mualla | A modern Iranian style
+Siyaqat | خط السياقة | Siyakat | The script of Ottoman account books
 level: 5
 Bihari | البهاري | Bihari | A script of medieval India
 Sudani | السوداني | Sudani | A script of West Africa
@@ -944,6 +1208,13 @@ Mustafa Rakım | مصطفى راقم | Mustafa Raqim | Ottoman calligrapher (d. 
 Kazasker Mustafa İzzet | قاضي عسكر مصطفى عزت | Mustafa Izzet | Wrote the great roundels of Hagia Sophia (d. 1876 CE)
 Hamid Aytaç | حامد الآمدي | Hamid al-Amidi | Turkish calligrapher (d. 1982 CE)
 Hashim Muhammad al-Baghdadi | هاشم محمد البغدادي | Hashim al-Baghdadi | Iraqi calligrapher (d. 1973 CE)
+Al-Dahhak ibn 'Ajlan | الضحاك بن عجلان |  | Early 'Abbasid calligrapher
+Musnad | خط المسند | Al-Musnad | The script of ancient Yemen
+Zuhdi Effendi | عبد الله زهدي | Abdullah Zuhdi | Wrote the inscriptions of the Prophet's Mosque in the Ottoman age
+Uthman Taha | عثمان طه | Osman Taha | Calligrapher of the Madinah mushaf
+Seyyid Kasim Gubari | قاسم غباري | Kasim Gubari
+Mehmed Es'ad Yesari | محمد أسعد اليساري | Yesari | Ottoman master of nasta'liq, who wrote with his left hand
+Muhammad Husayn Kashmiri | محمد حسين الكشميري | Zarrin Qalam | Akbar's calligrapher, "Golden Pen"
 level: 6
 Mir 'Ali Tabrizi | مير علي التبريزي | Mir Ali | Credited with shaping Nasta'liq (fl. 14th century)
 Mir 'Imad | مير عماد الحسني | Mir Emad | Master of Nasta'liq (d. 1615 CE)
@@ -983,6 +1254,10 @@ Kaff | كف | Kaf | Palm of the hand
 Qadam | قدم | Qadam | Foot
 Raqabah | رقبة | Raqaba | Neck, nape
 Lihyah | لحية | Lihya | Beard
+Ibham (thumb) | إبهام
+Halq (throat) | حلق
+Dulu' (ribs) | ضلوع | Dil; ضلع
+Surrah (navel) | سرة
 level: 4
 Rukbah | ركبة | Rukba | Knee
 Katif | كتف | Katf | Shoulder
@@ -991,6 +1266,17 @@ Hajib | حاجب | Hajib | Eyebrow
 Jabin | جبين | Jabeen | Forehead
 Khadd | خد | Khad | Cheek
 Dhaqn | ذقن | Dhaqan; Zaqn | Chin
+Rimsh (eyelash) | رمش | Hudb
+Jafn (eyelid) | جفن
+Sharib (moustache) | شارب
+Lithah (gums) | لثة
+Hanjarah (larynx) | حنجرة
+'Adalah (muscle) | عضلة | Adala
+'Irq (vein) | عرق | Wareed
+'Amud faqri (spine) | عمود فقري
+Mi'sam (wrist) | معصم | Misam
+Am'a' (intestines) | أمعاء | Amaa
+Jabhah (forehead) | جبهة | Jabha
 level: 5
 Kabid | كبد | Kabid | Liver
 Ri'ah | رئة | Ria | Lung
@@ -1001,20 +1287,31 @@ Mirfaq | مرفق | Mirfaq | Elbow
 Saq | ساق | Saaq | Shin
 Fakhidh | فخذ | Fakhdh | Thigh
 Dimagh | دماغ | Dimagh | Brain
+Tihal (spleen) | طحال
+Khinsir (little finger) | خنصر
+Binsir (ring finger) | بنصر
+Sabbabah (index finger) | سبابة | Sabbaba
+Nasiyah (forelock) | ناصية | Nasiya
+Mararah (gall bladder) | مرارة | Marara
+Warik (hip) | ورك
+Hadaqah (pupil of the eye) | حدقة
+Tarquwah (collarbone) | ترقوة | Taraqi
 level: 6
 Ka'b | كعب | Kab | Ankle, heel
 Zufr | ظفر | Dhufr | Nail
+Nukha' (marrow) | نخاع
 near:
-Hand | Say it in Arabic: yad. |
-Head | Say it in Arabic: ra's. |
-Eye | Say it in Arabic: 'ayn. |
-Heart | Say it in Arabic: qalb. |
+Hand | Say it in Arabic: yad. |  |  | اذكر الكلمة بالعربية: يد.
+Head | Say it in Arabic: ra's. |  |  | اذكر الكلمة بالعربية: رأس.
+Eye | Say it in Arabic: 'ayn. |  |  | اذكر الكلمة بالعربية: عين.
+Heart | Say it in Arabic: qalb. |  |  | اذكر الكلمة بالعربية: قلب.
 
 === arabic-food
 prompt: Name a food or drink in Arabic
 ar: اذكر طعامًا أو شرابًا بالعربية
 difficulty: easy
 source: Standard Arabic dictionaries (e.g. al-Mu'jam al-Wasit); Hans Wehr, A Dictionary of Modern Written Arabic
+include: arabic-fruit-veg=own+1
 answers:
 level: 1
 Ma' | ماء | Maa; Mai | Water
@@ -1053,6 +1350,11 @@ Khiyar | خيار | Khiyar | Cucumber
 Jazar | جزر | Jazar | Carrots
 Batatis | بطاطس | Batata | Potatoes
 Shurbah | شوربة | Shorba | Soup
+Halwa (sweets) | حلوى | Halawiyyat
+Shawarma | شاورما |  | Meat roasted on a turning spit
+Falafel | فلافل | Taamiyah | Fried bean balls
+Kunafah | كنافة | Kunafa; Knafeh | A sweet of shredded pastry and cheese
+Fatirah (pastry) | فطيرة | Fatayir
 level: 4
 Nabidh | نبيذ | NabeeDh; Nabidh | Nabidh is a traditional Arabic drink made by soaking dates or raisins in water. Verified by Claude (for the owners).
 'Adas | عدس | Adas | Lentils
@@ -1060,12 +1362,32 @@ Zubdah | زبدة | Zubda | Butter
 'Asir | عصير | Aseer | Juice
 Kabsah | كبسة | Kabsa | Spiced rice with meat
 Mansaf | منسف | Mansaf | Lamb and rice with dried yoghurt
+Mandi | مندي |  | Yemeni rice and meat
+Tahinah | طحينة | Tahini
+Khall (vinegar) | خل
+Sawiq (barley meal) | سويق
+'Ajin (dough) | عجين
+Daqiq (flour) | دقيق | Tahin
+Hisa' (broth) | حساء
+Kibbah | كبة | Kibbeh | Pounded wheat and meat
+Kuskus | كسكس | Couscous
+Qishtah (clotted cream) | قشطة | Qashta
+level: 5
+Harisah | هريسة | Haris | Wheat and meat cooked soft
+Aqit (dried curd) | أقط
+Hays (dates with curd and ghee) | حيس
+Talbinah (barley porridge) | تلبينة
+Muluhiyyah | ملوخية | Mulukhiyah | Jute-leaf stew
+Samn (ghee) | سمن
+Dibs (date syrup) | دبس
+Jarish (crushed wheat) | جريش
 level: 6
 Tharid | ثريد | Thareed | Bread soaked in broth, the Prophet's favourite dish
+Khazirah (meat and flour stew) | خزيرة
 near:
-Bread | Say it in Arabic: khubz. |
-Water | Say it in Arabic: ma'. |
-Milk | Say it in Arabic: halib. |
+Bread | Say it in Arabic: khubz. |  |  | اذكر الكلمة بالعربية: خبز.
+Water | Say it in Arabic: ma'. |  |  | اذكر الكلمة بالعربية: ماء.
+Milk | Say it in Arabic: halib. |  |  | اذكر الكلمة بالعربية: حليب.
 
 === arabic-sea-and-pearling
 prompt: Name a word of the sea, ships or pearl diving in Arabic (Gulf words count)
@@ -1092,6 +1414,11 @@ Mallah | ملاح | Mallah | Sailor
 Bahhar | بحار | Bahhar | Seaman
 Markab | مركب | Markab | Vessel
 Qarib | قارب | Qareeb | Boat
+Samak (fish) | سمك
+Muhit (ocean) | محيط
+Shabakah (net) | شبكة
+Bawsalah (compass) | بوصلة
+Manarah (lighthouse) | منارة | Fanar
 level: 4
 Shira' | شراع | Shira | Sail
 Mirsah | مرساة | Mirsat; Anchor | Anchor
@@ -1101,6 +1428,16 @@ Rubban | ربان | Rubban | Captain (standard Arabic)
 Durr | در | Durrah | Large pearls
 Mahar | محار | Mahara; Mahhar | Pearl oysters
 Madd and jazr | المد والجزر | Madd; Jazr; Tide | High and low tide
+Daw (dhow) | داو | Dhow
+Habl (rope) | حبل
+Sakhrah (rock) | صخرة
+Ghub (deep water) | غبة | Ghubbah
+Sayf (sea coast, Gulf word) | السيف | Sif
+Tayyar (current) | تيار
+Duldul (dolphin) | دلفين | Dolphin; Dalfin
+Qirsh (shark) | قرش
+Ghariq (drowned person) | غريق | Gharaq
+Safar (voyage) | سفر
 level: 5
 Nukhadha | نوخذة | Nakhoda; Nokhada; Nakhuda | Captain of a pearling or trading boat (Gulf)
 Saib | سيب | Seeb; Siyub | The crewman who hauls the diver up (Gulf)
@@ -1110,6 +1447,12 @@ Fattam | فطام | Fatam | The diver's nose clip (Gulf)
 Nahham | نهام | Naham | The singer who leads the crew's songs (Gulf)
 Fijiri | فجري | Fjiri | The pearl divers' songs (Bahrain and Kuwait)
 Sanbuk | سنبوك | Sambuk; Sambuq | A kind of dhow
+Battil | بتيل | Bateel | A Gulf ship with a tall sternpost
+Shu'i | شوعي | Shui | A small Gulf dhow
+Baqqarah | بقارة | Baggara | A shallow Gulf boat
+Radif | رضيف | Radheef | The assistant hauler's boy on a pearling ship
+Tabbab | تباب | Tabab | The boy apprentice on a pearling ship
+Qumashah | قماشة | Gmasha | A Gulf word for a pearl
 level: 6
 Bum | بوم | Boom | A large dhow
 Baghlah | بغلة | Baghla | A large ocean-going dhow
@@ -1167,27 +1510,37 @@ Shita' | الشتاء | Shita | Winter
 Rabi' | الربيع | Rabee | Spring
 Kharif | الخريف | Khareef | Autumn
 Zawal | زوال | Zawal; Zawaal | The sun passing its highest point (a prayer-times term)
+Al-an (now) | الآن
+Yanayir (January) | يناير
 level: 4
 Duha | ضحى | Zuha | Forenoon
 Bukrah | بكرة | Bukra; Bukratan | Early morning, as in the Qur'an's "bukratan wa asila" (in spoken Arabic also "tomorrow")
 Asil | أصيل | Aseel; Asilan; Asal | Late afternoon, as in the Qur'an's "bukratan wa asila"
 Sahar | سحر | Sahar | Before dawn
 Shafaq | شفق | Shafaq | Twilight
+Barihah (last night, yesterday) | البارحة
+Muntasaf al-layl (midnight) | منتصف الليل | Nisf al-layl
+Fibrayir (February) | فبراير
+Aghustus (August) | أغسطس
+Disambir (December) | ديسمبر
+'Id (festival day) | عيد
 level: 5
 Istiwa' | استواء | Istiwa; Waqt al-Istiwa | Midday, when the sun is at its highest (a prayer-times term)
+'Ashiyy (evening) | عشي | Ashiyyah
+Qaylulah (midday rest) | قيلولة
 level: 6
 Ghasaq | غسق | Ghasaq | Dusk, darkness
 near:
-Sanah (year) | A length of time; this question asks for a time of day, a day, a month or a season. | Sana; Sanah
-Usbu' (week) | A length of time; this question asks for a time of day, a day, a month or a season. | Usbu; Usboo; Usbu'
-Sa'ah (hour) | A length of time; this question asks for a time of day, a day, a month or a season. | Saa; Sa'ah; Saah
-Daqiqah (minute) | A length of time; this question asks for a time of day, a day, a month or a season. | Daqiqa; Daqiqah
-Thaniyah (second) | A length of time; this question asks for a time of day, a day, a month or a season. | Thaniya; Thaniyah
-Qarn (century) | A length of time; this question asks for a time of day, a day, a month or a season. | Qarn
-Dahr (an age) | A length of time; this question asks for a time of day, a day, a month or a season. | Dahr; Al-Dahr; Dahar
-'Am (year) | A length of time; this question asks for a time of day, a day, a month or a season. | Aam; Am; 'Am
-Monday | Say it in Arabic: al-ithnayn. |
-Morning | Say it in Arabic: sabah. |
+Sanah (year) | A length of time; this question asks for a time of day, a day, a month or a season. | Sana; Sanah |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+Usbu' (week) | A length of time; this question asks for a time of day, a day, a month or a season. | Usbu; Usboo; Usbu' |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+Sa'ah (hour) | A length of time; this question asks for a time of day, a day, a month or a season. | Saa; Sa'ah; Saah |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+Daqiqah (minute) | A length of time; this question asks for a time of day, a day, a month or a season. | Daqiqa; Daqiqah |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+Thaniyah (second) | A length of time; this question asks for a time of day, a day, a month or a season. | Thaniya; Thaniyah |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+Qarn (century) | A length of time; this question asks for a time of day, a day, a month or a season. | Qarn |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+Dahr (an age) | A length of time; this question asks for a time of day, a day, a month or a season. | Dahr; Al-Dahr; Dahar |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+'Am (year) | A length of time; this question asks for a time of day, a day, a month or a season. | Aam; Am; 'Am |  | مدة من الزمن؛ والسؤال عن وقت من اليوم أو يوم أو شهر أو فصل.
+Monday | Say it in Arabic: al-ithnayn. |  |  | اذكر الكلمة بالعربية: الاثنين.
+Morning | Say it in Arabic: sabah. |  |  | اذكر الكلمة بالعربية: صباح.
 
 === arabic-professions
 prompt: Name a job, trade or profession in Arabic (many scholars were named after one, like al-Qaffal, "the locksmith")
@@ -1243,6 +1596,14 @@ Bawwab | بواب | Bawab; Bawwaab | Doorkeeper
 Khatib | خطيب | Khateeb | Preacher of the Friday sermon
 Mufti | مفت | Mufti; المفتي | Mufti, who gives fatwas
 Wazir | وزير | Vizier; Vazir | Minister
+Muharrir (editor) | محرر
+Rassam (painter) | رسام
+Mudir (manager) | مدير
+Sikritir (secretary) | سكرتير
+Itfa'i (firefighter) | إطفائي
+Musawwir (photographer) | مصور
+Safir (ambassador) | سفير
+Mudhi' (broadcaster) | مذيع
 level: 4
 Warraq | وراق | Waraq; Warraaq | Copyist and bookseller
 Sarraf | صراف | Saraf; Sarraaf | Money-changer
@@ -1254,6 +1615,18 @@ Fakhkhari | فخاري | Fakhari | Potter
 Bazzaz | بزاز | Bazaz; Bazzaaz | Cloth seller (al-Bazzaz)
 Zajjaj | زجاج | Zajaj; Zajjaaj | Glassmaker (al-Zajjaj, the grammarian)
 Sabbagh | صباغ | Sabagh; Sabbaagh | Dyer (Ibn al-Sabbagh, the Shafi'i)
+Mizayyin (barber) | مزين
+Dabit (officer) | ضابط
+Mikaniki (mechanic) | ميكانيكي
+Kahraba'i (electrician) | كهربائي
+Sabbak (plumber) | سباك
+Bustani (gardener) | بستاني
+Nahhas (coppersmith) | نحاس
+Dabbagh (tanner) | دباغ
+Labban (milk seller) | لبان
+Zayyat (oil seller) | زيات
+Khashshab (timber merchant) | خشاب
+Nahhat (sculptor) | نحات
 level: 5
 Jassas | جصاص | Jasas; Jassaas | Plasterer (Abu Bakr al-Jassas, the Hanafi)
 Hallaj | حلاج | Halaj; Hallaaj | Cotton-carder (al-Hallaj)
@@ -1261,11 +1634,23 @@ Saffar | صفار | Safar; Saffaar | Coppersmith (al-Saffar)
 Hajjam | حجام | Hajam; Hajjaam | Cupper, who does hijamah
 Kahhal | كحال | Kahal; Kahhaal | Eye doctor
 Muhtasib | محتسب | Muhtasib | Inspector of the market
+Khallal (vinegar seller) | خلال
+Farra' (furrier) | فراء
+Baytar (farrier, vet) | بيطار
+Khassaf (cobbler) | خصاف
+Hannat (wheat seller) | حناط
+Labbad (felt maker) | لباد
+Qattan (cotton seller) | قطان
+Bazzar (seed-oil seller) | بزار
+Tahhan (miller) | طحان
+Haffar (gravedigger) | حفار
+Sarraj (saddler) | سراج
+Rassas (lead worker) | رصاص
 level: 6
 Dallal | دلال | Dalal; Dallaal | Auctioneer, crier of goods for sale
 near:
-Teacher | Give the Arabic word, such as mu'allim. | Doctor; Engineer; Farmer
-Talib | A student, not a job. | Taalib; طالب
+Teacher | Give the Arabic word, such as mu'allim. | Doctor; Engineer; Farmer |  | اذكر الكلمة العربية، مثل: معلّم.
+Talib | A student, not a job. | Taalib; طالب |  | هو الدارس، وليس صاحب مهنة.
 
 === arabic-clothing
 prompt: Name an item of clothing, a head covering or footwear in Arabic
@@ -1313,6 +1698,11 @@ Hizam | حزام | Hizaam; Hezam | Belt
 Shal | شال | Shaal | Shawl
 Mindil | منديل | Mandil; Mendil | Kerchief, handkerchief
 Libas | لباس | Libaas | Clothing (any garment)
+Qubba'ah (hat) | قبعة
+Bantalun (trousers) | بنطلون
+Fustan (dress) | فستان
+Quffaz (glove) | قفاز | Quffazan
+Jallabiyyah (long robe) | جلابية | Galabiya
 level: 4
 Qaba' | قباء | Qaba; Qabaa | Front-opening coat
 Kisa' | كساء | Kisa; Kisaa | Wrap, blanket-cloak
@@ -1322,15 +1712,27 @@ Khamisah | خميصة | Khamisah; Khamisa | Black square cloak with markings
 Sirbal | سربال | Sirbal; Sarabil | Shirt, coat of mail (Qur'anic word)
 Mighfar | مغفر | Mighfar | Mail hood worn under the helmet
 Nitaq | نطاق | Nitaq; Nitaqayn | Waistband (Asma', "she of the two waistbands")
+Rabtat 'unuq (necktie) | ربطة عنق
+Tannurah (skirt) | تنورة
+Burnus (hooded cloak) | برنس
+Jallabah (hooded robe) | جلابة
+Ghilalah (undergarment) | غلالة
+Qabqab (wooden clog) | قبقاب
 level: 5
 Farruj | فروج | Farruj; Farrouj | Coat slit at the back
 Raytah | ريطة | Raytah; Rayta | Single-piece sheet-wrap
 Lifa'ah | لفافة | Lifafah; Lifafa | Wrapping sheet (also of a shroud)
+Taylasan (scholar's shawl) | طيلسان
+Na'layn (pair of sandals) | نعلين
+Hibarah (striped Yemeni cloak) | حبرة
+Durra'ah (woollen tunic) | دراعة
+Mi'jar (woman's head-wrap) | معجر
 level: 6
 Mi'zar | مئزر | Mizar; Mi'zar | Waist-wrapper
+Khulqan (worn-out clothes) | خلقان
 near:
-Shirt | Give the Arabic word, such as qamis. | Dress; Scarf
-Sari | Not Arabic. | Saree
+Shirt | Give the Arabic word, such as qamis. | Dress; Scarf |  | اذكر الكلمة العربية، مثل: قميص.
+Sari | Not Arabic. | Saree |  | ليست كلمة عربية.
 
 === arabic-nature
 prompt: Name a word of nature or the weather in Arabic: the sky, the land, plants or the elements
@@ -1386,6 +1788,11 @@ Qaws quzah | قوس قزح | Qaws Qazah; Qaws Quzah | Rainbow
 Shihab | شهاب | Shuhub | Shooting star
 Kusuf | كسوف | Kusoof | Eclipse of the sun
 Khusuf | خسوف | Khusoof | Eclipse of the moon
+Buhayrah (lake) | بحيرة
+Hajar karim (gemstone) | حجر كريم
+Tin (clay) | طين
+Fada' (space) | فضاء
+Jaww (weather, air) | جو | Taqs
 level: 4
 'Asifah | عاصفة | Asifa; Asifah | Storm
 Zilzal | زلزال | Zilzaal; Zalzalah | Earthquake
@@ -1398,14 +1805,36 @@ Shalal | شلال | Shallal | Waterfall
 Ghadir | غدير | Ghadeer | Pond, pool
 Saqi' | صقيع | Saqi | Frost
 Shafaq | شفق | Shafaq | Twilight glow
+Sahl (plain) | سهل
+Hadabah (plateau) | هضبة
+Kahf (cave) | كهف | Ghar; غار
+Rabwah (hillock) | ربوة
+Ghusn (branch) | غصن
+Jidhr (root) | جذر
+Badhrah (seed) | بذرة | Badhr
+Nakhlah (palm tree) | نخلة | Nakhl
+Faydan (flood) | فيضان
+Jafaf (drought) | جفاف
+Hararah (heat) | حرارة
+Rutubah (humidity) | رطوبة
+I'sar (whirlwind) | إعصار
 level: 5
 Ghubar | غبار | Ghubaar | Dust in the air
 Sumum | سموم | Samum; Simoom | Hot desert wind
 Wabil | وابل | Waabil | Heavy rain (a Qur'anic word, 2:264-265)
+Nasim (breeze) | نسيم
+Muzn (rain clouds) | مزن
+Wadq (raindrops) | ودق
+Ghayth (relieving rain) | غيث
+Dimah (long quiet rain) | ديمة
+Zamharir (bitter cold) | زمهرير
+Rawdah (meadow) | روضة
+Hajirah (midday heat) | هاجرة
 level: 6
 Hasba' | حصباء | Hasba | Pebbles
+Kisf (pieces of cloud) | كسف
 near:
-Rain | Give the Arabic word, such as matar. | Sun; Moon; Snow
+Rain | Give the Arabic word, such as matar. | Sun; Moon; Snow |  | اذكر الكلمة العربية، مثل: مطر.
 
 === arabic-house
 prompt: Name a part of a house or a thing found in a home, in Arabic
@@ -1468,6 +1897,14 @@ Shawkah | شوكة | Shawka | Fork
 Dallah | دلة | Dalla; Della | Arabic coffee pot
 Miknasah | مكنسة | Miknasa | Broom
 Mabkharah | مبخرة | Mabkhara; Mabkhra | Incense burner
+Tabaq (plate) | طبق
+Furn (oven) | فرن
+Thallajah (fridge) | ثلاجة
+Ghassalah (washing machine) | غسالة
+Tilfaz (television) | تلفاز
+Sa'at al-ha'it (wall clock) | ساعة الحائط | Saah
+Sham'ah (candle) | شمعة
+Maktab (desk) | مكتب
 level: 4
 Dihliz | دهليز | Dehliz | Entrance passage, hallway
 Rawshan | روشن | Roshan; Rawshan | Projecting wooden window (mashrabiyya)
@@ -1479,15 +1916,32 @@ Mihbash | مهباش | Mihbash | Wooden mortar for coffee
 Jarrah | جرة | Jarra | Earthenware jar
 Kanun | كانون | Kanoon | Brazier
 Arikah | أريكة | Arika; Araik; Ara'ik | Couch (a Qur'anic word)
+Shurfah (balcony) | شرفة | Balkunah
+Mirwahah (fan) | مروحة
+Midfa'ah (heater) | مدفأة
+Raha (hand mill) | رحى | Raha
+Dulab (cupboard) | دولاب
+Raff (shelf) | رف
+Hawd (basin) | حوض
+Bi'r (well) | بئر
+Hujrah (chamber) | حجرة
+Qabw (cellar, vault) | قبو
+Midkhanah (chimney) | مدخنة
+Halqat al-bab (door ring) | حلقة الباب | Halqah
 level: 5
 'Atabah | عتبة | Ataba | Doorstep, threshold
 Kuwwah | كوة | Kuwwa; Kowa | Small wall opening
 Mishkat | مشكاة | Mishkaat | Niche for a lamp (Qur'an 24:35)
 Namariq | نمارق | Namraqah; Numruqah | Cushions (a Qur'anic word, 88:15)
+Mizab (roof spout) | ميزاب
+Riwaq (portico) | رواق
+'Amud (pillar) | عمود
+Hawsh (courtyard) | حوش | Haush
+Malqaf (wind catcher) | ملقف | Badgir; Barjil
 level: 6
 Zarabi | زرابي | Zarbiyyah; Zirbiyyah | Spread carpets (a Qur'anic word, 88:16)
 near:
-Door | Give the Arabic word, such as bab. | Window; Chair
+Door | Give the Arabic word, such as bab. | Window; Chair |  | اذكر الكلمة العربية، مثل: باب.
 
 === arabic-character
 prompt: Name a good or bad trait of character in Arabic (like sabr, patience, or kibr, arrogance)
@@ -1547,6 +2001,9 @@ Hirs | حرص | Hirs | Greed, eagerness
 Tama' | طمع | Tama; Tamaa | Greed
 Yaqin | يقين | Yaqeen | Certainty of faith
 Ihtiram | احترام | Ihteram | Respect
+Ta'awun (cooperation) | التعاون
+Ihtiqar (contempt) | الاحتقار
+Zulm (injustice) | الظلم
 level: 4
 Muruwwah | مروءة | Muruwwa; Muru'ah; Murua | Manliness, honour, decency
 Ghurur | غرور | Ghuroor | Self-delusion, vanity
@@ -1560,15 +2017,35 @@ Muraqabah | مراقبة | Muraqaba | Watchfulness over oneself
 Muhasabah | محاسبة | Muhasaba | Taking oneself to account
 Tafakkur | تفكر | Tafakur | Reflection
 Inabah | إنابة | Inaba | Turning back to Allah
+Hazm (firmness) | الحزم
+Waqar (dignity) | الوقار | Waqar
+'Adawah (enmity) | العداوة
+Qaswah (hardness of heart) | القسوة
+Fudul (idle curiosity) | الفضول
+'Ajalah (haste) | العجلة | Ajalah
+Ta'anni (deliberateness) | التأني | Anah
+Nasihah (sincere advice) | النصيحة
+Hikmah (wisdom) | الحكمة
+Birr (goodness) | البر
+Satr (covering faults) | الستر
+'Izzat al-nafs (self-respect) | عزة النفس
 level: 5
 Sama'ah | سماحة | Samaha; Samahah | Easygoingness, tolerance
 Tawaddud | تودد | Tawadud | Showing affection
 Mudahanah | مداهنة | Mudahana | Flattery that compromises the truth
 Shamatah | شماتة | Shamata | Gloating over another's misfortune
+Tajassus (spying) | التجسس
+Tanabuz (bad nicknames) | التنابز بالألقاب
+Lamz (fault-finding) | اللمز | Hamz
+Khuyala' (strutting pride) | الخيلاء
+Batar (thankless pride) | البطر
+Futuwwah (chivalry) | الفتوة
+Mujun (shamelessness) | المجون
+Ghibtah (wishing the same good) | الغبطة
 level: 6
 Mudarah | مداراة | Mudarat; Mudaraa | Tact, courtesy (praised, unlike mudahanah)
 near:
-Patience | Give the Arabic word, such as sabr. | Gratitude; Honesty; Envy
+Patience | Give the Arabic word, such as sabr. | Gratitude; Honesty; Envy |  | اذكر الكلمة العربية، مثل: صبر.
 
 === arabic-camels
 prompt: Name a word for a camel in Arabic: by its age, its kind or its use (like naqah, a she-camel)
@@ -1617,16 +2094,32 @@ Hijan | هجان | Hijaan | White camels of good breed
 Sharif | شارف | Sharif; Sharef | An old she-camel
 Khalifah | خلفة | Khalfah; Khalifa | A pregnant she-camel
 Jimalah | جمالة | Jimala; Jimalat | Camels (as in Qur'an 77:33)
+Matiyyah (riding camel) | مطية
+Hashiyah (young small camels) | حاشية الإبل
+Bukht (two-humped camels) | بخت | Bukhti; بختي
+'Irab (Arabian camels) | عراب
+Jazur (camel for slaughter) | جزور
+Sa'ibah (camel let loose for idols) | سائبة
+Bahirah (camel with slit ears) | بحيرة
+Ham (stud camel set free) | حام
 level: 5
 'Awd | عود | Awd; Aud | An aged camel that still has some strength
 Qahr | قحر | Qahr | An old camel past its strength
 Thilb | ثلب | Thalb; Thilb | An old camel whose tusks have broken
+Shimlal (swift she-camel) | شملال
+Dulul (easily led camel) | ذلول
+Nadih (camel that draws water) | ناضح
+Hajmah (herd of about a hundred) | هجمة
+Sirmah (small herd) | صرمة
+Hunaydah (a hundred camels) | هنيدة
+Harf (lean she-camel) | حرف
+Wajna' (strong-cheeked she-camel) | وجناء
 level: 6
 Kahkah | كحكح | Kahkah | A camel in the last stage of old age
 Majj | ماج | Maj; Majj | A very old camel that cannot hold its saliva
 near:
-Faras | A horse, not a camel. | Faras; فرس
-Himar | A donkey, not a camel. | Himar; حمار
+Faras | A horse, not a camel. | Faras; فرس |  | هذا من الخيل، لا من الإبل.
+Himar | A donkey, not a camel. | Himar; حمار |  | هذا هو الحمار، وليس من الإبل.
 
 === arabic-weapons
 prompt: Name a weapon, a piece of armour or one of the names of the sword in Arabic
@@ -1669,6 +2162,10 @@ Miqla' | مقلاع | Miqla; Miqlaa | Sling
 Dabbabah | دبابة | Dababa; Dabbaba | Siege engine (in modern Arabic, a tank)
 Lamah | لأمة | Lama; La'mah | A warrior's full armour
 Zarad | زرد | Zarad; Zard | Chain mail
+Sikkin (knife) | سكين
+Bunduqiyyah (rifle) | بندقية
+Midfa' (cannon) | مدفع
+Musaddas (pistol) | مسدس
 level: 4
 Mashrafi | مشرفي | Mashrafi; Mashrafiyy | Sword from the Mashārif
 'Adb | عضب | Adb; Adhb | Sword (the cutting one)
@@ -1679,11 +2176,25 @@ Mizraq | مزراق | Mizraaq | Light javelin
 'Anazah | عنزة | Anaza; Anazah | A short staff with a spear point, planted before the Prophet ﷺ as a sutrah
 Baydah | بيضة | Baida; Baydah | Iron helmet
 'Amud | عمود | Amud; Dabbus; دبوس | Mace
+Dhu al-Faqar | ذو الفقار | Zulfiqar; Zulfikar | The Prophet's ﷺ sword, later 'Ali's
+Jawshan (coat of mail plates) | جوشن
+Miqma'ah (iron rod) | مقمعة
+Baltah (battle-axe) | بلطة | Tabar; طبر
+Zujj (butt of a spear) | زج
 level: 5
 Sabighah | سابغة | Sabigha; Sabighat | Full-length coat of mail (Qur'an 34:11)
 Yamani | يماني | Yamani; Yemeni sword | Sword of Yemeni make
+Himalah (sword belt) | حمالة السيف | Hamail
+Hindi (Indian sword) | هندي | Hindiyyah
+Qadib (slender sword) | قضيب
+Makhdham (cutting sword) | مخذم
+Faysal (deciding sword) | فيصل
+'Arradah (small catapult) | عرادة
+Naft (Greek fire) | نفط
+Murhaf (thin sharp blade) | مرهف | Murhaf
 level: 6
 Mitrad | مطرد | Mitrad | Short spear
+Dilas (gleaming mail) | دلاص
 
 === arabic-sounds
 prompt: Name an Arabic word for an animal's cry or another sound (like sahil, the neighing of a horse)
@@ -1749,6 +2260,15 @@ Tantanah | طنطنة | Tantana | The twang of strings
 Ghatit | غطيط | Ghateet; Ghatit | Snoring
 Shakhir | شخير | Shakheer; Shakhir | Snoring through the mouth
 Qarqarah | قرقرة | Qarqara | The rumble of the bowels; the gurgle of a jug
+Dajij (din of a crowd) | ضجيج
+Tasfiq (clapping) | تصفيق
+Sada (echo) | صدى | Sada
+Hams (whisper) | همس
+Sarkhah (scream) | صرخة | Surakh
+'Utas (sneeze) | عطاس
+Ranin (ringing) | رنين | Ranin
+Ghina' (singing) | غناء
+Taghrid (birdsong) | تغريد
 level: 5
 Nahit | نهيت | Naheet; Nahit | A lion's growl, lower than its roar
 Wa'wa'ah | وعوعة | Wa'wa'a; Waw'ah | The howling of a wolf
@@ -1758,11 +2278,20 @@ Saj' | سجع | Saja; Saj | The cooing of a turtle-dove (al-qumri)
 Hayqa'ah | هيقعة | Hayqa'a; Haiqaa | The clash of swords
 Sahil al-Himar | سحيل | Suhal; Sahhil | A donkey's bray at its loudest (with the letter ha', not the horse's sahil)
 Nashish | نشيش | Nasheesh; Nashish | The hiss of a boiling drink
+Anin (moaning) | أنين
+Shahiq (drawing in breath) | شهيق
+Zafir (breathing out, roar of fire) | زفير
+Salsalah (clank of iron) | صلصلة
+Khashkhashah (rustle, clatter) | خشخشة
+Qarqa'ah (rattle) | قعقعة | Qaqaah
+Rikz (faint sound) | ركز
+Dawi (rumble, hum) | دوي
 level: 6
 Qahqa' | قهقاع | Qahqa; Qahqaa | The "laugh" of a bear
 Hatrashah | حترشة | Hatrasha | The sound of locusts eating
 Kalhabah | كلحبة | Kalhaba | The crackle of a fire catching
 Nashnashah | نشنشة | Nashnasha | The sizzle of a frying pan
+Hashrajah (death rattle) | حشرجة
 
 
 === arabic-particles
@@ -1831,23 +2360,28 @@ Hasha | حاشا | Hashaa | "Except": a preposition of exception (Ibn Hisham: al
 Khala | خلا | Khalaa | "Except": a preposition of exception (or a verb)
 Lata | لات | Laata; Lata hin | "It is not (the time)", as in Qur'an 38:3
 Halla | هلّا | Hallaa | "Why not": urging | al-Muradi, al-Jana al-Dani (entry هلا)
+Al-lam al-muzahlaqah | اللام المزحلقة |  | The lam of emphasis moved to inna's predicate
+Mudh | مذ |  | "Since", like mundhu
+'Ada | عدا | Ada | "Except"
 level: 5
 Ajal | أجل |  | "Yes": confirming | al-Muradi, al-Jana al-Dani (entry أجل); Ibn Hisham, Mughni al-Labib, chapter 1 (under the hamzah, in brackets)
 Ala al-istiftahiyyah | ألا الاستفتاحية | Ala al-istiftah; ألا بفتح الهمزة والتخفيف | Ala, the opening particle that calls attention ("ala inna ...")
 Lawma | لوما | Lauma | "Were it not for", "why not": like lawla
 The letter nun | النون | Nun; Noon; Nun al-tawkid; Nun al-wiqayah; ن | The nun of emphasis on verbs (and the nun of protection)
 Aya | أيا | Ayaa | Calling the far | al-Muradi, al-Jana al-Dani (entry أيا); Ibn Hisham, Mughni al-Labib, chapter 1 (under the hamzah, in brackets)
+Idh ma | إذ ما | Idhma | "Whenever", makes two verbs majzum
+An al-mukhaffafah | أن المخففة |  | An lightened from anna
 level: 6
 Jayr | جير | Jair; Jeer; Jayri | "Yes indeed": an answer particle like na'am
 Haya | هيا | Hayaa | Calling the far (its ha is said to replace the hamzah of aya) | al-Muradi, al-Jana al-Dani (entry هيا)
 near:
-Ma'a | A noun (ism), not a particle: Ibn Hisham proves it from its tanwin (ma'an) and from "dhahabtu min ma'ihi". | مع
-'Inda | A noun (ism) of place and time, not a particle (Ibn Hisham). | Inda; عند
-Man | A noun (ism): "who". | من الاسمية
-Kayfa | A noun (ism): "how". | Kaifa; كيف
-Ayna | A noun (ism): "where". | Aina; أين
-Kana | A verb (kana and its sisters), not a particle. | Kaana; كان
-Ana | A pronoun (a noun), not a particle. | أنا
+Ma'a | A noun (ism), not a particle: Ibn Hisham proves it from its tanwin (ma'an) and from "dhahabtu min ma'ihi". | مع |  | «مع» اسم، لا حرف: استدل ابن هشام على ذلك بتنوينها (معًا) وبقولهم «ذهبت من معه».
+'Inda | A noun (ism) of place and time, not a particle (Ibn Hisham). | Inda; عند |  | «عند» اسم للمكان والزمان، لا حرف (ابن هشام).
+Man | A noun (ism): "who". | من الاسمية |  | «مَنْ» (بفتح الميم) اسم، لا حرف.
+Kayfa | A noun (ism): "how". | Kaifa; كيف |  | «كيف» اسم، لا حرف.
+Ayna | A noun (ism): "where". | Aina; أين |  | «أين» اسم، لا حرف.
+Kana | A verb (kana and its sisters), not a particle. | Kaana; كان |  | فعل (كان وأخواتها)، لا حرف.
+Ana | A pronoun (a noun), not a particle. | أنا |  | ضمير (وهو اسم)، لا حرف.
 
 === arabic-horses
 prompt: Name an Arabic word for a horse: its kind, colour, markings, age, gait or place in a race (like faras or kumayt)
@@ -1912,6 +2446,11 @@ Shadikhah | شادخة | Shadikha | A blaze that fills the forehead
 Abrash | أبرش | Abrash | Flecked with small spots of another colour
 Sakb | سكب | Sakab | Light and swift in running; the name of one of the Prophet's horses
 Irkha' | إرخاء | Irkha; Irkhaa | A gallop faster than ihdar
+Kura' (horses as a whole) | كراع | Kura
+Ribat al-khayl (horses kept ready) | رباط الخيل
+'Adiyat (chargers) | العاديات | Adiyat
+Asil (purebred) | أصيل | Asil
+Jamuh (runaway horse) | جموح
 level: 5
 Hazi | حظي | Haziy | The seventh horse in a race, in al-Farra''s list
 Mu'ammal | مؤمل | Muammal | The eighth horse in a race, in al-Farra''s list
@@ -1920,15 +2459,20 @@ Almaz | ألمظ | Almadh | A horse with white on its lower lip
 Ghaybahi | غيهبي | Ghaihabi; Ghayhabi | An intensely black horse
 Shikal | شكال | Shikaal | White on one foreleg and the hind leg of the other side, disliked
 Ihmaj | إهماج | Ihmaaj | The horse's utmost effort in running, the last of its paces
+Tirf (noble horse) | طرف
+Kawdan (heavy pack-horse) | كودن
+Ajrad (short-haired horse) | أجرد
+Yabub (fast, long-striding horse) | يعبوب | Yaboob
+Hadr (a fast gallop) | حضر
 level: 6
 Sinnabi | صنابي | Sinabi | A grey with red mixed in
 Mudannar | مدنر | Mudanar | A horse with spots above those of the abrash
 near:
-Mahr | Mahr (مَهْر) is a dowry; the foal is muhr (مُهْر).
-Horse | Give the Arabic word, such as faras. | Stallion; Mare; Foal
-Jamal | A camel, not a horse. | Naqah; ناقة; جمل
-Himar | A donkey, not a horse. | حمار
-Baghl | A mule, not a horse. | Bighal; بغل
+Mahr | Mahr (مَهْر) is a dowry; the foal is muhr (مُهْر). |  |  | المَهْر هو الصداق؛ أما ولد الفرس فهو المُهْر.
+Horse | Give the Arabic word, such as faras. | Stallion; Mare; Foal |  | اذكر الكلمة العربية، مثل: فرس.
+Jamal | A camel, not a horse. | Naqah; ناقة; جمل |  | هذا من الإبل، لا من الخيل.
+Himar | A donkey, not a horse. | حمار |  | هذا هو الحمار، وليس من الخيل.
+Baghl | A mule, not a horse. | Bighal; بغل |  | هذا هو البغل، وليس من الخيل.
 
 === arabic-learning
 prompt: Name an Arabic word from the world of study and books (like qalam, kitab, madrasah or ijazah)
@@ -1986,6 +2530,13 @@ Mudhakarah | مذاكرة | Mudhakara; Muzakarah; Muzakara | Revision; going ove
 Sama' | سماع | Sama; Samaa | Hearing a book or hadith from the teacher, the highest way of receiving it | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
 Juz' | جزء | Juz; Ajza'; أجزاء | A part of a book; a small hadith booklet | Lisan al-'Arab, root ج ز أ
 Satr | سطر | Sutur; Astur; سطور | A line of writing | Lisan al-'Arab, root س ط ر
+Talib jami'i (university student) | طالب جامعي
+Sabburah (blackboard) | سبورة
+Fasl (classroom, chapter) | فصل
+Shahadah (certificate) | شهادة
+Wajib (homework) | واجب
+Kulliyyah (college) | كلية
+Mustalah (technical term) | مصطلح
 level: 4
 Raqq | رق | Raqq | Parchment (Qur'an 52:3) | Lisan al-'Arab, root ر ق ق
 Mustamli | مستملي | Mustamli | The one who asks the teacher to dictate and repeats it to the gathering | Lisan al-'Arab, root م ل ا (واستمليته الكتاب: سألته أن يمليه علي); Check in: al-Sam'ani, Adab al-Imla' wa al-Istimla'
@@ -1999,15 +2550,33 @@ Mukatabah | مكاتبة | Mukataba | Receiving hadith in writing from the teach
 Rihlah | رحلة | Rihla; Rihlah fi talab al-'ilm | A journey in search of knowledge | Check in: al-Khatib al-Baghdadi, al-Rihlah fi Talab al-Hadith
 Mujallad | مجلد | Mujalladat; مجلدات | A bound volume | Check in: Hans Wehr, root ج ل د
 Hamish | هامش | Haamish; Hawamish | The margin of a page | Check in: Hans Wehr
+Bab (chapter) | باب
+Muqaddimah (introduction) | مقدمة
+Mu'allif (author) | مؤلف | Musannif
+Makhtut (manuscript) | مخطوط | Makhtutah
+Tahqiq (critical edition) | تحقيق
+Bahth (research) | بحث
+Mu'jam (dictionary) | معجم | Qamus
+Tab'ah (edition) | طبعة
+Minhaj (curriculum) | منهاج | Manhaj
 level: 5
 Wijadah | وجادة | Wijada | Finding a scholar's writing and transmitting from it, the last of the eight ways Ibn al-Salah lists | Check in: Ibn al-Salah, Muqaddimah, the 24th kind
 Mashyakhah | مشيخة | Mashyakha | A list of a scholar's teachers and what he heard from them | Check in: al-Kattani, Fihris al-Faharis
+Khizanah (book chest, library) | خزانة
+Ta'liqah (notes on a lesson) | تعليقة
+Mu'id (repetitor) | معيد
+Tasnif (composing a book) | تصنيف
+Mubahathah (discussion of a lesson) | مباحثة
+Mu'aradah (comparing copies) | معارضة | Muqabalah
+Miqlamah (pen case) | مقلمة
+Mibrah (pen knife) | مبراة
 level: 6
 Tirs | طرس | Tirs; Atras; Turus | A sheet written on again after it was erased | Lisan al-'Arab, root ط ر س
 Kaghad | كاغد | Kaghid; Kaaghad | Paper (a Persian word taken into Arabic) | Lisan al-'Arab, root ك غ د
+Balagh (note of how far was read) | بلاغ
 near:
-Book | Give the Arabic word, such as kitab. | Pen; School; Teacher; Student
-Da'wah | Da'wah (دعوة) is a call or invitation; the inkwell is dawat (دواة). | Dawah; دعوة
+Book | Give the Arabic word, such as kitab. | Pen; School; Teacher; Student |  | اذكر الكلمة العربية، مثل: كتاب.
+Da'wah | Da'wah (دعوة) is a call or invitation; the inkwell is dawat (دواة). | Dawah; دعوة |  | الدعوة نداء أو استضافة؛ أما المحبرة فهي الدواة.
 
 === arabic-verbs
 prompt: Give a common Arabic verb (any form: he wrote, I write, to write…)
@@ -2039,6 +2608,11 @@ Kana | كان | Yakunu; Kun; يكون; كن | He was
 Hafiza | حفظ | Yahfazu; يحفظ | He memorised, he kept
 Darasa | درس | Yadrusu; يدرس | He studied
 Ja'a | جاء | Yajiu; Jaa; يجيء | He came
+Laqiya | لقي | Yalqa; يلقى | He met
+Fahima | فهم | Yafhamu; يفهم; Ifham | He understood
+'Asha | عاش | Yaishu; يعيش | He lived
+Mata | مات | Yamutu; يموت | He died
+Wasala | وصل | Yasilu; يصل | He arrived
 level: 3
 Nasara | نصر | Yansuru; Unsur; ينصر | He helped
 Khalaqa | خلق | Yakhluqu; يخلق | He created
@@ -2056,6 +2630,19 @@ Amana | آمن | Yuminu; يؤمن | He believed
 Kasara | كسر | Yaksiru; يكسر | He broke
 Rakiba | ركب | Yarkabu; يركب | He rode
 Bada'a | بدأ | Yabdau; يبدأ | He began
+Takallama | تكلم | Yatakallamu; يتكلم | He spoke
+Sa'ada | ساعد | Yusaidu; يساعد | He helped
+Arsala | أرسل | Yursilu; يرسل | He sent
+Sallama | سلم | Yusallimu; يسلم | He greeted
+Salla | صلى | Yusalli; يصلي | He prayed
+Sama | صام | Yasumu; يصوم | He fasted
+Aghlaqa | أغلق | Yughliqu; يغلق | He closed
+Haraba | هرب | Yahrubu; يهرب | He fled
+Waqa'a | وقع | Yaqau; يقع; Saqata | He fell
+Khasira | خسر | Yakhsaru; يخسر | He lost
+Faza | فاز | Yafuzu; يفوز | He won
+Hajja | حج | Yahujju; يحج | He made Hajj
+Dafa'a | دفع | Yadfau; يدفع | He paid, he pushed
 level: 4
 Ghasala | غسل | Yaghsilu; يغسل | He washed
 Tabakha | طبخ | Yatbukhu; يطبخ | He cooked
@@ -2073,6 +2660,16 @@ Kasaba | كسب | Yaksibu; يكسب | He earned
 Hamala | حمل | Yahmilu; يحمل | He carried
 Sabara | صبر | Yasbiru; Isbir; يصبر | He was patient
 Ghafara | غفر | Yaghfiru; Ighfir; يغفر | He forgave
+Istayqaza | استيقظ | Yastayqizu; يستيقظ | He woke up
+Fakkara | فكر | Yufakkiru; يفكر | He thought
+Hawala | حاول | Yuhawilu; يحاول | He tried
+Istama'a | استمع | Yastamiu; يستمع | He listened
+Ada'a | أضاع | Yudiu; يضيع | He lost, he wasted
+Aslama | أسلم | Yuslimu; يسلم أمره | He became Muslim, he submitted
+Istata'a | استطاع | Yastatiu; يستطيع | He was able
+Aqama | أقام | Yuqimu; يقيم | He established, he stayed
+Tawadda'a | توضأ | Yatawaddau; يتوضأ | He made wudu'
+Zara | زار | Yazuru; يزور | He visited
 level: 5
 Rakada | ركض | Yarkudu; يركض | He ran
 Zara'a | زرع | Yazrau; يزرع | He sowed
@@ -2087,6 +2684,10 @@ Hajara | هجر | Yahjuru; يهجر | He abandoned
 Ijtama'a | اجتمع | Yajtamiu; يجتمع | He gathered
 Arada | أراد | Yuridu; Uridu; يريد | He wanted
 Qata'a | قطع | Yaqtau; يقطع | He cut
+Istaslama | استسلم | Yastaslimu; يستسلم | He surrendered
+Tadahraja | تدحرج | Yatadahraju; يتدحرج | He rolled
+Ihmarra | احمر | Yahmarru; يحمر | He turned red
+Ightanama | اغتنم | Yaghtanimu; يغتنم | He made the most of
 level: 6
 Ittakhadha | اتخذ | Yattakhidhu; يتخذ | He adopted
 Istaqama | استقام | Yastaqimu; يستقيم | He was upright
@@ -2104,6 +2705,7 @@ difficulty: easy
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
 note: Masculine and feminine forms are one answer. Colours count.
 stopwords: al
+include: arabic-colours=own+1
 answers:
 level: 1
 Kabir | كبير | Kabirah; Kabeer; كبيرة | Big
@@ -2149,6 +2751,16 @@ Azraq | أزرق | Zarqa | Blue
 Asfar | أصفر | Safra | Yellow
 Hakim | حكيم | Hakimah; Hakeem | Wise
 Latif | لطيف | Latifah; Lateef | Gentle
+Ghadib (angry) | غاضب | Ghadban
+Mumtaz (excellent) | ممتاز
+Musta'jil (in a hurry) | مستعجل
+Mashghul (busy) | مشغول
+Muhimm (important) | مهم
+Maftuh (open) | مفتوح
+Mughlaq (closed) | مغلق
+Nashit (active) | نشيط
+'Aziz (dear, mighty) | عزيز
+Mukhtalif (different) | مختلف
 level: 4
 'Azim | عظيم | Azimah; Azeem | Great
 Ladhidh | لذيذ | Ladhidhah; Latheeth | Delicious
@@ -2168,6 +2780,15 @@ Ta'ban | تعبان | Tabanah | Tired
 Fadil | فاضل | Fadilah | Virtuous
 Mashhur | مشهور | Mashhurah; Mashhoor | Famous
 Qabih | قبيح | Qabihah; Qabeeh | Ugly
+Hadi' (calm) | هادئ | Hadi
+Mumill (boring) | ممل
+Mufid (useful) | مفيد
+Mudhish (amazing) | مدهش
+Khatir (dangerous) | خطير
+Ahmaq (foolish) | أحمق
+Muhadhdhab (polite) | مهذب
+Mutawadi' (humble) | متواضع
+Mutakabbir (arrogant) | متكبر
 level: 5
 @ariid 'Arid | عريض | Aridah; Areed; Ariid | Broad
 'Amiq | عميق | Amiqah; Ameeq | Deep
@@ -2182,6 +2803,13 @@ Kasul | كسول | Kasulah; Kaslan; Kasool | Lazy
 Sabur | صبور | Sabirah; Saboor | Very patient
 Mujtahid | مجتهد | Mujtahidah | Hard-working
 Thamin | ثمين | Thaminah; Thameen | Precious
+Shamikh (lofty) | شامخ
+Rahb (roomy) | رحب
+Na'im (soft, smooth) | ناعم
+Khashin (rough) | خشن
+Fasih (eloquent) | فصيح
+Jaff (dry) | جاف
+Rasikh (firm) | راسخ
 level: 6
 Nahif | نحيف | Nahifah; Naheef | Thin
 Samin | سمين | Saminah; Sameen | Fat
@@ -2254,6 +2882,14 @@ Hisham | هشام |  | Generosity (one who breaks bread for others)
 Marwan | مروان |  | From a hard white stone
 Sayf | سيف | Saif | Sword
 Badr | بدر | Bader | Full moon
+Yunus | يونس | Younus | The Prophet Yunus
+Ayyub | أيوب | Ayub | The Prophet Ayyub
+Ishaq | إسحاق | Ishak | The Prophet Ishaq
+Ya'qub | يعقوب | Yaqoob | The Prophet Ya'qub
+'Umair | عمير | Umayr | A small form of 'Umar
+Rida | رضا | Raza | Contentment
+Habib | حبيب |  | Beloved
+Jawad | جواد | Jawwad | Generous
 level: 4
 Mu'adh | معاذ | Muaz; Moaz | Protected
 Usamah | أسامة | Osama; Usama | A name of the lion
@@ -2277,6 +2913,20 @@ Zakariyya | زكريا | Zakariya; Zakaria | The prophet Zakariyya's name
 Haydar | حيدر | Haider; Hyder | Lion
 Hatim | حاتم | Hatem | A judge
 Burhan | برهان |  | Proof
+Bakr | بكر |  | A young camel
+Adil | عادل |  | Just
+Akram | أكرم |  | Most generous
+Mansur | منصور | Mansoor | Helped to victory
+Khalil | خليل | Khalil | Close friend
+Wasim | وسيم | Waseem | Handsome
+Nabil | نبيل | Nabeel | Noble
+Sufyan | سفيان | Sufyaan | Perhaps swift, or a wind that carries dust
+Mas'ud | مسعود | Masud | Fortunate
+Hasib | حسيب | Haseeb | Of good standing
+Anwar | أنور |  | More luminous
+Ashraf | أشرف |  | Most noble
+Basim | باسم |  | Smiling
+Taha | طه |  | The opening letters of Surah 20
 level: 5
 Layth | ليث | Laith | Lion
 Usayd | أسيد | Osaid; Usaid | Little lion
@@ -2289,12 +2939,22 @@ Muhannad | مهند | Mohanad | A sword of Indian steel
 Husam | حسام | Hussam | A sharp sword
 Ghayth | غيث | Ghaith | Rain that helps
 Thabit | ثابت | Thabet | Firm
+Khuzaymah | خزيمة | Khuzaima | From khazam, a tree whose bark makes rope
+'Abbad | عباد | Abbad | One who worships much
+Zuhayr | زهير | Zuhair | A small blossom
+Miqdad | مقداد |  | One who cuts, strong
+Safwan | صفوان |  | Smooth rock
+Qatadah | قتادة | Qatada | A thorny tree
+Iyas | إياس | Iyaas | A gift
+'Adnan | عدنان | Adnan | One who stays in a place
+Hammad | حماد | Hammaad | One who praises much
 level: 6
 Dirgham | ضرغام |  | Lion
 'Ukkashah | عكاشة | Ukasha; Okasha | A spider's web, in one account
 Mundhir | منذر | Munthir | Warner
 Rabah | رباح |  | Profit
 Labid | لبيد | Labeed | One who stays
+Shurahbil | شرحبيل | Shurahbeel | An old Yemeni name
 
 === arabic-girls-names
 prompt: Give an Arabic girl's name and you will learn its meaning
@@ -2351,6 +3011,12 @@ Khawlah | خولة | Khawla; Khaula | A gazelle
 Israa | إسراء | Isra | Night journey
 Farida | فريدة | Faridah | Unique; a gem
 Anisah | أنيسة | Anisa | Good company
+Sakinah | سكينة | Sakina | Calm
+Zahrah | زهرة |  | A flower
+Habibah | حبيبة | Habiba | Beloved
+Bushra | بشرى |  | Good news
+Sofia | صوفيا | Sofiya | Wisdom, from Greek
+Qurrat al-'Ayn | قرة العين | Qurratul Ain | Coolness of the eyes, a joy
 level: 4
 Rim | ريم | Reem | White gazelle
 Dalal | دلال |  | Gentle charm
@@ -2374,6 +3040,23 @@ Arwa | أروى |  | Mountain goats
 Juwayriyah | جويرية | Juwairiya; Juwayriyyah | Little girl
 Shifa' | شفاء | Shifa | Healing
 Afnan | أفنان |  | Branches (Qur'an 55:48)
+Bilqis | بلقيس | Bilqees | The queen of Saba'
+Asiyah | آسية | Asiya | One who heals or comforts
+'Afaf | عفاف | Afaf | Chastity
+'Afra' | عفراء | Afra | Whitish, dust-white
+Rabab | رباب |  | White clouds
+Sahar | سحر |  | The end of the night
+Ibtisam | ابتسام |  | Smiling
+Inas | إيناس | Enas | Friendly company
+Manal | منال |  | Attainment
+Maha | مها |  | Wild oryx, famed for its eyes
+Naimah | نعيمة | Naima | Living in ease
+Raja' | رجاء | Rajaa | Hope
+Samiyah | سامية | Samia | Lofty
+Sawsan | سوسن | Susan | Lily
+Thurayya | ثريا | Soraya | The Pleiades
+'Aliyah | عالية | Aliya | High
+Najah | نجاح |  | Success
 level: 5
 Rufaydah | رفيدة | Rufaida | Little support
 Nusaybah | نسيبة | Nusaiba | Of good family
@@ -2390,6 +3073,12 @@ Rumaysa' | رميصاء | Rumaysa | Name of Umm Sulaym
 Su'ad | سعاد | Suad; Souad | Good fortune
 'Atikah | عاتكة | Atika | Pure; perfumed
 Buthaynah | بثينة | Buthaina | Soft level ground
+Zubaydah | زبيدة | Zubaydah; Zubaida | A little cream of butter
+Hamnah | حمنة | Hamna | A kind of small dark grape
+Shaqa'iq | شقائق |  | Anemones
+Razan | رزان | Razan | Dignified
+Sahlah | سهلة | Sahla | Easy, smooth
+Mawiyah | ماوية | Mawiya | A clear mirror
 level: 6
 Mayyadah | ميادة | Mayada | Swaying
 Wijdan | وجدان |  | Feeling
@@ -2458,6 +3147,20 @@ Tama' | طمع | Tama | Greed
 Shakk | شك |  | Doubt
 Yaqin | يقين | Yaqeen | Certainty
 Alam | ألم |  | Pain
+Ihbat (frustration) | إحباط
+Hassasiyyah (sensitivity) | حساسية | Hassasiyyah
+I'jab (admiration) | إعجاب
+Fudul (curiosity) | فضول
+Hamas (enthusiasm) | حماس
+Thiqah (trust) | ثقة
+Wahdah (loneliness) | وحدة
+Ihtiram (respect) | احترام
+Imtinan (gratitude) | امتنان
+Tawattur (tension) | توتر
+Tafa'ul (optimism) | تفاؤل
+Tasha'um (pessimism) | تشاؤم
+Amn (safety) | أمن | Aman
+Istighrab (surprise) | استغراب
 level: 5
 Hawa | هوى | Hawaa | Love, desire
 Gharam | غرام |  | Infatuation
@@ -2475,6 +3178,14 @@ Ulfah | ألفة | Ulfa | Closeness
 Wahshah | وحشة | Wahsha | Loneliness
 Ibtihaj | ابتهاج |  | Rejoicing
 Istiya' | استياء | Istiyaa | Displeasure
+Shajan (tender sadness) | شجن
+Wala' (loyal love) | ولاء
+Shamatah (joy at another's harm) | شماتة
+Inkisar (broken-heartedness) | انكسار
+Wujum (gloomy silence) | وجوم
+Kurbah (distress) | كربة | Karb
+Ghibtah (glad wish for the same good) | غبطة
+Bahjah (delight) | بهجة | Bahjah
 level: 6
 Huyam | هيام |  | Love that wanders like madness
 Sababah | صبابة | Sababa | Tender passion
@@ -2484,6 +3195,7 @@ Hanaq | حنق |  | Fury
 Jadhal | جذل |  | Glee
 Wajd | وجد |  | Ecstasy of love or grief
 Tarah | ترح | Tarah | Sorrow, the opposite of farah
+Law'ah (burning of love) | لوعة
 
 === arabic-city-words
 prompt: Give an Arabic word for a place or thing in a town: a building, shop, road or means of travel
@@ -2536,6 +3248,14 @@ Maqha | مقهى | Qahwah; Cafe | Café
 Markaz | مركز |  | Centre
 Dar | دار | Daar | House, home
 Hammam | حمام |  | Bath-house
+Tariq sari' (motorway) | طريق سريع
+Sinama (cinema) | سينما
+Masbah (swimming pool) | مسبح
+Shaqqah (flat) | شقة
+Taksi (taxi) | تاكسي | Sayyarat ujrah
+Istad (stadium) | إستاد | Istad
+Mutanazzah (park) | متنزه | Muntazah
+Rawdat atfal (nursery) | روضة أطفال
 level: 4
 Maydan | ميدان | Midan; Meydan | Public square
 Mina' | ميناء | Mina | Harbour
@@ -2557,6 +3277,20 @@ Shurtah | شرطة | Shurta | Police
 Barid | بريد | Bareed | Post
 Markab | مركب |  | Boat, vessel
 Khandaq | خندق |  | Moat, trench
+Mirab (garage) | مرآب | Karaj
+Mughsalah (laundry) | مغسلة
+Malja' (shelter) | ملجأ
+Kanisah (church) | كنيسة
+Ma'rid (exhibition hall) | معرض | Marid
+Midkhal (entrance) | مدخل
+Makhraj (exit) | مخرج
+Nafurah (fountain) | نافورة
+Timthal (statue) | تمثال
+Markaz al-shurtah (police station) | مركز الشرطة
+Mazra'ah (farm) | مزرعة
+Dawwar (roundabout) | دوار
+Sikkat hadid (railway) | سكة حديد
+Tram (tram) | ترام
 level: 5
 Khan | خان |  | Caravan inn
 Ribat | رباط |  | Frontier post, lodge
@@ -2571,6 +3305,12 @@ Is'af | إسعاف | Isaf | Ambulance service
 Warshah | ورشة | Warsha | Workshop
 Kulliyyah | كلية | Kulliya | College
 Dahiyah | ضاحية | Dahiya | Suburb
+Zawiyah (small sufi lodge) | زاوية
+Suwayqah (little market) | سويقة
+Rabad (suburb) | ربض
+Dar al-diyafah (guest house) | دار الضيافة | Dar al-diyafah
+Qantarah (arched bridge) | قنطرة
+Rahbah (open square) | رحبة
 level: 6
 Qaysariyyah | قيسارية | Qaysariya; Qissaria | Covered market
 Darb | درب |  | Lane
@@ -2608,6 +3348,9 @@ Suwar | سور |  | Surahs (surah)
 Ayat | آيات | Ayaat | Verses, signs (ayah)
 Malaikah | ملائكة | Malaika; Malaaikah | Angels (malak)
 Aqlam | أقلام | Aqlaam | Pens (qalam)
+Sahabah | صحابة | Ashab; Sahaba | Companions (sahabi)
+Hayawanat | حيوانات |  | Animals (hayawan)
+Sayyarat | سيارات |  | Cars (sayyarah)
 level: 3
 Bihar | بحار | Bihaar; Buhur | Seas (bahr)
 Jibal | جبال | Jibaal | Mountains (jabal)
@@ -2629,6 +3372,17 @@ Asma' | أسماء | Asmaa | Names (ism)
 Khulafa' | خلفاء | Khulafa | Caliphs (khalifah)
 Huruf | حروف | Huroof | Letters (harf)
 Huffaz | حفاظ | Huffaaz | Memorisers (hafiz)
+Aba' | آباء | Abaa | Fathers (ab)
+Abna' | أبناء | Abnaa | Sons (ibn)
+Akhawat | أخوات |  | Sisters (ukht)
+Ummahat | أمهات |  | Mothers (umm)
+Arkan | أركان |  | Pillars (rukn)
+Ahkam | أحكام |  | Rulings (hukm)
+Af'al | أفعال | Afaal | Deeds, verbs (fi'l)
+Afkar | أفكار |  | Thoughts (fikrah)
+Akhbar | أخبار |  | News items (khabar)
+Amwal | أموال |  | Wealth (mal)
+Karasi | كراسي |  | Chairs (kursi)
 level: 4
 Ahadith | أحاديث | Ahaadith | Hadiths (hadith)
 Hudud | حدود | Hudood | Limits (hadd)
@@ -2648,6 +3402,18 @@ Hujjaj | حجاج | Hujjaaj | Pilgrims (hajj)
 Kuffar | كفار | Kuffaar; Kafirun | Disbelievers (kafir)
 Shu'ub | شعوب | Shuoob | Peoples (sha'b)
 Qurra' | قراء | Qurra | Reciters (qari')
+Afwah | أفواه |  | Mouths (fam)
+Ajdad | أجداد |  | Grandfathers (jadd)
+Ghuraba' | غرباء |  | Strangers (gharib)
+Ahzan | أحزان |  | Sorrows (huzn)
+Jawasis | جواسيس |  | Spies (jasus)
+Junud | جنود | Junud | Soldiers (jundi)
+Kunuz | كنوز | Kunuz | Treasures (kanz)
+Madhahib | مذاهب |  | Schools of law (madhhab)
+Manazil | منازل |  | Houses, stages (manzil)
+Tafasir | تفاسير |  | Commentaries on the Qur'an (tafsir)
+Sufun | سفن |  | Ships (safinah)
+Riyah | رياح |  | Winds (rih)
 level: 5
 Qaba'il | قبائل | Qabail | Tribes (qabilah)
 Mafatih | مفاتيح | Mafateeh | Keys (miftah)
@@ -2664,14 +3430,22 @@ Du'at | دعاة | Duat | Callers to Islam (da'i)
 Qudat | قضاة | Qudaat | Judges (qadi)
 Ghazawat | غزوات | Ghazawaat | Battles (ghazwah)
 Fara'id | فرائض | Faraid | Duties (faridah)
+Miyah | مياه |  | Waters (ma')
+Ahillah | أهلة |  | Crescents (hilal)
+A'immah | أئمة | Aimma | Leaders (imam)
+Asliha | أسلحة | Aslihah | Weapons (silah)
+Qawafil | قوافل |  | Caravans (qafilah)
+Awani | أوان |  | Vessels (ina')
+Ibar | إبر |  | Needles (ibrah)
 level: 6
 Awsiya' | أوصياء | Awsiya | Executors (wasi)
 'Afarit | عفاريت | Afarit; Afareet | Strong jinn ('ifrit)
 Salatin | سلاطين | Salateen | Sultans (sultan)
 Tujjar | تجار | Tujjaar | Merchants (tajir)
 Aghniya' | أغنياء | Aghniya | Rich people (ghani)
+Niyaq | نياق | Nuq | She-camels (naqah)
 near:
-Kitab | That is the singular. Give the plural. | muslim; masjid; walad; rasul; nabi; bayt; 'alim; bab; yawm; bint; rajul; imra'ah; mu'min; qalb; surah; ayah; malak; qalam; bahr; jabal; najm; nahr; akh; sadiq; madinah; balad; shajarah; lughah; dawlah; malik; 'amal; din; talib; dars; ism; hadith; hadd; sunnah; fatwa; madrasah; lawn; nasir; waqt; ruh; shahid; faqir; sayf; 'ayn; yad; hajj; kafir; sha'b; qabilah; miftah; kalb; asad; tariq; jumlah; harf; isba'; lu'lu'ah; khalifah; wazir; ustadh; shaykh; da'i; qadi; ghazwah; faridah; wasi; 'ifrit; sultan; hafiz; tajir; qari'; ghani; كتاب; مسلم; مسجد; ولد; رسول; نبي; بيت; عالم; باب; يوم; بنت; رجل; امرأة; مؤمن; قلب; سورة; آية; ملك; قلم; بحر; جبل; نجم; نهر; أخ; صديق; مدينة; بلد; شجرة; لغة; دولة; عمل; دين; طالب; درس; اسم; حديث; حد; سنة; فتوى; مدرسة; لون; ناصر; نصير; وقت; روح; شهيد; فقير; سيف; عين; يد; حاج; كافر; شعب; قبيلة; مفتاح; كلب; طريق; جملة; حرف; إصبع; لؤلؤة; شيخ
+Kitab | That is the singular. Give the plural. | muslim; masjid; walad; rasul; nabi; bayt; 'alim; bab; yawm; bint; rajul; imra'ah; mu'min; qalb; surah; ayah; malak; qalam; bahr; jabal; najm; nahr; akh; sadiq; madinah; balad; shajarah; lughah; dawlah; malik; 'amal; din; talib; dars; ism; hadith; hadd; sunnah; fatwa; madrasah; lawn; nasir; waqt; ruh; shahid; faqir; sayf; 'ayn; yad; hajj; kafir; sha'b; qabilah; miftah; kalb; asad; tariq; jumlah; harf; isba'; lu'lu'ah; khalifah; wazir; ustadh; shaykh; da'i; qadi; ghazwah; faridah; wasi; 'ifrit; sultan; hafiz; tajir; qari'; ghani; كتاب; مسلم; مسجد; ولد; رسول; نبي; بيت; عالم; باب; يوم; بنت; رجل; امرأة; مؤمن; قلب; سورة; آية; ملك; قلم; بحر; جبل; نجم; نهر; أخ; صديق; مدينة; بلد; شجرة; لغة; دولة; عمل; دين; طالب; درس; اسم; حديث; حد; سنة; فتوى; مدرسة; لون; ناصر; نصير; وقت; روح; شهيد; فقير; سيف; عين; يد; حاج; كافر; شعب; قبيلة; مفتاح; كلب; طريق; جملة; حرف; إصبع; لؤلؤة; شيخ |  | هذا هو المفرد. اذكر الجمع.
 
 === arabic-opposites
 prompt: Give an Arabic word from a common pair of opposites (such as "big" and "small")
@@ -2729,6 +3503,17 @@ Zulm | ظلم | Dhulm | Wrong (opposite of 'adl)
 Yusr | يسر |  | Ease (opposite of 'usr)
 Sari' | سريع | Saree | Fast (opposite of bati')
 Wasi' | واسع | Wasi | Wide (opposite of dayyiq)
+Jamil (beautiful) | جميل
+Qabih (ugly) | قبيح
+Abyad (white) | أبيض
+Aswad (black) | أسود
+Sayf (summer) | صيف
+Shita' (winter) | شتاء
+Sharq (east) | شرق
+Gharb (west) | غرب
+Janub (south) | جنوب
+Farah (joy) | فرح
+Huzn (sorrow) | حزن
 level: 4
 Sahl | سهل |  | Easy (opposite of sa'b)
 Sa'b | صعب | Saab | Hard (opposite of sahl)
@@ -2748,6 +3533,24 @@ Dunya | دنيا |  | This world (opposite of akhirah)
 Akhirah | آخرة | Akhira | The next life (opposite of dunya)
 Hudur | حضور |  | Presence (opposite of ghiyab)
 Ghiyab | غياب |  | Absence (opposite of hudur)
+Hubb (love) | حب
+Karahiyyah (hatred) | كراهية | Kurh
+Nazif (clean) | نظيف
+Wasikh (dirty) | وسخ
+Maftuh (open) | مفتوح
+Mughlaq (closed) | مغلق
+Mali' (full) | مليء | Mamlu
+Farigh (empty) | فارغ
+Dhahab (going) | ذهاب
+Iyab (coming back) | إياب
+Bidayah (beginning) | بداية
+Nihayah (end) | نهاية
+Sadiq (friend) | صديق
+'Aduww (enemy) | عدو
+Najah (success) | نجاح
+Fashal (failure) | فشل
+Rakhis (cheap) | رخيص
+Ghali (dear) | غال | غالي
 level: 5
 Ribh | ربح | Rabh | Profit (opposite of khasarah)
 Khasarah | خسارة | Khasara | Loss (opposite of ribh)
@@ -2757,6 +3560,13 @@ Dayyiq | ضيق |  | Narrow (opposite of wasi')
 Bati' | بطيء | Batee | Slow (opposite of sari')
 Hulw | حلو | Halw | Sweet (opposite of murr)
 Murr | مر |  | Bitter (opposite of hulw)
+Mudbir (turning back) | مدبر
+Sihhah (health) | صحة
+Marad (illness) | مرض
+Muttasil (joined) | متصل
+Munfasil (separate) | منفصل
+Mutlaq (absolute) | مطلق | Mutlaq
+Muqayyad (restricted) | مقيد
 level: 6
 'Amiq | عميق | Ameeq | Deep (opposite of dahl)
 Ratb | رطب |  | Moist (opposite of yabis)
@@ -2769,6 +3579,7 @@ ar: اذكر كلمة عربية لشيء في البيت أو المطبخ أو
 difficulty: easy
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic
 stopwords: al, the
+include: arabic-house=own+1 -dar
 answers:
 level: 1
 Bab | باب | Baab | Door
@@ -2813,6 +3624,9 @@ Miqass | مقص |  | Scissors
 Misht | مشط | Musht | Comb
 Hatif | هاتف | Telephone; Tilifun | Telephone
 Fa's | فأس | Fas | Axe
+Hasub (computer) | حاسوب | Kumbyutar
+Kub (mug) | كوب
+Mil'aqat shay (teaspoon) | ملعقة شاي
 level: 4
 Khizanah | خزانة | Khizana | Cupboard
 Sitarah | ستارة | Sitara | Curtain
@@ -2835,6 +3649,17 @@ Zujajah | زجاجة | Zujaja | Bottle
 Firash | فراش |  | Mattress, bed
 Daftar | دفتر |  | Notebook
 Sunduq | صندوق | Sandooq | Box
+Sakhkhan (water heater) | سخان
+Khallat (blender) | خلاط
+Mukayyif (air conditioner) | مكيف
+Sallah (basket) | سلة
+Isfanj (sponge) | إسفنج
+Minshafah (towel) | منشفة
+Ghurbal (sieve) | غربال
+Kis (bag) | كيس
+Zirr (switch, button) | زر
+Lawhah (picture, board) | لوحة
+Tawilat al-kayy | طاولة الكي |  | Ironing board
 level: 5
 Tannur | تنور | Tannoor | Clay oven
 Mawqid | موقد |  | Stove
@@ -2853,6 +3678,14 @@ Raha | رحى | Rahaa | Hand-mill
 Munkhul | منخل |  | Sieve
 Midfa'ah | مدفأة | Midfaa | Heater
 Satl | سطل |  | Pail
+Alat khiyatah (sewing machine) | آلة خياطة | Alat khiyatah
+Mighrafah (ladle) | مغرفة
+Mibsharah (grater) | مبشرة
+Mirjal (cauldron) | مرجل
+Mithqab (drill) | مثقاب
+Mifakk (screwdriver) | مفك
+Mijrafah (shovel) | مجرفة
+Sindan (anvil) | سندان
 level: 6
 Mizlaj | مزلاج |  | Bolt of a door
 'Atabah | عتبة | Ataba | Doorstep
@@ -2907,6 +3740,13 @@ Ta'ab | تعب | Taab | Tiredness
 Waja' | وجع | Waja | Ache
 Tibb | طب |  | Medicine as a science
 Ghidha' | غذاء | Ghidha | Nourishment
+Hassat al-shamm (sense of smell) | حاسة الشم
+Hammam (bath) | حمام
+Is'af (ambulance, first aid) | إسعاف
+Zayt al-habbah al-sawda' (black seed oil) | زيت الحبة السوداء
+'Asal (honey) | عسل
+Wudu' (ablution) | وضوء
+Siwak (tooth-stick) | سواك | Miswak
 level: 4
 Jarrah | جراح | Jarraah | Surgeon
 'Amaliyyah | عملية | Amaliyya | Operation
@@ -2926,6 +3766,20 @@ Hamil | حامل | Haamil | Pregnant
 Wiladah | ولادة | Wilada | Birth
 'Adwa | عدوى | Adwa | Infection
 Riyadah | رياضة | Riyada | Exercise
+Kummamah (face mask) | كمامة
+Fahs (check-up) | فحص
+Wasfah (prescription) | وصفة
+Dawkhah (dizziness) | دوخة | Duwar
+Qalaq (anxiety) | قلق
+Araq (sleeplessness) | أرق
+Imsak (constipation) | إمساك
+Hasa al-kula (kidney stones) | حصى الكلى | Hasa
+Daght al-dam (blood pressure) | ضغط الدم
+'Ilaj nafsi (therapy for the mind) | علاج نفسي
+Tabib asnan (dentist) | طبيب أسنان
+Qabilah (midwife) | قابلة | Dayah
+Rijim (diet) | رجيم
+Qatrah (drops) | قطرة | Qatrah
 level: 5
 Marham | مرهم |  | Ointment
 Ru'af | رعاف | Ruaf | Nosebleed
@@ -2946,6 +3800,14 @@ Takhdir | تخدير |  | Anaesthetic
 Tahlil | تحليل | Tahleel | Medical test
 Ashi''ah | أشعة | Ashia | X-ray
 Laqah | لقاح | Liqah; Tat'im | Vaccine
+Iltihab (inflammation) | التهاب
+Shalal al-atfal (polio) | شلل الأطفال
+Qarhah (ulcer, sore) | قرحة | Qarhah
+Faqr al-dam (anaemia) | فقر الدم
+Sar' (epilepsy) | صرع
+Yaraqan (jaundice) | يرقان
+Kulira (cholera) | كوليرا | Haydah
+'Aqar (medicinal drug) | عقار | Aqqar
 level: 6
 Tiryaq | ترياق |  | Antidote
 Saqam | سقم | Suqm | Sickness
@@ -3006,6 +3868,15 @@ Bina' | بناء | Bina | Building
 Tawakkul | توكل |  | Relying on Allah
 Istiqamah | استقامة | Istiqama | Being upright
 Khilafah | خلافة | Khilafa | Succeeding someone
+Ziyarah (visiting) | زيارة
+Sidq (telling the truth) | صدق
+Shukr (thanking) | شكر
+Sabr (being patient) | صبر
+Hubb (loving) | حب
+Mawt (dying) | موت
+Zawaj (marrying) | زواج
+Fath (opening) | فتح
+Da'wah (inviting) | دعوة | Dawah
 level: 4
 Istighfar | استغفار |  | Asking forgiveness
 Inkar | إنكار |  | Denying
@@ -3028,6 +3899,21 @@ Tafsir | تفسير |  | Explaining
 Isti'mal | استعمال | Istimal | Using
 Intizar | انتظار | Intidhar | Waiting
 Zalzalah | زلزلة | Zilzal | Quaking
+Ibtisam (smiling) | ابتسام
+Tahajjud (rising at night) | تهجد
+Taharah (being clean) | طهارة
+Istislam (surrendering) | استسلام
+Imtihan (testing) | امتحان
+Iktisab (earning) | اكتساب
+Tarbiyah (raising, training) | تربية
+Tasbih (saying subhan Allah) | تسبيح
+Taghyir (changing) | تغيير
+Munaqashah (discussing) | مناقشة
+Muhawalah (trying) | محاولة
+Musafahah (shaking hands) | مصافحة
+Iman (believing) | إيمان
+Islam (submitting) | إسلام
+Ihsan (doing well) | إحسان
 level: 5
 Istikhraj | استخراج |  | Extracting
 Istiqbal | استقبال |  | Facing, welcoming
@@ -3045,6 +3931,12 @@ Zar' | زرع | Zar | Planting
 Rasm | رسم |  | Drawing
 Ghina' | غناء | Ghina | Singing
 Buka' | بكاء | Buka | Weeping
+Ihtijaj (protesting) | احتجاج
+Takalluf (putting on effort) | تكلف
+Taqallub (turning about) | تقلب
+Tawahhum (imagining) | توهم
+Iqshi'rar (shuddering) | اقشعرار
+Ikhdirar (turning green) | اخضرار
 level: 6
 Istiqrar | استقرار |  | Settling
 Ihmirar | احمرار |  | Reddening
@@ -3100,6 +3992,14 @@ Kanz | كنز |  | Treasure
 Mirath | ميراث | Meerath | Inheritance
 Rizq | رزق |  | Provision
 Nisab | نصاب |  | Threshold for zakat
+Si'r al-sarf (exchange rate) | سعر الصرف
+Bitaqah (bank card) | بطاقة
+'Amil (worker) | عامل
+Mata' (goods) | متاع
+Faqir (poor) | فقير
+Ghani (rich) | غني
+Junayh (pound) | جنيه
+Dular (dollar) | دولار
 level: 4
 Ratib | راتب | Raatib | Salary
 'Umlah | عملة | Umla | Currency
@@ -3120,6 +4020,20 @@ Zabun | زبون | Zaboon | Customer
 Rasid | رصيد | Raseed | Balance
 Istithmar | استثمار | Istithmaar | Investment
 Sarraf | صراف | Sarraaf | Money-changer
+Tawfir (saving) | توفير | Iddikhar
+'Umulah (commission) | عمولة
+Ta'min (insurance) | تأمين
+Mizaniyyah (budget) | ميزانية
+Infaq (spending) | إنفاق
+Muqayadah (barter) | مقايضة
+Taswiq (marketing) | تسويق
+Istirad (importing) | استيراد
+Tasdir (exporting) | تصدير
+Tharwah (wealth) | ثروة
+Nafaqah (upkeep) | نفقة
+Diyah (blood money) | دية
+Mahr (bride's gift) | مهر | Sadaq
+Waqf (endowment) | وقف
 level: 5
 Mithqal | مثقال |  | Weight of a dinar
 Uqiyyah | أوقية | Awqiyah; Uqiyya | Ounce of forty dirhams
@@ -3138,6 +4052,14 @@ Makhzan | مخزن |  | Storehouse
 Sakk | صك | Shik | Deed, cheque
 Qist | قسط |  | Instalment
 'Ushr | عشر | Ushr | Tithe
+Hawalah (transfer of debt) | حوالة
+Mudarabah (profit-sharing) | مضاربة
+Salam (paying ahead) | سلم
+'Urbun (deposit) | عربون | Arbun
+Ihtikar (hoarding) | احتكار
+Najsh (false bidding) | نجش
+Ghabn (overcharging) | غبن
+Dhira' (cubit) | ذراع
 level: 6
 Qintar | قنطار |  | Large weight
 Ratl | رطل |  | Pound weight
@@ -3154,6 +4076,7 @@ ar: اذكر كلمة عربية تدل على من يقوم بالفعل، مث
 difficulty: medium
 source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic; W. Wright, A Grammar of the Arabic Language, vol. 1 (the active participles)
 stopwords: al, the
+include: arabic-professions=own+1
 answers:
 level: 1
 Muslim | مسلم |  | One who submits
@@ -3200,6 +4123,14 @@ Tajir | تاجر | Taajir | Trader
 Sha'ir | شاعر | Shair | Poet
 Mujtahid | مجتهد |  | One who exerts effort
 Haddad | حداد | Haddaad | Blacksmith
+Nabi (prophet) | نبي
+Rasul (messenger) | رسول
+Malik (king) | ملك
+Ra'is (president, chief) | رئيس
+Muwazzaf (employee) | موظف
+'Amil (worker) | عامل
+Tabi' (follower) | تابع
+Musa'id (helper) | مساعد
 level: 4
 Mufassir | مفسر |  | Explainer of the Qur'an
 Muhaddith | محدث |  | Hadith scholar
@@ -3222,6 +4153,18 @@ Zahid | زاهد | Zaahid | One who renounces the world
 Da'i | داع | Dai; الداعي | Caller
 Sami' | سامع | Sami; Mustami | Listener
 Ja'i' | جائع | Jai | Hungry one
+Muqri' (one who teaches recitation) | مقرئ
+Dhakir (one who remembers Allah) | ذاكر
+Hamid (one who praises) | حامد
+Ta'ib (one who repents) | تائب
+Qani' (one who is content) | قانع
+Mukhtari' (inventor) | مخترع
+Muktashif (discoverer) | مكتشف
+Muwatin (citizen) | مواطن
+Jasus (spy) | جاسوس
+Mufakkir (thinker) | مفكر
+Naqid (critic) | ناقد
+Tahi (cook, chef) | طاه | Tahi
 level: 5
 Musannif | مصنف |  | Compiler
 Nasikh | ناسخ | Naasikh | Copyist
@@ -3239,6 +4182,13 @@ Sabih | سابح | Saabih | Swimmer
 Bahhar | بحار | Bahhaar; Mallah | Sailor
 Mustashriq | مستشرق |  | Orientalist
 Mutasaddiq | متصدق |  | One who gives charity
+Mustafti (one who asks for a fatwa) | مستفتي
+Muqawil (contractor) | مقاول
+Mustaghfir (one who seeks forgiveness) | مستغفر
+Mutahajjid (one who prays at night) | متهجد
+Ghassal (one who washes the dead) | غسال
+Nassabah (genealogist) | نسابة | Nassabah
+Musahharati (one who wakes people for suhur) | مسحراتي | Musahharati
 level: 6
 Munajjim | منجم |  | Astrologer
 Mu'abbir | معبر | Muabbir | Interpreter of dreams
@@ -3297,6 +4247,15 @@ Funduq | فندق |  | Hotel
 Miqat | ميقات | Meeqat | Fixed place or time for ihram
 Mahattah | محطة | Mahatta | Station
 Watan | وطن |  | Homeland
+Shari' (street) | شارع
+Hafilah (bus) | حافلة | Bas
+Mina' (port) | ميناء
+Jisr (bridge) | جسر
+Darrajah (bicycle) | دراجة
+Madinah (city) | مدينة
+Qaryah (village) | قرية
+Huna (here) | هنا
+Hunaka (there) | هناك
 level: 4
 Masafah | مسافة | Masafa | Distance
 Qafilah | قافلة | Qafila | Caravan
@@ -3318,6 +4277,19 @@ Wasat | وسط |  | Middle
 Rakib | راكب | Raakib | Rider, passenger
 Markab | مركب |  | Boat
 Ghurbah | غربة | Ghurba | Being far from home
+Taqatu' (crossroads) | تقاطع
+Khatt (line, route) | خط
+Wusul (arrival) | وصول
+Mughadarah (departure) | مغادرة
+Ta'akhkhur (delay) | تأخر | Takhir
+Siyahah (tourism) | سياحة
+'Unwan (address) | عنوان
+Tilqa' (towards) | تلقاء
+Nahwa (towards) | نحو
+Bayna (between) | بين
+Hawla (around) | حول
+Khalfa (behind) | خلف
+Mazar (a place visited) | مزار
 level: 5
 Rahil | رحيل | Raheel | Departure
 'Awdah | عودة | Awda; Auda | Return
@@ -3336,6 +4308,12 @@ Muqim | مقيم | Muqeem | Resident
 Iqamah | إقامة | Iqama | Staying, residence
 Shira' | شراع | Shiraa | Sail
 Rukub | ركوب | Rukoob | Riding
+Shimal sharqi (north-east) | شمال شرقي
+Janub gharbi (south-west) | جنوب غربي
+Barzakh (isthmus) | برزخ
+Khatt al-istiwa' (equator) | خط الاستواء
+Mizwad (traveller's food bag) | مزود | Mizwad
+Hadi (guide who chants to camels) | حادي
 level: 6
 Mafazah | مفازة | Mafaza | Waterless desert
 Rihal | رحال | Rihaal | Saddles; journeys
@@ -3343,3 +4321,890 @@ Tarhal | ترحال | Tirhal | Constant travelling
 Dhahab wa iyab | ذهاب وإياب |  | Going and returning
 Sura | سرى |  | Travelling by night
 Idlaj | إدلاج | Idlaaj | Setting out before dawn
+
+=== arabic-colours
+prompt: Name a colour in Arabic
+ar: اذكر لونًا بالعربية
+difficulty: easy
+source: Check in: Hans Wehr, A Dictionary of Modern Written Arabic, under each word (masculine and feminine forms accepted).
+note: Masculine and feminine forms are one answer. Brought back from the retired questions with more answers; the old answers keep their ids.
+stopwords: lawn, colour, color, al, لون
+answers:
+level: 1
+@ahmar-red Ahmar (red) | أحمر | Ahmar; Hamra; Hamraa; حمراء
+@abyad-white Abyad (white) | أبيض | Abyad; Abyadh; Bayda; Baida; بيضاء
+@aswad-black Aswad (black) | أسود | Aswad; Sawda; Sawdaa; سوداء
+level: 2
+@akhdar-green Akhdar (green) | أخضر | Akhdar; Akhdhar; Khadra; Khadraa; خضراء
+@azraq-blue Azraq (blue) | أزرق | Azraq; Zarqa; Zarqaa; زرقاء
+@asfar-yellow Asfar (yellow) | أصفر | Asfar; Safra; Safraa; صفراء
+Asmar (brown, tan, dark-skinned) | أسمر | Asmar; Samra; Samraa; سمراء
+level: 3
+@burtuqali-orange Burtuqali (orange) | برتقالي | Burtuqali; Burtuqaali
+@wardi-pink Wardi (pink) | وردي | Wardi; Wardy
+@bunni-brown Bunni (brown) | بني | Bunni; Bunny
+@rumadi-grey Rumadi (grey) | رمادي | Rumadi; Ramadi
+Ashqar (blond, fair, sorrel) | أشقر | Ashqar; Shaqra; Shaqraa; شقراء
+Qahwi (coffee-coloured) | قهوي | Qahwi; Qahwa colour
+Nili (indigo) | نيلي | Nili; Neeli
+Turabi (earth-coloured) | ترابي | Turabi
+level: 4
+@dhahabi-gold Dhahabi (gold) | ذهبي | Dhahabi; Zahabi
+@fiddi-silver Fiddi (silver) | فضي | Fiddi; Fizzi
+@banafsaji-violet Banafsaji (violet) | بنفسجي | Banafsaji; Banafsiji
+@urjuwani-purple Urjuwani (purple) | أرجواني | Arjuwani; Urjuwani
+Fayruzi (turquoise) | فيروزي | Fayruzi; Fairuzi; Feirouzi
+Zumurrudi (emerald green) | زمردي | Zumurrudi; Zumarrudi
+Khamri (wine red, burgundy) | خمري | Khamri
+'Annabi (maroon, the colour of jujubes) | عنابي | Annabi; Unnabi
+Ashhab (grey, white mixed with black) | أشهب | Ashhab; Shahba; شهباء | Used of horses, hair and the sky | Check in: Ibn Manzur, Lisan al-'Arab, root sh-h-b
+Aghbar (dust-coloured) | أغبر | Aghbar; Ghabra; غبراء | | Check in: Ibn Manzur, Lisan al-'Arab, root gh-b-r
+Adham (deep black, dark) | أدهم | Adham; Dahma; دهماء | Used especially of horses | Check in: Ibn Manzur, Lisan al-'Arab, root d-h-m
+Murjani (coral) | مرجاني | Murjani
+Qurunfuli (carnation pink) | قرنفلي
+Tibni (straw yellow) | تبني
+Hinna'i (henna red) | حنائي
+Nabidhi (wine red) | نبيذي
+Bayj (beige) | بيج
+'Asali (honey-coloured) | عسلي
+Ramli (sand-coloured) | رملي
+level: 5
+@samai-sky-blue Sama'i (sky blue) | سماوي | Samawi; Samaawi
+@kuhli-navy Kuhli (navy) | كحلي | Kuhli
+@zaytuni-olive Zaytuni (olive) | زيتوني | Zaytuni; Zaituni
+@fusduqi-pistachio Fusduqi (pistachio) | فستقي | Fustuqi; Fusduqi
+Lazawardi (lapis-lazuli blue) | لازوردي | Lazawardi; Lazuwardi
+Za'farani (saffron) | زعفراني | Zafarani; Za'farani
+Laymuni (lemon yellow) | ليموني | Laymuni; Leymouni
+Mishmishi (apricot) | مشمشي | Mishmishi
+'Aji (ivory) | عاجي | Aji
+Fahmi (charcoal black) | فحمي | Fahmi
+Nuhasi (copper) | نحاسي | Nuhasi
+Faqi' (bright, pure yellow) | فاقع | Faqi; Faqi'un | The yellow of the cow of Banu Isra'il: "safra'u faqi'un lawnuha" | Qur'an 2:69
+Ablaq (black and white) | أبلق
+Azhar (bright white) | أزهر
+Kumayt (red-brown, bay) | كميت
+Qani (deep red) | قان | Qaani
+Nasi' (pure, brilliant white) | ناصع
+Halik (pitch black) | حالك
+Asda' (rust brown) | أصدأ
+level: 6
+@qirmizi-crimson Qirmizi (crimson) | قرمزي | Qirmizi
+@laylaki-lilac Laylaki (lilac) | ليلكي | Laylaki; Lilaki
+Ahwa (dark, blackish green) | أحوى | Ahwa; Ahwaa; Hawwa' | "fa-ja'alahu ghutha'an ahwa", pasture turned to dark stubble | Qur'an 87:5; Check in: Ibn Manzur, Lisan al-'Arab, root h-w-y
+Gharabib (jet black) | غرابيب | Gharabib; Ghirbib; غربيب | "wa gharabibu sud", in the mountains of many colours | Qur'an 35:27
+near:
+Red | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Blue | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Green | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Yellow | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Black | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+White | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Orange | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Pink | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Purple | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+Brown | Say it in Arabic. |  |  | اذكر اللون بالعربية.
+
+=== arabic-star-names
+prompt: Name a star whose name comes from Arabic (like Aldebaran or Vega)
+ar: اذكر نجمًا اسمه المستعمل اليوم مأخوذ من العربية (مثل الدبران والنسر الواقع)
+difficulty: hard
+source: Wikipedia, List of Arabic star names (read 25 December 2026); Check in: Paul Kunitzsch and Tim Smart, A Dictionary of Modern Star Names (2006), under each name.
+note: The name used by astronomers today, in English or as the Arabic it came from. Names that came through Greek or Latin (Sirius, Canopus, Arcturus) do not count.
+stopwords: star, the, al, نجم
+answers:
+level: 1
+Aldebaran | الدبران | Al-Dabaran; Dabaran | Alpha Tauri: "the follower" (of the Pleiades)
+Betelgeuse | يد الجوزاء | Betelgeuze; Betelgeux; Yad al-Jawza | Alpha Orionis: from "the hand of al-Jawza'", misread in Latin
+Rigel | رجل الجبار | Rijl al-Jabbar; Rigel; Algebar | Beta Orionis: "the foot of the giant"
+Vega | النسر الواقع | Al-Nasr al-Waqi'; Nasr al-Waqi | Alpha Lyrae: "the swooping eagle"
+Altair | النسر الطائر | Al-Nasr al-Ta'ir; Nasr al-Tair | Alpha Aquilae: "the flying eagle"
+Deneb | ذنب الدجاجة | Dhanab al-Dajajah | Alpha Cygni: "the tail of the hen"
+level: 2
+Algol | رأس الغول | Ra's al-Ghul; Ras al-Ghul; Demon Star | Beta Persei: "the head of the ghoul"
+Fomalhaut | فم الحوت | Fam al-Hut | Alpha Piscis Austrini: "the mouth of the fish"
+Mizar | المئزر | Al-Mi'zar | Zeta Ursae Majoris: "the apron"
+Alcor | الخوار | Al-Khawar | 80 Ursae Majoris, beside Mizar
+Alnitak | النطاق | Al-Nitaq | Zeta Orionis, in Orion's belt: "the girdle"
+Alnilam | النظم | Al-Nazm; An-Nazm | Epsilon Orionis, in Orion's belt: "the string of pearls"
+Mintaka | المنطقة | Al-Mintaqah | Delta Orionis, in Orion's belt: "the belt"
+Dubhe | الدب | Al-Dubb; Zahr al-Dubb | Alpha Ursae Majoris: "the bear"
+Achernar | آخر النهر | Akhir al-Nahr | Alpha Eridani: "the end of the river"
+Denebola | ذنب الأسد | Dhanab al-Asad | Beta Leonis: "the tail of the lion"
+level: 3
+Merak | المراق | Al-Maraqq | Beta Ursae Majoris: "the loins" (of the bear)
+Megrez | المغرز | Al-Maghriz | Delta Ursae Majoris: "the root" (of the bear's tail)
+Alioth | الجون | Al-Jawn | Epsilon Ursae Majoris
+Alkaid | القائد | Al-Qa'id; Benetnash; Banat Na'sh | Eta Ursae Majoris: "the leader" (of the daughters of the bier)
+Saiph | السيف | Al-Sayf | Kappa Orionis: "the sword"
+Thuban | الثعبان | Al-Thu'ban | Alpha Draconis: "the serpent"
+Alphard | الفرد | Al-Fard | Alpha Hydrae: "the solitary one"
+Hamal | الحمل | Al-Hamal; Ra's al-Hamal | Alpha Arietis: "the ram"
+Mirach |  | Mirak | Beta Andromedae: "the loins"
+Alpheratz | سرة الفرس | Surrat al-Faras; Sirrah | Alpha Andromedae: "the navel of the horse"
+Enif | الأنف | Al-Anf | Epsilon Pegasi: "the nose"
+Markab | مركب الفرس | Markab al-Faras | Alpha Pegasi: "the saddle"
+Algieba | الجبهة | Al-Jabhah | Gamma Leonis: "the forehead"
+Mirfak | مرفق الثريا | Mirfaq al-Thurayya; Mirphak | Alpha Persei: "the elbow"
+Kochab | الكوكب | Al-Kawkab | Beta Ursae Minoris: "the star"
+Shaula | الشولة | Al-Shawlah | Lambda Scorpii: "the raised (tail)"
+Rasalhague | رأس الحواء | Ra's al-Hawwa' | Alpha Ophiuchi: "the head of the snake-charmer"
+Zubenelgenubi | الزبانى الجنوبي | Al-Zubana al-Janubi | Alpha Librae: "the southern claw"
+level: 4
+Zubeneschamali | الزبانى الشمالي | Al-Zubana al-Shamali | Beta Librae: "the northern claw"
+Scheat | الساعد | Al-Sa'id | Beta Pegasi
+Algenib | الجنب | Al-Janb | Gamma Pegasi: "the side"
+Almach | عناق الأرض | Almak; Anaq al-Ard | Gamma Andromedae: "the caracal"
+Rasalgethi | رأس الجاثي | Ra's al-Jathi | Alpha Herculis: "the head of the kneeling one"
+Eltanin | التنين | Etamin; Al-Tinnin | Gamma Draconis: "the great serpent"
+Rastaban | رأس الثعبان | Ra's al-Thu'ban | Beta Draconis: "the head of the serpent"
+Alhena | الهنعة | Al-Han'ah | Gamma Geminorum: "the brand" (on a camel's neck)
+Alphecca | نير الفكة | Nayyir al-Fakkah; Gemma | Alpha Coronae Borealis: "the bright one of the broken ring"
+Menkalinan | منكب ذي العنان | Mankib Dhi al-'Inan | Beta Aurigae: "the shoulder of the rein-holder"
+Unukalhai | عنق الحية | Unuk al-Hayyah; 'Unuq al-Hayyah | Alpha Serpentis: "the neck of the snake"
+Alderamin | الذراع اليمين | Al-Dhira' al-Yamin | Alpha Cephei: "the right arm"
+Caph | الكف الخضيب | Al-Kaff al-Khadib | Beta Cassiopeiae: "the dyed hand"
+Schedar | الصدر | Shedar | Alpha Cassiopeiae: "the breast"
+Ankaa | العنقاء | Al-'Anqa' | Alpha Phoenicis: "the phoenix"
+Sadalmelik | سعد الملك | Sa'd al-Malik | Alpha Aquarii: "the luck of the king"
+Sadalsuud | سعد السعود | Sa'd al-Su'ud | Beta Aquarii: "the luck of lucks"
+Diphda | الضفدع الثاني | Al-Difda'; Deneb Kaitos | Beta Ceti: "the (second) frog"
+Menkar | المنخر | Al-Minkhar | Alpha Ceti: "the nostril"
+Pherkad | الفرقد | Al-Farqad | Gamma Ursae Minoris: "the calf"
+Suhail | سهيل | Suhayl; Alsuhail | Today the name of Lambda Velorum; in Arabic sources Suhayl is Canopus
+Arneb | الأرنب | Al-Arnab | Alpha Leporis: "the hare"
+Wezen | الوزن | Al-Wazn | Delta Canis Majoris: "the weight"
+Adhara | العذارى | Al-'Adhara | Epsilon Canis Majoris: "the maidens"
+level: 5
+Aludra | العذرة | Al-'Udhrah | Eta Canis Majoris
+Furud | الفرود | Al-Furud | Zeta Canis Majoris: "the solitary ones"
+Gomeisa | الغميصاء | Al-Ghumaysa' | Beta Canis Minoris: "the bleary-eyed one"
+Nihal | النهال | Al-Nihal | Beta Leporis: "the camels quenching their thirst"
+Baten Kaitos | بطن قيطس | Batn Qaytus | Zeta Ceti: "the belly of the sea monster"
+Kaus Australis | القوس | Al-Qaws; Kaus Media; Kaus Borealis | Epsilon Sagittarii: "the bow" (with Latin "southern")
+Rigil Kentaurus | رجل قنطورس | Rijl Qanturus; Rigil Kent | Alpha Centauri: "the foot of the centaur"
+Menkent | منكب قنطورس | Mankib Qanturus | Theta Centauri: "the shoulder of the centaur"
+Sadr | صدر الدجاجة | Sadr al-Dajajah | Gamma Cygni: "the breast" (of the hen)
+Sulafat | السلحفاة | Al-Sulahfah | Gamma Lyrae: "the tortoise"
+Sheliak | الشلياق | Al-Shiliyaq | Beta Lyrae, from a name of the lyre
+Algorab | الغراب | Al-Ghurab | Delta Corvi: "the crow"
+Gienah | الجناح | Al-Janah | Gamma Corvi: "the wing"
+Alkes | الكأس | Al-Ka's | Alpha Crateris: "the cup"
+Zavijava | زاوية العواء | Zawiyat al-'Awwa' | Beta Virginis: "the corner of the barker"
+Sabik | السابق | Al-Sabiq | Eta Ophiuchi: "the one who goes before"
+Cursa | كرسي الجوزاء | Kursi al-Jawza' | Beta Eridani: "the footstool"
+Zaurak | الزورق | Zaurac; Al-Zawraq | Gamma Eridani: "the boat"
+Acamar |  | Akamar | Theta Eridani: also "the end of the river"
+Sheratan | الشرطان | Al-Sharatan | Beta Arietis: "the two signs"
+Skat | الساق | Al-Saq | Delta Aquarii: "the leg"
+Acrab | العقرب | Al-'Aqrab; Akrab | Beta Scorpii: "the scorpion"
+Alya | الألية | Al-Alyah | Theta Serpentis: "the fat tail of a sheep"
+Alnair | النير |  | Alpha Gruis: "the bright one"
+Ras Elased | رأس الأسد | Rasalas; Ras Elased Australis | Epsilon and Mu Leonis: "the lion's head"
+Alfirk | الفرق |  | Beta Cephei: "the flock"
+Errai | الراعي |  | Gamma Cephei: "the shepherd"
+Edasich | الذيخ |  | Iota Draconis: "the male hyena"
+Alsafi | الأثافي | Athafi | Sigma Draconis: from athafi, the stones of a cooking tripod
+Okab | العقاب | Deneb el Okab | Zeta Aquilae: "the eagle"
+Alshain | الشاهين |  | Beta Aquilae: "the falcon"
+Albali | البالع |  | Epsilon Aquarii: "the swallower"
+Homam | سعد الهمام |  | Zeta Pegasi: "lucky star of the high-minded"
+Matar | سعد مطر |  | Eta Pegasi: "lucky star of rain"
+Biham | سعد البهام |  | Theta Pegasi: "lucky star of the young beasts"
+Minkar | المنقار |  | Epsilon Corvi: "the beak"
+level: 6
+Alrescha | الرشاء | Al-Risha'; Risha | Alpha Piscium: "the well-rope"
+Nashira | سعد ناشرة | Sa'd Nashirah | Gamma Capricorni: "the luck of the bearer of good news"
+Dabih | سعد الذابح | Sa'd al-Dhabih | Beta Capricorni: "the luck of the slaughterer"
+Rukbat | ركبة الرامي | Rukbat al-Rami | Alpha Sagittarii: "the knee of the archer"
+Muphrid | مفرد الرامح | Mufrid al-Ramih | Eta Bootis: "the lone one of the lancer"
+Nekkar | البقار | Al-Baqqar | Beta Bootis: "the cattleman"
+Azha | أدحي النعام |  | Eta Eridani: "the ostrich's nest"
+Botein | البطين |  | Delta Arietis: "the little belly"
+Tania Borealis | الثانية | Tania | Lambda Ursae Majoris: from "the second leap" of the gazelle
+Alula Borealis | القفزة الأولى | Alula | Nu Ursae Majoris: from "the first leap" of the gazelle
+near:
+Sirius | A Greek name; the Arabs called it al-Shi'ra (الشعرى), named in the Qur'an (53:49) | Sirius; Dog star |  | اسم يوناني؛ وكان العرب يسمّونه الشِّعرى، وهو مذكور في القرآن (53:49).
+Canopus | A Greek name; in Arabic it is Suhayl | Canopus |  | اسم يوناني؛ وهو بالعربية سهيل.
+Polaris | A Latin name: "the pole star" | Pole star; North star |  | اسم لاتيني معناه «نجم القطب».
+Arcturus | A Greek name: "the guardian of the bear" | Arcturus |  | اسم يوناني معناه «حارس الدب».
+Antares | A Greek name: "rival of Mars" | Antares |  | اسم يوناني معناه «منافس المريخ».
+Spica | A Latin name: "the ear of grain" (in Arabic al-Simak al-A'zal) | Spica |  | اسم لاتيني معناه «السنبلة» (وهو بالعربية السماك الأعزل).
+Regulus | A Latin name: "the little king" | Regulus |  | اسم لاتيني معناه «الملك الصغير».
+Capella | A Latin name: "the little she-goat" | Capella |  | اسم لاتيني معناه «العنزة الصغيرة».
+Procyon | A Greek name: "before the dog" | Procyon |  | اسم يوناني معناه «قبل الكلب».
+Al-Thurayya | The Arabic name of the Pleiades, a star cluster; its stars bear Greek names today | Thurayya; Pleiades |  | اسم عربي لعنقود من النجوم، أما نجومه فتحمل اليوم أسماء يونانية.
+
+=== arabic-spanish-loanwords
+prompt: Name a Spanish word that comes from Arabic (like ojalá or aceite)
+ar: اذكر كلمة إسبانية أصلها عربي (مثل ojalá من «لو شاء الله» وaceite من «الزيت»)
+difficulty: hard
+source: Wikipedia, Influence of Arabic on Spanish, its list of Spanish words of Arabic origin (read 25 December 2026); Check in: Real Academia Española, Diccionario de la lengua española (dle.rae.es), the etymology of each word.
+note: The Spanish word, with or without its accent. Words that reached Spanish from Arabic through another language (or reached Arabic from Persian) count when the list gives an Arabic source.
+stopwords: el, la, the
+answers:
+level: 1
+Ojalá | لو شاء الله | Ojala | "I hope so", from law sha' Allah, "if God willed"
+Azúcar | السكر | Azucar | Sugar, from al-sukkar
+Aceite | الزيت | Aceite | Oil, from al-zayt
+Álgebra | الجبر | Algebra | From al-jabr, "restoring"
+Alcohol | الكحل | Alcohol | From al-kuhl, the fine antimony powder used as kohl
+Arroz | الأرز | Arroz | Rice, from al-ruzz | Check in: RAE, Diccionario de la lengua española, "arroz" (the Wikipedia list names no Arabic word)
+level: 2
+Aceituna | الزيتون | Aceituna | Olive, from al-zaytun
+Alcalde | القاضي | Alcalde | Mayor, from al-qadi, "the judge"
+Alcázar | القصر | Alcazar | Fortress or palace, from al-qasr
+Almacén | المخزن | Almacen | Storehouse or shop, from al-makhzan
+Azul | لازورد | Azul | Blue, from lazaward (lapis lazuli)
+Barrio | برّي | Barrio | A district of a town, from barri, "outside"
+Limón | ليمون | Limon | Lemon, from laymun
+Naranja | نارنجة | Naranja | Orange, from naranjah (from Persian)
+Taza | طاسة | Taza | Cup, from tasah
+Zanahoria | سفنارية | Zanahoria | Carrot, from Andalusi Arabic safunnariyyah
+Ajedrez | الشطرنج | Ajedrez | Chess, from al-shatranj
+Algodón | القطن | Algodon | Cotton, from al-qutn
+Algoritmo | الخوارزمي | Algoritmo | Algorithm, from the name of al-Khwarizmi
+Aduana | الديوان | Aduana | Customs, from al-diwan
+Hasta | حتى | Hasta | "Until", from hatta
+Almohada | المخدة | Almohada | Pillow, from al-mikhaddah
+level: 3
+Acequia | الساقية | Acequia | Irrigation channel, from al-saqiyah
+Adobe | الطوب | Adobe | Mud brick, from al-tub
+Aldea | الضيعة | Aldea; Aldeano | Village, from al-day'ah | Check in: RAE, Diccionario de la lengua española, "aldea" (the Wikipedia list names no Arabic word)
+Albóndiga | البندقة | Albondiga | Meatball, from al-bunduqah, "the ball"
+Alcachofa | الخرشوف | Alcachofa | Artichoke, from al-kharshuf
+Azafrán | الزعفران | Azafran | Saffron, from al-za'faran
+Azulejo | الزليج | Azulejo | Glazed tile, from al-zallij
+Jarra | جرة | Jarra | Jug, from jarrah
+Jarabe | شراب | Jarabe | Syrup, from sharab, "a drink"
+Laúd | العود | Laud | Lute, from al-'ud
+Noria | ناعورة | Noria | Water-wheel, from na'urah
+Sandía | سندية | Sandia | Watermelon, from sindiyyah, "of Sind"
+Tarea | طريحة | Tarea | Task, from tarihah
+Alquimia | الكيمياء | Alquimia | Alchemy, from al-kimiya'
+Almanaque | المناخ | Almanaque | Almanac
+Alubia | لوبياء | Alubia | Bean, from lubiya
+Rehén | رهين | Rehen | Hostage, from rahin
+Alcoba | القبة | Alcoba | Bedroom or alcove, from al-qubbah, "the vault"
+Albahaca | الحبق | Albahaca | Basil, from al-habaq
+Alacrán | العقرب | Alacran | Scorpion, from al-'aqrab
+Berenjena | باذنجان | Berenjena | Aubergine, from badhinjan (from Persian)
+Alfombra | الخمرة | Alfombra | Carpet; the list gives two possible Arabic sources (al-khumrah and al-humrah)
+level: 4
+Albañil | البنّاء | Albanil | Bricklayer, from al-banna'
+Alfarero | الفخار | Alfarero | Potter, from al-fakhkhar | Check in: RAE, Diccionario de la lengua española, "alfarero" (the Wikipedia list gives the meaning only)
+Alforja | الخرج | Alforja | Saddlebag, from al-khurj
+Alguacil | الوزير | Alguacil | Constable, from al-wazir, "the minister"
+Alhaja | الحاجة | Alhaja | Jewel, from al-hajah
+Aljibe | الجب | Aljibe | Cistern, from al-jubb
+Alquiler | الكراء | Alquiler | Rent, from al-kira'
+Azotea | السطيحة | Azotea | Flat roof, from Andalusi al-sutayhah, "little roof"
+Fulano | فلان | Fulano | "So-and-so", from fulan
+Mazmorra | مطمورة | Mazmorra | Dungeon, from matmurah, "an underground store"
+Quilate | قيراط | Quilate | Carat, from qirat
+Zaguán | أسطوان | Zaguan | Entrance hall, from ustuwan
+Zoco | السوق | Zoco | A market in an Arab country, from al-suq
+Albornoz | البرنس | Albornoz | Bathrobe, from al-burnus (a hooded cloak)
+Alcancía | الكنز | Alcancia | Money box, from al-kanz, "treasure"
+Alambique | الأنبيق | Alambique | Still for distilling, from al-anbiq
+Alcaide | القائد | Alcaide | Prison governor (once a commander), from al-qa'id
+Acelga | السلق | Acelga | Chard, from al-silq
+Alfil | الفيل | Alfil | The bishop in chess, from al-fil, "the elephant"
+Algarabía | العربية | Algarabia | Gibberish, from al-'arabiyyah, "Arabic"
+Almirante | الأمير |  | Admiral, from al-amir
+Alquitrán | القطران | Alquitran | Tar, from al-qatran
+Aljófar | الجوهر | Aljofar | Small pearl, from al-jawhar
+Alférez | الفارس | Alferez | Ensign, from al-faris, the horseman
+Alcanfor | الكافور |  | Camphor, from al-kafur
+Jazmín | ياسمين | Jazmin | Jasmine, from yasamin
+Marfil | عظم الفيل |  | Ivory, from 'azm al-fil
+Mezquita | مسجد |  | Mosque, from masjid
+Sultán | سلطان | Sultan | Sultan, from sultan
+Gacela | غزال |  | Gazelle, from ghazal
+Espinaca | إسبانخ |  | Spinach, from isbanakh
+Azucena | السوسنة |  | White lily, from al-susanah
+level: 5
+Adalid | الدليل | Adalid | Leader, from dalil, "guide"
+Albufera | البحيرة | Albufera | Lagoon, from al-buhayrah
+Alberca | البركة | Alberca | Water tank or pool, from al-birkah
+Albricias | البشرى | Albricias | A reward for good news, from al-bushra
+Alboroto | البروز | Alboroto | Uproar, from Andalusi al-buruz, a military parade
+Alazán | أصهب | Alazan | Sorrel, of a horse's colour, from ashab
+Achacar | تشكى | Achacar | To blame, from tashakka, "to complain"
+Aceña | السانية | Acena | Water-mill, from al-saniyah
+Alfalfa | الفصفصة | Alfalfa | Lucerne, from Andalusi alfasfas
+Acíbar | الصبر | Acibar | Aloes, bitterness, from al-sabir
+Ataúd | التابوت | Ataud | Coffin, from al-tabut
+Alfiler | الخلال |  | Pin, from al-khilal
+Tahona | طاحونة |  | Mill, bakery, from tahunah
+Tabique | تشبيك |  | Partition wall, from tashbik
+Rambla | رملة |  | Sandy riverbed, from ramlah
+Zagal | زغلول |  | Strong lad, from Andalusi Arabic zagal
+Hazaña | حسنة | Hazana | Great deed, often traced to hasanah
+Mezquino | مسكين |  | Mean, petty, from miskin
+Cenit | سمت الرأس |  | Zenith, from samt al-ra's
+Cifra | صفر |  | Figure, digit, from sifr
+Azufaifa | الزفيزفة |  | Jujube, from al-zufayzafah
+Almíbar | الميبة | Almibar | Syrup, from Andalusi Arabic al-miba
+level: 6
+Alféizar | الحيزر | Alfeizar | Window sill, from al-hayzar
+Acémila | الزاملة | Acemila | Beast of burden, from al-zamilah
+Alarife | العريف | Alarife | Master builder, from al-'arif
+Acicalar | الصقل | Acicalar | To polish, from al-saql
+near:
+Hola | The RAE calls it an expressive word; it gives no Arabic source, and the story that it comes from "Allah" has none | Hola |  | تعدّها الأكاديمية الملكية الإسبانية لفظة تعبيرية، ولا تذكر لها أصلًا عربيًّا؛ والقصة التي تردّها إلى لفظ «الله» لا مصدر لها.
+Gazpacho | Not of Arabic origin according to the RAE | Gazpacho |  | ليست من أصل عربي بحسب الأكاديمية الملكية الإسبانية.
+
+=== arabic-lion-names
+prompt: Name an Arabic word for the lion, its cub or its mate (Arabic has hundreds, like asad)
+ar: اذكر اسمًا من أسماء الأسد أو ولده أو أنثاه (وهي كثيرة، مثل أسد)
+difficulty: hard
+source: Ibn Manzur, Lisan al-'Arab, under each word
+note: Many are descriptions that became names, and many are boys' names today.
+stopwords: the, al
+answers:
+level: 1
+Asad | أسد | Al-Asad; Assad | The everyday word
+Layth | ليث | Laith; Al-Layth; Leith | The strong one
+Usamah | أسامة | Usama; Osama | A proper name of the lion
+Hamzah | حمزة | Hamza | Also a man's name | Al-Zabidi, Taj al-'Arus
+Haydar | حيدر | Haydarah; Haidar; Haider; Hydar; حيدرة | 'Ali: "I am the one whose mother named him Haydarah" | Sahih Muslim 1807
+level: 2
+'Abbas | عباس | Abbas; Al-Abbas | The frowning one | Al-Zabidi, Taj al-'Arus
+Ghadanfar | غضنفر | Ghazanfar; Gazanfar | Thick-set lion
+Dirgham | ضرغام | Zargham; Dirghamah; Zirgham; ضرغامة | Mighty lion
+Shibl | شبل | Shibli; Lion cub | A cub
+level: 3
+Qaswarah | قسورة | Qaswara | Read as "lion" by many in Qur'an 74:51 | Qur'an 74:51; Ibn Manzur, Lisan al-'Arab
+Labu'ah | لبؤة | Labwah; Labuah; Lioness; Labwa | The lioness
+Daygham | ضيغم | Dhaigham; Zaigham; Daigham | The biter
+Hizabr | هزبر | Hizbar; Hizbr | Strong, bold lion
+Abu al-Harith | أبو الحارث | Al-Harith; Harith; Abul Harith | The lion's kunya | Al-Damiri, Hayat al-Hayawan
+level: 4
+Basil | باسل | Bassel; Basel | The fierce, brave one
+Hasur | هصور | Hasoor; Haysar | The one that breaks its prey
+'Anbasah | عنبسة | Anbasa; Anbas; عنبس | From frowning
+Ri'bal | رئبال | Ribal; Riybal | Also said of the wolf
+Ward | ورد | Al-Ward; Muza'far | The tawny, rose-coloured lion
+Aghlab | أغلب | Al-Aghlab | Thick-necked
+Humam | همام | Hammam; Al-Humam | Said of the lion by comparison with a brave chief
+Ashja' | أشجع | Ashja | The bravest
+Sa'idah | ساعدة | Saida; Saidah | A proper name of the lion
+Khadir | خادر | Mukhdir | A lion keeping to its thicket
+Harthamah | هرثمة | Harthama | A name of the lion; in al-Sihah, the lion itself | Lisan al-'Arab, "hrthm"
+'Awf | عوف | Auf | The lion, because it goes about by night in search of prey | Lisan al-'Arab, "'wf"
+level: 5
+Dalhamas | دلهمس | Dalahmas | Bold, going about by night
+Furafisah | فرافصة | Furafis; Furafisa | Strong and fierce
+Hirmas | هرماس | Al-Hirmas | The fierce one that attacks
+Bayhas | بيهس | Baihas | The daring one
+Dirwas | درواس | Dirwaas | Big, thick-necked lion
+Zahdam | زهدم | Zahdam | A name of the lion
+Simmah | صمة | Al-Simmah; Simma | The brave one
+Jahdam | جهضم | Jahdham; Jahzam | Broad and big-chested
+Hawwas | هواس | Al-Hawwas | The night prowler
+Firnas | فرناس | Farnas | From breaking the neck of its prey
+Nahham | نهام | Al-Nahham; Nahhaam | From its growl
+Marthad | مرثد |  | A name of the lion, and of a Companion | Lisan al-'Arab, "rthd"
+Kahmas | كهمس |  | A name of the lion | Lisan al-'Arab, "khms"
+Halbas | حلبس |  | A name of the lion: brave, keeping to its prey | Lisan al-'Arab, "hlbs"
+Hamus | الهموس | Hammus | The one that treads softly in the dark | Lisan al-'Arab, "hms"
+Haysam | الهيصم |  | The breaker, the strong | Lisan al-'Arab, "hsm"
+Qasqas | القصقاص |  | A name of the lion from its voice | Lisan al-'Arab, "qss"
+Shabik | الشابك |  | The one with interlocking teeth | Lisan al-'Arab, "shbk"
+Aghdaf | الأغضف |  | The one with drooping ears or eyelids | Lisan al-'Arab, "ghdf"
+Khawwan | الخوان |  | The one that steals a glance | Lisan al-'Arab, "khwn"
+level: 6
+Fadawkas | فدوكس | Fadaukas | The heavy, rough one
+Dubarim | ضبارم | Dubarimah | Strongly built lion
+Khuba'thinah | خبعثنة | Khubathina | Huge and strong
+'Arandas | عرندس | Arandas | Strong lion; also said of a camel
+'Athamtham | عثمثم | Athamtham | From the weight of its tread
+Daytham | ضيثم | Daitham; Dubathim | A form of daygham
+'Afarna | عفرنى | Afarnah | Named for its strength
+Dirak | ضراك |  | The thick and strong | Lisan al-'Arab, "drk"
+Dawkas | الدوكس | Dawsak | A name of the lion | Lisan al-'Arab, "dks"
+near:
+Lion | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Namir | That is the leopard or tiger. | Nimr; Tiger |  | هذا هو النمر، لا الأسد.
+Fahd | That is the cheetah. | Cheetah |  | هذا هو الفهد، لا الأسد.
+Dhi'b | That is the wolf. | Dhib; Zeeb |  | هذا هو الذئب، لا الأسد.
+
+=== arabic-birds
+prompt: Give the Arabic word for any bird
+ar: اذكر اسم طائر بالعربية
+difficulty: medium
+source: Ibn Manzur, Lisan al-'Arab; al-Damiri, Hayat al-Hayawan al-Kubra; Hans Wehr
+stopwords: bird
+answers:
+level: 1
+Ghurab | غراب | Ghuraab | Crow
+Hamamah | حمامة | Hamam; Hamama; حمام | Dove or pigeon
+Dajajah | دجاجة | Dajaj; Dajaja; دجاج | Hen, chicken
+'Usfur | عصفور | Usfoor; Asfour | Sparrow, small bird
+Hudhud | هدهد | Hud hud; Hoopoe in Arabic | Hoopoe; it brought Sulayman news of Saba' (Qur'an 27:20)
+level: 2
+Nasr | نسر | Nisr | Vulture, eagle
+Saqr | صقر | Sagr; Saker | Falcon
+Dik | ديك | Deek; Dīk | Rooster
+Tawus | طاووس | Taus; Tawoos | Peacock
+Babgha' | ببغاء | Babagha; Babbagha | Parrot
+Bumah | بومة | Bum; Boomah; بوم | Owl
+Battah | بطة | Batt; Batta; بط | Duck
+level: 3
+Bulbul | بلبل | Bulbul bird | Nightingale-like songbird
+Na'amah | نعامة | Na'ama bird; نعام | Ostrich
+Shahin | شاهين | Shaheen | Peregrine falcon
+'Uqab | عقاب | Oqab; Uqaab | Eagle; also the name of the Prophet's ﷺ banner
+Bazi | باز | Baz; Al-Bazi; بازي | Hawk
+Salwa | سلوى | Salwaa | Quail, sent down to the Children of Israel (Qur'an 2:57)
+Hida'ah | حدأة | Hidaah; Hadaa | Kite; one of the five that may be killed in ihram
+Iwazzah | إوزة | Wazzah; Iwazz; Wizz; وزة; إوز | Goose
+Khuffash | خفاش | Khufash; Watwat; وطواط | Bat; the old books count it with the birds
+Bitriq (penguin) | بطريق
+Fulaminghu (flamingo) | فلامنغو
+Kanari (canary) | كناري
+Dik rumi (turkey) | ديك رومي | Habash
+level: 4
+Laqlaq | لقلق | Laklak | Stork
+Qumri | قمري | Qumriyyah; Gumri | Turtle dove
+Hubara | حبارى | Houbara; Hubarah | Bustard
+Kurki | كركي | Kurkiy | Crane
+Hajal | حجل | Hajalah | Partridge
+Qata | قطا | Qatah; قطاة | Sandgrouse
+Nawras | نورس | Nawrus | Seagull | Hans Wehr
+Khuttaf | خطاف | Khutaf; Sununu; سنونو | Swallow
+'Andalib | عندليب | Andaleeb | Nightingale
+Zurzur | زرزور | Zarzur | Starling
+Bashiq | باشق | Bashaq | Sparrowhawk
+Farkh | فرخ | Farrukh | Chick, young bird
+Baja'ah | بجعة | Baja; بجع | Pelican; many today say it for the swan | Al-Damiri, Hayat al-Hayawan; Hans Wehr
+Hassun (goldfinch) | حسون
+Naqqar al-khashab (woodpecker) | نقار الخشب
+Tannan (hummingbird) | طنان
+Qubbarah (lark) | قبرة | Qunburah
+Malik al-hazin (heron) | مالك الحزين | Balashun; بلشون
+Gharnuq (crane) | غرنوق | Ghurnuq
+level: 5
+Rakhamah | رخمة | Rakham; رخم | Egyptian vulture
+Surad | صرد | Surd | Shrike; the Prophet ﷺ forbade killing it | Sunan Abi Dawud 5267
+Karawan | كروان | Karwan | Curlew
+Durraj | دراج | Duraj | Francolin
+Fakhitah | فاختة | Fakhta; Fakhita | Ring dove
+Sumana | سمانى | Summan; Suman; سمان | Quail
+'Aq'aq | عقعق | Aqaq | Magpie
+Shahrur | شحرور | Shuhrur; Shahroor | Blackbird
+Nuham | نحام | Nuhaam; Flamingo in Arabic | Flamingo
+Abu Qirdan | أبو قردان | Abu Qerdan | Cattle egret | Hans Wehr
+Hazar (sweet-voiced nightingale) | هزار
+Shiqraq (roller) | شقراق | Akhyal; أخيل
+Tudruj (pheasant) | تدرج
+Abu al-Hinna' (robin) | أبو الحناء
+Hawsal (pelican) | حوصل
+level: 6
+Warashan | ورشان | Warshan | A wild pigeon
+Subad | سبد | Subd | A soft-feathered bird; water runs off its back
+Bughath | بغاث | Bighath; Abghath | Slow, dust-coloured birds that others hunt
+Sa'wah | صعوة | Sawah | Tiny bird, smaller than a sparrow
+Yu'yu' | يؤيؤ | Yuyu | Small bird of prey, like a sparrowhawk
+Titawa | طيطوى | Titwa | Sandpiper
+Birqish (a small many-coloured bird) | برقش | Abu Baraqish
+near:
+Crow | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Eagle | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Parrot | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Owl | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Sparrow | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Peacock | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+
+=== arabic-countries
+prompt: Say a country's name in Arabic (like Misr for Egypt)
+ar: اذكر اسم دولة بالعربية (مثل مصر)
+difficulty: easy
+source: The Arabic names used by the United Nations (UNTERM, country names)
+note: The names most different from English score more.
+stopwords: al, the, country, state
+answers:
+level: 1
+Misr | مصر | Masr; Misr Egypt | Egypt
+Al-Sa'udiyyah | السعودية | Saudiyya; Saudia; Al-Mamlakah al-Arabiyyah al-Suudiyyah | Saudi Arabia
+Filastin | فلسطين | Falasteen; Falastin; Filisteen | Palestine
+Suriya | سوريا | Suriyah; Souria; سورية | Syria
+Al-'Iraq | العراق | Iraq; Al-Iraq | Iraq
+level: 2
+Al-Hind | الهند | Hind; Hindustan | India
+Al-Maghrib | المغرب | Maghrib; Al-Maghreb | Morocco
+Al-Urdun | الأردن | Urdun; Urdunn | Jordan
+Al-Yaman | اليمن | Yaman; Al-Yemen | Yemen
+Turkiya | تركيا | Turkiyya; Turkiye | Turkey
+Lubnan | لبنان | Libnan | Lebanon
+Bakistan | باكستان | Bakstan | Pakistan
+Amrika | أمريكا | Amreeka; Al-Wilayat al-Muttahidah; الولايات المتحدة | The United States
+Al-Kuwayt | الكويت | Kuwayt; Al-Kuwait | Kuwait
+Qatar | قطر | Katar; Gatar | Qatar
+level: 3
+Faransa | فرنسا | Firansa | France
+Al-Sin | الصين | Seen; As-Sin; Al-Seen | China
+Britaniya | بريطانيا | Biritaniya; Al-Mamlakah al-Muttahidah; المملكة المتحدة; Injiltira; إنجلترا | Britain
+Al-Jaza'ir | الجزائر | Jazair; Al-Jazair | Algeria
+Tunis | تونس | Tunus | Tunisia
+Al-Bahrayn | البحرين | Bahrayn; Al-Bahrain | Bahrain, "the two seas"
+Al-Imarat | الإمارات | Emarat; Imarat | The United Arab Emirates
+'Uman | عمان | Oman; Umaan | Oman
+Al-Sudan | السودان | Sudan; As-Sudan | Sudan
+Libya | ليبيا | Leebya | Libya
+Isbaniya | إسبانيا | Asbaniya | Spain
+Almaniya | ألمانيا | Alemania; Almanya | Germany
+Rusiya | روسيا | Roosiya; Rusya | Russia
+Italiya | إيطاليا | Eetaliya | Italy
+Al-Yaban | اليابان | Yaban | Japan
+Iran | إيران | Eeran | Iran
+level: 4
+Al-Yunan | اليونان | Yunan; Younan | Greece
+Al-Barazil | البرازيل | Barazil | Brazil
+Hulanda | هولندا | Holanda | The Netherlands
+Al-Habashah | الحبشة | Habasha; Ithyubiya; إثيوبيا | Ethiopia, by its old name
+Al-Burtughal | البرتغال | Burtughal; Burtugal | Portugal
+Swisra | سويسرا | Suwisra; Suisra | Switzerland
+Al-Nimsa | النمسا | Nimsa; An-Nimsa | Austria
+Ustraliya | أستراليا | Ostraliya | Australia
+Kanada | كندا | Kanadaa | Canada
+Al-Majar | المجر | Majar | Hungary
+Baljika | بلجيكا | Balgika | Belgium
+Afghanistan | أفغانستان | Afganistan | Afghanistan
+Mali | مالي | Malee | Mali
+Tayland | تايلاند | Tailand | Thailand
+Kuriya al-Janubiyyah | كوريا الجنوبية | Kuriya | South Korea
+Kuba | كوبا |  | Cuba
+Al-Miksik | المكسيك | Miksik | Mexico
+Al-Arjantin | الأرجنتين |  | Argentina
+Al-Nurwij | النرويج | Nurwij | Norway
+Irlanda | أيرلندا |  | Ireland
+Janub Ifriqiya | جنوب أفريقيا |  | South Africa
+Al-Tshik | التشيك |  | The Czech Republic
+Kurwatiya | كرواتيا |  | Croatia
+Al-Busnah wa al-Harsak | البوسنة والهرسك | Al-Busnah; Busna | Bosnia and Herzegovina
+Al-Sinighal | السنغال | Sinighal | Senegal
+Irtiriya | إريتريا |  | Eritrea
+Jibuti | جيبوتي |  | Djibouti
+Al-Sumal | الصومال | Sumal | Somalia
+Nayjiriya | نيجيريا |  | Nigeria
+Malizya | ماليزيا |  | Malaysia
+Banghladish | بنغلاديش |  | Bangladesh
+level: 5
+Qubrus | قبرص | Kubrus; Qibris | Cyprus
+Rumaniya | رومانيا | Romaniya | Romania
+Bulanda | بولندا | Bolanda; Pulanda | Poland
+Al-Suwayd | السويد | Suwayd; As-Suwaid | Sweden
+Finlanda | فنلندا | Finlandiya | Finland
+Al-Danimark | الدنمارك | Danimark; Denmark in Arabic | Denmark
+Mawritaniya | موريتانيا | Moritaniya; Shinqit; شنقيط | Mauritania
+Tashad | تشاد | Tshad | Chad
+Nyuzilanda | نيوزيلندا |  | New Zealand
+Luksamburgh | لوكسمبورغ |  | Luxembourg
+Tshili | تشيلي |  | Chile
+Bilarusiya | بيلاروسيا | Rusiya al-Bayda | Belarus
+Jurjiya | جورجيا | Kurj | Georgia
+Al-Ghabun | الغابون | Al-Ghabun | Gabon
+Madaghashqar | مدغشقر |  | Madagascar
+Kambudiya | كمبوديا |  | Cambodia
+level: 6
+Al-Jabal al-Aswad | الجبل الأسود | Jabal al-Aswad | Montenegro, "the black mountain"
+Al-Ra's al-Akhdar | الرأس الأخضر | Ras al-Akhdar | Cape Verde, "the green cape"
+Sahil al-'Aj | ساحل العاج | Kut Difwar; كوت ديفوار | Ivory Coast
+Juzur al-Qamar | جزر القمر | Juzur al-Qumur; Juzur al-Qumr | The Comoros, often read "islands of the moon"
+near:
+Egypt | Say its Arabic name. |  |  | اذكر اسمها العربي.
+Morocco | Say its Arabic name. |  |  | اذكر اسمها العربي.
+Germany | Say its Arabic name. |  |  | اذكر اسمها العربي.
+Greece | Say its Arabic name. |  |  | اذكر اسمها العربي.
+Austria | Say its Arabic name. |  |  | اذكر اسمها العربي.
+Algeria | Say its Arabic name. |  |  | اذكر اسمها العربي.
+
+=== arabic-fruit-veg
+prompt: Name a fruit, vegetable, nut, herb or spice in Arabic
+ar: اذكر اسم فاكهة أو خضرة أو مكسرات أو عشبة أو توابل بالعربية
+difficulty: easy
+source: Hans Wehr, A Dictionary of Modern Written Arabic; verses given with the answer
+stopwords: fruit, vegetable
+answers:
+level: 1
+Tamr | تمر | Tamar; Balah; بلح | Dates
+Tuffah | تفاح | Tufah; Tuffahah; تفاحة | Apples
+Mawz | موز | Moz; Mooz | Bananas
+'Inab | عنب | Inab; Enab | Grapes
+Burtuqal | برتقال | Burtuqaal; Bortoqal | Oranges
+level: 2
+Zaytun | زيتون | Zaitoon; Zaytoon | Olives
+Tin | تين | Teen; Tīn | Figs
+Rumman | رمان | Ruman; Romman | Pomegranates
+Basal | بصل | Basl | Onions
+Thum | ثوم | Thoom; Toom | Garlic
+Batatis | بطاطس | Batata; Batatas; بطاطا | Potatoes
+Tamatim | طماطم | Tamatem; Banadurah; Banadoura; بندورة | Tomatoes
+Battikh | بطيخ | Batikh; Batteekh | Watermelon
+Mangu | مانجو | Manga; Manjo; مانجا | Mango
+Laymun | ليمون | Limun; Laymoon | Lemons
+level: 3
+Khiyar | خيار | Khiyaar | Cucumbers
+Jazar | جزر | Gazar | Carrots
+Zanjabil | زنجبيل | Zanjabeel; Ginger in Arabic | Ginger (Qur'an 76:17)
+Filfil | فلفل | Fulful; Felfel | Pepper
+Farawlah | فراولة | Farawla; Frawla | Strawberries
+Ananas | أناناس | Ananaas | Pineapple
+Na'na' | نعناع | Nana; Naana | Mint
+Lawz | لوز | Loz; Looz | Almonds
+Khawkh | خوخ | Khokh; Khookh | Peaches
+Mishmish | مشمش | Mishmesh | Apricots
+Dhurah | ذرة | Dhura; Dura | Maize, corn
+Badhinjan | باذنجان | Batinjan; Bazinjan; Betinjan | Aubergine
+Kammun | كمون | Kamun; Kammoon | Cumin
+Khass | خس | Khas | Lettuce
+Bazilla (peas) | بازلاء | Bazillah
+Kusa (courgette) | كوسا
+Jawz al-hind (coconut) | جوز الهند
+Sumsum (sesame) | سمسم | Simsim
+Zabib (raisins) | زبيب
+Hummus (chickpeas) | حمص
+Barquq (plum) | برقوق
+level: 4
+Kurkum | كركم | Kurkoum | Turmeric
+Qirfah | قرفة | Qirfa; Girfa | Cinnamon
+Za'faran | زعفران | Zaffran; Zafaran | Saffron
+Hayl | هيل | Hal; Heyl; حبهان; Habbahan | Cardamom
+Qaranful | قرنفل | Qurunful | Cloves
+Kuzbarah | كزبرة | Kuzbara; Kusbara | Coriander
+Sabanikh | سبانخ | Sabanekh | Spinach
+Qar' | قرع | Yaqtin; يقطين; Dubba'; دباء | Gourd, pumpkin; the Prophet ﷺ liked it | Sahih al-Bukhari 5379
+Kummathra | كمثرى | Kumthra; Ijjas; إجاص | Pears
+Jawafah | جوافة | Guafa; Gawafa | Guavas
+Fustuq | فستق | Fustoq; Fostok | Pistachios
+Jawz | جوز | Joz; Gooz | Walnuts
+Tut | توت | Toot | Berries, mulberries
+Malfuf | ملفوف | Kurunb; كرنب | Cabbage
+Bamiyah | بامية | Bamia; Bamya | Okra
+Ful | فول | Fool; Fuul | Broad beans
+'Adas | عدس | Adas; Ades | Lentils (Qur'an 2:61)
+Fasulya (beans) | فاصوليا
+Karafs (celery) | كرفس
+Jarjir (rocket) | جرجير
+Kurrath (leek) | كراث
+Shibitt (dill) | شبت | Shabat
+Za'tar (thyme) | زعتر
+Summaq (sumac) | سماق
+Yansun (aniseed) | يانسون
+Hulbah (fenugreek) | حلبة
+Khardal (mustard) | خردل
+Habbat al-barakah (black seed) | حبة البركة | Habbah sawda
+Tamr hindi (tamarind) | تمر هندي
+Lift (turnip) | لفت
+Yusufi (mandarin) | يوسفي | Mandarin
+level: 5
+Safarjal | سفرجل | Safarjil | Quince
+Shamandar | شمندر | Shawandar; Banjar; بنجر | Beetroot
+Fijl | فجل | Figl | Radish
+Baqdunis | بقدونس | Baqdunas | Parsley
+Rayhan | ريحان | Rihan | Basil (Qur'an 55:12)
+Karaz | كرز | Karz | Cherries
+Shammam | شمام | Shamam | Melon
+Bunduq | بندق | Bondoq | Hazelnuts
+Qarnabit | قرنبيط | Zahrah; زهرة | Cauliflower
+Kaju (cashew) | كاجو
+Kastana' (chestnut) | كستناء
+Sanawbar (pine nuts) | صنوبر | Sanawbar
+'Unnab (jujube) | عناب
+Kharrub (carob) | خروب
+Kam'ah (truffle) | كمأة | Kamah; Faq
+level: 6
+Khurshuf | خرشوف | Ardi Shawki; أرضي شوكي | Artichoke
+Sidr | سدر | Nabq; Nabaq; نبق | Lote fruit (Qur'an 56:28)
+Kabbad | كباد | Kubbad | A thick-skinned citron
+Hilyawn | هليون | Halyun | Asparagus
+near:
+Apple | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Banana | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Onion | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Dates | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Grapes | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+Potato | Say it in Arabic. |  |  | اذكر الاسم بالعربية.
+
+=== arabic-urdu-words
+prompt: Name an Urdu or Hindi word that comes from Arabic (like kitab or duniya)
+ar: اذكر كلمة أردية أو هندية أصلها عربي (مثل كتاب ودنيا)
+difficulty: easy
+source: The etymologies of English and Urdu Wiktionary; Hans Wehr for the Arabic
+note: The Arabic word it came from counts too. Some changed their meaning on the way.
+stopwords: word, the
+answers:
+level: 1
+Kitab | كتاب | Kitaab | Book
+Duniya | دنيا | Dunya; Duniyaa | World
+Waqt | وقت | Vaqt; Wakt | Time
+Qalam | قلم | Kalam | Pen
+Mushkil | مشكل | Mushkeel | Difficult
+level: 2
+Insan | إنسان | Insaan | Human being
+Haqiqat | حقيقة | Haqeeqat; Haqiqa | Reality
+Muhabbat | محبة | Mohabbat; Mahabbah | Love
+Sabr | صبر | Sabar | Patience
+Khabar | خبر | Khabr | News
+Jawab | جواب | Jawaab | Answer
+Sawal | سؤال | Sawaal; Su'al | Question
+'Aql | عقل | Aql; Akal; Aqal | Mind, sense
+'Ilm | علم | Ilm | Knowledge
+Hisab | حساب | Hisaab | Calculation
+Shukriyah | شكر | Shukriya; Shukr | Thanks, from shukr
+level: 3
+Dawa | دواء | Dawaa; Dava | Medicine
+Hukumat | حكومة | Hukoomat; Hukumah | Government
+'Izzat | عزة | Izzat; Izzah | Honour
+Taqat | طاقة | Taaqat; Taqah | Strength
+Imtihan | امتحان | Imtihaan | Examination
+Madad | مدد | Madad | Help
+Safar | سفر | Safr | Journey
+Qismat | قسمة | Kismat; Qismah | Fate; in Arabic, a share
+Maqsad | مقصد | Maksad | Purpose
+Masjid | مسجد | Masjeed | Mosque
+Tarikh | تاريخ | Tareekh | Date, history
+'Ishq | عشق | Ishq; Ishk | Passionate love
+Fikr | فكر | Fikar | Worry; in Arabic, thought
+Ghusl | غسل | Ghusal | Bath
+Haram | حرام | Haraam | Forbidden
+Inqilab | انقلاب | Inquilab | Revolution; in Arabic, usually a coup
+Haq | حق | Haqq | Right, truth
+Aulad | أولاد | Awlad | Children
+Khat | خط | Khatt | A letter; in Arabic, a line or writing
+Shart | شرط | Sharat | Condition, bet
+Qanoon | قانون | Qanun | Law
+Matlab | مطلب |  | Meaning; in Arabic, something sought
+Jism | جسم |  | Body
+Hawa | هواء |  | Air, wind
+Mehnat | محنة | Mihnat; Mihnah | Hard work; in Arabic, an ordeal
+level: 4
+Adalat | عدالة | Adaalat; Adalah | Court of law; in Arabic, justice
+Wazir | وزير | Vazir; Wazeer | Minister
+Tijarat | تجارة | Tijaarat; Tijarah | Trade
+Khidmat | خدمة | Khidmah | Service
+Ghalat | غلط | Galat | Wrong
+Akhbar | أخبار | Akhbaar | Newspaper; in Arabic, news
+Isti'mal | استعمال | Istemaal; Istimal | Use
+Intizar | انتظار | Intezaar; Intizaar | Waiting
+Mausam | موسم | Mawsim; Mosam | Weather; in Arabic, season
+Sahib | صاحب | Saheb; Sahab | Sir; in Arabic, companion or owner
+Tasvir | تصوير | Tasveer; Taswir | Picture; in Arabic, photographing
+Mulaqat | ملاقاة | Mulaqaat; Mulaqah | Meeting
+Zaroorat | ضرورة | Zarurat; Darurah | Need
+Ijazat | إجازة | Ijaazat; Ijazah | Permission; in Arabic now, also a holiday
+Khatarnak | خطر | Khatra; Khatar | Danger, with a Persian ending
+Yaqeen | يقين | Yaqin | Certainty
+Tajurba | تجربة | Tajriba | Experience, experiment
+Mahfooz | محفوظ | Mahfuz | Safe
+Maloom | معلوم | Malum | Known
+Muqabla | مقابلة | Muqabala | Contest; in Arabic, a meeting face to face
+Tareef | تعريف | Tarif | Praise; in Arabic, making known
+Jamhooriyat | جمهورية | Jumhuriyyah | Democracy; in Arabic, a republic
+Zulm | ظلم |  | Injustice
+Maidan | ميدان | Maydan | Open field
+Mazmoon | مضمون | Madmun | Essay, subject; in Arabic, content
+Ittefaq | اتفاق | Ittifaq | Coincidence, unity
+Nateeja | نتيجة | Natijah | Result
+level: 5
+Taklif | تكليف | Takleef | Pain; in Arabic, giving a duty
+Jahaz | جهاز | Jahaaz | Ship; in Arabic, a device
+Taraqqi | ترق | Tarakki | Progress
+Iqtisadi | اقتصادي | Iqtisad; Iqtisaadi | Economic
+Tahqiq | تحقيق | Tehqeeq; Tahqeeq | Research
+Shikayat | شكاية | Shikaayat | Complaint
+Tahrik | تحريك | Tehreek; Tahreek | Movement; in Arabic, setting in motion
+Musafir | مسافر | Musaafir | Traveller
+Raqam | رقم | Raqm | Sum of money; in Arabic, a number
+Ghussa | غصة | Ghusah | Anger; in Arabic, something that chokes
+Fursat | فرصة | Fursah | Free time; in Arabic, an opportunity
+Mustaqeem | مستقيم | Mustaqeem | Straight
+Hasrat | حسرة | Hasrat | Regret, longing
+Imarat | عمارة | Imarah | Building
+Khasara | خسارة | Khasarah | Loss
+Taleem | تعليم | Talim | Education
+Ghilaf | غلاف |  | Cover
+level: 6
+Istifa | استعفاء | Isti'fa; Istefa | Resignation, from asking to be excused
+Mazaq | مذاق | Mazaaq; Madhaq | Joke; in Arabic, taste
+Gharib | غريب | Ghareeb; Garib | Poor; in Arabic, a stranger or strange
+Tamashah | تماش | Tamasha; Tamaasha | A show; from Arabic, walking together
+near:
+Pani | From Sanskrit, not Arabic. | Paani |  | من السنسكريتية، لا من العربية.
+Dost | From Persian. | Dosti |  | من الفارسية.
+Ghar | From Sanskrit. | Makan |  | من السنسكريتية.
+Shehr | From Persian. | Shahar |  | من الفارسية.
+Khuda | From Persian. | Khudaa |  | من الفارسية.
+Namaz | From Persian; the Arabic is salah. | Namaaz |  | من الفارسية؛ والكلمة العربية هي «صلاة».
+Begum | From Turkish. |  |  | من التركية.
+
+=== arabic-pronouns
+prompt: Name an Arabic pronoun, or a pointing or question word (like huwa, hadha or man)
+ar: اذكر ضميرًا أو اسم إشارة أو اسمًا موصولًا أو اسم استفهام (مثل هو وهذا ومن)
+difficulty: medium
+source: Al-Hashimi, al-Qawa'id al-Asasiyyah; al-Ajurrumiyyah, the chapters on the definite nouns
+strict: no
+answers:
+level: 1
+Huwa | هو | Huwwa; Howa | He
+Hiya | هي | Hiyya; Heya | She
+Ana | أنا | Anaa | I
+Anta | أنت | Inta; Anti; Inti | You: anta to a man, anti to a woman
+Hadha | هذا | Hatha; Haza | This (masculine)
+Man | من | Mann; Meen | Who?
+level: 2
+Nahnu | نحن | Nahnoo; Ihna | We
+Hum | هم | Humm | They (men)
+Hadhihi | هذه | Hathihi; Hazihi | This (feminine)
+Dhalika | ذلك | Thalika; Zalika; Dhalik | That (masculine)
+Ma | ما | Maa; Madha; ماذا | What?
+Kayfa | كيف | Kaif; Kayf | How?
+Ayna | أين | Ayn; Aina; Wayn | Where?
+Mata | متى | Mataa | When?
+Antum | أنتم | Intum | You (men)
+level: 3
+Tilka | تلك | Tilk | That (feminine)
+Alladhi | الذي | Allathi; Allazi | Who, which (masculine)
+Allati | التي | Allatee | Who, which (feminine)
+Kam | كم | Kamm | How many?
+Hunna | هن | Hunn | They (women)
+Alladhina | الذين | Allatheena; Allazina | Those who (men)
+Ha'ula'i | هؤلاء | Haula; Haulai | These (people)
+Ula'ika | أولئك | Ulaika; Ulaaika | Those (people)
+Huna | هنا | Hunaa | Here
+Hunaka | هناك | Hunak | There
+Li-madha | لماذا | Limadha; Lima; لم | Why?
+level: 4
+Huma | هما | Humaa | They two
+Antuma | أنتما | Intuma | You two
+Antunna | أنتن | Intunna | You (women)
+Iyyaka | إياك | Iyyaaka; Iyyak | You, as the object: "You alone we worship"
+Ayy | أي | Ayyu | Which?
+Dha | ذا | Thaa; Dhaa | This, the short form
+Thamma | ثم | Thammah | There, over there
+Kulluma | كلما | Kullama | "Whenever, each time"
+Hahuna | هاهنا | Ha huna | "Right here"
+Anna | أنى | Annaa | "How, from where"
+Haythu | حيث |  | "Where, wherever"
+level: 5
+Alladhani | اللذان | Allathani | The two who (masculine)
+Allatani | اللتان | Al-latani | The two who (feminine)
+Hadhani | هذان | Hathani | These two (masculine)
+Hatani | هاتان | Haatani | These two (feminine)
+Allawati | اللواتي | Allati plural; Al-lawati; اللاتي | Those who (women)
+Ayyana | أيان | Ayyaan | When? used of great events
+Kadha | كذا |  | "So, thus"
+Kayta | كيت |  | "Such and such"
+Mahma | مهما |  | "Whatever"
+Haythuma | حيثما |  | "Wherever"
+Aynama | أينما |  | "Wherever"
+level: 6
+Alla'i | اللائي | Al-la'i; Allaai | Those who (women), as in Qur'an 65:4
+Dhanika | ذانك | Thanika | Those two (masculine), as in Qur'an 28:32
+Al-Ula | الأُلى | Alula | Those who, an old form
+near:
+He | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
+Fi | A preposition, not a pronoun. | Fee |  | حرف جر، لا ضمير.
+Hal | A question particle (harf), not a noun or pronoun. |  |  | حرف استفهام، لا اسم ولا ضمير.

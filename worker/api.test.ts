@@ -216,6 +216,7 @@ describe("checking an answer", () => {
     const r = await check("quran-makki-surahs", "Al-Baqarah");
     expect(r.body).toMatchObject({ status: "rejected", verdict: "near_miss" });
     expect(r.body.reason).toMatch(/Madani/);
+    expect(r.body.reasonAr).toMatch(/مدنية/);
   });
 
   it("keeps an answer for review when no checker is configured, and counts repeats", async () => {
@@ -329,15 +330,15 @@ describe("checking an answer", () => {
   });
 
   it("keeps an answer the checker cannot confirm as awaiting review, and tries again later", async () => {
-    const v = fakeVerifier(verdict({ verdict: "uncertain", reason: "No source found." }), verdict({ canonical: "Ibn Qadi al-Jabal", familiarity: 5 }));
-    const first = await check("scholars-hanbali", "Ibn Qadi al-Jabal", { deps: deps(v) });
+    const v = fakeVerifier(verdict({ verdict: "uncertain", reason: "No source found." }), verdict({ canonical: "Ibn Nasr Allah al-Baghdadi", familiarity: 5 }));
+    const first = await check("scholars-hanbali", "Ibn Nasr Allah al-Baghdadi", { deps: deps(v) });
     expect(first.body).toEqual({ status: "pending", reason: "No source found." });
     // Asked again straight away: still pending, no second check.
-    expect((await check("scholars-hanbali", "Ibn Qadi al-Jabal", { deps: deps(v) })).body.status).toBe("pending");
+    expect((await check("scholars-hanbali", "Ibn Nasr Allah al-Baghdadi", { deps: deps(v) })).body.status).toBe("pending");
     expect(v.calls).toBe(1);
     // Ten minutes later it is checked again.
     now = new Date(NOON.getTime() + 11 * 60_000);
-    const later = await check("scholars-hanbali", "Ibn Qadi al-Jabal", { deps: deps(v) });
+    const later = await check("scholars-hanbali", "Ibn Nasr Allah al-Baghdadi", { deps: deps(v) });
     expect(later.body).toMatchObject({ status: "accepted" });
     expect(v.calls).toBe(2);
   });
