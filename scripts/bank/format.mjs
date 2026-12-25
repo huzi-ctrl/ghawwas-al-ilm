@@ -179,8 +179,8 @@ function forms(answer) {
 /**
  * Resolves `include:` lines: "include: quran-qurra -ibn-muhaysin, books-hanafi" adds every
  * answer of the named questions (except the listed answer ids) after the question's own,
- * at least INCLUDED_MIN_LEVEL rare. An answer that is already there under any spelling is
- * left out. Includes do not chain.
+ * at least INCLUDED_MIN_LEVEL rare, or as rare as in its own question with "=own". An answer that
+ * is already there under any spelling is left out. Includes do not chain.
  */
 export function resolveIncludes(questions, errors) {
   const byId = new Map(questions.map((q) => [q.id, q]));
@@ -192,7 +192,10 @@ export function resolveIncludes(questions, errors) {
       const [named, ...rest] = part.split(/\s+/);
       // "quran-qurra=4": the included answers all sit at that level here, as the owners chose.
       const [sourceId, fixed] = named.split("=");
-      const level = fixed === undefined ? null : Number(fixed);
+      // "sahabah-aws=own": the included answers keep the level of their own question; "=own+1" puts
+      // each one level rarer (but no new level 6), for a wider question where fewer would think of it.
+      const own = fixed === "own" ? (a) => a.level : fixed === "own+1" ? (a) => Math.max(a.level, Math.min(a.level + 1, 5)) : null;
+      const level = fixed === undefined || own ? null : Number(fixed);
       if (level !== null && !(Number.isInteger(level) && level >= 1 && level <= 6)) {
         errors.push(`${q.id}: include level "${fixed}" for ${sourceId} is not 1 to 6`);
         continue;
@@ -227,7 +230,7 @@ export function resolveIncludes(questions, errors) {
         // so a name two books share asks the player for the author (see "ambiguous" in validation).
         const keepAliases = rest.some((r) => r === "+" + a.id);
         const aliases = keepAliases ? a.aliases : a.aliases.filter((al) => { const k = plainKey(al); return !k || !taken.has(k); });
-        const copy = { ...a, aliases, level: only.get(a.id) ?? level ?? Math.max(a.level, INCLUDED_MIN_LEVEL), from: sourceId };
+        const copy = { ...a, aliases, level: only.get(a.id) ?? level ?? (own ? own(a) : Math.max(a.level, INCLUDED_MIN_LEVEL)), from: sourceId };
         q.answers.push(copy);
         forms(copy).forEach((k) => taken.add(k));
         ids.add(a.id);

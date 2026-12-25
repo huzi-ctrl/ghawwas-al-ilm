@@ -2342,6 +2342,7 @@ ar: اذكر أمرًا متعلقًا بالصيام: مما يُستحب أو 
 difficulty: easy
 source: Check in: Ibn Rushd, Bidayat al-Mujtahid (Kitab al-Siyam); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 2
 stopwords: the, a, of, in, while, fasting
+include: fiqh-sawm=own+1
 answers:
 level: 1
 Suhur | السحور | Sehri; Suhoor
@@ -2429,6 +2430,7 @@ ar: اذكر مصطلحًا فقهيًّا يتعلق بالصلاة أو الط
 difficulty: hard
 source: Check in: al-Mawsu'ah al-Fiqhiyyah al-Kuwaytiyyah, under each term
 stopwords: al, the
+include: fiqh-taharah=own -italat-al-ghurrah, fiqh-voluntary-prayers=own+1 -shortened-prayer-of-the-traveller -combining-two-prayers -making-up-a-missed-prayer
 answers:
 level: 1
 Sajdah | السجدة | Sujud; Sujood
@@ -2895,6 +2897,7 @@ ar: اذكر مصطلحًا فقهيًّا من مصطلحات القضاء أو
 difficulty: hard
 source: Check in: al-Mawsu'ah al-Fiqhiyyah al-Kuwaytiyyah, under each term; Majallat al-Ahkam al-'Adliyyah
 stopwords: al, the
+include: fiqh-qada=own+1 -hadiyyah @adalah=2, fiqh-contracts=own+1 -bay-al-inah -bay-al-urbun, fiqh-family-law=own+1 -tafwid-al-talaq, fiqh-jinayat=own+1 @jinayah=2
 answers:
 level: 1
 Nikah | النكاح

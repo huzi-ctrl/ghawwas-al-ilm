@@ -2489,6 +2489,7 @@ ar: اذكر مدينة أو منطقة أو مسجدًا أو معلمًا في
 difficulty: easy
 source: Check in: Encyclopaedia Britannica, 'Saudi Arabia'; Hamad al-Jasir, al-Mu'jam al-Jughrafi
 stopwords: the, city, of, mount, mosque
+include: geography-makkah-madinah=own -hijr-isma-il, geography-hajj-places=own -makkah -the-kabah -masjid-al-haram -arafat -mina -muzdalifah -safa -marwah -the-zamzam-well -the-jamarat -the-black-stone -maqam-ibrahim -the-prophet-s-mosque -hijr-ismail-al-hatim -madinah -masjid-nimrah -masjid-al-khayf -al-mashar-al-haram -masjid-quba -al-multazam -al-tanim-masjid-aishah -dhul-hulayfah-abyar-ali -wadi-muhassir -al-jiranah -mount-uhud -al-baqi -jabal-al-nur -jabal-thawr -al-juhfah
 answers:
 level: 1
 Makkah | مكة | Mecca
@@ -2801,6 +2802,7 @@ ar: اذكر صحراء أو جبلًا أو سلسلة جبال أو واديً
 difficulty: medium
 source: Check in: Encyclopaedia Britannica, under each place; Yaqut al-Hamawi, Mu'jam al-Buldan
 stopwords: the, mount, mountains, mountain, desert, valley, jabal, of
+include: geography-mountains=own -jabal-tariq-gibraltar -the-caucasus -mount-arafat-jabal-al-rahmah -the-rif -mount-sinai-al-tur
 answers:
 level: 1
 Sahara | الصحراء الكبرى | Sahara Desert
@@ -3214,6 +3216,7 @@ ar: اذكر مدينة أو قلعة أو مسجدًا أو معلمًا في �
 difficulty: medium
 source: Check in: Guy Le Strange, Palestine under the Moslems and Baghdad during the Abbasid Caliphate; Encyclopaedia Britannica
 stopwords: the, city, of, mosque
+include: geography-iraq-cities=own
 answers:
 level: 1
 Baghdad | بغداد

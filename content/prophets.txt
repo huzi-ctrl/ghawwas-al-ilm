@@ -620,6 +620,10 @@ Breaking the fast | الإفطار | Iftar | "Dhahaba al-zama'u wabtallat al-'ur
 Laylat al-Qadr | ليلة القدر | Night of Power | "Allahumma innaka 'afuwwun tuhibbu al-'afwa fa'fu 'anni" | Al-Tirmidhi 3513 | qadr; night+power
 Istikharah | الاستخارة | Seeking guidance; Making a decision | | Al-Bukhari 1162 | istikhar; decision; guidance
 Between the two prostrations | بين السجدتين | Sitting between sajdahs | "Rabbighfir li" | Abu Dawud 850 | between+prostration; between+sajdah
+After wudu' | بعد الوضوء | After ablution
+Before intimacy with one's spouse | عند الجماع | Before sleeping with one's wife
+Between the takbir and al-Fatihah (opening du'a') | دعاء الاستفتاح | Opening dua; Istiftah
+Bowing and prostrating | الركوع والسجود | In sujud; In ruku
 level: 4
 Distress and anxiety | الهم والحزن | Worry; Grief | | Al-Bukhari 6369 | distress; anxi; worry; grief; sad
 Visiting the sick | عيادة المريض | Visiting a sick person | "La ba's, tahurun in sha' Allah" | Al-Bukhari 3616 | sick; ill
@@ -630,6 +634,19 @@ Anger | الغضب | Becoming angry | "A'udhu billahi min al-shaytan al-rajim" |
 Congratulating the newly married | التهنئة بالزواج | Wedding; Marriage | "Barakallahu laka wa baraka 'alayka" | Abu Dawud 2130 | marri; wedding; newlywed
 Fear of an enemy | الخوف من العدو | Facing an enemy | | Abu Dawud 1537 | enemy; fear
 Wearing new clothes | لبس الثوب الجديد | New clothes | | Abu Dawud 4020 | clothes; dress
+After the final tashahhud | بعد التشهد | Before the salam
+After witr | بعد الوتر | Witr
+Waking at night | إذا تعار من الليل | Taarra min al-layl
+A bad dream | الرؤيا السيئة | Nightmare
+Bidding farewell to a traveller | توديع المسافر | Farewell
+When it rains too much | الاستصحاء | Heavy rain
+Asking for rain | الاستسقاء | Istisqa
+The day of 'Arafah | يوم عرفة | Arafah
+On Safa and Marwah | على الصفا والمروة | Safa; Marwah
+Between the Yemeni Corner and the Black Stone | بين الركنين | Tawaf
+Ending a gathering | كفارة المجلس | Kaffarat al-majlis
+Eating at someone's home | الدعاء لصاحب الطعام | Dua for the host
+Seeing the first fruit of the season | باكورة الثمر | First fruits
 level: 5
 Stopping at a place | نزول المنزل | Arriving at a place | "A'udhu bi-kalimatillahi al-tammati min sharri ma khalaq" | Muslim 2708 | stopping; arriv+place; camp
 Strong wind | الريح | Wind | | Muslim 899 | wind
@@ -638,6 +655,10 @@ Hearing a rooster or a donkey | صياح الديك ونهيق الحمار | Ro
 Seeing someone afflicted | رؤية المبتلى | Seeing a person in trial | | Al-Tirmidhi 3432 | afflict; trial
 Debt | الدين | Being in debt | "Allahumma ikfini bi-halalika 'an haramik" | Al-Tirmidhi 3563 | debt
 Entering the market | دخول السوق | Going to the market | Its hadith is graded weak by many | Al-Tirmidhi 3428 | market; bazaar
+Hearing a dog bark at night | نباح الكلب | Barking dog
+When someone says "I love you for Allah's sake" | أحبك الذي أحببتني له | Reply to love for Allah
+Feeling pain in the body | ضع يدك على الذي تألم | Pain
+Doubt in one's faith | آمنت بالله | Waswas in faith
 level: 6
 Slaughtering an animal | الذبح | Slaughter | "Bismillah, Allahu akbar" | Al-Bukhari 5565 | slaughter; sacrific
 near:
@@ -2081,6 +2102,7 @@ ar: اذكر من كتب للنبي ﷺ أو حرسه أو أذّن له أو ت
 difficulty: hard
 source: Check in: Ibn al-Qayyim, Zad al-Ma'ad, vol. 1 (his scribes, muezzins, guards, envoys and governors)
 stopwords: sayyiduna, hazrat
+include: sahabah-served-the-prophet=own
 answers:
 level: 1
 Bilal ibn Rabah | بلال بن رباح | Bilal
@@ -3128,6 +3150,7 @@ ar: اذكر قريبًا أو جدًّا للنبي ﷺ من النسب أو ا
 difficulty: hard
 source: Check in: Ibn Hisham, al-Sirah (his lineage); Ibn al-Qayyim, Zad al-Ma'ad, vol. 1; Ibn Hazm, Jamharat Ansab al-'Arab
 stopwords: the, of, bint
+include: prophets-family=own -fatimah -abdullah-ibn-muhammad
 answers:
 level: 1
 'Abdullah ibn 'Abd al-Muttalib | عبد الله بن عبد المطلب | Abdullah

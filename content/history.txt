@@ -1226,6 +1226,7 @@ ar: اذكر حاكمًا مسلمًا في التاريخ: خليفة أو سل
 difficulty: easy
 source: Check in: C. E. Bosworth, The New Islamic Dynasties
 stopwords: sultan, caliph, king, emir, amir, shah, khalifa, the
+include: history-abbasid-caliphs=own+1, history-umayyad-caliphs=own+1 -sulayman -muhammad-ii -sulayman-al-musta-in -abd-al-rahman-v -muhammad-iii -muhammad-i-of-cordoba, history-ottoman-sultans=own+1 -mehmed-i, history-mughal-emperors=own+1, history-india-rulers=own+1, history-iran-rulers=own+1 -mohammad-shah-qajar -timur-shah-durrani -ala-al-din-husayn-jahansuz, history-egypt-rulers=own+1 -salah-al-din -al-mansur-bi-allah -al-qa-im-bi-amr-allah -al-mahdi-ubaydullah -al-zahir-li-i-zaz-din-allah, history-maghrib-andalus-rulers=own+1 -al-mansur-ibn-abi-amir -al-mu-tadid-ibn-abbad -muhammad-v-of-granada -muhammad-al-nasir
 answers:
 level: 1
 Abu Bakr al-Siddiq | أبو بكر الصديق | Abu Bakr; Abdullah ibn Uthman; Abdullah ibn Abi Quhafah
@@ -2028,6 +2029,7 @@ ar: اذكر حاكمًا مسلمًا من حكام شبه القارة اله�
 difficulty: medium
 source: Check in: C. E. Bosworth, The New Islamic Dynasties (India); Satish Chandra, Medieval India
 stopwords: sultan, emperor, shah, king, nawab, the
+include: history-mughal-emperors=own
 answers:
 level: 1
 Akbar | أكبر | Akbar the Great
@@ -2208,6 +2210,7 @@ ar: اذكر شخصًا أو مكانًا أو مؤسسة أو حدثًا من �
 difficulty: medium
 source: Check in: Hugh Kennedy, The Prophet and the Age of the Caliphates; al-Suyuti, Tarikh al-Khulafa'
 stopwords: the, of, battle, caliph
+include: history-abbasid-caliphs=own
 answers:
 level: 1
 Baghdad | بغداد
@@ -2312,6 +2315,7 @@ ar: اذكر شخصًا أو مكانًا أو بناءً أو حدثًا من �
 difficulty: medium
 source: Check in: Hugh Kennedy, Muslim Spain and Portugal; al-Maqqari, Nafh al-Tib
 stopwords: the, of, battle
+include: geography-andalus=own+1, scholars-andalus=own+1
 answers:
 level: 1
 Tariq ibn Ziyad | طارق بن زياد
@@ -2507,6 +2511,7 @@ ar: اذكر حاكمًا أو دولة أو مدينة أو عالمًا أو �
 difficulty: hard
 source: Check in: Nehemia Levtzion and Randall Pouwels (eds), The History of Islam in Africa; UNESCO General History of Africa
 stopwords: the, of, empire, sultanate, kingdom, king, city
+include: geography-africa-cities=own
 answers:
 level: 1
 Mansa Musa | منسا موسى

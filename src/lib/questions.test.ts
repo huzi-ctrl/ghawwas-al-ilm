@@ -372,11 +372,18 @@ describe("answers borrowed from other questions (include lines)", () => {
   });
 
   it("makes borrowed answers rare in the question that borrows them, and marks where they came from", () => {
+    const content = import.meta.glob("../../content/*.txt", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+    const sameKind = new Set(Object.values(content).flatMap((text) => text.split(/^=== /m).slice(1).filter((q) => /^include:.*=own/m.test(q)).map((q) => q.split("\n", 1)[0].trim())));
+    expect(sameKind.size).toBeGreaterThan(20);
     for (const q of QUESTIONS) {
       for (const a of q.answers.filter((x) => x.from)) {
+        const source = getQuestion(a.from!)?.answers.find((s) => s.id === a.id);
+        expect(source, `${q.id}/${a.id} from ${a.from}`).toBeDefined();
         // These two grade each borrowed book themselves (`@id=level` in their include).
-        if (!["books-fiqh", "books-sharh"].includes(q.id)) expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
-        expect(getQuestion(a.from!)?.answers.some((s) => s.id === a.id), `${q.id}/${a.id} from ${a.from}`).toBe(true);
+        if (["books-fiqh", "books-sharh"].includes(q.id)) continue;
+        // A wider question of the same kind (`=own`, `=own+1`) keeps the source's level or goes one rarer.
+        if (sameKind.has(q.id)) expect(a.level === 2 || [0, 1].includes(a.level - source!.level) || a.level >= 5, `${q.id}/${a.id}: ${a.level} from ${source!.level}`).toBe(true);
+        else expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
       }
     }
     const reciters = getQuestion("quran-reciters")!;

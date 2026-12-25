@@ -1,8 +1,8 @@
 # Changelog
 
-## 25 December 2026: 31 new questions, and Urdu for the weekly ones
+## 25 December 2026: 30 new questions, and Urdu for the weekly ones
 
-**31 new questions with 1,566 answers**, each in English, Arabic and Urdu, with a level and a source for every answer. They join
+**30 new questions with 1,566 answers**, each in English, Arabic and Urdu, with a level and a source for every answer. They join
 the daily dives from 2 January; the days before keep their questions.
 
 - **Qur'an:** Madani surahs (the ones scholars differ over are the rarest, as in "Name a Makki surah"), other names of the surahs
