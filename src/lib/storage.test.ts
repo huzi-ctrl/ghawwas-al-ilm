@@ -16,6 +16,7 @@ import {
   saveSettings,
   type DiveRecord,
 } from "./storage";
+import { dailyStreak } from "./stats";
 
 // A minimal in-memory localStorage for the Node test environment.
 const memory = new Map<string, string>();
@@ -69,6 +70,17 @@ describe("dive history", () => {
     expect(history.filter((d) => d.rounds).map((d) => d.at)).toEqual(Array.from({ length: 30 }, (_, i) => 371 + i));
   });
 
+  it("never lets practice dives push out daily dives, which the streak is counted from", () => {
+    const daily = Array.from({ length: 20 }, (_, i) => dive(i + 1, { id: `daily-${i + 1}`, mode: "daily", diveNumber: i + 1, rounds: undefined }));
+    const practice = Array.from({ length: 380 }, (_, i) => dive(100 + i, { rounds: undefined }));
+    localStorage.setItem("islamic-krillion.dives.v2", JSON.stringify([...daily, ...practice]));
+    const history = recordDive(dive(1000));
+    expect(history.filter((d) => d.mode === "daily")).toHaveLength(20);
+    expect(history.filter((d) => d.mode === "practice")).toHaveLength(365);
+    expect(history.at(-1)!.id).toBe("practice-1000");
+    expect(dailyStreak(history, 20)).toBe(20);
+  });
+
   it("turns the version 1 best dives into practice dives", () => {
     localStorage.setItem("islamic-krillion.best-dives.v1", JSON.stringify([{ at: 5, points: 120, tiers: ["rare", null] }]));
     expect(loadHistory()).toEqual([{ id: "practice-5", mode: "practice", diveNumber: null, at: 5, points: 120, grades: ["mufti", null] }]);
@@ -116,6 +128,8 @@ describe("daily progress and settings", () => {
     expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
     saveSettings({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
     expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
+    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ur", easy: false });
+    expect(loadSettings().language).toBe("ur");
     localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud", language: "fr" }));
     expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
     // Settings saved before the language choice existed load with no language chosen yet.
@@ -158,9 +172,13 @@ describe("answers awaiting review and backups", () => {
 });
 
 describe("the checker's reason in a saved round", () => {
-  it("keeps its Arabic wording through a reload", () => {
-    const check = { verdict: "ai_rejected", reason: "No.", reasonAr: "لا.", sources: [], ref: null };
+  it("keeps its Arabic and Urdu wording through a reload", () => {
+    const check = { verdict: "ai_rejected", reason: "No.", reasonAr: "لا.", reasonUr: "نہیں۔", sources: [], ref: null };
     const round = { questionId: "q", input: "a", outcome: "rejected", points: 0, check };
     expect(savedRound(JSON.parse(JSON.stringify(round)))?.check).toEqual(check);
+  });
+  it("keeps the Urdu name of an answer the checker accepted", () => {
+    const round = { questionId: "q", input: "a", outcome: "accepted", points: 25, grade: "alim", answerId: "arc-1", answerText: "Ostrich", answerTextUr: "شتر مرغ" };
+    expect(savedRound(JSON.parse(JSON.stringify(round)))).toMatchObject({ answerText: "Ostrich", answerTextUr: "شتر مرغ" });
   });
 });

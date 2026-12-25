@@ -33,6 +33,7 @@ import {
   rematch,
   ROOM_CHECK_CAP_MS,
   ROOM_QUESTION_COUNTS,
+  roomQuestions,
   start,
   submit,
   tick,
@@ -72,11 +73,9 @@ function shuffled<T>(items: T[]): T[] {
   return out;
 }
 
-/** The questions a game is played with: from the daily schedule's days still to come. */
+/** The questions a game is played with (roomQuestions), in a random order. */
 function dealDeck(easy: boolean): string[] {
-  const s = schedule as { dives: string[][]; easy?: string[][] };
-  const days = (easy && s.easy?.length ? s.easy : s.dives).slice(diveNumberAt(Date.now()) - 1);
-  return shuffled([...new Set(days.flat())]).slice(0, DECK_SIZE);
+  return shuffled(roomQuestions(schedule, diveNumberAt(Date.now()), easy)).slice(0, DECK_SIZE);
 }
 
 export class DiveRoom extends DurableObject<RoomEnv> {
@@ -247,7 +246,10 @@ export function verdictFrom(reply: CheckReply, question: Question): CheckVerdict
     const answer = question.answers.find((a) => a.id === reply.answerId);
     return answer ? { kind: "accepted", answer } : { kind: "unknown", tooSlow: false };
   }
-  if (reply.status === "accepted") return { kind: "accepted", answer: { id: reply.answer.id, text: reply.answer.text, level: reply.answer.level as Question["answers"][number]["level"] } };
-  if (reply.status === "rejected") return { kind: "rejected", reason: reply.reason, reasonAr: reply.reasonAr };
+  if (reply.status === "accepted") {
+    const { id, text, textUr, level } = reply.answer;
+    return { kind: "accepted", answer: { id, text, textUr, level: level as Question["answers"][number]["level"] } };
+  }
+  if (reply.status === "rejected") return { kind: "rejected", reason: reply.reason, reasonAr: reply.reasonAr, reasonUr: reply.reasonUr };
   return { kind: "unknown", tooSlow: false };
 }

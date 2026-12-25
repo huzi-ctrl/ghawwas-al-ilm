@@ -26,7 +26,9 @@ export const DAY_COUNT_KEY = "ghawwas.days.v1";
 export const SAVE_KEYS = [HISTORY_KEY, LEGACY_BEST_KEY, RECENT_KEY, PROGRESS_KEY, SETTINGS_KEY, RANK_PROGRESS_KEY, REVIEW_QUEUE_KEY, GROUPS_KEY] as const;
 
 /** Dives kept for the score chart, and how many of the latest keep their full answers. */
-const HISTORY_LIMIT = 365;
+/** Practice dives remembered, and daily dives: these are counted apart, because the daily streak is worked out from them. */
+const PRACTICE_LIMIT = 365;
+const DAILY_LIMIT = 1100;
 const ROUNDS_LIMIT = 30;
 
 export interface DiveRecord {
@@ -82,7 +84,7 @@ export interface Settings {
   scanlines: boolean;
   arabic: boolean;
   /** The interface language; null until the player has chosen (they are asked once). */
-  language: "en" | "ar" | null;
+  language: "en" | "ar" | "ur" | null;
   /** Easy mode (src/lib/easy.ts): the daily dive and practice switch to their easy versions. */
   easy: boolean;
 }
@@ -120,6 +122,7 @@ function savedCheck(v: unknown): CheckInfo | null {
     verdict: v.verdict as CheckInfo["verdict"],
     reason: typeof v.reason === "string" ? v.reason : null,
     ...(typeof v.reasonAr === "string" ? { reasonAr: v.reasonAr } : {}),
+    ...(typeof v.reasonUr === "string" ? { reasonUr: v.reasonUr } : {}),
     sources,
     ref: typeof v.ref === "string" ? v.ref : null,
   };
@@ -138,6 +141,7 @@ export function savedRound(v: unknown): RoundResult | null {
     outcome: v.outcome as Outcome,
     answerId: typeof v.answerId === "string" ? v.answerId : null,
     answerText: typeof v.answerText === "string" ? v.answerText : null,
+    ...(typeof v.answerTextUr === "string" ? { answerTextUr: v.answerTextUr } : {}),
     grade,
     points: v.points,
     method: typeof v.method === "string" ? (v.method as RoundResult["method"]) : null,
@@ -212,11 +216,17 @@ export function loadHistory(): DiveRecord[] {
     .sort((a, b) => a.at - b.at);
 }
 
+/** Whether a dive is among the latest of its kind to remember (the list is oldest first). */
+function keptDives(dive: DiveRecord, at: number, all: DiveRecord[]): boolean {
+  const newer = all.slice(at + 1).filter((d) => d.mode === dive.mode).length;
+  return newer < (dive.mode === "daily" ? DAILY_LIMIT : PRACTICE_LIMIT);
+}
+
 /** Adds (or replaces) a finished dive and returns the updated history. */
 export function recordDive(dive: DiveRecord): DiveRecord[] {
   const history = [...loadHistory().filter((d) => d.id !== dive.id), dive]
     .sort((a, b) => a.at - b.at)
-    .slice(-HISTORY_LIMIT)
+    .filter(keptDives)
     .map((d, i, all) => (i < all.length - ROUNDS_LIMIT && d.rounds ? { ...d, rounds: undefined } : d));
   write(HISTORY_KEY, history);
   return history;
@@ -290,7 +300,7 @@ export function loadSettings(): Settings {
     sound: typeof v.sound === "boolean" ? v.sound : DEFAULT_SETTINGS.sound,
     scanlines: typeof v.scanlines === "boolean" ? v.scanlines : DEFAULT_SETTINGS.scanlines,
     arabic: typeof v.arabic === "boolean" ? v.arabic : DEFAULT_SETTINGS.arabic,
-    language: v.language === "en" || v.language === "ar" ? v.language : DEFAULT_SETTINGS.language,
+    language: v.language === "en" || v.language === "ar" || v.language === "ur" ? v.language : DEFAULT_SETTINGS.language,
     easy: typeof v.easy === "boolean" ? v.easy : DEFAULT_SETTINGS.easy,
   };
 }

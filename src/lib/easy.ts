@@ -28,6 +28,7 @@ export const EASY_EXCLUDED = new Set([
   "books-usul",
   "books-rijal",
   "books-matns",
+  "books-sharh",
   "fiqh-rulings",
   "fiqh-legal-maxims",
   "quran-tajwid",

@@ -36,6 +36,7 @@ import { creditDive, EMPTY_PROGRESS, type Progress } from "@/lib/progression";
 import { getQuestion, pickGameQuestions, QUESTIONS, type CategoryId, type Question } from "@/lib/questions";
 import { apiHealth, checkAnswerRemotely, fetchPastDive, fetchToday, installErrorReporting, loadArchive, sendQueuedAnswers, type Health } from "@/lib/remote";
 import { setSoundEnabled, sounds } from "@/lib/sound";
+import { loadUrdu, withUrdu } from "@/lib/urdu";
 import {
   clearHistory,
   DEFAULT_SETTINGS,
@@ -204,6 +205,8 @@ interface GameContextValue {
   shownDive: ShownDive | null;
   /** The site's API, once known (null: none, so answers wait for review on this device). */
   api: Health | null;
+  /** The questions have their Urdu (fetched only when the player has chosen Urdu). */
+  urduReady: boolean;
   startDaily: () => boolean;
   startPractice: (options?: PracticeOptions) => void;
   /** Replays a past daily dive (the archive): asks the server for its questions. False if it can't. */
@@ -237,6 +240,8 @@ interface GameContextValue {
 const GameContext = createContext<GameContextValue | null>(null);
 
 const TICK_MS = 100;
+/** How long after a failed try the site's API is asked for again. */
+const HEALTH_RETRY_MS = 15_000;
 
 /** The website takes the day from its server only; the offline copy and local development may use the device clock. */
 const SERVER_DAY = process.env.GHAWWAS_BUILD === "site";
@@ -257,14 +262,21 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const [selectedDiveId, setSelectedDiveId] = useState<string | null>(null);
   const [api, setApi] = useState<Health | null>(null);
 
-  // Is there an API (answer checker, database)? Ask once; send answers saved while offline.
+  // Is there an API (answer checker, database)? The website has one, so there it asks until it
+  // answers (a slow first try would otherwise leave the whole visit without it); send answers
+  // saved while offline.
   useEffect(() => {
     let live = true;
+    let retry: ReturnType<typeof setTimeout> | undefined;
     const ask = () =>
       apiHealth().then((health) => {
         if (!live) return;
+        clearTimeout(retry);
+        if (!health) {
+          if (SERVER_DAY) retry = setTimeout(ask, HEALTH_RETRY_MS);
+          return;
+        }
         setApi(health);
-        if (!health) return;
         installErrorReporting();
         void sendQueuedAnswers();
       });
@@ -272,9 +284,37 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     window.addEventListener("online", ask);
     return () => {
       live = false;
+      clearTimeout(retry);
       window.removeEventListener("online", ask);
     };
   }, []);
+
+  // For players who chose Urdu, the questions' Urdu (src/lib/urdu.ts). A dive under way takes it on
+  // when it arrives; until then its questions show in English and Arabic.
+  const urdu = settings.language === "ur";
+  const [urduReady, setUrduReady] = useState(false);
+  useEffect(() => {
+    if (!urdu || urduReady) return;
+    let live = true;
+    let retry: ReturnType<typeof setTimeout> | null = null;
+    const load = () =>
+      void loadUrdu().then((loaded) => {
+        if (!live) return;
+        if (loaded) setUrduReady(true);
+        else retry = setTimeout(load, 15_000);
+      });
+    load();
+    window.addEventListener("online", load);
+    return () => {
+      live = false;
+      if (retry) clearTimeout(retry);
+      window.removeEventListener("online", load);
+    };
+  }, [urdu, urduReady]);
+  const withoutUrdu = urduReady && isDiving(state) && state.questions.some((q) => withUrdu(q) !== q);
+  useEffect(() => {
+    if (withoutUrdu) dispatch({ type: "refresh", questions: state.questions.map(withUrdu) });
+  }, [withoutUrdu, state.questions]);
 
   // Which dive is open today. The website asks its server, so a changed device clock can't
   // open tomorrow's dive; the copy of the game without a server uses the device clock.
@@ -679,6 +719,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       dailyInProgress,
       shownDive,
       api,
+      urduReady,
       startDaily,
       startPractice,
       startReplay,
@@ -701,7 +742,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       forgetHistory,
       reloadSaved,
     }),
-    [state, history, settings, settingsLoaded, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, pauseBreath, resumeBreath, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
+    [state, history, settings, settingsLoaded, rankProgress, lastCredit, today, todayDaily, dailyInProgress, shownDive, api, urduReady, startDaily, startPractice, startReplay, pendingChallenge, acceptChallenge, dismissChallenge, shownChallengeScore, submitAnswer, acceptSuggestion, declineSuggestion, keepPending, skipQuestion, typeAnswer, pauseBreath, resumeBreath, nextQuestion, leaveDive, updateSettings, forgetHistory, reloadSaved]
   );
   return (
     <GameContext.Provider value={value}>

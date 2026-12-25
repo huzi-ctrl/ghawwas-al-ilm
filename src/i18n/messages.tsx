@@ -1,16 +1,18 @@
-// Every piece of interface text, in English and in Arabic. The questions and their answers are
-// not here: they stay bilingual and identical whichever language the player picks.
+// Every piece of interface text, in English and in Arabic (the Urdu is in ur.tsx). The questions and
+// their answers are not here: in English and Arabic they stay bilingual and identical, and in Urdu
+// they come from content/urdu/ (src/lib/urdu.ts).
 //
-// `en` is the reference: `ar` must have exactly the same keys (TypeScript checks it, and
-// src/i18n/messages.test.ts checks no Arabic string is empty). Values are strings or small
+// `en` is the reference: `ar` and `ur` must have exactly the same keys (TypeScript checks it, and
+// src/i18n/messages.test.ts checks no Arabic or Urdu string is empty). Values are strings or small
 // functions; a few return JSX where the sentence holds emphasis or a quoted answer.
 
 import type { ReactNode } from "react";
 import type { TitleId } from "@/config/rules";
 import type { StageId } from "@/config/rules";
-import { reasonInArabic } from "./reasons";
+import { reasonInArabic, type ReasonArgs } from "./reasons";
+import { ur } from "./ur";
 
-export type Lang = "en" | "ar";
+export type Lang = "en" | "ar" | "ur";
 
 const num = (n: number) => n.toLocaleString("en-GB");
 
@@ -29,6 +31,8 @@ export function arCount(n: number, one: string, two: string, few: string, many: 
 export const en = {
   lang: "en" as Lang,
   dir: "ltr" as "ltr" | "rtl",
+  /** Ends a sentence put together from parts. */
+  fullStop: ".",
   locale: "en-GB",
 
   // ── Numbers and units ──
@@ -39,9 +43,9 @@ export const en = {
 
   // ── Language choice ──
   chooseTitle: "Choose your language",
-  chooseHint: "This sets the buttons, menus and help. Questions always appear in English and Arabic, and you can answer in either.",
+  chooseHint: "This sets the buttons, menus and help. Questions appear in English and Arabic, and you can answer in either. Choose Urdu to have the questions in Urdu too.",
   languageLabel: "Language",
-  languageHint: "The language of buttons, menus and help. Questions stay in both English and Arabic.",
+  languageHint: "The language of buttons, menus and help. Questions stay in both English and Arabic, except in Urdu, where the questions are in Urdu too.",
 
   // ── Top bar and menus ──
   menu: "Menu",
@@ -239,9 +243,9 @@ export const en = {
   answer: "Answer",
   /** Why an answer was or wasn't accepted, in this language (see reasonInArabic). */
   // English shows the checker's own sentence; the Arabic version translates (see reasonInArabic).
-  reason: (...[reason]: Parameters<typeof reasonInArabic>): string | null => reason ?? null,
-  /** A near miss's note from the question files, which is written in English only. */
-  nearMissNote: (note: string): ReactNode => note,
+  reason: (...[reason]: ReasonArgs): string | null => reason ?? null,
+  /** A near miss's note from the question files: written in English, with an Urdu version (content/urdu/). */
+  nearMissNote: (...[note]: [note: string, noteUr?: string | null]): ReactNode => note,
   ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
     <>
       {typed} could be more than one book: {books}. Be more specific about the author.
@@ -467,7 +471,7 @@ export const en = {
   about5:
     "The pearls are real grades from the Gulf pearl trade, except Durrat al-ʿIlm, a legendary pearl invented for the game. The rare-answer format is inspired by daily diving word games; the artwork, questions and code here are original.",
   about6:
-    "Questions, answers and their notes are written in English and Arabic as they come from the question list; they are the same whichever language you choose for the game.",
+    "Questions, answers and their notes are written in English and Arabic as they come from the question list. In Urdu, the questions and answers are shown in a translation that Urdu-speaking scholars have yet to check; the right answers, grades and points are the same in every language.",
 
   // ── Replays, the crowd, streaks, past dives ──
   replayNumber: (n: number) => `Dive #${n} replay`,
@@ -639,6 +643,7 @@ export type Messages = typeof en;
 export const ar: Messages = {
   lang: "ar",
   dir: "rtl",
+  fullStop: ".",
   locale: "ar-u-nu-latn",
 
   num,
@@ -647,9 +652,9 @@ export const ar: Messages = {
   secs: (s: number) => `${s} ث`,
 
   chooseTitle: "اختر لغتك",
-  chooseHint: "تحدّد اللغة الأزرار والقوائم والتعليمات. تظهر الأسئلة دائمًا بالعربية والإنجليزية، ويمكنك الإجابة بأيٍّ منهما.",
+  chooseHint: "تحدّد اللغة الأزرار والقوائم والتعليمات. تظهر الأسئلة بالعربية والإنجليزية، ويمكنك الإجابة بأيٍّ منهما. واختر الأردية لتكون الأسئلة بالأردية أيضًا.",
   languageLabel: "اللغة",
-  languageHint: "لغة الأزرار والقوائم والتعليمات. تبقى الأسئلة بالعربية والإنجليزية معًا.",
+  languageHint: "لغة الأزرار والقوائم والتعليمات. تبقى الأسئلة بالعربية والإنجليزية معًا، إلا في الأردية فتكون الأسئلة بالأردية أيضًا.",
 
   menu: "القائمة",
   soundEffects: "المؤثرات الصوتية",
@@ -1078,7 +1083,7 @@ export const ar: Messages = {
   about5:
     "اللآلئ درجات حقيقية من تجارة لؤلؤ الخليج، إلا «درّة العلم» فهي لؤلؤة أسطورية اختُرعت لهذه اللعبة. وفكرة الإجابات النادرة مستوحاة من ألعاب الكلمات اليومية، أما الرسوم والأسئلة والبرمجة هنا فأصيلة.",
   about6:
-    "الأسئلة والإجابات وملاحظاتها مكتوبة بالعربية والإنجليزية كما جاءت في قائمة الأسئلة، وهي نفسها أيًّا كانت اللغة التي تختارها للعبة.",
+    "الأسئلة والإجابات وملاحظاتها مكتوبة بالعربية والإنجليزية كما جاءت في قائمة الأسئلة. وفي الأردية تظهر الأسئلة والإجابات مترجمةً ترجمةً لم يراجعها بعدُ علماء يتقنون الأردية، والإجابات الصحيحة ودرجاتها ونقاطها واحدة في كل لغة.",
 
   replayNumber: (n: number) => `إعادة الغوصة رقم ${n}`,
   everyoneOnDive: (n: number) => `الجميع في الغوصة رقم ${n}`,
@@ -1251,4 +1256,4 @@ export const ar: Messages = {
   },
 };
 
-export const MESSAGES: Record<Lang, Messages> = { en, ar };
+export const MESSAGES: Record<Lang, Messages> = { en, ar, ur };

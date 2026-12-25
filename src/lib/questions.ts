@@ -19,6 +19,7 @@ export interface Category {
   id: CategoryId;
   name: string;
   nameAr: string;
+  nameUr: string;
 }
 
 export interface Answer {
@@ -44,6 +45,10 @@ export interface Answer {
   from?: string;
   /** Set for answers added from the answer archive rather than the curated list. */
   archive?: ArchiveInfo;
+  /** The answer in Urdu, its other Urdu forms and its note (empty: none to show), once addUrdu has added them (content/urdu/). */
+  textUr?: string | null;
+  aliasesUr?: string[];
+  noteUr?: string;
 }
 
 /** How an answer outside the curated list came to be accepted. */
@@ -55,6 +60,8 @@ export interface ArchiveInfo {
   reason: string | null;
   /** The same in Arabic, when the checker gave it. */
   reasonAr?: string | null;
+  /** The same in Urdu, when the checker gave it. */
+  reasonUr?: string | null;
 }
 
 /** A plausible answer that is not accepted, with the reason shown to the player. */
@@ -64,6 +71,10 @@ export interface NearMiss {
   note: string;
   /** Qualifying words that turn an accepted answer into this near miss ("eating *forgetfully*"). */
   keywords?: string[][];
+  /** The near miss in Urdu, its other Urdu forms, and the note in Urdu, once addUrdu has added them. */
+  textUr?: string | null;
+  aliasesUr?: string[];
+  noteUr?: string | null;
 }
 
 export type ContentStatus = "draft" | "reviewed" | "published";
@@ -83,8 +94,18 @@ export interface Question {
   strictSpelling: boolean;
   answers: Answer[];
   nearMisses: NearMiss[];
+  /**
+   * Folded names that look like a typing slip of an answer here but are the right name of something
+   * else in the bank ("Zambia" beside The Gambia). Added when the site is built (lib/others.ts).
+   */
+  others?: string[];
   /** No longer asked, but kept so results of earlier dives still show. */
   retired?: boolean;
+  /** The question in Urdu, and words ignored in an Urdu answer to it, once addUrdu has added them. */
+  promptUr?: string | null;
+  stopwordsUr?: string[];
+  /** The Urdu names of other things that look like a slip of an answer here, like `others`. */
+  othersUr?: string[];
 }
 
 export interface QuestionBank {

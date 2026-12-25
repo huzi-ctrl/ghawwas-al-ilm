@@ -82,7 +82,7 @@
     const form = el(
       "form",
       { onsubmit: (e) => e.preventDefault() },
-      el("div", { class: "grid" }, field("Name to show", "canonical", answer.canonical || answer.input), field("Arabic", "canonicalAr", answer.canonical_ar, { dir: "rtl", lang: "ar" }), el("label", {}, "Rarity (fixed once set)", levelSelect)),
+      el("div", { class: "grid" }, field("Name to show", "canonical", answer.canonical || answer.input), field("Arabic", "canonicalAr", answer.canonical_ar, { dir: "rtl", lang: "ar" }), field("Urdu", "canonicalUr", answer.canonical_ur, { dir: "rtl", lang: "ur" }), el("label", {}, "Rarity (fixed once set)", levelSelect)),
       field("Other spellings (separated by ;)", "aliases", (answer.aliases || []).join("; ")),
       field("Reason shown to players (for a rejection)", "reason", answer.status === "pending" ? "" : answer.reason),
       field("Your note (sources checked, etc.)", "note", answer.reviewer_note),
@@ -96,6 +96,7 @@
               action: "verify",
               canonical: form.canonical.value,
               canonicalAr: form.canonicalAr.value,
+              canonicalUr: form.canonicalUr.value,
               level: Number(form.level.value),
               aliases: form.aliases.value.split(";").map((s) => s.trim()).filter(Boolean),
               note: form.note.value,

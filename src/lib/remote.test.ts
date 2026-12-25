@@ -60,6 +60,14 @@ describe("accepted answers that are already on the list", () => {
     expect(validateAnswer(next, "Al-Baqarah")).toMatchObject({ answer: { id: (validateAnswer(surahs, "Al-Baqarah") as { answer: { id: string } }).answer.id } });
   });
 
+  it("adds the Urdu name of the copy too, unless it is another answer's name", () => {
+    const surahs = getQuestion("quran-surahs")!;
+    const listed = (validateAnswer(surahs, "Al-Insan") as { answer: { id: string } }).answer.id;
+    const copy: ArchiveAnswerDto = { ...dto, id: "arc-825", text: "Surat Al-Insan", textAr: null, textUr: "ززقق وکپگ", aliases: [] };
+    expect(validateAnswer(withArchiveAnswers(surahs, [copy]), "ززقق وکپگ")).toMatchObject({ status: "accepted", answer: { id: listed } });
+    expect(withArchiveAnswers(surahs, [{ ...copy, textUr: "البقرۃ" }])).toBe(surahs);
+  });
+
   it("does not ask which book is meant when the only other one is a copy", () => {
     const next = withArchiveAnswers(fiqh, [{ ...dto, text: "Fath al-Qadir", textAr: null, aliases: [] }]);
     expect(validateAnswer(fiqh, "Fath al-Qadir").status).toBe("accepted");
@@ -94,6 +102,20 @@ describe("the game without its API", () => {
     expect(await apiHealth()).toEqual({ checker: true, database: true, checkerService: null, checkerSearches: null });
   });
 
+  it("asks again for the API after a failed try, and only once it is there keeps the reply", async () => {
+    let up = false;
+    serve(() => {
+      if (!up) throw new TypeError("Failed to fetch");
+      return ok({ ok: true, checker: true, database: true });
+    });
+    expect(await apiHealth()).toBeNull();
+    up = true;
+    expect((await apiHealth())?.checker).toBe(true);
+    const asked = requests.length;
+    await apiHealth();
+    expect(requests).toHaveLength(asked);
+  });
+
   it("keeps an answer for review on this device when the checker cannot be reached", async () => {
     serve(() => {
       throw new TypeError("Network down");
@@ -125,6 +147,16 @@ describe("the answer checker's replies", () => {
     // The question now accepts it, and its other spellings, without asking again.
     expect(validateAnswer(outcome.question, "كفاية الززهري")).toMatchObject({ status: "accepted", answer: { id: "arc-7" } });
     expect(validateAnswer(outcome.question, "kifayat al zzuhri fi sharh al qqasd")).toMatchObject({ status: "accepted" });
+  });
+
+  it("keeps an accepted answer's name and reason in Urdu, but not garbled ones", async () => {
+    serve(() => ok({ status: "accepted", answer: { ...dto, textUr: "کفایۃ الزہری", reasonUr: "التنبیہ کی شافعی شرح۔" }, verdict: "ai_accepted", cached: false }));
+    expect(await checkAnswerRemotely(fiqh, "Kifayat al-Zzuhri")).toMatchObject({ answer: { textUr: "کفایۃ الزہری" }, check: { reasonUr: "التنبیہ کی شافعی شرح۔" } });
+    serve(() => ok({ status: "accepted", answer: { ...dto, textUr: "کفایۃ ভবিষ্যতের", reasonUr: null }, verdict: "ai_accepted", cached: false }));
+    const garbled = await checkAnswerRemotely(fiqh, "Kifayat al-Zzuhri");
+    expect(garbled.kind === "accepted" && garbled.answer.textUr).toBeUndefined();
+    serve(() => ok({ status: "rejected", reason: "Not a reciter.", reasonUr: "یہ قاری نہیں۔", verdict: "ai_rejected", sources: [] }));
+    expect(await checkAnswerRemotely(reciters, "Imam Ahmad")).toMatchObject({ kind: "rejected", check: { reasonUr: "یہ قاری نہیں۔" } });
   });
 
   it("scores another spelling of a listed answer as that answer", async () => {

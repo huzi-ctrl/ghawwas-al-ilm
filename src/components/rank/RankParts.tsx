@@ -1,13 +1,18 @@
 "use client";
 
 import { useT } from "@/i18n";
-import { RANKS, rankFor, rankIndex, standing, PRACTICE_DAILY_CAP } from "@/lib/progression";
+import type { Messages } from "@/i18n/messages";
+import { RANKS, rankFor, rankIndex, standing, PRACTICE_DAILY_CAP, type Rank } from "@/lib/progression";
 import { useGame } from "../GameProvider";
 import { Sprite } from "../pixel/PixelArt";
 import { RANK_SPRITE } from "../pixel/sprites";
 
+/** A career rank's title, for an element of its own: always in Arabic, except for players who chose Urdu. */
+function rankTitle(t: Messages, rank: Rank) {
+  return t.lang === "ur" ? { lang: "ur", dir: "rtl", children: t.titles[rank.id] } : { lang: "ar", dir: "rtl", children: rank.title };
+}
 
-/** The player's rank: its emblem and Arabic title, and the way to the next rank. */
+/** The player's rank: its emblem and title, and the way to the next rank. */
 export function RankPlaque({ points, compact = false, onExplain }: { points: number; compact?: boolean; onExplain?: () => void }) {
   const { rank, next, into, span, fraction } = standing(points);
   const t = useT();
@@ -16,9 +21,7 @@ export function RankPlaque({ points, compact = false, onExplain }: { points: num
       <Sprite name={RANK_SPRITE[rank.id]} scale={compact ? 3 : 4} className="plaque-emblem" />
       <div className="plaque-body">
         <p className="plaque-label">{t.yourCareerRank}</p>
-        <p className="plaque-title" lang="ar" dir="rtl">
-          {rank.title}
-        </p>
+        <p className="plaque-title" {...rankTitle(t, rank)} />
         {t.lang === "en" && rank.label !== rank.title && <p className="plaque-en">{rank.label}</p>}
         {next ? (
           <>
@@ -33,13 +36,7 @@ export function RankPlaque({ points, compact = false, onExplain }: { points: num
               <span style={{ width: `${Math.round(fraction * 1000) / 10}%` }} />
             </div>
             <p className="plaque-next">
-              {t.ofPointsTo(
-                points,
-                next.threshold,
-                <span lang="ar" className="plaque-next-title">
-                  {next.title}
-                </span>
-              )}
+              {t.ofPointsTo(points, next.threshold, <span className="plaque-next-title" {...rankTitle(t, next)} />)}
             </p>
           </>
         ) : (
@@ -69,9 +66,7 @@ export function RankCreditNote({ diveId }: { diveId: string }) {
           <Sprite name={RANK_SPRITE[reached.id]} scale={3} />
           <span>
             {t.newRank}
-            <span lang="ar" className="rankup-title">
-              {reached.title}
-            </span>
+            <span className="rankup-title" {...rankTitle(t, reached)} />
           </span>
         </p>
       )}
@@ -93,9 +88,7 @@ export function RankLadder({ points }: { points: number }) {
         {RANKS.map((rank, i) => (
           <li key={rank.id} className="rank-step" data-rank={rank.id} data-state={i < current ? "passed" : i === current ? "current" : "ahead"}>
             <Sprite name={RANK_SPRITE[rank.id]} scale={3} />
-            <span className="rank-step-title" lang="ar" dir="rtl">
-              {rank.title}
-            </span>
+            <span className="rank-step-title" {...rankTitle(t, rank)} />
             <span className="rank-step-en">{t.lang === "en" && rank.label !== rank.title ? rank.label : ""}</span>
             <span className="rank-step-points">{rank.threshold === 0 ? t.rankStart : t.pts(rank.threshold)}</span>
           </li>

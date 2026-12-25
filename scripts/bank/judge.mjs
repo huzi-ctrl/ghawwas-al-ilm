@@ -119,7 +119,7 @@ export function applyJudgement(text, qid, judgement) {
     }
     keys.forEach((k) => taken.add(k));
     ids.add(id);
-    added.push({ line: finalLine, id, level });
+    added.push({ line: finalLine, id, level, raw });
   }
   const all = [...existing.map((a) => ({ line: a.line, id: a.id, level: levelOf.get(a.id) })), ...added];
   const out = [];
@@ -130,7 +130,8 @@ export function applyJudgement(text, qid, judgement) {
     out.push(...group.map((a) => a.line));
   }
   const next = [...lines.slice(0, answersAt + 1), ...out, ...lines.slice(nearAt)];
-  return { text: next.join("\n"), count: all.length, added: added.length, skipped, before: n };
+  // `ids` gives the id each "add" line's answer got, by the line.
+  return { text: next.join("\n"), count: all.length, added: added.length, skipped, before: n, ids: Object.fromEntries(added.map((a) => [a.raw, a.id])) };
 }
 
 if (process.argv[1] && process.argv[1].endsWith("judge.mjs")) {

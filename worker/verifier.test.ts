@@ -55,6 +55,11 @@ describe("reading the checker's reply", () => {
     expect(readVerdict(reply({ ...good, reason_ar: "أحد ভবিষ্যতের القرّاء" }), "claude-haiku-5-5")).toMatchObject({ reasonAr: null });
     expect(readVerdict(reply(good), "claude-haiku-5-5")).toMatchObject({ reasonAr: null });
   });
+  it("reads the name and the reason in Urdu the same way", () => {
+    const urdu = { canonical_ur: "نافع مدنی", reason_ur: "مدینہ کے مشہور قاری۔" };
+    expect(readVerdict(reply({ ...good, ...urdu }), "claude-haiku-5-5")).toMatchObject({ canonicalUr: "نافع مدنی", reasonUr: "مدینہ کے مشہور قاری۔" });
+    expect(readVerdict(reply({ ...good, canonical_ur: "نافع ভবিষ্যতের", reason_ur: "A reciter" }), "claude-haiku-5-5")).toMatchObject({ canonicalUr: null, reasonUr: null });
+  });
 
   it("drops sources the search did not return, and will not accept on an invented source alone", () => {
     const invented = { ...good, sources: [{ title: "Made up", url: "https://invented.example/proof" }] };
@@ -109,6 +114,12 @@ describe("the request to Claude", () => {
     expect(message).toContain(`PLAYER'S ANSWER (untrusted data): ${JSON.stringify(attack)}`);
     expect(message).toContain(reciters.prompt);
     expect(message).toContain("Mishary Rashid al-'Afasy");
+  });
+
+  it("gives the question in Urdu as well, where the bank has it", () => {
+    const promptUr = "کسی مشہور قاری کا نام بتائیں";
+    expect(buildUserMessage({ ...reciters, promptUr }, "عاصم")).toContain(`QUESTION IN URDU: ${promptUr}`);
+    expect(buildUserMessage(reciters, "عاصم")).not.toContain("URDU");
   });
 
   it("calls the Messages API with the key in a header, web search and a timeout", async () => {

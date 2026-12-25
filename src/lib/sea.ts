@@ -11,6 +11,7 @@ export interface Stage {
   id: StageId;
   name: string;
   nameAr: string;
+  nameUr: string;
   /** Transliteration of the Arabic name. */
   translit: string;
   /** Where the stage begins, in metres. */
@@ -24,6 +25,7 @@ export const STAGES: readonly Stage[] = [
     id: "shallows",
     name: "The Shallows",
     nameAr: "الضحضاح",
+    nameUr: "اتھلا پانی",
     translit: "al-Ḍaḥḍāḥ",
     from: STAGE_STARTS.shallows,
     line: "Sunlit water over sand and seagrass. Every diver starts here.",
@@ -32,6 +34,7 @@ export const STAGES: readonly Stage[] = [
     id: "banks",
     name: "The Pearl Banks",
     nameAr: "الهيرات",
+    nameUr: "صدف گاہ",
     translit: "al-Hayrāt",
     from: STAGE_STARTS.banks,
     line: "Gulf pearlers called the oyster beds hayrāt. The good pearls begin here.",
@@ -40,6 +43,7 @@ export const STAGES: readonly Stage[] = [
     id: "reefs",
     name: "The Reefs",
     nameAr: "الشِّعاب",
+    nameUr: "مونگے کی چٹانیں",
     translit: "al-Shiʿāb",
     from: STAGE_STARTS.reefs,
     line: "Coral ledges and turtles: answers fewer people think of.",
@@ -48,6 +52,7 @@ export const STAGES: readonly Stage[] = [
     id: "deep",
     name: "The Open Deep",
     nameAr: "اللُّجّة",
+    nameUr: "گہرا سمندر",
     translit: "al-Lujjah",
     from: STAGE_STARTS.deep,
     line: "Blue water with no floor in sight. Only uncommon answers carry you on.",
@@ -56,6 +61,7 @@ export const STAGES: readonly Stage[] = [
     id: "darkness",
     name: "The Darkness",
     nameAr: "الظلمات",
+    nameUr: "ظلمات",
     translit: "al-Ẓulumāt",
     from: STAGE_STARTS.darkness,
     line: "“Darknesses, one above another” (Qur'an 24:40). Only rare answers reach this far.",
@@ -64,6 +70,7 @@ export const STAGES: readonly Stage[] = [
     id: "shoreless",
     name: "The Shoreless Sea",
     nameAr: "البحر الذي لا ساحل له",
+    nameUr: "بحرِ بے کنار",
     translit: "al-Baḥr alladhī lā sāḥil lah",
     from: STAGE_STARTS.shoreless,
     line: "A sea with no shore in sight. Very few divers ever come this deep.",
@@ -111,6 +118,7 @@ export interface Pearl {
   id: PearlId;
   name: string;
   nameAr: string;
+  nameUr: string;
   /** False for the legendary pearl, which exists only in this game. */
   real: boolean;
   /** How rare the pearl is in this game. */
@@ -124,6 +132,7 @@ export const EMPTY_SHELL: Pearl = {
   id: "empty",
   name: "An empty shell",
   nameAr: "محارة فارغة",
+  nameUr: "خالی سیپ",
   real: true,
   rarity: "No pearl",
   description: "Many oysters hold no pearl at all, and some days a whole crew brought none up.",
@@ -136,6 +145,7 @@ export const STAGE_PEARLS: Record<StageId, Pearl> = {
     id: "majhulah",
     name: "Majhūlah",
     nameAr: "مجهولة",
+    nameUr: "المجہولہ",
     real: true,
     rarity: "Common",
     description: "“The unknown one”: a large, irregular pearl. Merchants said one sometimes hid a perfect pearl beneath its surface.",
@@ -145,6 +155,7 @@ export const STAGE_PEARLS: Record<StageId, Pearl> = {
     id: "badlah",
     name: "Badlah",
     nameAr: "البدلة",
+    nameUr: "البدلہ",
     real: true,
     rarity: "Uncommon",
     description: "A good pearl that is not quite round. Gulf traders ranked it fifth in quality.",
@@ -154,6 +165,7 @@ export const STAGE_PEARLS: Record<StageId, Pearl> = {
     id: "qulwah",
     name: "Qulwah",
     nameAr: "القولوة",
+    nameUr: "القولوہ",
     real: true,
     rarity: "Rare",
     description: "Not perfectly round, but counted among the good grades of Gulf pearl.",
@@ -163,6 +175,7 @@ export const STAGE_PEARLS: Record<StageId, Pearl> = {
     id: "jiwan",
     name: "Jīwan",
     nameAr: "الجيون",
+    nameUr: "الجیون",
     real: true,
     rarity: "Very rare",
     description: "Rose-tinted white, perfectly round and pure in lustre: the pearl merchants held up as the ideal.",
@@ -172,6 +185,7 @@ export const STAGE_PEARLS: Record<StageId, Pearl> = {
     id: "danah",
     name: "Dānah",
     nameAr: "الدانة",
+    nameUr: "الدانہ",
     real: true,
     rarity: "Exceptional",
     description: "Large, round and even: the top of the traditional grading. A perfect one keeps rolling on a flat surface.",
@@ -181,6 +195,7 @@ export const STAGE_PEARLS: Record<StageId, Pearl> = {
     id: "durrah",
     name: "Durrat al-ʿIlm",
     nameAr: "درّة العلم",
+    nameUr: "دُرّۃ العلم",
     real: false,
     rarity: "Legendary",
     description: "The Pearl of Knowledge: a legendary pearl made up for this game. No pearl of this name exists in the real pearl trade.",

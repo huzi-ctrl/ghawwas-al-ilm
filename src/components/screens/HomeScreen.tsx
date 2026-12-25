@@ -8,7 +8,7 @@ import { calculateDepth, QUESTIONS_PER_GAME } from "@/lib/scoring";
 import { STAGE_PEARLS, STAGES } from "@/lib/sea";
 import { dailyStreakInfo, STREAK_SAVER_DIVES } from "@/lib/stats";
 import { dailyDiveId, EASY_ANSWER_SECONDS, EASY_READ_SECONDS } from "@/lib/easy";
-import { pearlText, useT } from "@/i18n";
+import { pearlText, stageText, useT } from "@/i18n";
 import { Logo } from "../brand/Logo";
 import { useSheets } from "../chrome/Sheets";
 import { TopBar } from "../chrome/TopBar";
@@ -134,7 +134,7 @@ function ArchiveCard() {
       <ul className="archive-list">
         {shown.map((n) => {
           const daily = history.find((d) => d.id === dailyDiveId(n, settings.easy));
-          const best = Math.max(-1, ...history.filter((d) => d.replayOf === n).map((d) => d.points));
+          const best = Math.max(-1, ...history.filter((d) => d.replayOf === n && !!d.easy === settings.easy).map((d) => d.points));
           return (
             <li key={n}>
               <button
@@ -147,7 +147,7 @@ function ArchiveCard() {
                   else setFailed(n);
                 }}
               >
-                <span className="archive-number">{t.diveNumber(n)}</span>
+                <span className="archive-number">{settings.easy ? t.easyDiveNumber(n) : t.diveNumber(n)}</span>
                 <span className="archive-date">{new Intl.DateTimeFormat(t.locale, DATE_OPTIONS).format(new Date(`${diveDate(n)}T12:00:00Z`))}</span>
                 <span className="archive-score">{daily ? t.pts(daily.points) : best >= 0 ? t.replayBest(best) : t.notPlayed}</span>
               </button>
@@ -190,7 +190,7 @@ function PracticeCard() {
               <option value="">{t.everySubject}</option>
               {CATEGORIES.map((c) => (
                 <option key={c.id} value={c.id}>
-                  {t.lang === "ar" ? `${c.nameAr} · ${c.name}` : `${c.name} · ${c.nameAr}`}
+                  {t.lang === "ur" ? c.nameUr : t.lang === "ar" ? `${c.nameAr} · ${c.name}` : `${c.name} · ${c.nameAr}`}
                 </option>
               ))}
             </select>
@@ -265,7 +265,8 @@ function DiveUnderway() {
         {dailyInProgress ? t.dailyUnderway : t.practiceUnderway}
       </h2>
       <p className="card-text">
-        {t.questionOf(state.round + 1, state.questions.length)}. {timed ? t.breathStillRunning(seconds) : t.breathIsPaused}
+        {t.questionOf(state.round + 1, state.questions.length)}
+        {t.fullStop} {timed ? t.breathStillRunning(seconds) : t.breathIsPaused}
       </p>
       <div className="underway-actions">
         <button type="button" className="px-btn px-btn-wide" onClick={() => go("game")}>
@@ -321,7 +322,7 @@ function LiveRoomCard() {
 
 export function HomeScreen() {
   const openSheet = useSheets();
-  const { rankProgress } = useGame();
+  const { rankProgress, settings } = useGame();
   const t = useT();
   return (
     <>
@@ -376,8 +377,8 @@ export function HomeScreen() {
                   <li key={s.id} className="stages-row" data-stage={s.id}>
                     <span className="stages-depth">{t.metres(s.from)}</span>
                     <span className="stages-name">
-                      {t.lang === "ar" ? (
-                        <span lang="ar">{s.nameAr}</span>
+                      {t.lang !== "en" ? (
+                        <span lang={t.lang}>{stageText(t, s)}</span>
                       ) : (
                         <>
                           {s.name}
@@ -404,10 +405,10 @@ export function HomeScreen() {
             </h2>
             <ol className="steps">
               <li>
-                <span className="steps-n">1</span> {t.step1(Math.round(PREVIEW_MS / 1000))}
+                <span className="steps-n">1</span> {t.step1(settings.easy ? EASY_READ_SECONDS : Math.round(PREVIEW_MS / 1000))}
               </li>
               <li>
-                <span className="steps-n">2</span> {t.step2(Math.round(ANSWER_MS / 1000))}
+                <span className="steps-n">2</span> {t.step2(settings.easy ? EASY_ANSWER_SECONDS : Math.round(ANSWER_MS / 1000))}
               </li>
               <li>
                 <span className="steps-n">3</span> {t.step3}

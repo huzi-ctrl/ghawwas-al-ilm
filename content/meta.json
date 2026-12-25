@@ -6,52 +6,62 @@
     {
       "id": "quran",
       "name": "Qur'an",
-      "nameAr": "القرآن"
+      "nameAr": "القرآن",
+      "nameUr": "قرآن"
     },
     {
       "id": "hadith",
       "name": "Hadith",
-      "nameAr": "الحديث"
+      "nameAr": "الحديث",
+      "nameUr": "حدیث"
     },
     {
       "id": "sahabah",
       "name": "Sahabah",
-      "nameAr": "الصحابة"
+      "nameAr": "الصحابة",
+      "nameUr": "صحابہ"
     },
     {
       "id": "prophets",
       "name": "Prophets & Sirah",
-      "nameAr": "الأنبياء والسيرة"
+      "nameAr": "الأنبياء والسيرة",
+      "nameUr": "انبیا اور سیرت"
     },
     {
       "id": "scholars",
       "name": "Scholars",
-      "nameAr": "العلماء"
+      "nameAr": "العلماء",
+      "nameUr": "علما"
     },
     {
       "id": "books",
       "name": "Books",
-      "nameAr": "الكتب"
+      "nameAr": "الكتب",
+      "nameUr": "کتابیں"
     },
     {
       "id": "history",
       "name": "History",
-      "nameAr": "التاريخ"
+      "nameAr": "التاريخ",
+      "nameUr": "تاریخ"
     },
     {
       "id": "fiqh",
       "name": "Fiqh",
-      "nameAr": "الفقه"
+      "nameAr": "الفقه",
+      "nameUr": "فقہ"
     },
     {
       "id": "arabic",
       "name": "Arabic",
-      "nameAr": "العربية"
+      "nameAr": "العربية",
+      "nameUr": "عربی زبان"
     },
     {
       "id": "geography",
       "name": "Places",
-      "nameAr": "الأماكن"
+      "nameAr": "الأماكن",
+      "nameUr": "مقامات"
     }
   ]
 }

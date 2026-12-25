@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { reasonInArabic } from "./reasons";
+import { reasonInArabic, reasonInUrdu } from "./reasons";
 
 describe("reasons shown to players who chose Arabic", () => {
   it("uses the checker's own Arabic explanation", () => {
@@ -23,5 +23,34 @@ describe("reasons shown to players who chose Arabic", () => {
   it("says nothing when a pending reason only repeats the notice", () => {
     expect(reasonInArabic("Saved for a reviewer to check.", null, "pending")).toBeNull();
     expect(reasonInArabic(null, null, "rejected")).toBeNull();
+  });
+});
+
+describe("reasons shown to players who chose Urdu", () => {
+  it("uses the checker's own Urdu explanation, unless another script's letters are in it", () => {
+    expect(reasonInUrdu("Al-Qa'nabi was a student of Malik.", "قعنبی امام مالک کے شاگرد تھے۔", "accepted")).toBe("قعنبی امام مالک کے شاگرد تھے۔");
+    expect(reasonInUrdu("Not a correct answer to this question.", "یہ ভবিষ্যতের درست نہیں", "rejected")).toBe(reasonInUrdu("Not a correct answer to this question.", null, "rejected"));
+  });
+  it("translates the game's fixed messages, and otherwise gives a general Urdu line, never English", () => {
+    for (const [reason, kind] of [
+      ["The answer checker could not be reached: saved for a reviewer instead.", "pending"],
+      ["Imam al-Shafi'i was a jurist, not a reciter.", "rejected"],
+      ["Ibn 'Arabi the Sufi was not a Maliki jurist.", "nearMiss"],
+    ] as const) {
+      const text = reasonInUrdu(reason, null, kind);
+      expect(text, reason).toMatch(/\p{Script=Arabic}/u);
+      expect(text, reason).not.toMatch(/[A-Za-z]/);
+    }
+    expect(reasonInUrdu("Another way of writing Warsh.", null, "accepted")).toContain("Warsh");
+    expect(reasonInUrdu("Some older checker note.", null, "accepted")).toBeNull();
+    expect(reasonInUrdu("Saved for a reviewer to check.", null, "pending")).toBeNull();
+  });
+  it("has the Urdu of every fixed message that has Arabic", () => {
+    // Same reasons, same kinds: whatever Arabic says, Urdu says too.
+    for (const reason of ["That is not an answer.", "Not a correct answer to this question.", "Could not be confirmed: saved for a reviewer.", "A reviewer decided this is not a correct answer."]) {
+      for (const kind of ["rejected", "nearMiss", "pending"] as const) {
+        expect(reasonInUrdu(reason, null, kind) === null, `${reason} (${kind})`).toBe(reasonInArabic(reason, null, kind) === null);
+      }
+    }
   });
 });

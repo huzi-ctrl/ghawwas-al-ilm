@@ -2,6 +2,7 @@ import type { DiveMode, RoundResult } from "./game";
 import { GRADE_STYLE } from "./labels";
 import { calculateDepth, calculateTotal, formatAverage, MAX_SCORE, scholarlyRank } from "./scoring";
 import { MESSAGES, type Messages } from "../i18n/messages";
+import { inLanguage } from "../i18n/names";
 import { pearlFor } from "./sea";
 
 /** Plain-text summary of a dive for pasting into a chat, in the interface language. */
@@ -17,7 +18,7 @@ export function shareText(dive: { mode: DiveMode; diveNumber: number | null; res
   return [
     title,
     t.shareDived(t.metres(depth), points, MAX_SCORE),
-    pearl.id === "empty" ? t.shareEmpty : t.sharePearl(t.lang === "ar" ? pearl.nameAr : pearl.name, pearl.real),
+    pearl.id === "empty" ? t.shareEmpty : t.sharePearl(inLanguage(t.lang, pearl), pearl.real),
     scholarly.rank && scholarly.average !== null ? t.shareRank(t.titles[scholarly.rank], formatAverage(scholarly.average)) : t.shareNoRank,
     trail,
   ].join("\n");
