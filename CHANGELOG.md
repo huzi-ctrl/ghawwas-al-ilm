@@ -1,5 +1,23 @@
 # Changelog
 
+## 26 December 2026: Hanafi scholars from Kata'ib A'lam al-Akhyar
+
+"Name a Hanafi scholar" (`scholars-hanafi`) grows from 523 to **603 answers**, from al-Kafawi's *Kata'ib A'lam al-Akhyar* (Istanbul:
+Maktabat al-Irshad, 2017; shamela.ws/book/30081). No game code changed, and every answer that was there keeps its id and its level.
+
+- **How they were chosen:** all 714 numbered biographies (nos. 95 to 809) were opened and compared with the answers already there.
+  80 scholars are new: 78 with a biography of their own, Fatima al-Samarqandi (in her father's biography) and al-Kafawi himself (from
+  the editors' introduction). Each has Arabic, Urdu, a level, and the volume, page and Shamela page of the source.
+- **Levels** (the question's own rule): 5 at level 3 (on Wikipedia's List of Hanafis), 13 at level 4 (an entry in *al-A'lam*), 33 at
+  level 5 (the biography gives a death year or works), 29 at level 6 (neither). Level 6 is now 23% of the question.
+- **Left out:** founders of other schools, Shafi'is, and about 120 Sufi shaykhs of the book whom neither the book, *al-A'lam* nor
+  Wikipedia's list calls Hanafi.
+- **More spellings** for 38 scholars who were already there.
+- **One name corrected:** "Ahmad ibn 'Amr al-Bajali" was a misprint for Asad ibn 'Amr al-Bajali, the student of Abu Hanifah (same id,
+  same level).
+- **For a qualified reviewer:** six new answers are marked `?` with what to check (who he is, his school, or a misprinted nisba). The
+  Urdu has not been read by an Urdu reader.
+
 ## 25 December 2026: the names of Allah question retired
 
 - `quran-names-of-allah` ("Name one of the names of Allah") is no longer asked (an owner's call). Past dives that used it still show
