@@ -50,11 +50,11 @@ level: 6
 Beast of prey (sabu') | سبع | Beast of prey; Predator; Wild beast; Sabu' | "What a wild beast has eaten" is forbidden | Qur'an 5:3
 Bahirah, sa'ibah, wasilah and ham | بحيرة | Bahirah; Saibah; Wasilah; Ham |  | Qur'an 5:103
 near:
-Cat | Cats appear in hadith (e.g. the hadith of the woman and the cat), not in the Qur'an. | Cats; Kitten
-Ram | Qur'an 37:107 speaks of 'a great sacrifice' without naming the animal. | Sheep ram
-Pigeon | The pigeons at the cave of Thawr come from sirah reports, not the Qur'an. | Dove; Doves; Pigeons
-Scorpion | Scorpions appear in hadith, not the Qur'an. | Scorpions
-Lizard | The lizard (dabb) appears in hadith, not the Qur'an. | Lizards; Dabb
+Cat | Cats appear in hadith (e.g. the hadith of the woman and the cat), not in the Qur'an. | Cats; Kitten |  | ذُكرت القطة في الحديث (كحديث المرأة والهرة)، لا في القرآن.
+Ram | Qur'an 37:107 speaks of 'a great sacrifice' without naming the animal. | Sheep ram |  | جاء في القرآن (37:107) «بذبح عظيم» دون تسمية الحيوان.
+Pigeon | The pigeons at the cave of Thawr come from sirah reports, not the Qur'an. | Dove; Doves; Pigeons |  | حمام غار ثور ورد في روايات السيرة، لا في القرآن.
+Scorpion | Scorpions appear in hadith, not the Qur'an. | Scorpions |  | ذُكرت العقرب في الحديث، لا في القرآن.
+Lizard | The lizard (dabb) appears in hadith, not the Qur'an. | Lizards; Dabb |  | ذُكر الضب في الحديث، لا في القرآن.
 
 === quran-plants
 prompt: Name a plant, food or drink mentioned in the Qur'an
@@ -111,10 +111,10 @@ Fodder (abb) | أبّ | Abb; Pasture; Grass |  | 'Abasa 80:31
 Fresh fodder (qadb) | قضب | Qadb; Qadban; Clover; Alfalfa |  | 'Abasa 80:28
 Husk and straw ('asf) | عصف | Asf; 'Asf; Straw; Husk; Chaff |  | Al-Rahman 55:12; Al-Fil 105:5
 near:
-Apple | The apple is not named in the Qur'an. | Apples
-Orange | Not named in the Qur'an. | Oranges
-Rice | Not named in the Qur'an.
-Barley | Barley appears in hadith, not by name in the Qur'an.
+Apple | The apple is not named in the Qur'an. | Apples |  | لم يُذكر التفاح باسمه في القرآن.
+Orange | Not named in the Qur'an. | Oranges |  | لم يُذكر باسمه في القرآن.
+Rice | Not named in the Qur'an. |  |  | لم يُذكر باسمه في القرآن.
+Barley | Barley appears in hadith, not by name in the Qur'an. |  |  | ذُكر الشعير في الحديث، ولم يُذكر باسمه في القرآن.
 
 === quran-peoples
 prompt: Name a people or group the Qur'an mentions by name or description
@@ -180,9 +180,9 @@ The family of Dawud | آل داود | Al Dawud |  | Qur'an 34:13
 level: 6
 People of al-Rass | أصحاب الرس | Ashab al-Rass; Companions of the Well; People of the Rass |  | Al-Furqan 25:38; Qaf 50:12
 near:
-Qarun | Qarun was one man, not a people (Al-Qasas 28:76). | Korah
-Arabs | The Qur'an names the Bedouins (al-A'rab), not the Arabs as a people. | Al-Arab; Arab
-Turks | The Turks are not named in the Qur'an. | Turk; Turkic
+Qarun | Qarun was one man, not a people (Al-Qasas 28:76). | Korah |  | قارون رجل واحد، لا قوم (القصص 28:76).
+Arabs | The Qur'an names the Bedouins (al-A'rab), not the Arabs as a people. | Al-Arab; Arab |  | ذكر القرآن الأعراب، وهم أهل البادية، ولم يذكر العرب بوصفهم قومًا.
+Turks | The Turks are not named in the Qur'an. | Turk; Turkic |  | لم يُذكر الترك باسمهم في القرآن.
 
 === quran-qurra
 prompt: Name one of the canonical readers of the Qur'an (qurra') or one of their transmitters (ruwat)
@@ -230,9 +230,9 @@ Ibn Muhaysin | ابن محيصن | Muhammad ibn Muhaysin | One of the four furth
 Al-Yazidi | يحيى اليزيدي | Yahya al-Yazidi | One of the four further readers (d. 202)
 Al-A'mash | الأعمش | Sulayman al-A'mash | One of the four further readers, of Kufa (d. 148)
 near:
-Ibn al-Jazari | The great master of the readings who wrote al-Nashr, not one of the readers or their transmitters. | Ibn Jazari
-Al-Shatibi | Author of the famous poem on the seven readings, not one of the readers. | Shatibi; Imam al-Shatibi
-'Abd al-Basit 'Abd al-Samad | A celebrated modern reciter, not one of the canonical readers. | Abdul Basit
+Ibn al-Jazari | The great master of the readings who wrote al-Nashr, not one of the readers or their transmitters. | Ibn Jazari |  | إمام القراءات الكبير ومؤلف «النشر»، وليس من القراء ولا من رواتهم.
+Al-Shatibi | Author of the famous poem on the seven readings, not one of the readers. | Shatibi; Imam al-Shatibi |  | ناظم القصيدة المشهورة في القراءات السبع، وليس من القراء.
+'Abd al-Basit 'Abd al-Samad | A celebrated modern reciter, not one of the canonical readers. | Abdul Basit |  | قارئ مشهور من العصر الحديث، وليس من القراء العشرة.
 
 === quran-ulum-terms
 prompt: Name a term from the sciences of the Qur'an ('ulum al-Qur'an)
@@ -308,7 +308,7 @@ Al-Mufassal | المفصل | Mufassal | The last seventh of the Qur'an, beginnin
 Al-Sab' al-Tiwal | السبع الطوال | The seven long surahs | Al-Baqarah to al-A'raf, with al-Anfal and al-Tawbah or Yunus
 Khawass al-Qur'an | خواص القرآن | Khawass | The special benefits of its verses
 near:
-Hadith qudsi | Words of Allah reported by the Prophet ﷺ, but not part of the Qur'an. | Hadith al-qudsi
+Hadith qudsi | Words of Allah reported by the Prophet ﷺ, but not part of the Qur'an. | Hadith al-qudsi |  | كلام الله الذي يرويه النبي ﷺ، لكنه ليس من القرآن.
 
 === quran-tajwid
 prompt: Name a rule or term of tajwid, the art of reciting the Qur'an
@@ -395,7 +395,7 @@ Tafashshi | التفشي | Spreading | The quality of shin
 Istitalah | الاستطالة | Elongation of dad | The quality of dad
 Takrir | التكرير | Repetition; Trill | The quality of ra'
 near:
-Tarannum | The melodious style of a reciter, not a rule of tajwid. | Maqam; Maqamat
+Tarannum | The melodious style of a reciter, not a rule of tajwid. | Maqam; Maqamat |  | أسلوب القارئ في التنغيم، وليس حكمًا من أحكام التجويد.
 
 === quran-names-of-the-quran
 prompt: Name one of the names or descriptions the Qur'an gives itself
@@ -461,9 +461,9 @@ Al-'Ajab | العجب | The Wondrous | Named so by the jinn: "a wondrous Qur'an"
 Al-Bushra | البشرى | Glad tidings |  | Al-Nahl 16:89
 Zabur | الزبور | Zabur |  | Qur'an 21:105
 near:
-Al-Mushaf | A name for a written copy, used by the Companions, not a name the Qur'an gives itself. | Mushaf
-Al-Tawrah | The scripture given to Musa. | Torah; Tawrat
-Al-Injil | The scripture given to 'Isa. | Gospel; Injeel
+Al-Mushaf | A name for a written copy, used by the Companions, not a name the Qur'an gives itself. | Mushaf |  | اسم للنسخة المكتوبة استعمله الصحابة، وليس اسمًا سمّى القرآن به نفسه.
+Al-Tawrah | The scripture given to Musa. | Torah; Tawrat |  | الكتاب الذي أوتيه موسى عليه السلام.
+Al-Injil | The scripture given to 'Isa. | Gospel; Injeel |  | الكتاب الذي أوتيه عيسى عليه السلام.
 
 === quran-paradise-and-hell
 prompt: Name a place, feature or being of Paradise or Hell named in the Qur'an
@@ -539,8 +539,8 @@ Al-Namariq | النمارق | Cushions; Namariq |  | Al-Ghashiyah 88:15
 Al-Zarabi | الزرابي | Carpets; Zarabiy |  | Al-Ghashiyah 88:16
 Rafraf | رفرف | Green cushions |  | Al-Rahman 55:76
 near:
-Barzakh | The barrier between this life and the Hereafter, not part of Paradise or Hell. | Barzach
-Al-Sirat | The bridge over Hell is described in the hadith, not named in the Qur'an. | Sirat; Pul Sirat; The bridge
+Barzakh | The barrier between this life and the Hereafter, not part of Paradise or Hell. | Barzach |  | الحاجز بين الحياة الدنيا والآخرة، وليس من الجنة ولا من النار.
+Al-Sirat | The bridge over Hell is described in the hadith, not named in the Qur'an. | Sirat; Pul Sirat; The bridge |  | الجسر الذي فوق جهنم وُصف في الحديث، ولم يُذكر باسمه في القرآن.
 
 === quran-day-of-judgement
 prompt: Name one of the names or descriptions of the Day of Judgement in the Qur'an
@@ -609,9 +609,9 @@ Yawm Thaqil | يوم ثقيل | A Heavy Day |  | Al-Insan 76:27
 Yawm la Tamliku Nafsun li-Nafsin Shay'a | يوم لا تملك نفس لنفس شيئا | The Day no soul will have power to do anything for another |  | Al-Infitar 82:19
 Al-Yawm al-'Aqim | اليوم العقيم | The Barren Day; Yawm Aqim | The Day of Resurrection according to many exegetes; others say the day of Badr | Al-Hajj 22:55
 near:
-Yawm al-Jumu'ah | Friday, not a name of the Day of Judgement. | Friday; Jumu'ah
-Al-Jahim | A name of Hellfire, not of the Day itself. | Jahim; Blazing Fire; Blazes of Fire; Hellfire; Jahannam; Sa'ir; Saeer
-Al-'Adhab | Punishment: the Qur'an speaks of "the punishment of a painful Day", but it is not a name of the Day. | Adhab; Azab; Punishment
+Yawm al-Jumu'ah | Friday, not a name of the Day of Judgement. | Friday; Jumu'ah |  | هو يوم الجمعة، وليس من أسماء يوم القيامة.
+Al-Jahim | A name of Hellfire, not of the Day itself. | Jahim; Blazing Fire; Blazes of Fire; Hellfire; Jahannam; Sa'ir; Saeer |  | من أسماء النار، لا من أسماء ذلك اليوم.
+Al-'Adhab | Punishment: the Qur'an speaks of "the punishment of a painful Day", but it is not a name of the Day. | Adhab; Azab; Punishment |  | ذكر القرآن «عذاب يوم أليم»، لكن العذاب ليس اسمًا لذلك اليوم.
 
 === quran-reciters
 prompt: Name a famous reciter (qari) of the Qur'an, from any era
@@ -813,25 +813,25 @@ level: 6
 @surah-64 At-Taghabun | التغابن | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 @surah-61 As-Saff | الصف | Saff; Saf; The Ranks; The Row; The Battle Array | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 near:
-Al-Baqarah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Baqara; Baqra; The Cow; Cow
-Aal-Imran | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Al-Imran; Ali Imran; Al Imraan; Imran; The Family of Imran; Family of Imran
-An-Nisa | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nisa; Nisaa; The Women; Women
-Al-Ma'idah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Maidah; Maida; The Table Spread; The Table; Table Spread; The Repast
-An-Nur | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nur; Noor; The Light; Light
-Muhammad | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mohammed; Mohammad; Muhammed; Al-Qital; Qital
-Al-Hujurat | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hujurat; Hujuraat; The Rooms; The Chambers; The Private Apartments; The Inner Apartments; The Dwellings
-An-Nasr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nasr; Nasar; The Help; The Divine Support; Divine Support; Succour
-Al-Anfal | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Anfal; The Spoils of War; Spoils of War; The Spoils
-At-Tawbah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tawba; Taubah; Tauba; Towbah; Bara'ah; Baraah; The Repentance; Repentance
-Al-Ahzab | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies
-Al-Fath | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest
-Al-Jumu'ah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation
-Al-Hashr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hashr; The Exile; The Gathering; The Mustering; The Banishment
-Al-Munafiqun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites
-At-Talaq | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Talaq; Talaaq; Divorce; The Divorce
-At-Tahrim | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding
-Al-Mujadilah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading
-Al-Mumtahanah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined
+Al-Baqarah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Baqara; Baqra; The Cow; Cow |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Aal-Imran | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Al-Imran; Ali Imran; Al Imraan; Imran; The Family of Imran; Family of Imran |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+An-Nisa | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nisa; Nisaa; The Women; Women |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Ma'idah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Maidah; Maida; The Table Spread; The Table; Table Spread; The Repast |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+An-Nur | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nur; Noor; The Light; Light |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Muhammad | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mohammed; Mohammad; Muhammed; Al-Qital; Qital |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Hujurat | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hujurat; Hujuraat; The Rooms; The Chambers; The Private Apartments; The Inner Apartments; The Dwellings |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+An-Nasr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nasr; Nasar; The Help; The Divine Support; Divine Support; Succour |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Anfal | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Anfal; The Spoils of War; Spoils of War; The Spoils |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+At-Tawbah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tawba; Taubah; Tauba; Towbah; Bara'ah; Baraah; The Repentance; Repentance |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Ahzab | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Fath | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Jumu'ah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Hashr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hashr; The Exile; The Gathering; The Mustering; The Banishment |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Munafiqun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+At-Talaq | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Talaq; Talaaq; Divorce; The Divorce |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+At-Tahrim | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Mujadilah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
+Al-Mumtahanah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined |  | سورة مدنية في مصحف المدينة (نزلت بعد الهجرة).
 
 === quran-oaths
 prompt: Name something Allah swears by in the Qur'an (like "By the sun")
@@ -911,8 +911,8 @@ level: 6
 Those that strike sparks (al-muriyat) | الموريات | Muriyat |  | Qur'an 100:2
 What they write | يسطرون | Ma yasturun |  | Qur'an 68:1
 near:
-The Ka'bah | Not sworn by in the Qur'an. | Kaaba; Kabah
-The Prophet's grave | Not sworn by in the Qur'an. | Grave of the Prophet
+The Ka'bah | Not sworn by in the Qur'an. | Kaaba; Kabah |  | لم يُقسَم بها في القرآن.
+The Prophet's grave | Not sworn by in the Qur'an. | Grave of the Prophet |  | لم يُقسَم به في القرآن.
 
 === quran-numbers
 prompt: Name a number mentioned in the Qur'an (a whole number or a fraction)
@@ -969,8 +969,8 @@ level: 5
 level: 6
 @qnum-tenth A tenth | معشار | Tenth; Mi'shar; One tenth |  | Saba' 34:45 (not a tenth of what We gave them)
 near:
-Forty-five | Not in the Qur'an.
-Thirteen | Not said as a number in the Qur'an. | 13
+Forty-five | Not in the Qur'an. |  |  | لم يرد في القرآن.
+Thirteen | Not said as a number in the Qur'an. | 13 |  | لم يُذكر في القرآن بوصفه عددًا.
 
 === quran-body-parts
 prompt: Name a part of the body mentioned in the Qur'an
@@ -1047,9 +1047,9 @@ level: 6
 @qb-jawf Jawf (the inside of the body) | جوف | Jawf; Body cavity |  | Qur'an 33:4 ("Allah has not made for a man two hearts in his interior")
 @qb-dhira Forelegs (dhira'ayn) | ذراعين | Forelegs; Forearm; Forearms; Dhira'; Dhira'ayn |  | Qur'an 18:18 (the dog of the Cave stretching its forelegs)
 near:
-Liver | Not mentioned in the Qur'an. | Kabid
-Knee | Not mentioned in the Qur'an as a part of the body. | Rukbah
-Shoulder | Not mentioned in the Qur'an. | Katif
+Liver | Not mentioned in the Qur'an. | Kabid |  | لم تُذكر في القرآن.
+Knee | Not mentioned in the Qur'an as a part of the body. | Rukbah |  | لم تُذكر في القرآن بوصفها عضوًا من أعضاء الجسم.
+Shoulder | Not mentioned in the Qur'an. | Katif |  | لم تُذكر في القرآن.
 
 === quran-objects
 prompt: Name a made object mentioned in the Qur'an (like the staff of Musa or the shirt of Yusuf)
@@ -1136,9 +1136,9 @@ level: 6
 @qo-dusur Nails (dusur) | دسر | Nails; Dusur; Fastenings |  | Qur'an 54:13 (the Ark "of planks and nails")
 @qo-measure Measure (kayl) | كيل | Kayl; Measure; Measuring |  | Qur'an 12:59; 7:85
 near:
-Sword | The word sayf (sword) does not occur in the Qur'an. | Sayf
-Ring | Not mentioned in the Qur'an.
-Mirror | Not mentioned in the Qur'an.
+Sword | The word sayf (sword) does not occur in the Qur'an. | Sayf |  | لم ترد كلمة «سيف» في القرآن.
+Ring | Not mentioned in the Qur'an. |  |  | لم يُذكر في القرآن.
+Mirror | Not mentioned in the Qur'an. |  |  | لم تُذكر في القرآن.
 
 === quran-materials
 prompt: Name a metal, gem, fabric or other material mentioned in the Qur'an
@@ -1301,15 +1301,15 @@ Rabbi uhkum bil-haqq | رب احكم بالحق | Rabbi ihkum bil haqq; Rabbih k
 Rabbi inna qawmi kadhdhabun fa-ftah bayni wa baynahum fathan | رب إن قومي كذبون فافتح بيني وبينهم فتحا ونجني ومن معي من المؤمنين | Rabbi inna qawmi kazzabun; Faftah bayni wa baynahum fathan; Rabbi inna qawmi kadhdhabun faftah bayni wa baynahum fathan | Nuh | Qur'an 26:117-118 | qawmi+kadhdhabun; bayni+baynahum
 Rabbi inni zalamtu nafsi wa aslamtu ma'a Sulayman | رب إني ظلمت نفسي وأسلمت مع سليمان لله رب العالمين | Rabbi inni zalamtu nafsi wa aslamtu maa sulayman; Rabbi inni dhalamtu nafsi wa aslamtu maa sulaymana lillahi rabbil alamin; Du'a of Bilqis; Du'a of the Queen of Sheba; Bilqis; Queen of Sheba; Queen of Saba | The Queen of Saba' (the commentators name her Bilqis), on submitting to Allah | Qur'an 27:44 | bilqis; balqis; sheba; saba+queen; aslamtu+sulayman
 near:
-Du'a of Musa | Musa makes several du'a's in the Qur'an: give the words of the one you mean. | Musa; Moses; موسى
-Du'a of Ibrahim | Ibrahim makes several du'a's in the Qur'an: give the words of the one you mean. | Ibrahim; Abraham; إبراهيم
-Du'a of Nuh | Nuh makes several du'a's in the Qur'an: give the words of the one you mean. | Nuh; Noah; نوح
-Du'a of Zakariyya | Zakariyya's du'a' for a child is told three times in different words (3:38, 19:4-6, 21:89): give the words. | Zakariyya; Zakariya; Zakaria; Zechariah; زكريا
-Du'a of Ayyub | Ayyub calls on his Lord in two places, in different words (21:83, 38:41): give the words. | Ayyub; Job; أيوب
-Du'a of Sulayman | Sulayman makes two du'a's in the Qur'an (27:19, 38:35): give the words of the one you mean. | Sulayman; Solomon; سليمان
-Du'a of Lut | Lut makes two du'a's in the Qur'an (26:169, 29:30): give the words of the one you mean. | Lut; Lot; لوط
-Du'a of Yusuf | Yusuf makes two du'a's in the Qur'an (12:33, 12:101): give the words of the one you mean. | Yusuf; Joseph; يوسف
-Du'a of the Prophet | The Qur'an teaches the Prophet ﷺ several du'a's: give the words of the one you mean. | Du'a of Muhammad; Muhammad; The Prophet; Prophet Muhammad
+Du'a of Musa | Musa makes several du'a's in the Qur'an: give the words of the one you mean. | Musa; Moses; موسى |  | لموسى عليه السلام عدة أدعية في القرآن: اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Ibrahim | Ibrahim makes several du'a's in the Qur'an: give the words of the one you mean. | Ibrahim; Abraham; إبراهيم |  | لإبراهيم عليه السلام عدة أدعية في القرآن: اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Nuh | Nuh makes several du'a's in the Qur'an: give the words of the one you mean. | Nuh; Noah; نوح |  | لنوح عليه السلام عدة أدعية في القرآن: اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Zakariyya | Zakariyya's du'a' for a child is told three times in different words (3:38, 19:4-6, 21:89): give the words. | Zakariyya; Zakariya; Zakaria; Zechariah; زكريا |  | دعاء زكريا عليه السلام بالولد ورد ثلاث مرات بألفاظ مختلفة (3:38، 19:4-6، 21:89): اذكر ألفاظه.
+Du'a of Ayyub | Ayyub calls on his Lord in two places, in different words (21:83, 38:41): give the words. | Ayyub; Job; أيوب |  | نادى أيوب عليه السلام ربه في موضعين بألفاظ مختلفة (21:83، 38:41): اذكر الألفاظ.
+Du'a of Sulayman | Sulayman makes two du'a's in the Qur'an (27:19, 38:35): give the words of the one you mean. | Sulayman; Solomon; سليمان |  | لسليمان عليه السلام دعاءان في القرآن (27:19، 38:35): اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Lut | Lut makes two du'a's in the Qur'an (26:169, 29:30): give the words of the one you mean. | Lut; Lot; لوط |  | للوط عليه السلام دعاءان في القرآن (26:169، 29:30): اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of Yusuf | Yusuf makes two du'a's in the Qur'an (12:33, 12:101): give the words of the one you mean. | Yusuf; Joseph; يوسف |  | ليوسف عليه السلام دعاءان في القرآن (12:33، 12:101): اذكر ألفاظ الدعاء الذي تقصده.
+Du'a of the Prophet | The Qur'an teaches the Prophet ﷺ several du'a's: give the words of the one you mean. | Du'a of Muhammad; Muhammad; The Prophet; Prophet Muhammad |  | علّم القرآن النبي ﷺ عدة أدعية: اذكر ألفاظ الدعاء الذي تقصده.
 
 === quran-parables
 prompt: Name a parable (mathal) given in the Qur'an (like the house of the spider)
@@ -1380,8 +1380,8 @@ The man who passed by a ruined town | أو كالذي مر على قرية وه�
 The one who argued about rotten bones | وضرب لنا مثلا ونسي خلقه قال من يحيي العظام وهي رميم | Rotten bones; Who will revive bones; Decayed bones; Ramim | A comparison made by a disbeliever, answered in the verses after it | Qur'an 36:78-79 | bones; ramim
 The description of Paradise (mathal al-jannah) | مثل الجنة التي وعد المتقون | Mathal al-Jannah; Description of Paradise; Rivers of milk and honey; Rivers of water, milk, wine and honey | Many commentators read mathal here as "description" | Qur'an 13:35; 47:15 | rivers+milk; rivers+honey; description+paradise
 near:
-The cow of Bani Isra'il | A story told in Surat al-Baqarah, not given as a parable. | The cow; Baqarah
-The People of the Elephant | A story (Surat al-Fil), not given as a parable. | Ashab al-Fil; Elephant
+The cow of Bani Isra'il | A story told in Surat al-Baqarah, not given as a parable. | The cow; Baqarah |  | قصة وردت في سورة البقرة، ولم تُضرب مثلًا.
+The People of the Elephant | A story (Surat al-Fil), not given as a parable. | Ashab al-Fil; Elephant |  | قصة (سورة الفيل)، ولم تُضرب مثلًا.
 
 === quran-named-verses
 prompt: Name a verse of the Qur'an known by its own name (like Ayat al-Kursi)
@@ -1443,9 +1443,9 @@ Ayat al-Rada' | آية الرضاع | Verse of breastfeeding | "Mothers nurse th
 level: 6
 Ayat al-Idhn | آية الإذن | Ayat al-Isti'dhan; Verse of permission; Verse of asking permission; Idhn; Istidhan | 24:58, asking permission at three times; Ibn 'Abbas: most people do not act on it | Qur'an 24:58; Sunan Abi Dawud 5191 (Ibn 'Abbas: "ayat al-idhn"), surahquran.com/Hadith-36123.html | idhn; izn; istidhan; permission
 near:
-Ayat al-Rajm | Its recitation was abrogated: it is not in the mushaf (Sahih al-Bukhari 6830). | Verse of stoning; Rajm
-Ayat al-Sajdah | Not one verse: the name of each of the verses of prostration. | Sajdah verse; Verse of prostration; Verses of sajdah
-Ayat al-Ahkam | The verses of rulings as a whole, not one verse. | Verses of rulings; Ahkam
+Ayat al-Rajm | Its recitation was abrogated: it is not in the mushaf (Sahih al-Bukhari 6830). | Verse of stoning; Rajm |  | نُسخت تلاوتها، فليست في المصحف (صحيح البخاري 6830).
+Ayat al-Sajdah | Not one verse: the name of each of the verses of prostration. | Sajdah verse; Verse of prostration; Verses of sajdah |  | ليست آية واحدة، بل اسم لكل آية من آيات السجود.
+Ayat al-Ahkam | The verses of rulings as a whole, not one verse. | Verses of rulings; Ahkam |  | آيات الأحكام كلها، لا آية واحدة.
 
 === quran-commands
 prompt: Name something the Qur'an commands or encourages
@@ -3380,7 +3380,7 @@ Comes between a man and his heart | يحول بين المرء وقلبه | Man 
 Makes the wind bear clouds | لواقح | Pollinating winds |  | Qur'an 15:22
 Wipes out or confirms what He wills | يمحو الله ما يشاء ويثبت | Erases and confirms |  | Qur'an 13:39
 near:
-Loves | Say what or whom, such as "loves those who do good". | Love; Gives; Knows
+Loves | Say what or whom, such as "loves those who do good". | Love; Gives; Knows |  | اذكر ماذا يحب أو من يحب، مثل «يحب المحسنين».
 
 === quran-groups-of-people
 prompt: Name a group of people the Qur'an speaks about or addresses
@@ -3549,9 +3549,9 @@ O our people (the jinn) | يا قومنا | Ya qawmana |  | Qur'an 46:30
 level: 6
 O criminals, stand apart today | وامتازوا اليوم أيها المجرمون | Ayyuha al-mujrimun; Criminals; Sinners; The guilty | On the Day of Judgement | Qur'an 36:59
 near:
-Ya Sin | Ya Sin are two of the disjointed letters that open Surah 36, not a call to someone | Yasin; Yaseen
-Ya Muhammad | The Qur'an never calls on the Prophet ﷺ by his name; it says "O Prophet" or "O Messenger" | Muhammad
-Ya waylata | "Woe to me" is a cry of grief, not a call to someone | Ya wayla; Ya waylatana; Woe to me
+Ya Sin | Ya Sin are two of the disjointed letters that open Surah 36, not a call to someone | Yasin; Yaseen |  | «يس» حرفان من الحروف المقطعة تُفتتح بهما السورة 36، وليسا نداءً لأحد.
+Ya Muhammad | The Qur'an never calls on the Prophet ﷺ by his name; it says "O Prophet" or "O Messenger" | Muhammad |  | لا ينادي القرآن النبي ﷺ باسمه أبدًا، بل يقول «يا أيها النبي» أو «يا أيها الرسول».
+Ya waylata | "Woe to me" is a cry of grief, not a call to someone | Ya wayla; Ya waylatana; Woe to me |  | «يا ويلتى» صيحة حزن، وليست نداءً لأحد.
 
 === quran-hour-events
 prompt: Name something the Qur'an says will happen when the Hour comes or on the Day of Resurrection (like "the sky splits open")
@@ -3641,10 +3641,10 @@ level: 6
 Children's hair turns grey | يوما يجعل الولدان شيبا | Children grey-haired; Children turn white-haired |  | Qur'an 73:17 | children+grey; children+gray; children+white; wildan+shib
 The sky becomes frail, with the angels at its edges | وانشقت السماء فهي يومئذ واهية | Sky weak; Sky frail; Wahiyah |  | Qur'an 69:16-17 | sky+frail; sky+weak; wahiyah
 near:
-The Sirat (bridge) | The bridge over Hell is described in the hadith; the Qur'an does not name it | Sirat; Bridge over hell
-The Hawd (pool) | The Prophet's ﷺ pool is described in the hadith, not in the Qur'an | Hawd; Pool; Kawthar pool
-The Dajjal | The Dajjal is described in the hadith; the Qur'an does not name him | Dajjal; Antichrist
-The sun rises from the west | This sign of the Hour is in the hadith; some see it in 6:158 ("some of the signs of your Lord"), which does not name it | Sun rising in the west; Sun rises from the west
+The Sirat (bridge) | The bridge over Hell is described in the hadith; the Qur'an does not name it | Sirat; Bridge over hell |  | الجسر الذي فوق جهنم وُصف في الحديث، ولم يسمِّه القرآن.
+The Hawd (pool) | The Prophet's ﷺ pool is described in the hadith, not in the Qur'an | Hawd; Pool; Kawthar pool |  | حوض النبي ﷺ وُصف في الحديث، لا في القرآن.
+The Dajjal | The Dajjal is described in the hadith; the Qur'an does not name him | Dajjal; Antichrist |  | وُصف الدجال في الحديث، ولم يسمِّه القرآن.
+The sun rises from the west | This sign of the Hour is in the hadith; some see it in 6:158 ("some of the signs of your Lord"), which does not name it | Sun rising in the west; Sun rises from the west |  | هذه العلامة من علامات الساعة وردت في الحديث؛ ويراها بعضهم في 6:158 («بعض آيات ربك»)، ولا تسمّيها الآية.
 
 === quran-other-surah-names
 prompt: Give another name of a surah, not the one printed at its head today (like "Umm al-Kitab" for al-Fatihah)
@@ -3727,10 +3727,10 @@ Al-Mu'sirat | المعصرات | Musirat; The Rain Clouds | An-Naba'
 Fustat al-Qur'an | فسطاط القرآن | Fustat; Tent of the Quran | Al-Baqarah
 Al-Infikak | سورة الانفكاك | Infikak | Al-Bayyinah
 near:
-Al-Fatihah | That is its usual name; give one of its other names. | Fatihah; Fatiha
-Al-Mulk | That is the usual name; give another. | Mulk
-At-Tawbah | That is the usual name; give another. | Tawbah; Tawba
-Al-Ikhlas | That is the usual name; give another. | Ikhlas
+Al-Fatihah | That is its usual name; give one of its other names. | Fatihah; Fatiha |  | هذا اسمها المشهور؛ اذكر اسمًا آخر من أسمائها.
+Al-Mulk | That is the usual name; give another. | Mulk |  | هذا هو الاسم المشهور؛ اذكر اسمًا غيره.
+At-Tawbah | That is the usual name; give another. | Tawbah; Tawba |  | هذا هو الاسم المشهور؛ اذكر اسمًا غيره.
+Al-Ikhlas | That is the usual name; give another. | Ikhlas |  | هذا هو الاسم المشهور؛ اذكر اسمًا غيره.
 
 === quran-questions
 prompt: Give a question asked in the Qur'an, by Allah or by anyone else (like "Do they not reflect upon the Qur'an?")
@@ -3818,7 +3818,7 @@ Who told you this? | من أنبأك هذا | Man anba'aka hadha; Who informed y
 What thing is greatest as a witness? | أي شيء أكبر شهادة | Greatest in testimony; Ayyu shay'in akbaru shahadah |  | Al-An'am 6:19
 Have you no desire for my gods, Ibrahim? | أراغب أنت عن آلهتي يا إبراهيم | Do you turn away from my gods Abraham; Azar's question | His father | Maryam 19:46
 near:
-Who is your Lord, what is your religion, who is your Prophet? | The questions of the grave are in the hadith (Sunan Abi Dawud 4753), not the Qur'an. | Man rabbuka; Questions of the grave
+Who is your Lord, what is your religion, who is your Prophet? | The questions of the grave are in the hadith (Sunan Abi Dawud 4753), not the Qur'an. | Man rabbuka; Questions of the grave |  | أسئلة القبر وردت في الحديث (سنن أبي داود 4753)، لا في القرآن.
 
 === quran-madani-surahs
 prompt: Name a Madani surah (revealed after the Hijrah)
@@ -3870,24 +3870,24 @@ level: 6
 @surah-107 Al-Ma'un | الماعون | Maun; Ma'oon; Maoon; Small Kindnesses; The Small Kindnesses; Neighbourly Assistance; Almsgiving; Assistance | Scholars differ: most say Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 @surah-100 Al-'Adiyat | العاديات | Adiyat; Aadiyat; The Chargers; The Coursers; The War Horses; The Charging Steeds; The Runners | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 near:
-Al-Fatihah | Nearly all scholars say Makki; the view that it is Madani goes back to Mujahid and is counted a slip. | Fatiha; Fatihah; Faatiha; The Opening; Opening; Umm al-Kitab; Umm al-Quran; Sab al-Mathani
-Ya-Sin | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yasin; Yaseen; Ya Seen; Yaa Seen; Yasien
-Al-Mulk | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mulk; The Sovereignty; The Dominion; The Kingdom; Tabarak; Tabaraka
-Al-Kahf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kahf; Kahaf; The Cave; Cave
-Al-Waqi'ah | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Waqiah; Waqia; Waqiyah; The Inevitable; The Event; The Inevitable Event
-Yusuf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yousuf; Yusof; Yousef; Yusef; Joseph
-Maryam | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mariam; Maryum; Mary
-Ta-Ha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Taha; Taa Haa
-Al-Isra | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Isra; Israa; Bani Israil; Bani Israel; Bani Isra'il; The Night Journey; Night Journey
-Al-'Ankabut | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Ankabut; Ankaboot; The Spider; Spider
-Al-Fil | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fil; Feel; The Elephant; Elephant
-Al-'Asr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Asr; Asar; Time; The Time; The Declining Day; The Afternoon; Afternoon; The Epoch
-Al-Kafirun | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kafirun; Kafiroon; Kaafiroon; Kafiruun; The Disbelievers; Disbelievers; The Unbelievers
-Al-'Alaq | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Alaq; The Clot; The Clinging Clot; The Embryo; Iqra
-An-Naba | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Naba; Naba'; Nabaa; The Tidings; The News; The Great News; The Announcement; Amma
-Al-Fajr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fajr; Fajar; The Dawn; Dawn
-Ash-Shams | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Shams; The Sun; Sun
-Ad-Duha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Duha; Dhuha; Zuha; Doha; The Morning Hours; The Forenoon; The Morning Brightness; The Morning Light
+Al-Fatihah | Nearly all scholars say Makki; the view that it is Madani goes back to Mujahid and is counted a slip. | Fatiha; Fatihah; Faatiha; The Opening; Opening; Umm al-Kitab; Umm al-Quran; Sab al-Mathani |  | العلماء كلهم تقريبًا على أنها مكية؛ والقول بأنها مدنية منقول عن مجاهد، وعُدّ هفوة.
+Ya-Sin | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yasin; Yaseen; Ya Seen; Yaa Seen; Yasien |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Mulk | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mulk; The Sovereignty; The Dominion; The Kingdom; Tabarak; Tabaraka |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Kahf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kahf; Kahaf; The Cave; Cave |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Waqi'ah | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Waqiah; Waqia; Waqiyah; The Inevitable; The Event; The Inevitable Event |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Yusuf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yousuf; Yusof; Yousef; Yusef; Joseph |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Maryam | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mariam; Maryum; Mary |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Ta-Ha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Taha; Taa Haa |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Isra | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Isra; Israa; Bani Israil; Bani Israel; Bani Isra'il; The Night Journey; Night Journey |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-'Ankabut | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Ankabut; Ankaboot; The Spider; Spider |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Fil | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fil; Feel; The Elephant; Elephant |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-'Asr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Asr; Asar; Time; The Time; The Declining Day; The Afternoon; Afternoon; The Epoch |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Kafirun | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kafirun; Kafiroon; Kaafiroon; Kafiruun; The Disbelievers; Disbelievers; The Unbelievers |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-'Alaq | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Alaq; The Clot; The Clinging Clot; The Embryo; Iqra |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+An-Naba | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Naba; Naba'; Nabaa; The Tidings; The News; The Great News; The Announcement; Amma |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Al-Fajr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fajr; Fajar; The Dawn; Dawn |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Ash-Shams | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Shams; The Sun; Sun |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
+Ad-Duha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Duha; Dhuha; Zuha; Doha; The Morning Hours; The Forenoon; The Morning Brightness; The Morning Light |  | سورة مكية في مصحف المدينة (نزلت قبل الهجرة).
 
 === quran-translators
 prompt: Name someone who translated the Qur'an into another language
@@ -3959,5 +3959,5 @@ Mirwaiz Muhammad Yusuf Shah | مير واعظ محمد يوسف شاه | Mirwaiz
 Hamid Choi | حامد تشوي | Choi Young-gil | Korean
 Gordy Sablukov | غوردي سابلوكوف | Sablukov | Russian; not a Muslim
 near:
-Ibn Kathir | He wrote a tafsir in Arabic, not a translation.
-Rashad Khalifa | He claimed to be a messenger after the Prophet ﷺ, which Muslims reject; his version is not accepted here.
+Ibn Kathir | He wrote a tafsir in Arabic, not a translation. |  |  | ألّف تفسيرًا بالعربية، لا ترجمة.
+Rashad Khalifa | He claimed to be a messenger after the Prophet ﷺ, which Muslims reject; his version is not accepted here. |  |  | ادّعى أنه رسول بعد النبي ﷺ، وهو ما يرفضه المسلمون؛ ولا تُقبل ترجمته هنا.

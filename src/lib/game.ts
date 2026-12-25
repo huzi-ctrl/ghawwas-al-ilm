@@ -130,7 +130,7 @@ export interface Notice {
   /** The reason in Arabic and in Urdu, when there is one. */
   reasonAr?: string | null;
   reasonUr?: string | null;
-  /** The reason is a near miss's note from the question files (written in English, with an Urdu version). */
+  /** The reason is a near miss's note from the question files (written in English, with Arabic and Urdu versions). */
   nearMiss?: boolean;
   /** A listed answer the input is probably a misspelling of: "Did you mean …?" */
   suggestion?: { answerId: string; text: string; textUr?: string | null } | null;
@@ -456,8 +456,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         return { ...state, now, draft: input, notice: { input, reason: null, ...books } };
       }
       if (verdict.nearMiss) {
-        const { note, noteUr } = verdict.nearMiss;
-        return wrongTry(state, question, { input, nearMiss: verdict.nearMiss }, { reason: note, reasonUr: noteUr }, elapsedMs, now);
+        const { note, noteAr, noteUr } = verdict.nearMiss;
+        return wrongTry(state, question, { input, nearMiss: verdict.nearMiss }, { reason: note, reasonAr: noteAr, reasonUr: noteUr }, elapsedMs, now);
       }
       // Not on the list and not a known near miss. If it looks like a misspelling of one
       // listed answer, ask first; the breath keeps running while the player decides.

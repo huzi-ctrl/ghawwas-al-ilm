@@ -1,12 +1,14 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parseCategoryFile, readBank, serializeBank } from "../../scripts/bank/format.mjs";
+import { cleanArabicText } from "./arabic";
 import { dailyQuestions } from "./daily";
 import { printedWords } from "./others";
 import {
   CATEGORIES,
   deeperAnswers,
   getQuestion,
+  nearMissNoteAr,
   pickGameQuestions,
   QUESTION_BANK,
   QUESTIONS,
@@ -112,6 +114,31 @@ describe("question bank integrity", () => {
         }
       }
     }
+  });
+
+  it("writes every near miss's Arabic note in Arabic, with the numbers of the English one", () => {
+    const numbers = (text: string) => (text.match(/\d+/g) ?? []).sort().join(" ");
+    // Numbers the Arabic writes as words, and years it writes in full.
+    const asInArabic = (note: string) => note.replace(/\b(25 prophets|8th century)/, "").replace("1922–24", "1922–1924");
+    for (const q of QUESTION_BANK.questions) {
+      for (const m of q.nearMisses) {
+        if (m.noteAr === undefined) continue;
+        expect(cleanArabicText(m.noteAr), `${q.id}: ${m.text}`).toBe(m.noteAr);
+        // Arabic's own letters, not the Urdu ones that look like them.
+        expect(m.noteAr, `${q.id}: ${m.text}`).not.toMatch(/[یکہے]/);
+        expect(numbers(m.noteAr!), `${q.id}: ${m.text}: ${m.noteAr}`).toBe(numbers(asInArabic(m.note)));
+      }
+    }
+  });
+
+  it("finds the Arabic note of a near miss saved before it had one", () => {
+    const { nearMisses } = getQuestion("quran-animals")!;
+    const cat = nearMisses.find((m) => m.text === "Cat")!;
+    expect(cat.noteAr).toMatch(/القطة/);
+    expect(nearMissNoteAr("quran-animals", { text: "Cat" })).toBe(cat.noteAr);
+    expect(nearMissNoteAr("quran-animals", { text: "Cat", noteAr: "كما حُفظت" })).toBe("كما حُفظت");
+    expect(nearMissNoteAr("quran-animals", { text: "No such near miss" })).toBeNull();
+    expect(nearMissNoteAr("no-such-question", { text: "Cat" })).toBeNull();
   });
 
   it("pays at most level 2 for a word copied from the question itself", () => {
@@ -264,6 +291,28 @@ describe("the expanded bank", () => {
     ].join("\n");
     const { errors } = parseCategoryFile(text, "quran", "test.txt");
     expect(errors.join("\n")).toMatch(/duplicate answer id/);
+  });
+
+  it("reads a near miss with its Arabic note, and one without it as before", () => {
+    const text = [
+      "=== test-question",
+      "prompt: Name a test answer",
+      "answers:",
+      "Alpha | ألف",
+      "near:",
+      "Beta | Not an alpha. | Bita; Veeta | second+letter; b | ليست ألفًا.",
+      "Gamma | Not one either. |  |  | ولا هذه.",
+      "Delta | Nor this. | Dalta | fourth",
+      "Epsilon | Nor that.",
+    ].join("\n");
+    const { questions, errors } = parseCategoryFile(text, "quran", "test.txt");
+    expect(errors).toEqual([]);
+    expect(questions[0].nearMisses).toEqual([
+      { text: "Beta", aliases: ["Bita", "Veeta"], note: "Not an alpha.", noteAr: "ليست ألفًا.", keywords: [["second", "letter"], ["b"]] },
+      { text: "Gamma", aliases: [], note: "Not one either.", noteAr: "ولا هذه." },
+      { text: "Delta", aliases: ["Dalta"], note: "Nor this.", keywords: [["fourth"]] },
+      { text: "Epsilon", aliases: [], note: "Nor that." },
+    ]);
   });
 
   it("accepts Arabic script, transliterations, kunyas, nisbahs and other names", () => {

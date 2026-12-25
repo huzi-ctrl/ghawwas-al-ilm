@@ -1,3 +1,4 @@
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { DEPTH_MARKERS, DIVE_TIPS } from "../data/tips";
 import type { RoundResult } from "../lib/game";
@@ -106,6 +107,16 @@ describe("interface text", () => {
     expect(en.privacyChecker("Google's Gemini", false, true)).toBe(
       "To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (Google's Gemini). Google may keep what it is sent and use it to improve its products, so do not type anything personal as an answer."
     );
+  });
+
+  it("gives a near miss's note in the player's language, or a general line and the English note without one", () => {
+    const shown = (lang: "en" | "ar" | "ur", noteAr?: string | null, noteUr?: string | null) => renderToStaticMarkup(MESSAGES[lang].nearMissNote("Not in the Qur'an.", noteAr, noteUr)).replace(/<[^>]+>/g, "").replace("&#x27;", "'");
+    const [noteAr, noteUr] = ["ليس في القرآن.", "قرآن میں نہیں۔"];
+    expect(shown("en", noteAr, noteUr)).toBe("Not in the Qur'an.");
+    expect(shown("ar", noteAr, noteUr)).toBe(noteAr);
+    expect(shown("ur", noteAr, noteUr)).toBe(noteUr);
+    expect(shown("ar", null, noteUr)).toBe("قريبة، لكنها ليست إجابة هذا السؤال. Not in the Qur'an.");
+    expect(shown("ur", noteAr, null)).toBe("قریب ہے، مگر اس سوال کا جواب نہیں۔ Not in the Qur'an.");
   });
 
   it("counts in Arabic with the right noun forms", () => {

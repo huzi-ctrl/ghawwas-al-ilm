@@ -61,10 +61,10 @@ level: 6
 'Abdullah ibn Hisham | عبد الله بن هشام | Abdullah ibn Hisham al-Taymi | A young Companion; narrated the Prophet ﷺ holding 'Umar's hand (al-Bukhari)
 'Abdullah ibn 'Itban | عبد الله بن عتبان |  |  | Check in: al-Baladhuri, Futuh al-Buldan; al-Tabari, Tarikh (years 12 to 23 AH)
 near:
-'Abdullah | Many Companions were called 'Abdullah: say whose son, like Ibn Mas'ud. | Abdullah; Abdallah; Abd Allah
-'Abdullah ibn Ubayy | The leader of the hypocrites of Madinah, not counted among the Companions. | Ibn Ubayy; Ibn Salul; Abdullah ibn Ubayy ibn Salul
-'Abdullah ibn 'Abd al-Muttalib | The Prophet's father, who died before he was born. | Abdullah ibn Abdul Muttalib
-'Abdullah ibn al-Mubarak | A great scholar of a later generation, not a Companion. | Ibn al-Mubarak
+'Abdullah | Many Companions were called 'Abdullah: say whose son, like Ibn Mas'ud. | Abdullah; Abdallah; Abd Allah |  | كثير من الصحابة اسمهم عبد الله: اذكر ابن مَن هو، مثل عبد الله بن مسعود.
+'Abdullah ibn Ubayy | The leader of the hypocrites of Madinah, not counted among the Companions. | Ibn Ubayy; Ibn Salul; Abdullah ibn Ubayy ibn Salul |  | رأس المنافقين في المدينة، ولا يُعدّ من الصحابة.
+'Abdullah ibn 'Abd al-Muttalib | The Prophet's father, who died before he was born. | Abdullah ibn Abdul Muttalib |  | والد النبي ﷺ، وقد توفي قبل مولده.
+'Abdullah ibn al-Mubarak | A great scholar of a later generation, not a Companion. | Ibn al-Mubarak |  | عالم كبير من جيل لاحق، وليس صحابيًّا.
 
 === sahabah-badr
 prompt: Name a Companion who fought at the Battle of Badr
@@ -163,13 +163,13 @@ Waqid ibn 'Abdullah | واقد بن عبد الله التميمي | Waqid ibn A
 Shammas ibn 'Uthman | شماس بن عثمان | Shammas | Martyred at Uhud | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 Abu Kabshah | أبو كبشة | Abu Kabsha | His freedman, who fought at Badr | Ibn al-Qayyim, Zad al-Ma'ad (the sections on his scribes, servants, freedmen, envoys, guards and muezzins); Ibn Sa'd, al-Tabaqat al-Kubra
 near:
-'Uthman ibn 'Affan | Stayed in Madinah nursing his wife Ruqayyah, the Prophet's daughter; he was given a share of the spoils. | Uthman; Othman; Usman
-Talhah ibn 'Ubaydillah | Away on a scouting mission; he was given a share of the spoils. | Talha; Talhah
-Sa'id ibn Zayd | Away on the scouting mission with Talhah; he was given a share. | Said ibn Zaid; Saeed bin Zaid
-Khalid ibn al-Walid | Not yet Muslim: he accepted Islam in 8 AH. | Khalid; Khalid bin Walid
-Abu Hurayrah | Accepted Islam in 7 AH. | Abu Huraira
-Anas ibn Malik | Too young to fight. | Anas
-Abu Jahl | Led the Quraysh and was killed at Badr.
+'Uthman ibn 'Affan | Stayed in Madinah nursing his wife Ruqayyah, the Prophet's daughter; he was given a share of the spoils. | Uthman; Othman; Usman |  | بقي في المدينة يمرّض زوجته رقية بنت النبي ﷺ، وأُعطي سهمًا من الغنيمة.
+Talhah ibn 'Ubaydillah | Away on a scouting mission; he was given a share of the spoils. | Talha; Talhah |  | كان غائبًا في مهمة استطلاع، وأُعطي سهمًا من الغنيمة.
+Sa'id ibn Zayd | Away on the scouting mission with Talhah; he was given a share. | Said ibn Zaid; Saeed bin Zaid |  | كان غائبًا مع طلحة في مهمة الاستطلاع، وأُعطي سهمًا.
+Khalid ibn al-Walid | Not yet Muslim: he accepted Islam in 8 AH. | Khalid; Khalid bin Walid |  | لم يكن قد أسلم بعد: أسلم سنة 8 هـ.
+Abu Hurayrah | Accepted Islam in 7 AH. | Abu Huraira |  | أسلم سنة 7 هـ.
+Anas ibn Malik | Too young to fight. | Anas |  | كان أصغر من أن يقاتل.
+Abu Jahl | Led the Quraysh and was killed at Badr. |  |  | قاد قريشًا وقُتل في بدر.
 
 === sahabah-kunyas
 prompt: Name a Companion best known by a kunya (Abu… or Umm…)
@@ -301,10 +301,10 @@ Abu Lubabah al-Nabawi | أبو لبابة مولى النبي | Abu Lubaba mawla
 Abu Hashim ibn 'Utbah | أبو هاشم بن عتبة |  |  | Check in: al-Baladhuri, Futuh al-Buldan; al-Tabari, Tarikh (years 12 to 23 AH)
 Abu Razin | أبو رزين |  |  | Check in: Abu Nu'aym, Hilyat al-Awliya', vols 1-2; Ahmad ibn Hanbal, al-Zuhd
 near:
-Abu Lahab | An enemy of Islam, not a Companion.
-Abu Jahl | An enemy of Islam, not a Companion.
-Abu Talib | The Prophet's uncle and protector; by the majority view he did not accept Islam.
-Abu Hanifah | The founder of the Hanafi school, born after the Companions' era. | Abu Hanifa
+Abu Lahab | An enemy of Islam, not a Companion. |  |  | عدو للإسلام، وليس صحابيًّا.
+Abu Jahl | An enemy of Islam, not a Companion. |  |  | عدو للإسلام، وليس صحابيًّا.
+Abu Talib | The Prophet's uncle and protector; by the majority view he did not accept Islam. |  |  | عم النبي ﷺ وحاميه؛ ولم يُسلم في قول الجمهور.
+Abu Hanifah | The founder of the Hanafi school, born after the Companions' era. | Abu Hanifa |  | مؤسس المذهب الحنفي، وهو من جيل جاء بعد الصحابة.
 
 === sahabah-women
 prompt: Name a female Companion (Sahabiyyah)
@@ -366,12 +366,12 @@ Hamnah bint Jahsh | حمنة بنت جحش | Hamna
 Umm Sharik | أم شريك
 @umm-mabad Umm Ma'bad | أم معبد | Umm Mabad | Hosted the Prophet on the Hijrah and later accepted Islam.
 near:
-Maryam | The mother of 'Isa lived centuries before the Prophet. | Mary
-Asiyah | The wife of Pharaoh. | Asiya
-Hajar | The wife of Ibrahim. | Hagar
-Rabi'ah al-'Adawiyyah | A later ascetic of Basra, not a Companion. | Rabia Basri; Rabia
-Aminah bint Wahb | The Prophet's mother died when he was six, before the revelation. | Amina; Aminah
-Halimah al-Sa'diyyah | The Prophet's wet-nurse; whether she accepted Islam is disputed. | Halima
+Maryam | The mother of 'Isa lived centuries before the Prophet. | Mary |  | أم عيسى عليه السلام، عاشت قبل النبي ﷺ بقرون.
+Asiyah | The wife of Pharaoh. | Asiya |  | امرأة فرعون.
+Hajar | The wife of Ibrahim. | Hagar |  | زوجة إبراهيم عليه السلام.
+Rabi'ah al-'Adawiyyah | A later ascetic of Basra, not a Companion. | Rabia Basri; Rabia |  | زاهدة من البصرة جاءت بعد ذلك، وليست صحابية.
+Aminah bint Wahb | The Prophet's mother died when he was six, before the revelation. | Amina; Aminah |  | توفيت أم النبي ﷺ وهو ابن ست سنين، قبل الوحي.
+Halimah al-Sa'diyyah | The Prophet's wet-nurse; whether she accepted Islam is disputed. | Halima |  | مرضعة النبي ﷺ؛ وفي إسلامها خلاف.
 
 === sahabah-abyssinia
 prompt: Name a Companion who emigrated to Abyssinia (al-Habashah)
@@ -445,11 +445,11 @@ Mahmiyah ibn Jaz' | محمية بن جزء |  | Later in charge of the fifth of 
 Al-Muttalib ibn Azhar | المطلب بن أزهر |  | Died in Abyssinia
 Ramlah bint Abi 'Awf | رملة بنت أبي عوف |  | Wife of al-Muttalib ibn Azhar
 near:
-Abu Bakr | He set out for Abyssinia but turned back under Ibn al-Dughunnah's protection (Sahih al-Bukhari 3905). | Abu Bakar; Abu Bakr al-Siddiq
-'Amr ibn al-'As | Went to Abyssinia for Quraysh, to ask the Najashi to send the emigrants back. | Amr ibn al-As; Amr bin Aas
-The Najashi | The king of Abyssinia, who sheltered the emigrants and accepted Islam, but did not emigrate. | Najashi; Negus; Ashamah
-'Ubaydullah ibn Jahsh | Emigrated with Umm Habibah, but became a Christian there. | Ubaydullah ibn Jahsh
-Bilal ibn Rabah | Stayed in Makkah, where he was tortured for his faith. | Bilal
+Abu Bakr | He set out for Abyssinia but turned back under Ibn al-Dughunnah's protection (Sahih al-Bukhari 3905). | Abu Bakar; Abu Bakr al-Siddiq |  | خرج يريد الحبشة، لكنه رجع في جوار ابن الدغنة (صحيح البخاري 3905).
+'Amr ibn al-'As | Went to Abyssinia for Quraysh, to ask the Najashi to send the emigrants back. | Amr ibn al-As; Amr bin Aas |  | ذهب إلى الحبشة من قِبل قريش، ليطلب من النجاشي ردّ المهاجرين.
+The Najashi | The king of Abyssinia, who sheltered the emigrants and accepted Islam, but did not emigrate. | Najashi; Negus; Ashamah |  | ملك الحبشة الذي آوى المهاجرين وأسلم، لكنه لم يهاجر.
+'Ubaydullah ibn Jahsh | Emigrated with Umm Habibah, but became a Christian there. | Ubaydullah ibn Jahsh |  | هاجر مع أم حبيبة، لكنه تنصّر هناك.
+Bilal ibn Rabah | Stayed in Makkah, where he was tortured for his faith. | Bilal |  | بقي في مكة، حيث عُذّب بسبب إيمانه.
 
 === sahabah-ansar
 prompt: Name a Companion from the Ansar, the Muslims of Madinah who welcomed the Prophet ﷺ
@@ -508,15 +508,15 @@ level: 6
 @abu-humayd-al-saidi Abu Humayd al-Sa'idi | أبو حميد الساعدي | Abu Humaid
 @rifaah-ibn-rafi Rifa'ah ibn Rafi' | رفاعة بن رافع
 near:
-Abu Bakr | One of the Muhajirun, who emigrated from Makkah. | Abu Bakar
-'Umar ibn al-Khattab | One of the Muhajirun, who emigrated from Makkah. | Umar; Omar
-'Uthman ibn 'Affan | One of the Muhajirun, who emigrated from Makkah. | Uthman
-'Ali ibn Abi Talib | One of the Muhajirun, who emigrated from Makkah. | Ali
-Bilal ibn Rabah | One of the Muhajirun, who emigrated from Makkah. | Bilal
-Mus'ab ibn 'Umayr | One of the Muhajirun, who emigrated from Makkah. | Musab
-'Abdullah ibn Mas'ud | One of the Muhajirun, who emigrated from Makkah. | Ibn Masud
-Abu Hurayrah | From the tribe of Daws in Yemen, not of the Ansar. | Abu Huraira
-Salman al-Farisi | From Persia; not of the Ansar. | Salman; Salman the Persian
+Abu Bakr | One of the Muhajirun, who emigrated from Makkah. | Abu Bakar |  | من المهاجرين الذين هاجروا من مكة.
+'Umar ibn al-Khattab | One of the Muhajirun, who emigrated from Makkah. | Umar; Omar |  | من المهاجرين الذين هاجروا من مكة.
+'Uthman ibn 'Affan | One of the Muhajirun, who emigrated from Makkah. | Uthman |  | من المهاجرين الذين هاجروا من مكة.
+'Ali ibn Abi Talib | One of the Muhajirun, who emigrated from Makkah. | Ali |  | من المهاجرين الذين هاجروا من مكة.
+Bilal ibn Rabah | One of the Muhajirun, who emigrated from Makkah. | Bilal |  | من المهاجرين الذين هاجروا من مكة.
+Mus'ab ibn 'Umayr | One of the Muhajirun, who emigrated from Makkah. | Musab |  | من المهاجرين الذين هاجروا من مكة.
+'Abdullah ibn Mas'ud | One of the Muhajirun, who emigrated from Makkah. | Ibn Masud |  | من المهاجرين الذين هاجروا من مكة.
+Abu Hurayrah | From the tribe of Daws in Yemen, not of the Ansar. | Abu Huraira |  | من قبيلة دوس في اليمن، لا من الأنصار.
+Salman al-Farisi | From Persia; not of the Ansar. | Salman; Salman the Persian |  | من بلاد فارس، لا من الأنصار.
 
 === sahabah-served-the-prophet
 prompt: Name someone who served the Prophet ﷺ: a scribe, servant, freedman or freedwoman, envoy, guard or muezzin
@@ -596,7 +596,7 @@ Radwa | رضوى |  | Freedwoman | Ibn al-Qayyim, Zad al-Ma'ad, the chapter on h
 Fadalah al-Yamani | فضالة اليماني |  | Freedman | Ibn al-Qayyim, Zad al-Ma'ad, the chapter on his freedmen
 Tahman | طهمان |  | Freedman | Ibn al-Qayyim, Zad al-Ma'ad, the chapter on his freedmen
 near:
-Hassan ibn Thabit | The Prophet's poet, who defended him in verse; not usually counted among his scribes, servants or envoys. | Hassan
+Hassan ibn Thabit | The Prophet's poet, who defended him in verse; not usually counted among his scribes, servants or envoys. | Hassan |  | شاعر النبي ﷺ الذي دافع عنه بشعره؛ ولا يُعدّ عادةً من كتّابه أو خدمه أو رسله.
 
 === sahabah-governors
 prompt: Name a Companion who served as a governor
@@ -668,9 +668,9 @@ Al-Nu'man ibn Muqarrin | النعمان بن مقرن | Numan ibn Muqarrin | Gov
 Al-Ash'ath ibn Qays | الأشعث بن قيس | Ash'ath | Governor of Azerbaijan
 Jarir ibn 'Abdullah al-Bajali | جرير بن عبد الله البجلي | Jarir | Governor of Hamadhan under 'Uthman
 near:
-Ziyad ibn Abihi | Governor of Basra and Kufa, but born too late to be counted a Companion. | Ziyad ibn Abi Sufyan; Ziyad
-Al-Hajjaj ibn Yusuf | An Umayyad governor of the next generation, not a Companion. | Hajjaj
-Badhan | The Persian governor of Yemen accepted Islam and kept his post, but he never met the Prophet ﷺ, so he is not a Companion. | Bazan
+Ziyad ibn Abihi | Governor of Basra and Kufa, but born too late to be counted a Companion. | Ziyad ibn Abi Sufyan; Ziyad |  | والي البصرة والكوفة، لكنه وُلد متأخرًا فلا يُعدّ من الصحابة.
+Al-Hajjaj ibn Yusuf | An Umayyad governor of the next generation, not a Companion. | Hajjaj |  | والٍ أموي من الجيل التالي، وليس صحابيًّا.
+Badhan | The Persian governor of Yemen accepted Islam and kept his post, but he never met the Prophet ﷺ, so he is not a Companion. | Bazan |  | عامل الفرس على اليمن، أسلم وبقي في منصبه، لكنه لم يلقَ النبي ﷺ، فليس صحابيًّا.
 
 === sahabah-martyrs
 prompt: Name a Companion who was killed in battle or martyred
@@ -727,8 +727,8 @@ Al-Mundhir ibn 'Amr | المنذر بن عمرو | Mundhir | Led the party at Bi
 level: 6
 'Awf ibn al-Harith | عوف بن الحارث | Awf ibn Afra | Fell at Badr
 near:
-Khalid ibn al-Walid | He longed for martyrdom but died in his bed in Hims (21 AH). | Khalid
-Abu Bakr al-Siddiq | He died of illness in Madinah (13 AH). | Abu Bakr
+Khalid ibn al-Walid | He longed for martyrdom but died in his bed in Hims (21 AH). | Khalid |  | تمنى الشهادة، لكنه مات على فراشه في حمص (21 هـ).
+Abu Bakr al-Siddiq | He died of illness in Madinah (13 AH). | Abu Bakr |  | توفي من مرض في المدينة (13 هـ).
 
 === sahabah-first-muslims
 prompt: Name one of the first Muslims, who accepted Islam in Makkah before 'Umar did
@@ -801,9 +801,9 @@ Mas'ud ibn al-Rabi' | مسعود بن الربيع القاري |  |  | Check in
 Waqid ibn 'Abdullah | واقد بن عبد الله التميمي | Waqid ibn Abdillah al-Tamimi |  | Check in: Ibn Hisham, al-Sirah (the emigrants to Madinah); Ibn Sa'd, al-Tabaqat (the Muhajirun of Badr); Ibn Hajar, al-Isabah
 'Aqil ibn al-Bukayr | عاقل بن البكير | Aqil ibn Bukayr |  | Check in: Ibn Hisham, al-Sirah (the emigrants to Madinah); Ibn Sa'd, al-Tabaqat (the Muhajirun of Badr); Ibn Hajar, al-Isabah
 near:
-'Umar ibn al-Khattab | His Islam came in the sixth year of prophethood and ended the time of hidden worship. | Umar
-Hamzah ibn 'Abd al-Muttalib | He accepted Islam in the sixth year, shortly before 'Umar. | Hamzah; Hamza
-Abu Talib | The Prophet's uncle and protector, who did not accept Islam. | Abu Taleb
+'Umar ibn al-Khattab | His Islam came in the sixth year of prophethood and ended the time of hidden worship. | Umar |  | كان إسلامه في السنة السادسة من النبوة، وبه انتهى زمن العبادة سرًّا.
+Hamzah ibn 'Abd al-Muttalib | He accepted Islam in the sixth year, shortly before 'Umar. | Hamzah; Hamza |  | أسلم في السنة السادسة، قبل عمر بقليل.
+Abu Talib | The Prophet's uncle and protector, who did not accept Islam. | Abu Taleb |  | عم النبي ﷺ وحاميه، ولم يُسلم.
 
 === sahabah-titles
 prompt: Name a title or nickname (laqab) by which a Companion was known
@@ -871,10 +871,10 @@ Dhu al-Yadayn | ذو اليدين | Dhul Yadayn; The one with long arms | Al-Khi
 Dhu al-Shimalayn | ذو الشمالين |  | 'Umayr ibn 'Abd 'Amr, killed at Badr
 Al-Musta'jab al-da'wah | مستجاب الدعوة | Mustajab al-dawah | Sa'd ibn Abi Waqqas
 near:
-Abu Bakr | That is the Companion: name his title instead, such as al-Siddiq. | Abu Bakr al-Siddiq
-'Umar ibn al-Khattab | That is the Companion: name his title instead, such as al-Faruq. | Umar
-Khalid ibn al-Walid | That is the Companion: name his title instead, such as Sayf Allah. | Khalid
-Al-Amin | A title of the Prophet ﷺ himself, before his prophethood. | Amin; The Trustworthy
+Abu Bakr | That is the Companion: name his title instead, such as al-Siddiq. | Abu Bakr al-Siddiq |  | هذا هو الصحابي نفسه: اذكر لقبه، مثل الصدّيق.
+'Umar ibn al-Khattab | That is the Companion: name his title instead, such as al-Faruq. | Umar |  | هذا هو الصحابي نفسه: اذكر لقبه، مثل الفاروق.
+Khalid ibn al-Walid | That is the Companion: name his title instead, such as Sayf Allah. | Khalid |  | هذا هو الصحابي نفسه: اذكر لقبه، مثل سيف الله المسلول.
+Al-Amin | A title of the Prophet ﷺ himself, before his prophethood. | Amin; The Trustworthy |  | لقب النبي ﷺ نفسه قبل النبوة.
 
 === sahabah-aqabah
 prompt: Name someone who gave the second Pledge of al-'Aqabah (the 73 men and 2 women of Madinah)
@@ -966,8 +966,8 @@ level: 6
 @aq-nuhayr Nuhayr ibn al-Haytham | نهير بن الهيثم | Nuhayr ibn al-Haytham; Nuhair bin al-Haytham
 @aq-abu-mundhir-yazid Abu al-Mundhir Yazid ibn 'Amir | أبو المنذر يزيد بن عامر | Abu al-Mundhir Yazid; Abul Mundhir; Yazid ibn Amir
 near:
-Al-'Abbas ibn 'Abd al-Muttalib | He was there with the Prophet ﷺ to make sure of the terms, but was not yet a Muslim and was not one of the Ansar who gave the pledge. | Abbas ibn Abd al-Muttalib; Al-Abbas; Abbas
-Abu Bakr al-Siddiq | Not among the Ansar who pledged at al-'Aqabah. | Abu Bakr
+Al-'Abbas ibn 'Abd al-Muttalib | He was there with the Prophet ﷺ to make sure of the terms, but was not yet a Muslim and was not one of the Ansar who gave the pledge. | Abbas ibn Abd al-Muttalib; Al-Abbas; Abbas |  | حضر مع النبي ﷺ ليستوثق من شروط البيعة، لكنه لم يكن قد أسلم، ولم يكن من الأنصار الذين بايعوا.
+Abu Bakr al-Siddiq | Not among the Ansar who pledged at al-'Aqabah. | Abu Bakr |  | ليس من الأنصار الذين بايعوا في العقبة.
 
 === sahabah-commanders
 prompt: Name someone the Prophet ﷺ sent to lead an expedition (sariyyah) that he did not lead himself
@@ -1030,7 +1030,7 @@ level: 6
 @cmd-malik-dukhshum Malik ibn al-Dukhshum | مالك بن الدخشم | Malik ibn al-Dukhshum; Malik bin Dukhshum | Sent with Ma'n ibn 'Adi to burn Masjid al-Dirar | Check in: Ibn Sa'd, al-Tabaqat al-Kubra (the saraya); Ibn Hisham, al-Sirah: the burning of Masjid al-Dirar after Tabuk (9 AH); Wikipedia lists the demolition without naming who did it
 Marthad ibn Abi Marthad | مرثد بن أبي مرثد | Marthad |  | Check in: Ibn Hajar, al-Isabah; Ibn 'Abd al-Barr, al-Isti'ab (the family of each Companion)
 near:
-Muhammad ﷺ | The Prophet ﷺ himself led the ghazawat; this question asks for the leaders he sent. | Prophet Muhammad; Muhammad; The Prophet
+Muhammad ﷺ | The Prophet ﷺ himself led the ghazawat; this question asks for the leaders he sent. | Prophet Muhammad; Muhammad; The Prophet |  | قاد النبي ﷺ الغزوات بنفسه؛ والسؤال عن الأمراء الذين أرسلهم.
 
 
 
@@ -1115,11 +1115,11 @@ Al-Dahhak ibn Qays al-Fihri | الضحاك بن قيس الفهري | Dahhak ibn
 Wahb ibn Sa'd ibn Abi Sarh | وهب بن سعد بن أبي سرح | Wahb ibn Sad |  | Check in: Ibn Hisham, al-Sirah (the emigrants to Madinah); Ibn Sa'd, al-Tabaqat (the Muhajirun of Badr); Ibn Hajar, al-Isabah
 Hisham ibn al-'As | هشام بن العاص | Hisham ibn al-As | Brother of 'Amr ibn al-'As; listed by Ibn Ishaq among the emigrants to Abyssinia | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 near:
-Umm al-Darda' al-Sughra | Hujaymah of Damascus was a Tabi'iyyah (a Successor); it is Umm al-Darda' al-Kubra, Khayrah, who was a Companion. | Hujaymah bint Huyayy; Juhaymah
-Ka'b al-Ahbar | A Successor (Tabi'i) who settled in Hims; he became Muslim after the Prophet's ﷺ lifetime. | Kab al-Ahbar; Ka'b al-Habr
-Abu Muslim al-Khawlani | A Successor of Damascus; he became Muslim in the Prophet's ﷺ lifetime but never met him. | Abu Muslim Khawlani
-Abu Idris al-Khawlani | A Successor and judge of Damascus, not a Companion. | Abu Idris Khawlani
-'Umar ibn 'Abd al-'Aziz | A Successor (Tabi'i) and Umayyad caliph, not a Companion. | Umar ibn Abdul Aziz; Umar II
+Umm al-Darda' al-Sughra | Hujaymah of Damascus was a Tabi'iyyah (a Successor); it is Umm al-Darda' al-Kubra, Khayrah, who was a Companion. | Hujaymah bint Huyayy; Juhaymah |  | هي هُجيمة الدمشقية، وهي تابعية؛ أما الصحابية فهي أم الدرداء الكبرى، خيرة.
+Ka'b al-Ahbar | A Successor (Tabi'i) who settled in Hims; he became Muslim after the Prophet's ﷺ lifetime. | Kab al-Ahbar; Ka'b al-Habr |  | تابعي سكن حمص؛ أسلم بعد حياة النبي ﷺ.
+Abu Muslim al-Khawlani | A Successor of Damascus; he became Muslim in the Prophet's ﷺ lifetime but never met him. | Abu Muslim Khawlani |  | تابعي من دمشق؛ أسلم في حياة النبي ﷺ لكنه لم يلقه.
+Abu Idris al-Khawlani | A Successor and judge of Damascus, not a Companion. | Abu Idris Khawlani |  | تابعي وقاضٍ في دمشق، وليس صحابيًّا.
+'Umar ibn 'Abd al-'Aziz | A Successor (Tabi'i) and Umayyad caliph, not a Companion. | Umar ibn Abdul Aziz; Umar II |  | تابعي وخليفة أموي، وليس صحابيًّا.
 
 === sahabah-muhajirun
 prompt: Name one of the Muhajirun: a Companion who emigrated to Madinah
@@ -1218,8 +1218,8 @@ Hamnah bint Jahsh | حمنة بنت جحش | Hamna |  | Ibn Hajar, al-Isabah (th
 Hisham ibn al-'As | هشام بن العاص | Hisham ibn al-As | Brother of 'Amr ibn al-'As; listed by Ibn Ishaq among the emigrants to Abyssinia | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 'Amr ibn Sa'id ibn al-'As | عمرو بن سعيد بن العاص | Amr ibn Said | Brother of Khalid ibn Sa'id | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 near:
-Sa'd ibn Mu'adh | He was one of the Ansar, the people of Madinah who welcomed the emigrants. | Saad ibn Muadh
-Abu Ayyub al-Ansari | He was one of the Ansar: the Prophet ﷺ stayed in his house in Madinah. | Abu Ayyub
+Sa'd ibn Mu'adh | He was one of the Ansar, the people of Madinah who welcomed the emigrants. | Saad ibn Muadh |  | كان من الأنصار، أهل المدينة الذين استقبلوا المهاجرين.
+Abu Ayyub al-Ansari | He was one of the Ansar: the Prophet ﷺ stayed in his house in Madinah. | Abu Ayyub |  | كان من الأنصار: نزل النبي ﷺ في بيته في المدينة.
 
 === sahabah-uhud
 prompt: Name a Companion who took part in the Battle of Uhud
@@ -1309,8 +1309,8 @@ Hamnah bint Jahsh | حمنة بنت جحش | Hamna |  | Ibn Hajar, al-Isabah (th
 Rifa'ah ibn Waqsh | رفاعة بن وقش |  |  | Check in: Ibn Hazm, Jamharat Ansab al-'Arab (al-Aws); Ibn Sa'd, al-Tabaqat; Ibn Hajar, al-Isabah
 Al-Harith ibn Anas | الحارث بن أنس الأشهلي |  |  | Check in: Ibn Hazm, Jamharat Ansab al-'Arab (al-Aws); Ibn Sa'd, al-Tabaqat; Ibn Hajar, al-Isabah
 near:
-Khalid ibn al-Walid | He was at Uhud, but against the Muslims: he accepted Islam later. | Khalid
-'Abdullah ibn 'Umar | He was fourteen and was sent back from Uhud; al-Khandaq was his first battle. | Ibn Umar
+Khalid ibn al-Walid | He was at Uhud, but against the Muslims: he accepted Islam later. | Khalid |  | كان في أحد، لكن ضد المسلمين: أسلم بعد ذلك.
+'Abdullah ibn 'Umar | He was fourteen and was sent back from Uhud; al-Khandaq was his first battle. | Ibn Umar |  | كان ابن أربع عشرة سنة فرُدّ يوم أحد؛ وكانت الخندق أول غزواته.
 
 === sahabah-narrators
 prompt: Name a Companion, man or woman, who narrated hadith from the Prophet ﷺ
@@ -1425,8 +1425,8 @@ Ma'qil ibn Yasar | معقل بن يسار | Maqil ibn Yasar
 @abu-humayd-al-saidi Abu Humayd al-Sa'idi | أبو حميد الساعدي | Abu Humaid |  | Ibn Hajar, al-Isabah (the section on kunyas)
 Safinah | سفينة | Mihran | His freedman, nicknamed "the ship" for carrying the baggage | Ibn al-Qayyim, Zad al-Ma'ad (the sections on his scribes, servants, freedmen, envoys, guards and muezzins); Ibn Sa'd, al-Tabaqat al-Kubra
 near:
-Al-Hasan al-Basri | He was one of the Tabi'in: he learned from Companions but did not meet the Prophet ﷺ. | Hasan al-Basri
-Al-Bukhari | He collected hadith two centuries later; he was not a Companion. | Imam Bukhari
+Al-Hasan al-Basri | He was one of the Tabi'in: he learned from Companions but did not meet the Prophet ﷺ. | Hasan al-Basri |  | كان من التابعين: أخذ العلم عن الصحابة، ولم يلقَ النبي ﷺ.
+Al-Bukhari | He collected hadith two centuries later; he was not a Companion. | Imam Bukhari |  | جمع الحديث بعد ذلك بقرنين؛ ولم يكن صحابيًّا.
 
 === sahabah-later-muslims
 prompt: Name a Companion who accepted Islam in or after the year of Hudaybiyah (6 AH)
@@ -1495,8 +1495,8 @@ Qays ibn 'Asim | قيس بن عاصم | Qays ibn Asim al-Minqari
 Budayl ibn Warqa' | بديل بن ورقاء | Budayl ibn Warqa al-Khuzai
 Al-Ash'ath ibn Qays | الأشعث بن قيس | Ash'ath
 near:
-Al-Najashi | He died a Muslim but never met the Prophet ﷺ, so he is not counted a Companion. | Negus; Najashi
-'Umar ibn al-Khattab | He accepted Islam in Makkah, about the sixth year of the mission. | Umar
+Al-Najashi | He died a Muslim but never met the Prophet ﷺ, so he is not counted a Companion. | Negus; Najashi |  | مات مسلمًا، لكنه لم يلقَ النبي ﷺ، فلا يُعدّ من الصحابة.
+'Umar ibn al-Khattab | He accepted Islam in Makkah, about the sixth year of the mission. | Umar |  | أسلم في مكة، نحو السنة السادسة من البعثة.
 
 === sahabah-young
 prompt: Name a Companion who was still a child or a teenager at some time while the Prophet ﷺ was teaching (610–632)
@@ -1637,7 +1637,7 @@ Radwa | رضوى مولاة النبي | Radwa mawlat al-Nabi
 Abu Damrah | أبو ضميرة | Abu Dumayrah; Abu Dumayra
 Abu Lubabah al-Nabawi | أبو لبابة مولى النبي | Abu Lubaba mawla al-Nabi
 near:
-Abu Bakr al-Siddiq | He was the one who bought and freed many slaves, Bilal among them. | Abu Bakr
+Abu Bakr al-Siddiq | He was the one who bought and freed many slaves, Bilal among them. | Abu Bakr |  | هو الذي اشترى كثيرًا من العبيد وأعتقهم، ومنهم بلال.
 
 === sahabah-iraq
 prompt: Name a Companion who settled in Iraq (Kufa, Basra or al-Mada'in) or governed there
@@ -1722,7 +1722,7 @@ Qutbah ibn Malik | قطبة بن مالك | Qutba ibn Malik
 Al-'Abbas ibn Mirdas | العباس بن مرداس | Abbas ibn Mirdas
 Qays ibn 'Asim | قيس بن عاصم | Qays ibn Asim al-Minqari |  | Check in: Ibn Hajar, al-Isabah; Ibn 'Abd al-Barr, al-Isti'ab (the life of each Companion)
 near:
-Al-Hasan al-Basri | The great scholar of Basra was one of the Tabi'in, not a Companion. | Hasan al-Basri
+Al-Hasan al-Basri | The great scholar of Basra was one of the Tabi'in, not a Companion. | Hasan al-Basri |  | عالم البصرة الكبير كان من التابعين، لا من الصحابة.
 
 === sahabah-other-tribes
 prompt: Name a Companion who was neither from Quraysh nor from the Aws and Khazraj of Madinah
@@ -1822,8 +1822,8 @@ Qays ibn 'Asim | قيس بن عاصم | Qays ibn Asim al-Minqari |  | Check in: 
 Jundub ibn 'Abdullah al-Bajali | جندب بن عبد الله البجلي | Jundub; Jundub ibn Abdillah |  | Check in: Musnad Ahmad (arranged by Companion); al-Mizzi, Tuhfat al-Ashraf; al-Nawawi, Riyad al-Salihin
 Wabisah ibn Ma'bad | وابصة بن معبد | Wabisah; Wabisa ibn Mabad |  | Check in: Musnad Ahmad (arranged by Companion); al-Mizzi, Tuhfat al-Ashraf; al-Nawawi, Riyad al-Salihin
 near:
-Abu Bakr al-Siddiq | He was from Taym, a clan of Quraysh. | Abu Bakr
-Sa'd ibn Mu'adh | He was the leader of the Aws of Madinah. | Saad ibn Muadh
+Abu Bakr al-Siddiq | He was from Taym, a clan of Quraysh. | Abu Bakr |  | كان من تيم، وهي بطن من قريش.
+Sa'd ibn Mu'adh | He was the leader of the Aws of Madinah. | Saad ibn Muadh |  | كان سيد الأوس في المدينة.
 
 === sahabah-family-of-companions
 prompt: Name a Companion whose father or mother was also a Companion
@@ -1908,7 +1908,7 @@ Ayman ibn 'Ubayd | أيمن بن عبيد | Ayman ibn Umm Ayman
 Unays ibn Abi Marthad | أنيس بن أبي مرثد | Unays; Anas ibn Abi Marthad
 'Abd al-Rahman ibn Zayd ibn al-Khattab | عبد الرحمن بن زيد بن الخطاب |  | Son of Zayd ibn al-Khattab
 near:
-Khadijah | Her parents died before Islam came. | Khadijah bint Khuwaylid; Khadija
+Khadijah | Her parents died before Islam came. | Khadijah bint Khuwaylid; Khadija |  | مات والداها قبل مجيء الإسلام.
 
 === sahabah-khazraj
 prompt: Name a Companion from the tribe of al-Khazraj
@@ -2553,8 +2553,8 @@ Mutammim ibn Nuwayrah | متمم بن نويرة | Mutammim
 Ma'bad al-Khuza'i | معبد الخزاعي
 Budayl ibn Warqa' | بديل بن ورقاء
 near:
-Al-Hutay'ah | A famous poet of that time, but no report says he met the Prophet ﷺ, so he is not a Companion. | Hutaya; Hutayah
-Abu Dhu'ayb al-Hudhali | He accepted Islam in the Prophet's ﷺ lifetime but reached Madinah after he had died, so he is not a Companion. | Abu Dhuayb; Abu Dhu'ayb
+Al-Hutay'ah | A famous poet of that time, but no report says he met the Prophet ﷺ, so he is not a Companion. | Hutaya; Hutayah |  | شاعر مشهور في ذلك العصر، لكن لم يرد في أي رواية أنه لقي النبي ﷺ، فليس صحابيًّا.
+Abu Dhu'ayb al-Hudhali | He accepted Islam in the Prophet's ﷺ lifetime but reached Madinah after he had died, so he is not a Companion. | Abu Dhuayb; Abu Dhu'ayb |  | أسلم في حياة النبي ﷺ، لكنه وصل إلى المدينة بعد وفاته، فليس صحابيًّا.
 
 === sahabah-named-amr-umar
 prompt: Name a Companion whose own name was 'Amr, 'Umar, 'Amir, 'Ammar or 'Umayr
@@ -2867,7 +2867,7 @@ Asma' ibn Harithah | أسماء بن حارثة | Asma ibn Harithah al-Aslami
 Hind ibn Harithah | هند بن حارثة
 Abu Zam'ah al-Balawi | أبو زمعة البلوي
 near:
-'Imran ibn Husayn | He accepted Islam in the year of Khaybar (7 AH), after Hudaybiyah. | Imran bin Hussain; Imran ibn Hussein
+'Imran ibn Husayn | He accepted Islam in the year of Khaybar (7 AH), after Hudaybiyah. | Imran bin Hussain; Imran ibn Hussein |  | أسلم عام خيبر (7 هـ)، بعد الحديبية.
 
 === sahabah-baqi-madinah
 prompt: Name a Companion or relative of the Prophet ﷺ who died or is buried in Madinah
@@ -3423,7 +3423,7 @@ Umm Humayd al-Sa'idiyyah | أم حميد الساعدية | Umm Humayd
 Umm 'Afif | أم عفيف
 Umm 'Abdullah bint Aws | أم عبد الله بنت أوس |  | Sister of Shaddad ibn Aws
 near:
-Umm Kulthum bint Abi Bakr | Abu Bakr's youngest child, born after he died, so she was not alive in the Prophet's ﷺ time. | Umm Kulthum bint Abu Bakr
+Umm Kulthum bint Abi Bakr | Abu Bakr's youngest child, born after he died, so she was not alive in the Prophet's ﷺ time. | Umm Kulthum bint Abu Bakr |  | أصغر أولاد أبي بكر، وُلدت بعد وفاته، فلم تكن حية في عهد النبي ﷺ.
 
 === sahabah-parent-child
 prompt: Name a Companion whose father, mother or child was also a Companion
@@ -3610,9 +3610,9 @@ level: 6
 Abu 'Amir al-Ash'ari | أبو عامر الأشعري | Abu Amir
 The mother of Ibn Mas'ud | أم عبد الله بن مسعود | Umm Abd; Ibn Masud's mother | Umm 'Abd, in the chapter on her son
 near:
-Uways al-Qarani | He has a chapter in Muslim, but he never met the Prophet ﷺ, so he is a Follower. | Owais Qarni; Uwais
-Hamzah | His story is in the book of the expeditions; he has no chapter of his own among the merits. | Hamza
-Zayd ibn 'Amr ibn Nufayl | He has a chapter in al-Bukhari, but he died before the Prophet ﷺ was sent. | Zayd ibn Amr
+Uways al-Qarani | He has a chapter in Muslim, but he never met the Prophet ﷺ, so he is a Follower. | Owais Qarni; Uwais |  | له باب في صحيح مسلم، لكنه لم يلقَ النبي ﷺ، فهو تابعي.
+Hamzah | His story is in the book of the expeditions; he has no chapter of his own among the merits. | Hamza |  | قصته في كتاب المغازي، وليس له باب خاص به في الفضائل.
+Zayd ibn 'Amr ibn Nufayl | He has a chapter in al-Bukhari, but he died before the Prophet ﷺ was sent. | Zayd ibn Amr |  | له باب في صحيح البخاري، لكنه مات قبل بعثة النبي ﷺ.
 
 === sahabah-lived-long
 prompt: Name a Companion who was still alive after the year 60 AH (680 CE)
@@ -3683,8 +3683,8 @@ Mahmud ibn Labid | محمود بن لبيد | Mahmud bin Labeed | Died in 96 AH
 Al-Hirmas ibn Ziyad | الهرماس بن زياد | Hirmas | Lived to about 100 AH in al-Yamamah
 Ma'qil ibn Yasar | معقل بن يسار | Maqil ibn Yasar |  | Check in: Musnad Ahmad (arranged by Companion); al-Mizzi, Tuhfat al-Ashraf; al-Nawawi, Riyad al-Salihin
 near:
-'A'ishah | She died in 57 or 58 AH. | Aisha; Ayesha
-Abu Hurayrah | He died about 57 to 59 AH. | Abu Huraira
-Mu'awiyah | He died in Rajab 60 AH. | Muawiya
-Sa'd ibn Abi Waqqas | He died about 55 AH. | Saad
-Al-Hasan ibn 'Ali | He died about 50 AH. | Hasan
+'A'ishah | She died in 57 or 58 AH. | Aisha; Ayesha |  | توفيت سنة 57 أو 58 هـ.
+Abu Hurayrah | He died about 57 to 59 AH. | Abu Huraira |  | توفي بين سنتي 57 و59 هـ تقريبًا.
+Mu'awiyah | He died in Rajab 60 AH. | Muawiya |  | توفي في رجب سنة 60 هـ.
+Sa'd ibn Abi Waqqas | He died about 55 AH. | Saad |  | توفي نحو سنة 55 هـ.
+Al-Hasan ibn 'Ali | He died about 50 AH. | Hasan |  | توفي نحو سنة 50 هـ.

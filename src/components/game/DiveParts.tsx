@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { tipFor } from "@/data/tips";
 import { ANSWER_MS, PREVIEW_MS, totalPoints, type GameState, type Notice, type RoundResult } from "@/lib/game";
 import { gradePoints, type GradeId } from "@/lib/grades";
-import { commonestAnswer, deeperAnswers, getAnswer, type Answer, type Question } from "@/lib/questions";
+import { commonestAnswer, deeperAnswers, getAnswer, nearMissNoteAr, type Answer, type Question } from "@/lib/questions";
 import { questionRarity } from "@/lib/rarity";
 import { calculateDepth } from "@/lib/scoring";
 import { stageProgress } from "@/lib/sea";
@@ -308,7 +308,7 @@ export function AnswerBox({
         </div>
       ) : notice?.wrong ? (
         <div className="answer-notice answer-wrong" role="status">
-          <p>{t.wrongNotice(<Typed text={notice.input} />, notice.nearMiss && notice.reason ? t.nearMissNote(notice.reason, notice.reasonUr) : t.reason(notice.reason, notice.reasonAr, "rejected", notice.reasonUr))}</p>
+          <p>{t.wrongNotice(<Typed text={notice.input} />, notice.nearMiss && notice.reason ? t.nearMissNote(notice.reason, notice.reasonAr, notice.reasonUr) : t.reason(notice.reason, notice.reasonAr, "rejected", notice.reasonUr))}</p>
         </div>
       ) : notice && (
         <div className="answer-notice" role="status">
@@ -543,7 +543,7 @@ export function Reveal({
             {online ? t.pendingOnline : t.pendingOffline}
           </p>
         )}
-        {result.nearMiss && <p className="reveal-small reveal-nearmiss">{t.nearMissNote(result.nearMiss.note, nearMissNoteUr(question.id, result.nearMiss))}</p>}
+        {result.nearMiss && <p className="reveal-small reveal-nearmiss">{t.nearMissNote(result.nearMiss.note, nearMissNoteAr(question.id, result.nearMiss), nearMissNoteUr(question.id, result.nearMiss))}</p>}
         {fromChecker && (
           <div className="reveal-check" data-verdict={check!.verdict}>
             <p className="reveal-small">

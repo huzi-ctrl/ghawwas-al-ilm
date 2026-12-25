@@ -533,8 +533,8 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   const listed = validateAnswer(question, input);
   if (listed.status === "accepted") return json({ status: "listed", answerId: listed.answer.id, reason: null } satisfies CheckReply);
   if (listed.status === "rejected" && listed.nearMiss) {
-    const { note, noteUr } = listed.nearMiss;
-    return json({ status: "rejected", reason: note, ...(noteUr ? { reasonUr: noteUr } : {}), verdict: "near_miss", sources: [], cached: true } satisfies CheckReply);
+    const { note, noteAr, noteUr } = listed.nearMiss;
+    return json({ status: "rejected", reason: note, ...(noteAr ? { reasonAr: noteAr } : {}), ...(noteUr ? { reasonUr: noteUr } : {}), verdict: "near_miss", sources: [], cached: true } satisfies CheckReply);
   }
   const key = archiveKey(question, input);
   if (!key) return json({ status: "rejected", reason: "That is not an answer.", verdict: "near_miss", sources: [], cached: true } satisfies CheckReply);

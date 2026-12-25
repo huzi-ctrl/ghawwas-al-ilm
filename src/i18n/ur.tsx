@@ -234,7 +234,7 @@ export const ur: Messages = {
   reason: (reason, reasonAr, kind, reasonUr) => reasonInUrdu(reason, reasonUr, kind),
   // The question files' near-miss notes have an Urdu version (content/urdu/). One without it (an
   // older saved dive, or a new question) shows an Urdu line, then the English note.
-  nearMissNote: (note: string, noteUr?: string | null): ReactNode =>
+  nearMissNote: (note: string, noteAr?: string | null, noteUr?: string | null): ReactNode =>
     noteUr ? (
       <span dir="auto">{noteUr}</span>
     ) : (

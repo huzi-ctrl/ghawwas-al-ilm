@@ -3,7 +3,7 @@
  * The answer checker writes its own explanation in Arabic and Urdu too (`reasonAr`, `reasonUr`);
  * the game's fixed messages are translated here; anything else (a reviewer's note, an older checker
  * reason) gives way to a general line in the player's language. A near miss's note from the question
- * files has no Arabic, so it follows an Arabic line rather than being dropped (messages' nearMissNote).
+ * files has its own Arabic and Urdu; one without them follows a general line (messages' nearMissNote).
  */
 import { cleanArabicText } from "../lib/arabic";
 
