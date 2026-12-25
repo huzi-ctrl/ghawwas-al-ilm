@@ -1,5 +1,18 @@
 # Changelog
 
+## 25 December 2026: near-miss notes in Arabic
+
+- **Players who chose Arabic now read, in Arabic, why a near miss is not an answer**: in the notice after a wrong answer, on the reveal,
+  in the results and in the Halaqa room. Before, they saw one general Arabic line and the English note. English and Urdu are unchanged.
+- The Arabic is the last field of a `near:` line: `text | note | aliases | keywords | note in Arabic` (see `content/README.md`). A line
+  without it works as before, and `npm run bank` lists it. `npm run review:export` has a new `note_arabic` column, for a reviewer.
+- 722 of the 723 near misses in play have one, and so do the 91 of the two retired questions that past dives still use. No English note
+  changed. The one without is `Barelvi` in `fiqh-madhhabs`: the Barelvi entries are left alone for now.
+- The Arabic was written with AI and **no Arabic reader has checked it**. A unit test checks that each note is in Arabic script and has
+  the same numbers as the English.
+- Fixed on the way: `cleanArabicText` threw away any Arabic explanation with a Hijri year in it (`463 هـ`), because the stretch mark in
+  `هـ` is not counted as an Arabic letter. The answer checker's Arabic reasons with such a year are now shown too.
+
 ## 25 December 2026: daily dives go from easy to hard
 
 - From dive 20 (2 January), the seven questions of a daily dive are asked from the easiest to the hardest (an owner's call), in easy

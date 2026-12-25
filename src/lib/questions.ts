@@ -69,6 +69,8 @@ export interface NearMiss {
   text: string;
   aliases: string[];
   note: string;
+  /** The note in Arabic, when the content files give one. */
+  noteAr?: string | null;
   /** Qualifying words that turn an accepted answer into this near miss ("eating *forgetfully*"). */
   keywords?: string[][];
   /** The near miss in Urdu, its other Urdu forms, and the note in Urdu, once addUrdu has added them. */
@@ -133,6 +135,11 @@ export function getCategory(id: CategoryId): Category {
 
 export function getQuestion(id: string): Question | undefined {
   return QUESTION_BY_ID.get(id);
+}
+
+/** A near miss's note in Arabic, looked up again for one saved before it had one. */
+export function nearMissNoteAr(questionId: string, near: Pick<NearMiss, "text" | "noteAr">): string | null {
+  return near.noteAr ?? getQuestion(questionId)?.nearMisses.find((m) => m.text === near.text)?.noteAr ?? null;
 }
 
 export function getAnswer(question: Question, answerId: string | null): Answer | undefined {

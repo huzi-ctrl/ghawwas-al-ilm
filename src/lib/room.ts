@@ -84,7 +84,7 @@ export interface WrongTry {
   /** The reason in Arabic and in Urdu, when there is one. */
   reasonAr?: string | null;
   reasonUr?: string | null;
-  /** The reason is the question's own note on a near miss (in English, with an Urdu version). */
+  /** The reason is the question's own note on a near miss (in English, with Arabic and Urdu versions). */
   nearMiss?: boolean;
   /** The checker could not answer in time. */
   tooSlow?: boolean;
@@ -379,8 +379,8 @@ export function submit(s: RoomState, playerId: string, text: string, question: Q
     return { kind: "done", state: bump(s, { entries }) };
   }
   if (verdict.status === "rejected" && verdict.nearMiss) {
-    const { note, noteUr } = verdict.nearMiss;
-    return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: note, ...(noteUr ? { reasonUr: noteUr } : {}), nearMiss: true }, now) };
+    const { note, noteAr, noteUr } = verdict.nearMiss;
+    return { kind: "done", state: wrongTry(s, playerId, { text: input, reason: note, ...(noteAr ? { reasonAr: noteAr } : {}), ...(noteUr ? { reasonUr: noteUr } : {}), nearMiss: true }, now) };
   }
   const entries = { ...s.entries, [playerId]: { ...e, whichBook: null, checking: { text: input, sentAt: now } } };
   return { kind: "check", text: input, state: bump(s, { entries }) };

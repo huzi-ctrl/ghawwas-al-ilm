@@ -163,8 +163,8 @@ Dulafid | الدلفية |  | Western Iran, 9th century
 Banijurid | البانيجورية |  | Tukharistan
 Hashimid of Darband | الهاشمية بباب الأبواب | Hashimids of Derbent | Derbent, 869–1077
 near:
-Mongols | The Mongol Empire was not Muslim at its founding; its Ilkhanate branch converted later. | Mongol Empire; Mongol
-Byzantine | The Byzantine Empire was Christian. | Byzantines; Byzantium; Rum
+Mongols | The Mongol Empire was not Muslim at its founding; its Ilkhanate branch converted later. | Mongol Empire; Mongol |  | لم تكن إمبراطورية المنغول مسلمة عند تأسيسها؛ وأسلم فرعها الإيلخاني بعد ذلك.
+Byzantine | The Byzantine Empire was Christian. | Byzantines; Byzantium; Rum |  | كانت الإمبراطورية البيزنطية نصرانية.
 
 === history-umayyad-caliphs
 prompt: Name an Umayyad caliph or emir, of Damascus or of Córdoba
@@ -210,10 +210,10 @@ Sulayman al-Musta'in | سليمان المستعين | Al-Musta'in | Caliph of C
 Muhammad III (al-Mustakfi) | محمد المستكفي | Al-Mustakfi; Muhammad III | Caliph of Córdoba (1024–1025)
 Hisham III (al-Mu'tadd) | هشام المعتد بالله | Al-Mu'tadd; Hisham III | The last caliph of Córdoba (1027–1031)
 near:
-'Umar ibn al-Khattab | One of the Rightly Guided Caliphs, not an Umayyad. | Umar; Umar ibn al-Khattab
-'Uthman ibn 'Affan | Of the Umayyad clan, but counted among the Rightly Guided Caliphs, not the Umayyad dynasty. | Uthman
-Harun al-Rashid | An Abbasid caliph. | Harun; Haroon al-Rashid
-Al-Mansur ibn Abi 'Amir | The all-powerful chamberlain (hajib) of Córdoba, but never caliph. | Almanzor; Al-Mansur; Ibn Abi Amir
+'Umar ibn al-Khattab | One of the Rightly Guided Caliphs, not an Umayyad. | Umar; Umar ibn al-Khattab |  | من الخلفاء الراشدين، وليس أمويًّا.
+'Uthman ibn 'Affan | Of the Umayyad clan, but counted among the Rightly Guided Caliphs, not the Umayyad dynasty. | Uthman |  | من بني أمية، لكنه يُعدّ من الخلفاء الراشدين، لا من خلفاء الدولة الأموية.
+Harun al-Rashid | An Abbasid caliph. | Harun; Haroon al-Rashid |  | خليفة عباسي.
+Al-Mansur ibn Abi 'Amir | The all-powerful chamberlain (hajib) of Córdoba, but never caliph. | Almanzor; Al-Mansur; Ibn Abi Amir |  | حاجب قرطبة صاحب السلطة المطلقة، لكنه لم يكن خليفة قط.
 
 === history-scientists
 prompt: Name a scientist, physician, philosopher or explorer of the medieval Islamic world
@@ -323,11 +323,11 @@ Qadi Zada al-Rumi | قاضي زاده الرومي
 'Ali Qushji | علي القوشجي | Ali Kuşçu
 Al-Birjandi | عبد العلي البرجندي |  | Astronomer
 near:
-Thabit ibn Qurrah | A Sabian of Harran who worked at the Abbasid court; he was not a Muslim. | Thabit ibn Qurra
-Hunayn ibn Ishaq | A Christian translator at the Abbasid court. | Hunain
-Maimonides | A Jewish philosopher of al-Andalus and Egypt. | Ibn Maymun; Musa ibn Maymun
-Fibonacci | An Italian mathematician who learned from Arabic sources.
-Aristotle | A Greek philosopher whose works were translated into Arabic. | Galen; Ptolemy; Plato
+Thabit ibn Qurrah | A Sabian of Harran who worked at the Abbasid court; he was not a Muslim. | Thabit ibn Qurra |  | صابئ من حرّان عمل في البلاط العباسي؛ ولم يكن مسلمًا.
+Hunayn ibn Ishaq | A Christian translator at the Abbasid court. | Hunain |  | مترجم نصراني في البلاط العباسي.
+Maimonides | A Jewish philosopher of al-Andalus and Egypt. | Ibn Maymun; Musa ibn Maymun |  | فيلسوف يهودي من الأندلس ومصر.
+Fibonacci | An Italian mathematician who learned from Arabic sources. |  |  | عالم رياضيات إيطالي تعلّم من المصادر العربية.
+Aristotle | A Greek philosopher whose works were translated into Arabic. | Galen; Ptolemy; Plato |  | فيلسوف يوناني تُرجمت كتبه إلى العربية.
 
 === history-abbasid-caliphs
 prompt: Name an Abbasid caliph of Baghdad (750–1258)
@@ -380,8 +380,8 @@ Al-Mustadi' | المستضيء | Mustadi |  | Reigned 1170–1180 CE
 Al-Zahir | الظاهر | Zahir |  | Reigned 1225–1226 CE
 Al-Mustansir | المستنصر | Mustansir |  | Reigned 1226–1242 CE
 near:
-Mu'awiyah | An Umayyad caliph. | Muawiya
-Salah al-Din | An Ayyubid sultan, not a caliph. | Saladin; Salahuddin
+Mu'awiyah | An Umayyad caliph. | Muawiya |  | خليفة أموي.
+Salah al-Din | An Ayyubid sultan, not a caliph. | Saladin; Salahuddin |  | سلطان أيوبي، لا خليفة.
 
 === history-battles
 prompt: Name a battle fought after the Prophet's ﷺ lifetime
@@ -495,14 +495,14 @@ Firaz | الفراض |  |  | 634 CE
 Akroinon | أكروينون |  | 740 CE
 Sebastopolis | سيباستوبوليس |  | 692 CE
 near:
-Badr | Fought in the Prophet's lifetime.
-Uhud | Fought in the Prophet's lifetime. | Ohud
-The Trench | Fought in the Prophet's lifetime. | Khandaq; Trench
-Khaybar | Fought in the Prophet's lifetime. | Khaibar
-Hunayn | Fought in the Prophet's lifetime. | Hunain
-Mu'tah | Fought in the Prophet's lifetime. | Mutah; Muta
-Tabuk | Fought in the Prophet's lifetime.
-The Crusades | A series of wars, not a single battle. | Crusades; Crusade
+Badr | Fought in the Prophet's lifetime. |  |  | وقعت في حياة النبي ﷺ.
+Uhud | Fought in the Prophet's lifetime. | Ohud |  | وقعت في حياة النبي ﷺ.
+The Trench | Fought in the Prophet's lifetime. | Khandaq; Trench |  | وقعت في حياة النبي ﷺ.
+Khaybar | Fought in the Prophet's lifetime. | Khaibar |  | وقعت في حياة النبي ﷺ.
+Hunayn | Fought in the Prophet's lifetime. | Hunain |  | وقعت في حياة النبي ﷺ.
+Mu'tah | Fought in the Prophet's lifetime. | Mutah; Muta |  | وقعت في حياة النبي ﷺ.
+Tabuk | Fought in the Prophet's lifetime. |  |  | وقعت في حياة النبي ﷺ.
+The Crusades | A series of wars, not a single battle. | Crusades; Crusade |  | سلسلة من الحروب، لا معركة واحدة.
 
 === history-mughal-emperors
 prompt: Name a Muslim sultan, emperor or nawab who ruled in the Indian subcontinent
@@ -584,11 +584,11 @@ Shah Jahan III | شاه جهان الثالث |  |  | Reigned 1759–1760
 Akbar II | أكبر الثاني |  |  | Reigned 1806–1837
 Khusrau Khan | خسرو خان
 near:
-Timur | Timur sacked Delhi in 1398 but did not rule India; his descendant Babur founded the Mughal empire. | Tamerlane; Timur Lang
-Mumtaz Mahal | Shah Jahan's wife, for whom the Taj Mahal was built; she did not rule. | Mumtaz
-Nur Jahan | Jahangir's wife and the power behind his throne, but never the ruler in name. | Nur Jehan; Noor Jahan
-Ranjit Singh | Ruler of the Sikh empire, not a Muslim ruler. | Maharaja Ranjit Singh
-Shivaji | Founder of the Maratha state, not a Muslim ruler. | Shivaji Maharaj
+Timur | Timur sacked Delhi in 1398 but did not rule India; his descendant Babur founded the Mughal empire. | Tamerlane; Timur Lang |  | نهب تيمور دلهي سنة 1398 لكنه لم يحكم الهند؛ ومن نسله بابر الذي أسس دولة المغول.
+Mumtaz Mahal | Shah Jahan's wife, for whom the Taj Mahal was built; she did not rule. | Mumtaz |  | زوجة شاه جهان التي بُني لها تاج محل؛ ولم تحكم.
+Nur Jahan | Jahangir's wife and the power behind his throne, but never the ruler in name. | Nur Jehan; Noor Jahan |  | زوجة جهانكير وصاحبة السلطة من وراء عرشه، لكنها لم تكن الحاكمة رسميًّا قط.
+Ranjit Singh | Ruler of the Sikh empire, not a Muslim ruler. | Maharaja Ranjit Singh |  | حاكم إمبراطورية السيخ، وليس حاكمًا مسلمًا.
+Shivaji | Founder of the Maratha state, not a Muslim ruler. | Shivaji Maharaj |  | مؤسس دولة الماراثا، وليس حاكمًا مسلمًا.
 
 === history-ottoman-sultans
 prompt: Name an Ottoman sultan
@@ -640,11 +640,11 @@ Abdulhamid I | عبد الحميد الأول | Abdul Hamid I; Abd al-Hamid I; A
 Mustafa IV | مصطفى الرابع | Mustafa |  | Reigned 1807–1808
 Murad V | مراد الخامس | Murat V; Murad; Murat |  | Reigned 1876
 near:
-Abdulmejid II | The last Ottoman caliph (1922–24), but never sultan. | Abdul Mejid II
-Ertugrul | Osman's father; he never ruled as sultan. | Ertuğrul
-Atatürk | Founder of the Turkish Republic. | Ataturk; Mustafa Kemal
-Hürrem Sultan | Suleiman's wife: 'Sultan' was her title, not a reign. | Hurrem; Roxelana
-Kösem Sultan | A powerful queen mother, not a reigning sultan. | Kosem
+Abdulmejid II | The last Ottoman caliph (1922–24), but never sultan. | Abdul Mejid II |  | آخر الخلفاء العثمانيين (1922–1924)، لكنه لم يكن سلطانًا قط.
+Ertugrul | Osman's father; he never ruled as sultan. | Ertuğrul |  | والد عثمان الأول؛ ولم يحكم سلطانًا قط.
+Atatürk | Founder of the Turkish Republic. | Ataturk; Mustafa Kemal |  | مؤسس الجمهورية التركية.
+Hürrem Sultan | Suleiman's wife: 'Sultan' was her title, not a reign. | Hurrem; Roxelana |  | زوجة سليمان القانوني: كانت «سلطان» لقبًا لها، ولم تكن حاكمة.
+Kösem Sultan | A powerful queen mother, not a reigning sultan. | Kosem |  | والدة سلطان ذات نفوذ قوي، ولم تكن سلطانًا حاكمًا.
 
 === history-commanders
 prompt: Name a famous Muslim military commander
@@ -746,9 +746,9 @@ level: 6
 Turgut Reis | طورغود رئيس | Dragut
 Mu'awiyah ibn Hisham | معاوية بن هشام
 near:
-Genghis Khan | A Mongol conqueror, not a Muslim. | Chinggis
-Hulagu | The Mongol who sacked Baghdad; not a Muslim. | Hulegu
-Richard the Lionheart | A Crusader king. | Richard I
+Genghis Khan | A Mongol conqueror, not a Muslim. | Chinggis |  | فاتح مغولي، وليس مسلمًا.
+Hulagu | The Mongol who sacked Baghdad; not a Muslim. | Hulegu |  | المغولي الذي خرّب بغداد؛ وليس مسلمًا.
+Richard the Lionheart | A Crusader king. | Richard I |  | ملك صليبي.
 
 === history-ottoman-figures
 prompt: Name a famous Ottoman figure who was not a sultan
@@ -838,9 +838,9 @@ Hafız Osman | الحافظ عثمان | Hafiz Osman | Calligrapher (d. 1698)
 Şeyh Hamdullah | الشيخ حمد الله | Sheikh Hamdullah | Calligrapher (d. 1520)
 Karaçelebizade Abdülaziz | قره جلبي زاده |  | Shaykh al-Islam and historian
 near:
-Süleyman the Magnificent | An Ottoman sultan. | Suleiman; Kanuni
-Mehmed the Conqueror | An Ottoman sultan. | Mehmed II; Fatih
-Mustafa Kemal Atatürk | Founder of the Turkish Republic, which followed the Ottoman state. | Ataturk
+Süleyman the Magnificent | An Ottoman sultan. | Suleiman; Kanuni |  | سلطان عثماني.
+Mehmed the Conqueror | An Ottoman sultan. | Mehmed II; Fatih |  | سلطان عثماني.
+Mustafa Kemal Atatürk | Founder of the Turkish Republic, which followed the Ottoman state. | Ataturk |  | مؤسس الجمهورية التركية، التي جاءت بعد الدولة العثمانية.
 
 === history-egypt-rulers
 prompt: Name a Fatimid caliph, an Ayyubid sultan or a Mamluk sultan
@@ -913,8 +913,8 @@ Al-Mu'ayyad Shaykh | المؤيد شيخ | Shaykh al-Mahmudi | Mamluk sultan (r.
 Jaqmaq | الظاهر جقمق | Chakmak | Mamluk sultan (r. 1438–1453)
 Al-Musta'in bi-Allah | المستعين بالله العباسي |  | Abbasid caliph, briefly sultan in 1412
 near:
-Muhammad 'Ali Pasha | Ruled Egypt from 1805 for the Ottomans, long after the Mamluk sultanate. | Muhammad Ali
-Ahmad ibn Tulun | Founder of the Tulunid state (868–905), before the Fatimids. | Ibn Tulun
+Muhammad 'Ali Pasha | Ruled Egypt from 1805 for the Ottomans, long after the Mamluk sultanate. | Muhammad Ali |  | حكم مصر منذ سنة 1805 باسم العثمانيين، بعد سلطنة المماليك بزمن طويل.
+Ahmad ibn Tulun | Founder of the Tulunid state (868–905), before the Fatimids. | Ibn Tulun |  | مؤسس الدولة الطولونية (868–905)، قبل الفاطميين.
 
 === history-institutions
 prompt: Name an office or institution of the classical Islamic state or society
@@ -1002,7 +1002,7 @@ Dar al-darb | دار الضرب | Mint | Where coins were struck
 Qadi 'askar | قاضي العسكر | Kazasker | Chief military judge
 Bayt al-Mal al-Khassah | بيت مال الخاصة | Caliph's private treasury
 near:
-Parliament | A modern institution. | Majlis
+Parliament | A modern institution. | Majlis |  | مؤسسة حديثة.
 
 === history-cities-founded
 prompt: Name a city founded by Muslims
@@ -1093,9 +1093,9 @@ Al-Ja'fariyya | الجعفرية | Al-Mutawakkiliyya; Jafariyya | Built by the c
 Hamdallahi | حمد الله | Hamdullahi | Capital of the Massina caliphate, founded by Seku Amadu (c. 1820) | Check in: Levtzion and Pouwels, The History of Islam in Africa
 Al-Muhammadiyyah of al-Masilah | المحمدية بالمسيلة | M'sila; Al-Masilah | Fatimid, Algeria (927)
 near:
-Makkah | Far older than Islam. | Mecca
-Damascus | One of the oldest cities in the world, conquered by the Muslims in 634. | Dimashq
-Jerusalem | An ancient city, conquered by the Muslims in 637. | Al-Quds
+Makkah | Far older than Islam. | Mecca |  | أقدم من الإسلام بكثير.
+Damascus | One of the oldest cities in the world, conquered by the Muslims in 634. | Dimashq |  | من أقدم مدن العالم، فتحها المسلمون سنة 634 م.
+Jerusalem | An ancient city, conquered by the Muslims in 637. | Al-Quds |  | مدينة قديمة، فتحها المسلمون سنة 637 م.
 
 === history-crusades-figures
 prompt: Name a figure from the era of the Crusades, on either side
@@ -1187,8 +1187,8 @@ Al-Afdal Shahanshah | الأفضل شاهنشاه | Al-Afdal | Fatimid vizier wh
 Turanshah | توران شاه | Al-Mu'azzam Turanshah | Ayyubid sultan who defeated Louis IX
 @il-ghazi-s-son-timurtash Timurtash | تمرتاش بن إيلغازي |  | Artuqid
 near:
-Hulagu Khan | The Mongol who sacked Baghdad (1258); a Mongol, not a Crusader. | Hulagu
-Tariq ibn Ziyad | Led the conquest of al-Andalus in 711, long before the Crusades. | Tariq
+Hulagu Khan | The Mongol who sacked Baghdad (1258); a Mongol, not a Crusader. | Hulagu |  | المغولي الذي خرّب بغداد (1258)؛ فهو مغولي لا صليبي.
+Tariq ibn Ziyad | Led the conquest of al-Andalus in 711, long before the Crusades. | Tariq |  | قاد فتح الأندلس سنة 711 م، قبل الحروب الصليبية بزمن طويل.
 
 === history-travellers
 prompt: Name a Muslim traveller or geographer
@@ -1264,7 +1264,7 @@ Sidi 'Ali Reis | سيدي علي رئيس | Seydi Ali Reis | Ottoman admiral who
 Tamim ibn Bahr | تميم بن بحر |  | Travelled to the Uyghurs
 Al-Jayhani | الجيهاني |  | Samanid vizier and geographer
 near:
-Marco Polo | A Venetian, not a Muslim traveller. | Polo
+Marco Polo | A Venetian, not a Muslim traveller. | Polo |  | من أهل البندقية، وليس رحالة مسلمًا.
 
 === history-viziers
 prompt: Name a famous vizier (wazir) or chief minister of a Muslim state
@@ -1465,9 +1465,9 @@ level: 6
 Treaty of Ankara (1921) | اتفاقية أنقرة | Ankara; Franklin-Bouillon agreement | Turkey and France (1921)
 The truce of Mu'awiyah with Constans II | هدنة معاوية مع البيزنطيين |  | 659
 near:
-Treaty of Versailles | Signed with Germany in 1919; the Ottoman settlement was Sèvres and then Lausanne. | Versailles
-Sykes-Picot Agreement | A secret agreement between Britain and France (1916); no Muslim state was a party. | Sykes Picot; Sykes-Picot
-Balfour Declaration | A British statement (1917), not a treaty with a Muslim state. | Balfour
+Treaty of Versailles | Signed with Germany in 1919; the Ottoman settlement was Sèvres and then Lausanne. | Versailles |  | وُقّعت مع ألمانيا سنة 1919؛ أما التسوية مع العثمانيين فكانت معاهدة سيفر ثم معاهدة لوزان.
+Sykes-Picot Agreement | A secret agreement between Britain and France (1916); no Muslim state was a party. | Sykes Picot; Sykes-Picot |  | اتفاق سري بين بريطانيا وفرنسا (1916)؛ ولم تكن أي دولة مسلمة طرفًا فيه.
+Balfour Declaration | A British statement (1917), not a treaty with a Muslim state. | Balfour |  | تصريح بريطاني (1917)، لا معاهدة مع دولة مسلمة.
 
 
 === history-iran-rulers
@@ -1579,9 +1579,9 @@ Khalaf ibn Ahmad | خلف بن أحمد | Khalaf ibn Ahmad al-Saffari; Khalaf of
 Keikavus (Ziyarid) | كيكاوس بن إسكندر | Kay Ka'us; Keikavus; Kay Kavus ibn Iskandar | Ziyarid ruler 1050–1087, author of the Qabus-nama | en.wikipedia.org/wiki/Ziyarid_dynasty
 Abu Kalijar | أبو كاليجار |  | Buyid
 near:
-Babur | Babur ruled Kabul before he conquered India, but he is counted with the Mughal emperors (another question). | Zahir al-Din Babur; Babar
-Genghis Khan | Genghis Khan conquered Iran and Central Asia but was not a Muslim. The Ilkhans became Muslim with Tekuder and Ghazan. | Chinggis Khan; Jenghiz Khan
-Hulagu | Hulagu, who sacked Baghdad in 1258, was not a Muslim; the first Muslim Ilkhan was Tekuder (Ahmad). | Hulegu; Hulagu Khan
+Babur | Babur ruled Kabul before he conquered India, but he is counted with the Mughal emperors (another question). | Zahir al-Din Babur; Babar |  | حكم بابر كابل قبل أن يفتح الهند، لكنه يُعدّ من أباطرة المغول (وهم في سؤال آخر).
+Genghis Khan | Genghis Khan conquered Iran and Central Asia but was not a Muslim. The Ilkhans became Muslim with Tekuder and Ghazan. | Chinggis Khan; Jenghiz Khan |  | غزا جنكيز خان إيران وآسيا الوسطى، لكنه لم يكن مسلمًا. أما الإيلخانيون فدخلوا الإسلام مع أحمد تكودار وغازان.
+Hulagu | Hulagu, who sacked Baghdad in 1258, was not a Muslim; the first Muslim Ilkhan was Tekuder (Ahmad). | Hulegu; Hulagu Khan |  | هولاكو الذي خرّب بغداد سنة 1258 لم يكن مسلمًا؛ وأول إيلخان مسلم هو أحمد تكودار.
 
 === history-royal-women
 prompt: Name a Muslim queen, sultana or other royal woman of history (after the Companions)
@@ -1674,7 +1674,7 @@ Kamalat Zaynat al-Din | كمالات زينة الدين | Kamalat Shah; Zainatu
 Tindu | تندو |  | Jalayirid ruler of Basra and Wasit
 Malahayati | ملاحياتي | Keumalahayati | Admiral of Aceh
 near:
-Bilqis | The Queen of Sheba lived long before Islam and is not counted here. | Queen of Sheba; Balqis
+Bilqis | The Queen of Sheba lived long before Islam and is not counted here. | Queen of Sheba; Balqis |  | عاشت ملكة سبأ قبل الإسلام بزمن طويل، ولا تُحتسب هنا.
 
 === history-ottoman-lands
 prompt: Name a country of today whose land was, wholly or partly, under Ottoman rule
@@ -1738,9 +1738,9 @@ Kenya | كينيا | Mombasa; Lamu | Coastal towns that recognised Mir Ali Bey i
 Uganda | أوغندا | Equatoria | The far north, under Ottoman Egypt
 Chad | تشاد |  | The far north, claimed from Libya
 near:
-Morocco | The Ottomans reached its borders, but the Sa'dis kept it independent. | Maroc
-Spain | The Ottomans helped the Moriscos and raided its coasts, but never ruled it. | Andalus
-India | It was under the Mughals and others, not the Ottomans. | Hindustan
+Morocco | The Ottomans reached its borders, but the Sa'dis kept it independent. | Maroc |  | وصل العثمانيون إلى حدوده، لكن السعديين حافظوا على استقلاله.
+Spain | The Ottomans helped the Moriscos and raided its coasts, but never ruled it. | Andalus |  | ساعد العثمانيون الموريسكيين وأغاروا على سواحلها، لكنهم لم يحكموها قط.
+India | It was under the Mughals and others, not the Ottomans. | Hindustan |  | كانت تحت حكم المغول وغيرهم، لا العثمانيين.
 
 === history-muslim-rulers
 prompt: Name a Muslim ruler of history: a caliph, sultan, king, emir or shah
@@ -1828,8 +1828,8 @@ Mansur Shah of Malacca | منصور شاه
 Ahmad al-Mansur al-Sa'di | أحمد المنصور السعدي | Ahmad al-Mansur al-Dhahabi
 Muzaffar al-Din Gökböri | مظفر الدين كوكبري | Gokburi; Kukburi
 near:
-Genghis Khan | He was not a Muslim; his grandson Berke was the first of his line to rule as one. | Chingiz Khan
-Hulagu | He was not a Muslim: he sacked Baghdad in 1258. | Hulegu; Hulagu Khan
+Genghis Khan | He was not a Muslim; his grandson Berke was the first of his line to rule as one. | Chingiz Khan |  | لم يكن مسلمًا؛ وأول حاكم مسلم من نسله هو حفيده بركة خان.
+Hulagu | He was not a Muslim: he sacked Baghdad in 1258. | Hulegu; Hulagu Khan |  | لم يكن مسلمًا: وقد خرّب بغداد سنة 1258.
 
 === history-early-conquests
 prompt: Name a city or town that came under Muslim rule within about a century of the Hijrah (by 750 CE)
@@ -1996,9 +1996,9 @@ Alor | الرور | Aror; Al-Rur
 Udhruh | أذرح | Adhruh
 Jarash of Yemen | جرش اليمن | Jurash
 near:
-Constantinople | It was besieged by the Umayyads, but opened only in 1453 by the Ottomans. | Istanbul; Qustantiniyyah
-Rome | It was raided in 846 but never ruled by Muslims. | Roma
-Baghdad | Muslims founded it themselves, in 762. | Baghdaad
+Constantinople | It was besieged by the Umayyads, but opened only in 1453 by the Ottomans. | Istanbul; Qustantiniyyah |  | حاصرها الأمويون، لكنها لم تُفتح إلا سنة 1453 على يد العثمانيين.
+Rome | It was raided in 846 but never ruled by Muslims. | Roma |  | أُغير عليها سنة 846، لكن المسلمين لم يحكموها قط.
+Baghdad | Muslims founded it themselves, in 762. | Baghdaad |  | أسسها المسلمون أنفسهم سنة 762 م.
 
 === history-knowledge-fields
 prompt: Name a science, craft or field of knowledge that flourished in the classical Islamic world
@@ -2256,8 +2256,8 @@ Al-Jabiyah | الجابية | Jabiya
 Al-Buwayb | البويب | Buwaib
 Al-Khirrit ibn Rashid | الخريت بن راشد
 near:
-Badr | It was fought in the Prophet's ﷺ lifetime, in 2 AH. | Battle of Badr
-Karbala | It came later, in 61 AH under Yazid. | Karbala'
+Badr | It was fought in the Prophet's ﷺ lifetime, in 2 AH. | Battle of Badr |  | وقعت في حياة النبي ﷺ، سنة 2 هـ.
+Karbala | It came later, in 61 AH under Yazid. | Karbala' |  | وقعت بعد ذلك، سنة 61 هـ في عهد يزيد.
 
 === history-ayyubid-mamluk
 prompt: Name a person, place or battle of the Ayyubid and Mamluk age (1171–1517)
@@ -4761,9 +4761,9 @@ The Atıf Efendi Library | مكتبة عاطف أفندي | Atif Efendi | Istanb
 Khizanat al-Hikmah of 'Ali ibn Yahya al-Munajjim | خزانة الحكمة | Khizanat al-Hikma; Ali ibn Yahya al-Munajjim | Abbasid Baghdad; mentioned by Yaqut in Mu'jam al-Udaba'
 Dar al-'Ilm of Ibn Hamdan | دار العلم لابن حمدان | Ja'far ibn Muhammad ibn Hamdan | Mosul
 near:
-The British Library | In London; it holds great Islamic collections, but was not founded by Muslims | British Library
-The Chester Beatty Library | In Dublin; it holds great Islamic collections, but was not founded by Muslims | Chester Beatty
-The Library of Alexandria (ancient) | The ancient library was gone long before Islam; the story that 'Umar had it burnt is rejected by most historians | Ancient library of Alexandria
+The British Library | In London; it holds great Islamic collections, but was not founded by Muslims | British Library |  | في لندن؛ وفيها مجموعات إسلامية عظيمة، لكن المسلمين لم يؤسسوها.
+The Chester Beatty Library | In Dublin; it holds great Islamic collections, but was not founded by Muslims | Chester Beatty |  | في دبلن؛ وفيها مجموعات إسلامية عظيمة، لكن المسلمين لم يؤسسوها.
+The Library of Alexandria (ancient) | The ancient library was gone long before Islam; the story that 'Umar had it burnt is rejected by most historians | Ancient library of Alexandria |  | زالت المكتبة القديمة قبل الإسلام بزمن طويل؛ وقصة إحراقها بأمر عمر يرفضها أكثر المؤرخين.
 
 === history-science-books
 prompt: Name a book of science, medicine, mathematics, astronomy, geography or philosophy by a Muslim scholar of the classical age (like al-Qanun fi al-Tibb)
@@ -4881,9 +4881,9 @@ Al-Fusul fi al-Hisab al-Hindi | الفصول في الحساب الهندي | Ar
 Al-Risalah al-Muhitiyyah | الرسالة المحيطية | Treatise on the Circumference | Jamshid al-Kashi, who gives pi to sixteen decimal places
 Jami' al-Mabadi' wa al-Ghayat | جامع المبادئ والغايات |  | Abu 'Ali al-Marrakushi: instruments
 near:
-Al-Muqaddimah | Ibn Khaldun's introduction to history; history is not counted here | Muqaddimah; Prolegomena
-Kitab al-'Ashr Maqalat fi al-'Ayn | By Hunayn ibn Ishaq, a Christian | Ten Treatises on the Eye
-Dalalat al-Ha'irin | By Maimonides, a Jewish scholar | Guide for the Perplexed
+Al-Muqaddimah | Ibn Khaldun's introduction to history; history is not counted here | Muqaddimah; Prolegomena |  | مقدمة ابن خلدون في التاريخ؛ والتاريخ لا يُحتسب هنا.
+Kitab al-'Ashr Maqalat fi al-'Ayn | By Hunayn ibn Ishaq, a Christian | Ten Treatises on the Eye |  | هو لحنين بن إسحاق، وكان نصرانيًّا.
+Dalalat al-Ha'irin | By Maimonides, a Jewish scholar | Guide for the Perplexed |  | هو لابن ميمون، وكان عالمًا يهوديًّا.
 
 === history-firsts
 prompt: Name someone known for being the first to do something in Islam or before it (like the first muezzin)
@@ -5009,7 +5009,7 @@ Tuways | طويس | Tuwais | First to sing in Arabic in the Persian manner
 Al-Mundhir ibn Abi Himsah | المنذر بن أبي حمصة | Mundhir ibn Abi Hamisah | First to give purebred horses a larger share than mixed ones
 Isma'il ibn al-Yasa' | إسماعيل بن اليسع الكندي |  | First Hanafi judge of Egypt | Al-Zirikli, al-A'lam, Ibn al-Yasa'
 near:
-Neil Armstrong | First on the moon, but not in the books of awa'il.
+Neil Armstrong | First on the moon, but not in the books of awa'il. |  |  | أول إنسان على سطح القمر، لكنه ليس في كتب الأوائل.
 
 === history-jahiliyyah
 prompt: Name a person, idol, custom, market, war or kingdom of Arabia before Islam (the Jahiliyyah)
@@ -5151,5 +5151,5 @@ Al-Fuls | الفلس | Fuls; Fals | Idol of Tayyi'
 Al-Qalammas | القلمس | Qalammas | First to move the sacred months
 'Umyanis | عم أنس |  | Idol of Khawlan
 near:
-Musaylimah | He claimed prophethood in the Prophet's ﷺ time, not before Islam. | Musaylima
-Pharaoh | He ruled Egypt, not Arabia. | Firawn
+Musaylimah | He claimed prophethood in the Prophet's ﷺ time, not before Islam. | Musaylima |  | ادّعى النبوة في عهد النبي ﷺ، لا قبل الإسلام.
+Pharaoh | He ruled Egypt, not Arabia. | Firawn |  | حكم مصر، لا بلاد العرب.

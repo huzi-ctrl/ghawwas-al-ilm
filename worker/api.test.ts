@@ -216,6 +216,7 @@ describe("checking an answer", () => {
     const r = await check("quran-makki-surahs", "Al-Baqarah");
     expect(r.body).toMatchObject({ status: "rejected", verdict: "near_miss" });
     expect(r.body.reason).toMatch(/Madani/);
+    expect(r.body.reasonAr).toMatch(/مدنية/);
   });
 
   it("keeps an answer for review when no checker is configured, and counts repeats", async () => {

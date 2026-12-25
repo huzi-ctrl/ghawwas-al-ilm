@@ -242,9 +242,9 @@ describe("a Halaqa with Urdu speakers", () => {
     expect(first.textUr).toBe("شہد کی مکھی");
   });
 
-  it("gives the reason for a wrong try, and the books that share a name, in Urdu too", () => {
+  it("gives the reason for a wrong try in Arabic and Urdu too, and the books that share a name in Urdu", () => {
     const wrong = stateOf(submit(asking(animals), "a", "بلی", animals, NOW + 1_000)).entries.a.wrong[0];
-    expect(wrong).toMatchObject({ text: "بلی", nearMiss: true, reasonUr: expect.stringMatching(/قرآن/) });
+    expect(wrong).toMatchObject({ text: "بلی", nearMiss: true, reasonAr: expect.stringMatching(/القطة/), reasonUr: expect.stringMatching(/قرآن/) });
     const { whichBook } = stateOf(submit(asking(books), "a", "al-Mabsut", books, NOW + 1_000)).entries.a;
     expect(whichBook!.booksUr).toHaveLength(whichBook!.books.length);
     const s = stateOf(submit(asking(animals), "a", "Wxyzzy Qqqq", animals, NOW + 1_000));

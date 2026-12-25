@@ -529,10 +529,11 @@ describe("a dive in Urdu", () => {
     expect(arabic.answerId).toBe(english.answerId);
   });
 
-  it("explains a wrong answer in Urdu, with the English note kept beside it", () => {
+  it("explains a wrong answer in Arabic and Urdu, with the English note kept beside them", () => {
     const s = run(at(0), { type: "submit", input: "بلی", now: T0 + 1000 });
     expect(s.notice).toMatchObject({ wrong: true, nearMiss: true });
     expect(s.notice?.reason).toMatch(/cat/i);
+    expect(s.notice?.reasonAr).toMatch(/القطة/);
     expect(s.notice?.reasonUr).toMatch(/بلی/);
   });
 
