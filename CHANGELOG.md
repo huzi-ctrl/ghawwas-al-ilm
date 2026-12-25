@@ -37,7 +37,7 @@ and the catalogues of books. No verse or hadith reference was wrong. What was wr
 - **A word copied from the question never pays more than level 2**: قفال, *'arud* and *ijazah* are printed in their questions, some
   Arabic questions printed an answer, and "Miftah" or "Talkhis" alone counted as a whole book title. A new test keeps it so.
 
-**Rarity levels: 257 answers in 96 questions moved**, only where the level was plainly wrong for how well known the answer is
+**Rarity levels: 269 answers in 97 questions moved**, only where the level was plainly wrong for how well known the answer is
 
 - **Everyday words paid 75 or 100 points**, mostly in the questions added on 23 December: "Subhana rabbiya al-a'la" as an act of the
   prayer, "Ya Hayyu ya Qayyum", suicide among the things the Qur'an forbids, the night of the Mi'raj and digging a well (100 points);
@@ -46,6 +46,10 @@ and the catalogues of books. No verse or hadith reference was wrong. What was wr
 - Well-known people and places: al-Husayn as a martyr 2 → 1, Alif Lam Mim 6 → 2, Musaylimah and al-Qaswa' 5 → 3, Sa'd ibn al-Rabi',
   al-Mukhtar and 'Uqbah ibn Nafi' (in Egypt and North Africa) 6 → 3, Tughril Beg 6 → 4.
 - The other way, too easy: 'Umayr ibn al-Humam, Zayd ibn al-Khattab and Malik ibn Sinan 1 → 3, *nukul* (refusing the oath) 2 → 4.
+- **"Name a Makki surah" stays, and its rarest answers are now the surahs scholars differ over** (owner): al-Mutaffifin, ar-Ra'd,
+  al-Hajj, al-Insan, al-Bayyinah, al-Hadid, at-Taghabun and as-Saff are level 6, ar-Rahman and az-Zalzalah level 5. All but
+  al-Mutaffifin used to be refused. Each is given as disputed in both al-Suyuti's *al-Itqan* and Ibn al-Jawzi's *Zad al-Masir*, and its
+  note says so. Surahs agreed to be Makki move 6 → 5; the famous disputed ones (al-Fatihah, al-Ikhlas) stay easy.
 - Levels the owners decided earlier were left alone. Every question still has a level 1 and a level 6 answer.
 
 ## 25 December 2026: a check of the whole game, and what it found

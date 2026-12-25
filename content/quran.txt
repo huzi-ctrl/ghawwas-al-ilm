@@ -697,7 +697,7 @@ Al-Mannan | المنان | Mannan | The Bestower of Favours (Abu Dawud 1495)
 prompt: Name a Makki surah (revealed before the Hijrah)
 ar: اذكر سورة مكية
 difficulty: medium
-source: The Makki and Madani headings of the Madinah mushaf (King Fahd Complex); the classification of a few surahs is disputed among scholars.
+source: The Makki and Madani headings of the Madinah mushaf (King Fahd Complex); surahs whose classing scholars differ on also count.
 stopwords: surah, surat, sura, soorah, surahs, chapter, سورة
 answers:
 level: 1
@@ -765,13 +765,14 @@ level: 4
 @surah-52 At-Tur | الطور | Tur; Toor; The Mount; The Mountain; Mount |  | Surah 52
 @surah-53 An-Najm | النجم | Najm; The Star; Star |  | Surah 53
 level: 5
+@surah-55 Ar-Rahman | الرحمن | Rahman; Rahmaan; The Most Merciful; The Beneficent; The Most Gracious; The Merciful | Most scholars say Makki, some Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-99 Az-Zalzalah | الزلزلة | Zalzalah; Zalzala; Zilzal; Zilzaal; The Earthquake; Earthquake; The Quaking | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 @surah-54 Al-Qamar | القمر | Qamar; Kamar; The Moon; Moon |  | Surah 54
 @surah-68 Al-Qalam | القلم | Qalam; Kalam; The Pen; Pen; Nun; Nun wal Qalam |  | Surah 68
 @surah-69 Al-Haqqah | الحاقة | Haqqah; Haaqqah; Haqqa; The Reality; The Sure Reality; The Inevitable Reality |  | Surah 69
 @surah-75 Al-Qiyamah | القيامة | Qiyamah; Qiyama; Qiyamat; The Resurrection; Resurrection |  | Surah 75
 @surah-79 An-Nazi'at | النازعات | Naziat; Naazi'aat; Those Who Drag Forth; Those Who Pull Out; The Snatchers |  | Surah 79
 @surah-82 Al-Infitar | الانفطار | Infitar; Infitaar; The Cleaving; The Cleaving Asunder; The Bursting Apart |  | Surah 82
-@surah-83 Al-Mutaffifin | المطففين | Mutaffifin; Mutaffifeen; Mutaffifun; Tatfif; The Defrauders; The Cheats; Those Who Give Less |  | Surah 83
 @surah-84 Al-Inshiqaq | الانشقاق | Inshiqaq; Inshiqaaq; The Splitting Open; The Sundering; The Rending Asunder |  | Surah 84
 @surah-85 Al-Buruj | البروج | Buruj; Burooj; The Constellations; The Mansions of the Stars; The Great Stars |  | Surah 85
 @surah-86 At-Tariq | الطارق | Tariq; Taariq; Tarik; The Night-Comer; The Nightcomer; The Morning Star; The Night Star |  | Surah 86
@@ -780,7 +781,6 @@ level: 5
 @surah-26 Ash-Shu'ara | الشعراء | Shuara; Shuaraa; Shoara; The Poets; Poets |  | Surah 26
 @surah-34 Saba | سبأ | Saba'; Sheba |  | Surah 34
 @surah-35 Fatir | فاطر | Faatir; The Originator; Originator; Al-Mala'ikah; Malaikah; The Angels |  | Surah 35
-level: 6
 @surah-37 As-Saffat | الصافات | Saffat; Saaffaat; Those Ranged in Ranks; Those Who Set the Ranks |  | Surah 37
 @surah-40 Ghafir | غافر | Ghaafir; The Forgiver; Forgiver; Al-Mu'min; Mumin; The Believer |  | Surah 40
 @surah-41 Fussilat | فصلت | Fusilat; Fussilaat; Explained in Detail; Ha Mim Sajdah; Hamim Sajdah; Ha-Mim As-Sajdah |  | Surah 41
@@ -792,35 +792,35 @@ level: 6
 @surah-45 Al-Jathiyah | الجاثية | Jathiya; Jaathiyah; The Kneeling; The Crouching; Kneeling |  | Surah 45
 @surah-46 Al-Ahqaf | الأحقاف | Ahqaf; Ahqaaf; The Wind-Curved Sandhills; The Sand Dunes; The Dunes; Sand Dunes |  | Surah 46
 @surah-70 Al-Ma'arij | المعارج | Maarij; Ma'aarij; The Ascending Stairways; The Ways of Ascent; The Ascending Ways |  | Surah 70
+level: 6
+@surah-83 Al-Mutaffifin | المطففين | Mutaffifin; Mutaffifeen; Mutaffifun; Tatfif; The Defrauders; The Cheats; Those Who Give Less | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-13 Ar-Ra'd | الرعد | Rad; Raad; The Thunder; Thunder | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-22 Al-Hajj | الحج | Hajj; Haj; The Pilgrimage; Pilgrimage | Scholars differ; many say it is partly Makki and partly Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-76 Al-Insan | الإنسان | Insan; Insaan; Ad-Dahr; Dahr; Man; The Human; Human | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-98 Al-Bayyinah | البينة | Bayyinah; Bayyina; Bayinah; The Clear Proof; The Clear Evidence; The Evidence; Lam Yakun | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-57 Al-Hadid | الحديد | Hadid; Hadeed; The Iron; Iron | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-64 At-Taghabun | التغابن | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-61 As-Saff | الصف | Saff; Saf; The Ranks; The Row; The Battle Array | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
 near:
 Al-Baqarah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Baqara; Baqra; The Cow; Cow
-Ar-Rahman | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; some scholars count it Makki. | Rahman; Rahmaan; The Most Merciful; The Beneficent; The Most Gracious; The Merciful
 Aal-Imran | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Al-Imran; Ali Imran; Al Imraan; Imran; The Family of Imran; Family of Imran
 An-Nisa | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nisa; Nisaa; The Women; Women
 Al-Ma'idah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Maidah; Maida; The Table Spread; The Table; Table Spread; The Repast
 An-Nur | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nur; Noor; The Light; Light
 Muhammad | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mohammed; Mohammad; Muhammed; Al-Qital; Qital
 Al-Hujurat | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hujurat; Hujuraat; The Rooms; The Chambers; The Private Apartments; The Inner Apartments; The Dwellings
-Az-Zalzalah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; some scholars count it Makki. | Zalzalah; Zalzala; Zilzal; Zilzaal; The Earthquake; Earthquake; The Quaking
 An-Nasr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Nasr; Nasar; The Help; The Divine Support; Divine Support; Succour
 Al-Anfal | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Anfal; The Spoils of War; Spoils of War; The Spoils
 At-Tawbah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tawba; Taubah; Tauba; Towbah; Bara'ah; Baraah; The Repentance; Repentance
-Al-Hajj | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; some scholars count it Makki. | Hajj; Haj; The Pilgrimage; Pilgrimage
 Al-Ahzab | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies
 Al-Fath | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest
 Al-Jumu'ah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation
-Al-Bayyinah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; some scholars count it Makki. | Bayyinah; Bayyina; Bayinah; The Clear Proof; The Clear Evidence; The Evidence; Lam Yakun
-Ar-Ra'd | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; some scholars count it Makki. | Rad; Raad; The Thunder; Thunder
-Al-Hadid | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hadid; Hadeed; The Iron; Iron
 Al-Hashr | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Hashr; The Exile; The Gathering; The Mustering; The Banishment
-As-Saff | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Saff; Saf; The Ranks; The Row; The Battle Array
 Al-Munafiqun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites
 At-Talaq | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Talaq; Talaaq; Divorce; The Divorce
 At-Tahrim | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding
-Al-Insan | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf; some scholars count it Makki. | Insan; Insaan; Ad-Dahr; Dahr; Man; The Human; Human
 Al-Mujadilah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading
 Al-Mumtahanah | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined
-At-Taghabun | Classed as Madani (revealed after the Hijrah) in the Madinah mushaf. | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain
 
 === quran-oaths
 prompt: Name something Allah swears by in the Qur'an (like "By the sun")
