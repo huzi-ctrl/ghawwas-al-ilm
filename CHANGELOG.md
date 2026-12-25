@@ -5,6 +5,9 @@
 - `quran-names-of-allah` ("Name one of the names of Allah") is no longer asked (an owner's call). Past dives that used it still show
   their results, and today's dive is unchanged. 461 questions are in play.
 - Shah 'Abd al-Rahim Dihlawi moves from level 4 to 3 in `scholars-subcontinent` (an owner's call).
+- `scholars-subcontinent` gains 24 scholars who worked on the *Fatawa 'Alamgiri*, moved here from pull request #31 (now with Urdu). All
+  are at level 4 (Mufti; an owner's call): a mufti who studies the book would know who worked on it. Checked for that pull request
+  against *Nuzhat al-Khawatir* and the lists published by Bayyinat (Banuri Town) and al-Da'i (Deoband).
 
 ## 25 December 2026: more answers for 422 of the 462 questions
 
