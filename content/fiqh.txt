@@ -3066,8 +3066,8 @@ Talaq | Divorce is not an oath, though swearing by divorce is discussed with the
 Bay'ah | The pledge of allegiance is a pact, not an oath or vow | Pledge; Baya
 
 === fiqh-siyar
-prompt: Name a term from the fiqh of jihad, peace treaties and relations with other states (al-siyar)
-ar: اذكر مصطلحًا من فقه السير: الجهاد والصلح والعلاقات مع غير المسلمين
+prompt: Name a term from the fiqh of war, peace and relations with other states (al-siyar)
+ar: اذكر مصطلحًا من فقه السير: أحكام الحرب والعلاقات بين الدول
 difficulty: hard
 source: Check in: al-Sarakhsi, Sharh al-Siyar al-Kabir; Ibn Qudamah, al-Mughni, Kitab al-Jihad; Ibn Rushd, Bidayat al-Mujtahid, Kitab al-Jihad; al-Mawardi, al-Ahkam al-Sultaniyyah.
 note: In Arabic or English. Terms of the spoils, the poll tax and the land tax count.
@@ -3180,3 +3180,148 @@ Al-hikr | الحكر | Hikr; Ground rent on waqf land | A long lease of waqf lan
 near:
 Mirath | Inheritance by fixed shares is not a will or gift | Inheritance; Miras
 Zakat | The obligatory alms, not a gift or endowment | Zakah
+
+=== fiqh-differences
+prompt: Name a matter on which the four schools of law differ (like raising the hands in prayer)
+ar: اذكر مسألة اختلفت فيها المذاهب الأربعة (مثل رفع اليدين في الصلاة)
+difficulty: medium
+source: Check in: Ibn Rushd, Bidayat al-Mujtahid; Ibn Qudamah, al-Mughni
+note: The answer gives each school's well-known view in short; there are other views inside the schools.
+stopwords: the, of, in, a, on, for, is, during, after, before, matter
+answers:
+level: 1
+Raising the hands before and after bowing | رفع اليدين عند الركوع | Rafa yadayn; Raful yadain; Raising hands; Raising the hands in prayer | Shafi'is and Hanbalis raise them; Hanafis, and the well-known Maliki view, only at the opening takbir
+Saying Amin aloud | الجهر بالتأمين | Ameen; Amin; Loud ameen; Ameen loudly | Shafi'is and Hanbalis say it aloud; Hanafis and Malikis quietly
+Where to place the hands in prayer | موضع اليدين في القيام | Folding hands; Hands on chest; Hands below navel; Where to put your hands; Praying with arms down | Below the navel for Hanafis and Hanbalis, above it for Shafi'is, at the sides in the well-known Maliki view
+Eating prawns and shellfish | أكل الجمبري والمحار | Prawns; Shrimp; Shellfish; Seafood; Crab; Lobster | Hanafis allow only fish from the sea (and differ on prawns); the others allow sea animals more widely
+Reciting al-Fatihah behind the imam | قراءة الفاتحة خلف الإمام | Fatiha behind imam; Reciting behind the imam; Surah Fatiha in congregation | Required for Shafi'is; not recited by Hanafis; recommended by Malikis and Hanbalis when the imam is silent
+level: 2
+Touching a woman and wudu | لمس المرأة ونقض الوضوء | Touching wife breaks wudu; Touching a woman; Does touching your wife break wudu | It breaks wudu for Shafi'is, not for Hanafis; for Malikis and Hanbalis only with desire
+How much of the head to wipe | مقدار مسح الرأس | Wiping the head; Masah of the head; Masah | All of it for Malikis and Hanbalis; a quarter for Hanafis; any part for Shafi'is
+Bleeding and wudu | خروج الدم ونقض الوضوء | Blood breaks wudu; Bleeding; Nosebleed | Flowing blood breaks it for Hanafis, much blood for Hanbalis; not for Malikis and Shafi'is
+Qunut in Fajr | القنوت في الفجر | Dua qunoot in fajr; Qunoot; Fajr qunut | Malikis and Shafi'is make it; Hanafis and Hanbalis do not, except in calamities
+The Basmalah aloud | الجهر بالبسملة | Bismillah aloud; Saying bismillah loudly; Bismillah in prayer | Aloud for Shafi'is, quietly for Hanafis and Hanbalis; Malikis leave it out of obligatory prayers
+Whether witr is obligatory | حكم الوتر | Witr; Witr prayer; Witr wajib | Wajib for Abu Hanifah; a stressed sunnah for the others
+When 'Asr begins | وقت العصر | Asr time; Time of Asr; Asr prayer time | When a shadow is twice an object's length for Abu Hanifah, once for the others
+Combining prayers on a journey | الجمع بين الصلاتين في السفر | Jam; Combining prayers; Joining prayers | Hanafis combine only at 'Arafah and Muzdalifah; the others allow it when travelling
+Moonsighting for the whole world | اختلاف المطالع | Moon sighting; Sighting the moon; Local or global moonsighting | Shafi'is follow the sighting of their own region; most of the others take one sighting for all
+Whether dogs are impure | نجاسة الكلب | Dogs; Dog saliva; Is a dog najis; Dog | Wholly impure for Shafi'is and Hanbalis; only its saliva and the like for Hanafis; pure for Malikis
+Whether the sacrifice is obligatory | حكم الأضحية | Qurbani; Udhiyah; Is qurbani wajib | Wajib for Abu Hanifah on those who can; a stressed sunnah for the others
+level: 3
+Touching the private parts and wudu | مس الفرج ونقض الوضوء | Touching private parts; Touching one's privates | It breaks wudu for the others, not for Hanafis
+Laughing aloud in prayer and wudu | القهقهة في الصلاة | Laughing; Laughing in prayer | Only Hanafis say it breaks wudu as well as the prayer
+Eating camel meat and wudu | الوضوء من لحم الإبل | Camel meat | Only Hanbalis say it breaks wudu
+Doing wudu in order | الترتيب في الوضوء | Tartib; Order of wudu | Required by Shafi'is and Hanbalis; sunnah for Hanafis and Malikis
+Intention for wudu | النية في الوضوء | Niyyah; Intention; Niyyah in wudu | A condition for the others; a sunnah for Hanafis
+Zakat on jewellery | زكاة الحلي | Gold jewellery; Jewelry zakat; Jewellery | Due for Hanafis; not on permissible jewellery that is worn, for the others
+Paying zakat al-fitr in money | إخراج زكاة الفطر نقدا | Fitrana in cash; Sadaqat al-fitr money; Zakat al fitr in cash | Hanafis allow its value; the others require food
+Marriage without a guardian | النكاح بلا ولي | Wali; Marriage without wali; Marrying without a wali | Abu Hanifah allows an adult woman to marry herself; the others require a wali
+Whether 'Umrah is obligatory | حكم العمرة | Umrah; Is umrah fard | Obligatory once for Shafi'is and Hanbalis; sunnah for Hanafis and Malikis
+Eating horse meat | أكل لحم الخيل | Horse meat; Horse | Allowed by Shafi'is and Hanbalis; disliked by Abu Hanifah; forbidden in the well-known Maliki view
+How to sit in the last tashahhud | هيئة الجلوس في التشهد | Tawarruk; Iftirash; Sitting in tashahhud | Hanafis sit on the left foot, Malikis on the ground, Shafi'is on the ground in the last sitting
+The funeral prayer for someone absent | صلاة الغائب | Salat al-ghaib; Janazah in absentia; Absent funeral prayer | Allowed by Shafi'is and Hanbalis, not by Hanafis and Malikis
+Days of stay that end shortening | مدة الإقامة التي تقطع القصر | Fifteen days; Length of qasr; How long to shorten prayer | Fifteen for Hanafis, about four for the others
+How many rak'ahs in Tarawih | عدد ركعات التراويح | Taraweeh; Tarawih; 20 rakats | Twenty for most; thirty-six was the practice of Madinah in Malik's time
+Kaffarah for eating on purpose in Ramadan | الكفارة على من أكل عمدا | Kaffarah; Eating on purpose while fasting; Expiation for breaking the fast | Due for Hanafis and Malikis; only a day made up for Shafi'is and Hanbalis
+Sunnah prayer during the khutbah | تحية المسجد أثناء الخطبة | Tahiyyat al-masjid; Praying during the khutbah | Shafi'is and Hanbalis pray it; Hanafis and Malikis do not
+level: 4
+The extra takbirs of 'Id | تكبيرات العيد الزوائد | Takbirs of Eid; Eid takbeers; Six takbirs | Three in each rak'ah for Hanafis; seven and five for Shafi'is; six and five for Malikis and Hanbalis
+Rinsing the mouth and nose | المضمضة والاستنشاق | Madmadah; Istinshaq; Rinsing the mouth | Obligatory in wudu for Hanbalis; sunnah for the others
+Wiping over the turban | المسح على العمامة | Turban; Masah on turban | Hanbalis allow it alone; the others do not
+The least dowry | أقل المهر | Mahr; Minimum mahr; Dowry | Ten dirhams for Hanafis, three for Malikis, no minimum for Shafi'is and Hanbalis
+The longest menstruation | أكثر الحيض | Length of menses; Longest period; Haid; Menstruation | Ten days for Hanafis, fifteen for the others
+A neighbour's right to buy first | شفعة الجار | Shuf'ah; Shufa; Pre-emption | Hanafis give it to the neighbour; the others only to a partner
+Zakat on a child's wealth | زكاة مال الصبي | Child's wealth; Orphan's wealth; Zakat for children | Not due for Hanafis; due for the others
+Whether semen is pure | طهارة المني | Semen; Mani | Impure for Hanafis and Malikis; pure for Shafi'is and Hanbalis
+Praying witr with one salam | الوتر بتسليمة واحدة | Three witr with one salam; How to pray witr | Hanafis pray three together; the others may separate them or pray one
+The words of the iqamah | ألفاظ الإقامة | Iqamah; Iqama once or twice | Said twice by Hanafis, mostly once by the others
+Slaughter without saying Bismillah | ترك التسمية على الذبيحة | Bismillah on meat; Tasmiyah at slaughter; Meat without bismillah | Leaving it on purpose spoils the meat for the others; Shafi'is count it only a sunnah
+The number needed for Friday prayer | العدد الذي تنعقد به الجمعة | Forty for Jumuah; Jumuah number; People for Friday prayer | Forty for Shafi'is and Hanbalis, twelve for Malikis, three and the imam for Hanafis
+Doing wudu without a break | الموالاة في الوضوء | Muwalat; Continuity in wudu | Required by Malikis and Hanbalis; sunnah for Hanafis and Shafi'is
+The distance that counts as travel | مسافة القصر | Distance of qasr; Travel distance; How far to shorten | Three days' journey for Hanafis, about two for the others
+level: 5
+How many feedings make milk kinship | عدد الرضعات المحرمة | Five breastfeedings; Milk kinship; Rada'ah; Breastfeeding | Five for Shafi'is and Hanbalis; even one for Hanafis and Malikis
+Cancelling a sale before parting | خيار المجلس | Khiyar al-majlis; Option of the session | Shafi'is and Hanbalis allow it; Hanafis and Malikis do not
+Repeating the testimony in the adhan | الترجيع في الأذان | Tarji; Tarji' in adhan | Malikis and Shafi'is do it; Hanafis and Hanbalis do not
+The value that brings the penalty for theft | نصاب السرقة | Nisab of theft; Theft; Cutting the hand | Ten dirhams for Hanafis; a quarter dinar or three dirhams for the others
+Zakat on fruit and vegetables | زكاة الخضروات والفواكه | Vegetables; Fruit; Ushr on vegetables | Abu Hanifah: on all that the land grows; the others: on crops that are stored
+One witness and an oath | القضاء بشاهد ويمين | Witness and oath; Shahid wa yamin | Hanafis reject it; the others accept it in money cases
+Whether sa'y is a pillar of Hajj | حكم السعي | Sa'i; Sai between Safa and Marwah | A pillar for Malikis and Shafi'is; wajib for Hanafis
+level: 6
+A grandfather with brothers in inheritance | ميراث الجد مع الإخوة | Grandfather and brothers; Al-jadd wal-ikhwah | Abu Hanifah lets him shut them out; the others let them share
+Judging someone who is absent | القضاء على الغائب | Absent defendant; Trial in absence | Hanafis do not allow it; the others do
+Whether khul' is a divorce | هل الخلع طلاق أم فسخ | Khul; Khula | An annulment in the well-known Hanbali view; a divorce for the others
+A woman as judge | قضاء المرأة | Female judge; Women judges | Abu Hanifah allows it where her testimony is accepted; the others do not
+Wine turned into vinegar by treatment | تخليل الخمر | Making vinegar from wine; Vinegar | Pure for Hanafis; not for Shafi'is and Hanbalis
+Bowing twice in the eclipse prayer | صفة صلاة الكسوف | Eclipse prayer; Kusuf; Two rukus in kusuf | One bowing in a rak'ah for Hanafis; two for the others
+near:
+Whether there are five daily prayers | All scholars agree on that. | Five prayers
+Eating pork | All scholars agree that it is forbidden. | Pork; Pig
+Drinking wine | All scholars agree that it is forbidden. | Alcohol; Wine
+Fasting Ramadan | All scholars agree that it is obligatory. | Ramadan
+
+=== fiqh-numbers
+prompt: Say a number that matters in fiqh (like seven, the rounds of tawaf) and see what it is for
+ar: اذكر عددًا له شأن في الفقه (مثل سبعة: أشواط الطواف)
+difficulty: medium
+source: Check in: Ibn Rushd, Bidayat al-Mujtahid; Ibn Qudamah, al-Mughni; hadith and verse references with the answer
+note: Type the number or write it out. Where the schools differ, the answer names the school.
+stopwords: number, the
+answers:
+level: 1
+@fnum-5 Five | خمسة | 5; Five prayers; Khamsah | The daily prayers | Sahih al-Bukhari 8; Sahih Muslim 16
+@fnum-7 Seven | سبعة | 7; Seven rounds; Sab'ah | Rounds of tawaf and of sa'y | Sahih Muslim 1218
+@fnum-4 Four | أربعة | 4; Four wives; Arba'ah | The most wives a man may have at once | Qur'an 4:3
+@fnum-3 Three | ثلاثة | 3; Three divorces; Thalathah | Three divorces; washing each limb three times | Qur'an 2:229–230; Sahih al-Bukhari 159
+@fnum-2.5 Two and a half per cent | ربع العشر | 2.5; 2.5 percent; One fortieth | The zakat on gold, silver and trade goods | Sunan Abi Dawud 1573
+@fnum-2 Two | اثنان | 2; Two witnesses; Two rakahs | The witnesses of a marriage; the rak'ahs of Fajr | Qur'an 2:282; 65:2
+level: 2
+@fnum-40 Forty | أربعون | 40; Forty days; Forty sheep | The most days of bleeding after birth; the least sheep for zakat | Sunan Abi Dawud 311; Sahih al-Bukhari 1454
+@fnum-10 Ten | عشرة | 10; Ten poor people; 'Asharah | Poor people fed to expiate an oath | Qur'an 5:89
+@fnum-60 Sixty | ستون | 60; Sixty days; Sixty poor people | Days of fasting or poor people fed as kaffarah | Qur'an 58:4; Sahih al-Bukhari 1936
+@fnum-1 One | واحد | 1; One year; One month | The year that must pass on wealth before zakat; the month of fasting | Sunan Abi Dawud 1573
+@fnum-100 A hundred | مائة | 100; Hundred; A hundred lashes; A hundred camels | Lashes for zina of the unmarried; camels of the blood money | Qur'an 24:2; Sunan an-Nasa'i 4853
+@fnum-15 Fifteen | خمسة عشر | 15; Fifteen days; Age fifteen | The age of adulthood without other signs; the days of stay that end shortening for Hanafis | Sahih al-Bukhari 2664
+@fnum-17 Seventeen | سبعة عشر | 17; Seventeen rakahs | The obligatory rak'ahs of a day
+@fnum-30 Thirty | ثلاثون | 30; Thirty days; Thirty cows | The days of a full month when the moon is not seen; the least cattle for zakat | Sahih al-Bukhari 1907; Sunan Abi Dawud 1576
+level: 3
+@fnum-80 Eighty | ثمانون | 80; Eighty lashes | Lashes for a false accusation of zina | Qur'an 24:4
+@fnum-200 Two hundred dirhams | مائتان | 200; Two hundred | The least silver on which zakat is due | Sunan Abi Dawud 1573
+@fnum-20 Twenty dinars | عشرون | 20; Twenty | The least gold on which zakat is due | Sunan Abi Dawud 1573
+@fnum-85 Eighty-five grams | خمسة وثمانون | 85; Eighty five; 85 grams | The gold nisab in today's weights, by the common estimate | Check in: al-Qaradawi, Fiqh al-Zakah
+@fnum-6 Six | ستة | 6; Six months; Six poor people | The shortest pregnancy; the poor fed for shaving in ihram | Qur'an 46:15; 2:233; Sahih al-Bukhari 1816
+@fnum-9 Nine | تسعة | 9; Ninth of Dhul Hijjah | The day of 'Arafah is the ninth of Dhu al-Hijjah
+@fnum-12 Twelve | اثنا عشر | 12; Twelve months | The hijri months of a zakat year | Qur'an 9:36
+@fnum-8 Eight | ثمانية | 8; Eight categories | Kinds of people who may receive zakat | Qur'an 9:60
+@fnum-half A half | نصف | Half; Nisf | A husband's share when his wife leaves no child | Qur'an 4:12
+@fnum-third A third | ثلث | One third; Thuluth | The most a person may leave by will | Sahih al-Bukhari 2742; Sahih Muslim 1628
+@fnum-quarter A quarter | ربع | One quarter; Rub' | A wife's share when her husband leaves no child | Qur'an 4:12
+@fnum-tenth A tenth | عشر | Ten per cent; Ushr | Zakat on crops watered by rain | Sahih al-Bukhari 1483
+@fnum-fifth A fifth | خمس | One fifth; Khums | Due on buried treasure (rikaz) and spoils | Sahih al-Bukhari 1499
+@fnum-13 Thirteen | ثلاثة عشر | 13; Thirteenth of Dhul Hijjah | The last day of stoning at Mina is the thirteenth of Dhu al-Hijjah | Qur'an 2:203
+level: 4
+@fnum-eighth An eighth | ثمن | One eighth | A wife's share when her husband leaves a child | Qur'an 4:12
+@fnum-sixth A sixth | سدس | One sixth | A parent's share when there is a child | Qur'an 4:11
+@fnum-twothirds Two thirds | ثلثان | Two-thirds | The share of two or more daughters with no son | Qur'an 4:11
+@fnum-twentieth A twentieth | نصف العشر | Five per cent | Zakat on crops watered by labour | Sahih al-Bukhari 1483
+@fnum-4m10 Four months and ten days | أربعة أشهر وعشرا | 130 days; 4 months 10 days; Four months ten days | The waiting period of a widow | Qur'an 2:234
+@fnum-3m Three months | ثلاثة أشهر | 90 days; 3 months | The waiting period of a divorced woman who has no periods | Qur'an 65:4
+@fnum-49 Forty-nine | تسعة وأربعون | 49; 49 pebbles | Pebbles thrown by one who leaves Mina on the twelfth | Qur'an 2:203; Check in: Ibn Qudamah, al-Mughni
+@fnum-70 Seventy | سبعون | 70; Seventy pebbles | Pebbles thrown by one who stays in Mina to the thirteenth | Check in: Ibn Qudamah, al-Mughni
+@fnum-5camels Five camels | خمس من الإبل | 5 camels | The least camels for zakat: one sheep is due | Sahih al-Bukhari 1454
+@fnum-3days Three days and nights | ثلاثة أيام بلياليها | 72 hours; Three days | How long a traveller may wipe over the khuffs | Sahih Muslim 276
+@fnum-24h A day and a night | يوم وليلة | 24 hours; One day and night | How long a resident may wipe over the khuffs | Sahih Muslim 276
+@fnum-2years Two years | حولان كاملان | 24 months; Two full years | The full time of breastfeeding | Qur'an 2:233
+level: 5
+@fnum-5wasq Five wasqs | خمسة أوسق | 5 awsuq; 5 wasq; Five awsuq; 300 sa'; 653 kg | The least crops on which zakat is due | Sahih al-Bukhari 1447; Sahih Muslim 979
+@fnum-120 A hundred and twenty | مائة وعشرون | 120; 121 | Up to this many sheep, only one is due | Sahih al-Bukhari 1454
+@fnum-4months Four months | أربعة أشهر | 4 months; Ila' | The limit of an oath to stay away from one's wife (ila') | Qur'an 2:226
+@fnum-595 595 grams | خمسمائة وخمسة وتسعون | 595; Five hundred and ninety-five | The silver nisab in today's weights, by the common estimate | Check in: al-Qaradawi, Fiqh al-Zakah
+@fnum-1000 A thousand dinars | ألف دينار | 1000; Thousand; One thousand | The blood money in gold | Sunan an-Nasa'i 4853
+level: 6
+@fnum-half-sixth A half of a sixth | نصف السدس | One twelfth | Not one of the six shares; how far an estate is 'raised' in some cases | Check in: al-Rahbiyyah, the chapter on 'awl
+@fnum-27 Twenty-seven | سبعة وعشرون | 27; Twenty seven | The denominator of the Minbariyyah case, raised from 24 | Check in: Ibn Qudamah, al-Mughni, the chapter on inheritance
+@fnum-24 Twenty-four | أربعة وعشرون | 24; Twenty four | One of the seven base denominators of inheritance | Check in: al-Rahbiyyah
+@fnum-61 Sixty-one | واحد وستون | 61; Sixty one | From this many camels, a four-year-old she-camel (jadha'ah) is due | Sahih al-Bukhari 1454
+near:
+786 | A number people write for the Basmalah; it has no ruling in fiqh. | Seven hundred and eighty-six

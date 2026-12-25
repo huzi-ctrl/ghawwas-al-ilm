@@ -3275,3 +3275,301 @@ The Sirat (bridge) | The bridge over Hell is described in the hadith; the Qur'an
 The Hawd (pool) | The Prophet's ﷺ pool is described in the hadith, not in the Qur'an | Hawd; Pool; Kawthar pool
 The Dajjal | The Dajjal is described in the hadith; the Qur'an does not name him | Dajjal; Antichrist
 The sun rises from the west | This sign of the Hour is in the hadith; some see it in 6:158 ("some of the signs of your Lord"), which does not name it | Sun rising in the west; Sun rises from the west
+
+=== quran-other-surah-names
+prompt: Give another name of a surah, not the one printed at its head today (like "Umm al-Kitab" for al-Fatihah)
+ar: اذكر اسمًا آخر لسورة من القرآن غير اسمها المشهور في المصحف (مثل «أم الكتاب» للفاتحة)
+difficulty: hard
+source: Al-Suyuti, al-Itqan, type 17 (the names of the surahs)
+note: The answer shows which surah it is.
+stopwords: surah, surat, sura, the, سورة
+answers:
+level: 1
+Umm al-Kitab | أم الكتاب | Ummul Kitab; Mother of the Book | Al-Fatihah
+Umm al-Qur'an | أم القرآن | Ummul Quran; Mother of the Quran | Al-Fatihah
+Al-Sab' al-Mathani | السبع المثاني | Sab al-Mathani; Sabul Mathani; The seven oft-repeated; Seven repeated verses | Al-Fatihah
+Al-Hamd | سورة الحمد | Alhamdu; Surah Hamd | Al-Fatihah
+Tabarak | تبارك | Surah Tabarak; Tabaraka | Al-Mulk
+level: 2
+Bara'ah | براءة | Baraat; Bara'a | At-Tawbah
+Bani Isra'il | سورة بني إسرائيل | Banu Israil; Children of Israel | Al-Isra'
+Al-Mu'awwidhatayn | المعوذتان | Muawwidhatain; Muawwizatain; The two protecting surahs; Mu'awwidhatan | Al-Falaq and an-Nas together
+Al-Shifa' | الشفاء | Shifa; The Cure; Al-Shafiyah; Shafiyah | Al-Fatihah
+Heart of the Qur'an | قلب القرآن | Qalb al-Quran; Quran's heart | Ya-Sin
+Bride of the Qur'an | عروس القرآن | Arus al-Quran; Beauty of the Quran | Ar-Rahman
+Al-Qital | القتال | Qital; Fighting; Surah Qital | Muhammad
+level: 3
+Al-Mu'min | سورة المؤمن | Mumin; The Believer | Ghafir
+Al-Ruqyah | الرقية | Ruqyah; Ruqya | Al-Fatihah
+Al-Zahrawan | الزهراوان | Zahrawayn; Zahrawain; The two bright ones; The two lights | Al-Baqarah and Al 'Imran together | Al-Suyuti, al-Itqan, type 17; Sahih Muslim 804
+Al-Kanz | الكنز | Kanz; The Treasure | Al-Fatihah
+Al-Salah | سورة الصلاة | Surat as-Salah; The Prayer | Al-Fatihah
+Al-Qur'an al-'Azim | القرآن العظيم | Quran al-Azim; The great Quran | Al-Fatihah
+Al-Mani'ah | المانعة | Maniah; The Protector; The Preventer | Al-Mulk: it protects from the punishment of the grave
+Al-Munjiyah | المنجية | Munjiyah; The Rescuer; The Saviour | Al-Mulk: it saves from the punishment of the grave
+Al-Dahr | الدهر | Dahr; Time | Al-Jathiyah, says al-Kirmani; people also call al-Insan by this name
+Subhan | سورة سبحان | Surah Subhan | Al-Isra'
+Al-Mala'ikah | سورة الملائكة | Malaikah; The Angels | Fatir
+Al-Din | سورة الدين | Surat ad-Din; The Recompense | Al-Ma'un
+level: 4
+Al-Fadihah | الفاضحة | Fadihah; The Exposer; The one that exposes | At-Tawbah: it exposed the hypocrites
+Al-Kafiyah | الكافية | Kafiyah; The Sufficient | Al-Fatihah
+Al-Wafiyah | الوافية | Wafiyah; The Complete | Al-Fatihah
+Al-Asas | الأساس | Asas; The Foundation | Al-Fatihah; also al-Ikhlas
+Surat Badr | سورة بدر | Badr | Al-Anfal
+Al-Ni'am | سورة النعم | Niam; The Blessings | An-Nahl
+Surat Sulayman | سورة سليمان | Sulaiman; Solomon | An-Naml
+Surat Musa | سورة موسى | Musa; Moses; Al-Kalim; Surat al-Kalim; Al-Taklim | Taha
+Surat Dawud | سورة داود | Dawud; Dawood; David | Sad
+Banu al-Nadir | سورة بني النضير | Bani Nadir; Banu Nadhir | Al-Hashr | Al-Suyuti, al-Itqan, type 17; Sahih al-Bukhari 4882
+Al-Hawariyyun | سورة الحواريين | Hawariyyin; The Disciples | As-Saff
+Al-Ghuraf | سورة الغرف | Ghuraf; The Chambers | Az-Zumar
+Al-Shari'ah | الشريعة | Shariah; Sharia | Al-Jathiyah
+Al-'Uqud | العقود | Uqud; The Contracts | Al-Ma'idah
+Al-Tasa'ul | التساؤل | Tasaul; The Questioning; Amma | An-Naba'
+Ahl al-Kitab | سورة أهل الكتاب | People of the Book | Al-Bayyinah
+Al-'Adhab | سورة العذاب | Surat al-Adhab; The Punishment | At-Tawbah
+Sanam al-Qur'an | سنام القرآن | Peak of the Quran; Hump of the Quran | Al-Baqarah
+Al-Tawdi' | سورة التوديع | Tawdi; The Farewell | An-Nasr: it hinted at the Prophet's ﷺ death
+level: 5
+Al-Tawl | سورة الطول | Tawl; Tul | Ghafir
+Al-Masabih | سورة المصابيح | Masabih; The Lamps | Fussilat
+Al-Imtihan | سورة الامتحان | Imtihan; The Test | Al-Mumtahanah
+Al-Mawaddah | سورة المودة | Mawaddah; Affection | Al-Mumtahanah
+Al-Nisa' al-Qusra | سورة النساء القصرى | Shorter Surat an-Nisa; Nisa al-Qusra | At-Talaq | Al-Suyuti, al-Itqan, type 17; Sahih al-Bukhari 4910
+Al-Zihar | الظهار | Zihar | Al-Mujadilah, in Ubayy's mushaf
+Al-Madaji' | المضاجع | Madaji; The Beds | As-Sajdah
+Al-Jami'ah | سورة الجامعة | Jamiah; The Gatherer | Ash-Shu'ara'
+Al-Dhabih | سورة الذبيح | Dhabih; The Sacrificed | As-Saffat
+Al-Munajah | سورة المناجاة | Munajat; Private talk | Al-Fatihah
+Al-Tafwid | سورة التفويض | Tafwid; Entrusting | Al-Fatihah
+Al-Waqiyah | الواقية | Waqiyah; The Shield | Al-Mulk
+Al-'Ibadah | سورة العبادة | Ibadah; Worship | Al-Kafirun
+level: 6
+Al-Muqashqishah | المقشقشة | Muqashqishah; Muqashqisha | At-Tawbah; also al-Kafirun: it clears a person of hypocrisy
+Al-Munaqqirah | المنقرة | Munaqqirah; The Prober | At-Tawbah: it searched the hearts of the idolaters
+Al-Buhuth | البحوث | Buhuth; Bahuth; The Searcher | At-Tawbah
+Al-Hafirah | الحافرة | Hafirah; The Digger | At-Tawbah
+Al-Mudamdimah | المدمدمة | Mudamdimah | At-Tawbah
+Al-Munqidhah | المنقذة | Munqidhah | Al-Ma'idah
+Al-Basiqat | سورة الباسقات | Basiqat; The tall palms | Qaf
+Al-Mu'sirat | المعصرات | Musirat; The Rain Clouds | An-Naba'
+Fustat al-Qur'an | فسطاط القرآن | Fustat; Tent of the Quran | Al-Baqarah
+Al-Infikak | سورة الانفكاك | Infikak | Al-Bayyinah
+near:
+Al-Fatihah | That is its usual name; give one of its other names. | Fatihah; Fatiha
+Al-Mulk | That is the usual name; give another. | Mulk
+At-Tawbah | That is the usual name; give another. | Tawbah; Tawba
+Al-Ikhlas | That is the usual name; give another. | Ikhlas
+
+=== quran-questions
+prompt: Give a question asked in the Qur'an, by Allah or by anyone else (like "Do they not reflect upon the Qur'an?")
+ar: اذكر سؤالًا ورد في القرآن (مثل: أفلا يتدبرون القرآن)
+difficulty: medium
+source: The verse is given with each answer.
+note: In English, Arabic or Urdu; the main words are enough.
+stopwords: the, a, is, do, does, did, of, they, not, you, it, and, or, who, what, will, are, have, has, your, my, me, to
+answers:
+level: 1
+Which of your Lord's favours will you deny? | فبأي آلاء ربكما تكذبان | Fabi ayyi ala i rabbikuma tukadhiban; Which of the favours of your Lord will you deny; Favours of your Lord |  | Ar-Rahman 55:13
+Am I not your Lord? | ألست بربكم | Alastu bi rabbikum; Alast; Am I not your Rabb | To the children of Adam, who said yes | Al-A'raf 7:172
+Have you not seen what your Lord did with the people of the elephant? | ألم تر كيف فعل ربك بأصحاب الفيل | Alam tara kayfa; What your Lord did to the elephant people; People of the elephant |  | Al-Fil 105:1
+Have you seen the one who denies the religion? | أرأيت الذي يكذب بالدين | Araaytalladhi; One who denies the recompense; Denies the deen |  | Al-Ma'un 107:1
+What is the Night of Decree? | وما أدراك ما ليلة القدر | Wa ma adraka ma laylatul qadr; What will make you know what Laylatul Qadr is; Laylat al-Qadr |  | Al-Qadr 97:2
+level: 2
+Did We not open your chest for you? | ألم نشرح لك صدرك | Alam nashrah; Did We not expand your chest; Open your heart |  | Ash-Sharh 94:1
+Are those who know equal to those who do not know? | هل يستوي الذين يعلمون والذين لا يعلمون | Those who know and those who don't; Hal yastawi alladhina ya'lamun; Can the knowing be equal to the ignorant |  | Az-Zumar 39:9
+Who can intercede with Him except by His permission? | من ذا الذي يشفع عنده إلا بإذنه | Man dhalladhi yashfa'u; Who is it that can intercede | In Ayat al-Kursi | Al-Baqarah 2:255
+Is the reward of good anything but good? | هل جزاء الإحسان إلا الإحسان | Hal jaza ul ihsani illal ihsan; Reward for good; Reward of ihsan |  | Ar-Rahman 55:60
+Did He not find you an orphan and give you shelter? | ألم يجدك يتيما فآوى | Alam yajidka yatiman; Orphan; Find you an orphan | To the Prophet ﷺ | Ad-Duha 93:6
+Will You place in it one who causes corruption and sheds blood? | أتجعل فيها من يفسد فيها | Will You put on earth those who shed blood; Ataj'alu fiha; Sheds blood | The angels, about mankind | Al-Baqarah 2:30
+What do you worship after me? | ما تعبدون من بعدي | What will you worship after me; Yaqub's question to his sons | Ya'qub to his sons | Al-Baqarah 2:133
+What is that in your right hand, Musa? | وما تلك بيمينك يا موسى | What is in your hand Moses; The staff question; Wa ma tilka biyaminika | Allah to Musa, about his staff | Ta-Ha 20:17
+Is there any creator other than Allah? | هل من خالق غير الله | Hal min khaliqin ghayrullah; Creator besides Allah |  | Fatir 35:3
+level: 3
+O Maryam, where did you get this? | يا مريم أنى لك هذا | Where is this from Mary; Anna laki hadha; Where did this food come from | Zakariyya, on finding food with her | Al 'Imran 3:37
+Are you really Yusuf? | أإنك لأنت يوسف | Are you Joseph; Are you indeed Yusuf | His brothers in Egypt | Yusuf 12:90
+Would you like to eat the flesh of your dead brother? | أيحب أحدكم أن يأكل لحم أخيه ميتا | Eat his dead brother's flesh; Eating your brother's flesh; Backbiting question | About backbiting | Al-Hujurat 49:12
+Whose is the kingdom today? | لمن الملك اليوم | Limanil mulk al-yawm; To whom belongs the dominion today; Who owns all sovereignty today | On the Last Day | Ghafir 40:16
+Where are you going? | فأين تذهبون | Fa ayna tadhhabun; So where are you going |  | At-Takwir 81:26
+What deceived you about your generous Lord? | ما غرك بربك الكريم | Ma gharraka bi rabbikal karim; What deluded you about your Lord | To man | Al-Infitar 82:6
+Do they not look at the camels, how they were created? | أفلا ينظرون إلى الإبل كيف خلقت | Camels; How camels were created; Afala yanzuruna ilal ibil |  | Al-Ghashiyah 88:17
+Who are my helpers for Allah? | من أنصاري إلى الله | Man ansari ilallah; Who will be my supporters | 'Isa to his disciples | Al 'Imran 3:52; As-Saff 61:14
+When is the help of Allah? | متى نصر الله | Mata nasrullah; When will Allah's help come |  | Al-Baqarah 2:214
+Who will give life to bones when they have crumbled? | من يحيي العظام وهي رميم | Who will revive the bones; Bones; Man yuhyil izam | A man who denied the resurrection | Ya-Sin 36:78
+Do you order people to be good and forget yourselves? | أتأمرون الناس بالبر وتنسون أنفسكم | Ata'murunan nasa bil birr; Tell others to do good and forget yourself |  | Al-Baqarah 2:44
+Has the story of Musa reached you? | هل أتاك حديث موسى | Hal ataka hadithu Musa; Story of Moses |  | Ta-Ha 20:9; An-Nazi'at 79:15
+Do you not love that Allah should forgive you? | ألا تحبون أن يغفر الله لكم | Would you not like Allah to forgive you; Ala tuhibbuna an yaghfirallahu lakum | Abu Bakr answered: yes, by Allah | An-Nur 24:22; Sahih al-Bukhari 4750
+Did you create it or are We the Creator? | أأنتم تخلقونه أم نحن الخالقون | Are you the creators or are We; Do you create it |  | Al-Waqi'ah 56:59
+level: 4
+Where is the escape? | أين المفر | Aynal mafarr; Where to flee | Man, on the Last Day | Al-Qiyamah 75:10
+Is there more? | هل من مزيد | Hal min mazid; Are there any more | Hell, when asked if it is full | Qaf 50:30
+What put you into Saqar? | ما سلككم في سقر | Ma salakakum fi saqar; What brought you to Hell | The people of Paradise to the guilty | Al-Muddaththir 74:42
+What prevented you from bowing down? | ما منعك ألا تسجد | Why didn't you prostrate; What stopped you from prostrating | Allah to Iblis | Al-A'raf 7:12; Sad 38:75
+Did you say to people, take me and my mother as gods? | أأنت قلت للناس اتخذوني وأمي إلهين | Did you tell people to worship you; Question to Isa on the Last Day | Allah to 'Isa | Al-Ma'idah 5:116
+How will Allah bring this town back to life after its death? | أنى يحيي هذه الله بعد موتها | How will Allah revive this dead town; Dead town question | The man who then slept a hundred years | Al-Baqarah 2:259
+How will I have a child when no man has touched me? | أنى يكون لي ولد ولم يمسسني بشر | How can I have a son; Maryam's question | Maryam to the angel | Al 'Imran 3:47; Maryam 19:20
+Who did this to our gods, Ibrahim? | أأنت فعلت هذا بآلهتنا يا إبراهيم | Did you break our idols Abraham; Did you do this to our gods | His people, when their idols were broken | Al-Anbiya' 21:62
+How long did you stay? | كم لبثتم | Kam labithtum; How long have you remained; How long did you sleep | Among the people of the cave | Al-Kahf 18:19; Al-Mu'minun 23:112
+Who is better in speech than one who calls to Allah? | ومن أحسن قولا ممن دعا إلى الله | Wa man ahsanu qawlan; Better in speech |  | Fussilat 41:33
+Is Allah not enough for His servant? | أليس الله بكاف عبده | Alaysallahu bikafin abdah; Is not Allah sufficient for His servant |  | Az-Zumar 39:36
+Is Allah not the best of judges? | أليس الله بأحكم الحاكمين | Alaysallahu bi ahkamil hakimin; Is not Allah the most just of judges |  | At-Tin 95:8
+Is your throne like this? | أهكذا عرشك | Throne question to the Queen of Sheba; Is this your throne | To the Queen of Sheba | An-Naml 27:42
+level: 5
+Shall I show you the tree of eternity? | هل أدلك على شجرة الخلد | Tree of immortality; Shajarat al-khuld | Shaytan to Adam | Ta-Ha 20:120
+Who has woken us from our sleeping place? | من بعثنا من مرقدنا | Man ba'athana min marqadina; Who raised us from our beds | The dead on the Day of Rising | Ya-Sin 36:52
+For what sin was she killed? | بأي ذنب قتلت | Bi ayyi dhanbin qutilat; Buried baby girl question | The baby girl buried alive | At-Takwir 81:9
+Did no warner come to you? | ألم يأتكم نذير | Did a warner not come to you; Has no warner come | The keepers of Hell | Al-Mulk 67:8
+Do you argue with me about Allah when He has guided me? | أتحاجوني في الله وقد هدان | Do you dispute with me concerning Allah | Ibrahim to his people | Al-An'am 6:80
+Is there not among you one right-minded man? | أليس منكم رجل رشيد | Alaysa minkum rajulun rashid; A sensible man | Lut to his people | Hud 11:78
+Have you made a hole in it to drown its people? | أخرقتها لتغرق أهلها | Have you torn it open to drown its people; Musa's question about the boat | Musa to al-Khidr, about the boat | Al-Kahf 18:71
+Do they have feet to walk with? | ألهم أرجل يمشون بها | Do they have feet by which they walk; Question about the idols | About the idols | Al-A'raf 7:195
+level: 6
+Have I failed even to be like this crow? | أعجزت أن أكون مثل هذا الغراب | Like this crow; The crow question | Adam's son, over his brother's body | Al-Ma'idah 5:31
+Should I keep it in shame or bury it in the dust? | أيمسكه على هون أم يدسه في التراب | Bury it in the ground; Keep it in humiliation | A man of the Jahiliyyah on the birth of a daughter | An-Nahl 16:59
+Who told you this? | من أنبأك هذا | Man anba'aka hadha; Who informed you of this | One of the Prophet's ﷺ wives | At-Tahrim 66:3
+What thing is greatest as a witness? | أي شيء أكبر شهادة | Greatest in testimony; Ayyu shay'in akbaru shahadah |  | Al-An'am 6:19
+Have you no desire for my gods, Ibrahim? | أراغب أنت عن آلهتي يا إبراهيم | Do you turn away from my gods Abraham; Azar's question | His father | Maryam 19:46
+near:
+Who is your Lord, what is your religion, who is your Prophet? | The questions of the grave are in the hadith (Sunan Abi Dawud 4753), not the Qur'an. | Man rabbuka; Questions of the grave
+
+=== quran-madani-surahs
+prompt: Name a Madani surah (revealed after the Hijrah)
+ar: اذكر سورة مدنية
+difficulty: medium
+source: The Makki and Madani headings of the Madinah mushaf (King Fahd Complex); surahs whose classing scholars differ on also count.
+stopwords: surah, surat, sura, soorah, surahs, chapter, سورة
+answers:
+level: 1
+@surah-2 Al-Baqarah | البقرة | Baqara; Baqra; The Cow; Cow |  | Surah 2
+@surah-3 Aal-Imran | آل عمران | Al-Imran; Ali Imran; Al Imraan; Imran; The Family of Imran; Family of Imran |  | Surah 3
+@surah-4 An-Nisa | النساء | Nisa; Nisaa; The Women; Women |  | Surah 4
+@surah-5 Al-Ma'idah | المائدة | Maidah; Maida; The Table Spread; The Table; Table Spread; The Repast |  | Surah 5
+level: 2
+@surah-9 At-Tawbah | التوبة | Tawba; Taubah; Tauba; Towbah; Bara'ah; Baraah; The Repentance; Repentance |  | Surah 9
+@surah-24 An-Nur | النور | Nur; Noor; The Light; Light |  | Surah 24
+@surah-47 Muhammad | محمد | Mohammed; Mohammad; Muhammed; Al-Qital; Qital |  | Surah 47
+@surah-48 Al-Fath | الفتح | Fath; Fatah; Fat-h; The Victory; Victory; The Conquest |  | Surah 48
+@surah-62 Al-Jumu'ah | الجمعة | Jumuah; Jumu'a; Jumah; Juma; Jummah; Jumma; Friday; The Congregation |  | Surah 62
+@surah-8 Al-Anfal | الأنفال | Anfal; The Spoils of War; Spoils of War; The Spoils |  | Surah 8
+@surah-49 Al-Hujurat | الحجرات | Hujurat; Hujuraat; The Rooms; The Chambers; The Private Apartments; The Inner Apartments; The Dwellings |  | Surah 49
+level: 3
+@surah-33 Al-Ahzab | الأحزاب | Ahzab; The Confederates; Confederates; The Clans; The Combined Forces; The Allies |  | Surah 33
+@surah-59 Al-Hashr | الحشر | Hashr; The Exile; The Gathering; The Mustering; The Banishment |  | Surah 59
+@surah-66 At-Tahrim | التحريم | Tahrim; Tahreem; The Prohibition; Prohibition; The Forbidding |  | Surah 66
+@surah-65 At-Talaq | الطلاق | Talaq; Talaaq; Divorce; The Divorce |  | Surah 65
+@surah-63 Al-Munafiqun | المنافقون | Munafiqun; Munafiqoon; Munafiqeen; The Hypocrites; Hypocrites |  | Surah 63
+@surah-110 An-Nasr | النصر | Nasr; Nasar; The Help; The Divine Support; Divine Support; Succour |  | Surah 110
+@surah-58 Al-Mujadilah | المجادلة | Mujadila; Mujaadilah; Mujadalah; The Pleading Woman; She Who Disputes; The Disputation; The Pleading |  | Surah 58
+@surah-60 Al-Mumtahanah | الممتحنة | Mumtahana; Mumtahina; Mumtahinah; The Examined One; She That Is to Be Examined; The Woman Examined |  | Surah 60
+level: 4
+@surah-22 Al-Hajj | الحج | Hajj; Haj; The Pilgrimage; Pilgrimage | Scholars differ; many say it is partly Makki and partly Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-61 As-Saff | الصف | Saff; Saf; The Ranks; The Row; The Battle Array | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-99 Az-Zalzalah | الزلزلة | Zalzalah; Zalzala; Zilzal; Zilzaal; The Earthquake; Earthquake; The Quaking | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+level: 5
+@surah-57 Al-Hadid | الحديد | Hadid; Hadeed; The Iron; Iron | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-64 At-Taghabun | التغابن | Taghabun; Taghaabun; Mutual Disillusion; The Mutual Disillusion; Mutual Loss and Gain; The Mutual Loss and Gain | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-98 Al-Bayyinah | البينة | Bayyinah; Bayyina; Bayinah; The Clear Proof; The Clear Evidence; The Evidence; Lam Yakun | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-76 Al-Insan | الإنسان | Insan; Insaan; Ad-Dahr; Dahr; Man; The Human; Human | Scholars differ: most say Madani, some Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-13 Ar-Ra'd | الرعد | Rad; Raad; The Thunder; Thunder | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-55 Ar-Rahman | الرحمن | Rahman; Rahmaan; The Most Merciful; The Beneficent; The Most Gracious; The Merciful | Scholars differ: most say Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-114 An-Nas | الناس | Nas; Naas; Mankind; Humankind; The People | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-113 Al-Falaq | الفلق | Falaq; The Daybreak; Daybreak; The Rising Dawn | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-112 Al-Ikhlas | الإخلاص | Ikhlas; Ikhlaas; Sincerity; The Sincerity; Purity of Faith; The Purity; Qul Huwallahu Ahad; Tawhid; The Unity; Monotheism | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+level: 6
+@surah-108 Al-Kawthar | الكوثر | Kawthar; Kauthar; Kausar; Kawsar; Kowsar; Abundance; The Abundance; Plenty | Scholars differ: most say Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-97 Al-Qadr | القدر | Qadr; Qadar; Kadr; The Night of Power; The Night of Decree; Power; Laylat al-Qadr; Lailatul Qadr | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-83 Al-Mutaffifin | المطففين | Mutaffifin; Mutaffifeen; Mutaffifun; Tatfif; The Defrauders; The Cheats; Those Who Give Less | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-107 Al-Ma'un | الماعون | Maun; Ma'oon; Maoon; Small Kindnesses; The Small Kindnesses; Neighbourly Assistance; Almsgiving; Assistance | Scholars differ: most say Makki | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+@surah-100 Al-'Adiyat | العاديات | Adiyat; Aadiyat; The Chargers; The Coursers; The War Horses; The Charging Steeds; The Runners | Scholars differ: Makki or Madani | Al-Suyuti, al-Itqan, type 1 (the disputed surahs); Ibn al-Jawzi, Zad al-Masir, at the head of the surah
+near:
+Al-Fatihah | Nearly all scholars say Makki; the view that it is Madani goes back to Mujahid and is counted a slip. | Fatiha; Fatihah; Faatiha; The Opening; Opening; Umm al-Kitab; Umm al-Quran; Sab al-Mathani
+Ya-Sin | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yasin; Yaseen; Ya Seen; Yaa Seen; Yasien
+Al-Mulk | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mulk; The Sovereignty; The Dominion; The Kingdom; Tabarak; Tabaraka
+Al-Kahf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kahf; Kahaf; The Cave; Cave
+Al-Waqi'ah | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Waqiah; Waqia; Waqiyah; The Inevitable; The Event; The Inevitable Event
+Yusuf | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Yousuf; Yusof; Yousef; Yusef; Joseph
+Maryam | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Mariam; Maryum; Mary
+Ta-Ha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Taha; Taa Haa
+Al-Isra | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Isra; Israa; Bani Israil; Bani Israel; Bani Isra'il; The Night Journey; Night Journey
+Al-'Ankabut | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Ankabut; Ankaboot; The Spider; Spider
+Al-Fil | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fil; Feel; The Elephant; Elephant
+Al-'Asr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Asr; Asar; Time; The Time; The Declining Day; The Afternoon; Afternoon; The Epoch
+Al-Kafirun | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Kafirun; Kafiroon; Kaafiroon; Kafiruun; The Disbelievers; Disbelievers; The Unbelievers
+Al-'Alaq | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Alaq; The Clot; The Clinging Clot; The Embryo; Iqra
+An-Naba | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Naba; Naba'; Nabaa; The Tidings; The News; The Great News; The Announcement; Amma
+Al-Fajr | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Fajr; Fajar; The Dawn; Dawn
+Ash-Shams | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Shams; The Sun; Sun
+Ad-Duha | Classed as Makki (revealed before the Hijrah) in the Madinah mushaf. | Duha; Dhuha; Zuha; Doha; The Morning Hours; The Forenoon; The Morning Brightness; The Morning Light
+
+=== quran-translators
+prompt: Name someone who translated the Qur'an into another language
+ar: اذكر اسم مترجم نقل معاني القرآن إلى لغة أخرى
+difficulty: medium
+source: Tanzil.net, list of translations; King Fahd Complex, translations of the meanings of the Qur'an; Wikipedia, "List of translations of the Quran" and "Quran translations into English" (December 2026)
+note: Any language, any time. Some translators were not Muslims; that does not mean their translation is recommended.
+stopwords: mufti, mawlana, maulana, shah, dr, professor, imam, shaykh, sheikh, muhammad, translation
+answers:
+level: 1
+'Abdullah Yusuf Ali | عبد الله يوسف علي | Yusuf Ali; Abdullah Yusuf Ali | English, 1934
+Marmaduke Pickthall | محمد مارمادوك بكثال | Pickthall; Pikthal; Marmaduke | English, 1930
+Abul A'la Mawdudi | أبو الأعلى المودودي | Maududi; Mawdudi; Maudoodi; Tafhim ul Quran | Urdu, in Tafhim al-Qur'an
+Ahmad Raza Khan | أحمد رضا خان | Ahmed Raza Khan; Ala Hazrat; Kanz ul Iman; Raza Khan | Urdu, Kanz al-Iman
+level: 2
+Muhammad Taqi Usmani | محمد تقي العثماني | Taqi Usmani; Mufti Taqi Usmani; Taqi Uthmani | English and Urdu
+Fateh Muhammad Jalandhari | فتح محمد جالندهري | Jalandhari; Jalandhry; Fateh Muhammad | Urdu
+Muhammad Junagarhi | محمد جوناكرهي | Junagarhi; Junagadhi; Maulana Junagarhi | Urdu, printed by the King Fahd Complex
+Shah Abdul Qadir Dehlawi | شاه عبد القادر الدهلوي | Shah Abdul Qadir; Muzih al-Quran; Abdul Qadir | Urdu, Muzih al-Qur'an
+Shah Waliullah Dehlawi | شاه ولي الله الدهلوي | Shah Waliullah; Waliullah; Fath al-Rahman | Persian, Fath al-Rahman
+Mustafa Khattab | مصطفى خطاب | The Clear Quran; Khattab | English, The Clear Quran, 2015
+Muhammad Muhsin Khan | محمد محسن خان | Muhsin Khan; Mohsin Khan; Hilali and Khan | English, with al-Hilali
+M.A.S. Abdel Haleem | محمد عبد الحليم | Abdel Haleem; Abdul Haleem; Abdel-Haleem | English, 2004
+level: 3
+Muhammad Asad | محمد أسد | Asad; Leopold Weiss; The Message of the Quran | English, The Message of the Qur'an, 1980
+Taqi al-Din al-Hilali | تقي الدين الهلالي | Al-Hilali; Hilali; Taqiuddin al-Hilali | English, with Muhsin Khan
+George Sale | جورج سيل | Sale | English, 1734; not a Muslim
+A. J. Arberry | آرثر آربري | Arberry; Arthur Arberry; Arthur John Arberry | English, 1955; not a Muslim
+Abdul Majid Daryabadi | عبد الماجد الدريابادي | Daryabadi; Abdul Majid | English and Urdu
+Muhammad Hamidullah | محمد حميد الله | Hamidullah; Hameedullah | French, 1959
+Saheeh International | صحيح إنترناشيونال | Sahih International; Umm Muhammad; Amatullah Bantley; Emily Assami | English, by three women, 1997
+Nazeer Ahmad Dehlvi | نذير أحمد الدهلوي | Deputy Nazir Ahmad; Nazir Ahmed; Nazeer Ahmed | Urdu, 1896
+Wahiduddin Khan | وحيد الدين خان | Waheeduddin Khan; Maulana Wahiduddin | English
+Safi al-Rahman al-Mubarakpuri | صفي الرحمن المباركفوري | Mubarakpuri; Safiur Rahman | English
+Elmalılı Hamdi Yazır | محمد حمدي يازر | Hamdi Yazir; Elmalili; Elmali Hamdi | Turkish
+level: 4
+Muhyiddin Khan | محيي الدين خان | Muhiuddin Khan; Mohiuddin Khan | Bengali
+Quraish Shihab | محمد قريش شهاب | Shihab; Muhammad Quraish Shihab | Indonesian
+Abu Bakr Mahmud Gumi | أبو بكر محمود جومي | Gumi; Abubakar Gumi; Abubakar Mahmud Gumi | Hausa
+Abdullah Basmeih | عبد الله محمد باسميه | Basmeih | Malay
+Laleh Bakhtiar | لاله بختيار | Bakhtiar | English, 2007
+Abdalhaqq and Aisha Bewley | عبد الحق وعائشة بيولي | Bewley; Aisha Bewley | English, 1999
+John Medows Rodwell | جون رودويل | Rodwell | English, 1861; not a Muslim
+E. H. Palmer | إدوارد هنري بالمر | Palmer; Edward Henry Palmer | English, 1880; not a Muslim
+N. J. Dawood | نسيم جوزيف داود | Dawood | English, 1956; not a Muslim
+Ma Jian | محمد مكين ما جيان | Muhammad Makin; Ma Jian Muhammad Makin | Chinese, 1981
+Besim Korkut | بسيم كركوت | Korkut | Bosnian
+Elmir Kuliev | إلمير كولييف | Kuliev | Russian
+Muhammad Sodiq Muhammad Yusuf | محمد صادق محمد يوسف | Muhammad Sodik | Uzbek
+Mahdi Elahi Ghomshei | مهدي إلهي قمشه إي | Ghomshei; Elahi Ghomshei | Persian
+Baha' al-Din Khorramshahi | بهاء الدين خرمشاهي | Khorramshahi; Bahaoddin Khorramshahi | Persian
+Nuh Ha Mim Keller | نوح حا ميم كلر | Nuh Keller; Keller | English, 2022
+Girish Chandra Sen | غريش شاندرا سين | Girish Sen | The first full Bengali translation, 1886; not a Muslim
+level: 5
+Robert of Ketton | روبرت الكيتوني | Ketton; Robertus Ketenensis | Latin, 1143; not a Muslim
+Alexander Ross | ألكسندر روس | Ross | English from the French, 1649; not a Muslim
+André du Ryer | أندريه دو ريير | Du Ryer; Andre du Ryer | French, 1647; not a Muslim
+Régis Blachère | ريجيس بلاشير | Blachere | French, 1950; not a Muslim
+Ignaty Krachkovsky | أغناطيوس كراتشكوفسكي | Krachkovsky | Russian; not a Muslim
+Hamza Roberto Piccardo | حمزة روبرتو بيكاردو | Piccardo; Hamza Piccardo | Italian
+Knut Bernström | محمد كنوت برنستروم | Bernstrom; Mohammed Knut Bernstrom | Swedish, 1998
+Ali Muhsin al-Barwani | علي محسن البرواني | Barwani; Al-Barwani | Swahili
+Taj Mahmud Amroti | تاج محمود الأمروتي | Amroti; Taj Mehmood Amroti | Sindhi
+level: 6
+Mark of Toledo | مرقس الطليطلي | Marcus of Toledo | Latin, about 1210; not a Muslim
+Wang Jingzhai | وانغ جينغ تشاي | Jingzhai | Chinese, 1932
+Mirwaiz Muhammad Yusuf Shah | مير واعظ محمد يوسف شاه | Mirwaiz Yusuf Shah | Kashmiri
+Hamid Choi | حامد تشوي | Choi Young-gil | Korean
+Gordy Sablukov | غوردي سابلوكوف | Sablukov | Russian; not a Muslim
+near:
+Ibn Kathir | He wrote a tafsir in Arabic, not a translation.
+Rashad Khalifa | He claimed to be a messenger after the Prophet ﷺ, which Muslims reject; his version is not accepted here.

@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../history.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === history-maghrib-andalus-rulers
 prompt: مغرب یا اندلس کے کسی ایسے حکمران کا نام بتائیں جو اموی نہیں تھا
 stopwords: سلطان, امیر
@@ -2872,3 +2871,244 @@ nahrasiyah | نہرسیہ
 snouck-hurgronje | سنوک ہرخرونیے
 ahmad-al-fatani | احمد الفطانی | احمد پتانی
 dawud-al-fatani | داؤد الفطانی | داؤد پتانی
+
+=== history-firsts
+prompt: کسی ایسی شخصیت کا نام بتائیں جس نے کوئی کام سب سے پہلے کیا (جیسے پہلے مؤذن)
+stopwords: پہلا, پہلی, پہلے, حضرت
+answers:
+bilal-ibn-rabah | بلال بن رباحؓ | بلال; بلال حبشی
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر
+khadijah-bint-khuwaylid | خدیجہ بنت خویلدؓ | خدیجہ
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر; عمر فاروق
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی
+mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | امیر معاویہ; معاویہ
+adam | آدمؑ | حضرت آدم
+ibrahim | ابراہیمؑ | حضرت ابراہیم
+isma-il | اسماعیلؑ | حضرت اسماعیل
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ | سعد
+hajar | ہاجرہؑ | ہاجرہ; بی بی ہاجرہ
+sumayyah | سمیہؓ | سمیہ; عمار کی والدہ
+imam-malik | امام مالک | مالک بن انس
+al-zubayr-ibn-al-awwam | زبیر بن عوامؓ | زبیر
+abdullah-ibn-mas-ud | عبداللہ بن مسعودؓ | ابن مسعود
+abdullah-ibn-al-zubayr | عبداللہ بن زبیرؓ | ابن زبیر
+idris | ادریسؑ | حضرت ادریس
+sulayman | سلیمانؑ | حضرت سلیمان
+tamim-al-dari | تمیم داریؓ | تمیم
+abu-al-aswad-al-du-ali | ابو الاسود دؤلی
+al-khalil-ibn-ahmad | خلیل بن احمد | خلیل فراہیدی; خلیل
+abd-al-malik-ibn-marwan | عبدالملک بن مروان | عبدالملک
+al-walid-ibn-abd-al-malik | ولید بن عبدالملک | ولید
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; حضرت علی
+uthman-ibn-maz-un | عثمان بن مظعونؓ
+as-ad-ibn-zurarah | اسعد بن زرارہؓ
+al-nu-man-ibn-bashir | نعمان بن بشیرؓ
+khubayb-ibn-adi | خبیب بن عدیؓ | خبیب
+hashim-ibn-abd-manaf | ہاشم بن عبد مناف | ہاشم
+abd-al-muttalib | عبدالمطلب
+qusayy-ibn-kilab | قصی بن کلاب | قصی
+amr-ibn-luhayy | عمرو بن لحی
+quss-ibn-sa-idah | قس بن ساعدہ
+al-muhallab-ibn-abi-sufrah | مہلب بن ابی صفرہ | مہلب
+khalid-ibn-yazid | خالد بن یزید
+khalid-ibn-barmak | خالد بن برمک
+wasil-ibn-ata | واصل بن عطاء
+abu-ubaydah-ibn-al-jarrah | ابو عبیدہ بن جراحؓ | ابوعبیدہ
+imru-al-qays | امرؤ القیس
+al-bara-ibn-ma-rur | براء بن معرورؓ
+al-harith-ibn-abi-halah | حارث بن ابی ہالہؓ
+hilal-ibn-umayyah | ہلال بن امیہؓ
+aws-ibn-al-samit | اوس بن صامتؓ
+al-muhalhil | مہلہل
+abu-ubaydah-ma-mar-ibn-al-muthanna | ابوعبیدہ معمر بن مثنیٰ | معمر بن مثنی
+ibn-al-mu-tazz | عبداللہ بن معتز | ابن معتز
+sajah | سجاح | سجاح بنت حارث
+zarqa-al-yamamah | زرقاء الیمامہ | زرقا
+abu-maryam-al-hanafi | ابو مریم حنفی
+jabr-ibn-al-qash-am | جبر بن قشعم | جبیر بن القشعم
+hamnah-bint-jahsh | حمنہ بنت جحشؓ
+sa-id-ibn-uthman-ibn-affan | سعید بن عثمان
+tuways | طویس
+near:
+Neil Armstrong | نیل آرمسٹرانگ | چاند پر پہلا انسان، مگر اوائل کی کتابوں میں نہیں۔
+
+=== history-jahiliyyah
+prompt: اسلام سے پہلے کے عرب (جاہلیت) کے کسی شخص، بت، رسم، بازار، جنگ یا سلطنت کا نام بتائیں
+stopwords: جنگ, بت, سلطنت, بازار
+answers:
+al-lat | لات | اللات
+al-uzza | عزیٰ | عزی
+hubal | ہبل
+burying-baby-girls-alive | بیٹیوں کو زندہ دفن کرنا | لڑکیوں کو زندہ دفن کرنا; بیٹیوں کا قتل
+abrahah | ابرہہ | اصحاب فیل
+abd-al-muttalib | عبدالمطلب
+manat | منات
+ukaz | عکاظ | سوق عکاظ
+drinking-wine | شراب پینا | شراب; خمر
+gambling | جوا | میسر; جوا کھیلنا
+riba | سود | ربا
+the-year-of-the-elephant | عام الفیل | ہاتھی والا سال
+imru-al-qays | امرؤ القیس
+hatim-al-ta-i | حاتم طائی | حاتم
+hilf-al-fudul | حلف الفضول
+tribal-pride | قبائلی تعصب | عصبیت; نسب پر فخر
+antarah-ibn-shaddad | عنترہ بن شداد | عنترہ
+the-mu-allaqat | معلقات | سبع معلقات
+the-war-of-al-fijar | حرب فجار | جنگ فجار
+the-war-of-al-basus | حرب بسوس | جنگ بسوس; بسوس
+dahis-and-al-ghabra | داحس اور غبراء | داحس; جنگ داحس
+dhu-al-majaz | ذو المجاز
+majannah | مجنہ
+the-ghassanids | غسانی | غساسنہ
+the-lakhmids | لخمی | مناذرہ; حیرہ کے بادشاہ
+himyar | حمیر | حمیری
+saba | سبا
+naked-tawaf | برہنہ طواف | ننگے طواف کرنا
+tabarruj | تبرج | بے پردگی; زینت دکھانا
+zuhayr-ibn-abi-sulma | زہیر بن ابی سلمیٰ | زہیر
+waraqah-ibn-nawfal | ورقہ بن نوفل | ورقہ
+zayd-ibn-amr-ibn-nufayl | زید بن عمرو بن نفیل | زید بن عمرو
+dar-al-nadwah | دارالندوہ
+amr-ibn-luhayy | عمرو بن لحی
+isaf-and-na-ilah | اساف اور نائلہ | اساف; نائلہ
+suwa | سواع
+yaghuth | یغوث
+ya-uq | یعوق
+nasr | نسر
+wadd | وَدّ | ود
+dhu-nuwas | ذو نواس
+sayf-ibn-dhi-yazan | سیف بن ذی یزن
+the-battle-of-dhu-qar | جنگ ذی قار | ذی قار; ذو قار
+the-day-of-bu-ath | یوم بعاث | جنگ بعاث; بعاث
+bahirah | بحیرہ
+sa-ibah | سائبہ
+nasi | نسی | حرمت والے مہینوں کو آگے پیچھے کرنا
+quss-ibn-sa-idah | قس بن ساعدہ
+al-samaw-al | سموأل | سموال
+kindah | کندہ
+wasilah | وصیلہ
+ham | حام | حامی
+dhu-al-khalasah | ذو الخلصہ
+tarafah | طرفہ بن عبد | طرفہ
+amr-ibn-kulthum | عمرو بن کلثوم
+the-hums | حمس
+rifadah | رفادہ | حاجیوں کو کھلانا
+hijabah | حجابہ | سدانت; کعبہ کی کنجی
+al-mushaqqar | مشقر
+dhu-al-kaffayn | ذو الکفین
+al-fuls | فلس
+amir-ibn-al-zarib | عامر بن ظرب
+al-qalammas | قلمس
+near:
+Musaylimah | مسیلمہ; مسیلمہ کذاب | اس نے نبی ﷺ کے زمانے میں دعویٰ کیا، اسلام سے پہلے نہیں۔
+Pharaoh | فرعون | وہ مصر کا حکمران تھا، عرب کا نہیں۔
+
+=== history-libraries
+prompt: مسلمانوں کی قائم کردہ یا کسی مسلم سرزمین کی مشہور لائبریری (کتب خانہ) کا نام بتائیں، پرانی یا نئی (جیسے بغداد کا بیت الحکمہ)
+answers:
+bayt-al-hikmah | بیت الحکمہ | بیت الحکمت
+the-library-of-al-qarawiyyin | قرویین کا کتب خانہ | قرویین لائبریری
+the-library-of-cordoba | قرطبہ کا کتب خانہ | قرطبہ لائبریری
+the-al-azhar-library | الازہر لائبریری | ازہر کا کتب خانہ
+dar-al-ilm | دار العلم (قاہرہ) | دار العلم
+the-timbuktu-manuscripts | ٹمبکٹو کے مخطوطات | ٹمبکٹو کے کتب خانے
+al-maktabah-al-shamilah | مکتبہ شاملہ | المکتبۃ الشاملہ
+the-suleymaniye-library | سلیمانیہ لائبریری | سلیمانیہ
+the-topkap-palace-library | توپ قاپی محل کا کتب خانہ | توپ قاپی
+dar-al-kutub-al-misriyyah | دار الکتب المصریہ
+the-ahmed-baba-institute | احمد بابا انسٹیٹیوٹ | احمد بابا
+the-bibliotheca-alexandrina | اسکندریہ لائبریری (جدید) | مکتبہ اسکندریہ; کتب خانہ اسکندریہ
+the-khuda-bakhsh-oriental-library | خدا بخش لائبریری | خدا بخش
+the-raza-library | رضا لائبریری | رام پور رضا لائبریری
+the-library-of-the-mustansiriyyah | مستنصریہ کا کتب خانہ | مستنصریہ
+the-library-of-the-nizamiyyah | نظامیہ کا کتب خانہ | نظامیہ
+the-library-of-the-samanids | سامانیوں کا کتب خانہ (بخارا) | سامانی کتب خانہ
+the-zahiriyyah-library | ظاہریہ لائبریری | ظاہریہ
+the-khalidi-library | خالدیہ لائبریری | خالدیہ
+the-mamma-haidara-library | مما حیدرہ لائبریری | مما حیدرہ
+the-ghazi-husrev-beg-library | غازی خسرو بیگ لائبریری | غازی خسرو بیگ
+the-king-fahd-national-library | شاہ فہد قومی لائبریری | مکتبہ ملک فہد
+the-library-of-the-prophet-s-mosque | مسجد نبوی کا کتب خانہ | مسجد نبوی لائبریری
+the-library-of-the-haram | حرم مکی کا کتب خانہ | مکتبہ حرم مکی
+the-library-of-dar-al-ulum-deoband | دارالعلوم دیوبند کا کتب خانہ | دارالعلوم دیوبند
+the-maulana-azad-library | مولانا آزاد لائبریری
+dar-al-ilm-of-sabur-ibn-ardashir | سابور بن اردشیر کا دار العلم
+dar-al-ilm-of-tripoli | طرابلس کا دار العلم
+the-library-of-the-great-mosque-of-kairouan | قیروان کی جامع مسجد کا کتب خانہ
+the-astan-quds-razavi-library | آستان قدس رضوی لائبریری | آستان قدس
+the-mahmudiyyah-library | محمودیہ لائبریری | محمودیہ
+the-arif-hikmat-library | عارف حکمت لائبریری | عارف حکمت
+the-beyaz-t-state-library | بایزید لائبریری | بایزید
+the-koprulu-library | کوپرولو لائبریری | کوپرولو
+the-nuruosmaniye-library | نور عثمانیہ لائبریری | نور عثمانیہ
+the-king-abdulaziz-public-library | شاہ عبدالعزیز پبلک لائبریری
+the-malek-national-library | ملک قومی لائبریری | کتابخانہ ملک
+the-majlis-library | مجلس لائبریری | کتابخانہ مجلس
+the-assad-national-library | اسد قومی لائبریری
+the-at-f-efendi-library | عاطف آفندی لائبریری | عاطف آفندی
+khizanat-al-hikmah-of-ali-ibn-yahya-al-munajjim | علی بن یحییٰ المنجم کا خزانۃ الحکمہ | خزانۃ الحکمہ
+near:
+The British Library | برٹش لائبریری | لندن میں؛ بڑے اسلامی ذخیرے ہیں، مگر مسلمانوں نے قائم نہیں کی
+The Chester Beatty Library | چیسٹر بیٹی لائبریری | ڈبلن میں؛ بڑے اسلامی ذخیرے ہیں، مگر مسلمانوں نے قائم نہیں کی
+The Library of Alexandria (ancient) | قدیم اسکندریہ کا کتب خانہ | قدیم کتب خانہ اسلام سے بہت پہلے ختم ہو چکا تھا؛ عمرؓ کے جلوانے کا قصہ اکثر مؤرخ رد کرتے ہیں
+
+=== history-science-books
+prompt: کلاسیکی دور کے کسی مسلمان عالم کی سائنس، طب، ریاضی، فلکیات، جغرافیہ یا فلسفے کی کوئی کتاب بتائیں (جیسے القانون فی الطب)
+answers:
+al-qanun-fi-al-tibb | القانون فی الطب | القانون
+al-kitab-al-mukhtasar-fi-hisab-al-jabr-wa-al-muqabalah | الکتاب المختصر فی حساب الجبر والمقابلہ | الجبر والمقابلہ
+kitab-al-shifa | کتاب الشفاء | الشفاء
+kitab-al-manazir | کتاب المناظر | المناظر
+al-hawi-fi-al-tibb | الحاوی فی الطب | الحاوی
+al-tasrif | التصریف لمن عجز عن التالیف | التصریف
+tahafut-al-falasifah | تہافت الفلاسفہ
+tahafut-al-tahafut | تہافت التہافت
+hayy-ibn-yaqzan | حی بن یقظان
+nuzhat-al-mushtaq | نزہۃ المشتاق فی اختراق الآفاق | نزہۃ المشتاق
+kitab-al-mansuri-fi-al-tibb | کتاب المنصوری فی الطب | المنصوری
+al-kulliyyat-fi-al-tibb | الکلیات فی الطب | الکلیات
+fasl-al-maqal | فصل المقال
+al-qanun-al-mas-udi | القانون المسعودی
+tahqiq-ma-li-l-hind | تحقیق ما للہند من مقولہ | کتاب الہند; تحقیق ما للہند
+al-athar-al-baqiyah | الآثار الباقیہ عن القرون الخالیہ | الآثار الباقیہ
+kitab-suwar-al-kawakib | کتاب صور الکواکب الثابتہ | صور الکواکب
+kitab-al-hayawan | کتاب الحیوان | الحیوان
+ara-ahl-al-madinah-al-fadilah | آراء اہل المدینہ الفاضلہ | المدینۃ الفاضلہ
+ihsa-al-ulum | احصاء العلوم
+al-isharat-wa-al-tanbihat | الاشارات والتنبیہات | الاشارات
+kitab-al-najat | کتاب النجاہ | النجاۃ
+rasa-il-ikhwan-al-safa | رسائل اخوان الصفا | اخوان الصفا
+al-zij-al-sabi | الزیج الصابئ
+al-jami-bayn-al-ilm-wa-al-amal-al-nafi-fi-sina-at-al-hiyal | الجامع بین العلم والعمل النافع فی صناعۃ الحیل | کتاب الجزری
+kitab-al-hiyal | کتاب الحیل | الحیل
+surat-al-ard | صورۃ الارض
+al-jami-li-mufradat-al-adwiyah-wa-al-aghdhiyah | الجامع لمفردات الادویہ والاغذیہ | مفردات ابن بیطار
+kamil-al-sina-ah-al-tibbiyyah | کامل الصناعہ الطبیہ
+firdaws-al-hikmah | فردوس الحکمہ
+sharh-tashrih-al-qanun | شرح تشریح القانون
+al-tadhkirah-fi-ilm-al-hay-ah | التذکرہ فی علم الہیئہ
+zij-i-ilkhani | الزیج الایلخانی
+zij-i-sultani | زیج سلطانی
+miftah-al-hisab | مفتاح الحساب
+kitab-al-tafhim | کتاب التفہیم لاوائل صناعۃ التنجیم | التفہیم
+kitab-al-nabat | کتاب النبات | النبات
+kitab-al-judari-wa-al-hasbah | کتاب الجدری والحصبہ | چیچک اور خسرہ
+ahsan-al-taqasim-fi-ma-rifat-al-aqalim | احسن التقاسیم فی معرفۃ الاقالیم | احسن التقاسیم
+kitab-al-masalik-wa-al-mamalik | المسالک والممالک
+mu-jam-al-buldan | معجم البلدان
+kitab-al-taysir-fi-al-mudawat-wa-al-tadbir | التیسیر فی المداواہ والتدبیر | التیسیر
+kitab-al-bahir-fi-al-jabr | الباہر فی الجبر | الباہر
+risalah-fi-barahin-masa-il-al-jabr-wa-al-muqabalah | رسالہ فی براہین مسائل الجبر والمقابلہ
+al-shukuk-ala-jalinus | الشکوک علیٰ جالینوس
+al-zij-al-hakimi-al-kabir | الزیج الحاکمی الکبیر
+zij-al-sindhind | زیج السندہند
+tadhkirat-al-kahhalin | تذکرۃ الکحالین
+kitab-al-mukhtarat-fi-al-tibb | المختارات فی الطب
+fi-al-falsafah-al-ula | فی الفلسفہ الاولیٰ
+kitab-al-musiqa-al-kabir | کتاب الموسیقیٰ الکبیر
+al-fusul-fi-al-hisab-al-hindi | الفصول فی الحساب الہندی
+al-risalah-al-muhitiyyah | الرسالہ المحیطیہ
+near:
+Al-Muqaddimah | مقدمہ ابن خلدون; المقدمہ | ابن خلدون کا تاریخ کا مقدمہ؛ یہاں تاریخ شمار نہیں
+Kitab al-'Ashr Maqalat fi al-'Ayn | العشر مقالات فی العین | حنین بن اسحاق کی، جو عیسائی تھے
+Dalalat al-Ha'irin | دلالۃ الحائرین | ابن میمون کی، جو یہودی عالم تھے

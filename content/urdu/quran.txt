@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../quran.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === quran-animals
 prompt: قرآن میں ذکر کیے گئے کسی جانور کا نام بتائیں
 stopwords: جانور
@@ -3016,3 +3015,400 @@ Ar-Rahman | رحمٰن | سورۂ رحمٰن کی 78 آیات ہیں۔
 Ya-Sin | یٰسین; یس; یاسین | سورۂ یٰسین کی 83 آیات ہیں۔
 Al-Kahf | کہف | سورۂ کہف کی 110 آیات ہیں۔
 Al-Baqarah | بقرہ | یہ سب سے لمبی سورت ہے، 286 آیات کی۔
+
+=== quran-other-surah-names
+prompt: قرآن کی کسی سورت کا دوسرا نام بتائیں، وہ نہیں جو آج مصحف میں لکھا ہوتا ہے (جیسے سورۂ فاتحہ کا نام «ام الکتاب»)
+stopwords: سورہ, سورۃ, سورت
+answers:
+umm-al-kitab | ام الکتاب
+umm-al-qur-an | ام القرآن
+al-sab-al-mathani | السبع المثانی | سبع مثانی; سات دہرائی جانے والی آیتیں
+al-hamd | الحمد | سورہ الحمد; الحمد شریف
+tabarak | تبارک | تبارک الذی
+bara-ah | براءت | سورہ براءت
+bani-isra-il | بنی اسرائیل | سورہ بنی اسرائیل
+al-mu-awwidhatayn | المعوذتین | معوذتین
+al-shifa | الشفاء | شفا; شافیہ
+heart-of-the-qur-an | قلب القرآن | قرآن کا دل
+bride-of-the-qur-an | عروس القرآن | قرآن کی دلہن
+al-qital | قتال | القتال
+al-mu-min | المؤمن | مومن
+al-ruqyah | الرقیہ | رقیہ; دم
+al-zahrawan | الزہراوین | زہراوان; زہراوین; دو روشن سورتیں
+al-kanz | الکنز | کنز; خزانہ
+al-salah | الصلوٰۃ | صلوٰۃ; نماز والی سورت
+al-qur-an-al-azim | القرآن العظیم | قرآن عظیم
+al-mani-ah | المانعہ | مانعہ; روکنے والی
+al-munjiyah | المنجیہ | منجیہ; نجات دینے والی
+al-dahr | الدہر | دہر
+subhan | سبحان | سورہ سبحان
+al-mala-ikah | الملائکہ | ملائکہ; فرشتے
+al-din | الدین | دین
+al-fadihah | الفاضحہ | فاضحہ; رسوا کرنے والی
+al-kafiyah | الکافیہ | کافیہ
+al-wafiyah | الوافیہ | وافیہ
+al-asas | الاساس | اساس; بنیاد
+surat-badr | بدر | سورہ بدر
+al-ni-am | النعم | نعم; نعمتیں
+surat-sulayman | سلیمان | سورہ سلیمان
+surat-musa | موسیٰ | سورہ موسی; الکلیم
+surat-dawud | داؤد | سورہ داؤد
+banu-al-nadir | بنی نضیر | سورہ بنی نضیر; بنو نضیر
+al-hawariyyun | الحواریین | حواریین; حواری
+al-ghuraf | الغرف | غرف; بالا خانے
+al-shari-ah | الشریعہ | شریعت; شریعہ
+al-uqud | العقود | عقود; معاہدے
+al-tasa-ul | التساؤل | تساؤل; عم
+ahl-al-kitab | اہل الکتاب | اہل کتاب
+al-adhab | العذاب | عذاب
+sanam-al-qur-an | سنام القرآن | قرآن کی چوٹی
+al-tawdi | التودیع | تودیع; الوداع
+al-tawl | الطول | طول
+al-masabih | المصابیح | مصابیح; چراغ
+al-imtihan | الامتحان | امتحان
+al-mawaddah | المودہ | مودت
+al-nisa-al-qusra | النساء القصریٰ | چھوٹی سورہ نساء
+al-zihar | الظہار | ظہار
+al-madaji | المضاجع | مضاجع; بستر
+al-jami-ah | الجامعہ | جامعہ
+al-dhabih | الذبیح | ذبیح
+al-munajah | المناجاۃ | مناجات
+al-tafwid | التفویض | تفویض
+al-waqiyah | الواقیہ | واقیہ
+al-ibadah | العبادہ | عبادت
+al-muqashqishah | المقشقشہ | مقشقشہ
+al-munaqqirah | المنقرہ | منقرہ
+al-buhuth | البحوث | بحوث
+al-hafirah | الحافرہ | حافرہ
+al-mudamdimah | المدمدمہ | مدمدمہ
+al-munqidhah | المنقذہ | منقذہ
+al-basiqat | الباسقات | باسقات
+al-mu-sirat | المعصرات | معصرات
+fustat-al-qur-an | فسطاط القرآن | قرآن کا خیمہ
+al-infikak | الانفکاک | انفکاک
+near:
+Al-Fatihah | فاتحہ; سورۂ فاتحہ | یہ اس کا مشہور نام ہے؛ اس کا کوئی دوسرا نام بتائیں۔
+Al-Mulk | ملک; سورۂ ملک | یہ مشہور نام ہے؛ دوسرا نام بتائیں۔
+At-Tawbah | توبہ; سورۂ توبہ | یہ مشہور نام ہے؛ دوسرا نام بتائیں۔
+Al-Ikhlas | اخلاص; سورۂ اخلاص | یہ مشہور نام ہے؛ دوسرا نام بتائیں۔
+
+=== quran-questions
+prompt: قرآن میں پوچھا گیا کوئی سوال بتائیں، اللہ کا ہو یا کسی اور کا (جیسے «کیا وہ قرآن پر غور نہیں کرتے؟»)
+answers:
+which-of-your-lord-s-favours-will-you-deny | تم اپنے رب کی کون کون سی نعمتوں کو جھٹلاؤ گے؟ | فبای آلاء ربکما تکذبان
+am-i-not-your-lord | کیا میں تمہارا رب نہیں؟ | الست بربکم; عہد الست
+have-you-not-seen-what-your-lord-did-with-the-people-of-the-elephant | کیا تم نے نہیں دیکھا کہ تمہارے رب نے ہاتھی والوں کے ساتھ کیا کیا؟ | الم تر کیف; ہاتھی والوں کے ساتھ کیا کیا
+have-you-seen-the-one-who-denies-the-religion | کیا تم نے اسے دیکھا جو دین کو جھٹلاتا ہے؟ | ارایت الذی; دین کو جھٹلانے والا
+what-is-the-night-of-decree | شب قدر کیا ہے؟ | وما ادراک ما لیلۃ القدر; لیلۃ القدر کیا ہے
+did-we-not-open-your-chest-for-you | کیا ہم نے تمہارا سینہ نہیں کھول دیا؟ | الم نشرح
+are-those-who-know-equal-to-those-who-do-not-know | کیا جاننے والے اور نہ جاننے والے برابر ہیں؟ | کیا علم والے اور بے علم برابر ہیں; ہل یستوی الذین یعلمون
+who-can-intercede-with-him-except-by-his-permission | کون ہے جو اس کی اجازت کے بغیر سفارش کرے؟ | من ذا الذی یشفع
+is-the-reward-of-good-anything-but-good | کیا احسان کا بدلہ احسان کے سوا کچھ ہے؟ | ہل جزاء الاحسان
+did-he-not-find-you-an-orphan-and-give-you-shelter | کیا اس نے تمہیں یتیم پا کر ٹھکانا نہیں دیا؟ | الم یجدک یتیما
+will-you-place-in-it-one-who-causes-corruption-and-sheds-blood | کیا تو زمین میں اسے بنائے گا جو فساد کرے اور خون بہائے؟ | اتجعل فیہا; خون بہانے والا
+what-do-you-worship-after-me | میرے بعد تم کس کی عبادت کرو گے؟ | ما تعبدون من بعدی
+what-is-that-in-your-right-hand-musa | اے موسیٰ، تمہارے دائیں ہاتھ میں کیا ہے؟ | وما تلک بیمینک یا موسی
+is-there-any-creator-other-than-allah | کیا اللہ کے سوا کوئی اور خالق ہے؟ | ہل من خالق غیر اللہ
+o-maryam-where-did-you-get-this | اے مریم، یہ تمہارے پاس کہاں سے آیا؟ | انی لک ہذا
+are-you-really-yusuf | کیا تم ہی یوسف ہو؟ | کیا واقعی تم یوسف ہو
+would-you-like-to-eat-the-flesh-of-your-dead-brother | کیا تم میں سے کوئی اپنے مردہ بھائی کا گوشت کھانا پسند کرے گا؟ | مردہ بھائی کا گوشت
+whose-is-the-kingdom-today | آج بادشاہی کس کی ہے؟ | لمن الملک الیوم
+where-are-you-going | تم کہاں جا رہے ہو؟ | فاین تذہبون
+what-deceived-you-about-your-generous-lord | تجھے اپنے کریم رب سے کس چیز نے دھوکے میں ڈالا؟ | ما غرک بربک الکریم
+do-they-not-look-at-the-camels-how-they-were-created | کیا وہ اونٹوں کو نہیں دیکھتے کہ کیسے پیدا کیے گئے؟ | اونٹ کیسے پیدا کیے گئے; افلا ینظرون الی الابل
+who-are-my-helpers-for-allah | اللہ کی راہ میں میرے مددگار کون ہیں؟ | من انصاری الی اللہ
+when-is-the-help-of-allah | اللہ کی مدد کب آئے گی؟ | متی نصر اللہ
+who-will-give-life-to-bones-when-they-have-crumbled | ہڈیوں کو کون زندہ کرے گا جب وہ گل چکی ہوں؟ | بوسیدہ ہڈیوں کو کون زندہ کرے گا; من یحیی العظام
+do-you-order-people-to-be-good-and-forget-yourselves | کیا تم لوگوں کو نیکی کا حکم دیتے ہو اور خود کو بھول جاتے ہو؟ | اتامرون الناس بالبر
+has-the-story-of-musa-reached-you | کیا تمہیں موسیٰ کا قصہ پہنچا؟ | ہل اتاک حدیث موسی
+do-you-not-love-that-allah-should-forgive-you | کیا تم نہیں چاہتے کہ اللہ تمہیں بخش دے؟ | الا تحبون ان یغفر اللہ لکم
+did-you-create-it-or-are-we-the-creator | اسے تم پیدا کرتے ہو یا ہم؟ | خالق تم ہو یا ہم
+where-is-the-escape | بھاگنے کی جگہ کہاں ہے؟ | این المفر
+is-there-more | کیا کچھ اور ہے؟ | ہل من مزید
+what-put-you-into-saqar | تمہیں سقر میں کس چیز نے ڈالا؟ | ما سلککم فی سقر
+what-prevented-you-from-bowing-down | تجھے سجدہ کرنے سے کس چیز نے روکا؟ | ما منعک الا تسجد
+did-you-say-to-people-take-me-and-my-mother-as-gods | کیا تم نے لوگوں سے کہا تھا کہ مجھے اور میری ماں کو معبود بنا لو؟ | عیسیٰ سے قیامت کا سوال
+how-will-allah-bring-this-town-back-to-life-after-its-death | اللہ اس بستی کو مرنے کے بعد کیسے زندہ کرے گا؟ | مردہ بستی کیسے زندہ ہوگی
+how-will-i-have-a-child-when-no-man-has-touched-me | میرے ہاں بچہ کیسے ہوگا جبکہ مجھے کسی مرد نے نہیں چھوا؟ | مریم کا سوال
+who-did-this-to-our-gods-ibrahim | اے ابراہیم، کیا ہمارے معبودوں کے ساتھ یہ تم نے کیا؟ | کیا بت تم نے توڑے
+how-long-did-you-stay | تم کتنی دیر رہے؟ | کم لبثتم; کتنی دیر سوئے
+who-is-better-in-speech-than-one-who-calls-to-allah | اس سے اچھی بات کس کی جو اللہ کی طرف بلائے؟ | ومن احسن قولا
+is-allah-not-enough-for-his-servant | کیا اللہ اپنے بندے کے لیے کافی نہیں؟ | الیس اللہ بکاف عبدہ
+is-allah-not-the-best-of-judges | کیا اللہ سب حاکموں سے بڑا حاکم نہیں؟ | الیس اللہ باحکم الحاکمین
+is-your-throne-like-this | کیا آپ کا تخت ایسا ہی ہے؟ | اہکذا عرشک
+shall-i-show-you-the-tree-of-eternity | کیا میں تمہیں ہمیشگی کا درخت بتاؤں؟ | شجرۃ الخلد
+who-has-woken-us-from-our-sleeping-place | ہمیں ہماری خواب گاہ سے کس نے اٹھایا؟ | من بعثنا من مرقدنا
+for-what-sin-was-she-killed | اسے کس گناہ پر مارا گیا؟ | بای ذنب قتلت
+did-no-warner-come-to-you | کیا تمہارے پاس کوئی ڈرانے والا نہیں آیا؟ | الم یاتکم نذیر
+do-you-argue-with-me-about-allah-when-he-has-guided-me | کیا تم اللہ کے بارے میں مجھ سے جھگڑتے ہو؟ | اتحاجونی فی اللہ
+is-there-not-among-you-one-right-minded-man | کیا تم میں کوئی بھلا آدمی نہیں؟ | الیس منکم رجل رشید
+have-you-made-a-hole-in-it-to-drown-its-people | کیا آپ نے اس میں سوراخ کیا کہ اس کے لوگوں کو ڈبو دیں؟ | کشتی میں سوراخ کیوں کیا
+do-they-have-feet-to-walk-with | کیا ان کے پاؤں ہیں جن سے وہ چلیں؟ | بتوں کے پاؤں ہیں کیا
+have-i-failed-even-to-be-like-this-crow | کیا میں اس کوے جیسا بھی نہ ہو سکا؟ | کوے جیسا
+should-i-keep-it-in-shame-or-bury-it-in-the-dust | اسے ذلت کے ساتھ رکھے یا مٹی میں دبا دے؟ | مٹی میں دبا دے
+who-told-you-this | آپ کو یہ کس نے بتایا؟ | من انباک ہذا
+what-thing-is-greatest-as-a-witness | گواہی میں سب سے بڑی چیز کیا ہے؟ | ای شیء اکبر شہادۃ
+have-you-no-desire-for-my-gods-ibrahim | اے ابراہیم، کیا تم میرے معبودوں سے پھر گئے ہو؟ | آزر کا سوال
+near:
+Who is your Lord, what is your religion, who is your Prophet? | تیرا رب کون ہے؟; من ربک; قبر کے سوالات | قبر کے سوالات حدیث میں ہیں (سنن ابی داود 4753)، قرآن میں نہیں۔
+
+=== quran-madani-surahs
+prompt: کسی مدنی سورت کا نام بتائیں (جو ہجرت کے بعد نازل ہوئی)
+stopwords: سورہ, سورۃ, سورت
+answers:
+surah-2 | سورۂ بقرہ | بقرہ; گائے
+surah-3 | سورۂ آل عمران | آل عمران; عمران
+surah-4 | سورۂ نساء | نساء
+surah-5 | سورۂ مائدہ | مائدہ
+surah-9 | سورۂ توبہ | توبہ; براءت
+surah-24 | سورۂ نور | نور
+surah-47 | سورۂ محمد | محمد; قتال
+surah-48 | سورۂ فتح | فتح
+surah-62 | سورۂ جمعہ | جمعہ
+surah-8 | سورۂ انفال | انفال
+surah-49 | سورۂ حجرات | حجرات
+surah-33 | سورۂ احزاب | احزاب
+surah-59 | سورۂ حشر | حشر
+surah-66 | سورۂ تحریم | تحریم
+surah-65 | سورۂ طلاق | طلاق
+surah-63 | سورۂ منافقون | منافقون
+surah-110 | سورۂ نصر | نصر
+surah-58 | سورۂ مجادلہ | مجادلہ
+surah-60 | سورۂ ممتحنہ | ممتحنہ
+surah-22 | سورۂ حج | حج
+surah-61 | سورۂ صف | صف
+surah-99 | سورۂ زلزال | زلزال; زلزلہ
+surah-57 | سورۂ حدید | حدید
+surah-64 | سورۂ تغابن | تغابن
+surah-98 | سورۂ بینہ | بینہ
+surah-76 | سورۂ دہر | دہر; انسان
+surah-13 | سورۂ رعد | رعد
+surah-55 | سورۂ رحمٰن | رحمٰن
+surah-114 | سورۂ ناس | ناس
+surah-113 | سورۂ فلق | فلق
+surah-112 | سورۂ اخلاص | اخلاص; قل ہو اللہ; قل ہو اللہ احد
+surah-108 | سورۂ کوثر | کوثر
+surah-97 | سورۂ قدر | قدر
+surah-83 | سورۂ مطففین | مطففین
+surah-107 | سورۂ ماعون | ماعون
+surah-100 | سورۂ عادیات | عادیات
+near:
+Al-Fatihah | فاتحہ; الحمد شریف; ام الکتاب; سبع مثانی; سورۂ فاتحہ | تقریباً تمام علماء کے نزدیک مکی ہے؛ مدنی ہونے کا قول مجاہد سے منقول ہے اور اسے سہو شمار کیا گیا ہے۔
+Ya-Sin | یٰسین; یس; یاسین; سورۂ یٰسین | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-Mulk | ملک; تبارک الذی; سورۂ ملک | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-Kahf | کہف; سورۂ کہف | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-Waqi'ah | واقعہ; سورۂ واقعہ | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Yusuf | یوسف; سورۂ یوسف | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Maryam | مریم; سورۂ مریم | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Ta-Ha | طٰہٰ; طہ; سورۂ طٰہٰ | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-Isra | بنی اسرائیل; اسراء; سورۂ بنی اسرائیل | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-'Ankabut | عنکبوت; سورۂ عنکبوت | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-Fil | فیل; سورۂ فیل | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-'Asr | عصر; سورۂ عصر | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-Kafirun | کافرون; سورۂ کافرون | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-'Alaq | علق; اقرا; اقرا باسم ربک; سورۂ علق | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+An-Naba | نبا; عم یتساءلون; سورۂ نبا | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Al-Fajr | فجر; سورۂ فجر | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Ash-Shams | شمس; سورۂ شمس | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+Ad-Duha | ضحیٰ; سورۂ ضحیٰ | مدینہ کے مصحف میں یہ مکی سورت ہے (ہجرت سے پہلے اتری)۔
+
+=== quran-translators
+prompt: کسی ایسے شخص کا نام بتائیں جس نے قرآن کا کسی دوسری زبان میں ترجمہ کیا
+stopwords: مولانا, مفتی, ڈاکٹر, علامہ, ترجمہ
+answers:
+abdullah-yusuf-ali | عبداللہ یوسف علی | یوسف علی
+marmaduke-pickthall | مارماڈیوک پکتھال | پکتھال
+abul-a-la-mawdudi | ابو الاعلیٰ مودودی | مودودی; تفہیم القرآن
+ahmad-raza-khan | احمد رضا خان | اعلی حضرت; کنز الایمان
+muhammad-taqi-usmani | محمد تقی عثمانی | تقی عثمانی
+fateh-muhammad-jalandhari | فتح محمد جالندھری | جالندھری
+muhammad-junagarhi | محمد جوناگڑھی | جوناگڑھی
+shah-abdul-qadir-dehlawi | شاہ عبدالقادر دہلوی | شاہ عبدالقادر; موضح قرآن
+shah-waliullah-dehlawi | شاہ ولی اللہ دہلوی | شاہ ولی اللہ
+mustafa-khattab | مصطفیٰ خطاب | دی کلیئر قرآن
+muhammad-muhsin-khan | محمد محسن خان | محسن خان
+m-a-s-abdel-haleem | محمد عبدالحلیم | عبدالحلیم
+muhammad-asad | محمد اسد | لیوپولڈ ویس
+taqi-al-din-al-hilali | تقی الدین ہلالی | ہلالی
+george-sale | جارج سیل | سیل
+a-j-arberry | آرتھر آربری | آربری
+abdul-majid-daryabadi | عبدالماجد دریابادی | دریابادی
+muhammad-hamidullah | محمد حمید اللہ | حمید اللہ; ڈاکٹر حمیداللہ
+saheeh-international | صحیح انٹرنیشنل | ام محمد
+nazeer-ahmad-dehlvi | نذیر احمد دہلوی | ڈپٹی نذیر احمد
+wahiduddin-khan | وحید الدین خان
+safi-al-rahman-al-mubarakpuri | صفی الرحمٰن مبارکپوری | مبارکپوری
+elmal-l-hamdi-yaz-r | المالی حمدی یازر | حمدی یازر
+muhyiddin-khan | محی الدین خان
+quraish-shihab | قریش شہاب | محمد قریش شہاب
+abu-bakr-mahmud-gumi | ابوبکر محمود گومی | گومی
+abdullah-basmeih | عبداللہ باسمیہ | باسمیہ
+laleh-bakhtiar | لالہ بختیار
+abdalhaqq-and-aisha-bewley | عبدالحق اور عائشہ بیولی | بیولی; عائشہ بیولی
+john-medows-rodwell | جان راڈویل | راڈویل
+e-h-palmer | ای ایچ پامر | پامر
+n-j-dawood | این جے داؤد | نسیم داؤد
+ma-jian | ما جیان | محمد مکین
+besim-korkut | بسیم کورکوت | کورکوت
+elmir-kuliev | المیر کولیف | کولیف
+muhammad-sodiq-muhammad-yusuf | محمد صادق محمد یوسف | محمد صادق
+mahdi-elahi-ghomshei | مہدی الٰہی قمشہ ای | قمشہ ای
+baha-al-din-khorramshahi | بہاء الدین خرمشاہی | خرمشاہی
+nuh-ha-mim-keller | نوح حا میم کیلر | نوح کیلر; کیلر
+girish-chandra-sen | گریش چندر سین
+robert-of-ketton | رابرٹ آف کیٹن | رابرٹ کیٹن
+alexander-ross | الیگزینڈر راس | راس
+andre-du-ryer | آندرے دو ریے | دو ریے
+regis-blachere | ریجس بلاشیر | بلاشیر
+ignaty-krachkovsky | اگناتی کراچکوفسکی | کراچکوفسکی
+hamza-roberto-piccardo | حمزہ رابرٹو پیکاردو | پیکاردو
+knut-bernstrom | کنوت برنسٹروم | برنسٹروم
+ali-muhsin-al-barwani | علی محسن البروانی | بروانی
+taj-mahmud-amroti | تاج محمود امروٹی | امروٹی
+mark-of-toledo | مارک آف ٹولیڈو
+wang-jingzhai | وانگ جنگژائی
+mirwaiz-muhammad-yusuf-shah | میر واعظ محمد یوسف شاہ | میر واعظ یوسف شاہ
+hamid-choi | حامد چوئی
+gordy-sablukov | گوردی سابلوکوف | سابلوکوف
+near:
+Ibn Kathir | ابن کثیر | انہوں نے عربی میں تفسیر لکھی، ترجمہ نہیں۔
+Rashad Khalifa | رشاد خلیفہ | اس نے نبی ﷺ کے بعد رسول ہونے کا دعویٰ کیا، جسے مسلمان رد کرتے ہیں؛ اس کا ترجمہ یہاں قبول نہیں۔
+
+=== quran-called-upon
+prompt: قرآن میں «اے…» کہہ کر پکارے گئے کسی فرد، گروہ یا چیز کا نام بتائیں (جیسے «اے ایمان والو» یا «اے آگ، ٹھنڈی ہو جا»)
+answers:
+o-you-who-believe | اے ایمان والو | یا ایہا الذین آمنوا; ایمان والے
+o-mankind | اے لوگو | یا ایہا الناس; اے انسانو
+o-children-of-israel | اے بنی اسرائیل | یا بنی اسرائیل
+o-children-of-adam | اے بنی آدم | یا بنی آدم; اے آدم کی اولاد
+o-prophet | اے نبی | یا ایہا النبی
+o-people-of-the-book | اے اہل کتاب | یا اہل الکتاب
+o-disbelievers | اے کافرو | یا ایہا الکافرون
+o-musa | اے موسیٰ | یا موسی
+o-our-lord | اے ہمارے رب | ربنا; اے میرے رب
+o-allah | اے اللہ | اللہم
+o-you-wrapped-in-garments | اے چادر میں لپٹنے والے | یا ایہا المزمل; مزمل
+o-you-who-are-covered | اے کپڑا اوڑھنے والے | یا ایہا المدثر; مدثر
+o-messenger | اے رسول | یا ایہا الرسول
+o-adam | اے آدم | یا آدم
+o-iblis | اے ابلیس | یا ابلیس
+o-ibrahim | اے ابراہیم | یا ابراہیم
+o-nuh | اے نوح | یا نوح
+o-maryam | اے مریم | یا مریم
+o-isa-son-of-maryam | اے عیسیٰ ابن مریم | یا عیسی ابن مریم; اے عیسی
+o-fire-be-coolness-and-safety | اے آگ، ٹھنڈی اور سلامتی والی ہو جا | یا نار کونی بردا; اے آگ
+o-ants | اے چیونٹیو | یا ایہا النمل
+o-reassured-soul | اے اطمینان والی جان | یا ایتہا النفس المطمئنہ; اے نفس مطمئنہ
+o-man | اے انسان | یا ایہا الانسان
+o-my-son | اے میرے بیٹے | یا بنی
+o-my-father | اے میرے ابا جان | یا ابت; اے ابا
+o-wives-of-the-prophet | اے نبی کی بیویو | یا نساء النبی
+o-dawud | اے داؤد | یا داؤد
+o-yahya | اے یحییٰ | یا یحیی
+o-zakariyya | اے زکریا | یا زکریا
+o-harun | اے ہارون | یا ہارون
+o-yusuf | اے یوسف | یوسف اعرض عن ہذا
+o-lut | اے لوط | یا لوط
+o-hud | اے ہود | یا ہود
+o-salih | اے صالح | یا صالح
+o-shu-ayb | اے شعیب | یا شعیب
+o-pharaoh | اے فرعون | یا فرعون
+o-mountains-repeat-praises-with-him | اے پہاڑو، اس کے ساتھ تسبیح کرو | یا جبال اوبی معہ; اے پہاڑو
+o-earth-swallow-your-water | اے زمین، اپنا پانی نگل جا | یا ارض ابلعی ماءک; اے زمین
+o-sky-withhold-your-rain | اے آسمان، تھم جا | یا سماء اقلعی; اے آسمان
+o-company-of-jinn-and-mankind | اے جنوں اور انسانوں کے گروہ | یا معشر الجن والانس
+o-my-people | اے میری قوم | یا قوم
+o-my-servants-who-have-transgressed-against-themselves | اے میرے بندو جنہوں نے اپنی جانوں پر زیادتی کی | یا عبادی الذین اسرفوا; اے میرے بندو
+o-sister-of-harun | اے ہارون کی بہن | یا اخت ہارون
+o-people-of-yathrib | اے یثرب والو | یا اہل یثرب
+o-chiefs | اے سردارو | یا ایہا الملا
+o-aziz | اے عزیز | یا ایہا العزیز
+o-haman | اے ہامان | یا ہامان
+o-my-two-companions-of-the-prison | اے میرے قید کے دو ساتھیو | یا صاحبی السجن
+o-son-of-my-mother | اے میری ماں کے بیٹے | یا ابن ام
+o-malik | اے مالک | یا مالک
+o-you-who-are-jews | اے یہودیو | یا ایہا الذین ہادوا
+o-you-who-disbelieve | اے کفر کرنے والو | یا ایہا الذین کفروا
+o-messengers | اے رسولو | یا ایہا الرسل
+o-people-of-understanding | اے عقل والو | یا اولی الالباب
+o-caravan | اے قافلے والو | ایتہا العیر
+o-people-of-insight | اے بصیرت والو | یا اولی الابصار; اے آنکھوں والو
+o-magician | اے جادوگر | یا ایہا الساحر
+o-samiri | اے سامری | یا سامری
+o-you-two-burdened-ones | اے دو بھاری گروہو | ایہا الثقلان; ثقلان
+o-you-upon-whom-the-reminder-has-been-sent-down | اے وہ جس پر ذکر اتارا گیا | یا ایہا الذی نزل علیہ الذکر
+o-you-who-were-given-the-book | اے وہ لوگو جنہیں کتاب دی گئی | یا ایہا الذین اوتوا الکتاب
+o-criminals-stand-apart-today | اے مجرمو، آج الگ ہو جاؤ | وامتازوا الیوم ایہا المجرمون; اے مجرمو
+near:
+Ya Sin | یٰس; یاسین | یٰس سورت 36 کے شروع کے دو حروف مقطعات ہیں، کسی کو پکارنا نہیں
+Ya Muhammad | اے محمد; یا محمد | قرآن نبی ﷺ کو کبھی نام سے نہیں پکارتا؛ «اے نبی» یا «اے رسول» کہتا ہے
+Ya waylata | یا ویلتی; ہائے افسوس | یہ غم کی پکار ہے، کسی کو بلانا نہیں
+
+=== quran-hour-events
+prompt: کوئی ایسی بات بتائیں جو قرآن کے مطابق قیامت قائم ہونے پر یا قیامت کے دن ہوگی (جیسے «آسمان پھٹ جائے گا»)
+answers:
+the-trumpet-is-blown | صور پھونکا جائے گا | صور
+the-sky-splits-open | آسمان پھٹ جائے گا | اذا السماء انشقت
+the-earth-shakes-with-its-quake | زمین زلزلے سے ہلا دی جائے گی | زلزلہ; اذا زلزلت الارض
+the-mountains-become-like-carded-wool | پہاڑ دھنکی ہوئی اون جیسے ہو جائیں گے | پہاڑ اون کی طرح
+people-become-like-scattered-moths | لوگ بکھرے پتنگوں کی طرح ہوں گے | بکھرے پروانے
+the-sun-is-wrapped-up | سورج لپیٹ دیا جائے گا | اذا الشمس کورت
+the-dead-rise-from-their-graves | مردے قبروں سے نکل آئیں گے | مردوں کا زندہ ہونا; قبروں سے اٹھنا
+the-deeds-are-weighed-on-the-scales | اعمال تولے جائیں گے | میزان; ترازو
+books-of-deeds-are-given-in-the-right-or-left-hand | اعمال نامے دائیں یا بائیں ہاتھ میں دیے جائیں گے | اعمال نامہ
+the-stars-scatter | ستارے بکھر جائیں گے | ستارے جھڑ جائیں گے
+the-stars-lose-their-light | ستارے بے نور ہو جائیں گے | ستاروں کی روشنی ختم
+the-seas-are-set-aflame | سمندر بھڑکا دیے جائیں گے | سمندروں میں آگ
+the-seas-burst-forth | سمندر پھوٹ بہیں گے | سمندر ابل پڑیں گے
+the-mountains-are-moved | پہاڑ چلائے جائیں گے | پہاڑوں کا چلنا
+the-earth-brings-out-its-burdens | زمین اپنے بوجھ نکال دے گی | واخرجت الارض اثقالہا
+the-earth-tells-its-news | زمین اپنی خبریں بتائے گی | زمین بولے گی
+the-graves-are-overturned | قبریں الٹ دی جائیں گی | قبریں اکھاڑ دی جائیں گی
+the-buried-baby-girl-is-asked-for-what-sin-she-was-killed | زندہ دفن بچی سے پوچھا جائے گا کہ کس گناہ پر ماری گئی | زندہ دفن کی گئی لڑکی
+limbs-bear-witness-against-their-owners | اعضاء اپنے مالکوں کے خلاف گواہی دیں گے | ہاتھ پاؤں گواہی دیں گے
+faces-turn-white-and-faces-turn-black | کچھ چہرے سفید اور کچھ سیاہ ہوں گے | چہرے سیاہ ہوں گے; چہرے روشن ہوں گے
+a-man-flees-from-his-brother-mother-father-wife-and-children | آدمی اپنے بھائی، ماں، باپ، بیوی اور بچوں سے بھاگے گا | بھائی سے بھاگنا
+every-nursing-mother-forgets-her-baby | ہر دودھ پلانے والی اپنے بچے کو بھول جائے گی | ماں بچے کو بھول جائے گی
+every-pregnant-woman-miscarries | ہر حاملہ کا حمل گر جائے گا | حمل گر جانا
+people-seem-drunk-though-they-are-not | لوگ نشے میں لگیں گے حالانکہ نشے میں نہ ہوں گے | لوگ مدہوش ہوں گے
+the-moon-is-eclipsed | چاند گہنا جائے گا | چاند گرہن
+the-sun-and-moon-are-joined | سورج اور چاند اکٹھے کر دیے جائیں گے | سورج چاند جمع ہوں گے
+hell-is-set-ablaze | دوزخ بھڑکائی جائے گی | جہنم دہکائی جائے گی
+paradise-is-brought-near | جنت قریب لائی جائے گی | جنت نزدیک
+hell-is-brought-forward | دوزخ سامنے لائی جائے گی | جہنم لائی جائے گی
+the-heaven-is-rolled-up-like-a-scroll | آسمان کاغذ کی طرح لپیٹ دیا جائے گا | آسمان لپیٹنا
+the-earth-is-changed-into-another-earth | زمین دوسری زمین سے بدل دی جائے گی | زمین بدل جائے گی
+the-angels-come-down-rank-upon-rank | فرشتے صف در صف آئیں گے | فرشتوں کی صفیں
+eight-angels-carry-the-throne | آٹھ فرشتے عرش اٹھائیں گے | عرش اٹھانے والے
+the-earth-shines-with-the-light-of-its-lord | زمین اپنے رب کے نور سے چمک اٹھے گی | زمین روشن ہوگی
+everyone-in-the-heavens-and-earth-falls-dead-at-the-trumpet-but-whom-allah-wills | صور پر آسمان و زمین والے بے ہوش ہو کر گر پڑیں گے، سوائے جسے اللہ چاہے | سب مر جائیں گے; سب بے ہوش ہوں گے
+gog-and-magog-are-let-loose | یاجوج ماجوج کھول دیے جائیں گے | یاجوج ماجوج
+the-beast-comes-out-of-the-earth | زمین سے جانور نکلے گا | دابۃ الارض
+the-sky-brings-a-visible-smoke | آسمان کھلا دھواں لائے گا | دھواں; دخان
+the-moon-split | چاند پھٹ گیا | شق القمر; چاند کے دو ٹکڑے
+the-she-camels-ten-months-pregnant-are-left-untended | دس ماہ کی گابھن اونٹنیاں چھوڑ دی جائیں گی | اونٹنیاں بے کار
+the-wild-beasts-are-gathered | جنگلی جانور اکٹھے کیے جائیں گے | وحشی جانور جمع ہوں گے
+the-souls-are-paired | جانیں جوڑ دی جائیں گی | واذا النفوس زوجت
+the-pages-are-spread-open | اعمال نامے کھول دیے جائیں گے | صحیفے پھیلائے جائیں گے
+the-sky-is-stripped-away | آسمان کی کھال اتار لی جائے گی | واذا السماء کشطت
+the-sky-becomes-like-molten-metal | آسمان پگھلے تانبے جیسا ہو جائے گا | آسمان پگھل جائے گا
+the-heaven-is-opened-and-becomes-gateways | آسمان کھول دیا جائے گا اور دروازے ہی دروازے ہو جائے گا | آسمان کے دروازے
+the-mountains-pass-like-clouds | پہاڑ بادلوں کی طرح اڑیں گے | پہاڑ بادل کی طرح
+the-earth-and-mountains-are-crushed-with-one-blow | زمین اور پہاڑ ایک ہی چوٹ میں ریزہ ریزہ ہوں گے | دکۃ واحدۃ
+the-earth-is-stretched-flat-and-casts-out-what-is-in-it | زمین پھیلا دی جائے گی اور جو اس میں ہے نکال پھینکے گی | زمین پھیلائی جائے گی
+the-sky-splits-open-with-clouds | آسمان بادلوں کے ساتھ پھٹے گا | تشقق السماء بالغمام
+hell-is-asked-are-you-full-and-says-are-there-more | دوزخ سے پوچھا جائے گا «کیا تو بھر گئی؟» وہ کہے گی «کیا اور ہے؟» | ہل من مزید
+man-asks-where-is-the-escape | انسان پوچھے گا «بھاگنے کی جگہ کہاں ہے؟» | این المفر
+the-shin-is-laid-bare | پنڈلی کھولی جائے گی | یوم یکشف عن ساق
+every-nation-is-seen-kneeling | ہر امت گھٹنوں کے بل ہوگی | گھٹنوں کے بل گری امتیں
+the-sky-sways-to-and-fro | آسمان لرزے گا | یوم تمور السماء مورا
+the-mountains-become-a-heap-of-pouring-sand | پہاڑ بہتی ریت کے ٹیلے ہو جائیں گے | پہاڑ ریت بن جائیں گے
+the-mountains-crumble-into-scattered-dust | پہاڑ اڑتی دھول ہو جائیں گے | ہباء منبثا; پہاڑ غبار ہو جائیں گے
+the-mountains-are-blown-away | پہاڑ اڑا دیے جائیں گے | واذا الجبال نسفت
+children-s-hair-turns-grey | بچوں کے بال سفید ہو جائیں گے | بچے بوڑھے ہو جائیں گے
+the-sky-becomes-frail-with-the-angels-at-its-edges | آسمان کمزور پڑ جائے گا اور فرشتے اس کے کناروں پر ہوں گے | فہی یومئذ واہیہ
+near:
+The Sirat (bridge) | پل صراط; صراط | دوزخ پر پل کا ذکر حدیث میں ہے؛ قرآن اس کا نام نہیں لیتا
+The Hawd (pool) | حوض; حوض کوثر | نبی ﷺ کے حوض کا ذکر حدیث میں ہے، قرآن میں نہیں
+The Dajjal | دجال | دجال کا ذکر حدیث میں ہے؛ قرآن اس کا نام نہیں لیتا
+The sun rises from the west | سورج کا مغرب سے نکلنا | قیامت کی یہ نشانی حدیث میں ہے؛ بعض اسے 6:158 («تمہارے رب کی بعض نشانیاں») میں دیکھتے ہیں، جس میں اس کا نام نہیں

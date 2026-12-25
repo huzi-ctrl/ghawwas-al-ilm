@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../prophets.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === history-ghazawat
 prompt: نبی ﷺ کی زندگی کی کسی فوجی مہم کا نام بتائیں، چاہے آپ خود لے کر گئے ہوں (غزوہ) یا کسی کو بھیجا ہو (سریہ)
 stopwords: غزوہ, جنگ, سریہ, معرکہ, بنو, بنی, واقعہ
@@ -2810,3 +2809,113 @@ a-furnace-built-for-him | ان کے لیے آگ کا الاؤ بنانا
 called-weak | کمزور کہا جانا | کہا
 his-head-pulled-by-his-brother | بھائی کا سر پکڑ کر کھینچنا
 sleep-on-journey-losing-the-fish | سفر میں مچھلی بھول جانا
+
+=== prophets-letters
+prompt: کسی ایسے حکمران، قوم یا شخص کا نام بتائیں جسے نبی ﷺ نے خط لکھا، یا کسی صحابی کا جو خط لے کر گئے یا جنہوں نے لکھا
+stopwords: بادشاہ, حکمران, بنو, اہل
+answers:
+heraclius | ہرقل | قیصر; قیصر روم; شاہ روم
+khosrow-ii | کسریٰ | خسرو پرویز; خسرو; شاہ ایران
+the-najashi | نجاشی | اصحمہ; شاہ حبشہ
+al-muqawqis | مقوقس | حاکم مصر; شاہ مصر
+musaylimah | مسیلمہ کذاب | مسیلمہ
+dihyah-al-kalbi | دحیہ کلبیؓ | دحیہ
+the-people-of-yemen | اہل یمن | یمن; یمن والے
+the-people-of-najran | اہل نجران | نجران; نجران کے عیسائی
+ali-ibn-abi-talib | علی بن ابی طالبؓ | حضرت علی; علی
+mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | امیر معاویہ; معاویہ
+al-mundhir-ibn-sawa | منذر بن ساویٰ | حاکم بحرین
+hawdhah-ibn-ali | ہوذہ بن علی | ہوذہ
+al-harith-al-ghassani | حارث غسانی | حارث بن ابی شمر; غسانی بادشاہ
+jayfar-of-oman | جیفر بن جلندی | شاہ عمان; عمان
+hatib-ibn-abi-balta-ah | حاطب بن ابی بلتعہؓ | حاطب
+abdullah-ibn-hudhafah | عبداللہ بن حذافہؓ | عبداللہ بن حذافہ سہمی
+amr-ibn-umayyah-al-damri | عمرو بن امیہ ضمریؓ | عمرو بن امیہ
+amr-ibn-al-as | عمرو بن العاصؓ
+al-ala-ibn-al-hadrami | علاء بن الحضرمیؓ | علاء حضرمی
+ubayy-ibn-ka-b | ابی بن کعبؓ
+thaqif | ثقیف | طائف والے
+badhan | باذان
+shuja-ibn-wahb | شجاع بن وہبؓ
+salit-ibn-amr | سلیط بن عمروؓ
+farwah-ibn-amr-al-judhami | فروہ بن عمرو جذامیؓ | فروہ
+jabalah-ibn-al-ayham | جبلہ بن ایہم | جبلہ
+the-magians-of-hajar | ہجر کے مجوسی | مجوس ہجر
+yuhannah-ibn-ru-bah | یحنہ بن رؤبہ | حاکم ایلہ
+the-people-of-jarba-and-adhruh | جرباء اور اذرح والے | جرباء; اذرح
+the-people-of-maqna | مقنا والے | مقنا
+amr-ibn-hazm | عمرو بن حزمؓ
+khalid-ibn-sa-id-ibn-al-as | خالد بن سعید بن العاصؓ | خالد بن سعید
+al-mughirah-ibn-shu-bah | مغیرہ بن شعبہؓ | مغیرہ
+juhaynah | جہینہ
+bilal-ibn-al-harith-al-muzani | بلال بن حارث مزنیؓ
+khath-am | خثعم
+banu-ghifar | بنو غفار | غفار
+banu-damrah | بنو ضمرہ | ضمرہ
+al-arqam-ibn-abi-al-arqam | ارقم بن ابی ارقمؓ | ارقم
+juhaym-ibn-al-salt | جہیم بن الصلتؓ | جہیم
+al-ala-ibn-uqbah | علاء بن عقبہؓ
+nu-aym-ibn-aws | نعیم بن اوسؓ | تمیم داری کے بھائی
+bakr-ibn-wa-il | بکر بن وائل
+abd-al-qays | عبدالقیس
+wa-il-ibn-hujr | وائل بن حجرؓ
+usaybikht-of-hajar | اسیبخت
+dughatir | ضغاطر | ضغاطر اسقف
+sam-an-ibn-amr | سمعان بن عمرو | بنو راقع
+nufathah-ibn-farwah | نفاثہ بن فروہ
+mahri-ibn-al-abyad | مہری بن ابیض | مہرہ
+near:
+The Emperor of China | شاہ چین; چین | کسی معتبر روایت میں نہیں کہ نبی ﷺ نے چین کو خط لکھا۔
+Queen of Sheba | ملکۂ سبا; بلقیس | انہیں سلیمانؑ نے خط لکھا تھا (قرآن 27:28–30)۔
+
+=== prophets-isra-miraj
+prompt: نبی ﷺ کے سفر اسراء و معراج کے کسی شخص، جگہ، چیز یا واقعے کا نام بتائیں
+answers:
+al-buraq | براق
+jibril | جبریلؑ | جبرائیل
+al-masjid-al-aqsa | مسجد اقصیٰ
+the-five-daily-prayers | پانچ نمازیں | نماز
+al-masjid-al-haram | مسجد حرام
+the-seven-heavens | سات آسمان
+sidrat-al-muntaha | سدرۃ المنتہیٰ | سدرۃ المنتہی; بیری کا درخت
+fifty-prayers-reduced-to-five | پچاس نمازیں جو پانچ رہ گئیں | پچاس نمازیں
+musa-in-the-sixth-heaven | چھٹے آسمان میں موسیٰؑ | حضرت موسی
+ibrahim-in-the-seventh-heaven | ساتویں آسمان میں ابراہیمؑ | حضرت ابراہیم
+leading-the-prophets-in-prayer | انبیاء کی امامت | انبیاء کو نماز پڑھانا
+the-cups-of-milk-and-wine | دودھ اور شراب کے پیالے | دودھ کا پیالہ
+surat-al-isra | سورۂ اسراء | سورہ بنی اسرائیل
+abu-bakr-called-al-siddiq | ابوبکرؓ، جو صدیق کہلائے | ابوبکر صدیق
+adam-in-the-first-heaven | پہلے آسمان میں آدمؑ | حضرت آدم
+isa-and-yahya-in-the-second-heaven | دوسرے آسمان میں عیسیٰؑ اور یحییٰؑ | حضرت عیسی; حضرت یحیی
+yusuf-in-the-third-heaven | تیسرے آسمان میں یوسفؑ | حضرت یوسف
+idris-in-the-fourth-heaven | چوتھے آسمان میں ادریسؑ | حضرت ادریس
+harun-in-the-fifth-heaven | پانچویں آسمان میں ہارونؑ | حضرت ہارون
+al-bayt-al-ma-mur | بیت المعمور | البیت المعمور
+the-opening-of-his-chest | شق صدر | سینہ چاک کرنا
+zamzam-water | زمزم کا پانی | زمزم
+the-golden-basin-of-wisdom-and-faith | حکمت اور ایمان سے بھرا سونے کا طشت | سونے کا طشت
+seeing-jibril-in-his-true-form | جبریلؑ کو اصل شکل میں دیکھنا | جبریل کی اصلی صورت
+quraysh-disbelieved-and-bayt-al-maqdis-was-shown-to-him | قریش کا انکار اور بیت المقدس کا دکھایا جانا | قریش کا جھٹلانا; بیت المقدس
+surat-al-najm | سورۂ نجم | النجم
+the-rivers-of-the-sidrah-the-nile-and-the-euphrates | سدرہ کی نہریں، نیل اور فرات | نیل; فرات
+al-kawthar | کوثر | نہر کوثر
+paradise-with-domes-of-pearl-and-soil-of-musk | جنت، موتی کے گنبد اور مشک کی مٹی | جنت
+malik-keeper-of-hell | مالک، دوزخ کا داروغہ | مالک; داروغہ جہنم
+the-dajjal | دجال
+musa-praying-in-his-grave-at-the-red-dune | سرخ ٹیلے کے پاس قبر میں نماز پڑھتے موسیٰؑ | موسی قبر میں نماز
+the-last-verses-of-surat-al-baqarah | سورۂ بقرہ کی آخری آیات | سورہ بقرہ کی آخری آیتیں
+forgiveness-for-whoever-dies-associating-nothing-with-allah | شرک نہ کرنے والے کی بخشش | شرک نہ کرنے والوں کی مغفرت
+the-ring-where-the-prophets-tie-their-mounts | وہ حلقہ جس سے انبیاء سواری باندھتے | حلقہ
+al-hijr | حجر (حطیم) | حطیم
+the-roof-of-his-house-opened | گھر کی چھت کا کھلنا | چھت
+has-he-been-sent-for | «کیا انہیں بلایا گیا ہے؟» | وقد ارسل الیہ
+the-scratching-of-the-pens | قلموں کی آواز | صریف الاقلام
+those-who-scratched-their-faces-with-copper-nails | تانبے کے ناخنوں سے چہرے نوچنے والے | تانبے کے ناخن
+umm-hani | ام ہانیؓ
+the-caravan-of-quraysh-on-the-way | راستے میں قریش کا قافلہ | قافلہ
+the-scent-of-the-hairdresser-of-pharaoh-s-daughter | فرعون کی بیٹی کی کنگھی کرنے والی کی خوشبو | ماشطہ
+tell-your-ummah-to-use-cupping | «اپنی امت کو حجامہ کا حکم دیں» | حجامہ
+near:
+Seeing Allah | اللہ کا دیدار | صحابہ کا اختلاف تھا: عائشہؓ نے انکار کیا کہ آپ ﷺ نے اپنے رب کو دیکھا (بخاری 4855)، ابن عباسؓ نے کہا دل سے دیکھا (مسلم 176)
+27 Rajab | 27 رجب; ستائیس رجب | سفر کی تاریخ مصادر میں طے نہیں؛ علماء نے کئی تاریخیں بتائی ہیں
+Ta'if | طائف | طائف کا سفر الگ واقعہ تھا، اسراء سے پہلے

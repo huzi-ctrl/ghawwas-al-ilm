@@ -3647,3 +3647,437 @@ Acicalar | الصقل | Acicalar | To polish, from al-saql
 near:
 Hola | The RAE calls it an expressive word; it gives no Arabic source, and the story that it comes from "Allah" has none | Hola
 Gazpacho | Not of Arabic origin according to the RAE | Gazpacho
+
+=== arabic-lion-names
+prompt: Name an Arabic word for the lion, its cub or its mate (Arabic has hundreds, like asad)
+ar: اذكر اسمًا من أسماء الأسد أو ولده أو أنثاه (وهي كثيرة، مثل أسد)
+difficulty: hard
+source: Ibn Manzur, Lisan al-'Arab, under each word
+note: Many are descriptions that became names, and many are boys' names today.
+stopwords: the, al
+answers:
+level: 1
+Asad | أسد | Al-Asad; Assad | The everyday word
+Layth | ليث | Laith; Al-Layth; Leith | The strong one
+Usamah | أسامة | Usama; Osama | A proper name of the lion
+Hamzah | حمزة | Hamza | Also a man's name | Al-Zabidi, Taj al-'Arus
+Haydar | حيدر | Haydarah; Haidar; Haider; Hydar; حيدرة | 'Ali: "I am the one whose mother named him Haydarah" | Sahih Muslim 1807
+level: 2
+'Abbas | عباس | Abbas; Al-Abbas | The frowning one | Al-Zabidi, Taj al-'Arus
+Ghadanfar | غضنفر | Ghazanfar; Gazanfar | Thick-set lion
+Dirgham | ضرغام | Zargham; Dirghamah; Zirgham; ضرغامة | Mighty lion
+Shibl | شبل | Shibli; Lion cub | A cub
+level: 3
+Qaswarah | قسورة | Qaswara | Read as "lion" by many in Qur'an 74:51 | Qur'an 74:51; Ibn Manzur, Lisan al-'Arab
+Labu'ah | لبؤة | Labwah; Labuah; Lioness; Labwa | The lioness
+Daygham | ضيغم | Dhaigham; Zaigham; Daigham | The biter
+Hizabr | هزبر | Hizbar; Hizbr | Strong, bold lion
+Abu al-Harith | أبو الحارث | Al-Harith; Harith; Abul Harith | The lion's kunya | Al-Damiri, Hayat al-Hayawan
+level: 4
+Basil | باسل | Bassel; Basel | The fierce, brave one
+Hasur | هصور | Hasoor; Haysar | The one that breaks its prey
+'Anbasah | عنبسة | Anbasa; Anbas; عنبس | From frowning
+Ri'bal | رئبال | Ribal; Riybal | Also said of the wolf
+Ward | ورد | Al-Ward; Muza'far | The tawny, rose-coloured lion
+Aghlab | أغلب | Al-Aghlab | Thick-necked
+Humam | همام | Hammam; Al-Humam | Said of the lion by comparison with a brave chief
+Ashja' | أشجع | Ashja | The bravest
+Sa'idah | ساعدة | Saida; Saidah | A proper name of the lion
+Khadir | خادر | Mukhdir | A lion keeping to its thicket
+level: 5
+Dalhamas | دلهمس | Dalahmas | Bold, going about by night
+Furafisah | فرافصة | Furafis; Furafisa | Strong and fierce
+Hirmas | هرماس | Al-Hirmas | The fierce one that attacks
+Bayhas | بيهس | Baihas | The daring one
+Dirwas | درواس | Dirwaas | Big, thick-necked lion
+Zahdam | زهدم | Zahdam | A name of the lion
+Simmah | صمة | Al-Simmah; Simma | The brave one
+Jahdam | جهضم | Jahdham; Jahzam | Broad and big-chested
+Hawwas | هواس | Al-Hawwas | The night prowler
+Firnas | فرناس | Farnas | From breaking the neck of its prey
+Nahham | نهام | Al-Nahham; Nahhaam | From its growl
+level: 6
+Fadawkas | فدوكس | Fadaukas | The heavy, rough one
+Dubarim | ضبارم | Dubarimah | Strongly built lion
+Khuba'thinah | خبعثنة | Khubathina | Huge and strong
+'Arandas | عرندس | Arandas | Strong lion; also said of a camel
+'Athamtham | عثمثم | Athamtham | From the weight of its tread
+Daytham | ضيثم | Daitham; Dubathim | A form of daygham
+'Afarna | عفرنى | Afarnah | Named for its strength
+near:
+Lion | Say it in Arabic.
+Namir | That is the leopard or tiger. | Nimr; Tiger
+Fahd | That is the cheetah. | Cheetah
+Dhi'b | That is the wolf. | Dhib; Zeeb
+
+=== arabic-birds
+prompt: Give the Arabic word for any bird
+ar: اذكر اسم طائر بالعربية
+difficulty: medium
+source: Ibn Manzur, Lisan al-'Arab; al-Damiri, Hayat al-Hayawan al-Kubra; Hans Wehr
+stopwords: bird
+answers:
+level: 1
+Ghurab | غراب | Ghuraab | Crow
+Hamamah | حمامة | Hamam; Hamama; حمام | Dove or pigeon
+Dajajah | دجاجة | Dajaj; Dajaja; دجاج | Hen, chicken
+'Usfur | عصفور | Usfoor; Asfour | Sparrow, small bird
+Hudhud | هدهد | Hud hud; Hoopoe in Arabic | Hoopoe; it brought Sulayman news of Saba' (Qur'an 27:20)
+level: 2
+Nasr | نسر | Nisr | Vulture, eagle
+Saqr | صقر | Sagr; Saker | Falcon
+Dik | ديك | Deek; Dīk | Rooster
+Tawus | طاووس | Taus; Tawoos | Peacock
+Babgha' | ببغاء | Babagha; Babbagha | Parrot
+Bumah | بومة | Bum; Boomah; بوم | Owl
+Battah | بطة | Batt; Batta; بط | Duck
+level: 3
+Bulbul | بلبل | Bulbul bird | Nightingale-like songbird
+Na'amah | نعامة | Na'ama bird; نعام | Ostrich
+Shahin | شاهين | Shaheen | Peregrine falcon
+'Uqab | عقاب | Oqab; Uqaab | Eagle; also the name of the Prophet's ﷺ banner
+Bazi | باز | Baz; Al-Bazi; بازي | Hawk
+Salwa | سلوى | Salwaa | Quail, sent down to the Children of Israel (Qur'an 2:57)
+Hida'ah | حدأة | Hidaah; Hadaa | Kite; one of the five that may be killed in ihram
+Iwazzah | إوزة | Wazzah; Iwazz; Wizz; وزة; إوز | Goose
+Khuffash | خفاش | Khufash; Watwat; وطواط | Bat; the old books count it with the birds
+level: 4
+Laqlaq | لقلق | Laklak | Stork
+Qumri | قمري | Qumriyyah; Gumri | Turtle dove
+Hubara | حبارى | Houbara; Hubarah | Bustard
+Kurki | كركي | Kurkiy | Crane
+Hajal | حجل | Hajalah | Partridge
+Qata | قطا | Qatah; قطاة | Sandgrouse
+Nawras | نورس | Nawrus | Seagull | Hans Wehr
+Khuttaf | خطاف | Khutaf; Sununu; سنونو | Swallow
+'Andalib | عندليب | Andaleeb | Nightingale
+Zurzur | زرزور | Zarzur | Starling
+Bashiq | باشق | Bashaq | Sparrowhawk
+Farkh | فرخ | Farrukh | Chick, young bird
+Baja'ah | بجعة | Baja; بجع | Pelican; many today say it for the swan | Al-Damiri, Hayat al-Hayawan; Hans Wehr
+level: 5
+Rakhamah | رخمة | Rakham; رخم | Egyptian vulture
+Surad | صرد | Surd | Shrike; the Prophet ﷺ forbade killing it | Sunan Abi Dawud 5267
+Karawan | كروان | Karwan | Curlew
+Durraj | دراج | Duraj | Francolin
+Fakhitah | فاختة | Fakhta; Fakhita | Ring dove
+Sumana | سمانى | Summan; Suman; سمان | Quail
+'Aq'aq | عقعق | Aqaq | Magpie
+Shahrur | شحرور | Shuhrur; Shahroor | Blackbird
+Nuham | نحام | Nuhaam; Flamingo in Arabic | Flamingo
+Abu Qirdan | أبو قردان | Abu Qerdan | Cattle egret | Hans Wehr
+level: 6
+Warashan | ورشان | Warshan | A wild pigeon
+Subad | سبد | Subd | A soft-feathered bird; water runs off its back
+Bughath | بغاث | Bighath; Abghath | Slow, dust-coloured birds that others hunt
+Sa'wah | صعوة | Sawah | Tiny bird, smaller than a sparrow
+Yu'yu' | يؤيؤ | Yuyu | Small bird of prey, like a sparrowhawk
+Titawa | طيطوى | Titwa | Sandpiper
+near:
+Crow | Say it in Arabic.
+Eagle | Say it in Arabic.
+Parrot | Say it in Arabic.
+Owl | Say it in Arabic.
+Sparrow | Say it in Arabic.
+Peacock | Say it in Arabic.
+
+=== arabic-countries
+prompt: Say a country's name in Arabic (like Misr for Egypt)
+ar: اذكر اسم دولة بالعربية (مثل مصر)
+difficulty: easy
+source: The Arabic names used by the United Nations (UNTERM, country names)
+note: The names most different from English score more.
+stopwords: al, the, country, state
+answers:
+level: 1
+Misr | مصر | Masr; Misr Egypt | Egypt
+Al-Sa'udiyyah | السعودية | Saudiyya; Saudia; Al-Mamlakah al-Arabiyyah al-Suudiyyah | Saudi Arabia
+Filastin | فلسطين | Falasteen; Falastin; Filisteen | Palestine
+Suriya | سوريا | Suriyah; Souria; سورية | Syria
+Al-'Iraq | العراق | Iraq; Al-Iraq | Iraq
+level: 2
+Al-Hind | الهند | Hind; Hindustan | India
+Al-Maghrib | المغرب | Maghrib; Al-Maghreb | Morocco
+Al-Urdun | الأردن | Urdun; Urdunn | Jordan
+Al-Yaman | اليمن | Yaman; Al-Yemen | Yemen
+Turkiya | تركيا | Turkiyya; Turkiye | Turkey
+Lubnan | لبنان | Libnan | Lebanon
+Bakistan | باكستان | Bakstan | Pakistan
+Amrika | أمريكا | Amreeka; Al-Wilayat al-Muttahidah; الولايات المتحدة | The United States
+Al-Kuwayt | الكويت | Kuwayt; Al-Kuwait | Kuwait
+Qatar | قطر | Katar; Gatar | Qatar
+level: 3
+Faransa | فرنسا | Firansa | France
+Al-Sin | الصين | Seen; As-Sin; Al-Seen | China
+Britaniya | بريطانيا | Biritaniya; Al-Mamlakah al-Muttahidah; المملكة المتحدة; Injiltira; إنجلترا | Britain
+Al-Jaza'ir | الجزائر | Jazair; Al-Jazair | Algeria
+Tunis | تونس | Tunus | Tunisia
+Al-Bahrayn | البحرين | Bahrayn; Al-Bahrain | Bahrain, "the two seas"
+Al-Imarat | الإمارات | Emarat; Imarat | The United Arab Emirates
+'Uman | عمان | Oman; Umaan | Oman
+Al-Sudan | السودان | Sudan; As-Sudan | Sudan
+Libya | ليبيا | Leebya | Libya
+Isbaniya | إسبانيا | Asbaniya | Spain
+Almaniya | ألمانيا | Alemania; Almanya | Germany
+Rusiya | روسيا | Roosiya; Rusya | Russia
+Italiya | إيطاليا | Eetaliya | Italy
+Al-Yaban | اليابان | Yaban | Japan
+Iran | إيران | Eeran | Iran
+level: 4
+Al-Yunan | اليونان | Yunan; Younan | Greece
+Al-Barazil | البرازيل | Barazil | Brazil
+Hulanda | هولندا | Holanda | The Netherlands
+Al-Habashah | الحبشة | Habasha; Ithyubiya; إثيوبيا | Ethiopia, by its old name
+Al-Burtughal | البرتغال | Burtughal; Burtugal | Portugal
+Swisra | سويسرا | Suwisra; Suisra | Switzerland
+Al-Nimsa | النمسا | Nimsa; An-Nimsa | Austria
+Ustraliya | أستراليا | Ostraliya | Australia
+Kanada | كندا | Kanadaa | Canada
+Al-Majar | المجر | Majar | Hungary
+Baljika | بلجيكا | Balgika | Belgium
+Afghanistan | أفغانستان | Afganistan | Afghanistan
+Mali | مالي | Malee | Mali
+level: 5
+Qubrus | قبرص | Kubrus; Qibris | Cyprus
+Rumaniya | رومانيا | Romaniya | Romania
+Bulanda | بولندا | Bolanda; Pulanda | Poland
+Al-Suwayd | السويد | Suwayd; As-Suwaid | Sweden
+Finlanda | فنلندا | Finlandiya | Finland
+Al-Danimark | الدنمارك | Danimark; Denmark in Arabic | Denmark
+Mawritaniya | موريتانيا | Moritaniya; Shinqit; شنقيط | Mauritania
+Tashad | تشاد | Tshad | Chad
+level: 6
+Al-Jabal al-Aswad | الجبل الأسود | Jabal al-Aswad | Montenegro, "the black mountain"
+Al-Ra's al-Akhdar | الرأس الأخضر | Ras al-Akhdar | Cape Verde, "the green cape"
+Sahil al-'Aj | ساحل العاج | Kut Difwar; كوت ديفوار | Ivory Coast
+Juzur al-Qamar | جزر القمر | Juzur al-Qumur; Juzur al-Qumr | The Comoros, often read "islands of the moon"
+near:
+Egypt | Say its Arabic name.
+Morocco | Say its Arabic name.
+Germany | Say its Arabic name.
+Greece | Say its Arabic name.
+Austria | Say its Arabic name.
+Algeria | Say its Arabic name.
+
+=== arabic-fruit-veg
+prompt: Name a fruit, vegetable, nut, herb or spice in Arabic
+ar: اذكر اسم فاكهة أو خضرة أو مكسرات أو عشبة أو توابل بالعربية
+difficulty: easy
+source: Hans Wehr, A Dictionary of Modern Written Arabic; verses given with the answer
+stopwords: fruit, vegetable
+answers:
+level: 1
+Tamr | تمر | Tamar; Balah; بلح | Dates
+Tuffah | تفاح | Tufah; Tuffahah; تفاحة | Apples
+Mawz | موز | Moz; Mooz | Bananas
+'Inab | عنب | Inab; Enab | Grapes
+Burtuqal | برتقال | Burtuqaal; Bortoqal | Oranges
+level: 2
+Zaytun | زيتون | Zaitoon; Zaytoon | Olives
+Tin | تين | Teen; Tīn | Figs
+Rumman | رمان | Ruman; Romman | Pomegranates
+Basal | بصل | Basl | Onions
+Thum | ثوم | Thoom; Toom | Garlic
+Batatis | بطاطس | Batata; Batatas; بطاطا | Potatoes
+Tamatim | طماطم | Tamatem; Banadurah; Banadoura; بندورة | Tomatoes
+Battikh | بطيخ | Batikh; Batteekh | Watermelon
+Mangu | مانجو | Manga; Manjo; مانجا | Mango
+Laymun | ليمون | Limun; Laymoon | Lemons
+level: 3
+Khiyar | خيار | Khiyaar | Cucumbers
+Jazar | جزر | Gazar | Carrots
+Zanjabil | زنجبيل | Zanjabeel; Ginger in Arabic | Ginger (Qur'an 76:17)
+Filfil | فلفل | Fulful; Felfel | Pepper
+Farawlah | فراولة | Farawla; Frawla | Strawberries
+Ananas | أناناس | Ananaas | Pineapple
+Na'na' | نعناع | Nana; Naana | Mint
+Lawz | لوز | Loz; Looz | Almonds
+Khawkh | خوخ | Khokh; Khookh | Peaches
+Mishmish | مشمش | Mishmesh | Apricots
+Dhurah | ذرة | Dhura; Dura | Maize, corn
+Badhinjan | باذنجان | Batinjan; Bazinjan; Betinjan | Aubergine
+Kammun | كمون | Kamun; Kammoon | Cumin
+Khass | خس | Khas | Lettuce
+level: 4
+Kurkum | كركم | Kurkoum | Turmeric
+Qirfah | قرفة | Qirfa; Girfa | Cinnamon
+Za'faran | زعفران | Zaffran; Zafaran | Saffron
+Hayl | هيل | Hal; Heyl; حبهان; Habbahan | Cardamom
+Qaranful | قرنفل | Qurunful | Cloves
+Kuzbarah | كزبرة | Kuzbara; Kusbara | Coriander
+Sabanikh | سبانخ | Sabanekh | Spinach
+Qar' | قرع | Yaqtin; يقطين; Dubba'; دباء | Gourd, pumpkin; the Prophet ﷺ liked it | Sahih al-Bukhari 5379
+Kummathra | كمثرى | Kumthra; Ijjas; إجاص | Pears
+Jawafah | جوافة | Guafa; Gawafa | Guavas
+Fustuq | فستق | Fustoq; Fostok | Pistachios
+Jawz | جوز | Joz; Gooz | Walnuts
+Tut | توت | Toot | Berries, mulberries
+Malfuf | ملفوف | Kurunb; كرنب | Cabbage
+Bamiyah | بامية | Bamia; Bamya | Okra
+Ful | فول | Fool; Fuul | Broad beans
+'Adas | عدس | Adas; Ades | Lentils (Qur'an 2:61)
+level: 5
+Safarjal | سفرجل | Safarjil | Quince
+Shamandar | شمندر | Shawandar; Banjar; بنجر | Beetroot
+Fijl | فجل | Figl | Radish
+Baqdunis | بقدونس | Baqdunas | Parsley
+Rayhan | ريحان | Rihan | Basil (Qur'an 55:12)
+Karaz | كرز | Karz | Cherries
+Shammam | شمام | Shamam | Melon
+Bunduq | بندق | Bondoq | Hazelnuts
+Qarnabit | قرنبيط | Zahrah; زهرة | Cauliflower
+level: 6
+Khurshuf | خرشوف | Ardi Shawki; أرضي شوكي | Artichoke
+Sidr | سدر | Nabq; Nabaq; نبق | Lote fruit (Qur'an 56:28)
+Kabbad | كباد | Kubbad | A thick-skinned citron
+Hilyawn | هليون | Halyun | Asparagus
+near:
+Apple | Say it in Arabic.
+Banana | Say it in Arabic.
+Onion | Say it in Arabic.
+Dates | Say it in Arabic.
+Grapes | Say it in Arabic.
+Potato | Say it in Arabic.
+
+=== arabic-urdu-words
+prompt: Name an Urdu or Hindi word that comes from Arabic (like kitab or duniya)
+ar: اذكر كلمة أردية أو هندية أصلها عربي (مثل كتاب ودنيا)
+difficulty: easy
+source: The etymologies of English and Urdu Wiktionary; Hans Wehr for the Arabic
+note: The Arabic word it came from counts too. Some changed their meaning on the way.
+stopwords: word, the
+answers:
+level: 1
+Kitab | كتاب | Kitaab | Book
+Duniya | دنيا | Dunya; Duniyaa | World
+Waqt | وقت | Vaqt; Wakt | Time
+Qalam | قلم | Kalam | Pen
+Mushkil | مشكل | Mushkeel | Difficult
+level: 2
+Insan | إنسان | Insaan | Human being
+Haqiqat | حقيقة | Haqeeqat; Haqiqa | Reality
+Muhabbat | محبة | Mohabbat; Mahabbah | Love
+Sabr | صبر | Sabar | Patience
+Khabar | خبر | Khabr | News
+Jawab | جواب | Jawaab | Answer
+Sawal | سؤال | Sawaal; Su'al | Question
+'Aql | عقل | Aql; Akal; Aqal | Mind, sense
+'Ilm | علم | Ilm | Knowledge
+Hisab | حساب | Hisaab | Calculation
+Shukriyah | شكر | Shukriya; Shukr | Thanks, from shukr
+level: 3
+Dawa | دواء | Dawaa; Dava | Medicine
+Hukumat | حكومة | Hukoomat; Hukumah | Government
+'Izzat | عزة | Izzat; Izzah | Honour
+Taqat | طاقة | Taaqat; Taqah | Strength
+Imtihan | امتحان | Imtihaan | Examination
+Madad | مدد | Madad | Help
+Safar | سفر | Safr | Journey
+Qismat | قسمة | Kismat; Qismah | Fate; in Arabic, a share
+Maqsad | مقصد | Maksad | Purpose
+Masjid | مسجد | Masjeed | Mosque
+Tarikh | تاريخ | Tareekh | Date, history
+'Ishq | عشق | Ishq; Ishk | Passionate love
+Fikr | فكر | Fikar | Worry; in Arabic, thought
+Ghusl | غسل | Ghusal | Bath
+Haram | حرام | Haraam | Forbidden
+Inqilab | انقلاب | Inquilab | Revolution; in Arabic, usually a coup
+level: 4
+Adalat | عدالة | Adaalat; Adalah | Court of law; in Arabic, justice
+Wazir | وزير | Vazir; Wazeer | Minister
+Tijarat | تجارة | Tijaarat; Tijarah | Trade
+Khidmat | خدمة | Khidmah | Service
+Ghalat | غلط | Galat | Wrong
+Akhbar | أخبار | Akhbaar | Newspaper; in Arabic, news
+Isti'mal | استعمال | Istemaal; Istimal | Use
+Intizar | انتظار | Intezaar; Intizaar | Waiting
+Mausam | موسم | Mawsim; Mosam | Weather; in Arabic, season
+Sahib | صاحب | Saheb; Sahab | Sir; in Arabic, companion or owner
+Tasvir | تصوير | Tasveer; Taswir | Picture; in Arabic, photographing
+Mulaqat | ملاقاة | Mulaqaat; Mulaqah | Meeting
+Zaroorat | ضرورة | Zarurat; Darurah | Need
+Ijazat | إجازة | Ijaazat; Ijazah | Permission; in Arabic now, also a holiday
+Khatarnak | خطر | Khatra; Khatar | Danger, with a Persian ending
+level: 5
+Taklif | تكليف | Takleef | Pain; in Arabic, giving a duty
+Jahaz | جهاز | Jahaaz | Ship; in Arabic, a device
+Taraqqi | ترق | Tarakki | Progress
+Iqtisadi | اقتصادي | Iqtisad; Iqtisaadi | Economic
+Tahqiq | تحقيق | Tehqeeq; Tahqeeq | Research
+Shikayat | شكاية | Shikaayat | Complaint
+Tahrik | تحريك | Tehreek; Tahreek | Movement; in Arabic, setting in motion
+Musafir | مسافر | Musaafir | Traveller
+Raqam | رقم | Raqm | Sum of money; in Arabic, a number
+level: 6
+Istifa | استعفاء | Isti'fa; Istefa | Resignation, from asking to be excused
+Mazaq | مذاق | Mazaaq; Madhaq | Joke; in Arabic, taste
+Gharib | غريب | Ghareeb; Garib | Poor; in Arabic, a stranger or strange
+Tamashah | تماش | Tamasha; Tamaasha | A show; from Arabic, walking together
+near:
+Pani | From Sanskrit, not Arabic. | Paani
+Dost | From Persian. | Dosti
+Ghar | From Sanskrit. | Makan
+Shehr | From Persian. | Shahar
+Khuda | From Persian. | Khudaa
+Namaz | From Persian; the Arabic is salah. | Namaaz
+Begum | From Turkish.
+
+=== arabic-pronouns
+prompt: Name an Arabic pronoun, or a pointing or question word (like huwa, hadha or man)
+ar: اذكر ضميرًا أو اسم إشارة أو اسمًا موصولًا أو اسم استفهام (مثل هو وهذا ومن)
+difficulty: medium
+source: Al-Hashimi, al-Qawa'id al-Asasiyyah; al-Ajurrumiyyah, the chapters on the definite nouns
+strict: no
+answers:
+level: 1
+Huwa | هو | Huwwa; Howa | He
+Hiya | هي | Hiyya; Heya | She
+Ana | أنا | Anaa | I
+Anta | أنت | Inta; Anti; Inti | You: anta to a man, anti to a woman
+Hadha | هذا | Hatha; Haza | This (masculine)
+Man | من | Mann; Meen | Who?
+level: 2
+Nahnu | نحن | Nahnoo; Ihna | We
+Hum | هم | Humm | They (men)
+Hadhihi | هذه | Hathihi; Hazihi | This (feminine)
+Dhalika | ذلك | Thalika; Zalika; Dhalik | That (masculine)
+Ma | ما | Maa; Madha; ماذا | What?
+Kayfa | كيف | Kaif; Kayf | How?
+Ayna | أين | Ayn; Aina; Wayn | Where?
+Mata | متى | Mataa | When?
+Antum | أنتم | Intum | You (men)
+level: 3
+Tilka | تلك | Tilk | That (feminine)
+Alladhi | الذي | Allathi; Allazi | Who, which (masculine)
+Allati | التي | Allatee | Who, which (feminine)
+Kam | كم | Kamm | How many?
+Hunna | هن | Hunn | They (women)
+Alladhina | الذين | Allatheena; Allazina | Those who (men)
+Ha'ula'i | هؤلاء | Haula; Haulai | These (people)
+Ula'ika | أولئك | Ulaika; Ulaaika | Those (people)
+Huna | هنا | Hunaa | Here
+Hunaka | هناك | Hunak | There
+Li-madha | لماذا | Limadha; Lima; لم | Why?
+level: 4
+Huma | هما | Humaa | They two
+Antuma | أنتما | Intuma | You two
+Antunna | أنتن | Intunna | You (women)
+Iyyaka | إياك | Iyyaaka; Iyyak | You, as the object: "You alone we worship"
+Ayy | أي | Ayyu | Which?
+Dha | ذا | Thaa; Dhaa | This, the short form
+Thamma | ثم | Thammah | There, over there
+level: 5
+Alladhani | اللذان | Allathani | The two who (masculine)
+Allatani | اللتان | Al-latani | The two who (feminine)
+Hadhani | هذان | Hathani | These two (masculine)
+Hatani | هاتان | Haatani | These two (feminine)
+Allawati | اللواتي | Allati plural; Al-lawati; اللاتي | Those who (women)
+Ayyana | أيان | Ayyaan | When? used of great events
+level: 6
+Alla'i | اللائي | Al-la'i; Allaai | Those who (women), as in Qur'an 65:4
+Dhanika | ذانك | Thanika | Those two (masculine), as in Qur'an 28:32
+Al-Ula | الأُلى | Alula | Those who, an old form
+near:
+He | Say it in Arabic.
+Fi | A preposition, not a pronoun. | Fee
+Hal | A question particle (harf), not a noun or pronoun.

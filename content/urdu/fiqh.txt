@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../fiqh.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === fiqh-madhhabs
 prompt: اسلامی فقہ یا عقیدے کے کسی پرانے یا موجودہ مذہب کا نام بتائیں
 stopwords: مذہب, مسلک, فقہ
@@ -90,6 +89,14 @@ sunnah-of-wudu | تحیۃ الوضو
 two-rak-ahs-of-ihram | احرام کی دو رکعتیں | احرام کے نفل
 prayer-on-returning-from-a-journey | سفر سے واپسی کی نماز
 wedding-night-prayer | شب زفاف کی نماز
+four-rak-ahs-before-dhuhr | ظہر سے پہلے چار رکعت | ظہر کی چار سنتیں
+two-rak-ahs-after-maghrib | مغرب کے بعد دو رکعت | مغرب کی دو سنتیں
+two-rak-ahs-after-isha | عشاء کے بعد دو رکعت | عشاء کی دو سنتیں
+combining-two-prayers | دو نمازیں جمع کرنا | جمع بین الصلاتین
+making-up-a-missed-prayer | قضا نماز | چھوٹی ہوئی نماز
+the-prayer-of-the-sick | بیمار کی نماز | مریض کی نماز
+funeral-prayer-at-the-grave | قبر پر نماز جنازہ
+salat-al-zawal | نماز زوال | صلاۃ الزوال
 near:
 Sajdat al-shukr | سجدۂ شکر | یہ ایک سجدہ ہے، نماز نہیں۔
 Sujud al-sahw | سجدۂ سہو | یہ نماز کا حصہ ہے، خود الگ نماز نہیں۔
@@ -751,6 +758,10 @@ qasabah | قصبہ | بانس
 sha-irah | جو کا دانہ | جو
 khatwah | قدم
 ghalwah | غلوہ | تیر کی مار
+irdabb | اردب
+marhalah | مرحلہ | منزل
+mudy | مدی
+araq | عرق
 
 === fiqh-food-slaughter
 prompt: کھانے، ذبح، شکار اور قربانی کے مسائل کی کوئی اصطلاح بتائیں
@@ -2596,3 +2607,276 @@ khiyar-al-majlis | خیار مجلس
 qismah | تقسیم | قسمت
 muzabanah | مزابنہ
 hukumat-adl | حکومتِ عدل
+
+=== fiqh-differences
+prompt: کوئی ایسا مسئلہ بتائیں جس میں چاروں فقہی مذاہب کا اختلاف ہے (جیسے نماز میں رفع یدین)
+stopwords: مسئلہ, کا, کی
+answers:
+raising-the-hands-before-and-after-bowing | رکوع سے پہلے اور بعد ہاتھ اٹھانا | رفع یدین; ہاتھ اٹھانا
+saying-amin-aloud | بلند آواز سے آمین کہنا | آمین; آمین بالجہر
+where-to-place-the-hands-in-prayer | نماز میں ہاتھ کہاں باندھیں | ہاتھ باندھنا; ہاتھ چھوڑنا
+eating-prawns-and-shellfish | جھینگا اور سمندری جانور کھانا | جھینگا; کیکڑا; سمندری غذا
+reciting-al-fatihah-behind-the-imam | امام کے پیچھے فاتحہ پڑھنا | فاتحہ خلف الامام; قراءت خلف الامام
+touching-a-woman-and-wudu | عورت کو چھونے سے وضو | عورت کو چھونا; بیوی کو چھونا
+how-much-of-the-head-to-wipe | سر کا کتنا مسح کریں | سر کا مسح; مسح
+bleeding-and-wudu | خون نکلنے سے وضو | خون نکلنا; نکسیر
+qunut-in-fajr | فجر میں قنوت | قنوت; دعائے قنوت
+the-basmalah-aloud | بلند آواز سے بسم اللہ | بسم اللہ پڑھنا; بسملہ
+whether-witr-is-obligatory | وتر واجب ہے یا سنت | وتر
+when-asr-begins | عصر کا وقت | عصر کب شروع ہوتی ہے
+combining-prayers-on-a-journey | سفر میں دو نمازیں جمع کرنا | نمازیں جمع کرنا
+moonsighting-for-the-whole-world | چاند کی رویت سب کے لیے یا علاقائی | رویت ہلال; چاند دیکھنا; اختلاف مطالع
+whether-dogs-are-impure | کتا ناپاک ہے یا نہیں | کتا; کتے کا لعاب
+whether-the-sacrifice-is-obligatory | قربانی واجب ہے یا سنت | قربانی
+touching-the-private-parts-and-wudu | شرمگاہ چھونے سے وضو | شرمگاہ چھونا
+laughing-aloud-in-prayer-and-wudu | نماز میں قہقہہ | ہنسنا; قہقہہ
+eating-camel-meat-and-wudu | اونٹ کا گوشت کھانے سے وضو | اونٹ کا گوشت
+doing-wudu-in-order | وضو میں ترتیب | ترتیب
+intention-for-wudu | وضو کی نیت | نیت
+zakat-on-jewellery | زیور پر زکوٰۃ | زیورات; سونے کے زیور
+paying-zakat-al-fitr-in-money | صدقۂ فطر رقم میں دینا | فطرانہ; صدقہ فطر
+marriage-without-a-guardian | ولی کے بغیر نکاح | ولی
+whether-umrah-is-obligatory | عمرہ فرض ہے یا سنت | عمرہ
+eating-horse-meat | گھوڑے کا گوشت | گھوڑا
+how-to-sit-in-the-last-tashahhud | آخری قعدے میں بیٹھنے کا طریقہ | تورک; افتراش; تشہد میں بیٹھنا
+the-funeral-prayer-for-someone-absent | غائبانہ نماز جنازہ | غائبانہ جنازہ
+days-of-stay-that-end-shortening | کتنے دن ٹھہرنے سے قصر ختم | پندرہ دن; قصر کی مدت
+how-many-rak-ahs-in-tarawih | تراویح کی رکعتیں | تراویح; بیس رکعت
+kaffarah-for-eating-on-purpose-in-ramadan | رمضان میں جان بوجھ کر کھانے کا کفارہ | کفارہ
+sunnah-prayer-during-the-khutbah | خطبے کے دوران نماز | تحیۃ المسجد
+the-extra-takbirs-of-id | عید کی زائد تکبیریں | عید کی تکبیریں; چھ تکبیریں
+rinsing-the-mouth-and-nose | کلی اور ناک میں پانی | کلی; مضمضہ; استنشاق
+wiping-over-the-turban | عمامے پر مسح | عمامہ; پگڑی پر مسح
+the-least-dowry | کم سے کم مہر | مہر
+the-longest-menstruation | حیض کی زیادہ سے زیادہ مدت | حیض
+a-neighbour-s-right-to-buy-first | پڑوسی کا حق شفعہ | شفعہ
+zakat-on-a-child-s-wealth | بچے کے مال پر زکوٰۃ | یتیم کا مال
+whether-semen-is-pure | منی پاک ہے یا ناپاک | منی
+praying-witr-with-one-salam | وتر ایک سلام سے | وتر پڑھنے کا طریقہ
+the-words-of-the-iqamah | اقامت کے الفاظ | اقامت; تکبیر اقامت
+slaughter-without-saying-bismillah | بسم اللہ کے بغیر ذبح | ذبح پر بسم اللہ; تسمیہ
+the-number-needed-for-friday-prayer | جمعہ کے لیے کتنے لوگ | چالیس آدمی; جمعہ کی تعداد
+doing-wudu-without-a-break | وضو لگاتار کرنا | موالات
+the-distance-that-counts-as-travel | سفر کی مسافت | قصر کی مسافت
+how-many-feedings-make-milk-kinship | رضاعت کی تعداد | رضاعت; پانچ بار دودھ
+cancelling-a-sale-before-parting | خیار مجلس | مجلس میں سودا ختم کرنا
+repeating-the-testimony-in-the-adhan | اذان میں ترجیع | ترجیع
+the-value-that-brings-the-penalty-for-theft | چوری کی سزا کا نصاب | چوری کا نصاب
+zakat-on-fruit-and-vegetables | پھلوں اور سبزیوں پر زکوٰۃ | سبزیاں; عشر
+one-witness-and-an-oath | ایک گواہ اور قسم | شاہد اور یمین
+whether-sa-y-is-a-pillar-of-hajj | سعی رکن ہے یا واجب | سعی; صفا مروہ کی سعی
+a-grandfather-with-brothers-in-inheritance | دادا اور بھائیوں کی میراث | دادا کی میراث
+judging-someone-who-is-absent | غائب کے خلاف فیصلہ | قضا علی الغائب
+whether-khul-is-a-divorce | خلع طلاق ہے یا فسخ | خلع
+a-woman-as-judge | عورت کا قاضی ہونا | خاتون قاضی
+wine-turned-into-vinegar-by-treatment | شراب کو سرکہ بنانا | سرکہ
+bowing-twice-in-the-eclipse-prayer | سورج گرہن کی نماز میں دو رکوع | نماز کسوف
+near:
+Whether there are five daily prayers | پانچ نمازیں | اس پر تمام علماء کا اتفاق ہے۔
+Eating pork | سور کا گوشت; خنزیر | اس کے حرام ہونے پر تمام علماء کا اتفاق ہے۔
+Drinking wine | شراب پینا; شراب | اس کے حرام ہونے پر تمام علماء کا اتفاق ہے۔
+Fasting Ramadan | رمضان کے روزے; رمضان | اس کے فرض ہونے پر تمام علماء کا اتفاق ہے۔
+
+=== fiqh-numbers
+prompt: کوئی ایسا عدد بتائیں جو فقہ میں اہم ہو (جیسے سات: طواف کے چکر)
+stopwords: عدد
+answers:
+fnum-5 | پانچ | پانچ نمازیں
+fnum-7 | سات | سات چکر
+fnum-4 | چار | چار بیویاں
+fnum-3 | تین | تین طلاقیں
+fnum-2.5 | ڈھائی فیصد | 2.5 فیصد; چالیسواں حصہ
+fnum-2 | دو | دو گواہ
+fnum-40 | چالیس | چالیس دن; چالیس بکریاں
+fnum-10 | دس | دس مسکین
+fnum-60 | ساٹھ | ساٹھ دن; ساٹھ مسکین
+fnum-1 | ایک | ایک سال
+fnum-100 | سو | سو کوڑے; سو اونٹ; ایک سو
+fnum-15 | پندرہ | پندرہ دن; پندرہ سال
+fnum-17 | سترہ | سترہ رکعتیں
+fnum-30 | تیس | تیس دن; تیس گائیں
+fnum-80 | اسی | 80 کوڑے
+fnum-200 | دو سو درہم | دو سو
+fnum-20 | بیس دینار | بیس
+fnum-85 | پچاسی گرام | پچاسی; 85 گرام
+fnum-6 | چھ | چھ مہینے; چھ مسکین
+fnum-9 | نو | نو ذی الحجہ
+fnum-12 | بارہ | بارہ مہینے
+fnum-8 | آٹھ | آٹھ مصارف
+fnum-half | آدھا | نصف
+fnum-third | تہائی | ایک تہائی
+fnum-quarter | چوتھائی | ایک چوتھائی
+fnum-tenth | دسواں حصہ | عشر; دس فیصد
+fnum-fifth | پانچواں حصہ | خمس; بیس فیصد
+fnum-13 | تیرہ | تیرہ ذی الحجہ
+fnum-eighth | آٹھواں حصہ
+fnum-sixth | چھٹا حصہ
+fnum-twothirds | دو تہائی
+fnum-twentieth | بیسواں حصہ | پانچ فیصد
+fnum-4m10 | چار مہینے دس دن | 130 دن
+fnum-3m | تین مہینے | 90 دن
+fnum-49 | انچاس | 49 کنکریاں
+fnum-70 | ستر | 70 کنکریاں
+fnum-5camels | پانچ اونٹ | 5 اونٹ
+fnum-3days | تین دن اور رات | 72 گھنٹے
+fnum-24h | ایک دن اور رات | 24 گھنٹے
+fnum-2years | دو سال | 24 مہینے
+fnum-5wasq | پانچ وسق | 5 وسق; 300 صاع
+fnum-120 | ایک سو بیس | 120
+fnum-4months | چار مہینے | 4 مہینے; ایلاء
+fnum-595 | 595 گرام | پانچ سو پچانوے
+fnum-1000 | ہزار دینار | ایک ہزار; ہزار
+fnum-half-sixth | بارہواں حصہ
+fnum-27 | ستائیس | 27
+fnum-24 | چوبیس | 24
+fnum-61 | اکسٹھ | 61 اونٹ
+near:
+786 | سات سو چھیاسی | لوگ بسم اللہ کے لیے لکھتے ہیں؛ فقہ میں اس کا کوئی حکم نہیں۔
+
+=== fiqh-oaths-vows
+prompt: قسموں، منتوں اور کفاروں کی فقہ (ایمان، نذور اور کفارات) کی کوئی اصطلاح بتائیں، جیسے قسم کا کفارہ
+answers:
+yamin | یمین (قسم) | قسم
+nadhr | نذر (منت) | منت; نذر ماننا
+kaffarah | کفارہ
+kaffarat-al-yamin | قسم کا کفارہ | کفارہ یمین
+feeding-ten-poor-people | دس مسکینوں کو کھانا کھلانا | دس مسکین
+fasting-three-days | تین دن روزے | تین روزے
+clothing-ten-poor-people | دس مسکینوں کو کپڑے پہنانا | کپڑے پہنانا
+freeing-a-slave | غلام آزاد کرنا | غلام آزاد کرنا
+al-yamin-al-ghamus | یمین غموس | جھوٹی قسم
+laghw-al-yamin | یمین لغو | لغو قسم
+hinth | حنث (قسم توڑنا) | قسم توڑنا
+istithna | استثناء (ان شاء اللہ کہنا) | ان شاء اللہ
+fasting-two-consecutive-months | لگاتار دو مہینے کے روزے | دو مہینے کے روزے; ساٹھ روزے
+fidyah | فدیہ
+swearing-by-other-than-allah | غیر اللہ کی قسم | اللہ کے سوا کی قسم
+al-yamin-al-mun-aqidah | یمین منعقدہ | منعقدہ قسم
+kaffarat-al-zihar | ظہار کا کفارہ | کفارہ ظہار
+kaffarat-al-qatl | قتل کا کفارہ | کفارہ قتل
+kaffarat-al-jima-fi-ramadan | رمضان میں جماع کا کفارہ | روزہ توڑنے کا کفارہ
+feeding-sixty-poor-people | ساٹھ مسکینوں کو کھانا کھلانا | ساٹھ مسکین
+nadhr-al-ma-siyah | گناہ کی نذر | معصیت کی نذر
+al-ila | ایلاء
+al-li-an | لعان
+huruf-al-qasam | قسم کے حروف (واللہ، باللہ، تاللہ) | واللہ; حروف قسم
+al-yamin-ala-al-mudda-a-alayh | مدعا علیہ پر قسم | قسم مدعا علیہ پر
+the-vow-of-i-tikaf | اعتکاف کی نذر
+the-vow-to-fast | روزے کی نذر
+dam | دم (حج کی قربانی) | دم
+kaffarat-al-nadhr | نذر کا کفارہ
+nadhr-al-tabarrur | نذر تبرر
+nadhr-al-lajaj-wa-al-ghadab | نذر لجاج و غضب | غصے کی نذر
+nadhr-mu-allaq | نذر معلق | مشروط نذر
+nadhr-mutlaq | نذر مطلق
+the-vow-is-disliked | نذر ماننا ناپسندیدہ ہے | نذر مکروہ
+al-qasamah | قسامت
+al-yamin-ma-a-al-shahid | گواہ کے ساتھ قسم | شاہد اور یمین
+birr | بر (قسم پوری کرنا) | قسم پوری کرنا
+al-hilf-bi-al-talaq | طلاق کی قسم | حلف بالطلاق
+jaza-al-sayd | شکار کی جزا | جزاء صید
+fidyat-al-adha | فدیۂ اذی | سر منڈانے کا فدیہ
+expiating-before-breaking-the-oath | قسم توڑنے سے پہلے کفارہ
+tahrim-al-halal | حلال کو حرام کرنا | تحریم حلال
+the-vow-to-walk-to-the-ka-bah | کعبہ تک پیدل جانے کی نذر | پیدل حج کی نذر
+fulfilling-the-vow-of-a-dead-parent | فوت شدہ والدین کی نذر پوری کرنا | میت کی نذر
+al-tawriyah-in-an-oath | قسم میں توریہ | توریہ
+al-yamin-al-mughallazah | یمین مغلظہ | سخت قسم
+the-oath-is-by-the-intention-of-the-one-who-asks-for-it | قسم لینے والے کی نیت کا اعتبار | قسم لینے والے کی نیت
+near:
+Talaq | طلاق | طلاق قسم نہیں، اگرچہ طلاق کی قسم کا ذکر قسموں کے ساتھ ہوتا ہے
+Bay'ah | بیعت | بیعت ایک عہد ہے، قسم یا نذر نہیں
+
+=== fiqh-siyar
+prompt: سیر کی فقہ (جنگ، امن اور دوسری ریاستوں سے تعلقات) کی کوئی اصطلاح بتائیں
+answers:
+jihad | جہاد
+jizyah | جزیہ
+ghanimah | غنیمت | مال غنیمت
+shahid | شہید
+hudnah | ہدنہ (جنگ بندی) | جنگ بندی; عارضی صلح
+aman | امان | پناہ
+ahl-al-dhimmah | اہل ذمہ | ذمی
+ahd | عہد (معاہدہ) | معاہدہ
+fay | فیء | مال فے
+khums | خمس (غنیمت کا پانچواں حصہ) | پانچواں حصہ
+dar-al-islam | دار الاسلام
+dar-al-harb | دار الحرب
+ribat | رباط (سرحد کی پہرہ داری) | سرحد کی پہرہ داری
+asir | اسیر (جنگی قیدی) | جنگی قیدی; قیدی
+fida | فدیہ | رہائی کا فدیہ
+kharaj | خراج | زمین کا ٹیکس
+musta-min | مستامن
+mu-ahad | معاہد
+dar-al-ahd | دار العہد | دار الصلح
+salab | سلب (مقتول کا سامان) | مقتول کا سامان
+nafl | نفل (غنیمت سے زائد انعام) | انعام
+mann | من (بلا فدیہ رہائی) | احسان کر کے چھوڑنا
+ghulul | غلول (غنیمت میں خیانت) | غنیمت میں چوری
+fard-kifayah | فرض کفایہ
+al-nafir-al-amm | نفیر عام
+da-wah-before-fighting | لڑائی سے پہلے دعوت | دعوت اسلام
+not-killing-women-and-children | عورتوں اور بچوں کو قتل نہ کرنا | عورتوں اور بچوں کا قتل منع
+qital-ahl-al-baghy | باغیوں سے لڑنا | قتال اہل البغی
+harbi | حربی
+sulh | صلح | معاہدہ صلح
+radkh | رضخ (چھوٹا حصہ) | رضخ
+sahm-al-faris | گھڑ سوار کا حصہ | سہم الفارس
+al-safi | صفی (امیر کا چنا ہوا حصہ) | صفی
+thughur | ثغور (سرحدی چوکیاں) | سرحدی چوکیاں
+ushur | عشور (غیر ملکی تاجروں کا ٹیکس) | عشور
+mubarazah | مبارزت (دو بدو لڑائی) | دو بدو لڑائی
+nabdh-al-ahd | معاہدہ ختم کرنا | نبذ العہد
+sabi | سبی (قیدی عورتیں اور بچے) | سبی
+aqd-al-dhimmah | عقد ذمہ
+ghazwah | غزوہ
+tabyit | تبییت (رات کو حملہ) | شب خون
+tatarrus | تترس (دشمن کی انسانی ڈھال) | انسانی ڈھال
+isti-anah-bi-al-mushrikin | مشرکوں سے مدد لینا | استعانت بالمشرکین
+kharaj-al-muqasamah | خراج مقاسمہ
+kharaj-al-wazifah | خراج وظیفہ
+near:
+Siyam | صیام; روزے | روزے، سیر (جنگ و امن کے احکام) نہیں
+
+=== fiqh-waqf-wills-gifts
+prompt: وقف، وصیت اور ہبہ کی فقہ کی کوئی اصطلاح بتائیں
+answers:
+waqf | وقف
+wasiyyah | وصیت
+hibah | ہبہ | تحفہ دینا
+sadaqah-jariyah | صدقۂ جاریہ | صدقہ جاریہ
+hadiyyah | ہدیہ | تحفہ
+the-third | تہائی | ایک تہائی
+no-will-for-an-heir | وارث کے لیے وصیت نہیں | لا وصیۃ لوارث
+waqif | واقف (وقف کرنے والا) | وقف کرنے والا
+mawquf-alayh | موقوف علیہ (جس پر وقف ہو) | موقوف علیہ
+nazir-al-waqf | ناظر وقف (متولی) | متولی
+musi | موصی (وصیت کرنے والا) | وصیت کرنے والا
+musa-lahu | موصیٰ لہ (جس کے لیے وصیت ہو) | موصی لہ
+wasi | وصی (وصیت پوری کرنے والا) | وصی
+taking-back-a-gift | تحفہ واپس لینا | ہبہ سے رجوع
+treating-children-equally-in-gifts | تحفوں میں اولاد کے درمیان برابری | اولاد میں برابری
+waqf-khayri | وقف خیری | خیراتی وقف
+waqf-ahli | وقف اہلی | خاندانی وقف; وقف علی الاولاد
+habs | حبس | حبوس
+qabd | قبضہ | قبض
+marad-al-mawt | مرض الموت
+atiyyah | عطیہ
+ijazat-al-warathah | ورثاء کی اجازت | وارثوں کی اجازت
+waqf-al-nuqud | وقف نقود | نقد رقم کا وقف
+istibdal | استبدال (وقف کی جائیداد بدلنا) | وقف کا تبادلہ
+ariyah | عاریت | استعمال کے لیے ادھار
+umra | عمریٰ (عمر بھر کا ہبہ) | عمری
+ruqba | رقبیٰ | رقبی
+ta-bid | تابید (وقف کا ہمیشہ کے لیے ہونا) | وقف کی ہمیشگی
+sighat-al-waqf | وقف کے الفاظ | صیغۂ وقف
+minhah | منیحہ | دودھ کے لیے جانور دینا
+al-wasiyyah-al-wajibah | وصیت واجبہ
+al-wasiyyah-bi-al-manafi | منافع کی وصیت
+tadbir | تدبیر | مدبر غلام
+nuhl | نحل (خالص عطیہ) | نحلہ
+takharuj | تخارج
+al-hikr | حکر
+near:
+Mirath | میراث; وراثت | مقررہ حصوں کی وراثت وصیت یا ہبہ نہیں
+Zakat | زکوۃ; زکات | فرض زکوٰۃ، ہبہ یا وقف نہیں

@@ -1,5 +1,29 @@
 # Changelog
 
+## 25 December 2026: 31 new questions, and Urdu for the weekly ones
+
+**31 new questions with 1,566 answers**, each in English, Arabic and Urdu, with a level and a source for every answer. They join
+the daily dives from 2 January; the days before keep their questions.
+
+- **Qur'an:** Madani surahs (the ones scholars differ over are the rarest, as in "Name a Makki surah"), other names of the surahs
+  (from *al-Itqan*, type 17), questions asked in the Qur'an, translators of the Qur'an.
+- **Hadith:** things the Prophet ﷺ sought refuge from, his comparisons, what a hadith calls the best, numbers in famous hadith.
+- **Companions and prophets:** Companions with a chapter of praise in al-Bukhari or Muslim, those alive after 60 AH, and the
+  Prophet's ﷺ letters.
+- **Fiqh:** matters on which the four schools differ (each answer gives every school's view in short), numbers that matter in fiqh.
+- **Scholars:** the blind, those jailed or killed for their stand, families of scholars, poets of Persian, Urdu, Turkish and others.
+- **Books:** collections of fatwas, Islamic books since 1900, books of the subcontinent.
+- **Arabic:** names of the lion, birds, countries, fruit and spices, Urdu words from Arabic, pronouns.
+- **History and geography:** people who were first to do something, Arabia before Islam, currencies, old names of cities.
+
+**How they were checked.** By program against the texts: every verse and hadith reference (wording and number), the names of the
+surahs and the disputed surahs (*al-Itqan*, *Zad al-Masir*), the "firsts" (*al-Awa'il* of al-'Askari), the letters (Ibn Sa'd), the
+blind (*Nakt al-Himyan*), the death years of the Companions (*Taqrib al-Tahdhib*) and the lion and bird names (*Lisan al-'Arab*).
+Translators were compared with the lists of Tanzil and the King Fahd Complex. The rest (schools' differences, books, poets, currencies)
+rests on the standard works named as sources and **should be read by a reviewer**.
+
+**The weekly update below now has its Urdu**: 21 questions and 1,124 answers. `fiqh-siyar` no longer prints one of its answers.
+
 ## 25 December 2026: weekly content update (18 new questions, 3 back from retirement, 1,072 answers)
 
 - **18 new questions, 952 answers** (content files only; no game code changed):

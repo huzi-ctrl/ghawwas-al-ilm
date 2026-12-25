@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../arabic.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === arabic-letters
 prompt: عربی حروفِ تہجی کا کوئی حرف بتائیں، یا حروف کے ساتھ لکھی جانے والی کوئی علامت جیسے زبر زیر
 stopwords: حرف
@@ -733,6 +732,32 @@ watad | وتد
 sabab | سبب
 urjuzah | ارجوزہ
 al-muqtadab | بحرِ مقتضب | مقتضب
+bahr | بحر
+wazn | وزن
+nazm | نظم
+hashw | حشو
+tasri | تصریع
+al-dawa-ir | دوائر عروضیہ | دائرے
+fasilah | فاصلہ
+majzu | مجزوء
+mashtur | مشطور
+tadwir | تدویر
+ridf | ردف
+ta-sis | تاسیس
+wasl | وصل
+iqwa | اقواء
+ita | ایطاء
+tadmin | تضمین
+khabn | خبن
+qabd | قبض
+idmar | اضمار
+tayy | طی
+kaff | کف
+manhuk | منہوک
+khuruj | خروج
+sinad | سناد
+ikfa | اکفاء
+dakhil | دخیل
 near:
 Nathr | نثر | نثر شعر کا الٹ ہے: اس میں بحر نہیں ہوتی، اس لیے یہ عروض کی اصطلاح نہیں۔
 
@@ -2929,3 +2954,622 @@ tarhal | ترحال (بہت سفر کرنا)
 dhahab-wa-iyab | ذہاب وایاب (آنا جانا)
 sura | سریٰ (رات کا سفر)
 idlaj | ادلاج (رات کو سفر پر نکلنا)
+
+=== arabic-lion-names
+prompt: عربی میں شیر، اس کے بچے یا شیرنی کا کوئی نام بتائیں (سینکڑوں ہیں، جیسے اسد)
+answers:
+asad | اسد
+layth | لیث
+usamah | اسامہ
+hamzah | حمزہ
+haydar | حیدر | حیدرہ
+abbas | عباس
+ghadanfar | غضنفر
+dirgham | ضرغام | ضرغامہ
+shibl | شبل
+qaswarah | قسورہ
+labu-ah | لبوہ
+daygham | ضیغم
+hizabr | ہزبر
+abu-al-harith | ابو الحارث | حارث
+basil | باسل
+hasur | ہصور
+anbasah | عنبسہ | عنبس
+ri-bal | رئبال | ریبال
+ward | ورد
+aghlab | اغلب
+humam | ہمام
+ashja | اشجع
+sa-idah | ساعدہ
+khadir | خادر
+dalhamas | دلہمس
+furafisah | فرافصہ | فرافص
+hirmas | ہرماس
+bayhas | بیہس
+dirwas | درواس
+zahdam | زہدم
+simmah | صمہ
+jahdam | جہضم
+hawwas | ہواس
+firnas | فرناس
+nahham | نہام
+fadawkas | فدوکس
+dubarim | ضبارم
+khuba-thinah | خبعثنہ
+arandas | عرندس
+athamtham | عثمثم
+daytham | ضیثم
+afarna | عفرنی
+near:
+Lion | شیر; ببر شیر | اسے عربی میں بتائیں۔
+Namir | نمر; چیتا | یہ چیتا ہے۔
+Fahd | فہد | یہ تیندوا نما جانور (چیتا) ہے۔
+Dhi'b | ذئب; بھیڑیا | یہ بھیڑیا ہے۔
+
+=== arabic-birds
+prompt: عربی میں کسی پرندے کا نام بتائیں
+stopwords: پرندہ
+answers:
+ghurab | غراب (کوا)
+hamamah | حمامہ (کبوتر) | حمام
+dajajah | دجاجہ (مرغی) | دجاج
+usfur | عصفور (چڑیا)
+hudhud | ہدہد
+nasr | نسر (گدھ)
+saqr | صقر (شکرا، شاہین)
+dik | دیک (مرغا)
+tawus | طاووس (مور)
+babgha | ببغاء (طوطا)
+bumah | بومہ (الو) | بوم
+battah | بطہ (بطخ) | بط
+bulbul | بلبل
+na-amah | نعامہ (شتر مرغ) | نعام
+shahin | شاہین
+uqab | عقاب
+bazi | باز | بازی
+salwa | سلویٰ (بٹیر)
+hida-ah | حدأہ (چیل) | حداہ
+iwazzah | اوزہ (ہنس) | اوز
+khuffash | خفاش (چمگادڑ) | وطواط
+laqlaq | لقلق (لم ڈھینگ)
+qumri | قمری
+hubara | حباری (تلور)
+kurki | کرکی (کونج)
+hajal | حجل (چکور)
+qata | قطا (بھٹ تیتر) | قطاہ
+nawras | نورس (بگلا)
+khuttaf | خطاف (ابابیل) | سنونو
+andalib | عندلیب
+zurzur | زرزور (مینا)
+bashiq | باشق (شکرہ)
+farkh | فرخ (چوزہ)
+baja-ah | بجعہ (حواصل) | بجع
+rakhamah | رخمہ (سفید گدھ) | رخم
+surad | صرد (لٹورا)
+karawan | کروان
+durraj | دراج (تیتر)
+fakhitah | فاختہ
+sumana | سمانی (بٹیر) | سمان
+aq-aq | عقعق (نیل کنٹھ جیسا پرندہ)
+shahrur | شحرور (کالی چڑیا)
+nuham | نحام (راج ہنس)
+abu-qirdan | ابو قردان (سفید بگلا)
+warashan | ورشان (جنگلی کبوتر)
+subad | سبد
+bughath | بغاث | ابغث
+sa-wah | صعوہ (ممولا)
+yu-yu | یؤیؤ
+titawa | طیطوی (ٹٹیری)
+near:
+Crow | کوا | اسے عربی میں بتائیں۔
+Eagle | گدھ | اسے عربی میں بتائیں۔
+Parrot | طوطا | اسے عربی میں بتائیں۔
+Owl | الو | اسے عربی میں بتائیں۔
+Sparrow | چڑیا | اسے عربی میں بتائیں۔
+Peacock | مور | اسے عربی میں بتائیں۔
+
+=== arabic-countries
+prompt: کسی ملک کا عربی نام بتائیں (جیسے Egypt کو مصر کہتے ہیں)
+answers:
+misr | مصر
+al-sa-udiyyah | السعودیہ | سعودی عرب; سعودیہ
+filastin | فلسطین
+suriya | سوریا | شام; سوریہ
+al-iraq | العراق | عراق
+al-hind | الہند | ہند; ہندوستان; بھارت
+al-maghrib | المغرب | مغرب; مراکش
+al-urdun | الاردن | اردن
+al-yaman | الیمن | یمن
+turkiya | ترکیا | ترکی; ترکیہ
+lubnan | لبنان
+bakistan | باکستان | پاکستان
+amrika | امریکا | امریکہ; الولایات المتحدہ
+al-kuwayt | الکویت | کویت
+qatar | قطر
+faransa | فرنسا | فرانس
+al-sin | الصین | چین; صین
+britaniya | بریطانیا | برطانیہ; انجلترا
+al-jaza-ir | الجزائر | جزائر
+tunis | تونس | تیونس
+al-bahrayn | البحرین | بحرین
+al-imarat | الامارات | امارات
+uman | عُمان | عمان
+al-sudan | السودان | سوڈان
+libya | لیبیا
+isbaniya | اسبانیا | سپین; ہسپانیہ
+almaniya | المانیا | جرمنی; المانیہ
+rusiya | روسیا | روس
+italiya | ایطالیا | اٹلی; اطالیہ
+al-yaban | الیابان | جاپان; یابان
+iran | ایران
+al-yunan | الیونان | یونان
+al-barazil | البرازیل | برازیل
+hulanda | ہولندا | ہالینڈ; نیدرلینڈز
+al-habashah | الحبشہ | حبشہ; اثیوبیا; ایتھوپیا
+al-burtughal | البرتغال | پرتگال
+swisra | سویسرا | سوئٹزرلینڈ
+al-nimsa | النمسا | آسٹریا; نمسا
+ustraliya | استرالیا | آسٹریلیا
+kanada | کندا | کینیڈا
+al-majar | المجر | ہنگری; مجر
+baljika | بلجیکا | بیلجیم
+afghanistan | افغانستان
+mali | مالی
+qubrus | قبرص
+rumaniya | رومانیا | رومانیہ
+bulanda | بولندا | پولینڈ
+al-suwayd | السوید | سویڈن
+finlanda | فنلندا | فن لینڈ
+al-danimark | الدنمارک | ڈنمارک
+mawritaniya | موریتانیا | موریطانیہ; شنقیط
+tashad | تشاد | چاڈ
+al-jabal-al-aswad | الجبل الاسود
+al-ra-s-al-akhdar | الراس الاخضر
+sahil-al-aj | ساحل العاج | آئیوری کوسٹ
+juzur-al-qamar | جزر القمر | قمری جزائر
+near:
+Egypt | ایجپٹ | اس کا عربی نام بتائیں۔
+Morocco | موروکو | اس کا عربی نام بتائیں۔
+Germany | جرمن | اس کا عربی نام بتائیں۔
+Greece | گریس | اس کا عربی نام بتائیں۔
+Austria | آسٹرین | اس کا عربی نام بتائیں۔
+Algeria | الجیریا | اس کا عربی نام بتائیں۔
+
+=== arabic-fruit-veg
+prompt: عربی میں کسی پھل، سبزی، میوے، جڑی بوٹی یا مسالے کا نام بتائیں
+stopwords: پھل, سبزی
+answers:
+tamr | تمر (کھجور)
+tuffah | تفاح (سیب)
+mawz | موز (کیلا)
+inab | عنب (انگور)
+burtuqal | برتقال (مالٹا)
+zaytun | زیتون
+tin | تین (انجیر)
+rumman | رمان (انار)
+basal | بصل (پیاز)
+thum | ثوم (لہسن)
+batatis | بطاطس (آلو) | بطاطا
+tamatim | طماطم (ٹماٹر) | بندورہ
+battikh | بطیخ (تربوز)
+mangu | مانجو (آم)
+laymun | لیمون (لیموں)
+khiyar | خیار (کھیرا)
+jazar | جزر (گاجر)
+zanjabil | زنجبیل (ادرک)
+filfil | فلفل (مرچ)
+farawlah | فراولہ (اسٹرابیری)
+ananas | اناناس
+na-na | نعناع (پودینہ)
+lawz | لوز (بادام)
+khawkh | خوخ (آڑو)
+mishmish | مشمش (خوبانی)
+dhurah | ذرہ (مکئی)
+badhinjan | باذنجان (بینگن)
+kammun | کمون (زیرہ)
+khass | خس (سلاد پتا)
+kurkum | کرکم (ہلدی)
+qirfah | قرفہ (دار چینی)
+za-faran | زعفران
+hayl | ہیل (الائچی)
+qaranful | قرنفل (لونگ)
+kuzbarah | کزبرہ (دھنیا)
+sabanikh | سبانخ (پالک)
+qar | قرع (کدو) | یقطین; دباء
+kummathra | کمثریٰ (ناشپاتی)
+jawafah | جوافہ (امرود)
+fustuq | فستق (پستہ)
+jawz | جوز (اخروٹ)
+tut | توت (شہتوت)
+malfuf | ملفوف (بند گوبھی) | کرنب
+bamiyah | بامیہ (بھنڈی)
+ful | فول (باقلا)
+adas | عدس (مسور)
+safarjal | سفرجل (بہی)
+shamandar | شمندر (چقندر) | بنجر
+fijl | فجل (مولی)
+baqdunis | بقدونس (اجمود)
+rayhan | ریحان (نازبو)
+karaz | کرز (چیری)
+shammam | شمام (خربوزہ)
+bunduq | بندق (فندق)
+qarnabit | قرنبیط (پھول گوبھی)
+khurshuf | خرشوف (ہاتھی چک)
+sidr | سدر (بیر) | نبق
+kabbad | کباد
+hilyawn | ہلیون (مارچوبہ)
+near:
+Apple | سیب | اسے عربی میں بتائیں۔
+Banana | کیلا | اسے عربی میں بتائیں۔
+Onion | پیاز | اسے عربی میں بتائیں۔
+Dates | کھجور | اسے عربی میں بتائیں۔
+Grapes | انگور | اسے عربی میں بتائیں۔
+Potato | آلو | اسے عربی میں بتائیں۔
+
+=== arabic-urdu-words
+prompt: اردو یا ہندی کا کوئی ایسا لفظ بتائیں جو عربی سے آیا ہو (جیسے کتاب یا دنیا)
+stopwords: لفظ
+answers:
+kitab | کتاب
+duniya | دنیا
+waqt | وقت
+qalam | قلم
+mushkil | مشکل
+insan | انسان
+haqiqat | حقیقت
+muhabbat | محبت
+sabr | صبر
+khabar | خبر
+jawab | جواب
+sawal | سوال
+aql | عقل
+ilm | علم
+hisab | حساب
+shukriyah | شکریہ | شکر
+dawa | دوا | دوائی
+hukumat | حکومت
+izzat | عزت
+taqat | طاقت
+imtihan | امتحان
+madad | مدد
+safar | سفر
+qismat | قسمت
+maqsad | مقصد
+masjid | مسجد
+tarikh | تاریخ
+ishq | عشق
+fikr | فکر
+ghusl | غسل
+haram | حرام
+inqilab | انقلاب
+adalat | عدالت
+wazir | وزیر
+tijarat | تجارت
+khidmat | خدمت
+ghalat | غلط
+akhbar | اخبار
+isti-mal | استعمال
+intizar | انتظار
+mausam | موسم
+sahib | صاحب
+tasvir | تصویر
+mulaqat | ملاقات
+zaroorat | ضرورت
+ijazat | اجازت
+khatarnak | خطرناک | خطرہ; خطر
+taklif | تکلیف
+jahaz | جہاز
+taraqqi | ترقی
+iqtisadi | اقتصادی
+tahqiq | تحقیق
+shikayat | شکایت
+tahrik | تحریک
+musafir | مسافر
+raqam | رقم
+istifa | استعفیٰ
+mazaq | مذاق
+gharib | غریب
+tamashah | تماشا
+near:
+Pani | پانی | سنسکرت سے ہے، عربی سے نہیں۔
+Dost | دوست; دوستی | فارسی سے ہے۔
+Ghar | گھر | سنسکرت سے ہے۔
+Shehr | شہر | فارسی سے ہے۔
+Khuda | خدا | فارسی سے ہے۔
+Namaz | نماز | فارسی سے ہے؛ عربی میں صلاۃ کہتے ہیں۔
+Begum | بیگم | ترکی سے ہے۔
+
+=== arabic-pronouns
+prompt: عربی کی کوئی ضمیر، اسم اشارہ، اسم موصول یا سوالیہ لفظ بتائیں (جیسے ہو، ہذا یا من)
+answers:
+huwa | ہُوَ (وہ، مرد)
+hiya | ہِیَ (وہ، عورت)
+ana | انا (میں)
+anta | انت (تو)
+hadha | ہٰذا (یہ، مذکر)
+man | مَن (کون)
+nahnu | نحن (ہم)
+hum | ہُم (وہ سب، مرد)
+hadhihi | ہٰذہ (یہ، مؤنث)
+dhalika | ذٰلک (وہ، مذکر)
+ma | ما (کیا) | ماذا
+kayfa | کیف (کیسے)
+ayna | این (کہاں)
+mata | متیٰ (کب)
+antum | انتم (تم سب، مرد)
+tilka | تلک (وہ، مؤنث)
+alladhi | الذی (جو، مذکر)
+allati | التی (جو، مؤنث)
+kam | کم (کتنے)
+hunna | ہُنَّ (وہ سب، عورتیں)
+alladhina | الذین (جو سب، مذکر)
+ha-ula-i | ہٰؤلاء (یہ سب)
+ula-ika | اولٰئک (وہ سب)
+huna | ہنا (یہاں)
+hunaka | ہناک (وہاں)
+li-madha | لماذا (کیوں)
+huma | ہما (وہ دو)
+antuma | انتما (تم دو)
+antunna | انتنّ (تم سب، عورتیں)
+iyyaka | ایاک (تجھی کو)
+ayy | ایّ (کون سا)
+dha | ذا (یہ، مختصر صورت)
+thamma | ثَمَّ (وہاں)
+alladhani | اللذان (وہ دو جو، مذکر)
+allatani | اللتان (وہ دو جو، مؤنث)
+hadhani | ہٰذان (یہ دو، مذکر)
+hatani | ہاتان (یہ دو، مؤنث)
+allawati | اللواتی (جو سب، عورتیں) | اللاتی
+ayyana | ایّان (کب، بڑے واقعات کے لیے)
+alla-i | اللائی (جو سب، عورتیں)
+dhanika | ذانک (وہ دو، مذکر)
+al-ula | الاُلیٰ (جو سب، پرانی صورت)
+near:
+He | وہ | اسے عربی میں بتائیں۔
+Fi | فی | یہ حرف جر ہے، ضمیر نہیں۔
+Hal | ہل | یہ حرف استفہام ہے، اسم نہیں۔
+
+=== arabic-colours
+prompt: عربی میں کسی رنگ کا نام بتائیں
+answers:
+ahmar-red | احمر (سرخ)
+abyad-white | ابیض (سفید)
+aswad-black | اسود (سیاہ)
+akhdar-green | اخضر (سبز)
+azraq-blue | ازرق (نیلا)
+asfar-yellow | اصفر (زرد)
+asmar | اسمر (گندمی)
+burtuqali-orange | برتقالی (نارنجی)
+wardi-pink | وردی (گلابی)
+bunni-brown | بنی (بھورا)
+rumadi-grey | رمادی (سرمئی)
+ashqar | اشقر (سنہری بالوں والا)
+qahwi | قہوی (کافی جیسا)
+nili | نیلی (گہرا نیلا)
+turabi | ترابی (مٹیالا)
+dhahabi-gold | ذہبی (سنہری)
+fiddi-silver | فضی (چاندی جیسا)
+banafsaji-violet | بنفسجی (بنفشی)
+urjuwani-purple | ارجوانی (جامنی)
+fayruzi | فیروزی
+zumurrudi | زمردی
+khamri | خمری (شرابی سرخ)
+annabi | عنابی
+ashhab | اشہب (سفید و سیاہ ملا)
+aghbar | اغبر (غبار آلود)
+adham | ادہم (گہرا سیاہ)
+murjani | مرجانی (مونگے جیسا)
+samai-sky-blue | سماوی (آسمانی)
+kuhli-navy | کحلی (گہرا نیلا، نیوی)
+zaytuni-olive | زیتونی
+fusduqi-pistachio | فستقی (پستئی)
+lazawardi | لازوردی
+za-farani | زعفرانی
+laymuni | لیمونی
+mishmishi | مشمشی (خوبانی جیسا)
+aji | عاجی (ہاتھی دانت جیسا)
+fahmi | فحمی (کوئلے جیسا)
+nuhasi | نحاسی (تانبے جیسا)
+faqi | فاقع (چمکیلا خالص زرد)
+qirmizi-crimson | قرمزی
+laylaki-lilac | لیلکی (ہلکا جامنی)
+ahwa | احویٰ (گہرا سبز مائل سیاہ) | احوی
+gharabib | غرابیب (گہرا کالا)
+near:
+Red | سرخ; لال | اسے عربی میں بتائیں۔
+Blue | نیلا | اسے عربی میں بتائیں۔
+Green | سبز; ہرا | اسے عربی میں بتائیں۔
+Yellow | پیلا; زرد | اسے عربی میں بتائیں۔
+Black | کالا; سیاہ | اسے عربی میں بتائیں۔
+White | سفید | اسے عربی میں بتائیں۔
+Orange | نارنجی | اسے عربی میں بتائیں۔
+Pink | گلابی | اسے عربی میں بتائیں۔
+Purple | جامنی | اسے عربی میں بتائیں۔
+Brown | بھورا | اسے عربی میں بتائیں۔
+
+=== arabic-star-names
+prompt: کسی ایسے ستارے کا نام بتائیں جس کا آج کا نام عربی سے آیا ہے (جیسے Aldebaran یعنی الدبران، یا Vega)
+answers:
+aldebaran | الدبران
+betelgeuse | ید الجوزاء
+rigel | رجل الجبار
+vega | النسر الواقع | نسر واقع; ویگا
+altair | النسر الطائر | نسر طائر
+deneb | ذنب الدجاجہ
+algol | راس الغول
+fomalhaut | فم الحوت
+mizar | المئزر
+alcor | الخوار
+alnitak | النطاق
+alnilam | النظم
+mintaka | المنطقہ
+dubhe | الدب
+achernar | آخر النہر
+denebola | ذنب الاسد
+merak | المراق
+megrez | المغرز
+alioth | الجون
+alkaid | القائد
+saiph | السیف
+thuban | الثعبان
+alphard | الفرد
+hamal | الحمل
+mirach | میراخ
+alpheratz | سرۃ الفرس
+enif | الانف
+markab | مرکب الفرس
+algieba | الجبہہ
+mirfak | مرفق الثریا
+kochab | الکوکب
+shaula | الشولہ
+rasalhague | راس الحواء
+zubenelgenubi | الزبانیٰ الجنوبی
+zubeneschamali | الزبانیٰ الشمالی
+scheat | الساعد
+algenib | الجنب
+almach | عناق الارض
+rasalgethi | راس الجاثی
+eltanin | التنین
+rastaban | راس الثعبان
+alhena | الہنعہ
+alphecca | نیر الفکہ
+menkalinan | منکب ذی العنان
+unukalhai | عنق الحیہ
+alderamin | الذراع الیمین
+caph | الکف الخضیب
+schedar | الصدر
+ankaa | العنقاء
+sadalmelik | سعد الملک
+sadalsuud | سعد السعود
+diphda | الضفدع الثانی
+menkar | المنخر
+pherkad | الفرقد
+suhail | سہیل
+arneb | الارنب
+wezen | الوزن
+adhara | العذاریٰ
+aludra | العذرہ
+furud | الفرود
+gomeisa | الغمیصاء
+nihal | النہال
+baten-kaitos | بطن قیطس
+kaus-australis | القوس
+rigil-kentaurus | رجل قنطورس
+menkent | منکب قنطورس
+sadr | صدر الدجاجہ
+sulafat | السلحفاہ
+sheliak | الشلیاق
+algorab | الغراب
+gienah | الجناح
+alkes | الکاس
+zavijava | زاویۃ العواء
+sabik | السابق
+cursa | کرسی الجوزاء
+zaurak | الزورق
+acamar | اکامار
+sheratan | الشرطان
+skat | الساق
+acrab | العقرب
+alya | الالیہ
+alrescha | الرشاء
+nashira | سعد ناشرہ
+dabih | سعد الذابح
+rukbat | رکبۃ الرامی
+muphrid | مفرد الرامح
+nekkar | البقار
+near:
+Sirius | سیریس; شعری | یونانی نام ہے؛ عرب اسے الشعریٰ (الشعرى) کہتے تھے، جس کا نام قرآن میں ہے (53:49)
+Canopus | کینوپس | یونانی نام ہے؛ عربی میں سہیل کہتے ہیں
+Polaris | قطبی ستارہ; پولارس | لاطینی نام ہے: «قطب کا ستارہ»
+Arcturus | آرکٹورس | یونانی نام ہے: «ریچھ کا نگہبان»
+Antares | انٹاریس | یونانی نام ہے: «مریخ کا حریف»
+Spica | سپیکا | لاطینی نام ہے: «گندم کی بالی» (عربی میں السماک الاعزل)
+Regulus | ریگولس | لاطینی نام ہے: «چھوٹا بادشاہ»
+Capella | کیپیلا | لاطینی نام ہے: «چھوٹی بکری»
+Procyon | پروسیون | یونانی نام ہے: «کتے سے پہلے»
+Al-Thurayya | ثریا | ستاروں کے جھرمٹ Pleiades کا عربی نام؛ آج اس کے ستاروں کے نام یونانی ہیں
+
+=== arabic-spanish-loanwords
+prompt: ہسپانوی (سپینش) کا کوئی ایسا لفظ بتائیں جو عربی سے آیا ہو (جیسے ojalá یا aceite)
+answers:
+ojala | Ojalá (لو شاء اللہ)
+azucar | Azúcar (السکر)
+aceite | Aceite (الزیت)
+algebra | Álgebra (الجبر)
+alcohol | Alcohol (الکحل)
+arroz | Arroz (الارز)
+aceituna | Aceituna (الزیتون)
+alcalde | Alcalde (القاضی)
+alcazar | Alcázar (القصر)
+almacen | Almacén (المخزن)
+azul | Azul (لازورد)
+barrio | Barrio (بری)
+limon | Limón (لیمون)
+naranja | Naranja (نارنجہ)
+taza | Taza (طاسہ)
+zanahoria | Zanahoria (سفناریہ)
+ajedrez | Ajedrez (الشطرنج)
+algodon | Algodón (القطن)
+algoritmo | Algoritmo (الخوارزمی)
+aduana | Aduana (الدیوان)
+hasta | Hasta (حتیٰ)
+almohada | Almohada (المخدہ)
+acequia | Acequia (الساقیہ)
+adobe | Adobe (الطوب)
+aldea | Aldea (الضیعہ)
+albondiga | Albóndiga (البندقہ)
+alcachofa | Alcachofa (الخرشوف)
+azafran | Azafrán (الزعفران)
+azulejo | Azulejo (الزلیج)
+jarra | Jarra (جرہ)
+jarabe | Jarabe (شراب)
+laud | Laúd (العود)
+noria | Noria (ناعورہ)
+sandia | Sandía (سندیہ)
+tarea | Tarea (طریحہ)
+alquimia | Alquimia (الکیمیاء)
+almanaque | Almanaque (المناخ)
+alubia | Alubia (لوبیاء)
+rehen | Rehén (رہین)
+alcoba | Alcoba (القبہ)
+albahaca | Albahaca (الحبق)
+alacran | Alacrán (العقرب)
+berenjena | Berenjena (باذنجان)
+alfombra | Alfombra (الخمرہ)
+albanil | Albañil (البناء)
+alfarero | Alfarero (الفخار)
+alforja | Alforja (الخرج)
+alguacil | Alguacil (الوزیر)
+alhaja | Alhaja (الحاجہ)
+aljibe | Aljibe (الجب)
+alquiler | Alquiler (الکراء)
+azotea | Azotea (السطیحہ)
+fulano | Fulano (فلان)
+mazmorra | Mazmorra (مطمورہ)
+quilate | Quilate (قیراط)
+zaguan | Zaguán (اسطوان)
+zoco | Zoco (السوق)
+albornoz | Albornoz (البرنس)
+alcancia | Alcancía (الکنز)
+alambique | Alambique (الانبیق)
+alcaide | Alcaide (القائد)
+acelga | Acelga (السلق)
+alfil | Alfil (الفیل)
+algarabia | Algarabía (العربیہ)
+adalid | Adalid (الدلیل)
+albufera | Albufera (البحیرہ)
+alberca | Alberca (البرکہ)
+albricias | Albricias (البشریٰ)
+alboroto | Alboroto (البروز)
+alazan | Alazán (اصہب)
+achacar | Achacar (تشکیٰ)
+acena | Aceña (السانیہ)
+alfalfa | Alfalfa (الفصفصہ)
+acibar | Acíbar (الصبر)
+alfeizar | Alféizar (الحیزر)
+acemila | Acémila (الزاملہ)
+alarife | Alarife (العریف)
+acicalar | Acicalar (الصقل)
+near:
+Hola | اولا | RAE اسے محض ایک آواز کا لفظ کہتی ہے؛ کوئی عربی اصل نہیں دیتی، اور «اللہ» سے نکلنے والی کہانی کی کوئی بنیاد نہیں
+Gazpacho | گازپاچو | RAE کے مطابق عربی اصل کا نہیں

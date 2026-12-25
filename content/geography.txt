@@ -3430,3 +3430,136 @@ level: 6
 near:
 Mount Qaf | A mountain of legend, not a real place. | Qaf
 Everest | Not part of Islamic history. | Everest
+
+=== geography-money
+prompt: Name a currency, or a small coin of a currency, used in a Muslim-majority country today
+ar: اذكر عملة أو جزءًا من عملة تُستعمل اليوم في بلد أغلبه مسلمون
+difficulty: easy
+source: ISO 4217 (list of currencies); the central banks' own names for their coins
+stopwords: the, a, currency, coin, money
+answers:
+level: 1
+Riyal | ريال | Rial; Riyals; Saudi riyal; Omani rial | Saudi Arabia, Qatar, Oman, Yemen and Iran
+Dinar | دينار | Dinars; Kuwaiti dinar; Iraqi dinar | Kuwait, Iraq, Jordan, Bahrain, Tunisia, Algeria and Libya
+Dirham | درهم | Dirhams; Emirati dirham; Moroccan dirham | The United Arab Emirates and Morocco
+Lira | ليرة | Turkish lira; Liras | Turkey; Syria and Lebanon call their pound lira too
+Rupee | روبية | Pakistani rupee; Rupees; Rupia | Pakistan
+level: 2
+Pound | جنيه | Egyptian pound; Gineih; Junayh; Guinea; Geneh | Egypt and Sudan
+Taka | تاكا | Bangladeshi taka | Bangladesh
+Rupiah | روبية إندونيسية | Indonesian rupiah | Indonesia
+Ringgit | رينغيت | Malaysian ringgit | Malaysia
+Afghani | أفغاني | Afghan afghani | Afghanistan
+Dollar | دولار | Brunei dollar | Brunei
+level: 3
+Franc | فرنك | CFA franc; Djibouti franc; Comorian franc; Guinean franc | Senegal, Mali, Niger, Djibouti, the Comoros and others
+Manat | مانات | Azerbaijani manat; Turkmen manat | Azerbaijan and Turkmenistan
+Som | سوم | Uzbek som; Kyrgyz som; Sum; Soum | Uzbekistan and Kyrgyzstan
+Tenge | تينغ | Kazakh tenge; Kazakhstani tenge | Kazakhstan
+Shilling | شلن | Somali shilling | Somalia
+Rufiyaa | روفيه | Maldivian rufiyaa; Rufiya | The Maldives
+Fils | فلس | Fulus | Part of the dinar and the dirham in the Gulf, Iraq and Jordan
+Halala | هللة | Halalah; Halalas | A hundredth of the Saudi riyal
+Piastre | قرش | Qirsh; Ersh; Piaster; Kurus; Kuruş | A hundredth of the pound or lira
+Paisa | بيسة | Paise; Poisha | Part of the rupee and the taka
+level: 4
+Somoni | سوموني | Tajik somoni | Tajikistan, named after Isma'il Samani
+Lek | ليك | Albanian lek | Albania
+Dalasi | دلاسي | Gambian dalasi | The Gambia
+Ouguiya | أوقية | Ugiya; Mauritanian ouguiya; Uqiyah | Mauritania
+Leone | ليون | Sierra Leonean leone | Sierra Leone
+Euro | يورو | Euros | Kosovo
+Shekel | شيكل | Sheqel; Israeli shekel | Used in Palestine beside the Jordanian dinar
+Baisa | بيسة عمانية | Baiza; Omani baisa | A thousandth of the Omani rial
+Sen | سين | Malaysian sen | A hundredth of the ringgit and the rupiah
+Naira | نيرة | Nigerian naira | Nigeria, where Muslims are about half or more
+level: 5
+Centime | سنتيم | Santim; Centimes | A hundredth of the Moroccan dirham, the Algerian dinar and the francs
+Millime | مليم | Mallim; Millim | A thousandth of the Tunisian dinar
+Laari | لاري | Lari | A hundredth of the rufiyaa
+Tiyin | تين قيرغيزي | Tiyn; Tyiyn | A hundredth of the tenge and the som
+Qapik | قبيك | Gapik; Qepik | A hundredth of the Azerbaijani manat
+Pul | بول | Puli | A hundredth of the afghani
+level: 6
+Diram | ديرام | Dirams | A hundredth of the Tajik somoni
+Butut | بوتوت | Bututs | A hundredth of the Gambian dalasi
+Khoums | خمس أوقية | Khums coin | A fifth of the Mauritanian ouguiya
+Toman | تومان | Tuman; Iranian toman | Ten Iranian rials, in everyday speech
+Tenesi | تينيسي | Tennesi; Teňňe; Tenge of Turkmenistan | A hundredth of the Turkmen manat
+near:
+Yen | The currency of Japan.
+Yuan | The currency of China. | Renminbi
+Bitcoin | Not the currency of any Muslim-majority country. | Crypto
+
+=== geography-old-names
+prompt: Give an old name, or another name, of a city or land of the Muslim world (like Yathrib for Madinah)
+ar: اذكر اسمًا قديمًا أو اسمًا آخر لمدينة أو أرض في العالم الإسلامي (مثل يثرب للمدينة)
+difficulty: medium
+source: Yaqut al-Hamawi, Mu'jam al-Buldan; Encyclopaedia of Islam (the cities' own entries)
+note: The answer shows the name used today.
+stopwords: the, city, al, old, name
+answers:
+level: 1
+Yathrib | يثرب | Yasrib; Yatrib | Madinah | Qur'an 33:13; Sahih al-Bukhari 1871
+Constantinople | القسطنطينية | Constantinopolis; Al-Qustantiniyyah; Kostantiniyye; Byzantium; Qustantiniyyah | Istanbul
+Mesopotamia | بلاد الرافدين | Bilad al-Rafidayn; Land between the two rivers | Iraq
+Persia | فارس | Fars; Faris | Iran
+Abyssinia | الحبشة | Habashah; Al-Habashah | Ethiopia and its coast
+Al-Quds | القدس | Quds; Al-Quds al-Sharif | Jerusalem
+level: 2
+Bakkah | بكة | Bakka; Becca | Makkah | Qur'an 3:96
+Taybah | طيبة | Taiba; Tayyibah; Tabah; طابة | Madinah | Sahih Muslim 1384; Sahih Muslim 1385
+Al-Sham | الشام | Sham; Bilad al-Sham; Shaam | Syria, Lebanon, Jordan and Palestine
+Al-Andalus | الأندلس | Andalus; Andalusia | Muslim Spain and Portugal
+Bayt al-Maqdis | بيت المقدس | Baytul Maqdis; Bait al-Muqaddas | Jerusalem
+Umm al-Qura | أم القرى | Ummul Qura; Mother of cities | Makkah | Qur'an 6:92
+Khurasan | خراسان | Khorasan | North-east Iran, Afghanistan and Turkmenistan
+Anatolia | الأناضول | Al-Anadul; Anadolu; Asia Minor | Turkey in Asia
+level: 3
+Ilya' | إيلياء | Iliya; Aelia; Aelia Capitolina | Jerusalem, under the Romans | Sahih al-Bukhari 7
+Madinat al-Salam | مدينة السلام | City of Peace; Dar al-Salam; دار السلام | Baghdad
+Al-Fustat | الفسطاط | Fustat; Old Cairo | The first Muslim capital of Egypt, now in Cairo
+Ma Wara' al-Nahr | ما وراء النهر | Transoxiana; Mawarannahr; Mawara al-Nahr | The land beyond the Oxus: Uzbekistan and its neighbours
+Smyrna | سميرنا | Smirna | Izmir
+Halab | حلب | Halab al-Shahba; Al-Shahba | Aleppo
+Adrianople | أدريانوبل | Hadrianopolis | Edirne
+Al-Mada'in | المدائن | Madain; Ctesiphon; Seleucia-Ctesiphon | The Persian capital, near Baghdad
+Shahjahanabad | شاه جهان آباد | Old Delhi; Shah Jahanabad | Old Delhi
+Batavia | بتافيا | Jayakarta | Jakarta
+Lyallpur | ليالبور | Lyalpur | Faisalabad, Pakistan
+Al-Qulzum | القلزم | Qulzum; Clysma | Suez
+level: 4
+Hajar | هجر | Hajar of Bahrain | Al-Ahsa, in eastern Arabia
+Aylah | أيلة | Ayla; Aila; Elath | Al-'Aqabah, Jordan | Sahih al-Bukhari 1481
+Mursiyah | مرسية | Mursiya; Murcia in Arabic | Murcia, Spain
+Ishbiliyah | إشبيلية | Ishbiliya; Ishbilia | Seville
+Tulaytulah | طليطلة | Tulaytula; Tulaitulah | Toledo
+Qurtubah | قرطبة | Qurtuba | Córdoba
+Gharnatah | غرناطة | Gharnata | Granada
+Al-Shash | الشاش | Shash; Chach | Tashkent
+Brusa | بروسة | Prousa | Bursa
+Ifriqiyah | إفريقية | Ifriqiya; Ifrikiya | Tunisia and its neighbours
+Misr al-Mahrusah | مصر المحروسة | Al-Mahrusah; Mahrusa | Egypt and Cairo, "the guarded"
+Tabaristan | طبرستان | Tabarestan | Mazandaran, Iran
+Cirta | سيرتا | Kirtha | Constantine, Algeria
+Al-Rayy | الري | Ray; Rayy; Rey | Now part of Tehran
+level: 5
+Al-Jazirah | الجزيرة الفراتية | Al-Jazira; Upper Mesopotamia | The land between the upper Tigris and Euphrates
+Khwarazm | خوارزم | Khwarezm; Khorezm; Chorasmia | South of the Aral Sea: Uzbekistan and Turkmenistan
+Saraqustah | سرقسطة | Saraqusta | Zaragoza
+Balansiyah | بلنسية | Balansiya | Valencia
+Malaqah | مالقة | Malaqa | Málaga
+Philippopolis | فيلبه | Filibe | Plovdiv, Bulgaria
+Bilad al-Sudan | بلاد السودان | Land of the Blacks; Bilad as-Sudan | West Africa south of the Sahara
+Serendib | سرنديب | Sarandib; Ceylon | Sri Lanka
+level: 6
+Numijkat | نومجكث | Numijkath | Bukhara
+Isfijab | إسفيجاب | Isbijab; Sayram | Sayram, Kazakhstan
+Zabulistan | زابلستان | Zabul | Around Ghazni, Afghanistan
+Jurjaniyyah | الجرجانية | Gurganj; Urgench; Jurjaniya | Kunya-Urgench, Turkmenistan
+Tiflis | تفليس | Taflis | Tbilisi
+Al-Bab | باب الأبواب | Bab al-Abwab; Bab al-Abwab Derbent | Derbent, Dagestan
+near:
+Istanbul | That is today's name; give its old one.
+Madinah | That is today's name; give an old one. | Medina
+Atlantis | A legend, not a city of the Muslim world.

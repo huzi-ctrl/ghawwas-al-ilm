@@ -2448,3 +2448,128 @@ kharijah-ibn-zayd | خارجہ بن زیدؓ
 salit-ibn-salit | سلیط بن سلیطؓ
 sa-d-ibn-khaythamah | سعد بن خیثمہؓ
 khaythamah-ibn-al-harith | خیثمہ بن حارثؓ
+
+=== sahabah-manaqib
+prompt: کسی ایسے صحابی یا صحابیہ کا نام بتائیں جن کی فضیلت پر صحیح بخاری یا صحیح مسلم میں باب ہے
+stopwords: حضرت, بن, بنت
+answers:
+abu-bakr-al-siddiq | ابوبکر صدیقؓ | ابوبکر
+umar-ibn-al-khattab | عمر بن خطابؓ | عمر; عمر فاروق
+uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی
+ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی مرتضی
+a-ishah | عائشہؓ | عائشہ صدیقہ
+khadijah | خدیجہؓ | خدیجۃ الکبریٰ
+fatimah | فاطمہؓ | فاطمہ زہرا
+bilal-ibn-rabah | بلال بن رباحؓ | بلال; بلال حبشی
+al-hasan | حسن بن علیؓ | امام حسن; حسن
+al-husayn | حسین بن علیؓ | امام حسین; حسین
+khalid-ibn-al-walid | خالد بن ولیدؓ | خالد
+abu-hurayrah | ابو ہریرہؓ | ابوہریرہ
+salman-al-farisi | سلمان فارسیؓ | سلمان
+abdullah-ibn-umar | عبداللہ بن عمرؓ | ابن عمر
+abdullah-ibn-abbas | عبداللہ بن عباسؓ | ابن عباس
+abdullah-ibn-mas-ud | عبداللہ بن مسعودؓ | ابن مسعود
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ
+talhah-ibn-ubaydullah | طلحہ بن عبیداللہؓ | طلحہ
+al-zubayr-ibn-al-awwam | زبیر بن عوامؓ | زبیر
+abu-ubaydah-ibn-al-jarrah | ابو عبیدہ بن جراحؓ | ابوعبیدہ
+anas-ibn-malik | انس بن مالکؓ | انس
+mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | امیر معاویہ; معاویہ
+zayd-ibn-harithah | زید بن حارثہؓ
+usamah-ibn-zayd | اسامہ بن زیدؓ | اسامہ
+ja-far-ibn-abi-talib | جعفر بن ابی طالبؓ | جعفر; جعفر طیار
+al-abbas | عباس بن عبدالمطلبؓ | عباس
+mus-ab-ibn-umayr | مصعب بن عمیرؓ | مصعب
+ammar-ibn-yasir | عمار بن یاسرؓ | عمار
+hudhayfah-ibn-al-yaman | حذیفہ بن یمانؓ | حذیفہ
+mu-adh-ibn-jabal | معاذ بن جبلؓ | معاذ
+sa-d-ibn-mu-adh | سعد بن معاذؓ
+ubayy-ibn-ka-b | ابی بن کعبؓ
+zayd-ibn-thabit | زید بن ثابتؓ
+abu-dharr-al-ghifari | ابوذر غفاریؓ | ابوذر
+umm-salamah | ام سلمہؓ
+hassan-ibn-thabit | حسان بن ثابتؓ
+suhayb-al-rumi | صہیب رومیؓ | صہیب
+abu-sufyan-ibn-harb | ابو سفیان بن حربؓ | ابوسفیان
+sa-d-ibn-ubadah | سعد بن عبادہؓ
+abu-talhah-al-ansari | ابو طلحہ انصاریؓ | ابوطلحہ
+abdullah-ibn-salam | عبداللہ بن سلامؓ
+salim-mawla-abi-hudhayfah | سالم مولیٰ ابی حذیفہؓ | سالم
+usayd-ibn-hudayr | اسید بن حضیرؓ | اسید
+umm-sulaym | ام سلیمؓ
+umm-ayman | ام ایمنؓ
+zaynab-bint-jahsh | زینب بنت جحشؓ | زینب
+abu-dujanah | ابو دجانہؓ | ابودجانہ
+abu-musa-al-ash-ari | ابو موسیٰ اشعریؓ | ابوموسی
+hatib-ibn-abi-balta-ah | حاطب بن ابی بلتعہؓ | حاطب
+asma-bint-umays | اسماء بنت عمیسؓ
+hind-bint-utbah | ہند بنت عتبہؓ | ہند
+jarir-ibn-abdullah-al-bajali | جریر بن عبداللہ بجلیؓ | جریر
+abu-al-as-ibn-al-rabi | ابو العاص بن ربیعؓ | ابوالعاص
+abbad-ibn-bishr | عباد بن بشرؓ | عباد
+julaybib | جلیبیبؓ
+abdullah-ibn-ja-far | عبداللہ بن جعفرؓ
+abdullah-ibn-amr-ibn-haram | عبداللہ بن عمرو بن حرامؓ | جابر کے والد
+abu-amir-al-ash-ari | ابو عامر اشعریؓ | ابوعامر
+the-mother-of-ibn-mas-ud | ابن مسعودؓ کی والدہ | ام عبد
+near:
+Uways al-Qarani | اویس قرنی | مسلم میں ان کا باب ہے، مگر وہ نبی ﷺ سے نہیں ملے، اس لیے تابعی ہیں۔
+Hamzah | حمزہ | ان کا واقعہ مغازی میں ہے؛ فضائل میں ان کا الگ باب نہیں۔
+Zayd ibn 'Amr ibn Nufayl | زید بن عمرو بن نفیل | بخاری میں ان کا باب ہے، مگر وہ بعثت سے پہلے وفات پا گئے۔
+
+=== sahabah-lived-long
+prompt: کسی ایسے صحابی کا نام بتائیں جو 60 ہجری (680 ء) کے بعد بھی زندہ تھے
+stopwords: حضرت, بن, بنت
+answers:
+anas-ibn-malik | انس بن مالکؓ | انس
+al-husayn-ibn-ali | حسین بن علیؓ | امام حسین; حسین
+abdullah-ibn-umar | عبداللہ بن عمرؓ | ابن عمر
+abdullah-ibn-abbas | عبداللہ بن عباسؓ | ابن عباس
+abdullah-ibn-al-zubayr | عبداللہ بن زبیرؓ | ابن زبیر
+jabir-ibn-abdullah | جابر بن عبداللہؓ | جابر
+abu-sa-id-al-khudri | ابو سعید خدریؓ | ابوسعید
+asma-bint-abi-bakr | اسماء بنت ابی بکرؓ | اسماء
+umm-salamah | ام سلمہؓ
+abdullah-ibn-amr-ibn-al-as | عبداللہ بن عمرو بن العاصؓ | عبداللہ بن عمرو
+sahl-ibn-sa-d | سہل بن سعدؓ | سہل
+al-nu-man-ibn-bashir | نعمان بن بشیرؓ | نعمان
+zayd-ibn-arqam | زید بن ارقمؓ
+al-bara-ibn-azib | براء بن عازبؓ | براء
+salamah-ibn-al-akwa | سلمہ بن اکوعؓ
+abu-al-tufayl | ابو الطفیل عامر بن واثلہؓ | ابوالطفیل
+abdullah-ibn-ja-far | عبداللہ بن جعفرؓ
+adi-ibn-hatim | عدی بن حاتمؓ | عدی
+abu-umamah-al-bahili | ابو امامہ باہلیؓ | ابوامامہ
+abdullah-ibn-abi-awfa | عبداللہ بن ابی اوفیٰؓ | ابن ابی اوفی
+wathilah-ibn-al-asqa | واثلہ بن اسقعؓ | واثلہ
+abdullah-ibn-busr | عبداللہ بن بسرؓ
+rafi-ibn-khadij | رافع بن خدیجؓ | رافع
+jabir-ibn-samurah | جابر بن سمرہؓ
+zayd-ibn-khalid-al-juhani | زید بن خالد جہنیؓ
+al-sa-ib-ibn-yazid | سائب بن یزیدؓ | سائب
+abu-juhayfah | ابو جحیفہؓ
+al-miswar-ibn-makhramah | مسور بن مخرمہؓ | مسور
+buraydah-ibn-al-husayb | بریدہ بن حصیبؓ | بریدہ
+awf-ibn-malik-al-ashja-i | عوف بن مالک اشجعیؓ | عوف بن مالک
+al-irbad-ibn-sariyah | عرباض بن ساریہؓ | عرباض
+al-miqdam-ibn-ma-dikarib | مقدام بن معدیکربؓ | مقدام
+mahmud-ibn-al-rabi | محمود بن ربیعؓ
+amr-ibn-hurayth | عمرو بن حریثؓ
+abu-barzah-al-aslami | ابو برزہ اسلمیؓ | ابوبرزہ
+abu-tha-labah-al-khushani | ابو ثعلبہ خشنیؓ | ابوثعلبہ
+al-dahhak-ibn-qays | ضحاک بن قیسؓ | ضحاک
+sulayman-ibn-surad | سلیمان بن صردؓ
+abu-waqid-al-laythi | ابو واقد لیثیؓ | ابوواقد
+abdullah-ibn-hanzalah | عبداللہ بن حنظلہؓ
+abdullah-ibn-zayd-ibn-asim | عبداللہ بن زید بن عاصمؓ | عبداللہ بن زید
+abdullah-ibn-al-harith-ibn-jaz | عبداللہ بن حارث بن جزءؓ
+utbah-ibn-abd-al-sulami | عتبہ بن عبد سلمیؓ
+malik-ibn-al-huwayrith | مالک بن حویرثؓ
+mahmud-ibn-labid | محمود بن لبیدؓ
+al-hirmas-ibn-ziyad | ہرماس بن زیادؓ
+near:
+'A'ishah | عائشہ | ان کی وفات 57 یا 58 ھ میں ہوئی۔
+Abu Hurayrah | ابوہریرہ | ان کی وفات تقریباً 57 سے 59 ھ میں ہوئی۔
+Mu'awiyah | معاویہ; امیر معاویہ | ان کی وفات رجب 60 ھ میں ہوئی۔
+Sa'd ibn Abi Waqqas | سعد بن ابی وقاص | ان کی وفات تقریباً 55 ھ میں ہوئی۔
+Al-Hasan ibn 'Ali | حسن بن علی; امام حسن | ان کی وفات تقریباً 50 ھ میں ہوئی۔

@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../books.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === scholars-classic-books
 prompt: کسی پرانی اسلامی کتاب کا نام بتائیں (قرآن یا حدیث کے مجموعے کے علاوہ)
 stopwords: کتاب
@@ -4328,3 +4327,233 @@ al-kashkul | الکشکول
 al-jasus-ala-al-qamus | الجاسوس علیٰ القاموس
 dalil-al-talibin-li-kalam-al-nahwiyyin | دلیل الطالبین لکلام النحویین
 sharh-abyat-mughni-al-labib | شرح ابیات مغنی اللبیب
+
+=== books-fatawa
+prompt: فتاویٰ کے کسی مجموعے کا نام بتائیں
+stopwords: فتاوی, فتاویٰ, کتاب
+answers:
+majmu-al-fatawa | مجموع الفتاویٰ | مجموع الفتاوی; فتاویٰ ابن تیمیہ
+al-fatawa-al-hindiyyah | فتاویٰ عالمگیری | فتاویٰ ہندیہ; عالمگیری
+fatawa-dar-al-ulum-deoband | فتاویٰ دارالعلوم دیوبند | دارالعلوم دیوبند
+fatawa-qadikhan | فتاویٰ قاضی خان | قاضی خان; خانیہ
+imdad-al-fatawa | امداد الفتاویٰ | امداد الفتاوی
+fatawa-mahmudiyyah | فتاویٰ محمودیہ | محمودیہ
+fatawa-rashidiyyah | فتاویٰ رشیدیہ | رشیدیہ
+kifayat-al-mufti | کفایت المفتی | کفایۃ المفتی
+ahsan-al-fatawa | احسن الفتاویٰ | احسن الفتاوی
+fatawa-al-lajnah-al-da-imah | فتاویٰ اللجنۃ الدائمہ | لجنہ دائمہ
+majmu-fatawa-ibn-baz | مجموع فتاویٰ ابن باز | فتاویٰ ابن باز
+al-fatawa-al-tatarkhaniyyah | فتاویٰ تاتارخانیہ | تاتارخانیہ
+al-fatawa-al-bazzaziyyah | فتاویٰ بزازیہ | بزازیہ
+fatawa-al-nawawi | فتاویٰ نووی | المسائل المنثورہ
+al-hawi-lil-fatawi | الحاوی للفتاوی | الحاوی
+majmu-fatawa-ibn-uthaymin | مجموع فتاویٰ ابن عثیمین | فتاویٰ ابن عثیمین
+fatawa-rahimiyyah | فتاویٰ رحیمیہ | رحیمیہ
+fatawa-aziziyyah | فتاویٰ عزیزیہ | فتاویٰ عزیزی; عزیزیہ
+fatawa-uthmani | فتاویٰ عثمانی
+al-fatawa-al-kubra | الفتاویٰ الکبریٰ | فتاویٰ کبریٰ
+al-mi-yar-al-mu-rib | المعیار المعرب | المعیار
+al-fatawa-al-hadithiyyah | الفتاویٰ الحدیثیہ | فتاویٰ حدیثیہ
+al-fatawa-al-kubra-al-fiqhiyyah | الفتاویٰ الکبریٰ الفقہیہ | فتاویٰ ابن حجر
+fatawa-al-subki | فتاویٰ سبکی
+fatawa-ibn-al-salah | فتاویٰ ابن الصلاح
+fatawa-al-ramli | فتاویٰ رملی
+khulasat-al-fatawa | خلاصۃ الفتاویٰ | خلاصہ الفتاوی
+al-fatawa-al-khayriyyah | فتاویٰ خیریہ | خیریہ
+fatawa-mu-asirah | فتاویٰ معاصرہ
+al-durar-al-saniyyah | الدرر السنیہ
+fatawa-nadhiriyyah | فتاویٰ نذیریہ | نذیریہ
+fatawa-ibn-rushd | فتاویٰ ابن رشد
+al-fatawa-al-sirajiyyah | فتاویٰ سراجیہ | سراجیہ
+al-fatawa-al-zahiriyyah | فتاویٰ ظہیریہ | ظہیریہ
+al-fatawa-al-walwalijiyyah | فتاویٰ ولوالجیہ | ولوالجیہ
+al-uqud-al-durriyyah-fi-tanqih-al-hamidiyyah | تنقیح الفتاویٰ الحامدیہ | العقود الدریہ; فتاویٰ حامدیہ
+al-nutaf-fi-al-fatawa | النتف فی الفتاویٰ | النتف
+fatawa-al-burzuli | فتاویٰ برزلی | نوازل برزلی
+fath-al-ali-al-malik | فتح العلی المالک | فتاویٰ علیش
+fatawa-al-shatibi | فتاویٰ شاطبی
+fatawa-ibn-siraj | فتاویٰ ابن سراج
+al-fatawa-al-mahdiyyah | فتاویٰ مہدیہ | مہدیہ
+al-nawazil-of-abu-al-layth | النوازل | نوازل سمرقندی
+al-fatawa-al-ghiyathiyyah | فتاویٰ غیاثیہ | غیاثیہ
+fatawa-al-khalili | فتاویٰ خلیلی
+mukhtasar-al-fatawa-al-misriyyah | مختصر الفتاویٰ المصریہ | فتاویٰ مصریہ
+near:
+Al-Hidayah | ہدایہ | حنفی فقہ کا متن و شرح ہے، فتاویٰ کی کتاب نہیں۔
+Sahih al-Bukhari | صحیح بخاری | حدیث کا مجموعہ ہے۔
+
+=== books-modern
+prompt: تقریباً 1900 کے بعد لکھی گئی کوئی اسلامی کتاب بتائیں، کسی بھی زبان میں (جیسے الرحیق المختوم)
+stopwords: کتاب
+answers:
+the-sealed-nectar | الرحیق المختوم | رحیق المختوم
+fada-il-e-a-mal | فضائل اعمال | تبلیغی نصاب
+fortress-of-the-muslim | حصن المسلم | حصن مسلم
+don-t-be-sad | لا تحزن | غم نہ کریں
+bahishti-zewar | بہشتی زیور
+fiqh-al-sunnah | فقہ السنہ | فقہ السنۃ
+in-the-shade-of-the-qur-an | فی ظلال القرآن
+tafhim-al-qur-an | تفہیم القرآن
+ma-arif-al-qur-an | معارف القرآن
+milestones | معالم فی الطریق | جادہ و منزل
+hayat-al-sahabah | حیات الصحابہ
+the-lawful-and-the-prohibited-in-islam | الحلال والحرام فی الاسلام | اسلام میں حلال و حرام
+the-reconstruction-of-religious-thought-in-islam | تشکیل جدید الٰہیات اسلامیہ | تشکیل جدید
+stories-of-the-prophets-for-children | قصص النبیین
+what-the-world-lost-by-the-decline-of-the-muslims | ماذا خسر العالم بانحطاط المسلمین | انسانی دنیا پر مسلمانوں کے عروج و زوال کا اثر
+the-prophet-s-prayer-described | صفۃ صلاۃ النبی | نماز نبوی
+al-silsilah-al-sahihah | سلسلہ احادیث صحیحہ | السلسلۃ الصحیحہ
+tafsir-al-sa-di | تفسیر سعدی | تیسیر الکریم الرحمن
+risale-i-nur | رسائل نور | رسالہ نور
+towards-understanding-islam | رسالہ دینیات | دینیات
+the-road-to-mecca | شاہراہ مکہ | الطریق الی مکہ
+muhammad-his-life-based-on-the-earliest-sources | محمد، از مارٹن لنگز | مارٹن لنگز کی سیرت
+muntakhab-ahadith | منتخب احادیث
+fiqh-al-zakah | فقہ الزکاۃ | فقہ زکوۃ
+al-tahrir-wa-al-tanwir | التحریر والتنویر | تفسیر ابن عاشور
+adwa-al-bayan | اضواء البیان
+tafsir-al-manar | تفسیر المنار | المنار
+al-fiqh-al-islami-wa-adillatuh | الفقہ الاسلامی وادلتہ
+al-sharh-al-mumti | الشرح الممتع
+i-la-al-sunan | اعلاء السنن
+fath-al-mulhim | فتح الملہم
+al-a-lam | الاعلام | الاعلام للزرکلی
+fiqh-al-sirah | فقہ السیرہ
+safwat-al-tafasir | صفوۃ التفاسیر
+sirat-al-nabi | سیرت النبی | سیرۃ النبی
+saviours-of-islamic-spirit | تاریخ دعوت و عزیمت | رجال الفکر والدعوۃ
+tuhfat-al-ahwadhi | تحفۃ الاحوذی
+al-mu-jam-al-mufahras-li-alfaz-al-qur-an | المعجم المفہرس لالفاظ القرآن | المعجم المفہرس
+al-lu-lu-wa-al-marjan | اللؤلؤ والمرجان | لؤلؤ و مرجان
+badhl-al-majhud | بذل المجہود
+al-mawsu-ah-al-fiqhiyyah | الموسوعۃ الفقہیہ | موسوعہ فقہیہ کویتیہ
+jami-al-durus-al-arabiyyah | جامع الدروس العربیہ
+durus-al-lughah-al-arabiyyah | دروس اللغۃ العربیہ | مدینہ عربی کورس
+al-nahw-al-wadih | النحو الواضح
+rahmatun-lil-alamin | رحمۃ للعالمین
+tadabbur-i-qur-an | تدبر قرآن
+awjaz-al-masalik | اوجز المسالک
+ma-arif-al-sunan | معارف السنن
+mir-at-al-mafatih | مرعاۃ المفاتیح
+al-madkhal-al-fiqhi-al-amm | المدخل الفقہی العام
+maqasid-al-shari-ah-al-islamiyyah | مقاصد الشریعۃ الاسلامیہ | مقاصد الشریعہ
+near:
+Riyad al-Salihin | ریاض الصالحین | نووی کی کتاب، جن کی وفات 676 ھ (1277) میں ہوئی۔
+Ihya' 'Ulum al-Din | احیاء علوم الدین; احیاء العلوم | غزالی کی کتاب، جن کی وفات 505 ھ (1111) میں ہوئی۔
+Tafsir Ibn Kathir | تفسیر ابن کثیر | ابن کثیر کی کتاب، جن کی وفات 774 ھ (1373) میں ہوئی۔
+
+=== books-subcontinent
+prompt: برصغیر کے کسی عالم کی لکھی ہوئی کوئی اسلامی کتاب بتائیں، کسی بھی صدی کی
+stopwords: کتاب
+answers:
+bahishti-zewar | بہشتی زیور
+fada-il-e-a-mal | فضائل اعمال | تبلیغی نصاب
+the-sealed-nectar | الرحیق المختوم | رحیق المختوم
+tafhim-al-qur-an | تفہیم القرآن
+hujjat-allah-al-balighah | حجۃ اللہ البالغہ
+al-fatawa-al-hindiyyah | فتاویٰ عالمگیری | فتاویٰ ہندیہ; عالمگیری
+ma-arif-al-qur-an | معارف القرآن
+hayat-al-sahabah | حیات الصحابہ
+bayan-al-qur-an | بیان القرآن
+sirat-al-nabi | سیرت النبی | سیرۃ النبی
+kashf-al-mahjub | کشف المحجوب
+taqwiyat-al-iman | تقویۃ الایمان
+kanz-al-ummal | کنز العمال
+izhar-al-haqq | اظہار الحق
+maktubat-imam-rabbani | مکتوبات امام ربانی | مکتوبات
+tafsir-al-mazhari | تفسیر مظہری
+al-fawz-al-kabir | الفوز الکبیر
+tuhfat-al-ahwadhi | تحفۃ الاحوذی
+awn-al-ma-bud | عون المعبود
+i-la-al-sunan | اعلاء السنن
+fayd-al-bari | فیض الباری
+fath-al-mulhim | فتح الملہم
+badhl-al-majhud | بذل المجہود
+qasas-al-nabiyyin | قصص النبیین
+tarjuman-al-qur-an | ترجمان القرآن
+awjaz-al-masalik | اوجز المسالک
+izalat-al-khafa | ازالۃ الخفاء
+tuhfah-i-ithna-ashariyyah | تحفۂ اثنا عشریہ | تحفہ اثنا عشریہ
+bustan-al-muhaddithin | بستان المحدثین
+nur-al-anwar | نور الانوار
+musallam-al-thubut | مسلم الثبوت
+nuzhat-al-khawatir | نزہۃ الخواطر
+mashariq-al-anwar | مشارق الانوار
+madarij-al-nubuwwah | مدارج النبوۃ | مدارج النبوت
+ma-arif-al-sunan | معارف السنن
+al-raf-wa-al-takmil | الرفع والتکمیل
+al-fawa-id-al-bahiyyah | الفوائد البہیہ
+fath-al-mu-in | فتح المعین
+tuhfat-al-mujahidin | تحفۃ المجاہدین
+kashshaf-istilahat-al-funun | کشاف اصطلاحات الفنون
+abjad-al-ulum | ابجد العلوم
+mir-at-al-mafatih | مرعاۃ المفاتیح
+ashi-at-al-lama-at | اشعۃ اللمعات
+fawa-id-al-fu-ad | فوائد الفواد
+akhbar-al-akhyar | اخبار الاخیار
+sullam-al-ulum | سلم العلوم
+athar-al-sunan | آثار السنن
+sawati-al-ilham | سواطع الالہام
+al-shams-al-bazighah | الشمس البازغہ
+majma-bihar-al-anwar | مجمع بحار الانوار
+near:
+Fi Zilal al-Qur'an | فی ظلال القرآن | مصر کے سید قطب کی کتاب ہے۔
+Al-Hidayah | ہدایہ | فرغانہ کے مرغینانی کی کتاب ہے۔
+
+=== books-bayhaqi-khatib
+prompt: بیہقی یا خطیب بغدادی کی کوئی کتاب بتائیں، جو پانچویں صدی ہجری کے دو بڑے شافعی محدث ہیں
+answers:
+tarikh-baghdad | تاریخ بغداد
+al-sunan-al-kubra | السنن الکبریٰ
+shu-ab-al-iman | شعب الایمان
+dala-il-al-nubuwwah | دلائل النبوہ
+al-asma-wa-al-sifat | الاسماء والصفات
+al-kifayah-fi-ilm-al-riwayah | الکفایہ فی علم الروایہ
+al-jami-li-akhlaq-al-rawi-wa-adab-al-sami | الجامع لاخلاق الراوی وآداب السامع
+al-faqih-wa-al-mutafaqqih | الفقیہ والمتفقہ
+iqtida-al-ilm-al-amal | اقتضاء العلم العمل
+ma-rifat-al-sunan-wa-al-athar | معرفۃ السنن والآثار
+al-sunan-al-saghir | السنن الصغیر
+al-i-tiqad | الاعتقاد
+manaqib-al-shafi-i | مناقب الشافعی
+al-madkhal-ila-al-sunan-al-kubra | المدخل الیٰ السنن الکبریٰ
+al-zuhd-al-kabir | الزہد الکبیر
+taqyid-al-ilm | تقیید العلم
+sharaf-ashab-al-hadith | شرف اصحاب الحدیث
+al-rihlah-fi-talab-al-hadith | الرحلہ فی طلب الحدیث
+al-bukhala | البخلاء
+al-ba-th-wa-al-nushur | البعث والنشور
+al-khilafiyyat | الخلافیات
+al-da-awat-al-kabir | الدعوات الکبیر
+ithbat-adhab-al-qabr | اثبات عذاب القبر
+al-adab | الآداب
+al-qada-wa-al-qadar | القضاء والقدر
+ahkam-al-qur-an-li-l-shafi-i | احکام القرآن للشافعی
+fada-il-al-awqat | فضائل الاوقات
+mudih-awham-al-jam-wa-al-tafriq | موضح اوہام الجمع والتفریق
+al-muttafiq-wa-al-muftariq | المتفق والمفترق
+al-fasl-li-l-wasl-al-mudraj-fi-al-naql | الفصل للوصل المدرج فی النقل
+al-tatfil | التطفیل وحکایات الطفیلیین
+talkhis-al-mutashabih-fi-al-rasm | تلخیص المتشابہ فی الرسم
+al-asma-al-mubhamah-fi-al-anba-al-muhkamah | الاسماء المبہمہ فی الانباء المحکمہ
+al-sabiq-wa-al-lahiq | السابق واللاحق
+al-qira-ah-khalf-al-imam | القراءہ خلف الامام
+hayat-al-anbiya-fi-quburihim | حیاۃ الانبیاء فی قبورہم
+bayan-khata-man-akhta-a-ala-al-shafi-i | بیان خطا من اخطا علیٰ الشافعی
+risalat-al-bayhaqi-ila-al-juwayni | رسالۃ البیہقی الیٰ الجوینی
+al-arba-un-al-sughra | الاربعون الصغریٰ
+al-jami-fi-al-khatam | الجامع فی الخاتم
+nasihat-ahl-al-hadith | نصیحہ اہل الحدیث
+al-ihtijaj-bi-al-shafi-i | الاحتجاج بالشافعی
+al-qawl-fi-ilm-al-nujum | القول فی علم النجوم
+ghunyat-al-multamis-fi-idah-al-multabis | غنیۃ الملتمس ایضاح الملتبس
+al-mu-tanif-takmilat-al-mu-talif-wa-al-mukhtalif | المؤتنف تکملۃ المؤتلف والمختلف
+tali-talkhis-al-mutashabih | تالی تلخیص المتشابہ
+al-zuhd-wa-al-raqa-iq | الزہد والرقائق
+al-amali-bi-jami-dimashq | الامالی بجامع دمشق
+salat-al-tasbih | صلاۃ التسبیح
+dhikr-al-jahr-bi-al-basmalah | ذکر الجہر بالبسملہ
+awali-malik | عوالی مالک
+hadith-al-sittah-min-al-tabi-in | حدیث الستہ من التابعین
+near:
+Al-Sunan al-Kubra (al-Nasa'i) | نسائی کی سنن کبریٰ | نسائی کی السنن الکبریٰ کا بھی یہی نام ہے؛ بیہقی کی کتاب زیادہ بڑی ہے

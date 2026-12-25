@@ -1,7 +1,6 @@
 # The Urdu for the questions in ../geography.txt. See "Urdu" in ../README.md for the format.
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
-
 === geography-quran-places
 prompt: زمین کی کسی ایسی جگہ کا نام بتائیں جس کا نام قرآن میں آیا ہے
 stopwords: کوہ, جبل, شہر, وادی
@@ -2932,3 +2931,209 @@ dabiq | دابق
 apamea | افامیہ
 busayra | بصیرہ
 qasr-al-hayr-al-sharqi | قصر الحیر الشرقی | قصر الحیر
+
+=== geography-money
+prompt: آج کسی مسلم اکثریتی ملک میں چلنے والی کرنسی یا اس کے چھوٹے سکے کا نام بتائیں
+stopwords: کرنسی, سکہ
+answers:
+riyal | ریال | سعودی ریال
+dinar | دینار | کویتی دینار
+dirham | درہم | اماراتی درہم
+lira | لیرا | ترک لیرا
+rupee | روپیہ | پاکستانی روپیہ
+pound | پاؤنڈ | مصری پاؤنڈ; جنیہ
+taka | ٹکا | بنگلہ دیشی ٹکا
+rupiah | انڈونیشی روپیہ
+ringgit | رنگٹ | ملائیشین رنگٹ
+afghani | افغانی
+dollar | ڈالر | برونائی ڈالر
+franc | فرانک
+manat | منات | آذربائیجانی منات
+som | سوم | ازبک سوم
+tenge | ٹینگے | تنگہ
+shilling | شلنگ | صومالی شلنگ
+rufiyaa | روفیہ | مالدیپی روفیہ
+fils | فلس
+halala | ہللہ | ہلالہ
+piastre | قرش | پیاستر
+paisa | پیسہ | پائسہ
+somoni | سومونی
+lek | لیک | البانوی لیک
+dalasi | دلاسی
+ouguiya | اوقیہ
+leone | لیون
+euro | یورو
+shekel | شیکل
+baisa | عمانی بیسہ
+sen | سین
+naira | نائرا | نائجیرین نائرا
+centime | سنتیم
+millime | ملیم
+laari | لاری
+tiyin | تیین
+qapik | قاپیک
+pul | پل
+diram | دیرام
+butut | بوتوت
+khoums | خمس (سکہ)
+toman | تومان
+tenesi | تینیسی
+near:
+Yen | ین | جاپان کی کرنسی ہے۔
+Yuan | یوآن | چین کی کرنسی ہے۔
+Bitcoin | بٹ کوائن | کسی مسلم اکثریتی ملک کی کرنسی نہیں۔
+
+=== geography-old-names
+prompt: مسلم دنیا کے کسی شہر یا علاقے کا پرانا یا دوسرا نام بتائیں (جیسے مدینہ کا نام یثرب)
+stopwords: شہر
+answers:
+yathrib | یثرب
+constantinople | قسطنطنیہ
+mesopotamia | میسوپوٹیمیا | بلاد الرافدین
+persia | فارس | پرشیا
+abyssinia | حبشہ | ابی سینیا
+al-quds | القدس | قدس
+bakkah | بکہ
+taybah | طیبہ | طابہ
+al-sham | الشام | بلاد الشام
+al-andalus | الاندلس | اندلس
+bayt-al-maqdis | بیت المقدس
+umm-al-qura | ام القریٰ
+khurasan | خراسان
+anatolia | اناطولیہ
+ilya | ایلیاء | ایلیا
+madinat-al-salam | مدینۃ السلام | دار السلام
+al-fustat | الفسطاط | فسطاط
+ma-wara-al-nahr | ماوراء النہر | ٹرانس آکسیانا
+smyrna | سمرنا
+halab | حلب | حلب الشہباء
+adrianople | ایڈریانوپل
+al-mada-in | المدائن | مدائن
+shahjahanabad | شاہجہان آباد
+batavia | بٹاویا
+lyallpur | لائل پور
+al-qulzum | القلزم | قلزم
+hajar | ہجر
+aylah | ایلہ
+mursiyah | مرسیہ
+ishbiliyah | اشبیلیہ
+tulaytulah | طلیطلہ
+qurtubah | قرطبہ
+gharnatah | غرناطہ
+al-shash | الشاش | شاش
+brusa | بروسہ
+ifriqiyah | افریقیہ
+misr-al-mahrusah | المحروسہ | مصر المحروسہ
+tabaristan | طبرستان
+cirta | سرتا
+al-rayy | الری | رے
+al-jazirah | الجزیرہ | جزیرہ فراتیہ
+khwarazm | خوارزم
+saraqustah | سرقسطہ
+balansiyah | بلنسیہ
+malaqah | مالقہ
+philippopolis | فلیبہ
+bilad-al-sudan | بلاد السودان
+serendib | سرندیب | سیلون
+numijkat | نومجکث
+isfijab | اسفیجاب
+zabulistan | زابلستان
+jurjaniyyah | جرجانیہ | گرگانج
+tiflis | تفلیس
+al-bab | باب الابواب
+near:
+Istanbul | استنبول | یہ آج کا نام ہے؛ پرانا نام بتائیں۔
+Madinah | مدینہ | یہ آج کا نام ہے؛ پرانا نام بتائیں۔
+Atlantis | اٹلانٹس | ایک افسانہ، مسلم دنیا کا شہر نہیں۔
+
+=== geography-al-aqsa
+prompt: بیت المقدس میں مسجد اقصیٰ (پورے احاطے) کے کسی دروازے، گنبد، مینار، مصلیٰ یا نشانی کا نام بتائیں
+answers:
+dome-of-the-rock | قبۃ الصخرہ | قبہ صخرہ; گنبد صخرہ
+qibli-mosque | جامع قبلی | قبلی مسجد
+dome-of-the-chain | قبۃ السلسلہ | قبہ سلسلہ
+marwani-prayer-hall | مصلیٰ مروانی | مروانی مسجد
+bab-al-asbat | باب الاسباط
+bab-al-maghariba | باب المغاربہ
+bab-al-rahmah | باب الرحمہ | باب رحمت
+bab-al-silsilah | باب السلسلہ
+dome-of-the-ascension | قبۃ المعراج | قبہ معراج
+the-minbar-of-salah-al-din | صلاح الدین کا منبر | منبر صلاح الدین
+bab-huttah | باب حطہ
+bab-al-atm | باب العتم
+bab-al-ghawanimah | باب الغوانمہ
+bab-al-nazir | باب الناظر
+bab-al-hadid | باب الحدید
+bab-al-qattanin | باب القطانین
+bab-al-mathara | باب المطہرہ
+bab-al-salam | باب السلام
+ghawanima-minaret | غوانمہ مینار | مئذنۃ الغوانمہ
+bab-al-silsilah-minaret | باب السلسلہ مینار | مئذنۃ باب السلسلہ
+fakhriyya-minaret | فخریہ مینار | مئذنۃ الفخریہ
+bab-al-asbat-minaret | باب الاسباط مینار | مئذنۃ باب الاسباط
+dome-of-the-prophet | قبۃ النبی | قبہ نبی
+sabil-qaytbay | سبیل قایتبائی
+al-kas | الکاس | وضو کا فوارہ
+islamic-museum | اسلامی عجائب گھر | اسلامی میوزیم
+bab-al-rahmah-cemetery | باب الرحمہ قبرستان | مقبرہ باب الرحمہ
+al-mawazin | موازین | الموازین
+madrasa-al-ashrafiyya | مدرسہ اشرفیہ
+madrasa-al-tankiziyya | مدرسہ تنکزیہ
+dome-of-the-spirits | قبۃ الارواح
+dome-of-yusuf | قبہ یوسف | قبۃ یوسف
+dome-of-al-khalili | قبہ خلیلی | قبۃ الخلیلی
+dome-of-literature | قبہ نحویہ | القبۃ النحویہ
+mosque-of-umar | مصلیٰ عمر | مسجد عمر
+sabil-qasim-pasha | سبیل قاسم پاشا
+al-buraq-wall | دیوار براق | حائط البراق
+bab-al-tawbah | باب التوبہ
+madrasa-al-uthmaniyya | مدرسہ عثمانیہ
+madrasa-al-malikiyya | مدرسہ ملکیہ
+dome-of-yusuf-agha | قبہ یوسف آغا
+the-women-s-mosque | خواتین کی مسجد | جامع النساء
+pool-of-raranj | برکۃ الرارنج | رارنج تالاب
+madrasa-al-is-ardiyya | مدرسہ اسعردیہ
+al-buraq-mosque | مسجد براق
+near:
+Damascus Gate | باب العامود; دمشق دروازہ | پرانے شہر کی فصیل کا دروازہ (باب العامود)، احاطے کا نہیں
+Jaffa Gate | باب الخلیل; یافا دروازہ | پرانے شہر کی فصیل کا دروازہ (باب الخلیل)، احاطے کا نہیں
+Church of the Holy Sepulchre | کنیسۃ القیامہ | پرانے شہر کے عیسائی محلے میں، احاطے سے باہر
+Mount of Olives | جبل زیتون | پرانے شہر کے مشرق میں، احاطے سے باہر
+
+=== geography-mountains
+prompt: اسلامی تاریخ کے کسی مشہور پہاڑ کا نام بتائیں
+answers:
+mount-arafat-jabal-al-rahmah | جبل عرفات (جبل رحمت) | جبل رحمت; عرفات
+jabal-al-nur-cave-of-hira | جبل نور (غار حرا) | جبل نور; حرا
+mount-uhud | احد پہاڑ | جبل احد; احد
+jabal-thawr | جبل ثور | غار ثور
+mount-sinai-al-tur | طور سینا | کوہ طور; طور
+safa | صفا
+marwah | مروہ
+mount-judi | جودی پہاڑ | جودی
+jabal-tariq-gibraltar | جبل طارق | جبرالٹر
+jabal-abi-qubays | جبل ابو قبیس | ابو قبیس
+jabal-sal | جبل سلع | سلع
+mount-of-olives | جبل زیتون | کوہ زیتون
+mount-muqattam | جبل مقطم | مقطم
+atlas-mountains | اطلس پہاڑ | اطلس
+jabal-al-rumah-archers-hill | جبل رماۃ (تیر اندازوں کی پہاڑی) | جبل رماۃ; جبل رماہ
+jabal-ayr | جبل عیر | عیر
+mount-qasiyun | جبل قاسیون | قاسیون
+jabal-amil | جبل عامل
+jabal-nafusa | جبل نفوسہ | نفوسہ
+al-jabal-al-akhdar | جبل اخضر (عمان) | جبل اخضر
+the-caucasus | قفقاز | کوہ قاف کا علاقہ; کاکیشیا
+the-rif | ریف | ریف پہاڑ
+mount-hermon | جبل الشیخ (ہرمون) | جبل الشیخ; جبل حرمون
+mount-thabir | جبل ثبیر | ثبیر
+jabal-khandamah | جبل خندمہ | خندمہ
+jabal-qu-ayqi-an | جبل قعیقعان | قعیقعان
+aja-and-salma | اجا اور سلمیٰ | اجا; سلمی
+jabal-radwa | جبل رضویٰ | رضوی
+jabal-dhubab | جبل ذباب | ذباب
+quzah | قزح
+jabal-thawr-of-madinah | مدینہ کا جبل ثور | ثور مدینہ
+near:
+Mount Qaf | کوہ قاف | افسانوی پہاڑ، حقیقی جگہ نہیں۔
+Everest | ایورسٹ | اسلامی تاریخ کا حصہ نہیں۔
