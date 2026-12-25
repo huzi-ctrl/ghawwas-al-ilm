@@ -4588,3 +4588,72 @@ Al-Kashkul | الكشكول |  | By Baha' al-Din al-'Amili (d. 1031) | OpenITI 1
 Al-Jasus 'ala al-Qamus | الجاسوس على القاموس |  | By Ahmad Faris al-Shidyaq (d. 1299) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Dalil al-Talibin li-Kalam al-Nahwiyyin | دليل الطالبين لكلام النحويين |  | By Mar'i al-Karmi (d. 1033) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Sharh Abyat Mughni al-Labib | شرح أبيات مغني اللبيب |  | By 'Abd al-Qadir al-Baghdadi (d. 1093) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+
+=== books-bayhaqi-khatib
+prompt: Name a book by al-Bayhaqi or by al-Khatib al-Baghdadi, the two great Shafi'i hadith masters of the fifth century AH
+ar: اذكر كتابًا للبيهقي أو للخطيب البغدادي
+difficulty: hard
+source: The Shamela author pages of al-Bayhaqi (shamela.ws/author/74, d. 458 AH) and al-Khatib al-Baghdadi (shamela.ws/author/246, d. 463 AH), read 25 December 2026 through a summarising tool; each answer names its book page there.
+note: The note says whose book it is. Several editions of one book count once.
+stopwords: kitab, book, the, of, al, fi, li, كتاب, للبيهقي, للخطيب, البغدادي
+answers:
+level: 1
+Tarikh Baghdad | تاريخ بغداد | History of Baghdad; Tarikh Madinat al-Salam | Al-Khatib | shamela.ws/book/736
+Al-Sunan al-Kubra (al-Bayhaqi) | السنن الكبرى | Sunan al-Bayhaqi; Al-Sunan al-Kabir; Sunan Kubra | Al-Bayhaqi | shamela.ws/book/148486; shamela.ws/book/7861
+level: 2
+Shu'ab al-Iman | شعب الإيمان | Shuab al-Iman; Al-Jami' li-Shu'ab al-Iman; Branches of Faith | Al-Bayhaqi | shamela.ws/book/748; shamela.ws/book/10660
+Dala'il al-Nubuwwah (al-Bayhaqi) | دلائل النبوة | Dalail al-Nubuwwah; Proofs of Prophethood | Al-Bayhaqi | shamela.ws/book/7478
+Al-Asma' wa al-Sifat | الأسماء والصفات | Asma wa Sifat; Names and Attributes | Al-Bayhaqi | shamela.ws/book/9270
+Al-Kifayah fi 'Ilm al-Riwayah | الكفاية في علم الرواية | Al-Kifayah; Kifaya | Al-Khatib | shamela.ws/book/13055
+Al-Jami' li-Akhlaq al-Rawi wa Adab al-Sami' | الجامع لأخلاق الراوي وآداب السامع | Al-Jami' li-Akhlaq al-Rawi; Akhlaq al-Rawi | Al-Khatib | shamela.ws/book/13012
+Al-Faqih wa al-Mutafaqqih | الفقيه والمتفقه | Faqih wal-Mutafaqqih | Al-Khatib | shamela.ws/book/13048
+Iqtida' al-'Ilm al-'Amal | اقتضاء العلم العمل | Iqtida al-Ilm al-Amal; Knowledge requires action | Al-Khatib | shamela.ws/book/12985
+level: 3
+Ma'rifat al-Sunan wa al-Athar | معرفة السنن والآثار | Marifat al-Sunan; Ma'rifah | Al-Bayhaqi | shamela.ws/book/2863
+Al-Sunan al-Saghir | السنن الصغير | Al-Sunan al-Sughra; Sunan Saghir | Al-Bayhaqi | shamela.ws/book/12415
+Al-I'tiqad | الاعتقاد | Al-Itiqad; Al-I'tiqad wa al-Hidayah | Al-Bayhaqi | shamela.ws/book/12997
+Manaqib al-Shafi'i (al-Bayhaqi) | مناقب الشافعي | Manaqib al-Shafii; Virtues of al-Shafi'i | Al-Bayhaqi | shamela.ws/book/22797
+Al-Madkhal ila al-Sunan al-Kubra | المدخل إلى السنن الكبرى | Al-Madkhal | Al-Bayhaqi | shamela.ws/book/13061; shamela.ws/book/39268
+Al-Zuhd al-Kabir | الزهد الكبير | Al-Zuhd; Kitab al-Zuhd | Al-Bayhaqi | shamela.ws/book/13025
+Taqyid al-'Ilm | تقييد العلم | Taqyid al-Ilm; Writing down knowledge | Al-Khatib | shamela.ws/book/13089
+Sharaf Ashab al-Hadith | شرف أصحاب الحديث | Sharaf Ashab al-Hadith; Honour of the people of hadith | Al-Khatib | shamela.ws/book/13125
+Al-Rihlah fi Talab al-Hadith | الرحلة في طلب الحديث | Al-Rihlah; Travelling for hadith | Al-Khatib | shamela.ws/book/1454; shamela.ws/book/13020
+Al-Bukhala' (al-Khatib) | البخلاء | Al-Bukhala; The Misers | Al-Khatib; not al-Jahiz's book of the same name | shamela.ws/book/21475
+Al-Ba'th wa al-Nushur | البعث والنشور | Al-Bath wa al-Nushur; Resurrection | Al-Bayhaqi | shamela.ws/book/9292; shamela.ws/book/147811
+level: 4
+Al-Khilafiyyat | الخلافيات | Khilafiyyat; Al-Khilafiyat | Al-Bayhaqi | shamela.ws/book/131336
+Al-Da'awat al-Kabir | الدعوات الكبير | Al-Daawat al-Kabir; Kitab al-Da'awat | Al-Bayhaqi | shamela.ws/book/8970
+Ithbat 'Adhab al-Qabr | إثبات عذاب القبر | Punishment of the grave; Ithbat Adhab al-Qabr | Al-Bayhaqi | shamela.ws/book/8258
+Al-Adab (al-Bayhaqi) | الآداب | Kitab al-Adab; Al-Adab | Al-Bayhaqi | shamela.ws/book/8203
+Al-Qada' wa al-Qadar | القضاء والقدر | Qada wa Qadar | Al-Bayhaqi | shamela.ws/book/13053
+Ahkam al-Qur'an li-l-Shafi'i | أحكام القرآن للشافعي | Ahkam al-Quran; Ahkam al-Qur'an of al-Shafi'i | Al-Bayhaqi gathered it from al-Shafi'i's words | shamela.ws/book/92; shamela.ws/book/3328
+Fada'il al-Awqat | فضائل الأوقات | Fadail al-Awqat | Al-Bayhaqi | shamela.ws/book/13134
+Mudih Awham al-Jam' wa al-Tafriq | موضح أوهام الجمع والتفريق | Mudih Awham; Al-Mudih | Al-Khatib | shamela.ws/book/6025
+Al-Muttafiq wa al-Muftariq | المتفق والمفترق | Muttafiq wal-Muftariq | Al-Khatib | shamela.ws/book/9076
+Al-Fasl li-l-Wasl al-Mudraj fi al-Naql | الفصل للوصل المدرج في النقل | Al-Fasl lil-Wasl; Al-Mudraj | Al-Khatib | shamela.ws/book/10842
+Al-Tatfil | التطفيل وحكايات الطفيليين | Al-Tatfil; Gate-crashers | Al-Khatib | shamela.ws/book/5428
+Talkhis al-Mutashabih fi al-Rasm | تلخيص المتشابه في الرسم | Talkhis al-Mutashabih | Al-Khatib | shamela.ws/book/21477
+Al-Asma' al-Mubhamah fi al-Anba' al-Muhkamah | الأسماء المبهمة في الأنباء المحكمة | Al-Asma al-Mubhamah; Al-Mubhamat | Al-Khatib | shamela.ws/book/5815
+Al-Sabiq wa al-Lahiq | السابق واللاحق | Sabiq wal-Lahiq | Al-Khatib | shamela.ws/book/7640
+level: 5
+Al-Qira'ah Khalf al-Imam | القراءة خلف الإمام | Reciting behind the imam; Al-Qiraah Khalf al-Imam | Al-Bayhaqi | shamela.ws/book/1378
+Hayat al-Anbiya' fi Quburihim | حياة الأنبياء في قبورهم | Hayat al-Anbiya; Life of the prophets in their graves | Al-Bayhaqi | shamela.ws/book/13114
+Bayan Khata' man Akhta'a 'ala al-Shafi'i | بيان خطأ من أخطأ على الشافعي | Bayan Khata man Akhta'a | Al-Bayhaqi | shamela.ws/book/13085
+Risalat al-Bayhaqi ila al-Juwayni | رسالة البيهقي إلى الجويني | Letter to al-Juwayni; Risalah ila Abi Muhammad al-Juwayni | Al-Bayhaqi | shamela.ws/book/27089
+Al-Arba'un al-Sughra | الأربعون الصغرى | Al-Arbaun al-Sughra; Forty hadith of al-Bayhaqi | Al-Bayhaqi | shamela.ws/book/12992
+Al-Jami' fi al-Khatam | الجامع في الخاتم | Al-Khatam; On the signet ring | Al-Bayhaqi | shamela.ws/book/9300
+Nasihat Ahl al-Hadith | نصيحة أهل الحديث | Nasihat Ahl al-Hadith | Al-Khatib | shamela.ws/book/5646
+Al-Ihtijaj bi al-Shafi'i | الاحتجاج بالشافعي | Al-Ihtijaj; Al-Ihtijaj bil-Shafii | Al-Khatib | shamela.ws/book/6353
+Al-Qawl fi 'Ilm al-Nujum | القول في علم النجوم | On astrology; Ilm al-Nujum | Al-Khatib | shamela.ws/book/21491
+Ghunyat al-Multamis fi Idah al-Multabis | غنية الملتمس إيضاح الملتبس | Ghunyat al-Multamis | Al-Khatib | shamela.ws/book/5777
+Al-Mu'tanif Takmilat al-Mu'talif wa al-Mukhtalif | المؤتنف تكملة المؤتلف والمختلف | Al-Mu'tanif; Al-Mutanif | Al-Khatib | shamela.ws/book/1603
+Tali Talkhis al-Mutashabih | تالي تلخيص المتشابه | Tali al-Talkhis | Al-Khatib | shamela.ws/book/6003
+Al-Zuhd wa al-Raqa'iq (al-Khatib) | الزهد والرقائق | Al-Zuhd wa al-Raqaiq | Al-Khatib | shamela.ws/book/22551
+Al-Amali bi-Jami' Dimashq | الأمالي بجامع دمشق | Al-Amali; Dictations at the mosque of Damascus | Al-Khatib | shamela.ws/book/30025
+level: 6
+Salat al-Tasbih (al-Khatib) | صلاة التسبيح | Salat al-Tasbih | Al-Khatib | shamela.ws/book/26373
+Dhikr al-Jahr bi al-Basmalah | ذكر الجهر بالبسملة | Al-Jahr bil-Basmalah; Reciting the basmalah aloud | Al-Khatib | shamela.ws/book/29892
+'Awali Malik | عوالي مالك | Awali Malik | Al-Khatib's selection of Malik's hadith with short chains | shamela.ws/book/26750
+Hadith al-Sittah min al-Tabi'in | حديث الستة من التابعين | The six Tabi'un | Al-Khatib | shamela.ws/book/5673
+near:
+Al-Sunan al-Kubra (al-Nasa'i) | Al-Nasa'i's al-Sunan al-Kubra has the same name; al-Bayhaqi's is the larger book | Sunan al-Nasai al-Kubra

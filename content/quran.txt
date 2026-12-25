@@ -3112,3 +3112,164 @@ Diverters of sacred months | الذين يحلونه عاما | Postponers of mo
 Excuse-makers | المعذرون | Muadhdhirun |  | Qur'an 9:90
 The brought near | المقربون | Muqarrabun |  | Qur'an 56:11
 Men who love purity | رجال يحبون أن يتطهروا | People of Quba |  | Qur'an 9:108
+
+=== quran-called-upon
+prompt: Name someone or something called on with "O…" in the Qur'an (like "O you who believe" or "O fire, be cool")
+ar: اذكر من نودي أو ما نودي بـ«يا» في القرآن (مثل «يا أيها الذين آمنوا» أو «يا نار كوني بردًا»)
+difficulty: medium
+source: The Qur'an, the verse given with each answer (Uthmani text and Saheeh International translation, checked in the quran-json package).
+note: Say who or what is called on, in Arabic or English ("the believers", "ya Musa", "O mountains"). One verse is given for each, though most are called on in several.
+stopwords: o, ya, yaa, ayyuha, ayyatuha, you, the, يا, أيها, يأيها, يا أيها
+answers:
+level: 1
+O you who believe | يا أيها الذين آمنوا | Ya ayyuha alladhina amanu; Believers; The believers; Those who believe; O believers; Ayyuha al-mu'minun |  | Qur'an 2:104; 24:31 (ayyuha al-mu'minun)
+O mankind | يا أيها الناس | Ya ayyuha al-nas; Ya ayyuhan nas; People; Mankind; O people; Humanity |  | Qur'an 2:21
+O Children of Israel | يا بني إسرائيل | Ya bani Isra'il; Children of Israel; Bani Israel; Israelites |  | Qur'an 2:40
+O Children of Adam | يا بني آدم | Ya bani Adam; Children of Adam; Sons of Adam; Bani Adam |  | Qur'an 7:26
+O Prophet | يا أيها النبي | Ya ayyuha al-nabi; The Prophet; Ya ayyuhan nabiyy |  | Qur'an 8:64
+O People of the Book | يا أهل الكتاب | Ya ahl al-kitab; People of the Book; People of the Scripture; Ahl al-kitab |  | Qur'an 3:64
+O disbelievers | يا أيها الكافرون | Ya ayyuha al-kafirun; Disbelievers; The disbelievers; Kafirun; Kafiroon |  | Qur'an 109:1
+O Musa | يا موسى | Ya Musa; Musa; Moses |  | Qur'an 20:11
+O our Lord | ربنا | Rabbana; Our Lord; My Lord; Rabbi; Ya Rabb; Ya Rabbi | Believers and prophets call on Allah as Rabbana (our Lord) and Rabbi (my Lord) in many du'a's | Qur'an 7:23; 20:25; 25:30
+level: 2
+O Allah (Allahumma) | اللهم | Allahumma; O Allah | Called on in du'a's and by the disbelievers alike | Qur'an 3:26; 5:114; 8:32; 10:10; 39:46
+O you wrapped in garments (al-muzzammil) | يا أيها المزمل | Ya ayyuha al-muzzammil; Muzzammil; The one wrapped | The Prophet ﷺ | Qur'an 73:1
+O you who are covered (al-muddaththir) | يا أيها المدثر | Ya ayyuha al-muddaththir; Muddaththir; Muddathir; The one covered | The Prophet ﷺ | Qur'an 74:1
+O Messenger | يا أيها الرسول | Ya ayyuha al-rasul; The Messenger; Messenger | The Prophet ﷺ | Qur'an 5:41
+O Adam | يا آدم | Ya Adam; Adam |  | Qur'an 2:35
+O Iblis | يا إبليس | Ya Iblis; Iblis; Satan; Shaytan |  | Qur'an 15:32
+O Ibrahim | يا إبراهيم | Ya Ibrahim; Ibrahim; Abraham |  | Qur'an 11:76; 37:104
+O Nuh | يا نوح | Ya Nuh; Nuh; Noah |  | Qur'an 11:46
+O Maryam | يا مريم | Ya Maryam; Maryam; Mary |  | Qur'an 3:42
+O 'Isa son of Maryam | يا عيسى ابن مريم | Ya Isa; Isa; Jesus; Isa ibn Maryam |  | Qur'an 5:110
+O fire, be coolness and safety | يا نار كوني بردا وسلاما | Ya naru kuni bardan; Fire; O fire | Said by Allah when Ibrahim was thrown into the fire | Qur'an 21:69
+O ants | يا أيها النمل | Ya ayyuha al-naml; Ants; The ants | Said by an ant | Qur'an 27:18
+O reassured soul | يا أيتها النفس المطمئنة | Ya ayyatuha al-nafs al-mutma'innah; Soul at rest; The tranquil soul; Nafs mutmainnah |  | Qur'an 89:27
+O man (al-insan) | يا أيها الإنسان | Ya ayyuha al-insan; Insan; O man; Human being |  | Qur'an 82:6; 84:6
+O my son | يا بني | Ya bunayya; My son; Son | Said by Luqman, Nuh, Ya'qub and Ibrahim | Qur'an 31:13; 11:42; 12:5; 37:102
+O my father | يا أبت | Ya abati; My father; Father; Ya abana; O our father | Said by Yusuf, Ibrahim, Isma'il and the daughter in Madyan; "ya abana" by Yusuf's brothers | Qur'an 12:4; 19:42; 37:102; 28:26; 12:11
+level: 3
+O wives of the Prophet | يا نساء النبي | Ya nisa' al-nabi; Wives of the Prophet; Women of the Prophet |  | Qur'an 33:30
+O Dawud | يا داود | Ya Dawud; Dawud; David |  | Qur'an 38:26
+O Yahya | يا يحيى | Ya Yahya; Yahya; John |  | Qur'an 19:12
+O Zakariyya | يا زكريا | Ya Zakariyya; Zakariyya; Zakariya; Zechariah |  | Qur'an 19:7
+O Harun | يا هارون | Ya Harun; Harun; Aaron | Said by Musa | Qur'an 20:92
+O Yusuf | يوسف | Yusuf; Joseph; Ya Yusuf | Called on without "ya": "Yusufu a'rid 'an hadha", "Yusufu ayyuha al-siddiq" | Qur'an 12:29; 12:46
+O Lut | يا لوط | Ya Lut; Lut; Lot | Said by the angels | Qur'an 11:81
+O Hud | يا هود | Ya Hud; Hud | Said by his people | Qur'an 11:53
+O Salih | يا صالح | Ya Salih; Salih | Said by his people | Qur'an 11:62
+O Shu'ayb | يا شعيب | Ya Shuayb; Shuayb; Shu'aib; Jethro | Said by his people | Qur'an 11:87
+O Pharaoh | يا فرعون | Ya Fir'awn; Firawn; Pharaoh | Said by Musa | Qur'an 7:104
+O mountains, repeat praises with him | يا جبال أوبي معه | Ya jibalu awwibi; Mountains; O mountains | With Dawud, and the birds | Qur'an 34:10
+O earth, swallow your water | يا أرض ابلعي ماءك | Ya ardu ibla'i; Earth; O earth | At the end of the Flood | Qur'an 11:44
+O sky, withhold your rain | يا سماء أقلعي | Ya sama'u aqli'i; Sky; O sky; Heaven | At the end of the Flood | Qur'an 11:44
+O company of jinn and mankind | يا معشر الجن والإنس | Ya ma'shar al-jinn wa al-ins; Jinn and men; Jinn and mankind; Jinn |  | Qur'an 55:33; 6:130
+O my people | يا قوم | Ya qawmi; My people; Ya qawm | Said by many prophets to their peoples | Qur'an 2:54; 11:52
+O my servants who have transgressed against themselves | يا عبادي الذين أسرفوا على أنفسهم | Ya ibadi; My servants; O my servants |  | Qur'an 39:53
+level: 4
+O sister of Harun | يا أخت هارون | Ya ukhta Harun; Sister of Aaron; Ukht Harun | Maryam, by her people | Qur'an 19:28
+O people of Yathrib | يا أهل يثرب | Ya ahl Yathrib; People of Yathrib; Yathrib | Said by a party of the hypocrites at the Trench | Qur'an 33:13
+O chiefs (al-mala') | يا أيها الملأ | Ya ayyuha al-mala'; Chiefs; Eminent ones; Council; Mala' | Said by the Queen of Saba' and by the king in Yusuf's story | Qur'an 27:29; 12:43
+O 'Aziz | يا أيها العزيز | Ya ayyuha al-aziz; Aziz; Al-Aziz | Said by Yusuf's brothers | Qur'an 12:78
+O Haman | يا هامان | Ya Haman; Haman | Said by Pharaoh | Qur'an 40:36
+O my two companions of the prison | يا صاحبي السجن | Ya sahibayi al-sijn; Two prison companions; Fellow prisoners; Cellmates | Said by Yusuf | Qur'an 12:39
+O son of my mother | يا ابن أم | Ya ibna umma; Son of my mother | Said by Harun to Musa | Qur'an 20:94
+O Malik | يا مالك | Ya Malik; Malik; Keeper of Hell | Called on by the people of Hell | Qur'an 43:77
+O you who are Jews | يا أيها الذين هادوا | Ya ayyuha alladhina hadu; Jews; Those who are Jews |  | Qur'an 62:6
+O you who disbelieve | يا أيها الذين كفروا | Ya ayyuha alladhina kafaru; Those who disbelieve | On the Day of Judgement | Qur'an 66:7
+O messengers | يا أيها الرسل | Ya ayyuha al-rusul; Messengers; Rusul |  | Qur'an 23:51
+O people of understanding | يا أولي الألباب | Ya uli al-albab; People of understanding; Ulul albab |  | Qur'an 2:179
+O caravan | أيتها العير | Ayyatuha al-'ir; Caravan; O caravan | "O caravan, you are thieves", in Yusuf's story | Qur'an 12:70
+level: 5
+O people of insight | يا أولي الأبصار | Ya uli al-absar; People of insight; Those with eyes; Ulil absar |  | Qur'an 59:2
+O magician | يا أيها الساحر | Ya ayyuha al-sahir; Magician; Sorcerer | Said to Musa by Pharaoh's people | Qur'an 43:49
+O Samiri | يا سامري | Ya Samiri; Samiri; Al-Samiri | Said by Musa | Qur'an 20:95
+O you two burdened ones (al-thaqalan) | أيها الثقلان | Ayyuha al-thaqalan; Thaqalan; The two weighty ones | The jinn and mankind | Qur'an 55:31
+O you upon whom the Reminder has been sent down | يا أيها الذي نزل عليه الذكر | Ya ayyuha alladhi nuzzila alayhi al-dhikr | Said by the disbelievers to the Prophet ﷺ, mocking | Qur'an 15:6
+O you who were given the Book | يا أيها الذين أوتوا الكتاب | Ya ayyuha alladhina utu al-kitab; Those given the Scripture |  | Qur'an 4:47
+level: 6
+O criminals, stand apart today | وامتازوا اليوم أيها المجرمون | Ayyuha al-mujrimun; Criminals; Sinners; The guilty | On the Day of Judgement | Qur'an 36:59
+near:
+Ya Sin | Ya Sin are two of the disjointed letters that open Surah 36, not a call to someone | Yasin; Yaseen
+Ya Muhammad | The Qur'an never calls on the Prophet ﷺ by his name; it says "O Prophet" or "O Messenger" | Muhammad
+Ya waylata | "Woe to me" is a cry of grief, not a call to someone | Ya wayla; Ya waylatana; Woe to me
+
+=== quran-hour-events
+prompt: Name something the Qur'an says will happen when the Hour comes or on the Day of Resurrection (like "the sky splits open")
+ar: اذكر شيئًا يقول القرآن إنه يكون عند قيام الساعة أو يوم القيامة (مثل «إذا السماء انشقت»)
+difficulty: medium
+source: The Qur'an, the verse given with each answer (Uthmani text and Saheeh International translation, checked in the quran-json package).
+note: Describe the event in your own words or in the words of the verse. Signs before the Hour that the Qur'an mentions (Ya'juj and Ma'juj, the beast, the smoke) count.
+stopwords: the, a, will, be, when, is, are, on, day, of, that, idha, it
+answers:
+level: 1
+The trumpet is blown | ونفخ في الصور | Trumpet; Horn; The horn is blown; Sur; Israfil blows the trumpet |  | Qur'an 39:68; 69:13; 36:51 | trumpet; horn; sur+blown
+The sky splits open | إذا السماء انشقت | Sky splits; Heaven splits; Idha al-sama'u inshaqqat; Sky cleft asunder; Sky breaks apart |  | Qur'an 84:1; 82:1; 69:16 | sky+split; sky+torn; heaven+split; sky+cleft
+The earth shakes with its quake | إذا زلزلت الأرض زلزالها | Earthquake; Idha zulzilat; The earth quakes; Zalzalah |  | Qur'an 99:1; 56:4; 22:1 | earth+shake; earth+quake; earthquake; zulzilat
+The mountains become like carded wool | وتكون الجبال كالعهن المنفوش | Mountains like wool; Mountains like fluffed wool; Kal-'ihn al-manfush |  | Qur'an 101:5; 70:9 | mountains+wool
+People become like scattered moths | يكون الناس كالفراش المبثوث | Scattered moths; People like moths; Kal-farash al-mabthuth |  | Qur'an 101:4 | moths; farash
+The sun is wrapped up | إذا الشمس كورت | Sun folded up; Sun rolled up; Idha al-shamsu kuwwirat; Sun loses its light |  | Qur'an 81:1 | sun+wrapped; sun+folded; sun+rolled; kuwwirat
+The dead rise from their graves | فإذا هم من الأجداث إلى ربهم ينسلون | Resurrection; Rising from the graves; The dead are raised | Like scattered locusts (54:7) | Qur'an 36:51; 54:7 | graves+rise; graves+emerge; dead+raised; locusts
+The deeds are weighed on the scales | ونضع الموازين القسط ليوم القيامة | Scales; Mizan; The balance; Weighing of deeds |  | Qur'an 21:47 | scales; mizan; balance; deeds+weighed
+Books of deeds are given in the right or left hand | فأما من أوتي كتابه بيمينه | Book in the right hand; Book in the left hand; Records given; Book of deeds | Some behind their backs (84:10) | Qur'an 69:19; 69:25; 84:10 | book+right+hand; book+left+hand; record+given; record+right; record+left
+level: 2
+The stars scatter | وإذا الكواكب انتثرت | Stars scattered; Idha al-kawakibu intatharat |  | Qur'an 82:2 | stars+scatter; stars+dispersed; intatharat
+The stars lose their light | وإذا النجوم انكدرت | Stars darken; Stars fall; Stars extinguished; Stars obliterated |  | Qur'an 81:2; 77:8 | stars+darken; stars+dim; stars+obliterated; stars+fall
+The seas are set aflame | وإذا البحار سجرت | Seas on fire; Seas filled with flame; Oceans boil; Sujjirat |  | Qur'an 81:6 | seas+flame; seas+fire; seas+blaze; oceans+fire
+The seas burst forth | وإذا البحار فجرت | Seas erupt; Seas overflow; Oceans burst; Fujjirat |  | Qur'an 82:3 | seas+burst; seas+erupt; seas+overflow
+The mountains are moved | وإذا الجبال سيرت | Mountains removed; Mountains set in motion; Mountains become a mirage |  | Qur'an 81:3; 78:20 | mountains+moved; mountains+mirage; mountains+removed
+The earth brings out its burdens | وأخرجت الأرض أثقالها | Earth throws out its load; Akhrajat al-ard athqalaha |  | Qur'an 99:2 | earth+burdens; earth+loads; athqalaha
+The earth tells its news | يومئذ تحدث أخبارها | Earth reports its news; Earth speaks; Tuhaddithu akhbaraha |  | Qur'an 99:4 | earth+news; earth+report; earth+speaks; akhbaraha
+The graves are overturned | وإذا القبور بعثرت | Graves turned over; Graves opened; Contents of the graves scattered |  | Qur'an 82:4; 100:9 | graves+overturned; graves+opened; graves+scattered; bu'thirat
+The buried baby girl is asked for what sin she was killed | وإذا الموءودة سئلت | Buried girl asked; Maw'udah; Girl buried alive |  | Qur'an 81:8-9 | buried+girl; maw'udah; girl+alive
+Limbs bear witness against their owners | يوم تشهد عليهم ألسنتهم وأيديهم وأرجلهم | Tongues, hands and feet testify; Skin speaks; Hands speak; Mouths sealed |  | Qur'an 24:24; 36:65; 41:20 | hands+witness; hands+speak; skin+testify; tongues+witness; mouths+sealed
+Faces turn white and faces turn black | يوم تبيض وجوه وتسود وجوه | Faces whitened; Faces blackened; Bright faces and dark faces |  | Qur'an 3:106 | faces+white; faces+black; faces+bright
+level: 3
+A man flees from his brother, mother, father, wife and children | يوم يفر المرء من أخيه | Fleeing from family; Man runs from his brother |  | Qur'an 80:34-36 | flee+brother; flees+mother; runs+brother
+Every nursing mother forgets her baby | تذهل كل مرضعة عما أرضعت | Nursing mother distracted; Mother forgets nursling |  | Qur'an 22:2 | nursing+mother; mother+baby; mother+forget
+Every pregnant woman miscarries | وتضع كل ذات حمل حملها | Pregnant woman delivers; Pregnant women abort |  | Qur'an 22:2 | pregnant
+People seem drunk though they are not | وترى الناس سكارى وما هم بسكارى | People drunk; People look intoxicated |  | Qur'an 22:2 | drunk; intoxicated
+The moon is eclipsed | وخسف القمر | Moon darkens; Moon loses its light; Khasafa al-qamar |  | Qur'an 75:8 | moon+eclipsed; moon+darkens; moon+dark
+The sun and moon are joined | وجمع الشمس والقمر | Sun and moon brought together |  | Qur'an 75:9 | sun+moon+joined; sun+moon+together
+Hell is set ablaze | وإذا الجحيم سعرت | Hellfire kindled; Jahim set alight |  | Qur'an 81:12 | hell+ablaze; hellfire+kindled; jahim
+Paradise is brought near | وإذا الجنة أزلفت | Jannah brought close |  | Qur'an 81:13; 50:31 | paradise+near; jannah+near; paradise+close
+Hell is brought forward | وجيء يومئذ بجهنم | Hell brought near; Jahannam is brought |  | Qur'an 89:23 | hell+brought; jahannam+brought
+The heaven is rolled up like a scroll | يوم نطوي السماء كطي السجل للكتب | Sky folded like a scroll; Heavens rolled up |  | Qur'an 21:104 | sky+scroll; heaven+scroll; sky+folded; heaven+rolled
+The earth is changed into another earth | يوم تبدل الأرض غير الأرض والسماوات | Earth replaced; Another earth and other heavens |  | Qur'an 14:48 | earth+replaced; another+earth; earth+changed
+The angels come down rank upon rank | والملك صفا صفا | Angels in rows; Angels descend; Angels in ranks |  | Qur'an 89:22; 25:25 | angels+rank; angels+rows; angels+descend; angels+sent+down
+Eight angels carry the Throne | ويحمل عرش ربك فوقهم يومئذ ثمانية | Throne carried by eight; Eight bearers of the Throne |  | Qur'an 69:17 | throne+eight; eight+carry
+The earth shines with the light of its Lord | وأشرقت الأرض بنور ربها | Earth lit by the light of its Lord |  | Qur'an 39:69 | earth+shine; earth+light+lord
+Everyone in the heavens and earth falls dead at the trumpet, but whom Allah wills | فصعق من في السماوات ومن في الأرض | Everyone swoons; All fall unconscious; Sa'iqah |  | Qur'an 39:68 | fall+dead; swoon; unconscious; sa'iq
+Gog and Magog are let loose | حتى إذا فتحت يأجوج ومأجوج | Ya'juj and Ma'juj; Yajuj Majuj; Gog Magog | A sign of the Hour | Qur'an 21:96 | gog; magog; yajuj; majuj
+level: 4
+The beast comes out of the earth | أخرجنا لهم دابة من الأرض تكلمهم | The beast; Dabbah; Dabbat al-ard; Creature from the earth | A sign of the Hour | Qur'an 27:82 | beast; dabbah; creature+earth
+The sky brings a visible smoke | يوم تأتي السماء بدخان مبين | Smoke; Dukhan | Some commentators take it as a sign of the Hour, others as the famine that struck Quraysh | Qur'an 44:10 | smoke; dukhan
+The moon split | اقتربت الساعة وانشق القمر | Splitting of the moon; Moon split in two; Inshaqqa al-qamar | Most scholars say this happened in the Prophet's ﷺ lifetime, as a sign that the Hour is near | Qur'an 54:1 | moon+split
+The she-camels ten months pregnant are left untended | وإذا العشار عطلت | Pregnant camels neglected; 'Ishar; Precious camels abandoned |  | Qur'an 81:4 | camels+neglected; camels+abandoned; camels+untended; ishar
+The wild beasts are gathered | وإذا الوحوش حشرت | Wild animals gathered; Beasts gathered; Wuhush |  | Qur'an 81:5 | beasts+gathered; animals+gathered; wuhush
+The souls are paired | وإذا النفوس زوجت | Souls joined; Souls united with bodies; Souls sorted |  | Qur'an 81:7 | souls+paired; souls+joined; souls+united
+The pages are spread open | وإذا الصحف نشرت | Records made public; Scrolls unrolled; Suhuf |  | Qur'an 81:10 | pages+spread; records+public; scrolls+open; suhuf
+The sky is stripped away | وإذا السماء كشطت | Sky removed; Sky torn away |  | Qur'an 81:11 | sky+stripped; sky+removed; kushitat
+The sky becomes like molten metal | يوم تكون السماء كالمهل | Sky like murky oil; Sky like molten brass; Muhl |  | Qur'an 70:8 | sky+molten; sky+oil; muhl
+The heaven is opened and becomes gateways | وفتحت السماء فكانت أبوابا | Sky becomes doors; Gates in the sky |  | Qur'an 78:19 | sky+doors; sky+gates; heaven+gateways
+The mountains pass like clouds | وهي تمر مر السحاب | Mountains move like clouds |  | Qur'an 27:88 | mountains+clouds
+The earth and mountains are crushed with one blow | فدكتا دكة واحدة | Earth crushed; Mountains levelled; Dakkah |  | Qur'an 69:14 | crushed+blow; earth+leveled; earth+crushed; mountains+crushed
+The earth is stretched flat and casts out what is in it | وإذا الأرض مدت وألقت ما فيها وتخلت | Earth extended; Earth spread out; Earth throws out what is inside |  | Qur'an 84:3-4 | earth+extended; earth+flat; earth+stretched; casts+out
+The sky splits open with clouds | ويوم تشقق السماء بالغمام | Sky bursts with clouds |  | Qur'an 25:25 | sky+clouds
+Hell is asked "Are you full?" and says "Are there more?" | يوم نقول لجهنم هل امتلأت وتقول هل من مزيد | Are there more; Hal min mazid; Hell asks for more |  | Qur'an 50:30 | are+you+full; hal+min+mazid; any+more; hell+full
+level: 5
+Man asks "Where is the escape?" | يقول الإنسان يومئذ أين المفر | Ayna al-mafarr; Where to flee |  | Qur'an 75:10 | where+escape; ayna+mafar; where+flee
+The shin is laid bare | يوم يكشف عن ساق | Shin uncovered; Kashf al-saq; Called to prostrate and unable |  | Qur'an 68:42 | shin; saq
+Every nation is seen kneeling | وترى كل أمة جاثية | Nations kneeling; Jathiyah |  | Qur'an 45:28 | nation+kneeling; kneeling
+The sky sways to and fro | يوم تمور السماء مورا | Heaven shakes; Sky heaves |  | Qur'an 52:9 | sky+sway; sky+shakes; heaven+sway; tamuru
+The mountains become a heap of pouring sand | وكانت الجبال كثيبا مهيلا | Mountains like sand dunes; Mountains crumble to sand |  | Qur'an 73:14 | mountains+sand; kathib
+The mountains crumble into scattered dust | وبست الجبال بسا فكانت هباء منبثا | Mountains become dust; Haba' |  | Qur'an 56:5-6 | mountains+dust; haba
+The mountains are blown away | وإذا الجبال نسفت | Mountains scattered like dust; Nusifat |  | Qur'an 77:10 | mountains+blown; nusifat
+level: 6
+Children's hair turns grey | يوما يجعل الولدان شيبا | Children grey-haired; Children turn white-haired |  | Qur'an 73:17 | children+grey; children+gray; children+white; wildan+shib
+The sky becomes frail, with the angels at its edges | وانشقت السماء فهي يومئذ واهية | Sky weak; Sky frail; Wahiyah |  | Qur'an 69:16-17 | sky+frail; sky+weak; wahiyah
+near:
+The Sirat (bridge) | The bridge over Hell is described in the hadith; the Qur'an does not name it | Sirat; Bridge over hell
+The Hawd (pool) | The Prophet's ﷺ pool is described in the hadith, not in the Qur'an | Hawd; Pool; Kawthar pool
+The Dajjal | The Dajjal is described in the hadith; the Qur'an does not name him | Dajjal; Antichrist
+The sun rises from the west | This sign of the Hour is in the hadith; some see it in 6:158 ("some of the signs of your Lord"), which does not name it | Sun rising in the west; Sun rises from the west
