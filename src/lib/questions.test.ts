@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parseCategoryFile, readBank, serializeBank } from "../../scripts/bank/format.mjs";
 import { dailyQuestions } from "./daily";
+import { printedWords } from "./others";
 import {
   CATEGORIES,
   deeperAnswers,
@@ -14,7 +15,7 @@ import {
 } from "./questions";
 import { answerRarity, isLevel, questionRarity } from "./rarity";
 import { QUESTIONS_PER_GAME } from "./scoring";
-import { canonicalKey, indexQuestion, keywordGroups, tokenize, validateAnswer } from "./validation";
+import { indexQuestion, keywordGroups, validateAnswer } from "./validation";
 
 describe("question bank integrity", () => {
   it("covers all ten categories", () => {
@@ -98,17 +99,75 @@ describe("question bank integrity", () => {
     }
   });
 
-  it("rejects every near-miss spelling, unless an answer is spelt the same way", () => {
+  it("rejects every near-miss spelling, unless an answer is written the same way", () => {
+    const written = (s: string) => s.toLowerCase().replace(/[’ʿʾ‘]/g, "'");
     for (const q of QUESTIONS) {
-      const stop = indexQuestion(q).stopwords;
-      const answerKeys = new Set(indexQuestion(q).answers.map((e) => e.canonical));
+      const answers = new Set(q.answers.flatMap((a) => [a.text, a.textAr ?? "", ...a.aliases]).map(written));
       for (const n of q.nearMisses) {
         for (const form of [n.text, ...n.aliases]) {
           // "Za" is both ز (accepted) and ظ (a near miss): the answer wins.
-          if (answerKeys.has(canonicalKey(tokenize(form, stop)))) continue;
+          if (answers.has(written(form))) continue;
           const r = validateAnswer(q, form);
           expect(r.status, `${q.id}: near-miss "${form}"`).toBe("rejected");
         }
+      }
+    }
+  });
+
+  it("pays at most level 2 for a word copied from the question itself", () => {
+    // Words that are also the name of an answer somewhere: Ur, the measure mann (and manna), a water fountain (sabil).
+    const homographs = new Set(["or", "من", "سبيل"]);
+    for (const q of QUESTIONS) {
+      for (const copied of [q.prompt, q.promptAr].flatMap(printedWords)) {
+        if (copied.split(" ").some((w) => homographs.has(w))) continue;
+        const r = validateAnswer(q, copied);
+        // A near spelling of an answer is dealt with when the site is built (others.ts).
+        if (r.status !== "accepted" || r.method === "close") continue;
+        expect(r.answer.level, `${q.id}: "${copied}" is in the question → ${r.answer.text}`).toBeLessThanOrEqual(2);
+      }
+    }
+  }, 60_000);
+
+  it("knows the best-known commentaries, and that a singular is not a plural", () => {
+    const sharh = QUESTIONS.find((q) => q.id === "books-sharh")!;
+    for (const book of ["Fath al-Bari", "Fath al-Qadir", "Al-Mughni", "Nayl al-Awtar"]) expect(validateAnswer(sharh, book), book).toMatchObject({ status: "accepted" });
+    const plurals = QUESTIONS.find((q) => q.id === "arabic-plurals")!;
+    expect(validateAnswer(plurals, "masajid")).toMatchObject({ status: "accepted", answer: { text: "Masajid" } });
+    for (const word of ["masjid", "kitab", "hadith", "شيخ"]) expect(validateAnswer(plurals, word), word).toMatchObject({ status: "rejected" });
+  });
+
+  it("does not take an answer for another that differs only in an apostrophe or a hamza", () => {
+    const particles = QUESTIONS.find((q) => q.id === "arabic-particles")!;
+    expect(validateAnswer(particles, "كان")).toMatchObject({ status: "rejected", nearMiss: { text: "Kana" } });
+    expect(validateAnswer(particles, "كأن")).toMatchObject({ status: "accepted", answer: { text: "Ka'anna" } });
+    const peoples = QUESTIONS.find((q) => q.id === "quran-peoples")!;
+    expect(validateAnswer(peoples, "Arab")).toMatchObject({ status: "rejected", nearMiss: { text: "Arabs" } });
+    expect(validateAnswer(peoples, "A'rab")).toMatchObject({ status: "accepted", answer: { text: "Bedouins" } });
+  });
+
+  it("puts no scholar in a century the rest of the bank says they did not die in", () => {
+    const year = (note: string | null) => Number(/\bd\. ?(?:c\. ?)?(\d{2,4})/.exec(note ?? "")?.[1] ?? 0);
+    const century = QUESTIONS.filter((q) => /^scholars-died-/.test(q.id));
+    const elsewhere = new Map<string, number[]>();
+    for (const q of QUESTIONS) {
+      if (century.includes(q) || q.id.startsWith("books-")) continue;
+      for (const a of q.answers) {
+        for (const name of new Set([a.text, a.textAr])) {
+          if (name && year(a.note)) elsewhere.set(name, [...(elsewhere.get(name) ?? []), year(a.note)]);
+        }
+      }
+    }
+    // The other questions give the year AH or CE: either may agree.
+    const agrees = (ah: number, other: number) => Math.abs(other - ah) <= 3 || Math.abs(other - (ah * 0.9702 + 621.6)) <= 3;
+    for (const q of century) {
+      for (const a of q.answers) {
+        const years = [a.text, a.textAr].flatMap((name) => elsewhere.get(name ?? "") ?? []);
+        if (years.length) expect(years.some((y) => agrees(year(a.note), y)), `${q.id}: ${a.text} (${a.note}; elsewhere ${years})`).toBe(true);
+      }
+    }
+    for (const q of QUESTIONS) {
+      for (const a of q.answers) {
+        for (const [, y] of (a.note ?? "").matchAll(/(\d{4}) AH/g)) expect(Number(y), `${q.id}: ${a.text}: ${a.note}`).toBeLessThan(1450);
       }
     }
   });
@@ -315,8 +374,8 @@ describe("answers borrowed from other questions (include lines)", () => {
   it("makes borrowed answers rare in the question that borrows them, and marks where they came from", () => {
     for (const q of QUESTIONS) {
       for (const a of q.answers.filter((x) => x.from)) {
-        // books-fiqh grades each borrowed book itself (`@id=level` in its include).
-        if (q.id !== "books-fiqh") expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
+        // These two grade each borrowed book themselves (`@id=level` in their include).
+        if (!["books-fiqh", "books-sharh"].includes(q.id)) expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
         expect(getQuestion(a.from!)?.answers.some((s) => s.id === a.id), `${q.id}/${a.id} from ${a.from}`).toBe(true);
       }
     }

@@ -68,7 +68,9 @@ fields can be left out; an empty source means the question's source.
 - `@id` before the text keeps an existing answer id (saved results refer to answer ids).
 
 **Near misses**, one per line: `text | note shown to the player | aliases | keywords`. These
-are plausible wrong answers that get an explanation instead of points.
+are plausible wrong answers that get an explanation instead of points. A name that only looks like an answer
+("Zambia" beside The Gambia) needs no near miss if it is an answer to another question: the site
+build finds those (`src/lib/others.ts`), so they are never taken for a typing slip.
 
 **Includes.** `include: a, b -x -y` adds every answer of questions `a` and `b` (except answers
 `x` and `y` of the question just before them) to this question, so a general question ("name a

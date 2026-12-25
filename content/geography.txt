@@ -305,13 +305,13 @@ Jamrat al-'Aqabah | جمرة العقبة | Jamrat al-Aqabah; Big Jamrah
 Mount Uhud | جبل أحد | Uhud; Jabal Uhud | Site of the battle and the martyrs' graves, often visited in Madinah
 Al-Baqi' | البقيع | Baqi; Jannat al-Baqi; Baqee | The cemetery of Madinah
 Jabal al-Nur (Cave of Hira') | جبل النور | Jabal an-Nur; Cave of Hira; Ghar Hira; Hira; Mountain of Light | Where the first revelation came; often visited, though not part of the rites
+Jabal Thawr | جبل ثور | Thawr; Cave of Thawr; Ghar Thawr | Where the Prophet ﷺ and Abu Bakr hid during the Hijrah
 level: 5
 Qarn al-Manazil | قرن المنازل | Qarn; Al-Sayl al-Kabir
 Yalamlam | يلملم
-Dhat 'Irq | ذات عرق | Dhat Irq
 Al-Juhfah | الجحفة | Juhfah; Rabigh
 level: 6
-Jabal Thawr | جبل ثور | Thawr; Cave of Thawr; Ghar Thawr | Where the Prophet ﷺ and Abu Bakr hid during the Hijrah
+Dhat 'Irq | ذات عرق | Dhat Irq
 near:
 Jerusalem | Al-Aqsa is the third holiest mosque, but visiting it is not part of Hajj or 'Umrah. | Al-Quds; Al-Aqsa; Bayt al-Maqdis
 
@@ -1059,17 +1059,17 @@ Lake Urmia | بحيرة أرومية | Urmia |
 Orontes | العاصي | Asi; Al-Asi | Syria
 Shatt al-Arab | شط العرب | Shatt | Iraq, where the Tigris and Euphrates meet
 Barada | بردى | Barada | Damascus
-level: 5
-Karun | كارون | Karun | Iran
-Great Zab | الزاب الكبير | Zab | Iraq, site of the Abbasid victory (750)
-Helmand | هلمند | Helmand | Afghanistan
-Kabul River | نهر كابل | Kabul | Afghanistan and Pakistan
-Chenab | جناب | Chenab | Pakistan, one of the five rivers of the Punjab
-Guadalquivir | الوادي الكبير | Al-Wadi al-Kabir | Spain, Córdoba's river; its name is Arabic
-level: 6
 Ravi | راوي | Ravi | Lahore's river
 Jhelum | جهلم | Jhelum | Pakistan
 Sutlej | ستلج | Sutlej | Pakistan
+Chenab | جناب | Chenab | Pakistan, one of the five rivers of the Punjab
+level: 5
+Helmand | هلمند | Helmand | Afghanistan
+Kabul River | نهر كابل | Kabul | Afghanistan and Pakistan
+Guadalquivir | الوادي الكبير | Al-Wadi al-Kabir | Spain, Córdoba's river; its name is Arabic
+level: 6
+Great Zab | الزاب الكبير | Zab | Iraq, site of the Abbasid victory (750)
+Karun | كارون | Karun | Iran
 near:
 Amazon | In South America. |
 Thames | In England. |
@@ -1494,7 +1494,7 @@ Elista | Capital of Kalmykia, whose people are mainly Buddhist. |
 
 === geography-muslim-peoples
 prompt: Name a people or ethnic group that is mostly Muslim, or has a large Muslim community
-ar: اذكر شعبًا أو قومية أكثرها مسلمون أو فيها جماعة مسلمة كبيرة
+ar: اذكر شعبًا أكثره مسلمون أو فيه جماعة مسلمة كبيرة
 difficulty: easy
 source: Check in: Richard V. Weekes (ed.), Muslim Peoples: A World Ethnographic Survey
 stopwords: the, people, peoples
@@ -1632,6 +1632,7 @@ Tamil | التاميلية
 Malayalam | المالايالامية
 Russian | الروسية
 Chinese | الصينية | Mandarin
+Sylheti | السيلهتية
 level: 4
 Fulani | الفولانية | Fula; Fulfulde; Pulaar
 Wolof | الولوفية
@@ -1669,7 +1670,6 @@ Harari | الهررية
 Brahui | البراهوية
 Hindko | الهندكو
 Konkani | الكونكانية
-Sylheti | السيلهتية
 Comorian | القمرية | Shikomori
 level: 6
 Chagatai | الجغتائية | Chagatay
@@ -1729,6 +1729,8 @@ Masjid al-Jumu'ah | مسجد الجمعة | Jumuah mosque
 Multazam | الملتزم
 Mizab al-Rahmah | ميزاب الرحمة | Mizab; Golden spout
 Masjid al-Ghamamah | مسجد الغمامة | Ghamamah
+Khandaq | الخندق | The trench
+Bab al-Salam | باب السلام
 level: 4
 Masjid al-Ijabah | مسجد الإجابة | Ijabah
 Wadi al-'Aqiq | وادي العقيق | Aqiq valley
@@ -1762,9 +1764,7 @@ Ajyad | أجياد
 Harrat Waqim | حرة واقم | Al-Harrah; Harrah
 Garden of Salman | بستان سلمان | Salman's garden
 Mu'arras | المعرس
-Khandaq | الخندق | The trench
 Grave of Hamzah | قبر حمزة | Martyrs of Uhud; Shuhada Uhud cemetery
-Bab al-Salam | باب السلام
 Bab Jibril | باب جبريل | Gate of Jibril
 level: 6
 Bi'r Ghars | بئر غرس | Ghars
@@ -1824,7 +1824,7 @@ Fattoush | الفتوش
 Paratha | البراتا
 Gulab jamun | جلاب جامن
 Jalebi | الزلابية | Zalabia; Jilapi
-Kheer | الأرز بالحليب | Rice pudding; Firni
+Kheer | الأرز بالحليب | Rice pudding; Firni; Payesh; Payasam
 Lassi | اللاسي
 Ayran | العيران | Laban; Doogh
 Nasi goreng | ناسي غورينغ
@@ -1832,6 +1832,8 @@ Manakish | المناقيش | Manakeesh; Zaatar bread
 Harira | الحريرة
 Pastilla | البسطيلة | Bastilla
 Chapati | الشباتي | Roti
+Khichdi | الكشري الهندي | Khichri
+@payesh Sheer khurma | شير خورما | Sheer khorma; Semai; Shemai; Seviyan; Vermicelli
 level: 4
 Machboos | المجبوس | Majboos
 Jollof rice | أرز الجولوف | Jollof
@@ -1855,6 +1857,7 @@ Nasi lemak | ناسي ليماك
 Karahi | الكراهي | Balti
 Lahmacun | لحم بعجين | Lahm bi ajeen
 Sahlab | السحلب | Salep
+Merguez | المرقاز
 level: 5
 Beshbarmak | البشبرماق
 Lagman | اللغمان | Laghman
@@ -1869,13 +1872,12 @@ Zerde | الزردة | Zarda
 Asida | العصيدة | Aseeda
 Freekeh | الفريكة
 Iskender | الإسكندر
-Khichdi | الكشري الهندي | Khichri
-Payesh | شير خورما | Sheer khurma; Semai; Vermicelli
 Tahdig | ته ديك
 Bobotie | البوبوتي
 Chebakia | الشباكية
 Gado-gado | غادو غادو
 Kahk | الكعك | Kaak
+Muhallebi | المهلبية | Muhallabia
 level: 6
 Kabuli palaw | قابلي بلاو | Qabuli
 Bint al-sahn | بنت الصحن
@@ -1886,14 +1888,12 @@ Chak-chak | تشاك تشاك
 Samsa | السمسة
 Aushak | أوشك | Ashak
 Tahchin | ته جين
-Merguez | المرقاز
-Muhallebi | المهلبية | Muhallabia
 
 === geography-muslim-minorities
 prompt: Name a country where Muslims are a minority but have a community of at least about 100,000
 ar: اذكر دولة المسلمون فيها أقلية ولهم جماعة لا تقل عن نحو مئة ألف
 difficulty: medium
-source: Check in: Pew Research Center, The Future of the Global Muslim Population (tables by country)
+source: Pew Research Center, The Future of World Religions (18 November 2026), Appendix B: Religious Composition by Country, estimates for 2020
 stopwords: the, republic, of
 answers:
 level: 1
@@ -1935,7 +1935,6 @@ Israel | إسرائيل
 Cyprus | قبرص
 Serbia | صربيا
 North Macedonia | مقدونيا الشمالية | Macedonia
-Brazil | البرازيل
 Argentina | الأرجنتين
 Japan | اليابان
 Mauritius | موريشيوس
@@ -1948,7 +1947,6 @@ Georgia | جورجيا
 Benin | بنين
 Togo | توغو
 Cambodia | كمبوديا
-Vietnam | فيتنام
 Madagascar | مدغشقر
 Malawi | ملاوي
 Rwanda | رواندا
@@ -1957,24 +1955,27 @@ DR Congo | الكونغو الديمقراطية | Congo; Democratic Republic of
 Central African Republic | أفريقيا الوسطى
 Ukraine | أوكرانيا
 Montenegro | الجبل الأسود
-Venezuela | فنزويلا
 South Korea | كوريا الجنوبية | Korea
 Liberia | ليبيريا
-Eritrea | إريتريا
 level: 5
 Gabon | الغابون
 Zambia | زامبيا
-Zimbabwe | زيمبابوي
 Angola | أنغولا
-Trinidad and Tobago | ترينيداد وتوباغو | Trinidad
-Suriname | سورينام
-Hong Kong | هونغ كونغ |  | A special region of China
 South Sudan | جنوب السودان
 level: 6
-Mexico | المكسيك
-Guinea-Bissau | غينيا بيساو
-Réunion | ريونيون | Reunion | A French overseas department
 Mongolia | منغوليا |  | The Kazakhs of Bayan-Ölgii
+near:
+Brazil | About 40,000 Muslims, by Pew's estimate for 2020.
+Venezuela | About 10,000 Muslims, by Pew's estimate for 2020.
+Mexico | Fewer than 10,000 Muslims, by Pew's estimate for 2020.
+Vietnam | Fewer than 100,000 Muslims, by Pew's estimate for 2020.
+Zimbabwe | Fewer than 100,000 Muslims, by Pew's estimate for 2020.
+Trinidad and Tobago | About 66,000 Muslims in the census of 2011. | Trinidad
+Suriname | The largest share of Muslims in the Americas, but only about 75,000 people in the census of 2012.
+Eritrea | About half its people are Muslim (51.7% by Pew's estimate for 2020), so they are not a minority.
+Guinea-Bissau | More than half its people are Muslim (56% by Pew's estimate for 2020), so they are not a minority.
+Hong Kong | It has a large Muslim community, but it is a region of China, not a country.
+Réunion | It is a region of France, not a country, and has fewer than 100,000 Muslims. | Reunion
 
 === geography-egypt
 prompt: Name a city, place or landmark in Egypt
@@ -2022,6 +2023,7 @@ Siwa | سيوة | Siwa Oasis
 Bibliotheca Alexandrina | مكتبة الإسكندرية | Library of Alexandria
 Valley of the Kings | وادي الملوك
 Karnak | الكرنك
+Rafah | رفح
 level: 4
 Rosetta | رشيد | Rashid; Rosetta Stone
 Minya | المنيا
@@ -2065,7 +2067,6 @@ Al-Bahnasa | البهنسا | Oxyrhynchus
 Tinnis | تنيس
 Bilbays | بلبيس
 Qus | قوص
-Rafah | رفح
 The Nilometer | مقياس النيل | Nilometer
 Esna | إسنا
 Akhmim | أخميم
@@ -2121,6 +2122,9 @@ Jhelum | جهلم
 Baitul Mukarram | بيت المكرم | Baitul Mokarram Mosque
 Padma | نهر بادما | Ganges
 Bahawalpur | بهاولبور
+Ravi | نهر رافي
+Chenab | نهر جناب
+Sutlej | نهر سوتلج
 level: 4
 Abbottabad | أبوت آباد
 Sargodha | سرغودها
@@ -2145,6 +2149,7 @@ Sundarbans | سونداربانس
 Chitral | شترال
 Nanga Parbat | نانغا باربات
 Data Darbar | داتا دربار
+Khewra Salt Mine | منجم خيورا | Khewra
 level: 5
 Kohat | كوهات
 Bannu | بنو
@@ -2161,9 +2166,6 @@ Lalbagh Fort | قلعة لال باغ
 Sonargaon | سونارغاون
 Narayanganj | نارايانغانج
 Jessore | جيسور | Jashore
-Chenab | نهر جناب
-Ravi | نهر رافي
-Sutlej | نهر سوتلج
 Karakoram Highway | طريق كاراكورام | Karakoram
 Mansehra | مانسهره
 Akora Khattak | أكورة ختك
@@ -2174,7 +2176,6 @@ Kalat | قلات
 Khairpur | خيربور
 Dinajpur | ديناجبور
 Pabna | بابنا
-Khewra Salt Mine | منجم خيورا | Khewra
 
 === geography-turkey
 prompt: Name a city, region, mosque or landmark in Turkey

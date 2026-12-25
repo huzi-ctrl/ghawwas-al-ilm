@@ -184,10 +184,10 @@ The first public call from Mount Safa | دعوة الصفا | Mount Safa; Call f
 The change of the qiblah | تحويل القبلة | Change of qibla |  |  | qiblah; qibla
 @building-masjid-quba-and-the-prophets-mosque Building Masjid Quba' and the Prophet's Mosque | بناء المسجد | Masjid Quba; Building the mosque |  |  | quba; building+mosque; masjid+nabawi
 The Year of Delegations | عام الوفود | Am al-Wufud; Delegations |  |  | delegations; wufud
-level: 5
 The Constitution of Madinah | صحيفة المدينة | Charter of Madinah; Medina Constitution |  |  | constitution; charter; sahifah
 Letters to the kings | الرسائل إلى الملوك | Letters to Heraclius; Letters to rulers |  |  | letter; letters; heraclius; kisra; chosroes
 The Pledge of Ridwan | بيعة الرضوان | Bayat al-Ridwan; Pledge under the tree |  |  | ridwan; pledge+tree
+level: 5
 Ghadir Khumm | غدير خم | Ghadir |  |  | ghadir
 level: 6
 The Mubahalah with the Christians of Najran | المباهلة | Mubahala; Najran |  |  | mubahalah; mubahala; najran
@@ -325,6 +325,7 @@ Al-Shahid | الشاهد | The Witness |  | Al-Ahzab 33:45
 Al-Mubashshir | المبشر | Giver of good news |  | Al-Ahzab 33:45
 Taha | طه | Ta Ha | Some count it among his names; many hold it is one of the disjointed letters | Ta-Ha 20:1
 Yasin | يس | Ya Sin; Yaseen | Some count it among his names; many hold it is one of the disjointed letters | Ya-Sin 36:1
+Al-Mukhtar | المختار | The Chosen One |
 level: 4
 Al-Da'i ila Allah | الداعي إلى الله | The Caller to Allah |  | Al-Ahzab 33:46
 Al-Muzzammil | المزمل | The Enwrapped |  | Al-Muzzammil 73:1
@@ -339,10 +340,9 @@ Al-Mujtaba | المجتبى | The Selected |
 level: 5
 Nabi al-Tawbah | نبي التوبة | Prophet of repentance |  | Muslim 2355
 Al-Muqaffi | المقفي | The one who came last |  | Muslim 2355
-Nabi al-Malhamah | نبي الملحمة | Prophet of the great battles |  | Ahmad, al-Musnad
 Al-Ra'uf al-Rahim | رءوف رحيم | Kind and merciful |  | Al-Tawbah 9:128
 level: 6
-Al-Mukhtar | المختار | The Chosen One |
+Nabi al-Malhamah | نبي الملحمة | Prophet of the great battles |  | Ahmad, al-Musnad
 near:
 Isa | 'Isa (Jesus) is another prophet, who foretold "Ahmad". | 'Isa; Jesus
 
@@ -381,7 +381,7 @@ The splitting of his chest | شق الصدر | Shaqq al-sadr; Opening of the che
 'Isa raised up to heaven | رفع عيسى إلى السماء | Raising of 'Isa; Jesus raised to heaven | 'Isa | Al-Nisa' 4:158 | isa+raised; jesus+raised; isa+heaven; jesus+heaven
 Manna and quails | المن والسلوى | Al-Mann wa al-salwa; Manna | Musa's people | Al-Baqarah 2:57; Al-A'raf 7:160 | manna; quail; salwa
 level: 4
-The table spread from heaven | المائدة | Al-Ma'idah; The table | 'Isa | Al-Ma'idah 5:112-115 | table; maidah
+The table spread from heaven | المائدة | Al-Ma'idah; The table | 'Isa | Al-Ma'idah 5:112-115 | table+heaven; table+spread; table+sent; table+food; table+disciple; maidah
 Yusuf's shirt restoring Ya'qub's sight | قميص يوسف | The shirt; Ya'qub's sight restored | Yusuf | Yusuf 12:93-96 | shirt; sight+restor; eyesight
 Food multiplying | تكثير الطعام | Blessed food; Feeding many from little | Muhammad ﷺ, as at al-Khandaq | Al-Bukhari 4101 | food+multipl; food+increase; feed+many
 Iron made soft for Dawud | إلانة الحديد | Softening iron | Dawud | Saba' 34:10 | iron
@@ -412,7 +412,7 @@ Trees moving at his command | الشجر يطيعه | Trees obeying | Muhammad �
 'Ali's eye healed at Khaybar | شفاء عين علي | Healing with saliva | Muhammad ﷺ | Al-Bukhari 3701 | eye+ali; saliva; khaybar+eye
 Seeing behind his back | رؤيته من خلف ظهره | Seeing from behind | Muhammad ﷺ, in prayer | Check in: Sahih al-Bukhari 418 | see+behind; seeing+behind; behind+back
 Mount Uhud trembling | ارتجاف جبل أحد | Uhud shaking; Be firm, Uhud | Muhammad ﷺ | Check in: Sahih al-Bukhari 3675 | uhud+shak; uhud+trembl
-The well of al-Hudaybiyyah filling | بئر الحديبية | Water at Hudaybiyyah | Muhammad ﷺ | Check in: Sahih al-Bukhari 4150-4151 | hudaybiyyah; hudaibiyah; hudaybiya
+The well of al-Hudaybiyyah filling | بئر الحديبية | Water at Hudaybiyyah | Muhammad ﷺ | Check in: Sahih al-Bukhari 4150-4151 | well+hudaybiyyah; water+hudaybiyyah; well+filling
 === prophets-sirah-places
 prompt: Name a place connected with the life of the Prophet ﷺ
 ar: اذكر مكانًا يرتبط بسيرة النبي ﷺ
@@ -454,16 +454,16 @@ Al-Ji'ranah | الجعرانة | Jirana | Where he entered ihram for 'Umrah afte
 Ghadir Khumm | غدير خم | Ghadir | Where he stopped on the way back from the Farewell Pilgrimage
 Masjid al-Qiblatayn | مسجد القبلتين | Mosque of the two qiblahs | Linked to the change of the qiblah
 Dhu al-Hulayfah | ذو الحليفة | Dhul Hulayfah; Abyar Ali | Where he entered ihram for the Farewell Pilgrimage
+Al-Ma'la (al-Hajun) | المعلاة | Jannat al-Mu'alla; Al-Hajun | The Makkan cemetery where Khadijah is buried
 level: 5
 Thaniyyat al-Wada' | ثنية الوداع | Thaniyyat al-Wida | A pass on the edge of Madinah
 'Ukaz | عكاظ | Ukaz | A market where he called the tribes to Islam
-Dhu al-Majaz | ذو المجاز | Dhul Majaz | A market where he called the tribes to Islam
 Mount Sal' | جبل سلع | Sal | Where he camped during al-Khandaq
 Wadi al-Qura | وادي القرى | Wadi al-Qura | Taken in 7 AH
 Fadak | فدك | Fadak | An oasis that came to him in 7 AH
 Dumat al-Jandal | دومة الجندل | Dumat | Reached by an expedition in 5 AH
 level: 6
-Al-Ma'la (al-Hajun) | المعلاة | Jannat al-Mu'alla; Al-Hajun | The Makkan cemetery where Khadijah is buried
+Dhu al-Majaz | ذو المجاز | Dhul Majaz | A market where he called the tribes to Islam
 near:
 Karbala | Where al-Husayn was killed, in 61 AH, long after the Prophet ﷺ. | Kerbala
 
@@ -579,13 +579,13 @@ The town in Ya-Sin | أصحاب القرية | The messengers to the town; The m
 The man raised after a hundred years | الذي مر على قرية | The ruined town and the donkey; 'Uzayr |  | Al-Baqarah 2:259 | hundred+years; ruined+town; donkey
 Ibrahim and the four birds | إبراهيم والطير | Four birds |  | Al-Baqarah 2:260 | four+birds
 Harut and Marut | هاروت وماروت | The angels at Babylon |  | Al-Baqarah 2:102 | harut; marut; babylon
+The believer of Pharaoh's family | مؤمن آل فرعون | The believing man |  | Ghafir 40:28-45 | believer+pharaoh; believing+man
 level: 5
-Dawud and the two litigants | داود والخصمان | The ninety-nine ewes |  | Sad 38:21-26 | litigant; ewe; ninety+nine
-The table spread from heaven | المائدة | The disciples' table |  | Al-Ma'idah 5:112-115 | table
+The table spread from heaven | المائدة | The disciples' table; Al-Ma'idah; The table |  | Al-Ma'idah 5:112-115 | table+heaven; table+spread; table+sent; table+food; table+disciple; maidah
 The owners of the orchard | أصحاب الجنة (القلم) | Owners of the garden who denied the poor |  | Al-Qalam 68:17-33 | orchard; garden+poor
 Saba' and the burst dam | سبأ وسيل العرم | The flood of 'Arim |  | Saba' 34:15-19 | saba+dam; burst+dam; arim
 level: 6
-The believer of Pharaoh's family | مؤمن آل فرعون | The believing man |  | Ghafir 40:28-45 | believer+pharaoh; believing+man
+Dawud and the two litigants | داود والخصمان | The ninety-nine ewes |  | Sad 38:21-26 | litigant; ewe; ninety+nine
 === hadith-dua-occasions
 prompt: Name an occasion for which the Sunnah teaches a du'a' or dhikr (like entering the mosque)
 ar: اذكر مناسبة علمتنا السنة فيها دعاء أو ذكرًا (مثل دخول المسجد)
@@ -599,8 +599,8 @@ Before eating | قبل الطعام | Bismillah before eating; Before a meal | "
 After eating | بعد الطعام | After a meal | | Al-Bukhari 5458 | after+eat; after+meal; finish+eat
 Before sleeping | عند النوم | Bedtime; Going to sleep | "Bismika Allahumma amutu wa ahya" | Al-Bukhari 6312 | sleep; bed
 On waking up | عند الاستيقاظ | Waking | "Alhamdulillah alladhi ahyana" | Al-Bukhari 6312 | wak; get+up
-level: 2
 Entering the mosque | دخول المسجد | Going into the mosque | "Allahumma iftah li abwaba rahmatik" | Muslim 713 | enter+mosque; enter+masjid
+level: 2
 Leaving the mosque | الخروج من المسجد | Exiting the mosque | "Allahumma inni as'aluka min fadlik" | Muslim 713 | leav+mosque; exit+mosque; leav+masjid
 Entering the toilet | دخول الخلاء | Entering the bathroom | "Allahumma inni a'udhu bika min al-khubuthi wal-khaba'ith" | Al-Bukhari 142 | enter+toilet; enter+bathroom; enter+washroom
 Leaving the toilet | الخروج من الخلاء | Leaving the bathroom | "Ghufranak" | Abu Dawud 30 | leav+toilet; leav+bathroom; exit+toilet
@@ -913,6 +913,7 @@ level: 3
 @musa-egyptian The man Musa struck | الرجل الذي وكزه موسى | Killing the Egyptian; Man from Pharaoh's people; The Copt; The Egyptian |  | Qur'an 28:15 | struck+man; killed+man; egyptian; copt
 @musa-serpent The serpent (from the staff) | الحية | Snake; Serpent; Thu'ban; Huge snake |  | Qur'an 7:107; 20:20 | snake; serpent
 @musa-nine-signs The nine signs | تسع آيات | Nine signs; Nine clear signs; Nine miracles |  | Qur'an 17:101; 27:12 | nine+signs; nine+miracles
+@musa-prayer His prayer: open my chest, untie my tongue | رب اشرح لي صدري | Rabbi ishrah li sadri; Open my chest; Expand my chest; Untie my tongue; The knot of his tongue; His speech; His stammer | He prayed so before going to Pharaoh | Qur'an 20:25-28 | open+chest; expand+chest; untie+tongue; knot+tongue; tongue; stammer; speech
 level: 4
 @musa-seventy The seventy men | سبعون رجلا | Seventy men; 70 men; The seventy chosen |  | Qur'an 7:155 | seventy; 70
 @musa-holy-land The Holy Land | الأرض المقدسة | Holy land; Promised land; Al-Ard al-Muqaddasah |  | Qur'an 5:21 | holy+land; promised+land
@@ -942,7 +943,7 @@ stopwords: the, a, an, of, his, yusuf, joseph, yusuf's, joseph's
 answers:
 level: 1
 @yusuf-yaqub Ya'qub (Jacob), his father | يعقوب | Jacob; Yaqub; Yakub; His father |  | Qur'an 12:6; 12:38 | yaqub; jacob; father
-@yusuf-brothers His brothers | إخوة يوسف | Brothers; The brothers; Eleven brothers |  | Qur'an 12:7-18 | brothers
+@yusuf-brothers His brothers | إخوة يوسف | Brothers; The brothers; Eleven brothers; Ya'qub's sons; Sons of Ya'qub; Sons |  | Qur'an 12:7-18 | brothers
 @yusuf-well The well | الجب | Well; Jubb; Bottom of the well; Thrown in the well |  | Qur'an 12:10; 12:15 | well
 @yusuf-wolf The wolf | الذئب | Wolf; Dhi'b |  | Qur'an 12:13-17 | wolf
 @yusuf-shirt-blood The shirt with false blood | قميصه بدم كذب | Bloody shirt; Shirt with blood; False blood; The shirt |  | Qur'an 12:18 | shirt; false+blood
@@ -1005,7 +1006,7 @@ level: 1
 Azar, his father | آزر | Azar; Aazar; His father; Ibrahim's father; Father | He worshipped idols and threatened to stone Ibrahim | Qur'an 6:74; 19:42-48 | azar
 The idols | الأصنام | Idols; Statues; Asnam; Tamathil; Breaking the idols; Smashing the idols; Pieces; Judhadh | He broke them into pieces (judhadh) | Qur'an 6:74; 21:52-58; 26:71; 37:91-93 | idol; idols; statues; pieces
 The fire made cool | النار | Fire; The fire; Thrown into the fire; Fire made cool; Coolness and safety | "O fire, be coolness and safety upon Ibrahim" | Qur'an 21:68-69; 29:24; 37:97 | fire; cool+safe; coolness
-Isma'il (Ishmael), his son | إسماعيل | Ishmael; Ismail; Ismaeel; Ismael |  | Qur'an 2:125-127; 14:39
+Isma'il (Ishmael), his son | إسماعيل | Ishmael; Ismail; Ismaeel; Ismael; Son; His son |  | Qur'an 2:125-127; 14:39
 Ishaq (Isaac), his son | إسحاق | Isaac; Ishaq; Ishaaq; Glad tidings of Ishaq |  | Qur'an 11:71; 37:112-113; 14:39 | isaac; ishaq
 The sacrifice of his son | رؤيا الذبح | Sacrifice; Sacrificing his son; Dream of the sacrifice; Dream of sacrifice; Qurbani | The dream that he was sacrificing his son | Qur'an 37:102-106 | sacrifice+son; slaughter+son; sacrifice+dream; sacrificing
 The Ka'bah (the House) | البيت | Ka'bah; Kaaba; Kabah; The House; Bayt Allah; House of Allah; Sacred House; Building the Ka'bah; Raising the foundations | Ibrahim and Isma'il raised its foundations | Qur'an 2:125-127; 14:37; 22:26 | kaaba; kabah; foundations; house
@@ -1043,7 +1044,7 @@ level: 5
 The structure built to burn him | البنيان | Furnace; Bunyan; Building for the fire; Pyre; Construct for him a furnace | "Construct for him a structure and throw him into the blaze" | Qur'an 37:97 | furnace; pyre; bunyan
 The sound heart | قلب سليم | Sound heart; Qalb salim; Pure heart | "When he came to his Lord with a sound heart" | Qur'an 37:84; 26:89 | sound+heart; qalb; pure+heart
 His bequest to his sons | ووصى بها إبراهيم بنيه | Bequest; Wasiyyah; Advice to his sons; Instructed his sons; Do not die except as Muslims | | Qur'an 2:132 | bequest; wasiyy; instructed+sons; advice+sons
-The threat to stone him | لأرجمنك | Stoning; Threatened to stone him; I will stone you; Threat of stoning | His father's threat | Qur'an 19:46 | stone; stoning
+The threat to stone him | لأرجمنك | Stoning; Threatened to stone him; I will stone you; Threat of stoning | His father's threat | Qur'an 19:46 | stoning; stoned; threat+stone
 level: 6
 The realm of the heavens and the earth | ملكوت السماوات والأرض | Malakut; Kingdom of the heavens; Realm of the heavens; Malakut al-samawat | Allah showed it to him so that he would be certain | Qur'an 6:75 | malakut; realm
 near:
@@ -1175,7 +1176,7 @@ The devils bound in chains | مقرنين في الأصفاد | Shackled devils;
 Babylon (Babil) | بابل | Babylon; Babil | Where Harut and Marut were | Qur'an 2:102 | babylon; babil
 The prophet of the Children of Israel (Shamwil) | نبي لهم | Samuel; Shamwil; Ishmawil; Prophet of Bani Israil | The Qur'an says "a prophet of theirs"; the commentators name him Shamwil (Samuel) | Qur'an 2:246-248 | samuel; shamwil
 Sulayman inherited Dawud | وورث سليمان داوود | Inheritance; Sulayman inherited Dawud; Inherited | | Qur'an 27:16 | inherit
-Worship of the sun in Saba' | يسجدون للشمس | Sun worship; Worshipping the sun; Prostrating to the sun; Sun | What the hoopoe found the Queen and her people doing | Qur'an 27:24 | sun
+Worship of the sun in Saba' | يسجدون للشمس | Sun worship; Worshipping the sun; Prostrating to the sun; Sun | What the hoopoe found the Queen and her people doing | Qur'an 27:24 | sun+worship; sun+prostrat; sun+saba; sun+sheba; sun+queen; sun+people; sun+bow
 Khalifah upon the earth | خليفة في الأرض | Khalifah; Khalifa; Vicegerent; Successor upon the earth; Caliph | "O Dawud, We have made you a successor upon the earth" | Qur'an 38:26 | khalif; vicegerent; caliph
 "Work, O family of Dawud, in gratitude" | اعملوا آل داوود شكرا | Family of Dawud; Gratitude; Shukr; Work in gratitude | | Qur'an 34:13 | gratitude; grateful; shukr
 Dawud's repentance | وخر راكعا وأناب | Prostration; Dawud's repentance; Repentance; Fell down bowing | After the two disputants | Qur'an 38:24 | prostrat; repent; sajda
@@ -1190,6 +1191,7 @@ near:
 The Temple | The Qur'an does not tell of Sulayman building the Temple. | Temple; Temple of Solomon; Haykal
 The slingshot | The Qur'an says Dawud killed Jalut (2:251) but does not mention a sling. Answer "Jalut" instead. | Sling; Slingshot; Stone and sling
 Samson | Samson (Shamshun) is not in the Qur'an. | Shamshun
+His son | The question itself names Dawud and his son Sulayman. Name someone or something else from their story. | Son; His father; Father
 
 === prophets-delegations
 prompt: Name a tribe or people that sent a delegation (wafd) to the Prophet ﷺ
@@ -1391,6 +1393,7 @@ The Year of the Elephant | عام الفيل | Abrahah; Elephant; Am al-Fil
 The boycott | حصار الشعب | Boycott of Banu Hashim; Shi'b Abi Talib; Boycott
 Emigration to Abyssinia | الهجرة إلى الحبشة | Migration to Abyssinia; Abyssinia; Habasha
 Zayd ibn Harithah | زيد بن حارثة | Zayd ibn Haritha; Zaid bin Haritha
+Banu Hashim | بنو هاشم | Hashim
 level: 3
 Waraqah ibn Nawfal | ورقة بن نوفل | Waraqah; Waraqa
 Dar al-Arqam | دار الأرقم | House of al-Arqam; Al-Arqam
@@ -1422,6 +1425,7 @@ Herding sheep | رعي الغنم | Shepherd; Shepherding
 Dar al-Nadwah | دار الندوة | Dar al-Nadwa; Plot to kill the Prophet
 'Abdullah ibn 'Abd al-Muttalib | عبد الله بن عبد المطلب | Abdullah; Father of the Prophet
 Sa'd ibn Abi Waqqas | سعد بن أبي وقاص | Saad ibn Abi Waqqas; Sa'd
+Sawdah bint Zam'ah | سودة بنت زمعة | Sawdah; Sauda; Sawda
 level: 5
 Suq 'Ukaz | سوق عكاظ | Ukaz; Ukadh
 Maysarah | ميسرة | Maysara
@@ -1434,11 +1438,9 @@ Mus'ab's mission to Madinah | إرسال مصعب إلى المدينة | Musab 
 Thuwaybah | ثويبة | Thuwayba
 Shaybah ibn Rabi'ah | شيبة بن ربيعة | Shaybah
 Al-'As ibn Wa'il | العاص بن وائل | As ibn Wail
-Banu Hashim | بنو هاشم | Hashim
-Sawdah bint Zam'ah | سودة بنت زمعة | Sawdah; Sauda; Sawda
+The eating of the document by termites | أكل الأرضة للصحيفة | Termites; Torn document; Sahifah
 level: 6
 Al-Shayma' | الشيماء | Shayma; Foster sister
-The eating of the document by termites | أكل الأرضة للصحيفة | Termites; Torn document; Sahifah
 'Utaybah ibn Abi Lahab | عتيبة بن أبي لهب | Utaybah; Sons of Abu Lahab
 Nufaysah bint Munyah | نفيسة بنت منية | Nafisah bint Munyah; Nufaysa
 Rukanah | ركانة | Rukana; Wrestling Rukanah
@@ -1493,6 +1495,8 @@ Fasting Ramadan prescribed | فرض صيام رمضان | Ramadan obligatory; Fa
 Marriage of 'Ali and Fatimah | زواج علي وفاطمة | Ali and Fatimah wedding
 Al-Baqi' | البقيع | Baqi; Jannat al-Baqi
 Suffah | الصفة | Ahl al-Suffah; People of the bench
+Al-Qaswa' | القصواء | Qaswa; Camel of the Prophet
+Musaylimah | مسيلمة | Musaylima
 level: 4
 Year of Delegations | عام الوفود | Delegations; Am al-Wufud
 Masjid al-Dirar | مسجد الضرار | Dirar mosque
@@ -1520,9 +1524,7 @@ Najran delegation | وفد نجران | Christians of Najran; Mubahalah
 Dhu Qarad | ذو قرد | Al-Ghabah
 Hamra' al-Asad | حمراء الأسد
 Poisoned sheep of Khaybar | الشاة المسمومة | Poisoned meat; Zaynab bint al-Harith the Jewess
-Al-Qaswa' | القصواء | Qaswa; Camel of the Prophet
 Ghadir Khumm | غدير خم | Ghadir
-Musaylimah | مسيلمة | Musaylima
 level: 6
 Batn Nakhlah | سرية نخلة | Expedition of Nakhlah; Abdullah ibn Jahsh expedition
 Dumat al-Jandal | دومة الجندل
@@ -1720,6 +1722,7 @@ Three nights in the cave | ثلاث ليال في الغار | Three days; Three
 'Aishah bint Abi Bakr | عائشة | Aisha; Aishah; Ayesha
 The first Friday prayer | أول جمعة | First Jumuah; Banu Salim ibn Awf
 The horse sinking into the sand | ساخت قوائم الفرس | Horse sinking; Suraqah's horse
+The Hijri calendar | التقويم الهجري | Islamic calendar
 level: 4
 The trusts returned by 'Ali | رد الأمانات | Returning trusts; Amanat
 The two orphans' land | أرض اليتيمين | Sahl and Suhayl; Orphans
@@ -1746,7 +1749,6 @@ The Jewish man who saw him first | اليهودي الذي رآه | Jew on the t
 Al-Harrah | الحرة | Lava field
 "You are the most beloved land to me" | إنك أحب أرض الله إلي | Farewell to Makkah; Al-Hazwarah
 The hole Abu Bakr covered | الجحر | Snake bite; Snake; Scorpion
-The Hijri calendar | التقويم الهجري | Islamic calendar
 level: 6
 Asma' putting stones for Abu Quhafah | حجارة أسماء | Stones in place of money
 Qudayd | قديد
@@ -1814,6 +1816,7 @@ Ruqayyah's illness | مرض رقية | Ruqayyah; Uthman staying behind
 Abu al-'As ibn al-Rabi' | أبو العاص بن الربيع | Abul As
 Zaynab's necklace | قلادة زينب | Necklace of Khadijah; Necklace; Zaynab
 Mus'ab ibn 'Umayr | مصعب بن عمير | Musab; Musab ibn Umair
+Dhu al-Faqar | ذو الفقار | Zulfiqar; Sword
 level: 5
 Damdam al-Ghifari | ضمضم بن عمرو الغفاري | Damdam
 Sawad ibn Ghaziyyah | سواد بن غزية | Sawad
@@ -1829,7 +1832,6 @@ Harithah ibn Suraqah | حارثة بن سراقة
 Al-'Udwah al-dunya and al-quswa | العدوة الدنيا والعدوة القصوى | Udwah; Near side of the valley
 level: 6
 'Atikah's dream | رؤيا عاتكة | Atikah; Dream of Atikah
-Dhu al-Faqar | ذو الفقار | Zulfiqar; Sword
 Al-Rawha' | الروحاء | Rawha
 Al-Safra' | الصفراء
 Hakim ibn Hizam | حكيم بن حزام | Hakeem bin Hizam
@@ -2152,7 +2154,7 @@ Mid'am | مدعم
 Kirkirah | كركرة
 Yasar the shepherd | يسار الراعي | Yasar
 Abu al-Samh | أبو السمح
-Al-Ala' ibn 'Uqbah | العلاء بن عقبة
+Al-'Ala' ibn 'Uqbah | العلاء بن عقبة
 Juhaym ibn al-Salt | جهيم بن الصلت
 
 === prophets-stories-things
@@ -2293,6 +2295,8 @@ Zaynab bint Muhammad | زينب بنت محمد | Zainab bint Muhammad
 Umm Kulthum bint Muhammad | أم كلثوم | Umm Kulthum bint Muhammad
 Ibrahim, son of the Prophet ﷺ | إبراهيم ابن النبي | Ibrahim ibn Muhammad
 The daughters of Shu'ayb | بنتا شيخ مدين | Musa's wife; Safura; Two women of Madyan
+'Imran | عمران | Father of Maryam
+'Abdullah, son of the Prophet ﷺ | عبد الله ابن النبي | Al-Tayyib; Al-Tahir
 level: 4
 Sulayman, son of Dawud | سليمان | Solomon; Sulayman
 The wife of Zakariyya | امرأة زكريا | Elizabeth; Ishba
@@ -2312,11 +2316,9 @@ Umm Jamil | أم جميل | Wife of Abu Lahab
 The daughters of Lut | بنات لوط
 Al-'Abbas ibn 'Abd al-Muttalib | العباس بن عبد المطلب | Al-Abbas; Abbas
 level: 5
-'Imran | عمران | Father of Maryam
 Rahil | راحيل | Rachel
 Umamah bint Abi al-'As | أمامة بنت أبي العاص | Umamah
 Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب | Safiyya bint Abd al-Muttalib
-'Abdullah, son of the Prophet ﷺ | عبد الله ابن النبي | Al-Tayyib; Al-Tahir
 Lut, nephew of Ibrahim | لوط ابن أخي إبراهيم | Lut; Lot
 Yusha' ibn Nun | يوشع بن نون | Joshua
 Iqlima | إقليما | Aclima
@@ -2332,7 +2334,7 @@ Liya | ليا | Leah
 Qaydar | قيدار | Kedar
 Nabit | نابت | Nebaioth
 Isma'il's wife from Jurhum | امرأة إسماعيل من جرهم | Ismails wife; Wife of Ismail
-Umm Habib al-Bayda' | البيضاء أم حكيم | Umm Hakim al-Bayda
+@umm-habib-al-bayda Umm Hakim al-Bayda' | البيضاء أم حكيم | Umm Hakim; Al-Bayda; Umm Habib al-Bayda | His aunt, his father's twin
 
 === prophets-expeditions
 prompt: Name a commander, member, place, tribe or target of an expedition (sariyyah) sent by the Prophet ﷺ without going himself
@@ -2552,7 +2554,7 @@ The Ansar | الأنصار | Ansar and the spoils
 Spoils of Hunayn | غنائم حنين | War booty; Spoils
 level: 4
 Al-Shayma' | الشيماء | Shayma
-Mararah ibn al-Rabi' | مرارة بن الربيع | Murarah ibn al-Rabi
+@mararah-ibn-al-rabi Murarah ibn al-Rabi' | مرارة بن الربيع | Mararah ibn al-Rabi
 Hilal ibn Umayyah | هلال بن أمية
 The army of hardship | جيش العسرة | Jaysh al-Usrah; Usrah
 Al-'Uzza | العزى | Uzza
@@ -2666,7 +2668,7 @@ White minaret in Damascus | المنارة البيضاء | White minaret
 level: 5
 Hadramawt | حضرموت
 Kufa | الكوفة
-Mount Nebo | جبل نيبو | Nabi Musa; Red dune; Kathib al-Ahmar
+Mount Nebo | جبل نيبو
 Ayla | أيلة | The town by the sea
 Mount Qasiyun | جبل قاسيون | Qasiyun
 Sanliurfa | أورفا | Urfa; Edessa
@@ -2681,6 +2683,7 @@ Goshen | جاسان
 Mount Moriah | جبل موريا | Moriah
 Aleppo | حلب
 Ludd | اللد | Lydda; Gate of Ludd
+The red dune (al-Kathib al-Ahmar) | الكثيب الأحمر | Red dune; Red sandhill; Kathib al-Ahmar; Nabi Musa; Maqam Nabi Musa | Musa is buried beside it, by the road | Al-Bukhari 1339; Muslim 2372
 level: 6
 Kawtha | كوثى | Kutha
 Al-Rass | الرس | Well of al-Rass
@@ -2734,6 +2737,7 @@ The highest companion | الرفيق الأعلى | Al-Rafiq al-Ala
 Bilal ibn Rabah | بلال بن رباح | Bilal
 His room by the mosque | حجرة عائشة | Aishah's room; Buried in Aishah's house
 Shaving the head | الحلق | Shaving; Halq
+Tawaf al-Wada' | طواف الوداع | Farewell tawaf
 level: 4
 Asma' bint 'Umays | أسماء بنت عميس | Gave birth to Muhammad ibn Abi Bakr
 Al-Fadl ibn al-'Abbas | الفضل بن العباس | Fadl ibn Abbas; Al-Fazl ibn Abbas
@@ -2763,7 +2767,6 @@ Shuqran | شقران
 Three white Yemeni sheets | ثلاثة أثواب يمانية | Shroud; Three white cloths
 Satan has despaired | إن الشيطان قد يئس | Satan despaired
 Al-Khayf | مسجد الخيف | Masjid al-Khayf
-Tawaf al-Wada' | طواف الوداع | Farewell tawaf
 Al-Muhassab | المحصب
 Seven dinars given away | الدنانير السبعة | Dinars
 His armour pawned | رهن درعه | Armour with a Jew; Pawned shield
@@ -2822,6 +2825,7 @@ Muslim | حنيفا مسلما | Hanif; Submitting |  | Qur'an 3:67
 Blessed | مبارك | Mubarak |  | Qur'an 19:31
 Interpreter of dreams | تأويل الأحاديث | Dream interpretation; Dreams |  | Qur'an 12:101
 Guided | الهدى | Guidance; Hidayah |  | Qur'an 6:90
+Unlettered | الأمي | Ummi |  | Qur'an 7:157
 level: 4
 Spoken to by Allah | كليم الله | Kalimullah; Allah spoke to him |  | Qur'an 4:164
 Raised to a high place | مكانا عليا | High station |  | Qur'an 19:57
@@ -2845,7 +2849,6 @@ Asking forgiveness | استغفر ربه | Seeking forgiveness; Istighfar |  | Q
 Made to master iron | ألنا له الحديد | Iron softened; Iron |  | Qur'an 34:10
 Man of strength and vision | أولي الأيدي والأبصار | Vision; Strength and insight |  | Qur'an 38:45
 Mindful guardian | حفيظ عليم | Hafiz; Good keeper |  | Qur'an 12:55
-Unlettered | الأمي | Ummi |  | Qur'an 7:157
 Witness | شاهدا | Shahid |  | Qur'an 33:45
 A nation in himself | كان أمة | Ummah |  | Qur'an 16:120
 Hearing prayers answered | فاستجبنا له | Prayers answered; Dua answered |  | Qur'an 21:84
@@ -2857,7 +2860,6 @@ Fulfiller | الذي وفى | Waffa |  | Qur'an 53:37
 level: 6
 Tenderness from Us | حنانا من لدنا | Hanan; Compassion |  | Qur'an 19:13
 A name never given before | لم نجعل له من قبل سميا | First of his name |  | Qur'an 19:7
-Welcoming, gracious | حفيا | Hafiyy |  | Qur'an 19:47
 Reward in this world | آتيناه أجره في الدنيا | Worldly reward |  | Qur'an 29:27
 Peace upon him the day he is born | سلام عليه يوم ولد | Peace on his birth |  | Qur'an 19:15
 
@@ -2907,7 +2909,7 @@ Wine under another name | تسمية الخمر بغير اسمها | Alcohol re
 Conquest of Khaybar | فتح خيبر | Khaybar
 Kisra's bracelets for Suraqah | سوارا كسرى | Bracelets of Kisra
 The beast | الدابة | Dabbah
-Safe travel from Yemen to Makkah | مسير الراكب من صنعاء إلى حضرموت | Safety from Sana to Hadramawt; Woman travelling alone
+@safe-travel-from-yemen-to-makkah Safe travel from San'a' to Hadramawt | مسير الراكب من صنعاء إلى حضرموت | Safety from Sana to Hadramawt; Woman travelling alone; Safe travel from Yemen to Makkah; Safe travel from al-Hirah to the Ka'bah |  | Al-Bukhari 3612; for a woman travelling from al-Hirah to the Ka'bah, al-Bukhari 3595
 level: 4
 Al-Najashi's death | نعي النجاشي | Najashi
 Deaths at Mu'tah | نعي أمراء مؤتة | Mutah

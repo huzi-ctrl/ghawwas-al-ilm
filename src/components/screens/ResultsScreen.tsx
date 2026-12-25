@@ -50,7 +50,7 @@ export function ResultsScreen() {
       <TopBar />
       <SkyScene className="sky-results" diverAboard>
         <h1 className="res-label">{t.divingReport}</h1>
-        <p className="res-sub">{dive.mode === "daily" ? t.diveNumber(dive.diveNumber) : dive.replayOf ? t.replayNumber(dive.replayOf) : t.practiceDive}</p>
+        <p className="res-sub">{dive.mode === "daily" ? (dive.easy ? t.easyDiveNumber(dive.diveNumber) : t.diveNumber(dive.diveNumber)) : dive.replayOf ? t.replayNumber(dive.replayOf) : t.practiceDive}{dive.mode !== "daily" && dive.easy ? ` · ${t.easyTag}` : ""}</p>
         <p className="res-total">{t.reportTotal(summary.points, summary.depth)}</p>
       </SkyScene>
 

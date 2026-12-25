@@ -134,7 +134,7 @@ function ArchiveCard() {
       <ul className="archive-list">
         {shown.map((n) => {
           const daily = history.find((d) => d.id === dailyDiveId(n, settings.easy));
-          const best = Math.max(-1, ...history.filter((d) => d.replayOf === n).map((d) => d.points));
+          const best = Math.max(-1, ...history.filter((d) => d.replayOf === n && !!d.easy === settings.easy).map((d) => d.points));
           return (
             <li key={n}>
               <button
@@ -147,7 +147,7 @@ function ArchiveCard() {
                   else setFailed(n);
                 }}
               >
-                <span className="archive-number">{t.diveNumber(n)}</span>
+                <span className="archive-number">{settings.easy ? t.easyDiveNumber(n) : t.diveNumber(n)}</span>
                 <span className="archive-date">{new Intl.DateTimeFormat(t.locale, DATE_OPTIONS).format(new Date(`${diveDate(n)}T12:00:00Z`))}</span>
                 <span className="archive-score">{daily ? t.pts(daily.points) : best >= 0 ? t.replayBest(best) : t.notPlayed}</span>
               </button>
@@ -321,7 +321,7 @@ function LiveRoomCard() {
 
 export function HomeScreen() {
   const openSheet = useSheets();
-  const { rankProgress } = useGame();
+  const { rankProgress, settings } = useGame();
   const t = useT();
   return (
     <>
@@ -404,10 +404,10 @@ export function HomeScreen() {
             </h2>
             <ol className="steps">
               <li>
-                <span className="steps-n">1</span> {t.step1(Math.round(PREVIEW_MS / 1000))}
+                <span className="steps-n">1</span> {t.step1(settings.easy ? EASY_READ_SECONDS : Math.round(PREVIEW_MS / 1000))}
               </li>
               <li>
-                <span className="steps-n">2</span> {t.step2(Math.round(ANSWER_MS / 1000))}
+                <span className="steps-n">2</span> {t.step2(settings.easy ? EASY_ANSWER_SECONDS : Math.round(ANSWER_MS / 1000))}
               </li>
               <li>
                 <span className="steps-n">3</span> {t.step3}
