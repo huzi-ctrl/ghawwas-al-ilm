@@ -370,7 +370,6 @@ attab-ibn-usayd | عتاب بن اسیدؓ | عتاب
 utbah-ibn-ghazwan | عتبہ بن غزوانؓ
 al-ala-ibn-al-hadrami | علاء بن حضرمیؓ
 amr-ibn-hazm | عمرو بن حزمؓ
-badhan | باذان
 khalid-ibn-sa-id | خالد بن سعیدؓ
 ziyad-ibn-labid | زیاد بن لبیدؓ
 umayr-ibn-sa-d | عمیر بن سعدؓ
@@ -395,6 +394,7 @@ jarir-ibn-abdullah-al-bajali | جریر بن عبد اللہ بجلیؓ | جری
 near:
 Ziyad ibn Abihi | زیاد بن ابیہ; زیاد | بصرہ اور کوفہ کا گورنر، مگر اتنی دیر سے پیدا ہوا کہ صحابی شمار نہیں ہوتا۔
 Al-Hajjaj ibn Yusuf | حجاج بن یوسف; حجاج | اگلی نسل کا اموی گورنر، صحابی نہیں۔
+Badhan | باذان | یمن کے ایرانی گورنر، جنہوں نے اسلام قبول کیا اور اپنے عہدے پر رہے، مگر نبی ﷺ سے کبھی نہیں ملے، اس لیے صحابی نہیں۔
 
 === sahabah-martyrs
 prompt: جنگ میں مارے جانے والے یا شہید ہونے والے کسی صحابی کا نام بتائیں
@@ -954,6 +954,7 @@ farwah-ibn-musayk | فروہ بن مسیکؓ
 qays-ibn-asim | قیس بن عاصمؓ
 budayl-ibn-warqa | بدیل بن ورقاءؓ
 al-ash-ath-ibn-qays | اشعث بن قیسؓ | اشعث
+imran-ibn-husayn | عمران بن حصینؓ
 near:
 Al-Najashi | نجاشی | وہ مسلمان ہو کر فوت ہوئے مگر نبی ﷺ سے نہیں ملے، اس لیے صحابی شمار نہیں ہوتے۔
 'Umar ibn al-Khattab | عمر بن خطاب; عمر فاروق; عمر | وہ مکہ میں نبوت کے تقریباً چھٹے سال اسلام لائے۔
@@ -1641,7 +1642,6 @@ nu-aym-ibn-mas-ud | نعیم بن مسعودؓ
 asim-ibn-thabit | عاصم بن ثابتؓ | عاصم
 atikah-bint-zayd | عاتکہ بنت زیدؓ
 asma-bint-yazid | اسماء بنت یزیدؓ
-al-hutay-ah | حطیئہ
 dirar-ibn-al-azwar | ضرار بن ازورؓ
 dirar-ibn-al-khattab | ضرار بن خطاب فہریؓ | ضرار بن خطاب
 humayd-ibn-thawr | حمید بن ثورؓ
@@ -1658,10 +1658,12 @@ mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | معاویہ;
 farwah-ibn-musayk | فروہ بن مسیکؓ
 al-namir-ibn-tawlab | نمر بن تولبؓ
 al-shammakh | شماخ بن ضرارؓ | شماخ
-abu-dhu-ayb-al-hudhali | ابو ذؤیب ہذلیؓ
 mutammim-ibn-nuwayrah | متمم بن نویرہؓ | متمم
 ma-bad-al-khuza-i | معبد خزاعی
 budayl-ibn-warqa | بدیل بن ورقاءؓ
+near:
+Al-Hutay'ah | حطیئہ | اس زمانے کا مشہور شاعر، مگر کسی روایت میں نہیں کہ وہ نبی ﷺ سے ملا، اس لیے صحابی نہیں۔
+Abu Dhu'ayb al-Hudhali | ابو ذویب ہذلی; ابو ذویب | نبی ﷺ کی زندگی میں اسلام قبول کیا، مگر مدینہ آپ ﷺ کی وفات کے بعد پہنچے، اس لیے صحابی نہیں۔
 
 === sahabah-named-amr-umar
 prompt: کسی ایسے صحابی کا نام بتائیں جن کا اپنا نام عمرو، عمر، عامر، عمار یا عمیر تھا
@@ -1873,7 +1875,6 @@ abu-qatadah-al-ansari | ابو قتادہ انصاریؓ | ابو قتادہ
 muhammad-ibn-maslamah | محمد بن مسلمہؓ
 sahl-ibn-hunayf | سہل بن حنیفؓ
 abdullah-ibn-abi-awfa | عبد اللہ بن ابی اوفیٰؓ | ابن ابی اوفیٰ
-imran-ibn-husayn | عمران بن حصینؓ
 zayd-ibn-khalid-al-juhani | زید بن خالد جہنیؓ
 ka-b-ibn-ujrah | کعب بن عجرہؓ
 abu-sa-id-al-khudri | ابو سعید خدریؓ
@@ -1897,7 +1898,6 @@ rifa-ah-ibn-rafi | رفاعہ بن رافعؓ
 al-musayyab-ibn-hazn | مسیب بن حزنؓ
 a-idh-ibn-amr | عائذ بن عمرو مزنیؓ | عائذ بن عمرو
 al-nu-man-ibn-muqarrin | نعمان بن مقرنؓ
-bilal-ibn-al-harith-al-muzani | بلال بن حارث مزنیؓ
 mirdas-ibn-malik-al-aslami | مرداس بن مالک اسلمیؓ
 usamah-ibn-umayr-al-hudhali | اسامہ بن عمیر ہذلیؓ
 zahir-ibn-al-aswad | زاہر بن اسود اسلمیؓ | زاہر بن اسود
@@ -1909,6 +1909,8 @@ khufaf-ibn-ima | خفاف بن ایماءؓ
 asma-ibn-harithah | اسماء بن حارثہؓ
 hind-ibn-harithah | ہند بن حارثہؓ
 abu-zam-ah-al-balawi | ابو زمعہ بلویؓ
+near:
+'Imran ibn Husayn | عمران بن حصین | خیبر کے سال (7 ہجری)، یعنی حدیبیہ کے بعد اسلام قبول کیا۔
 
 === sahabah-baqi-madinah
 prompt: نبی ﷺ کے کسی ایسے صحابی یا رشتہ دار کا نام بتائیں جو مدینہ میں فوت ہوئے یا دفن ہیں
@@ -2318,7 +2320,6 @@ umm-khalid-bint-khalid | ام خالد بنت خالد | ام خالد
 umm-abiha | ام ابیہا
 umm-sa-d | ام سعد بن معاذ | ام سعد
 umm-al-masakin | ام المساکین
-umm-kulthum-bint-abi-bakr | ام کلثوم بنت ابی بکر
 umm-mani | ام منیعؓ
 umm-al-husayn | ام الحصین احمسیہ | ام الحصین
 umm-hisham-bint-harithah | ام ہشام بنت حارثہؓ
@@ -2356,6 +2357,8 @@ umm-rafi | ام رافع سلمیٰ | ام رافع; سلمیٰ
 umm-al-tufayl | ام الطفیل
 umm-humayd-al-sa-idiyyah | ام حمید ساعدیہ | ام حمید
 umm-afif | ام عفیف
+near:
+Umm Kulthum bint Abi Bakr | ام کلثوم بنت ابی بکر | ابوبکرؓ کی سب سے چھوٹی اولاد، ان کی وفات کے بعد پیدا ہوئیں، اس لیے نبی ﷺ کے زمانے میں نہیں تھیں۔
 
 === sahabah-parent-child
 prompt: کسی ایسے صحابی کا نام بتائیں جن کے والد، والدہ یا اولاد بھی صحابی تھی

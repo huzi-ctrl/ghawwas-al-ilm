@@ -37,7 +37,7 @@ the-killing-of-ka-b-ibn-al-ashraf | کعب بن اشرف کے قتل کا سری
 first-badr-safawan | غزوۂ بدر اولیٰ | بدر اولیٰ; غزوۂ سفوان; سفوان
 al-khabat | سریۃ الخبط | سیف البحر; الخبط
 banu-sulaym-al-kudr | غزوۂ بنی سلیم | بنو سلیم; بنی سلیم; سلیم
-al-sawiq | ستو
+al-sawiq | غزوۂ سویق | سویق; ستو
 ubaydah-ibn-al-harith-s-expedition | سریۂ عبیدہ بن حارث | رابغ
 dhu-amarr-ghatafan | غزوۂ ذی امر | ذی امر; غزوۂ غطفان; غطفان
 bahran | غزوۂ بحران | بحران
@@ -503,7 +503,7 @@ the-man-raised-after-a-hundred-years | سو سال بعد زندہ ہونے وا
 ibrahim-and-the-four-birds | حضرت ابراہیمؑ اور چار پرندے | ابراہیم اور چار پرندے; چار پرندے
 harut-and-marut | ہاروت اور ماروت
 dawud-and-the-two-litigants | حضرت داؤدؑ اور دو جھگڑنے والے | داؤد اور دو جھگڑنے والے
-the-table-spread-from-heaven | آسمان سے اترا دسترخوان | مائدہ
+the-table-spread-from-heaven | آسمان سے اترا دسترخوان | مائدہ; دسترخوان
 the-owners-of-the-orchard | باغ والے | اصحاب جنت
 saba-and-the-burst-dam | سبا اور بند کا سیلاب | قوم سبا; سیل عرم
 the-believer-of-pharaoh-s-family | آل فرعون کا مومن | مومن آل فرعون
@@ -710,6 +710,7 @@ musa-tower | ہامان کا محل | اونچا محل; بلند عمارت
 musa-body | فرعون کا جسم | فرعون کی لاش
 musa-forty-nights | چالیس راتیں
 musa-hut-forgot | چٹان | پتھر کے پاس مچھلی بھولنا
+musa-prayer | ان کی دعا: میرا سینہ کھول دے اور میری زبان کی گرہ کھول دے | رب اشرح لی صدری; سینہ کھول دے; شرح صدر; زبان کی گرہ; زبان کی لکنت; لکنت
 near:
 Shu'ayb | شعیب | قرآن نے مدین کی دو عورتوں کے والد کا نام نہیں بتایا؛ ان کے شعیبؑ ہونے میں اختلاف ہے۔ اس کی جگہ "دو عورتوں کے بوڑھے والد" لکھیں۔
 
@@ -770,7 +771,7 @@ answers:
 azar-his-father | آزر | باپ
 the-idols | بت | مجسمے
 the-fire-made-cool | ٹھنڈی ہو جانے والی آگ | آتش نمرود; آگ
-isma-il-his-son | حضرت اسماعیلؑ | اسماعیل
+isma-il-his-son | حضرت اسماعیلؑ | اسماعیل; بیٹا; ان کے بیٹے
 ishaq-his-son | حضرت اسحاقؑ | اسحاق
 the-sacrifice-of-his-son | بیٹے کی قربانی | اسماعیل کی قربانی; قربانی
 the-ka-bah | خانہ کعبہ | کعبہ; بیت اللہ; گھر; کعبہ شریف
@@ -930,6 +931,7 @@ near:
 The Temple | ہیکل; ہیکلِ سلیمانی | قرآن میں سلیمانؑ کے ہیکل بنانے کا ذکر نہیں۔
 The slingshot | غلیل; گوپھن | قرآن میں ہے کہ داؤدؑ نے جالوت کو قتل کیا (2:251) مگر غلیل کا ذکر نہیں۔ اس کی جگہ "جالوت" لکھیں۔
 Samson | شمشون; سیمسن | شمشون کا ذکر قرآن میں نہیں ہے۔
+His son | بیٹا; ان کے بیٹے; والد; ان کے والد; باپ | سوال میں خود داؤدؑ اور ان کے بیٹے سلیمانؑ کا نام ہے۔ ان کے قصے سے کوئی اور شخص یا چیز بتائیں۔
 
 === prophets-delegations
 prompt: کسی ایسے قبیلے یا قوم کا نام بتائیں جس نے نبی ﷺ کے پاس وفد بھیجا
@@ -1931,7 +1933,7 @@ liya | لیا | لیاہ
 qaydar | قیدار
 nabit | نابت
 isma-il-s-wife-from-jurhum | حضرت اسماعیلؑ کی جرہمی بیوی | اسماعیل کی جرہمی بیوی
-umm-habib-al-bayda | ام حکیم بیضاء | ام حبیب بیضاء
+umm-habib-al-bayda | ام حکیم بیضاء | ام حکیم; بیضاء; ام حبیب بیضاء
 
 === prophets-expeditions
 prompt: نبی ﷺ کے بھیجے ہوئے کسی سریے کے امیر، رکن، جگہ، قبیلے یا ہدف کا نام بتائیں
@@ -2227,7 +2229,7 @@ the-heavens | آسمان
 white-minaret-in-damascus | دمشق کا سفید مینار | سفید مینار
 hadramawt | حضرموت
 kufa | کوفہ
-mount-nebo | جبل نیبو | نبی موسیٰ
+mount-nebo | جبل نیبو
 ayla | ایلہ
 mount-qasiyun | جبلِ قاسیون | قاسیون
 sanliurfa | شانلی اورفہ | اورفہ; الرہا
@@ -2248,6 +2250,7 @@ hawran | حوران
 dothan | دوتان | دوثان
 halhul | حلحول
 al-karak | کرک
+the-red-dune | سرخ ٹیلہ (کثیبِ احمر) | سرخ ٹیلہ; کثیب احمر; الکثیب الاحمر; مقام نبی موسیٰ; نبی موسیٰ
 
 === prophets-farewell
 prompt: نبی ﷺ کے حجۃ الوداع، آخری بیماری اور وفات کی کوئی تعلیم، جگہ، عمل یا شخص بتائیں
@@ -2397,7 +2400,6 @@ abundance | کوثر | خیرِ کثیر
 fulfiller | وفا کرنے والا | جس نے وفا کی; وفا
 tenderness-from-us | ہماری طرف سے شفقت | شفقت
 a-name-never-given-before | نام جو پہلے کسی کا نہ تھا
-welcoming-gracious | خاص مہربانی کرنے والا
 reward-in-this-world | دنیا میں اجر
 peace-upon-him-the-day-he-is-born | پیدائش کے دن سلامتی
 
@@ -2440,7 +2442,7 @@ wine-under-another-name | شراب کا نام بدلنا | شراب
 conquest-of-khaybar | فتحِ خیبر | خیبر
 kisra-s-bracelets-for-suraqah | سراقہؓ کے لیے کسریٰ کے کنگن
 the-beast | دابۃ الارض | زمین کا جانور
-safe-travel-from-yemen-to-makkah | یمن سے مکہ تک پرامن سفر
+safe-travel-from-yemen-to-makkah | صنعاء سے حضرموت تک پرامن سفر | حیرہ سے کعبہ تک پرامن سفر; عورت کا اکیلے پرامن سفر; یمن سے مکہ تک پرامن سفر
 al-najashi-s-death | نجاشی کی وفات
 deaths-at-mu-tah | موتہ کے سرداروں کی شہادت | موتہ کے شہدا; موتہ
 umm-haram-on-the-sea | ام حرامؓ کا سمندری سفر | ام حرام; قبرص

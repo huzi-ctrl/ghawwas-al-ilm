@@ -1733,6 +1733,7 @@ umdat-al-irfan-fi-tahrir-awjuh-al-qur-an | عمدۃ العرفان فی تحری
 near:
 Tafsir Ibn Kathir | تفسیر ابن کثیر; تفسیرِ جلالین; تفسیرِ طبری | یہ تفسیر ہے: تفسیروں کا الگ سوال ہے۔
 Sahih al-Bukhari | صحیح بخاری; بخاری | حدیث کی کتاب ہے، قرآن پر کتاب نہیں۔
+Tafsir | تفسیر | سوال میں تفسیر شامل نہیں۔ قرآن کے کسی اور علم کی کتاب بتائیں۔
 
 === books-hadith-sciences
 prompt: علومِ حدیث (مصطلح الحدیث)، اس کی اصطلاحات اور طریقوں کی کسی کتاب کا نام بتائیں
@@ -2355,9 +2356,10 @@ al-tafsir-al-wasit-of-al-zuhayli | التفسیر الوسیط للزحیلی
 jala-al-aynayn | جلاء العینین فی محاکمۃ الاحمدین | جلاء العینین
 mukhtasar-al-tuhfah-al-ithna-ashariyyah | مختصر التحفۃ الاثنی عشریہ
 al-jami-al-sahih-li-al-sirah-al-nabawiyyah | الجامع الصحیح للسیرۃ النبویہ
+muhammad-his-life-based-on-the-earliest-sources | محمد: حیاتہ من اقدم المصادر | مارٹن لنگز کی سیرت
 
 === books-sharh
-prompt: کسی ایسی کتاب کا نام بتائیں جو دوسری کتاب کی شرح یا حاشیہ ہو
+prompt: کسی ایسی کتاب کا نام بتائیں جو کسی کتاب یا حدیث کی شرح یا حاشیہ ہو
 stopwords: کتاب
 answers:
 sharh-al-wiqayah | شرح الوقایہ
@@ -2372,8 +2374,6 @@ sharh-zarruq-ala-al-risalah | شرح زروق علیٰ متن الرسالہ
 sharh-ibn-naji-ala-al-risalah | شرح ابن ناجی التنوخی علیٰ متن الرسالہ
 hashiyat-al-rawd-al-murbi | حاشیۃ الروض المربع
 sharh-umdat-al-fiqh-of-ibn-taymiyyah | شرح عمدۃ الفقہ لابن تیمیہ
-sharh-al-sunnah-of-al-barbahari | شرح السنۃ للبربہاری
-sharh-al-sudur | شرح الصدور
 sharh-mukhtasar-al-tahawi | شرح مختصر الطحاوی
 hashiyat-sa-di-chalabi | حاشیۃ سعدی جلبی علیٰ العنایہ
 hashiyat-al-shilbi | حاشیۃ الشلبی علیٰ تبیین الحقائق
@@ -2392,7 +2392,6 @@ hashiyat-ibn-qa-id | حاشیۃ ابن قائد علیٰ منتہیٰ الارا
 sharh-al-kawkab-al-munir | شرح الکوکب المنیر | الکوکب المنیر
 sharh-al-waraqat-of-al-mahalli | شرح الورقات للمحلی
 sharh-mukhtasar-al-rawdah | شرح مختصر الروضہ
-sharh-usul-i-tiqad-ahl-al-sunnah | شرح اصول اعتقاد اہل السنہ
 sharh-hadith-ma-dhi-ban-ja-i-an | شرح حدیث ما ذئبان جائعان | ما ذئبان جائعان
 sharh-hadith-labbayk-allahumma-labbayk | شرح حدیث لبیک اللہم لبیک | شرح حدیث لبیک; لبیک اللہم لبیک
 sharh-hadith-shaddad-ibn-aws | جزء من الکلام علیٰ حدیث شداد بن اوس اذا کنز الناس الذہب والفضہ | حدیث شداد بن اوس
@@ -2422,7 +2421,6 @@ sharh-tanqih-al-fusul | شرح تنقیح الفصول
 sharh-al-adud | شرح العضد علیٰ مختصر ابن الحاجب | شرح العضد
 hashiyat-al-attar | حاشیۃ العطار علیٰ شرح المحلی علیٰ جمع الجوامع | حاشیۃ العطار
 sharh-al-maqasid | شرح المقاصد | المقاصد
-sharh-al-sunnah-of-al-muzani | شرح السنۃ للمزنی
 sharh-al-shifa-of-al-qari | شرح الشفا لملا علی القاری
 sharh-al-zurqani-ala-al-mawahib | شرح الزرقانی علیٰ المواہب اللدنیہ | شرح الزرقانی علیٰ المواہب
 sharh-hadith-al-nuzul | شرح حدیث النزول
@@ -2432,10 +2430,148 @@ sharh-hadith-mathal-al-islam | شرح حدیث مثل الاسلام | مثل ا
 sharh-hadith-ammar-ibn-yasir | شرح حدیث عمار بن یاسر | حدیث عمار بن یاسر; شرح حدیث عمار
 sharh-kitab-sibawayh-of-al-sirafi | شرح کتاب سیبویہ للسیرافی
 sharh-al-makudi | شرح المکودی علیٰ الالفیہ | شرح المکودی
-sharh-al-sudur-bi-tahrim-raf-al-qubur | شرح الصدور بتحریم رفع القبور
 sharh-hadith-inna-aghbat-awliya-i | شرح حدیث ان اغبط اولیائی | ان اغبط اولیائی
 sharh-al-muqaddimah-al-muhsibah | شرح المقدمۃ المحسبہ
 sharh-abyat-mughni-al-labib | شرح ابیات مغنی اللبیب
+al-hidayah | الہدایہ
+radd-al-muhtar | رد المحتار علیٰ الدر المختار | رد المحتار; فتاویٰ شامی; شامی
+bada-i-al-sana-i | بدائع الصنائع
+al-mabsut | المبسوط (امام سرخسی) | مبسوط سرخسی; المبسوط للسرخسی
+al-ikhtiyar-li-ta-lil-al-mukhtar | الاختیار لتعلیل المختار | الاختیار
+maraqi-al-falah | مراقی الفلاح | مراقی
+al-lubab-fi-sharh-al-kitab | اللباب فی شرح الکتاب | اللباب
+fath-al-qadir | فتح القدیر
+al-inayah | العنایۃ شرح الہدایہ | العنایۃ
+al-binayah | البنایۃ شرح الہدایہ | البنایۃ
+tabyin-al-haqa-iq | تبیین الحقائق | تبیین
+al-bahr-al-ra-iq | البحر الرائق
+al-durr-al-mukhtar | الدر المختار
+majma-al-anhur | مجمع الانہر
+durar-al-hukkam | درر الحکام شرح غرر الاحکام | درر الحکام
+durar-al-hukkam-sharh-majallat-al-ahkam | درر الحکام شرح مجلۃ الاحکام
+al-jawharah-al-nayyirah | الجوہرۃ النیرہ | الجوہرۃ
+fath-bab-al-inayah | فتح باب العنایۃ بشرح النقایہ
+umdat-al-ri-ayah | عمدۃ الرعایۃ علیٰ شرح الوقایہ
+al-nahr-al-fa-iq | النہر الفائق
+minhat-al-khaliq | منحۃ الخالق
+al-nihayah-fi-sharh-al-hidayah | النہایۃ فی شرح الہدایہ
+al-durr-al-muntaqa | الدر المنتقیٰ فی شرح الملتقیٰ | الدر المنتقیٰ
+ghunyat-dhawi-al-ahkam | غنیۃ ذوی الاحکام فی بغیۃ درر الحکام
+ghunyat-al-mutamalli | غنیۃ المتملی
+taqrirat-al-rafi-i | تقریرات الرافعی علیٰ حاشیۃ ابن عابدین | تقریرات الرافعی
+nata-ij-al-afkar | نتائج الافکار فی کشف الرموز والاسرار | نتائج الافکار
+al-nukat-sharh-ziyadat-al-ziyadat | النکت شرح زیادات الزیادات
+minhat-al-suluk | منحۃ السلوک فی شرح تحفۃ الملوک
+al-idah-fi-sharh-al-islah | الایضاح فی شرح الاصلاح
+rashahat-al-aqlam | رشحات الاقلام شرح کفایۃ الغلام | رشحات الاقلام
+al-jawhar-al-kulli | الجوہر الکلی شرح عمدۃ المصلی | الجوہر الکلی
+nihayat-al-murad | نہایۃ المراد فی شرح ہدیۃ ابن العماد
+manhal-al-waridin | منہل الواردین من بحار الفیض علیٰ ذخر المتاہلین | منہل الواردین
+khulasat-al-dala-il | خلاصۃ الدلائل فی تنقیح المسائل
+mi-raj-al-dirayah | معراج الدرایۃ فی شرح الہدایہ | معراج الدرایۃ
+al-nafi-al-kabir | النافع الکبیر لمن یطالع الجامع الصغیر | النافع الکبیر
+al-sharh-al-saghir | الشرح الصغیر
+al-fawakih-al-dawani | الفواکہ الدوانی
+bulghat-al-salik | بلغۃ السالک
+kifayat-al-talib-al-rabbani | کفایۃ الطالب الربانی
+al-thamar-al-dani | الثمر الدانی شرح رسالۃ ابن ابی زید القیروانی | الثمر الدانی
+al-durr-al-thamin | الدر الثمین والمورد المعین | الدر الثمین
+ashal-al-madarik | اسہل المدارک شرح ارشاد السالک | اسہل المدارک
+al-bayan-wa-al-tahsil | البیان والتحصیل
+jawahir-al-iklil | جواہر الاکلیل شرح مختصر خلیل | جواہر الاکلیل
+minah-al-jalil | منح الجلیل
+al-sharh-al-kabir-of-al-dardir | الشرح الکبیر للدردیر | الشرح الکبیر
+mawahib-al-jalil | مواہب الجلیل | مواہب
+al-taj-wa-al-iklil | التاج والاکلیل
+al-tawdih | التوضیح
+tahbir-al-mukhtasar | تحبیر المختصر
+tawdih-al-ahkam-sharh-tuhfat-al-hukkam | توضیح الاحکام شرح تحفۃ الحکام
+al-tanbihat-al-mustanbatah | التنبیہات المستنبطۃ علیٰ الکتب المدونۃ والمختلطہ | التنبیہات المستنبطۃ
+manahij-al-tahsil | مناہج التحصیل ونتائج لطائف التاویل | مناہج التحصیل
+rawdat-al-mustabin | روضۃ المستبین فی شرح کتاب التلقین
+al-durar-fi-sharh-al-mukhtasar | الدرر فی شرح المختصر
+mawhub-al-jalil | موہوب الجلیل فی شرح مختصر خلیل | موہوب الجلیل
+khulasat-al-jawahir-al-zakiyyah | خلاصۃ الجواہر الزکیۃ فی فقہ المالکیہ
+daw-al-shumu | ضوء الشموع شرح المجموع | ضوء الشموع
+siraj-al-salik | سراج السالک شرح اسہل المسالک | سراج السالک
+fath-al-qarib | فتح القریب المجیب
+kifayat-al-akhyar | کفایۃ الاخیار
+i-anat-al-talibin | اعانۃ الطالبین
+al-minhaj-al-qawim | المنہاج القویم
+busharat-al-karim | بشریٰ الکریم بشرح مسائل التعلیم
+al-siraj-al-wahhaj | السراج الوہاج علیٰ متن المنہاج | السراج الوہاج
+nihayat-al-zayn | نہایۃ الزین فی ارشاد المبتدئین
+fath-al-mu-in | فتح المعین
+al-iqna-of-al-shirbini | الاقناع فی حل الفاظ ابی شجاع (خطیب شربینی) | الاقناع للشربینی; اقناع شربینی; الاقناع
+fath-al-wahhab | فتح الوہاب
+kanz-al-raghibin | کنز الراغبین
+kifayat-al-nabih | کفایۃ النبیہ فی شرح التنبیہ
+ghayat-al-bayan | غایۃ البیان شرح زبد ابن رسلان
+fath-al-rahman-bi-sharh-zubad-ibn-raslan | فتح الرحمٰن بشرح زبد ابن رسلان
+al-majmu | المجموع شرح المہذب | المجموع
+asna-al-matalib | اسنیٰ المطالب
+tuhfat-al-muhtaj | تحفۃ المحتاج | تحفۃ
+mughni-al-muhtaj | مغنی المحتاج
+nihayat-al-muhtaj | نہایۃ المحتاج
+hashiyata-qalyubi-wa-umayrah | حاشیتا قلیوبی وعمیرہ | قلیوبی وعمیرہ
+fath-al-aziz | فتح العزیز شرح الوجیز | العزیز
+takmilat-al-muti-i-ala-al-majmu | تکملۃ المطیعی علیٰ المجموع شرح المہذب
+al-najm-al-wahhaj | النجم الوہاج فی شرح المنہاج | النجم الوہاج
+al-ghurar-al-bahiyyah | الغرر البہیۃ فی شرح البہجۃ الوردیہ | الغرر البہیۃ
+al-muhimmat | المہمات فی شرح الروضۃ والرافعی | المہمات
+bidayat-al-muhtaj | بدایۃ المحتاج فی شرح المنہاج
+tuhfat-al-labib-fi-sharh-al-taqrib | تحفۃ اللبیب فی شرح التقریب
+al-matlab-al-ali | المطلب العالی فی شرح وسیط الغزالی | المطلب العالی
+al-rawd-al-murbi | الروض المربع
+manar-al-sabil | منار السبیل
+nayl-al-ma-arib | نیل المآرب
+al-rawd-al-nadi | الروض الندی شرح کافی المبتدی | الروض الندی
+kashf-al-mukhaddarat | کشف المخدرات لشرح اخصر المختصرات | کشف المخدرات
+al-uddah-sharh-al-umdah | العدۃ شرح العمدہ | العدۃ
+al-mughni | المغنی
+al-sharh-al-mumti | الشرح الممتع علیٰ زاد المستقنع | الشرح الممتع
+matalib-uli-al-nuha | مطالب اولی النہیٰ
+kashshaf-al-qina | کشاف القناع
+al-sharh-al-kabir-of-ibn-abi-umar | الشرح الکبیر علیٰ المقنع (ابن ابی عمر) | الشرح الکبیر لابن ابی عمر
+al-mubdi | المبدع شرح المقنع | المبدع
+al-mumti-fi-sharh-al-muqni | الممتع فی شرح المقنع
+al-minah-al-shafiyat | المنح الشافیات بشرح مفردات الامام احمد | المنح الشافیات
+al-muqni-fi-sharh-mukhtasar-al-khiraqi | المقنع فی شرح مختصر الخرقی
+hidayat-al-raghib | ہدایۃ الراغب لشرح عمدۃ الطالب
+maslak-al-raghib | مسلک الراغب لشرح دلیل الطالب | مسلک الراغب
+al-fawa-id-al-muntakhabat | الفوائد المنتخبات فی شرح اخصر المختصرات | الفوائد المنتخبات
+kashf-al-asrar | کشف الاسرار شرح اصول البزدوی | کشف الاسرار
+al-ibhaj-fi-sharh-al-minhaj | الابہاج فی شرح المنہاج
+nihayat-al-sul | نہایۃ السول شرح منہاج الوصول
+nafa-is-al-usul | نفائس الاصول فی شرح المحصول | نفائس الاصول
+al-tahbir-sharh-al-tahrir | التحبیر شرح التحریر
+al-taqrir-wa-al-tahbir | التقریر والتحبیر
+al-tahqiq-wa-al-bayan-fi-sharh-al-burhan | التحقیق والبیان فی شرح البرہان
+al-kafi-sharh-usul-al-bazdawi | الکافی شرح اصول البزدوی
+tuhfat-al-mas-ul | تحفۃ المسؤول فی شرح مختصر منتہیٰ السول
+al-ghayth-al-hami | الغیث الہامع شرح جمع الجوامع | الغیث الہامع
+khulasat-al-afkar | خلاصۃ الافکار شرح مختصر المنار
+al-durar-al-lawami | الدرر اللوامع فی شرح جمع الجوامع | الدرر اللوامع
+ijabat-al-sa-il | اجابۃ السائل شرح بغیۃ الآمل
+al-dhukhr-al-harir | الذخر الحریر بشرح مختصر التحریر | الذخر الحریر
+al-rawdah-al-nadiyyah | الروضۃ الندیۃ شرح الدرر البہیہ | الروضۃ الندیۃ
+al-dirari-al-mudiyyah | الدراری المضیۃ شرح الدرر البہیہ | الدراری المضیۃ
+fath-al-majid | فتح المجید شرح کتاب التوحید
+taysir-al-aziz-al-hamid | تیسیر العزیز الحمید فی شرح کتاب التوحید | تیسیر العزیز الحمید
+al-rawd-al-unuf | الروض الانف
+tadrib-al-rawi | تدریب الراوی | تدریب
+fath-al-mughith | فتح المغیث
+nuzhat-al-nazar | نزہۃ النظر
+al-ba-ith-al-hathith | الباعث الحثیث
+fath-al-baqi-bi-sharh-alfiyyat-al-iraqi | فتح الباقی بشرح الفیۃ العراقی
+al-yawaqit-wa-al-durar | الیواقیت والدرر فی شرح نخبۃ ابن حجر
+al-taqyid-wa-al-idah | التقیید والایضاح
+ibraz-al-ma-ani-min-hirz-al-amani | ابراز المعانی من حرز الامانی | ابراز المعانی
+nawahid-al-abkar | نواہد الابکار وشوارد الافکار | نواہد الابکار
+sharh-al-sunnah-of-al-baghawi | شرح السنہ (بغوی) | شرح السنہ; شرح السنۃ للبغوی; بغوی کی شرح السنہ
+near:
+Sharh al-Sudur | شرح الصدور | موت اور قبر کے بارے میں سیوطی کی کتاب، کسی اور کتاب کی شرح نہیں۔
+Sharh al-Sunnah of al-Barbahari | شرح السنۃ للبربہاری; شرح السنۃ للمزنی; شرح اصول اعتقاد اہل السنہ | یہ خود اہل سنت کا عقیدہ بیان کرتی ہے، کسی اور کتاب کی شرح نہیں۔
 
 === books-treasure-titles
 prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام میں سمندر، آسمان، باغ یا خزانے کی کوئی چیز ہو (موتی، ستارے، نور، نہریں، سونا…)
@@ -2470,7 +2606,7 @@ rawdat-al-nazir | روضۃ الناظر
 jawharat-al-tawhid | جوہرۃ التوحید
 nur-al-yaqin | نور الیقین
 muruj-al-dhahab | مروج الذہب
-al-durar-al-kaminah | الدرر الکامنہ | الدرر
+al-durar-al-kaminah | الدرر الکامنہ
 mishkat-al-anwar | مشکاۃ الانوار
 al-durrah-al-mudiyyah | الدرۃ المضیہ | الدرۃ
 jawahir-al-qur-an | جواہر القرآن
@@ -2504,14 +2640,11 @@ al-yawaqit-wa-al-durar | الیواقیت والدرر فی شرح نخبۃ اب
 zahr-al-adab-wa-thamar-al-albab | زہر الآداب وثمر الالباب | زہر الآداب
 thimar-al-qulub-fi-al-mudaf-wa-al-mansub | ثمار القلوب فی المضاف والمنسوب | ثمار القلوب
 al-zahr-al-nadir-fi-hal-al-khadir | الزہر النضر فی حال الخضر | الزہر النضر
-al-imta-bi-al-arba-in-al-mutabayinah-al-sama | الامتاع بالاربعین المتباینۃ السماع | الامتاع; الامتاع بالاربعین
 bustan-al-wa-izin-wa-riyad-al-sami-in | بستان الواعظین وریاض السامعین | بستان الواعظین
-nuzhat-al-asma-fi-mas-alat-al-sama | نزہۃ الاسماع فی مسالۃ السماع
 al-durr-al-masun | الدر المصون فی علوم الکتاب المکنون | الدر المصون
 bahr-al-ulum | بحر العلوم
 al-bahr-al-madid | البحر المدید فی تفسیر القرآن المجید | البحر المدید
 al-siraj-al-munir | السراج المنیر | سراج منیر
-al-diyat-of-ibn-abi-asim | الدیات لابن ابی عاصم
 rawdat-al-qudat | روضۃ القضاۃ
 al-jawhar-al-kulli | الجوہر الکلی شرح عمدۃ المصلی | الجوہر الکلی
 uqud-al-jawahir-al-munifah | عقود الجواہر المنیفۃ فی ادلۃ مذہب الامام ابی حنیفہ | عقود الجواہر المنیفۃ
@@ -2521,7 +2654,6 @@ al-kawakib-al-nayyirat | الکواکب النیرات فی اثبات وصول 
 al-bahr-al-amiq | البحر العمیق فی مناسک المعتمر والحاج الیٰ البیت العتیق | البحر العمیق
 rawdat-al-mustabin | روضۃ المستبین فی شرح کتاب التلقین
 al-durar-fi-sharh-al-mukhtasar | الدرر فی شرح المختصر
-fatawa-ibn-siraj | فتاویٰ قاضی الجماعۃ ابن سراج الاندلسی
 jawahir-al-durar | جواہر الدرر فی حل الفاظ المختصر | جواہر الدرر
 khulasat-al-jawahir-al-zakiyyah | خلاصۃ الجواہر الزکیۃ فی فقہ المالکیہ
 al-hashiyah-al-saniyyah-ala-al-jawahir-al-zakiyyah | الحاشیۃ السنیۃ والتحقیقات البہیۃ علیٰ الجواہر الزکیہ
@@ -2531,7 +2663,7 @@ jawahir-al-uqud | جواہر العقود ومعین القضاۃ والموقع
 iqd-al-jid-fi-ahkam-al-ijtihad-wa-al-taqlid | عقد الجید فی احکام الاجتہاد والتقلید
 al-durar-fi-ikhtisar-al-maghazi | الدرر فی اختصار المغازی والسیر | الدرر فی اختصار المغازی
 hada-iq-al-anwar | حدائق الانوار
-al-nujum-al-zahirah | النجوم الزاہرہ | النجوم
+al-nujum-al-zahirah | النجوم الزاہرہ
 rawdat-al-uqala | روضۃ العقلاء ونزہۃ الفضلاء
 al-jawhar-al-maknun | الجوہر المکنون | الجوہر
 al-durrah-al-fakhirah | الدرۃ الفاخرہ
@@ -2551,12 +2683,13 @@ kanz-al-durar-wa-jami-al-ghurar | کنز الدرر وجامع الغرر
 al-uqud-al-lu-lu-iyyah | العقود اللؤلؤیۃ فی تاریخ الدولۃ الرسولیہ | العقود اللؤلؤیۃ
 siraj-al-muridin | سراج المریدین
 yaqut-al-ta-wil | یاقوت التاویل فی تفسیر التنزیل | یاقوت التاویل
-al-kalam-ala-mas-alat-al-sama | الکلام علیٰ مسالۃ السماع
 al-bahr-alladhi-zakhar | البحر الذی زخر فی شرح الفیۃ الاثر
 al-rawd-al-aniq-fi-fadl-al-siddiq | الروض الانیق فی فضل الصدیق
 nur-al-lum-ah-fi-khasa-is-al-jumu-ah | نور اللمعۃ فی خصائص الجمعہ
 manzumat-misbah-al-rawi | منظومۃ مصباح الراوی فی علم الحدیث | مصباح الراوی
 nathr-al-durr | نثر الدر
+al-dhakhirah | الذخیرہ
+al-dhakhirah-fi-mahasin-ahl-al-jazirah | الذخیرۃ فی محاسن اہل الجزیرہ
 
 === books-century-3
 prompt: تقریباً 300 ہجری (913ء) سے پہلے لکھی گئی کسی اسلامی یا عربی کتاب کا نام بتائیں
@@ -2571,7 +2704,6 @@ al-asl | الاصل
 al-jami-al-kabir | الجامع الکبیر
 al-fiqh-al-akbar | الفقہ الاکبر
 al-shama-il-al-muhammadiyyah | الشمائل المحمدیہ | الشمائل
-muhammad-his-life-based-on-the-earliest-sources | محمد: حیاتہ من اقدم المصادر
 al-tabaqat-al-kubra | الطبقات الکبریٰ
 al-tarikh-al-kabir | التاریخ الکبیر
 al-bayan-wa-al-tabyin | البیان والتبیین
@@ -2883,7 +3015,6 @@ ilal-al-nahw | علل النحو
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف پانچویں صدی ہجری (1010 تا 1107ء) میں فوت ہوئے
 stopwords: کتاب, امام
 answers:
-matn-abi-shuja | متن ابی شجاع | ابو شجاع
 mukhtasar-al-quduri | مختصر القدوری | القدوری; قدوری شریف
 al-waraqat | الورقات
 al-talqin | التلقین
@@ -3049,7 +3180,7 @@ tafsir-gharib-ma-fi-al-sahihayn | تفسیر غریب ما فی الصحیحین
 sharh-al-muqaddimah-al-muhsibah | شرح المقدمۃ المحسبہ
 
 === books-mukhtasar
-prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام سے ظاہر ہو کہ وہ مختصر، خلاصہ یا نکھری ہوئی ہے (مختصر، تلخیص، تہذیب، وجیز…)
+prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام سے ظاہر ہو کہ اس میں بات سمیٹی، چھانٹی یا نکھاری گئی ہے (مختصر، تلخیص، تہذیب…)
 stopwords: کتاب
 answers:
 al-wajiz-fi-fiqh-al-sunnah-wa-al-kitab-al-aziz | الوجیز فی فقہ السنۃ والکتاب العزیز
@@ -3112,7 +3243,7 @@ al-muhadhdhab-fi-ikhtisar-al-sunan-al-kabir | المہذب فی اختصار ا�
 talkhis-kitab-al-mawdu-at | تلخیص کتاب الموضوعات
 tanqih-al-tahqiq | تنقیح التحقیق
 al-ijaz-fi-sharh-sunan-abi-dawud | الایجاز فی شرح سنن ابی داؤد | الایجاز; شرح سنن ابی داؤد
-tahdhib-al-lughah | تہذیب اللغہ | تہذیب
+tahdhib-al-lughah | تہذیب اللغہ
 lubab-al-ta-wil | لباب التاویل
 al-mukhtasar-fi-tafsir-al-qur-an-al-karim | المختصر فی تفسیر القرآن الکریم
 al-muntakhab-fi-tafsir-al-qur-an-al-karim | المنتخب فی تفسیر القرآن الکریم
@@ -3133,7 +3264,7 @@ al-durar-fi-sharh-al-mukhtasar | الدرر فی شرح المختصر
 khulasat-al-jawahir-al-zakiyyah | خلاصۃ الجواہر الزکیۃ فی فقہ المالکیہ
 sharh-al-manhaj-al-muntakhab | شرح المنہج المنتخب الیٰ قواعد المذہب | شرح المنہج المنتخب
 al-ghayah-fi-ikhtisar-al-nihayah | الغایۃ فی اختصار النہایہ
-al-talkhis-of-ibn-al-qass | التلخیص
+al-talkhis-of-ibn-al-qass | التلخیص لابن القاص
 tuhfat-al-labib-fi-sharh-al-taqrib | تحفۃ اللبیب فی شرح التقریب
 al-lubab-fi-al-fiqh-al-shafi-i | اللباب فی الفقہ الشافعی
 al-ta-jiz-fi-ikhtisar-al-wajiz | التعجیز فی اختصار الوجیز
@@ -3180,6 +3311,8 @@ lubb-al-lubab-fi-tahrir-al-ansab | لب اللباب فی تحریر الانس�
 mukhtasar-fi-mu-amalat-al-zalim-al-sariq | مختصر فی معاملۃ الظالم السارق
 al-talkhis-fi-ma-rifat-asma-al-ashya | التلخیص فی معرفۃ اسماء الاشیاء
 al-muntakhab-min-gharib-kalam-al-arab | المنتخب من غریب کلام العرب
+near:
+Mukhtasar | مختصر; المختصر; تلخیص; التلخیص; تہذیب; التہذیب | یہ سوال ہی کا ایک لفظ ہے۔ کسی کتاب کا پورا نام بتائیں۔
 
 === books-century-6
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف چھٹی صدی ہجری (1107 تا 1204ء) میں فوت ہوئے
@@ -3331,6 +3464,7 @@ al-mudhish | المدہش
 akhbar-al-hamqa-wa-al-mughaffalin | اخبار الحمقیٰ والمغفلین | اخبار الحمقیٰ
 al-majmu-al-mughith | المجموع المغیث فی غریبی القرآن والحدیث | المجموع المغیث
 taqwim-al-lisan | تقویم اللسان
+matn-abi-shuja | متن ابی شجاع | ابو شجاع
 
 === books-century-7
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف ساتویں صدی ہجری (1204 تا 1301ء) میں فوت ہوئے
@@ -3636,7 +3770,7 @@ al-kunnash | الکناش فی فنی النحو والصرف | الکناش
 tamhid-al-qawa-id | تمہید القواعد بشرح تسہیل الفوائد | تمہید القواعد
 
 === books-guide-titles
-prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام میں آغاز، منزل، کنجی، رہنمائی یا کفایت کا وعدہ ہو (بدایہ، نہایہ، غایہ، مفتاح، ہدایہ، کفایہ…)
+prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام میں آغاز، بنیاد، راستے، منزل، کنجی، رہنمائی یا کفایت کا وعدہ ہو (بدایہ، اساس، نہایہ، غایہ، مفتاح، کفایہ…)
 stopwords: کتاب
 answers:
 al-muqaddimah | مقدمہ ابن خلدون | المقدمۃ; مقدمہ
@@ -3652,7 +3786,7 @@ muqaddimat-ibn-al-salah | مقدمۃ ابن الصلاح
 al-hidayah | الہدایہ
 minhaj-al-talibin | منہاج الطالبین
 umdat-al-salik | عمدۃ السالک
-bidayat-al-mubtadi | بدایۃ المبتدی | بدایۃ
+bidayat-al-mubtadi | بدایۃ المبتدی
 kifayat-al-mufti | کفایۃ المفتی
 al-kafi-fi-al-fiqh-al-hanafi | الکافی فی الفقہ الحنفی
 sabil-al-falah-fi-sharh-nur-al-idah | سبیل الفلاح فی شرح نور الایضاح
@@ -3676,7 +3810,7 @@ al-jawab-al-kafi | الجواب الکافی
 bidayat-al-hidayah | بدایۃ الہدایہ
 thalathat-al-usul | ثلاثۃ الاصول
 minhaj-al-sunnah | منہاج السنۃ النبویہ | منہاج السنۃ
-al-kifayah-fi-ilm-al-riwayah | الکفایۃ فی علم الروایہ | الکفایۃ
+al-kifayah-fi-ilm-al-riwayah | الکفایۃ فی علم الروایہ
 minhaj-al-qasidin | منہاج القاصدین
 al-ihkam-fi-usul-al-ahkam | الاحکام فی اصول الاحکام | الاحکام
 al-mughni | المغنی
@@ -3711,13 +3845,12 @@ qawa-id-al-tahdith | قواعد التحدیث من فنون مصطلح الحد
 nihayat-al-arab-fi-funun-al-adab | نہایۃ الارب فی فنون الادب
 al-dirayah-fi-takhrij-ahadith-al-hidayah | الدرایۃ فی تخریج احادیث الہدایہ | الدرایۃ
 al-muntaqa-min-minhaj-al-i-tidal | المنتقیٰ من منہاج الاعتدال | المنتقیٰ
-asas-al-balaghah | اساس البلاغہ | اساس
-al-nihayah-fi-gharib-al-hadith | النہایۃ فی غریب الحدیث | النہایۃ
+asas-al-balaghah | اساس البلاغہ
+al-nihayah-fi-gharib-al-hadith | النہایۃ فی غریب الحدیث
 mughni-al-labib | مغنی اللبیب
 irshad-al-aql-al-salim | ارشاد العقل السلیم
 nihayat-al-muhtaj | نہایۃ المحتاج
 mughni-al-muhtaj | مغنی المحتاج
-al-dhakhirah | الذخیرہ
 al-nihayah-fi-sharh-al-hidayah | النہایۃ فی شرح الہدایہ
 murshid-al-hayran | مرشد الحیران الیٰ معرفۃ احوال الانسان
 ghunyat-dhawi-al-ahkam | غنیۃ ذوی الاحکام فی بغیۃ درر الحکام
@@ -3734,10 +3867,9 @@ sharh-usul-i-tiqad-ahl-al-sunnah | شرح اصول اعتقاد اہل السن�
 al-irshad-of-al-juwayni | الارشاد للجوینی
 qawa-id-al-aqa-id | قواعد العقائد
 subul-al-huda-wa-al-rashad | سبل الہدیٰ والرشاد
-al-dhakhirah-fi-mahasin-ahl-al-jazirah | الذخیرۃ فی محاسن اہل الجزیرہ
 tariq-al-hijratayn | طریق الہجرتین | طریق
 al-arba-in-fi-usul-al-din | الاربعین فی اصول الدین | الاربعین
-miftah-dar-al-sa-adah | مفتاح دار السعادہ | مفتاح
+miftah-dar-al-sa-adah | مفتاح دار السعادہ
 ghayat-al-nihayah-fi-tabaqat-al-qurra | غایۃ النہایۃ فی طبقات القراء | طبقات القراء
 al-nukat-ala-muqaddimat-ibn-al-salah | النکت علیٰ مقدمۃ ابن الصلاح للزرکشی
 tawjih-al-nazar-ila-usul-al-athar | توجیہ النظر الیٰ اصول الاثر | توجیہ النظر
@@ -3842,6 +3974,8 @@ sharh-abyat-mughni-al-labib | شرح ابیات مغنی اللبیب
 kifayat-al-mutahaffiz | کفایۃ المتحفظ
 tamhid-al-qawa-id | تمہید القواعد بشرح تسہیل الفوائد | تمہید القواعد
 dalil-al-talibin-li-kalam-al-nahwiyyin | دلیل الطالبین لکلام النحویین
+near:
+Bidayah | بدایہ; البدایہ; نہایہ; النہایہ; غایہ; مفتاح; کفایہ; الکفایہ; اساس | یہ سوال ہی کا ایک لفظ ہے۔ کسی کتاب کا پورا نام بتائیں۔
 
 === books-century-9
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف نویں صدی ہجری (1398 تا 1495ء) میں فوت ہوئے

@@ -126,7 +126,7 @@ people-of-saba | قومِ سبا | سبا
 bedouins | دیہاتی | بدو; اعراب
 the-disciples | حواری | حواریین
 people-of-the-ditch | خندق والے | اصحاب اخدود
-the-confederates | احزاب | گروہ
+the-confederates | احزاب
 sabbath-breakers | ہفتے کے دن کی حرمت توڑنے والے | اصحاب سبت
 people-of-the-aykah | اصحاب الایکہ | ایکہ والے
 people-of-yunus | قومِ یونس | یونس کی قوم
@@ -1320,7 +1320,7 @@ fruits | پھل | میوے
 lightning | بجلی
 camel | اونٹ | اونٹنی
 bee | شہد کی مکھی | مدھ مکھی
-thunder | بادل گرجنے پر | گرج
+thunder | گرج | بادل کی گرج; بادل گرجنے پر; رعد; کڑک
 birds | پرندے | پرندہ; پنچھی
 fire | آگ
 sleep | نیند
@@ -1338,8 +1338,8 @@ hail | اولے
 two-seas-meeting | دو سمندروں کا ملنا | دو دریا
 pearls | موتی
 coral | مرجان | مونگا
-hearing | کان | سماعت; سننا
-sight | آنکھیں | بینائی; دیکھنا
+hearing | سماعت | سننا; کان
+sight | بینائی | دیکھنا; بصارت; آنکھیں
 orbits | مدار | سیاروں کے مدار
 constellations | برج | بروج
 springs | چشمے | چشمہ; فوارے
@@ -2644,6 +2644,8 @@ comes-between-a-man-and-his-heart | آدمی اور اس کے دل کے درمی
 takes-account-swiftly | جلد حساب لینے والا ہے
 makes-the-wind-bear-clouds | ہواؤں کو بادلوں سے بار آور کرتا ہے | بار آور ہوائیں
 wipes-out-or-confirms-what-he-wills | جسے چاہتا ہے مٹاتا اور قائم رکھتا ہے
+near:
+Loves | محبت کرتا ہے; دیتا ہے; جانتا ہے | بتائیں کس سے یا کیا، جیسے «نیکی کرنے والوں سے محبت کرتا ہے»۔
 
 === quran-groups-of-people
 prompt: لوگوں کا کوئی ایسا گروہ بتائیں جس کا قرآن ذکر کرتا ہے یا جسے خطاب کرتا ہے

@@ -18,6 +18,8 @@ export interface UrduQuestion {
   notes?: Record<string, string>;
   /** Near miss, by its English text → its note, then its Urdu forms. */
   near?: Record<string, string[]>;
+  /** Added when the site is built: the Urdu names that Question.othersUr holds. */
+  others?: string[];
 }
 
 export interface UrduBank {
@@ -36,6 +38,7 @@ export function addUrdu(questions: readonly Question[], urdu: UrduBank): void {
     if (!own) continue;
     q.promptUr = own.prompt || null;
     if (own.stopwords) q.stopwordsUr = own.stopwords;
+    if (own.others) q.othersUr = own.others;
     for (const a of q.answers) {
       const source = a.from ? urdu.questions[a.from] : own;
       const forms = source?.answers[a.id];
@@ -62,6 +65,7 @@ export function withUrdu(question: Question): Question {
     ...question,
     promptUr: listed.promptUr,
     ...(listed.stopwordsUr ? { stopwordsUr: listed.stopwordsUr } : {}),
+    ...(listed.othersUr ? { othersUr: listed.othersUr } : {}),
     answers: question.answers.map((a) => {
       const from = a.textUr ? undefined : urdu.get(a.id);
       if (!from?.textUr) return a;

@@ -84,6 +84,7 @@ Zayd ibn Harithah | زيد بن حارثة | Zayd ibn Haritha; Zaid bin Haritha
 @sad-ibn-muadh Sa'd ibn Mu'adh | سعد بن معاذ | Saad ibn Muadh
 @ubayy-ibn-kab Ubayy ibn Ka'b | أبي بن كعب | Ubay ibn Kaab; Ubayy
 Abu Ayyub al-Ansari | أبو أيوب الأنصاري | Abu Ayyub; Abu Ayub
+Abu Dujanah | أبو دجانة | Abu Dujana; Simak ibn Kharashah
 level: 4
 'Ubaydah ibn al-Harith | عبيدة بن الحارث | Ubaydah; Ubaidah ibn al-Harith
 @muadh-ibn-amr-ibn-al-jamuh Mu'adh ibn 'Amr ibn al-Jamuh | معاذ بن عمرو بن الجموح | Muadh ibn Amr
@@ -95,14 +96,13 @@ Salim mawla Abi Hudhayfah | سالم مولى أبي حذيفة | Salim
 'Abdullah ibn Rawahah | عبد الله بن رواحة | Ibn Rawahah; Abdullah bin Rawaha
 @hatib-ibn-abi-baltaah Hatib ibn Abi Balta'ah | حاطب بن أبي بلتعة | Hatib
 Muhammad ibn Maslamah | محمد بن مسلمة | Muhammad ibn Maslama; Muhammad bin Maslamah | Of the Aws of the Ansar
+'Abdullah ibn Jahsh | عبد الله بن جحش | Abdullah bin Jahsh
 level: 5
 Harithah ibn Suraqah | حارثة بن سراقة | Haritha ibn Suraqa
 'Umayr ibn al-Humam | عمير بن الحمام | Umair ibn al-Humam
 @uthman-ibn-mazun 'Uthman ibn Maz'un | عثمان بن مظعون | Uthman ibn Mazun
 Abu Talhah al-Ansari | أبو طلحة الأنصاري | Abu Talha
-Abu Dujanah | أبو دجانة | Abu Dujana; Simak ibn Kharashah
 level: 6
-'Abdullah ibn Jahsh | عبد الله بن جحش | Abdullah bin Jahsh
 @rifaah-ibn-rafi Rifa'ah ibn Rafi' | رفاعة بن رافع | Rifaah ibn Rafi
 @qatadah-ibn-al-numan Qatadah ibn al-Nu'man | قتادة بن النعمان | Qatada ibn Numan
 Sahl ibn Hunayf | سهل بن حنيف | Sahl ibn Hunaif
@@ -328,6 +328,7 @@ Abu Dujanah | أبو دجانة | Abu Dujana
 @muawwidh-ibn-afra Mu'awwidh ibn 'Afra' | معوذ بن عفراء | Muawwidh
 @nusaybah-bint-kab Nusaybah bint Ka'b | نسيبة بنت كعب | Nusaybah; Umm Umarah
 Al-Bara' ibn 'Azib | البراء بن عازب | Bara ibn Azib
+@sad-ibn-al-rabi Sa'd ibn al-Rabi' | سعد بن الربيع
 level: 4
 Hanzalah ibn Abi 'Amir | حنظلة بن أبي عامر | Hanzala
 Muhammad ibn Maslamah | محمد بن مسلمة | Muhammad ibn Maslama
@@ -344,13 +345,12 @@ level: 5
 @sahl-ibn-sad Sahl ibn Sa'd | سهل بن سعد | Sahl ibn Saad
 @al-rubayyi-bint-muawwidh Al-Rubayyi' bint Mu'awwidh | الربيع بنت معوذ
 Asma' bint Yazid | أسماء بنت يزيد
-@rifaah-ibn-rafi Rifa'ah ibn Rafi' | رفاعة بن رافع
 @abu-usayd-al-saidi Abu Usayd al-Sa'idi | أبو أسيد الساعدي | Abu Usaid
-@abu-humayd-al-saidi Abu Humayd al-Sa'idi | أبو حميد الساعدي | Abu Humaid
 'Abdullah ibn 'Amr ibn Haram | عبد الله بن عمرو بن حرام
 @al-bara-ibn-marur Al-Bara' ibn Ma'rur | البراء بن معرور | Bara ibn Marur
 level: 6
-@sad-ibn-al-rabi Sa'd ibn al-Rabi' | سعد بن الربيع
+@abu-humayd-al-saidi Abu Humayd al-Sa'idi | أبو حميد الساعدي | Abu Humaid
+@rifaah-ibn-rafi Rifa'ah ibn Rafi' | رفاعة بن رافع
 near:
 Abu Bakr | One of the Muhajirun, who emigrated from Makkah. | Abu Bakar
 'Umar ibn al-Khattab | One of the Muhajirun, who emigrated from Makkah. | Umar; Omar
@@ -439,12 +439,11 @@ Al-Mughirah ibn Shu'bah | المغيرة بن شعبة | Mughira | Governor of B
 Hudhayfah ibn al-Yaman | حذيفة بن اليمان | Hudhayfah | Governor of al-Mada'in
 Abu Hurayrah | أبو هريرة | Abu Hurairah | Governor of Bahrain under 'Umar
 Yazid ibn Abi Sufyan | يزيد بن أبي سفيان | Yazid | Governor of Damascus
-'Attab ibn Usayd | عتاب بن أسيد | Attab | Governor of Makkah after its conquest
+@attab-ibn-usayd 'Attab ibn Asid | عتاب بن أسيد | Attab; Attab ibn Usayd | Governor of Makkah after its conquest
 'Utbah ibn Ghazwan | عتبة بن غزوان | Utbah ibn Ghazwan | Founded Basra and governed it
 level: 4
 Al-'Ala' ibn al-Hadrami | العلاء بن الحضرمي | Ala ibn al-Hadrami | Governor of Bahrain
 'Amr ibn Hazm | عمرو بن حزم | Amr ibn Hazm | Sent to Najran with the Prophet's letter on laws
-Badhan | باذان | Bazan | The Persian governor of Yemen who accepted Islam and kept his post
 Khalid ibn Sa'id | خالد بن سعيد | Khalid ibn Said | Over San'a'
 Ziyad ibn Labid | زياد بن لبيد | Ziyad ibn Labid | Over Hadramawt
 'Umayr ibn Sa'd | عمير بن سعد | Umayr ibn Sad | Governor of Hims under 'Umar
@@ -471,6 +470,7 @@ Jarir ibn 'Abdullah al-Bajali | جرير بن عبد الله البجلي | Jar
 near:
 Ziyad ibn Abihi | Governor of Basra and Kufa, but born too late to be counted a Companion. | Ziyad ibn Abi Sufyan; Ziyad
 Al-Hajjaj ibn Yusuf | An Umayyad governor of the next generation, not a Companion. | Hajjaj
+Badhan | The Persian governor of Yemen accepted Islam and kept his post, but he never met the Prophet ﷺ, so he is not a Companion. | Bazan
 
 === sahabah-martyrs
 prompt: Name a Companion who was killed in battle or martyred
@@ -484,9 +484,9 @@ Sumayyah bint Khayyat | سمية بنت خياط | Sumayya | The first martyr of
 'Umar ibn al-Khattab | عمر بن الخطاب | Umar | Assassinated while leading the dawn prayer (23 AH)
 'Uthman ibn 'Affan | عثمان بن عفان | Uthman | Killed in his house (35 AH)
 'Ali ibn Abi Talib | علي بن أبي طالب | Ali | Assassinated in Kufa (40 AH)
+Al-Husayn ibn 'Ali | الحسين بن علي | Husayn; Hussain | Killed at Karbala (61 AH)
 level: 2
 Mus'ab ibn 'Umayr | مصعب بن عمير | Musab | Fell at Uhud carrying the banner
-Al-Husayn ibn 'Ali | الحسين بن علي | Husayn; Hussain | Killed at Karbala (61 AH)
 Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar | Fell at Mu'tah
 Zayd ibn Harithah | زيد بن حارثة | Zaid | Fell at Mu'tah
 'Abdullah ibn Rawahah | عبد الله بن رواحة | Ibn Rawahah | Fell at Mu'tah
@@ -510,21 +510,21 @@ Sa'd ibn al-Rabi' | سعد بن الربيع | Sad ibn al-Rabi | Fell at Uhud
 'Amr ibn al-Jamuh | عمرو بن الجموح | Amr ibn al-Jamuh | Lame, he insisted on fighting at Uhud and fell there
 'Abdullah ibn 'Amr ibn Haram | عبد الله بن عمرو بن حرام | Father of Jabir | Fell at Uhud
 Abu Dujanah | أبو دجانة | Abu Dujana | Fell at al-Yamamah
+Al-Bara' ibn Malik | البراء بن مالك | Bara ibn Malik | Fell at Tustar (20 AH)
+'Ukkashah ibn Mihsan | عكاشة بن محصن | Ukkasha | Killed in the Ridda wars
 level: 5
-Al-Mundhir ibn 'Amr | المنذر بن عمرو | Mundhir | Led the party at Bi'r Ma'unah and fell there
 Zayd ibn al-Dathinah | زيد بن الدثنة | Zaid ibn al-Dathinna | Captured after al-Raji' and executed in Makkah
 'Abdullah ibn Jahsh | عبد الله بن جحش | Abdullah ibn Jahsh | Fell at Uhud
 Harithah ibn Suraqah | حارثة بن سراقة | Haritha | Fell at Badr; the Prophet ﷺ said he is in al-Firdaws
 Mu'awwidh ibn al-Harith | معوذ بن الحارث | Muawwidh; Mu'awwidh ibn 'Afra' | Fell at Badr
-'Awf ibn al-Harith | عوف بن الحارث | Awf ibn Afra | Fell at Badr
 Sa'd ibn Khaythamah | سعد بن خيثمة | Sad ibn Khaythama | Fell at Badr
 Zayd ibn al-Khattab | زيد بن الخطاب | Zaid ibn al-Khattab | 'Umar's brother; fell at al-Yamamah
 Salim mawla Abi Hudhayfah | سالم مولى أبي حذيفة | Salim | Fell at al-Yamamah
 Abu Hudhayfah ibn 'Utbah | أبو حذيفة بن عتبة | Abu Hudhayfa | Fell at al-Yamamah
 Thabit ibn Qays ibn Shammas | ثابت بن قيس بن شماس | Thabit ibn Qais | Fell at al-Yamamah
 level: 6
-Al-Bara' ibn Malik | البراء بن مالك | Bara ibn Malik | Fell at Tustar (20 AH)
-'Ukkashah ibn Mihsan | عكاشة بن محصن | Ukkasha | Killed in the Ridda wars
+'Awf ibn al-Harith | عوف بن الحارث | Awf ibn Afra | Fell at Badr
+Al-Mundhir ibn 'Amr | المنذر بن عمرو | Mundhir | Led the party at Bi'r Ma'unah and fell there
 near:
 Khalid ibn al-Walid | He longed for martyrdom but died in his bed in Hims (21 AH). | Khalid
 Abu Bakr al-Siddiq | He died of illness in Madinah (13 AH). | Abu Bakr
@@ -1118,6 +1118,7 @@ Jubayr ibn Mut'im | جبير بن مطعم | Jubair bin Mutim
 'Urwah ibn Mas'ud al-Thaqafi | عروة بن مسعود الثقفي | Urwah ibn Masud; Urwa ibn Masud
 Huwaytib ibn 'Abd al-'Uzza | حويطب بن عبد العزى | Huwaytib
 Abu Sufyan ibn al-Harith | أبو سفيان بن الحارث | Abu Sufyan ibn al-Harith ibn 'Abd al-Muttalib
+'Imran ibn Husayn | عمران بن حصين | Imran bin Hussain; Imran ibn Hussein | Accepted Islam in the year of Khaybar (7 AH)
 level: 5
 'Uthman ibn Abi al-'As | عثمان بن أبي العاص | Uthman ibn Abi al-As
 Al-'Abbas ibn Mirdas | العباس بن مرداس | Abbas ibn Mirdas al-Sulami
@@ -1883,7 +1884,7 @@ Abu Fatimah al-Azdi | أبو فاطمة الأزدي
 Ka'b ibn Dinnah | كعب بن ضنة | Kab ibn Dinna
 Barh ibn 'Uskur | برح بن عسكر | Barh ibn Askar
 Al-Sa'ib ibn Khallad | السائب بن خلاد
-Malik ibn 'Ataahiyah | مالك بن عتاهية
+@malik-ibn-ataahiyah Malik ibn 'Atahiyah | مالك بن عتاهية
 Abu Burdah al-Zafari | أبو بردة الظفري
 'Amr ibn al-Hamiq | عمرو بن الحمق
 level: 6
@@ -1944,7 +1945,6 @@ Nu'aym ibn Mas'ud | نعيم بن مسعود | Nuaym ibn Masud
 'Asim ibn Thabit | عاصم بن ثابت | Asim
 'Atikah bint Zayd | عاتكة بنت زيد | Atika bint Zayd
 Asma' bint Yazid | أسماء بنت يزيد | Asma bint Yazid
-Al-Hutay'ah | الحطيئة | Hutaya | Counted by some
 Dirar ibn al-Azwar | ضرار بن الأزور | Dhiraar ibn al-Azwar
 level: 5
 Dirar ibn al-Khattab | ضرار بن الخطاب الفهري
@@ -1963,10 +1963,12 @@ Farwah ibn Musayk | فروة بن مسيك
 Al-Namir ibn Tawlab | النمر بن تولب
 level: 6
 Al-Shammakh | الشماخ بن ضرار | Shammakh
-Abu Dhu'ayb al-Hudhali | أبو ذؤيب الهذلي | Muslim in the Prophet's lifetime; reached Madinah as he died
 Mutammim ibn Nuwayrah | متمم بن نويرة | Mutammim
 Ma'bad al-Khuza'i | معبد الخزاعي
 Budayl ibn Warqa' | بديل بن ورقاء
+near:
+Al-Hutay'ah | A famous poet of that time, but no report says he met the Prophet ﷺ, so he is not a Companion. | Hutaya; Hutayah
+Abu Dhu'ayb al-Hudhali | He accepted Islam in the Prophet's ﷺ lifetime but reached Madinah after he had died, so he is not a Companion. | Abu Dhuayb; Abu Dhu'ayb
 
 === sahabah-named-amr-umar
 prompt: Name a Companion whose own name was 'Amr, 'Umar, 'Amir, 'Ammar or 'Umayr
@@ -1979,8 +1981,6 @@ level: 1
 'Umar ibn al-Khattab | عمر بن الخطاب | Umar; Omar
 'Amr ibn al-'As | عمرو بن العاص | Amr ibn al-As
 'Ammar ibn Yasir | عمار بن ياسر | Ammar; Ammar bin Yasir
-'Amir ibn Fuhayrah | عامر بن فهيرة | Amir ibn Fuhayra
-'Umayr ibn al-Humam | عمير بن الحمام | Umair ibn al-Humam
 level: 2
 'Amr ibn al-Jamuh | عمرو بن الجموح
 'Umayr ibn Wahb | عمير بن وهب | Umayr ibn Wahb al-Jumahi
@@ -1988,6 +1988,7 @@ level: 2
 'Umayr ibn Sa'd | عمير بن سعد | Umayr ibn Sad
 Abu 'Ubaydah ('Amir ibn 'Abdullah) | أبو عبيدة عامر بن عبد الله | Amir ibn Abdullah ibn al-Jarrah; Amir ibn al-Jarrah; Abu Ubaydah; Abu Ubaidah ibn al-Jarrah
 'Umayr ibn Abi Waqqas | عمير بن أبي وقاص
+'Amir ibn Fuhayrah | عامر بن فهيرة | Amir ibn Fuhayra
 level: 3
 'Amr ibn Umayyah al-Damri | عمرو بن أمية الضمري | Amr ibn Umayya
 'Amr ibn 'Abasah | عمرو بن عبسة
@@ -2000,6 +2001,7 @@ level: 3
 'Amr ibn Salamah al-Jarmi | عمرو بن سلمة الجرمي | Amr ibn Salamah
 'Amir ibn Abi Waqqas | عامر بن أبي وقاص
 'Umayr ibn 'Adi | عمير بن عدي الخطمي | Umayr ibn Adi al-Khatmi
+'Umayr ibn al-Humam | عمير بن الحمام | Umair ibn al-Humam
 level: 4
 'Amr ibn Hurayth | عمرو بن حريث
 'Amr ibn Taghlib | عمرو بن تغلب
@@ -2045,9 +2047,7 @@ answers:
 level: 1
 Abu 'Ubaydah ibn al-Jarrah | أبو عبيدة بن الجراح | Abu Ubaidah; Abu Ubayda
 Abu Ayyub al-Ansari | أبو أيوب الأنصاري | Abu Ayyub; Abu Ayub
-Zayd ibn al-Khattab | زيد بن الخطاب | Zaid ibn al-Khattab
 Mu'adh ibn Jabal | معاذ بن جبل | Muadh; Muadh bin Jabal
-'Ikrimah ibn Abi Jahl | عكرمة بن أبي جهل | Ikrimah; Ikrima ibn Abi Jahl
 level: 2
 Salim mawla Abi Hudhayfah | سالم مولى أبي حذيفة | Salim
 Abu Hudhayfah ibn 'Utbah | أبو حذيفة بن عتبة | Abu Hudhaifa
@@ -2059,6 +2059,7 @@ Yazid ibn Abi Sufyan | يزيد بن أبي سفيان | Yazid
 Al-Tufayl ibn 'Amr | الطفيل بن عمرو الدوسي | Tufayl ibn Amr; Tufail al-Dawsi
 Shurahbil ibn Hasanah | شرحبيل بن حسنة | Shurahbil; Shurahbeel ibn Hasana
 Umm Haram bint Milhan | أم حرام | Umm Haram
+'Ikrimah ibn Abi Jahl | عكرمة بن أبي جهل | Ikrimah; Ikrima ibn Abi Jahl
 level: 3
 'Abdullah ibn Suhayl | عبد الله بن سهيل بن عمرو
 'Abbad ibn Bishr | عباد بن بشر | Abbad ibn Bishr
@@ -2071,6 +2072,7 @@ Abu Jandal ibn Suhayl | أبو جندل بن سهيل | Abu Jandal; Abu Jandal i
 Al-Fadl ibn al-'Abbas | الفضل بن العباس | Fadl ibn Abbas; Al-Fazl ibn Abbas
 Habib ibn Zayd | حبيب بن زيد | Habib ibn Zayd al-Ansari
 'Abdullah ibn 'Abdullah ibn Ubayy | عبد الله بن عبد الله بن أبي بن سلول | Son of Abdullah ibn Ubayy
+Zayd ibn al-Khattab | زيد بن الخطاب | Zaid ibn al-Khattab
 level: 4
 Ma'n ibn 'Adi | معن بن عدي
 Al-Sa'ib ibn 'Uthman ibn Maz'un | السائب بن عثمان بن مظعون
@@ -2105,7 +2107,7 @@ level: 6
 Farwah ibn al-Nu'man | فروة بن النعمان
 Kulayb ibn Tamim | كليب بن تميم
 Al-Walid ibn 'Abd Shams | الوليد بن عبد شمس المخزومي
-Hiyy ibn Harithah | حيي بن جارية الثقفي | Huyayy ibn Jariyah
+@hiyy-ibn-harithah Huyayy ibn Jariyah al-Thaqafi | حيي بن جارية الثقفي | Huyayy ibn Jariyah; Hiyy ibn Harithah
 Rafi' ibn Sahl | رافع بن سهل
 'A'idh ibn Ma'is | عائذ بن ماعص
 
@@ -2218,7 +2220,6 @@ Abu Qatadah al-Ansari | أبو قتادة الأنصاري | Abu Qatada; Abu Qat
 Muhammad ibn Maslamah | محمد بن مسلمة | Muhammad ibn Maslama; Muhammad bin Maslamah
 Sahl ibn Hunayf | سهل بن حنيف | Sahl ibn Hunaif
 'Abdullah ibn Abi Awfa | عبد الله بن أبي أوفى | Ibn Abi Awfa
-'Imran ibn Husayn | عمران بن حصين | Imran ibn Husayn
 Zayd ibn Khalid al-Juhani | زيد بن خالد الجهني
 Ka'b ibn 'Ujrah | كعب بن عجرة | Kab ibn Ujrah
 Abu Sa'id al-Khudri | أبو سعيد الخدري | Abu Said al-Khudri
@@ -2244,7 +2245,6 @@ level: 5
 Al-Musayyab ibn Hazn | المسيب بن حزن | Father of Said ibn al-Musayyab
 'A'idh ibn 'Amr | عائذ بن عمرو المزني
 Al-Nu'man ibn Muqarrin | النعمان بن مقرن | Numan ibn Muqarrin
-Bilal ibn al-Harith al-Muzani | بلال بن الحارث المزني
 Mirdas ibn Malik al-Aslami | مرداس بن مالك الأسلمي | Mirdas al-Aslami
 Usamah ibn 'Umayr al-Hudhali | أسامة بن عمير الهذلي
 Zahir ibn al-Aswad | زاهر بن الأسود الأسلمي
@@ -2257,6 +2257,8 @@ level: 6
 Asma' ibn Harithah | أسماء بن حارثة | Asma ibn Harithah al-Aslami
 Hind ibn Harithah | هند بن حارثة
 Abu Zam'ah al-Balawi | أبو زمعة البلوي
+near:
+'Imran ibn Husayn | He accepted Islam in the year of Khaybar (7 AH), after Hudaybiyah. | Imran bin Hussain; Imran ibn Hussein
 
 === sahabah-baqi-madinah
 prompt: Name a Companion or relative of the Prophet ﷺ who died or is buried in Madinah
@@ -2356,18 +2358,17 @@ stopwords: sayyiduna, hazrat, ibn, bin
 answers:
 level: 1
 Khalid ibn al-Walid | خالد بن الوليد | Khalid bin Walid; Khalid; Sayf Allah; Sword of Allah
-Malik ibn Sinan | مالك بن سنان
-Hakim ibn Hizam | حكيم بن حزام | Hakeem bin Hizam
-Salamah ibn al-Akwa' | سلمة بن الأكوع | Salamah ibn Akwa; Salama bin al-Akwa
 Abu Ayyub (Khalid ibn Zayd) | أبو أيوب خالد بن زيد | Khalid ibn Zayd; Abu Ayyub; Abu Ayyub al-Ansari
 level: 2
 Khalid ibn Sa'id ibn al-'As | خالد بن سعيد بن العاص | Khalid ibn Said
-Harithah ibn al-Nu'man | حارثة بن النعمان
-Al-Harith ibn Hisham | الحارث بن هشام | Harith ibn Hisham
+Harithah ibn al-Nu'man | حارثة بن النعمان | Harithah
+Al-Harith ibn Hisham | الحارث بن هشام | Harith ibn Hisham; Harith
 Hisham ibn al-'As | هشام بن العاص | Hisham ibn al-As
 Malik ibn al-Huwayrith | مالك بن الحويرث
 Al-Harith ibn 'Umayr al-Azdi | الحارث بن عمير الأزدي | Harith ibn Umayr
 Harithah ibn Suraqah | حارثة بن سراقة
+Hakim ibn Hizam | حكيم بن حزام | Hakeem bin Hizam
+Salamah ibn al-Akwa' | سلمة بن الأكوع | Salamah ibn Akwa; Salama bin al-Akwa
 level: 3
 Abu Qatadah (al-Harith ibn Rib'i) | أبو قتادة الحارث بن ربعي | Al-Harith ibn Ribi; Abu Qatadah
 Khalid ibn 'Urfutah | خالد بن عرفطة
@@ -2380,6 +2381,7 @@ Khalid ibn al-Bukayr | خالد بن البكير
 Malik ibn al-Tayyihan | مالك بن التيهان | Abu al-Haytham; Abu al-Haytham ibn al-Tayyihan
 Salamah ibn Salamah ibn Waqsh | سلمة بن سلامة بن وقش
 Al-Harith ibn Hatib | الحارث بن حاطب
+Malik ibn Sinan | مالك بن سنان
 level: 4
 Malik ibn Rabi'ah (Abu Usayd) | أبو أسيد مالك بن ربيعة | Malik ibn Rabiah; Abu Usayd
 Malik ibn al-Dukhshum | مالك بن الدخشم
@@ -2449,7 +2451,7 @@ level: 3
 Suhayb al-Rumi | صهيب الرومي | Suhayb
 Abu Talib | أبو طالب
 Hilal ibn Umayyah | هلال بن أمية
-Mararah ibn al-Rabi' | مرارة بن الربيع | Murarah ibn al-Rabi
+@mararah-ibn-al-rabi Murarah ibn al-Rabi' | مرارة بن الربيع | Mararah ibn al-Rabi
 Aws ibn al-Samit | أوس بن الصامت
 Al-'As ibn Wa'il | العاص بن وائل
 Umayyah ibn Khalaf | أمية بن خلف
@@ -2726,7 +2728,6 @@ Umm Khalid bint Khalid | أم خالد بنت خالد | Umm Khalid; Amah bint K
 Umm Abiha | أم أبيها | Fatimah
 Umm Sa'd | أم سعد بن معاذ | Kabshah
 Umm al-Masakin | أم المساكين | Zaynab bint Khuzaymah
-Umm Kulthum bint Abi Bakr | أم كلثوم بنت أبي بكر
 level: 4
 Umm Mani' | أم منيع
 Umm al-Husayn | أم الحصين الأحمسية
@@ -2767,6 +2768,8 @@ Umm Rafi' | أم رافع سلمى | Salma; Umm Rafi
 Umm al-Tufayl | أم الطفيل
 Umm Humayd al-Sa'idiyyah | أم حميد الساعدية | Umm Humayd
 Umm 'Afif | أم عفيف
+near:
+Umm Kulthum bint Abi Bakr | Abu Bakr's youngest child, born after he died, so she was not alive in the Prophet's ﷺ time. | Umm Kulthum bint Abu Bakr
 
 === sahabah-parent-child
 prompt: Name a Companion whose father, mother or child was also a Companion

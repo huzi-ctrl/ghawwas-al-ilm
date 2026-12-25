@@ -9,7 +9,8 @@
 //   3. keyword   – for descriptive answers, the input contains every word of one of the
 //                  answer's keyword groups ("associating partners with Allah" → shirk);
 //                  qualifying words on a near miss ("eating forgetfully") win over these
-//   4. close     – a small typo (edit distance scaled to the length of the name)
+//   4. close     – a small typo (edit distance scaled to the length of the name), unless what was
+//                  typed is the right name of something else in the bank (question.others)
 // When one input matches several answers, the best-known one is awarded. Grades and points
 // come from rarity.ts.
 //
@@ -164,9 +165,20 @@ export function tokenize(input: string, stopwords: Set<string> = new Set()): str
   return tokenizeWords(input, stopwords).map((w) => w.token);
 }
 
+/**
+ * English words that the folding below would turn into another English word ("son" and "sun",
+ * "sheep" and "ship"). They are not transliterated Arabic, so they keep their own spelling.
+ */
+const ENGLISH_WORDS = new Set(
+  ("son sons sun ship ships sheep wall walls well wells wealth queen queens coin coins moth moths mouth mouths ear ears earth " +
+    "heel heels hill hills hair hairs heir heirs four fur heat hat hats mat mats meat leader leaders ladder ladders hall halls hell " +
+    "room rooms bed beds bread rock rocks rook mule mole mouse moose cod cud paper pepper peace pace god gods good goods boy buy " +
+    "seal sell beast best prey pray lice like dog wheat what").split(" ")
+);
+
 /** Folds common English transliteration variants of Arabic into one spelling. */
 function foldToken(token: string): string {
-  if (ARABIC.test(token)) return token;
+  if (ARABIC.test(token) || ENGLISH_WORDS.has(token)) return token;
   return token
     .replace(/^abd[uaei](?:l|(sh|th|dh|r|s|n|d|t|z)(?=\1))/, "abd") // abdul-, abdur-r… → abd
     .replace(/ch/g, "sh")
@@ -232,7 +244,7 @@ export function editDistance(a: string, b: string, max = Infinity): number {
 }
 
 /** Typos allowed for a name of this length; leading ibn/abu/umm/bint/abd don't count. */
-function allowedEdits(key: string): number {
+export function allowedEdits(key: string): number {
   const len = key.replace(/^(ibn|abu|um|bint|abd)/, "").length;
   if (len <= 4) return 0;
   if (len <= 7) return 1;
@@ -274,6 +286,8 @@ interface KeywordEntry<T> {
 
 interface QuestionIndex {
   stopwords: Set<string>;
+  /** Folded names of other things in the bank, never read as a slip of an answer here (lib/others.ts). */
+  others: Set<string>;
   answers: Entry<Answer>[];
   nearMisses: Entry<NearMiss>[];
   answerKeywords: KeywordEntry<Answer>[];
@@ -344,6 +358,7 @@ export function indexQuestion(question: Question, script: Script = "any"): Quest
     };
   const index: QuestionIndex = {
     stopwords,
+    others: new Set([...(question.others ?? []), ...(question.othersUr ?? [])]),
     answers: question.answers.flatMap((a) => entriesFor(a, [a.text, a.textAr, ...a.aliases], stopwords, script)),
     nearMisses: question.nearMisses.flatMap((n) => entriesFor(n, [n.text, ...n.aliases], stopwords, script)),
     answerKeywords,
@@ -403,7 +418,7 @@ function urduSingulars(word: string): string[] {
  * is "عمر". Titles stay after "ابن" (ابن سیدہ), and the words are left whole when hardly anything
  * would remain of them (بے شہر, where the question is about a شہر).
  */
-function urduWords(text: string, stop: Set<string>): string[] {
+export function urduWords(text: string, stop: Set<string>): string[] {
   const all = withoutHonorifics(tokenizeWords(text.replace(/بی بی\s/g, " "))).map((w) => w.token);
   const kept = all.filter((w, i) => !stop.has(w) && !(URDU_TITLES.has(w) && all[i - 1] !== "ابن" && all[i - 1] !== "بن"));
   return kept.join("").length < 3 ? all : kept;
@@ -787,23 +802,32 @@ function spelledAsNearMiss(question: Question, text: string): NearMiss | null {
   return listed ? null : near;
 }
 
+/** The forms in which an input is compared with the answers, and those in which it may be a slip of one. */
+function formsOfInput(index: QuestionIndex, text: string): { probes: Probe[]; slips: Probe[] } {
+  const probes = probesFor(text, index.stopwords);
+  if (!index.urdu) return { probes, slips: probes };
+  // An Arabic answer is not looked at more loosely for the question having its Urdu.
+  const slips = probes[0].urdu ? probes : [...probes];
+  const bare = urduWords(text, index.urdu.stopwords);
+  if (bare.length && canonicalKey(bare) !== probes[0].canonical) probes.push({ ...makeProbe(text, bare), verbatim: "" });
+  return { probes, slips };
+}
+
+/** The folded forms of an input that are looked for among the names of other things (Question.others). */
+export function slipKeys(question: Question, input: string): string[] {
+  return formsOfInput(indexQuestion(question, scriptOf(input)), input).slips.map((probe) => probe.loose);
+}
+
 export function validateAnswer(question: Question, input: string): ValidationResult {
   const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
   if (!text) return { status: "empty" };
   const index = indexQuestion(question, scriptOf(text));
   const strict = question.strictSpelling;
-  const probes = probesFor(text, index.stopwords);
+  const { probes, slips } = strict ? { probes: probesFor(text, index.stopwords).slice(0, 1), slips: [] } : formsOfInput(index, text);
   if (!probes[0].canonical) return { status: "rejected", nearMiss: null };
-  if (strict) probes.length = 1;
   const spelled = spelledAsNearMiss(question, text);
   if (spelled) return { status: "rejected", nearMiss: spelled };
   const urdu = strict ? null : index.urdu;
-  if (urdu) {
-    const bare = urduWords(text, urdu.stopwords);
-    if (bare.length && canonicalKey(bare) !== probes[0].canonical) probes.push({ ...makeProbe(text, bare), verbatim: "" });
-  }
-  // An Arabic answer is not looked at more loosely for the question having its Urdu.
-  const closeProbes = urdu && !probes[0].urdu ? probesFor(text, index.stopwords) : probes;
 
   for (const singular of [false, true]) {
     for (const probe of probes) {
@@ -835,11 +859,12 @@ export function validateAnswer(question: Question, input: string): ValidationRes
     if (described.length) return accepted(question, described, "keyword");
   }
   if (!strict) {
-    for (const probe of closeProbes) {
-      const close = closeMatches(index.answers, probe);
+    const slip = (probe: Probe) => (index.others.has(probe.loose) ? [] : closeMatches(index.answers, probe));
+    for (const probe of slips) {
+      const close = slip(probe);
       if (close.length) return accepted(question, close, "close");
     }
-    for (const probe of closeProbes) {
+    for (const probe of slips) {
       const closeNear = closeMatches(index.nearMisses, probe);
       if (closeNear.length) return { status: "rejected", nearMiss: closeNear[0] };
     }
@@ -855,7 +880,7 @@ export function validateAnswer(question: Question, input: string): ValidationRes
       if (exact) return accepted(question, exact.targets, "spelling");
       const near = exactMatches(index.nearMisses, probe, false);
       if (near) return { status: "rejected", nearMiss: near.targets[0] };
-      const close = closeMatches(index.answers, probe);
+      const close = slip(probe);
       if (close.length) return accepted(question, close, "close");
     }
     const fuller = fullerMatches(index, plain);
@@ -923,7 +948,7 @@ export function suggestAnswer(question: Question, input: string): Answer | null 
   if (!text || question.strictSpelling) return null;
   const index = indexQuestion(question, scriptOf(text));
   const typed = tokenize(text, index.stopwords).map(withoutGluedArticle).map(foldToken);
-  if (typed.length < 2) return null;
+  if (typed.length < 2 || index.others.has(typed.join(""))) return null;
   let best = Infinity;
   let bestTarget: Answer | NearMiss | null = null;
   let tied = false;

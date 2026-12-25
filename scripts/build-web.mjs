@@ -18,7 +18,7 @@ import { execFileSync } from "node:child_process";
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { withUrdu } from "./bank/urdu.mjs";
+import { serializeUrdu, withUrdu } from "./bank/urdu.mjs";
 
 const mode = process.argv[2] === "site" ? "site" : "standalone";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -45,7 +45,24 @@ const bankFromGlobal = {
     b.onLoad({ filter: /[\\/]src[\\/]data[\\/]questions\.ur\.json$/ }, () => ({ contents: "export default null;", loader: "js" }));
   },
 };
-const urduText = readFileSync(join(root, "src/data/questions.ur.json"), "utf8");
+const bank = JSON.parse(readFileSync(join(root, "src/data/questions.json"), "utf8"));
+const { questions, ...meta } = bank;
+const urdu = JSON.parse(readFileSync(join(root, "src/data/questions.ur.json"), "utf8"));
+
+// Names that look like a typing slip of an answer but are something else (src/lib/others.ts), worked
+// out here so that neither players' phones nor the Worker have to. It takes 20 to 40 seconds.
+const othersJs = await build({
+  entryPoints: [join(root, "src/lib/others.ts")],
+  bundle: true,
+  format: "esm",
+  platform: "node",
+  write: false,
+  logLevel: "warning",
+});
+const { namesOfOthers } = await import(`data:text/javascript;base64,${Buffer.from(othersJs.outputFiles[0].contents).toString("base64")}`);
+for (const [id, names] of namesOfOthers(questions)) questions.find((q) => q.id === id).others = names;
+for (const [id, names] of namesOfOthers(withUrdu(questions, urdu), true)) urdu.questions[id].others = names;
+const urduText = serializeUrdu(urdu);
 
 const js = await build({
   entryPoints: [join(root, "src/standalone/main.tsx")],
@@ -76,8 +93,6 @@ const css = readFileSync(cssFile, "utf8");
 rmSync(cssFile);
 
 // questions.json: the bank with one question per line, so changes read as line diffs.
-const bank = JSON.parse(readFileSync(join(root, "src/data/questions.json"), "utf8"));
-const { questions, ...meta } = bank;
 const bankText = `${JSON.stringify(meta).slice(0, -1)},"questions":[\n${questions.map((q) => JSON.stringify(q)).join(",\n")}\n]}\n`;
 JSON.parse(bankText);
 writeFileSync(join(outDir, "questions.json"), bankText);
@@ -201,7 +216,7 @@ ${bootMessage}
 
   // One small file per question, with its Urdu, which the API and the live rooms read to check answers.
   mkdirSync(join(outDir, "q"), { recursive: true });
-  for (const q of withUrdu(questions, JSON.parse(urduText))) writeFileSync(join(outDir, "q", `${q.id}.json`), JSON.stringify(q));
+  for (const q of withUrdu(questions, urdu)) writeFileSync(join(outDir, "q", `${q.id}.json`), JSON.stringify(q));
 
   writeFileSync(join(outDir, "icon.svg"), `${icon}\n`);
   if (existsSync(join(root, "public"))) cpSync(join(root, "public"), outDir, { recursive: true });

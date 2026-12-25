@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parseCategoryFile, readBank, serializeBank } from "../../scripts/bank/format.mjs";
 import { dailyQuestions } from "./daily";
+import { printedWords } from "./others";
 import {
   CATEGORIES,
   deeperAnswers,
@@ -111,6 +112,28 @@ describe("question bank integrity", () => {
         }
       }
     }
+  });
+
+  it("pays at most level 2 for a word copied from the question itself", () => {
+    // Words that are also the name of an answer somewhere: Ur, the measure mann (and manna), a water fountain (sabil).
+    const homographs = new Set(["or", "من", "سبيل"]);
+    for (const q of QUESTIONS) {
+      for (const copied of [q.prompt, q.promptAr].flatMap(printedWords)) {
+        if (copied.split(" ").some((w) => homographs.has(w))) continue;
+        const r = validateAnswer(q, copied);
+        // A near spelling of an answer is dealt with when the site is built (others.ts).
+        if (r.status !== "accepted" || r.method === "close") continue;
+        expect(r.answer.level, `${q.id}: "${copied}" is in the question → ${r.answer.text}`).toBeLessThanOrEqual(2);
+      }
+    }
+  }, 60_000);
+
+  it("knows the best-known commentaries, and that a singular is not a plural", () => {
+    const sharh = QUESTIONS.find((q) => q.id === "books-sharh")!;
+    for (const book of ["Fath al-Bari", "Fath al-Qadir", "Al-Mughni", "Nayl al-Awtar"]) expect(validateAnswer(sharh, book), book).toMatchObject({ status: "accepted" });
+    const plurals = QUESTIONS.find((q) => q.id === "arabic-plurals")!;
+    expect(validateAnswer(plurals, "masajid")).toMatchObject({ status: "accepted", answer: { text: "Masajid" } });
+    for (const word of ["masjid", "kitab", "hadith", "شيخ"]) expect(validateAnswer(plurals, word), word).toMatchObject({ status: "rejected" });
   });
 
   it("does not take an answer for another that differs only in an apostrophe or a hamza", () => {
@@ -351,8 +374,8 @@ describe("answers borrowed from other questions (include lines)", () => {
   it("makes borrowed answers rare in the question that borrows them, and marks where they came from", () => {
     for (const q of QUESTIONS) {
       for (const a of q.answers.filter((x) => x.from)) {
-        // books-fiqh grades each borrowed book itself (`@id=level` in its include).
-        if (q.id !== "books-fiqh") expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
+        // These two grade each borrowed book themselves (`@id=level` in their include).
+        if (!["books-fiqh", "books-sharh"].includes(q.id)) expect(a.level, `${q.id}/${a.id}`).toBeGreaterThanOrEqual(4);
         expect(getQuestion(a.from!)?.answers.some((s) => s.id === a.id), `${q.id}/${a.id} from ${a.from}`).toBe(true);
       }
     }

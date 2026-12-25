@@ -177,7 +177,6 @@ al-muntaqa-sharh-al-muwatta | المنتقیٰ شرح الموطا | المنت�
 sharh-al-zurqani-ala-al-muwatta | شرح الزرقانی علیٰ الموطا | شرح الزرقانی
 jam-al-wasa-il | جمع الوسائل فی شرح الشمائل | جمع الوسائل
 sharh-al-arba-in-of-ibn-daqiq-al-id | شرح الاربعین النوویۃ لابن دقیق العید
-ta-wil-mukhtalif-al-hadith | تاویل مختلف الحدیث
 dars-e-tirmidhi | درس ترمذی
 ikmal-ikmal-al-mu-lim | اکمال اکمال المعلم
 al-dibaj-ala-sahih-muslim | الدیباج علیٰ صحیح مسلم | الدیباج
@@ -190,10 +189,8 @@ al-i-lam-bi-fawa-id-umdat-al-ahkam | الاعلام بفوائد عمدۃ الا
 kashf-al-mushkil-min-hadith-al-sahihayn | کشف المشکل من حدیث الصحیحین
 al-masalik-fi-sharh-muwatta-malik | المسالک فی شرح موطا مالک
 al-qabas | القبس فی شرح موطا مالک بن انس | القبس
-ikhtilaf-al-hadith | اختلاف الحدیث
 minhat-al-allam-fi-sharh-bulugh-al-maram | منحۃ العلام فی شرح بلوغ المرام
 al-arf-al-shadhi | العرف الشذی
-al-taqassi-li-ma-fi-al-muwatta | التقصی لما فی الموطا
 bughyat-al-ra-id | بغیۃ الرائد لما تضمنہ حدیث ام زرع من الفوائد
 al-ifsah-an-ma-ani-al-sihah | الافصاح عن معانی الصحاح
 al-shafi-fi-sharh-musnad-al-shafi-i | الشافی فی شرح مسند الشافعی
@@ -205,7 +202,6 @@ ikhtiyar-al-awla | اختیار الاولیٰ فی شرح حدیث اختصام
 fath-al-qawi-al-matin | فتح القوی المتین فی شرح الاربعین وتتمۃ الخمسین
 amani-al-ahbar | امانی الاحبار
 al-ta-liq-al-sabih | التعلیق الصبیح
-mushkil-al-hadith-wa-bayanuh | مشکل الحدیث وبیانہ
 tafsir-al-muwatta-of-al-qanazi-i | تفسیر الموطا للقنازعی
 mutali-al-anwar-ala-sihah-al-athar | مطالع الانوار علیٰ صحاح الآثار
 sharh-musnad-al-shafi-i-of-al-rafi-i | شرح مسند الشافعی للرافعی
@@ -225,6 +221,10 @@ al-kawkab-al-durri | الکوکب الدری
 near:
 Sahih al-Bukhari | صحیح بخاری; بخاری | یہ خود حدیث کی کتاب ہے، اس کی شرح نہیں۔
 Riyad as-Salihin | ریاض الصالحین | یہ حدیثوں کا انتخاب ہے، شرح نہیں۔
+Ta'wil Mukhtalif al-Hadith | تاویل مختلف الحدیث | ابن قتیبہ کی کتاب ان احادیث پر جو بظاہر ایک دوسرے کے خلاف ہیں؛ حدیث کی کسی کتاب کی شرح نہیں۔
+Ikhtilaf al-Hadith | اختلاف الحدیث | امام شافعی کی کتاب ان احادیث پر جو بظاہر ایک دوسرے کے خلاف ہیں؛ حدیث کی کسی کتاب کی شرح نہیں۔
+Mushkil al-Hadith wa Bayanuh | مشکل الحدیث وبیانہ; مشکل الحدیث | ابن فورک کی کتاب مشکل احادیث پر؛ حدیث کی کسی کتاب کی شرح نہیں۔
+Al-Taqassi | التقصی; التقصی لما فی الموطا | موطا کی احادیث کی ترتیب وار فہرست، از ابن عبد البر؛ موطا پر ان کی شرح التمہید ہے۔
 
 === hadith-book-genres
 prompt: حدیث کی کتابوں کی کوئی قسم بتائیں (کتاب کس ترتیب سے ہے یا اس میں کیا جمع کیا گیا ہے)
@@ -1128,7 +1128,7 @@ murder | قتل
 shirk | شرک
 adultery | زنا | بدکاری
 usury | سود | ربا
-anger | غصے کے وقت | غصہ
+anger | غصہ | غصے کے وقت
 envy | حسد
 pride | تکبر | غرور
 cheating | دھوکا | ملاوٹ
@@ -1195,7 +1195,7 @@ donkey | گدھا | خر
 cow | گائے | بقرہ; چوپائے; بیل
 snake | سانپ
 fly | مکھی
-lion | شیر
+lion | شیر | ببر شیر; شیر ببر
 wolf | بھیڑیا
 bee | شہد کی مکھی | مدھ مکھی
 ant | چیونٹی | چیونٹیاں
@@ -1225,12 +1225,12 @@ hyena | لگڑ بگڑ | بجو
 fox | لومڑی
 moth | پروانہ | پتنگا; پتنگے
 lice | جوئیں | جوں
-leopard | چیتا | تیندوا; ببر شیر
+leopard | تیندوا | چیتا
 shrike | لٹورا | صرد
 partridge | تیتر | چکور
 flea | پسو
 wild-ass | جنگلی گدھا | گورخر; زیبرا
-worm | کیڑا | کیڑے
+worm | کیڑا
 sand-grouse | بھٹ تیتر | قطا
 red-bird | حمرہ | لال رنگ کی چڑیا
 beetle | گبریلا
@@ -1251,7 +1251,7 @@ milk | دودھ | اونٹنی کا دودھ
 water | پانی
 meat | گوشت
 bread | روٹی
-zamzam | زمزم کا کنواں | چاہ زمزم; آبِ زمزم
+zamzam | آبِ زمزم | زمزم; زمزم کا پانی
 olive-oil | زیتون کا تیل | روغنِ زیتون; زیتون; تیل
 black-seed | کلونجی
 tharid | ثرید
@@ -1298,7 +1298,7 @@ senna | سنا | سنا مکی
 costus | قسطِ ہندی | عودِ ہندی
 arak-fruit | پیلو کا پھل
 unripe-dates | گدر کھجور | ادھ کچی کھجور
-millet | مکئی | جوار; باجرا
+millet | جوار | باجرا; مکئی
 honey-mead | شہد کی شراب | بتع
 barley-beer | جو کی شراب | مزر
 date-wine | کھجور کی شراب | فضیخ
@@ -1678,7 +1678,7 @@ indian-costus | قسطِ ہندی | عودِ ہندی
 cautery | داغنا | داغ لگانا
 visiting-the-sick | مریض کی عیادت | بیمار پرسی
 magic | جادو | سحر
-sneezing | چھینک آنے پر | چھینک; الحمد للہ کہنا
+sneezing | چھینک | چھینکنا; چھینک آنے پر; الحمد للہ کہنا
 cooling-fever-with-water | بخار کو پانی سے ٹھنڈا کرنا
 covering-food-and-water | کھانا اور پانی ڈھانپنا | برتن ڈھانپنا
 sleeping-on-the-right-side | دائیں کروٹ سونا
@@ -1705,7 +1705,7 @@ pleurisy | ذات الجنب | پسلی کا درد
 tonsil-pain | گلے کا درد | حلق کی سوجن; عذرہ
 dropsy-or-belly-illness | پیٹ کی بیماری
 sheep-s-tail-fat-for-sciatica | عرق النساء کے لیے دنبے کی چکی
-smallpox-and-wounds-bandaged | زخم کی پٹی | جبیرہ
+smallpox-and-wounds-bandaged | زخم پر پٹی باندھنا | زخم کی پٹی; پٹی; جبیرہ
 ajwah-against-poison | زہر کے لیے عجوہ کھجور | زہر آلود بکری
 leucoderma | برص | پھلبہری
 baldness | گنج | گنجا پن
@@ -2123,7 +2123,7 @@ the-first-portion-of-the-night | رات کا پہلا اندھیرا
 wednesday | بدھ
 tuesday | منگل
 the-night-of-the-mi-raj | معراج کی رات | شبِ معراج; معراج
-nayruz-and-mihrajan | نوروز اور مہرجان | نوروز
+nayruz-and-mihrajan | جاہلیت میں کھیل کود کے دو دن | نوروز اور مہرجان; نوروز; مہرجان
 
 === hadith-body
 prompt: جسم کے کسی ایسے حصے کا نام بتائیں جس کا نبی ﷺ نے حدیث میں ذکر کیا
@@ -2201,7 +2201,7 @@ navel | ناف
 foreskin | ختنے کی کھال
 birthmark-between-the-shoulders | مہرِ نبوت
 sole-of-the-foot | پاؤں کا تلوا | تلوا
-clot-in-the-heart | گوشت کا ٹکڑا
+clot-in-the-heart | گوشت کا لوتھڑا، یعنی دل | گوشت کا لوتھڑا; گوشت کا ٹکڑا; مضغہ
 middle-finger | درمیانی انگلی | بیچ کی انگلی
 eyelashes | پلکیں
 pupil-of-the-eye | آنکھ کی پتلی

@@ -94,11 +94,18 @@ export interface Question {
   strictSpelling: boolean;
   answers: Answer[];
   nearMisses: NearMiss[];
+  /**
+   * Folded names that look like a typing slip of an answer here but are the right name of something
+   * else in the bank ("Zambia" beside The Gambia). Added when the site is built (lib/others.ts).
+   */
+  others?: string[];
   /** No longer asked, but kept so results of earlier dives still show. */
   retired?: boolean;
   /** The question in Urdu, and words ignored in an Urdu answer to it, once addUrdu has added them. */
   promptUr?: string | null;
   stopwordsUr?: string[];
+  /** The Urdu names of other things that look like a slip of an answer here, like `others`. */
+  othersUr?: string[];
 }
 
 export interface QuestionBank {

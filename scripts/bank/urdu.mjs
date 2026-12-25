@@ -226,6 +226,7 @@ export function withUrdu(questions, urdu) {
       ...q,
       promptUr: own.prompt || null,
       ...(own.stopwords ? { stopwordsUr: own.stopwords } : {}),
+      ...(own.others ? { othersUr: own.others } : {}),
       answers: q.answers.map((a) => {
         const source = a.from ? urdu.questions[a.from] : own;
         const note = source?.notes?.[a.id];
