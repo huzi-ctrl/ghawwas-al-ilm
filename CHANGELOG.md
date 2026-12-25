@@ -1,5 +1,11 @@
 # Changelog
 
+## 25 December 2026: old Urdu is not kept after an update
+
+- A phone that opened the site in the middle of an update could be given the old Urdu file under the new address and keep it for up to
+  a year. Browsers now keep that file for ten minutes, then only ask whether it has changed, as they do for `questions.json`.
+- The README no longer gives old totals (211 questions, 7,457 answers).
+
 ## 25 December 2026: every answer read again, and the rarity levels
 
 All 27,241 answers of the 411 questions were read in English and Arabic, and compared by program with the texts they come

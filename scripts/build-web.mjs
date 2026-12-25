@@ -78,7 +78,9 @@ const js = await build({
     "process.env.NODE_ENV": '"production"',
     "process.env.STANDALONE": '"1"',
     "process.env.GHAWWAS_BUILD": JSON.stringify(mode),
-    // The address changes with the content, so browsers can keep the file until it does.
+    // The address changes with the content, so a new version is fetched at once. The file is still only
+    // kept for ten minutes (_headers): a phone that opens the site in the middle of a deploy can be given
+    // the old file under the new address, and must not hold on to it.
     "process.env.GHAWWAS_URDU": JSON.stringify(`questions.ur.json?v=${hash(urduText)}`),
   },
 });
@@ -296,7 +298,7 @@ ${bootMessage}
 /questions.json
   Cache-Control: public, max-age=600
 /questions.ur.json
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=600
 /q/*
   Cache-Control: public, max-age=600
 /review/*
