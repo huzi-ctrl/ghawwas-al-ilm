@@ -14,7 +14,7 @@ import {
 } from "./questions";
 import { answerRarity, isLevel, questionRarity } from "./rarity";
 import { QUESTIONS_PER_GAME } from "./scoring";
-import { canonicalKey, indexQuestion, keywordGroups, tokenize, validateAnswer } from "./validation";
+import { indexQuestion, keywordGroups, validateAnswer } from "./validation";
 
 describe("question bank integrity", () => {
   it("covers all ten categories", () => {
@@ -98,17 +98,53 @@ describe("question bank integrity", () => {
     }
   });
 
-  it("rejects every near-miss spelling, unless an answer is spelt the same way", () => {
+  it("rejects every near-miss spelling, unless an answer is written the same way", () => {
+    const written = (s: string) => s.toLowerCase().replace(/[’ʿʾ‘]/g, "'");
     for (const q of QUESTIONS) {
-      const stop = indexQuestion(q).stopwords;
-      const answerKeys = new Set(indexQuestion(q).answers.map((e) => e.canonical));
+      const answers = new Set(q.answers.flatMap((a) => [a.text, a.textAr ?? "", ...a.aliases]).map(written));
       for (const n of q.nearMisses) {
         for (const form of [n.text, ...n.aliases]) {
           // "Za" is both ز (accepted) and ظ (a near miss): the answer wins.
-          if (answerKeys.has(canonicalKey(tokenize(form, stop)))) continue;
+          if (answers.has(written(form))) continue;
           const r = validateAnswer(q, form);
           expect(r.status, `${q.id}: near-miss "${form}"`).toBe("rejected");
         }
+      }
+    }
+  });
+
+  it("does not take an answer for another that differs only in an apostrophe or a hamza", () => {
+    const particles = QUESTIONS.find((q) => q.id === "arabic-particles")!;
+    expect(validateAnswer(particles, "كان")).toMatchObject({ status: "rejected", nearMiss: { text: "Kana" } });
+    expect(validateAnswer(particles, "كأن")).toMatchObject({ status: "accepted", answer: { text: "Ka'anna" } });
+    const peoples = QUESTIONS.find((q) => q.id === "quran-peoples")!;
+    expect(validateAnswer(peoples, "Arab")).toMatchObject({ status: "rejected", nearMiss: { text: "Arabs" } });
+    expect(validateAnswer(peoples, "A'rab")).toMatchObject({ status: "accepted", answer: { text: "Bedouins" } });
+  });
+
+  it("puts no scholar in a century the rest of the bank says they did not die in", () => {
+    const year = (note: string | null) => Number(/\bd\. ?(?:c\. ?)?(\d{2,4})/.exec(note ?? "")?.[1] ?? 0);
+    const century = QUESTIONS.filter((q) => /^scholars-died-/.test(q.id));
+    const elsewhere = new Map<string, number[]>();
+    for (const q of QUESTIONS) {
+      if (century.includes(q) || q.id.startsWith("books-")) continue;
+      for (const a of q.answers) {
+        for (const name of new Set([a.text, a.textAr])) {
+          if (name && year(a.note)) elsewhere.set(name, [...(elsewhere.get(name) ?? []), year(a.note)]);
+        }
+      }
+    }
+    // The other questions give the year AH or CE: either may agree.
+    const agrees = (ah: number, other: number) => Math.abs(other - ah) <= 3 || Math.abs(other - (ah * 0.9702 + 621.6)) <= 3;
+    for (const q of century) {
+      for (const a of q.answers) {
+        const years = [a.text, a.textAr].flatMap((name) => elsewhere.get(name ?? "") ?? []);
+        if (years.length) expect(years.some((y) => agrees(year(a.note), y)), `${q.id}: ${a.text} (${a.note}; elsewhere ${years})`).toBe(true);
+      }
+    }
+    for (const q of QUESTIONS) {
+      for (const a of q.answers) {
+        for (const [, y] of (a.note ?? "").matchAll(/(\d{4}) AH/g)) expect(Number(y), `${q.id}: ${a.text}: ${a.note}`).toBeLessThan(1450);
       }
     }
   });

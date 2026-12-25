@@ -240,6 +240,8 @@ interface GameContextValue {
 const GameContext = createContext<GameContextValue | null>(null);
 
 const TICK_MS = 100;
+/** How long after a failed try the site's API is asked for again. */
+const HEALTH_RETRY_MS = 15_000;
 
 /** The website takes the day from its server only; the offline copy and local development may use the device clock. */
 const SERVER_DAY = process.env.GHAWWAS_BUILD === "site";
@@ -260,14 +262,21 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const [selectedDiveId, setSelectedDiveId] = useState<string | null>(null);
   const [api, setApi] = useState<Health | null>(null);
 
-  // Is there an API (answer checker, database)? Ask once; send answers saved while offline.
+  // Is there an API (answer checker, database)? The website has one, so there it asks until it
+  // answers (a slow first try would otherwise leave the whole visit without it); send answers
+  // saved while offline.
   useEffect(() => {
     let live = true;
+    let retry: ReturnType<typeof setTimeout> | undefined;
     const ask = () =>
       apiHealth().then((health) => {
         if (!live) return;
+        clearTimeout(retry);
+        if (!health) {
+          if (SERVER_DAY) retry = setTimeout(ask, HEALTH_RETRY_MS);
+          return;
+        }
         setApi(health);
-        if (!health) return;
         installErrorReporting();
         void sendQueuedAnswers();
       });
@@ -275,6 +284,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     window.addEventListener("online", ask);
     return () => {
       live = false;
+      clearTimeout(retry);
       window.removeEventListener("online", ask);
     };
   }, []);

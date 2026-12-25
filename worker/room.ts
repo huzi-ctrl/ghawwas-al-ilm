@@ -33,6 +33,7 @@ import {
   rematch,
   ROOM_CHECK_CAP_MS,
   ROOM_QUESTION_COUNTS,
+  roomQuestions,
   start,
   submit,
   tick,
@@ -72,11 +73,9 @@ function shuffled<T>(items: T[]): T[] {
   return out;
 }
 
-/** The questions a game is played with: from the daily schedule's days still to come. */
+/** The questions a game is played with (roomQuestions), in a random order. */
 function dealDeck(easy: boolean): string[] {
-  const s = schedule as { dives: string[][]; easy?: string[][] };
-  const days = (easy && s.easy?.length ? s.easy : s.dives).slice(diveNumberAt(Date.now()) - 1);
-  return shuffled([...new Set(days.flat())]).slice(0, DECK_SIZE);
+  return shuffled(roomQuestions(schedule, diveNumberAt(Date.now()), easy)).slice(0, DECK_SIZE);
 }
 
 export class DiveRoom extends DurableObject<RoomEnv> {

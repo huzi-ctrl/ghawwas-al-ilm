@@ -16,6 +16,7 @@ import {
   saveSettings,
   type DiveRecord,
 } from "./storage";
+import { dailyStreak } from "./stats";
 
 // A minimal in-memory localStorage for the Node test environment.
 const memory = new Map<string, string>();
@@ -67,6 +68,17 @@ describe("dive history", () => {
     const history = loadHistory();
     expect(history).toHaveLength(365);
     expect(history.filter((d) => d.rounds).map((d) => d.at)).toEqual(Array.from({ length: 30 }, (_, i) => 371 + i));
+  });
+
+  it("never lets practice dives push out daily dives, which the streak is counted from", () => {
+    const daily = Array.from({ length: 20 }, (_, i) => dive(i + 1, { id: `daily-${i + 1}`, mode: "daily", diveNumber: i + 1, rounds: undefined }));
+    const practice = Array.from({ length: 380 }, (_, i) => dive(100 + i, { rounds: undefined }));
+    localStorage.setItem("islamic-krillion.dives.v2", JSON.stringify([...daily, ...practice]));
+    const history = recordDive(dive(1000));
+    expect(history.filter((d) => d.mode === "daily")).toHaveLength(20);
+    expect(history.filter((d) => d.mode === "practice")).toHaveLength(365);
+    expect(history.at(-1)!.id).toBe("practice-1000");
+    expect(dailyStreak(history, 20)).toBe(20);
   });
 
   it("turns the version 1 best dives into practice dives", () => {

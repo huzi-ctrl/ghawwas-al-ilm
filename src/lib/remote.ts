@@ -151,18 +151,23 @@ export async function shareDiveScore(dive: number, points: number, send: boolean
 
 let healthCheck: Promise<Health | null> | null = null;
 
-/** Whether this site has the API, its answer checker and its database (asked once per page load). */
+/**
+ * Whether this site has the API, its answer checker and its database. A good reply is kept for the
+ * page's life; without one the next call asks again (the first try may only have been too slow).
+ */
 export function apiHealth(): Promise<Health | null> {
-  healthCheck ??= getJson<Health & { ok: boolean }>("/health", {}, 4_000).then((h) =>
-    h && h.ok
-      ? {
-          checker: !!h.checker,
-          database: !!h.database,
-          checkerService: typeof h.checkerService === "string" ? h.checkerService.slice(0, 60) : null,
-          checkerSearches: typeof h.checkerSearches === "boolean" ? h.checkerSearches : null,
-        }
-      : null
-  );
+  healthCheck ??= getJson<Health & { ok: boolean }>("/health", {}, 4_000).then((h) => {
+    if (!h?.ok) {
+      healthCheck = null;
+      return null;
+    }
+    return {
+      checker: !!h.checker,
+      database: !!h.database,
+      checkerService: typeof h.checkerService === "string" ? h.checkerService.slice(0, 60) : null,
+      checkerSearches: typeof h.checkerSearches === "boolean" ? h.checkerSearches : null,
+    };
+  });
   return healthCheck;
 }
 

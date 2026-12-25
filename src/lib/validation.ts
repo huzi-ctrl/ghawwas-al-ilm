@@ -769,6 +769,24 @@ function accepted(question: Question, answers: Answer[], method: MatchMethod): V
   return { status: "accepted", answer, grade, points, method };
 }
 
+/** A text as it is written, with its apostrophes and hamzas: only case, spacing and the kind of apostrophe are ignored. */
+function asWritten(text: string): string {
+  return text.normalize("NFC").toLowerCase().replace(APOSTROPHES, "'").replace(/\s+/g, " ").trim();
+}
+
+/**
+ * The near miss the input is written exactly like, when no answer is. Matching ignores apostrophes
+ * and hamzas, so without this "Arab" (a near miss) would count as "A'rab" (the Bedouins), and "كان"
+ * (a verb) as "كأنّ" (a particle).
+ */
+function spelledAsNearMiss(question: Question, text: string): NearMiss | null {
+  const typed = asWritten(text);
+  const near = question.nearMisses.find((n) => [n.text, ...n.aliases, ...urduForms(n)].some((form) => asWritten(form) === typed));
+  if (!near) return null;
+  const listed = question.answers.some((a) => [a.text, a.textAr, ...a.aliases, ...urduForms(a)].some((form) => !!form && asWritten(form) === typed));
+  return listed ? null : near;
+}
+
 export function validateAnswer(question: Question, input: string): ValidationResult {
   const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
   if (!text) return { status: "empty" };
@@ -777,6 +795,8 @@ export function validateAnswer(question: Question, input: string): ValidationRes
   const probes = probesFor(text, index.stopwords);
   if (!probes[0].canonical) return { status: "rejected", nearMiss: null };
   if (strict) probes.length = 1;
+  const spelled = spelledAsNearMiss(question, text);
+  if (spelled) return { status: "rejected", nearMiss: spelled };
   const urdu = strict ? null : index.urdu;
   if (urdu) {
     const bare = urduWords(text, urdu.stopwords);
