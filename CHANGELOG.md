@@ -37,9 +37,24 @@ and the catalogues of books. No verse or hadith reference was wrong. What was wr
 - **A word copied from the question never pays more than level 2**: قفال, *'arud* and *ijazah* are printed in their questions, some
   Arabic questions printed an answer, and "Miftah" or "Talkhis" alone counted as a whole book title. A new test keeps it so.
 
-**Rarity levels**: 79 answers moved, only where the level was plainly wrong for how well known the answer is. For example, al-Husayn
-as a martyr 2 → 1, Alif Lam Mim 6 → 2, Musaylimah and al-Qaswa' 5 → 3, Sa'd ibn al-Rabi' and al-Mukhtar 6 → 3, and the other way
-'Umayr ibn al-Humam and Zayd ibn al-Khattab 1 → 3. Every question still has a level 1 and a level 6 answer.
+**In Urdu**
+
+- The Urdu of every answer was compared with its English and Arabic. 17 names said something else: the tiger was a lion (ببر شیر),
+  the stork a crane, millet was maize, the expedition of al-Sawiq was the flour it is named after, and hearing and sight were "ear"
+  and "eyes". Two questions printed one of their own answers in Urdu (غرور, خلاصہ) and are reworded. The answers and notes that moved
+  or are new have their Urdu.
+- An Urdu name typed exactly right is no longer taken for another's either: "زیمبیا" (Zambia) counted as گیمبیا.
+
+**Rarity levels: 257 answers in 96 questions moved**, only where the level was plainly wrong for how well known the answer is
+
+- **Everyday words paid 75 or 100 points**, mostly in the questions added on 23 December: "Subhana rabbiya al-a'la" as an act of the
+  prayer, "Ya Hayyu ya Qayyum", suicide among the things the Qur'an forbids, the night of the Mi'raj and digging a well (100 points);
+  *rizq*, *khulafa'*, "Rabbana wa laka al-hamd", tawaf al-wada', prayer beads and the name Luqman (75). They now pay 25 or 50. The
+  name of the game itself, *ghawwas* (diver), paid 75 and now pays 10.
+- Well-known people and places: al-Husayn as a martyr 2 → 1, Alif Lam Mim 6 → 2, Musaylimah and al-Qaswa' 5 → 3, Sa'd ibn al-Rabi',
+  al-Mukhtar and 'Uqbah ibn Nafi' (in Egypt and North Africa) 6 → 3, Tughril Beg 6 → 4.
+- The other way, too easy: 'Umayr ibn al-Humam, Zayd ibn al-Khattab and Malik ibn Sinan 1 → 3, *nukul* (refusing the oath) 2 → 4.
+- Levels the owners decided earlier were left alone. Every question still has a level 1 and a level 6 answer.
 
 ## 25 December 2026: a check of the whole game, and what it found
 
