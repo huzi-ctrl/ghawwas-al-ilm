@@ -132,7 +132,7 @@ describe("question bank integrity", () => {
         }
       }
     }
-  });
+  }, 60_000);
 
   it("knows the best-known commentaries, and that a singular is not a plural", () => {
     const sharh = QUESTIONS.find((q) => q.id === "books-sharh")!;

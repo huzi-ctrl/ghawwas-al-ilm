@@ -20,7 +20,7 @@ and the catalogues of books. No verse or hadith reference was wrong. What was wr
   (3590); "Rebel ruler" is the unjust ruler. "Hafiyy" (19:47) is said of Allah, so it is no longer a quality of a prophet.
 - Names and meanings: Sheer khurma was called Payesh (which is kheer); Dayfa Khatun, Huyayy ibn Jariyah, *Bushra al-Karim* and
   others were misspelt; the one-eyed animal was "blind"; three Arabic words meant something else (النهي عن المعروف, الوحدة, الموظ).
-- **"Name a commentary" did not know *Fath al-Bari***, nor *al-Mughni*, *Fath al-Qadir* and 210 more. It does now.
+- **"Name a commentary" did not know *Fath al-Bari***, nor *al-Mughni*, *Fath al-Qadir* and over 200 more. It does now.
 - "Titles with something of the sea, sky, gardens or treasure" took al-Sama' (listening) for the sky. The question on titles that
   promise a guide now also says "foundation" and "path", which is what many of its answers mean.
 
