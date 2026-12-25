@@ -645,6 +645,11 @@ function spelledAsNearMiss(question: Question, text: string): NearMiss | null {
   return listed ? null : near;
 }
 
+/** The folded forms of an input that are looked for among the names of other things (Question.others). */
+export function slipKeys(question: Question, input: string): string[] {
+  return probesFor(input, indexQuestion(question).stopwords).map((probe) => probe.loose);
+}
+
 export function validateAnswer(question: Question, input: string): ValidationResult {
   const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
   if (!text) return { status: "empty" };

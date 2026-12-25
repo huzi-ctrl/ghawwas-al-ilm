@@ -29,7 +29,8 @@ and the catalogues of books. No verse or hadith reference was wrong. What was wr
 - **A name typed exactly right is no longer taken for a misspelling of another.** "Zambia" counted as The Gambia (50 points),
   "Uthman ibn Affan" as 'Uthman ibn Abi al-'As (75) and "al-Tabari" as al-Tabarsi (100). The site build now lists, for each
   question, the names in the rest of the bank that could be mistaken for one of its answers (`src/lib/others.ts`); such an answer
-  goes to the answer checker like any other that is not listed. Real slips ("Gambya") still count.
+  goes to the answer checker like any other that is not listed. Real slips ("Gambya") still count. The question's own words are
+  no slip either: "Qur'an" counted as marjan (coral, 50 points).
 - "His son" in the story of Ibrahim counted as the sun, and "sheep" as "ship": plain English words keep their spelling.
 - Five answers were found by one loose word: "Hudaybiyah" alone was a miracle worth 100 points, "tablets" the table from heaven.
 - A singular counted as its plural ("hadith" for *ahadith*).

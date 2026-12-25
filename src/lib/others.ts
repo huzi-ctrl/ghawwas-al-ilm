@@ -3,9 +3,10 @@
 // those answers, often rare ones. This works out, for each question, the names in the rest of the bank
 // that the rule would mistake for one of its answers. The site build writes them into the question
 // (`others`), and validateAnswer then leaves them to the answer checker like any answer not listed.
+// So are the question's own words: "Qur'an" is one letter from marjan (coral).
 
 import type { Answer, CategoryId, Question } from "./questions";
-import { allowedEdits, indexQuestion, looseKey, tokenize, validateAnswer } from "./validation";
+import { allowedEdits, indexQuestion, looseKey, slipKeys, tokenize, validateAnswer } from "./validation";
 
 /** Names a player might type in a question of this category also come from these categories. */
 const NEIGHBOURS: Partial<Record<CategoryId, readonly CategoryId[]>> = {
@@ -169,6 +170,18 @@ function within(first: string, second: string, max: number): boolean {
   return last[b.length] <= max;
 }
 
+/** The words of a question, one to four at a time, as a player might copy them. */
+export function printedWords(prompt: string | null | undefined): string[] {
+  const out = new Set<string>();
+  for (const part of (prompt ?? "").split(/[,،.:;؛()…]|\s-\s/)) {
+    const words = part.trim().split(/\s+/).filter(Boolean);
+    for (let i = 0; i < words.length; i++) {
+      for (let n = 1; n <= 4 && i + n <= words.length; n++) out.add(words.slice(i, i + n).join(" "));
+    }
+  }
+  return [...out];
+}
+
 /** For each question, the folded names of other things that would pass as a typing slip of its answers. */
 export function namesOfOthers(questions: readonly Question[]): Map<string, string[]> {
   const byCategory = new Map<CategoryId, Map<string, Name>>();
@@ -197,6 +210,9 @@ export function namesOfOthers(questions: readonly Question[]): Map<string, strin
     const listed = new Set(entries.map((e) => e.loose));
     const targets = new Targets(listed);
     const found = new Set<string>();
+    const add = (typed: string) => {
+      for (const key of slipKeys(q, typed)) if (key.length >= 4 && !listed.has(key)) found.add(key);
+    };
     for (const category of [q.category, ...(NEIGHBOURS[q.category] ?? [])]) {
       for (const name of byCategory.get(category)?.values() ?? []) {
         const loose = name.tokens.some((t) => stopwords.has(t)) ? name.folded.filter((_, i) => !stopwords.has(name.tokens[i])).join("") : name.loose;
@@ -204,8 +220,13 @@ export function namesOfOthers(questions: readonly Question[]): Map<string, strin
         const result = validateAnswer(q, name.form);
         if (result.status !== "accepted" || result.method !== "close") continue;
         const taken = thingOf(q.id, result.answer);
-        if (!name.things.some((thing) => sameThing(thing, taken))) found.add(loose);
+        if (!name.things.some((thing) => sameThing(thing, taken))) add(name.form);
       }
+    }
+    for (const words of [q.prompt, q.promptAr].flatMap(printedWords)) {
+      if (!slipKeys(q, words).some((key) => targets.near(key, ARABIC.test(key)))) continue;
+      const result = validateAnswer(q, words);
+      if (result.status === "accepted" && result.method === "close") add(words);
     }
     if (found.size) out.set(q.id, [...found].sort());
   }

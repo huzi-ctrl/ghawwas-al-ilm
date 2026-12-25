@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { namesOfOthers } from "./others";
+import { namesOfOthers, printedWords } from "./others";
 import { getQuestion, QUESTIONS } from "./questions";
 import { suggestAnswer, validateAnswer } from "./validation";
 
@@ -7,7 +7,7 @@ import { suggestAnswer, validateAnswer } from "./validation";
 const some = QUESTIONS.filter((q) =>
   [
     "geography-oic-members", "geography-muslim-minorities", "sahabah-later-muslims", "sahabah-first-muslims", "sahabah-commanders",
-    "sahabah-aqabah", "scholars-died-6", "scholars-tafsir", "prophets-ibrahim-story", "quran-animals",
+    "sahabah-aqabah", "scholars-died-6", "scholars-tafsir", "prophets-ibrahim-story", "quran-animals", "quran-creation-signs",
   ].includes(q.id)
 );
 const others = namesOfOthers(some);
@@ -36,6 +36,17 @@ describe("names of other things", () => {
       const q = withOthers(id);
       for (const a of q.answers) {
         for (const name of [a.text, a.textAr, ...a.aliases]) if (name) expect(validateAnswer(q, name).status, `${id}: "${name}"`).not.toBe("rejected");
+      }
+    }
+  });
+
+  it("does not take a word of the question for a slip of an answer", () => {
+    expect(validateAnswer(getQuestion("quran-creation-signs")!, "Qur'an")).toMatchObject({ status: "accepted", answer: { text: "Coral" } });
+    expect(validateAnswer(withOthers("quran-creation-signs"), "Qur'an").status).toBe("rejected");
+    for (const { id, prompt, promptAr } of some) {
+      for (const words of [prompt, promptAr].flatMap(printedWords)) {
+        const verdict = validateAnswer(withOthers(id), words);
+        expect(verdict.status === "accepted" && verdict.method, `${id}: "${words}"`).not.toBe("close");
       }
     }
   });

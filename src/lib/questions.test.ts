@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parseCategoryFile, readBank, serializeBank } from "../../scripts/bank/format.mjs";
 import { dailyQuestions } from "./daily";
+import { printedWords } from "./others";
 import {
   CATEGORIES,
   deeperAnswers,
@@ -117,19 +118,12 @@ describe("question bank integrity", () => {
     // Words that are also the name of an answer somewhere: Ur, the measure mann (and manna), a water fountain (sabil).
     const homographs = new Set(["or", "من", "سبيل"]);
     for (const q of QUESTIONS) {
-      const tried = new Set<string>();
-      for (const part of `${q.prompt} ; ${q.promptAr ?? ""}`.split(/[,،.:;؛()…]|\s-\s/)) {
-        const words = part.trim().split(/\s+/).filter((w) => w && !homographs.has(w));
-        for (let i = 0; i < words.length; i++) {
-          for (let n = 1; n <= 3 && i + n <= words.length; n++) {
-            const copied = words.slice(i, i + n).join(" ");
-            if (tried.has(copied)) continue;
-            tried.add(copied);
-            const r = validateAnswer(q, copied);
-            if (r.status !== "accepted" || (r.method !== "exact" && r.method !== "spelling")) continue;
-            expect(r.answer.level, `${q.id}: "${copied}" is in the question → ${r.answer.text}`).toBeLessThanOrEqual(2);
-          }
-        }
+      for (const copied of [q.prompt, q.promptAr].flatMap(printedWords)) {
+        if (copied.split(" ").some((w) => homographs.has(w))) continue;
+        const r = validateAnswer(q, copied);
+        // A near spelling of an answer is dealt with when the site is built (others.ts).
+        if (r.status !== "accepted" || r.method === "close") continue;
+        expect(r.answer.level, `${q.id}: "${copied}" is in the question → ${r.answer.text}`).toBeLessThanOrEqual(2);
       }
     }
   }, 60_000);
