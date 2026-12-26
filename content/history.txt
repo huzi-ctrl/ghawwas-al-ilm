@@ -54,6 +54,9 @@ Barakzai | الباركزاي | Barakzay | Afghanistan, 1823–1973
 Suri | السورية | Sur dynasty | North India, 1540–1555
 Sayyid dynasty | سادات دلهي | Sayyids of Delhi | Delhi, 1414–1451
 Gujarat Sultanate | سلطنة كجرات | Muzaffarids of Gujarat | 1407–1573
+Khalji | الخلجية | Khaljis; Khilji; Khiljis |  | 1290–1320, Delhi
+Lodi | اللودية | Lodhi; Lodis |  | 1451–1526, Delhi
+Tughluq | التغلقية | Tughlaq; Tughluqs; Tughlaqs |  | 1320–1414, Delhi
 level: 4
 @alaouite-morocco Alaouite (Morocco) | العلويون | Alaouite; Alawi dynasty; Alaouites; Alawite dynasty |  | 1631–present
 Hashemite | الهاشميون | Hashemites; Hashimite |  | 1916–present (Hejaz, Iraq, Jordan)
@@ -109,9 +112,6 @@ Wadai Sultanate | سلطنة وداي | Ouaddai; Wadai | Chad
 Darfur Sultanate | سلطنة دارفور | Keira dynasty; Darfur
 level: 5
 Afsharid | الأفشارية | Afsharids |  | 1736–1796
-Khalji | الخلجية | Khaljis; Khilji; Khiljis |  | 1290–1320, Delhi
-Tughluq | التغلقية | Tughlaq; Tughluqs; Tughlaqs |  | 1320–1414, Delhi
-Lodi | اللودية | Lodhi; Lodis |  | 1451–1526, Delhi
 Durrani | الدرانية | Durranis; Abdali |  | 1747–1826
 Qarakhanid | القراخانية | Qarakhanids; Karakhanid; Karakhanids |  | 840–1212
 Rasulid | الرسولية | Rasulids; Banu Rasul |  | 1229–1454, Yemen
@@ -245,6 +245,12 @@ Al-Idrisi | الإدريسي | Idrisi
 Al-Jazari | الجزري | Jazari; Ismail al-Jazari
 Al-Battani | البتاني | Albategnius
 Piri Reis | بيري ريس
+Ahmad ibn Majid | أحمد بن ماجد | Ibn Majid
+Ibn Fadlan | ابن فضلان
+Ibn Jubayr | ابن جبير
+@ibn-zuhr-avenzoar Ibn Zuhr (Avenzoar) | ابن زهر | Ibn Zuhr; Avenzoar
+Ibn al-Baytar | ابن البيطار
+Yaqut al-Hamawi | ياقوت الحموي | Yaqut
 level: 4
 Banu Musa | بنو موسى | Banu Musa brothers
 Al-Farghani | الفرغاني | Alfraganus
@@ -278,27 +284,21 @@ Al-Jurjani the physician | إسماعيل الجرجاني | Zayn al-Din Gorgani
 Najib al-Din al-Samarqandi | نجيب الدين السمرقندي |  | Physician
 Ali ibn Ridwan | علي بن رضوان | Haly Abenrudian | Physician of Cairo
 Abd al-Latif al-Baghdadi | عبد اللطيف البغدادي |  | Physician and traveller
-Ibn Abi al-Ash'ath | ابن أبي الأشعث |  | Physician and zoologist
 Al-Damiri | الدميري |  | Zoologist
 Al-Jahiz | الجاحظ |  | Author of the Book of Animals
-Ma Yize | ما يي تسه |  | Astronomer in Song China
+'Ali Qushji | علي القوشجي | Ali Kuşçu
+Jamshid al-Kashi | جمشيد الكاشي | Al-Kashi
 level: 5
 Al-Khazini | الخازني
 Taqi al-Din al-Rasid | تقي الدين الراصد | Taqi al-Din
 Kamal al-Din al-Farisi | كمال الدين الفارسي
 Maslama al-Majriti | مسلمة المجريطي | Al-Majriti
-@ibn-zuhr-avenzoar Ibn Zuhr (Avenzoar) | ابن زهر | Ibn Zuhr; Avenzoar
-Ibn al-Baytar | ابن البيطار
 Al-Qalasadi | القلصادي
 Al-Karaji | الكرجي
 Abu al-Wafa' al-Buzjani | أبو الوفاء البوزجاني | Abu al-Wafa
 Ibn Yunus | ابن يونس
 Hasan al-Rammah | حسن الرماح
-Ahmad ibn Majid | أحمد بن ماجد | Ibn Majid
 Al-Muqaddasi | المقدسي | Al-Maqdisi
-Yaqut al-Hamawi | ياقوت الحموي | Yaqut
-Ibn Jubayr | ابن جبير
-Ibn Fadlan | ابن فضلان
 Maryam al-Ijliya | مريم الإسطرلابي | Mariam al-Astrulabi | A maker of astrolabes in 10th-century Aleppo.
 Ibn Mu'adh al-Jayyani | ابن معاذ الجياني |  | Mathematician
 Al-Sijzi | أحمد السجزي |  | Mathematician
@@ -312,15 +312,15 @@ Ibn al-Akfani | ابن الأكفاني |  | Physician of Cairo
 Al-Hamdani | الهمداني |  | Geographer of Yemen
 Shams al-Din al-Samarqandi | شمس الدين السمرقندي |  | Mathematician and logician
 level: 6
+Ma Yize | ما يي تسه |  | Astronomer in Song China
+Ibn Abi al-Ash'ath | ابن أبي الأشعث |  | Physician and zoologist
 Sutayta al-Mahamali | ستيتة المحاملي |  | A mathematician of 10th-century Baghdad.
 Al-Uqlidisi | الإقليدسي
 @al-samawal-al-maghribi Al-Samaw'al al-Maghribi | السموأل المغربي | Al-Samawal
 Ibn Sahl | ابن سهل
 Kushyar ibn Labban | كوشيار بن لبان
 Al-Khujandi | الخجندي
-Jamshid al-Kashi | جمشيد الكاشي | Al-Kashi
 Qadi Zada al-Rumi | قاضي زاده الرومي
-'Ali Qushji | علي القوشجي | Ali Kuşçu
 Al-Birjandi | عبد العلي البرجندي |  | Astronomer
 near:
 Thabit ibn Qurrah | A Sabian of Harran who worked at the Abbasid court; he was not a Muslim. | Thabit ibn Qurra |  | صابئ من حرّان عمل في البلاط العباسي؛ ولم يكن مسلمًا.
@@ -403,11 +403,16 @@ Siffin | صفين | Siffeen |  | 657 CE
 Manzikert | ملاذكرد | Malazgirt; Malazkird |  | 1071 CE
 Nahawand | نهاوند | Nihawand |  | 642 CE
 Conquest of Constantinople | فتح القسطنطينية | Constantinople; Fall of Constantinople; Istanbul |  | 1453 CE
+Fall of Baghdad | سقوط بغداد | Siege of Baghdad | 1258 CE
+Fall of Granada | سقوط غرناطة |  | 1492 CE
+Gallipoli | غاليبولي | Canakkale | 1915 CE
 level: 3
 Talas | تالاس |  |  | 751 CE
 @zallaqah-sagrajas Zallaqah (Sagrajas) | الزلاقة | Zallaqa; Sagrajas |  | 1086 CE
 Yamamah | اليمامة | Yamama |  | 632 CE
 Siege of Vienna | حصار فيينا | Vienna |  | 1683 CE
+@las-navas-de-tolosa-al-iqab Las Navas de Tolosa (al-'Iqab) | العقاب | Las Navas de Tolosa; Al-Iqab |  | 1212 CE
+Marj Dabiq | مرج دابق |  |  | 1516 CE
 level: 4
 Mohács | موهاج | Mohacs |  | 1526 CE
 Chaldiran | جالديران |  |  | 1514 CE
@@ -436,10 +441,7 @@ Homs (1281) | حمص الثانية | Second Battle of Homs | 1281 CE
 Marj al-Saffar (Shaqhab) | شقحب | Shaqhab | 1303 CE
 Wadi al-Khaznadar | وادي الخزندار | Third Battle of Homs | 1299 CE
 Fall of Acre | فتح عكا | Siege of Acre | 1291 CE
-Fall of Granada | سقوط غرناطة |  | 1492 CE
-Fall of Baghdad | سقوط بغداد | Siege of Baghdad | 1258 CE
 Preveza | بروزة |  | 1538 CE
-Gallipoli | غاليبولي | Canakkale | 1915 CE
 Wadi al-Makhazin | وادي المخازن | Three Kings; Alcácer Quibir; Ksar el-Kebir | 1578 CE
 Kose Dag | كوسه داغ | Köse Dağ | 1243 CE
 Parwan | بروان |  | 1221 CE
@@ -448,10 +450,9 @@ Balakot | بالاكوت |  | 1831 CE
 Omdurman | أم درمان | Karari | 1898 CE
 Tondibi | تونديبي |  | 1591 CE
 Amorium | عمورية | 'Ammuriyah | 838 CE
+@alarcos-al-arak Alarcos (al-Arak) | الأرك | Alarcos; Al-Arak |  | 1195 CE
 level: 5
 Mansurah | المنصورة | Al-Mansurah |  | 1250 CE
-@las-navas-de-tolosa-al-iqab Las Navas de Tolosa (al-'Iqab) | العقاب | Las Navas de Tolosa; Al-Iqab |  | 1212 CE
-Marj Dabiq | مرج دابق |  |  | 1516 CE
 The Zab | الزاب | Zab; Great Zab |  | 750 CE
 @the-bridge-al-jisr The Bridge (al-Jisr) | الجسر | Al-Jisr; Battle of the Bridge |  | 634 CE
 Buwayb | البويب |  |  | 634 CE
@@ -488,7 +489,6 @@ Anwal | أنوال | Annual | 1921 CE
 level: 6
 Myriokephalon | ميريوكيفالون |  |  | 1176 CE
 Covadonga | كوفادونجا |  |  | c. 722 CE
-@alarcos-al-arak Alarcos (al-Arak) | الأرك | Alarcos; Al-Arak |  | 1195 CE
 Ullais | أليس |  |  | 633 CE
 Firaz | الفراض |  |  | 634 CE
 'Ayn al-Tamr | عين التمر | Ain al-Tamr |  | 633 CE
@@ -664,6 +664,9 @@ Abu 'Ubaydah ibn al-Jarrah | أبو عبيدة | Abu Ubaidah
 Muhammad ibn al-Qasim | محمد بن القاسم | Muhammad bin Qasim
 Baybars | بيبرس | Baibars; Al-Zahir Baybars
 Qutuz | قطز | Saif al-Din Qutuz
+Hamzah ibn 'Abd al-Muttalib | حمزة بن عبد المطلب
+Mehmed II | محمد الفاتح | Muhammad al-Fatih
+Tipu Sultan | تيبو سلطان
 level: 3
 'Uqbah ibn Nafi' | عقبة بن نافع | Uqba ibn Nafi
 Musa ibn Nusayr | موسى بن نصير | Musa bin Nusair
@@ -685,7 +688,6 @@ Shurahbil ibn Hasanah | شرحبيل بن حسنة
 Yazid ibn Abi Sufyan | يزيد بن أبي سفيان
 Hayreddin Barbarossa | خير الدين بربروس | Barbarossa; Khayr al-Din
 @abu-musa-al-ashari Abu Musa al-Ash'ari | أبو موسى الأشعري
-Hamzah ibn 'Abd al-Muttalib | حمزة بن عبد المطلب
 Al-Zubayr ibn al-'Awwam | الزبير بن العوام
 Hudhayfah ibn al-Yaman | حذيفة بن اليمان
 Dirar ibn al-Azwar | ضرار بن الأزور
@@ -704,11 +706,9 @@ Malik Kafur | ملك كافور
 Al-'Adil | الملك العادل
 Al-Ashraf Khalil | الأشرف خليل
 Qalawun | قلاوون
-Mehmed II | محمد الفاتح | Muhammad al-Fatih
 Selim I | سليم الأول
 Imam Shamil | الإمام شامل
 'Umar al-Mukhtar | عمر المختار
-Tipu Sultan | تيبو سلطان
 Nadir Shah | نادر شاه
 Ahmad Shah Durrani | أحمد شاه الدراني
 Zheng He | جنغ خه
@@ -872,7 +872,6 @@ Qansuh al-Ghawri | قانصوه الغوري | Al-Ghawri | Mamluk sultan killed 
 Tumanbay | طومان باي | Tuman Bay | The last Mamluk sultan (1517)
 Aybak | المعز أيبك | 'Izz al-Din Aybak | The first Mamluk sultan (r. 1250–1257)
 Baraka Khan | السعيد بركة خان | Al-Sa'id Barakah | Mamluk
-Solamish | العادل سلامش | Salamish | Mamluk
 Kitbugha | العادل كتبغا | Al-'Adil Kitbugha | Mamluk
 Lajin | المنصور لاجين | Al-Mansur Lajin | Mamluk
 Baybars al-Jashnakir | بيبرس الجاشنكير | Baybars II | Mamluk
@@ -880,7 +879,6 @@ Sultan Hasan | الناصر حسن | Al-Nasir Hasan | Mamluk
 Al-Ashraf Sha'ban | الأشرف شعبان |  | Mamluk
 Inal | الأشرف إينال | Al-Ashraf Inal | Mamluk
 Khushqadam | الظاهر خشقدم |  | Mamluk
-Tatar | الظاهر ططر |  | Mamluk
 level: 5
 Barsbay | الأشرف برسباي | Barsbay | Mamluk sultan (r. 1422–1438)
 Al-'Aziz bi-Allah | العزيز بالله | Al-'Aziz (Fatimid) | Fatimid caliph (r. 975–996)
@@ -903,6 +901,8 @@ Al-Ashraf Janbalat | الأشرف جنبلاط |  | Mamluk
 Tumanbay I | العادل طومان باي الأول |  | Mamluk
 Al-Nasir Muhammad ibn Qaytbay | الناصر محمد بن قايتباي |  | Mamluk
 level: 6
+Tatar | الظاهر ططر |  | Mamluk
+Solamish | العادل سلامش | Salamish | Mamluk
 Al-'Adid | العاضد لدين الله | Al-Adid | The last Fatimid caliph (r. 1160–1171)
 Al-'Aziz 'Uthman | العزيز عثمان | Al-Aziz Uthman | Ayyubid sultan, Salah al-Din's son (r. 1193–1198)
 Al-Mansur Muhammad ibn al-'Aziz | المنصور محمد بن العزيز | Al-Mansur Muhammad | Ayyubid sultan as a boy (r. 1198–1200)
@@ -936,6 +936,7 @@ Amir | الأمير | Emir; Commander |
 Jizyah | الجزية | Jizya; Poll tax |
 Bimaristan | البيمارستان | Hospital; Maristan |
 Diwan | الديوان | Divan; Government office | 'Umar's register of soldiers and stipends began the system
+Shura | الشورى | Consultation; Majlis al-Shura
 level: 3
 Shaykh al-Islam | شيخ الإسلام | Seyhulislam | The chief mufti of the Ottoman state
 Grand vizier | الصدر الأعظم | Sadrazam; Sadr-i A'zam |
@@ -946,6 +947,7 @@ Kharaj | الخراج | Land tax |
 Qadi al-qudat | قاضي القضاة | Chief judge | First held by Abu Yusuf
 Bayt al-Hikmah | بيت الحكمة | House of Wisdom | The Abbasid library and translation centre in Baghdad
 Mamluk | المماليك | Mamluks; Military slaves | Soldiers of slave origin
+Al-Khutbah | الخطبة للخليفة | Naming the caliph in the khutbah
 level: 4
 Barid | البريد | Postal service | The state's post and intelligence service
 Shurtah | الشرطة | Police; Shurta |
@@ -966,7 +968,6 @@ Suq | السوق | Market; Bazaar
 Hammam | الحمام | Public bath
 Mawali | الموالي | Clients
 Ahl al-Hall wa al-'Aqd | أهل الحل والعقد | Electors of the caliph
-Shura | الشورى | Consultation; Majlis al-Shura
 Bay'ah | البيعة | Pledge
 Diwan al-Jund | ديوان الجند | Army office
 Diwan al-Kharaj | ديوان الخراج | Land tax office
@@ -991,7 +992,6 @@ Naqabat al-hiraf | الأصناف | Guilds; Futuwwa guilds
 Futuwwah | الفتوة | Futuwwa
 Qahramanah | القهرمانة | Stewardess of the palace
 Al-Sikkah | السكة | Right of coinage
-Al-Khutbah | الخطبة للخليفة | Naming the caliph in the khutbah
 Muqasamah | المقاسمة | Crop-sharing tax
 Hima | الحمى | Protected pasture
 Diwan al-Birr | ديوان البر | Office of endowments
@@ -1748,7 +1748,7 @@ ar: اذكر حاكمًا مسلمًا في التاريخ: خليفة أو سل
 difficulty: easy
 source: Check in: C. E. Bosworth, The New Islamic Dynasties
 stopwords: sultan, caliph, king, emir, amir, shah, khalifa, the
-include: history-abbasid-caliphs=own+1, history-umayyad-caliphs=own+1 -sulayman -muhammad-ii -sulayman-al-musta-in -abd-al-rahman-v -muhammad-iii -muhammad-i-of-cordoba, history-ottoman-sultans=own+1 -mehmed-i, history-mughal-emperors=own+1, history-india-rulers=own+1, history-iran-rulers=own+1 -jahan-shah -mohammad-shah-qajar -timur-shah-durrani -ala-al-din-husayn-jahansuz, history-egypt-rulers=own+1 -al-musta-in-bi-allah -salah-al-din -al-mansur-bi-allah -al-qa-im-bi-amr-allah -al-mahdi-ubaydullah -al-zahir-li-i-zaz-din-allah, history-maghrib-andalus-rulers=own+1 -al-mansur-ibn-abi-amir -al-mu-tadid-ibn-abbad -muhammad-v-of-granada -muhammad-al-nasir
+include: history-abbasid-caliphs=own+1, history-umayyad-caliphs=own+1 -sulayman -muhammad-ii -sulayman-al-musta-in -abd-al-rahman-v -muhammad-iii -muhammad-i-of-cordoba, history-ottoman-sultans=own+1 -mehmed-i, history-mughal-emperors=own+1, history-india-rulers=own+1, history-iran-rulers=own+1 -jahan-shah -mohammad-shah-qajar -timur-shah-durrani -ala-al-din-husayn-jahansuz, history-egypt-rulers=own+1 -al-musta-in-bi-allah -salah-al-din -al-mansur-bi-allah -al-qa-im-bi-amr-allah -al-mahdi-ubaydullah -al-zahir-li-i-zaz-din-allah @tatar=5 @solamish=5, history-maghrib-andalus-rulers=own+1 -al-mansur-ibn-abi-amir -al-mu-tadid-ibn-abbad -muhammad-v-of-granada -muhammad-al-nasir
 answers:
 level: 1
 Abu Bakr al-Siddiq | أبو بكر الصديق | Abu Bakr; Abdullah ibn Uthman; Abdullah ibn Abi Quhafah
@@ -1789,6 +1789,7 @@ Alp Arslan | ألب أرسلان
 Murad II | مراد الثاني
 Mahmud of Ghazna | محمود الغزنوي | Mahmud Ghaznavi; Mahmood of Ghazni
 Bayezid I | بايزيد الأول | Yildirim Bayezid; Bayezid
+Usman dan Fodio | عثمان بن فودي | Uthman dan Fodio
 level: 4
 'Abd al-Rahman al-Nasir | عبد الرحمن الناصر | Abd al-Rahman III
 Yusuf ibn Tashfin | يوسف بن تاشفين
@@ -1806,6 +1807,8 @@ Sher Shah Suri | شير شاه سوري | Sher Shah
 Qutb al-Din Aybak | قطب الدين أيبك | Qutbuddin Aibak
 Tughril Beg | طغرل بك | Tughril
 Kilij Arslan | قلج أرسلان | Kilij Arslan I
+Ahmad al-Mansur al-Sa'di | أحمد المنصور السعدي | Ahmad al-Mansur al-Dhahabi
+Iskandar Muda | إسكندر مودا | Sultan Iskandar Muda
 level: 5
 Al-Mu'tamid ibn 'Abbad | المعتمد بن عباد | Al-Mutamid
 Ahmad ibn Tulun | أحمد بن طولون | Ibn Tulun
@@ -1813,7 +1816,6 @@ Askia Muhammad | أسكيا محمد | Askia the Great
 Ulugh Beg | أولوغ بيك
 Al-Kamil | الملك الكامل | Al-Malik al-Kamil
 Idris I | إدريس الأول | Idris ibn Abdillah
-Usman dan Fodio | عثمان بن فودي | Uthman dan Fodio
 Sayf al-Dawlah | سيف الدولة الحمداني | Sayf al-Dawla
 Muhammad ibn Tughluq | محمد بن تغلق | Muhammad bin Tughlaq
 Berke Khan | بركة خان | Berke
@@ -1823,9 +1825,7 @@ Mahmud Begada | محمود بيكرا | Mahmud Begra
 level: 6
 Ziyadat Allah I | زيادة الله الأغلبي | Ziyadatullah
 Ibrahim 'Adil Shah II | إبراهيم عادل شاه | Ibrahim Adil Shah
-Iskandar Muda | إسكندر مودا | Sultan Iskandar Muda
 Mansur Shah of Malacca | منصور شاه
-Ahmad al-Mansur al-Sa'di | أحمد المنصور السعدي | Ahmad al-Mansur al-Dhahabi
 Muzaffar al-Din Gökböri | مظفر الدين كوكبري | Gokburi; Kukburi
 near:
 Genghis Khan | He was not a Muslim; his grandson Berke was the first of his line to rule as one. | Chingiz Khan |  | لم يكن مسلمًا؛ وأول حاكم مسلم من نسله هو حفيده بركة خان.
@@ -1885,6 +1885,7 @@ Kerman | كرمان
 Tabuk | تبوك
 San'a | صنعاء
 Najran | نجران
+Kabul | كابل | Kabol
 level: 4
 Baalbek | بعلبك | Balabakk
 Beirut | بيروت
@@ -1938,12 +1939,12 @@ Tarragona | طركونة
 Fadak | فدك
 Tayma' | تيماء
 Wadi al-Qura | وادي القرى
+Tirmidh | ترمذ | Termez
 level: 5
 Nihavand | نهاوند | Nahavand
 Istakhr | إصطخر | Estakhr
 Khwarazm (Kath) | خوارزم | Khwarazm; Khwarezm
 Tashkent | الشاش | Shash; Chach
-Kabul | كابل | Kabol
 Derbent | دربند | Bab al-Abwab; Darband
 Tiflis | تفليس | Tbilisi
 Dvin | دبيل | Dabil
@@ -1987,7 +1988,6 @@ Avignon | أبنيون
 level: 6
 Sufetula (Sbeitla) | سبيطلة | Sbeitla; Subaytilah
 Brahmanabad | برهمناباد
-Tirmidh | ترمذ | Termez
 Carcassonne | قرقشونة | Qarqashunah
 Gundishapur | جنديسابور | Jundishapur; Gundeshapur
 Amida | آمد | Diyarbakir; Amid
@@ -2059,6 +2059,8 @@ Military science | فن الحرب | Warfare
 Archery | الرماية
 Horsemanship | الفروسية | Furusiyyah
 Gardening | البستنة | Horticulture; Garden design
+Inheritance shares | علم الفرائض | Faraid; Inheritance
+Rhetoric | البلاغة | Balaghah
 level: 4
 Translation | الترجمة | Tarjamah; Translating Greek books
 Clockmaking | صناعة الساعات | Clocks; Water clocks
@@ -2092,6 +2094,8 @@ Calendar making | علم التقويم
 Letter writing | الإنشاء | Insha'; Secretarial art
 Manuscript illumination | التذهيب | Miniature painting
 Hadith criticism | الجرح والتعديل
+Perfumery | صناعة العطور | Distillation; Perfume; Rose water
+Prosody | العروض | Arud
 level: 5
 Mineralogy | علم المعادن والأحجار | Gemology; Gems; Precious stones
 Automata | الآلات ذاتية الحركة | Robots; Automatic machines
@@ -2103,7 +2107,6 @@ Politics | السياسة الشرعية | Government; Siyasah; Statecraft
 Medical ethics | أدب الطبيب | Adab al-tabib
 Bookbinding | التجليد | Tajlid; Bookmaking
 Comparative religion | الملل والنحل | Milal wal-nihal; Religions
-Rhetoric | البلاغة | Balaghah
 Disputation | علم المناظرة | Munazarah; Debate
 Combinatorics | التوافيق
 Embryology | علم الأجنة
@@ -2111,13 +2114,10 @@ Physiognomy | الفراسة | Firasah
 Study of tides | علم المد والجزر | Oceanography
 Philology | فقه اللغة
 level: 6
-Inheritance shares | علم الفرائض | Faraid; Inheritance
 Meteorology | الآثار العلوية | Weather; Anwa
 Falconry | البيزرة | Bayzarah; Hunting birds
-Perfumery | صناعة العطور | Distillation; Perfume; Rose water
 Number magic squares | أعداد الوفق | Magic squares; Awfaq
 Weights and balances | علم الموازين | Balance of wisdom; Specific gravity
-Prosody | العروض | Arud
 Finding hidden water | استنباط المياه الخفية | Hydrology | The subject of al-Karaji's book
 
 === history-rashidun-era
@@ -2151,6 +2151,7 @@ Al-Husayn ibn 'Ali | الحسين بن علي
 'Abdullah ibn 'Abbas | عبد الله بن عباس | Ibn Abbas
 'Abdullah ibn Mas'ud | عبد الله بن مسعود | Ibn Masud
 Hafsah | حفصة بنت عمر
+Al-Hasan ibn 'Ali | الحسن بن علي | Hasan
 level: 3
 Abu 'Ubaydah ibn al-Jarrah | أبو عبيدة | Abu Ubaidah
 'Amr ibn al-'As | عمرو بن العاص | Amr ibn al-As; Amr bin Aas
@@ -2194,7 +2195,6 @@ Abu Musa al-Ash'ari | أبو موسى الأشعري
 The Bridge | وقعة الجسر | Al-Jisr; Battle of the Bridge
 Kufa | الكوفة | Founding of Kufa; Al-Kufah
 Basra | البصرة | Founding of Basra; Al-Basrah
-Al-Hasan ibn 'Ali | الحسن بن علي | Hasan
 Al-Qa'qa' ibn 'Amr | القعقاع بن عمرو
 Shurahbil ibn Hasanah | شرحبيل بن حسنة
 Yazid ibn Abi Sufyan | يزيد بن أبي سفيان
@@ -2218,6 +2218,7 @@ Homs | حمص
 Caesarea | قيسارية
 The siege of 'Uthman's house | يوم الدار | Yawm al-Dar
 Umm Haram bint Milhan | أم حرام بنت ملحان
+Sophronius | صفرونيوس | Patriarch Sophronius; Sufruniyus
 level: 5
 Chains (Dhat al-Salasil) | ذات السلاسل | Dhat al-Salasil; Battle of Chains
 Buzakhah | بزاخة | Buzakha
@@ -2251,7 +2252,6 @@ Ullays | أليس | Ulays; River of blood
 Sufetula | سبيطلة | Sbeitla; Subaytilah
 Al-Firad | الفراض | Firaz
 Mahan | باهان | Vahan; Bahan
-Sophronius | صفرونيوس | Patriarch Sophronius; Sufruniyus
 Al-Jabiyah | الجابية | Jabiya
 Al-Buwayb | البويب | Buwaib
 Al-Khirrit ibn Rashid | الخريت بن راشد
@@ -2454,6 +2454,7 @@ Domes | القباب | Ribbed vaults
 Polo | البولو
 Forceps | الملقط
 Celestial globe | الكرة السماوية | Globes
+Coffee houses | المقاهي | Cafes; Coffee shops
 level: 4
 Decimal fractions | الكسور العشرية | Decimals
 Code-breaking | تحليل الشفرات | Cryptography; Cryptanalysis; Frequency analysis
@@ -2501,7 +2502,6 @@ Damascus steel | الفولاذ الدمشقي | Steel; Swords
 Quadrant | الربع المجيب | Quadrants; Sextant
 Clinical notes and trials | التجارب السريرية | Clinical trials; Medical records
 Checking hadith chains | نقد الأسانيد | Isnad; Isnad criticism
-Coffee houses | المقاهي | Cafes; Coffee shops
 Encyclopaedias | الموسوعات | Encyclopedia
 Marbled paper | الإبرو | Ebru; Paper marbling
 Geared mills | الطواحين المسننة | Gears; Gear
@@ -2570,6 +2570,8 @@ Ahmad Shah Massoud | أحمد شاه مسعود
 Fatima Jinnah | فاطمة جناح
 Sharif Husayn | الشريف حسين بن علي | Hussein bin Ali
 Shah Waliullah | شاه ولي الله الدهلوي
+Ahmad 'Urabi | أحمد عرابي | Urabi Pasha
+Ahmad Yasin | أحمد ياسين | Ahmed Yassin
 level: 4
 Dipo Negoro | ديبونيغورو | Diponegoro; Prince Diponegoro
 Sayyid Ahmad Barelvi | أحمد بن عرفان الشهيد | Syed Ahmad Shaheed; Sayyid Ahmad Shahid
@@ -2625,15 +2627,14 @@ Agus Salim | أغوس سالم
 Dzhokhar Dudayev | جوهر دوداييف
 Aslan Maskhadov | أصلان مسخادوف
 Ismail Gasprinsky | إسماعيل غصبرالي | Gaspirali
+Tuanku Imam Bonjol | إمام بونجول | Imam Bonjol
 level: 5
 Muhammad ibn 'Ali al-Sanusi | محمد بن علي السنوسي | Al-Sanusi
 Ahmad al-Sharif al-Sanusi | أحمد الشريف السنوسي
-Ahmad 'Urabi | أحمد عرابي | Urabi Pasha
 Yusuf al-'Azmah | يوسف العظمة
 Shaykh Mansur | الشيخ منصور | Sheikh Mansur of Chechnya; Imam Mansur
 Amadou Bamba | أحمدو بمبا | Ahmadu Bamba
 Shukri al-Quwatli | شكري القوتلي
-Ahmad Yasin | أحمد ياسين | Ahmed Yassin
 'Allal al-Fasi | علال الفاسي
 Teuku Umar | تيوكو عمر
 Cut Nyak Dhien | تجوت نياك ضين | Cut Nyak Dien
@@ -2656,7 +2657,6 @@ Musa Bigiev | موسى جار الله | Musa Jarullah
 Ismail al-Azhari | إسماعيل الأزهري
 Salah Ben Youssef | صالح بن يوسف
 level: 6
-Tuanku Imam Bonjol | إمام بونجول | Imam Bonjol
 Seku Amadu | سيكو أحمدو | Seku Ahmadu
 Abd al-Rahman al-Mahdi | عبد الرحمن المهدي
 Modibbo Adama | مودبو آدم
@@ -2705,6 +2705,7 @@ Barley | الشعير
 Garlic | الثوم
 Onions | البصل
 Jewels | المجوهرات
+Honey | العسل
 level: 3
 Cinnamon | القرفة
 Saffron | الزعفران
@@ -2743,6 +2744,8 @@ Armour | الدروع | Mail coats
 Tiles | البلاط
 Ink | الحبر
 Shawls | الشالات | Kashmir shawls
+Kohl | الكحل | Antimony
+Mangoes | المانجو | Mango
 level: 4
 Copper | النحاس
 Iron | الحديد
@@ -2760,7 +2763,6 @@ Nutmeg | جوزة الطيب
 Cardamom | الهيل
 Watermelon | البطيخ | Melons
 Soap | الصابون | Nabulsi soap; Aleppo soap
-Honey | العسل
 Teak wood | الساج | Wood; Timber
 Millet | الدخن
 Hazelnuts | البندق
@@ -2788,6 +2790,7 @@ Beeswax | الشمع | Wax
 Senna | السنا
 Aloes | الصبر | Aloe vera
 Vinegar | الخل
+Tamarind | التمر الهندي
 level: 5
 Turquoise | الفيروز
 Kola nuts | جوز الكولا | Kola
@@ -2797,7 +2800,6 @@ Coral | المرجان
 Tortoiseshell | صدف السلحفاة
 Ebony | الأبنوس
 Tin | القصدير
-Mangoes | المانجو | Mango
 Coconuts | جوز الهند | Coconut
 Artichokes | الخرشوف | Artichoke
 Brocade | الديباج
@@ -2817,7 +2819,6 @@ Cubeb | الكبابة
 Rhubarb | الراوند | Rhubarb root
 Manna | المن
 Jade | اليشم
-Kohl | الكحل | Antimony
 Wars dye | الورس | Wars
 level: 6
 Cowrie shells | الودع | Cowries
@@ -2826,7 +2827,6 @@ Mercury | الزئبق | Quicksilver
 Ostrich feathers | ريش النعام | Ostrich eggs
 Attabi cloth | العتابي | Tabby cloth
 Lac | اللك
-Tamarind | التمر الهندي
 Carnelian | العقيق | Aqeeq; Agate
 Dragon's blood | دم الأخوين
 Tutty | التوتياء | Zinc oxide
@@ -2974,6 +2974,7 @@ Jalal al-Din Khalji | جلال الدين الخلجي | Jalaluddin Khilji
 Muhammad ibn al-Qasim | محمد بن القاسم الثقفي | Muhammad bin Qasim | Governor who opened Sindh
 Chand Bibi | جاند بيبي | Regent of Bijapur and Ahmadnagar
 Islam Shah Suri | إسلام شاه سوري
+Mir Jafar | مير جعفر
 level: 4
 Farrukhsiyar | فرخ سير
 Jahandar Shah | جهاندار شاه
@@ -3029,7 +3030,6 @@ Yusuf 'Adil Shah | يوسف عادل شاه
 Ahmad Nizam Shah | أحمد نظام شاه
 Abu al-Hasan Qutb Shah | أبو الحسن قطب شاه | Tana Shah
 Alivardi Khan | علي وردي خان
-Mir Jafar | مير جعفر
 Mir Qasim | مير قاسم
 Shuja al-Dawlah | شجاع الدولة
 Kayqubad | كيقباد | Muizz al-Din Qaiqabad
@@ -3175,6 +3175,7 @@ Dhu al-Rummah | ذو الرمة
 Tangier | طنجة
 Al-Ramlah | الرملة | Ramla
 The Berber Revolt | ثورة البربر
+Mu'awiyah II | معاوية بن يزيد
 level: 5
 Shabib al-Shaybani | شبيب بن يزيد الشيباني | Shabib the Kharijite
 Dayr al-Jamajim | دير الجماجم
@@ -3207,7 +3208,6 @@ Al-Kumayt | الكميت الأسدي
 Khirbat al-Minyah | خربة المنية | 'Ayn al-Minyah
 level: 6
 Khazir | الخازر | Battle of Khazir
-Mu'awiyah II | معاوية بن يزيد
 Al-Azariqah | الأزارقة | Azraqites; Nafi ibn al-Azraq
 Qasr al-Hayr | قصر الحير | Qasr al-Hayr al-Sharqi
 Raja' ibn Haywah | رجاء بن حيوة
@@ -3247,6 +3247,7 @@ Al-Ghazali | الغزالي | Imam Ghazali
 Zubaydah | زبيدة | Zubayda
 One Thousand and One Nights | ألف ليلة وليلة | Arabian Nights; 1001 Nights
 Seljuks | السلاجقة | Seljuqs
+Al-Tabari | الطبري
 level: 3
 Al-Mutawakkil | المتوكل
 Al-Mahdi | المهدي
@@ -3295,7 +3296,6 @@ Al-Ma'mun's war with al-Amin | الفتنة بين الأمين والمأمون
 Qatr al-Nada | قطر الندى
 Buran | بوران بنت الحسن
 Fakhkh | معركة فخ | The Battle of Fakhkh
-Al-Tabari | الطبري
 Sibawayh | سيبويه
 Al-Kisa'i | الكسائي
 Al-Asma'i | الأصمعي
@@ -3416,6 +3416,7 @@ Almeria | المرية
 Poitiers | بلاط الشهداء | Tours
 The Inquisition | محاكم التفتيش | Spanish Inquisition
 Al-Mu'tamid ibn 'Abbad | المعتمد بن عباد
+Abu al-Baqa' al-Rundi | أبو البقاء الرندي
 level: 4
 Ibn Zaydun | ابن زيدون
 Wallada | ولادة بنت المستكفي | Walladah
@@ -3445,6 +3446,7 @@ Torre del Oro | برج الذهب | Tower of Gold
 The Expulsion of 1609 | طرد الموريسكيين | Expulsion of the Moriscos
 Aljamiado | الألخميادو
 The Water Court | محكمة المياه ببلنسية | Tribunal of the Waters
+Tarif ibn Malik | طريف بن مالك | Tarif; Tarifa
 level: 5
 The Reservoir revolt | هيج الربض | Al-Rabad; Arrabal revolt
 'Umar ibn Hafsun | عمر بن حفصون | Ibn Hafsun
@@ -3459,7 +3461,6 @@ Yusuf al-Fihri | يوسف الفهري
 Musa ibn Abi al-Ghassan | موسى بن أبي الغسان
 Hasday ibn Shaprut | حسداي بن شبروط
 Al-Turtushi | الطرطوشي
-Abu al-Baqa' al-Rundi | أبو البقاء الرندي
 Ronda | رندة
 Denia | دانية
 Ibn Bajjah | ابن باجة | Avempace
@@ -3470,7 +3471,6 @@ Rio Salado | معركة طريف | Tarifa 1340
 level: 6
 Ibn Mardanish | ابن مردنيش | King Lobo; Rey Lobo
 Munuza | منوسة
-Tarif ibn Malik | طريف بن مالك | Tarif; Tarifa
 Ibn Hud | ابن هود | Al-Mutawakkil ibn Hud
 Ibn Humeya | محمد بن أمية | Aben Humeya
 Fraxinetum | فراكسينيتوم
@@ -3577,6 +3577,8 @@ Astrakhan | أستراخان
 Kazan | قازان
 Khiva | خيوة
 Elbistan | معركة أبلستين | Abulustayn
+Kose Dag | كوسه داغ
+Parwan | بروان
 level: 5
 Sarai | سراي
 Abaqa | أباقا
@@ -3617,8 +3619,6 @@ Terken Khatun | تركان خاتون
 level: 6
 Inalchuq | ينال خان | Governor of Otrar
 Baiju | بايجو
-Kose Dag | كوسه داغ
-Parwan | بروان
 Tarmashirin | طرمشيرين
 Nogai | نوغاي
 Yalavach | محمود يلواج | Mahmud Yalavach
@@ -3630,7 +3630,7 @@ ar: اذكر حاكمًا أو دولة أو مدينة أو عالمًا أو �
 difficulty: hard
 source: Check in: Nehemia Levtzion and Randall Pouwels (eds), The History of Islam in Africa; UNESCO General History of Africa
 stopwords: the, of, empire, sultanate, kingdom, king, city
-include: geography-africa-cities=own
+include: geography-africa-cities=own @hargeisa=5
 answers:
 level: 1
 Mansa Musa | منسا موسى
@@ -3949,6 +3949,8 @@ The Palestine Liberation Organization | منظمة التحرير الفلسطي
 Turkey's War of Independence | حرب الاستقلال التركية | Turkish War of Independence
 @the-yemeni-civil-war The Houthi war | حرب الحوثيين | Houthis
 Uyghur detention camps | معسكرات احتجاز الأويغور | Xinjiang camps
+Palestinian Authority | السلطة الفلسطينية | PLO
+Sabra and Shatila | صبرا وشاتيلا
 level: 4
 Al-Aqsa arson | حريق المسجد الأقصى | 1969
 Oslo Accords | اتفاقية أوسلو
@@ -3994,6 +3996,8 @@ World Assembly of Muslim Youth | الندوة العالمية للشباب ال
 The Babri Mosque demolition | هدم المسجد البابري | Babri Masjid
 Halabja | هجوم حلبجة
 Hama 1982 | مجزرة حماة
+Objectives Resolution | قرار الأهداف
+Round Table Conferences | مؤتمرات المائدة المستديرة
 level: 5
 Sanusi movement | الحركة السنوسية | Sanusiyyah
 Aligarh Movement | حركة عليكرة | Aligarh
@@ -4006,9 +4010,7 @@ Moro conflict | قضية مورو | Moro; Bangsamoro
 Black September | أيلول الأسود
 Anglo-Afghan war of 1919 | الحرب الأفغانية الثالثة | Third Afghan War
 Constitutional Revolution of Iran | الثورة الدستورية
-Palestinian Authority | السلطة الفلسطينية | PLO
 Deir Yassin | مذبحة دير ياسين
-Sabra and Shatila | صبرا وشاتيلا
 East Turkestan Republic | تركستان الشرقية | East Turkestan; Uyghurs
 The Battle of Maysalun | معركة ميسلون | Maysalun
 The Setif massacre | مجازر سطيف | Sétif
@@ -4024,8 +4026,6 @@ The Bangsamoro region | إقليم بانغسامورو | BARMM
 The Treaty of Jeddah | معاهدة جدة
 level: 6
 Basmachi | حركة البسماتشي
-Round Table Conferences | مؤتمرات المائدة المستديرة
-Objectives Resolution | قرار الأهداف
 The adhan in Turkish | الأذان بالتركية
 D-8 | مجموعة الثماني الإسلامية | Developing Eight
 Sarekat Islam | ساريكات إسلام
@@ -4085,6 +4085,8 @@ Emperor | الإمبراطور
 Khalifat Rasul Allah | خليفة رسول الله | Successor of the Messenger
 Treasurer | خازن بيت المال | Khazin
 Ambassador | السفير | Envoy
+Wali al-'Ahd | ولي العهد | Crown prince; Heir
+Pir | البير
 level: 4
 Sipahi | السباهي
 Beylerbey | بكلربكي
@@ -4171,7 +4173,6 @@ Muhrdar | المهردار | Muhurdar; Keeper of the seal
 Khazindar | الخازندار
 Mihmandar | المهمندار | Mihmandar
 Katib al-Sirr | كاتب السر | Secretary of the secrets
-Pir | البير
 Makhdum | المخدوم
 Mukhtar | المختار
 Muhassil | المحصل
@@ -4182,7 +4183,6 @@ Jamdar | الجمدار
 Tawashi | الطواشي
 Ra's Nawbah | رأس نوبة
 Subasi | صوباشي
-Wali al-'Ahd | ولي العهد | Crown prince; Heir
 Khwansalar | الخوانسالار | Khansalar
 Bitikchi | البيتكجي
 
@@ -4301,6 +4301,7 @@ Zenata | زناتة
 Sanhajah | صنهاجة
 Masmudah | المصامدة
 Kutamah | كتامة
+Barqah | برقة | Cyrenaica
 level: 5
 Kusaylah | كسيلة
 Zuhayr ibn Qays | زهير بن قيس البلوي
@@ -4336,7 +4337,6 @@ Midrarids | المدراريون | Banu Midrar
 Aghmat | أغمات
 Tinmel | تينملل
 Wattasids | الوطاسيون | Wattasid
-Barqah | برقة | Cyrenaica
 Abu Hammu Musa II | أبو حمو موسى الثاني
 Bu Himara | بو حمارة
 Salih ibn Tarif | صالح بن طريف
@@ -4446,6 +4446,7 @@ Behzad | بهزاد
 Shaykh Baha'i | بهاء الدين العاملي | Baha' al-Din al-'Amili
 Tahmasp II | طهماسب الثاني
 Pari Khan Khanum | بري خان خانم
+Hormuz | هرمز | Capture of Hormuz
 level: 5
 Israil ibn Seljuk | إسرائيل بن سلجوق | Arslan Israil
 Tutush | تتش
@@ -4483,7 +4484,6 @@ Fakhr al-Mulk | فخر الملك
 Mir 'Imad | مير عماد الحسني
 Alqas Mirza | القاص ميرزا
 level: 6
-Hormuz | هرمز | Capture of Hormuz
 Saltukids | السلتوقيون
 Mengujekids | المنكوجكيون
 Isma'il II | إسماعيل الثاني
@@ -4613,6 +4613,7 @@ Yusuf Ma Dexin | يوسف ما ديكسين | Ma Dexin
 Ma Mingxin | ما مينغ شين
 Dungan Revolt | ثورة الدونغان
 Bai Chongxi | باي تشونغ شي
+Malik al-Salih | الملك الصالح | First ruler of Pasai
 level: 5
 Sunan Gunung Jati | سونان غونونغ جاتي
 Sunan Giri | سونان غيري
@@ -4649,7 +4650,6 @@ Qingjing Mosque | مسجد تشينغ جينغ | Ashab Mosque
 Bacan | باتشان
 level: 6
 Fatimah bint Maymun | فاطمة بنت ميمون | Leran gravestone
-Malik al-Salih | الملك الصالح | First ruler of Pasai
 Peureulak | برلاك | Perlak
 Nahrasiyah | نهرسية
 Snouck Hurgronje | سنوك هورخرونيه
@@ -5073,6 +5073,8 @@ Siqayah | السقاية | Giving water to pilgrims
 The Ma'rib Dam | سد مأرب | Marib Dam
 Al-Hirah | الحيرة
 The Nabataeans | الأنباط | Nabateans; Petra
+'Amr ibn Kulthum | عمرو بن كلثوم | Amr bin Kulthum | Poet of a Mu'allaqah and chief of Taghlib
+Tarafah | طرفة بن العبد | Tarafah ibn al-Abd; Tarafa | Poet of a Mu'allaqah, killed young
 level: 4
 'Amr ibn Luhayy | عمرو بن لحي | Amr bin Luhay | He brought idols to Makkah | Sahih al-Bukhari 3521
 Isaf and Na'ilah | إساف ونائلة | Isaf; Nailah | Two idols by Zamzam | Ibn Hisham, al-Sirah; Sahih Muslim 1277
@@ -5122,8 +5124,6 @@ level: 5
 Wasilah | الوصيلة | Wasila animal | An animal kept for the idols | Qur'an 5:103; Sahih al-Bukhari 4623
 Ham | الحام | Hami; Al-Ham | A stallion camel let go for the idols | Qur'an 5:103; Sahih al-Bukhari 4623
 Dhu al-Khalasah | ذو الخلصة | Dhul Khalasa; Zul Khalasa | Idol house in Yemen, "the Yemeni Ka'bah" | Sahih al-Bukhari 3020
-Tarafah | طرفة بن العبد | Tarafah ibn al-Abd; Tarafa | Poet of a Mu'allaqah, killed young
-'Amr ibn Kulthum | عمرو بن كلثوم | Amr bin Kulthum | Poet of a Mu'allaqah and chief of Taghlib
 The Hums | الحمس | Hums; Al-Hums | Quraysh, who would not stand at 'Arafah | Sahih al-Bukhari 4520
 Rifadah | الرفادة | Feeding the pilgrims | Feeding the pilgrims, an office of Quraysh
 Hijabah | الحجابة | Sidanah; Keeping the keys of the Kaaba | Keeping the Ka'bah and its key

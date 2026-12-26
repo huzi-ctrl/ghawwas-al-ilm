@@ -2681,6 +2681,16 @@ al-fawa-id-al-bahiyyah | الفوائد البہیہ
 abjad-al-ulum | ابجد العلوم
 mir-at-al-mafatih | مرعاۃ المفاتیح
 athar-al-sunan | آثار السنن
+hisn-al-muslim | حصن المسلم | حصن مسلم
+fada-il-e-a-mal | فضائل اعمال | تبلیغی نصاب; فضائل الاعمال
+hayat-al-sahabah | حیات الصحابہ | حیاۃ الصحابہ
+ma-alim-fi-al-tariq | معالم فی الطریق | جادہ و منزل
+al-silsilah-al-sahihah | سلسلہ احادیث صحیحہ | السلسلۃ الصحیحہ
+safwat-al-tafasir | صفوۃ التفاسیر
+al-lu-lu-wa-al-marjan | اللؤلؤ والمرجان | لؤلؤ و مرجان
+al-nahw-al-wadih | النحو الواضح
+fiqh-al-zakah | فقہ الزکاۃ | فقہ زکوۃ
+al-halal-wa-al-haram-fi-al-islam | الحلال والحرام فی الاسلام | اسلام میں حلال و حرام
 
 === books-sharh
 prompt: کسی ایسی کتاب کا نام بتائیں جو کسی کتاب یا حدیث کی شرح یا حاشیہ ہو
@@ -3227,6 +3237,15 @@ makarim-al-akhlaq-of-ibn-abi-al-dunya | مکارم الاخلاق لابن اب�
 muhasabat-al-nafs | محاسبۃ النفس
 qasr-al-amal | قصر الامل
 mukhtasar-qiyam-al-layl | مختصر قیام اللیل
+sahih-al-bukhari | صحیح بخاری | بخاری; بخاری شریف
+sahih-muslim | صحیح مسلم | مسلم; مسلم شریف
+sunan-abi-dawud | سنن ابی داؤد | ابو داؤد; ابو داؤد شریف; سنن ابو داؤد
+jami-al-tirmidhi | جامع ترمذی | ترمذی; ترمذی شریف; سنن ترمذی
+sunan-ibn-majah | سنن ابن ماجہ | ابن ماجہ; ابن ماجہ شریف
+musnad-ahmad | مسند احمد | مسند
+al-adab-al-mufrad | الادب المفرد
+sunan-al-darimi | سنن دارمی | مسند دارمی
+musannaf-abd-al-razzaq | مصنف عبد الرزاق
 
 === books-century-4
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف چوتھی صدی ہجری (913 تا 1010ء) میں فوت ہوئے
@@ -3409,6 +3428,14 @@ al-afrad-of-al-daraqutni | الافراد للدارقطنی
 dala-il-al-nubuwwah-of-al-firyabi | دلائل النبوۃ للفریابی
 tabaqat-al-asma-al-mufradah | طبقات الاسماء المفردہ
 al-nawazil-of-abu-al-layth | النوازل | نوازل سمرقندی
+sunan-al-nasa-i | سنن نسائی | نسائی; مجتبیٰ; نسائی شریف
+sahih-ibn-khuzaymah | صحیح ابن خزیمہ | ابن خزیمہ
+sahih-ibn-hibban | صحیح ابن حبان | ابن حبان
+al-mu-jam-al-kabir | المعجم الکبیر | معجم طبرانی
+sunan-al-daraqutni | سنن دارقطنی | دارقطنی
+musnad-abi-ya-la | مسند ابی یعلیٰ
+sharh-ma-ani-al-athar | شرح معانی الآثار
+sharh-mushkil-al-athar | شرح مشکل الآثار | مشکل الآثار
 
 === books-century-5
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف پانچویں صدی ہجری (1010 تا 1107ء) میں فوت ہوئے
@@ -3581,6 +3608,9 @@ musnad-abi-hanifah | مسند ابی حنیفہ
 al-tibb-al-nabawi-of-abu-nu-aym | الطب النبوی لابی نعیم
 al-musnad-al-mustakhraj-ala-sahih-muslim | المسند المستخرج علیٰ صحیح مسلم
 tafsir-al-muwatta-of-al-qanazi-i | تفسیر الموطا للقنازعی
+al-mustadrak | المستدرک علیٰ الصحیحین | المستدرک; مستدرک حاکم
+al-sunan-al-kubra-of-al-bayhaqi | السنن الکبریٰ للبیہقی | السنن الکبریٰ; سنن بیہقی
+al-qanun-fi-al-tibb | القانون فی الطب | القانون
 
 === books-mukhtasar
 prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام سے ظاہر ہو کہ اس میں بات سمیٹی، چھانٹی یا نکھاری گئی ہے (مختصر، تلخیص، تہذیب…)
@@ -3892,6 +3922,9 @@ al-ma-arif-al-aqliyyah | المعارف العقلیہ
 risalat-al-tayr | رسالۃ الطیر | الطیر
 yaqut-al-ta-wil | یاقوت التاویل فی تفسیر التنزیل | یاقوت التاویل
 al-waqf-wa-al-ibtida-of-al-ghazali | الوقف والابتداء للغزالی
+tahafut-al-falasifah | تہافت الفلاسفہ
+tahafut-al-tahafut | تہافت التہافت
+masabih-al-sunnah | مصابیح السنہ
 
 === books-century-7
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف ساتویں صدی ہجری (1204 تا 1301ء) میں فوت ہوئے
@@ -4036,6 +4069,11 @@ sharh-musnad-al-shafi-i-of-al-rafi-i | شرح مسند الشافعی للراف
 al-muyassar-fi-sharh-masabih-al-sunnah | المیسر فی شرح مصابیح السنہ
 shawahid-al-tawdih | شواہد التوضیح والتصحیح لمشکلات الجامع الصحیح | شواہد التوضیح
 al-mutawari-ala-abwab-al-bukhari | المتواری علیٰ ابواب البخاری
+riyad-al-salihin | ریاض الصالحین
+al-arba-in-al-nawawiyyah | الاربعون النوویہ | اربعین نووی; چالیس حدیثیں; الاربعین النوویہ
+al-adhkar | الاذکار
+sharh-sahih-muslim | المنہاج شرح صحیح مسلم بن الحجاج | شرح صحیح مسلم; المنہاج شرح صحیح مسلم
+al-targhib-wa-al-tarhib | ترغیب و ترہیب | الترغیب والترہیب
 
 === books-century-8
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف آٹھویں صدی ہجری (1301 تا 1398ء) میں فوت ہوئے
@@ -4264,6 +4302,13 @@ raf-al-yadayn-fi-al-salah | رفع الیدین فی الصلاۃ
 sifat-al-munafiqin | صفات المنافقین
 sigh-al-hamd | صیغ الحمد
 fa-idah-jalilah-fi-qawa-id-al-asma-al-husna | فائدۃ جلیلۃ فی قواعد الاسماء الحسنیٰ
+al-ajurrumiyyah | الآجرومیہ | آجرومیہ
+mishkat-al-masabih | مشکاۃ المصابیح | مشکوٰۃ المصابیح; مشکوٰۃ; مشکوٰۃ شریف; مشکاۃ
+jami-al-ulum-wa-al-hikam | جامع العلوم والحکم | جامع العلوم
+al-kaba-ir | الکبائر
+al-tibb-al-nabawi | الطب النبوی | طب نبوی
+sharh-ibn-aqil | شرح ابن عقیل | ابن عقیل
+nasb-al-rayah | نصب الرایہ
 
 === books-guide-titles
 prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام میں آغاز، بنیاد، راستے، منزل، کنجی، رہنمائی یا کفایت کا وعدہ ہو (بدایہ، اساس، نہایہ، غایہ، مفتاح، کفایہ…)
@@ -4596,6 +4641,10 @@ al-i-lam-bi-fawa-id-umdat-al-ahkam | الاعلام بفوائد عمدۃ الا
 fatawa-al-burzuli | فتاویٰ برزلی | نوازل برزلی
 majma-al-bahrayn-fi-zawa-id-al-mu-jamayn | مجمع البحرین فی زوائد المعجمین
 masabih-al-jami | مصابیح الجامع
+fath-al-bari | فتح الباری
+bulugh-al-maram | بلوغ المرام
+umdat-al-qari | عمدۃ القاری
+al-hisn-al-hasin | الحصن الحصین | حصن حصین
 
 === books-century-10
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف دسویں صدی ہجری (1495 تا 1592ء) میں فوت ہوئے
@@ -4727,6 +4776,8 @@ al-shamarikh-fi-ilm-al-tarikh | الشماریخ فی علم التاریخ
 al-mudraj-ila-al-mudraj | المدرج الیٰ المدرج
 dhamm-al-maks | ذم المکس
 lubb-al-lubab-fi-tahrir-al-ansab | لب اللباب فی تحریر الانساب
+al-jami-al-saghir | الجامع الصغیر
+irshad-al-sari | ارشاد الساری
 
 === books-century-12
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف 1000 سے 1300 ہجری (1592 تا 1883ء) کے درمیان فوت ہوئے
@@ -4897,6 +4948,12 @@ akhbar-al-akhyar | اخبار الاخیار
 sullam-al-ulum | سلم العلوم
 sawati-al-ilham | سواطع الالہام
 al-shams-al-bazighah | الشمس البازغہ
+nayl-al-awtar | نیل الاوطار
+subul-al-salam | سبل السلام
+thalathat-al-usul | ثلاثۃ الاصول
+mirqat-al-mafatih | مرقاۃ المفاتیح | مرقات
+fayd-al-qadir | فیض القدیر
+kashf-al-khafa | کشف الخفاء
 
 === books-fatawa
 prompt: فتاویٰ کے کسی مجموعے کا نام بتائیں

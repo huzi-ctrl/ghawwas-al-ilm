@@ -45,6 +45,11 @@ Al-Ajurrumiyyah | الآجرومية | Ajrumiyyah; Ajurrumiyya |  | Ibn Ajurrum
 The Rihla of Ibn Battuta | رحلة ابن بطوطة | Rihla; Rihlah; Travels of Ibn Battuta |  | Ibn Battuta
 Kitab al-Jabr wa al-Muqabalah | كتاب الجبر والمقابلة | Al-Jabr |  | Al-Khwarizmi
 @al-itqan-fi-ulum-al-quran Al-Itqan fi 'Ulum al-Qur'an | الإتقان في علوم القرآن | Al-Itqan |  | Al-Suyuti
+Al-Isabah | الإصابة | Isabah |  | Ibn Hajar
+Al-Jazariyyah | الجزرية | Muqaddimah al-Jazariyyah |  | Ibn al-Jazari
+Al-Mustasfa | المستصفى |  |  | Al-Ghazali
+Hilyat al-Awliya' | حلية الأولياء | Hilyah |  | Abu Nu'aym
+The Risalah of Ibn Abi Zayd | رسالة ابن أبي زيد | Risalah of Ibn Abi Zayd; Risala al-Qayrawani |  | Ibn Abi Zayd al-Qayrawani
 level: 4
 Al-Mabsut | المبسوط | Mabsut |  | Al-Sarakhsi
 Al-Majmu' | المجموع | Majmu Sharh al-Muhadhdhab |  | Al-Nawawi
@@ -69,23 +74,18 @@ Lisan al-'Arab | لسان العرب |  |  | Ibn Manzur
 @al-kitab-sibawayh Al-Kitab (Sibawayh) | الكتاب لسيبويه | Kitab Sibawayh; Sibawayh |  | Sibawayh
 Alfiyyat Ibn Malik | ألفية ابن مالك | Alfiyyah |  | Ibn Malik
 Tuhfat al-Atfal | تحفة الأطفال |  |  | Al-Jamzuri
+@mujam-al-buldan Mu'jam al-Buldan | معجم البلدان |  |  | Yaqut al-Hamawi
+@wafayat-al-ayan Wafayat al-A'yan | وفيات الأعيان |  |  | Ibn Khallikan
 level: 5
 Tahdhib al-Kamal | تهذيب الكمال |  |  | Al-Mizzi
-Al-Isabah | الإصابة | Isabah |  | Ibn Hajar
-The Risalah of Ibn Abi Zayd | رسالة ابن أبي زيد | Risalah of Ibn Abi Zayd; Risala al-Qayrawani |  | Ibn Abi Zayd al-Qayrawani
 Qut al-Qulub | قوت القلوب |  |  | Abu Talib al-Makki
-Hilyat al-Awliya' | حلية الأولياء | Hilyah |  | Abu Nu'aym
-Al-Mustasfa | المستصفى |  |  | Al-Ghazali
 Al-Burhan | البرهان |  |  | Al-Juwayni
 Al-Furuq | الفروق |  |  | Al-Qarafi
 @al-ashbah-wa-al-nazair Al-Ashbah wa al-Naza'ir | الأشباه والنظائر |  |  | Al-Suyuti; Ibn Nujaym
 Kashf al-Zunun | كشف الظنون |  |  | Hajji Khalifa
 Al-Fihrist | الفهرست | Fihrist |  | Ibn al-Nadim
 Al-Shatibiyyah | الشاطبية | Shatibiyya |  | Abu al-Qasim al-Shatibi
-Al-Jazariyyah | الجزرية | Muqaddimah al-Jazariyyah |  | Ibn al-Jazari
 level: 6
-@wafayat-al-ayan Wafayat al-A'yan | وفيات الأعيان |  |  | Ibn Khallikan
-@mujam-al-buldan Mu'jam al-Buldan | معجم البلدان |  |  | Yaqut al-Hamawi
 near:
 Sahih al-Bukhari | A hadith collection; this question asks for other books. | Bukhari |  | من كتب الحديث، والسؤال عن غيرها من الكتب.
 Riyad as-Salihin | A hadith collection; this question asks for other books. | Riyadh us Saliheen |  | من كتب الحديث، والسؤال عن غيرها من الكتب.
@@ -129,6 +129,8 @@ Ahsan al-Bayan | أحسن البيان |  | By Salah al-Din Yusuf, in Urdu
 Tadabbur-e-Qur'an | تدبر القرآن | Tadabbur al-Quran | By Amin Ahsan Islahi, in Urdu
 Tarjuman al-Qur'an | ترجمان القرآن |  | By Abul Kalam Azad, in Urdu
 Hashiyat al-Sawi | حاشية الصاوي على الجلالين | Hashiyat al-Sawi ala al-Jalalayn | By al-Sawi (d. 1241)
+Bayan al-Qur'an | بيان القرآن | Bayan ul Quran; Bayanul Quran | By Ashraf 'Ali Thanawi (d. 1943), in Urdu | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Tafsir-e-Uthmani | التفسير العثماني | Tafseer-e-Usmani; Tafsir-i Usmani; Tafsir Uthmani | Notes by Shabbir Ahmad 'Uthmani (d. 1949) on Mahmud al-Hasan's Urdu translation | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 level: 4
 Al-Muharrar al-Wajiz | المحرر الوجيز | Tafsir Ibn 'Atiyyah | By Ibn 'Atiyyah (d. 541)
 Zad al-Masir | زاد المسير | Tafsir Ibn al-Jawzi | By Ibn al-Jawzi (d. 597)
@@ -200,8 +202,6 @@ Rawa'i' al-Tafsir | روائع التفسير | Tafsir Ibn Rajab | Gathered from
 Al-Lubab fi 'Ulum al-Kitab | اللباب في علوم الكتاب | Tafsir Ibn 'Adil | By Ibn 'Adil (d. after 880) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Ghara'ib al-Qur'an wa Ragha'ib al-Furqan | غرائب القرآن ورغائب الفرقان | Tafsir al-Nisaburi | By Nizam al-Din al-Nisaburi (d. 850) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Al-Siraj al-Munir | السراج المنير | Tafsir al-Khatib al-Shirbini | By al-Khatib al-Shirbini (d. 977) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
-Bayan al-Qur'an | بيان القرآن | Bayan ul Quran; Bayanul Quran | By Ashraf 'Ali Thanawi (d. 1943), in Urdu | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
-Tafsir-e-Uthmani | التفسير العثماني | Tafseer-e-Usmani; Tafsir-i Usmani; Tafsir Uthmani | Notes by Shabbir Ahmad 'Uthmani (d. 1949) on Mahmud al-Hasan's Urdu translation | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Awdah al-Tafasir | أوضح التفاسير |  | By Muhammad 'Abd al-Latif al-Khatib (d. 1402) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Al-Nahr al-Madd | النهر الماد من البحر |  | Abu Hayyan's own abridgement (d. 745)
 Al-Futuhat al-Ilahiyyah | الفتوحات الإلهية | Hashiyat al-Jamal ala al-Jalalayn | By Sulayman al-Jamal (d. 1204)
@@ -552,6 +552,7 @@ Lawami' al-Anwar al-Bahiyyah | لوامع الأنوار البهية | Lawami a
 Ma'arij al-Qabul | معارج القبول |  | By Hafiz al-Hakami (d. 1377)
 Al-Musayarah | المسايرة |  | By Ibn al-Humam (d. 861)
 Taqwiyat al-Iman | تقوية الإيمان |  | By Shah Isma'il Dehlawi (d. 1246), in Urdu
+Al-Muhannad 'ala al-Mufannad | المهند على المفند | Al-Muhannad; Aqaid Ulama-e-Deoband | Creed of the Deoband scholars, by Khalil Ahmad Saharanpuri (d. 1927) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 level: 5
 Al-Mawaqif | المواقف | Mawaqif | By 'Adud al-Din al-Iji (d. 756)
 Risalah ila Ahl al-Thaghr | رسالة إلى أهل الثغر |  | By Abu al-Hasan al-Ash'ari (d. 324) | al-Maktaba al-Shamela, creed (shamela.ws/category/1)
@@ -618,7 +619,6 @@ Minhaj al-Ta'sis wa al-Taqdis | منهاج التأسيس والتقديس |  | 
 Jala' al-'Aynayn | جلاء العينين في محاكمة الأحمدين |  | By Nu'man al-Alusi (d. 1317) | al-Maktaba al-Shamela, creed (shamela.ws/category/1)
 Sharh al-Sudur bi-Tahrim Raf' al-Qubur | شرح الصدور بتحريم رفع القبور |  | By al-Shawkani (d. 1250) | al-Maktaba al-Shamela, creed (shamela.ws/category/1)
 Mukhtasar al-Tuhfah al-Ithna 'Ashariyyah | مختصر التحفة الاثني عشرية |  | By Mahmud Shukri al-Alusi (d. 1342) | al-Maktaba al-Shamela, creed (shamela.ws/category/1)
-Al-Muhannad 'ala al-Mufannad | المهند على المفند | Al-Muhannad; Aqaid Ulama-e-Deoband | Creed of the Deoband scholars, by Khalil Ahmad Saharanpuri (d. 1927) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 === books-sirah
 prompt: Name a book about the life of the Prophet ﷺ (sirah, maghazi or shama'il)
 ar: اذكر كتابًا في السيرة النبوية أو المغازي أو الشمائل
@@ -647,6 +647,7 @@ Nur al-Yaqin | نور اليقين | Nur al-Yaqin fi Sirat Sayyid al-Mursalin | 
 Sirat al-Nabi | سيرت النبي | Seerat-un-Nabi | By Shibli Nu'mani and Sulayman Nadwi
 Al-Sirah al-Nabawiyyah of Abu al-Hasan al-Nadwi | السيرة النبوية لأبي الحسن الندوي | Muhammad Rasulullah of al-Nadwi | By Abu al-Hasan 'Ali al-Nadwi (d. 1420) | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
 Rahmatan lil-'Alamin | رحمة للعالمين | Rahmatul lil Alamin | By Qadi Sulayman Mansurpuri (d. 1348) | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
+Sirat al-Mustafa | سيرة المصطفى | Seerat al-Mustafa; Seeratul Mustafa | By Muhammad Idris Kandhlawi (d. 1974), in Urdu | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 level: 4
 Al-Rawd al-Unuf | الروض الأنف | Rawd al-Unuf | Commentary on Ibn Hisham by al-Suhayli (d. 581)
 'Uyun al-Athar | عيون الأثر | Uyun al-Athar | By Ibn Sayyid al-Nas (d. 734)
@@ -686,7 +687,6 @@ Al-Sirah al-Nabawiyyah of Ibn Hibban | السيرة النبوية وأخبار 
 Akhlaq al-Nabi wa Adabuh | أخلاق النبي وآدابه |  | By Abu al-Shaykh al-Isbahani (d. 369) | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
 Al-Fusul fi Sirat al-Rasul | الفصول في سيرة الرسول |  | By Ibn Kathir (d. 774) | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
 Muhammad at Mecca | محمد في مكة |  | By William Montgomery Watt | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
-Sirat al-Mustafa | سيرة المصطفى | Seerat al-Mustafa; Seeratul Mustafa | By Muhammad Idris Kandhlawi (d. 1974), in Urdu | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Sahih al-Sirah al-Nabawiyyah of al-Albani | صحيح السيرة النبوية للألباني |  | By Muhammad Nasir al-Din al-Albani (d. 1420), from Ibn Kathir | al-Maktaba al-Shamela, sirah (shamela.ws/category/24)
 Nashr al-Tib | نشر الطيب |  | By Ashraf 'Ali Thanawi (d. 1362), in Urdu
 Asahh al-Siyar | أصح السير |  | By 'Abd al-Ra'uf Danapuri, in Urdu
@@ -1097,6 +1097,7 @@ Al-Bayquniyyah | المنظومة البيقونية | Bayquniyya | Hadith terms
 Al-'Aqidah al-Tahawiyyah | العقيدة الطحاوية | Tahawiyya | Creed, by al-Tahawi
 Thalathat al-Usul | ثلاثة الأصول | The Three Fundamentals | Creed, by Muhammad ibn 'Abd al-Wahhab
 Bulugh al-Maram | بلوغ المرام | Bulugh | Legal hadith, by Ibn Hajar
+Al-'Aqidah al-Wasitiyyah | العقيدة الواسطية | Wasitiyya | Creed, by Ibn Taymiyyah
 level: 3
 Jawharat al-Tawhid | جوهرة التوحيد | Jawhara | Creed in verse, by Ibrahim al-Laqani
 Matn Abi Shuja' | متن أبي شجاع | Al-Ghayah wa al-Taqrib | Shafi'i fiqh
@@ -1115,7 +1116,6 @@ Kitab al-Tawhid | كتاب التوحيد |  | Creed
 level: 4
 Al-Shatibiyyah | الشاطبية | Hirz al-Amani | The seven readings, by al-Shatibi
 Nukhbat al-Fikar | نخبة الفكر | Nukhbah | Hadith terms, by Ibn Hajar
-Al-'Aqidah al-Wasitiyyah | العقيدة الواسطية | Wasitiyya | Creed, by Ibn Taymiyyah
 Mukhtasar Khalil | مختصر خليل | Khalil | Maliki fiqh
 Kanz al-Daqa'iq | كنز الدقائق | Kanz | Hanafi fiqh, by al-Nasafi
 Dalil al-Talib | دليل الطالب | Dalil | Hanbali fiqh, by Mar'i al-Karmi
@@ -1134,6 +1134,7 @@ Al-Ashmawiyyah | العشماوية |  | Maliki fiqh
 Al-Durar al-Bahiyyah | الدرر البهية |  | Fiqh, by al-Shawkani (d. 1250)
 Manhaj al-Salikin | منهج السالكين | Manhaj al-Salikin | Fiqh, by al-Sa'di (d. 1376)
 Tasrif al-'Izzi | تصريف العزي | Matn al-Izzi | Sarf
+Talkhis al-Miftah | تلخيص المفتاح | Talkhis | Rhetoric, by al-Khatib al-Qazwini
 level: 5
 Al-Jawhar al-Maknun | الجوهر المكنون | Jawhar | Rhetoric in verse, by al-Akhdari
 Mulhat al-I'rab | ملحة الإعراب | Mulha | Grammar in verse, by al-Hariri
@@ -1153,7 +1154,6 @@ Hidayat al-Mustafid | هداية المستفيد |  | Tajwid, in question and a
 Matn al-Bina' | متن البناء | Al-Bina wa al-Asas | Sarf
 level: 6
 'Uqud al-Juman | عقود الجمان | Uqud | Rhetoric in verse, by al-Suyuti
-Talkhis al-Miftah | تلخيص المفتاح | Talkhis | Rhetoric, by al-Khatib al-Qazwini
 Manzumat Misbah al-Rawi | منظومة مصباح الراوي في علم الحديث | Misbah al-Rawi | By 'Abdullah ibn Fudi (d. 1245) | OpenITI 1245CabdAllahIbnFudi.ManzumatMisbahRawi
 near:
 Sahih al-Bukhari | A full hadith collection, not a short matn. | Bukhari |  | كتاب حديث كامل، لا متن مختصر.
@@ -2044,6 +2044,7 @@ Al-Nashr fi al-Qira'at al-'Ashr | النشر في القراءات العشر | 
 Al-Tibyan fi Adab Hamalat al-Qur'an | التبيان في آداب حملة القرآن | Al-Tibyan; Tibyan; Adab Hamalat al-Qur'an | Manners of those who carry the Qur'an, by al-Nawawi (d. 676) | OpenITI 0676Nawawi.Tibyan
 @fadail-al-quran-ibn-kathir Fada'il al-Qur'an li Ibn Kathir | فضائل القرآن لابن كثير | Fadail al-Quran; Fada'il al-Qur'an; فضائل القرآن | By Ibn Kathir (d. 774) | OpenITI 0774IbnKathir.FadailQuran
 Manahil al-'Irfan fi 'Ulum al-Qur'an | مناهل العرفان في علوم القرآن | Manahil al-Irfan; Manahil | By Muhammad 'Abd al-'Azim al-Zurqani (d. 1367) | Check in: al-Maktaba al-Shamela, category علوم القرآن
+Mabahith fi 'Ulum al-Qur'an | مباحث في علوم القرآن |  | By Manna' al-Qattan (d. 1420)
 level: 3
 Lubab al-Nuqul fi Asbab al-Nuzul | لباب النقول في أسباب النزول | Lubab al-Nuqul | By al-Suyuti (d. 911) | OpenITI 0911Suyuti.LubabNuqul
 Kitab al-Sab'ah fi al-Qira'at | السبعة في القراءات | Kitab al-Sab'ah; Al-Sab'ah; Al-Sab'a fi al-Qira'at | The book that fixed the seven readings, by Ibn Mujahid (d. 324) | OpenITI 0324IbnMujahid.SabcaFiQiraat
@@ -2074,7 +2075,6 @@ Mu'tarak al-Aqran fi I'jaz al-Qur'an | معترك الأقران في إعجاز
 Al-Tibyan fi Aqsam al-Qur'an | التبيان في أقسام القرآن | Aqsam al-Qur'an | The oaths of the Qur'an, by Ibn al-Qayyim (d. 751) | OpenITI 0751IbnQayyimJawziyya.TibyanFiAqsamQuran
 Al-Amthal fi al-Qur'an | الأمثال في القرآن | Amthal al-Qur'an; Al-Amthal fi al-Qur'an al-Karim | The parables of the Qur'an, by Ibn al-Qayyim (d. 751) | OpenITI 0751IbnQayyimJawziyya.AmthalFiQuran
 @jawzi-funun Funun al-Afnan fi 'Uyun 'Ulum al-Qur'an | فنون الأفنان في عيون علوم القرآن | Funun al-Afnan |  | shamela.ws/book/1402
-Mabahith fi 'Ulum al-Qur'an | مباحث في علوم القرآن |  | By Manna' al-Qattan (d. 1420)
 Fada'il al-Qur'an of al-Nasa'i | فضائل القرآن للنسائي |  | By al-Nasa'i (d. 303)
 Al-Naba' al-'Azim | النبأ العظيم |  | By Muhammad 'Abdullah Draz (d. 1377)
 Muqaddimah fi Usul al-Tafsir | مقدمة في أصول التفسير |  | By Ibn Taymiyyah (d. 728)
@@ -2151,6 +2151,7 @@ Al-Ba'ith al-Hathith | الباعث الحثيث | Al-Baith al-Hathith | Ahmad S
 Ikhtisar 'Ulum al-Hadith | اختصار علوم الحديث | Ikhtisar Ulum al-Hadith | Ibn Kathir's (d. 774) summary of Ibn al-Salah | OpenITI (شرح اختصار علوم الحديث, the text with Ahmad Shakir's commentary)
 Ma'rifat 'Ulum al-Hadith | معرفة علوم الحديث | Marifat Ulum al-Hadith | By al-Hakim al-Naysaburi (d. 405) | OpenITI 0405HakimNaysaburi.MacrifatCulumHadith
 Al-Kifayah fi 'Ilm al-Riwayah | الكفاية في علم الرواية | Al-Kifayah; Kifaya | By al-Khatib al-Baghdadi (d. 463) | OpenITI 0463KhatibBaghdadi.KifayaFiCilmRiwaya
+Taysir Mustalah al-Hadith | تيسير مصطلح الحديث |  | By Mahmud al-Tahhan
 level: 3
 Fath al-Mughith | فتح المغيث | Fath al-Mughith bi Sharh Alfiyyat al-Hadith | By al-Sakhawi (d. 902), on the Alfiyyah of al-'Iraqi | OpenITI 0902Sakhawi.FathMughith
 Alfiyyat al-'Iraqi | ألفية العراقي | Alfiyyat al-Hadith; Al-Tabsirah wa al-Tadhkirah | A thousand-line poem of hadith sciences, by Zayn al-Din al-'Iraqi (d. 806) | OpenITI 0926ZakariyyaAnsari.FathBaqi (Fath al-Baqi bi Sharh Alfiyyat al-'Iraqi)
@@ -2162,6 +2163,7 @@ Qawa'id al-Tahdith | قواعد التحديث من فنون مصطلح الحد
 Al-Nukat 'ala Kitab Ibn al-Salah (Ibn Hajar) | النكت على كتاب ابن الصلاح | Al-Nukat ala Ibn al-Salah | By Ibn Hajar al-'Asqalani (d. 852) | OpenITI 0852IbnHajarCasqalani.NukatCalaIbnSalah
 Al-Taqyid wa al-Idah | التقييد والإيضاح | Al-Taqyid wa al-Iydah | Notes on Ibn al-Salah, by Zayn al-Din al-'Iraqi (d. 806) | OpenITI 0806IbnHusaynZaynDinCiraqi.Taqyid
 Hady al-Sari | هدي الساري | Muqaddimat Fath al-Bari; Hadi al-Sari | Ibn Hajar's introduction to Fath al-Bari, on al-Bukhari's method (d. 852) | OpenITI 0852IbnHajarCasqalani.MuqaddimatFathBari
+Muqaddimat Sahih Muslim | مقدمة صحيح مسلم |  | By Muslim (d. 261)
 level: 4
 Al-Iqtirah fi Bayan al-Istilah | الاقتراح في بيان الاصطلاح | Al-Iqtirah | By Ibn Daqiq al-'Id (d. 702) | OpenITI 0702IbnDaqiqCidQushayri.Iqtirah
 Al-Muqni' fi 'Ulum al-Hadith | المقنع في علوم الحديث | Al-Muqni' li Ibn al-Mulaqqin | By Ibn al-Mulaqqin (d. 804) | OpenITI 0804IbnMulaqqin.MuqnicFiCulumHadith
@@ -2175,7 +2177,6 @@ Al-Yawaqit wa al-Durar | اليواقيت والدرر في شرح نخبة اب
 Al-Rihlah fi Talab al-Hadith | الرحلة في طلب الحديث | Al-Rihla fi Talab al-Hadith | Travelling for hadith, by al-Khatib al-Baghdadi (d. 463) | OpenITI 0463KhatibBaghdadi.RihlaFiTalabCilm
 Muqaddimah fi Usul al-Hadith (al-Dihlawi) | مقدمة في أصول الحديث | Muqaddimah Abd al-Haqq al-Dihlawi | By 'Abd al-Haqq al-Dihlawi (d. 1052) | OpenITI 1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith
 Al-Raf' wa al-Takmil fi al-Jarh wa al-Ta'dil | الرفع والتكميل في الجرح والتعديل | Al-Raf wa al-Takmil | By 'Abd al-Hayy al-Laknawi (d. 1304) | OpenITI 1304CabdHayyLaknawi.RafcWaTakmil
-Taysir Mustalah al-Hadith | تيسير مصطلح الحديث |  | By Mahmud al-Tahhan
 Alfiyyat al-Suyuti | ألفية السيوطي |  | By al-Suyuti (d. 911)
 Ikhtilaf al-Hadith | اختلاف الحديث | Ikhtilaf al-Hadith | By al-Shafi'i (d. 204)
 Ta'wil Mukhtalif al-Hadith | تأويل مختلف الحديث |  | By Ibn Qutaybah (d. 276)
@@ -2192,7 +2193,6 @@ Al-Fasl li al-Wasl al-Mudraj fi al-Naql | الفصل للوصل المدرج ف�
 Islah Ghalat al-Muhaddithin | إصلاح غلط المحدثين | Islah Ghalat al-Muhaddithin | By al-Khattabi (d. 388) | OpenITI 0388AbuSulaymanKhattabi.IslahGhalatMuhaddithin
 Tashifat al-Muhaddithin | تصحيفات المحدثين | Tashifat al-Muhaddithin | By Abu Ahmad al-'Askari (d. 382) | OpenITI 0382IbnCabdAllahCaskari.TashifatMuhaddithin
 Al-Ilma' | الإلماع |  | By al-Qadi 'Iyad (d. 544)
-Muqaddimat Sahih Muslim | مقدمة صحيح مسلم |  | By Muslim (d. 261)
 Al-Risalah al-Mustatrafah | الرسالة المستطرفة |  | By al-Kattani (d. 1345), on the books of the Sunnah
 Al-Tamyiz of Muslim | التمييز لمسلم |  | By Muslim (d. 261)
 Al-'Ilal of al-Daraqutni | العلل للدارقطني |  | By al-Daraqutni (d. 385)
@@ -2266,6 +2266,8 @@ Nashwar al-Muhadarah | نشوار المحاضرة وأخبار المذاكرة
 Al-Adab al-Kabir | الأدب الكبير | Al-Adab al-Kabir | By Ibn al-Muqaffa' (d. 139) | OpenITI 0139IbnMuqaffac.AdabKabir
 Al-Amali of al-Murtada | أمالي المرتضى | Ghurar al-Fawaid | By al-Sharif al-Murtada (d. 436)
 Hayat al-Hayawan al-Kubra | حياة الحيوان الكبرى | Hayat al-Hayawan | By al-Damiri (d. 808)
+Akhbar al-Hamqa wa al-Mughaffalin | أخبار الحمقى والمغفلين | Akhbar al-Hamqa | Tales of fools, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.AkhbarHamqaWaMughaffalin
+Kitab al-Adhkiya' | كتاب الأذكياء | Al-Adhkiya | Tales of clever people, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.Adhkiya
 level: 5
 Al-Tadhkirah al-Hamduniyyah | التذكرة الحمدونية | Al-Tadhkira al-Hamduniyya | By Ibn Hamdun (d. 562) | OpenITI 0562IbnHamdun.TadhkiraHamduniyya
 Al-Basa'ir wa al-Dhakha'ir | البصائر والذخائر | Al-Basair wa al-Dhakhair | By Abu Hayyan al-Tawhidi (d. 414) | OpenITI 0414AbuHayyanTawhidi.Basair
@@ -2299,8 +2301,6 @@ Qutb al-Surur | قطب السرور في أوصاف الخمور | Qutb al-Surur
 Simt al-La'ali | سمط اللآلي في شرح أمالي القالي | Al-La'ali fi Sharh Amali al-Qali | Commentary on al-Qali's Amali, by Abu 'Ubayd al-Bakri (d. 487) | OpenITI 0487AbuCubaydBakri.SimtLaaliFiSharhAmali
 Matmah al-Anfus | مطمح الأنفس ومسرح التأنس في ملح أهل الأندلس | Matmah al-Anfus | Writers of al-Andalus, by al-Fath ibn Khaqan (d. 528) | OpenITI 0528IbnMuhammadIbnHaqanIshbili.MatmahAnfus
 Al-Mudhish | المدهش | Al-Mudhish | By Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.Mudhish
-Akhbar al-Hamqa wa al-Mughaffalin | أخبار الحمقى والمغفلين | Akhbar al-Hamqa | Tales of fools, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.AkhbarHamqaWaMughaffalin
-Kitab al-Adhkiya' | كتاب الأذكياء | Al-Adhkiya | Tales of clever people, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.Adhkiya
 near:
 Diwan al-Mutanabbi | A poet's own diwan: the poets have their own question. | Diwan al-Mutanabbi |  | ديوان لشاعر واحد، وللشعراء سؤال خاص بهم.
 Alf Laylah wa Laylah | The Thousand and One Nights is folk storytelling with no single author, not counted here. | One Thousand and One Nights; Arabian Nights; Alf Layla wa Layla |  | «ألف ليلة وليلة» حكايات شعبية ليس لها مؤلف واحد، ولا تُحتسب هنا.
@@ -2485,6 +2485,7 @@ level: 3
 @jawzi-daf-shubah Daf' Shubah al-Tashbih | دفع شبه التشبيه بأكف التنزيه | Daf Shubah al-Tashbih; Daf' Shubhat al-Tashbih |  | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
 @jawzi-wafa Al-Wafa bi-Ahwal al-Mustafa | الوفا بأحوال المصطفى | Al-Wafa; Al-Wafa bi Ahwal al-Mustafa | On the life of the Prophet ﷺ | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
 @jawzi-laftat Laftat al-Kabid ila Nasihat al-Walad | لفتة الكبد إلى نصيحة الولد | Laftat al-Kabid; Advice to his son | His advice to his son | Check in: Ibn Rajab, Dhayl Tabaqat al-Hanabilah, life of Ibn al-Jawzi (list of his works)
+Bahr al-Dumu' | بحر الدموع |  | Exhortations
 level: 4
 @jawzi-ziraf Akhbar al-Ziraf wa al-Mutamajinin | أخبار الظراف والمتماجنين | Akhbar al-Ziraf |  | shamela.ws/book/6952
 @jawzi-qussas Al-Qussas wa al-Mudhakkirin | القصاص والمذكرين | Al-Qussas wal-Mudhakkirin |  | shamela.ws/book/3617
@@ -2512,7 +2513,6 @@ level: 5
 @jawzi-yaqutah Al-Yaqutah | الياقوتة | Mawa'iz Ibn al-Jawzi; Al-Yaqutah |  | shamela.ws/book/8160
 @jawzi-birr-silah Al-Birr wa al-Silah | البر والصلة | Al-Birr wal-Silah |  | shamela.ws/book/9379
 @jawzi-musaffa Al-Musaffa bi-Akuff Ahl al-Rusukh | المصفى بأكف أهل الرسوخ من علم الناسخ والمنسوخ | Al-Musaffa |  | shamela.ws/book/8554
-Bahr al-Dumu' | بحر الدموع |  | Exhortations
 Manaqib Ma'ruf al-Karkhi | مناقب معروف الكرخي | Fadail Maruf al-Karkhi | The life of Ma'ruf
 Shudhur al-'Uqud | شذور العقود في تاريخ العهود |  | A short history
 Ru'us al-Qawarir | رءوس القوارير |  | Exhortations
@@ -2564,6 +2564,8 @@ Al-Tahqiq | التحقيق | Tahqiq; At-Tahqiq; Kitab al-Tahqiq | Shafi'i fiqh, 
 Al-Ijaz fi Sharh Sunan Abi Dawud | الإيجاز في شرح سنن أبي داود | Al-Ijaz; Ijaz; Sharh Sunan Abi Dawud | An unfinished commentary | shamela.ws/book/5064
 Al-Isharat ila Bayan al-Asma' al-Mubhamat | الإشارات إلى بيان الأسماء المبهمات | Al-Isharat; Isharat; Al-Asma al-Mubhamat | Abridged from al-Khatib al-Baghdadi's book on unnamed people in hadith | research.kwaretech.com/Record/in00000387935 (ed. Taha 'Affan al-Hamdani, 2009)
 Adab al-Fatwa wa al-Mufti wa al-Mustafti | آداب الفتوى والمفتي والمستفتي | Adab al-Fatwa; Adab al-Mufti wa al-Mustafti | The section on fatwa from the introduction of al-Majmu', printed on its own | shamela.ws/book/6345
+Al-Maqasid | المقاصد في بيان ما يجب معرفته من الدين | Maqasid al-Nawawi; Maqasid an-Nawawi; Al-Maqasid fi al-Tawhid wa al-'Ibadah | A short primer (tawhid, worship, Sufism) printed under his name; some researchers question the attribution | Al-Maqasid: Nawawi's Manual of Islam, tr. Nuh Ha Mim Keller
+Hizb al-Nawawi | حزب الإمام النووي | Hizb an-Nawawi; Hizb al-Imam al-Nawawi | A short litany of supplications attributed to him | Printed as Hizb al-Imam al-Nawawi in many editions
 level: 5
 Al-Talkhis Sharh al-Jami' al-Sahih | التلخيص شرح الجامع الصحيح للبخاري | Al-Talkhis; Sharh Sahih al-Bukhari; Sharh al-Bukhari li al-Nawawi | His unfinished commentary on Sahih al-Bukhari | alarabimag.com/books/30956; areq.net/m/مؤلفات_الإمام_النووي.html (قطعة من شرح صحيح البخاري)
 Al-Tanqih fi Sharh al-Wasit | التنقيح في شرح الوسيط | Al-Tanqih; Tanqih; Sharh al-Wasit | Notes on al-Ghazali's al-Wasit, left incomplete | shamela.ws/book/317/9 (al-Sakhawi, al-Manhal al-'Adhb al-Rawi)
@@ -2573,8 +2575,6 @@ Al-Usul wa al-Dawabit | الأصول والضوابط | Al-Usul wad-Dawabit; Usu
 Juz' fi I'tiqad al-Salaf fi al-Huruf wa al-Aswat | جزء فيه ذكر اعتقاد السلف في الحروف والأصوات | Itiqad al-Salaf fi al-Huruf wa al-Aswat; Al-Huruf wa al-Aswat | Written shortly before his death | shamela.ws/book/11137
 level: 6
 Tabaqat al-Fuqaha' al-Shafi'iyyah | طبقات الفقهاء الشافعية | Tabaqat al-Fuqaha al-Shafiiyyah; Tabaqat al-Shafi'iyyah | Ibn al-Salah's work as revised and supplemented by al-Nawawi and tidied by al-Mizzi | ci.nii.ac.jp/ncid/BA72710264; areq.net/m/مؤلفات_الإمام_النووي.html (مسودة من طبقات الفقهاء)
-Hizb al-Nawawi | حزب الإمام النووي | Hizb an-Nawawi; Hizb al-Imam al-Nawawi | A short litany of supplications attributed to him | Printed as Hizb al-Imam al-Nawawi in many editions
-Al-Maqasid | المقاصد في بيان ما يجب معرفته من الدين | Maqasid al-Nawawi; Maqasid an-Nawawi; Al-Maqasid fi al-Tawhid wa al-'Ibadah | A short primer (tawhid, worship, Sufism) printed under his name; some researchers question the attribution | Al-Maqasid: Nawawi's Manual of Islam, tr. Nuh Ha Mim Keller
 near:
 Fath al-Bari | Ibn Hajar al-'Asqalani's commentary on al-Bukhari; al-Nawawi's great commentary is on Muslim. | Fath ul Bari; Fathul Bari |  | شرح ابن حجر العسقلاني على البخاري؛ أما شرح النووي الكبير فعلى مسلم.
 Bulugh al-Maram | By Ibn Hajar al-'Asqalani, not al-Nawawi. | Bulughul Maram; Bulugh ul Maram |  | هو لابن حجر العسقلاني، لا للنووي.
@@ -2835,6 +2835,8 @@ Fiqh al-'Ibadat of Ibn 'Uthaymin | فقه العبادات لابن عثيمين
 Bahishti Zewar | بهشتي زيور | Heavenly Ornaments | By Ashraf 'Ali Thanawi (d. 1362), in Urdu | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Yaqut al-Nafis | الياقوت النفيس |  | By Ahmad ibn 'Umar al-Shatiri (d. 1360) | Ibn Qadi Shuhbah, Tabaqat al-Shafi'iyyah; Taj al-Din al-Subki, Tabaqat al-Shafi'iyyah al-Kubra; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Rahiq al-Makhtum | الرحيق المختوم | The Sealed Nectar; Raheeq | By Safi al-Rahman al-Mubarakpuri (d. 1427) | Hajji Khalifah, Kashf al-Zunun; histories of sirah writing. Years are the authors' death years AH.
+Hisn al-Muslim | حصن المسلم | Fortress of the Muslim; Hisnul Muslim; Fortress of a Muslim | By Sa'id ibn Wahf al-Qahtani (d. 1440) | al-Maktaba al-Shamela, shamela.ws/book/31307 and shamela.ws/author/150
+Fada'il-e-A'mal | فضائل الأعمال | Fazail e Amaal; Fazail-e-Amal; Tablighi Nisab; Fadail Amal | By Muhammad Zakariyya Kandhlawi (d. 1402) | Wikipedia, Fazail-e-Amaal; al-Maktaba al-Shamela, shamela.ws/author/2415
 level: 2
 Fi Zilal al-Qur'an | في ظلال القرآن | In the Shade of the Qur'an; Zilal | By Sayyid Qutb (d. 1386) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Tafsir al-Sa'di | تيسير الكريم الرحمن | Taysir al-Karim al-Rahman; Al-Sa'di | By 'Abd al-Rahman al-Sa'di (d. 1376) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -2857,6 +2859,9 @@ Al-Madkhal ila Madhhab al-Imam Ahmad | المدخل إلى مذهب الإمام
 Manahil al-'Irfan fi 'Ulum al-Qur'an | مناهل العرفان في علوم القرآن | Manahil al-Irfan; Manahil | By Muhammad 'Abd al-'Azim al-Zurqani (d. 1367) | Check in: al-Maktaba al-Shamela, category علوم القرآن
 Al-Ba'ith al-Hathith | الباعث الحثيث |  | Ahmad Shakir's (d. 1377) commentary on Ibn Kathir's Ikhtisar 'Ulum al-Hadith | OpenITI 1377AhmadMuhammadShakir.BacithHathith
 Muhammad: His Life Based on the Earliest Sources | محمد: حياته من أقدم المصادر | Martin Lings' Muhammad | By Martin Lings (Abu Bakr Siraj al-Din, d. 2005 CE) | The book itself (Islamic Texts Society, 1983)
+Hayat al-Sahabah | حياة الصحابة | Hayatus Sahabah; Hayatus Sahaba; Lives of the Sahabah | By Muhammad Yusuf Kandhlawi (d. 1384) | Wikipedia, Yusuf Kandhlawi
+Ma'alim fi al-Tariq | معالم في الطريق | Milestones; Maalim fil Tariq; Signposts | By Sayyid Qutb (d. 1386) | Wikipedia, Milestones (book); Sayyid Qutb
+Al-Halal wa al-Haram fi al-Islam | الحلال والحرام في الإسلام | The Lawful and the Prohibited in Islam; Al-Halal wal-Haram; Halal and Haram in Islam; Lawful and Prohibited | By Yusuf al-Qaradawi (d. 1444) | Wikipedia, Yusuf al-Qaradawi
 level: 3
 Al-Tahrir wa al-Tanwir | التحرير والتنوير | Tafsir Ibn 'Ashur | By Ibn 'Ashur (d. 1393) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Adwa' al-Bayan | أضواء البيان |  | By Muhammad al-Amin al-Shinqiti (d. 1393) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -2882,6 +2887,10 @@ Qawa'id al-Tahdith | قواعد التحديث من فنون مصطلح الحد
 Tuhfat al-Ahwadhi | تحفة الأحوذي | Tuhfatul Ahwadhi |  | Al-Mubarakpuri, on Jami' at-Tirmidhi
 @awn-al-mabud 'Awn al-Ma'bud | عون المعبود | Awn al-Mabud; Aun ul Mabud |  | Al-'Azimabadi, on Sunan Abi Dawud
 Majmu' Fatawa Ibn Baz | مجموع فتاوى ابن باز | Fatawa Ibn Baz; Ibn Baz's fatwas | By 'Abd al-'Aziz ibn Baz (d. 1420) | Hajji Khalifah, Kashf al-Zunun, under al-Fatawa; al-Maktaba al-Shamela, the books of fatwas (shamela.ws)
+Al-Silsilah al-Sahihah | سلسلة الأحاديث الصحيحة | Silsilat al-Ahadith al-Sahihah; Silsilah Sahihah | By Muhammad Nasir al-Din al-Albani (d. 1420) | al-Maktaba al-Shamela, shamela.ws/book/9442
+Safwat al-Tafasir | صفوة التفاسير | Safwat at-Tafasir; Safwatut Tafasir | By Muhammad 'Ali al-Sabuni (d. 1442) | al-Maktaba al-Shamela, shamela.ws/book/8967 and shamela.ws/author/1318
+Al-Lu'lu' wa al-Marjan | اللؤلؤ والمرجان | Lulu wal Marjan; Al-Lulu wal-Marjan | By Muhammad Fu'ad 'Abd al-Baqi (d. 1388): what al-Bukhari and Muslim agree on | al-Maktaba al-Shamela, shamela.ws/book/10619
+Fiqh al-Zakah | فقه الزكاة | Fiqh az-Zakat; Fiqh al-Zakat | By Yusuf al-Qaradawi (d. 1444) | Wikipedia, Yusuf al-Qaradawi
 level: 4
 Al-Tafsir al-Munir | التفسير المنير | Tafsir al-Zuhayli | By Wahbah al-Zuhayli (d. 1436) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Tafsir al-'Uthaymin | تفسير العثيمين | Tafsir Ibn 'Uthaymin | By Muhammad ibn Salih al-'Uthaymin (d. 1421) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
@@ -2904,6 +2913,7 @@ Fayd al-Bari | فيض الباري | Faid al-Bari; Faydul Bari | Anwar Shah Kash
 Fath al-Mulhim | فتح الملهم | Fathul Mulhim; Takmilat Fath al-Mulhim | On Muslim, by Shabbir Ahmad 'Uthmani; completed by Muhammad Taqi 'Uthmani | Each commentary with its author and the collection it explains
 Badhl al-Majhud | بذل المجهود | Badhl al-Majhud fi Hall Abi Dawud; Bazlul Majhood | On Abu Dawud, by Khalil Ahmad Saharanpuri | Each commentary with its author and the collection it explains
 Majmu' Fatawa Ibn 'Uthaymin | مجموع فتاوى ابن عثيمين | Fatawa Ibn Uthaymeen; Ibn Uthaymin's fatwas | By Muhammad ibn Salih al-'Uthaymin (d. 1421) | Hajji Khalifah, Kashf al-Zunun, under al-Fatawa; al-Maktaba al-Shamela, the books of fatwas (shamela.ws)
+Al-Nahw al-Wadih | النحو الواضح | Nahw ul Wadih; An-Nahw al-Wadih | By 'Ali al-Jarim (d. 1368) and Mustafa Amin, on grammar | al-Maktaba al-Shamela, shamela.ws/book/10018 and shamela.ws/author/2012
 level: 5
 Mahasin al-Ta'wil | محاسن التأويل | Tafsir al-Qasimi | By Jamal al-Din al-Qasimi (d. 1332) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Fath al-Bayan fi Maqasid al-Qur'an | فتح البيان في مقاصد القرآن |  | By Siddiq Hasan Khan (d. 1307) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
@@ -3242,6 +3252,8 @@ Al-Durrah fima Yajib I'tiqaduh | الدرة فيما يجب اعتقاده |  | 
 Al-Misbah al-Munir | المصباح المنير | Misbah | By al-Fayyumi (d. c. 770) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
 Shudhur al-Dhahab | شذور الذهب | Shudhur | By Ibn Hisham | Hajji Khalifah, Kashf al-Zunun; al-Suyuti, Bughyat al-Wu'at
 Al-Kawakib al-Durriyyah | الكواكب الدرية | Kawakib | On the Mutammimah of al-Ajurrumiyyah | Hajji Khalifah, Kashf al-Zunun; al-Suyuti, Bughyat al-Wu'at
+Al-Lu'lu' wa al-Marjan | اللؤلؤ والمرجان | Lulu wal Marjan; Al-Lulu wal-Marjan | What al-Bukhari and Muslim agree on, by 'Abd al-Baqi | The books' own title pages; WorldCat
+Kanz al-'Ummal | كنز العمال | Kanz ul Ummal; Kanz al-Ummal |  | Compiled by al-Muttaqi al-Hindi (d. 975 AH)
 level: 4
 Al-Bahr al-Muhit | البحر المحيط | Tafsir Abi Hayyan | By Abu Hayyan (d. 745) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Bahr al-Ra'iq | البحر الرائق |  | By Ibn Nujaym (d. 970), Hanafi | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
@@ -3302,8 +3314,6 @@ Zahr al-Firdaws | زهر الفردوس | Al-Ghara'ib al-Multaqatah min Musnad a
 Silsilat al-Dhahab | سلسلة الذهب | The golden chain |  | shamela.ws/book/6023
 Hidayat al-Ruwat ila Takhrij Ahadith al-Masabih wa al-Mishkat | هداية الرواة | Hidayat al-Ruwat | Takhrij of Mishkat al-Masabih | shamela.ws/book/12115
 Mashariq al-Anwar 'ala Sihah al-Athar | مشارق الأنوار على صحاح الآثار |  | By al-Qadi 'Iyad (d. 544) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
-Al-Lu'lu' wa al-Marjan | اللؤلؤ والمرجان | Lulu wal Marjan; Al-Lulu wal-Marjan | What al-Bukhari and Muslim agree on, by 'Abd al-Baqi | The books' own title pages; WorldCat
-Kanz al-'Ummal | كنز العمال | Kanz ul Ummal; Kanz al-Ummal |  | Compiled by al-Muttaqi al-Hindi (d. 975 AH)
 Al-Dirari al-Mudiyyah | الدراري المضية شرح الدرر البهية |  | By al-Shawkani (d. 1250), on his own al-Durar al-Bahiyyah | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
 Al-'Uqud al-Durriyyah | العقود الدرية في تنقيح الفتاوى الحامدية | Tanqih al-Fatawa al-Hamidiyyah | By Ibn 'Abidin (d. 1252), his edition of the fatwas of Hamid al-'Imadi | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun
 Khizanat al-Muftin | خزانة المفتين |  | By al-Husayn ibn Muhammad al-Samnaqani (d. 746) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
@@ -3347,6 +3357,8 @@ Al-Risalah of al-Shafi'i | الرسالة للشافعي | Al-Risalah | The firs
 Sirat Ibn Hisham | سيرة ابن هشام | Ibn Hisham; Al-Sirah al-Nabawiyyah of Ibn Hisham | By Ibn Hisham (d. 218), from Ibn Ishaq | Hajji Khalifah, Kashf al-Zunun; histories of sirah writing. Years are the authors' death years AH.
 Sirat Ibn Ishaq | سيرة ابن إسحاق | Ibn Ishaq; Maghazi of Ibn Ishaq; Ibn Ishaq's Maghazi | By Ibn Ishaq (d. 151) | Hajji Khalifah, Kashf al-Zunun; histories of sirah writing. Years are the authors' death years AH.
 Kalila wa Dimna | كليلة ودمنة | Kalila and Dimna; Kalilah wa Dimnah; Kalila wa Dimnah | Ibn al-Muqaffa''s (d. 139) Arabic version of the animal fables | OpenITI 0139IbnMuqaffac.KalilaWaDimna
+Sahih al-Bukhari | صحيح البخاري | Bukhari; Sahih Bukhari; Al-Jami al-Sahih | By al-Bukhari (d. 256) | al-Maktaba al-Shamela, shamela.ws/book/1284
+Sahih Muslim | صحيح مسلم | Muslim; Saheeh Muslim | By Muslim ibn al-Hajjaj (d. 261) | al-Maktaba al-Shamela, shamela.ws/book/1727
 level: 2
 Al-Jami' al-Saghir | الجامع الصغير |  | By Muhammad ibn al-Hasan al-Shaybani (d. 189) | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Asl | الأصل | Kitab al-Asl; Al-Mabsut; Al-Mabsut of al-Shaybani | By Muhammad ibn al-Hasan al-Shaybani (d. 189) | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -3359,6 +3371,10 @@ Al-Bayan wa al-Tabyin | البيان والتبيين | Al-Bayan wa al-Tabyeen |
 Kitab al-Bukhala' | البخلاء | Al-Bukhala; The Book of Misers | By al-Jahiz (d. 255) | OpenITI 0255Jahiz.Bukhala
 Kitab al-Hayawan | الحيوان | Al-Hayawan; The Book of Animals | By al-Jahiz (d. 255) | OpenITI 0255Jahiz.Hayawan
 Kitab al-'Ayn | كتاب العين | Al-Ayn | By al-Khalil ibn Ahmad (d. c. 170), the first Arabic dictionary | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Sunan Abi Dawud | سنن أبي داود | Abu Dawud; Abu Dawood; Sunan Abu Dawud | By Abu Dawud al-Sijistani (d. 275) | al-Maktaba al-Shamela, shamela.ws/book/1726
+Jami' al-Tirmidhi | جامع الترمذي | Tirmidhi; Tirmizi; Sunan al-Tirmidhi; سنن الترمذي | By al-Tirmidhi (d. 279) | al-Maktaba al-Shamela, shamela.ws/book/1435
+Sunan Ibn Majah | سنن ابن ماجه | Ibn Majah; Ibn Maja | By Ibn Majah (d. 273) | al-Maktaba al-Shamela, shamela.ws/book/1198
+Musnad Ahmad | مسند أحمد | Musnad Imam Ahmad; Musnad Ahmad ibn Hanbal | By Ahmad ibn Hanbal (d. 241) | al-Maktaba al-Shamela, shamela.ws/book/25794
 level: 3
 Al-Muwatta' | الموطأ | Muwatta Malik | By Malik (d. 179), both hadith and fiqh | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
 Al-Mudawwanah | المدونة | Mudawwana | Compiled by Sahnun (d. 240), Maliki | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
@@ -3379,6 +3395,9 @@ Al-Shi'r wa al-Shu'ara' | الشعر والشعراء |  | Poets and their poetr
 Al-Kamil fi al-Lughah wa al-Adab | الكامل في اللغة والأدب | Al-Kamil of al-Mubarrad; Kamil al-Mubarrad | By al-Mubarrad (d. 285) | OpenITI 0285IbnYazidMubarrad.KamilFiLugha
 Al-Mufaddaliyyat | المفضليات | Mufaddaliyat | An anthology of early poems, by al-Mufaddal al-Dabbi (d. c. 168) | OpenITI 0168MufaddalDabbi.Mufaddaliyyat
 Diwan al-Hamasah | ديوان الحماسة | Al-Hamasah; Hamasat Abi Tammam | An anthology of poems chosen by Abu Tammam (d. 231) | OpenITI 0421IbnMuhammadMarzuqi.SharhDiwanHamasa (al-Marzuqi's commentary)
+Musnad al-Shafi'i | مسند الشافعي |  | Al-Shafi'i's narrations (d. 204), gathered by later scholars | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Al-Adab al-Mufrad | الأدب المفرد | Adab al-Mufrad; Adab ul Mufrad | By al-Bukhari (d. 256) | al-Maktaba al-Shamela, shamela.ws/book/12991
+Sunan al-Darimi | سنن الدارمي | Musnad al-Darimi; مسند الدارمي | By 'Abdullah ibn 'Abd al-Rahman al-Darimi (d. 255) | al-Maktaba al-Shamela, shamela.ws/book/21795
 level: 4
 Tafsir Mujahid | تفسير مجاهد |  | By Mujahid ibn Jabr (d. 104) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Tafsir Muqatil ibn Sulayman | تفسير مقاتل بن سليمان | Tafsir Muqatil | By Muqatil ibn Sulayman (d. 150) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
@@ -3410,6 +3429,7 @@ Al-Asma'iyyat | الأصمعيات |  | An anthology of early poems, by al-Asma'
 Kitab al-Badi' | البديع لابن المعتز | Al-Badi' li Ibn al-Mu'tazz | Figures of speech, by Ibn al-Mu'tazz (d. 296) | OpenITI 0296IbnMuctazz.Badic
 Al-Adab al-Kabir | الأدب الكبير |  | By Ibn al-Muqaffa' (d. 139) | OpenITI 0139IbnMuqaffac.AdabKabir
 Gharib al-Hadith of Abu 'Ubayd | غريب الحديث لأبي عبيد | Abu Ubayd's Gharib | By Abu 'Ubayd al-Qasim ibn Sallam (d. 224) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Musannaf 'Abd al-Razzaq | مصنف عبد الرزاق | Musannaf Abdur Razzaq | By 'Abd al-Razzaq al-San'ani (d. 211) | al-Maktaba al-Shamela, shamela.ws/book/13174
 level: 5
 Tafsir al-Tustari | تفسير التستري | Al-Tustari | By Sahl al-Tustari (d. 283) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Ma'ani al-Qur'an of al-Akhfash | معاني القرآن للأخفش |  | By al-Akhfash al-Awsat (d. 215) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
@@ -3480,7 +3500,6 @@ Gharib al-Hadith of Ibn Qutaybah | غريب الحديث لابن قتيبة |  
 Gharib al-Hadith of al-Harbi | غريب الحديث لإبراهيم الحربي |  | By Ibrahim al-Harbi (d. 285) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Al-Fasih | الفصيح |  | By Tha'lab (d. 291) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Kitab al-Alfaz of Ibn al-Sikkit | كتاب الألفاظ لابن السكيت |  | By Ibn al-Sikkit (d. 244) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
-Musnad al-Shafi'i | مسند الشافعي |  | Al-Shafi'i's narrations (d. 204), gathered by later scholars | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Sahifat Hammam ibn Munabbih | صحيفة همام بن منبه |  | Hammam ibn Munabbih (d. 131), from Abu Hurayrah | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Musnad Ishaq ibn Rahawayh | مسند إسحاق بن راهويه |  | By Ishaq ibn Rahawayh (d. 238) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Kitab al-Athar of Abu Yusuf | الآثار لأبي يوسف |  | By Abu Yusuf (d. 182) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
@@ -3544,6 +3563,7 @@ Al-Risalah of Ibn Abi Zayd | الرسالة لابن أبي زيد | Risalah al-
 Al-Jarh wa al-Ta'dil | الجرح والتعديل | Jarh wa Ta'dil of Ibn Abi Hatim | By Ibn Abi Hatim (d. 327) | Al-Kattani, al-Risalah al-Mustatrafah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Maqamat Badi' al-Zaman al-Hamadhani | مقامات بديع الزمان الهمذاني | Maqamat al-Hamadhani | The first maqamat, by Badi' al-Zaman al-Hamadhani (d. 398) | OpenITI 0398BadicZamanHamadhani.Maqamat
 Al-'Iqd al-Farid | العقد الفريد | The Unique Necklace | By Ibn 'Abd Rabbih (d. 328) | OpenITI 0328IbnCabdRabbih.CiqdFarid
+Sunan al-Nasa'i | سنن النسائي | Nasai; Nasa'i; Sunan Nasai; Al-Mujtaba; Al-Sunan al-Sughra | By al-Nasa'i (d. 303) | al-Maktaba al-Shamela, shamela.ws/book/1339
 level: 3
 Mukhtasar al-Tahawi | مختصر الطحاوي |  | By Abu Ja'far al-Tahawi (d. 321) | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Tafri' | التفريع |  | By Ibn al-Jallab (d. 378) | Ibn Farhun, al-Dibaj al-Mudhahhab; Makhluf, Shajarat al-Nur al-Zakiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -3560,6 +3580,8 @@ Al-Muhaddith al-Fasil | المحدث الفاصل بين الراوي والوا
 Al-Amali (al-Qali) | الأمالي لأبي علي القالي | Amali al-Qali | By Abu 'Ali al-Qali (d. 356) | OpenITI 0356AbuCaliQali.AmaliFiLugha
 Al-Sihah | الصحاح | Taj al-Lughah wa Sihah al-'Arabiyyah | By al-Jawhari (d. c. 393) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
 Maqayis al-Lughah | مقاييس اللغة | Maqayis | By Ibn Faris (d. 395) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Sahih Ibn Khuzaymah | صحيح ابن خزيمة | Ibn Khuzaymah; Ibn Khuzaima | By Ibn Khuzaymah (d. 311) | al-Maktaba al-Shamela, shamela.ws/book/1446
+Sahih Ibn Hibban | صحيح ابن حبان | Ibn Hibban | By Ibn Hibban (d. 354) | al-Maktaba al-Shamela, shamela.ws/book/537
 level: 4
 Ahkam al-Qur'an of al-Jassas | أحكام القرآن للجصاص | Al-Jassas | By al-Jassas (d. 370) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Tafsir Ibn Abi Hatim | تفسير ابن أبي حاتم | Ibn Abi Hatim | By Ibn Abi Hatim (d. 327) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -3589,6 +3611,9 @@ Jamharat al-Lughah | جمهرة اللغة | Al-Jamharah | By Ibn Durayd (d. 321
 Al-Mujmal | مجمل اللغة |  | By Ibn Faris (d. 395) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
 Al-Furuq al-Lughawiyyah | الفروق اللغوية |  | By Abu Hilal al-'Askari (d. c. 395), on near-synonyms | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Al-Luma' fi al-'Arabiyyah | اللمع في العربية |  | By Ibn Jinni (d. 392) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Mu'jam al-Kabir | المعجم الكبير | Mujam al-Kabir; Mu'jam al-Tabarani | By al-Tabarani (d. 360) | al-Maktaba al-Shamela, shamela.ws/book/1733
+Sunan al-Daraqutni | سنن الدارقطني | Daraqutni | By al-Daraqutni (d. 385) | al-Maktaba al-Shamela, shamela.ws/book/9771
+Sharh Ma'ani al-Athar | شرح معاني الآثار | Sharh Maani al-Athar; Ma'ani al-Athar | By al-Tahawi (d. 321) | al-Maktaba al-Shamela, shamela.ws/book/21108
 level: 5
 Ta'wilat Ahl al-Sunnah | تأويلات أهل السنة | Tafsir al-Maturidi | By Abu Mansur al-Maturidi (d. 333) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Bahr al-'Ulum | بحر العلوم | Tafsir al-Samarqandi | By Abu al-Layth al-Samarqandi (d. 373) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -3671,6 +3696,8 @@ Kitab al-Qadar of al-Firyabi | القدر للفريابي |  | By Ja'far al-Fir
 Al-Du'afa' wa al-Matrukin of al-Nasa'i | الضعفاء والمتروكون للنسائي | Al-Nasa'i's Du'afa' | By al-Nasa'i (d. 303) | Al-Kattani, al-Risalah al-Mustatrafah; Hajji Khalifah, Kashf al-Zunun
 Al-Tabaqat of al-Nasa'i | الطبقات للنسائي |  | By al-Nasa'i (d. 303) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
 Dhikr al-Mudallisin | ذكر المدلسين |  | By al-Nasa'i (d. 303) | al-Maktaba al-Shamela, biographies and generations (shamela.ws/category/26)
+Musnad Abi Ya'la | مسند أبي يعلى | Musnad Abu Yala | By Abu Ya'la al-Mawsili (d. 307) | al-Maktaba al-Shamela, shamela.ws/book/12520
+Sharh Mushkil al-Athar | شرح مشكل الآثار | Mushkil al-Athar | By al-Tahawi (d. 321) | al-Maktaba al-Shamela, shamela.ws/book/22547
 level: 6
 Tafsir Ishaq al-Busti | تفسير إسحاق البستي |  | By Ishaq ibn Ibrahim al-Busti (d. 307) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Latif al-Qawl fi Ahkam Shara'i' al-Islam | لطيف القول في أحكام شرائع الإسلام | Latif al-Qawl; Al-Latif of al-Tabari | By Ibn Jarir al-Tabari (d. 310), his large book setting out his own fiqh (the Jariri school), of about eighty-three chapters; lost, known through his own references to it and his abridgement al-Khafif | Hitit Ilahiyat Dergisi, article on al-Tabari's Latif al-Qawl (dergipark.org.tr/tr/pub/hid/issue/85845/1436786); Alukah, Hawla Musannafat wa Athar al-Imam Ibn Jarir al-Tabari, part 8; Alukah, Kutub al-Imam al-Tabari wa Atharuh
@@ -3767,6 +3794,9 @@ Al-Jami' li Akhlaq al-Rawi wa Adab al-Sami' | الجامع لأخلاق الرا
 Al-Imta' wa al-Mu'anasah | الإمتاع والمؤانسة | Al-Imta wa al-Muanasa | By Abu Hayyan al-Tawhidi (d. 414) | OpenITI 0414AbuHayyanTawhidi.Imtac
 Yatimat al-Dahr | يتيمة الدهر |  | Poets of the 4th century, by al-Tha'alibi (d. 429) | OpenITI (يتيمة الدهر, al-Tha'alibi, 0429)
 Fiqh al-Lughah wa Sirr al-'Arabiyyah | فقه اللغة وسر العربية | Fiqh al-Lugha | By al-Tha'alibi (d. 429) | OpenITI 0429AbuMansurThacalibi.FiqhLugha
+Al-Mustadrak | المستدرك على الصحيحين | Mustadrak; Mustadrak al-Hakim; المستدرك | By al-Hakim al-Naysaburi (d. 405) | al-Maktaba al-Shamela, shamela.ws/book/1424
+Al-Sunan al-Kubra of al-Bayhaqi | السنن الكبرى للبيهقي | Al-Sunan al-Kubra; Sunan al-Bayhaqi; Sunan al-Kubra al-Bayhaqi; السنن الكبرى | By al-Bayhaqi (d. 458) | al-Maktaba al-Shamela, shamela.ws/book/148486
+Al-Qanun fi al-Tibb | القانون في الطب | Canon of Medicine; The Canon; Qanun | By Ibn Sina (d. 428) | Wikipedia, The Canon of Medicine; al-Maktaba al-Shamela, shamela.ws/author/640
 level: 4
 Al-Tabsirah of al-Lakhmi | التبصرة |  | By Abu al-Hasan al-Lakhmi (d. 478) | al-Maktaba al-Shamela, Maliki fiqh (shamela.ws/category/15)
 Al-Mu'tamad | المعتمد |  | By Abu al-Husayn al-Basri (d. 436) | Hajji Khalifah, Kashf al-Zunun; histories of usul al-fiqh. Years are the authors' death years AH.
@@ -4094,6 +4124,9 @@ Al-Mufradat fi Gharib al-Qur'an | المفردات في غريب القرآن | 
 Majma' al-Amthal | مجمع الأمثال |  | Arab proverbs, by al-Maydani (d. 518) | OpenITI 0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal
 Asas al-Balaghah | أساس البلاغة | Asas | By al-Zamakhshari (d. 538) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
 Mufradat Alfaz al-Qur'an | مفردات ألفاظ القرآن |  | By al-Raghib al-Isfahani (d. c. 502) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Akhbar al-Hamqa wa al-Mughaffalin | أخبار الحمقى والمغفلين | Akhbar al-Hamqa | Tales of fools, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.AkhbarHamqaWaMughaffalin
+Kitab al-Adhkiya' | كتاب الأذكياء |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
+Tahafut al-Falasifah | تهافت الفلاسفة | Incoherence of the Philosophers | By al-Ghazali (d. 505) | al-Maktaba al-Shamela, shamela.ws/author/619
 level: 4
 Al-Muharrar al-Wajiz | المحرر الوجيز | Tafsir Ibn 'Atiyyah | By Ibn 'Atiyyah (d. 541) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Zad al-Masir | زاد المسير | Tafsir Ibn al-Jawzi | By Ibn al-Jawzi (d. 597) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4119,6 +4152,10 @@ Muhadarat al-Udaba' | محاضرات الأدباء |  | By al-Raghib al-Isfahan
 Rabi' al-Abrar | ربيع الأبرار ونصوص الأخيار |  | By al-Zamakhshari (d. 538) | OpenITI (ربيع الأبرار, al-Zamakhshari, 0538)
 Al-Fa'iq | الفائق في غريب الحديث |  | By al-Zamakhshari (d. 538) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
 Sharh al-Sunnah of al-Baghawi | شرح السنة | Sharh al-Sunnah; Sharh al-Sunna; Sharh al-Sunnah al-Baghawi | By al-Baghawi (d. 516): hadiths with their explanation | Al-Baghawi's own introduction to the book (OpenITI 0510IbnMascudBaghawi.SharhSunna); al-Zirikli, al-A'lam
+Al-Mudhish | المدهش |  | By Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.Mudhish
+Al-Thabat 'inda al-Mamat | الثبات عند الممات |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
+Tahafut al-Tahafut | تهافت التهافت | Incoherence of the Incoherence | By Ibn Rushd the grandson (d. 595) | Wikipedia, The Incoherence of the Incoherence; Averroes
+Masabih al-Sunnah | مصابيح السنة |  | By al-Baghawi (d. 516), the base of Mishkat | al-Maktaba al-Shamela, shamela.ws/book/14119
 level: 5
 Tafsir al-Raghib al-Isfahani | تفسير الراغب الأصفهاني |  | By al-Raghib al-Isfahani (d. 502) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Ikhtilaf al-A'immah al-'Ulama' | اختلاف الأئمة العلماء لابن هبيرة |  | By Ibn Hubayrah (d. 560) | al-Maktaba al-Shamela, general fiqh (shamela.ws/category/18)
@@ -4162,7 +4199,6 @@ Al-Du'afa' wa al-Matrukin of Ibn al-Jawzi | الضعفاء والمتروكون 
 Al-Ghunyah | الغنية لطالبي طريق الحق | Ghunya | By 'Abd al-Qadir al-Jilani (d. 561) | Hajji Khalifah, Kashf al-Zunun; histories of Sufism and of the literature of zuhd. Years are the authors' death years AH.
 Mizan al-'Amal | ميزان العمل |  | By al-Ghazali (d. 505) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-'Aqibah fi Dhikr al-Mawt | العاقبة في ذكر الموت |  | By 'Abd al-Haqq al-Ishbili (d. 581) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
-Kitab al-Adhkiya' | كتاب الأذكياء |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-Tabsirah of Ibn al-Jawzi | التبصرة لابن الجوزي |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Asrar al-Tikrar fi al-Qur'an | أسرار التكرار في القرآن | Al-Burhan fi Mutashabih al-Qur'an; Asrar al-Tikrar | Repeated phrases of the Qur'an, by Mahmud ibn Hamzah al-Kirmani (d. c. 505) | OpenITI 0505IbnHamzaTajQurraKirmani.AsrarTikrar
 Jawahir al-Qur'an | جواهر القرآن |  | By Abu Hamid al-Ghazali (d. 505) | OpenITI 0505Ghazali.JawahirQuran
@@ -4212,15 +4248,12 @@ Ghawamid al-Asma' al-Mubhamah | غوامض الأسماء المبهمة |  | By
 Asnaf al-Maghrurin | أصناف المغرورين |  | By al-Ghazali (d. 505) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-Kalim al-Nawabigh | الكلم النوابغ |  | By al-Zamakhshari (d. 538) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Siraj al-Muridin | سراج المريدين |  | By Abu Bakr Ibn al-'Arabi (d. 543) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
-Al-Thabat 'inda al-Mamat | الثبات عند الممات |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-Birr wa al-Silah of Ibn al-Jawzi | البر والصلة لابن الجوزي |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Fusul al-Adab wa Makarim al-Akhlaq | فصول الآداب ومكارم الأخلاق المشروعة |  | By Ibn 'Aqil (d. 513) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Tafsil al-Nash'atayn | تفصيل النشأتين وتحصيل السعادتين |  | By al-Raghib al-Isfahani (d. 502) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-Mustaghithin bi-Allah | المستغيثين بالله |  | By Ibn Bashkuwal (d. 578) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-Iqna' fi al-Qira'at al-Sab' | الإقناع في القراءات السبع | Al-Iqna' li Ibn al-Badhish | By Ibn al-Badhish (d. 540) | OpenITI (الإقناع في القراءات السبع, Ibn al-Badhish, 0540)
 Matmah al-Anfus | مطمح الأنفس ومسرح التأنس في ملح أهل الأندلس |  | Writers of al-Andalus, by al-Fath ibn Khaqan (d. 528) | OpenITI 0528IbnMuhammadIbnHaqanIshbili.MatmahAnfus
-Al-Mudhish | المدهش |  | By Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.Mudhish
-Akhbar al-Hamqa wa al-Mughaffalin | أخبار الحمقى والمغفلين | Akhbar al-Hamqa | Tales of fools, by Ibn al-Jawzi (d. 597) | OpenITI 0597IbnJawzi.AkhbarHamqaWaMughaffalin
 Al-Majmu' al-Mughith | المجموع المغيث في غريبي القرآن والحديث |  | By Abu Musa al-Madini (d. 581) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Taqwim al-Lisan | تقويم اللسان |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Mutali' al-Anwar 'ala Sihah al-Athar | مطالع الأنوار على صحاح الآثار |  | By Ibn Qurqul (d. 569) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
@@ -4242,6 +4275,8 @@ level: 1
 'Umdat al-Fiqh | عمدة الفقه | Al-'Umdah | By Ibn Qudamah (d. 620), Hanbali | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
 Masnavi | المثنوي | Mathnawi; Masnavi-yi Ma'navi | By Jalal al-Din Rumi (d. 672) | Hajji Khalifah, Kashf al-Zunun; histories of Sufism and of the literature of zuhd. Years are the authors' death years AH.
 Muqaddimat Ibn al-Salah | مقدمة ابن الصلاح | Muqaddimah Ibn al-Salah; Ulum al-Hadith; 'Ulum al-Hadith li Ibn al-Salah; Ma'rifat Anwa' 'Ilm al-Hadith | By Ibn al-Salah (d. 643) | OpenITI 0643IbnSalahShahrazuri.MuqaddimatCulumHadith
+Riyad al-Salihin | رياض الصالحين | Riyad as-Salihin; Riyadh us Saliheen; Riyadus Salihin; The Gardens of the Righteous | By al-Nawawi (d. 676) | al-Maktaba al-Shamela, shamela.ws/book/2348
+Al-Arba'in al-Nawawiyyah | الأربعون النووية | Forty Hadith of Nawawi; Nawawi's Forty; Forty Hadith; 40 Hadith; Arbain Nawawi; الأربعين النووية | By al-Nawawi (d. 676) | al-Maktaba al-Shamela, shamela.ws/book/12836
 level: 2
 Al-Jami' li-Ahkam al-Qur'an | الجامع لأحكام القرآن | Tafsir al-Qurtubi; Al-Qurtubi | By al-Qurtubi (d. 671) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Ikhtiyar li-Ta'lil al-Mukhtar | الاختيار لتعليل المختار | Al-Ikhtiyar | By 'Abdullah ibn Mahmud al-Mawsili (d. 683) | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4253,6 +4288,8 @@ Al-Burdah | البردة | Qasidat al-Burdah | Poem in praise of the Prophet ﷺ
 Al-Tibyan fi Adab Hamalat al-Qur'an | التبيان في آداب حملة القرآن | Al-Tibyan; Adab Hamalat al-Qur'an | Manners of those who carry the Qur'an, by al-Nawawi (d. 676) | OpenITI 0676Nawawi.Tibyan
 Al-Taqrib wa al-Taysir | التقريب والتيسير | Taqrib al-Nawawi | By al-Nawawi (d. 676) | OpenITI 0676Nawawi.Taqrib
 Mukhtar al-Sihah | مختار الصحاح |  | By al-Razi (d. after 666) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Al-Adhkar | الأذكار | Adhkar; Al-Azkar; Kitab al-Adhkar | By al-Nawawi (d. 676) | al-Maktaba al-Shamela, shamela.ws/book/1956
+Sharh Sahih Muslim | المنهاج شرح صحيح مسلم بن الحجاج | Sharh Muslim; Sharh al-Nawawi 'ala Muslim; Al-Minhaj Sharh Sahih Muslim; شرح النووي على مسلم; شرح صحيح مسلم | By al-Nawawi (d. 676) | al-Maktaba al-Shamela, shamela.ws/book/1711
 level: 3
 Mafatih al-Ghayb | مفاتيح الغيب | Al-Tafsir al-Kabir; Tafsir al-Razi | By Fakhr al-Din al-Razi (d. 606) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Anwar al-Tanzil | أنوار التنزيل | Tafsir al-Baydawi; Al-Baydawi | By al-Baydawi (d. c. 685) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4279,6 +4316,7 @@ Fusus al-Hikam | فصوص الحكم | Fusus | By Ibn 'Arabi (d. 638) | Hajji Kh
 Mantiq al-Tayr | منطق الطير | Conference of the Birds | By Farid al-Din 'Attar (d. c. 618) | Hajji Khalifah, Kashf al-Zunun; histories of Sufism and of the literature of zuhd. Years are the authors' death years AH.
 Gulistan | گلستان | The Rose Garden | By Sa'di (d. 691) | Hajji Khalifah, Kashf al-Zunun; histories of Sufism and of the literature of zuhd. Years are the authors' death years AH.
 Al-Nihayah fi Gharib al-Hadith | النهاية في غريب الحديث | Al-Nihayah | By Ibn al-Athir (d. 606) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Al-Targhib wa al-Tarhib | الترغيب والترهيب | Targhib wa Tarhib; At-Targheeb wat-Tarheeb | By 'Abd al-'Azim al-Mundhiri (d. 656) | al-Maktaba al-Shamela, shamela.ws/book/6847
 level: 4
 Al-Dhakhirah | الذخيرة | Dhakhira | By al-Qarafi (d. 684), Maliki | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
 Al-Mughni | المغني | Al-Mughni of Ibn Qudamah | By Ibn Qudamah (d. 620), Hanbali | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
@@ -4419,6 +4457,9 @@ Al-Burhan fi 'Ulum al-Qur'an | البرهان في علوم القرآن | Al-Bu
 Fada'il al-Qur'an li Ibn Kathir | فضائل القرآن لابن كثير | Fadail al-Quran | By Ibn Kathir (d. 774) | OpenITI 0774IbnKathir.FadailQuran
 Ikhtisar 'Ulum al-Hadith | اختصار علوم الحديث |  | Ibn Kathir's (d. 774) summary of Ibn al-Salah | OpenITI (شرح اختصار علوم الحديث, the text with Ahmad Shakir's commentary)
 Majmu' al-Fatawa | مجموع الفتاوى | Majmoo al-Fatawa | Ibn Taymiyyah's collected works, gathered by Ibn Qasim | Ibn Rushayyiq, Asma' Mu'allafat Ibn Taymiyyah; Bakr Abu Zayd, Ibn Qayyim al-Jawziyyah: Hayatuh wa Atharuh
+Al-Ajurrumiyyah | الآجرومية | Ajrumiyyah; Ajurrumiyya; Matn al-Ajurrumiyyah | By Ibn Ajurrum (d. 723), on grammar | al-Maktaba al-Shamela, shamela.ws/book/11371
+Jami' al-'Ulum wa al-Hikam | جامع العلوم والحكم | Jami al-Ulum wal-Hikam; Jami' al-'Ulum | By Ibn Rajab (d. 795) | al-Maktaba al-Shamela, shamela.ws/book/949
+Al-Kaba'ir | الكبائر | Kabair; Major sins; The major sins | By al-Dhahabi (d. 748) | Wikipedia, Al-Dhahabi; al-Maktaba al-Shamela, shamela.ws/book/6848 (its note: that longer text is wrongly ascribed to him, and the authentic text was edited by Muhyi al-Din Mistu)
 level: 3
 Tabyin al-Haqa'iq | تبيين الحقائق | Tabyin | By Fakhr al-Din al-Zayla'i (d. 743), a commentary on Kanz al-Daqa'iq | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Jawharah al-Nayyirah | الجوهرة النيرة | Jawhara | By Abu Bakr al-Haddad al-'Abbadi (d. 800), a commentary on Mukhtasar al-Quduri | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4442,6 +4483,9 @@ Al-Mawqizah | الموقظة | Al-Muqizah; Al-Mooqidha | By al-Dhahabi (d. 748) 
 Sharh 'Ilal al-Tirmidhi | شرح علل الترمذي |  | By Ibn Rajab (d. 795) | OpenITI (شرح علل الترمذي, Ibn Rajab, 0795)
 Nihayat al-Arab fi Funun al-Adab | نهاية الأرب في فنون الأدب | Nihayat al-Arab | By Shihab al-Din al-Nuwayri (d. 733) | OpenITI 0733Nuwayri.NihayatArab
 Al-Misbah al-Munir | المصباح المنير | Misbah | By al-Fayyumi (d. c. 770) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Mishkat al-Masabih | مشكاة المصابيح | Mishkat; Mishkaat; Mishkat ul Masabih | By al-Khatib al-Tabrizi (d. 741) | al-Maktaba al-Shamela, shamela.ws/author/475
+Al-Tibb al-Nabawi | الطب النبوي | Prophetic Medicine; Medicine of the Prophet | By Ibn al-Qayyim (d. 751) | Wikipedia, Prophetic medicine; al-Maktaba al-Shamela, shamela.ws/author/14
+Sharh Ibn 'Aqil | شرح ابن عقيل | Ibn Aqil; Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik | By Ibn 'Aqil (d. 769) | al-Maktaba al-Shamela, shamela.ws/book/9904
 level: 4
 Al-Bahr al-Muhit | البحر المحيط | Tafsir Abi Hayyan | By Abu Hayyan (d. 745) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Madarik al-Tanzil | مدارك التنزيل | Tafsir al-Nasafi | By Abu al-Barakat al-Nasafi (d. 710) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4487,6 +4531,7 @@ Al-Jana al-Dani fi Huruf al-Ma'ani | الجنى الداني في حروف ال�
 Fath al-Bari of Ibn Rajab | فتح الباري لابن رجب | Ibn Rajab's Fath al-Bari; Fath al-Bari Ibn Rajab | An unfinished commentary on al-Bukhari by Ibn Rajab al-Hanbali (d. 795) | Each commentary with its author and the collection it explains
 Ihkam al-Ahkam | إحكام الأحكام شرح عمدة الأحكام | Ihkam al-Ahkam Sharh 'Umdat al-Ahkam | On 'Umdat al-Ahkam, by Ibn Daqiq al-'Id (d. 702) | Each commentary with its author and the collection it explains
 Al-Fatawa al-Kubra | الفتاوى الكبرى | Fatawa al-Kubra; Fatawa Kubra | By Ibn Taymiyyah (d. 728) | Hajji Khalifah, Kashf al-Zunun, under al-Fatawa; al-Maktaba al-Shamela, the books of fatwas (shamela.ws)
+Nasb al-Rayah | نصب الراية | Nasb ur Rayah; Nasb al-Raya | By Jamal al-Din al-Zayla'i (d. 762), on the hadiths of al-Hidayah | al-Maktaba al-Shamela, shamela.ws/book/11428
 level: 5
 Al-Durr al-Masun | الدر المصون في علوم الكتاب المكنون |  | By al-Samin al-Halabi (d. 756) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Lubab al-Ta'wil | لباب التأويل | Tafsir al-Khazin | By al-Khazin (d. 741) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4858,6 +4903,7 @@ Al-Muqaddimah | المقدمة | Muqaddimah of Ibn Khaldun | By Ibn Khaldun (d. 
 Al-Muqaddimah al-Jazariyyah | المقدمة الجزرية | Jazariyya; Al-Jazariyyah | Tajwid poem by Ibn al-Jazari (d. 833) | Check in: Ibn al-Jazari, al-Muqaddimah fima yajib 'ala al-qari' an ya'lamah
 Nukhbat al-Fikar | نخبة الفكر | Nukhbah; Nukhbat al-Fikar fi Mustalah Ahl al-Athar | By Ibn Hajar al-'Asqalani (d. 852) | OpenITI 0852IbnHajarCasqalani.NukhbatFikar
 Al-Qamus al-Muhit | القاموس المحيط | Qamus | By al-Fayruzabadi (d. 817) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Fath al-Bari | فتح الباري | Fathul Bari; Fath ul Bari; Fath al-Bari bi Sharh Sahih al-Bukhari | By Ibn Hajar al-'Asqalani (d. 852) | al-Maktaba al-Shamela, shamela.ws/book/1673
 level: 2
 Fath al-Qadir | فتح القدير | Fath al-Qadir of Ibn al-Humam | By Kamal al-Din Ibn al-Humam (d. 861), a commentary on al-Hidayah | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Binayah | البناية شرح الهداية | Al-Binaya | By Badr al-Din al-'Ayni (d. 855), a commentary on al-Hidayah | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4868,6 +4914,8 @@ Tahdhib al-Tahdhib | تهذيب التهذيب |  | By Ibn Hajar (d. 852) | Al-K
 Taqrib al-Tahdhib | تقريب التهذيب | Taqrib | By Ibn Hajar (d. 852) | Al-Kattani, al-Risalah al-Mustatrafah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Nashr fi al-Qira'at al-'Ashr | النشر في القراءات العشر | Al-Nashr | The ten readings, by Ibn al-Jazari (d. 833) | OpenITI (النشر في القراءات العشر, Ibn al-Jazari, 0833)
 Nuzhat al-Nazar | نزهة النظر | Nuzhat al-Nazar fi Tawdih Nukhbat al-Fikar; Sharh Nukhbat al-Fikar | Ibn Hajar's own commentary on his Nukhbah (d. 852) | OpenITI (نزهة النظر, Ibn Hajar, 0852)
+Bulugh al-Maram | بلوغ المرام | Bulughul Maram; Bulugh ul Maram; Bulugh al-Maram min Adillat al-Ahkam | By Ibn Hajar al-'Asqalani (d. 852) | al-Maktaba al-Shamela, shamela.ws/book/9111
+'Umdat al-Qari | عمدة القاري | Umdatul Qari; Umdat al-Qari Sharh Sahih al-Bukhari | By Badr al-Din al-'Ayni (d. 855) | al-Maktaba al-Shamela, shamela.ws/book/5756
 level: 3
 Tanwir al-Miqbas | تنوير المقباس من تفسير ابن عباس | Tafsir Ibn 'Abbas | Attributed to Ibn 'Abbas, compiled by al-Fayruzabadi (d. 817) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Durar al-Hukkam | درر الحكام شرح غرر الأحكام | Durar al-Hukkam Sharh Ghurar al-Ahkam | By Molla Khusraw (d. 885) | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -4907,6 +4955,7 @@ Al-Muqni' fi 'Ulum al-Hadith | المقنع في علوم الحديث | Al-Muqn
 Mahasin al-Istilah | محاسن الاصطلاح |  | Notes on Ibn al-Salah, by Siraj al-Din al-Bulqini (d. 805) | OpenITI 0805SirajDinBulqini.MahasinIstilah
 Al-Ta'rifat | التعريفات |  | Definitions of terms, by al-Sharif al-Jurjani (d. 816) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
 Nahw Mir | نحو مير |  | By al-Sayyid al-Sharif al-Jurjani (d. 816) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Hisn al-Hasin | الحصن الحصين | Hisn al-Hasin; Hisne Haseen; Hisnul Hasin | By Ibn al-Jazari (d. 833) | al-Maktaba al-Shamela, shamela.ws/author/25
 level: 5
 Al-Lubab fi 'Ulum al-Kitab | اللباب في علوم الكتاب | Tafsir Ibn 'Adil | By Ibn 'Adil (d. after 880) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Ghara'ib al-Qur'an wa Ragha'ib al-Furqan | غرائب القرآن ورغائب الفرقان | Tafsir al-Nisaburi | By Nizam al-Din al-Nisaburi (d. 850) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
@@ -5007,6 +5056,9 @@ Al-Iqna' of al-Hajjawi | الإقناع لطالب الانتفاع |  | By al-H
 Tarikh al-Khulafa' | تاريخ الخلفاء | History of the Caliphs | By al-Suyuti (d. 911) | Franz Rosenthal, A History of Muslim Historiography; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Lubab al-Nuqul fi Asbab al-Nuzul | لباب النقول في أسباب النزول | Lubab al-Nuqul | By al-Suyuti (d. 911) | OpenITI 0911Suyuti.LubabNuqul
 Fath al-Mughith | فتح المغيث | Fath al-Mughith bi Sharh Alfiyyat al-Hadith | By al-Sakhawi (d. 902), on the Alfiyyah of al-'Iraqi | OpenITI 0902Sakhawi.FathMughith
+Kanz al-'Ummal | كنز العمال | Kanz ul Ummal; Kanz al-Ummal |  | Compiled by al-Muttaqi al-Hindi (d. 975 AH)
+Al-Jami' al-Saghir | الجامع الصغير | Jami al-Saghir; Jami Saghir | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, shamela.ws/book/21659
+Irshad al-Sari | إرشاد الساري | Irshad as-Sari | By al-Qastallani (d. 923) | al-Maktaba al-Shamela, shamela.ws/book/21701
 level: 4
 Irshad al-'Aql al-Salim | إرشاد العقل السليم | Tafsir Abi al-Su'ud | By Abu al-Su'ud (d. 982) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Al-Bahr al-Ra'iq | البحر الرائق |  | By Ibn Nujaym (d. 970), Hanafi | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
@@ -5053,7 +5105,6 @@ Mufhimat al-Aqran fi Mubhamat al-Qur'an | مفحمات الأقران في مب�
 Qafw al-Athar fi Safwat 'Ulum al-Athar | قفو الأثر في صفوة علوم الأثر | Qafw al-Athar | By Ibn al-Hanbali (d. 971) | OpenITI 0971IbnIbrahimIbnHanbaliHalabi.QafwAthar
 Al-Iqtirah fi Usul al-Nahw | الاقتراح في أصول النحو |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Mawsil al-Tullab ila Qawa'id al-I'rab | موصل الطلاب إلى قواعد الإعراب |  | By Khalid al-Azhari (d. 905) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
-Kanz al-'Ummal | كنز العمال | Kanz ul Ummal; Kanz al-Ummal |  | Compiled by al-Muttaqi al-Hindi (d. 975 AH)
 Al-Fath al-Mubin | الفتح المبين بشرح الأربعين | Al-Fath al-Mubin bi-Sharh al-Arba'in | On al-Nawawi's Forty, by Ibn Hajar al-Haytami (d. 974) | Each commentary with its author and the collection it explains
 Al-Durar al-Muntathirah | الدرر المنتثرة في الأحاديث المشتهرة |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, author page of al-Suyuti (shamela.ws/author/7)
 Al-Haba'ik fi Akhbar al-Mala'ik | الحبائك في أخبار الملائك |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, author page of al-Suyuti (shamela.ws/author/7)
@@ -5151,6 +5202,9 @@ Nayl al-Ma'arib | نيل المآرب |  | By 'Abd al-Qadir al-Taghlibi (d. 1135
 Mukhtasar al-Ifadat | مختصر الإفادات في ربع العبادات والآداب |  | By Ibn Balban (d. 1083) | Turath library, Hanbali fiqh (turath.io/category/17)
 Adab al-Mashy ila al-Salah | آداب المشي إلى الصلاة |  | By Muhammad ibn 'Abd al-Wahhab (d. 1206) | Turath library, Hanbali fiqh (turath.io/category/17)
 Taj al-'Arus | تاج العروس |  | By Murtada al-Zabidi (d. 1205) | Husayn Nassar, al-Mu'jam al-'Arabi; John A. Haywood, Arabic Lexicography. Years are the authors' death years AH.
+Nayl al-Awtar | نيل الأوطار | Nail al-Awtar; Naylul Awtar | By al-Shawkani (d. 1250) | al-Maktaba al-Shamela, shamela.ws/book/9242
+Subul al-Salam | سبل السلام | Subul as-Salam; Subulus Salam | By Muhammad ibn Isma'il al-San'ani (d. 1182) | al-Maktaba al-Shamela, shamela.ws/book/21590
+Thalathat al-Usul | ثلاثة الأصول | The Three Fundamentals; Usul al-Thalathah; الأصول الثلاثة | By Muhammad ibn 'Abd al-Wahhab (d. 1206) | al-Maktaba al-Shamela, shamela.ws/book/11126
 level: 3
 Ruh al-Ma'ani | روح المعاني | Tafsir al-Alusi | By al-Alusi (d. 1270) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Fath al-Qadir | فتح القدير | Tafsir al-Shawkani | By al-Shawkani (d. 1250) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
@@ -5167,6 +5221,8 @@ Jawharat al-Tawhid | جوهرة التوحيد | Jawhara | By Ibrahim al-Laqani 
 Kashf al-Shubuhat | كشف الشبهات |  | By Muhammad ibn 'Abd al-Wahhab (d. 1206) | al-Maktaba al-Shamela, creed (shamela.ws/category/1)
 Fath al-Majid | فتح المجيد شرح كتاب التوحيد |  | By 'Abd al-Rahman ibn Hasan Al al-Shaykh (d. 1285) | al-Maktaba al-Shamela, creed (shamela.ws/category/1)
 Taqwiyat al-Iman | تقوية الإيمان | Taqwiyatul Iman; Strengthening of the Faith | By Shah Isma'il Dehlawi (d. 1246) | 'Abd al-Hayy al-Hasani, Nuzhat al-Khawatir; al-Zirikli, al-A'lam, under each author
+Mirqat al-Mafatih | مرقاة المفاتيح | Mirqat | By Mulla 'Ali al-Qari (d. 1014) | al-Maktaba al-Shamela, shamela.ws/book/8176
+Fayd al-Qadir | فيض القدير | Faid al-Qadir; Faydul Qadir | By al-Munawi (d. 1031) | al-Maktaba al-Shamela, shamela.ws/book/21660
 level: 4
 Nihayat al-Muhtaj | نهاية المحتاج | Nihayah | By Shams al-Din al-Ramli (d. 1004), Shafi'i | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
 Kashshaf al-Qina' | كشاف القناع |  | By al-Buhuti (d. 1051), Hanbali | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
@@ -5216,6 +5272,7 @@ Hashiyat al-Sabban | حاشية الصبان على شرح الأشموني |  |
 Fatawa 'Aziziyyah | فتاوى عزيزية | Fatawa Aziziya; Fatawa Azizi | By Shah 'Abd al-'Aziz Dehlawi (d. 1239) | Hajji Khalifah, Kashf al-Zunun, under al-Fatawa; al-Maktaba al-Shamela, the books of fatwas (shamela.ws)
 Maktubat Imam Rabbani | مكتوبات الإمام الرباني | Maktubat; Maktubat-i Rabbani; Letters of Sirhindi | Letters of Ahmad Sirhindi (d. 1034) | 'Abd al-Hayy al-Hasani, Nuzhat al-Khawatir; al-Zirikli, al-A'lam, under each author
 Al-Fawz al-Kabir | الفوز الكبير | Al-Fawz al-Kabeer; Fauzul Kabir | On the principles of tafsir, by Shah Waliullah (d. 1176) | 'Abd al-Hayy al-Hasani, Nuzhat al-Khawatir; al-Zirikli, al-A'lam, under each author
+Kashf al-Khafa' | كشف الخفاء | Kashf al-Khafa; Kashf ul Khafa | By al-'Ajluni (d. 1162), on hadiths people often quote | al-Maktaba al-Shamela, shamela.ws/book/856
 level: 5
 Ruh al-Bayan | روح البيان | Tafsir Isma'il Haqqi | By Isma'il Haqqi (d. 1127) | Muhammad Husayn al-Dhahabi, al-Tafsir wa al-Mufassirun; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Hashiyat al-Shihab 'ala al-Baydawi | حاشية الشهاب على تفسير البيضاوي | 'Inayat al-Qadi | By al-Shihab al-Khafaji (d. 1069) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
@@ -5488,6 +5545,12 @@ The Road to Mecca | الطريق إلى مكة | Road to Makkah; The Road to Mak
 Muhammad: His Life Based on the Earliest Sources | محمد: حياته من أقدم المصادر | Martin Lings Muhammad; Muhammad by Martin Lings | By Martin Lings
 Muntakhab Ahadith | منتخب أحاديث | Muntakhab Ahadeeth; Selected hadith | By Muhammad Yusuf Kandhlawi
 Fiqh al-Zakah | فقه الزكاة | Fiqh az-Zakat; Fiqh al-Zakat | By Yusuf al-Qaradawi
+Al-Lu'lu' wa al-Marjan | اللؤلؤ والمرجان | Lulu wal Marjan; Al-Lulu wal-Marjan | What al-Bukhari and Muslim agree on, by 'Abd al-Baqi
+Al-Mawsu'ah al-Fiqhiyyah | الموسوعة الفقهية الكويتية | Kuwaiti Encyclopaedia of Fiqh; Mawsuah Fiqhiyyah; Fiqh encyclopaedia | Published in Kuwait in 45 volumes
+Durus al-Lughah al-'Arabiyyah | دروس اللغة العربية | Madinah Arabic books; Madinah books; Madina Arabic Course | By V. Abdur Rahim
+Fiqh al-Sirah of al-Buti | فقه السيرة للبوطي |  | By Muhammad Sa'id Ramadan al-Buti
+Rahmatun lil-'Alamin | رحمة للعالمين | Rahmatul lil Alameen; Rahmat al-lil-Alamin | Life of the Prophet ﷺ in Urdu, by Sulayman Mansurpuri
+Tadabbur-i Qur'an | تدبر القرآن للإصلاحي | Tadabbur-i-Quran; Tadabbur e Quran | Tafsir in Urdu, by Amin Ahsan Islahi
 level: 4
 Al-Tahrir wa al-Tanwir | التحرير والتنوير | Tahrir wat Tanwir; Tafsir Ibn Ashur | Tafsir, by al-Tahir ibn 'Ashur
 Adwa' al-Bayan | أضواء البيان | Adwa ul Bayan | Tafsir, by Muhammad al-Amin al-Shinqiti
@@ -5510,28 +5573,22 @@ The Eternal Message of Muhammad | الرسالة الخالدة |  | By 'Abd al-
 Social Justice in Islam | العدالة الاجتماعية في الإسلام |  | By Sayyid Qutb
 The Four Basic Qur'anic Terms | المصطلحات الأربعة في القرآن |  | By Abul A'la Mawdudi
 Al-Asas fi al-Tafsir | الأساس في التفسير |  | By Sa'id Hawwa
+Awjaz al-Masalik | أوجز المسالك | Awjazul Masalik | On the Muwatta', by Muhammad Zakariyya Kandhlawi
+Maqasid al-Shari'ah al-Islamiyyah | مقاصد الشريعة الإسلامية | Maqasid of Ibn Ashur | By al-Tahir ibn 'Ashur
 level: 5
 Al-Mu'jam al-Mufahras li-Alfaz al-Qur'an | المعجم المفهرس لألفاظ القرآن الكريم | Mu'jam al-Mufahras; Quran concordance | Index of the Qur'an's words, by Muhammad Fu'ad 'Abd al-Baqi
-Al-Lu'lu' wa al-Marjan | اللؤلؤ والمرجان | Lulu wal Marjan; Al-Lulu wal-Marjan | What al-Bukhari and Muslim agree on, by 'Abd al-Baqi
 Badhl al-Majhud | بذل المجهود | Bazlul Majhud; Badhlul Majhood | On Abu Dawud, by Khalil Ahmad Saharanpuri
-Al-Mawsu'ah al-Fiqhiyyah | الموسوعة الفقهية الكويتية | Kuwaiti Encyclopaedia of Fiqh; Mawsuah Fiqhiyyah; Fiqh encyclopaedia | Published in Kuwait in 45 volumes
 Jami' al-Durus al-'Arabiyyah | جامع الدروس العربية | Jami al-Durus | Arabic grammar, by Mustafa al-Ghalayini
-Durus al-Lughah al-'Arabiyyah | دروس اللغة العربية | Madinah Arabic books; Madinah books; Madina Arabic Course | By V. Abdur Rahim
 Al-Nahw al-Wadih | النحو الواضح | Nahw ul Wadih; An-Nahw al-Wadih | Arabic grammar, by 'Ali al-Jarim and Mustafa Amin
-Rahmatun lil-'Alamin | رحمة للعالمين | Rahmatul lil Alameen; Rahmat al-lil-Alamin | Life of the Prophet ﷺ in Urdu, by Sulayman Mansurpuri
-Tadabbur-i Qur'an | تدبر القرآن للإصلاحي | Tadabbur-i-Quran; Tadabbur e Quran | Tafsir in Urdu, by Amin Ahsan Islahi
 Usul al-Da'wah | أصول الدعوة |  | By 'Abd al-Karim Zaydan
 Al-Mufassal fi Ahkam al-Mar'ah | المفصل في أحكام المرأة |  | By 'Abd al-Karim Zaydan
-Fiqh al-Sirah of al-Buti | فقه السيرة للبوطي |  | By Muhammad Sa'id Ramadan al-Buti
 Hilyat Talib al-'Ilm | حلية طالب العلم |  | By Bakr Abu Zayd
 Safahat min Sabr al-'Ulama' | صفحات من صبر العلماء |  | By 'Abd al-Fattah Abu Ghuddah
 An Introduction to Islamic Finance | مدخل إلى التمويل الإسلامي |  | By Muhammad Taqi Usmani
 level: 6
-Awjaz al-Masalik | أوجز المسالك | Awjazul Masalik | On the Muwatta', by Muhammad Zakariyya Kandhlawi
 Ma'arif al-Sunan | معارف السنن | Maariful Sunan | On al-Tirmidhi, by Muhammad Yusuf Banuri
 Mir'at al-Mafatih | مرعاة المفاتيح | Mir'aat ul Mafateeh; Mirat al-Mafatih | On Mishkat al-Masabih, by 'Ubaydullah al-Mubarakpuri
 Al-Madkhal al-Fiqhi al-'Amm | المدخل الفقهي العام | Madkhal Fiqhi | By Mustafa al-Zarqa
-Maqasid al-Shari'ah al-Islamiyyah | مقاصد الشريعة الإسلامية | Maqasid of Ibn Ashur | By al-Tahir ibn 'Ashur
 near:
 Riyad al-Salihin | By al-Nawawi, who died in 676 AH (1277). | Riyadh us Saliheen; Riyad as-Salihin |  | هو للنووي، المتوفى سنة 676 هـ (1277 م).
 Ihya' 'Ulum al-Din | By al-Ghazali, who died in 505 AH (1111). | Ihya; Ihya Ulum al-Din |  | هو للغزالي، المتوفى سنة 505 هـ (1111 م).

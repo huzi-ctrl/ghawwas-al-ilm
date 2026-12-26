@@ -95,6 +95,7 @@ Zayd ibn Harithah | زيد بن حارثة | Zayd ibn Haritha; Zaid bin Haritha
 @ubayy-ibn-kab Ubayy ibn Ka'b | أبي بن كعب | Ubay ibn Kaab; Ubayy
 Abu Ayyub al-Ansari | أبو أيوب الأنصاري | Abu Ayyub; Abu Ayub
 Abu Dujanah | أبو دجانة | Abu Dujana; Simak ibn Kharashah
+Al-Hubab ibn al-Mundhir | الحباب بن المنذر | Hubab ibn Mundhir |  | Check in: Ibn Hisham, al-Sirah (Uhud and its martyrs); al-Waqidi, al-Maghazi; Ibn Hajar, al-Isabah
 level: 4
 'Ubaydah ibn al-Harith | عبيدة بن الحارث | Ubaydah; Ubaidah ibn al-Harith
 @muadh-ibn-amr-ibn-al-jamuh Mu'adh ibn 'Amr ibn al-Jamuh | معاذ بن عمرو بن الجموح | Muadh ibn Amr
@@ -134,7 +135,6 @@ Shuja' ibn Wahb | شجاع بن وهب | Shuja ibn Wahb | His envoy to al-Harith
 'Abbad ibn Bishr | عباد بن بشر | Abbad ibn Bishr | Commanded his guard | Ibn al-Qayyim, Zad al-Ma'ad (the sections on his scribes, servants, freedmen, envoys, guards and muezzins); Ibn Sa'd, al-Tabaqat al-Kubra
 @aq-uwaym 'Uwaym ibn Sa'idah | عويم بن ساعدة | Uwaym ibn Saidah; Uwaim bin Sa'idah |  | Ibn Kathir, al-Bidayah wa al-Nihayah, vol
 Sa'd ibn Khaythamah | سعد بن خيثمة | Sad ibn Khaythama | Fell at Badr | Ibn Hisham, al-Sirah al-Nabawiyyah (the lists of the fallen at each battle); Ibn Hajar, al-Isabah
-Al-Hubab ibn al-Mundhir | الحباب بن المنذر | Hubab ibn Mundhir |  | Check in: Ibn Hisham, al-Sirah (Uhud and its martyrs); al-Waqidi, al-Maghazi; Ibn Hajar, al-Isabah
 'Umayr ibn Abi Waqqas | عمير بن أبي وقاص | Umayr ibn Abi Waqqas |  | Check in: Ibn Hajar, al-Isabah; al-Dhahabi, Siyar A'lam al-Nubala' (the birth year in each life)
 Khallad ibn 'Amr | خلاد بن عمرو بن الجموح |  |  | Check in: Ibn Hajar, al-Isabah; Ibn 'Abd al-Barr, al-Isti'ab (under each name)
 'Abdullah ibn 'Amr ibn Haram | عبد الله بن عمرو بن حرام | Father of Jabir | Martyred at Uhud. | Ibn Hajar, al-Isabah; Ibn al-Salah, Muqaddimah (on the four 'Abadilah)
@@ -216,6 +216,8 @@ Umm Kulthum bint 'Ali | أم كلثوم بنت علي | Umm Kulthoom bint Ali | 
 Umm Mistah | أم مسطح |  |  | Check in: Ibn Hajar, al-Isabah (the kunyas of women); Ibn Sa'd, al-Tabaqat, vol
 Umm Khalid bint Khalid | أم خالد بنت خالد | Umm Khalid; Amah bint Khalid |  | Check in: Ibn Hajar, al-Isabah (the kunyas of women); Ibn Sa'd, al-Tabaqat, vol
 @aq-abu-yasar Abu al-Yasar Ka'b ibn 'Amr | أبو اليسر كعب بن عمرو | Abu al-Yasar; Abul Yusr; Abu al-Yusr; Ka'b ibn Amr |  | Ibn Kathir, al-Bidayah wa al-Nihayah, vol
+Abu Lubabah | أبو لبابة | Abu Lubaba
+@umm-mabad Umm Ma'bad | أم معبد | Umm Mabad | Hosted the Prophet on the Hijrah and later accepted Islam. | Ibn Hajar, al-Isabah (the book of women)
 level: 5
 Abu Juhayfah | أبو جحيفة | Abu Juhaifa
 @abu-thalabah-al-khushani Abu Tha'labah al-Khushani | أبو ثعلبة | Abu Thalaba
@@ -283,11 +285,9 @@ level: 6
 @abu-usayd-al-saidi Abu Usayd al-Sa'idi | أبو أسيد الساعدي | Abu Usaid
 @abu-humayd-al-saidi Abu Humayd al-Sa'idi | أبو حميد الساعدي | Abu Humaid
 @abu-shurayh-al-khuzai Abu Shurayh al-Khuza'i | أبو شريح | Abu Shuraih
-Abu Lubabah | أبو لبابة | Abu Lubaba
 Umm Waraqah | أم ورقة | Umm Waraqa
 Umm Kulthum bint 'Uqbah | أم كلثوم بنت عقبة |  |  | Ibn Hajar, al-Isabah (the book of women)
 Umm Sharik | أم شريك |  |  | Ibn Hajar, al-Isabah (the book of women)
-@umm-mabad Umm Ma'bad | أم معبد | Umm Mabad | Hosted the Prophet on the Hijrah and later accepted Islam. | Ibn Hajar, al-Isabah (the book of women)
 Umm Sa'd | أم سعد بن معاذ | Kabshah bint Rafi; Kabshah |  | Check in: Ibn Shabbah, Tarikh al-Madinah; al-Samhudi, Wafa' al-Wafa (the graves of al-Baqi' and Uhud)
 Umm Bujayd | أم بجيد |  |  | Check in: Ibn Hajar, al-Isabah (the kunyas of women); Ibn Sa'd, al-Tabaqat, vol
 Umm Rafi' | أم رافع سلمى | Salma; Umm Rafi |  | Check in: Ibn Hajar, al-Isabah (the kunyas of women); Ibn Sa'd, al-Tabaqat, vol
@@ -352,6 +352,7 @@ Al-Khansa' | الخنساء | Khansa
 Hind bint 'Utbah | هند بنت عتبة | Hind
 Mariyah al-Qibtiyyah | مارية القبطية | Mariya; Maria
 Umm 'Atiyyah | أم عطية | Umm Atiyya
+@umm-mabad Umm Ma'bad | أم معبد | Umm Mabad | Hosted the Prophet on the Hijrah and later accepted Islam.
 level: 5
 @al-rubayyi-bint-muawwidh Al-Rubayyi' bint Mu'awwidh | الربيع بنت معوذ | Rubayyi
 Barirah | بريرة | Bareera
@@ -364,7 +365,6 @@ Umm Waraqah | أم ورقة
 Umm Kulthum bint 'Uqbah | أم كلثوم بنت عقبة
 Hamnah bint Jahsh | حمنة بنت جحش | Hamna
 Umm Sharik | أم شريك
-@umm-mabad Umm Ma'bad | أم معبد | Umm Mabad | Hosted the Prophet on the Hijrah and later accepted Islam.
 near:
 Maryam | The mother of 'Isa lived centuries before the Prophet. | Mary |  | أم عيسى عليه السلام، عاشت قبل النبي ﷺ بقرون.
 Asiyah | The wife of Pharaoh. | Asiya |  | امرأة فرعون.
@@ -567,6 +567,7 @@ Anjashah | أنجشة |  | Camel singer | Sahih Muslim 2323
 Al-Miqdad ibn al-Aswad | المقداد بن الأسود |  | Carried out punishments | Ibn al-Qayyim, Zad al-Ma'ad, the chapter on those who did so
 Qays ibn Sa'd ibn 'Ubadah | قيس بن سعد بن عبادة |  | Like a chief of police | Sahih al-Bukhari 7155
 Rabah | رباح الأسود | Rabah al-Aswad | Freedman and doorkeeper | Ibn al-Qayyim, Zad al-Ma'ad, the chapter on his freedmen
+Safinah | سفينة | Mihran | His freedman, nicknamed "the ship" for carrying the baggage
 level: 5
 Ayman ibn 'Ubayd | أيمن بن عبيد | Ayman ibn Umm Ayman | In charge of his water for purification
 Mu'ayqib ibn Abi Fatimah | معيقيب بن أبي فاطمة | Muayqib | Kept his seal
@@ -589,7 +590,6 @@ Salit ibn 'Amr | سليط بن عمرو | Salit | His envoy to Hawdhah ibn 'Ali 
 Al-'Ala' ibn al-Hadrami | العلاء بن الحضرمي | Ala ibn al-Hadrami | His envoy to al-Mundhir ibn Sawa of Bahrain
 Al-Muhajir ibn Abi Umayyah | المهاجر بن أبي أمية | Muhajir | His envoy to al-Harith al-Himyari of Yemen
 Shuqran | شقران | Salih | His freedman
-Safinah | سفينة | Mihran | His freedman, nicknamed "the ship" for carrying the baggage
 Abu Kabshah | أبو كبشة | Abu Kabsha | His freedman, who fought at Badr
 Abu Muwayhibah | أبو مويهبة | Abu Muwaihiba | His freedman
 Radwa | رضوى |  | Freedwoman | Ibn al-Qayyim, Zad al-Ma'ad, the chapter on his freedmen
@@ -825,6 +825,7 @@ Al-Zahra' | الزهراء | Zahra; The Radiant | Fatimah
 Amin al-Ummah | أمين هذه الأمة | Trustee of this nation; Amin hadhihi al-ummah | Abu 'Ubaydah
 Dhat al-Nitaqayn | ذات النطاقين | She of the two belts | Asma' bint Abi Bakr
 Umm al-Mu'minin | أم المؤمنين | Mother of the Believers; Umm al-Muminin; Ummahat al-Mu'minin | Each of the Prophet's ﷺ wives (Qur'an 33:6) | Qur'an 33:6
+Amir al-Mu'minin | أمير المؤمنين | Ameer ul Mumineen | First used for 'Umar
 level: 3
 Hibr al-Ummah | حبر الأمة | Scholar of the nation | Ibn 'Abbas
 Tarjuman al-Qur'an | ترجمان القرآن | Interpreter of the Qur'an | Ibn 'Abbas
@@ -845,7 +846,6 @@ Abu al-Masakin | أبو المساكين | Father of the poor | Ja'far ibn Abi T
 Al-'Atiq | العتيق | Atiq; Ateeq; The freed one | Abu Bakr: "You are Allah's freed one from the Fire" | Check in: Jami' al-Tirmidhi, Kitab al-Manaqib, the merits of Abu Bakr
 Haydar | حيدرة | Haidar; Haydarah; The lion | 'Ali, who called himself "the one my mother named Haydar" at Khaybar | Check in: Sahih Muslim, Kitab al-Jihad wa al-Siyar, the long hadith of Salamah ibn al-Akwa' (no. 1807)
 Khalifat Rasul Allah | خليفة رسول الله | Khalifatu Rasulillah | Abu Bakr
-Amir al-Mu'minin | أمير المؤمنين | Ameer ul Mumineen | First used for 'Umar
 Al-Batul | البتول | Batool | Fatimah
 Al-Murtada | المرتضى | Murtaza | 'Ali
 Thani Ithnayn | ثاني اثنين | Sahib al-ghar; Yar-e-Ghar | Abu Bakr in the cave (Qur'an 9:40)
@@ -1161,6 +1161,7 @@ Khalid ibn al-Walid | خالد بن الوليد | Khalid bin Walid; Khalid; Say
 Hafsah bint 'Umar | حفصة | Hafsa; Hafsah |  | Ibn Hajar, al-Isabah (the book of women)
 Umm Kulthum bint Muhammad | أم كلثوم | Umm Kulthum bint Muhammad |  | Check in: Ibn Shabbah, Tarikh al-Madinah; al-Samhudi, Wafa' al-Wafa (the graves of al-Baqi' and Uhud)
 Zaynab bint Jahsh | زينب بنت جحش | Zainab bint Jahsh |  | Ibn Hajar, al-Isabah (the book of women)
+@sawdah-bint-zamah Sawdah bint Zam'ah | سودة بنت زمعة | Sawdah; Sauda; Sawda | With her first husband, al-Sakran ibn 'Amr. | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 level: 4
 'Uthman ibn Maz'un | عثمان بن مظعون | Uthman ibn Mazun
 Abu Hudhayfah ibn 'Utbah | أبو حذيفة بن عتبة | Abu Hudhaifa
@@ -1192,7 +1193,6 @@ Umm Kulthum bint 'Uqbah | أم كلثوم بنت عقبة
 Salit ibn 'Amr | سليط بن عمرو | Salit | His envoy to Hawdhah ibn 'Ali of al-Yamamah | Ibn al-Qayyim, Zad al-Ma'ad (the sections on his scribes, servants, freedmen, envoys, guards and muezzins); Ibn Sa'd, al-Tabaqat al-Kubra
 Abu Sabrah ibn Abi Ruhm | أبو سبرة بن أبي رهم | Abu Sabra |  | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 Asma' bint 'Umays | أسماء بنت عميس | Asma bint Umais |  | Ibn Hajar, al-Isabah (the book of women)
-@sawdah-bint-zamah Sawdah bint Zam'ah | سودة بنت زمعة | Sawdah; Sauda; Sawda | With her first husband, al-Sakran ibn 'Amr. | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب |  |  | Ibn Hajar, al-Isabah (the book of women)
 Layla bint Abi Hathmah | ليلى بنت أبي حثمة | Layla bint Abi Hathma | 'Amir ibn Rabi'ah's wife. | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
 Qudamah ibn Maz'un | قدامة بن مظعون | Qudama ibn Mazun | Brother of 'Uthman ibn Maz'un | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
@@ -1528,6 +1528,8 @@ Talhah ibn 'Ubaydillah | طلحة بن عبيد الله | Talha; Talhah; Talha 
 Sa'd ibn Abi Waqqas | سعد بن أبي وقاص | Saad ibn Abi Waqqas; Sa'd
 Zaynab bint 'Ali | زينب بنت علي | Zaynab; Sayyidah Zaynab; Zainab bint Ali
 Umm Kulthum bint 'Ali | أم كلثوم بنت علي | Umm Kulthum; Umm Kulthoom bint Ali
+Mu'adh ibn 'Amr ibn al-Jamuh | معاذ بن عمرو بن الجموح | Muadh ibn Amr
+Mu'awwidh ibn 'Afra' | معوذ بن عفراء | Muawwidh; Muawwidh ibn al-Harith
 level: 4
 'Abdullah ibn Ja'far | عبد الله بن جعفر | Ibn Jafar; Abdullah bin Jafar
 Al-Nu'man ibn Bashir | النعمان بن بشير | Numan ibn Bashir; Nu'man ibn Bashir
@@ -1540,9 +1542,8 @@ Al-Fadl ibn 'Abbas | الفضل بن العباس | Fadl ibn Abbas; Al-Fazl ibn 
 Asma' bint Abi Bakr | أسماء بنت أبي بكر | Asma bint Abi Bakr; Asma
 Umamah bint Abi al-'As | أمامة بنت أبي العاص | Umamah; Umama; Umamah bint Zaynab
 Abu al-Tufayl | أبو الطفيل عامر بن واثلة | Amir ibn Wathilah; Abu Tufail | The last of all the Companions to die, in 110 AH in the sound report | Ibn Hajar, Taqrib al-Tahdhib and al-Isabah; al-Dhahabi, Siyar A'lam al-Nubala'
+'Amr ibn Salimah al-Jarmi | عمرو بن سلمة الجرمي | Amr ibn Salima | He led his people in prayer as a small boy, since he knew the most Qur'an
 level: 5
-Mu'adh ibn 'Amr ibn al-Jamuh | معاذ بن عمرو بن الجموح | Muadh ibn Amr
-Mu'awwidh ibn 'Afra' | معوذ بن عفراء | Muawwidh; Muawwidh ibn al-Harith
 'Umayr ibn Abi Waqqas | عمير بن أبي وقاص | Umayr ibn Abi Waqqas
 Mahmud ibn al-Rabi' | محمود بن الربيع | Mahmud ibn Rabi
 'Umar ibn Abi Salamah | عمر بن أبي سلمة | Umar ibn Abi Salama
@@ -1570,7 +1571,6 @@ level: 6
 'Abd al-Rahman ibn al-Harith ibn Hisham | عبد الرحمن بن الحارث بن هشام | Abdur Rahman ibn al-Harith
 Qutham ibn al-'Abbas | قثم بن العباس | Qutham; Qutham ibn Abbas
 Muhammad ibn Hatib | محمد بن حاطب | Muhammad ibn Hatib al-Jumahi
-'Amr ibn Salimah al-Jarmi | عمرو بن سلمة الجرمي | Amr ibn Salima | He led his people in prayer as a small boy, since he knew the most Qur'an
 Al-Miswar ibn Makhramah | المسور بن مخرمة | Miswar ibn Makhrama
 Tariq ibn Shihab | طارق بن شهاب | Tariq bin Shihab
 
@@ -1602,6 +1602,7 @@ Safinah | سفينة | Mihran
 Yasir ibn 'Amir | ياسر بن عامر | Yasir
 Usamah ibn Zayd | أسامة بن زيد | Usama bin Zayd; Usamah; Osama ibn Zaid
 Shuqran | شقران | Salih
+Mariyah al-Qibtiyyah | مارية القبطية | Mariya; Maria |  | Ibn Hajar, al-Isabah (the book of women)
 level: 4
 Zinnirah | زنيرة | Zinnira; Zunairah; Zinnirah al-Rumiyyah
 Lubaynah | لبينة | Lubayna; Labibah
@@ -1624,7 +1625,6 @@ Sa'd mawla Hatib | سعد مولى حاطب | Sad mawla Hatib ibn Abi Baltaah
 Anjashah | أنجشة | Anjasha
 'Umayr mawla Abi al-Lahm | عمير مولى آبي اللحم | Umayr mawla Abi al-Lahm |  | Check in: Ibn Hajar, al-Isabah fi Tamyiz al-Sahabah, under the letter 'ayn
 Abu Bakrah | أبو بكرة | Abu Bakra |  | Ibn Hajar, al-Isabah (the section on kunyas)
-Mariyah al-Qibtiyyah | مارية القبطية | Mariya; Maria |  | Ibn Hajar, al-Isabah (the book of women)
 Sirin | سيرين |  | Sister of Mariyah; mother of 'Abd al-Rahman ibn Hassan
 Sandar | سندر |  | Freed after his master harmed him
 level: 6
@@ -2154,6 +2154,7 @@ Hisham ibn Hakim | هشام بن حكيم بن حزام |  |  | Check in: Ibn Ha
 'Amir ibn Abi Waqqas | عامر بن أبي وقاص |  |  | Check in: Ibn Hajar, al-Isabah fi Tamyiz al-Sahabah, under the letter 'ayn
 Al-Harith ibn Hisham | الحارث بن هشام | Harith ibn Hisham | Abu Jahl's brother; martyred at Yarmouk (Khalifah) | Khalifah ibn Khayyat, al-Tabaqat (Shamela 8682, read in the OpenITI copy): the section 'Those of the Companions who came to al-Sham' (pp
 Kharijah ibn Hudhafah | خارجة بن حذافة | Kharija ibn Hudhafa |  | Check in: Ibn 'Abd al-Hakam, Futuh Misr wa Akhbaruha; al-Suyuti, Husn al-Muhadarah (the Companions who came to Egypt)
+Al-Shifa' bint 'Abdullah | الشفاء بنت عبد الله | Shifa; Al-Shifa
 level: 5
 Abu Hudhayfah ibn 'Utbah | أبو حذيفة بن عتبة | Abu Hudhaifa
 Al-Fadl ibn al-'Abbas | الفضل بن العباس | Fadl ibn Abbas; Al-Fazl ibn Abbas
@@ -2207,7 +2208,6 @@ Salit ibn 'Amr | سليط بن عمرو | Salit
 Hatib ibn 'Amr | حاطب بن عمرو العامري
 Umm Kulthum bint 'Uqbah | أم كلثوم بنت عقبة
 Nu'aym ibn 'Abdullah al-Nahham | نعيم بن عبد الله النحام | Nuaym al-Nahham
-Al-Shifa' bint 'Abdullah | الشفاء بنت عبد الله | Shifa; Al-Shifa
 Ma'mar ibn 'Abdullah al-'Adawi | معمر بن عبد الله العدوي
 'Ubaydullah ibn 'Abbas | عبيد الله بن عباس | Ubaydullah ibn Abbas | Governor of Yemen under 'Ali | Khalifah ibn Khayyat, Tarikh (the governors under the Prophet ﷺ and each caliph); al-Tabari, Tarikh al-Rusul wa al-Muluk
 'Amr ibn Sa'id ibn al-'As | عمرو بن سعيد بن العاص | Amr ibn Said | Brother of Khalid ibn Sa'id | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
@@ -3480,6 +3480,7 @@ Ja'far ibn Abi Talib | جعفر بن أبي طالب | Jafar; Jafar ibn Abi Tali
 Sa'd ibn 'Ubadah | سعد بن عبادة | Saad ibn Ubadah
 Khadijah | خديجة | Khadija bint Khuwaylid | The first to believe | Ibn Hisham, al-Sirah al-Nabawiyyah (the list of the first to accept Islam); Ibn Sa'd, al-Tabaqat al-Kubra
 'Uthman ibn 'Affan | عثمان بن عفان | Uthman; Othman; Usman |  | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
+Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب |  |  | Ibn Hajar, al-Isabah (the book of women)
 level: 4
 Qays ibn Sa'd ibn 'Ubadah | قيس بن سعد بن عبادة | Qays ibn Sad
 Abu Sa'id al-Khudri | أبو سعيد الخدري
@@ -3525,7 +3526,6 @@ Kathir ibn al-'Abbas | كثير بن العباس
 Qutham ibn al-'Abbas | قثم بن العباس
 'Amr ibn al-Tufayl | عمرو بن الطفيل |  |  | Check in: Ibn Kathir, al-Bidayah wa al-Nihayah (years 11 to 60 AH, the dead of each year); Ibn Hajar, al-Isabah
 @khalid-ibn-said-ibn-al-as Khalid ibn Sa'id ibn al-'As | خالد بن سعيد بن العاص | Khalid ibn Said |  | Ibn Hisham, al-Sirah al-Nabawiyyah (the emigrants to Abyssinia)
-Safiyyah bint 'Abd al-Muttalib | صفية بنت عبد المطلب |  |  | Ibn Hajar, al-Isabah (the book of women)
 Abu al-'As ibn al-Rabi' | أبو العاص بن الربيع | Abul As |  | Check in: al-Zubayri, Nasab Quraysh; Ibn Hazm, Jamharat Ansab al-'Arab (Quraysh); Ibn Hajar, al-Isabah
 Umm Khalid bint Khalid | أم خالد بنت خالد | Umm Khalid; Amah bint Khalid |  | Check in: Ibn Hajar, al-Isabah (the kunyas of women); Ibn Sa'd, al-Tabaqat, vol
 level: 6
