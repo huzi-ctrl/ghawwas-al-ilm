@@ -1,5 +1,11 @@
 # Changelog
 
+## 26 December 2026: levels of two hadith terms
+
+- In `hadith-terms`, *Ma'ruf* moves from level 6 to 4 (Mufti) and *Mudabbaj* from level 5 to 6 (Shaykh al-Islam) (an owner's call).
+- **Deploy on 27 December or later**: the question is in dive 13 (26 December), and levels apply to a dive as soon as they are live.
+  It is next asked in a daily dive on 11 March 2027 (dive 88).
+
 ## 25 December 2026: old Urdu is not kept after an update
 
 - A phone that opened the site in the middle of an update could be given the old Urdu file under the new address and keep it for up to

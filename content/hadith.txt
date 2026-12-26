@@ -152,6 +152,7 @@ Muhmal | المهمل |  | A name not enough to know who is meant
 Muttafaq 'alayh | متفق عليه | Muttafaqun alayh | Agreed on by al-Bukhari and Muslim
 Ziyadat al-thiqah | زيادة الثقة |  | An addition by a trustworthy narrator
 Mukhtalif al-hadith | مختلف الحديث |  | Sound hadith that seem to differ
+@maruf Ma'ruf | معروف | Maruf; Maroof | The reliable narration set against a munkar one. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 level: 5
 @mudal Mu'dal | معضل | Mudal; Mu'dal | Two or more consecutive narrators missing. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Shadhdh | شاذ | Shadh; Shaadh; Shaz; Anomalous; Irregular | A reliable narrator contradicting more reliable narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
@@ -164,19 +165,18 @@ Maqlub | مقلوب | Maqloob; Reversed; Inverted | Something in the chain or te
 Musahhaf | مصحف | Musahaf | A change in the dots of letters in the chain or text. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Muharraf | محرف | Muharaf | A change in the vowels or form of letters. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Musalsal | مسلسل | Musalsil; Chained | Every narrator shares a feature in how it was passed on. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
-Mudabbaj | مدبج | Mudabaj | Two peers narrate from one another. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Mahfuz | محفوظ | Mahfooz; Preserved | The stronger narration set against a shadhdh one. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Mursal sahabi | مرسل الصحابي |  | What a Companion heard through another
 Muttafiq and muftariq | المتفق والمفترق |  | Different men with the same name
 Al-mazid fi muttasil al-asanid | المزيد في متصل الأسانيد | Mazid | A narrator wrongly added to a joined chain
 Matruh | المطروح |  | A hadith thrown aside
 level: 6
-@maruf Ma'ruf | معروف | Maruf; Maroof | The reliable narration set against a munkar one. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Mutabi' | متابع | Mutabi; Mutaba'ah; Corroborating chain | A corroborating chain through the same Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Shahid | شاهد | Shaahid; Witness | A supporting narration through a different Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Mursal khafi | مرسل خفي | Mursal khafiy; Hidden mursal | Narrating from a contemporary one never met, as if heard. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 @isnad-ali-high-chain Isnad 'ali (high chain) | عالٍ | High chain; Ali chain; Isnad aali; Ali isnad; عالي | A chain with fewer narrators to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 @isnad-nazil-low-chain Isnad nazil (low chain) | نازل | Nazil; Naazil; Low chain | A chain with more narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+Mudabbaj | مدبج | Mudabaj | Two peers narrate from one another. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 near:
 Isnad | The chain of narrators itself, not a grade. | Sanad; Chain |  | هو سلسلة الرواة نفسها، لا درجة للحديث.
 Matn | The text of a hadith, not a grade. | Text |  | هو نص الحديث، لا درجة له.
