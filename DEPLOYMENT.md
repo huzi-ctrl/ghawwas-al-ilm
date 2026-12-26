@@ -304,7 +304,7 @@ run it before deploying a version that has it.)
 **The daily schedule.** Each day's questions are frozen in `src/data/daily-schedule.json`, so
 editing the bank never changes a scheduled dive. Newly dealt days run from the easiest question to the
 hardest. `npm run check` fails if a day still to come
-uses a retired question, or if fewer than 14 days are left; it warns under 60. Run
+uses a retired question or repeats one within 30 days, or if fewer than 14 days are left; it warns under 60. Run
 `npm run schedule` after retiring a question and every few months to extend it, then deploy.
 
 To roll back a bad deploy: dashboard → the Worker → **Deployments**, pick the previous version,

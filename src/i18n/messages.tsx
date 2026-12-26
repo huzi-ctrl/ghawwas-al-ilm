@@ -554,7 +554,7 @@ export const en = {
   // ── Privacy ──
   privacy: "Privacy",
   privacyIntro:
-    "There are no accounts, no advertising and no tracking. Your dives, streak, rank and settings are saved in this browser only. Settings has a backup you can download, and a button that deletes your dives, streak and rank. Your settings, your friends’ groups, and your Halaqa name and key stay until you clear this site’s data in your browser.",
+    "There are no accounts, no advertising and no tracking. Your dives, the questions you have been asked, your streak, rank and settings are saved in this browser only. Settings has a backup you can download, and a button that deletes your dives, the list of questions asked, your streak and rank. Your settings, your friends’ groups, and your Halaqa name and key stay until you clear this site’s data in your browser.",
   privacyKept:
     "When you give an answer that is not on a question’s list, this site keeps the text you typed and which question it was for, so it can be checked and added for everyone. It is not linked to you: no name, account or address is kept with it.",
   privacyChecker: (service: string | null, searches: boolean, gemini: boolean) =>
@@ -1175,7 +1175,7 @@ export const ar: Messages = {
 
   privacy: "الخصوصية",
   privacyIntro:
-    "لا حسابات ولا إعلانات ولا تتبّع. غوصاتك وسلسلة أيامك ورتبتك وإعداداتك محفوظة في هذا المتصفح فقط. وفي الإعدادات نسخة احتياطية يمكنك تنزيلها، وزرٌّ يحذف غوصاتك وسلسلة أيامك ورتبتك. أما إعداداتك ومجموعات أصدقائك واسمك ومفتاحك في الحلقة فتبقى حتى تمسح بيانات هذا الموقع من متصفحك.",
+    "لا حسابات ولا إعلانات ولا تتبّع. غوصاتك والأسئلة التي طُرحت عليك وسلسلة أيامك ورتبتك وإعداداتك محفوظة في هذا المتصفح فقط. وفي الإعدادات نسخة احتياطية يمكنك تنزيلها، وزرٌّ يحذف غوصاتك وقائمة الأسئلة التي طُرحت عليك وسلسلة أيامك ورتبتك. أما إعداداتك ومجموعات أصدقائك واسمك ومفتاحك في الحلقة فتبقى حتى تمسح بيانات هذا الموقع من متصفحك.",
   privacyKept:
     "حين تعطي إجابة ليست في قائمة السؤال، يحتفظ الموقع بالنص الذي كتبتَه وبالسؤال الذي كان له، ليُفحص ويُضاف للجميع. ولا يُربط بك: لا يُحفظ معه اسم ولا حساب ولا عنوان.",
   privacyChecker: (service: string | null, searches: boolean, gemini: boolean) =>

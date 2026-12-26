@@ -242,13 +242,27 @@ export function clearHistory(): void {
   write(DAY_COUNT_KEY, null);
 }
 
-export function loadRecentQuestionIds(): string[] {
+/** More than the bank holds, so every question asked is remembered. */
+const ASKED_LIMIT = 3000;
+
+/** Each id once, at its latest place. */
+const latestOnce = (ids: readonly string[]) => [...new Set([...ids].reverse())].reverse();
+
+/**
+ * The questions this device has been asked, longest ago first, so practice can leave them until
+ * the rest run out. Dives finished before this list was kept count too.
+ */
+export function loadAskedQuestionIds(): string[] {
   const stored = read<unknown>(RECENT_KEY, []);
-  return Array.isArray(stored) ? stored.filter((id): id is string => typeof id === "string") : [];
+  const listed = Array.isArray(stored) ? stored.filter((id): id is string => typeof id === "string") : [];
+  return latestOnce([...loadHistory().flatMap((d) => d.questionIds ?? []), ...listed]);
 }
 
-export function saveRecentQuestionIds(ids: string[]): void {
-  write(RECENT_KEY, ids);
+/** Remembers that a question has just been shown. */
+export function markQuestionAsked(id: string): void {
+  const asked = loadAskedQuestionIds();
+  if (asked.at(-1) === id) return;
+  write(RECENT_KEY, latestOnce([...asked, id]).slice(-ASKED_LIMIT));
 }
 
 export function loadDailyProgress(): DailyProgress | null {

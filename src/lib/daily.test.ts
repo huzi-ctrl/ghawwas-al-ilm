@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { dailyQuestions, diveNumberAt, msUntilNextDive, nextDiveAt, todayFromDevice } from "./daily";
-import { dealDailyQuestions, dealSchedule, EASIER_FIRST_FROM, easierFirst, weekStartDive } from "./dailyDeal";
+import { dealDailyQuestions, dealSchedule, EASIER_FIRST_FROM, easierFirst, LOOKALIKE_GAP, weekStartDive } from "./dailyDeal";
 import { CATEGORIES, QUESTIONS } from "./questions";
 import { QUESTIONS_PER_GAME } from "./scoring";
 import { dailyStreak, dailyStreakInfo, deeperThanShare, scoreCurve } from "./stats";
@@ -99,8 +99,8 @@ describe("the frozen schedule", () => {
   const options = { today: 5, keep: 8, until: 60, count: 2, categoryOf: (id: string) => id[0] };
   const previous = Array.from({ length: 20 }, (_, i) => [`a${i % 2}`, `b${i % 2}`]);
 
-  it("never changes a day up to today, or the week after it", () => {
-    expect(dealSchedule(previous, pool, options).slice(0, 8)).toEqual(previous.slice(0, 8));
+  it("never changes a day up to today, or the next one, even for a close repeat", () => {
+    expect(dealSchedule(previous, pool, options).slice(0, 6)).toEqual(previous.slice(0, 6));
   });
 
   it("swaps only the question that can no longer be asked, and never on a day already opened", () => {
@@ -121,6 +121,43 @@ describe("the frozen schedule", () => {
         if (i >= 12) expect(i - (last.get(id) ?? -99), `${id} on day ${i + 1}`).toBeGreaterThanOrEqual(6);
         last.set(id, i);
       }
+    });
+  });
+
+  it("swaps a close repeat from two days after today, for a question no kept day has", () => {
+    const mixed = [["a0"], ["a1"], ["a2"], ["a3"], ["a0"], ["a1"], ["a2"], ["a4"], ["a5"]].map((ids, i) => [...ids, `b${i}`]);
+    const wide = ["a", "b"].flatMap((category) => Array.from({ length: 40 }, (_, i) => ({ id: `${category}${i}`, category })));
+    const dives = dealSchedule(mixed, wide, { ...options, today: 5, keep: 9 });
+    expect(dives.slice(0, 6)).toEqual(mixed.slice(0, 6)); // today, and tomorrow, stay
+    expect(dives[6][0]).toMatch(/^a/);
+    expect(mixed.flat()).not.toContain(dives[6][0]);
+    expect(dives[6][1]).toBe("b6");
+    expect(dives.slice(7, 9)).toEqual(mixed.slice(7, 9));
+    expect(dealSchedule(dives, wide, { ...options, today: 5, keep: 9 })).toEqual(dives);
+  });
+
+  it("asks a small category less often, so its questions rest as long as the others'", () => {
+    const sizes: Record<string, number> = { a: 40, b: 40, c: 40, d: 12 };
+    const uneven = Object.entries(sizes).flatMap(([category, n]) => Array.from({ length: n }, (_, i) => ({ id: `${category}${i}`, category })));
+    const dives = dealSchedule([], uneven, { today: 0, keep: 0, until: 200, count: 2, categoryOf: (id) => id[0] });
+    const last = new Map<string, number>();
+    dives.forEach((ids, i) => {
+      expect(new Set(ids.map((id) => id[0])).size).toBe(2);
+      for (const id of ids) {
+        if (last.has(id)) expect(i - last.get(id)!, id).toBeGreaterThanOrEqual(45); // 66 at best
+        last.set(id, i);
+      }
+    });
+  });
+
+  it("keeps questions that nearly ask the same thing apart", () => {
+    const alike = (x: { id: string }, y: { id: string }) => x.id.slice(1) === y.id.slice(1);
+    const wide = ["a", "b"].flatMap((category) => Array.from({ length: 40 }, (_, i) => ({ id: `${category}${i}`, category })));
+    const dives = dealSchedule([], wide, { ...options, today: 0, keep: 0, until: 30, alike });
+    dives.forEach((ids, i) => {
+      const near = dives.slice(Math.max(0, i - LOOKALIKE_GAP + 1), i).flat().map((id) => id.slice(1));
+      expect(ids[0].slice(1)).not.toBe(ids[1].slice(1));
+      for (const id of ids) expect(near, `${id} on day ${i + 1}`).not.toContain(id.slice(1));
     });
   });
 
@@ -158,7 +195,7 @@ describe("the order of a dive", () => {
     const levels = ["hard", "medium", "easy"] as const;
     const pool = levels.flatMap((difficulty) => Array.from({ length: 4 }, (_, i) => ({ id: `${difficulty}${i}`, category: difficulty, difficulty })));
     const previous = Array.from({ length: 6 }, () => ["hard0", "medium0", "easy0"]);
-    const dives = dealSchedule(previous, pool, { today: 2, keep: 4, until: 30, count: 3, categoryOf: (id) => id.slice(0, -1) });
+    const dives = dealSchedule(previous, pool, { today: 3, keep: 4, until: 30, count: 3, categoryOf: (id) => id.slice(0, -1) });
     expect(dives.slice(0, 4)).toEqual(previous.slice(0, 4));
     for (const ids of dives.slice(4)) expect(ids.map((id) => id.slice(0, -1))).toEqual(["easy", "medium", "hard"]);
   });

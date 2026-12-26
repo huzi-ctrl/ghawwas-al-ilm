@@ -2,9 +2,11 @@
 // TypeScript that Node cannot strip) so scripts/daily-schedule.mjs can run the same code to
 // freeze the schedule into src/data/daily-schedule.json.
 //
-// Categories are taken in a fixed scrambled order, seven at a time, so each dive covers seven
-// different categories and every category comes round equally often. Within a category the
-// schedule (dealSchedule) prefers questions not asked yet, then the ones that have waited longest.
+// Each dive covers seven different categories. The schedule (dealSchedule) brings a category round
+// as often as its share of the questions, so a small one is not used up sooner than the others.
+// Within a category it prefers questions not asked yet, then the ones that have waited longest,
+// and keeps questions that nearly ask the same thing (src/lib/lookalikes.ts) some days apart.
+// The copy of the game with no server (dealDailyQuestions) takes the categories in turn instead.
 // The seven questions of a dive are then asked from the easiest to the hardest (easierFirst).
 
 /** Seeded PRNG (mulberry32) for repeatable selections in tests and shared dives. */
@@ -93,58 +95,102 @@ export function dealDailyQuestions<Q extends { id: string; category: string } & 
 /** What the scheduler knows of a question already dealt: the last dive that used it. */
 type LastUsed = Map<string, number>;
 
+/** Whether two questions nearly ask the same thing (createLookalikes). */
+type Alike<Q> = (a: Q, b: Q) => boolean;
+
+/** Questions that nearly ask the same thing are kept at least this many dives apart when possible. */
+export const LOOKALIKE_GAP = 10;
+
+/** A question asked again within this many dives is a close repeat. */
+export const CLOSE_REPEAT = 30;
+
+/** The first day after today whose close repeats are swapped: leaves time to merge and deploy. */
+const SWAP_REPEATS_AFTER = 2;
+
 /**
  * Picks the question of a category for dive `n`: one that has never been asked if there is one,
- * otherwise one of the third that has waited longest, so repeats stay as far apart as the
- * category allows without always coming round in the same order.
+ * otherwise one of the eighth that has waited longest, so repeats stay as far apart as the
+ * category allows without always coming round in the same order. Among those, one unlike
+ * anything asked in the last few dives.
  */
-function pickRested<Q extends { id: string }>(list: readonly Q[], last: LastUsed, n: number): Q | undefined {
+function pickRested<Q extends { id: string }>(list: readonly Q[], last: LastUsed, n: number, recent: readonly Q[], alike: Alike<Q>): Q | undefined {
   const byAge = [...list].sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0) || a.id.localeCompare(b.id));
   const unused = byAge.filter((q) => !last.has(q.id));
-  const rested = unused.length ? unused : byAge.slice(0, Math.max(1, Math.floor(byAge.length / 3)));
-  return rested[hash(`islamic-krillion/pick/${n}/${rested.length}/${rested[0]?.id ?? ""}`) % rested.length];
+  const rested = unused.length ? unused : byAge.slice(0, Math.max(1, Math.floor(byAge.length / 8)));
+  const distinct = rested.filter((q) => !recent.some((r) => alike(q, r)));
+  const from = distinct.length ? distinct : rested;
+  return from[hash(`islamic-krillion/pick/${n}/${from.length}/${from[0]?.id ?? ""}`) % from.length];
 }
 
 /**
  * The schedule from dive 1 to `until`. Dives up to `keep` stay as `previous` has them, except
  * that after `today` a question that can no longer be asked is swapped for another of its
- * category. Every dive after `keep` is dealt from the whole pool, so new questions join on their own,
- * and asked from easy to hard.
+ * category, and from two days after today so is a close repeat (CLOSE_REPEAT). Every dive after
+ * `keep` is dealt from the whole pool, so new questions join on their own, and asked from easy to hard.
  */
 export function dealSchedule<Q extends { id: string; category: string } & Graded>(
   previous: readonly (readonly string[])[],
   pool: readonly Q[],
-  options: { today: number; keep: number; until: number; count: number; categoryOf: (id: string) => string | undefined }
+  options: {
+    today: number;
+    keep: number;
+    until: number;
+    count: number;
+    categoryOf: (id: string) => string | undefined;
+    alike?: Alike<Q>;
+  }
 ): string[][] {
-  const { today, keep, until, count, categoryOf } = options;
+  const { today, keep, until, count, categoryOf, alike = () => false } = options;
   const byCategory = new Map<string, Q[]>();
   for (const q of pool) byCategory.set(q.category, [...(byCategory.get(q.category) ?? []), q]);
   const categories = seededShuffle([...byCategory.keys()].sort(), "islamic-krillion/categories");
   const byId = new Map(pool.map((q) => [q.id, q]));
   const last: LastUsed = new Map();
+  /** How many questions each category is owed: it gains its share every dive and pays one when asked. */
+  const owed = new Map(categories.map((c) => [c, 0]));
   const dives: string[][] = [];
   for (let n = 1; n <= until; n++) {
     const existing = previous[n - 1];
+    const recent = dives
+      .slice(-(LOOKALIKE_GAP - 1))
+      .flat()
+      .flatMap((id) => byId.get(id) ?? []);
+    for (const c of categories) owed.set(c, owed.get(c)! + Math.min(1, (count * byCategory.get(c)!.length) / pool.length));
     let ids: string[];
     if (n <= today && existing) {
       ids = [...existing];
     } else if (n <= keep && existing?.length === count) {
       ids = [...existing];
+      // Not a question that one of the other kept days already has.
+      const taken = new Set(previous.slice(today, keep).flat());
+      const canStay = (id: string) =>
+        byId.has(id) && !(n >= today + SWAP_REPEATS_AFTER && last.has(id) && n - last.get(id)! < CLOSE_REPEAT);
       ids.forEach((id, i) => {
-        if (byId.has(id)) return;
-        const free = (byCategory.get(categoryOf(id) ?? "") ?? pool).filter((q) => !ids.includes(q.id));
-        ids[i] = (pickRested(free, last, n) ?? pickRested(pool.filter((q) => !ids.includes(q.id)), last, n))!.id;
+        if (canStay(id)) return;
+        const free = pool.filter((q) => !ids.includes(q.id) && !taken.has(q.id));
+        const near = [...recent, ...ids.flatMap((other) => (other !== id && byId.get(other)) || [])];
+        const swap = pickRested(free.filter((q) => q.category === categoryOf(id)), last, n, near, alike) ?? pickRested(free, last, n, near, alike);
+        if (swap) ids[i] = swap.id;
       });
+      if (n >= EASIER_FIRST_FROM && String(ids) !== String(existing)) ids = easierFirst(ids.map((id) => byId.get(id)!)).map((q) => q.id);
     } else {
-      ids = [];
+      const picked: Q[] = [];
+      const asked = new Set<string>();
       for (let i = 0; i < count; i++) {
-        const list = byCategory.get(categories[((n - 1) * count + i) % categories.length])!;
-        const q = pickRested(list.filter((x) => !ids.includes(x.id)), last, n);
-        if (q) ids.push(q.id);
+        const open = categories.filter((c) => !asked.has(c));
+        const category = (open.length ? open : categories).reduce((best, c) => (owed.get(c)! > owed.get(best)! + 1e-9 ? c : best));
+        asked.add(category);
+        const q = pickRested(byCategory.get(category)!.filter((x) => !picked.includes(x)), last, n, [...recent, ...picked], alike);
+        if (q) picked.push(q);
       }
-      ids = easierFirst(seededShuffle(ids, `islamic-krillion/dive/${n}`).map((id) => byId.get(id)!)).map((q) => q.id);
+      ids = easierFirst(seededShuffle(picked, `islamic-krillion/dive/${n}`)).map((q) => q.id);
     }
-    for (const id of ids) last.set(id, n);
+    for (const id of ids) {
+      last.set(id, n);
+      const c = byId.get(id)?.category;
+      // Never more than one behind, so days dealt under other rules don't keep a category away for long.
+      if (c !== undefined) owed.set(c, Math.max(-1, owed.get(c)! - 1));
+    }
     dives.push(ids);
   }
   return dives;

@@ -1,5 +1,22 @@
 # Changelog
 
+## 26 December 2026: questions repeat far less
+
+**Merge and deploy this before 28 December (UK time)**, because it changes the dives of 28 to 30 December. If that day has passed, take
+main's `src/data/daily-schedule.json` and run `npm run schedule` again first.
+
+- **Practice** asks every question once before any comes back, then the one asked longest ago. The browser remembers each question shown in
+  any dive (daily, practice, replay, challenge, Halaqa); until now practice only avoided the last practice dive and today's daily dive.
+  Dives already saved on the device count too. The privacy sheet says so in the three languages.
+- **Daily dives:** the days dealt from 3 January wait at least 57 days before a question comes back, where it was 42 (easy mode: 42, where
+  it was 18). A category now comes round by its share of the questions, so the 17 easy book questions are not used up in 24 days.
+- **28 to 30 December:** 4 questions of the normal dives and 14 of the easy ones had been asked days before. They are swapped for
+  questions not asked yet. The dives up to 27 December, and every other question of the week after, are unchanged.
+- **Questions that nearly ask the same thing** ("a food or drink in the Qur'an", "a plant, food or drink in the Qur'an") are kept at least
+  10 days apart in daily dives where possible, and out of the same or the next few practice dives. They are told by their answers: 60% of the shorter list
+  is also in the other (`src/lib/lookalikes.ts`).
+- `npm run check` now fails if a daily dive from two days ahead repeats a question within 30 days.
+
 ## 26 December 2026: Hanafi scholars from Kata'ib A'lam al-Akhyar
 
 "Name a Hanafi scholar" (`scholars-hanafi`) grows from 523 to **603 answers**, from al-Kafawi's *Kata'ib A'lam al-Akhyar* (Istanbul:
