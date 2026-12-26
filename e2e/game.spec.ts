@@ -343,10 +343,16 @@ test("keeps practice dives apart from today's dive", async ({ page }) => {
   await expect(page.locator(".topbar-label")).toHaveText("Practice dive");
   await finishDive(page);
   await expect(page.locator(".res-sub")).toContainText("Practice dive");
+  // The questions shown are remembered, so the next practice dive asks others.
+  const asked = await page.evaluate(() => JSON.parse(localStorage.getItem("islamic-krillion.recent-questions.v1") ?? "[]") as string[]);
+  expect(asked).toHaveLength(7);
 
   await page.getByRole("button", { name: "Back to the boat" }).first().click();
   await expect(page.getByRole("button", { name: /Begin descent/ })).toBeEnabled();
   await expect(page.getByText(/Streak/)).toHaveCount(0);
+
+  await begin(page, "Practice dive");
+  expect(asked).not.toContain((await currentQuestion(page)).id);
 });
 
 test("menu and settings work", async ({ page }) => {

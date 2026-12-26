@@ -6,18 +6,20 @@
 //   npm run schedule -- --days 500   deal 500 days ahead instead
 //   npm run schedule -- --check      fail if the schedule names unknown questions, uses a
 //                                    retired question on a day still to come, never uses a
-//                                    question in play, or runs out soon
+//                                    question in play, repeats one too soon, or runs out soon
 //
 // Days up to and including today are never changed. The HOLD_DAYS after it are kept too, so a
 // pull request may wait that long before it is merged; there only a question that is no longer
-// asked (or, in the easy schedule, no longer easy) is swapped. If a pull request has waited
+// asked (or, in the easy schedule, no longer easy) is swapped, and from two days after today a
+// question asked less than CLOSE_REPEAT days before. If a pull request has waited
 // longer, take main's schedule file and run this again before merging. "easy" holds the easy-mode
 // daily dives (src/lib/easy.ts), dealt the same way from the easy questions only.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { dealSchedule, diveNumberFor } from "../src/lib/dailyDeal.ts";
+import { CLOSE_REPEAT, dealSchedule, diveNumberFor } from "../src/lib/dailyDeal.ts";
 import { isEasyQuestion } from "../src/lib/easy.ts";
+import { createLookalikes } from "../src/lib/lookalikes.ts";
 
 const QUESTIONS_PER_DIVE = 7;
 /** The check fails when fewer days than this are scheduled after today, and warns below WARN_DAYS. */
@@ -59,6 +61,18 @@ if (args.includes("--check")) {
     const missing = pool.filter((q) => !used.has(q.id)).map((q) => q.id);
     if (missing.length) problems.push(`the ${label} schedule never asks ${missing.join(", ")}: run npm run schedule`);
   }
+  for (const [list, label] of [[schedule.dives, "dive"], [schedule.easy, "easy dive"]]) {
+    const last = new Map();
+    list.forEach((ids, i) => {
+      const n = i + 1;
+      for (const id of ids ?? []) {
+        if (n > today + 1 && n - (last.get(id) ?? -Infinity) < CLOSE_REPEAT) {
+          problems.push(`${label} ${n}: "${id}" was asked ${n - last.get(id)} days before; run npm run schedule`);
+        }
+        last.set(id, n);
+      }
+    });
+  }
   if (schedule.easy.length < schedule.dives.length) problems.push("the easy schedule is shorter than the normal one: run npm run schedule");
   const left = schedule.dives.length - today;
   if (left < MIN_DAYS) problems.push(`only ${Math.max(0, left)} days are scheduled after today: run npm run schedule`);
@@ -71,6 +85,7 @@ if (args.includes("--check")) {
   process.exit(0);
 }
 
+const alike = createLookalikes();
 const deal = (previous, pool) => {
   const dives = dealSchedule(previous, pool, {
     today,
@@ -78,6 +93,7 @@ const deal = (previous, pool) => {
     until: today + ahead,
     count: QUESTIONS_PER_DIVE,
     categoryOf: (id) => known.get(id)?.category,
+    alike,
   });
   return { dives, kept: dives.filter((ids, i) => String(ids) === String(previous[i])).length };
 };

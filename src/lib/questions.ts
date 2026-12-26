@@ -1,5 +1,6 @@
 import bank from "@/data/questions.json";
 import { GRADES, gradeIndex, type GradeId } from "./grades";
+import { createLookalikes } from "./lookalikes";
 import { questionRarity, type Level } from "./rarity";
 import { QUESTIONS_PER_GAME } from "./scoring";
 
@@ -158,36 +159,45 @@ function shuffled<T>(items: readonly T[], random: () => number): T[] {
 export interface PickOptions {
   count?: number;
   random?: () => number;
-  /** Question ids to avoid if possible (e.g. those from the previous dive). */
-  avoid?: readonly string[];
+  /** Ids of the questions already asked, longest ago first: they come back only when the rest run out. */
+  asked?: readonly string[];
 }
 
+/** How many of the latest questions a new dive should not resemble: about three dives. */
+const LOOKALIKE_WINDOW = 3 * QUESTIONS_PER_GAME;
+const alike = createLookalikes();
+
 /**
- * Picks the questions for one dive: as many different categories as possible,
- * preferring questions that were not in `avoid`.
+ * Picks the questions for one dive: as many different categories as possible, first those never
+ * asked on this device, then those asked longest ago. Questions that nearly ask the same thing
+ * (lib/lookalikes.ts) are kept out of one dive, and away from the last few, when possible.
  */
 export function pickGameQuestions(
   pool: readonly Question[] = QUESTIONS,
-  { count = QUESTIONS_PER_GAME, random = Math.random, avoid = [] }: PickOptions = {}
+  { count = QUESTIONS_PER_GAME, random = Math.random, asked = [] }: PickOptions = {}
 ): Question[] {
-  const avoidSet = new Set(avoid);
-  const order = shuffled(pool, random);
-  const ranked = [...order.filter((q) => !avoidSet.has(q.id)), ...order.filter((q) => avoidSet.has(q.id))];
+  const lastAsked = new Map(asked.map((id, i) => [id, i]));
+  const fresh = shuffled(pool.filter((q) => !lastAsked.has(q.id)), random);
+  const again = pool.filter((q) => lastAsked.has(q.id)).sort((a, b) => lastAsked.get(a.id)! - lastAsked.get(b.id)!);
+  const recent = asked.slice(-LOOKALIKE_WINDOW).flatMap((id) => getQuestion(id) ?? []);
 
   const picked: Question[] = [];
-  const usedCategories = new Set<CategoryId>();
-  for (const q of ranked) {
-    if (picked.length >= count) break;
-    if (!usedCategories.has(q.category)) {
+  const take = (from: readonly Question[], { newCategory = false, distinct = false }) => {
+    for (const q of from) {
+      if (picked.length >= count) return;
+      if (picked.includes(q)) continue;
+      if (newCategory && picked.some((p) => p.category === q.category)) continue;
+      if (distinct && [...picked, ...recent].some((p) => alike(p, q))) continue;
       picked.push(q);
-      usedCategories.add(q.category);
     }
-  }
-  for (const q of ranked) {
-    if (picked.length >= count) break;
-    if (!picked.includes(q)) picked.push(q);
-  }
-  return picked;
+  };
+  take(fresh, { newCategory: true, distinct: true });
+  take(fresh, { newCategory: true });
+  take(again, { newCategory: true });
+  take(fresh, { distinct: true });
+  take(fresh, {});
+  take(again, {});
+  return shuffled(picked, random);
 }
 
 /**

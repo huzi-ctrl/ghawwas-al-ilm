@@ -9,7 +9,8 @@ spellings, at least 30 distinct answers per question, sources present).
 
 **Daily dives are frozen** in `src/data/daily-schedule.json`. After adding or retiring a
 question, run `npm run schedule`: days up to today stay exactly as they were, the week after
-keeps its questions (a retired one is swapped), and every later day is dealt again from all the
+keeps its questions (a retired one is swapped, and so is one asked less than 30 days before, from two
+days after today), and every later day is dealt again from all the
 questions in play. `npm run check` fails until you do. If the pull request then waits more than a
 week, take main's schedule file and run it again before merging.
 

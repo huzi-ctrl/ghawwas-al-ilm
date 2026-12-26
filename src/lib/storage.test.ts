@@ -5,10 +5,12 @@ import {
   savedRound,
   exportSave,
   importSave,
+  loadAskedQuestionIds,
   loadDailyProgress,
   loadHistory,
   loadReviewQueue,
   loadSettings,
+  markQuestionAsked,
   queueForReview,
   recordDive,
   saveDailyProgress,
@@ -180,5 +182,28 @@ describe("the checker's reason in a saved round", () => {
   it("keeps the Urdu name of an answer the checker accepted", () => {
     const round = { questionId: "q", input: "a", outcome: "accepted", points: 25, grade: "alim", answerId: "arc-1", answerText: "Ostrich", answerTextUr: "شتر مرغ" };
     expect(savedRound(JSON.parse(JSON.stringify(round)))).toMatchObject({ answerText: "Ostrich", answerTextUr: "شتر مرغ" });
+  });
+});
+
+describe("the questions already asked", () => {
+  const finished = (n: number, questionIds: string[]): DiveRecord => ({ id: `practice-${n}`, mode: "practice", diveNumber: null, at: n, points: 5, grades: [], questionIds });
+
+  it("lists each once, longest ago first, with those of dives finished before the list was kept", () => {
+    localStorage.clear();
+    recordDive(finished(1, ["a", "b"]));
+    recordDive(finished(2, ["c", "a"]));
+    expect(loadAskedQuestionIds()).toEqual(["b", "c", "a"]);
+    markQuestionAsked("d");
+    markQuestionAsked("b");
+    markQuestionAsked("b");
+    expect(loadAskedQuestionIds()).toEqual(["c", "a", "d", "b"]);
+  });
+
+  it("is forgotten with the dives, and survives an unreadable list", () => {
+    markQuestionAsked("e");
+    clearHistory();
+    expect(loadAskedQuestionIds()).toEqual([]);
+    localStorage.setItem("islamic-krillion.recent-questions.v1", '{"a":1}');
+    expect(loadAskedQuestionIds()).toEqual([]);
   });
 });
