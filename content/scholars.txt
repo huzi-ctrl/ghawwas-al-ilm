@@ -507,7 +507,7 @@ Ibn Rushd | A Maliki scholar. | Averroes |  | عالم مالكي.
 prompt: Name a Hanafi scholar
 ar: اذكر عالمًا حنفيًّا
 difficulty: hard
-source: Scholars of the Hanafi school; al-Laknawi, al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya (Cairo, 1324 AH; OpenITI text of Shamela 132617); al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017; shamela.ws/book/30081). Levels: Wikipedia's List of Hanafis = 3, al-Zirikli's al-A'lam = 4, otherwise 5 (6 when the biography gives no death year and no works).
+source: Scholars of the Hanafi school; al-Laknawi, al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya (Cairo, 1324 AH; OpenITI text of Shamela 132617); al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017; shamela.ws/book/30081). Levels: Wikipedia's List of Hanafis = 3, al-Zirikli's al-A'lam = 4, otherwise 5. Level 6 is only for a scholar with no death year and no works who was found in at most two biographical dictionaries.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, hanafi, al-hanafi, allama, hazrat, hadrat
 answers:
 level: 1
@@ -697,6 +697,16 @@ Khatibzadah | خطيب زاده | Khatib Zadah; Hatibzade; Muhyi al-Din Khatibza
 Baha' al-Din Zadah | بهاء الدين زاده | Bahaeddinzade; Muhyi al-Din al-Rahmawi; Muhammad ibn Baha' al-Din al-Rahmawi; محيي الدين الرحماوي | d. about 952 AH | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 432 (shamela.ws/book/30081/2085); al-Zirikli, al-A'lam
 Chiwizadah | جوي زاده | Civizade; Chivizade; Jawi Zadah; Muhyi al-Din Chiwizadah; Muhammad ibn Ilyas al-Rumi | d. 954 AH | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 448 (shamela.ws/book/30081/2101); al-Zirikli, al-A'lam
 Mahmud al-Kafawi | محمود الكفوي | Al-Kafawi; Mahmud ibn Sulayman al-Kafawi; Kefevi; الكفوي | d. about 990 AH | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), editors' introduction, vol. 1, p. 9 (shamela.ws/book/30081/4); al-Zirikli, al-A'lam
+'Isa ibn Aban | عيسى بن أبان |  | d. 221 AH | al-Zirikli, al-A'lam
+Al-Hakim al-Shahid | الحاكم الشهيد |  | d. 334 AH | al-Zirikli, al-A'lam
+Abu Sa'id al-Barda'i | أبو سعيد البردعي | Ahmad ibn al-Husayn al-Barda'i | d. 317 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 19; al-Zirikli, al-A'lam
+Ishaq al-Khatibi al-Shashi | إسحاق الشاشي | Ishaq ibn Ibrahim al-Shashi | d. 325 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 43; al-Zirikli, al-A'lam
+Abu 'Abd Allah al-Basri | أبو عبد الله البصري | Al-Husayn ibn 'Ali al-Basri | d. 369 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 67; al-Zirikli, al-A'lam
+Fakhr al-Masha'ikh al-'Imrani | فخر المشايخ العمراني | 'Ali ibn 'Abd Allah al-'Imrani | d. about 560 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 123; al-Zirikli, al-A'lam
+Rukn al-Din al-Kirmani | ركن الدين الكرماني | Muhammad ibn 'Abd al-Rashid al-Kirmani | d. 565 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 176; al-Zirikli, al-A'lam
+Muslih al-Din Mustafa ibn Ibrahim | مصطفى بن إبراهيم | Ibn al-Tamjid; ابن التمجيد | d. about 880 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213; al-Zirikli, al-A'lam
+Mu'alla ibn Mansur | معلى بن منصور | Mu'alla ibn Mansur al-Razi | d. 211 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 215; al-Zirikli, al-A'lam
+Hisham ibn 'Abd Allah al-Razi | هشام بن عبد الله الرازي | Hisham al-Razi | d. 201 AH | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 223; al-Zirikli, al-A'lam
 level: 5
 Zahid al-Kawthari | زاهد الكوثري | Al-Kawthari; Muhammad Zahid al-Kawthari; الكوثري; محمد زاهد الكوثري
 Al-Dabusi | الدبوسي
@@ -978,13 +988,9 @@ Khayr al-Din, teacher of Sultan Sulayman | خير الدين معلم السلط
 ? Rukn al-A'imma 'Abd al-Karim ibn Muhammad | ركن الأئمة عبد الكريم بن محمد | Abu al-Makarim 'Abd al-Karim ibn Muhammad | Check whether he is the same man as Rukn al-A'imma al-Sabbaghi | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 368 (shamela.ws/book/30081/915)
 ? Muhammad ibn Muhammad al-Bistami | محمد بن محمد البسطامي | Muhammad al-Bistami | Brother of Abu Shuja'; check his school, as the book's editors also point to al-Subki's Shafi'i biographies | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 525 (shamela.ws/book/30081/1072)
 ? Ibn al-Wafa | ابن الوفا | Muslih al-Din ibn al-Wafa; Mustafa ibn Ahmad al-Sadri al-Qunawi; Shaykh Vefa | Check his school: al-Kafawi only says that he is reported to have been a Hanafi | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 256 (shamela.ws/book/30081/1909)
-level: 6
-'Isa ibn Aban | عيسى بن أبان
-Al-Hakim al-Shahid | الحاكم الشهيد
 'Aziz al-Rahman 'Uthmani | عزيز الرحمن العثماني | Azizur Rahman Usmani; Mufti Azizur Rahman | First chief mufti of Darul Uloom Deoband (d. 1928) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Rashid Ahmad Ludhianvi | رشيد أحمد اللدهيانوي | Mufti Rashid Ahmad Ludhianvi | Author of Ahsan al-Fatawa (d. 2002) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Abu Ishaq al-Muhallabi | أبو إسحاق المهلبي | Ibrahim ibn Muhammad al-Muhallabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 11
-Abu Sa'id al-Barda'i | أبو سعيد البردعي | Ahmad ibn al-Husayn al-Barda'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 19
 Abu Hamid al-Balkhi | أبو حامد البلخي | Ahmad ibn Sahl al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 23
 Abu Nasr al-'Iyadi | أبو نصر العياضي | Ahmad ibn al-'Abbas al-'Iyadi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 23
 Abu Hamid al-Naysaburi al-Hanafi | أبو حامد النيسابوري | Ahmad ibn 'Abd al-Rahman al-Naysaburi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 23
@@ -997,7 +1003,6 @@ Abu Bakr al-Damghani | أبو بكر الدامغاني | Ahmad ibn Muhammad al-
 Abu Nasr al-Isbijabi | أبو نصر الإسبيجابي | Ahmad ibn Mansur al-Isbijabi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 42
 Ahmad ibn Musa al-Kashni | أحمد بن موسى الكشني |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 42
 'Imad al-Din Ahmad ibn Yusuf | عماد الدين أحمد بن يوسف |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 43
-Ishaq al-Khatibi al-Shashi | إسحاق الشاشي | Ishaq ibn Ibrahim al-Shashi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 43
 Ishaq ibn Shith al-Saffar | إسحاق بن شيث الصفار |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 44
 Najm al-Din Ishaq ibn 'Ali | نجم الدين إسحاق بن علي | Abu Tahir Ishaq ibn 'Ali |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 44
 Isma'il al-Banari | إسماعيل البناري | Isma'il ibn 'Abd al-Sadiq |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 46
@@ -1013,7 +1018,6 @@ Abu 'Ali al-Samarqandi | أبو علي السمرقندي | Al-Hasan ibn Dawud a
 Al-Hasan al-Maturidi | الحسن الماتريدي | Al-Qadi al-Hasan al-Maturidi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 65
 Husam al-Din al-Tabrizi | حسام الدين التبريزي | Al-Husayn ibn Hamid al-Tabrizi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 65
 'Imad al-Din al-Lamishi | عماد الدين اللامشي | Abu al-Qasim al-Lamishi; Al-Husayn ibn 'Ali al-Lamishi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 67
-Abu 'Abd Allah al-Basri | أبو عبد الله البصري | Al-Husayn ibn 'Ali al-Basri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 67
 Abu Hafs al-Sifkardi | أبو حفص السفكردي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 68
 Hammad ibn Abi Hanifah | حماد بن أبي حنيفة | Son of Abu Hanifah |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 69
 Al-Khattab al-Qarahisari | الخطاب القره حصاري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 70
@@ -1036,7 +1040,6 @@ Shams al-Din al-Adhra'i | شمس الدين الأذرعي | 'Abd Allah ibn Muha
 Abu al-Haytham al-Naysaburi | أبو الهيثم النيسابوري | 'Utbah ibn Khaythamah |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 115
 Abu 'Ismah ibn Abi al-Layth | أبو عصمة البخاري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 116
 'Ata' ibn Hamzah al-Sughdi | عطاء بن حمزة السغدي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 116
-Fakhr al-Masha'ikh al-'Imrani | فخر المشايخ العمراني | 'Ali ibn 'Abd Allah al-'Imrani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 123
 'Ali ibn Muhammad al-Wasiti | علي بن محمد الواسطي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 137
 'Ali ibn Yunus | علي بن يونس |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 140
 'Ala' al-Din al-Marwazi | علاء الدين المروزي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 144
@@ -1056,29 +1059,24 @@ Burhan al-Din al-Kasani | برهان الدين الكاساني | Muhammad ibn 
 Abu Bakr al-Nasafi | أبو بكر النسفي | Muhammad ibn al-Hasan al-Nasafi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 162
 Nizam al-Din al-Bari'i | نظام الدين البارعي | Muhammad ibn al-Husayn al-Bari'i |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 166
 Muhammad ibn Rasul | محمد بن رسول |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 168
-Muhammad al-Tabrizi | محمد بن عبد الأول التبريزي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 173
-Rukn al-Din al-Kirmani | ركن الدين الكرماني | Muhammad ibn 'Abd al-Rashid al-Kirmani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 176
+Muhammad al-Tabrizi | محمد بن عبد الأول التبريزي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 173; al-Ghazzi, al-Kawakib al-Sa'ira
 Muhammad ibn Sahib al-Hidayah | محمد ابن صاحب الهداية | Muhammad ibn 'Ali al-Marghinani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 182
 Muhammad ibn 'Ali al-Zaranjari | محمد بن علي الزرنجري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 182
 Rashid al-Din al-Naysaburi | رشيد الدين النيسابوري | Muhammad ibn 'Umar al-Naysaburi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 183
 Fakhr al-Din al-Mayimurghi | فخر الدين المايمرغي | Muhammad ibn Muhammad ibn Ilyas |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 186
 Hafiz al-Din al-Tahiri | حافظ الدين الطاهري | Abu Tahir Muhammad ibn Muhammad |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 186
-Fakhr al-Din Muhammad ibn Mahmud | محمد بن محمود فخر الدين |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
 Muhammad ibn Muqatil al-Razi | محمد بن مقاتل الرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
 Muhammad ibn Minas | محمد بن ميناس |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
 Abu al-Ma'ali al-'Amiri | أبو المعالي العامري | Muhammad ibn Nasr al-'Amiri |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
 Abu 'Ali Muhammad ibn al-Walid al-Samarqandi | محمد بن الوليد السمرقندي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
 Abu al-Fath al-Qantari | أبو الفتح القنطري | Muhammad ibn Yusuf al-Qantari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 202
 Abu al-Fadl al-Ghaznawi al-Baghdadi | أبو الفضل الغزنوي | Muhammad ibn Yusuf al-Ghaznawi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 204
-Mahmud ibn Hamid al-Naysaburi | محمود بن حامد النيسابوري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
 Abu Muhammad al-Balkhi | أبو محمد البلخي | Mahmud ibn Husayn al-Balkhi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
 Mahmud ibn Ramadan al-Rumi | محمود بن رمضان الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
 Taj al-Din Mahmud ibn 'Abid | محمود بن عابد |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
 Shams al-A'imma al-Uzjandi | شمس الأئمة الأوزجندي | Mahmud ibn 'Abd al-'Aziz al-Uzjandi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 209
 Burhan al-Din al-Tarjumani | برهان الدين الترجماني | Mahmud al-Tarjumani |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 211
 Burhan al-Din Mahmud ibn Shuja' | محمود بن شجاع الأموي | Mas'ud ibn Shuja' al-Umawi; Burhan al-Din Mas'ud al-Umawi; مسعود بن شجاع الأموي |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
-Muslih al-Din Mustafa ibn Ibrahim | مصطفى بن إبراهيم | Ibn al-Tamjid; ابن التمجيد |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 213
-Mu'alla ibn Mansur | معلى بن منصور | Mu'alla ibn Mansur al-Razi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 215
 Abu Sahl Musa ibn Nasr al-Razi | موسى بن نصر الرازي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 216
 Maymun ibn Isma'il al-Khatib | ميمون بن إسماعيل |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 216
 Najm al-A'imma al-Bukhari | نجم الأئمة البخاري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 220
@@ -1087,7 +1085,6 @@ Abu Ahmad al-'Iyadi | أبو أحمد العياضي | Nasr ibn Ahmad al-'Iyadi 
 Nasr al-Hafiz al-Samarqandi | نصر الحافظ السمرقندي | Abu al-Layth Nasr al-Hafiz |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
 Abu Nasr al-Dabusi | أبو نصر الدبوسي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
 Nusayr ibn Yahya al-Balkhi | نصير بن يحيى البلخي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 221
-Hisham ibn 'Abd Allah al-Razi | هشام بن عبد الله الرازي | Hisham al-Razi |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 223
 Yahya ibn Bakhshi al-Rumi | يحيى بن بخشي الرومي |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 224
 Abu Ya'qub al-Sayyari | أبو يعقوب السياري | Yusuf ibn Mansur al-Sayyari |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 233
 Bishr ibn al-Mu'alla | بشر بن المعلى |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 1, p. 469 (shamela.ws/book/30081/460)
@@ -1099,26 +1096,29 @@ Abu al-Hasan al-Tahawi | أبو الحسن الطحاوي | 'Ali ibn Ahmad al-Ta
 Al-Hakim 'Abd al-Rahman al-Katib | الحاكم عبد الرحمن الكاتب | 'Abd al-Rahman ibn Muhammad al-Katib |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 123 (shamela.ws/book/30081/670)
 Sayf al-Din al-Karmini | سيف الدين الكرميني | 'Abd al-Rahim al-Karmini; 'Abd al-Rahim ibn Ahmad al-Karmini; عبد الرحيم الكرميني |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 234 (shamela.ws/book/30081/781)
 Sharaf al-Ru'asa' al-Barqi | شرف الرؤساء البرقي | Muhammad ibn Ahmad al-Barqi |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 239 (shamela.ws/book/30081/786)
-'Abd al-Rashid ibn al-Husayn al-Bukhari | عبد الرشيد بن الحسين البخاري | 'Abd al-Rashid al-Bukhari |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 420 (shamela.ws/book/30081/967)
-'Ayn al-A'imma al-Karabisi | عين الأئمة الكرابيسي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
-Majd al-A'imma al-Tarjumani | مجد الأئمة الترجماني |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
-Shihab al-A'imma al-Imami | شهاب الأئمة الإمامي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
-Sayf al-A'imma al-Sa'ili | سيف الأئمة السائلي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
 Minhaj al-Shari'a | منهاج الشريعة | Minhaj al-Shari'a Muhammad ibn Muhammad; Minhaj al-Shari'ah |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 512 (shamela.ws/book/30081/1059)
-Majd al-Shari'a al-Kirmani | مجد الشريعة الكرماني | Abu Sulayman al-Kirmani; أبو سليمان الكرماني |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 112 (shamela.ws/book/30081/1212)
 Rashid al-A'imma al-Faydi | رشيد الأئمة الفيدي | Yusuf ibn Muhammad al-Faydi; Rashid al-A'imma al-Qandi; يوسف بن محمد الفيدي |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 193 (shamela.ws/book/30081/1293)
 Siraj al-Din al-Thaqafi | سراج الدين الثقفي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 409 (shamela.ws/book/30081/1509)
 Wajih al-Din al-Dihlawi | وجيه الدين الدهلوي | Wajih al-Din al-Ba'ili; وجيه الدين الدلوي; وجيه الدين البائلي |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 410 (shamela.ws/book/30081/1510)
 Rukn al-Din al-Samarqandi | ركن الدين السمرقندي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 422 (shamela.ws/book/30081/1522)
 Qoja Efendi | قوجه أفندي | Koca Efendi; Quja Efendi; Mahmud Qoja Efendi; Mahmud al-Rumi; محمود الرومي |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 33 (shamela.ws/book/30081/1686)
-Siraj al-Din al-Qirimi | سراج الدين القريمي | Siraj al-Din Ahmad al-Qirimi; Siraj al-Din al-Hajj Tarkhani |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 161 (shamela.ws/book/30081/1814)
 Ibn Maghnisa | ابن مغنيسا | Muhyi al-Din ibn Maghnisa; Manisazade; محيي الدين ابن مغنيسا |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 333 (shamela.ws/book/30081/1986)
-Ibn al-Mu'arrif | ابن المعرف | Mu'arrifzadah |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 346 (shamela.ws/book/30081/1999)
 Khwajah Khayr al-Din | خواجه خير الدين | Khoja Khayr al-Din; Hoca Hayreddin |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 349 (shamela.ws/book/30081/2002)
 Khalil Khalili | خليل الشهير بخليلي | Mawla Khalili |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 405 (shamela.ws/book/30081/2058)
-? Sharaf al-A'imma 'Abd al-Jabbar | شرف الأئمة عبد الجبار | Sharaf al-A'imma al-Qadi 'Abd al-Jabbar | Quoted by title and first name only; check who he is | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
 ? Shams al-Din al-Khatib | شمس الدين الخطيب | Shams al-Din al-Khatib al-Dihlawi | Teacher of Siraj al-Din al-Hindi; check his nisba, printed الدلري | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 409 (shamela.ws/book/30081/1509)
 ? Rukn al-Din al-Bada'uni | ركن الدين البدواني | Rukn al-Din al-Badawani; Rukn al-Din Badayuni; ركن الدين البداوني | Teacher of Siraj al-Din al-Hindi; check his nisba, printed البدواني | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 411 (shamela.ws/book/30081/1511)
+level: 6
+Fakhr al-Din Muhammad ibn Mahmud | محمد بن محمود فخر الدين |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 201
+Mahmud ibn Hamid al-Naysaburi | محمود بن حامد النيسابوري |  |  | al-Laknawi, al-Fawa'id al-Bahiyya (Cairo, 1324 AH), p. 208
+'Abd al-Rashid ibn al-Husayn al-Bukhari | عبد الرشيد بن الحسين البخاري | 'Abd al-Rashid al-Bukhari |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 420 (shamela.ws/book/30081/967)
+'Ayn al-A'imma al-Karabisi | عين الأئمة الكرابيسي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
+Majd al-A'imma al-Tarjumani | مجد الأئمة الترجماني |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
+Shihab al-A'imma al-Imami | شهاب الأئمة الإمامي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
+Sayf al-A'imma al-Sa'ili | سيف الأئمة السائلي |  |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
+Majd al-Shari'a al-Kirmani | مجد الشريعة الكرماني | Abu Sulayman al-Kirmani; أبو سليمان الكرماني |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 3, p. 112 (shamela.ws/book/30081/1212)
+Siraj al-Din al-Qirimi | سراج الدين القريمي | Siraj al-Din Ahmad al-Qirimi; Siraj al-Din al-Hajj Tarkhani |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 161 (shamela.ws/book/30081/1814)
+Ibn al-Mu'arrif | ابن المعرف | Mu'arrifzadah |  | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 4, p. 346 (shamela.ws/book/30081/1999)
+? Sharaf al-A'imma 'Abd al-Jabbar | شرف الأئمة عبد الجبار | Sharaf al-A'imma al-Qadi 'Abd al-Jabbar | Quoted by title and first name only; check who he is | al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017), vol. 2, p. 428 (shamela.ws/book/30081/975)
 near:
 Al-Shafi'i | The founder of the Shafi'i school. | Shafii |  | مؤسس المذهب الشافعي.
 Malik ibn Anas | The founder of the Maliki school. | Imam Malik |  | مؤسس المذهب المالكي.
