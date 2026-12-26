@@ -343,10 +343,16 @@ test("keeps practice dives apart from today's dive", async ({ page }) => {
   await expect(page.locator(".topbar-label")).toHaveText("Practice dive");
   await finishDive(page);
   await expect(page.locator(".res-sub")).toContainText("Practice dive");
+  // The questions shown are remembered, so the next practice dive asks others.
+  const asked = await page.evaluate(() => JSON.parse(localStorage.getItem("islamic-krillion.recent-questions.v1") ?? "[]") as string[]);
+  expect(asked).toHaveLength(7);
 
   await page.getByRole("button", { name: "Back to the boat" }).first().click();
   await expect(page.getByRole("button", { name: /Begin descent/ })).toBeEnabled();
   await expect(page.getByText(/Streak/)).toHaveCount(0);
+
+  await begin(page, "Practice dive");
+  expect(asked).not.toContain((await currentQuestion(page)).id);
 });
 
 test("menu and settings work", async ({ page }) => {
@@ -607,6 +613,9 @@ for (const scrolled of [180, 420, 10_000]) {
     // itself to bring the box into view, measured for the layout before it folds up. Chromium cannot
     // keep the height, so the test shrinks the window and scrolls the way Safari does.
     await page.setViewportSize({ width: 375, height: 300 });
+    // The browser reports the new size a moment later in real time, but the page's clock is paused:
+    // move it only once the screen has folded up, or the time runs out before the dive can settle.
+    await expect(page.locator(".dive")).toHaveAttribute("data-compact", "true");
     // Safari's own scroll comes as the keyboard finishes sliding in, after the screen has folded up.
     await page.clock.runFor(450);
     await page.evaluate((y) => window.scrollTo(0, y), scrolled);

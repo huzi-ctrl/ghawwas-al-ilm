@@ -10,6 +10,7 @@ import { useT } from "@/i18n";
 import { countDay } from "@/lib/dayCount";
 import { getQuestion } from "@/lib/questions";
 import { ROOM_MIN_PLAYERS, ROOM_QUESTION_COUNTS, ROOM_SECONDS, ROOM_TRIES, type RoomSettings, type RoomView } from "@/lib/room";
+import { markQuestionAsked } from "@/lib/storage";
 import { cleanRoomCode, makeRoom, saveRoomName, savedRoomName, TYPING_SHOWS_MS, useRoom } from "@/lib/roomClient";
 import { TopBar } from "../chrome/TopBar";
 import { BreathMeter } from "../game/DiveParts";
@@ -325,6 +326,11 @@ function Asking({ view, now, onType, onAnswer }: { view: RoomView; now: number; 
   const mine = view.mine;
   const msLeft = view.endsAt !== null ? Math.max(0, view.endsAt - now) : 0;
   const canAnswer = !!mine && mine.status === "thinking" && !mine.checking && msLeft > 0;
+  // Remembered like any other question, so practice does not ask it again soon.
+  const { questionId } = view;
+  useEffect(() => {
+    if (questionId) markQuestionAsked(questionId);
+  }, [questionId]);
   const submit = (event: FormEvent) => {
     event.preventDefault();
     if (!canAnswer || !text.trim()) return;

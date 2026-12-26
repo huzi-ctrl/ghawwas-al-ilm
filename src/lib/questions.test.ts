@@ -358,10 +358,36 @@ describe("pickGameQuestions", () => {
     expect(a).toEqual(b);
   });
 
-  it("avoids the previous dive's questions when it can", () => {
-    const first = pickGameQuestions(QUESTIONS, { random: seededRandom(7) });
-    const second = pickGameQuestions(QUESTIONS, { random: seededRandom(8), avoid: first.map((q) => q.id) });
-    expect(second.filter((q) => first.includes(q))).toHaveLength(0);
+  it("asks every question once before any comes back, then the one asked longest ago", () => {
+    const pool = QUESTIONS.filter((q) => q.category === "sahabah");
+    const asked: string[] = [];
+    const random = seededRandom(7);
+    for (let dive = 0; dive < 20; dive++) {
+      for (const q of pickGameQuestions(pool, { random, asked })) {
+        const before = asked.lastIndexOf(q.id);
+        // A dive's own order is shuffled, so allow for the rest of its seven.
+        if (before >= 0) expect(asked.length - before, `${q.id} in dive ${dive + 1}`).toBeGreaterThan(pool.length - 2 * QUESTIONS_PER_GAME);
+        asked.push(q.id);
+      }
+    }
+    expect(new Set(asked.slice(0, pool.length)).size).toBe(pool.length);
+  });
+
+  it("does not repeat a question in 50 dives of every category", () => {
+    const asked: string[] = [];
+    const random = seededRandom(8);
+    for (let dive = 0; dive < 50; dive++) asked.push(...pickGameQuestions(QUESTIONS, { random, asked }).map((q) => q.id));
+    expect(new Set(asked).size).toBe(asked.length);
+  });
+
+  it("does not put questions that nearly ask the same thing in one dive, or soon after each other", () => {
+    const [food, plants] = [getQuestion("quran-food")!, getQuestion("quran-plants")!];
+    const other = getQuestion("quran-numbers")!;
+    for (let seed = 1; seed <= 20; seed++) {
+      const random = seededRandom(seed);
+      expect(pickGameQuestions([food, plants, other], { random, count: 2 })).toContain(other);
+      expect(pickGameQuestions([plants, other], { random, count: 1, asked: [food.id] })).toEqual([other]);
+    }
   });
 
   it("fills from repeated categories when the pool is small", () => {

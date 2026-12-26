@@ -40,16 +40,16 @@ import { loadUrdu, withUrdu } from "@/lib/urdu";
 import {
   clearHistory,
   DEFAULT_SETTINGS,
+  loadAskedQuestionIds,
   loadDailyProgress,
   loadHistory,
   loadRankProgress,
-  loadRecentQuestionIds,
   loadSettings,
+  markQuestionAsked,
   queueForReview,
   recordDive,
   saveDailyProgress,
   saveRankProgress,
-  saveRecentQuestionIds,
   saveSettings,
   type DailyProgress,
   type DiveRecord,
@@ -522,6 +522,12 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     creditStore.set({ diveId: id, gained: credit.gained, before: before.points, after: credit.progress.points, mode: state.mode });
   }, [state]);
 
+  // Every question shown, in any kind of dive, is remembered so practice does not repeat it soon.
+  const shownId = isDiving(state) ? state.questions[state.round]?.id : undefined;
+  useEffect(() => {
+    if (shownId) markQuestionAsked(shownId);
+  }, [shownId]);
+
   // Sound cues for what just happened.
   useEffect(() => setSoundEnabled(settings.sound), [settings.sound]);
   const previous = useRef(state);
@@ -572,13 +578,12 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       } else if (options.challenge) {
         questions = options.challenge.questionIds.map((id) => getQuestion(id)).filter((q): q is Question => !!q);
       } else {
-        // Keep today's daily questions fresh, and avoid the last practice dive's.
+        // Questions not asked on this device come first; today's daily ones are left until last.
         const todays = today ? dailyQuestions(today, easy ? todayInfo.easyQuestionIds : todayInfo.questionIds, QUESTIONS_PER_GAME, easy) : [];
-        const avoid = [...todays.map((q) => q.id), ...loadRecentQuestionIds()];
+        const asked = [...loadAskedQuestionIds(), ...todays.map((q) => q.id)];
         const all = easy ? EASY_QUESTIONS : QUESTIONS;
         const pool = options.category ? all.filter((q) => q.category === options.category) : all;
-        questions = pickGameQuestions(pool, { avoid });
-        saveRecentQuestionIds(questions.map((q) => q.id));
+        questions = pickGameQuestions(pool, { asked });
       }
       if (questions.length === 0) return;
       const now = Date.now();
