@@ -1,5 +1,27 @@
 # Changelog
 
+## 26 December 2026: Hanafi scholars from Kata'ib A'lam al-Akhyar
+
+"Name a Hanafi scholar" (`scholars-hanafi`) grows from 523 to **603 answers**, from al-Kafawi's *Kata'ib A'lam al-Akhyar* (Istanbul:
+Maktabat al-Irshad, 2017; shamela.ws/book/30081). No game code changed, and every answer that was there keeps its id.
+
+- **How they were chosen:** all 714 numbered biographies (nos. 95 to 809) were opened and compared with the answers already there.
+  80 scholars are new: 78 with a biography of their own, Fatima al-Samarqandi (in her father's biography) and al-Kafawi himself (from
+  the editors' introduction). Each has Arabic, Urdu, a level, and the volume, page and Shamela page of the source.
+- **Levels of the new scholars:** 5 at level 3 (on Wikipedia's List of Hanafis), 13 at level 4 (an entry in *al-A'lam*), 53 at level 5,
+  9 at level 6.
+- **Level 6 is now the hardest to get:** 11 answers in this question, where it had 111. It is only for a scholar with no death year and
+  no works who was found in at most two biographical dictionaries. Of the scholars already there, 99 moved from level 6 to 5 (a death
+  year, works, or three or more dictionaries) and 10 from level 6 to 4 (they have an entry in *al-A'lam*, such as 'Isa ibn Aban and
+  al-Hakim al-Shahid). The levels these scholars have in other questions did not change.
+- **Left out:** founders of other schools, Shafi'is, and about 120 Sufi shaykhs of the book whom neither the book, *al-A'lam* nor
+  Wikipedia's list calls Hanafi.
+- **More spellings** for 38 scholars who were already there.
+- **One name corrected:** "Ahmad ibn 'Amr al-Bajali" was a misprint for Asad ibn 'Amr al-Bajali, the student of Abu Hanifah (same id,
+  same level).
+- **For a qualified reviewer:** six new answers are marked `?` with what to check (who he is, his school, or a misprinted nisba). The
+  Urdu has not been read by an Urdu reader.
+
 ## 25 December 2026: old Urdu is not kept after an update
 
 - A phone that opened the site in the middle of an update could be given the old Urdu file under the new address and keep it for up to
