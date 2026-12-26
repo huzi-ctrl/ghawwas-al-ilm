@@ -22,6 +22,17 @@ soon as they are live. Every day of the week after asks some too, so deploy soon
   the later days were dealt again.
 - **For a reviewer:** the levels, and the Urdu of the new books, which no Urdu reader has checked.
 
+## 26 December 2026: levels of hadith terms
+
+In "Name a term used to classify or grade a hadith" (`hadith-terms`), all levels here are an owner's call:
+
+- **Moved:** *Ma'ruf* from level 6 to 4, *Mudabbaj* from 5 to 4, *Musalsal* from 5 to 2, *Muttafiq and muftariq* from 5 to 4.
+  *Mu'talif and mukhtalif* (4) and *al-Mazid fi muttasil al-asanid* (5) were already at the level asked for.
+- **New answers**, each checked in *Nukhbat al-Fikar*: *al-Akabir 'an al-asaghir* (2), *al-Aba' 'an al-abna'* (2), *al-Sabiq wa
+  al-lahiq* (6) and *Mutashabih* (5). No Urdu reader has checked their Urdu.
+- **Deploy on 28 December or later**, with the levels above: the question is in dive 13 (26 December), and levels apply to a dive as soon as they are live.
+  It is next asked in a daily dive on 13 March 2027 (dive 90).
+
 ## 26 December 2026: questions repeat far less
 
 **Merge and deploy this before 28 December (UK time)**, because it changes the dives of 28 to 30 December. If that day has passed, take
