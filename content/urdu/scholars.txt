@@ -3121,7 +3121,7 @@ ma-mar-ibn-rashid | معمر بن راشد
 al-a-raj | اعرج
 ghundar | غندر
 abu-al-darda | ابو الدرداء
-abu-amr-ibn-al-ala | ابو عمرو بن علاء | ابو عمرو
+abu-amr-ibn-al-ala | ابو عمرو بن علاء | ابو عمرو; ابو عمرو بصری
 ibn-kathir-al-makki | ابن کثیر مکی | ابن کثیر
 ibn-amir | ابن عامر شامی | ابن عامر
 hamzah-al-zayyat | حمزہ زیات | حمزہ
@@ -3168,7 +3168,6 @@ ibn-jammaz | ابن جماز
 yunus-ibn-habib | یونس بن حبیب | یونس
 isa-ibn-umar-al-thaqafi | عیسیٰ بن عمر ثقفی | عیسیٰ بن عمر
 ibn-muhaysin | ابن محیصن
-abu-amr-al-basri | ابو عمرو بصری
 abu-mu-awiyah-al-darir | ابو معاویہ ضریر | محمد بن خازم
 ibn-abi-za-idah | یحییٰ بن زکریا بن ابی زائدہ | ابن ابی زائدہ
 yusuf-ibn-khalid-al-samti | یوسف بن خالد سمتی
@@ -3386,7 +3385,7 @@ al-hasan-ibn-thawab | حسن بن ثواب
 prompt: کسی ایسے عالم کا نام بتائیں جو کنیت سے مشہور ہیں، یعنی نام "ابو" سے شروع ہوتا ہے
 stopwords: ابو, امام
 answers:
-abu-dawud | ابو داؤد | امام ابو داؤد
+abu-dawud | ابو داؤد | امام ابو داؤد; ابو داؤد سجستانی
 abu-hanifah | ابو حنیفہ | امام اعظم; امام اعظم ابو حنیفہ; امام ابو حنیفہ; نعمان بن ثابت
 abu-yusuf | ابو یوسف
 abu-bakr-ibn-al-arabi | ابوبکر بن عربی
@@ -3400,13 +3399,11 @@ abu-al-yusr-al-bazdawi | ابو الیسر بزدوی
 abu-sulayman-al-juzjani | ابو سلیمان جوزجانی | جوزجانی
 abu-al-walid-al-baji | ابو الولید باجی | باجی
 abu-yazid-al-bistami | ابو یزید بسطامی | بسطامی
-abu-dawud-al-sijistani | ابو داؤد سجستانی
 abu-ya-la-al-farra | ابو یعلیٰ فراء | ابو یعلیٰ
 abu-al-darda | ابو الدرداء
-abu-amr-al-basri | ابو عمرو بصری | ابو عمرو
 abu-bakr-al-khallal | ابوبکر خلال | خلال
 abu-al-khattab-al-kalwadhani | ابو الخطاب کلوذانی | ابو الخطاب; کلوذانی
-abu-hayyan-al-andalusi | ابو حیان اندلسی | ابو حیان
+abu-hayyan-al-andalusi | ابو حیان اندلسی | ابو حیان; ابو حیان غرناطی
 abu-zur-ah-al-razi | ابو زرعہ رازی | ابو زرعہ
 abu-hatim-al-razi | ابو حاتم رازی | ابو حاتم
 abu-shuja | ابو شجاع
@@ -3436,7 +3433,6 @@ abu-abd-al-rahman-al-sulami | ابو عبد الرحمٰن سلمی | سلمی
 abu-salamah-ibn-abd-al-rahman | ابو سلمہ بن عبد الرحمٰن
 abu-bakr-ibn-abd-al-rahman | ابوبکر بن عبد الرحمٰن
 abu-al-aliyah | ابو العالیہ
-abu-hayyan-al-gharnati | ابو حیان غرناطی
 abu-al-fida | ابو الفداء
 abu-shamah | ابو شامہ
 abu-bakr-al-marrudhi | ابوبکر مروذی | مروذی
@@ -3549,7 +3545,7 @@ abu-sa-id-al-kharraz | ابو سعید خراز | خراز
 abu-talib-al-mushkani | ابو طالب مشکانی | ابو طالب
 abu-hamid-al-isfara-ini | ابو حامد اسفرایینی
 abu-zayd-al-ansari | ابو زید انصاری | ابو زید
-abu-amr-ibn-al-ala | ابو عمرو بن علاء
+abu-amr-ibn-al-ala | ابو عمرو بن علاء | ابو عمرو بصری; ابو عمرو
 abu-al-barakat-al-anbari | ابو البرکات انباری | انباری
 abu-bakr-ibn-abi-shaybah | ابوبکر بن ابی شیبہ
 abu-nu-aym-al-fadl-ibn-dukayn | ابو نعیم فضل بن دکین | فضل بن دکین
@@ -4119,13 +4115,12 @@ imad-al-din-al-isfahani | عماد الدین اصفہانی
 al-turtushi | طرطوشی
 ibn-quzman | ابن قزمان
 ibn-khafajah | ابن خفاجہ
-abu-hafs-umar-al-nasafi | ابو حفص عمر نسفی
 al-raghib-al-isfahani | راغب اصفہانی | راغب
 al-tabarsi | طبرسی
 al-sam-ani | سمعانی
 abu-al-barakat-al-anbari | ابو البرکات انباری | انباری
 al-kasani | کاسانی
-najm-al-din-umar-al-nasafi | نجم الدین عمر نسفی
+najm-al-din-umar-al-nasafi | نجم الدین عمر نسفی | ابو حفص عمر نسفی
 al-suhayli | سہیلی | امام سہیلی
 ala-al-din-al-samarqandi | علاء الدین سمرقندی
 fatimah-al-juzdaniyyah | فاطمہ جوزدانیہ
@@ -4521,8 +4516,8 @@ abu-muhammad-mansur-al-khwarizmi | منصور بن احمد خوارزمی
 muslih-al-din-al-tabrizi | مصلح الدین تبریزی
 hibat-allah-al-tarazi | ہبۃ اللہ طرازی
 jamal-al-din-al-zayla-i | جمال الدین زیلعی
-abu-hayyan-al-andalusi | ابو حیان اندلسی | ابو حیان
-al-nasafi | نسفی
+abu-hayyan-al-andalusi | ابو حیان اندلسی | ابو حیان; ابو حیان غرناطی
+al-nasafi | نسفی | ابو البرکات نسفی
 ibn-juzayy | ابن جزی
 baha-al-din-naqshband | بہاء الدین نقشبند | نقشبند
 ibn-daqiq-al-id | ابن دقیق العید | ابن دقیق
@@ -4533,7 +4528,6 @@ ibn-farhun | ابن فرحون
 badr-al-din-ibn-jama-ah | بدر الدین بن جماعہ
 al-tufi | طوفی
 ibn-abd-al-hadi | ابن عبد الہادی
-abu-al-barakat-al-nasafi | ابو البرکات نسفی
 al-nuwayri | نویری
 al-safadi | صفدی
 rashid-al-din-fadlullah | رشید الدین فضل اللہ | رشید الدین
@@ -4542,7 +4536,6 @@ akmal-al-din-al-babarti | اکمل الدین بابرتی | بابرتی
 khalil-ibn-ishaq | خلیل بن اسحاق | خلیل
 ibn-naqib-al-misri | ابن النقیب مصری | ابن النقیب
 adud-al-din-al-iji | عضد الدین ایجی | ایجی
-abu-hayyan-al-gharnati | ابو حیان غرناطی
 fatimah-bint-abbas-al-baghdadiyyah | فاطمہ بنت عباس بغدادیہ
 ibn-al-rif-ah | ابن الرفعہ
 al-adhra-i | اذرعی
@@ -4978,11 +4971,10 @@ baha-al-din-naqshband | بہاء الدین نقشبند | نقشبند
 mu-in-al-din-chishti | معین الدین جشتی | جشتی
 jalal-al-din-al-mahalli | جلال الدین محلی | محلی
 taqi-al-din-al-subki | تقی الدین سبکی | سبکی
-najm-al-din-umar-al-nasafi | نجم الدین عمر نسفی
+najm-al-din-umar-al-nasafi | نجم الدین عمر نسفی | نجم الدین نسفی; نسفی
 shams-al-din-al-fanari | شمس الدین فناری | فناری
 akmal-al-din-al-babarti | اکمل الدین بابرتی | بابرتی
 badr-al-din-al-ayni | بدر الدین عینی | عینی
-najm-al-din-al-nasafi | نجم الدین نسفی | نسفی
 sa-d-al-din-al-taftazani | سعد الدین تفتازانی | تفتازانی
 farid-al-din-attar | فرید الدین عطار | عطار
 nizam-al-din-awliya | نظام الدین اولیاء
@@ -5610,7 +5602,7 @@ khalid-al-naqshbandi | خالد نقشبندی
 rifa-a-al-tahtawi | رفاعہ طہطاوی
 muhammad-al-zurqani | محمد زرقانی | زرقانی
 isma-il-al-ajluni | اسماعیل عجلونی | عجلونی
-bahr-al-ulum-abd-al-ali-al-lakhnawi | بحر العلوم عبدالعلی لکھنوی | بحر العلوم
+bahr-al-ulum-abd-al-ali-al-lakhnawi | بحر العلوم عبدالعلی لکھنوی | بحر العلوم; بحر العلوم لکھنوی
 mirza-mazhar-jan-i-janan | مرزا مظہر جان جاناں | مظہر جان جاناں
 fadl-i-haqq-khayrabadi | فضل حق خیرآبادی
 shah-muhammad-ishaq-al-dihlawi | شاہ محمد اسحاق دہلوی | شاہ محمد اسحاق
@@ -5648,7 +5640,6 @@ abd-al-qadir-al-taghlibi | عبد القادر تغلبی
 abd-al-rahman-al-ba-li | عبد الرحمن بعلی
 al-tasuli | تسولی
 al-muradi | مرادی
-bahr-al-ulum-al-lakhnawi | بحر العلوم لکھنوی
 quraysh-al-tabariyyah | قریش طبریہ
 fatimah-al-fudayliyyah | فاطمہ فضیلیہ
 hasan-al-shatti | حسن شطی

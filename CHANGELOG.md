@@ -1,5 +1,27 @@
 # Changelog
 
+## 26 December 2026: 490 levels put right, 57 famous books added, nine double entries joined
+
+**Merge and deploy on 28 December or later (UK time).** Dives of 26 and 27 December ask questions changed here, and levels apply as
+soon as they are live. Every day of the week after asks some too, so deploy soon after midnight UK time if you can. If it waits past
+2 January, take main's `src/data/daily-schedule.json` and run `npm run schedule` again first.
+
+- **Levels:** the changes of two levels or more from a check of every answer (one reader's judgements, applied at an owner's request):
+  490 of 502. Most answers were marked too rare: 449 move to an easier level, 41 to a rarer one. The one-level changes are not applied,
+  except two that keep a level 6 answer in a question that would have lost its only one ("Hearing a dog bark at night", al-Mutalammis).
+- **Left as they were:** Ibn Taymiyyah in `scholars-tazkiyah-authors`, Abul Kalam Azad, 'Umar al-Mukhtar (two questions), Dhu al-Faqar,
+  and the seven entries of scholars whose level pull request #31 changes: Shabbir Ahmad 'Uthmani, Zakariyya Kandhlawi (two questions),
+  Husayn Ahmad Madani, Mahmud al-Hasan Deobandi, Rahmatullah Kairanawi and Rafi' 'Uthmani. The Barelvi entries are untouched.
+- **Borrowed answers** (`include:` lines) keep the level they had in the question that borrows them, unless the check named them there.
+  Four are now listed in the wider question itself (`mufti`, `muhr`, `layth`, `the-family-of-imran`), as `content/README.md` asks.
+- **57 famous books** that the ten "book by century" questions did not list, from Sahih al-Bukhari to Fiqh al-Zakah. Each has Arabic,
+  Urdu, a level and a source, and its author and death year were checked against al-Maktaba al-Shamela or Wikipedia. The levels
+  follow the same books in other questions; *Sharh Mushkil al-Athar*, *Nasb al-Rayah*, *al-Hisn al-Hasin* and *Kashf al-Khafa'* are new to the game.
+- **Nine double entries joined:** the same man was listed twice in one question. The easier level stays, and every spelling of both is accepted.
+- **Daily dives:** those up to 2 January are unchanged. "Name a famous Muslim military commander" now has enough well-known answers for easy mode, so
+  the later days were dealt again.
+- **For a reviewer:** the levels, and the Urdu of the new books, which no Urdu reader has checked.
+
 ## 26 December 2026: questions repeat far less
 
 **Merge and deploy this before 28 December (UK time)**, because it changes the dives of 28 to 30 December. If that day has passed, take

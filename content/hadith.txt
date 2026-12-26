@@ -152,6 +152,8 @@ Muhmal | المهمل |  | A name not enough to know who is meant
 Muttafaq 'alayh | متفق عليه | Muttafaqun alayh | Agreed on by al-Bukhari and Muslim
 Ziyadat al-thiqah | زيادة الثقة |  | An addition by a trustworthy narrator
 Mukhtalif al-hadith | مختلف الحديث |  | Sound hadith that seem to differ
+@isnad-ali-high-chain Isnad 'ali (high chain) | عالٍ | High chain; Ali chain; Isnad aali; Ali isnad; عالي | A chain with fewer narrators to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@isnad-nazil-low-chain Isnad nazil (low chain) | نازل | Nazil; Naazil; Low chain | A chain with more narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 level: 5
 @mudal Mu'dal | معضل | Mudal; Mu'dal | Two or more consecutive narrators missing. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Shadhdh | شاذ | Shadh; Shaadh; Shaz; Anomalous; Irregular | A reliable narrator contradicting more reliable narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
@@ -175,8 +177,6 @@ level: 6
 Mutabi' | متابع | Mutabi; Mutaba'ah; Corroborating chain | A corroborating chain through the same Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Shahid | شاهد | Shaahid; Witness | A supporting narration through a different Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Mursal khafi | مرسل خفي | Mursal khafiy; Hidden mursal | Narrating from a contemporary one never met, as if heard. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
-@isnad-ali-high-chain Isnad 'ali (high chain) | عالٍ | High chain; Ali chain; Isnad aali; Ali isnad; عالي | A chain with fewer narrators to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
-@isnad-nazil-low-chain Isnad nazil (low chain) | نازل | Nazil; Naazil; Low chain | A chain with more narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 near:
 Isnad | The chain of narrators itself, not a grade. | Sanad; Chain |  | هو سلسلة الرواة نفسها، لا درجة للحديث.
 Matn | The text of a hadith, not a grade. | Text |  | هو نص الحديث، لا درجة له.
@@ -374,6 +374,8 @@ Time passing quickly | تقارب الزمان | Taqarub al-zaman; Time speeding
 Loss of trust (amanah) | تضييع الأمانة | Amanah lost; Trust lost; Betrayal of trust | "When trust is lost, await the Hour." | Bukhari 59 | trust+lost; amanah; trust+betray; trustworth
 Wine drunk openly | شرب الخمر | Drinking wine; Alcohol spreading; Wine |  | Bukhari 81 | wine; alcohol; khamr; intoxicant
 Women outnumbering men | كثرة النساء وقلة الرجال | More women than men; Fifty women to one man |  | Bukhari 81 | women+outnumber; more+women; fifty+women; few+men
+Abundant wealth | استفاضة المال | Abundance of wealth; Wealth overflowing; Nobody to accept charity |  | Bukhari 3176; Bukhari 1036 | wealth; money+plenty; abundance; charity+refuse; nobody+charity
+The sending of the Prophet ﷺ | بعثة النبي ﷺ | The Prophet's mission; Coming of the Prophet; Prophethood of Muhammad | "I and the Hour have been sent like these two." | Bukhari 6504 | prophet+sent; sending+prophet; coming+prophet; bithah; bi'thah
 level: 4
 The fire that drives people to their gathering | نار تحشر الناس | The fire; Fire from Yemen; Great fire |  |  | fire
 The Euphrates uncovering a mountain of gold | انحسار الفرات عن جبل من ذهب | Euphrates gold; Mountain of gold; Euphrates drying up |  | Bukhari 7119; Muslim 2894 | euphrates; mountain+gold; furat
@@ -392,11 +394,10 @@ Leadership given to those unfit for it | وسد الأمر إلى غير أهل�
 Clothed yet naked women | كاسيات عاريات | Kasiyat ariyat |  | Sahih Muslim 2128
 Following the ways of earlier nations | سنن من قبلكم | Lizard hole |  | Sahih al-Bukhari 7320
 People with whips like cows' tails | سياط كأذناب البقر | Whips like cow tails |  | Sahih Muslim 2128
+Competing over mosques | التباهي في المساجد | Boasting about mosques; Decorated mosques; Competing in building mosques |  | Abu Dawud 449; Ibn Majah 739 | mosque+compet; mosque+boast; mosque+decorat; masjid+boast
 level: 5
 The death of the Prophet ﷺ | موت النبي ﷺ | Death of the Prophet; Passing of the Prophet | The first of six signs in the hadith of 'Awf ibn Malik | Bukhari 3176 | death+prophet; prophet+die; prophet+pass
-The sending of the Prophet ﷺ | بعثة النبي ﷺ | The Prophet's mission; Coming of the Prophet; Prophethood of Muhammad | "I and the Hour have been sent like these two." | Bukhari 6504 | prophet+sent; sending+prophet; coming+prophet; bithah; bi'thah
 The conquest of Jerusalem | فتح بيت المقدس | Conquest of Jerusalem; Bayt al-Maqdis conquered |  | Bukhari 3176 | jerusalem; bayt+maqdis; quds
-Abundant wealth | استفاضة المال | Abundance of wealth; Wealth overflowing; Nobody to accept charity |  | Bukhari 3176; Bukhari 1036 | wealth; money+plenty; abundance; charity+refuse; nobody+charity
 A fire in the Hijaz | نار تخرج من أرض الحجاز | Fire in the Hijaz; Fire lighting up the necks of camels in Busra | Many link it to the volcanic eruption near Madinah in 654 AH | Bukhari 7118; Muslim 2902 | fire+hijaz; fire+busra; fire+madinah; fire+camel
 A plague like the murrain of sheep | موتان كقعاص الغنم | Plague; Plague of 'Amwas; Murrain | Often linked to the plague of 'Amwas (18 AH) | Bukhari 3176 | plague; amwas; murrain; pestilence; epidemic
 A man wishing he were in the grave | تمني الموت عند القبر | Wishing to be in the grave |  | Bukhari 7115 | grave+wish; wish+grave; wish+dead
@@ -411,7 +412,6 @@ A caliph who pours out money without counting | يحثي المال | Caliph who
 The House no longer visited for Hajj | لا يحج البيت | No Hajj |  | Sahih al-Bukhari 1593
 level: 6
 Fighting the Turks | قتال الترك | Turks; Small eyes and flat noses |  | Bukhari 2928 | turk
-Competing over mosques | التباهي في المساجد | Boasting about mosques; Decorated mosques; Competing in building mosques |  | Abu Dawud 449; Ibn Majah 739 | mosque+compet; mosque+boast; mosque+decorat; masjid+boast
 The man from Qahtan | خروج رجل من قحطان | Qahtani; The Qahtani; Man of Qahtan | A man from Qahtan who drives people with his staff | Bukhari 3517 | qahtan
 The Romans becoming most numerous | الروم أكثر الناس | Romans the majority; Rome most numerous |  | Muslim 2898 | romans+most; romans+majority; rome+numerous; romans+numerous
 The rule of al-Jahjah | ملك الجهجاه | Jahjah; Al-Jahjah |  | Muslim 2911 | jahjah
@@ -700,6 +700,7 @@ Whoever innovates in this affair of ours | من أحدث في أمرنا هذا 
 The halal is clear and the haram is clear | إن الحلال بين وإن الحرام بين | Halal is clear; Doubtful matters | No. 6, from al-Nu'man ibn Bashir |  | halal+clear; haram+clear; doubtful; lump+flesh
 Religion is sincere counsel | الدين النصيحة | Deen is naseehah; Nasihah | No. 7, from Tamim al-Dari |  | nasihah; naseeha; counsel; sincer
 Allah is good and accepts only what is good | إن الله طيب لا يقبل إلا طيبا | Allah is pure; Allah is tayyib | No. 10, from Abu Hurayrah |  | good+accept; pure+accept; tayyib; dishevel
+Purification is half of faith | الطهور شطر الإيمان | Cleanliness is half of faith; Alhamdulillah fills the scale | No. 23, from Abu Malik al-Ash'ari |  | half+faith; purif+half; clean+half; fills+scale
 level: 3
 I have been ordered to fight people | أمرت أن أقاتل الناس | Ordered to fight | No. 8, from Ibn 'Umar |  | ordered+fight; commanded+fight
 What I forbid you, avoid | ما نهيتكم عنه فاجتنبوه | Do what you are able; Too many questions | No. 9, from Abu Hurayrah |  | forbid+avoid; forbade+avoid; command+able; many+questions
@@ -719,7 +720,6 @@ Be in the world as a stranger or a traveller | كن في الدنيا كأنك �
 level: 4
 Say "I believe in Allah", then be upright | قل آمنت بالله ثم استقم | Istiqamah; Be steadfast | No. 21, from Sufyan ibn 'Abdullah |  | steadfast; istiqam; upright
 If I pray the obligatory prayers, will I enter Paradise? | أرأيت إذا صليت المكتوبات | Obligations and Paradise | No. 22, from Jabir |  | obligatory+paradise; prayed+paradise; enter+paradise
-Purification is half of faith | الطهور شطر الإيمان | Cleanliness is half of faith; Alhamdulillah fills the scale | No. 23, from Abu Malik al-Ash'ari |  | half+faith; purif+half; clean+half; fills+scale
 O My servants, I have forbidden injustice for Myself | يا عبادي إني حرمت الظلم على نفسي | Injustice forbidden; Ya 'ibadi | No. 24, from Abu Dharr |  | injustice; oppression; zulm; my+servants
 The wealthy have taken the rewards | ذهب أهل الدثور بالأجور | Every tasbih is charity | No. 25, from Abu Dharr |  | wealthy+reward; dathur; tasbih+charity
 Every joint owes charity each day | كل سلامى من الناس عليه صدقة | Charity for every joint; Removing harm from the road | No. 26, from Abu Hurayrah |  | joint; sulama; remov+road; bone+charity
@@ -1365,6 +1365,8 @@ Removing harm from the road | إماطة الأذى عن الطريق | Removing
 Jihad | الجهاد في سبيل الله | Striving in the way of Allah; Fighting in the path of Allah
 Kindness to neighbours | الإحسان إلى الجار | Being good to neighbours; Helping neighbours; Neighbour
 Du'a | الدعاء | Supplication; Making dua; Asking Allah
+Forgiving others | العفو | Forgiveness; Pardoning people
+Praying in the night of Ramadan | قيام رمضان | Tarawih |  | Sahih al-Bukhari 37; Sahih Muslim 759
 level: 3
 Visiting the sick | عيادة المريض | Visit the sick; Visiting ill people
 Keeping family ties | صلة الرحم | Silat al-rahim; Maintaining kinship; Family ties; Visiting relatives
@@ -1383,6 +1385,8 @@ Fasting the Day of 'Arafah | صيام يوم عرفة | Fasting Arafah; Arafah f
 Using the siwak | السواك | Miswak; Siwak
 Digging a well | حفر البئر | Giving water; Providing water; Well
 Calling the adhan | الأذان | Being a muadhin; Adhan
+The duha prayer | صلاة الضحى | Duha; Salat al-duha; Ishraq
+The rawatib prayers | السنن الرواتب | Rawatib; Sunnah prayers; Twelve rakahs
 level: 4
 Following a funeral | اتباع الجنازة | Attending a funeral; Janazah prayer; Funeral prayer
 Planting a tree | غرس الشجر | Planting; Planting trees
@@ -1394,19 +1398,15 @@ Controlling anger | كظم الغيظ | Not getting angry; Holding back anger
 Humility | التواضع | Being humble; Tawadu
 Reconciling people | الإصلاح بين الناس | Making peace between people; Islah; Peacemaking
 Fasting six days of Shawwal | صيام ست من شوال | Six fasts of Shawwal; Shawwal fasts
-Forgiving others | العفو | Forgiveness; Pardoning people
 Praying in the first row | الصف الأول | First row; First saff
 Saying "bless you" to one who sneezes | تشميت العاطس | Tashmit; Replying to a sneeze
 Fasting Mondays and Thursdays | صيام الاثنين والخميس | Monday fast |  | Jami' at-Tirmidhi 747; Sunan an-Nasa'i 2393
 Fasting three days a month | صيام ثلاثة أيام | Ayyam al-bid |  | Jami' at-Tirmidhi 761; Sunan an-Nasa'i 2408
-Praying in the night of Ramadan | قيام رمضان | Tarawih |  | Sahih al-Bukhari 37; Sahih Muslim 759
 Memorising the names of Allah | إحصاء أسماء الله | Ninety-nine names |  | Sahih al-Bukhari 2736; Sahih Muslim 2677
 Reciting Surat al-Mulk | سورة الملك | Al-Mulk |  | Jami' at-Tirmidhi 2891; Sunan Ibn Majah 3786
 Washing and shrouding the dead | تغسيل الميت | Ghusl of the dead |  | Sunan Ibn Majah 1462
 Waiting for the next prayer | انتظار الصلاة | Sitting in the mosque |  | Sahih Muslim 251; Jami' at-Tirmidhi 51
 level: 5
-The rawatib prayers | السنن الرواتب | Rawatib; Sunnah prayers; Twelve rakahs
-The duha prayer | صلاة الضحى | Duha; Salat al-duha; Ishraq
 Raising daughters well | تربية البنات | Bringing up daughters; Raising girls
 Freeing a slave | عتق الرقبة | Freeing slaves; Manumission
 Loving one another for Allah's sake | الحب في الله | Loving for the sake of Allah; Hubb fillah
@@ -1449,6 +1449,7 @@ Magic | السحر | Sihr; Sorcery; Witchcraft; Black magic
 Oppression | الظلم | Zulm; Injustice; Wronging people
 Swearing | السب | Cursing; Insulting; Bad language; Abusing a Muslim
 Breaking promises | إخلاف الوعد | Breaking a promise; Not keeping your word
+Hypocrisy | النفاق | Nifaq; Being two-faced
 level: 3
 Suspicion | سوء الظن | Bad suspicion; Su al-zann; Suspecting others
 Spying | التجسس | Tajassus; Spying on people
@@ -1465,6 +1466,7 @@ Gold and silk for men | لبس الذهب والحرير للرجال | Men wear
 Tattooing | الوشم | Tattoos; Tattoo
 Being alone with an unrelated woman | الخلوة بالأجنبية | Khalwah; Seclusion with a non-mahram
 Going to fortune-tellers | إتيان الكهان | Fortune telling; Soothsayers; Kahin
+Passing in front of one who is praying | المرور بين يدي المصلي | Walking before the praying |  | Sahih al-Bukhari 510; Sahih Muslim 507
 level: 4
 Consuming an orphan's wealth | أكل مال اليتيم | Taking orphans' money; Eating orphans property
 Fleeing the battle | التولي يوم الزحف | Running from the battlefield; Fleeing the battlefield
@@ -1476,7 +1478,6 @@ Begging without need | المسألة | Begging; Asking people for money
 Lying about the Prophet ﷺ | الكذب على النبي | Lying upon the Prophet; Fabricating hadith; Inventing hadith
 Harming animals | إيذاء الحيوان | Cruelty to animals; Starving an animal; Animal cruelty
 Stinginess | البخل | Miserliness; Greed; Shuhh; Bukhl
-Hypocrisy | النفاق | Nifaq; Being two-faced
 Hoarding goods | الاحتكار | Ihtikar; Hoarding; Monopoly
 Blowing into a drink | النفخ في الشراب | Breathing into the vessel; Blowing on food
 Racing ahead of the imam | مسابقة الإمام | Going before the imam; Preceding the imam in prayer
@@ -1489,6 +1490,7 @@ Whispering in twos before a third | تناجي اثنين دون الثالث | 
 Plucking the eyebrows | النمص | Namisah |  | Sahih al-Bukhari 5931; Sahih Muslim 2125
 Sitting between the shade and the sun | الجلوس بين الظل والشمس | Half in the sun |  | Sunan Ibn Majah 3722
 Hitting the face | ضرب الوجه | Slapping the face |  | Sahih al-Bukhari 2559; Sahih Muslim 2612
+Uncertainty in sales | الغرر | Gharar; Bay al-gharar
 level: 5
 Wailing over the dead | النياحة | Niyahah; Wailing; Tearing clothes in grief
 Trailing the garment in pride | إسبال الإزار خيلاء | Isbal; Trailing clothes
@@ -1502,10 +1504,8 @@ Shaving part of the head (qaza') | القزع | Qaza |  | Sahih al-Bukhari 5920;
 Wishing for death | تمني الموت | Hoping to die |  | Sahih al-Bukhari 5671; Sahih Muslim 2680
 Living beings used as targets | اتخاذ الروح غرضا | Animals as targets |  | Sahih Muslim 1957; Jami' at-Tirmidhi 1475
 Taking back a gift | العائد في هبته | Returning to one's vomit |  | Sahih al-Bukhari 2589; Sahih Muslim 1622
-Passing in front of one who is praying | المرور بين يدي المصلي | Walking before the praying |  | Sahih al-Bukhari 510; Sahih Muslim 507
 level: 6
 Selling what one does not own | بيع ما ليس عندك | Selling what you do not have
-Uncertainty in sales | الغرر | Gharar; Bay al-gharar
 Wearing one shoe | المشي في نعل واحدة | Walking in one shoe; One sandal
 Continuous fasting | الوصال | Wisal; Fasting without breaking at night
 
@@ -1535,6 +1535,7 @@ Ant | النمل | Ants; Naml
 Chicken | الدجاج | Hen; Dajaj; Hens
 Pig | الخنزير | Pigs; Swine; Khinzir; Boar
 Scorpion | العقرب | Scorpions; Aqrab
+Buraq | البراق |  |  | Sahih al-Bukhari 3207; Sahih Muslim 162
 level: 3
 Mouse | الفأرة | Rat; Mice; Rats; Farah
 Rooster | الديك | Cock; Dik; Cockerel
@@ -1562,7 +1563,6 @@ Moth | الفراش | Moths; Butterfly; Farash
 Lice | القمل | Louse; Qaml
 Duck or goose | البط | Duck |  | Sunan an-Nasa'i 1385
 She-camel of the Prophet ﷺ | القصواء | Al-Qaswa; Adba |  | Sahih al-Bukhari 2731; Sahih Muslim 1218
-Buraq | البراق |  |  | Sahih al-Bukhari 3207; Sahih Muslim 162
 Bird of prey with talons | ذي مخلب من الطير | Birds with talons |  | Sahih Muslim 1934; Sunan Abi Dawud 3803
 level: 5
 Leopard | النمر | Panther; Tiger; Namir; Leopard skins
@@ -1695,6 +1695,7 @@ Entering the bathroom left foot first | دخول الخلاء باليسرى | L
 Entering the mosque right foot first | دخول المسجد باليمنى | Right foot into the masjid; Right foot mosque
 Du'a before sleep | أذكار النوم | Dua before sleeping; Bedtime dua; Sleep adhkar
 Du'a on leaving home | دعاء الخروج من المنزل | Dua on leaving the house; Leaving home dua
+Ghusl on Friday | غسل يوم الجمعة | Bathing on Friday |  | Sahih al-Bukhari 879; Sahih Muslim 846
 level: 3
 Saying "Yarhamuk Allah" to one who sneezes | تشميت العاطس | Yarhamukallah; Replying to a sneeze
 Wudu before sleeping | الوضوء قبل النوم | Sleep with wudu; Ablution before bed
@@ -1730,7 +1731,6 @@ Du'a on wearing new clothes | دعاء لبس الثوب الجديد | New clot
 Du'a for ending a gathering | كفارة المجلس | Kaffarat al-majlis; Dua ending a gathering
 Two rak'ahs on entering the mosque | تحية المسجد | Tahiyyat al-masjid |  | Sahih al-Bukhari 444; Sahih Muslim 714
 Telling someone you love him for Allah's sake | إني أحبك في الله | Uhibbuka fillah |  | Sunan Abi Dawud 5124
-Ghusl on Friday | غسل يوم الجمعة | Bathing on Friday |  | Sahih al-Bukhari 879; Sahih Muslim 846
 Rinsing the mouth after milk | المضمضة من اللبن | Rinsing after milk |  | Sahih al-Bukhari 211; Jami' at-Tirmidhi 89
 Lowering the voice when sneezing | غض الصوت عند العطاس | Covering the face when sneezing |  | Sunan Abi Dawud 5029
 Going out and returning by another road on 'Eid | خالف الطريق | Changing the road on Eid |  | Sahih al-Bukhari 986
@@ -1834,7 +1834,7 @@ ar: اذكر أداة أو متاعًا أو لباسًا ورد ذكره في �
 difficulty: medium
 source: Check in: Sahih al-Bukhari (Clothing, Drinks, Food, Jihad, Prayer); al-Tirmidhi, al-Shama'il
 stopwords: the, a, some
-include: hadith-household=own -socks -leather-mat -camel-litter
+include: hadith-household=own -socks -leather-mat -camel-litter @duff=5
 answers:
 level: 1
 Sword | السيف | Swords; Sayf
@@ -1868,6 +1868,7 @@ Izar | الإزار | Waist-wrap; Lower garment; Loincloth
 Water-skin | القربة | Waterskin; Qirbah; Siqa
 Cooking pot | القدر | Pot; Qidr; Pots
 Leather socks | الخف | Khuff; Khuffayn; Khuffs
+Shroud | الكفن | Kafan
 level: 4
 Kohl jar | المكحلة | Kohl; Mukhulah; Ithmid
 Saddle | الرحل | Rahl; Sarj
@@ -1886,8 +1887,9 @@ Mat of leather | نطع | Nit |  | Sahih al-Bukhari 2235; Sahih Muslim 27
 Plough | السكة | Farming tool |  | Sahih al-Bukhari 2321
 Hammer | مطرقة | Mitraqah |  | Sahih al-Bukhari 1338
 Hooks | كلاليب | Kalalib |  | Sahih al-Bukhari 6573; Sahih Muslim 182
+Mudd measure | المد | Mudd
+Sa' measure | الصاع | Sa
 level: 5
-Shroud | الكفن | Kafan
 Bucket | الدلو | Dalw; Pail
 Whip | السوط | Sawt; Lash
 Banner | الراية | Flag; Rayah; Liwa
@@ -1906,8 +1908,6 @@ Stirrup | الغرز | Rikab; Gharz |  | Sahih al-Bukhari 2865; Sahih Muslim 118
 Arrowhead | نصال | Nisal |  | Sahih al-Bukhari 451; Sahih Muslim 2614
 Sheath | جفن سيفه | Jafn; Scabbard |  | Sahih Muslim 1902; Jami' at-Tirmidhi 1659
 level: 6
-Mudd measure | المد | Mudd
-Sa' measure | الصاع | Sa
 Gourd vessel | الدباء | Hantam; Muzaffat; Naqir; Dubba
 Velvet cloth (qatifah) | القطيفة | Velvet; Qatifah; Qatifa; Khamilah
 Cupping tool | المحجم | Mihjam; Cupping blade; Hijama tool
@@ -1920,7 +1920,7 @@ difficulty: easy
 source: The collection given with each answer
 note: The hadith need not be given word for word. Only hadith found in a collection of standing count.
 stopwords: the, a, prophet, said, hadith, of
-include: hadith-short-sayings=own+1 -speak-good-or-stay-silent -halal-is-clear-and-haram-is-clear -believers-are-like-one-body -the-most-beloved-deeds-are-regular -whoever-thanks-not-people-thanks-not-allah, hadith-nawawi-forty=own+1 -the-halal-is-clear-and-the-haram-is-clear -none-of-you-believes-until-he-loves-for-his-brother -whoever-sees-an-evil-let-him-change-it-with-his-hand -be-in-the-world-as-a-stranger-or-a-traveller -say-i-believe-in-allah-then-be-upright
+include: hadith-short-sayings=own+1 -speak-good-or-stay-silent -halal-is-clear-and-haram-is-clear -believers-are-like-one-body -the-most-beloved-deeds-are-regular -whoever-thanks-not-people-thanks-not-allah @good-company-like-a-perfume-seller=5 @proof-lies-on-the-claimant=6, hadith-nawawi-forty=own+1 -the-halal-is-clear-and-the-haram-is-clear -none-of-you-believes-until-he-loves-for-his-brother -whoever-sees-an-evil-let-him-change-it-with-his-hand -be-in-the-world-as-a-stranger-or-a-traveller -say-i-believe-in-allah-then-be-upright
 answers:
 level: 1
 Actions are by intentions | إنما الأعمال بالنيات | Innamal amalu bin niyyat; Intentions |  | Al-Bukhari 1; Muslim 1907
@@ -1941,6 +1941,7 @@ Your mother, your mother, your mother | أمك ثم أمك ثم أمك | Your mo
 The one who cheats us is not one of us | من غشنا فليس منا | Whoever cheats; Cheating |  | Muslim 101
 Modesty is part of faith | الحياء من الإيمان | Haya; Modesty; Shyness is faith |  | Al-Bukhari 24; Muslim 36
 The upper hand is better than the lower hand | اليد العليا خير من اليد السفلى | Giving hand; Upper hand |  | Al-Bukhari 1429; Muslim 1033
+Charity does not decrease wealth | ما نقصت صدقة من مال | Charity never reduces wealth |  | Muslim 2588
 level: 3
 A Muslim is one from whose tongue and hand people are safe | المسلم من سلم المسلمون من لسانه ويده | Safe from tongue and hand; Al-Muslimu man salima |  | Al-Bukhari 10; Muslim 40
 Pray as you have seen me pray | صلوا كما رأيتموني أصلي | Sallu kama raaytumuni usalli |  | Al-Bukhari 631
@@ -1969,7 +1970,6 @@ Gentleness beautifies everything | إن الرفق لا يكون في شيء إ�
 The world is a prison for the believer | الدنيا سجن المؤمن | Dunya is a prison |  | Muslim 2956
 Whoever travels a path seeking knowledge | من سلك طريقا يلتمس فيه علما | Path of knowledge; Path to Paradise |  | Muslim 2699
 When a person dies, his deeds end except three | إذا مات الإنسان انقطع عمله | Three things after death; Ongoing charity |  | Muslim 1631
-Charity does not decrease wealth | ما نقصت صدقة من مال | Charity never reduces wealth |  | Muslim 2588
 Whoever does not thank people | من لا يشكر الناس لا يشكر الله | Thank people |  | Al-Tirmidhi 1954
 Leaving what does not concern you | من حسن إسلام المرء تركه ما لا يعنيه | Min husni islamil mar; What doesnt concern him |  | Al-Tirmidhi 2317
 Amazing is the affair of the believer | عجبا لأمر المؤمن | Ajaban li amril mumin; Wonder of the believer |  | Muslim 2999
@@ -2021,6 +2021,8 @@ Constantinople | القسطنطينية | Istanbul
 Zamzam | زمزم | Well of Zamzam
 Safa | الصفا
 Marwah | المروة
+Al-Firdaws | الفردوس | Firdaus
+The Black Stone | الحجر الأسود | Hajar Aswad |  | Sahih al-Bukhari 1597; Sahih Muslim 1263
 level: 3
 Hira' | حراء | Cave of Hira
 Khaybar | خيبر
@@ -2057,10 +2059,8 @@ Khorasan | خراسان | Khurasan
 The valley of al-'Aqiq | العقيق | Aqiq
 Al-Hijr | الحجر | Dwellings of Thamud
 Lake Tiberias | بحيرة طبرية | Tiberias; Sea of Galilee
-Al-Firdaws | الفردوس | Firdaus
 Dhat al-Riqa' | ذات الرقاع | Dhat al-Riqa |  | Sahih al-Bukhari 4125; Sahih Muslim 842
 The station of Ibrahim | مقام إبراهيم | Maqam Ibrahim |  | Sahih al-Bukhari 402; Sahih Muslim 1218
-The Black Stone | الحجر الأسود | Hajar Aswad |  | Sahih al-Bukhari 1597; Sahih Muslim 1263
 Tihamah | تهامة | Tihama |  | Sahih al-Bukhari 2507; Sahih Muslim 449
 Oman | عمان | Uman |  | Sahih Muslim 2544
 The Jamrah of al-'Aqabah | جمرة العقبة | Jamrat al-Aqabah |  | Sahih al-Bukhari 1543; Sahih Muslim 1281
@@ -2148,6 +2148,8 @@ Covering food and water | تغطية الإناء | Covering vessels
 Sleeping on the right side | النوم على الشق الأيمن | Right side sleep
 Circumcision | الختان | Khitan
 Stomach ache | وجع البطن | Stomach pain; Diarrhoea
+Al-Mu'awwidhat blown over the body | النفث بالمعوذات | Blowing; Muawwidhat; Falaq and Nas
+Contagion | لا عدوى | Adwa; No contagion |  | Sahih al-Bukhari 2099; Sahih Muslim 2220
 level: 4
 Camel milk | ألبان الإبل | Camel urine and milk
 Eye infection | الرمد | Ophthalmia; Eye disease; Sore eyes
@@ -2184,11 +2186,9 @@ Baldness | القرع | Bald man
 Blindness | العمى | Blind man
 Not urinating in still water | ترك البول في الماء الراكد | Still water
 Closing doors and putting out lamps | إغلاق الأبواب | Putting out lamps
-Al-Mu'awwidhat blown over the body | النفث بالمعوذات | Blowing; Muawwidhat; Falaq and Nas
 Lying flat on the stomach | النوم على البطن | Sleeping on the stomach
 Nosebleed | الرعاف
 Istihadah (irregular bleeding) | الاستحاضة | Istihada |  | Sahih al-Bukhari 320; Sahih Muslim 334
-Contagion | لا عدوى | Adwa; No contagion |  | Sahih al-Bukhari 2099; Sahih Muslim 2220
 The unskilled healer, who is liable | من تطبب | Unskilled healer |  | Sunan Abi Dawud 4586; Sunan an-Nasa'i 4830
 Haram cures, which are forbidden | الدواء الخبيث | Haram medicine |  | Sunan Abi Dawud 3870; Jami' at-Tirmidhi 2045
 level: 6
@@ -2372,6 +2372,8 @@ Subhana Rabbiya al-'Azim | سبحان ربي العظيم | Subhana Rabbiyal Aze
 Subhana Rabbiya al-A'la | سبحان ربي الأعلى | Subhana Rabbiyal Ala
 Yahdikumullah wa yuslihu balakum | يهديكم الله ويصلح بالكم | Yahdikumullah
 Jazakallahu khayran | جزاك الله خيرا | Jazakallah
+Alhamdulillah alladhi ahyana | الحمد لله الذي أحيانا | Waking dua; Dua on waking
+Allahumma laka sumtu | اللهم لك صمت | Allahumma laka sumtu wa ala rizqika aftartu |  | Sunan Abi Dawud 2358
 level: 3
 Subhan Allah al-'Azim | سبحان الله العظيم | Subhanallahil Azeem
 La ilaha illa Allah wahdahu la sharika lah | لا إله إلا الله وحده لا شريك له | La ilaha illallah wahdahu
@@ -2394,6 +2396,8 @@ Allahumma rabba hadhihi al-da'wah | اللهم رب هذه الدعوة التا
 Allahumma inni as'aluka 'ilman nafi'a | اللهم إني أسألك علما نافعا | Beneficial knowledge
 Allahumma inni zalamtu nafsi | اللهم إني ظلمت نفسي ظلما كثيرا | Dua of Abu Bakr
 Ya Hayyu ya Qayyum | يا حي يا قيوم برحمتك أستغيث | Ya Hayyu Ya Qayyum
+Baraka Allahu laka wa baraka 'alayk | بارك الله لك وبارك عليك | Wedding dua
+Bismillahi awwalahu wa akhirah | بسم الله أوله وآخره | Forgot Bismillah
 level: 4
 Asbahna wa asbaha al-mulku lillah | أصبحنا وأصبح الملك لله | Morning dua; Asbahna
 Amsayna wa amsa al-mulku lillah | أمسينا وأمسى الملك لله | Evening dua; Amsayna
@@ -2408,7 +2412,6 @@ Allahumma rabba al-nas | اللهم رب الناس أذهب البأس | Dua fo
 La ilaha illa Allah al-'Azim al-Halim | لا إله إلا الله العظيم الحليم | Dua of distress
 Allahumma barik lana fihi | اللهم بارك لنا فيه | Dua after milk; Food dua
 Allahumma sayyiban nafi'a | اللهم صيبا نافعا | Rain dua
-Alhamdulillah alladhi ahyana | الحمد لله الذي أحيانا | Waking dua; Dua on waking
 Tawakkaltu 'ala Allah | بسم الله توكلت على الله | Leaving home; Bismillahi tawakkaltu
 Subhan Allahi 'adada khalqih | سبحان الله وبحمده عدد خلقه | Adada khalqihi
 Bismika Rabbi wada'tu janbi | باسمك ربي وضعت جنبي | Bismika rabbi wadatu janbi |  | Sahih al-Bukhari 6320; Sahih Muslim 2714
@@ -2416,7 +2419,6 @@ Allahumma aslamtu nafsi ilayk | اللهم أسلمت نفسي إليك | Allahu
 Allahumma inni a'udhu bika min 'adhab al-qabr | اللهم إني أعوذ بك من عذاب القبر | Allahumma inni audhu bika min adhab al-qabr |  | Sahih al-Bukhari 1377; Sahih Muslim 589
 Allahumma inni as'aluka min khayriha | اللهم إني أسألك خيرها | Allahumma inni asaluka khayraha |  | Sahih Muslim 899; Sunan Abi Dawud 2160
 Allahumma ighfir lahu warhamhu | اللهم اغفر له وارحمه | Funeral prayer dua |  | Sahih al-Bukhari 3229; Sahih Muslim 963
-Allahumma laka sumtu | اللهم لك صمت | Allahumma laka sumtu wa ala rizqika aftartu |  | Sunan Abi Dawud 2358
 Rabbi qini 'adhabaka yawma tab'athu 'ibadak | رب قني عذابك يوم تبعث عبادك | Allahumma qini adhabaka |  | Sahih Muslim 709; Sunan Abi Dawud 5045
 Allahumma mussarif al-qulub | اللهم مصرف القلوب | Musarrif al-qulub sarrif qulubana |  | Sahih Muslim 2655; Sunan an-Nasa'i 3762
 Al-salamu 'alaykum ahl al-diyar | السلام عليكم أهل الديار | Graveyard dua |  | Sahih Muslim 975; Sunan an-Nasa'i 2040
@@ -2426,10 +2428,8 @@ Subbuhun quddus | سبوح قدوس رب الملائكة والروح | Subbuhu
 Allahumma inni as'aluka al-huda | اللهم إني أسألك الهدى والتقى | Huda wat-tuqa
 Allahumma 'afini fi badani | اللهم عافني في بدني | Afini fi badani
 Allahumma inni as'aluka al-'afiyah | اللهم إني أسألك العفو والعافية | Afiyah
-Bismillahi awwalahu wa akhirah | بسم الله أوله وآخره | Forgot Bismillah
 Allahumma ahillahu 'alayna | اللهم أهله علينا | New moon dua
 Allahumma hasanta khalqi | اللهم حسنت خلقي | Mirror dua
-Baraka Allahu laka wa baraka 'alayk | بارك الله لك وبارك عليك | Wedding dua
 Ayibuna ta'ibuna | آيبون تائبون عابدون | Returning from travel dua
 Astawdi'ukum Allah | أستودع الله دينك | Farewell dua; Astawdiullah
 Allahumma inni a'udhu bika min zawal ni'matik | أعوذ بك من زوال نعمتك | Zawal nimatik |  | Sahih Muslim 2739; Sunan Abi Dawud 1545
@@ -2491,6 +2491,9 @@ A hundred levels | مئة درجة | Hundred degrees; Levels
 Whale liver | زيادة كبد الحوت | Fish liver; First food
 Al-Wasilah | الوسيلة | Wasilah; Station of the Prophet
 Poor people | الفقراء | The poor
+'Adn | جنة عدن | Adn; Eden
+Al-Hasan and al-Husayn, leaders of the youth | سيدا شباب أهل الجنة | Hasan and Husayn; Hasan; Husayn
+Fatimah, leader of the women | فاطمة سيدة نساء أهل الجنة | Fatimah; Fatimah al-Zahra
 level: 4
 Horses | الخيل | Horse of ruby
 Al-Rumaysa' | الرميصاء | Umm Sulaym; Rumaysa
@@ -2521,8 +2524,6 @@ level: 5
 Sayhan, Jayhan, Euphrates and Nile | سيحان وجيحان والفرات والنيل | Nile; Euphrates
 The river of life | نهر الحياة | Water of life
 The two eyes safe from fire | عينان لا تمسهما النار | Eye that wept; Weeping eye
-Fatimah, leader of the women | فاطمة سيدة نساء أهل الجنة | Fatimah; Fatimah al-Zahra
-Al-Hasan and al-Husayn, leaders of the youth | سيدا شباب أهل الجنة | Hasan and Husayn; Hasan; Husayn
 Tuba | طوبى | Tuba tree
 Khabal: the pus of its people | طينة الخبال | Tinat al-khabal; Pus
 Ghassaq | الغساق
@@ -2541,7 +2542,6 @@ Ibrahim with the children who died young | إبراهيم والولدان حو�
 The man who swims in a river of blood | نهر من دم | River of blood |  | Sahih al-Bukhari 1386
 level: 6
 Bariq | بارق | River at the gate
-'Adn | جنة عدن | Adn; Eden
 Sa'ud: the mountain of fire | صعود | Saud
 Ibn Jud'an | ابن جدعان
 Hijab of light | حجاب النور | Veil lifted
@@ -2792,6 +2792,7 @@ Bone | العظم | Bones
 Palm | الكف | Palms
 Thumb | الإبهام
 Index finger | السبابة | Forefinger; Pointing finger
+@clot-in-the-heart The lump of flesh (the heart) | المضغة | Mudghah; Morsel of flesh; Lump of flesh |  | Al-Bukhari 52; Muslim 1599
 level: 4
 Joints | المفاصل | Joint; 360 joints; Sulama
 Tailbone | عجب الذنب | Coccyx
@@ -2839,7 +2840,6 @@ Tip of the nose | أرنبته | Arnabah |  | Sahih al-Bukhari 2036; Sahih Musli
 Breath | خلوف فم | Khaluf; Smell of the mouth |  | Sahih al-Bukhari 1894; Sahih Muslim 1151
 level: 6
 Sole of the foot | أخمص القدم | Sole; Embers under the sole
-@clot-in-the-heart The lump of flesh (the heart) | المضغة | Mudghah; Morsel of flesh; Lump of flesh |  | Al-Bukhari 52; Muslim 1599
 Middle finger | الوسطى
 Eyelashes | أشفار العين | Eyelash
 Pupil of the eye | الحدقة | Pupil
@@ -2895,6 +2895,7 @@ Barley | الشعير
 Desert | الصحراء | Wilderness
 Lightning | البرق
 Black seed | الحبة السوداء | Nigella
+Earthquake | الزلازل | Earthquakes
 level: 4
 Foam of the sea | زبد البحر | Sea foam
 Drought | الجدب | Famine
@@ -2922,7 +2923,6 @@ Wave | موج | Mawj |  | Sahih al-Bukhari 1435; Sahih Muslim 144
 Iron | الحديد | Hadid; Iron ore |  | Sahih al-Bukhari 1871; Sahih Muslim 1381
 level: 5
 Barren land | القيعان | Hard ground
-Earthquake | الزلازل | Earthquakes
 Horizon | الأفق | Star on the horizon
 Pleiades | الثريا | Thurayya
 Idhkhir | الإذخر | Lemongrass
@@ -2995,6 +2995,8 @@ Image-maker | المصور | Picture maker; Musawwir
 Unjust judge | القاضي الجائر | Bad judge
 Hoarder | المحتكر | Muhtakir; Monopoly
 Eater of haram | آكل الحرام | Haram earnings
+Bankrupt on Judgement Day | المفلس | Bankrupt
+Man wearing gold or silk | لابس الذهب والحرير | Men wearing silk
 level: 4
 Trailer of his garment | المسبل | Musbil; Trousers below ankles
 Wailing woman | النائحة | Wailing at funerals
@@ -3023,6 +3025,7 @@ Seeker of the ways of Jahiliyyah | مبتغ في الإسلام سنة الجا�
 Killer of himself | قتل نفسه | Suicide |  | Sahih al-Bukhari 6652; Sahih Muslim 110
 Killer of one under treaty | قتل معاهدا | Killer of a mu'ahad |  | Sahih al-Bukhari 3166; Sunan Abi Dawud 2760
 Teller of false dreams | تحلم بحلم لم يره | Inventor of dreams |  | Sahih al-Bukhari 7042
+Muhallil | المحلل والمحلل له | Halala
 level: 5
 @slave-seller-of-a-free-man Seller of a free person | بائع الحر | Sells a free person; Selling a free person |  | Al-Bukhari 2227
 Plucker of eyebrows | النامصة | Eyebrow plucking
@@ -3040,9 +3043,7 @@ Withholder of spare water | مانع فضل الماء | Refuses water
 User of gold and silver dishes | الشارب في آنية الذهب والفضة | Gold and silver vessels
 Loiterer who relieves himself on the road | المتخلي في طريق الناس | Urinates on the path
 Wife-tempter | من خبب امرأة على زوجها | Breaks up a marriage
-Bankrupt on Judgement Day | المفلس | Bankrupt
 Beggar with no need | السائل من غير حاجة | Begging without need
-Man wearing gold or silk | لابس الذهب والحرير | Men wearing silk
 Runaway slave | العبد الآبق | Abiq |  | Sahih Muslim 68; Sunan an-Nasa'i 4054
 Hair-dyer with pure black | يخضبون في آخر الزمان بالسواد | Black dye |  | Sunan Abi Dawud 4212
 Judge without knowledge | قضى للناس على جهل | Ignorant judge |  | Sunan Abi Dawud 3573; Sunan Ibn Majah 2315
@@ -3050,7 +3051,6 @@ Imam whom the people dislike | إماما وهم له كارهون | Disliked im
 Muslim who shuns his brother for a year | هجر أخاه سنة | Shunning for a year |  | Sunan Abi Dawud 4915
 level: 6
 Tax extortioner | صاحب المكس | Maks collector
-Muhallil | المحلل والمحلل له | Halala
 Teeth-filer | المتفلجة | Gap in the teeth
 Grave robber | النباش | Grave digger
 Hater of the Ansar | مبغض الأنصار | Hates the Ansar
@@ -3061,7 +3061,7 @@ ar: اذكر لباسًا أو أداة أو متاعًا من متاع البي
 difficulty: medium
 source: Check in: al-Bukhari, Kitab al-Libas (book 77); al-Tirmidhi, al-Shama'il
 stopwords: the, a, an, of
-include: hadith-objects=own -mat-of-leather -kohl-jar -dining-cloth -mudd-measure
+include: hadith-objects=own -mat-of-leather -kohl-jar -dining-cloth -mudd-measure @shroud=5
 answers:
 level: 1
 Siwak | السواك | Miswak; Toothstick
@@ -3109,6 +3109,7 @@ Scales | الميزان | Scale
 Bag | الجراب | Pouch; Purse
 Staff | العصا | Stick
 Pen | القلم | Pens
+Duff | الدف | Drum; Tambourine
 level: 4
 Burdah | البردة | Striped cloak; Burd
 Jubbah | الجبة | Gown
@@ -3138,7 +3139,6 @@ Bellows | الكير | Blacksmith's bellows
 Tray | الخوان | Dining table
 Amulet | التميمة | Taweez; Amulets
 Bow | القوس | Bows
-Duff | الدف | Drum; Tambourine
 Anbijaniyyah | الأنبجانية
 Hullah | الحلة | Suit; Red suit
 Burnous | البرنس | Hooded cloak
@@ -3191,6 +3191,7 @@ Knocking at doors | الاستئذان | Asking permission; Knocking
 Wearing shoes | لبس النعل | Shoes; Shoes right foot first
 Anger | الغضب | Controlling anger
 Shaking hands | المصافحة | Handshake
+Using a siwak | السواك | Brushing teeth; Siwak
 level: 3
 Making du'a | الدعاء | Dua
 Walking | المشي | Walking to prayer
@@ -3213,11 +3214,12 @@ Sitting by the road | الجلوس في الطرقات | Rights of the road; Roa
 Slaughtering | الذبح | Slaughter; Sharpening the knife
 Keeping secrets | حفظ السر | Secrets
 Hearing the adhan | سماع الأذان | Adhan
+Licking the fingers | لعق الأصابع | Fingers; Cleaning the plate
+Playing with children | يا أبا عمير | Kindness to children |  | Sahih al-Bukhari 6129; Sunan Abi Dawud 4969
 level: 4
 Dreams | الرؤيا | Bad dreams
 Fasting | الصيام | Iftar
 Sitting between two people | التفريق بين اثنين | Separating two people
-Using a siwak | السواك | Brushing teeth; Siwak
 Condoling | التعزية | Consoling the bereaved; Condolences
 Advising | النصيحة | Giving advice; Naseehah
 Shared food | الأكل من الجماعة | Eating together; Eating what is nearest
@@ -3242,9 +3244,9 @@ Asking questions | كثرة السؤال | Too many questions |  | Sahih al-Bukh
 Keeping company | يخالل | Friends; Company |  | Sunan Abi Dawud 4833; Jami' at-Tirmidhi 2378
 Looking at a woman one means to marry | انظر إليها | Proposal |  | Jami' at-Tirmidhi 1087; Sunan Ibn Majah 1865
 Comforting the sick | لا بأس طهور |  |  | Sahih al-Bukhari 3616
+Dusting the bed | نفض الفراش | Dusting the bed first
 level: 5
 Spitting | البصاق | Spit
-Licking the fingers | لعق الأصابع | Fingers; Cleaning the plate
 Fallen morsel | اللقمة الساقطة | Dropped food
 Blowing on food | النفخ في الطعام | Blowing on drinks
 Leaving a gathering | القيام من المجلس | Ending a gathering
@@ -3260,7 +3262,6 @@ Oaths | الحلف | Swearing
 Returning from travel at night | طروق الأهل ليلا | Coming home at night
 Taking off shoes | بالشمال | Left shoe first |  | Sahih al-Bukhari 5855; Sunan Abi Dawud 4139
 Riding with someone behind | رديف | Radif |  | Sahih al-Bukhari 1855; Sunan Abi Dawud 4982
-Playing with children | يا أبا عمير | Kindness to children |  | Sahih al-Bukhari 6129; Sunan Abi Dawud 4969
 Racing with one's wife | سابقته فسبقته | Racing |  | Sunan Abi Dawud 2578
 Caring for one's animals | العضباء | Animals |  | Sunan Abi Dawud 2548
 level: 6
@@ -3268,7 +3269,6 @@ Drinking from the mouth of the water-skin | الشرب من في السقاء | 
 Sitting half in the sun | الجلوس بين الظل والشمس | Between sun and shade
 Eating dates in twos | القران بين التمر | Two dates at once
 Lying with one leg over the other | وضع رجل على رجل | Crossing legs
-Dusting the bed | نفض الفراش | Dusting the bed first
 
 === hadith-chain-narrators
 prompt: Name a narrator found in the chains of the six books who was not a Companion
@@ -3455,6 +3455,7 @@ Paradise is under the shade of swords | الجنة تحت ظلال السيوف
 The deen is ease | إن الدين يسر | Religion is easy
 The best among you is the best in character | خياركم أحاسنكم أخلاقا | Best in character |  | Sahih al-Bukhari 6035; Sahih Muslim 2321
 Whoever believes in Allah, let him honour his guest | فليكرم ضيفه | Honour your guest |  | Sahih al-Bukhari 6475; Sahih Muslim 47
+Good company like a perfume seller | مثل الجليس الصالح | Perfume seller and blacksmith
 level: 4
 The believer is a mirror to his brother | المؤمن مرآة المؤمن | Mirror
 Believers are like one body | مثل المؤمنين كمثل الجسد | One body
@@ -3483,6 +3484,7 @@ He is not one of us who does not show mercy to our young | لم يرحم صغي�
 Envy only two people | لا حسد إلا في اثنتين | La hasada illa fi ithnatayn |  | Sahih al-Bukhari 73; Sahih Muslim 815
 All of my nation will be forgiven except those who sin openly | كل أمتي معافى | Except the mujahirin |  | Sahih al-Bukhari 6069
 Two blessings many people lose: health and free time | الصحة والفراغ | Health and free time |  | Sahih al-Bukhari 6412; Jami' at-Tirmidhi 2304
+Proof lies on the claimant | البينة على المدعي | Burden of proof
 level: 5
 Eloquence can be magic | إن من البيان لسحرا | Magic in speech
 Patience is at the first blow | الصبر عند الصدمة الأولى | Patience at first strike
@@ -3490,7 +3492,6 @@ The one consulted is trusted | المستشار مؤتمن | Consulted
 Richness is richness of the soul | الغنى غنى النفس | True wealth
 Allah's hand is with the group | يد الله مع الجماعة | Jamaah
 Take benefit of five before five | اغتنم خمسا قبل خمس | Five before five
-Good company like a perfume seller | مثل الجليس الصالح | Perfume seller and blacksmith
 Be detached from the world and Allah will love you | ازهد في الدنيا يحبك الله | Zuhd
 Two hungry wolves | ما ذئبان جائعان | Two wolves
 No obedience in disobedience to Allah | لا طاعة لمخلوق في معصية الخالق | No obedience in sin
@@ -3501,7 +3502,6 @@ The cure of ignorance is to ask | شفاء العي السؤال | Asking is the
 level: 6
 The oath is by what your companion believes | اليمين على نية المستحلف | Oath
 The one with a right may speak | إن لصاحب الحق مقالا | Right to speak
-Proof lies on the claimant | البينة على المدعي | Burden of proof
 
 === hadith-shamail-chapters
 prompt: Name a chapter of al-Tirmidhi's al-Shama'il al-Muhammadiyyah, the book on the Prophet's ﷺ looks and ways (like his hair, his ring or his laughter)
@@ -3675,6 +3675,7 @@ level: 3
 @mishkat-book-27 Al-Fitan | الفتن | Fitan; Trials; Tribulations | Book 27 | sunnah.com/mishkat/27
 @mishkat-book-29 Al-Fada'il wa al-Shama'il | الفضائل والشمائل | Excellent qualities and description of the Prophet; Shama'il; Fada'il and Shama'il | Book 29 | sunnah.com/mishkat/29
 @mishkat-book-30 Al-Manaqib | المناقب | Fine qualities; Manaqib; Virtues of the Companions | Book 30 | sunnah.com/mishkat/30
+? @mishkat-book-25 Al-Adab | الآداب | Manners; Etiquette; Adab | Book 25: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
 level: 4
 @mishkat-book-12 Al-Fara'id wa al-Wasaya | الفرائض والوصايا | Inheritance and wills; Inheritance; Wills; Fara'id; Wasaya | Book 12 | sunnah.com/mishkat/12
 @mishkat-book-14 Al-'Itq | العتق | Emancipation; Freeing slaves; 'Itq | Book 14 | sunnah.com/mishkat/14
@@ -3687,7 +3688,6 @@ level: 5
 @mishkat-book-18 Al-Imarah wa al-Qada' | الإمارة والقضاء | Offices of commander and qadi; Leadership and judgeship; Imarah; Qada | Book 18 | sunnah.com/mishkat/18
 @mishkat-book-20 Al-Sayd wa al-Dhaba'ih | الصيد والذبائح | Game and slaughter; Hunting; Slaughtering; Sayd; Dhaba'ih | Book 20 | sunnah.com/mishkat/20
 @mishkat-book-28 Ahwal al-Qiyamah wa Bad' al-Khalq | أحوال القيامة وبدء الخلق | Day of Resurrection and the beginning of creation; Qiyamah; Beginning of creation | Book 28 | sunnah.com/mishkat/28
-? @mishkat-book-25 Al-Adab | الآداب | Manners; Etiquette; Adab | Book 25: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
 level: 6
 ? @mishkat-book-26 Al-Riqaq | الرقاق | Softening of hearts; Riqaq | Book 26: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
 near:
@@ -3812,6 +3812,7 @@ A bad neighbour | جار السوء | Evil neighbour; Bad neighbors |  | Sunan a
 The trial of this world | فتنة الدنيا | The dunya; Worldly temptation |  | Sahih al-Bukhari 6365
 The Pit of Sorrow | جب الحزن | Jubb al-Huzn | A valley in Hell | Jami' al-Tirmidhi 2383
 The evil in a new wife, servant or mount | شر ما جبلت عليه الزوجة أو الخادم أو الدابة | An animal's evil; A camel |  | Sunan Abi Dawud 2160
+Bad character | منكرات الأخلاق | Bad manners; Evil morals |  | Jami' at-Tirmidhi 3591
 level: 5
 Sudden punishment | فجاءة النقمة | Allah's sudden vengeance; Unexpected punishment |  | Sahih Muslim 2739
 Losing one's health | تحول العافية | Loss of wellbeing; Losing afiyah; Sickness |  | Sahih Muslim 2739
@@ -3828,7 +3829,6 @@ level: 6
 Decline after increase | الحور بعد الكور | Hawr after kawr; Becoming worse after being good |  | Sahih Muslim 1343
 Being overtaken by misery | درك الشقاء | Darak al-shaqa; Wretchedness |  | Sahih al-Bukhari 6347
 Dying of a snakebite | الموت لديغا | Being stung; Snake bite; Scorpion sting |  | Sunan Abi Dawud 1552
-Bad character | منكرات الأخلاق | Bad manners; Evil morals |  | Jami' at-Tirmidhi 3591
 The trial of the heart | فتنة الصدر | Fitnat al-sadr; Doubts in the chest |  | Sunan an-Nasa'i 5443
 Standing in distress on the Day of Rising | ضيق المقام يوم القيامة | The hard standing on Judgement Day |  | Sunan Abi Dawud 766
 near:
@@ -3974,6 +3974,7 @@ Saying the truth to a tyrant | كلمة عدل عند سلطان جائر | Trut
 A long life with good deeds | من طال عمره وحسن عمله | Long life | The best of people | Jami' al-Tirmidhi 2329
 Giving charity while healthy | الصدقة وأنت صحيح | Charity in good health | The charity with the greatest reward | Sahih al-Bukhari 1419
 A good companion | خير الأصحاب | Good friend | The best companion is the best to his companion | Jami' al-Tirmidhi 1944
+The strong believer | المؤمن القوي | Strong Muslim; Strength | Better and more beloved to Allah than the weak believer | Sahih Muslim 2664
 level: 4
 Cupping | الحجامة | Hijama; Hijamah | The best treatment you use | Sahih al-Bukhari 5696; Sahih Muslim 1577
 White clothes | الثياب البيض | White; White garments; Wearing white | Among the best of your clothes | Sunan Abi Dawud 3878; Jami' at-Tirmidhi 994
@@ -3991,7 +3992,6 @@ Freeing the dearest slave | أغلاها ثمنا | Freeing slaves; Freeing an e
 A witness who comes before he is asked | الشاهد قبل أن يسأل | Giving testimony | The best of witnesses | Sahih Muslim 1719
 Sea costus | القسط البحري | Costus | Named with cupping as the best treatment | Sahih al-Bukhari 5696
 level: 5
-The strong believer | المؤمن القوي | Strong Muslim; Strength | Better and more beloved to Allah than the weak believer | Sahih Muslim 2664
 The women of Quraysh | نساء قريش | Quraysh women; Quraishi women | The best women to ride camels | Sahih al-Bukhari 5082; Sahih Muslim 2527
 Rulers you love and who love you | الأئمة الذين تحبونهم ويحبونكم | Leaders loved by their people; Loved leaders; Good rulers | The best of your leaders | Sahih Muslim 1855
 Ithmid kohl | الإثمد | Ithmid; Kohl; Antimony; Surma | The best kohl | Sunan Abi Dawud 3878
