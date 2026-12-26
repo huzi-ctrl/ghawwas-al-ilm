@@ -6,7 +6,7 @@ In "Name a term used to classify or grade a hadith" (`hadith-terms`), all levels
 
 - **Moved:** *Ma'ruf* from level 6 to 4, *Mudabbaj* from 5 to 4, *Musalsal* from 5 to 2, *Muttafiq and muftariq* from 5 to 4.
   *Mu'talif and mukhtalif* (4) and *al-Mazid fi muttasil al-asanid* (5) were already at the level asked for.
-- **New answers**, each checked in *Nukhbat al-Fikar*: *al-Akabir 'an al-asaghir* (2), *al-Aba' 'an al-abna'* (5), *al-Sabiq wa
+- **New answers**, each checked in *Nukhbat al-Fikar*: *al-Akabir 'an al-asaghir* (2), *al-Aba' 'an al-abna'* (2), *al-Sabiq wa
   al-lahiq* (6) and *Mutashabih* (5). No Urdu reader has checked their Urdu.
 - **Deploy on 27 December or later**: the question is in dive 13 (26 December), and levels apply to a dive as soon as they are live.
   It is next asked in a daily dive on 11 March 2027 (dive 88).
