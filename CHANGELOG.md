@@ -18,9 +18,10 @@ soon as they are live. Every day of the week after asks some too, so deploy soon
   Urdu, a level and a source, and its author and death year were checked against al-Maktaba al-Shamela or Wikipedia. The levels
   follow the same books in other questions; *Sharh Mushkil al-Athar*, *Nasb al-Rayah*, *al-Hisn al-Hasin* and *Kashf al-Khafa'* are new to the game.
 - **Nine double entries joined:** the same man was listed twice in one question. The easier level stays, and every spelling of both is accepted.
-- **Four answers an owner graded on 27 December:** *Sahib al-Na'layn* (from 6) and the new *Sahib al-Wisadah* and *Ibn Umm
+- **Five answers an owner graded on 27 December:** *Sahib al-Na'layn* (from 6) and the new *Sahib al-Wisadah* and *Ibn Umm
   'Abd* are level 3 in "Name a title or nickname (laqab) by which a Companion was known"; all three are 'Abdullah ibn Mas'ud (Sahih al-Bukhari
-  3761 and 3762). *Istifham* moves from 5 to 2 in `arabic-balaghah`.
+  3761 and 3762). *Istifham* moves from 5 to 2 in `arabic-balaghah`. *Al-Muwatta'* moves from 3 to 1 in
+  `books-maliki` only.
 - **Daily dives:** those up to 2 January are unchanged. "Name a famous Muslim military commander" now has enough well-known answers for easy mode, so
   the later days were dealt again.
 - **For a reviewer:** the levels, and the Urdu of the new books, which no Urdu reader has checked.
