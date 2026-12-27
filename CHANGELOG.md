@@ -1,5 +1,27 @@
 # Changelog
 
+## 27 December 2026: 27 more questions, and 123 answers for nine short ones
+
+**Merge after pull request #57**, on which this is built. Daily dives up to 3 January are the same as before; the new questions are dealt
+into the days after that. Do not deploy on 2 January itself: that day asks "Name a verse … known by its own name", which grows here. If it waits longer, take main's `src/data/daily-schedule.json` and run `npm run schedule` again first.
+
+- **25 new questions**, each with 40 to 133 answers, an Arabic and an Urdu prompt, Urdu answers and a level for every answer:
+  - Qur'an: words some scholars traced to other languages, pairs named side by side, stories, and things named in Surat al-Nahl.
+  - Fiqh: stations of the heart in *Madarij al-Salikin*, the sins in al-Dhahabi's *al-Kaba'ir*, and al-Bayhaqi's branches of faith.
+  - Hadith and books: chapters of *Riyad al-Salihin*, the forty books of the *Ihya'*, books by al-Albani and by Ibn 'Uthaymin.
+  - Scholars: Shaykhs al-Azhar, Ottoman Shaykhs al-Islam, imams of al-Masjid al-Haram since 1924, winners of the King Faisal Prize for
+    Service to Islam, and Sufi orders named after a teacher.
+  - History and geography: people who embraced Islam, city gates, and gates of the two Holy Mosques.
+  - Arabic: modern things, shapes and mathematics, sports and games, metals and gems, and Arabic words in Malay and in Turkish.
+- **Two retired questions are back**, now with enough answers: Companions martyred at Uhud (46) and Companions known for the Qur'an (36).
+  Hafsah was a near miss in the second; she is now an answer, because Abu 'Ubayd counts her among the reciters (al-Suyuti, *al-Itqan*, type 20).
+- **123 answers added** to nine of the questions with the fewest: named verses, named hadith, kinds of hadith book, calligraphy, books by
+  al-Ghazali and by al-Nawawi, materials in the Qur'an, Companions called 'Abdullah, and money.
+- **A test was put right:** "asks every question once before any comes back" cut its list in the middle of a dive, so it failed when a
+  category's size was not a round number of dives. It now counts whole dives. The game code is unchanged.
+- **For a reviewer:** the levels, the Urdu (no Urdu reader has checked it), and every answer whose source begins "Check in:", which rests on
+  general knowledge and names the book to look in.
+
 ## 26 December 2026: 490 levels put right, 57 famous books added, nine double entries joined
 
 **Merge and deploy on 28 December or later (UK time).** Dives of 26 and 27 December ask questions changed here, and levels apply as

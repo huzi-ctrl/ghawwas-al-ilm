@@ -51,6 +51,17 @@ abdullah-ibn-abi-umayyah | عبد اللہ بن ابی امیہؓ
 abdullah-ibn-khalid-ibn-asid | عبد اللہ بن خالد بن اسیدؓ
 abdullah-ibn-al-harith-ibn-jaz | عبد اللہ بن حارث بن جزءؓ | ابن جزء
 abdullah-ibn-itban | عبد اللہ بن عتبان
+abdullah-ibn-al-sa-ib | عبداللہ بن سائب
+abdullah-ibn-tariq | عبداللہ بن طارق
+abdullah-ibn-al-shikhkhir | عبداللہ بن شخیر
+abdullah-ibn-yazid-al-khatmi | عبداللہ بن یزید خطمی
+abdullah-ibn-khubayb | عبداللہ بن خبیب
+abdullah-ibn-abi-rabi-ah | عبداللہ بن ابی ربیعہ
+abdullah-ibn-suraqah | عبداللہ بن سراقہ
+abdullah-ibn-hubshi | عبداللہ بن حبشی
+abdullah-ibn-budayl | عبداللہ بن بدیل
+abdullah-ibn-adi-ibn-al-hamra | عبداللہ بن عدی بن حمراء
+abdullah-ibn-abi-al-jad-a | عبداللہ بن ابی الجدعاء
 near:
 'Abdullah | عبد اللہ | بہت سے صحابہ کا نام عبد اللہ تھا: بتائیں کس کے بیٹے، جیسے عبد اللہ بن مسعود۔
 'Abdullah ibn Ubayy | عبد اللہ بن ابی; عبد اللہ بن ابی ابن سلول; ابو ابن سلول | مدینہ کے منافقوں کا سردار، صحابہ میں شمار نہیں ہوتا۔
@@ -3244,3 +3255,105 @@ Abu Hurayrah | ابوہریرہ | ان کی وفات تقریباً 57 سے 59 �
 Mu'awiyah | معاویہ; امیر معاویہ | ان کی وفات رجب 60 ھ میں ہوئی۔
 Sa'd ibn Abi Waqqas | سعد بن ابی وقاص | ان کی وفات تقریباً 55 ھ میں ہوئی۔
 Al-Hasan ibn 'Ali | حسن بن علی; امام حسن | ان کی وفات تقریباً 50 ھ میں ہوئی۔
+
+=== sahabah-quran-reciters
+prompt: قرآن پڑھنے، پڑھانے یا جمع کرنے میں مشہور کسی صحابی یا صحابیہ کا نام بتائیں
+stopwords: حضرت, سیدنا
+answers:
+abdullah-ibn-masud | عبداللہ بن مسعود | ابن مسعود
+uthman-ibn-affan | عثمان بن عفان | عثمان غنی
+zayd-ibn-thabit | زید بن ثابت
+ubayy-ibn-kab | ابی بن کعب
+abu-bakr-al-siddiq | ابوبکر صدیق
+ali-ibn-abi-talib | علی بن ابی طالب
+muadh-ibn-jabal | معاذ بن جبل
+abu-musa-al-ashari | ابو موسیٰ اشعری
+abdullah-ibn-abbas | عبداللہ بن عباس | ابن عباس
+umar-ibn-al-khattab | عمر بن خطاب | عمر فاروق
+abdullah-ibn-umar | عبداللہ بن عمر | ابن عمر
+abu-hurayrah | ابوہریرہ
+a-ishah | عائشہ
+hafsah | حفصہ
+salim-mawla-abi-hudhayfah | سالم مولیٰ ابی حذیفہ | سالم
+abu-al-darda | ابو الدرداء | ابو درداء
+musab-ibn-umayr | مصعب بن عمیر
+hudhayfah-ibn-al-yaman | حذیفہ بن یمان
+abdullah-ibn-amr-ibn-al-as | عبداللہ بن عمرو بن العاص
+abdullah-ibn-al-zubayr | عبداللہ بن زبیر
+umm-salamah | ام سلمہ
+talhah-ibn-ubaydillah | طلحہ بن عبیداللہ
+sa-d-ibn-abi-waqqas | سعد بن ابی وقاص
+abu-ayyub-al-ansari | ابو ایوب انصاری
+abu-zayd-al-ansari | ابو زید انصاری | قیس بن سکن
+ibn-umm-maktum | ابن ام مکتوم
+ubadah-ibn-al-samit | عبادہ بن صامت
+umm-waraqah | ام ورقہ
+abdullah-ibn-al-sa-ib | عبداللہ بن سائب
+fadalah-ibn-ubayd | فضالہ بن عبید
+sa-d-ibn-ubayd | سعد بن عبید
+tamim-al-dari | تمیم داری
+uqbah-ibn-amir | عقبہ بن عامر
+mujammi-ibn-jariyah | مجمع بن جاریہ
+maslamah-ibn-mukhallad | مسلمہ بن مخلد
+qays-ibn-abi-sa-sa-ah | قیس بن ابی صعصعہ
+near:
+Khalid ibn al-Walid | خالد بن ولید | قاری نہیں، سپہ سالار کی حیثیت سے مشہور ہوئے۔
+
+=== sahabah-uhud-martyrs
+prompt: غزوۂ احد میں شہید ہونے والے کسی صحابی کا نام بتائیں
+stopwords: حضرت, سیدنا
+answers:
+hamzah-ibn-abd-al-muttalib | حمزہ بن عبدالمطلب | سید الشہداء; حمزہ
+musab-ibn-umayr | مصعب بن عمیر
+hanzalah-ibn-abi-amir | حنظلہ بن ابی عامر | غسیل الملائکہ; حنظلہ
+abdullah-ibn-jahsh | عبداللہ بن جحش
+anas-ibn-al-nadr | انس بن نضر
+sad-ibn-al-rabi | سعد بن ربیع
+amr-ibn-al-jamuh | عمرو بن جموح
+abdullah-ibn-amr-ibn-haram | عبداللہ بن عمرو بن حرام | جابر کے والد
+abdullah-ibn-jubayr | عبداللہ بن جبیر
+malik-ibn-sinan | مالک بن سنان | ابو سعید خدری کے والد
+al-yaman-father-of-hudhayfah | یمان، حذیفہ کے والد | یمان; حسیل بن جابر
+usayrim-amr-ibn-thabit | اصیرم | عمرو بن ثابت
+shammas-ibn-uthman | شماس بن عثمان | شماس
+kharijah-ibn-zayd | خارجہ بن زید
+khallad-ibn-amr-ibn-al-jamuh | خلاد بن عمرو بن جموح | خلاد
+dhakwan-ibn-abd-qays | ذکوان بن عبد قیس | ذکوان
+al-mujadhdhar-ibn-dhiyad | مجذر بن ذیاد | مجذر
+amr-ibn-mu-adh | عمرو بن معاذ
+aws-ibn-thabit | اوس بن ثابت
+khaythamah | خیثمہ
+umarah-ibn-ziyad | عمارہ بن زیاد
+al-nu-man-ibn-malik | نعمان بن مالک
+al-abbas-ibn-ubadah | عباس بن عبادہ
+sahl-ibn-qays | سہل بن قیس
+thabit-ibn-waqsh | ثابت بن وقش
+rifa-ah-ibn-waqsh | رفاعہ بن وقش
+salamah-ibn-thabit | سلمہ بن ثابت
+abdullah-ibn-salamah | عبداللہ بن سلمہ
+ubayd-ibn-al-tayyihan | عبید بن تیہان | عتیک بن تیہان
+rifa-ah-ibn-amr | رفاعہ بن عمرو
+aws-ibn-al-arqam | اوس بن ارقم
+unays-ibn-qatadah | انیس بن قتادہ
+nawfal-ibn-abdullah | نوفل بن عبداللہ
+qays-ibn-amr | قیس بن عمرو
+amr-ibn-qays | عمرو بن قیس
+sulaym-ibn-al-harith | سلیم بن حارث
+al-harith-ibn-aws-ibn-mu-adh | حارث بن اوس بن معاذ
+iyas-ibn-aws | ایاس بن اوس
+sayfi-ibn-qayzi | صیفی بن قیظی
+hubab-ibn-qayzi | حباب بن قیظی
+abbad-ibn-sahl | عباد بن سہل
+antarah-freedman-of-sulaym | عنترہ مولیٰ سلیم | عنترہ
+kaysan-of-banu-mazin | کیسان
+damrah-of-juhaynah | ضمرہ | ضمرہ جہنی
+abu-ayman-freedman-of-amr-ibn-al-jamuh | ابو ایمن
+thaqf-ibn-farwah | ثقف بن فروہ
+near:
+Ja'far ibn Abi Talib | جعفر بن ابی طالب; جعفر طیار | موتہ میں شہید ہوئے۔
+Zayd ibn Harithah | زید بن حارثہ | موتہ میں شہید ہوئے۔
+'Abdullah ibn Rawahah | عبداللہ بن رواحہ | موتہ میں شہید ہوئے۔
+'Ubaydah ibn al-Harith | عبیدہ بن حارث | بدر کے زخموں سے فوت ہوئے۔
+Sumayyah | سمیہ | اسلام کی پہلی شہیدہ، مکہ میں شہید ہوئیں۔
+Sa'd ibn Mu'adh | سعد بن معاذ | غزوۂ خندق کے ایک زخم سے فوت ہوئے۔
+Talhah ibn 'Ubaydillah | طلحہ بن عبیداللہ | احد میں نبی ﷺ کا بچاؤ کرتے ہوئے سخت زخمی ہوئے، مگر بچ گئے۔

@@ -6238,3 +6238,322 @@ near:
 Al-Mutanabbi | He wrote in Arabic. | Mutanabbi |  | كتب بالعربية.
 Hassan ibn Thabit | He wrote in Arabic. | Hassan |  | كتب بالعربية.
 Rabindranath Tagore | A Bengali poet, but not a Muslim. | Tagore |  | شاعر بنغالي، لكنه ليس مسلمًا.
+
+=== scholars-azhar-shaykhs
+prompt: Name a Shaykh al-Azhar (Grand Imam of al-Azhar in Cairo), past or present
+ar: اذكر شيخًا من شيوخ الجامع الأزهر، قديمًا أو حديثًا
+difficulty: hard
+source: List of Grand Imams of al-Azhar, en.wikipedia.org/wiki/List_of_Grand_Imams_of_al-Azhar (after al-Azhar's own list)
+note: The office is counted from al-Kharashi (d. 1690). Terms of office are given in CE years.
+stopwords: imam, shaykh, sheikh, al-azhar, grand, الشيخ, الإمام
+answers:
+level: 1
+Ahmad al-Tayyib | أحمد الطيب | Ahmed El-Tayeb; Al-Tayyib; Ahmed al-Tayeb | In office since 2010
+level: 2
+Muhammad Sayyid Tantawi | محمد سيد طنطاوي | Tantawi; Tantawy; Sayyid Tantawi; Mohamed Sayed Tantawy | In office 1996–2010
+Mahmud Shaltut | محمود شلتوت | Shaltut; Mahmoud Shaltout | In office 1958–1963
+'Abd al-Halim Mahmud | عبد الحليم محمود | Abdel Halim Mahmoud; Abdul Halim Mahmud | In office 1973–1978
+level: 3
+Gad al-Haq 'Ali Gad al-Haq | جاد الحق علي جاد الحق | Gad al-Haq; Jad al-Haqq; Jad al-Haq | In office 1982–1996
+Ibrahim al-Bajuri | إبراهيم الباجوري | Al-Bajuri; Bajuri; Al-Bayjuri; Ibrahim al-Bayjuri | In office 1847–1860s; author of a gloss on Ibn Qasim
+Mustafa al-Maraghi | محمد مصطفى المراغي | Al-Maraghi; Muhammad Mustafa al-Maraghi; Maraghi | In office 1927–1929 and 1935–1945
+Muhammad al-Khidr Husayn | محمد الخضر حسين | Al-Khidr Husayn; Muhammad al-Khadir Husayn; Khidr Hussein | In office 1952–1954; born in Tunisia
+Hasan al-'Attar | حسن العطار | Al-Attar; Hassan al-Attar | In office 1830–1834
+Mustafa 'Abd al-Raziq | مصطفى عبد الرازق | Mustafa Abdel Razek; Abd al-Raziq; Abdul Raziq | In office 1945–1947
+level: 4
+Muhammad al-Kharashi | محمد الخرشي | Al-Kharashi; Al-Khurashi; Al-Khirshi | The first holder of the office (d. 1690), a Maliki
+'Abdullah al-Sharqawi | عبد الله الشرقاوي | Al-Sharqawi; Abdullah Sharkawi | In office 1793–1812
+'Abdullah al-Shubrawi | عبد الله الشبراوي | Al-Shubrawi; Al-Shabrawi | In office 1724–1758
+Ahmad al-Damanhuri | أحمد الدمنهوري | Al-Damanhuri; Damanhuri | In office 1769–1778; taught in all four schools
+Muhammad ibn Salim al-Hifni | محمد بن سالم الحفني | Al-Hifni; Al-Hifnawi; Al-Hefnawi | In office 1758–1767
+Salim al-Bishri | سليم البشري | Al-Bishri; Salim Bishri | In office 1899–1903 and 1909–1917
+Hassunah al-Nawawi | حسونة النواوي | Hassuna al-Nawawi; Hassouna al-Nawawi | In office 1895–1899 and 1907–1909
+Muhammad al-Mahdi al-'Abbasi | محمد المهدي العباسي | Al-Mahdi al-Abbasi; Muhammad al-Abbasi al-Mahdi | In office 1870–1881 and 1882–1886; a Hanafi
+Shams al-Din al-Inbabi | شمس الدين الأنبابي | Al-Inbabi; Al-Anbabi; Al-Imbabi; Muhammad al-Inbabi | In office 1881–1882 and 1886–1895
+Muhammad al-Zawahiri | محمد الأحمدي الظواهري | Al-Zawahiri; Muhammad al-Ahmadi al-Zawahiri | In office 1929–1935
+'Abd al-Majid Salim | عبد المجيد سليم | Abdul Majid Salim; Abd al-Majid Sulaym | In office 1950–1951 and in 1952
+'Abd al-Rahman Taj | عبد الرحمن تاج | Abdul Rahman Taj; Taj | In office 1954–1958
+Hasan Ma'mun | حسن مأمون | Hassan Mamoun; Hasan Mamun | In office 1963–1969
+Muhammad al-Fahham | محمد الفحام | Al-Fahham; Fahham | In office 1969–1973
+Muhammad 'Abd al-Rahman Bisar | محمد عبد الرحمن بيصار | Bisar; Abdul Rahman Bisar; Baysar | In office 1979–1982
+level: 5
+Ahmad al-'Arusi | أحمد العروسي | Al-Arusi; Ahmed al-Arousi | In office 1778–1793
+Muhammad al-Shanawani | محمد الشنواني | Al-Shanawani; Shanawani | In office 1812–1818
+Muhammad al-'Arusi | محمد العروسي | Muhammad Arusi | In office 1818–1829, son of Ahmad al-'Arusi
+Hasan al-Quwaysini | حسن القويسني | Al-Quwaysini; Quwaysini | In office 1834–1838
+Ahmad al-Safti | أحمد السفطي | Al-Safti; Ahmad al-Sa'im al-Safti | In office 1838–1847
+Mustafa al-'Arusi | مصطفى العروسي | Mustafa Arusi | In office 1864–1870
+'Ali al-Biblawi | علي الببلاوي | Al-Biblawi; Biblawi | In office 1903–1905
+'Abd al-Rahman al-Shirbini | عبد الرحمن الشربيني | Abdul Rahman al-Shirbini | In office 1905–1907
+Muhammad Abu al-Fadl al-Jizawi | محمد أبو الفضل الجيزاوي | Al-Jizawi; Abu al-Fadl al-Jizawi | In office 1917–1927
+Muhammad Ma'mun al-Shinnawi | محمد مأمون الشناوي | Al-Shinnawi; Al-Shinawi; Ma'mun al-Shinnawi | In office 1948–1950
+Ibrahim Hamrush | إبراهيم حمروش | Hamrush; Hamroush | In office 1951–1952
+Ibrahim al-Barmawi | إبراهيم البرماوي | Al-Barmawi | In office 1690–1695
+Ibrahim al-Fayyumi | إبراهيم الفيومي | Al-Fayyumi | In office 1720–1724
+Ahmad al-Damhuji | أحمد الدمهوجي | Al-Damhuji | In office 1829–1830
+Muhammad al-Nasharti | محمد النشرتي | Al-Nasharti | In office 1695–1709
+'Abd al-Baqi al-Qalini | عبد الباقي القليني | Al-Qalini; Al-Qillini | In office in 1709
+Muhammad Shanan | محمد شنن | Shanan | In office 1709–1720
+'Abd al-Ra'uf al-Sajini | عبد الرؤوف السجيني | Al-Sajini | In office 1767–1769
+level: 6
+'Abd al-Rahman al-Qutb al-Nawawi | عبد الرحمن القطب النواوي | Abd al-Rahman al-Nawawi; Al-Qutb al-Nawawi | In office in 1899
+
+=== scholars-haram-imams
+prompt: Name an imam or preacher of al-Masjid al-Haram in Makkah in the Saudi period (since 1924)
+ar: اذكر إمامًا أو خطيبًا من أئمة المسجد الحرام وخطبائه في العهد السعودي (منذ 1924م)
+difficulty: medium
+source: List of Imams and Preachers of the Grand Mosque During the Saudi Era, saudipedia.com
+note: Saudipedia's list also counts men who led the prayer or preached there for a time only.
+stopwords: imam, shaykh, sheikh, qari, dr, الشيخ
+answers:
+level: 1
+'Abd al-Rahman al-Sudays | عبد الرحمن السديس | Sudais; Abdul Rahman as-Sudais; Abdur-Rahman al-Sudais; As-Sudays
+Mahir al-Mu'ayqili | ماهر المعيقلي | Maher al-Muaiqly; Mahir al-Muaiqly; Maher al Mueaqly; Al-Mu'ayqili
+Su'ud al-Shuraym | سعود الشريم | Shuraim; Saud al-Shuraim; Saud ash-Shuraym; Al-Shuraym
+level: 2
+Yasir al-Dawsari | ياسر الدوسري | Yasser al-Dosari; Yasser al-Dossary; Yasir ad-Dawsary
+Bandar Balilah | بندر بليلة | Bandar Baleela; Bandar Baleelah; Balilah
+'Abdullah al-Juhani | عبد الله عواد الجهني | Abdullah Awad al-Juhany; Abdullah al-Juhany; Al-Juhani
+Salih ibn Humayd | صالح بن حميد | Saleh bin Humaid; Salih al-Humaid; Ibn Humayd; Saleh bin Abdullah al-Humaid
+Faysal Ghazzawi | فيصل غزاوي | Faisal Ghazzawi; Faisal Ghazawi
+Khalid al-Ghamidi | خالد الغامدي | Khalid al-Ghamdi; Khaled al-Ghamdi
+Salih Al Talib | صالح آل طالب | Saleh al-Talib; Salih al-Talib; Saleh Al Taleb
+'Ali Jabir | علي جابر | Ali Jaber; Ali Abdullah Jaber | Ali ibn 'Abdullah Jabir
+'Ali al-Hudhayfi | علي الحذيفي | Ali al-Hudhaify; Ali al-Huthaify; Hudhaifi | Best known as imam of the Prophet's Mosque
+'Adil al-Kalbani | عادل الكلباني | Adel al-Kalbani; Adil Kalbani
+Muhammad al-Subayyil | محمد السبيل | Muhammad as-Subayil; Mohammed al-Subail; Muhammad ibn Abdullah al-Subayyil
+level: 3
+Salah al-Budayr | صلاح البدير | Salah al-Budair; Salah Budair | Also imam of the Prophet's Mosque
+'Abd al-Bari al-Thubayti | عبد الباري الثبيتي | Abdul Bari al-Thubaity; Abdulbari ath-Thubaity | Also imam of the Prophet's Mosque
+Usamah Khayyat | أسامة خياط | Osama Khayyat; Usama Khayat
+'Abdullah Khayyat | عبد الله خياط | Abdullah Abdul Ghani Khayyat; Abdullah Khayat
+'Abdullah al-Khulayfi | عبد الله الخليفي | Abdullah al-Khulaifi; Al-Khulaifi; Khulayfi
+Ibrahim al-Akhdar | إبراهيم الأخضر | Ibrahim al-Akhdar al-Qayyim; Ibrahim Akhdar
+Muhammad ibn Salih al-'Uthaymin | محمد بن صالح العثيمين | Ibn Uthaymin; Ibn Uthaymeen; Muhammad al-Uthaymeen
+'Abd al-'Aziz Al al-Shaykh | عبد العزيز بن عبد الله آل الشيخ | Abdulaziz Al ash-Sheikh; Abdul Aziz Aal ash-Shaikh | The former Grand Mufti
+Hasan Bukhari | حسن بخاري | Hassan Bukhari; Hasan ibn Abd al-Hamid Bukhari
+King Faysal | الملك فيصل بن عبد العزيز | Faisal bin Abdulaziz; King Faisal | Counted in Saudipedia's list
+King Su'ud | الملك سعود بن عبد العزيز | Saud bin Abdulaziz; King Saud | Counted in Saudipedia's list
+level: 4
+'Abd al-Zahir Abu al-Samh | عبد الظاهر أبو السمح | Abdul Zahir Abu Samah; Abu al-Samh; Abu as-Samh | From Egypt
+'Abd al-Muhaymin Abu al-Samh | عبد المهيمن أبو السمح | Abdul Muhaimin Abu Samah; Abd al-Muhaymin
+Muhammad 'Abd al-Razzaq Hamzah | محمد عبد الرزاق حمزة | Abdul Razzaq Hamza; Muhammad Hamzah | From Egypt
+'Abdullah ibn Hasan Al al-Shaykh | عبد الله بن حسن آل الشيخ | Abdullah bin Hasan Al ash-Sheikh
+Abu Bakr Khuqir | أبو بكر خوقير | Abu Bakr Khoqair; Khuqir
+Shu'ayb al-Dukkali | شعيب الدكالي | Abu Shuayb al-Dukkali; Shuaib ad-Dakkali | From Morocco
+'Alawi al-Maliki | علوي بن عباس المالكي | Alawi ibn Abbas al-Maliki; Alawi Maliki
+Muhammad Hamid al-Fiqi | محمد حامد الفقي | Hamid al-Fiqi; Hamid al-Faqi; Muhammad al-Fiqi | From Egypt
+Muhammad Bahjat al-Bitar | محمد بهجة البيطار | Bahjat al-Bitar; Bahjah al-Baytar | From Damascus
+'Abd al-Haqq al-Hashimi | عبد الحق الهاشمي | Abdul Haq al-Hashimi
+'Abdullah al-Bassam | عبد الله البسام | Abdullah ibn Abd al-Rahman al-Bassam; Al-Bassam
+'Umar al-Subayyil | عمر السبيل | Umar as-Subayil; Omar al-Subail | Son of Muhammad al-Subayyil
+Muhammad 'Ali al-Sabuni | محمد علي الصابوني | Muhammad Ali as-Sabuni; Al-Sabuni; Sabouni | Author of Safwat al-Tafasir
+level: 5
+'Abdullah al-Zawawi | عبد الله الزواوي | Abdullah Zawawi; Al-Zawawi
+Muhammad 'Ali ibn Husayn al-Maliki | محمد علي بن حسين المالكي | Muhammad Ali al-Maliki
+Sa'id Yamani | سعيد بن محمد يماني | Saeed Yamani; Said Yamani
+Hasan Faddaq | حسن فدعق | Hassan Fadaq; Hasan Fad'aq
+Muhammad Nur Kutbi | محمد نور كتبي | Muhammad Noor Kutbi
+Taha al-Barakati | طه البركاتي | Taha Barakati
+Muhammad ibn 'Abd al-Latif Al al-Shaykh | محمد بن عبد اللطيف آل الشيخ | Muhammad bin Abdul Latif
+'Umar Bajunayd | عمر بن أبي بكر باجنيد | Omar Bajnid; Umar Ba Junayd
+Darwish al-'Ujaymi | درويش بن حسن العجيمي | Darwish Ujaimi
+'Abdullah Mirdad | عبد الله بن أحمد مرداد | Abdullah Mirdad Abu al-Khayr
+level: 6
+Khalifah al-Nabhani | خليفة بن حمد النبهاني | Khalifa al-Nabhani
+Muhammad al-Marzuqi | محمد بن عبد الرحمن المرزوقي | Muhammad al-Marzouqi
+Mukhtar al-Samarqandi | مختار بن عثمان السمرقندي | Mukhtar as-Samarkandi
+
+=== scholars-king-faisal
+prompt: Name a winner of the King Faisal Prize for Service to Islam
+ar: اذكر فائزًا بجائزة الملك فيصل لخدمة الإسلام
+difficulty: hard
+source: King Faisal Prize, list of laureates in Service to Islam 1979 to 2026 (kingfaisalprize.org)
+note: People and organisations both count. The year in the note is the year of the prize.
+stopwords: shaykh, sheikh, dr, mr, sultan, president, الشيخ, الدكتور
+answers:
+level: 1
+Zakir Naik | ذاكر نايك | Zakir Abdul Karim Naik; Zakir Naek | 2015
+Recep Tayyip Erdogan | رجب طيب أردوغان | Erdogan; Tayyip Erdogan; Rajab Tayyib Erdogan | 2010
+Abul A'la Mawdudi | أبو الأعلى المودودي | Maududi; Maulana Maududi; Sayyid Abul Ala Maududi; Mawdudi | 1979, the first winner
+level: 2
+Ahmed Deedat | أحمد ديدات | Ahmad Didat; Deedat; Ahmed Hoosen Deedat | 1986
+King Fahd | الملك فهد بن عبد العزيز | Fahd bin Abdulaziz; King Fahad | 1984
+King 'Abdullah | الملك عبد الله بن عبد العزيز | King Abdullah; Abdullah bin Abdulaziz | 2008
+King Salman | الملك سلمان بن عبد العزيز | Salman bin Abdulaziz | 2017
+Ibn Baz | عبد العزيز بن باز | Abd al-Aziz ibn Baz; Abdul Aziz bin Baz; Bin Baz | 1982
+Al-Azhar | الأزهر الشريف | Al-Azhar al-Sharif; Azhar; Al Azhar University | 2000, given to the institution
+Mahathir Mohamad | مهاتير محمد | Mahathir; Mahathir Muhammad; Dr Mahathir | 1997
+level: 3
+Abul Hasan 'Ali Nadwi | أبو الحسن علي الندوي | Abul Hasan Nadwi; Ali Miyan; Abu al-Hasan al-Nadwi; Nadwi | 1980
+Ibn 'Uthaymin | محمد بن صالح العثيمين | Ibn Uthaymeen; Muhammad ibn Salih al-Uthaymin; Uthaymeen | 1994
+King Khalid | الملك خالد بن عبد العزيز | Khalid bin Abdulaziz | 1981
+Alija Izetbegovic | علي عزت بيغوفيتش | Izetbegovic; Ali Izetbegovic; Alia Izetbegovic | 1993
+Muhammad al-Ghazali | محمد الغزالي | Mohammed al-Ghazali; Shaykh al-Ghazali al-Saqqa | 1989, the modern Egyptian writer
+Khurshid Ahmad | خورشيد أحمد | Khurshid Ahmed; Professor Khurshid Ahmad | 1990
+'Abd al-Rahman al-Sumayt | عبد الرحمن السميط | Abdur Rahman al-Sumait; Abdulrahman al-Sumait; Al-Sumait | 1996, for his work in Africa
+Tunku Abdul Rahman | تنكو عبد الرحمن | Tunku; Tengku Abdul Rahman | 1983
+Roger Garaudy | روجيه جارودي | Garaudy; Raja Garaudy; Roger Jarudi | 1986
+level: 4
+Mohammad Natsir | محمد ناصر | Natsir; Muhammad Nasir | 1980, from Indonesia
+'Ali al-Tantawi | علي الطنطاوي | Ali Tantawi; Ali at-Tantawi | 1990
+Hasanayn Makhluf | حسنين محمد مخلوف | Hassanein Makhlouf; Hasanain Makhluf | 1983
+Jad al-Haq | جاد الحق علي جاد الحق | Jad al-Haqq; Gad al-Haq; Jad al-Haq Ali Jad al-Haq | 1995
+'Abd Rabb al-Rasul Sayyaf | عبد رب الرسول سياف | Abdul Rasul Sayyaf; Sayyaf; Abdur Rabb Rasul Sayyaf | 1985
+Siwar al-Dhahab | عبد الرحمن سوار الذهب | Suwar al-Dhahab; Abdel Rahman Swar al-Dahab; Swar al-Dahab | 2004
+Ra'id Salah | رائد صلاح | Raed Salah; Raid Salah | 2013
+Salih ibn Humayd | صالح بن حميد | Saleh bin Humaid; Salih bin Abdullah bin Humaid | 2016
+Sultan al-Qasimi | سلطان بن محمد القاسمي | Sultan bin Muhammad al-Qasimi; Ruler of Sharjah | 2002
+Abdullah Ahmad Badawi | عبد الله أحمد بدوي | Badawi; Pak Lah; Abdullah Badawi | 2011
+Sulayman al-Rajhi | سليمان الراجحي | Sulaiman al-Rajhi; Sulaiman bin Abdul Aziz al-Rajhi | 2012
+Abubakar Gumi | أبو بكر محمود جومي | Abu Bakr Mahmud Gumi; Abubakar Mahmud Gumi; Gumi | 1987, from Nigeria
+Abdou Diouf | عبده ضيوف | Diouf; Abdu Diouf | 1998, from Senegal
+level: 5
+Ahmad Domocao Alonto | أحمد دوموكاو ألونتو | Ahmad Alonto; Domocao Alonto | 1988, from the Philippines
+'Abdullah 'Umar Nasif | عبد الله عمر نصيف | Abdullah Omar Nasseef; Abdullah Naseef | 1991
+Hamid Algabid | حامد الغابد | Hamid al-Gabid; Hamid al-Ghabid | 1992, from Niger
+Juma al-Majid | جمعة الماجد | Jumaa al-Majid; Juma Al Majid | 1999
+Ahmad Muhammad 'Ali | أحمد محمد علي | Ahmed Mohamed Ali; Ahmad Mohamed Ali | 2005, president of the Islamic Development Bank
+Salih al-Husayyin | صالح الحصين | Saleh al-Hussayen; Salih al-Hussain | 2006
+Yusuf al-Hajji | يوسف الحجي | Yusuf Jassim al-Hajji; Yousef al-Hajji | 2006, from Kuwait
+Mintimer Shaimiev | منتيمير شايمييف | Mintimer Shaymiyev; Shaimiev | 2007, from Tatarstan
+Ahmed Lemu | أحمد ليمو | Ahmad Lemu; Sheikh Lemu | 2014, from Nigeria
+Hasan al-Shafi'i | حسن الشافعي | Hassan al-Shafei; Hassan Mahmoud al-Shafei | 2022
+Ali Hassan Mwinyi | علي حسن مويني | Mwinyi; Ali Hasan Mwinyi | 2022, from Tanzania
+Hamed Choi Young Kil | حامد تشوي يونغ كيل | Choi Young-kil; Hamid Choi | 2023, from Korea
+Muhammad al-Sammak | محمد السماك | Mohammad El-Sammak; Muhammad Sammak | 2024
+Irwandi Jaswir | إرواندي جاسوير | Jaswir | 2018, from Indonesia
+International University of Africa | جامعة أفريقيا العالمية | Africa International University | 2019, in Khartoum
+Muhammad al-Sharikh | محمد الشارخ | Mohamed al-Sharekh; Mohammed Alsharekh | 2021, for Arabic computing
+level: 6
+Japan Muslim Association | جمعية مسلمي اليابان | Japanese Muslim Association | 2024
+Sami al-Maghluth | سامي المغلوث | Sami al-Maghlouth; Sami bin Abdullah al-Maghlouth | 2025, for his historical atlases
+'Abd al-Latif al-Fawzan | عبد اللطيف الفوزان | Abdullatif Alfozan; Abdul Latif al-Fozan | 2026
+
+=== scholars-ottoman-shaykh-al-islam
+prompt: Name a Shaykh al-Islam of the Ottoman state (the chief mufti in Istanbul)
+ar: اذكر شيخ إسلام من شيوخ الإسلام في الدولة العثمانية
+difficulty: hard
+source: List of Sheikh-ul-Islams of the Ottoman Empire, en.wikipedia.org/wiki/List_of_Sheikh-ul-Islams_of_the_Ottoman_Empire (131 holders, 1424 to 1922)
+note: Years are those of the first term in office, CE.
+stopwords: shaykh al-islam, efendi, effendi, molla, mulla, mufti, أفندي, ملا
+answers:
+level: 1
+Abu al-Su'ud Efendi | أبو السعود أفندي | Ebussuud Efendi; Abussuud; Abu al-Suud; Ebu's-Suud | 1545–1574, the longest in office
+Ibn Kamal Pasha | ابن كمال باشا | Kemalpaşazade; Kemalpashazade; Ibn-i Kemal; Ibn Kemal; Ibn Kamal | 1526–1534
+level: 2
+Molla Fenari | شمس الدين الفناري | Al-Fanari; Shams al-Din al-Fanari; Mulla Fanari; Fenari | 1424–1430, the first
+Molla Gurani | ملا الكوراني | Al-Kurani; Gürani; Mulla Gurani; Shams al-Din al-Kurani | 1480–1488; a teacher of Mehmed II
+Molla Khusraw | ملا خسرو | Molla Hüsrev; Mulla Khusrau; Molla Khusrev | 1460–1480
+Mustafa Sabri Efendi | مصطفى صبري أفندي | Mustafa Sabri | 1919
+level: 3
+Zenbilli 'Ali Efendi | علي الجمالي (زنبيلي) | Zenbilli Ali Cemali; Ali al-Jamali; Zenbilli; Ali Jamali Efendi | 1503–1526
+Sa'di Chalabi | سعد الله سعدي جلبي | Sadullah Sadi Efendi; Sadi Celebi; Sa'di Efendi | 1534–1539
+Khoja Sa'd al-Din Efendi | خوجة سعد الدين أفندي | Hoca Sadeddin Efendi; Hoca Sadettin | 1598–1599; also a historian
+Feyzullah Efendi | فيض الله أفندي | Fayd Allah Efendi; Seyyid Feyzullah; Haci Feyzullah | 1688, and 1695–1703
+Arif Hikmet Bey | عارف حكمت | Ahmet Arif Hikmet; Arif Hikmat; 'Arif Hikmat | 1846–1854; founded a library in Madinah
+Musa Kazim Efendi | موسى كاظم أفندي | Musa Kazım; Musa Kazim | 1910–1911, and 1916–1918
+Mehmed Cemaleddin Efendi | محمد جمال الدين أفندي | Cemaleddin Efendi; Jamal al-Din Efendi | 1891–1909
+Zekeriyyazade Yahya Efendi | يحيى أفندي بن زكريا | Yahya Efendi; Zekeriyazade Yahya | 1622–1623; also a poet
+level: 4
+Chatalcali 'Ali Efendi | علي أفندي الجتالجوي | Çatalcalı Ali; Catalcali Ali Efendi; Chatalja'li Ali | 1674–1686; known for his Fatawa 'Ali Efendi
+Minkarizade Yahya Efendi | يحيى أفندي منقاري زاده | Minkarizade; Minqarizada | 1662–1674
+Yenishehirli 'Abdullah Efendi | عبد الله أفندي اليكيشهري | Yenişehirli Abdullah; Yenisehirli Abdullah Efendi | 1718–1730; his fatwas are in Bahjat al-Fatawa
+Ebu Ishak Isma'il Efendi | إسماعيل أفندي أبو إسحاق | Ebu Ishak Ismail Naim; Ismail Naim Efendi | 1716–1718
+Karachelebizade 'Abd al-'Aziz Efendi | عبد العزيز أفندي قره جلبي زاده | Karaçelebizade; Karacelebizade Abdulaziz; Kara Celebizade | 1651; also a historian
+Baha'i Mehmed Efendi | بهائي محمد أفندي | Bahai Mehmet; Bahai Efendi | 1649–1651
+Ankaravi Mehmed Emin Efendi | محمد أمين الأنقروي | Ankaravi; Al-Anqarawi; Ankaravi Mehmet Emin | 1686–1687; author of al-Fatawa al-Anqarawiyyah
+Chivizade Muhyi al-Din Efendi | محيي الدين جوي زاده | Çivizade; Civizade Muhittin; Chivizade | 1539–1542
+Durrizade 'Abdullah Efendi | دري زاده عبد الله أفندي | Dürrizade Abdullah; Durrizade Abdullah | 1920
+Haydarizade Ibrahim Efendi | حيدري زاده إبراهيم أفندي | Haydarizade İbrahim; Haydarizade | 1918–1919
+Urguplu Mustafa Hayri Efendi | مصطفى خيري أفندي | Mustafa Hayri; Hayri Efendi; Mustafa Khayri | 1914–1916
+Esad Efendi | أسعد أفندي | Hocazade Esad; As'ad Efendi; Khojazade As'ad | 1615–1622, son of Khoja Sa'd al-Din
+Pirizade Mehmed Sahib Efendi | بيري زاده محمد صاحب أفندي | Pirizade; Pirizade Mehmet Sahip | 1745–1746; translated part of Ibn Khaldun's Muqaddimah
+Hasan Fehmi Efendi | حسن فهمي أفندي | Hasan Fehmi; Hasan Fahmi | 1868–1871
+Hasan Hayrullah Efendi | حسن خير الله أفندي | Hayrullah Efendi; Hasan Khayrullah | 1874
+Uryanizade Ahmed Esad Efendi | عرياني زاده أحمد أسعد أفندي | Uryanizade; Uryanizade Ahmed Esat | 1878–1889
+level: 5
+Fahr al-Din 'Ajami | فخر الدين العجمي | Fahrettin Acemi; Molla Fahrettin Acemi; Fakhr al-Din al-Ajami | 1430–1460, the second
+Sun'ullah Efendi | صنع الله أفندي | Sunullah Efendi; Haci Mustafa Sunullah | 1599–1601, the first of four terms
+Bostanzade Mehmed Efendi | بستان زاده محمد أفندي | Bostanzade; Bostanzade Mehmet | 1589–1592
+Qadizade Ahmad Shams al-Din Efendi | قاضي زاده أحمد شمس الدين | Kadızade Ahmet Şemsettin; Kadizade Ahmed; Qadizade Ahmad | 1577–1580
+Ebezade 'Abdullah Efendi | أبه زاده عبد الله أفندي | Ebezade Abdullah; Ebezade | 1708–1710
+Damadzade Ahmed Efendi | داماد زاده أبو الخير أحمد أفندي | Damatzade Ebulhayr Ahmet; Damadzade Ebulhayr | 1732–1733
+Mekkizade Mustafa 'Asim Efendi | مكي زاده مصطفى عاصم أفندي | Mekkizade; Mekkizade Mustafa Asim | 1818–1819
+Chelebizade Isma'il 'Asim Efendi | جلبي زاده إسماعيل عاصم أفندي | Çelebizade İsmail Asım; Celebizade Asim; Kucuk Celebizade | 1759–1760; also a historian
+Veliyyuddin Efendi | ولي الدين أفندي | Veliyettin Efendi; Haci Veliyettin; Wali al-Din Efendi | 1760–1761
+Durrizade Mustafa Efendi | دري زاده مصطفى أفندي | Dürrizade Mustafa | 1756–1757
+Yasinjizade 'Abd al-Wahhab Efendi | ياسينجي زاده عبد الوهاب أفندي | Yasincizade Abdülvehhap; Yasincizade | 1821–1822
+Hayatizade Mehmed Emin Efendi | حياتي زاده محمد أمين أفندي | Hayatizade; Hayatizade Mehmet Emin | 1746
+Pashmaqchizade 'Ali Efendi | باشمقجي زاده علي أفندي | Paşmakçızade Ali; Pasmakcizade Seyit Ali | 1703
+Medeni Mehmed Nuri Efendi | محمد نوري المدني | Mehmet Nuri Efendi; Medeni Nuri; Muhammad Nuri al-Madani | 1920–1922, the last
+Mehmed Es'ad Efendi (Ebu Ishakzade) | محمد أسعد أفندي أبو إسحاق زاده | Ebuishakzade Mehmet Esat; Ebu Ishakzade Esad | 1748–1749
+Husamzade 'Abd al-Rahman Efendi | حسام زاده عبد الرحمن أفندي | Hüsamzade Abdurrahman; Husamzade | 1655–1656
+Memikzade Mustafa Efendi | ممك زاده مصطفى أفندي | Memikzade; Memekzade | 1656, for thirteen hours: the shortest in office
+Efdalzade Hamid al-Din | أفضل زاده حميد الدين | Efdalzade Hamidettin; Afdalzade | 1496–1503
+level: 6
+Balizade Mustafa Efendi | بالي زاده مصطفى أفندي | Balizade | 1656–1657
+Akhizade Husayn Efendi | أخي زاده حسين أفندي | Ahizade Hüseyin; Ahizade | 1632–1634
+
+=== scholars-tariqas
+prompt: Name a Sufi order (tariqah) that took its name from its founder or one of its teachers
+ar: اذكر طريقة صوفية سُمِّيت باسم مؤسسها أو أحد شيوخها
+difficulty: medium
+source: J. Spencer Trimingham, The Sufi Orders in Islam; en.wikipedia.org, List of Sufi orders
+note: The question is about history. It lists the orders and makes no judgement on them.
+stopwords: tariqa, tariqah, order, sufi, silsila, the, طريقة, الطريقة
+answers:
+level: 1
+Qadiriyyah | القادرية | Qadiri; Qadri; Qadiriyya; Kadiri | After 'Abd al-Qadir al-Jilani (d. 561 AH)
+Naqshbandiyyah | النقشبندية | Naqshbandi; Naqshbandiyya; Nakshbandi | After Baha' al-Din Naqshband (d. 791 AH)
+Shadhiliyyah | الشاذلية | Shadhili; Shadhiliyya; Shazili; Shadili | After Abu al-Hasan al-Shadhili (d. 656 AH)
+level: 2
+Rifa'iyyah | الرفاعية | Rifai; Rifaiyya; Rifa'i | After Ahmad al-Rifa'i (d. 578 AH)
+Suhrawardiyyah | السهروردية | Suhrawardi; Suhrawardiyya; Suhrwardi | After Abu al-Najib al-Suhrawardi (d. 563 AH) and his nephew 'Umar
+Tijaniyyah | التيجانية | Tijani; Tijaniyya; Tidjaniya; التجانية | After Ahmad al-Tijani (d. 1230 AH)
+Mevlevi | المولوية | Mawlawiyyah; Mawlawi; Mevleviyya; Whirling Dervishes; Maulawi | After Mawlana Jalal al-Din Rumi (d. 672 AH)
+Mujaddidiyyah | المجددية | Mujaddidi; Mujaddidiyya; Naqshbandi Mujaddidi | After Ahmad Sirhindi, called Mujaddid Alf Thani
+Bektashi | البكتاشية | Bektashiyya; Baktashi; Bektashiyyah | After Haji Bektash Wali
+level: 3
+Badawiyyah | البدوية | Badawi; Badawiyya; Ahmadiyya Badawiyya | After Ahmad al-Badawi, buried at Tanta
+Dasuqiyyah | الدسوقية | Desuqi; Dasuqi; Desouki; Burhaniyyah; Burhaniyya; البرهانية | After Ibrahim al-Dasuqi of Egypt
+Kubrawiyyah | الكبروية | Kubrawi; Kubrawiyya; Kubravi | After Najm al-Din Kubra (d. 618 AH)
+Sanusiyyah | السنوسية | Senussi; Sanusi; Sanusiyya; Senusi | After Muhammad ibn 'Ali al-Sanusi (d. 1276 AH)
+Darqawiyyah | الدرقاوية | Darqawi; Darqawiyya; Derkaoua | After al-'Arabi al-Darqawi of Morocco
+Nizamiyyah | النظامية | Nizami; Nizamiyya; Chishti Nizami | After Nizam al-Din Awliya' of Delhi
+Sabiriyyah | الصابرية | Sabiri; Sabiriyya; Chishti Sabiri | After 'Ala' al-Din Sabir of Kalyar
+Khalidiyyah | الخالدية | Khalidi; Khalidiyya; Naqshbandi Khalidi | After Khalid al-Baghdadi, a branch of the Naqshbandis
+Shattariyyah | الشطارية | Shattari; Shattariyya | After 'Abdullah al-Shattar
+Idrisiyyah | الإدريسية | Idrisi; Idrisiyya; Ahmadiyya Idrisiyya | After Ahmad ibn Idris al-Fasi
+level: 4
+Yasawiyyah | اليسوية | Yasavi; Yasawi; Yesevi; Yasaviyya | After Ahmad Yasawi of Turkestan
+Ba 'Alawiyyah | الباعلوية | Ba Alawi; Ba Alawiyya; Alawi; العلوية الحضرمية | Of the Ba 'Alawi family of Hadramawt
+Ni'matullahi | النعمتللهية | Nimatullahi; Nematollahi; Nimatullahiyya | After Shah Ni'matullah Wali
+Safawiyyah | الصفوية | Safavi; Safaviyya; Safavid order | After Safi al-Din of Ardabil; the Safavid shahs came from it
+Bayramiyyah | البيرمية | Bayrami; Bayramiyya | After Hajji Bayram Wali of Ankara
+Jarrahiyyah | الجراحية | Jerrahi; Halveti Jerrahi; Jerrahiyya | After Nur al-Din Jarrahi of Istanbul
+'Isawiyyah | العيساوية | Issawa; Aissawa; Isawiyya; Issawiyya | After Muhammad ibn 'Isa of Meknes
+Rahmaniyyah | الرحمانية | Rahmani; Rahmaniyya | After Muhammad ibn 'Abd al-Rahman al-Azhari of Algeria
+Madariyyah | المدارية | Madari; Madariyya | After Badi' al-Din Shah Madar
+Akbariyyah | الأكبرية | Akbari; Akbariyya | From al-Shaykh al-Akbar, Ibn 'Arabi
+level: 5
+Ashrafiyyah | الأشرفية | Ashrafi; Ashrafiyya; Chishti Ashrafi | After Ashraf Jahangir Simnani
+Firdawsiyyah | الفردوسية | Firdausi; Firdawsi; Firdausiyya | After Badr al-Din Firdawsi
+Hamadaniyyah | الهمدانية | Hamadani; Hamadaniyya | A Kubrawi branch
+Zarruqiyyah | الزروقية | Zarruqi; Zarruqiyya | After Ahmad Zarruq
+Wafa'iyyah | الوفائية | Wafai; Wafaiyya; Wafa'i | After Muhammad Wafa of Egypt
+'Arusiyyah | العروسية | Arusi; Arusiyya; Arousia | After Ahmad ibn 'Arus of Tunis
+Nasiriyyah | الناصرية | Nasiri; Nasiriyya | After Muhammad ibn Nasir of Tamgrut
+Sammaniyyah | السمانية | Sammani; Sammaniyya | After Muhammad al-Samman of Madinah
+Zahidiyyah | الزاهدية | Zahedi; Zahediyya; Zahidi | After Zahid Gilani
+Uwaysiyyah | الأويسية | Uwaysi; Uwaisi; Owaisi; Oveyssi | After Uways al-Qarani
+Hamaliyyah | الحمالية | Hamallayya; Hamalliyya; Hamawiyya | After Shaykh Hamallah, a Tijani branch in West Africa
+Hansaliyyah | الحنصالية | Hansaliyya; Hansali | After Sa'id ibn Yusuf al-Hansali of Morocco
+Sunbuliyyah | السنبلية | Sunbuli; Sunbuliyya | After Sunbul Sinan, a Khalwati branch in Istanbul
+level: 6
+Zayniyyah | الزينية | Zayni; Zayniyya | After Zayn al-Din al-Khwafi
+Madyaniyyah | المدينية | Madyaniyya; Madyani | After Abu Madyan of Tlemcen
+Gulshaniyyah | الكلشنية | Gulshani; Gulsheni; Gulshaniyya | After Ibrahim Gulshani of Cairo
+near:
+Chishtiyyah | Named after the town of Chisht in Khurasan, not after a person. | Chishti; Chishtiyya |  | سُمِّيت باسم مدينة جشت في خراسان، لا باسم شخص.
+Khalwatiyyah | Named after khalwah, going apart for worship, not after a person. | Khalwati; Halveti; Khalwatiyya |  | سُمِّيت نسبةً إلى الخلوة للعبادة، لا إلى شخص.

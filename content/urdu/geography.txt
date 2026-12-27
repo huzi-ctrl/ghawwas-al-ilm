@@ -4431,6 +4431,7 @@ cent | سینٹ
 convertible-mark | مارک
 fening | فیننگ
 agora | اگورا
+qindarka | قندارکہ
 near:
 Yen | ین | جاپان کی کرنسی ہے۔
 Yuan | یوآن | چین کی کرنسی ہے۔
@@ -4685,3 +4686,131 @@ hadan | جبل حَضَن
 near:
 Mount Qaf | کوہ قاف | افسانوی پہاڑ، حقیقی جگہ نہیں۔
 Everest | ایورسٹ | اسلامی تاریخ کا حصہ نہیں۔
+
+=== geography-city-gates
+prompt: کسی پرانے اسلامی شہر کا کوئی تاریخی دروازہ بتائیں (جیسے قاہرہ کا باب زویلہ)
+stopwords: دروازہ, گیٹ
+answers:
+bab-zuwaylah | باب زویلہ
+damascus-gate | باب العمود
+bab-al-futuh | باب الفتوح
+delhi-gate | دہلی دروازہ
+bab-al-nasr | باب النصر
+lahori-gate | لاہوری دروازہ
+kashmiri-gate | کشمیری دروازہ
+bab-tuma | باب توما
+bab-sharqi | باب شرقی
+bab-al-yaman | باب الیمن
+bab-bou-jeloud | باب بوجلود
+jaffa-gate | باب الخلیل
+golden-gate | باب الذہبی
+lions-gate | باب الاسباط
+bab-agnaou | باب اکناو
+herod-s-gate | باب الساہرہ
+dung-gate | باب المغاربہ
+zion-gate | باب النبی داؤد
+new-gate | باب الجدید
+bab-al-saghir | باب الصغیر
+bab-al-jabiyah | باب الجابیہ
+bab-al-faradis | باب الفرادیس
+bab-al-salam | باب السلام
+bab-al-faraj | باب الفرج
+bab-kisan | باب کیسان
+bab-al-khorasan | باب خراسان
+ajmeri-gate | اجمیری دروازہ
+turkman-gate | ترکمان دروازہ
+alai-darwaza | علائی دروازہ
+bhati-gate | بھاٹی دروازہ
+mochi-gate | موچی دروازہ
+roshnai-gate | روشنائی دروازہ
+bab-al-kufah | باب الکوفہ
+bab-al-basrah | باب البصرہ
+bab-al-sham | باب الشام
+bab-qinnasrin | باب قنسرین
+bab-antakiyah | باب انطاکیہ
+bab-al-hadid | باب الحدید
+bab-al-wazir | باب الوزیر
+bab-al-barqiyyah | باب البرقیہ
+bab-al-qarafah | باب القرافہ
+bab-mahrouk | باب المحروق
+bab-guissa | باب الکیسہ
+bab-semmarine | باب السمارین
+bab-doukkala | باب دکالہ
+bab-el-khemis | باب الخمیس
+bab-er-robb | باب الرب
+bab-debbagh | باب الدباغ
+akbari-gate | اکبری دروازہ
+masti-gate | مستی دروازہ
+taxali-gate | ٹکسالی دروازہ
+mori-gate | موری دروازہ
+yakki-gate | یکی دروازہ
+sheranwala-gate | شیرانوالہ دروازہ
+shah-alami-gate | شاہ عالمی دروازہ
+alamgiri-gate | عالمگیری دروازہ
+bab-al-maqam | باب المقام
+bab-al-ahmar | باب الاحمر
+bab-al-jinan | باب الجنان
+bab-al-nayrab | باب النیرب
+bab-al-qantarah | باب القنطرہ
+bab-al-sa-adah | باب السعادہ
+bab-aghmat | باب اغمات
+bab-aylan | باب ایلان
+bab-dekkakin | باب الدکاکین
+bab-segma | باب سکمہ
+nigambodh-gate | نگم بودھ دروازہ
+bab-al-qarratin | باب القراطین
+bab-moussoufa | باب مسوفہ
+bab-neffis | باب نفیس
+bab-khoukha | باب الخوخہ
+talaqi-darwaza | طلاقی دروازہ
+
+=== geography-mosque-gates
+prompt: مسجد الحرام یا مسجدِ نبوی ﷺ کا کوئی دروازہ بتائیں، موجودہ ہو یا پرانا
+stopwords: دروازہ, گیٹ, باب
+answers:
+bab-al-salam | باب السلام
+king-abd-al-aziz-gate | باب ملک عبدالعزیز
+king-fahd-gate | باب ملک فہد
+bab-jibril | باب جبریل
+bab-al-baqi | باب البقیع
+bab-al-nisa | باب النساء
+bab-al-rahmah | باب الرحمہ
+bab-al-umrah | باب العمرہ
+bab-al-safa | باب الصفا
+king-abdullah-gate | باب ملک عبداللہ
+bab-al-fath | باب الفتح
+bab-abi-bakr-al-siddiq | باب صدیق
+bab-umar-ibn-al-khattab | باب عمر بن خطاب
+bab-uthman-ibn-affan | باب عثمان بن عفان
+bab-ali-ibn-abi-talib | باب علی بن ابی طالب
+bab-bilal | باب بلال
+bab-quba | باب قبا
+bab-badr | باب بدر
+bab-uhud | باب احد
+bab-al-hijrah | باب الہجرہ
+bab-makkah | باب مکہ
+bab-bani-shaybah | باب بنی شیبہ
+bab-al-marwah | باب المروہ
+bab-ajyad | باب اجیاد
+bab-al-nabi | باب النبی
+bab-al-abbas | باب العباس
+bab-ibrahim | باب ابراہیم
+king-sa-ud-gate | باب ملک سعود
+bab-al-sultan-abd-al-majid | باب سلطان عبدالمجید
+bab-al-aqiq | باب العقیق
+bab-abi-dharr | باب ابوذر
+bab-al-madinah | باب المدینہ
+bab-al-jana-iz | باب الجنائز
+bab-al-nadwah | باب الندوہ
+bab-al-ziyadah | باب الزیادہ
+bab-atikah | باب عاتکہ
+bab-al-hazwarah | باب الحزورہ
+bab-al-duraybah | باب الدریبہ
+bab-al-mahkamah | باب المحکمہ
+bab-al-sulaymaniyyah | باب السلیمانیہ
+bab-al-qutbi | باب القطبی
+bab-al-da-udiyyah | باب الداؤدیہ
+bab-bazan | باب بازان
+bab-al-suddah | باب السدہ
+bab-al-basitiyyah | باب الباسطیہ
+bab-al-mujahidiyyah | باب المجاہدیہ

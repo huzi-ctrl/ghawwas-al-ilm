@@ -1116,6 +1116,13 @@ mukashafat-al-qulub | مکاشفۃ القلوب
 qanun-al-ta-wil | قانون التاویل
 sirr-al-alamayn | سر العالمین
 ghayat-al-ghawr | غایۃ الغور
+fatawa-al-ghazali | فتاویٰ غزالی
+asas-al-qiyas | اساس القیاس
+haqiqat-al-qawlayn | حقیقۃ القولین
+tahsin-al-ma-akhidh | تحصین المآخذ
+al-radd-al-jamil | الرد الجمیل
+zad-i-akhirat | زادِ آخرت
+fatihat-al-ulum | فاتحۃ العلوم
 near:
 Tahafut al-Tahafut | تہافت التہافت | غزالی کے جواب میں ابن رشد کی کتاب۔
 Al-Shifa | الشفا; کتاب الشفا | ابن سینا کی انسائیکلوپیڈیا یا نبی ﷺ پر قاضی عیاض کی کتاب۔
@@ -2346,6 +2353,11 @@ juz-fi-i-tiqad-al-salaf-fi-al-huruf-wa-al-aswat | جزء فیہ ذکر اعتق�
 tabaqat-al-fuqaha-al-shafi-iyyah | طبقات الفقہاء الشافعیہ
 hizb-al-nawawi | حزب الامام النووی
 al-maqasid | المقاصد فی بیان ما یجب معرفتہ من الدین | المقاصد
+manaqib-al-shafi-i | مناقب الشافعی
+mas-alat-takhmis-al-ghana-im | مسئلۃ تخمیس الغنائم
+al-nukat-ala-al-wasit | النکت علی الوسیط
+muhimmat-al-ahkam | مہمات الاحکام
+jami-al-sunnah | جامع السنہ
 near:
 Fath al-Bari | فتح الباری | بخاری پر ابن حجر عسقلانی کی شرح؛ امام نووی کی بڑی شرح مسلم پر ہے۔
 Bulugh al-Maram | بلوغ المرام | ابن حجر عسقلانی کی ہے، نووی کی نہیں۔
@@ -5240,3 +5252,159 @@ ghusl-al-jumu-ah | غسل الجمعہ
 mu-jam-al-ruwah-an-shu-bah | معجم الرواۃ عن شعبہ
 near:
 Al-Sunan al-Kubra (al-Nasa'i) | نسائی کی سنن کبریٰ | نسائی کی السنن الکبریٰ کا بھی یہی نام ہے؛ بیہقی کی کتاب زیادہ بڑی ہے
+
+=== books-albani
+prompt: محمد ناصر الدین البانی کی کوئی کتاب بتائیں
+stopwords: کتاب
+answers:
+silsilat-al-ahadith-al-sahihah | سلسلۃ الاحادیث الصحیحہ | سلسلہ صحیحہ
+sifat-salat-al-nabi | صفۃ صلاۃ النبی | نمازِ نبوی
+silsilat-al-ahadith-al-da-ifah | سلسلۃ الاحادیث الضعیفہ | سلسلہ ضعیفہ
+irwa-al-ghalil | ارواء الغلیل
+sahih-al-targhib-wa-al-tarhib | صحیح الترغیب والترہیب
+sahih-al-jami-al-saghir | صحیح الجامع الصغیر | صحیح الجامع
+adab-al-zifaf | آداب الزفاف
+ahkam-al-jana-iz | احکام الجنائز
+da-if-al-jami-al-saghir | ضعیف الجامع الصغیر | ضعیف الجامع
+da-if-al-targhib-wa-al-tarhib | ضعیف الترغیب والترہیب
+sahih-al-adab-al-mufrad | صحیح الادب المفرد
+tamam-al-minnah | تمام المنہ
+tahdhir-al-sajid | تحذیر الساجد
+qiyam-ramadan | قیام رمضان
+salat-al-tarawih | صلاۃ التراویح
+al-tawassul | التوسل | توسل
+jilbab-al-mar-ah-al-muslimah | جلباب المراۃ المسلمہ
+ghayat-al-maram | غایۃ المرام
+hajjat-al-nabi | حجۃ النبی
+mukhtasar-sahih-al-bukhari | مختصر صحیح بخاری
+sahih-sunan-abi-dawud | صحیح سنن ابی داؤد
+tahrim-alat-al-tarab | تحریم آلات الطرب
+manasik-al-hajj-wa-al-umrah | مناسک الحج والعمرہ
+khutbat-al-hajah | خطبۃ الحاجہ
+da-if-sunan-abi-dawud | ضعیف سنن ابی داؤد | ضعیف ابی داؤد
+sahih-sunan-al-nasa-i | صحیح سنن نسائی
+da-if-sunan-al-tirmidhi | ضعیف سنن ترمذی
+da-if-al-adab-al-mufrad | ضعیف الادب المفرد
+al-ta-liqat-al-hisan | التعلیقات الحسان
+hukm-tarik-al-salah | حکم تارک الصلاۃ
+fitnat-al-takfir | فتنۃ التکفیر
+qissat-al-masih-al-dajjal | قصۃ المسیح الدجال
+al-isra-wa-al-mi-raj | الاسراء والمعراج
+manzilat-al-sunnah-fi-al-islam | منزلۃ السنہ فی الاسلام
+al-hadith-hujjah-bi-nafsih | الحدیث حجۃ بنفسہ
+al-thamar-al-mustatab | الثمر المستطاب
+al-ajwibah-al-nafi-ah | الاجوبۃ النافعہ
+nasb-al-majaniq | نصب المجانیق
+al-radd-al-mufhim | الرد المفحم
+fiqh-al-waqi | فقہ الواقع
+takhrij-mushkilat-al-faqr | تخریج مشکلۃ الفقر
+takhrij-fada-il-al-sham | تخریج احادیث فضائل الشام
+sahih-mawarid-al-zam-an | صحیح موارد الظمآن
+sahih-al-sirah-al-nabawiyyah | صحیح السیرۃ النبویہ
+salat-al-idayn-fi-al-musalla | صلاۃ العیدین فی المصلی
+kashf-al-niqab | کشف النقاب
+al-radd-ala-al-ta-aqqub-al-hathith | الرد علی التعقیب الحثیث
+naqd-nusus-hadithiyyah | نقد نصوص حدیثیہ
+difa-an-al-hadith-al-nabawi | دفاع عن الحدیث النبوی
+
+=== books-ibn-uthaymin
+prompt: محمد بن صالح العثیمین کی کوئی کتاب بتائیں، ان کی لکھی ہوئی یا ان کے دروس سے جمع کی گئی
+stopwords: کتاب, شرح
+answers:
+sharh-riyad-al-salihin | شرح ریاض الصالحین
+sharh-thalathat-al-usul | شرح ثلاثۃ الاصول
+al-sharh-al-mumti | الشرح الممتع
+al-qawl-al-mufid | القول المفید
+sharh-al-aqidah-al-wasitiyyah | شرح عقیدہ واسطیہ
+al-qawa-id-al-muthla | القواعد المثلیٰ
+sharh-al-arba-in-al-nawawiyyah | شرح اربعین نوویہ
+al-usul-min-ilm-al-usul | الاصول من علم الاصول
+majalis-shahr-ramadan | مجالس شہر رمضان | مجالس رمضان
+usul-fi-al-tafsir | اصول فی التفسیر
+mustalah-al-hadith | مصطلح الحدیث
+kitab-al-ilm | کتاب العلم
+fatawa-arkan-al-islam | فتاویٰ ارکان الاسلام
+aqidat-ahl-al-sunnah-wa-al-jama-ah | عقیدہ اہل السنہ والجماعہ
+risalat-al-hijab | رسالۃ الحجاب
+makarim-al-akhlaq | مکارم الاخلاق
+fiqh-al-ibadat | فقہ العبادات
+tafsir-juz-amma | تفسیر جزء عم
+majmu-fatawa-wa-rasa-il-al-uthaymin | مجموع فتاویٰ و رسائل العثیمین
+fath-dhi-al-jalal-wa-al-ikram | فتح ذی الجلال والاکرام | شرح بلوغ المرام
+sharh-kashf-al-shubuhat | شرح کشف الشبہات
+sharh-al-safariniyyah | شرح عقیدہ سفارینیہ
+sharh-al-bayquniyyah | شرح منظومہ بیقونیہ
+sharh-muqaddimat-al-tafsir | شرح مقدمۃ التفسیر
+liqa-al-bab-al-maftuh | لقاء الباب المفتوح
+al-liqa-al-shahri | اللقاء الشہری
+zad-al-da-iyah-ila-allah | زاد الداعیہ الی اللہ
+hukm-tarik-al-salah | حکم تارک الصلاۃ
+al-zawaj | الزواج
+al-manahi-al-lafziyyah | المناہی اللفظیہ
+al-khilaf-bayna-al-ulama | الخلاف بین العلماء
+risalah-fi-al-dima-al-tabi-iyyah | رسالہ فی الدماء الطبیعیہ
+al-diya-al-lami | الضیاء اللامع
+fatawa-nur-ala-al-darb | فتاویٰ نور علی الدرب
+tashil-al-fara-id | تسہیل الفرائض
+fath-rabb-al-bariyyah | فتح رب البریہ
+ahkam-al-udhiyah-wa-al-dhakah | احکام الاضحیہ والذکاۃ
+taqrib-al-tadmuriyyah | تقریب التدمریہ
+al-ibda-fi-kamal-al-shar | الابداع فی کمال الشرع
+sharh-alfiyyat-ibn-malik | شرح الفیہ ابن مالک
+risalah-fi-sujud-al-sahw | رسالہ فی سجود السہو
+risalah-fi-zakat-al-huliyy | رسالہ فی زکاۃ الحلی
+risalah-fi-al-qada-wa-al-qadar | رسالہ فی القضاء والقدر
+al-mudayanah | المداینہ
+al-muntaqa-min-fara-id-al-fawa-id | المنتقیٰ من فرائد الفوائد
+minhaj-ahl-al-sunnah-fi-al-aqidah-wa-al-amal | منہاج اہل السنہ والجماعہ
+al-manhaj-li-murid-al-umrah-wa-al-hajj | المنہج لمرید العمرۃ والحج
+mukhtasar-mughni-al-labib | مختصر مغنی اللبیب
+al-dhikr-al-thamin | الذکر الثمین
+buhuth-fi-al-mash-ala-al-khuffayn | بحوث فی المسح علی الخفین
+al-fatawa-al-dhahabiyyah | الفتاویٰ الذہبیہ
+ta-awun-al-du-at | تعاون الدعاۃ
+
+=== books-ihya
+prompt: امام غزالی کی «احیاء علوم الدین» کی چالیس کتابوں میں سے کوئی ایک بتائیں
+stopwords: کتاب, بیان, آداب, مذمت
+answers:
+the-book-of-knowledge | علم
+repentance | توبہ
+remembrance-of-death | موت کی یاد | ذکرِ موت
+secrets-of-prayer | نماز کے اسرار | نماز
+secrets-of-fasting | روزے کے اسرار | روزہ
+secrets-of-zakah | زکوٰۃ کے اسرار | زکوٰۃ
+secrets-of-hajj | حج کے اسرار | حج
+patience-and-thankfulness | صبر اور شکر | صبر; شکر
+fear-and-hope | خوف اور امید
+purification-and-its-secrets | طہارت کے اسرار | طہارت
+foundations-of-belief | عقائد کے اصول | قواعد العقائد
+manners-of-reciting-the-qur-an | تلاوتِ قرآن کے آداب | تلاوت
+remembrance-and-supplications | اذکار اور دعائیں | ذکر; دعا
+manners-of-eating | کھانے کے آداب | کھانا
+manners-of-marriage | نکاح کے آداب | نکاح
+harms-of-the-tongue | زبان کی آفتیں | زبان
+love-longing-and-contentment | محبت، شوق، انس اور رضا | محبت
+poverty-and-doing-without | فقر اور زہد | زہد
+tawhid-and-trust-in-allah | توحید اور توکل | توکل
+intention-sincerity-and-truth | نیت، صدق اور اخلاص | نیت; اخلاص
+earning-and-livelihood | کمائی کے احکام | کسبِ معاش
+the-lawful-and-the-unlawful | حلال اور حرام
+commanding-good-and-forbidding-evil | نیکی کا حکم اور برائی سے روکنا | امر بالمعروف
+manners-of-travel | سفر کے آداب | سفر
+friendship-and-company | دوستی اور میل جول کے آداب | صحبت
+wonders-of-the-heart | دل کے عجائبات | عجائب القلب
+training-the-self | نفس کی تربیت | ریاضتِ نفس
+anger-hatred-and-envy | غصہ، کینہ اور حسد | غصہ; حسد
+blame-of-the-world | دنیا کی مذمت
+pride-and-self-admiration | تکبر اور خود پسندی | تکبر
+reflection | غور و فکر | تفکر
+status-and-showing-off | جاہ اور ریا | ریا
+living-apart | عزلت | تنہائی
+breaking-the-two-desires | پیٹ اور شرم گاہ کی شہوت | شہوتیں
+wealth-and-miserliness | مال اور بخل کی مذمت | بخل
+watching-and-calling-oneself-to-account | مراقبہ اور محاسبہ | محاسبہ
+manners-of-living-and-the-prophet-s-character | رہن سہن کے آداب اور اخلاقِ نبوی | اخلاقِ نبوت
+self-delusion | غرور کی مذمت | خود فریبی; دھوکا
+listening-and-ecstasy | سماع اور وجد | سماع
+order-of-daily-litanies | اوراد کی ترتیب | اوراد

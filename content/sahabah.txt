@@ -53,6 +53,17 @@ Abu Salamah | أبو سلمة | 'Abdullah ibn 'Abd al-Asad; Abdullah ibn Abdul A
 'Abdullah ibn Abi Umayyah | عبد الله بن أبي أمية |  |  | Check in: Ibn Sa'd, al-Tabaqat (those who accepted Islam at the conquest and after); Ibn Hisham, al-Sirah (the year of delegations)
 'Abdullah ibn Khalid ibn Asid | عبد الله بن خالد بن أسيد |  |  | Check in: Ibn Sa'd, al-Tabaqat (those who accepted Islam at the conquest and after); Ibn Hisham, al-Sirah (the year of delegations)
 'Abdullah ibn al-Harith ibn Jaz' | عبد الله بن الحارث بن جزء | Ibn Jaz; Abdullah ibn al-Harith al-Zubaydi |  | Check in: Ibn 'Abd al-Hakam, Futuh Misr wa Akhbaruha; al-Suyuti, Husn al-Muhadarah (the Companions who came to Egypt)
+'Abdullah ibn al-Sa'ib | عبد الله بن السائب | Ibn al-Saib; Abdullah ibn as-Saib | Reciter of the people of Makkah | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Tariq | عبد الله بن طارق | Abdullah bin Tariq | Killed after the betrayal at al-Raji' | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn al-Shikhkhir | عبد الله بن الشخير | Abdullah ibn ash-Shikhkhir; Ibn al-Shikhir | Of Banu 'Amir; father of the scholar Mutarrif | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Yazid al-Khatmi | عبد الله بن يزيد الخطمي | Abdullah ibn Yazid | Of the Ansar; governor of Kufah for Ibn al-Zubayr | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Khubayb | عبد الله بن خبيب | Abdullah bin Khubayb | Taught to recite the last three surahs morning and evening | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Abi Rabi'ah | عبد الله بن أبي ربيعة | Abdullah ibn Abi Rabia | Of Banu Makhzum; the Prophet ﷺ borrowed from him before Hunayn | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Suraqah | عبد الله بن سراقة | Abdullah bin Suraqa | Of Banu 'Adi, brother of 'Amr ibn Suraqah | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Hubshi | عبد الله بن حبشي | Abdullah ibn Hubshi al-Khath'ami | Of Khath'am; asked which deeds are best | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Budayl | عبد الله بن بديل | Abdullah ibn Budayl ibn Warqa | Son of Budayl ibn Warqa'; killed at Siffin | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn 'Adi ibn al-Hamra' | عبد الله بن عدي بن الحمراء | Abdullah ibn Adi | Told what the Prophet ﷺ said on leaving Makkah | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
+'Abdullah ibn Abi al-Jad'a' | عبد الله بن أبي الجدعاء | Ibn Abi al-Jada | Of Banu Tamim, some say 'Abd al-Qays | Check in: Ibn Hajar, al-Isabah, under the name 'Abdullah
 level: 6
 'Abdullah ibn Abi Hadrad | عبد الله بن أبي حدرد | Ibn Abi Hadrad; Abdullah ibn Abi Hadrad al-Aslami | Of Aslam; present at al-Hudaybiyyah
 'Abdullah ibn Zayd ibn 'Asim | عبد الله بن زيد بن عاصم | 'Abdullah ibn Zayd al-Mazini; Abdullah ibn Zaid ibn Asim | Narrated the description of the Prophet's wudu'; not the Companion who saw the adhan in a dream
@@ -3690,3 +3701,123 @@ Abu Hurayrah | He died about 57 to 59 AH. | Abu Huraira |  | توفي بين س�
 Mu'awiyah | He died in Rajab 60 AH. | Muawiya |  | توفي في رجب سنة 60 هـ.
 Sa'd ibn Abi Waqqas | He died about 55 AH. | Saad |  | توفي نحو سنة 55 هـ.
 Al-Hasan ibn 'Ali | He died about 50 AH. | Hasan |  | توفي نحو سنة 50 هـ.
+
+=== sahabah-quran-reciters
+prompt: Name a Companion renowned for reciting, teaching or compiling the Qur'an
+ar: اذكر صحابيًّا اشتهر بقراءة القرآن أو تعليمه أو جمعه
+difficulty: medium
+source: Al-Suyuti, al-Itqan, type 20 (shamela.ws/book/11728, pp. 241 to 244), with the hadith named for each Companion
+stopwords: sayyiduna, hazrat
+answers:
+level: 1
+@abdullah-ibn-masud 'Abdullah ibn Mas'ud | عبد الله بن مسعود | Ibn Masud; Ibn Mas'ood; Abdullah ibn Masud | One of the four the Prophet ﷺ said to learn the Qur'an from. | Sahih al-Bukhari 3758
+@uthman-ibn-affan 'Uthman ibn 'Affan | عثمان بن عفان | Uthman; Othman; Usman | Had the standard copies of the mushaf written and sent out. | Sahih al-Bukhari 4987
+level: 2
+@zayd-ibn-thabit Zayd ibn Thabit | زيد بن ثابت | Zaid bin Thabit; Zayd | Gathered the Qur'an under Abu Bakr and wrote out 'Uthman's copies. | Sahih al-Bukhari 4986; 5003
+@ubayy-ibn-kab Ubayy ibn Ka'b | أبي بن كعب | Ubay ibn Kaab; Ubayy | Named the best reciter among the Companions. | Sahih al-Bukhari 3758; Jami' at-Tirmidhi 3790
+@abu-bakr-al-siddiq Abu Bakr al-Siddiq | أبو بكر الصديق | Abu Bakr; Abu Bakar | Ordered the first compilation of the Qur'an. | Sahih al-Bukhari 4986
+level: 3
+@ali-ibn-abi-talib 'Ali ibn Abi Talib | علي بن أبي طالب | Ali | Among the Companions to whom the readings of the Qur'an trace back. | Al-Dhahabi, Ma'rifat al-Qurra' al-Kibar
+@muadh-ibn-jabal Mu'adh ibn Jabal | معاذ بن جبل | Muadh; Muadh bin Jabal |  | Sahih al-Bukhari 3758; 5003
+@abu-musa-al-ashari Abu Musa al-Ash'ari | أبو موسى الأشعري | Abu Musa | Praised for a voice like 'one of the flutes of the family of Dawud'. | Sahih al-Bukhari 5048
+@abdullah-ibn-abbas 'Abdullah ibn 'Abbas | عبد الله بن عباس | Ibn Abbas | Known as the interpreter of the Qur'an (tarjuman al-Qur'an). | Sahih al-Bukhari 75
+@umar-ibn-al-khattab 'Umar ibn al-Khattab | عمر بن الخطاب | Umar; Omar | Urged Abu Bakr to compile the Qur'an. | Sahih al-Bukhari 4986
+'Abdullah ibn 'Umar | عبد الله بن عمر | Ibn Umar | Learnt it all and recited it every night, until told to take a month over it
+Abu Hurayrah | أبو هريرة | Abu Huraira | He read to Ubayy ibn Ka'b
+'A'ishah | عائشة بنت أبي بكر | Aisha; Ayesha; Aisha bint Abi Bakr | Counted by Abu 'Ubayd among the reciters
+Hafsah | حفصة بنت عمر | Hafsa; Hafsa bint Umar | Counted by Abu 'Ubayd among the reciters; the first compiled sheets were kept with her
+level: 4
+@salim-mawla-abi-hudhayfah Salim mawla Abi Hudhayfah | سالم مولى أبي حذيفة | Salim | One of the four the Prophet ﷺ said to learn the Qur'an from. | Sahih al-Bukhari 3758
+@abu-al-darda Abu al-Darda' | أبو الدرداء | Abu Darda; Abu ad-Darda |  | Sahih al-Bukhari 5004
+@musab-ibn-umayr Mus'ab ibn 'Umayr | مصعب بن عمير | Musab; Musab ibn Umair | Sent to teach the Qur'an in Madinah before the Hijrah. | Sahih al-Bukhari 3925
+Hudhayfah ibn al-Yaman | حذيفة بن اليمان | Hudhayfah; Huzaifa ibn al-Yaman; Huzayfah | Counted by Abu 'Ubayd among the reciters
+'Abdullah ibn 'Amr ibn al-'As | عبد الله بن عمرو بن العاص | Ibn Amr; Abdullah ibn Amr | Counted by Abu 'Ubayd among the reciters
+'Abdullah ibn al-Zubayr | عبد الله بن الزبير | Ibn al-Zubayr; Ibn Zubair | He helped to write out 'Uthman's copies | Sahih al-Bukhari 4987
+Umm Salamah | أم سلمة | Umm Salama; Hind bint Abi Umayyah | Counted by Abu 'Ubayd among the reciters
+Talhah ibn 'Ubaydillah | طلحة بن عبيد الله | Talha; Talha ibn Ubaydullah | Counted by Abu 'Ubayd among the reciters
+Sa'd ibn Abi Waqqas | سعد بن أبي وقاص | Saad ibn Abi Waqqas; Sad bin Abi Waqas | Counted by Abu 'Ubayd among the reciters
+Abu Ayyub al-Ansari | أبو أيوب الأنصاري | Abu Ayyub; Khalid ibn Zayd | Named by Muhammad ibn Ka'b al-Qurazi among five Ansar who gathered it
+level: 5
+@abu-zayd-al-ansari Abu Zayd al-Ansari | أبو زيد الأنصاري | Abu Zayd; Abu Zaid; Qays ibn al-Sakan | One of four Ansar who gathered the whole Qur'an in the Prophet's lifetime. | Sahih al-Bukhari 5003
+@ibn-umm-maktum Ibn Umm Maktum | ابن أم مكتوم | Abdullah ibn Umm Maktum | Taught the Qur'an in Madinah with Mus'ab. | Sahih al-Bukhari 3925
+@ubadah-ibn-al-samit 'Ubadah ibn al-Samit | عبادة بن الصامت | Ubadah; Ubadah bin Samit | Taught the people of the Suffah. | Sunan Abi Dawud 3416
+Umm Waraqah | أم ورقة بنت عبد الله | Umm Waraqa; Umm Waraqah bint Abdullah | She had gathered the Qur'an, and led her household in prayer
+'Abdullah ibn al-Sa'ib | عبد الله بن السائب | Ibn al-Saib | The reciter of the people of Makkah
+Fadalah ibn 'Ubayd | فضالة بن عبيد | Fadala ibn Ubayd | Of the Ansar; counted by Abu 'Ubayd
+Sa'd ibn 'Ubayd | سعد بن عبيد | Sad al-Qari; Saad ibn Ubayd | Named by al-Sha'bi among six who gathered it
+@tamim-al-dari Tamim al-Dari | تميم الداري | Tamim | 'Umar appointed him with Ubayy to lead the night prayer in Ramadan. | Al-Muwatta', Kitab al-Salat fi Ramadan
+@uqbah-ibn-amir 'Uqbah ibn 'Amir | عقبة بن عامر | Uqba ibn Amir | A celebrated reciter and scholar of the Qur'an in Egypt. | Al-Dhahabi, Siyar A'lam al-Nubala'
+Mujammi' ibn Jariyah | مجمع بن جارية | Mujamma ibn Jariyah | Named by al-Sha'bi; he had learnt all but two or three surahs
+level: 6
+Maslamah ibn Mukhallad | مسلمة بن مخلد | Maslama ibn Mukhallad | Of the Ansar; counted by Abu 'Ubayd
+Qays ibn Abi Sa'sa'ah | قيس بن أبي صعصعة | Qays ibn Abi Sasaah | Counted by Ibn Abi Dawud among those who gathered it
+near:
+Khalid ibn al-Walid | Renowned as a commander rather than a reciter. | Khalid; Khalid bin Waleed |  | اشتهر قائدًا لا قارئًا.
+
+=== sahabah-uhud-martyrs
+prompt: Name a Companion martyred at the Battle of Uhud
+ar: اذكر صحابيًّا استشهد في غزوة أحد
+difficulty: hard
+source: Ibn Hisham, al-Sirah al-Nabawiyyah, the martyrs of Uhud (shamela.ws/book/23833, pp. 859 to 864)
+stopwords: sayyiduna, hazrat
+answers:
+level: 1
+@hamzah-ibn-abd-al-muttalib Hamzah ibn 'Abd al-Muttalib | حمزة بن عبد المطلب | Hamza; Hamzah; Sayyid al-Shuhada
+@musab-ibn-umayr Mus'ab ibn 'Umayr | مصعب بن عمير | Musab; Musab ibn Umair
+level: 2
+@hanzalah-ibn-abi-amir Hanzalah ibn Abi 'Amir | حنظلة بن أبي عامر | Hanzala; Hanzalah; Ghasil al-Malaikah | Called 'the one washed by the angels'.
+@abdullah-ibn-jahsh 'Abdullah ibn Jahsh | عبد الله بن جحش | Abdullah bin Jahsh
+@anas-ibn-al-nadr Anas ibn al-Nadr | أنس بن النضر | Anas ibn Nadr | Uncle of Anas ibn Malik
+level: 3
+@sad-ibn-al-rabi Sa'd ibn al-Rabi' | سعد بن الربيع | Saad ibn Rabi
+@amr-ibn-al-jamuh 'Amr ibn al-Jamuh | عمرو بن الجموح | Amr ibn Jamuh
+@abdullah-ibn-amr-ibn-haram 'Abdullah ibn 'Amr ibn Haram | عبد الله بن عمرو بن حرام | Abdullah ibn Amr ibn Haram; Father of Jabir
+'Abdullah ibn Jubayr | عبد الله بن جبير | Abdullah bin Jubair | Commander of the archers
+Malik ibn Sinan | مالك بن سنان | Father of Abu Sa'id al-Khudri | Father of Abu Sa'id al-Khudri
+level: 4
+@al-yaman-father-of-hudhayfah Al-Yaman, father of Hudhayfah | اليمان | Al-Yaman; Yaman; Husayl ibn Jabir; Father of Hudhayfah
+@usayrim-amr-ibn-thabit Usayrim | الأصيرم | Al-Usayrim; Amr ibn Thabit; عمرو بن ثابت | Entered Paradise without praying a single prayer.
+@shammas-ibn-uthman Shammas ibn 'Uthman | شماس بن عثمان | Shammas
+@kharijah-ibn-zayd Kharijah ibn Zayd | خارجة بن زيد | Kharija ibn Zayd | Buried in one grave with Sa'd ibn al-Rabi'
+Khallad ibn 'Amr ibn al-Jamuh | خلاد بن عمرو بن الجموح | Khallad ibn Amr; Khallad | Fell with his father 'Amr
+Dhakwan ibn 'Abd Qays | ذكوان بن عبد قيس | Dhakwan; Zakwan ibn Abd Qays
+Al-Mujadhdhar ibn Dhiyad | المجذر بن ذياد | Mujadhdhar; Al-Mujazzar
+'Amr ibn Mu'adh | عمرو بن معاذ | Amr ibn Muadh ibn al-Numan | Brother of Sa'd ibn Mu'adh
+Aws ibn Thabit | أوس بن ثابت | Aws bin Thabit | Brother of Hassan ibn Thabit
+@khaythamah Khaythamah | خيثمة | Khaythama; Khaithama | Father of Sa'd ibn Khaythamah, who fell at Badr.
+'Umarah ibn Ziyad | عمارة بن زياد بن السكن | Umara ibn Ziyad; Umarah ibn Ziyad ibn al-Sakan
+level: 5
+Al-Nu'man ibn Malik | النعمان بن مالك | Numan ibn Malik
+Al-'Abbas ibn 'Ubadah | العباس بن عبادة بن نضلة | Abbas ibn Ubadah ibn Nadlah; Abbas ibn Ubada
+Sahl ibn Qays | سهل بن قيس | Sahl bin Qays
+Thabit ibn Waqsh | ثابت بن وقش | Thabit ibn Waqash | Father of Usayrim
+Rifa'ah ibn Waqsh | رفاعة بن وقش | Rifaa ibn Waqsh
+Salamah ibn Thabit | سلمة بن ثابت بن وقش | Salama ibn Thabit | Brother of Usayrim
+'Abdullah ibn Salamah | عبد الله بن سلمة | Abdullah ibn Salima; Abdullah ibn Salama | Of Banu al-'Ajlan
+'Ubayd ibn al-Tayyihan | عبيد بن التيهان | Atik ibn al-Tayyihan; Ubayd ibn al-Tayhan | Some call him 'Atik
+Rifa'ah ibn 'Amr | رفاعة بن عمرو | Rifaa ibn Amr
+Aws ibn al-Arqam | أوس بن الأرقم | Aws ibn Arqam | Brother of Zayd ibn al-Arqam
+Unays ibn Qatadah | أنيس بن قتادة | Unays ibn Qatada
+Nawfal ibn 'Abdullah | نوفل بن عبد الله | Nawfal bin Abdullah
+Qays ibn 'Amr | قيس بن عمرو | Qays bin Amr | Fell with his father 'Amr ibn Qays
+'Amr ibn Qays | عمرو بن قيس | Amr bin Qays | Fell with his son Qays
+Sulaym ibn al-Harith | سليم بن الحارث | Sulaim ibn al-Harith
+Al-Harith ibn Aws ibn Mu'adh | الحارث بن أوس بن معاذ | Harith ibn Aws | Nephew of Sa'd ibn Mu'adh
+Iyas ibn Aws | إياس بن أوس | Iyas ibn Aws ibn Atik
+Sayfi ibn Qayzi | صيفي بن قيظي | Sayfi ibn Qaydhi
+Hubab ibn Qayzi | حباب بن قيظي | Habbab ibn Qayzi; Hubab ibn Qaydhi
+'Abbad ibn Sahl | عباد بن سهل | Abbad bin Sahl
+'Antarah, freedman of Sulaym | عنترة مولى سليم بن عمرو | Antara; Antarah
+Kaysan of Banu Mazin | كيسان | Kaysan; Kaisan
+Damrah of Juhaynah | ضمرة | Damra; Damrah al-Juhani
+level: 6
+Abu Ayman, freedman of 'Amr ibn al-Jamuh | أبو أيمن مولى عمرو بن الجموح | Abu Ayman
+Thaqf ibn Farwah | ثقف بن فروة | Thaqf ibn Farwa
+near:
+Ja'far ibn Abi Talib | Martyred at Mu'tah. | Jafar |  | استشهد في مؤتة.
+Zayd ibn Harithah | Martyred at Mu'tah. | Zayd ibn Haritha |  | استشهد في مؤتة.
+'Abdullah ibn Rawahah | Martyred at Mu'tah. | Ibn Rawahah |  | استشهد في مؤتة.
+'Ubaydah ibn al-Harith | Died of wounds from Badr. | Ubaydah |  | مات من جراحه في بدر.
+Sumayyah | The first martyr of Islam, killed in Makkah. | Sumaya |  | أول شهيدة في الإسلام، قُتلت بمكة.
+Sa'd ibn Mu'adh | Died of a wound from the Battle of the Trench. | Saad ibn Muadh |  | مات من جرح أصابه في غزوة الخندق.
+Talhah ibn 'Ubaydillah | Badly wounded shielding the Prophet at Uhud, but survived. | Talha |  | جُرح جرحًا شديدًا وهو يحمي النبي يوم أحد، لكنه عاش.

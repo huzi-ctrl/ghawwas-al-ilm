@@ -4983,6 +4983,7 @@ Qapik | قبيك | Gapik; Qepik | A hundredth of the Azerbaijani manat
 Pul | بول | Puli | A hundredth of the afghani
 Fening | فينينغ | Feninga; Pfennig | Bosnia and Herzegovina: a hundredth of a mark
 Agora | أغورة | Agorot | Palestine: a hundredth of a shekel
+Qindarka | كيندارك | Qindarke; Qindar | A hundredth of the Albanian lek | Check in: the central bank's own page
 level: 6
 Diram | ديرام | Dirams | A hundredth of the Tajik somoni
 Butut | بوتوت | Bututs | A hundredth of the Gambian dalasi
@@ -5114,3 +5115,151 @@ near:
 Istanbul | That is today's name; give its old one. |  |  | هذا اسمها اليوم؛ اذكر اسمها القديم.
 Madinah | That is today's name; give an old one. | Medina |  | هذا اسمها اليوم؛ اذكر اسمًا قديمًا لها.
 Atlantis | A legend, not a city of the Muslim world. |  |  | أسطورة، وليست من مدن العالم الإسلامي.
+
+=== geography-city-gates
+prompt: Name a historic gate of an old Muslim city (like Bab Zuwaylah in Cairo)
+ar: اذكر بابًا تاريخيًا من أبواب المدن الإسلامية القديمة (كباب زويلة في القاهرة)
+difficulty: medium
+source: The Wikipedia articles on each city's walls: Gates of Cairo, Ancient City of Damascus, Gates of Jerusalem, Ancient City of Aleppo, Fortifications of Fez, Walls of Marrakesh, Gates of Delhi, Walled City of Lahore, Round city of Baghdad
+note: Some gates have fallen; some names are shared by several cities.
+stopwords: gate, the, بوابة
+answers:
+level: 1
+Bab Zuwaylah | باب زويلة | Bab Zuweila; Bab Zuwayla; Bab Zuwaila | Cairo; built in 1092, under the Fatimids
+Damascus Gate | باب العمود | Bab al-Amud; Bab al-Amoud; Damascus Gate Jerusalem | Jerusalem
+Bab al-Futuh | باب الفتوح | Bab al-Futooh; Bab el-Futuh; Bab Ftouh; Bab Ftuh | In Cairo, and in Fez
+Delhi Gate | بوابة دلهي | Dehli Darwaza; Dilli Darwaza | In Lahore, and another in Old Delhi
+Bab al-Nasr | باب النصر | Bab an-Nasr; Gate of Victory; Bab el-Nasr | In Cairo, and another in Aleppo
+level: 2
+Lahori Gate | بوابة لاهور | Lahori Darwaza; Lohari Gate; Lohari Darwaza; Lahore Gate | Delhi's Red Fort and city; Lahore has a Lohari Gate
+Kashmiri Gate | بوابة كشمير | Kashmiri Darwaza; Kashmere Gate | In Delhi, and another in Lahore
+Bab Tuma | باب توما | Bab Touma; Gate of Thomas; St Thomas Gate | Damascus
+Bab Sharqi | الباب الشرقي | Eastern Gate; Bab al-Sharqi; Bab Sharki | Damascus
+Bab al-Yaman | باب اليمن | Bab al-Yemen; Bab ul Yaman; Gate of Yemen | San'a'
+Bab Bou Jeloud | باب بوجلود | Bab Boujloud; Bab Bu Jallud; Blue Gate; Bou Jeloud | Fez
+Jaffa Gate | باب الخليل | Bab al-Khalil; Hebron Gate; Jaffa | Jerusalem
+Golden Gate | الباب الذهبي | Bab al-Dhahabi; Bab al-Rahmah; Bab al-Rahma | Jerusalem, on the east side of al-Aqsa; long closed
+Lions' Gate | باب الأسباط | Bab al-Asbat; Lion's Gate; St Stephen's Gate; Bab Sitti Maryam | Jerusalem
+Bab Agnaou | باب أكناو | Bab Agnaw; Bab Agnao; Agnaou | Marrakesh, built under the Almohads
+level: 3
+Herod's Gate | باب الساهرة | Bab al-Sahirah; Bab al-Zahra; Bab al-Sahira | Jerusalem
+Dung Gate | باب المغاربة | Bab al-Magharibah; Bab al-Maghariba; Mughrabi Gate; Moroccan Gate | Jerusalem
+Zion Gate | باب النبي داود | Bab al-Nabi Dawud; Bab an-Nabi Daoud | Jerusalem
+New Gate | الباب الجديد | Al-Bab al-Jadid; Bab al-Jadid; Bab Jdid | Jerusalem, opened in 1887; Marrakesh and Fez have a Bab Jdid
+Bab al-Saghir | الباب الصغير | Bab as-Saghir; Small Gate; Bab Saghir | Damascus; its cemetery holds Companions' graves
+Bab al-Jabiyah | باب الجابية | Bab al-Jabiya; Jabiyah Gate | Damascus
+Bab al-Faradis | باب الفراديس | Gate of Paradise; Bab Faradis | Damascus
+Bab al-Salam (Damascus) | باب السلام | Bab al-Salam; Bab as-Salam; Gate of Peace | Damascus
+Bab al-Faraj | باب الفرج | Bab Faraj; Gate of Deliverance | Damascus, Aleppo and Fatimid Cairo each had one
+Bab Kisan | باب كيسان | Bab Keisan; Kisan Gate | Damascus
+Bab al-Khorasan | باب خراسان | Bab Khurasan; Khurasan Gate; Khorasan Gate | The round city of Baghdad
+Ajmeri Gate | بوابة أجمير | Ajmeri Darwaza | Delhi
+Turkman Gate | بوابة تركمان | Turkman Darwaza; Turkuman Gate | Delhi
+Alai Darwaza | بوابة علائي | Alai Gate; Alai Darwazah | The Qutb complex in Delhi, built in 1311
+Bhati Gate | بوابة بهاتي | Bhati Darwaza; Bhatti Gate | Lahore
+Mochi Gate | بوابة موتشي | Mochi Darwaza | Lahore
+Roshnai Gate | بوابة روشناي | Roshnai Darwaza; Gate of Light | Lahore
+Bab al-Kufah | باب الكوفة | Kufa Gate; Bab al-Kufa | The round city of Baghdad
+Bab al-Basrah | باب البصرة | Basra Gate; Bab al-Basra | The round city of Baghdad
+Bab al-Sham | باب الشام | Syrian Gate; Sham Gate | The round city of Baghdad
+level: 4
+Bab Qinnasrin | باب قنسرين | Bab Qinnasreen; Bab Kinnisrin | Aleppo
+Bab Antakiyah | باب أنطاكية | Bab Antakya; Bab Antakeya; Antioch Gate | Aleppo
+Bab al-Hadid | باب الحديد | Iron Gate; Bab el-Hadid | In Aleppo, and another in Fez
+Bab al-Wazir | باب الوزير | Bab el-Wazir | Cairo
+Bab al-Barqiyyah | باب البرقية | Bab al-Barqiyya; Barqiyya | Cairo
+Bab al-Qarafah | باب القرافة | Bab al-Qarafa | Cairo
+Bab Mahrouk | باب المحروق | Bab al-Mahruq; Bab Mahruq | Fez; Cairo had a gate of the same name
+Bab Guissa | باب الكيسة | Bab Gissa; Bab al-Gisa; Guissa | Fez
+Bab Semmarine | باب السمارين | Bab al-Sammarin; Bab Smarine; Semmarine | Fez
+Bab Doukkala | باب دكالة | Bab Dukkala; Doukkala | Marrakesh
+Bab el-Khemis | باب الخميس | Bab al-Khamis; Bab Khemis; Bab Fes | Marrakesh
+Bab er-Robb | باب الرب | Bab ar-Rubb; Bab Robb | Marrakesh
+Bab Debbagh | باب الدباغ | Bab ad-Dabbagh; Bab Dabbagh | Marrakesh, by the tanneries
+Akbari Gate | بوابة أكبري | Akbari Darwaza | Lahore
+Masti Gate | بوابة مستي | Masti Darwaza; Masjidi Gate | Lahore
+Taxali Gate | بوابة تكسالي | Taxali Darwaza; Taksali Gate | Lahore
+Mori Gate | بوابة موري | Mori Darwaza | In Lahore, and another in Delhi
+Yakki Gate | بوابة يكي | Yakki Darwaza; Zaki Gate | Lahore
+Sheranwala Gate | بوابة شيرانوالا | Shairanwala Gate; Khizri Gate; Sheranwala Darwaza | Lahore
+Shah Alami Gate | بوابة شاه عالمي | Shah Almi Gate; Shah Alami Darwaza | Lahore
+Alamgiri Gate | بوابة عالمكيري | Alamgiri Darwaza | Lahore Fort, built under Aurangzeb
+level: 5
+Bab al-Maqam | باب المقام | Bab Maqam | Aleppo
+Bab al-Ahmar | باب الأحمر | Bab Ahmar; Red Gate; Bab Hmar | In Aleppo, and another in Marrakesh
+Bab al-Jinan | باب الجنان | Bab Jnen; Bab Jinan | Aleppo
+Bab al-Nayrab | باب النيرب | Bab al-Nairab; Bab Nayrab | Aleppo
+Bab al-Qantarah | باب القنطرة | Bab al-Qantara; Bab el-Qantara | Cairo
+Bab al-Sa'adah | باب السعادة | Bab al-Saada; Gate of Felicity | Fatimid Cairo
+Bab Aghmat | باب أغمات | Bab Aghmaat | Marrakesh
+Bab Aylan | باب أيلان | Bab Ailen; Bab Aylen | Marrakesh
+Bab Dekkakin | باب الدكاكين | Bab al-Dakakin; Bab es-Sebaa; Bab Dekakene | Fez
+Bab Segma | باب سكمة | Bab Sagma; Segma | Fez
+Nigambodh Gate | بوابة نيغامبود | Nigambodh Darwaza | Delhi
+level: 6
+Bab al-Qarratin | باب القراطين | Bab al-Qarrateen | Fatimid Cairo, later Bab al-Mahruq
+Bab Moussoufa | باب مسوفة | Bab Massufa; Bab Mussufa | Almoravid Marrakesh
+Bab Neffis | باب نفيس | Bab Nfis | Almoravid Marrakesh
+Bab Khoukha | باب الخوخة | Bab al-Khukhah; Bab al-Khawkhah | Fez
+Talaqi Darwaza | بوابة طلاقي | Talaqi Gate | The Purana Qila in Delhi
+
+=== geography-mosque-gates
+prompt: Name a gate, present or past, of al-Masjid al-Haram or al-Masjid al-Nabawi
+ar: اذكر بابًا من أبواب المسجد الحرام أو المسجد النبوي، حاليًا أو قديمًا
+difficulty: medium
+source: The Prophet's Mosque: the numbered list at elbalad.news/4228039 and e3arabi.com; al-Masjid al-Haram: islamonline.net ("Abwab al-Haram al-Makki bayn al-zaman wa al-makan"), sabq.org/article/_gBEm6x and mawdoo3.com
+note: Where both mosques have a gate of one name, it is one answer. Gate numbers change with building work.
+stopwords: gate, the, door, bab, باب
+answers:
+level: 1
+Bab al-Salam | باب السلام | Bab as-Salam; Bab us Salam; Gate of Peace; Salam Gate | In both mosques; gate 1 of the Prophet's Mosque
+King 'Abd al-'Aziz Gate | باب الملك عبد العزيز | King Abdulaziz Gate; Bab al-Malik Abdul Aziz; Abdul Aziz Gate | In both mosques; gate 1 of al-Masjid al-Haram
+King Fahd Gate | باب الملك فهد | Bab al-Malik Fahd; King Fahad Gate | In both mosques
+level: 2
+Bab Jibril | باب جبريل | Gate of Jibril; Bab Jibreel; Gabriel Gate | The Prophet's Mosque, gate 40
+Bab al-Baqi' | باب البقيع | Baqi Gate; Bab al-Baqee; Bab Baqi | The Prophet's Mosque, gate 41
+Bab al-Nisa' | باب النساء | Women's Gate; Bab an-Nisa; Bab un Nisa | The Prophet's Mosque, gate 39
+Bab al-Rahmah | باب الرحمة | Bab ar-Rahmah; Bab al-Rahma; Gate of Mercy | The Prophet's Mosque, gate 3
+Bab al-'Umrah | باب العمرة | Umrah Gate; Bab al-Umra | Al-Masjid al-Haram, gate 62
+Bab al-Safa | باب الصفا | Safa Gate; Bab as-Safa | Al-Masjid al-Haram, gate 13
+King 'Abdullah Gate | باب الملك عبد الله | King Abdullah Gate; Bab al-Malik Abdullah | Al-Masjid al-Haram, gate 100
+Bab al-Fath | باب الفتح | Fath Gate; Gate of Victory; Bab al-Fateh | Al-Masjid al-Haram, gate 45
+level: 3
+Bab Abi Bakr al-Siddiq | باب الصديق | Bab al-Siddiq; Bab as-Siddiq; Abu Bakr Gate | The Prophet's Mosque, gate 2
+Bab 'Umar ibn al-Khattab | باب عمر بن الخطاب | Bab Umar; Umar Gate | The Prophet's Mosque, gates 16 to 18
+Bab 'Uthman ibn 'Affan | باب عثمان بن عفان | Bab Uthman; Usman Gate | The Prophet's Mosque, gates 24 and 25
+Bab 'Ali ibn Abi Talib | باب علي بن أبي طالب | Bab Ali; Ali Gate | The Prophet's Mosque, gates 28 to 30; al-Masjid al-Haram had a Gate of 'Ali too
+Bab Bilal | باب بلال | Bilal Gate | The Prophet's Mosque, gate 38
+Bab Quba' | باب قباء | Quba Gate; Bab Quba | The Prophet's Mosque, gate 5
+Bab Badr | باب بدر | Badr Gate | The Prophet's Mosque, gate 19
+Bab Uhud | باب أحد | Uhud Gate | The Prophet's Mosque, gate 23
+Bab al-Hijrah | باب الهجرة | Hijrah Gate; Bab al-Hijra | The Prophet's Mosque, gate 4
+Bab Makkah | باب مكة | Makkah Gate; Mecca Gate | The Prophet's Mosque, gate 37
+Bab Bani Shaybah | باب بني شيبة | Bab Bani Shayba; Bani Shaibah Gate | The old way in to the Ka'bah at Makkah
+Bab al-Marwah | باب المروة | Marwah Gate; Bab al-Marwa | Al-Masjid al-Haram
+Bab Ajyad | باب أجياد الصغير | Bab Ajyad al-Saghir; Ajyad Gate; Bab Jiyad | Al-Masjid al-Haram, on the south side
+Bab al-Nabi | باب النبي | Bab an-Nabi; The Prophet's Gate | Al-Masjid al-Haram
+Bab al-'Abbas | باب العباس | Bab Abbas; Bab al-Abbas ibn Abd al-Muttalib | Al-Masjid al-Haram, on the east side
+level: 4
+Bab Ibrahim | باب إبراهيم | Ibrahim Gate | Al-Masjid al-Haram, on the west side
+King Sa'ud Gate | باب الملك سعود | Bab al-Malik Saud; Bab Saud; Bab Su'ud | The Prophet's Mosque, gates 7 to 9
+Bab al-Sultan 'Abd al-Majid | باب السلطان عبد المجيد | Bab al-Majidi; Sultan Abdul Majid Gate; Bab Abdul Majid; الباب المجيدي | The Prophet's Mosque, gates 12 to 14, after the Ottoman sultan
+Bab al-'Aqiq | باب العقيق | Bab al-Aqeeq; Aqiq Gate | The Prophet's Mosque, gate 11
+Bab Abi Dharr | باب أبي ذر | Abu Dharr Gate; Bab Abu Dhar | The Prophet's Mosque, gate 32
+Bab al-Madinah | باب المدينة المنورة | Madinah Gate; Bab al-Madinah al-Munawwarah | The Prophet's Mosque, gate 26
+Bab al-Jana'iz | باب الجنائز | Bab al-Janaiz; Funeral Gate | The Prophet's Mosque, gate 42
+Bab al-Nadwah | باب الندوة | Bab al-Nadwa; Nadwah Gate | Al-Masjid al-Haram, by the place of Dar al-Nadwah
+Bab al-Ziyadah | باب الزيادة | Bab al-Ziyada | Al-Masjid al-Haram
+Bab 'Atikah | باب عاتكة | Bab Atika | The older name of Bab al-Rahmah in Madinah
+level: 5
+Bab al-Hazwarah | باب الحزورة | Bab al-Hazwara | Al-Masjid al-Haram, on the west side
+Bab al-Duraybah | باب الدريبة | Bab al-Durayba; Bab ad-Duraibah | Al-Masjid al-Haram, on the north side
+Bab al-Mahkamah | باب المحكمة | Court Gate; Bab al-Mahkama | Al-Masjid al-Haram, on the north side
+Bab al-Sulaymaniyyah | باب السليمانية | Bab al-Sulaimaniyya | Al-Masjid al-Haram, on the north side
+Bab al-Qutbi | باب القطبي | Bab Qutbi | Al-Masjid al-Haram, on the north side
+Bab al-Da'udiyyah | باب مدرسة الداوودية | Bab al-Dawudiyyah; Bab Madrasat al-Dawudiyyah | Al-Masjid al-Haram, on the west side
+Bab Bazan | باب بازان | Bazan Gate | Al-Masjid al-Haram, on the south side
+level: 6
+Bab al-Suddah | باب السدة | Bab as-Sudda; Bab al-Sudda | Al-Masjid al-Haram, on the north side
+Bab al-Basitiyyah | باب الباسطية | Bab al-Basitiyya | Al-Masjid al-Haram, on the north side
+Bab al-Mujahidiyyah | باب المجاهدية | Bab al-Mujahidiyya | Al-Masjid al-Haram, on the south side

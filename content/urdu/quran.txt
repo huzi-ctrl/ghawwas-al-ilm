@@ -1163,6 +1163,15 @@ foam | جھاگ
 carded-wool | دھنی ہوئی اون (عہن)
 planks | تختے
 clods-of-earth | نم مٹی (ثریٰ)
+bone | ہڈی | ہڈیاں
+ink | سیاہی | روشنائی
+paper | کاغذ | قرطاس
+thread | دھاگا | دھاگہ
+nails | کیلیں | میخیں
+parchment | جھلی | رق
+chaff | بھوسا | بھوسہ
+dry-broken-stalks | سوکھا چورا | خشک گھاس
+live-coal | انگارا | انگارہ
 
 === quran-duas
 prompt: قرآن کی کوئی دعا بتائیں: اس کے الفاظ لکھیں یا بتائیں کہ وہ کس کی دعا ہے
@@ -1377,6 +1386,27 @@ ayat-al-imtihan | آیتِ محنت
 ayat-al-qadhf | آیتِ قذف
 ayat-al-nushuz | آیتِ نشوز
 ayat-al-rada | آیتِ رضاعت
+ayat-al-hajj | آیتِ حج
+ayat-al-ifk | آیاتِ افک | آیتِ افک
+ayat-al-tahaddi | آیتِ تحدی | چیلنج کی آیت
+ayat-al-zina | آیتِ زنا | آیتِ جلد
+ayat-al-jumu-ah | آیتِ جمعہ
+ayat-al-tabligh | آیتِ تبلیغ
+ayat-al-mawaddah | آیتِ مودت
+ayat-al-wilayah | آیتِ ولایت
+ayat-salat-al-khawf | آیتِ صلاۃِ خوف
+ayat-al-qasr | آیتِ قصر
+ayat-al-istirja | آیتِ استرجاع | انا للہ والی آیت
+ayat-al-i-tisam | آیتِ اعتصام
+ayat-al-hifz | آیتِ حفاظت | آیتِ حفظ
+ayat-ghadd-al-basar | آیتِ غضِ بصر
+ayat-al-isra | آیتِ اسراء
+ayat-al-nafr | آیتِ نفر
+ayat-al-naba | آیتِ نبا
+ayat-al-fitrah | آیتِ فطرت
+ayat-al-kitman | آیتِ کتمان
+ayat-al-huquq-al-asharah | آیتِ حقوقِ عشرہ
+ayat-al-bughat | آیتِ بغاوت
 near:
 Ayat al-Rajm | آیتِ رجم; رجم کی آیت; رجم | اس کی تلاوت منسوخ ہے: یہ مصحف میں نہیں (صحیح بخاری 6830)۔
 Ayat al-Sajdah | آیتِ سجدہ; سجدے کی آیت | یہ ایک آیت نہیں: سجدے والی ہر آیت کو یہی کہتے ہیں۔
@@ -3927,3 +3957,326 @@ The Sirat (bridge) | پل صراط; صراط | دوزخ پر پل کا ذکر ح
 The Hawd (pool) | حوض; حوض کوثر | نبی ﷺ کے حوض کا ذکر حدیث میں ہے، قرآن میں نہیں
 The Dajjal | دجال | دجال کا ذکر حدیث میں ہے؛ قرآن اس کا نام نہیں لیتا
 The sun rises from the west | سورج کا مغرب سے نکلنا | قیامت کی یہ نشانی حدیث میں ہے؛ بعض اسے 6:158 («تمہارے رب کی بعض نشانیاں») میں دیکھتے ہیں، جس میں اس کا نام نہیں
+
+=== quran-loanwords
+prompt: قرآن کا کوئی ایسا لفظ بتائیں جس کی اصل بعض علماء نے عربی کے علاوہ کسی اور زبان میں بتائی ہے (جیسے فردوس)
+answers:
+firdaws | فردوس
+jahannam | جہنم
+al-rahman | الرحمن
+sirat | الصراط
+zanjabil | زنجبیل
+misk | مسک
+dinar | دینار
+taha | طہ
+tur | طور
+adn | عدن
+kafur | کافور
+marjan | مرجان
+al-rum | الروم
+tuba | طوبیٰ
+taghut | الطاغوت
+istabraq | استبرق
+sundus | سندس
+sijjil | سجیل
+mishkat | مشکاہ
+qistas | قسطاس
+qist | قسط
+tannur | تنور
+abariq | اباریق
+qintar | قنطار
+salsabil | سلسبیل
+saqar | سقر
+kanz | کنز
+al-qayyum | القیوم
+hawariyyun | حواریون
+qaswarah | قسورہ
+sijjin | سجین
+ara-ik | الارائک
+asfar | اسفار
+akwab | اکواب
+awwah | اواہ
+awwab | اواب
+asbat | اسباط
+isri | اصری
+jibt | الجبت
+hub | حوب
+hittah | حطہ
+durriyy | دری
+rabbaniyyun | ربانیون
+ribbiyyun | ربیون
+al-raqim | الرقیم
+al-rass | الرس
+suradiq | سرادق
+sayna | سیناء
+ghassaq | غساق
+qaratis | قراطیس
+qufl | اقفال
+qummal | قمل
+fum | فوم
+maqalid | مقالید
+malakut | ملکوت
+minsa-ah | منساہ
+muhl | مہل
+majus | المجوس
+hud | ہودا
+hayta-lak | ہیت لک
+nashi-ah | ناشئہ
+kiflayn | کفلین
+biya | بیع
+salawat | صلوات
+sakar | سکر
+abb | اب
+ibla-i | ابلعی
+akhlada | اخلد
+azar | آزر
+ill | ال
+alim | الیم
+inah | اناہ
+bata-inuha | بطائنہا
+ba-ir | بعیر
+tatbir | تتبیرا
+hasab | حصب
+ra-ina | راعنا
+ramz | رمزا
+rahw | رہوا
+al-sijill | السجل
+sariyy | سریا
+safarah | سفرہ
+sana | سنا
+sinin | سینین
+shatr | شطر
+shahr | شہر
+surhunna | فصرہن
+al-arim | العرم
+ghida | غیض
+qittana | قطنا
+linah | لینہ
+muttaka | متکا
+marqum | مرقوم
+muzjat | مزجاہ
+manas | مناص
+hawn | ہونا
+kuwwirat | کورت
+sayyidaha | سیدہا
+tahtiha | تحتہا
+abbadta | عبدت
+kaffir | کفر عنا
+hudna | ہدنا
+munfatir | منفطر
+tafiqa | طفقا
+darasta | دارست
+
+=== quran-nahl
+prompt: سورۃ النحل میں ذکر کی گئی کوئی مخلوق، چیز یا نعمت بتائیں
+answers:
+bees | شہد کی مکھی | مکھیاں
+honey | شہد
+milk | دودھ
+sun | سورج
+moon | چاند
+stars | ستارے
+night | رات
+day | دن
+rain | بارش | پانی
+sea | سمندر
+ships | کشتیاں | جہاز
+mountains | پہاڑ
+rivers | نہریں | دریا
+trees | درخت
+horses | گھوڑے
+camels-and-cattle | چوپائے | مویشی
+birds | پرندے
+olives | زیتون
+grapes | انگور
+date-palms | کھجور
+fish | مچھلی | سمندر کا تازہ گوشت
+fruit | پھل
+donkeys | گدھے
+mules | خچر
+pearls-and-jewels | موتی اور زیور
+crops | کھیتی | اناج
+hearing | سننے کی طاقت | کان
+sight | دیکھنے کی طاقت | آنکھیں
+hearts | دل
+houses | گھر
+tents | خیمے | چمڑے کے گھر
+wool | اون
+shade | سائے | چھاؤں
+clothes-against-the-heat | گرمی سے بچانے والے کپڑے | لباس
+angels | فرشتے
+ibrahim | ابراہیم
+spouses-and-children | بیویاں، بیٹے اور پوتے
+the-qur-an | قرآن
+armour | زرہیں
+fur | اونٹ کے بال
+goat-hair | بکری کے بال | بال
+caves-in-the-mountains | پہاڑوں میں پناہ گاہیں | غار
+warm-clothing-from-animals | جانوروں سے گرمی کا سامان
+strong-drink | نشہ آور چیز
+landmarks | راستے کی نشانیاں
+roads | راستے
+the-drop-of-sperm | نطفہ
+pork | سور کا گوشت | خنزیر
+carrion | مردار
+blood | خون
+hunger-and-fear | بھوک اور خوف
+the-secure-town | امن والی بستی
+the-dumb-slave | گونگا
+the-owned-slave | مملوک غلام
+the-holy-spirit | روح القدس
+the-sabbath | ہفتے کا دن | سبت
+the-people-of-the-reminder | اہلِ ذکر
+the-female-infant | بیٹی کی خبر
+household-goods | گھر کا سامان
+hides | چمڑا | کھالیں
+the-woman-who-undid-her-yarn | اپنا سوت توڑ دینے والی عورت
+the-blink-of-an-eye | پلک جھپکنا
+cud-and-blood | گوبر اور خون
+
+=== quran-pairs
+prompt: قرآن میں ساتھ ساتھ ذکر کی گئی کوئی دو چیزیں بتائیں (جیسے سورج اور چاند)
+answers:
+sun-and-moon | سورج اور چاند
+night-and-day | رات اور دن
+heavens-and-earth | آسمان اور زمین
+prayer-and-zakat | نماز اور زکوٰۃ
+jinn-and-mankind | جن اور انسان
+safa-and-marwah | صفا اور مروہ
+gold-and-silver | سونا اور چاندی
+fig-and-olive | انجیر اور زیتون
+harut-and-marut | ہاروت اور ماروت
+gog-and-magog | یاجوج اور ماجوج
+male-and-female | مرد اور عورت
+life-and-death | زندگی اور موت
+east-and-west | مشرق اور مغرب
+torah-and-gospel | تورات اور انجیل
+halal-and-haram | حلال اور حرام
+hearing-and-sight | سننا اور دیکھنا
+believing-men-and-believing-women | مومن مرد اور مومن عورتیں
+wealth-and-children | مال اور اولاد
+hope-and-fear | خوف اور امید
+hajj-and-umrah | حج اور عمرہ
+land-and-sea | خشکی اور سمندر
+wine-and-gambling | شراب اور جوا
+pearls-and-coral | موتی اور مونگا
+rubies-and-coral | یاقوت اور مونگا
+ad-and-thamud | عاد اور ثمود
+patience-and-prayer | صبر اور نماز
+the-blind-and-the-seeing | اندھا اور دیکھنے والا
+darkness-and-light | اندھیرے اور روشنی
+orphans-and-the-needy | یتیم اور مسکین
+the-book-and-the-wisdom | کتاب اور حکمت
+truth-and-falsehood | حق اور باطل
+this-world-and-the-hereafter | دنیا اور آخرت
+milk-and-honey | دودھ اور شہد
+ibrahim-and-isma-il | ابراہیم اور اسماعیل
+musa-and-harun | موسیٰ اور ہارون
+dawud-and-sulayman | داؤد اور سلیمان
+fir-awn-and-haman | فرعون اور ہامان
+horses-and-mules | گھوڑے اور خچر
+grapes-and-date-palms | کھجور اور انگور
+idols-and-divining-arrows | بتوں کے تھان اور فال کے تیر
+righteousness-and-piety | نیکی اور تقویٰ
+sin-and-transgression | گناہ اور زیادتی
+love-and-mercy | محبت اور رحمت
+bringers-of-good-news-and-warners | خوش خبری دینے والے اور ڈرانے والے
+manna-and-quails | من و سلویٰ
+jibril-and-mikal | جبریل اور میکائیل
+emigrants-and-helpers | مہاجرین اور انصار
+jews-and-christians | یہود اور نصاریٰ
+ease-and-hardship | تنگی اور آسانی
+fruits-and-pasture | پھل اور چارہ
+olives-and-pomegranates | زیتون اور انار
+fruit-and-palm-trees | پھل اور کھجور کے درخت
+sweet-and-salt-water | میٹھا اور کھارا پانی
+thunder-and-lightning | گرج اور بجلی
+odd-and-even | جفت اور طاق
+shade-and-heat | سایہ اور دھوپ
+winter-and-summer | سردی اور گرمی
+silk-and-brocade | باریک اور موٹا ریشم
+cucumbers-and-garlic | ککڑی اور لہسن
+locusts-and-lice | ٹڈیاں اور جوئیں
+frogs-and-blood | مینڈک اور خون
+wadd-and-suwa | ود اور سواع
+al-lat-and-al-uzza | لات اور عزیٰ
+idris-and-dhu-al-kifl | ادریس اور ذوالکفل
+monks-and-priests | پادری اور راہب
+stars-and-trees | ستارے اور درخت
+tubba-and-the-people-of-the-thicket | اصحابِ ایکہ اور قومِ تبع
+yaghuth-and-ya-uq | یغوث اور یعوق
+bahirah-and-sa-ibah | بحیرہ اور سائبہ
+tamarisk-and-lote-trees | جھاؤ اور بیری
+
+=== quran-stories
+prompt: قرآن میں بیان کیا گیا کوئی قصہ بتائیں (جیسے اصحابِ کہف کا قصہ)
+stopwords: قصہ, واقعہ, کہانی
+answers:
+the-people-of-the-cave | اصحابِ کہف | غار والے
+adam-and-iblis | آدم اور ابلیس
+nuh-and-the-ark | نوح اور کشتی | طوفانِ نوح
+yusuf-and-his-brothers | یوسف اور ان کے بھائی
+yunus-and-the-fish | یونس اور مچھلی
+musa-and-fir-awn | موسیٰ اور فرعون
+the-people-of-the-elephant | اصحابِ فیل | ہاتھی والے
+musa-and-al-khidr | موسیٰ اور خضر
+habil-and-qabil | ہابیل اور قابیل
+the-parting-of-the-sea | سمندر کا پھٹنا
+ibrahim-in-the-fire | ابراہیم آگ میں
+the-sacrifice-of-ibrahim-s-son | ابراہیم کے بیٹے کی قربانی | ذبحِ عظیم
+the-birth-of-isa | عیسیٰ کی پیدائش
+dhu-al-qarnayn | ذوالقرنین
+sulayman-and-the-ant | سلیمان اور چیونٹی
+sulayman-and-the-queen-of-saba | سلیمان اور ملکہ سبا | بلقیس
+the-golden-calf | بچھڑے کی پوجا | سامری کا بچھڑا
+the-cow-of-the-children-of-israel | بنی اسرائیل کی گائے
+dawud-and-jalut | داؤد اور جالوت | طالوت اور جالوت
+luqman-s-advice-to-his-son | لقمان کی بیٹے کو نصیحت | لقمان
+qarun-and-his-treasures | قارون اور اس کے خزانے | قارون
+salih-and-the-she-camel | صالح اور اونٹنی
+hud-and-ad | ہود اور قومِ عاد
+lut-and-his-people | لوط اور ان کی قوم
+shu-ayb-and-madyan | شعیب اور مدین
+ayyub-s-patience | ایوب کا صبر
+the-baby-musa-in-the-river | موسیٰ دریا میں | موسیٰ کی والدہ
+musa-at-the-burning-fire | موسیٰ اور کوہِ طور کی آگ
+musa-and-the-magicians | موسیٰ اور جادوگر
+the-people-of-the-ditch | اصحابِ اخدود | خندق والے
+the-owners-of-the-garden | باغ والے
+the-man-with-two-gardens | دو باغوں والا
+the-table-from-heaven | آسمان سے اترا دسترخوان | مائدہ
+zakariyya-and-the-birth-of-yahya | زکریا اور یحییٰ کی پیدائش
+ibrahim-breaks-the-idols | ابراہیم کا بتوں کو توڑنا
+the-building-of-the-ka-bah | کعبہ کی تعمیر
+the-sabbath-breakers | اصحابِ سبت | ہفتے والے
+talut-and-the-river | طالوت اور نہر
+harut-and-marut | ہاروت اور ماروت
+saba-and-the-flood-of-arim | سبا اور سیلِ عرم
+the-man-of-a-hundred-years-sleep | سو سال تک مردہ رہنے والا
+ibrahim-and-the-four-birds | ابراہیم اور چار پرندے
+ibrahim-argues-with-the-king | ابراہیم اور بادشاہ
+ibrahim-and-the-star-moon-and-sun | ابراہیم اور ستارہ، چاند، سورج
+ibrahim-s-guests-the-angels | ابراہیم کے مہمان
+musa-helps-the-two-women-at-madyan | مدین کے کنویں پر موسیٰ
+the-believer-of-fir-awn-s-family | آلِ فرعون کا مومن
+the-forty-years-of-wandering | چالیس سال کی صحرا نوردی | تیہ
+the-hoopoe-s-report | ہدہد کی خبر
+the-slander-of-a-ishah | واقعہ افک
+the-two-men-in-the-cave-of-thawr | غارِ ثور کے دو ساتھی
+the-night-journey | واقعہ اسراء
+the-town-and-its-three-messengers | بستی والے | تین رسولوں والی بستی
+the-two-litigants-before-dawud | داؤد کے پاس دو جھگڑنے والے | ننانوے دنبیاں
+dawud-sulayman-and-the-field | داؤد، سلیمان اور کھیتی کا فیصلہ
+sulayman-s-death-and-the-worm | سلیمان کی وفات اور دیمک
+the-rock-of-twelve-springs | پتھر سے بارہ چشمے
+the-mount-raised-over-them | ان پر پہاڑ اٹھانا | رفعِ طور
+the-jinn-who-heard-the-qur-an | جنوں کا قرآن سننا
+the-vow-of-imran-s-wife | عمران کی بیوی کی نذر
+the-casting-of-lots-over-maryam | مریم کی کفالت پر قرعہ
+the-three-who-stayed-behind | پیچھے رہ جانے والے تین
+the-woman-who-disputed | جھگڑنے والی عورت | مجادلہ
+the-mosque-of-harm | مسجدِ ضرار
+the-man-who-cast-off-allah-s-signs | اللہ کی آیتوں سے نکل بھاگنے والا
+the-thousands-who-fled-death | موت سے بھاگنے والے ہزاروں
+the-seventy-men-chosen-by-musa | موسیٰ کے چنے ہوئے ستر آدمی
+the-body-on-sulayman-s-throne | سلیمان کی کرسی پر جسد
