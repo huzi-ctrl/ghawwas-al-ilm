@@ -127,16 +127,16 @@ describe("daily progress and settings", () => {
   });
 
   it("falls back to the defaults for missing or damaged settings", () => {
-    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
-    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
-    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false });
-    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ur", easy: false });
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false, counted: true });
+    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false, counted: true });
+    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false, counted: true });
+    saveSettings({ sound: false, scanlines: true, arabic: false, language: "ur", easy: false, counted: true });
     expect(loadSettings().language).toBe("ur");
     localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud", language: "fr" }));
-    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false });
+    expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false, counted: true });
     // Settings saved before the language choice existed load with no language chosen yet.
     localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: false, scanlines: true, arabic: true }));
-    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: true, language: null, easy: false });
+    expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: true, language: null, easy: false, counted: true });
   });
 });
 
@@ -155,7 +155,7 @@ describe("answers awaiting review and backups", () => {
 
   it("exports everything saved and imports it back after the device is cleared", () => {
     recordDive(dive(30));
-    saveSettings({ sound: false, scanlines: false, arabic: true, language: "ar", easy: false });
+    saveSettings({ sound: false, scanlines: false, arabic: true, language: "ar", easy: false, counted: true });
     const backup = JSON.parse(JSON.stringify(exportSave(new Date(0))));
     expect(backup).toMatchObject({ game: "ghawwas-al-ilm", version: 1, exportedAt: "1970-01-01T00:00:00.000Z" });
     memory.clear();

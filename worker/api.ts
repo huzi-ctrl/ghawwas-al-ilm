@@ -8,7 +8,7 @@
 //   GET  /api/dives/<n>/scores       how many players finished that dive with each total
 //   POST /api/check                  check an answer that is not on a question's list
 //   GET  /api/answers?q=id,id        answers accepted since the bank was written, for some questions
-//   POST /api/count                  count a visit or a play today (anonymous; worker/visitors.ts)
+//   POST /api/count                  count a visit, a play, or a daily dive begun or finished (anonymous; worker/visitors.ts)
 //   POST /api/client-error           an error the game hit in a player's browser (logged only)
 //   GET  /api/admin/answers          (reviewer) list archive answers by status, question or search
 //   POST /api/admin/answers/<id>     (reviewer) verify, reject, or link an answer
@@ -30,7 +30,7 @@ import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
 import { boardFor, cleanName, CODE_PATTERN, createGroup, findGroup, isMember, joinGroup, leaveGroup, normaliseCode, recordGroupScore } from "./groups";
 import { diveDate, diveNumberAt } from "../src/lib/dailyDeal";
-import { dayFigures, recordCount, validCount, visitorTotals } from "./visitors";
+import { dayFigures, diveFigures, recordCount, recordDiveCount, retention, validCount, visitorTotals } from "./visitors";
 import { REVIEW_FROM_LEVEL, type Source, type Verdict, type Verifier } from "./verifier";
 
 export interface Env {
@@ -981,19 +981,21 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
   return json({ exportedAt: deps.now().toISOString(), questions: byQuestion });
 }
 
-async function stats(env: Env): Promise<Response> {
-  const [byStatus, usage, flagged, days, totals] = await Promise.all([
+async function stats(env: Env, deps: Deps): Promise<Response> {
+  const [byStatus, usage, flagged, days, totals, dives, returns] = await Promise.all([
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers GROUP BY status").all<{ status: string; n: number }>(),
     env.DB.prepare("SELECT * FROM checker_usage ORDER BY day DESC LIMIT 30").all(),
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers WHERE flagged = 1 GROUP BY status").all<{ status: string; n: number }>(),
     dayFigures(env.DB),
     visitorTotals(env.DB),
+    diveFigures(env.DB),
+    retention(env.DB, diveNumberAt(deps.now().getTime())),
   ]);
   return json({
     archive: Object.fromEntries(byStatus.results.map((r) => [r.status, Number(r.n)])),
     flagged: Object.fromEntries(flagged.results.map((r) => [r.status, Number(r.n)])),
     checkerUsage: usage.results,
-    visitors: { days, totals },
+    visitors: { days, totals, dives, retention: returns },
   });
 }
 
@@ -1043,14 +1045,18 @@ const COUNTS_PER_CALLER_PER_DAY = 200;
 
 async function countVisit(request: Request, env: Env, deps: Deps): Promise<Response> {
   const count = validCount(await readJson(request, 1024));
-  if (!count) return problem(400, "bad_request", "Send event (visit or play), days and first.");
+  if (!count) return problem(400, "bad_request", "Send event (visit or play), days and first; or event (start or finish), dive and easy.");
   const now = deps.now();
+  const today = diveNumberAt(now.getTime());
+  // Only today's dive, or yesterday's for a dive finished just after midnight.
+  if ("dive" in count && (count.dive > today || count.dive < today - 1)) return problem(409, "dive_closed", "Dives are only counted on their day.");
   const caller = await callerHash(request, env, now);
   await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
   if (!(await allow(env.DB, `count:${count.event}:${caller}`, COUNTS_PER_CALLER_PER_DAY, 86_400_000, now.getTime()))) {
     return problem(429, "too_many_counts", "Too many visits counted from here today.");
   }
-  await recordCount(env.DB, diveDate(diveNumberAt(now.getTime())), count);
+  if ("dive" in count) await recordDiveCount(env.DB, count);
+  else await recordCount(env.DB, diveDate(today), count);
   return json({ ok: true });
 }
 
@@ -1277,7 +1283,7 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
       const match = /^\/api\/admin\/answers\/(\d{1,12})$/.exec(path);
       if (match && method === "POST") return await reviewAnswer(request, env, deps, Number(match[1]));
       if (path === "/api/admin/export" && method === "GET") return await exportReviewed(env, deps);
-      if (path === "/api/admin/stats" && method === "GET") return await stats(env);
+      if (path === "/api/admin/stats" && method === "GET") return await stats(env, deps);
     }
     return problem(404, "not_found", "No such API route.");
   } catch (error) {
