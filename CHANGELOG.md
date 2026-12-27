@@ -5,9 +5,9 @@
 An owner asked for a check of answers that do not agree when the same thing is asked in more than one question. This sits on the
 pull request below (490 levels) and goes in after it.
 
-**Best day to deploy: 29 December, just after midnight UK time.** Levels apply as soon as they are live, and that day's main dive has
-none of them (its easy dive has two questions with changes). Dives up to 2 January are unchanged. If it waits past 2 January, take main's
-`src/data/daily-schedule.json` and run `npm run schedule` again first.
+**Deploy just after midnight UK time, on any day from 28 December to 2 January.** Levels apply as soon as they are live, and every day's dives
+ask a few of the questions changed here, so a deploy in the middle of a day would score that day's players differently. Dives up to 2 January
+are unchanged. If it waits past 2 January, take main's `src/data/daily-schedule.json` and run `npm run schedule` again first.
 
 - **Levels:** 598 answers move to an easier level and one book to a harder one (below). A famous answer is level 1 wherever the same kind of thing is
   asked for, and a more general question is at most one level harder than a narrower one. Larger gaps stay only where the questions ask
