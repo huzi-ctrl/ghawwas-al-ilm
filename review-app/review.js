@@ -162,7 +162,28 @@
     return archive;
   }
 
-  function renderPeople({ days, totals }) {
+  const share = (n, of) => `${n} (${of ? Math.round((100 * n) / of) : 0}%)`;
+  const fill = (id, rows) =>
+    document.querySelector(`#${id} tbody`).replaceChildren(...rows.map((cells) => el("tr", {}, cells.map((c) => el("td", {}, String(c))))));
+
+  function renderRetention({ since, cohorts, overall, days }) {
+    const parts = [["day1", "the next day"], ["day3", "on day 3"], ["day7", "on day 7"], ["within7", "on any of the first 7 days"]]
+      .filter(([key]) => overall[key].of)
+      .map(([key, when]) => `${overall[key].back} of ${overall[key].of} (${Math.round((100 * overall[key].back) / overall[key].of)}%) came back ${when}`);
+    document.getElementById("retention-total").textContent = since
+      ? `New players since ${since}: ${parts.length ? parts.join("; ") : "too early to say"}.`
+      : "Nobody counted yet.";
+    fill("cohorts", cohorts.map((c) => [c.day, c.players, ...[c.day1, c.day3, c.day7, c.within7].map((n) => (n === null ? "…" : share(n, c.players)))]));
+    fill("breaks", days.map((d) => [d.day, d.afterBreak, d.notSince]));
+  }
+
+  function renderDives(dives) {
+    fill("dives", dives.map((d) => [d.day, d.started, share(d.finished, d.started), d.easyStarted, share(d.easyFinished, d.easyStarted)]));
+  }
+
+  function renderPeople({ days, totals, dives, retention }) {
+    if (retention) renderRetention(retention);
+    if (dives) renderDives(dives);
     document.querySelector("#people tbody").replaceChildren(
       ...days.map((d) => el("tr", {}, el("td", {}, d.day), el("td", {}, String(d.visitors)), el("td", {}, String(d.players)), el("td", {}, String(d.returning))))
     );

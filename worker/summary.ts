@@ -6,7 +6,7 @@
 
 import { diveDate } from "../src/lib/dailyDeal";
 import { utcDay, type SqlDatabase } from "./db";
-import { dayFigures, visitorTotals, type DayFigures, type VisitorTotals } from "./visitors";
+import { dayFigures, diveFigures, retention, visitorTotals, type DayFigures, type DiveFigures, type Retention, type VisitorTotals } from "./visitors";
 
 export interface DailySummary {
   day: string;
@@ -24,6 +24,9 @@ export interface DailySummary {
   groups: { total: number; activeToday: number };
   /** Visitors and players: today so far, yesterday, and everyone since counting began. */
   people: { today: DayFigures; yesterday: DayFigures; totals: VisitorTotals };
+  /** Yesterday's daily dive, begun and finished (null when none was counted), and whether new players come back. */
+  yesterdayDive: DiveFigures | null;
+  comeBack: Retention["overall"];
 }
 
 /** How many of the day's accepted answers the email lists. */
@@ -72,6 +75,8 @@ export async function gatherSummary(db: SqlDatabase, now: Date, dive: number): P
     acceptedCount: Number(acceptedCount?.n ?? 0),
     groups: { total: Number(groups?.n ?? 0), activeToday: Number(active?.n ?? 0) },
     people,
+    yesterdayDive: (await diveFigures(db, 2)).find((d) => d.dive === dive - 1) ?? null,
+    comeBack: (await retention(db, dive)).overall,
   };
 }
 
@@ -80,6 +85,16 @@ export function formatSummary(s: DailySummary, site = "https://ghawwas-al-ilm.co
   const subject = `Ghawwas al-Ilm, Dive #${s.dive}: ${s.plays} ${s.plays === 1 ? "diver" : "divers"}${toReview ? `, ${toReview} to review` : ""}`;
   const figures = (d: DayFigures) => `${d.visitors} visited, ${d.players} played (${d.returning} of them had played on an earlier day)`;
   const { today, yesterday, totals } = s.people;
+  const y = s.yesterdayDive;
+  const back = (
+    [
+      ["day1", "the next day"],
+      ["day3", "on day 3"],
+      ["day7", "on day 7"],
+    ] as const
+  )
+    .filter(([key]) => s.comeBack[key].of > 0)
+    .map(([key, when]) => `${s.comeBack[key].back} of ${s.comeBack[key].of} came back ${when}`);
   const text = [
     `Ghawwas al-Ilm, ${s.day} (Dive #${s.dive})`,
     "",
@@ -88,6 +103,8 @@ export function formatSummary(s: DailySummary, site = "https://ghawwas-al-ilm.co
     ...(totals.since
       ? [`Since ${totals.since}: ${totals.visitors} visitors, ${totals.players} players; ${totals.days2} have played on 2 or more days, ${totals.days3} on 3 or more, ${totals.days7} on 7 or more`]
       : []),
+    ...(back.length ? [`New players: ${back.join(", ")}`] : []),
+    ...(y ? [`Yesterday's daily dive: ${y.started} began, ${y.finished} finished${y.easyStarted ? `; easy mode: ${y.easyStarted} began, ${y.easyFinished} finished` : ""}`] : []),
     "",
     `Daily dives finished today: ${s.plays}${s.easyPlays ? `, and ${s.easyPlays} in easy mode` : ""}`,
     `Answers checked by the answer checker: ${s.checks}`,

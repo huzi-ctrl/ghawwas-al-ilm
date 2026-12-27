@@ -125,6 +125,27 @@
     <p class="muted">Each browser counts once a day. Someone using two devices counts twice.</p>
   </details>
   <details class="view-answers" hidden>
+    <summary>Do players come back?</summary>
+    <p id="retention-total" class="muted"></p>
+    <table id="cohorts">
+      <thead><tr><th>First played</th><th>Players</th><th>Next day</th><th>Day 3</th><th>Day 7</th><th>Any day in the first 7</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="muted">“Day 3” means they played 3 days after they first played. “…” means it is too early to say. Playing is any dive or a Halaqa.</p>
+    <table id="breaks">
+      <thead><tr><th>Day (UK)</th><th>Back after missing a day or more</th><th>Not played since</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </details>
+  <details class="view-answers" hidden>
+    <summary>Daily dives begun and finished</summary>
+    <table id="dives">
+      <thead><tr><th>Day (UK)</th><th>Begun</th><th>Finished</th><th>Easy begun</th><th>Easy finished</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="muted">Each browser counts once a dive, and a finish counts only if its start did.</p>
+  </details>
+  <details class="view-answers" hidden>
     <summary>What the answer checker cost</summary>
     <table id="costs">
       <thead><tr><th>Day (UTC)</th><th>Checks</th><th>Searches</th><th>Tokens</th><th>Estimated cost</th></tr></thead>
