@@ -9,9 +9,15 @@ pull request below (490 levels) and goes in after it.
 none of them (its easy dive has two questions with changes). Dives up to 2 January are unchanged. If it waits past 2 January, take main's
 `src/data/daily-schedule.json` and run `npm run schedule` again first.
 
-- **Levels:** 478 answers move to an easier level, none to a harder one. A famous answer is level 1 wherever the same kind of thing is
+- **Levels:** 598 answers move to an easier level and one book to a harder one (below). A famous answer is level 1 wherever the same kind of thing is
   asked for, and a more general question is at most one level harder than a narrower one. Larger gaps stay only where the questions ask
   about different things. An owner will review the list, so some may move again.
+- **Commentaries on fiqh books** (an owner's rule): a well-known commentary takes the level of the book it explains, or 2 when that book is
+  level 1, and a hard book comes down when a famous scholar wrote a well-known commentary on it. 45 commentaries move, such as
+  *al-Bahr al-Ra'iq* (4 to 2, with *Kanz al-Daqa'iq*) and *al-Mughni* (4 to 3). *Mukhtasar al-Karkhi* goes from 6 to 3, because al-Quduri explained it.
+  This replaces level 4 for *Radd al-Muhtar*, *al-Mughni* and *al-Majmu'* from the curriculum audit of 21 December.
+- **One level goes up:** *al-Muntaqa* of al-Hakim al-Shahid, a lost book, is now 6 in `books-hanafi` and `books-fiqh`, so that the Hanafi
+  question keeps a level 6 answer.
 - **Six books in `books-maliki`** an owner approved: *Mukhtasar Khalil*, *al-Risalah* of Ibn Abi Zayd and *al-Sharh al-Saghir* are now 1;
   *al-Sharh al-Kabir* of al-Dardir, *Hashiyat al-Dusuqi* and *Hashiyat al-'Adawi* are now 2. *Al-Muwatta'* is 1 in `books-fiqh` too.
 - **Names:** about 400 names that one question accepted and another refused now count in both, and so do about 1,800 short Arabic names
