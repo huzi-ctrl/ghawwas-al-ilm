@@ -1,5 +1,16 @@
 # Changelog
 
+## 27 December 2026: every daily dive has two easy questions and at most two hard ones
+
+- **From dive 22 (4 January)** a normal daily dive has two easy questions, then three medium, then two hard, by the `difficulty:` line in
+  the content files (an owner's call). Before, about 1 dive in 5 had no easy question and 1 in 2 had three or more hard ones. Every question
+  is still asked within the year, and a dive still has seven categories. Dives up to 3 January, all easy mode dives and practice are unchanged.
+- **Easy questions come back sooner:** each about every 48 days (38 at the soonest) where it was about 64 (57 at the soonest), because there are
+  only 96 of them. Hard ones rest longer, about 82 days. Medium ones stay at about 65 (52 at the soonest). New easy questions lengthen the wait.
+- The mix is `DAILY_MIX` in `src/lib/dailyDeal.ts`. `npm run check` fails if a day more than a week ahead does not have it.
+- **When merging with other changes to the questions:** whichever goes in second takes main's `src/data/daily-schedule.json` and runs
+  `npm run schedule` again. Deploy by 3 January; later than that, do the same first.
+
 ## 26 December 2026: levels of hadith terms
 
 In "Name a term used to classify or grade a hadith" (`hadith-terms`), all levels here are an owner's call:
