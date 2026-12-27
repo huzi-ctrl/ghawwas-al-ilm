@@ -1850,8 +1850,8 @@ level: 2
 Ibn 'Arabi | ابن عربي | Ibn Arabi; Muhyi al-Din ibn 'Arabi; Al-Shaykh al-Akbar | Sufi author of al-Futuhat al-Makkiyyah (d. 638)
 Ibn 'Abd al-Barr | ابن عبد البر | Ibn Abd al-Barr | Hadith scholar (d. 463)
 Abu Bakr ibn al-'Arabi | أبو بكر بن العربي | Qadi Abu Bakr ibn al-Arabi | Maliki jurist (d. 543)
-Abu Ishaq al-Shatibi | أبو إسحاق الشاطبي | Al-Shatibi | Author of al-Muwafaqat (d. 790)
-Al-Qasim ibn Firruh al-Shatibi | القاسم بن فيره الشاطبي | Imam al-Shatibi the reciter; الشاطبي | Author of the poem al-Shatibiyyah on the seven readings (d. 590)
+Abu Ishaq al-Shatibi | أبو إسحاق الشاطبي | Al-Shatibi; الشاطبي | Author of al-Muwafaqat (d. 790)
+Al-Qasim ibn Firruh al-Shatibi | القاسم بن فيره الشاطبي | Imam al-Shatibi the reciter | Author of the poem al-Shatibiyyah on the seven readings (d. 590)
 Ibn Malik | ابن مالك | Ibn Malik al-Andalusi | Grammarian of the Alfiyyah, born in Jaén (d. 672)
 'Abbas ibn Firnas | عباس بن فرناس | Ibn Firnas | Inventor, famed for his attempt at flight (d. 274)
 level: 3
@@ -3272,8 +3272,8 @@ Shaykh al-Islam | A title given to many scholars, not the laqab of one man. | Sh
 Hujjat al-Islam | A title given to al-Ghazali and others; it is not one man's nickname. | Hujjatul Islam |  | لقب أُطلق على الغزالي وغيره؛ فليس لقبًا لرجل واحد.
 
 === scholars-died-2
-prompt: Name a scholar who died before 200 AH (816 CE)
-ar: اذكر عالمًا تُوفي قبل سنة 200 هـ
+prompt: Name a scholar who died by 200 AH (816 CE)
+ar: اذكر عالمًا تُوفي حتى سنة 200 هـ
 difficulty: hard
 source: Death years as given for each scholar in this bank's other questions, after al-Dhahabi, Siyar A'lam al-Nubala'; Ibn Khallikan, Wafayat al-A'yan; al-Zirikli, al-A'lam
 note: Scholars of any subject count. Sources sometimes differ by a year or two.
