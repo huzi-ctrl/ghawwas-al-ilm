@@ -352,12 +352,17 @@ async function sendBatch(limit: number): Promise<number> {
 }
 
 
-/** Counts one visit or play for today (src/lib/dayCount.ts); whether the site took it. */
-export async function sendDayCount(event: "visit" | "play", days: number, first: boolean): Promise<boolean> {
+/** What the game may count (src/lib/dayCount.ts): numbers only, nothing that says whose they are. */
+export type CountBody =
+  | { event: "visit" | "play"; days: number; first: boolean; sinceFirst?: number; sinceLast?: number }
+  | { event: "start" | "finish"; dive: number; easy: boolean };
+
+/** Sends one count; whether the site took it. */
+export async function sendCount(count: CountBody): Promise<boolean> {
   const reply = await getJson<{ ok: boolean }>("/count", {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ event, days, first }),
+    body: JSON.stringify(count),
     keepalive: true,
   });
   return reply?.ok === true;
