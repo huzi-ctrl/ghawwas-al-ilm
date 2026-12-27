@@ -92,10 +92,11 @@ export function DocumentLanguage() {
 
 /**
  * The first thing a new player sees: English, العربية or اردو. Shown once, until a choice is
- * saved; the choice can be changed later in Settings.
+ * saved; the choice can be changed later in Settings. Someone with no finished dives is then
+ * offered easy mode (EasyOffer); a player from before the language choice is not.
  */
 export function LanguageGate() {
-  const { settings, settingsLoaded, updateSettings } = useGame();
+  const { settings, settingsLoaded, updateSettings, history } = useGame();
   if (!settingsLoaded || settings.language) return null;
   return (
     <div className="lang-gate" role="dialog" aria-modal="true" aria-labelledby="lang-gate-title">
@@ -109,7 +110,7 @@ export function LanguageGate() {
         </h2>
         <div className="lang-gate-choices">
           {LANGUAGES.map(({ id, name }) => (
-            <button key={id} type="button" className="px-btn lang-choice" lang={id} dir={MESSAGES[id].dir} onClick={() => updateSettings({ language: id })}>
+            <button key={id} type="button" className="px-btn lang-choice" lang={id} dir={MESSAGES[id].dir} onClick={() => updateSettings({ language: id, ...(history.length === 0 ? { offerEasy: true } : {}) })}>
               {name}
             </button>
           ))}

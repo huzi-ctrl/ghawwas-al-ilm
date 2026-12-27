@@ -650,6 +650,7 @@ test("asks for a language on the first visit, and Arabic turns the interface rig
   await expect(gate).toBeVisible();
   await gate.getByRole("button", { name: "العربية" }).click();
   await expect(gate).toHaveCount(0);
+  await page.getByRole("dialog", { name: "كيف تحب أن تبدأ؟" }).getByRole("button", { name: "الوضع العادي" }).click();
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
   await expect(page.locator("html")).toHaveAttribute("lang", "ar");
   await expect(page.getByRole("heading", { name: "الغوصة رقم 1" })).toBeVisible();
@@ -678,6 +679,7 @@ test("English on the first visit: the interface stays as it was, left to right",
   await page.goto("/");
   await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
   await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await page.getByRole("dialog", { name: "How would you like to start?" }).getByRole("button", { name: "Normal mode" }).click();
   await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByRole("button", { name: /Begin descent/ })).toBeVisible();
@@ -795,6 +797,7 @@ test("Urdu on the first visit: the interface, the questions and the answers are 
   // Nobody downloads the questions' Urdu, or its reading font, before choosing Urdu.
   expect(fetched.filter((path) => /questions\.ur|nastaliq/.test(path))).toEqual([]);
   await gate.getByRole("button", { name: "اردو" }).click();
+  await page.getByRole("dialog", { name: "آپ کیسے شروع کرنا چاہیں گے؟" }).getByRole("button", { name: "عام موڈ" }).click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ur");
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
   await expect.poll(() => fetched.filter((path) => /questions\.ur|nastaliq/.test(path)).length).toBe(2);
@@ -908,4 +911,55 @@ test("the Urdu interface fits a small iPhone, with the keyboard open too", async
   }
   await expect(page.getByRole("heading", { name: "غوطے کی رپورٹ" })).toBeVisible();
   await noSidewaysScroll(page);
+});
+
+test("a new player is offered easy mode after the language, once, and it starts the easy dive", async ({ page }) => {
+  await fakeApi(page, { language: null });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  const offer = page.getByRole("dialog", { name: "How would you like to start?" });
+  await expect(offer).toHaveCount(0);
+  await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await expect(offer).toBeVisible();
+  // Leaving without choosing does not lose the offer.
+  await page.reload();
+  await expect(offer).toBeVisible();
+  await noSidewaysScroll(page);
+  await offer.getByRole("button", { name: "Easy mode" }).click();
+  await expect(offer).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Easy dive #1" })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "Easy dive #1" })).toBeVisible();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await begin(page);
+  await expect(page.getByText("Easy dive #1")).toBeVisible();
+});
+
+test("players from before are not offered easy mode, and keep their mode", async ({ page }) => {
+  // One who has chosen a language but finished no dive.
+  await fakeApi(page);
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await expect(page.getByRole("heading", { name: "Dive #1", exact: true })).toBeVisible();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  // One with a finished dive from before the language choice: asked for the language only.
+  await page.evaluate(() => {
+    localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ language: null }));
+    localStorage.setItem("islamic-krillion.dives.v2", JSON.stringify([{ id: "practice-1", mode: "practice", diveNumber: null, at: 1, points: 0, grades: [null] }]));
+  });
+  await page.reload();
+  await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Dive #1", exact: true })).toBeVisible();
+});
+
+test("a new player who opens a friend's challenge gets the challenge first, then the offer", async ({ page }) => {
+  await fakeApi(page, { language: null });
+  await page.goto("/#challenge=quran-animals.sahabah-badr&score=5");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await expect(page.getByRole("button", { name: "Not now" })).toBeVisible();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await page.getByRole("button", { name: "Not now" }).click();
+  await expect(page.getByRole("dialog", { name: "How would you like to start?" })).toBeVisible();
 });
