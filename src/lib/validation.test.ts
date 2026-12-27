@@ -336,6 +336,13 @@ describe("rejections", () => {
     expect(validateAnswer(q("quran-animals"), "Penguin")).toEqual({ status: "rejected", nearMiss: null });
   });
 
+  it("does not take one Companion's Arabic kunya for a slip of another's", () => {
+    const only = { ...q("sahabah-badr"), answers: q("sahabah-badr").answers.filter((a) => a.id === "abu-bakr-al-siddiq") };
+    expect(only.answers).toHaveLength(1);
+    expect(validateAnswer(only, "أبو بكر").status).toBe("accepted");
+    expect(validateAnswer(only, "أبو بكرة").status).toBe("rejected");
+  });
+
   it("treats blank input as empty and stopwords alone as wrong", () => {
     expect(validateAnswer(q("quran-surahs"), "   ").status).toBe("empty");
     expect(validateAnswer(q("quran-surahs"), "surah").status).toBe("rejected");

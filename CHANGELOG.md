@@ -1,5 +1,31 @@
 # Changelog
 
+## 27 December 2026: the same answer treated alike in every question
+
+An owner asked for a check of answers that do not agree when the same thing is asked in more than one question. This sits on the
+pull request below (490 levels) and goes in after it.
+
+**Best day to deploy: 29 December, just after midnight UK time.** Levels apply as soon as they are live, and that day's main dive has
+none of them (its easy dive has two questions with changes). Dives up to 2 January are unchanged. If it waits past 2 January, take main's
+`src/data/daily-schedule.json` and run `npm run schedule` again first.
+
+- **Levels:** 478 answers move to an easier level, none to a harder one. A famous answer is level 1 wherever the same kind of thing is
+  asked for, and a more general question is at most one level harder than a narrower one. Larger gaps stay only where the questions ask
+  about different things. An owner will review the list, so some may move again.
+- **Six books in `books-maliki`** an owner approved: *Mukhtasar Khalil*, *al-Risalah* of Ibn Abi Zayd and *al-Sharh al-Saghir* are now 1;
+  *al-Sharh al-Kabir* of al-Dardir, *Hashiyat al-Dusuqi* and *Hashiyat al-'Adawi* are now 2. *Al-Muwatta'* is 1 in `books-fiqh` too.
+- **Names:** about 400 names that one question accepted and another refused now count in both, and so do about 1,800 short Arabic names
+  (عمر, ابن عباس). Names that credited the wrong person or thing are fixed.
+- **Checker (`src/lib/validation.ts`):** a leading ابن, أبو, أبي, بنت or عبد no longer counts towards the typos allowed, as was already so in
+  Latin letters. "أبو بكرة" is no longer taken for a slip of "أبو بكر".
+- **Missing answers:** 202 books and 209 scholars and Companions that one question had and another lacked, each with Arabic, Urdu, a level
+  and a source.
+- **Facts that disagreed:** Khalid ibn Qays and the *Mufradat* were listed twice and are joined; the Great Mosque of Kairouan is no longer
+  confused with the Mosque of Sidi Okba in Algeria; the deaths of Ibn Sallam al-Jumahi and al-Nu'man ibn Bashir now read the same everywhere;
+  *al-Majmu'* is no longer called a mukhtasar; and "Name a scholar who died ..." for the second century now says "by 200 AH".
+- **For a reviewer:** whether al-Dahhak ibn Qays, al-Nu'man ibn Bashir and Sulayman ibn Surad count as martyrs; whether Umm 'Amir and Asma'
+  bint Yazid are one woman; whether Sawdah and Umm Habibah belong among the first Muslims. The new Urdu has not been checked by an Urdu reader.
+
 ## 26 December 2026: 490 levels put right, 57 famous books added, nine double entries joined
 
 **Merge and deploy on 28 December or later (UK time).** Dives of 26 and 27 December ask questions changed here, and levels apply as
