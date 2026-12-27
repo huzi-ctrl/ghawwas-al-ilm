@@ -590,6 +590,54 @@ describe("reviewing at scale", () => {
   });
 });
 
+describe("reviewing question by question", () => {
+  const admin = { token: ADMIN };
+  const reciters = () => getQuestion("quran-reciters")!;
+  const choose = (answerId: string, level: unknown, id = "quran-reciters") => call("POST", `/api/admin/questions/${id}/level`, { answerId, level, reviewer: "Aisha" }, admin);
+
+  it("is for reviewers only", async () => {
+    expect((await call("GET", "/api/admin/questions")).status).toBe(401);
+    expect((await call("GET", "/api/admin/questions/quran-reciters")).status).toBe(401);
+    expect((await call("POST", "/api/admin/questions/quran-reciters/level", { answerId: "warsh", level: 1 })).status).toBe(401);
+  });
+
+  it("keeps a chosen level for the export, and leaves the game's level alone", async () => {
+    const warsh = reciters().answers.find((a) => a.id === "warsh")!;
+    const level = warsh.level === 6 ? 5 : warsh.level + 1;
+    const change = { answerId: "warsh", level, from: warsh.level };
+    expect((await choose("warsh", level)).body).toEqual({ ok: true, change });
+    expect((await call("GET", "/api/admin/questions/quran-reciters", undefined, admin)).body.levels).toEqual([change]);
+    expect((await call("GET", "/api/admin/questions", undefined, admin)).body.questions).toEqual({ "quran-reciters": { archive: {}, levels: [change] } });
+    expect((await call("GET", "/api/admin/export", undefined, admin)).body.questions["quran-reciters"].levels).toEqual([change]);
+    expect((await call("GET", "/api/answers?q=quran-reciters")).body.questions["quran-reciters"].answers).toEqual([]);
+    expect(db.raw.prepare("SELECT changed_by FROM level_changes").get()).toEqual({ changed_by: "Aisha" });
+    // The list's own level again: nothing is waiting any more.
+    expect((await choose("warsh", warsh.level)).body).toEqual({ ok: true, change: null });
+    expect((await call("GET", "/api/admin/questions", undefined, admin)).body.questions).toEqual({});
+  });
+
+  it("refuses unknown questions and answers, and levels outside 1 to 6", async () => {
+    expect((await choose("warsh", 1, "no-such-question")).status).toBe(404);
+    expect((await choose("nobody", 1)).status).toBe(400);
+    for (const level of [0, 7, "3", null]) expect((await choose("warsh", level)).status).toBe(400);
+  });
+
+  it("gives every checked answer of one question, and changes the level of an accepted one at once", async () => {
+    const verifier = fakeVerifier(verdict({ canonical: "Rahmat al-Ummah", familiarity: 4 }), verdict({ verdict: "incorrect", reason: "Not a book." }));
+    await call("POST", "/api/check", { questionId: "books-fiqh", answer: "Rahmat al-Ummah" }, { deps: deps(verifier) });
+    await call("POST", "/api/check", { questionId: "books-fiqh", answer: "Zzz qqq" }, { deps: deps(verifier) });
+    const { answers } = (await call("GET", "/api/admin/questions/books-fiqh", undefined, admin)).body;
+    expect(answers.map((a: any) => a.status).sort()).toEqual(["ai_accepted", "ai_rejected"]);
+    const accepted = answers.find((a: any) => a.status === "ai_accepted");
+    const rejected = answers.find((a: any) => a.status === "ai_rejected");
+    const r = await call("POST", `/api/admin/answers/${accepted.id}`, { action: "level", level: 2 }, admin);
+    expect(r.body.answer).toMatchObject({ status: "ai_accepted", level: 2, canonical: "Rahmat al-Ummah" });
+    expect((await call("GET", "/api/answers?q=books-fiqh")).body.questions["books-fiqh"].answers[0].level).toBe(2);
+    expect((await call("POST", `/api/admin/answers/${rejected.id}`, { action: "level", level: 2 }, admin)).status).toBe(409);
+    expect((await call("POST", `/api/admin/answers/${accepted.id}`, { action: "level", level: 9 }, admin)).status).toBe(400);
+  });
+});
+
 describe("errors from players' browsers", () => {
   it("logs the error and the page's path only, and stops logging a flood", async () => {
     const logged: string[] = [];

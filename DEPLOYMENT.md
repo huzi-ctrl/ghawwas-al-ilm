@@ -315,6 +315,12 @@ files with `npm run review:merge -- reviewed-answers-<date>.json` (add `--dry-ru
 what would change), then `npm run bank`. Each answer goes in at the rarity its reviewer gave it;
 answers already listed under any spelling are skipped.
 
+The same file holds the **levels chosen on the review page** (Question by question) for answers on a
+question's list. The merge moves each answer to its chosen level, unless its level in the content
+files has changed since the choice: those are listed and left alone. It also warns about questions in
+today's or tomorrow's daily dive, because a level counts as soon as it is deployed: deploy after that
+dive. Run `npm run schedule` as well as `npm run bank` afterwards.
+
 **Errors in players' browsers** are written to the Worker's logs (dashboard → the Worker →
 **Logs**, or `npx wrangler tail`), as lines with `"kind":"client-error"`: the message, the stack,
 the page's path and the browser. Nothing the player typed is included.

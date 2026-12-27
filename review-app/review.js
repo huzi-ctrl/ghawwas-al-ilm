@@ -1,4 +1,5 @@
-// The reviewers' page: lists archive answers by status (filtered by question or searched),
+// The reviewers' page. "Question by question" (questions.js) shows one question at a time with its
+// answers, their levels and what the answer checker said; "Players' answers" (here) lists archive answers by status (filtered by question or searched),
 // records decisions one at a time or in bulk through the reviewer API (/api/admin/*), and shows
 // what the answer checker has cost. The reviewer token stays in this browser tab's session
 // storage; the reviewer's name (recorded with each decision) stays in this browser.
@@ -9,6 +10,7 @@
   const tokenInput = $("#token");
   let token = sessionStorage.getItem("ghawwas-review-token") || "";
   let current = "pending";
+  let view = "questions";
   let shown = 0;
   let total = 0;
   const selected = new Set();
@@ -22,7 +24,15 @@
   const reviewer = () => reviewerInput.value.trim();
   const labels = new Map([...document.querySelectorAll("[data-status]")].map((b) => [b, b.textContent]));
 
-  const say = (text) => (status.textContent = text);
+  const LEVELS = ["Layman", "Student of Knowledge", "Scholar", "Mufti", "Grand Mufti", "Shaykh al-Islam"];
+
+  let sayTimer = 0;
+  /** In the question view the message floats at the bottom of the screen for a while (index.html). */
+  function say(text) {
+    clearTimeout(sayTimer);
+    status.textContent = text;
+    if (view === "questions") sayTimer = setTimeout(() => (status.textContent = ""), 8000);
+  }
 
   async function api(path, options = {}) {
     const res = await fetch(`/api/admin/${path}`, {
@@ -38,7 +48,9 @@
     if (!questions.has(id)) {
       questions.set(id, fetch(`/q/${encodeURIComponent(id)}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null));
     }
-    return questions.get(id);
+    const found = await questions.get(id);
+    if (!found) questions.delete(id); // did not load: try again next time
+    return found;
   }
 
   function el(tag, attrs = {}, ...children) {
@@ -55,14 +67,15 @@
   async function act(id, body) {
     try {
       await api(`answers/${id}`, { method: "POST", body: JSON.stringify({ ...body, reviewer: reviewer() }) });
+      await (view === "questions" ? questionView.refreshChecked() : load());
       say("Saved.");
-      await load();
     } catch (e) {
       say(`Could not save: ${e.message}`);
     }
   }
 
-  async function render(answer) {
+  /** One archive answer with its form. In the question view (bulk = false) it has no tick box and no question line. */
+  async function render(answer, bulk = true) {
     const q = await question(answer.question_id);
     const field = (label, name, value, extra = {}) => el("label", {}, label, el("input", { name, value: value ?? "", ...extra }));
     const levelSelect = el(
@@ -72,7 +85,7 @@
         el(
           "option",
           { value: String(n), selected: n === (answer.level || 5) },
-          `${n}: ${["Layman: almost anyone", "Student of Knowledge", "Scholar", "Mufti", "Grand Mufti", "Shaykh al-Islam: specialists only"][n - 1]}`
+          `${n}: ${LEVELS[n - 1]}${n === 1 ? ": almost anyone" : n === 6 ? ": specialists only" : ""}`
         )
       )
     );
@@ -82,7 +95,7 @@
     const form = el(
       "form",
       { onsubmit: (e) => e.preventDefault() },
-      el("div", { class: "grid" }, field("Name to show", "canonical", answer.canonical || answer.input), field("Arabic", "canonicalAr", answer.canonical_ar, { dir: "rtl", lang: "ar" }), field("Urdu", "canonicalUr", answer.canonical_ur, { dir: "rtl", lang: "ur" }), el("label", {}, "Rarity (fixed once set)", levelSelect)),
+      el("div", { class: "grid" }, field("Name to show", "canonical", answer.canonical || answer.input), field("Arabic", "canonicalAr", answer.canonical_ar, { dir: "rtl", lang: "ar" }), field("Urdu", "canonicalUr", answer.canonical_ur, { dir: "rtl", lang: "ur" }), el("label", {}, "Rarity level", levelSelect)),
       field("Other spellings (separated by ;)", "aliases", (answer.aliases || []).join("; ")),
       field("Reason shown to players (for a rejection)", "reason", answer.status === "pending" ? "" : answer.reason),
       field("Your note (sources checked, etc.)", "note", answer.reviewer_note),
@@ -108,7 +121,7 @@
         answer.status === "pending" ? null : el("button", { type: "button", class: "ghost", onclick: () => act(answer.id, { action: "reopen", note: form.note.value }) }, "Back to awaiting review")
       )
     );
-    const pick = el("input", {
+    const pick = bulk && el("input", {
       type: "checkbox",
       "aria-label": `Select ${answer.input}`,
       checked: selected.has(answer.id),
@@ -122,8 +135,8 @@
     return el(
       "article",
       { class: "entry" },
-      el("p", { class: "q" }, q ? q.prompt : answer.question_id),
-      el("div", { class: "pick" }, pick, el("h2", {}, answer.input)),
+      bulk ? el("p", { class: "q" }, q ? q.prompt : answer.question_id) : null,
+      el("div", { class: "pick" }, pick || null, el("h2", {}, answer.input)),
       answer.flagged ? el("p", { class: "flag" }, `⚑ ${answer.flag_reason || "Flagged by the checker for a person to confirm."}`) : null,
       !answer.flagged && answer.flag_reason ? el("p", { class: "meta" }, `The checker's view: ${answer.flag_reason}.`) : null,
       el("p", { class: "meta" }, `Given ${answer.times_submitted} time(s). Checked by ${answer.checked_by || "nobody yet"}. Last change ${answer.updated_at}.${decided}`),
@@ -174,7 +187,7 @@
     }
     try {
       const [page, archive] = await Promise.all([api(query(shown)), more ? null : counts()]);
-      const nodes = await Promise.all(page.answers.map(render));
+      const nodes = await Promise.all(page.answers.map((a) => render(a)));
       if (more) list.append(...nodes);
       else list.replaceChildren(...nodes);
       shown += page.answers.length;
@@ -244,15 +257,42 @@
     $("#costs-total").textContent = rows.length ? `About ${money(sum)} over the last ${rows.length} day(s) with checks (an estimate, at ${PRICE.name}).` : "The answer checker has not run yet.";
   }
 
-  // ── Questions, for the filter ──
+  // ── Questions, for the filter and the question view ──
+  let index = null;
+  /** Every question in play: id, category, prompt and each answer's level (scripts/build-web.mjs). */
+  function questionIndex() {
+    index ??= fetch("/review/questions.json").then((r) => {
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return r.json();
+    });
+    index.catch(() => (index = null));
+    return index;
+  }
+
+  const questionView = window.createQuestionView({ api, el, say, render, question, questionIndex, reviewer, LEVELS });
+
+  function showView(name) {
+    view = name;
+    document.body.classList.toggle("by-question", name === "questions");
+    document.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === name)));
+    $("#view-questions").hidden = name !== "questions";
+    document.querySelectorAll(".view-answers").forEach((n) => (n.hidden = name !== "answers"));
+    say("");
+    if (name === "questions") {
+      selected.clear();
+      updateBulk();
+      return questionView.open();
+    }
+    return load();
+  }
+
   let questionsListed = false;
   async function listQuestions() {
     if (questionsListed) return;
     questionsListed = true;
     try {
-      const bank = await fetch("/questions.json").then((r) => r.json());
-      const options = bank.questions
-        .filter((q) => !q.retired)
+      const bank = await questionIndex();
+      const options = [...bank]
         .sort((a, b) => a.category.localeCompare(b.category) || a.prompt.localeCompare(b.prompt))
         .map((q) => el("option", { value: q.id }, `${q.category}: ${q.prompt}`));
       questionFilter.append(...options);
@@ -282,7 +322,7 @@
     $("#lock-status").textContent = "";
     show(true);
     listQuestions();
-    load();
+    showView("questions");
   }
 
   $("#lock-form").addEventListener("submit", (e) => {
@@ -293,9 +333,11 @@
     token = "";
     sessionStorage.removeItem("ghawwas-review-token");
     list.replaceChildren();
+    questionView.clear();
     show(false);
     tokenInput.focus();
   });
+  document.querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => showView(b.dataset.view)));
   document.querySelectorAll("[data-status]").forEach((b) =>
     b.addEventListener("click", () => {
       current = b.dataset.status;
