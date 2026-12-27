@@ -9,7 +9,7 @@ source: Verse references for each place.
 stopwords: mount, mountain, city, of, the, valley
 answers:
 level: 1
-Makkah | مكة | Mecca; Makka; Mekka; Umm al-Qura; Al-Balad al-Amin |  | Qur'an 48:24; 42:7; 95:3
+Makkah | مكة | Mecca; Makka; Mekka; Umm al-Qura; Al-Balad al-Amin; أم القرى |  | Qur'an 48:24; 42:7; 95:3
 Madinah | المدينة | Medina; Madina; Medinah; Al-Madinah al-Munawwarah |  | Qur'an 9:101; 63:8
 @the-kabah The Ka'bah | الكعبة | Kaaba; Kaba; Ka'ba; Kabah; Al-Bayt al-Atiq; The Ancient House; Baytullah |  | Qur'an 5:95; 5:97; 22:29
 @egypt-misr Egypt (Misr) | مصر | Egypt; Misr; Masr |  | Qur'an 10:87; 12:21; 43:51
@@ -22,7 +22,7 @@ Hunayn | حنين | Hunain |  | Qur'an 9:25
 Mount Sinai | طور سيناء | Sinai; Tur Sina; Tur Sinin; Mount Tur; At-Tur; Tur |  | Qur'an 23:20; 95:2; 52:1
 The Cave (al-Kahf) | الكهف | Al-Kahf; Cave of the Sleepers; Cave of the Seven Sleepers | The cave of the young believers | Al-Kahf 18:9-11
 level: 3
-'Arafat | عرفات | Arafat; Arafah; Mount Arafat |  | Qur'an 2:198
+'Arafat | عرفات | Arafat; Arafah; Mount Arafat; جبل عرفات |  | Qur'an 2:198
 Al-Safa | الصفا | Safa; Safaa |  | Qur'an 2:158
 Al-Marwah | المروة | Marwah; Marwa |  | Qur'an 2:158
 @saba-sheba Saba' (Sheba) | سبأ | Saba; Sheba |  | Qur'an 27:22; 34:15
@@ -34,7 +34,7 @@ The Holy Land | الأرض المقدسة | Al-Ard al-Muqaddasah; Holy Land |  |
 Iram | إرم | Irem; Iram of the Pillars; Iram dhat al-Imad |  | Qur'an 89:7
 Al-Ahqaf | الأحقاف | Ahqaf |  | Qur'an 46:21
 Al-Hijr | الحجر | Hijr; Hegra | Identified with the Thamudic site later called Mada'in Salih. | Qur'an 15:80
-Mount Judi | الجودي | Judi; Al-Judi; Cudi |  | Qur'an 11:44
+Mount Judi | الجودي | Judi; Al-Judi; Cudi; جبل الجودي |  | Qur'an 11:44
 Valley of the Ants | وادي النمل | Wadi al-Naml; Wadi an-Naml | Where Sulayman's army came upon the ant | Al-Naml 27:18
 Maqam Ibrahim | مقام إبراهيم | Station of Ibrahim; Station of Abraham |  | Al-Baqarah 2:125; Al 'Imran 3:97
 level: 5
@@ -72,17 +72,17 @@ Delhi | دلهي | Dehli; Dilli | Capital of the Delhi Sultanate and of the Mugh
 Isfahan | أصفهان | Esfahan; Ispahan; Asbahan | Capital of the Great Seljuks under Malik-Shah, and of the Safavids from 1598
 Samarkand | سمرقند | Samarqand; Samarcand | Timur's capital
 Kufah | الكوفة | Kufa; Koufa |  | Capital under 'Ali, 656–661
-Makkah | مكة | Mecca; Makka |  | Seat of 'Abdullah ibn al-Zubayr's caliphate, 683–692
+Makkah | مكة | Mecca; Makka; Umm al-Qura; أم القرى |  | Seat of 'Abdullah ibn al-Zubayr's caliphate, 683–692
 level: 3
 Kairouan | القيروان | Qayrawan; Kairwan; Al-Qayrawan | Capital of Ifriqiya under the Aghlabids (800–909)
 Fez | فاس | Fes; Fas | Capital of the Idrisids and of the Marinids
-Agra | آكرا | Akbarabad | Mughal capital under Akbar and Shah Jahan
+Agra | آكرا | Akbarabad; آغرا | Mughal capital under Akbar and Shah Jahan
 Bukhara | بخارى | Bukhoro; Bokhara | Capital of the Samanids
 Marrakesh | مراكش | Marrakech; Marrakush |  | Almohad caliphate
 Samarra | سامراء | Samara; Surra Man Ra'a |  | Abbasid capital, 836–892
 Lahore | لاهور | Lahur | Capital of the later Ghaznavids, and of the Mughals (1585–1598)
 Herat | هراة | Harat; Hirat | Timurid capital under Shah Rukh
-Tunis | تونس | Tunis | Capital of the Hafsids (1229–1574)
+Tunis | تونس | Tunis; مدينة تونس | Capital of the Hafsids (1229–1574)
 Raqqa | الرقة | Raqqah; Rakka; Ar-Raqqah |  | Residence of Harun al-Rashid, 796–808
 level: 4
 Konya | قونية | Iconium; Qunya | Capital of the Seljuks of Rum
@@ -98,10 +98,10 @@ Fustat | الفسطاط | Al-Fustat; Fostat | Founded by 'Amr ibn al-'As; the se
 Zaragoza | سرقسطة | Saraqustah; Saragossa | Capital of the Banu Hud
 Toledo | طليطلة | Tulaytulah | Capital of the Dhu al-Nunids
 Tripoli (Libya) | طرابلس الغرب | Tripoli; Tarabulus | Capital of the Karamanlis
-Algiers | الجزائر العاصمة |  | Capital of the Regency of Algiers
+Algiers | الجزائر العاصمة | الجزائر | Capital of the Regency of Algiers
 Fatehpur Sikri | فتحبور سيكري |  | Akbar's capital for some fifteen years
 Murshidabad | مرشد آباد |  | Capital of the Nawabs of Bengal
-Lucknow | لكنو | Lakhnau | Capital of Awadh
+Lucknow | لكنو | Lakhnau; لكناو; لكهنؤ | Capital of Awadh
 Bijapur | بيجابور |  | Capital of the Adil Shahis
 Bidar | بيدر |  | Capital of the later Bahmanis
 Gulbarga | كلبركة | Kalaburagi | First capital of the Bahmanis
@@ -114,7 +114,7 @@ Kazan | قازان | Qazan | Capital of the Khanate of Kazan
 Bakhchisaray | باغجه سراي | Bakhchysarai | Capital of the Crimean Khanate
 Tehran | طهران |  | Capital of the Qajars
 Muscat | مسقط | Masqat | Capital of the Al Bu Sa'id
-Kabul | كابل |  | Capital of the Durranis from 1776
+Kabul | كابل | كابول | Capital of the Durranis from 1776
 Kandahar | قندهار | Qandahar | First capital of the Durranis
 Nishapur | نيسابور | Naysabur | Capital of the Tahirids
 level: 5
@@ -170,14 +170,14 @@ Umayyad Mosque | الجامع الأموي | Umayyad; Great Mosque of Damascus; 
 Dome of the Rock | قبة الصخرة | Qubbat al-Sakhrah | A shrine on the al-Aqsa compound, often called a mosque.
 Faisal Mosque | مسجد فيصل | Faisal
 Badshahi Mosque | المسجد البادشاهي | Badshahi
-@jama-masjid-delhi Jama Masjid (Delhi) | جامع مسجد دلهي | Jama Masjid; Jama Masjid Delhi
+@jama-masjid-delhi Jama Masjid (Delhi) | جامع مسجد دلهي | Jama Masjid; Jama Masjid Delhi; المسجد الجامع بدلهي
 Hassan II Mosque | مسجد الحسن الثاني | Hassan II; Hassan 2
 level: 3
 Great Mosque of Córdoba | جامع قرطبة | Mezquita; Cordoba; Mosque of Cordoba
 Al-Azhar Mosque | الجامع الأزهر | Azhar
 Süleymaniye Mosque | جامع السليمانية | Suleymaniye
 Masjid al-Qiblatayn | مسجد القبلتين | Qiblatayn; Qiblatain
-Great Mosque of Kairouan | جامع القيروان | Kairouan; Mosque of Uqba; Uqba
+Great Mosque of Kairouan | جامع القيروان | Kairouan; Mosque of Uqba; Uqba; جامع عقبة
 Istiqlal Mosque | مسجد الاستقلال | Istiqlal
 Al-Qarawiyyin Mosque | جامع القرويين | Qarawiyyin; Karaouine
 Mosque of Ibn Tulun | جامع ابن طولون | Ibn Tulun
@@ -186,12 +186,12 @@ Great Mosque of Samarra | جامع سامراء الكبير | Samarra; Malwiya
 Selimiye Mosque | جامع السليمية | Selimiye
 Great Mosque of Djenné | جامع جينيه الكبير | Djenne
 Masjid al-Jumu'ah | مسجد الجمعة | Mosque of Friday | Madinah
-Baiturrahman Grand Mosque | مسجد بيت الرحمن الكبير | Baiturrahman; Aceh Mosque | Banda Aceh, Indonesia
-Mecca Masjid (Hyderabad) | مكة مسجد في حيدر آباد |  | India
+Baiturrahman Grand Mosque | مسجد بيت الرحمن الكبير | Baiturrahman; Aceh Mosque; مسجد بيت الرحمن | Banda Aceh, Indonesia
+Mecca Masjid (Hyderabad) | مكة مسجد في حيدر آباد | مكة مسجد | India
 Data Darbar Mosque | مسجد داتا دربار | Data Darbar | Pakistan
 Baitul Mukarram | مسجد بيت المكرم | Baitul Mukarram National Mosque | Bangladesh
 Çamlıca Mosque | مسجد تشامليجا | Camlica Mosque | Turkey
-Fatih Mosque | مسجد الفاتح بإسطنبول | Fatih Camii | Turkey
+Fatih Mosque | مسجد الفاتح بإسطنبول | Fatih Camii; جامع الفاتح | Turkey
 Eyüp Sultan Mosque | مسجد أبي أيوب الأنصاري | Eyup Sultan | Turkey
 Putra Mosque | مسجد بوترا | Masjid Putra; Pink mosque of Putrajaya | Malaysia
 level: 4
@@ -209,14 +209,14 @@ Grand Mosque of Paris | مسجد باريس الكبير | Paris
 East London Mosque | مسجد شرق لندن | East London
 Masjid al-Jinn | مسجد الجن | Jinn mosque
 @masjid-al-fath-the-seven-mosques Masjid al-Fath (the Seven Mosques) | مسجد الفتح | Seven Mosques; Masjid al-Fath
-Masjid Negara | المسجد الوطني الماليزي | Negara
+Masjid Negara | المسجد الوطني الماليزي | Negara; National Mosque of Malaysia; المسجد الوطني
 @nasir-al-mulk-pink-mosque Nasir al-Mulk (Pink) Mosque | مسجد نصير الملك | Pink Mosque; Nasir al-Mulk
 Great Mosque of Kufa | مسجد الكوفة | Kufa
 @masjid-al-tanim-aishah Masjid al-Tan'im ('A'ishah) | مسجد التنعيم | Tanim; Masjid Aisha
 Al-Hakim Mosque | جامع الحاكم | Al-Anwar Mosque | Egypt
 Al-Aqmar Mosque | جامع الأقمر | Aqmar | Egypt
 Al-Rifa'i Mosque | جامع الرفاعي | Rifai Mosque | Egypt
-Al-Husayn Mosque (Cairo) | مسجد الحسين بالقاهرة | Al-Hussein Mosque; Imam Husayn Mosque | Egypt
+Al-Husayn Mosque (Cairo) | مسجد الحسين بالقاهرة | Al-Hussein Mosque; Imam Husayn Mosque; مسجد الحسين | Egypt
 Al-Zaytuna Mosque | جامع الزيتونة | Zaytuna; Ez-Zitouna | Tunisia
 Koutoubia Mosque | جامع الكتبية | Kutubiyya | Morocco
 Great Mosque of Algiers (Djamaa el Djazaïr) | جامع الجزائر | Djamaa el Djazair | Algeria
@@ -224,25 +224,25 @@ Jamkaran Mosque | مسجد جمكران |  | Iran
 Goharshad Mosque | مسجد جوهرشاد | Gowhar Shad | Iran
 Jameh Mosque of Isfahan | مسجد الجمعة بأصفهان | Friday Mosque of Isfahan | Iran
 Great Mosque of Aleppo | الجامع الكبير بحلب | Umayyad Mosque of Aleppo | Syria
-Al-Nuri Mosque (Mosul) | جامع النوري الكبير | Great Mosque of al-Nuri | Iraq
+Al-Nuri Mosque (Mosul) | جامع النوري الكبير | Great Mosque of al-Nuri; جامع النوري | Iraq
 Great Mosque of Sana'a | الجامع الكبير بصنعاء |  | Yemen
 Id Kah Mosque | مسجد عيد كاه | Idgah of Kashgar | China
-Moti Masjid (Agra) | موتي مسجد بأغرا | Pearl Mosque; Moti Masjid | India
+Moti Masjid (Agra) | موتي مسجد بأغرا | Pearl Mosque; Moti Masjid; موتي مسجد | India
 Mahabat Khan Mosque | مسجد مهابت خان |  | Pakistan
 Shah Jahan Mosque (Thatta) | مسجد شاه جهان بتتا | Shah Jahan Mosque | Pakistan
-Omar Ali Saifuddien Mosque | مسجد عمر علي سيف الدين | Sultan Omar Ali Saifuddien Mosque | Brunei
+Omar Ali Saifuddien Mosque | مسجد عمر علي سيف الدين | Sultan Omar Ali Saifuddien Mosque; مسجد السلطان عمر علي سيف الدين | Brunei
 Agadez Mosque | مسجد أغاديس | Grand Mosque of Agadez | Niger
 level: 5
 Mosque-Madrasa of Sultan Hassan | مسجد ومدرسة السلطان حسن | Sultan Hassan
-Kalyan Mosque | مسجد كاليان | Kalyan; Poi Kalyan
+Kalyan Mosque | مسجد كاليان | Kalyan; Poi Kalyan; مجمع بوي كلان
 Masjid al-Ijabah | مسجد الإجابة | Ijabah
 Wazir Khan Mosque | مسجد وزير خان | Wazir Khan
 Masjid al-Ghamamah | مسجد الغمامة | Ghamamah
 Larabanga Mosque | مسجد لارابانغا | Larabanga
 Sankore Mosque | جامع سنكوري | Sankore
-@ulu-cami-bursa Ulu Cami (Bursa) | الجامع الكبير في بورصة | Ulu Cami; Bursa Grand Mosque
+@ulu-cami-bursa Ulu Cami (Bursa) | الجامع الكبير في بورصة | Ulu Cami; Bursa Grand Mosque; أولو جامع
 Rüstem Pasha Mosque | جامع رستم باشا | Rustem Pasha
-Sixty Dome Mosque | مسجد الستين قبة | Shait Gumbad | Bangladesh
+Sixty Dome Mosque | مسجد الستين قبة | Shait Gumbad; مسجد القباب الستين | Bangladesh
 Cheraman Juma Mosque | مسجد تشيرامان | Cheraman Perumal Mosque | India
 Quwwat al-Islam Mosque | مسجد قوة الإسلام | Quwwatul Islam | India, beside Qutb Minar
 Bab al-Mardum Mosque | مسجد باب المردوم | Cristo de la Luz | Toledo, Spain
@@ -275,7 +275,7 @@ Iran | إيران | Persia |  | OIC member state
 Iraq | العراق |  |  | OIC member state
 Malaysia | ماليزيا |  |  | OIC member state
 Bangladesh | بنغلاديش |  |  | OIC member state
-Morocco | المغرب |  |  | OIC member state
+Morocco | المغرب | Al-Maghrib |  | OIC member state
 level: 2
 United Arab Emirates | الإمارات | UAE; Emirates; Dubai |  | OIC member state
 Jordan | الأردن |  |  | OIC member state
@@ -283,8 +283,8 @@ Afghanistan | أفغانستان |  |  | OIC member state
 Qatar | قطر |  |  | OIC member state
 Kuwait | الكويت |  |  | OIC member state
 Syria | سوريا |  | Suspended in 2012 and reinstated in March 2025. | OIC member state
-Algeria | الجزائر |  |  | OIC member state
-Tunisia | تونس |  |  | OIC member state
+Algeria | الجزائر | الجزائر العاصمة |  | OIC member state
+Tunisia | تونس | مدينة تونس |  | OIC member state
 Libya | ليبيا |  |  | OIC member state
 Lebanon | لبنان |  |  | OIC member state
 Oman | عمان |  |  | OIC member state
@@ -345,10 +345,10 @@ source: The sites of Hajj and 'Umrah.
 stopwords: the, mount, jabal, valley, wadi, of
 answers:
 level: 1
-Makkah | مكة | Mecca; Makka
+Makkah | مكة | Mecca; Makka; Umm al-Qura; أم القرى
 @the-kabah The Ka'bah | الكعبة | Kaaba; Kabah; Ka'ba
 Masjid al-Haram | المسجد الحرام | Haram; Grand Mosque
-'Arafat | عرفات | Arafat; Arafah; Mount Arafat
+'Arafat | عرفات | Arafat; Arafah; Mount Arafat; جبل عرفات
 Mina | منى
 level: 2
 Muzdalifah | مزدلفة | Muzdalifa
@@ -359,32 +359,32 @@ The Jamarat | الجمرات | Jamarat; Jamaraat; Pillars
 The Black Stone | الحجر الأسود | Black Stone; Hajar al-Aswad; Hajr al-Aswad
 Maqam Ibrahim | مقام إبراهيم | Station of Ibrahim; Maqam
 The Prophet's Mosque | المسجد النبوي | Masjid al-Nabawi; Masjid an-Nabawi; Al-Masjid al-Nabawi | Visited by most pilgrims, though not part of the rites
-level: 3
 Jabal al-Rahmah | جبل الرحمة | Mount of Mercy; Jabal Rahmah
+level: 3
 @hijr-ismail-al-hatim Hijr Isma'il (al-Hatim) | حجر إسماعيل | Hatim; Hijr Ismail; Hateem
 Madinah | المدينة | Medina; Madina | Often visited, though not a rite of Hajj.
-Masjid Nimrah | مسجد نمرة | Nimrah; Namira
+Masjid Nimrah | مسجد نمرة | Nimrah; Namira; Masjid Namirah
 Masjid al-Khayf | مسجد الخيف | Khayf
 @al-mashar-al-haram Al-Mash'ar al-Haram | المشعر الحرام | Mashar al-Haram
-Masjid Quba' | مسجد قباء | Quba; Quba Mosque; Masjid Quba | The first mosque, often visited in Madinah
+Masjid Quba' | مسجد قباء | Quba; Quba Mosque; Masjid Quba; قباء | The first mosque, often visited in Madinah
 level: 4
 Al-Multazam | الملتزم | Multazam
 Al-Rukn al-Yamani | الركن اليماني | Yemeni Corner; Rukn Yamani
-@al-tanim-masjid-aishah Al-Tan'im (Masjid 'A'ishah) | التنعيم | Tanim; Masjid Aisha
+@al-tanim-masjid-aishah Al-Tan'im (Masjid 'A'ishah) | التنعيم | Tanim; Masjid Aisha; مسجد التنعيم
 @dhul-hulayfah-abyar-ali Dhul-Hulayfah (Abyar 'Ali) | ذو الحليفة | Dhul Hulayfah; Abyar Ali; Bir Ali
 Wadi Muhassir | وادي محسر | Muhassir
 @al-jiranah Al-Ji'ranah | الجعرانة | Jiranah
 Jamrat al-'Aqabah | جمرة العقبة | Jamrat al-Aqabah; Big Jamrah
 Mount Uhud | جبل أحد | Uhud; Jabal Uhud | Site of the battle and the martyrs' graves, often visited in Madinah
 Al-Baqi' | البقيع | Baqi; Jannat al-Baqi; Baqee | The cemetery of Madinah
-Jabal al-Nur (Cave of Hira') | جبل النور | Jabal an-Nur; Cave of Hira; Ghar Hira; Hira; Mountain of Light | Where the first revelation came; often visited, though not part of the rites
-Jabal Thawr | جبل ثور | Thawr; Cave of Thawr; Ghar Thawr | Where the Prophet ﷺ and Abu Bakr hid during the Hijrah
+Jabal al-Nur (Cave of Hira') | جبل النور | Jabal an-Nur; Cave of Hira; Ghar Hira; Hira; Mountain of Light; غار حراء | Where the first revelation came; often visited, though not part of the rites
+Jabal Thawr | جبل ثور | Thawr; Cave of Thawr; Ghar Thawr; غار ثور | Where the Prophet ﷺ and Abu Bakr hid during the Hijrah
 Al-Mataf | المطاف | Mataf | Where the tawaf is made
 Al-Mas'a | المسعى | Masa | Between Safa and Marwah
 The Green Lights | الميلان الأخضران | Al-Milayn al-Akhdarayn; Green markers | Where men run in the sa'y
 Al-Rawdah | الروضة الشريفة | Rawdah; Riyad al-Jannah | In the Prophet's Mosque
 Masjid al-Qiblatayn | مسجد القبلتين |  | Madinah
-Jannat al-Mu'alla | جنة المعلاة | Al-Hajun | Makkah
+Jannat al-Mu'alla | جنة المعلاة | Al-Hajun; المعلاة | Makkah
 Jamrat al-Wusta | الجمرة الوسطى | Middle Jamrah | Mina
 Jamrat al-Sughra | الجمرة الصغرى | Jamrat al-Ula; Small Jamrah | Mina
 Mizab al-Rahmah | ميزاب الرحمة | Golden spout | The Ka'bah
@@ -419,10 +419,10 @@ level: 2
 @malaga-malaqah Málaga (Malaqah) | مالقة | Malaga; Malaqa
 @valencia-balansiyah Valencia (Balansiyah) | بلنسية | Valencia; Balansiya
 @zaragoza-saraqustah Zaragoza (Saraqustah) | سرقسطة | Zaragoza; Saragossa; Saraqusta
-@gibraltar-jabal-tariq Gibraltar (Jabal Tariq) | جبل طارق | Gibraltar; Jabal Tariq
+@gibraltar-jabal-tariq Gibraltar (Jabal Tariq) | جبل طارق | Gibraltar; Jabal Tariq; مضيق جبل طارق
 level: 3
 @almeria-al-mariyyah Almería (al-Mariyyah) | المرية | Almeria
-@murcia-mursiyah Murcia (Mursiyah) | مرسية | Murcia
+@murcia-mursiyah Murcia (Mursiyah) | مرسية | Murcia; Mursiyah
 @lisbon-al-ushbunah Lisbon (al-Ushbunah) | الأشبونة | Lisbon; Lisboa
 @madrid-majrit Madrid (Majrit) | مجريط | Madrid; Majrit | Founded as a fortress by the emir Muhammad I of Córdoba.
 @ronda-rundah Ronda (Rundah) | رندة | Ronda
@@ -495,11 +495,11 @@ source: Historic and modern centres of Islamic learning.
 stopwords: the, of, university, madrasa, madrasah, college, جامعة, مدرسة
 answers:
 level: 1
-Al-Azhar | الأزهر | Azhar; Al-Azhar University
-Al-Qarawiyyin | القرويين | Qarawiyyin; Karaouine; Al-Karaouine
+Al-Azhar | الأزهر | Azhar; Al-Azhar University; Al-Azhar Mosque; الجامع الأزهر
+Al-Qarawiyyin | القرويين | Qarawiyyin; Karaouine; Al-Karaouine; Al-Qarawiyyin Mosque; جامع القرويين
 level: 2
 Islamic University of Madinah | الجامعة الإسلامية بالمدينة | Madinah University; Islamic University Madinah
-Darul Uloom Deoband | دار العلوم ديوبند | Deoband; Dar al-Ulum Deoband
+Darul Uloom Deoband | دار العلوم ديوبند | Deoband; Dar al-Ulum Deoband; ديوبند
 @house-of-wisdom-bayt-al-hikmah House of Wisdom (Bayt al-Hikmah) | بيت الحكمة | Bayt al-Hikmah; House of Wisdom
 Al-Zaytunah | الزيتونة | Zaytuna; Zitouna
 Nizamiyya of Baghdad | النظامية | Nizamiyya; Nizamiyyah
@@ -556,7 +556,7 @@ Sahn-ı Seman | صحن ثمان | Sahn-i Seman
 Ribat Tarim | رباط تريم
 Dar al-Hadith al-Hasaniyya | دار الحديث الحسنية | Hassania; Dar El Hadith El Hassania | Rabat; founded by King Hassan II for the hadith sciences | hadith.net/en/post/28075/a-report-of-dar-al-hadith-al-hasaniyyah-in-rabat/
 Al-Saffarin Madrasa | مدرسة الصفارين | Saffarin | Fez; the first Marinid madrasa (1271) | en.wikipedia.org/wiki/Saffarin_Madrasa
-Madrasa of Sultan Hasan | مدرسة السلطان حسن | Sultan Hasan; Sultan Hassan | Cairo, built 1356-1363 for the four schools | Check in: al-Maqrizi, al-Mawa'iz wa al-I'tibar (al-Khitat)
+Madrasa of Sultan Hasan | مدرسة السلطان حسن | Sultan Hasan; Sultan Hassan; Mosque-Madrasa of Sultan Hassan; مسجد ومدرسة السلطان حسن | Cairo, built 1356-1363 for the four schools | Check in: al-Maqrizi, al-Mawa'iz wa al-I'tibar (al-Khitat)
 Al-Nuriyya (Damascus) | المدرسة النورية | Nuriyya; Nuriyah; Nur al-Din Madrasa | Founded by Nur al-Din Zangi | Check in: al-Nu'aymi, al-Daris fi Tarikh al-Madaris
 Al-Zahiriyya (Damascus) | المدرسة الظاهرية | Zahiriyya; Zahiriyah | Founded in memory of Baybars; later home of the Zahiriyya library | Check in: al-Nu'aymi, al-Daris fi Tarikh al-Madaris
 Jamia Uloom-ul-Islamia (Binori Town) | جامعة العلوم الإسلامية | Binori Town; Banuri Town; Jamia Binoria Banuri Town | Karachi; founded by Muhammad Yusuf Banuri | Check in: the institution's own history page (banuri.edu.pk)
@@ -612,7 +612,7 @@ Zamakhshar | زمخشر |  |  | Gives the name of Al-Zamakhshari
 Balkh | بلخ |  |  | Gives the name of Abu Zayd al-Balkhi
 Isfahan | أصبهان | Esfahan; Asbahan |  | Gives the name of Abu Nu'aym al-Isfahani
 Tabriz | تبريز |  |  | Gives the name of Al-Khatib al-Tabrizi
-Jurjan | جرجان | Gorgan |  | Gives the name of 'Abd al-Qahir al-Jurjani
+Jurjan | جرجان | Gorgan; كركان |  | Gives the name of 'Abd al-Qahir al-Jurjani
 Khwarazm | خوارزم | Khorezm; Chorasmia |  | Gives the name of Al-Khwarizmi
 @jerusalem-bayt-al-maqdis Jerusalem (Bayt al-Maqdis) | بيت المقدس | Jerusalem; Bayt al-Maqdis; Al-Quds |  | Gives the name of Ibn Qudamah al-Maqdisi
 @aleppo-halab Aleppo (Halab) | حلب | Aleppo; Halab |  | Gives the name of Many scholars called al-Halabi
@@ -621,7 +621,7 @@ Farab | فاراب | Otrar |  | Gives the name of Al-Farabi
 Shawkan | شوكان |  |  | Gives the name of Al-Shawkani
 @marghinan-margilan Marghinan (Margilan) | مرغينان | Marghinan; Margilan |  | Gives the name of Al-Marghinani
 Sarakhs | سرخس |  |  | Gives the name of Al-Sarakhsi
-Kashgar | كاشغر | Kashghar |  | Gives the name of Mahmud al-Kashgari
+Kashgar | كاشغر | Kashghar; Kashi |  | Gives the name of Mahmud al-Kashgari
 Hamadan | همذان | Hamadhan |  | Gives the name of Badi' al-Zaman al-Hamadhani
 Juwayn | جوين |  |  | Gives the name of Al-Juwayni
 Al-Mizzah | المزة | Mizzah; Mezzeh |  | Gives the name of Al-Mizzi
@@ -793,7 +793,7 @@ Acre | عكا | Akka; Akko | Palestine
 Haifa | حيفا | Haifa | Palestine
 Bethlehem | بيت لحم | Bayt Lahm | Palestine
 level: 3
-Tripoli (Lebanon) | طرابلس الشام | Tarabulus al-Sham | Lebanon
+Tripoli (Lebanon) | طرابلس الشام | Tarabulus al-Sham; Tripoli of Lebanon | Lebanon
 Sidon | صيدا | Sayda; Saida | Lebanon
 Tyre | صور | Sur | Lebanon
 Latakia | اللاذقية | Ladhiqiyyah | Syria
@@ -852,8 +852,8 @@ Nawa | نوى |  | Syria, home of al-Nawawi
 Arsuf | أرسوف |  | Palestine
 Beersheba | بئر السبع | Bir al-Sab'; Be'er Sheva | Palestine
 Humaymah | الحميمة |  | Jordan, where the Abbasids lived
-level: 6
 Salamiyah | السلمية | Salamiyya | Syria
+level: 6
 Adhruh | أذرح | Udhruh | Jordan
 Buza'ah | بزاعة | Al-Bab | Syria
 near:
@@ -871,11 +871,11 @@ level: 1
 Cairo | القاهرة | Al-Qahirah | Egypt
 Alexandria | الإسكندرية | Iskandariyyah | Egypt
 Marrakesh | مراكش | Marrakech | Morocco
-Tunis | تونس | Tunis | Tunisia
+Tunis | تونس | Tunis; مدينة تونس | Tunisia
 Fez | فاس | Fes | Morocco
 level: 2
 Casablanca | الدار البيضاء | Dar al-Bayda | Morocco
-Algiers | الجزائر | Al-Jazair | Algeria
+Algiers | الجزائر | Al-Jazair; الجزائر العاصمة | Algeria
 Tripoli (Libya) | طرابلس الغرب | Tarabulus | Libya
 Rabat | الرباط | Ribat | Morocco
 Kairouan | القيروان | Qayrawan | Tunisia
@@ -893,8 +893,10 @@ Sousse | سوسة | Susa | Tunisia
 Damietta | دمياط | Dumyat | Egypt
 Rosetta | رشيد | Rashid | Egypt
 Suez | السويس | Suways | Egypt
-level: 4
+Agadir | أكادير | Agadir | Morocco
+Chefchaouen | شفشاون | Chaouen | Morocco
 Port Said | بورسعيد | Bur Sa'id | Egypt
+level: 4
 Tanta | طنطا | Tanta | Egypt
 Mansoura | المنصورة | Al-Mansurah | Egypt
 Asyut | أسيوط | Assiut | Egypt
@@ -902,9 +904,7 @@ Fayyum | الفيوم | Fayoum | Egypt
 Siwa | سيوة | Siwah | Egypt's western oasis
 Misrata | مصراتة | Misurata | Libya
 Ghadames | غدامس | Ghadamis | Libya
-Agadir | أكادير | Agadir | Morocco
 Essaouira | الصويرة | Mogador | Morocco
-Chefchaouen | شفشاون | Chaouen | Morocco
 Nouakchott | نواكشوط | Nouakchott | Mauritania
 Sidi Bel Abbes | سيدي بلعباس |  | Algeria
 Blida | البليدة |  | Algeria
@@ -936,14 +936,14 @@ Zagazig | الزقازيق |  | Egypt
 Arish | العريش |  | Egypt
 Damanhur | دمنهور |  | Egypt
 Oujda | وجدة | Wajdah | Morocco
+Annaba | عنابة | Bône | Algeria
+Tetouan | تطوان | Tetuan | Morocco
 level: 5
 Mahdia | المهدية | Mahdiya | Tunisia
 Monastir | المنستير | Monastir | Tunisia
 Bizerte | بنزرت | Banzart | Tunisia
 Bejaia | بجاية | Bijayah; Bougie | Algeria
-Annaba | عنابة | Bône | Algeria
 Ghardaia | غرداية | Ghardaya | Algeria
-Tetouan | تطوان | Tetuan | Morocco
 Murzuq | مرزق |  | Libya, old capital of Fezzan
 Ghat | غات |  | Libya
 Barqah (al-Marj) | المرج | Al-Marj; Barqa | Libya
@@ -973,7 +973,7 @@ Tehran | طهران | Teheran | Iran
 Isfahan | أصفهان | Esfahan | Iran
 Samarkand | سمرقند | Samarqand | Uzbekistan
 Bukhara | بخارى | Bukhoro | Uzbekistan
-Kabul | كابل | Kabul | Afghanistan
+Kabul | كابل | Kabul; كابول | Afghanistan
 level: 2
 Shiraz | شيراز | Shiraz | Iran
 Tabriz | تبريز | Tabriz | Iran
@@ -992,24 +992,26 @@ Hamadan | همذان | Hamadhan | Iran
 Kerman | كرمان | Kirman | Iran
 Yazd | يزد | Yazd | Iran
 Termez | ترمذ | Tirmidh | Uzbekistan, home of al-Tirmidhi
-level: 4
+Fergana | فرغانة | Farghana | Uzbekistan
+Mazar-i Sharif | مزار شريف | Mazar | Afghanistan
+Ashgabat | عشق آباد | Ashkhabad | Turkmenistan
+Dushanbe | دوشنبه | Dushanbe | Tajikistan
+Bishkek | بيشكك |  | Kyrgyzstan
+Almaty | ألماتي | Alma-Ata; ألما أتا | Kazakhstan
 Tus | طوس | Tus | Iran, near Mashhad
+Ahvaz | الأهواز | Ahwaz | Iran
+Bandar Abbas | بندر عباس |  | Iran
+level: 4
 Rayy | الري | Ray | Iran, now part of Tehran
 Kashan | كاشان | Kashan | Iran
 Qazvin | قزوين | Qazwin | Iran
 Ardabil | أردبيل | Ardabil | Iran
 Zanjan | زنجان | Zanjan | Iran
 Kermanshah | كرمانشاه | Kirmanshah | Iran
-Ahvaz | الأهواز | Ahwaz | Iran
-Mazar-i Sharif | مزار شريف | Mazar | Afghanistan
 Bamiyan | باميان | Bamyan | Afghanistan
-Ashgabat | عشق آباد | Ashkhabad | Turkmenistan
-Dushanbe | دوشنبه | Dushanbe | Tajikistan
 Khujand | خجند | Khodjent | Tajikistan
 Namangan | نمنكان |  | Uzbekistan
 Osh | أوش |  | Kyrgyzstan
-Bishkek | بيشكك |  | Kyrgyzstan
-Almaty | ألماتي | Alma-Ata | Kazakhstan
 Shymkent | شيمكنت |  | Kazakhstan
 Kunduz | قندوز | Qunduz | Afghanistan
 Jalalabad | جلال آباد |  | Afghanistan
@@ -1018,21 +1020,19 @@ Lashkargah | لشكركاه | Bost; Lashkar Gah | Afghanistan
 Rasht | رشت |  | Iran
 Urmia | أرومية | Orumiyeh | Iran
 Zahedan | زاهدان |  | Iran
-Bandar Abbas | بندر عباس |  | Iran
 Sanandaj | سنندج |  | Iran
 Khorramabad | خرم آباد |  | Iran
 Sari | ساري |  | Iran
-Gorgan | كركان | Jurjan; Astarabad | Iran
+Gorgan | كركان | Jurjan; Astarabad; جرجان | Iran
 Maragheh | مراغة | Maraghah | Iran
 Bam | بم |  | Iran
 Taraz | طراز | Talas | Kazakhstan
 Nukus | نوكوس |  | Uzbekistan
 Shahrisabz | شهر سبز | Kesh | Uzbekistan, Timur's birthplace
+Andijan | أنديجان | Andijon | Uzbekistan
 level: 5
 Karshi | قرشي | Nasaf; Nakhshab | Uzbekistan
-Fergana | فرغانة | Farghana | Uzbekistan
-Kokand | خوقند | Quqon | Uzbekistan
-Andijan | أنديجان | Andijon | Uzbekistan
+Kokand | خوقند | Quqon; Khoqand | Uzbekistan
 Urgench | أورگنج | Gurganj; Kunya-Urgench | Turkmenistan and Uzbekistan
 Turkistan | تركستان | Yasi | Kazakhstan, site of Ahmad Yasawi's tomb
 Bastam | بسطام | Bistam | Iran, home of Abu Yazid
@@ -1045,7 +1045,7 @@ Otrar | أترار | Farab | Kazakhstan, where Timur died
 Balasaghun | بلاساغون |  | Kyrgyzstan, a Karakhanid capital
 Uzgen | أوزكند | Uzgand | Kyrgyzstan
 Margilan | مرغينان | Marghinan | Uzbekistan
-Panjakent | بنجكنت | Penjikent | Tajikistan
+Panjakent | بنجكنت | Penjikent; بنجيكث | Tajikistan
 Sarakhs | سرخس |  | Iran and Turkmenistan
 Zaranj | زرنج |  | Afghanistan, old capital of Sijistan
 level: 6
@@ -1063,7 +1063,7 @@ source: Yaqut al-Hamawi, Mu'jam al-Buldan; modern atlases
 stopwords: city, al
 answers:
 level: 1
-Makkah | مكة | Mecca | Saudi Arabia
+Makkah | مكة | Mecca; Umm al-Qura; أم القرى | Saudi Arabia
 Madinah | المدينة | Medina | Saudi Arabia
 Riyadh | الرياض | Riyad | Saudi Arabia
 Jeddah | جدة | Jiddah; Jedda | Saudi Arabia
@@ -1092,6 +1092,11 @@ Yanbu' | ينبع | Yanbu | Saudi Arabia
 Khaybar | خيبر | Khaibar | Saudi Arabia
 Hodeidah | الحديدة | Hudaydah | Yemen
 Ta'izz | تعز | Taiz | Yemen
+Al Ain | العين | Al-Ain | United Arab Emirates
+Ras al-Khaimah | رأس الخيمة | Ras al Khaimah | United Arab Emirates
+Salalah | صلالة | Salala | Oman
+Ajman | عجمان |  | United Arab Emirates
+Fujairah | الفجيرة |  | United Arab Emirates
 level: 4
 'Unayzah | عنيزة | Unaizah | Saudi Arabia
 Al-'Ula | العلا | Ula; AlUla | Saudi Arabia, near Mada'in Salih
@@ -1099,12 +1104,7 @@ Diriyah | الدرعية | Dir'iyyah | Saudi Arabia, the first Saudi capital
 Hofuf | الهفوف | Hufuf; Al-Ahsa | Saudi Arabia
 Qatif | القطيف | Qateef | Saudi Arabia
 Muharraq | المحرق | Muharraq | Bahrain, centre of the pearling trade
-Al Ain | العين | Al-Ain | United Arab Emirates
-Ras al-Khaimah | رأس الخيمة | Ras al Khaimah | United Arab Emirates
-Salalah | صلالة | Salala | Oman
 Marib | مأرب | Ma'rib | Yemen, site of the dam of Saba'
-Ajman | عجمان |  | United Arab Emirates
-Fujairah | الفجيرة |  | United Arab Emirates
 Umm al-Quwain | أم القيوين |  | United Arab Emirates
 Khor Fakkan | خورفكان |  | United Arab Emirates
 Al Wakrah | الوكرة |  | Qatar
@@ -1130,9 +1130,9 @@ Tayma' | تيماء | Tayma | Saudi Arabia
 Al-Wajh | الوجه |  | Saudi Arabia
 Bishah | بيشة | Bisha | Saudi Arabia
 Tarim | تريم | Tarim | Yemen, a centre of learning in Hadramawt
-level: 5
 Nizwa | نزوى | Nazwa | Oman
-Sur | صور (عمان) | Sur of Oman | Oman, a dhow-building town
+Sur | صور (عمان) | Sur of Oman; صور العمانية | Oman, a dhow-building town
+level: 5
 Zabid | زبيد | Zabid | Yemen
 Shibam | شبام | Shibam | Yemen, the "Manhattan of the desert"
 Mukalla | المكلا | Mukalla | Yemen
@@ -1163,14 +1163,14 @@ answers:
 level: 1
 Timbuktu | تمبكتو | Tombouctou; Timbuktoo | Mali
 Kano | كانو | Kano | Nigeria
-Mogadishu | مقديشو | Muqdisho | Somalia
+Mogadishu | مقديشو | Muqdisho; Hamar | Somalia
 level: 2
 Zanzibar | زنجبار | Stone Town; Unguja | Tanzania
 Khartoum | الخرطوم | Khartum | Sudan
 Djenné | جني | Jenne; Djenne | Mali, with its great mud mosque
 Sokoto | سوكوتو | Sokoto | Nigeria
 Harar | هرر | Harer | Ethiopia, a walled city of mosques
-Mombasa | ممباسا | Mombasa | Kenya
+Mombasa | ممباسا | Mombasa; Mombasa Island | Kenya
 level: 3
 Dakar | داكار | Dakar | Senegal
 Touba | طوبى | Touba | Senegal, holy city of the Muridiyya
@@ -1278,6 +1278,7 @@ Ankara | أنقرة | Angora | Turkey
 Sarajevo | سراييفو | Sarajevo | Bosnia and Herzegovina
 Izmir | إزمير | Smyrna | Turkey
 Mostar | موستار | Mostar | Bosnia and Herzegovina, with its Ottoman bridge
+Antalya | أنطاليا |  | Turkey
 level: 3
 Kayseri | قيصرية | Kaisariyya | Turkey
 Trabzon | طرابزون | Trebizond | Turkey
@@ -1289,11 +1290,11 @@ Gaziantep | غازي عنتاب | Antep; Aintab | Turkey
 Amasya | أماسيا | Amasya | Turkey
 Iznik | إزنيق | Nicaea | Turkey
 Manisa | مانيسا | Magnesia | Turkey
+Adana | أضنة | Adana | Turkey
 level: 4
 Sivas | سيواس | Sivas | Turkey
 Kütahya | كوتاهية | Kutahya | Turkey
 Malatya | ملطية | Malatya | Turkey
-Adana | أضنة | Adana | Turkey
 Van | وان | Van | Turkey
 Bitlis | بدليس | Bitlis | Turkey
 Skopje | سكوبيه | Üsküp | North Macedonia
@@ -1303,8 +1304,7 @@ Pristina | بريشتينا | Prishtina | Kosovo
 Tirana | تيرانا | Tirana | Albania
 Sofia | صوفيا | Sofya | Bulgaria
 Belgrade | بلغراد | Belgrad | Serbia
-Thessaloniki | سالونيك | Salonica; Selanik | Greece
-Antalya | أنطاليا |  | Turkey
+Thessaloniki | سالونيك | Salonica; Selanik; سلانيك | Greece
 Mersin | مرسين |  | Turkey
 Samsun | سامسون |  | Turkey
 Rize | ريزه |  | Turkey
@@ -1341,7 +1341,7 @@ Banja Luka | بانيا لوكا | Banja Luka | Bosnia and Herzegovina, with the
 Novi Pazar | نوفي بازار | Yenipazar | Serbia
 Ahlat | أخلاط | Akhlat; Khilat | Turkey
 Malazgirt | ملازكرد | Manzikert | Turkey, battle of 1071
-Birgi | بركي |  | Turkey, home of Imam Birgivi
+Birgi | بركي | بيركي | Turkey, home of Imam Birgivi
 Aksaray | أقصراي |  | Turkey
 Akşehir | آق شهر | Aksehir | Turkey, linked to Nasreddin Hodja
 Divriği | ديوريغي | Divrigi | Turkey
@@ -1367,19 +1367,21 @@ level: 1
 Delhi | دلهي | Dehli; Dilli | India
 Lahore | لاهور | Lahore | Pakistan
 Karachi | كراتشي | Karachi | Pakistan
-Agra | آكرا | Agra | India, city of the Taj Mahal
+Agra | آكرا | Agra; آغرا | India, city of the Taj Mahal
 level: 2
 Hyderabad (India) | حيدر آباد الدكن | Hyderabad; Hyderabad Deccan | India
 Dhaka | دكا | Dacca | Bangladesh
-Lucknow | لكناو | Lakhnau | India
+Lucknow | لكناو | Lakhnau; لكهنؤ | India
 Islamabad | إسلام آباد | Islamabad | Pakistan
 Peshawar | بيشاور | Peshawar | Pakistan
 Multan | ملتان | Multan | Pakistan
 Srinagar | سرينغار | Srinagar | Kashmir
 Aligarh | عليكرة | Aligarh | India
 Mumbai | مومباي | Bombay | India
+Hyderabad in Sindh | حيدر آباد السند | Hyderabad Sindh | Pakistan
+Sylhet | سلهت | Sylhet; سيلهت | Bangladesh
 level: 3
-Deoband | ديوبند | Deoband | India
+Deoband | ديوبند | Deoband; Darul Uloom Deoband; دار العلوم ديوبند | India
 Bhopal | بوبال | Bhopal | India
 Ajmer | أجمير | Ajmer | India, shrine of Mu'in al-Din Chishti
 Fatehpur Sikri | فتحبور سيكري | Fatehpur | India
@@ -1388,7 +1390,7 @@ Bijapur | بيجابور | Vijayapura | India
 Golconda | گولكنده | Golkonda | India
 Rawalpindi | راولبندي | Pindi | Pakistan
 Chittagong | شيتاغونغ | Chattogram | Bangladesh
-Hyderabad in Sindh | حيدر آباد السند | Hyderabad Sindh | Pakistan
+Kolkata | كلكتا | Calcutta | India
 level: 4
 Bidar | بيدر | Bidar | India
 Gulbarga | كلبرجه | Kalaburagi | India
@@ -1397,21 +1399,19 @@ Murshidabad | مرشد آباد | Murshidabad | India
 Rampur | رامبور | Rampur | India
 Saharanpur | سهارنبور | Saharanpur | India
 Jaunpur | جونبور | Jaunpur | India
-Mandu | مندو | Mandu | India
+Mandu | مندو | Mandu; ماندو | India
 Burhanpur | برهانبور | Burhanpur | India
 Sialkot | سيالكوت | Sialkot | Pakistan, Iqbal's birthplace
-Sylhet | سلهت | Sylhet | Bangladesh
 Bareilly | بريلي | Bareilly | India
 Mysore | ميسور |  | India
-Kolkata | كلكتا | Calcutta | India
 Kanpur | كانبور | Cawnpore | India
 Allahabad | إله آباد | Prayagraj | India
-Meerut | ميرته |  | India
+Meerut | ميرته | ميروت | India
 Moradabad | مرادآباد |  | India
 Panipat | بانيبت |  | India
 Azamgarh | أعظم كره |  | India
 Surat | سورت |  | India
-Calicut | كاليكوت | Kozhikode | India
+Calicut | كاليكوت | Kozhikode; قاليقوط | India
 Faisalabad | فيصل آباد | Lyallpur | Pakistan
 Gujranwala | غوجرانوالا |  | Pakistan
 Quetta | كويتا |  | Pakistan
@@ -1422,14 +1422,14 @@ Khulna | خولنا |  | Bangladesh
 Rajshahi | راجشاهي |  | Bangladesh
 Pakpattan | باكبتن | Ajodhan | Pakistan, home of Baba Farid
 level: 5
-Srirangapatna | سرنغاباتنا | Seringapatam | India, Tipu Sultan's capital
-Patna | بتنة | Patna; Azimabad | India
-Thatta | ثتا | Thatta | Pakistan
-Uch Sharif | أوتش | Uch | Pakistan
+Srirangapatna | سرنغاباتنا | Seringapatam; سرنغابتم | India, Tipu Sultan's capital
+Patna | بتنة | Patna; Azimabad; بتنا | India
+Thatta | ثتا | Thatta; تتا | Pakistan
+Uch Sharif | أوتش | Uch; أوج | Pakistan
 Daulatabad | دولت آباد | Devagiri | India, Tughluq capital for a time
 Ahmednagar | أحمد نكر | Ahmadnagar | India
 Badaun | بدايون | Budaun | India, birthplace of Nizam al-Din Awliya
-Sasaram | سسرام |  | India, tomb of Sher Shah
+Sasaram | سسرام | ساسارام | India, tomb of Sher Shah
 Sirhind | سرهند |  | India, home of Ahmad Sirhindi
 Amroha | أمروهة |  | India
 Bilgram | بلكرام |  | India, home of al-Zabidi's family
@@ -1463,14 +1463,18 @@ Malacca | ملقا | Melaka | Malaysia
 Xinjiang | شينجيانغ | East Turkestan | China, home of the Uyghurs
 Yogyakarta | يوجياكرتا | Jogja | Indonesia
 Mindanao | مينداناو | Mindanao | Philippines
-Penang | بينانغ | George Town | Malaysia
+Penang | بينانغ | George Town; Pulau Penang | Malaysia
 Singapore | سنغافورة | Singapura | Singapore
 level: 3
 Kashgar | كاشغر | Kashi | China
 Kelantan | كلنتن | Kota Bharu | Malaysia
 Terengganu | ترغكانو | Kuala Terengganu | Malaysia
 Johor | جوهور | Johor Bahru | Malaysia
-Makassar | مكاسر | Ujung Pandang | Indonesia
+Makassar | مكاسر | Ujung Pandang; ماكاسار | Indonesia
+Surabaya | سورابايا |  | Indonesia
+Bandung | باندونغ |  | Indonesia, conference of 1955
+Medan | ميدان |  | Indonesia
+Lombok | لومبوك |  | Indonesia
 level: 4
 Surakarta | سوراكارتا | Solo | Indonesia
 Demak | ديماك | Demak | Indonesia, Java's first sultanate
@@ -1484,19 +1488,15 @@ Narathiwat | ناراتيوات | Menara | Thailand
 Sulu | سولو | Jolo | Philippines
 Marawi | مراوي | Marawi | Philippines
 Xi'an | شيآن | Chang'an | China, with its Great Mosque
-Surabaya | سورابايا |  | Indonesia
-Bandung | باندونغ |  | Indonesia, conference of 1955
-Medan | ميدان |  | Indonesia
 Padang | بادانغ |  | Indonesia
-Lombok | لومبوك |  | Indonesia
 Cirebon | تشيربون |  | Indonesia
 Kudus | قدس الجاوية |  | Indonesia, with an old mosque
-Kedah | كيداه |  | Malaysia
+Kedah | كيداه | قدح | Malaysia
 Perak | بيراق |  | Malaysia
-Selangor | سلاغور |  | Malaysia
+Selangor | سلاغور | سلانجور | Malaysia
 Pahang | باهانغ |  | Malaysia
 Sabah | صباح |  | Malaysia
-Sarawak | سراوق |  | Malaysia
+Sarawak | سراوق | سراواك | Malaysia
 Perlis | برليس |  | Malaysia
 Manila | مانيلا |  | Philippines, ruled by a Muslim raja before 1571
 Zamboanga | زامبوانغا |  | Philippines
@@ -1545,7 +1545,7 @@ Tigris | دجلة | Dijlah | Iraq
 Red Sea | البحر الأحمر | Bahr al-Ahmar | Between Arabia and Africa
 Mediterranean Sea | البحر الأبيض المتوسط | Mediterranean; Bahr al-Rum |
 level: 2
-Persian Gulf | الخليج العربي | Arabian Gulf; The Gulf | Home of the pearl beds
+Persian Gulf | الخليج العربي | Arabian Gulf; The Gulf; الخليج | Home of the pearl beds
 Dead Sea | البحر الميت | Bahr Lut | The lowest point on land
 Jordan | نهر الأردن | Jordan River | Palestine and Jordan
 Indus | السند | Indus; Sindhu | Pakistan
@@ -1556,7 +1556,7 @@ Black Sea | البحر الأسود | Black Sea |
 Suez Canal | قناة السويس |  | Egypt
 level: 3
 Bosphorus | البوسفور | Bosporus | Istanbul's strait
-Strait of Gibraltar | مضيق جبل طارق | Gibraltar; Jabal Tariq | Named after Tariq ibn Ziyad
+Strait of Gibraltar | مضيق جبل طارق | Gibraltar; Jabal Tariq; جبل طارق | Named after Tariq ibn Ziyad
 Bab al-Mandab | باب المندب | Bab el-Mandeb | The strait at the mouth of the Red Sea
 Strait of Hormuz | مضيق هرمز | Hormuz | The mouth of the Gulf
 Gulf of Aden | خليج عدن | Aden |
@@ -1572,16 +1572,16 @@ Lake Chad | بحيرة تشاد | Chad |
 Sea of Galilee | بحيرة طبرية | Lake Tiberias; Tabariyya |
 Lake Van | بحيرة وان | Van |
 Lake Urmia | بحيرة أرومية | Urmia |
-Orontes | العاصي | Asi; Al-Asi | Syria
+Orontes | العاصي | Asi; Al-Asi; نهر العاصي | Syria
 Shatt al-Arab | شط العرب | Shatt | Iraq, where the Tigris and Euphrates meet
 Barada | بردى | Barada | Damascus
-Ravi | راوي | Ravi | Lahore's river
+Ravi | راوي | Ravi; نهر رافي | Lahore's river
 Jhelum | جهلم | Jhelum | Pakistan
-Sutlej | ستلج | Sutlej | Pakistan
-Chenab | جناب | Chenab | Pakistan, one of the five rivers of the Punjab
+Sutlej | ستلج | Sutlej; نهر سوتلج | Pakistan
+Chenab | جناب | Chenab; نهر جناب | Pakistan, one of the five rivers of the Punjab
 Gulf of Suez | خليج السويس |  | Egypt
 Gulf of Aqabah | خليج العقبة | Gulf of Eilat | Between Sinai and Arabia
-Sea of Marmara | بحر مرمرة |  | Turkey
+Sea of Marmara | بحر مرمرة | Marmara | Turkey
 Aegean Sea | بحر إيجة |  | Between Turkey and Greece
 Bay of Bengal | خليج البنغال |  | South Asia
 Strait of Malacca | مضيق ملقا |  | Between Sumatra and Malaya
@@ -1594,7 +1594,7 @@ Khabur | الخابور |  | Syria
 Lake Tuz | بحيرة توز | Tuz Golu | Turkey
 Lake Nasser | بحيرة ناصر |  | Egypt
 Java Sea | بحر جاوة |  | Indonesia
-Issyk-Kul | بحيرة إيسيك كول | Issyk Kul | Kyrgyzstan
+Issyk-Kul | بحيرة إيسيك كول | Issyk Kul; إيسيك كول | Kyrgyzstan
 Volga | نهر الفولغا | Itil; Atil | Russia, through Tatarstan
 Padma | نهر بادما |  | Bangladesh
 Jumna | نهر جمنا | Yamuna | India
@@ -1620,7 +1620,7 @@ Lake Habbaniyah | بحيرة الحبانية |  | Iraq
 Tarim River | نهر تاريم |  | Xinjiang, China
 level: 6
 Great Zab | الزاب الكبير | Zab | Iraq, site of the Abbasid victory (750)
-Karun | كارون | Karun | Iran
+Karun | كارون | Karun; نهر كارون | Iran
 Chott el Djerid | شط الجريد |  | Salt lake in Tunisia
 Lake Balkhash | بحيرة بلخش |  | Kazakhstan
 near:
@@ -1649,28 +1649,28 @@ Gur-e Amir | كور أمير | Gur Emir | Samarkand, Timur's tomb
 Charminar | جار منار | Charminar | Hyderabad
 Generalife | جنة العريف | Generalife | Granada, a garden palace
 Madinat al-Zahra' | مدينة الزهراء | Medina Azahara | Near Córdoba, a palace city
-Naqsh-e Jahan Square | ميدان نقش جهان | Imam Square | Isfahan
+Naqsh-e Jahan Square | ميدان نقش جهان | Imam Square; Naqsh-e Jahan | Isfahan
 Citadel of Aleppo | قلعة حلب | Aleppo Citadel | Aleppo
 Cairo Citadel | قلعة صلاح الدين | Saladin Citadel | Cairo
 Bab Zuwayla | باب زويلة | Bab Zuweila | Cairo, a gate
-Agra Fort | قلعة آكرا | Agra Fort | Agra
+Agra Fort | قلعة آكرا | Agra Fort; حصن آغرا | Agra
 Lahore Fort | قلعة لاهور | Shahi Qila | Lahore
 level: 4
 Shalimar Gardens | حدائق شاليمار | Shalimar Bagh | Lahore
-Bibi Ka Maqbara | بيبي كا مقبرة | Bibi ka Maqbara | Aurangabad, a mausoleum
-Gol Gumbaz | گول گنبد | Gol Gumbaz | Bijapur, a domed tomb
+Bibi Ka Maqbara | بيبي كا مقبرة | Bibi ka Maqbara; ضريح رابعة الدوراني | Aurangabad, a mausoleum
+Gol Gumbaz | گول گنبد | Gol Gumbaz; غول غومباز | Bijapur, a domed tomb
 Buland Darwaza | بلند دروازه | Buland Darwaza | Fatehpur Sikri, a gate
 Shah-i Zinda | شاه زنده | Shah-i-Zinda | Samarkand, a necropolis
-Tomb of Isma'il Samani | ضريح إسماعيل الساماني | Samanid Mausoleum | Bukhara
-Ark of Bukhara | قلعة بخارى | Ark | Bukhara, a fortress
+Tomb of Isma'il Samani | ضريح إسماعيل الساماني | Samanid Mausoleum; ضريح السامانيين | Bukhara
+Ark of Bukhara | قلعة بخارى | Ark; أرك بخارى | Bukhara, a fortress
 Kalyan Minaret | منارة كلان | Kalon Minaret | Bukhara
 Minaret of Jam | منارة جام | Jam | Afghanistan
 Giralda | الخيرالدا | Giralda | Seville, the minaret of the old mosque
 Dolmabahçe Palace | قصر دولمة بهجة | Dolmabahce Palace | Istanbul
-Rumeli Fortress | قلعة روملي حصار | Rumeli Hisari | Istanbul, built by Mehmed II
-Mevlana Museum | ضريح مولانا بقونية | Tomb of Rumi; Mevlana Mausoleum | Konya
+Rumeli Fortress | قلعة روملي حصار | Rumeli Hisari; قلعة روملي | Istanbul, built by Mehmed II
+Mevlana Museum | ضريح مولانا بقونية | Tomb of Rumi; Mevlana Mausoleum; متحف مولانا | Konya
 Itimad-ud-Daulah | ضريح اعتماد الدولة | Itimad ud Daulah; Baby Taj | Agra
-Tomb of Akbar (Sikandra) | ضريح أكبر بسكندرا | Akbar's Tomb; Sikandra | Agra
+Tomb of Akbar (Sikandra) | ضريح أكبر بسكندرا | Akbar's Tomb; Sikandra; سكندرا | Agra
 Tomb of Jahangir | ضريح جهانكير |  | Lahore
 Fatehpur Sikri | فتحبور سيكري |  | Near Agra
 Bara Imambara | بارا إمام بارا |  | Lucknow
@@ -1685,8 +1685,8 @@ Bab Mansour | باب منصور لعلج |  | Meknes
 Bab al-Futuh | باب الفتوح |  | Cairo
 Bab al-Nasr | باب النصر |  | Cairo
 Nilometer | مقياس النيل | Nilometer of Rawdah | Cairo
-Citadel of Qaitbay | قلعة قايتباي | Qaitbay | Alexandria
-Mausoleum of al-Shafi'i | قبة الإمام الشافعي | Imam al-Shafi'i's tomb | Cairo
+Citadel of Qaitbay | قلعة قايتباي | Qaitbay; Qaitbay Citadel | Alexandria
+Mausoleum of al-Shafi'i | قبة الإمام الشافعي | Imam al-Shafi'i's tomb; ضريح الإمام الشافعي | Cairo
 Malwiya Minaret | المئذنة الملوية | Malwiya | Samarra
 Mausoleum of Khoja Ahmed Yasawi | ضريح أحمد اليسوي |  | Turkistan, Kazakhstan
 level: 5
@@ -1694,16 +1694,16 @@ Gonbad-e Qabus | گنبد قابوس | Gunbad-i Qabus | Iran, a tomb tower
 Dome of Soltaniyeh | قبة السلطانية | Oljeitu Mausoleum | Iran
 Ali Qapu | عالي قابو | Ali Qapu | Isfahan, a palace
 Chehel Sotoun | چهل ستون | Chihil Sutun | Isfahan, a pavilion
-Si-o-se Pol | سي وسه پل | Allahverdi Khan Bridge | Isfahan, a bridge
+Si-o-se Pol | سي وسه پل | Allahverdi Khan Bridge; جسر الثلاثة والثلاثين | Isfahan, a bridge
 Qusayr 'Amra | قصير عمرة | Qasr Amra | Jordan, an Umayyad bathhouse
 Mshatta | قصر المشتى | Qasr Mshatta | Jordan, an Umayyad palace
-Khirbat al-Mafjar | خربة المفجر | Hisham's Palace | Jericho, an Umayyad palace
-Al-Mustansiriyya | المدرسة المستنصرية | Mustansiriya Madrasa | Baghdad
+Khirbat al-Mafjar | خربة المفجر | Hisham's Palace; قصر هشام | Jericho, an Umayyad palace
+Al-Mustansiriyya | المدرسة المستنصرية | Mustansiriya Madrasa; المستنصرية | Baghdad
 Bou Inania Madrasa | المدرسة البوعنانية | Bou Inania | Fez
 Ben Youssef Madrasa | مدرسة ابن يوسف | Ben Youssef | Marrakesh
 Aljafería | قصر الجعفرية | Aljaferia | Zaragoza, a palace
 Mausoleum of Hafez | ضريح حافظ | Hafezieh | Shiraz
-Ukhaidir | حصن الأخيضر | Al-Ukhaidir; Ukhaydir | Iraq, an Abbasid palace
+Ukhaidir | حصن الأخيضر | Al-Ukhaidir; Ukhaydir; قصر الأخيضر | Iraq, an Abbasid palace
 Qasr al-Hayr al-Sharqi | قصر الحير الشرقي | Qasr al-Hayr | Syria, Umayyad
 Qasr al-Kharanah | قصر الحرانة | Qasr Kharana; Al-Kharrana | Jordan, Umayyad
 Bab al-'Ammah | باب العامة |  | Samarra, gate of the caliph's palace
@@ -1773,7 +1773,7 @@ Kish | كيش | Qays; Kais; قيس | Iran
 Qeshm | قشم | Qishm; Kishm | Iran
 Failaka | فيلكا | Faylaka | Kuwait
 Tarut | تاروت | Tarout | Saudi Arabia
-Farasan | فرسان | Farasan Islands | Saudi Arabia
+Farasan | فرسان | Farasan Islands; جزر فرسان | Saudi Arabia
 Dahlak | دهلك | Dahlak Archipelago | Eritrea; seat of a medieval sultanate
 Suakin | سواكن | Sawakin | Sudan; an island port of the Ottomans
 Lakshadweep | لكشديب | Laccadives; Laccadive Islands | India; mostly Muslim
@@ -1816,7 +1816,7 @@ Tawi-Tawi | تاوي تاوي |  | Philippines
 level: 5
 Pate | باتي | Pate Island | Kenya; the sultanate of Pate
 Mafia | مافيا | Mafia Island | Tanzania; most of its people are Muslim
-Perim | ميون | Mayyun | Yemen
+Perim | ميون | Mayyun; بريم | Yemen
 Samhah | سمحة |  | Yemen, near Socotra
 Greater Hanish | حنيش الكبرى | Hanish | Yemen
 Tumbatu | تومباتو |  | Off Zanzibar
@@ -1871,7 +1871,7 @@ Al-Jazirah | الجزيرة | Jazira; Upper Mesopotamia; Al-Jazira al-Furatiyya 
 Adharbayjan | أذربيجان | Azerbaijan; Adharbaijan; Azarbaijan | North-west Iran and the Caucasus
 Arminiyah | أرمينية | Armenia; Arminiya | Armenia
 Tabaristan | طبرستان | Tabaristan; Mazandaran | Iran's Caspian coast
-Jurjan | جرجان | Gurgan; Jurjan; Gorgan | South-east of the Caspian
+Jurjan | جرجان | Gurgan; Jurjan; Gorgan; كركان | South-east of the Caspian
 Sijistan | سجستان | Sistan; Seistan; Sijistan | Eastern Iran and south-west Afghanistan
 Kirman | كرمان | Kerman; Kirman | South-east Iran
 Khuzistan | خوزستان | Khuzestan; Al-Ahwaz; الأهواز | South-west Iran
@@ -1899,7 +1899,7 @@ Al-Sughd | الصغد | Sogdia; Sughd; Soghd | Around Samarqand and Bukhara
 Quhistan | قوهستان | Kohistan; Quhistan | Eastern Iran
 Qumis | قومس | Qumis; Komis | Northern Iran, around Damghan
 Usrushanah | أشروسنة | Ushrusana; Osrushana | Between Samarqand and Fergana
-Kabul | كابل | Kabul; Kabulistan | Eastern Afghanistan
+Kabul | كابل | Kabul; Kabulistan; كابول | Eastern Afghanistan
 Kurdistan | كردستان |  | Turkey, Iraq, Iran and Syria
 Baluchistan | بلوشستان | Balochistan | Pakistan and Iran
 Gilan | جيلان | Jilan; Al-Jil | Northern Iran
@@ -1962,8 +1962,8 @@ Basra | البصرة | Basrah; Al-Basrah | Iraq, at the head of the Gulf
 Istanbul | إسطنبول | Constantinople; Qustantiniyyah; القسطنطينية | Ottoman capital and port | Check in: Wikipedia, "Istanbul"
 Muscat | مسقط | Masqat; Maskat | Oman
 level: 2
-Tunis | تونس | Tunes | Tunisia
-Algiers | الجزائر | Al-Jaza'ir; Alger; Jazair | Algeria | Check in: Wikipedia, "Algiers"
+Tunis | تونس | Tunes; مدينة تونس | Tunisia
+Algiers | الجزائر | Al-Jaza'ir; Alger; Jazair; الجزائر العاصمة | Algeria | Check in: Wikipedia, "Algiers"
 Tripoli | طرابلس | Tarabulus; Trablus | Libya and Lebanon both have one
 Beirut | بيروت | Bayrut; Beyrouth | Lebanon
 Acre | عكا | Akka; Akko | Palestine
@@ -1971,7 +1971,7 @@ Damietta | دمياط | Dumyat; Damyat | Egypt
 Mocha | المخا | Mokha; Al-Mukha | Yemen, the coffee port | Check in: Wikipedia, "Mocha, Yemen"
 Hormuz | هرمز | Ormuz; Hurmuz | The island port at the mouth of the Gulf
 Zanzibar | زنجبار | Zanjibar; Unguja | Off East Africa
-Mombasa | ممباسا | Mombasa; Manbasa; Mumbasa | Kenya | Check in: Ibn Battuta, Rihla (his visit, 731 AH)
+Mombasa | ممباسا | Mombasa; Manbasa; Mumbasa; Mombasa Island | Kenya | Check in: Ibn Battuta, Rihla (his visit, 731 AH)
 Kilwa | كلوة | Kilwa Kisiwani; Kulwa | Tanzania
 Mogadishu | مقديشو | Maqdishu; Mogadiscio; Muqdisho; مقدشو | Somalia
 Izmir | إزمير | Smyrna; Izmir | Ottoman Aegean port | Check in: Wikipedia, "Izmir"
@@ -1996,7 +1996,7 @@ Trabzon | طرابزون | Trebizond; Tarabazun | Ottoman Black Sea port | Check
 Sinop | سينوب | Sinope; Sinub | Seljuk and Ottoman Black Sea port | Check in: Wikipedia, "Sinop, Turkey"
 Malacca | ملقا | Melaka; Malaka | The Malacca sultanate | Check in: Wikipedia, "Malacca Sultanate"
 Surat | سورت | Surat | The Mughal port of the Hajj ships | Check in: Wikipedia, "Surat"
-Calicut | قاليقوط | Kozhikode; Calicut | Malabar, with its Muslim merchants | Check in: Ibn Battuta, Rihla
+Calicut | قاليقوط | Kozhikode; Calicut; كاليكوت | Malabar, with its Muslim merchants | Check in: Ibn Battuta, Rihla
 Bandar Abbas | بندر عباس | Gombroon; Bandar Abbas | Iran | Check in: Wikipedia, "Bandar Abbas"
 Malindi | مالندي | Malindi; Melinde | Kenya | Check in: Wikipedia, "Malindi"
 level: 4
@@ -2038,11 +2038,11 @@ Qalhat | قلهات |  | Oman
 Al-Zubarah | الزبارة | Zubarah | Qatar
 Karachi | كراتشي |  | Pakistan
 Chittagong | شيتاغونغ | Shatijam | Bangladesh
-Thessaloniki | سلانيك | Salonica; Selanik | Greece, once Ottoman
+Thessaloniki | سلانيك | Salonica; Selanik; سالونيك | Greece, once Ottoman
 Palembang | بالمبانغ |  | Indonesia
 Banten | بانتن | Bantam | Indonesia
-Makassar | ماكاسار |  | Indonesia
-Valencia | بلنسية |  | Al-Andalus
+Makassar | ماكاسار | مكاسر | Indonesia
+Valencia | بلنسية | Balansiyah | Al-Andalus
 level: 5
 Bari | باري | Bari | Capital of the short-lived emirate of Bari (847–871) | Check in: Wikipedia, "Emirate of Bari"
 Badis | بادس |  | Morocco
@@ -2056,7 +2056,7 @@ Kollam | كولم | Quilon; Kulam Mali | India
 Quanzhou | الزيتون | Zaytun; Chuanzhou | China
 Guangzhou | خانفو | Khanfu; Canton | China
 Tartus | طرطوس |  | Syria
-Alanya | علائية | 'Ala'iyyah; Candelore | Turkey
+Alanya | علائية | 'Ala'iyyah; Candelore; ألانيا | Turkey
 level: 6
 Al-Shu'aybah | الشعيبة | Shuaybah; Shu'aiba | The old port of Makkah, before Jeddah
 Kalah | كله بار | Kalah Bar | Malay Peninsula, in the old geographers
@@ -2078,7 +2078,7 @@ Baghdad | بغداد | Bagdad | Iraq
 Damascus | دمشق | Dimashq | Syria
 Tehran | طهران | Teheran | Iran
 Islamabad | إسلام آباد | Islamabad | Pakistan
-Kabul | كابل | Kabol | Afghanistan
+Kabul | كابل | Kabol; كابول | Afghanistan
 level: 2
 Ankara | أنقرة | Angora | Turkey (Türkiye)
 Jakarta | جاكرتا | Djakarta | Indonesia. Nusantara is planned as the future capital, but Jakarta is still the capital | en.wikipedia.org/wiki/Indonesia
@@ -2093,7 +2093,7 @@ Muscat | مسقط | Masqat | Oman
 Manama | المنامة | Al-Manamah | Bahrain
 Sana'a | صنعاء | Sanaa; Sana | Yemen: the constitutional capital (held by the Houthis since 2014–15) | en.wikipedia.org/wiki/Capital_of_Yemen
 Tunis | تونس | Tunis | Tunisia
-Algiers | الجزائر | Al-Jaza'ir; Alger | Algeria
+Algiers | الجزائر | Al-Jaza'ir; Alger; الجزائر العاصمة | Algeria
 Rabat | الرباط | Ar-Ribat | Morocco
 Tripoli | طرابلس | Tarabulus; Tripoli Libya | Libya
 Khartoum | الخرطوم | Al-Khartum; Khartum | Sudan. The government worked from Port Sudan during the war and announced its return to Khartoum in January 2026 | aljazeera.com/news/2026/1/11/sudan-announces-governments-return-to-khartoum-from-wartime-capital
@@ -2103,7 +2103,7 @@ Mogadishu | مقديشو | Muqdisho; Hamar | Somalia
 Dakar | داكار | Dakar | Senegal
 Baku | باكو | Baki; Bakı | Azerbaijan
 Tashkent | طشقند | Toshkent | Uzbekistan
-Astana | أستانا | Nur-Sultan; Akmola | Kazakhstan (named Nur-Sultan 2019–2022)
+Astana | أستانا | Nur-Sultan; Akmola; نور سلطان | Kazakhstan (named Nur-Sultan 2019–2022)
 Tirana | تيرانا | Tiranë | Albania
 Malé | ماليه | Male | Maldives
 Abuja | أبوجا | Abuja | Nigeria
@@ -2168,7 +2168,7 @@ Kazan | قازان | Qazan; Kazan Kremlin | Tatarstan: capital of the Kazan Khan
 Baku | باكو | Baki; Bakı | Azerbaijan: capital of the Shirvanshahs from the 15th century (their palace begun 1411) | en.wikipedia.org/wiki/Palace_of_the_Shirvanshahs
 Grozny | غروزني | Groznyy; Solzha-Gala | Capital of Muslim-majority Chechnya; founded as a Russian fortress in 1818 | en.wikipedia.org/wiki/Akhmad_Kadyrov_Mosque
 level: 2
-Derbent | دربند | Bab al-Abwab; Derbend; Darband | Dagestan: its Friday mosque (733–734) is the oldest in Russia | en.wikipedia.org/wiki/Juma_Mosque_of_Derbent
+Derbent | دربند | Bab al-Abwab; Derbend; Darband; الباب; باب الأبواب | Dagestan: its Friday mosque (733–734) is the oldest in Russia | en.wikipedia.org/wiki/Juma_Mosque_of_Derbent
 Bakhchisaray | باغجه سراي | Bakhchysarai; Bahçesaray; Bakhchisarai | Crimea: capital of the Crimean Khanate from the 1530s, with the Khan's Palace | en.wikipedia.org/wiki/Bakhchysarai
 Astrakhan | أستراخان | Xacitarxan; Hajji Tarkhan; Haji Tarkhan | Capital of the Astrakhan Khanate (1466–1556), whose state religion was Sunni Islam | en.wikipedia.org/wiki/Astrakhan_Khanate
 Ufa | أوفا | Öfö | Bashkortostan: seat of the Muslim Spiritual Assembly founded in 1788 | scalar.fas.harvard.edu/imperiia/establishment-of-the-spiritual-assembly-of-muslim-law-in-ufa-1788
@@ -2261,7 +2261,7 @@ Berbers | الأمازيغ | Amazigh; Berber; Imazighen
 Bosniaks | البوشناق | Bosnian; Bosnians; Bosniak
 Albanians | الألبان | Albanian
 Uyghurs | الأويغور | Uighur; Uyghur; Uighurs
-Rohingya | الروهينغا | Rohingyas
+Rohingya | الروهينغا | Rohingyas; الروهينغية
 Kashmiris | الكشميريون | Kashmiri
 Sindhis | السنديون | Sindhi
 Chechens | الشيشان | Chechen
@@ -2487,7 +2487,7 @@ Beja | البجاوية
 Nubian | النوبية
 Kanuri | الكانورية
 Songhai | السونغية | Songhay; Zarma
-Acehnese | الآتشية
+Acehnese | الآتشية | Achinese
 Minangkabau | المينانغكاباوية | Minang
 Buginese | البوقسية | Bugis
 Madurese | المادورية
@@ -2540,15 +2540,15 @@ Ka'bah | الكعبة | Kaaba; House of Allah
 Masjid al-Haram | المسجد الحرام | Haram; Grand Mosque
 The Prophet's Mosque | المسجد النبوي | Masjid al-Nabawi; Masjid Nabawi
 'Arafah | عرفة | Arafat; Jabal al-Rahmah
-Zamzam | زمزم | Well of Zamzam
+Zamzam | زمزم | Well of Zamzam; The Zamzam well
 Uhud | جبل أحد | Mount Uhud
 Mina | منى
 level: 2
 Safa | الصفا
 Marwah | المروة
-Quba' | قباء | Masjid Quba
-Cave of Hira | غار حراء | Hira; Jabal al-Nur
-Cave of Thawr | غار ثور | Thawr; Jabal Thawr
+Quba' | قباء | Masjid Quba; مسجد قباء
+Cave of Hira | غار حراء | Hira; Jabal al-Nur; جبل النور
+Cave of Thawr | غار ثور | Thawr; Jabal Thawr; جبل ثور
 Al-Baqi' | البقيع | Jannat al-Baqi; Baqi
 Muzdalifah | المزدلفة
 Masjid al-Qiblatayn | مسجد القبلتين | Qiblatayn; Mosque of two qiblahs
@@ -2560,10 +2560,10 @@ Clock Tower | برج الساعة | Makkah Clock Tower; Abraj al-Bait; Zamzam To
 The Jamarat | الجمرات | Jamarat Bridge; Stoning pillars
 level: 3
 Hijr Isma'il | حجر إسماعيل | Hatim; Hijr
-Jannat al-Mu'alla | المعلاة | Al-Mu'alla; Jannatul Mualla
+Jannat al-Mu'alla | المعلاة | Al-Mu'alla; Jannatul Mualla; جنة المعلاة
 Masjid al-Khayf | مسجد الخيف | Khayf
-Masjid Namirah | مسجد نمرة | Namirah
-Masjid 'Aishah | مسجد التنعيم | Tan'im; Tanim
+Masjid Namirah | مسجد نمرة | Namirah; Masjid Nimrah
+Masjid 'Aishah | مسجد التنعيم | Tan'im; Tanim; التنعيم
 Well of 'Uthman | بئر عثمان | Bir Uthman; Bir Rumah
 Seven Mosques | المساجد السبعة | Seven mosques of Khandaq
 Archers' hill | جبل الرماة | Jabal al-Rumah; Mount of archers
@@ -2607,7 +2607,7 @@ Bab Bani Shaybah | باب بني شيبة |  | Old gate of the Haram
 Bab al-'Umrah | باب العمرة |  | Masjid al-Haram
 Jabal 'Umar | جبل عمر |  | Beside Masjid al-Haram
 Al-Misfalah | المسفلة |  | The lower part of Makkah
-'Ukaz | عكاظ | Souq Ukaz | Old fair near Ta'if
+'Ukaz | عكاظ | Souq Ukaz; سوق عكاظ | Old fair near Ta'if
 Wadi 'Uranah | وادي عرنة | 'Uranah; Batn Uranah | Beside 'Arafah, not part of it
 Al-Abtah | الأبطح | Al-Batha' | Makkah
 Masjid al-Rayah | مسجد الراية | Mosque of the banner | Makkah
@@ -2944,7 +2944,7 @@ level: 1
 Cairo | القاهرة | Al-Qahirah
 Pyramids | الأهرامات | Giza Pyramids; Pyramid
 The Nile | النيل | River Nile
-Al-Azhar | الأزهر | Al-Azhar Mosque; Azhar University
+Al-Azhar | الأزهر | Al-Azhar Mosque; Azhar University; الجامع الأزهر
 Alexandria | الإسكندرية
 Sinai | سيناء | Mount Sinai
 level: 2
@@ -2963,14 +2963,14 @@ Port Said | بورسعيد
 level: 3
 Ibn Tulun Mosque | جامع ابن طولون
 Fustat | الفسطاط
-Al-Husayn Mosque | مسجد الحسين | Hussein Mosque
-Muhammad Ali Mosque | مسجد محمد علي | Alabaster Mosque
+Al-Husayn Mosque | مسجد الحسين | Hussein Mosque; مسجد الحسين بالقاهرة
+Muhammad Ali Mosque | مسجد محمد علي | Alabaster Mosque; جامع محمد علي
 Sultan Hasan Mosque | مسجد السلطان حسن
 Lake Nasser | بحيرة ناصر
 Mansoura | المنصورة | Mansura
 Tanta | طنطا
 Fayoum | الفيوم | Faiyum
-Damietta | دمياط
+Damietta | دمياط | Dimyat
 Asyut | أسيوط | Assiut
 Ismailia | الإسماعيلية
 Taba | طابا
@@ -2988,7 +2988,7 @@ Qena | قنا
 Beni Suef | بني سويف
 Zagazig | الزقازيق
 Al-Hakim Mosque | جامع الحاكم
-Imam al-Shafi'i's tomb | ضريح الإمام الشافعي | Al-Shafi'i mausoleum
+Imam al-Shafi'i's tomb | ضريح الإمام الشافعي | Al-Shafi'i mausoleum; قبة الإمام الشافعي
 Bab Zuwaylah | باب زويلة | Bab Zuweila
 Saqqara | سقارة
 Memphis | منف
@@ -3020,7 +3020,7 @@ Lake Qarun | بحيرة قارون
 Aswan High Dam | السد العالي
 Saint Catherine | سانت كاترين
 Egyptian Museum | المتحف المصري | Grand Egyptian Museum
-Museum of Islamic Art | متحف الفن الإسلامي بالقاهرة
+Museum of Islamic Art | متحف الفن الإسلامي بالقاهرة | متحف الفن الإسلامي
 Al-Rawdah Island | جزيرة الروضة | Roda Island
 Banha | بنها
 Kafr El Sheikh | كفر الشيخ
@@ -3040,7 +3040,7 @@ Damanhur | دمنهور
 Shibin El Kom | شبين الكوم
 El Mahalla El Kubra | المحلة الكبرى | Mahalla
 Al-Aqmar Mosque | جامع الأقمر
-Al-Rifa'i Mosque | مسجد الرفاعي
+Al-Rifa'i Mosque | مسجد الرفاعي | جامع الرفاعي
 Al-Mu'izz Street | شارع المعز | Muizz Street
 City of the Dead | القرافة | Qarafa
 Safaga | سفاجا
@@ -3061,7 +3061,7 @@ Tinnis | تنيس
 Bilbays | بلبيس
 Qus | قوص
 The Nilometer | مقياس النيل | Nilometer
-Esna | إسنا
+Esna | إسنا | Isna
 Akhmim | أخميم
 Dendera | دندرة
 Al-Askar | العسكر بمصر | Old Abbasid quarter
@@ -3114,19 +3114,19 @@ Murree | مري
 Hunza | هونزا
 Gujrat | غوجرات
 Jhelum | جهلم
-Baitul Mukarram | بيت المكرم | Baitul Mokarram Mosque
+Baitul Mukarram | بيت المكرم | Baitul Mokarram Mosque; مسجد بيت المكرم
 Padma | نهر بادما | Ganges
 Bahawalpur | بهاولبور
-Ravi | نهر رافي
-Chenab | نهر جناب
-Sutlej | نهر سوتلج
+Ravi | نهر رافي | راوي
+Chenab | نهر جناب | جناب
+Sutlej | نهر سوتلج | ستلج
 Raiwind | رايوند
 Waziristan | وزيرستان
 level: 4
 Abbottabad | أبوت آباد
 Sargodha | سرغودها
 Sukkur | سكر
-Thatta | تتا | Shah Jahan Mosque Thatta
+Thatta | تتا | Shah Jahan Mosque Thatta; ثتا
 Muzaffarabad | مظفر آباد
 Skardu | سكردو
 Gwadar | جوادر
@@ -3141,11 +3141,11 @@ Taxila | تاكسيلا
 Harappa | هرابا
 Wazir Khan Mosque | مسجد وزير خان
 Jamuna | نهر جامونا | Brahmaputra
-Sixty Dome Mosque | مسجد القباب الستين | Bagerhat
+Sixty Dome Mosque | مسجد القباب الستين | Bagerhat; مسجد الستين قبة
 Sundarbans | سونداربانس
 Chitral | شترال
 Nanga Parbat | نانغا باربات
-Data Darbar | داتا دربار
+Data Darbar | داتا دربار | مسجد داتا دربار
 Khewra Salt Mine | منجم خيورا | Khewra
 Baltistan | بلتستان
 Rahim Yar Khan | رحيم يار خان
@@ -3203,7 +3203,7 @@ Sehwan | سهوان | Sehwan Sharif
 Bhit Shah | بهت شاه
 Derawar Fort | قلعة ديراور
 level: 6
-Uch | أوج | Uch Sharif
+Uch | أوج | Uch Sharif; أوتش
 Bhera | بهيره
 Kalat | قلات
 Khairpur | خيربور
@@ -3226,9 +3226,9 @@ Blue Mosque | الجامع الأزرق | Sultan Ahmed Mosque
 Hagia Sophia | آيا صوفيا | Aya Sofya; Ayasofya
 Izmir | إزمير | Smyrna
 Antalya | أنطاليا
-level: 2
-Bursa | بورصة
 Konya | قونية
+Bursa | بورصة
+level: 2
 Topkapi Palace | قصر توبكابي | Topkapi
 Bosphorus | البوسفور
 Cappadocia | كابادوكيا
@@ -3256,11 +3256,11 @@ Erzurum | أرضروم
 Van | وان | Lake Van
 Mardin | ماردين
 Samsun | سامسون
-Alanya | ألانيا
+Alanya | ألانيا | علائية
 Uskudar | أسكدار
 Golden Horn | القرن الذهبي
 Taksim | تقسيم
-Fatih Mosque | جامع الفاتح | Fatih
+Fatih Mosque | جامع الفاتح | Fatih; مسجد الفاتح بإسطنبول
 Troy | طروادة
 level: 4
 Hatay | هاتاي | Antakya; Antioch
@@ -3277,8 +3277,8 @@ Sakarya | سكاريا
 Marmara | بحر مرمرة | Sea of Marmara
 Gobekli Tepe | كوبكلي تبه
 Harran | حران
-Ulu Cami of Bursa | أولو جامع | Ulu Cami; Grand Mosque of Bursa
-Camlica Mosque | جامع تشامليجا
+Ulu Cami of Bursa | أولو جامع | Ulu Cami; Grand Mosque of Bursa; الجامع الكبير في بورصة
+Camlica Mosque | جامع تشامليجا | مسجد تشامليجا
 Taurus Mountains | جبال طوروس | Taurus
 Basilica Cistern | صهريج البازيليك
 Kocatepe Mosque | جامع كوجاتبه
@@ -3322,10 +3322,10 @@ Nusaybin | نصيبين
 Elazig | إيلازيغ
 Bitlis | بدليس
 Safranbolu | سفرانبولو
-Hasankeyf | حصن كيفا
+Hasankeyf | حصن كيفا | Hisn Kayfa
 Divrigi | ديوريغي | Divrigi Great Mosque
-Mevlana Museum | متحف مولانا | Rumi's tomb; Mevlana
-Rumeli Fortress | قلعة روملي | Rumeli Hisari
+Mevlana Museum | متحف مولانا | Rumi's tomb; Mevlana; ضريح مولانا بقونية
+Rumeli Fortress | قلعة روملي | Rumeli Hisari; قلعة روملي حصار
 Yildiz Palace | قصر يلدز
 Rustem Pasha Mosque | جامع رستم باشا
 Kahramanmaras | قهرمان مرعش | Maras
@@ -3409,11 +3409,11 @@ Silwan | سلوان
 Tubas | طوباس
 Salfit | سلفيت
 Beisan | بيسان | Beth Shean
-Qibli Mosque | المصلى القبلي | Al-Qibli
+Qibli Mosque | المصلى القبلي | Al-Qibli; الجامع القبلي
 Marwani Prayer Hall | المصلى المرواني | Marwani Mosque; Solomon's Stables
 Lions' Gate | باب الأسباط | Bab al-Asbat
 Bab al-Rahmah | باب الرحمة | Golden Gate
-Mughrabi Gate | باب المغاربة | Moroccan Gate; Mughrabi Quarter
+Mughrabi Gate | باب المغاربة | Moroccan Gate; Mughrabi Quarter; Bab al-Maghariba
 Ashdod | أسدود | Isdud
 Umm al-Fahm | أم الفحم
 Deir Yassin | دير ياسين
@@ -3421,7 +3421,7 @@ Birzeit | بيرزيت
 Mount Carmel | جبل الكرمل
 Great Omari Mosque | المسجد العمري الكبير | Omari Mosque of Gaza
 Mosque of Umar | مسجد عمر | Umar Mosque
-Caesarea | قيسارية
+Caesarea | قيسارية | Qaysariyyah
 Sebastia | سبسطية
 Hittin | حطين | Hattin
 @jaffa-gate Bab al-Khalil | باب الخليل
@@ -3461,7 +3461,7 @@ Abu Dis | أبو ديس
 Herod's Gate | باب الساهرة | Bab al-Zahra
 Majdal | المجدل | Al-Majdal
 Shefa-Amr | شفا عمرو
-Hisham's Palace | قصر هشام | Khirbat al-Mafjar
+Hisham's Palace | قصر هشام | Khirbat al-Mafjar; خربة المفجر
 Kafr Qasim | كفر قاسم
 Mount Gerizim | جبل جرزيم
 Mamilla Cemetery | مقبرة مأمن الله | Mamilla
@@ -3502,9 +3502,9 @@ Bali | بالي
 Java | جاوة
 Sumatra | سومطرة
 Borneo | بورنيو | Kalimantan
-level: 2
 Aceh | آتشيه | Banda Aceh
-Penang | بينانغ
+level: 2
+Penang | بينانغ | Pulau Penang
 Malacca | ملقا | Melaka
 Bandung | باندونغ
 Surabaya | سورابايا
@@ -3522,21 +3522,21 @@ Putrajaya | بوتراجايا
 Kelantan | كلنتن | Kota Bharu
 Terengganu | ترغكانو | Kuala Terengganu
 Sabah | صباح | Kota Kinabalu
-Sarawak | سراواك | Kuching
-Selangor | سلانجور | Shah Alam
+Sarawak | سراواك | Kuching; سراوق
+Selangor | سلانجور | Shah Alam; سلاغور
 Perak | بيراق | Ipoh
-Kedah | قدح | Alor Setar
+Kedah | قدح | Alor Setar; كيداه
 Krakatoa | كراكاتوا
-Makassar | ماكاسار
+Makassar | ماكاسار | مكاسر
 Palembang | باليمبانغ
 Semarang | سمارانغ
-Baiturrahman Mosque | مسجد بيت الرحمن | Baiturrahman Grand Mosque
+Baiturrahman Mosque | مسجد بيت الرحمن | Baiturrahman Grand Mosque; مسجد بيت الرحمن الكبير
 Borobudur | بوروبودور
 Bogor | بوغور
 Komodo | كومودو
 Papua | بابوا
 Mount Kinabalu | جبل كينابالو
-Sultan Omar Ali Saifuddin Mosque | مسجد السلطان عمر علي سيف الدين | Omar Ali Saifuddien Mosque
+Sultan Omar Ali Saifuddin Mosque | مسجد السلطان عمر علي سيف الدين | Omar Ali Saifuddien Mosque; مسجد عمر علي سيف الدين
 level: 4
 Pahang | باهانغ | Kuantan
 Perlis | برليس
@@ -3585,7 +3585,7 @@ Manado | مانادو
 Sumbawa | سومباوا
 Flores | فلوريس
 Kampung Laut Mosque | مسجد كامبونغ لاوت
-National Mosque of Malaysia | المسجد الوطني | Masjid Negara
+National Mosque of Malaysia | المسجد الوطني | Masjid Negara; المسجد الوطني الماليزي
 Gresik | غريسيك
 Ampel Mosque | مسجد أمبيل | Sunan Ampel
 Tuban | توبان
@@ -3620,28 +3620,28 @@ ar: اذكر مدينة أو منطقة أو مسجدًا أو معلمًا في
 difficulty: easy
 source: Check in: Encyclopaedia Britannica, 'Saudi Arabia'; Hamad al-Jasir, al-Mu'jam al-Jughrafi
 stopwords: the, city, of, mount, mosque
-include: geography-makkah-madinah=own -hijr-isma-il @dar-al-arqam=5 @grave-of-hamzah=5, geography-hajj-places=own -makkah -the-kabah -masjid-al-haram -arafat -mina -muzdalifah -safa -marwah -the-zamzam-well -the-jamarat -the-black-stone -maqam-ibrahim -the-prophet-s-mosque -hijr-ismail-al-hatim -madinah -masjid-nimrah -masjid-al-khayf -al-mashar-al-haram -masjid-quba -al-multazam -al-tanim-masjid-aishah -dhul-hulayfah-abyar-ali -wadi-muhassir -al-jiranah -mount-uhud -al-baqi -jabal-al-nur -jabal-thawr -al-mataf -al-mas-a -the-green-lights -al-rawdah -masjid-al-qiblatayn -jannat-al-mu-alla -jamrat-al-wusta -jamrat-al-sughra -mizab-al-rahmah -al-juhfah -al-muhassab -wadi-uranah -quzah -dhu-tuwa -wadi-mahram -al-ma-zimayn
+include: geography-makkah-madinah=own -hijr-isma-il @dar-al-arqam=5 @grave-of-hamzah=5, geography-hajj-places=own -makkah -the-kabah -masjid-al-haram -arafat -mina -muzdalifah -safa -marwah -the-zamzam-well -the-jamarat -the-black-stone -maqam-ibrahim -the-prophet-s-mosque -hijr-ismail-al-hatim -madinah -masjid-nimrah -masjid-al-khayf -al-mashar-al-haram -masjid-quba -al-multazam -al-tanim-masjid-aishah -dhul-hulayfah-abyar-ali -wadi-muhassir -al-jiranah -mount-uhud -al-baqi -jabal-al-nur -jabal-thawr -al-mataf -al-mas-a -the-green-lights -al-rawdah -masjid-al-qiblatayn -jannat-al-mu-alla -jamrat-al-wusta -jamrat-al-sughra -mizab-al-rahmah -al-juhfah -al-muhassab -wadi-uranah -quzah -dhu-tuwa -wadi-mahram -al-ma-zimayn @jabal-al-rahmah=2
 answers:
 level: 1
-Makkah | مكة | Mecca
+Makkah | مكة | Mecca; Umm al-Qura; أم القرى
 Madinah | المدينة | Medina
 Riyadh | الرياض
 Jeddah | جدة
 Ka'bah | الكعبة | Kaaba
 Prophet's Mosque | المسجد النبوي | Masjid al-Nabawi
-level: 2
 Masjid al-Haram | المسجد الحرام | Grand Mosque
-Arafat | عرفات | Arafah
+Arafat | عرفات | Arafah; جبل عرفات
 Mina | منى
-Muzdalifah | مزدلفة
 Uhud | جبل أحد | Mount Uhud
+level: 2
+Muzdalifah | مزدلفة
 Dammam | الدمام
 Ta'if | الطائف | Taif
 Tabuk | تبوك
 Hijaz | الحجاز
 Najd | نجد
-Quba | مسجد قباء | Masjid Quba
-Cave of Hira | غار حراء | Hira; Jabal al-Nur
+Quba | مسجد قباء | Masjid Quba; قباء
+Cave of Hira | غار حراء | Hira; Jabal al-Nur; جبل النور
 Clock Tower | برج الساعة | Abraj al-Bait
 Safa | الصفا | Marwah
 level: 3
@@ -3657,7 +3657,7 @@ Mada'in Salih | مدائن صالح | Al-Hijr; Hegra
 Ha'il | حائل | Hail
 Buraydah | بريدة
 Al-Baqi' | البقيع | Jannat al-Baqi
-Cave of Thawr | غار ثور | Thawr
+Cave of Thawr | غار ثور | Thawr; جبل ثور
 Masjid al-Qiblatayn | مسجد القبلتين | Qiblatayn
 Asir | عسير
 Neom | نيوم
@@ -3665,7 +3665,7 @@ Al-Ahsa | الأحساء | Hofuf
 Empty Quarter | الربع الخالي | Rub al-Khali
 Diriyah | الدرعية
 Masjid al-Jinn | مسجد الجن
-Tan'im | التنعيم | Masjid Aishah; Masjid al-Taneem
+Tan'im | التنعيم | Masjid Aishah; Masjid al-Taneem; مسجد التنعيم
 level: 4
 Dhahran | الظهران
 Jubail | الجبيل
@@ -3683,12 +3683,12 @@ Dumat al-Jandal | دومة الجندل
 Hudaybiyah | الحديبية
 Hunayn | حنين
 Masjid al-Khayf | مسجد الخيف | Khayf
-Masjid Nimrah | مسجد نمرة | Namirah
+Masjid Nimrah | مسجد نمرة | Namirah; Masjid Namirah
 Juhfah | الجحفة
 Dhu al-Hulayfah | ذو الحليفة | Abyar Ali
 Rabigh | رابغ
 Nafud | النفود | An-Nafud; Nafud Desert
-Farasan | جزر فرسان | Farasan Islands
+Farasan | جزر فرسان | Farasan Islands; فرسان
 Haramain Railway | قطار الحرمين | Haramain High Speed Railway
 Kingdom Centre | برج المملكة | Kingdom Tower
 Jeddah Fountain | نافورة جدة | King Fahd Fountain
@@ -3713,6 +3713,7 @@ Al-Mahd | مهد الذهب | Mahd al-Dhahab
 Al-Henakiyah | الحناكية
 King Abdullah Economic City | مدينة الملك عبد الله الاقتصادية | KAEC
 Mosque of Ibn 'Abbas | مسجد ابن عباس بالطائف | Abdullah ibn Abbas Mosque
+Masjid al-Ghamamah | مسجد الغمامة
 level: 5
 Masmak | قصر المصمك | Masmak Fort
 Al-Majma'ah | المجمعة | Majmaah
@@ -3728,7 +3729,6 @@ Hafar al-Batin | حفر الباطن
 Tuwaiq | جبال طويق | Jabal Tuwaiq
 Jabal Sawda | جبل السودة | Al-Soudah
 Fadak | فدك | Al-Hait
-Masjid al-Ghamamah | مسجد الغمامة
 Ji'ranah | الجعرانة | Jiranah
 Wadi Hanifah | وادي حنيفة
 Al-Dahna | الدهناء | Dahna
@@ -3736,7 +3736,7 @@ Al-Hada | الهدا | Hada
 Al-Shafa | الشفا
 Jabal Fayfa | جبال فيفا | Faifa
 Qaryat al-'Ulya | قرية العليا
-Souq 'Ukaz | سوق عكاظ | Ukaz
+Souq 'Ukaz | سوق عكاظ | Ukaz; عكاظ
 Al-Sirrayn | السرين
 Mada'in Shu'ayb | مغاير شعيب | Maghayir Shu'ayb; Al-Bad'
 Birk al-Ghimad | برك الغماد
@@ -3761,16 +3761,16 @@ answers:
 level: 1
 Delhi | دلهي | New Delhi
 Taj Mahal | تاج محل
-Agra | آغرا
+Agra | آغرا | آكرا
 Hyderabad | حيدر آباد
 Kashmir | كشمير
 Mumbai | مومباي | Bombay
 level: 2
-Lucknow | لكهنؤ
-Deoband | ديوبند | Darul Uloom Deoband
+Lucknow | لكهنؤ | لكناو
+Deoband | ديوبند | Darul Uloom Deoband; دار العلوم ديوبند
 Aligarh | عليكرة
 Red Fort | القلعة الحمراء | Lal Qila
-Jama Masjid | المسجد الجامع بدلهي | Jama Masjid Delhi
+Jama Masjid | المسجد الجامع بدلهي | Jama Masjid Delhi; جامع مسجد دلهي
 Gujarat | كجرات
 Kerala | كيرالا
 Qutub Minar | قطب منار | Qutb Minar
@@ -3790,7 +3790,7 @@ Bareilly | بريلي
 Saharanpur | سهارنبور | Mazahir Uloom
 Charminar | شار منار
 Humayun's Tomb | ضريح همايون
-Agra Fort | حصن آغرا
+Agra Fort | حصن آغرا | قلعة آكرا
 Mysore | ميسور
 Bijapur | بيجابور
 Golconda | غولكندة
@@ -3801,7 +3801,7 @@ Bangalore | بنغالور | Bengaluru
 Nizamuddin | نظام الدين | Nizamuddin Dargah; Nizamuddin Markaz
 Azamgarh | أعظم كره
 level: 4
-Calicut | كاليكوت | Kozhikode
+Calicut | كاليكوت | Kozhikode; قاليقوط
 Gulbarga | كلبركة
 Bidar | بيدر
 Panipat | باني بت
@@ -3809,15 +3809,15 @@ Badaun | بدايون | Budaun
 Jaunpur | جونبور
 Allahabad | الله آباد | Prayagraj
 Kanpur | كانبور
-Patna | بتنا
-Meerut | ميروت
+Patna | بتنا | بتنة
+Meerut | ميروت | ميرته
 Moradabad | مراد آباد
 Tonk | تونك
-Gol Gumbaz | غول غومباز
-Bibi Ka Maqbara | ضريح رابعة الدوراني
+Gol Gumbaz | غول غومباز | گول گنبد
+Bibi Ka Maqbara | ضريح رابعة الدوراني | بيبي كا مقبرة
 Mecca Masjid | مكة مسجد
 Lakshadweep | لكشديب
-Srirangapatna | سرنغابتم | Seringapatam
+Srirangapatna | سرنغابتم | Seringapatam; سرنغاباتنا
 Cheraman Mosque | مسجد شيرمان | Cheraman Juma Masjid
 Malerkotla | ماليركوتلا
 Sirhind | سرهند
@@ -3863,19 +3863,19 @@ Firangi Mahal | فرنكي محل
 Purana Qila | القلعة القديمة
 Tughlaqabad | تغلق آباد
 Hauz Khas | حوض خاص
-Moti Masjid | موتي مسجد
+Moti Masjid | موتي مسجد | موتي مسجد بأغرا
 Burhanpur | برهانبور
 Mandu | ماندو
 Ahmednagar | أحمد نكر
 Daulatabad | دولة آباد
 Murshidabad | مرشد آباد
-Sasaram | ساسارام | Tomb of Sher Shah
+Sasaram | ساسارام | Tomb of Sher Shah; سسرام
 Dabhel | دابهيل
 Kakori | كاكوري
 Bilgram | بلكرام
 Vellore | ويلور | Baqiyat Salihat
 Itimad-ud-Daulah | ضريح اعتماد الدولة | Baby Taj
-Sikandra | سكندرا | Akbar's Tomb
+Sikandra | سكندرا | Akbar's Tomb; ضريح أكبر بسكندرا
 Kayalpattinam | كايل بتنم
 Atala Masjid | مسجد أتالة
 Sidi Saiyyed Mosque | مسجد سيدي سيد
@@ -3888,7 +3888,7 @@ Hansi | هانسي
 level: 6
 Phulwari Sharif | بهلواري شريف
 Khuldabad | خلد آباد
-Khambhat | كنباية | Cambay
+Khambhat | كنباية | Cambay; Kanbayah
 Pandua | باندوا | Adina Mosque
 Rohilkhand | روهيلكهند
 Champaner | جامبانير
@@ -3921,14 +3921,14 @@ Bandar Abbas | بندر عباس
 Khorasan | خراسان | Khurasan
 Caspian Sea | بحر قزوين
 Nishapur | نيسابور | Neyshabur
-Damavand | دماوند | Mount Damavand
-Persian Gulf | الخليج | Strait of Hormuz; Arabian Gulf
+Damavand | دماوند | Mount Damavand; جبل دماوند
+Persian Gulf | الخليج | Strait of Hormuz; Arabian Gulf; الخليج العربي
 Kurdistan | كردستان
 Tus | طوس
 level: 3
 Imam Reza Shrine | مرقد الإمام الرضا
 Naqsh-e Jahan | ميدان نقش جهان | Imam Square; Naqsh-e Jahan Square
-Shah Mosque | مسجد الشاه | Imam Mosque
+Shah Mosque | مسجد الشاه | Imam Mosque; Shah Mosque, Isfahan
 Sheikh Lotfollah Mosque | مسجد الشيخ لطف الله
 Rayy | الري | Ray; Rey
 Qazvin | قزوين
@@ -3947,7 +3947,7 @@ Alamut | ألموت
 Arak | أراك
 level: 4
 Bushehr | بوشهر
-Gorgan | جرجان | Jurjan
+Gorgan | جرجان | Jurjan; كركان
 Zanjan | زنجان
 Khorramshahr | خرمشهر | Muhammarah
 Sanandaj | سنندج
@@ -3964,7 +3964,7 @@ Fars | فارس
 Gilan | جيلان
 Mazandaran | مازندران | Tabaristan
 Zagros | جبال زاغروس
-Elburz | جبال ألبرز | Alborz
+Elburz | جبال ألبرز | Alborz; ألبرز
 Qeshm | قشم
 Soltaniyeh | السلطانية
 Sabzevar | سبزوار | Bayhaq
@@ -3985,7 +3985,7 @@ Jamkaran | جمكران
 Shah Cheragh | شاهجراغ
 Bisotun | بيستون | Behistun
 Masuleh | ماسوله
-Si-o-se-pol | جسر الثلاثة والثلاثين
+Si-o-se-pol | جسر الثلاثة والثلاثين | سي وسه پل
 Khaju Bridge | جسر خواجو
 Ali Qapu | عالي قابو
 Chehel Sotoun | جهلستون
@@ -4012,7 +4012,7 @@ Firuzabad | فيروز آباد
 Goharshad Mosque | مسجد جوهر شاد
 Vakil Mosque | مسجد وكيل
 Nasir al-Mulk Mosque | مسجد نصير الملك | Pink Mosque
-Karun | نهر كارون
+Karun | نهر كارون | كارون
 Khwaf | خواف
 Dasht-e Kavir | دشت كوير
 Jameh Mosque of Yazd | المسجد الجامع بيزد
@@ -4048,7 +4048,7 @@ Mount Uhud | جبل أحد | Uhud
 Mount Sinai | جبل الطور | Jabal Musa; Tur; Sinai
 Mount Arafat | جبل الرحمة | Jabal al-Rahmah; Arafat
 K2 | كي تو
-Jabal al-Nur | جبل النور | Hira
+Jabal al-Nur | جبل النور | Hira; غار حراء
 level: 2
 Atlas Mountains | جبال الأطلس | Atlas
 Himalayas | جبال الهيمالايا
@@ -4059,13 +4059,13 @@ Hindu Kush | هندوكوش
 Karakoram | كاراكورام
 Krakatoa | كراكاتوا
 Nile Valley | وادي النيل
-Mount Judi | جبل الجودي | Judi
-Jabal Thawr | جبل ثور | Thawr
+Mount Judi | جبل الجودي | Judi; الجودي
+Jabal Thawr | جبل ثور | Thawr; غار ثور
 Khyber Pass | ممر خيبر | Khyber
 level: 3
 Taurus Mountains | جبال طوروس | Taurus
 Zagros | جبال زاغروس
-Pamir | البامير | Pamirs
+Pamir | البامير | Pamirs; جبال البامير
 Mount Kinabalu | جبل كينابالو | Kinabalu
 Hoggar | الهقار | Ahaggar
 Tibesti | تيبستي
@@ -4076,8 +4076,8 @@ Taklamakan | تكلمكان
 Karakum | قراقوم
 Kyzylkum | قزل قوم
 Mount Merapi | جبل ميرابي | Merapi
-Mount Damavand | جبل دماوند | Damavand
-Tian Shan | تيان شان
+Mount Damavand | جبل دماوند | Damavand; دماوند
+Tian Shan | تيان شان | جبال تيان شان
 Mount Toubkal | جبل توبقال | Toubkal
 Thar Desert | صحراء ثار | Thar; Cholistan
 Swat Valley | وادي سوات | Swat
@@ -4095,9 +4095,9 @@ Nubian Desert | الصحراء النوبية
 Jebel Marra | جبل مرة
 Mount Hermon | جبل الشيخ | Jabal al-Shaykh
 Mount Qasioun | جبل قاسيون | Qasiyun
-Rif | جبال الريف
+Rif | جبال الريف | الريف
 Aïr | جبال آير | Air
-Elburz | ألبرز | Alborz
+Elburz | ألبرز | Alborz; جبال ألبرز
 Mount Bromo | جبل برومو | Bromo
 Mount Tambora | تامبورا | Tambora
 Wadi Musa | وادي موسى
@@ -4119,7 +4119,7 @@ Mount Semeru | جبل سيميرو | Mahameru
 Wadi al-Rummah | وادي الرمة | Wadi al-Rimah
 Wadi Hanifah | وادي حنيفة
 Wadi al-Dawasir | وادي الدواسر
-Wadi Fatimah | وادي فاطمة | Marr al-Zahran
+Wadi Fatimah | وادي فاطمة | Marr al-Zahran; مر الظهران
 Wadi al-Qura | وادي القرى
 Jabal Shammar | جبل شمر
 Eastern Desert | الصحراء الشرقية | Arabian Desert of Egypt
@@ -4145,7 +4145,7 @@ Bolan Pass | ممر بولان
 Tora Bora | تورا بورا
 Safed Koh | سفيد كوه | Spin Ghar
 level: 5
-Aures | الأوراس
+Aures | الأوراس | جبال الأوراس
 Mount Nebo | جبل نيبو
 Dasht-e Lut | دشت لوط | Lut Desert
 Dasht-e Kavir | دشت كوير
@@ -4153,7 +4153,7 @@ Registan Desert | ريغستان
 Jebel Hafeet | جبل حفيت
 Jebel Jais | جبل جيس
 Jabal an-Nabi Shu'ayb | جبل النبي شعيب
-Tassili | طاسيلي | Tassili n'Ajjer
+Tassili | طاسيلي | Tassili n'Ajjer; طاسيلي ناجر
 White Desert | الصحراء البيضاء
 Danakil | الدناكل | Afar
 Jabal Radwa | جبل رضوى | Radwa
@@ -4199,8 +4199,8 @@ answers:
 level: 1
 Casablanca | الدار البيضاء
 Marrakesh | مراكش | Marrakech
-Algiers | الجزائر العاصمة
-Tunis | مدينة تونس
+Algiers | الجزائر العاصمة | الجزائر
+Tunis | مدينة تونس | تونس
 Fez | فاس | Fes
 Rabat | الرباط
 level: 2
@@ -4214,7 +4214,7 @@ Kairouan | القيروان
 Chefchaouen | شفشاون
 Constantine | قسنطينة
 Carthage | قرطاج
-Al-Qarawiyyin | جامع القرويين | Qarawiyyin
+Al-Qarawiyyin | جامع القرويين | Qarawiyyin; Al-Karaouine; Karaouine; القرويين
 Meknes | مكناس
 level: 3
 Koutoubia Mosque | جامع الكتبية | Kutubiyya; Koutoubia
@@ -4223,7 +4223,7 @@ Essaouira | الصويرة | Mogador
 Tetouan | تطوان
 Hassan Tower | صومعة حسان
 Zaytuna Mosque | جامع الزيتونة | Zaytuna
-Great Mosque of Kairouan | جامع عقبة | Mosque of Uqbah
+Great Mosque of Kairouan | جامع عقبة | Mosque of Uqbah; جامع القيروان
 Sousse | سوسة
 Sfax | صفاقس
 Djerba | جربة
@@ -4233,7 +4233,7 @@ Annaba | عنابة
 Oujda | وجدة
 Kasbah of Algiers | قصبة الجزائر | Casbah
 El Jem | الجم
-Rif | الريف
+Rif | الريف | جبال الريف
 Ouarzazate | ورزازات
 level: 4
 Bizerte | بنزرت
@@ -4287,7 +4287,7 @@ Zarzis | جرجيس
 Sidi Bou Said | سيدي بو سعيد
 Tabarka | طبرقة
 Beja | باجة التونسية
-Al-Attarine Madrasa | مدرسة العطارين
+Al-Attarine Madrasa | مدرسة العطارين | Attarine
 Ben Youssef Madrasa | مدرسة ابن يوسف
 Bardo Museum | متحف باردو
 Taroudant | تارودانت
@@ -4305,7 +4305,7 @@ Mostaganem | مستغانم
 El Oued | الوادي
 Sidi Bel Abbes | سيدي بلعباس
 Ouargla | ورقلة
-Tassili n'Ajjer | طاسيلي ناجر | Tassili
+Tassili n'Ajjer | طاسيلي ناجر | Tassili; طاسيلي
 Gafsa | قفصة
 Le Kef | الكاف
 Nabeul | نابل
@@ -4351,7 +4351,7 @@ Muscat | مسقط
 Sana'a | صنعاء | Sanaa
 level: 2
 Burj Khalifa | برج خليفة
-Sheikh Zayed Mosque | مسجد الشيخ زايد | Sheikh Zayed Grand Mosque
+Sheikh Zayed Mosque | مسجد الشيخ زايد | Sheikh Zayed Grand Mosque; جامع الشيخ زايد
 Sharjah | الشارقة
 Aden | عدن
 Manama | المنامة
@@ -4372,15 +4372,15 @@ Marib | مأرب
 Socotra | سقطرى
 Nizwa | نزوى
 Sohar | صحار
-Sur | صور العمانية
+Sur | صور العمانية | صور (عمان)
 Tarim | تريم
 Umm al-Quwain | أم القيوين
-Sultan Qaboos Mosque | جامع السلطان قابوس
+Sultan Qaboos Mosque | جامع السلطان قابوس | Sultan Qaboos Grand Mosque
 Muharraq | المحرق
 Al Wakrah | الوكرة
 Al Khor | الخور
 Lusail | لوسيل
-Museum of Islamic Art | متحف الفن الإسلامي
+Museum of Islamic Art | متحف الفن الإسلامي | متحف الفن الإسلامي بالقاهرة
 Louvre Abu Dhabi | اللوفر أبو ظبي
 Mocha | المخا
 Hawalli | حولي
@@ -4398,7 +4398,7 @@ Al-Mukalla | المكلا | Mukalla
 Failaka | فيلكا
 Bubiyan | بوبيان
 Riffa | الرفاع
-Al-Fateh Mosque | جامع الفاتح | Ahmed Al Fateh Mosque
+Al-Fateh Mosque | جامع الفاتح | Ahmed Al Fateh Mosque; مسجد الفاتح بإسطنبول
 Ibri | عبري
 Al Rayyan | الريان
 Jebel Shams | جبل شمس
@@ -4454,7 +4454,7 @@ Khor Fakkan | خورفكان
 Kalba | كلباء
 Qal'at al-Bahrain | قلعة البحرين | Bahrain Fort
 Sitra | سترة
-Perim | بريم
+Perim | بريم | Mayyun; ميون
 Shabwah | شبوة
 Dibba | دبا
 Wahiba Sands | رمال وهيبة
@@ -4498,11 +4498,11 @@ Kandahar | قندهار | Qandahar
 level: 2
 Herat | هراة
 Balkh | بلخ
-Astana | أستانا | Nur-Sultan
+Astana | أستانا | Nur-Sultan; نور سلطان
 Dushanbe | دوشنبه
 Ashgabat | عشق آباد
 Bishkek | بيشكيك
-Almaty | ألماتي
+Almaty | ألماتي | Alma-Ata; ألما أتا
 Mazar-i-Sharif | مزار شريف
 Registan | ريكستان
 Hindu Kush | هندوكوش
@@ -4524,8 +4524,8 @@ Namangan | نمنكان
 Amu Darya | جيحون | Oxus; Jayhun
 Syr Darya | سيحون | Jaxartes; Sayhun
 Khwarazm | خوارزم | Khorezm
-Pamir | البامير
-Tian Shan | تيان شان
+Pamir | البامير | جبال البامير
+Tian Shan | تيان شان | جبال تيان شان
 Panjshir | بنجشير
 Shymkent | شيمكنت
 Helmand | هلمند
@@ -4533,7 +4533,7 @@ Imam al-Bukhari Mausoleum | ضريح الإمام البخاري
 level: 4
 Shahrisabz | شهرسبز | Kesh
 Nasaf | نسف | Qarshi; Nakhshab
-Kokand | خوقند
+Kokand | خوقند | Khoqand
 Turkistan | تركستان | Yasi
 Taraz | طراز | Talas
 Otrar | أترار | Farab
@@ -4544,7 +4544,7 @@ Bibi Khanym Mosque | مسجد بيبي خانم
 Shah-i-Zinda | شاه زندة
 Kalyan Minaret | منارة كلان | Kalon Minaret
 Minaret of Jam | منارة جام
-Issyk-Kul | إيسيك كول
+Issyk-Kul | إيسيك كول | بحيرة إيسيك كول
 Baikonur | بايكونور
 Paghman | بغمان
 Khost | خوست
@@ -4599,15 +4599,15 @@ Uzgen | أوزكند | Ozgon
 Margilan | مرغينان | Marghinan
 Isfijab | إسبيجاب | Sayram
 Khoja Ahmad Yasawi Mausoleum | ضريح أحمد يسوي
-Samanid Mausoleum | ضريح السامانيين | Ismail Samani Mausoleum
-Ark of Bukhara | أرك بخارى
+Samanid Mausoleum | ضريح السامانيين | Ismail Samani Mausoleum; ضريح إسماعيل الساماني
+Ark of Bukhara | أرك بخارى | قلعة بخارى
 Mir-i Arab Madrasah | مدرسة مير عرب | Mir-i Arab
 Aktau | أكتاو
 Turkmenbashi | تركمان باشي
 Mary | ماري
 Balasaghun | بلاساغون | Burana Tower
 Khartang | خرتنك | Tomb of Bukhari
-Po-i-Kalyan | مجمع بوي كلان | Kalyan Mosque
+Po-i-Kalyan | مجمع بوي كلان | Kalyan Mosque; مسجد كاليان
 Chor Minor | تشار منار
 Lyab-i Hauz | لب حوض
 Hazrat Imam complex | مجمع حضرت إمام | Khast Imam
@@ -4618,7 +4618,7 @@ Vabkent | وابكنت
 Geok Tepe | كوك تبه
 level: 6
 Shash | الشاش | Chach
-Panjakent | بنجيكث | Penjikent
+Panjakent | بنجيكث | Penjikent; بنجكنت
 Kunya-Urgench | كنيا أوركنج
 Afrasiab | أفراسياب
 Istaravshan | أسروشنة | Ustrushana
@@ -4641,12 +4641,12 @@ Damascus | دمشق
 Beirut | بيروت
 Amman | عمان الأردن
 Petra | البتراء
-Aleppo | حلب
-level: 2
-Umayyad Mosque | الجامع الأموي
+Aleppo | حلب | Halab
 Mosul | الموصل
 Basra | البصرة
 Kufa | الكوفة
+level: 2
+Umayyad Mosque | الجامع الأموي
 Karbala | كربلاء
 Najaf | النجف
 Homs | حمص
@@ -4659,14 +4659,14 @@ Tripoli of Lebanon | طرابلس الشام | Tripoli
 Sidon | صيدا
 level: 3
 Hama | حماة
-Palmyra | تدمر
+Palmyra | تدمر | Tadmur
 Samarra | سامراء
 Fallujah | الفلوجة
 Kirkuk | كركوك
 Erbil | أربيل | Irbil
 Baalbek | بعلبك
 Tyre | صور
-Latakia | اللاذقية
+Latakia | اللاذقية | Al-Ladhiqiyyah; Ladhiqiyyah
 Dara'a | درعا | Daraa
 Irbid | إربد
 Zarqa | الزرقاء
@@ -4698,10 +4698,10 @@ Duhok | دهوك
 Nineveh | نينوى
 Ctesiphon | المدائن | Al-Madain; Taq Kisra
 Khalid ibn al-Walid Mosque | مسجد خالد بن الوليد
-Al-Nuri Mosque | جامع النوري
+Al-Nuri Mosque | جامع النوري | جامع النوري الكبير
 Mount Qasioun | جبل قاسيون | Qasiyun
 Yarmouk | اليرموك
-Orontes | نهر العاصي
+Orontes | نهر العاصي | العاصي
 Wasit | واسط
 Imam Abu Hanifa Mosque | جامع الإمام الأعظم | Azamiyyah
 Ghouta | الغوطة
@@ -4720,7 +4720,7 @@ Quneitra | القنيطرة
 Salamiyah | السلمية
 Afrin | عفرين
 Kobani | عين العرب | Ayn al-Arab
-Al-Bab | الباب
+Al-Bab | الباب | دربند; باب الأبواب
 Baniyas | بانياس
 Abu Kamal | البوكمال | Al-Bukamal
 Halabja | حلبجة
@@ -4729,6 +4729,7 @@ Abd al-Qadir al-Jilani Mosque | جامع عبد القادر الجيلاني | 
 Anah | عانة
 Dabiq | دابق
 Hit | هيت
+Ur | أور
 level: 5
 Tartus | طرطوس
 Manbij | منبج
@@ -4746,10 +4747,9 @@ Sinjar | سنجار
 Anjar | عنجر
 Beiteddine | بيت الدين
 Maarat al-Nu'man | معرة النعمان
-Al-Mustansiriyya | المدرسة المستنصرية | Mustansiriyyah
-Ukhaidir | قصر الأخيضر | Ukhaydir
+Al-Mustansiriyya | المدرسة المستنصرية | Mustansiriyyah; المستنصرية
+Ukhaidir | قصر الأخيضر | Ukhaydir; حصن الأخيضر
 Tekkiye of Sulayman | التكية السليمانية
-Ur | أور
 Jazirah | الجزيرة الفراتية | Upper Mesopotamia
 Saladin's Citadel | قلعة صلاح الدين | Sahyun
 Markab | قلعة المرقب | Qal'at al-Marqab
@@ -4778,7 +4778,7 @@ stopwords: the, of, al, masjid, aqsa, al-aqsa, bab, gate, المسجد, الأق
 answers:
 level: 1
 Dome of the Rock | قبة الصخرة | Qubbat al-Sakhrah; Qubbat as-Sakhra; The Rock; Al-Sakhrah; Sakhrah | Built under 'Abd al-Malik, finished 691–692
-Qibli Mosque | الجامع القبلي | Al-Jami' al-Qibli; Qibli; Al-Jami' al-Aqsa; The silver-domed mosque | The mosque on the south side, often itself called al-Aqsa Mosque
+Qibli Mosque | الجامع القبلي | Al-Jami' al-Qibli; Qibli; Al-Jami' al-Aqsa; The silver-domed mosque; المصلى القبلي | The mosque on the south side, often itself called al-Aqsa Mosque
 level: 2
 Dome of the Chain | قبة السلسلة | Qubbat al-Silsilah | Beside the Dome of the Rock, to its east
 Marwani Prayer Hall | المصلى المرواني | Al-Musalla al-Marwani; Marwani; Solomon's Stables | Under the south-east corner; opened for prayer in 1996
@@ -4861,16 +4861,16 @@ stopwords: mount, mountain, jabal, jebel, the, of, hill, جبل
 answers:
 level: 1
 @mount-arafat-jabal-al-rahmah Mount 'Arafat (Jabal al-Rahmah) | جبل عرفات | Arafat; Arafah; Jabal al-Rahmah; Mount of Mercy
-@jabal-al-nur-cave-of-hira Jabal al-Nur (Cave of Hira') | جبل النور | Jabal al-Nur; Mount Hira; Hira; Cave of Hira; Jabal Noor
+@jabal-al-nur-cave-of-hira Jabal al-Nur (Cave of Hira') | جبل النور | Jabal al-Nur; Mount Hira; Hira; Cave of Hira; Jabal Noor; غار حراء
 @mount-uhud Mount Uhud | جبل أحد | Uhud; Ohud
 level: 2
-@jabal-thawr Jabal Thawr | جبل ثور | Thawr; Thawr cave; Cave of Thawr | The cave of the Hijrah, south of Makkah
+@jabal-thawr Jabal Thawr | جبل ثور | Thawr; Thawr cave; Cave of Thawr; غار ثور | The cave of the Hijrah, south of Makkah
 @mount-sinai-al-tur Mount Sinai (al-Tur) | طور سيناء | Sinai; Tur; Tur Sina; Jabal Musa; Mount Tur; Tur Sinin | Qur'an 95:2; 19:52
 @safa Safa | الصفا | Al-Safa | Qur'an 2:158
 @marwah Marwah | المروة | Marwa | Qur'an 2:158
 level: 3
 @mount-judi Mount Judi | الجودي | Judi; Al-Judi; Cudi | Where Nuh's ark came to rest | Qur'an 11:44
-@jabal-tariq-gibraltar Jabal Tariq (Gibraltar) | جبل طارق | Gibraltar; Jabal Tariq | Named after Tariq ibn Ziyad, who landed there in 711
+@jabal-tariq-gibraltar Jabal Tariq (Gibraltar) | جبل طارق | Gibraltar; Jabal Tariq; مضيق جبل طارق | Named after Tariq ibn Ziyad, who landed there in 711
 @jabal-abi-qubays Jabal Abi Qubays | جبل أبي قبيس | Abu Qubays; Abi Qubais | Overlooking the Ka'bah from the east
 @jabal-sal Jabal Sal' | جبل سلع | Sal; Mount Sala | Overlooked the Trench in the Battle of the Ahzab.
 Mount of Olives | جبل الزيتون | Jabal al-Zaytun; Tur Zayta; Olivet | Facing al-Aqsa from the east
@@ -4887,7 +4887,7 @@ Jabal 'Amil | جبل عامل | Amil; Jabal Amel | In southern Lebanon, home of 
 Jabal Nafusa | جبل نفوسة | Nafusa; Nafusah; Jebel Nefusa | In Libya, a centre of the Ibadi community
 Al-Jabal al-Akhdar (Oman) | الجبل الأخضر | Jabal Akhdar; Green Mountain | The stronghold of the Ibadi imams of Oman
 The Caucasus | جبل القبق | Caucasus; Jabal al-Qabq; Qabq | The Arab geographers' Jabal al-Qabq; the land of Imam Shamil's resistance
-The Rif | الريف | Rif; Rif mountains | In northern Morocco, scene of Muhammad ibn 'Abd al-Karim al-Khattabi's war of 1921–1926
+The Rif | الريف | Rif; Rif mountains; جبال الريف | In northern Morocco, scene of Muhammad ibn 'Abd al-Karim al-Khattabi's war of 1921–1926
 Mount Hermon (Jabal al-Shaykh) | جبل الشيخ | Hermon; Jabal al-Shaykh; Jabal al-Thalj | On the borders of Syria and Lebanon
 Taurus Mountains | جبال طوروس | Jibal al-Rum | The old frontier with Byzantium
 Mount Lebanon | جبل لبنان |  | Lebanon
@@ -4898,13 +4898,13 @@ Mount Nebo | جبل نيبو |  | Jordan, where Musa is said to have died
 Alamut | ألموت |  | Castle of the Isma'ili Assassins
 Sierra Nevada | جبل شلير | Jabal Shulayr | Above Granada
 Al-Bushurat | البشرات | Alpujarras | Last refuge of the Muslims of Granada
-Aures | جبال الأوراس | Awras | Algeria, base of al-Kahinah
+Aures | جبال الأوراس | Awras; الأوراس | Algeria, base of al-Kahinah
 Mount Damavand | جبل دماوند | Dunbawand | Iran
 Jabal Sam'an | جبل سمعان | Mount Simeon | Near Aleppo
 Jabal Sinjar | جبل سنجار |  | Iraq
 Hamrin | جبل حمرين | Jabal Hamrin | Iraq
-Pamir | جبال البامير | Pamirs | Tajikistan
-Tian Shan | جبال تيان شان |  | Central Asia
+Pamir | جبال البامير | Pamirs; البامير | Tajikistan
+Tian Shan | جبال تيان شان | تيان شان | Central Asia
 level: 5
 @mount-thabir Mount Thabir | جبل ثبير | Thabir; Thabeer | Facing Mina; "ashriq Thabir" was the call of the pre-Islamic pilgrims | Sahih al-Bukhari 1684
 Jabal Khandamah | جبل الخندمة | Khandamah; Khandama | In Makkah, where Quraysh's men met Khalid ibn al-Walid on the day of the conquest | Check in: Ibn Hisham, al-Sirah al-Nabawiyyah, the conquest of Makkah
@@ -5015,7 +5015,7 @@ Taybah | طيبة | Taiba; Tayyibah; Tabah; طابة | Madinah | Sahih Muslim 13
 Al-Sham | الشام | Sham; Bilad al-Sham; Shaam | Syria, Lebanon, Jordan and Palestine
 Al-Andalus | الأندلس | Andalus; Andalusia | Muslim Spain and Portugal
 Bayt al-Maqdis | بيت المقدس | Baytul Maqdis; Bait al-Muqaddas | Jerusalem
-Umm al-Qura | أم القرى | Ummul Qura; Mother of cities | Makkah | Qur'an 6:92
+Umm al-Qura | أم القرى | Ummul Qura; Mother of cities; مكة | Makkah | Qur'an 6:92
 Khurasan | خراسان | Khorasan | North-east Iran, Afghanistan and Turkmenistan
 Anatolia | الأناضول | Al-Anadul; Anadolu; Asia Minor | Turkey in Asia
 Bombay | بومباي |  | Mumbai, India
@@ -5068,7 +5068,7 @@ Amid | آمد | Amida | Diyarbakir, Turkey
 Angora | أنقرة القديمة | Ancyra; Engürü | Ankara, Turkey
 Nicaea | نيقية | Izniq | Iznik, Turkey
 Caesarea of Rum | قيصرية الروم | Qaysariyyah | Kayseri, Turkey
-Salonica | سالونيك | Selanik | Thessaloniki, Greece
+Salonica | سالونيك | Selanik; سلانيك | Thessaloniki, Greece
 Uskub | أسكوب | Üsküp | Skopje, North Macedonia
 Fort Lamy | فورت لامي |  | N'Djamena, Chad
 Upper Volta | فولتا العليا | Haute-Volta | Burkina Faso
@@ -5078,10 +5078,10 @@ Transjordan | شرق الأردن |  | Jordan
 Trucial Coast | الساحل المتصالح | Trucial States | United Arab Emirates
 Tanganyika | تنجانيقا |  | Tanzania
 Malaya | الملايو |  | Malaysia
-Alma-Ata | ألما أتا | Verny | Almaty, Kazakhstan
+Alma-Ata | ألما أتا | Verny; ألماتي | Almaty, Kazakhstan
 Stalinabad | ستالين آباد |  | Dushanbe, Tajikistan
 Frunze | فرونزه | Pishpek | Bishkek, Kyrgyzstan
-Nur-Sultan | نور سلطان | Akmola; Tselinograd | Astana, Kazakhstan
+Nur-Sultan | نور سلطان | Akmola; Tselinograd; أستانا | Astana, Kazakhstan
 Tiflis | تفليس | Taflis | Tbilisi
 level: 5
 Al-Jazirah | الجزيرة الفراتية | Al-Jazira; Upper Mesopotamia | The land between the upper Tigris and Euphrates
@@ -5097,7 +5097,7 @@ Kesh | كش | Kish of Transoxiana | Shahrisabz, Uzbekistan
 Astarabad | أستراباذ |  | Gorgan, Iran
 Hisn Kayfa | حصن كيفا |  | Hasankeyf, Turkey
 Tadmur | تدمر |  | Palmyra, Syria
-Marr al-Zahran | مر الظهران |  | Wadi Fatimah, near Makkah
+Marr al-Zahran | مر الظهران | وادي فاطمة | Wadi Fatimah, near Makkah
 Awal | أوال | Uwal | The island of Bahrain
 Mazun | مزون |  | Oman
 Itil | إتل | Atil | The Volga
@@ -5108,7 +5108,7 @@ Numijkat | نومجكث | Numijkath | Bukhara
 Isfijab | إسفيجاب | Isbijab; Sayram | Sayram, Kazakhstan
 Zabulistan | زابلستان | Zabul | Around Ghazni, Afghanistan
 Jurjaniyyah | الجرجانية | Gurganj; Urgench; Jurjaniya | Kunya-Urgench, Turkmenistan
-Al-Bab | باب الأبواب | Bab al-Abwab; Bab al-Abwab Derbent | Derbent, Dagestan
+Al-Bab | باب الأبواب | Bab al-Abwab; Bab al-Abwab Derbent; دربند; الباب | Derbent, Dagestan
 Khanbaliq | خان بالق | Khanbalik; Cambaluc | Beijing, China
 near:
 Istanbul | That is today's name; give its old one. |  |  | هذا اسمها اليوم؛ اذكر اسمها القديم.

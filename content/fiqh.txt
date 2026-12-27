@@ -172,6 +172,7 @@ The talbiyah | التلبية | Talbiyah; Labbayk |  |  | talbiyah; talbiya; lab
 Staying at Mina | المبيت بمنى | Mina |  |  | mina
 Day of Sacrifice (Yawm al-Nahr) | يوم النحر | Yawm al-Nahr; Day of Nahr; 10th of Dhul-Hijjah; 'Eid day | The 10th of Dhul-Hijjah
 Drinking Zamzam | شرب زمزم | Zamzam |  |  | zamzam
+Izar and rida' (ihram garments) | الإزار والرداء | Ihram garments; Ihram clothes; Izar; Rida' | The two unstitched sheets a man wears in ihram
 level: 3
 Tawaf al-Ifadah | طواف الإفاضة | Ifadah; Tawaf al-Ziyarah
 Tawaf al-Wada' | طواف الوداع | Farewell tawaf; Wada
@@ -191,7 +192,6 @@ Qiran | القران | Hajj al-Qiran; Qiraan | 'Umrah and Hajj joined in one ihr
 Ifrad | الإفراد | Hajj al-Ifrad; Ifraad | Hajj on its own
 @raml-brisk-walking-in-tawaf Raml (brisk walking in tawaf) | الرمل | Raml |  |  | raml
 @idtiba-baring-the-right-shoulder Idtiba' (baring the right shoulder) | الاضطباع | Idtiba |  |  | idtiba; shoulder
-Izar and rida' (ihram garments) | الإزار والرداء | Ihram garments; Ihram clothes; Izar; Rida' | The two unstitched sheets a man wears in ihram
 Taking a bath before ihram | الاغتسال للإحرام | Ghusl |  |  | ghusl; bath; ghusl+ihram; bath+ihram
 Mabit | المبيت | Spending the night | Staying the night at Mina or Muzdalifah
 Ashhur al-Hajj | أشهر الحج | Months of Hajj; Hajj months | Shawwal, Dhu al-Qa'dah and the first of Dhu al-Hijjah
@@ -212,9 +212,9 @@ Al-Tahsib | التحصيب | Stopping at al-Abtah | Stopping at al-Muhassab afte
 Ayyam Ma'dudat | أيام معدودات | Numbered days |  | Qur'an 2:203
 Ayyam Ma'lumat | أيام معلومات | Known days |  | Qur'an 22:28
 Al-'Ajj wa al-Thajj | العج والثج |  | Raising the voice in talbiyah and sacrificing | Jami' at-Tirmidhi 827
+Ihsar | الإحصار | Ihsaar; Being prevented; Muhsar | Being prevented from completing the rites, as at al-Hudaybiyyah
 level: 6
 Nafr | النفر | Al-Nafr al-Awwal; Al-Nafr al-Thani; Departure from Mina | Leaving Mina on the 12th or the 13th
-Ihsar | الإحصار | Ihsaar; Being prevented; Muhsar | Being prevented from completing the rites, as at al-Hudaybiyyah
 Taqlid and ish'ar of the hady | التقليد والإشعار | Taqlid; Ish'ar; Garlanding the sacrificial animals; Marking the hady | Garlanding and marking the animals brought for sacrifice
 Yawm al-Qarr | يوم القر | Day of Staying; Yawm al-Qar | The 11th of Dhul-Hijjah, when pilgrims stay at Mina | Abu Dawud 1765
 Al-Mustajar | المستجار |  | The wall of the Ka'bah opposite the Multazam
@@ -487,10 +487,10 @@ Buyu' | البيوع | Sales; Trade; Bay' |
 Jana'iz | الجنائز | Funerals; Janazah |
 Jihad | الجهاد | Jihad |
 Hudud | الحدود | Prescribed punishments |
+Riba | الربا | Usury; Interest |
 level: 3
 Fara'id | الفرائض | Inheritance; Mawarith |
 I'tikaf | الاعتكاف | Itikaf; Retreat |
-Riba | الربا | Usury; Interest |
 Waqf | الوقف | Endowments |
 Wasaya | الوصايا | Bequests; Wills |
 Jinayat | الجنايات | Crimes; Injuries |
@@ -503,23 +503,24 @@ Zakat al-Fitr | زكاة الفطر | Sadaqat al-Fitr | A chapter within zakah
 Jumu'ah | الجمعة | Friday prayer | A chapter within the prayer
 'Idayn | العيدين | The two Eids | A chapter within the prayer
 Adhan | الأذان |  | A chapter within the prayer
+Qada' | القضاء | Judgeship |
+Hibah | الهبة | Gifts |
+Sariqah | السرقة | Theft; Sirqah; Sarqa | Its own book in al-Hidayah; other manuals treat it under Hudud | Al-Marghinani, al-Hidayah: Kitab al-Sariqah
+Khul' | الخلع | Khula |
+'Iddah | العدة | Waiting period; Iddah |
+Mudarabah | المضاربة | Qirad | Profit-sharing
+Ta'zir | التعزير | Discretionary punishment
 level: 4
 Sayd wa al-dhaba'ih | الصيد والذبائح | Hunting and slaughter |
 Udhiyah | الأضحية | Sacrifice; Qurbani |
-Qada' | القضاء | Judgeship |
 Shahadat | الشهادات | Testimony; Witnesses |
 Ijarah | الإجارة | Hire; Leasing |
 Rahn | الرهن | Pledge; Collateral |
 Sharikah | الشركة | Partnership |
 Wakalah | الوكالة | Agency |
-Hibah | الهبة | Gifts |
 Luqatah | اللقطة | Lost property; Luqta |
-Sariqah | السرقة | Theft; Sirqah; Sarqa | Its own book in al-Hidayah; other manuals treat it under Hudud | Al-Marghinani, al-Hidayah: Kitab al-Sariqah
-Khul' | الخلع | Khula |
-'Iddah | العدة | Waiting period; Iddah |
 Rada' | الرضاع | Suckling; Breastfeeding |
 Siyar | السير | Siyer; Seyar | The law of war, treaties and dealings with other states; some manuals call this chapter Jihad | Al-Marghinani, al-Hidayah (Hanafi), and al-Baghawi, al-Tahdhib (Shafi'i): Kitab al-Siyar
-Mudarabah | المضاربة | Qirad | Profit-sharing
 Muzara'ah | المزارعة |  | Sharecropping
 Hajr | الحجر | Interdiction | Restricting a person's dealings
 Taflis | التفليس | Iflas; Bankruptcy | Bankruptcy
@@ -534,7 +535,6 @@ Kaffarat | الكفارات | Expiations
 'Aqiqah | العقيقة
 Qadhf | القذف | Slander
 Hirabah | الحرابة | Highway robbery
-Ta'zir | التعزير | Discretionary punishment
 Qard | القرض | Loan
 Ju'alah | الجعالة | Reward for a task
 Da'wa | الدعوى | Claims; Da'awa
@@ -542,13 +542,14 @@ Kusuf | الكسوف | Eclipse prayer | A chapter within the prayer
 Istisqa' | الاستسقاء | Rain prayer | A chapter within the prayer
 Hadanah | الحضانة | Custody |
 Salam | السلم | Forward sale |
-level: 5
 Ghasb | الغصب | Usurpation |
-Shuf'ah | الشفعة | Pre-emption |
-Sulh | الصلح | Settlement |
 Hawalah | الحوالة | Transfer of debt |
 Kafalah | الكفالة | Guarantee; Daman |
 Iqrar | الإقرار | Admission; Confession |
+Riddah | الردة | Apostasy
+level: 5
+Shuf'ah | الشفعة | Pre-emption |
+Sulh | الصلح | Settlement; Musalahah
 Ikrah | الإكراه | Coercion; Duress | What is said or done under compulsion | Al-Marghinani, al-Hidayah: Kitab al-Ikrah
 'Ariyah | العارية | Loan of use; Ariya |
 Wadi'ah | الوديعة | Deposits; Wadia |
@@ -561,7 +562,6 @@ Mukatabah | المكاتبة | Kitabah | A slave buying his freedom
 Wala' | الولاء | Patronage
 Qasamah | القسامة
 Bughah | البغاة | Rebels; Ahl al-baghy
-Riddah | الردة | Apostasy
 Karahiyah | الكراهية | Al-Hazr wa al-Ibahah; Istihsan | Hanafi books: what is disliked and allowed
 Mafqud | المفقود | Missing person
 Sabaq | السبق والرمي | Racing and shooting; Musabaqah
@@ -755,6 +755,8 @@ Al-Hamil wa al-murdi' | الحامل والمرضع | Pregnant and nursing women
 Fasting in Muharram | صيام المحرم | Muharram fast | "The best fasting after Ramadan"
 Fasting in Sha'ban | صيام شعبان | Shaban fast |
 Sawm al-tatawwu' | صوم التطوع | Voluntary fast; Nafl fast |
+Ta'jil al-fitr | تعجيل الفطر | Hastening the iftar; Tajil al-fitr | "People will remain well as long as they hasten to break the fast" | Check in: Sahih al-Bukhari, Kitab al-Sawm (bab ta'jil al-iftar)
+Nisyan | الأكل ناسيا | Eating forgetfully |  | Sahih al-Bukhari 1933; Sahih Muslim 1155
 level: 4
 Fast of Dawud | صيام داود | Fasting every other day |
 Yawm al-shakk | يوم الشك | Day of doubt | The thirtieth of Sha'ban when the moon is unclear
@@ -764,7 +766,6 @@ Wisal | الوصال | Continuous fasting | Fasting without breaking at night, f
 Sawm al-dahr | صوم الدهر | Perpetual fasting |
 The 'Eid days | يوما العيد | Eid days | When fasting is forbidden
 Fasting the first ten of Dhul-Hijjah | صيام عشر ذي الحجة | Ten days of Dhul Hijjah |
-Ta'jil al-fitr | تعجيل الفطر | Hastening the iftar; Tajil al-fitr | "People will remain well as long as they hasten to break the fast" | Check in: Sahih al-Bukhari, Kitab al-Sawm (bab ta'jil al-iftar)
 Ta'khir al-suhur | تأخير السحور | Delaying the suhur; Takhir al-suhur | Taking the pre-dawn meal late, near dawn | Check in: Sahih al-Bukhari, Kitab al-Sawm (bab ta'khir al-suhur)
 Tasu'a' | تاسوعاء | Tasua; Ninth of Muharram | Fasting the ninth with the tenth: "If I live until next year I will fast the ninth" | Check in: Sahih Muslim, Kitab al-Siyam (fasting 'Ashura')
 Al-Fajr al-sadiq | الفجر الصادق | True dawn; Fajr sadiq | The true dawn spreading along the horizon, when the fast begins | Qur'an 2:187; check in: al-Nawawi, al-Majmu', Kitab al-Siyam
@@ -776,7 +777,6 @@ Al-Hilal | الهلال | New moon; Crescent
 Tamr | التمر | Dates
 Hijamah | الحجامة للصائم | Cupping
 Qubla | القبلة للصائم | Kissing
-Nisyan | الأكل ناسيا | Eating forgetfully |  | Sahih al-Bukhari 1933; Sahih Muslim 1155
 Siyam al-sibyan | صوم الصبيان | Children fasting |  | Sahih al-Bukhari 1960
 Sawm al-nadhr | صوم النذر | Vowed fast |
 level: 5
@@ -896,7 +896,7 @@ Tijarah | التجارة | Trade
 Dayn | الدين | Debt
 level: 4
 'Ariyah | العارية | Loan of use |
-Sulh | الصلح | Settlement |
+Sulh | الصلح | Settlement; Musalahah
 Ji'alah | الجعالة | Reward for a task |
 Muzara'ah | المزارعة | Sharecropping |
 Musaqah | المساقاة | Orchard partnership |
@@ -1026,7 +1026,7 @@ Hadd | حد | Hudud; Hudood; Had; الحدود | A punishment fixed by the Qur'a
 Qisas | قصاص | Qisaas; Kisas; Retaliation; Qawad | Retaliation in kind for killing or wounding
 Diyah | دية | Diya; Diyat; Blood money; الديات | Compensation for killing or wounding
 Ta'zir | تعزير | Tazir; Taazir; Discretionary punishment | A punishment left to the judge's discretion
-Sariqah | سرقة | Sariqa; Theft | Theft, a hadd offence
+Sariqah | سرقة | Sariqa; Theft; Sirqah | Theft, a hadd offence
 Zina | زنا | Zina; Zinaa; Fornication; Adultery | Unlawful intercourse, a hadd offence
 level: 2
 Qadhf | قذف | Qazf; Kadhf; Slander | False accusation of zina, a hadd offence
@@ -2924,9 +2924,9 @@ Ihram clothes | ملابس الإحرام | Two white sheets; White clothes
 Stoning | رمي الجمار | Jamarat; Ramy; Stoning the devil
 Sacrifice | الهدي | Hady; Slaughter; Qurbani
 Shaving the head | الحلق | Halq; Shaving; Cutting hair
+Standing at 'Arafah | الوقوف بعرفة | Arafah; Arafat
 level: 2
 Talbiyah | التلبية | Labbayk
-Standing at 'Arafah | الوقوف بعرفة | Arafah; Arafat
 Muzdalifah | المبيت بمزدلفة | Collecting pebbles; Night at Muzdalifah
 Mina | المبيت بمنى | Nights at Mina
 Perfume | الطيب | Scent; Wearing perfume
@@ -3011,8 +3011,8 @@ Goat for a gazelle | شاة عن الغزال
 Shrouding a dead pilgrim with the head bare | كفن المحرم | Dead pilgrim |  | Sahih al-Bukhari 1265; Sahih Muslim 1206
 Riding to stone | الرمي راكبا |  |  | Sahih Muslim 1297
 Hajj of a child | حج الصبي | Child's Hajj |  | Sahih Muslim 1336
-level: 6
 Fawat | الفوات | Missing Arafah
+level: 6
 Al-Tahsib | التحصيب | Muhassab
 Saffron-dyed clothes | الثوب المزعفر | Saffron; Wars dye
 Game's equivalent | جزاء الصيد | Jaza al-sayd
@@ -3026,7 +3026,7 @@ ar: اذكر أمرًا متعلقًا بالصيام: مما يُستحب أو 
 difficulty: easy
 source: Check in: Ibn Rushd, Bidayat al-Mujtahid (Kitab al-Siyam); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 2
 stopwords: the, a, of, in, while, fasting
-include: fiqh-sawm=own+1 -ifrad-al-jumu-ah -tamr -siyam-al-sibyan @al-hamil-wa-al-murdi=5 @fasting-in-muharram=5 @fasting-in-sha-ban=5 @sawm-al-tatawwu=5 @sawm-al-nadhr=6
+include: fiqh-sawm=own+1 -ifrad-al-jumu-ah -tamr -siyam-al-sibyan @al-hamil-wa-al-murdi=5 @fasting-in-muharram=5 @fasting-in-sha-ban=5 @sawm-al-tatawwu=5 @sawm-al-nadhr=6 @ramadan=1 @iftar=1
 answers:
 level: 1
 Suhur | السحور | Sehri; Suhoor
@@ -3049,6 +3049,7 @@ Hastening iftar | تعجيل الفطر | Breaking the fast early; Iftar on time
 Backbiting | الغيبة | Gossip
 Water at iftar | الإفطار على الماء | Water
 Eating by mistake | الأكل ناسيا | Forgetfully eating; Eating forgetfully
+Seeking Laylat al-Qadr | تحري ليلة القدر | Laylat al-Qadr
 level: 3
 Delaying suhur | تأخير السحور | Late suhur
 Siwak | السواك | Miswak; Brushing teeth
@@ -3059,7 +3060,6 @@ Tasting food | ذوق الطعام | Tasting; Tasting the cooking
 Cupping | الحجامة | Hijamah; Giving blood
 Swimming or bathing | الاغتسال | Shower; Bathing; Swimming
 Night prayer | قيام الليل | Tahajjud; Qiyam
-Seeking Laylat al-Qadr | تحري ليلة القدر | Laylat al-Qadr
 Childhood | الصغر | Being a child; Children
 Postnatal bleeding | النفاس | Nifas
 Wet dream | الاحتلام
@@ -3075,7 +3075,7 @@ Unintended vomiting | القيء من غير عمد | Vomiting; Being sick by ac
 Kohl | الكحل | Eyeliner; Surma
 Eye drops | قطرة العين
 Injections | الإبرة | Injection; Needle; Vaccination
-Perfume | الطيب | Smelling perfume; Scent
+Perfume | الطيب | Smelling perfume; Scent; Attar
 Chewing gum | مضغ العلك | Gum
 Extreme thirst or hunger | شدة العطش والجوع | Extreme thirst; Extreme hunger
 Hard labour | العمل الشاق | Heavy work
@@ -3135,7 +3135,7 @@ ar: اذكر مصطلحًا فقهيًّا يتعلق بالصلاة أو الط
 difficulty: hard
 source: Check in: al-Mawsu'ah al-Fiqhiyyah al-Kuwaytiyyah, under each term
 stopwords: al, the
-include: fiqh-taharah=own -italat-al-ghurrah, fiqh-voluntary-prayers=own+1 -shortened-prayer-of-the-traveller -combining-two-prayers -making-up-a-missed-prayer @awwabin=5 @four-rak-ahs-after-jumu-ah=5 @four-rak-ahs-before-asr=5 @sunnah-of-wudu=5 @two-rak-ahs-of-ihram=5
+include: fiqh-taharah=own -italat-al-ghurrah, fiqh-voluntary-prayers=own+1 -shortened-prayer-of-the-traveller -combining-two-prayers -making-up-a-missed-prayer @awwabin=5 @four-rak-ahs-after-jumu-ah=5 @four-rak-ahs-before-asr=5 @sunnah-of-wudu=5 @two-rak-ahs-of-ihram=5 @fajr=1 @dhuhr=1 @asr=1 @maghrib=1 @isha=1
 answers:
 level: 1
 Sajdah | السجدة | Sujud; Sujood
@@ -3144,11 +3144,11 @@ Wudu | الوضوء
 Adhan | الأذان | Azan
 Imam | الإمام
 Rak'ah | الركعة | Rakat
+Ghusl | الغسل
+Tayammum | التيمم
 level: 2
 Iqamah | الإقامة
 Qiblah | القبلة
-Ghusl | الغسل
-Tayammum | التيمم
 Takbir | التكبير
 Tashahhud | التشهد | Attahiyyat
 Jama'ah | الجماعة | Jamaah
@@ -3688,7 +3688,7 @@ ar: اذكر مصطلحًا فقهيًّا من مصطلحات القضاء أو
 difficulty: hard
 source: Check in: al-Mawsu'ah al-Fiqhiyyah al-Kuwaytiyyah, under each term; Majallat al-Ahkam al-'Adliyyah
 stopwords: al, the
-include: fiqh-qada=own+1 -hadiyyah @adalah=2 -mufti, fiqh-contracts=own+1 -bay-al-inah -bay-al-urbun @bay-al-dayn-bil-dayn=4 @bay-atan-fi-bay-ah=4, fiqh-family-law=own+1 -tafwid-al-talaq, fiqh-jinayat=own+1 @jinayah=2
+include: fiqh-qada=own+1 -hadiyyah @adalah=2 -mufti, fiqh-contracts=own+1 -bay-al-inah -bay-al-urbun @bay-al-dayn-bil-dayn=4 @bay-atan-fi-bay-ah=4, fiqh-family-law=own+1 -tafwid-al-talaq @ihsan=4, fiqh-jinayat=own+1 @jinayah=2 @zina=1
 answers:
 level: 1
 Nikah | النكاح
@@ -3696,12 +3696,12 @@ Talaq | الطلاق
 Riba | الربا
 Qadi | القاضي
 Mahr | المهر
-Bay' | البيع | Bay
+Bay' | البيع | Bay; Sale
+Hadd | الحد | Hudud
+Qisas | القصاص
 level: 2
 Shahadah | الشهادة | Testimony
 Diyah | الدية
-Qisas | القصاص
-Hadd | الحد | Hudud
 Wali | الولي
 'Iddah | العدة | Iddah
 Khul' | الخلع | Khula
@@ -3712,21 +3712,21 @@ Dayn | الدين
 Fatwa | الفتوى
 Nadhr | النذر
 Hibah | الهبة
+Mudarabah | المضاربة
+Murabahah | المرابحة
+Ta'zir | التعزير | Tazir
+Bayyinah | البينة
+Yamin | اليمين | Qasam
 level: 3
 Ijarah | الإجارة
 Rahn | الرهن
 Wakalah | الوكالة
 Kafalah | الكفالة
 Hawalah | الحوالة
-Mudarabah | المضاربة
 Musharakah | المشاركة | Sharikah
-Murabahah | المرابحة
 Salam | السلم
 Gharar | الغرر
 Maysir | الميسر | Qimar
-Ta'zir | التعزير | Tazir
-Bayyinah | البينة
-Yamin | اليمين
 Iqrar | الإقرار
 Faskh | الفسخ
 Nafaqah | النفقة
@@ -3736,23 +3736,23 @@ Amanah | الأمانة
 Zihar | الظهار
 Li'an | اللعان | Lian
 Mufti | المفتي
+Istisna' | الاستصناع | Istisna
+Qadhf | القذف
+Hirabah | الحرابة
+Da'wa | الدعوى | Dawa
+Tahkim | التحكيم
 level: 4
 Ila' | الإيلاء | Ila
-Istisna' | الاستصناع | Istisna
 Shuf'ah | الشفعة | Shufah
 Khiyar | الخيار
 Daman | الضمان
-Sulh | الصلح
+Sulh | الصلح | Musalahah
 Iqalah | الإقالة
 'Ariyah | العارية | Ariyah
 Luqatah | اللقطة
 Laqit | اللقيط
 Hajr | الحجر
-Qadhf | القذف
-Hirabah | الحرابة
 Baghy | البغي
-Tahkim | التحكيم
-Da'wa | الدعوى | Dawa
 Qard | القرض
 Muzara'ah | المزارعة | Muzaraah
 Musaqah | المساقاة
@@ -3762,11 +3762,12 @@ Nasab | النسب
 Kafa'ah | الكفاءة | Kafaah; Kufu
 Ijab and qabul | الإيجاب والقبول | Ijab; Qabul
 Khiyar al-majlis | خيار المجلس
-level: 5
 Qasamah | القسامة
 'Aqilah | العاقلة | Aqilah
-Arsh | الأرش
 Ghurrah | الغرة
+Arsh | الأرش
+Hukumat 'adl | حكومة عدل | Hukumah
+level: 5
 Hiyazah | الحيازة
 'Inah | العينة | Inah
 Tawliyah | التولية
@@ -3787,13 +3788,12 @@ Najsh | النجش
 Ghabn | الغبن
 Istibra' | الاستبراء | Istibra
 Tazkiyah of witnesses | تزكية الشهود | Tazkiyah
+Nukul | النكول
 level: 6
 Muhayaah | المهايأة
-Nukul | النكول
 Hukr | الحكر
 Qismah | القسمة
 Muzabanah | المزابنة
-Hukumat 'adl | حكومة عدل | Hukumah
 
 === fiqh-oaths-vows
 prompt: Name a term from the fiqh of oaths, vows and expiations (ayman, nudhur and kaffarat), like kaffarat al-yamin

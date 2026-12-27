@@ -563,6 +563,8 @@ level: 2
 @dajajah-chicken Dajajah (chicken) | دجاجة | Dajaj; Dajajah
 @hamamah-dove Hamamah (dove) | حمامة | Hamam; Hamama
 @himar-donkey Himar (donkey) | حمار | Himar; Hmar
+@ghurab-crow Ghurab (crow) | غراب | Ghurab
+@hudhud-hoopoe Hudhud (hoopoe) | هدهد | Hudhud
 level: 3
 @nimr-tiger Nimr (tiger) | نمر | Nimr; Namir
 @qird-monkey Qird (monkey) | قرد | Qird
@@ -577,13 +579,11 @@ level: 3
 @sulahfah-turtle Sulahfah (turtle) | سلحفاة | Sulahfa; Sulahfat
 @nasr-eagle Nasr (eagle) | نسر | Nasr; Uqab; عقاب
 @saqr-falcon Saqr (falcon) | صقر | Saqr; Saqar
-@ghurab-crow Ghurab (crow) | غراب | Ghurab
 @dik-rooster Dik (rooster) | ديك | Dik; Deek
 @zarafah-giraffe Zarafah (giraffe) | زرافة | Zarafa
 @ankabut-spider 'Ankabut (spider) | عنكبوت | Ankabut
 @hut-whale Hut (whale) | حوت | Hut; Hoot
 @khinzir-pig Khinzir (pig) | خنزير | Khinzir
-@hudhud-hoopoe Hudhud (hoopoe) | هدهد | Hudhud
 Shah (sheep, ewe) | شاة | Shat
 Jamus (buffalo) | جاموس | Jamoos
 Dubb al-qutb (polar bear) | الدب القطبي | Dubb qutbi
@@ -594,8 +594,10 @@ Dhubabah (fly) | ذبابة | Dhubab
 Ba'udah (mosquito) | بعوضة | Baudah; Baud
 Muhr | مهر | Mohr; Muhur | A foal, from its birth | Al-Tha'alibi, Fiqh al-Lughah, the chapters on the horse
 Layth | ليث | Laith; Al-Layth; Leith | The strong one | Ibn Manzur, Lisan al-'Arab
-level: 4
 @bumah-owl Bumah (owl) | بومة | Bumah; Boomah
+@taus-peacock Ta'us (peacock) | طاووس | Tawus; Taus
+@babgha-parrot Babgha' (parrot) | ببغاء | Babgha; Babbagha
+level: 4
 @dalfin-dolphin Dalfin (dolphin) | دلفين | Dulfin; Dolfin
 @qirsh-shark Qirsh (shark) | قرش | Qirsh; Qarsh
 @farashah-butterfly Farashah (butterfly) | فراشة | Farasha
@@ -603,8 +605,6 @@ level: 4
 @jaradah-locust Jaradah (locust) | جرادة | Jarad
 @aqrab-scorpion 'Aqrab (scorpion) | عقرب | Aqrab
 @sinjab-squirrel Sinjab (squirrel) | سنجاب | Sinjab
-@taus-peacock Ta'us (peacock) | طاووس | Tawus; Taus
-@babgha-parrot Babgha' (parrot) | ببغاء | Babgha; Babbagha
 @akhtabut-octopus Akhtabut (octopus) | أخطبوط | Akhtabut
 @dabb-lizard Dabb (lizard) | ضب | Dabb
 Wahid al-qarn (rhinoceros) | وحيد القرن | Karkaddan
@@ -694,7 +694,7 @@ Ibn al-Hajib | ابن الحاجب | Ibn Hajib | Author of al-Kafiyah (d. 646)
 Al-Ushmuni | الأشموني | Ushmuni | Commentator on the Alfiyyah (d. c. 900)
 Ibn Mu'ti | ابن معط | Ibn Muti | Author of the first Alfiyyah (d. 628)
 Murtada al-Zabidi | مرتضى الزبيدي | Al-Zabidi | Author of Taj al-'Arus (d. 1205)
-Abu 'Ubaydah | أبو عبيدة معمر بن المثنى | Ma'mar ibn al-Muthanna | (d. 209)
+Abu 'Ubaydah | أبو عبيدة معمر بن المثنى | Ma'mar ibn al-Muthanna; Abu 'Ubaydah Ma'mar ibn al-Muthanna | (d. 209)
 Al-Shalawbin | الشلوبين | Abu Ali al-Shalawbin | (d. 645)
 Ibn Babshadh | ابن بابشاذ | Ibn Babashadh | (d. 469)
 Al-Radi al-Astarabadhi | الرضي الأستراباذي | Radi al-Din al-Astarabadi | Commentator on al-Kafiyah (d. c. 686)
@@ -702,7 +702,7 @@ Ibn Madda' al-Qurtubi | ابن مضاء القرطبي | Ibn Mada | (d. 592)
 Al-Mazini | المازني | Abu Uthman al-Mazini | (d. 249)
 Al-Jarmi | الجرمي | Abu Umar al-Jarmi | (d. 225)
 Ibn Kaysan | ابن كيسان |  | (d. 299)
-Ibn Barhan al-'Ukbari | ابن برهان العكبري |  | (d. 456)
+Ibn Barhan al-'Ukbari | ابن برهان العكبري | Abu al-Qasim ibn Burhan al-'Ukbari | (d. 456)
 Al-'Ukbari | أبو البقاء العكبري | Abu al-Baqa al-Ukbari | (d. 616)
 Ibn al-Khashshab | ابن الخشاب |  | (d. 567)
 Al-Muradi | المرادي | Ibn Umm Qasim | (d. 749)
@@ -744,7 +744,7 @@ Asas al-Balaghah | أساس البلاغة | Asas | By al-Zamakhshari (d. 538)
 Al-Misbah al-Munir | المصباح المنير | Misbah | By al-Fayyumi (d. c. 770)
 Mufradat Alfaz al-Qur'an | مفردات ألفاظ القرآن | Al-Mufradat | By al-Raghib al-Isfahani (d. c. 502)
 Al-Nihayah fi Gharib al-Hadith | النهاية في غريب الحديث | Al-Nihayah | By Ibn al-Athir (d. 606)
-Al-Mu'jam al-Mufahras li-Alfaz al-Qur'an | المعجم المفهرس لألفاظ القرآن | Al-Mu'jam al-Mufahras | A concordance of the Qur'an, by Muhammad Fu'ad 'Abd al-Baqi
+Al-Mu'jam al-Mufahras li-Alfaz al-Qur'an | المعجم المفهرس لألفاظ القرآن | Al-Mu'jam al-Mufahras; المعجم المفهرس لألفاظ القرآن الكريم; المعجم المفهرس | A concordance of the Qur'an, by Muhammad Fu'ad 'Abd al-Baqi
 level: 4
 Tahdhib al-Lughah | تهذيب اللغة | Tahdhib | By al-Azhari (d. 370)
 Jamharat al-Lughah | جمهرة اللغة | Al-Jamharah | By Ibn Durayd (d. 321)
@@ -772,7 +772,7 @@ Al-Mughrib | المغرب في ترتيب المعرب | Mughrib | Legal vocabul
 Kashshaf Istilahat al-Funun | كشاف اصطلاحات الفنون | Kashshaf al-Istilahat | By al-Tahanawi (d. after 1158)
 Aqrab al-Mawarid | أقرب الموارد | Aqrab | By Sa'id al-Shartuni
 Islah al-Mantiq | إصلاح المنطق | Islah | By Ibn al-Sikkit (d. 244)
-Shifa' al-Ghalil | شفاء الغليل فيما في كلام العرب من الدخيل | Shifa al-Ghalil of al-Khafaji | Loanwords, by Shihab al-Din al-Khafaji (d. 1069)
+Shifa' al-Ghalil | شفاء الغليل فيما في كلام العرب من الدخيل | Shifa al-Ghalil of al-Khafaji; شفاء الغليل | Loanwords, by Shihab al-Din al-Khafaji (d. 1069)
 Al-Gharib al-Musannaf | الغريب المصنف |  | By Abu 'Ubayd al-Qasim ibn Sallam (d. 224) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Kitab al-Jim | الجيم |  | By Abu 'Amr al-Shaybani (d. 206) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
 Al-Muhit fi al-Lughah | المحيط في اللغة |  | By al-Sahib ibn 'Abbad (d. 385) | al-Maktaba al-Shamela, gharib and dictionaries (shamela.ws/category/30)
@@ -877,7 +877,7 @@ Al-Tasrif al-Muluki | التصريف الملوكي | Tasrif | Morphology, by Ib
 Irtishaf al-Darab | ارتشاف الضرب من لسان العرب |  | By Abu Hayyan al-Andalusi (d. 745) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Sharh Kitab Sibawayh of al-Sirafi | شرح كتاب سيبويه للسيرافي |  | By Abu Sa'id al-Sirafi (d. 368) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Al-Lamhah fi Sharh al-Mulhah | اللمحة في شرح الملحة |  | By Ibn al-Sa'igh (d. 720) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
-Al-Iqtirah fi Usul al-Nahw | الاقتراح في أصول النحو |  | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
+Al-Iqtirah fi Usul al-Nahw | الاقتراح في أصول النحو | Al-Iqtirah | By al-Suyuti (d. 911) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Al-Muqaddimah al-Jazuliyyah | المقدمة الجزولية في النحو |  | By al-Juzuli (d. 607) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Al-Lubab fi 'Ilal al-Bina' wa al-I'rab | اللباب في علل البناء والإعراب |  | By Abu al-Baqa' al-'Ukbari (d. 616) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
 Nata'ij al-Fikr fi al-Nahw | نتائج الفكر في النحو |  | By al-Suhayli (d. 581) | al-Maktaba al-Shamela, grammar and morphology (shamela.ws/category/31)
@@ -1333,15 +1333,15 @@ Jubn | جبن | Jubna | Cheese
 Hummus | حمص | Hummus | Chickpeas
 Ful | فول | Fool | Fava beans
 Zaytun | زيتون | Zaitoon | Olives
+Tuffah | تفاح | Tuffah | Apples
+Burtuqal | برتقال | Burtuqal | Oranges
+Mawz | موز | Mauz | Bananas
+'Inab | عنب | Inab | Grapes
 level: 3
 Laban | لبن | Laban | Yoghurt, buttermilk (or milk)
 Zayt | زيت | Zait | Oil
 Milh | ملح | Milh | Salt
 Sukkar | سكر | Sukkar | Sugar
-Tuffah | تفاح | Tuffah | Apples
-Burtuqal | برتقال | Burtuqal | Oranges
-Mawz | موز | Mauz | Bananas
-'Inab | عنب | Inab | Grapes
 Tin | تين | Teen | Figs
 Rumman | رمان | Rumman | Pomegranate
 Battikh | بطيخ | Batikh | Watermelon
@@ -1930,10 +1930,10 @@ Hujrah (chamber) | حجرة
 Qabw (cellar, vault) | قبو
 Midkhanah (chimney) | مدخنة
 Halqat al-bab (door ring) | حلقة الباب | Halqah
+Mishkat | مشكاة | Mishkaat | Niche for a lamp (Qur'an 24:35)
 level: 5
 'Atabah | عتبة | Ataba | Doorstep, threshold
 Kuwwah | كوة | Kuwwa; Kowa | Small wall opening
-Mishkat | مشكاة | Mishkaat | Niche for a lamp (Qur'an 24:35)
 Namariq | نمارق | Namraqah; Numruqah | Cushions (a Qur'anic word, 88:15)
 Mizab (roof spout) | ميزاب
 Riwaq (portico) | رواق
@@ -2748,7 +2748,7 @@ Jaw'an | جوعان | Jawanah; Jai | Hungry
 Ghani | غني | Ghaniyyah | Rich
 Faqir | فقير | Faqirah; Faqeer | Poor
 Sadiq | صادق | Sadiqah | Truthful
-Salih | صالح | Salihah | Righteous
+Salih | صالح | Salihah; Saleh | Righteous
 Azraq | أزرق | Zarqa | Blue
 Asfar | أصفر | Safra | Yellow
 Hakim | حكيم | Hakimah; Hakeem | Wise
@@ -2870,7 +2870,7 @@ Faysal | فيصل | Faisal | Decisive judge; a sword
 Yasin | ياسين | Yaseen | The letters that open Surah 36
 Hamid | حامد | Hamed | One who praises
 Jabir | جابر | Jaber | One who mends
-Amin | أمين | Ameen | Trustworthy
+Amin | أمين | Ameen; Amen | Trustworthy
 Faruq | فاروق | Farooq; Farouk | One who separates truth from falsehood
 Sulayman | سليمان | Suleiman; Suleman | The prophet Sulayman's name
 Harun | هارون | Haroon | The prophet Harun's name
@@ -3529,7 +3529,7 @@ Dakhil | داخل | Daakhil | Inside (opposite of kharij)
 Kharij | خارج | Khaarij | Outside (opposite of dakhil)
 Awwal | أول |  | First (opposite of akhir)
 Akhir | آخر | Aakhir | Last (opposite of awwal)
-Kathir | كثير | Katheer | Many (opposite of qalil)
+Kathir | كثير | Katheer; Kathirah | Many (opposite of qalil)
 Qalil | قليل | Qaleel | Few (opposite of kathir)
 'Alim | عالم | Aalim | Learned (opposite of jahil)
 Jahil | جاهل | Jaahil | Ignorant (opposite of 'alim)
@@ -3629,6 +3629,7 @@ Fa's | فأس | Fas | Axe
 Hasub (computer) | حاسوب | Kumbyutar
 Kub (mug) | كوب
 Mil'aqat shay (teaspoon) | ملعقة شاي
+Firash | فراش |  | Mattress, bed
 level: 4
 Khizanah | خزانة | Khizana | Cupboard
 Sitarah | ستارة | Sitara | Curtain
@@ -3648,7 +3649,6 @@ Qufl | قفل |  | Padlock
 Rukn | ركن |  | Corner
 Arikah | أريكة | Areeka | Sofa
 Zujajah | زجاجة | Zujaja | Bottle
-Firash | فراش |  | Mattress, bed
 Daftar | دفتر |  | Notebook
 Sunduq | صندوق | Sandooq | Box
 Sakhkhan (water heater) | سخان
@@ -3662,11 +3662,11 @@ Kis (bag) | كيس
 Zirr (switch, button) | زر
 Lawhah (picture, board) | لوحة
 Tawilat al-kayy | طاولة الكي |  | Ironing board
-level: 5
 Tannur | تنور | Tannoor | Clay oven
+Lihaf | لحاف |  | Quilt
+level: 5
 Mawqid | موقد |  | Stove
 Ghata' | غطاء | Ghita | Cover, lid
-Lihaf | لحاف |  | Quilt
 Mikwah | مكواة | Mikwa | Iron for clothes
 Mirwahah | مروحة | Mirwaha | Fan
 Hanafiyyah | حنفية | Hanafiya; Sunbur | Tap
@@ -3688,6 +3688,7 @@ Mithqab (drill) | مثقاب
 Mifakk (screwdriver) | مفك
 Mijrafah (shovel) | مجرفة
 Sindan (anvil) | سندان
+Jarrah | جرة | Jarra | Clay jar
 level: 6
 Mizlaj | مزلاج |  | Bolt of a door
 'Atabah | عتبة | Ataba | Doorstep
@@ -3695,7 +3696,6 @@ Mizab | ميزاب | Mizrab | Roof spout
 Kammashah | كماشة | Kammasha | Pliers
 Izmil | إزميل |  | Chisel
 Qirbah | قربة | Qirba | Water-skin
-Jarrah | جرة | Jarra | Clay jar
 
 === arabic-health-words
 prompt: Give an Arabic word to do with health, illness, medicine or cleanliness
@@ -3875,7 +3875,7 @@ Khilafah | خلافة | Khilafa | Succeeding someone
 Ziyarah (visiting) | زيارة
 Sidq (telling the truth) | صدق
 Shukr (thanking) | شكر
-Sabr (being patient) | صبر
+Sabr (being patient) | صبر | Sabar
 Hubb (loving) | حب
 Mawt (dying) | موت
 Zawaj (marrying) | زواج
@@ -4096,13 +4096,14 @@ Hafiz | حافظ | Haafiz | Memoriser
 Qari' | قارئ | Qari | Reciter, reader
 Musafir | مسافر | Musaafir | Traveller
 Mudarris | مدرس |  | Teacher
-Qadi | قاض | Qaadi; القاضي | Judge
+Qadi | قاض | Qaadi; القاضي; Qadhi; Qazi | Judge
 Munafiq | منافق |  | Hypocrite
 Mushrik | مشرك |  | One who associates partners with Allah
 Muhajir | مهاجر |  | Emigrant
 Mu'adhdhin | مؤذن | Muazzin; Muezzin | One who calls the adhan
 Ghawwas | غواص | Ghawwaas | Diver
 Muhandis | مهندس |  | Engineer
+Tajir | تاجر | Taajir | Trader
 level: 3
 Shahid | شاهد | Shaahid | Witness
 Khatib | خطيب | Khateeb | Preacher
@@ -4122,7 +4123,6 @@ La'ib | لاعب | Laib | Player
 Tabbakh | طباخ | Tabbaakh | Cook
 Khabbaz | خباز | Khabbaaz | Baker
 Mufti | مفت | المفتي | One who gives fatwas
-Tajir | تاجر | Taajir | Trader
 Sha'ir | شاعر | Shair | Poet
 Mujtahid | مجتهد |  | One who exerts effort
 Haddad | حداد | Haddaad | Blacksmith
@@ -4135,20 +4135,20 @@ Muwazzaf (employee) | موظف
 Tabi' (follower) | تابع
 Musa'id (helper) | مساعد
 Faris | فارس | Faaris | Horseman
+Najjar | نجار | Najjaar | Carpenter
+Khayyat | خياط | Khayyaat | Tailor
+Sa'iq | سائق | Saiq; Sayiq | Driver
+Ra'i | راع | Rai; الراعي | Shepherd
+Mutarjim | مترجم |  | Translator
 level: 4
 Mufassir | مفسر |  | Explainer of the Qur'an
 Muhaddith | محدث |  | Hadith scholar
 Faqih | فقيه | Faqeeh | Expert in law
 Mu'allif | مؤلف | Muallif | Author
-Mutarjim | مترجم |  | Translator
-Sa'iq | سائق | Saiq | Driver
 Zari' | زارع | Muzari; Zaari | Farmer
 Haris | حارس | Haaris | Guard
-Ra'i | راع | Rai; الراعي | Shepherd
 Fatih | فاتح | Faatih | Conqueror, opener
 Nasir | ناصر | Naasir | Helper
-Najjar | نجار | Najjaar | Carpenter
-Khayyat | خياط | Khayyaat | Tailor
 Muqatil | مقاتل |  | Fighter
 Muhsin | محسن |  | One who does good
 Muttaqi | متق | Muttaqee; المتقي | One mindful of Allah
@@ -4158,7 +4158,7 @@ Sami' | سامع | Sami; Mustami | Listener
 Ja'i' | جائع | Jai | Hungry one
 Muqri' (one who teaches recitation) | مقرئ
 Dhakir (one who remembers Allah) | ذاكر
-Hamid (one who praises) | حامد
+Hamid (one who praises) | حامد | Hamed
 Ta'ib (one who repents) | تائب
 Qani' (one who is content) | قانع
 Mukhtari' (inventor) | مخترع
@@ -4192,10 +4192,10 @@ Mutahajjid (one who prays at night) | متهجد
 Ghassal (one who washes the dead) | غسال
 Nassabah (genealogist) | نسابة | Nassabah
 Musahharati (one who wakes people for suhur) | مسحراتي | Musahharati
+Warraq | وراق | Warraaq | Paper-seller, copyist
 level: 6
 Munajjim | منجم |  | Astrologer
 Mu'abbir | معبر | Muabbir | Interpreter of dreams
-Warraq | وراق | Warraaq | Paper-seller, copyist
 Rahhalah | رحالة | Rahhala | Great traveller
 Hajib | حاجب | Haajib | Doorkeeper
 Mustawdi' | مستودع | Mustawdi | One who leaves a deposit
@@ -4969,6 +4969,7 @@ Sumsum (sesame) | سمسم | Simsim
 Zabib (raisins) | زبيب
 Hummus (chickpeas) | حمص
 Barquq (plum) | برقوق
+Ful | فول | Fool; Fuul | Broad beans
 level: 4
 Kurkum | كركم | Kurkoum | Turmeric
 Qirfah | قرفة | Qirfa; Girfa | Cinnamon
@@ -4985,7 +4986,6 @@ Jawz | جوز | Joz; Gooz | Walnuts
 Tut | توت | Toot | Berries, mulberries
 Malfuf | ملفوف | Kurunb; كرنب | Cabbage
 Bamiyah | بامية | Bamia; Bamya | Okra
-Ful | فول | Fool; Fuul | Broad beans
 'Adas | عدس | Adas; Ades | Lentils (Qur'an 2:61)
 Fasulya (beans) | فاصوليا
 Karafs (celery) | كرفس
