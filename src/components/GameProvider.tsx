@@ -15,7 +15,7 @@ import {
 } from "react";
 import { parseChallenge, type Challenge } from "@/lib/challenge";
 import { dailyQuestions, EASY_QUESTIONS, todayFromDevice } from "@/lib/daily";
-import { countDay } from "@/lib/dayCount";
+import { countDay, countDive, forgetCounts } from "@/lib/dayCount";
 import { dailyDiveId } from "@/lib/easy";
 import { QUESTIONS_PER_GAME } from "@/lib/scoring";
 import {
@@ -371,6 +371,18 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     return () => document.removeEventListener("visibilitychange", count);
   }, [online, today, diving]);
 
+  // Count each daily dive once as begun and once as finished, for how many are given up. A finish
+  // that could not be sent is tried again on the next load, from the saved dives.
+  const dailyUnderWay = diving && state.mode === "daily" ? state.diveNumber : null;
+  const easyUnderWay = state.easy ?? false;
+  useEffect(() => {
+    if (online && dailyUnderWay) void countDive("start", dailyUnderWay, easyUnderWay);
+  }, [online, dailyUnderWay, easyUnderWay]);
+  useEffect(() => {
+    if (!online || !today) return;
+    for (const d of history) if (d.mode === "daily" && d.diveNumber && d.diveNumber >= today - 1) void countDive("finish", d.diveNumber, d.easy ?? false);
+  }, [online, today, history]);
+
   // The checker becomes usable mid-dive once the API answers.
   useEffect(() => {
     if (api && isDiving(state) && state.checkAvailable !== api.checker) dispatch({ type: "refresh", checkAvailable: api.checker });
@@ -668,6 +680,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const updateSettings = useCallback((patch: Partial<Settings>) => {
     const next = { ...settingsStore.getSnapshot(), ...patch };
     saveSettings(next);
+    if (!next.counted) forgetCounts();
     settingsStore.set(next);
   }, []);
 
