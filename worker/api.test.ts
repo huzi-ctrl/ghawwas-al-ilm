@@ -633,6 +633,56 @@ describe("visitors and players", () => {
   });
 });
 
+describe("players who come back", () => {
+  const send = (day: string, body: unknown) => call("POST", "/api/count", body, { deps: { ...deps(), now: () => new Date(`${day}T12:00:00Z`) } });
+  const stats = async (day: string) => (await call("GET", "/api/admin/stats", undefined, { token: ADMIN, deps: { ...deps(), now: () => new Date(`${day}T12:00:00Z`) } })).body.visitors;
+  const back = (days: number, sinceFirst: number, sinceLast: number) => ({ event: "play", days, first: false, sinceFirst, sinceLast });
+
+  it("counts returns by the day of first play, and says nothing before the day is over", async () => {
+    // Four new players on the 20th; an old player whose first day is unknown plays too.
+    for (let i = 0; i < 4; i++) await send("2026-12-20", { event: "play", days: 1, first: true });
+    await send("2026-12-20", { event: "play", days: 5, first: false, sinceLast: 1 });
+    // A comes back on days 1, 3 and 7; B on day 3 only; C on day 5; D never.
+    await send("2026-12-21", back(2, 1, 1));
+    await send("2026-12-23", back(3, 3, 2));
+    await send("2026-12-23", back(2, 3, 3));
+    await send("2026-12-25", back(2, 5, 5));
+    await send("2026-12-27", back(4, 7, 4));
+    const { retention } = await stats("2026-12-28");
+    expect(retention.since).toBe("2026-12-20");
+    expect(retention.cohorts).toEqual([{ day: "2026-12-20", players: 4, day1: 1, day3: 2, day7: 1, within7: 3 }]);
+    expect(retention.overall.day3).toEqual({ of: 4, back: 2 });
+    // Last played on the 20th: the old player and D. On the 23rd both came back after a break.
+    expect(retention.days.find((d: { day: string }) => d.day === "2026-12-20")).toEqual({ day: "2026-12-20", afterBreak: 0, notSince: 2 });
+    expect(retention.days.find((d: { day: string }) => d.day === "2026-12-23")).toEqual({ day: "2026-12-23", afterBreak: 2, notSince: 1 });
+    expect((await stats("2026-12-23")).retention.cohorts[0]).toMatchObject({ day1: 1, day3: null, day7: null, within7: null });
+  });
+
+  it("counts daily dives begun and finished, easy ones apart, only on their day", async () => {
+    await send("2026-12-16", { event: "start", dive: 3, easy: false });
+    await send("2026-12-16", { event: "start", dive: 3, easy: false });
+    await send("2026-12-16", { event: "start", dive: 3, easy: true });
+    expect((await send("2026-12-17", { event: "finish", dive: 3, easy: false })).status).toBe(200);
+    expect((await send("2026-12-18", { event: "finish", dive: 3, easy: false })).status).toBe(409);
+    expect((await send("2026-12-16", { event: "start", dive: 4, easy: false })).status).toBe(409);
+    expect((await stats("2026-12-18")).dives).toEqual([{ dive: 3, day: "2026-12-16", started: 2, finished: 1, easyStarted: 1, easyFinished: 0 }]);
+  });
+
+  it("refuses numbers that cannot be", async () => {
+    for (const bad of [
+      { event: "play", days: 1, first: true, sinceFirst: 1 },
+      { event: "visit", days: 2, first: false, sinceLast: 1 },
+      back(2, 1, 2),
+      back(5, 2, 1),
+      back(2, 1, 0),
+      { event: "start", dive: 3 },
+      { event: "finish", dive: 0, easy: false },
+    ]) {
+      expect((await send("2026-12-16", bad)).status).toBe(400);
+    }
+  });
+});
+
 describe("the daily dive, by the server's clock", () => {
   const at = (iso: string): Deps => ({ ...deps(), now: () => new Date(iso) });
   it("serves today's dive and dives that have opened, never tomorrow's", async () => {

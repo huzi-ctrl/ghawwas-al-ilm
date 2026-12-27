@@ -498,10 +498,32 @@ test("counts a visit and the day's first dive once each, reloads included", asyn
   const visit = { event: "visit", days: 1, first: true };
   await expect.poll(counts).toEqual([visit]);
   await begin(page);
-  await expect.poll(counts).toEqual([visit, { event: "play", days: 1, first: true }]);
+  await expect.poll(() => counts().length).toBe(3);
+  expect(counts()).toEqual(expect.arrayContaining([visit, { event: "play", days: 1, first: true }, { event: "start", dive: 1, easy: false }]));
   await page.reload();
   await expect(page.locator("#question-prompt")).toBeVisible();
-  expect(counts()).toHaveLength(2);
+  expect(counts()).toHaveLength(3);
+});
+
+test("counts a daily dive begun and finished once each, and nothing once counting is switched off", async ({ page }) => {
+  const api = await open(page);
+  const dives = () => api.sent.filter((s) => s.path === "/api/count" && "dive" in (s.body as object)).map((s) => s.body);
+  await begin(page);
+  await finishDive(page);
+  await expect.poll(dives).toEqual([
+    { event: "start", dive: 1, easy: false },
+    { event: "finish", dive: 1, easy: false },
+  ]);
+  await page.goto("/");
+  await page.getByRole("button", { name: "Menu" }).click();
+  await page.getByRole("button", { name: "Privacy" }).click();
+  await page.getByRole("switch", { name: "Count my visits" }).click();
+  expect(await page.evaluate(() => localStorage.getItem("ghawwas.days.v1"))).toBeNull();
+  const before = api.sent.filter((s) => s.path === "/api/count").length;
+  await page.reload();
+  await expect(page.getByRole("button", { name: "Menu" })).toBeVisible();
+  await page.clock.runFor(2_000);
+  expect(api.sent.filter((s) => s.path === "/api/count")).toHaveLength(before);
 });
 
 test("compares a finished daily dive with everyone, and counts it once", async ({ page }) => {

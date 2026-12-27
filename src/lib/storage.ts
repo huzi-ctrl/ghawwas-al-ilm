@@ -19,7 +19,7 @@ const REVIEW_QUEUE_KEY = "islamic-krillion.review-queue.v1";
 /** The friends' groups this player is in (src/lib/groups.ts). */
 export const GROUPS_KEY = "ghawwas.groups.v1";
 
-/** This browser's count of the days it visited and played (src/lib/dayCount.ts); not part of a backup. */
+/** This browser's count of the days it visited and played, and its first and last (src/lib/dayCount.ts); not part of a backup. */
 export const DAY_COUNT_KEY = "ghawwas.days.v1";
 
 /** Every key this game writes (for exporting and importing a player's saved progress). */
@@ -89,9 +89,11 @@ export interface Settings {
   easy: boolean;
   /** A new player who has not yet chosen between easy and normal: asked once on the boat (EasyOffer). Absent for everyone else. */
   offerEasy?: boolean;
+  /** Counted among the site's visitors and players (src/lib/dayCount.ts); switched off in the Privacy sheet. */
+  counted: boolean;
 }
 
-export const DEFAULT_SETTINGS: Settings = { sound: true, scanlines: true, arabic: true, language: null, easy: false };
+export const DEFAULT_SETTINGS: Settings = { sound: true, scanlines: true, arabic: true, language: null, easy: false, counted: true };
 
 function read<T>(key: string, fallback: T): T {
   try {
@@ -319,6 +321,7 @@ export function loadSettings(): Settings {
     language: v.language === "en" || v.language === "ar" || v.language === "ur" ? v.language : DEFAULT_SETTINGS.language,
     easy: typeof v.easy === "boolean" ? v.easy : DEFAULT_SETTINGS.easy,
     ...(v.offerEasy === true ? { offerEasy: true } : {}),
+    counted: typeof v.counted === "boolean" ? v.counted : DEFAULT_SETTINGS.counted,
   };
 }
 
