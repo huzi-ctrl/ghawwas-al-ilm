@@ -1,5 +1,20 @@
 # Changelog
 
+## 27 December 2026: do players come back?
+
+- **The owners can now see, by the day people first played, how many came back** the next day, on day 3, on day 7 and on any of the
+  first 7 days; how many came back after missing a day or more; how many have not played since each day; and how many **daily dives
+  were begun and finished** (easy mode apart). On the review page ("Do players come back?", "Daily dives begun and finished"), with
+  the main figures in the nightly email.
+- **Still no player id.** The browser keeps its own first and last day of play and sends only how many days ago they were. The site adds
+  each number to a separate total (`play_returns`, `dive_counts`), so one player's days cannot be followed. The ICO's guidance lets a
+  site count its use without a consent pop-up only if it does not track individual visitors, explains itself and offers a way out.
+- **New: "Count my visits"**, an off switch in the Privacy sheet, for that last point. Off deletes the browser's tally and sends nothing.
+  The privacy text says all this in the three languages; no Arabic or Urdu reader has checked the new wording.
+- **From the day this goes live**, not before: people who first played earlier are not in the return figures, and day 7 needs eight
+  days. "Play" is any dive or a Halaqa. These are browsers, not people.
+- **New migration `0010_retention.sql`** (the deploy workflow applies it; 0009 is in pull request #60, and either may go first).
+
 ## 26 December 2026: 490 levels put right, 57 famous books added, nine double entries joined
 
 **Merge and deploy on 28 December or later (UK time).** Dives of 26 and 27 December ask questions changed here, and levels apply as
