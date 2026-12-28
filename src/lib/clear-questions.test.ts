@@ -47,4 +47,20 @@ describe("questions with a clear edge", () => {
     expect(given("scholars-persia-central-asia", "Ibn Abi Dawud")).toBe("Ibn Abi Dawud 4");
     expect(given("scholars-subcontinent", "Abu Turab al-Zahiri")).toBe("Abu Turab al-Zahiri 5");
   });
+
+  it("scores a more specific version of a sin as the sin itself", () => {
+    for (const input of ["zina with your sister", "Zina with your aunt", "adultery with a neighbour", "incest"]) {
+      expect(given("fiqh-haram-things", input), input).toBe("Adultery 1");
+    }
+    // Acts with a ruling of their own stay their own answers.
+    expect(given("fiqh-haram-things", "Marrying a mahram")).toBe("Marrying a mahram 4");
+    expect(given("fiqh-haram-things", "Marrying one's sister")).toBe("Marrying a mahram 4");
+    expect(getQuestion("fiqh-haram-things")!.note).toMatch(/more specific version.*same_as_listed/);
+  });
+
+  it("takes a scholar known for a poem as an answer to the poets question, and says what a poem is", () => {
+    expect(given("arabic-poets", "Ibn Abi Dawood")).toBe("Ibn Abi Dawud 4");
+    expect(getQuestion("arabic-poets")!.prompt).toContain("a poem is");
+    expect(given("arabic-poets", "al-Sayyab")).toBe("Badr Shakir al-Sayyab 4");
+  });
 });

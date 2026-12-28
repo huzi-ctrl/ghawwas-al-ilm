@@ -1,6 +1,6 @@
 # Changelog
 
-## 28 December 2026: ten broad questions made clearer
+## 28 December 2026: twelve broad questions made clearer
 
 **Deploy on 29 December, or from 31 December (UK time)**: `history-scientists` is in dive 17 (30 December). All are an owner's calls. Each
 question has a new wording in the three languages and a `note:` with the same limit for the answer checker. No Arabic or Urdu reader has
@@ -20,6 +20,10 @@ checked them.
 - **Science and travel** (`history-scientists`) and **tazkiyah** (`scholars-sufis`): the person must be known for that.
 - **Who served the Prophet ﷺ** (`sahabah-served-the-prophet`): now only his servants (khadim), from the chapter on them in *Subul al-Huda wa
   al-Rashad* (11/414-417): 37 answers, 20 of them new. His scribes, envoys, guards and freedmen are all still in `prophets-scribes-staff`.
+- **Something forbidden** (`fiqh-haram-things`): a more specific version of a sin counts as the sin itself, so zina with a relative is *Adultery*
+  (1). "Incest" moves there from *Marrying a mahram*, which stays an answer of its own (4). The wording is unchanged.
+- **Poets** (`arabic-poets`): "a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)". Modern free verse and teaching
+  poems count. Ibn Abi Dawud added (4) for his *Ha'iyyah*.
 - **To check:** *Iqaz al-Himam* and *al-Tafsir al-Mazhari* (authors died 1809 and 1810; were they finished before 1800?), and Arbad among
   the servants (a weak report).
 - `npm run schedule` was run: easy dives change from 5 January, the others from 8 February.

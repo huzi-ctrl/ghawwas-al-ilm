@@ -1973,13 +1973,14 @@ prompt: Name something forbidden (haram) in Islamic law
 ar: اذكر شيئًا محرّمًا في الشريعة الإسلامية
 difficulty: easy
 source: Check in: al-Dhahabi, al-Kaba'ir; Ibn Hajar al-Haytami, al-Zawajir 'an Iqtiraf al-Kaba'ir
+note: A more specific version of a sin is the same answer as the sin itself, not a new one: zina with a sister, an aunt or a neighbour is "Adultery", and stealing a car is "Stealing". For such an answer say "correct" and set same_as_listed to the listed sin. Only an act with a ruling of its own in the books of fiqh, such as marrying a mahram, is a separate answer.
 stopwords: the, a, of, doing, being, making
 answers:
 level: 1
 Alcohol | الخمر | Wine; Drinking; Khamr
 Pork | لحم الخنزير | Pig; Bacon; Ham
 Usury | الربا | Interest; Riba
-Adultery | الزنا | Zina; Fornication
+Adultery | الزنا | Zina; Fornication; Incest |  |  | zina+with; adultery+with; fornication+with
 Murder | القتل | Killing
 Stealing | السرقة | Theft
 Gambling | القمار | Betting; Lottery; Maysir
@@ -2019,7 +2020,7 @@ level: 4
 Hoarding goods | الاحتكار | Hoarding; Monopoly
 Eating from gold and silver vessels | آنية الذهب والفضة | Gold plates; Silver vessels; Gold cutlery
 Fleeing the battlefield | الفرار من الزحف | Desertion
-Marrying a mahram | نكاح المحارم | Incest; Marrying one's sister
+Marrying a mahram | نكاح المحارم | Marrying one's sister
 Highway robbery | الحرابة | Hirabah; Banditry
 Predators' meat | أكل السباع | Lion meat; Eating dogs; Beasts with fangs
 Mut'ah marriage | نكاح المتعة | Mutah; Temporary marriage

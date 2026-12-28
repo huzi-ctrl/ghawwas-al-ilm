@@ -1078,10 +1078,11 @@ near:
 Nathr | Nathr is prose, the opposite of verse: it has no metre, so it is not a term of prosody. | Prose; النثر |  | النثر ضد الشعر: لا وزن له، فليس من مصطلحات العروض.
 
 === arabic-poets
-prompt: Name a poet who wrote in Arabic
-ar: اذكر شاعرًا نظم بالعربية
+prompt: Name a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)
+ar: اذكر شاعرًا، أو عالمًا اشتهر بقصيدة، بالعربية (القصيدة كلام موزون على أوزان الشعر)
 difficulty: medium
 source: Ibn Qutaybah, al-Shi'r wa al-Shu'ara'; Abu al-Faraj al-Isfahani, Kitab al-Aghani; standard literary histories
+note: A poem is verse with a metre: classical rhymed verse, modern free verse (shi'r al-taf'ilah) and teaching poems such as Alfiyyat Ibn Malik all count; prose and rhymed prose (saj') do not. The poet may be of any people, but the poetry must be in Arabic. A scholar counts only if one of his or her poems, or a diwan, is well known; having written a few lines is not enough.
 answers:
 level: 1
 Al-Mutanabbi | المتنبي | Mutanabbi | Abbasid poet (d. 965 CE)
@@ -1135,6 +1136,7 @@ Al-Muhalhil | المهلهل بن ربيعة | Muhalhil ibn Rabiah; Al-Zir Salim
 Ilya Abu Madi | إيليا أبو ماضي | Elia Abu Madi
 Fadwa Tuqan | فدوى طوقان |  | A Palestinian woman poet
 Samih al-Qasim | سميح القاسم |  | Palestinian poet
+Ibn Abi Dawud | ابن أبي داود | Abu Bakr ibn Abi Dawud; Ibn Abu Dawood | Author of al-Ha'iyyah, a poem on creed (d. 316) | Al-Dhahabi, al-'Uluw lil-'Aliyy al-Ghaffar
 level: 5
 Abu al-'Atahiyah | أبو العتاهية | Abul Atahiya | Abbasid poet of asceticism
 Abu Tammam | أبو تمام | Abu Tammam | Abbasid poet and compiler of al-Hamasah
