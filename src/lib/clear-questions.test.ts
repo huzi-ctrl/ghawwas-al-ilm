@@ -79,7 +79,7 @@ describe("questions with a clear edge", () => {
   it("gives everyday answers about forbidden things the lowest level", () => {
     for (const input of ["Homosexual acts", "Homosexuality", "Gay sex", "Liwat", "Lying", "Backbiting", "Shirk", "Drugs", "Suicide",
       // What anyone would call wrong, Muslim or not.
-      "Torturing animals", "Bribery", "Disrespecting parents", "Cheating", "Oppression", "Slander", "False testimony", "Consuming orphans' wealth", "Tale-bearing", "Arrogance", "Spying", "Highway robbery", "Betraying a trust", "Consuming others' wealth unjustly", "Breaking a promise as a habit", "False oath", "Envy", "Hatred between Muslims", "Mocking others", "Bad nicknames", "Usurping land", "Withholding a worker's wage"]) {
+      "Hoarding goods", "Breaking family ties", "Torturing animals", "Bribery", "Disrespecting parents", "Cheating", "Oppression", "Slander", "False testimony", "Consuming orphans' wealth", "Tale-bearing", "Arrogance", "Spying", "Highway robbery", "Betraying a trust", "Consuming others' wealth unjustly", "Breaking a promise as a habit", "False oath", "Envy", "Hatred between Muslims", "Mocking others", "Bad nicknames", "Usurping land", "Withholding a worker's wage"]) {
       expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 1$/);
     }
     for (const input of ["Tattoos", "Abandoning prayer", "Plucking eyebrows", "Gold for men", "Silk for men"]) {
