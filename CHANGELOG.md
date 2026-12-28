@@ -20,8 +20,11 @@ checked them.
 - **Science and travel** (`history-scientists`) and **tazkiyah** (`scholars-sufis`): the person must be known for that.
 - **Who served the Prophet ﷺ** (`sahabah-served-the-prophet`): now only his servants (khadim), from the chapter on them in *Subul al-Huda wa
   al-Rashad* (11/414-417): 37 answers, 20 of them new. His scribes, envoys, guards and freedmen are all still in `prophets-scribes-staff`.
-- **Something forbidden** (`fiqh-haram-things`): a more specific version of a sin counts as the sin itself, so zina with a relative is *Adultery*
-  (1). "Incest" moves there from *Marrying a mahram*, which stays an answer of its own (4). The wording is unchanged.
+- **Something forbidden** (`fiqh-haram-things`): a more specific type of a sin counts as the sin itself. Zina with a relative and marrying a
+  mahram are *Adultery* (1), cheating in weights and hiding defects are *Cheating*, cursing parents is *Disrespecting parents*, starving a
+  cat is *Torturing animals*; those five are no longer answers of their own. Acts with their own ruling stay. The wording is unchanged.
+  Levels lowered for everyday answers. To 1: homosexual acts, lying, backbiting, shirk, drugs, suicide. To 2: tattoos, abandoning prayer,
+  arrogance, envy, plucking eyebrows, gold and silk for men. To 3: torturing animals.
 - **Poets** (`arabic-poets`): "a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)". Modern free verse and teaching
   poems count. Ibn Abi Dawud added (4) for his *Ha'iyyah*.
 - **To check:** *Iqaz al-Himam* and *al-Tafsir al-Mazhari* (authors died 1809 and 1810; were they finished before 1800?), and Arbad among

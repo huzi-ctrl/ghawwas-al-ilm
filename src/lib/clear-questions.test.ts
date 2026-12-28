@@ -49,18 +49,39 @@ describe("questions with a clear edge", () => {
   });
 
   it("scores a more specific version of a sin as the sin itself", () => {
-    for (const input of ["zina with your sister", "Zina with your aunt", "adultery with a neighbour", "incest"]) {
+    for (const input of ["zina with your sister", "Zina with your aunt", "adultery with a neighbour", "incest", "Marrying a mahram", "Marrying one's sister"]) {
       expect(given("fiqh-haram-things", input), input).toBe("Adultery 1");
     }
-    // Acts with a ruling of their own stay their own answers.
-    expect(given("fiqh-haram-things", "Marrying a mahram")).toBe("Marrying a mahram 4");
-    expect(given("fiqh-haram-things", "Marrying one's sister")).toBe("Marrying a mahram 4");
-    expect(getQuestion("fiqh-haram-things")!.note).toMatch(/more specific version.*same_as_listed/);
+    expect(getQuestion("fiqh-haram-things")!.note).toMatch(/more specific version or type.*same_as_listed/);
   });
 
   it("takes a scholar known for a poem as an answer to the poets question, and says what a poem is", () => {
     expect(given("arabic-poets", "Ibn Abi Dawood")).toBe("Ibn Abi Dawud 4");
     expect(getQuestion("arabic-poets")!.prompt).toContain("a poem is");
     expect(given("arabic-poets", "al-Sayyab")).toBe("Badr Shakir al-Sayyab 4");
+  });
+
+  it("folds a specific type of a sin into the sin, whichever sin it is", () => {
+    const expected: Record<string, string> = {
+      "Cheating in weights": "Cheating 2", "Hiding the defects of goods": "Cheating 2", "cheating in an exam": "Cheating 2",
+      "Cursing parents": "Disrespecting parents 2", "Letting a cat starve": "Torturing animals 3",
+      "stealing a car": "Stealing 1", "stealing from a shop": "Stealing 1", "drinking beer": "Alcohol 1", vodka: "Alcohol 1",
+      "betting on football": "Gambling 1", "killing an innocent person": "Murder 1", "lying to your parents": "Lying 1",
+      "cheating on your wife": "Adultery 1", "cheating on a test": "Cheating 2", "smoking weed": "Drugs 1", "eating bacon": "Pork 1",
+      // These have a ruling of their own.
+      "Selling alcohol": "Wine selling 3", "Killing yourself": "Suicide 1", "Stealing land": "Usurping land 5",
+      "Stealing from orphans": "Consuming orphans' wealth 3", "Lying under oath": "False oath 4",
+      "Marrying two sisters at once": "Marrying two sisters at once 5",
+    };
+    for (const [input, answer] of Object.entries(expected)) expect.soft(given("fiqh-haram-things", input), input).toBe(answer);
+  });
+
+  it("gives everyday answers about forbidden things the lowest level", () => {
+    for (const input of ["Homosexual acts", "Homosexuality", "Gay sex", "Liwat", "Lying", "Backbiting", "Shirk", "Drugs", "Suicide"]) {
+      expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 1$/);
+    }
+    for (const input of ["Tattoos", "Abandoning prayer", "Arrogance", "Envy", "Plucking eyebrows", "Gold for men", "Silk for men"]) {
+      expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 2$/);
+    }
   });
 });

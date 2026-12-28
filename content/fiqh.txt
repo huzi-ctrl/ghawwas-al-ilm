@@ -1973,90 +1973,85 @@ prompt: Name something forbidden (haram) in Islamic law
 ar: اذكر شيئًا محرّمًا في الشريعة الإسلامية
 difficulty: easy
 source: Check in: al-Dhahabi, al-Kaba'ir; Ibn Hajar al-Haytami, al-Zawajir 'an Iqtiraf al-Kaba'ir
-note: A more specific version of a sin is the same answer as the sin itself, not a new one: zina with a sister, an aunt or a neighbour is "Adultery", and stealing a car is "Stealing". For such an answer say "correct" and set same_as_listed to the listed sin. Only an act with a ruling of its own in the books of fiqh, such as marrying a mahram, is a separate answer.
+note: A more specific version or type of a sin is the same answer as the sin itself, not a new one: zina with a sister, an aunt or a neighbour, or marrying a mahram (the marriage is void), is "Adultery"; stealing a car is "Stealing"; cheating in weights is "Cheating"; cursing one's parents is "Disrespecting parents". For such an answer say "correct" and set same_as_listed to the listed sin. Only an act with a ruling of its own in the books of fiqh, such as marrying two sisters at once, is a separate answer.
 stopwords: the, a, of, doing, being, making
 answers:
 level: 1
-Alcohol | الخمر | Wine; Drinking; Khamr
-Pork | لحم الخنزير | Pig; Bacon; Ham
+Alcohol | الخمر | Wine; Drinking; Khamr; Beer; Vodka; Whisky; Whiskey; Drinking beer; Drinking wine; Drinking alcohol; Drinking vodka
+Pork | لحم الخنزير | Pig; Bacon; Ham; Eating pork; Eating bacon; Eating ham
 Usury | الربا | Interest; Riba
-Adultery | الزنا | Zina; Fornication; Incest |  |  | zina+with; adultery+with; fornication+with
-Murder | القتل | Killing
-Stealing | السرقة | Theft
-Gambling | القمار | Betting; Lottery; Maysir
-level: 2
-Lying | الكذب | Lies
+Adultery | الزنا | Zina; Fornication; Incest; Marrying a mahram; Marrying one's sister; Marrying your sister; Marrying your aunt |  |  | zina+with; adultery+with; fornication+with; cheating+wife; cheating+husband; marrying+mahram
+Murder | القتل | Killing; Infanticide; Killing children |  |  | killing+innocent; killing+person; killing+someone; killing+muslim; killing+child
+Stealing | السرقة | Theft |  |  | stealing+from; stealing+car; stealing+money; stealing+food; stealing+phone
+Gambling | القمار | Betting; Lottery; Maysir; Poker; Casino |  |  | betting+on; gambling+on
+Homosexual acts | اللواط | Sodomy; Liwat; Homosexuality; Gay sex; Being gay; Gay
+Lying | الكذب | Lies |  |  | lying+to; lying+about
 Backbiting | الغيبة | Ghibah; Gossip
 Shirk | الشرك | Idolatry; Worshipping idols
+Drugs | المخدرات | Narcotics; Weed; Smoking weed; Cocaine; Heroin; Cannabis |  |  | taking+drugs; smoking+weed
+Suicide | الانتحار | Killing oneself; Killing yourself
+level: 2
 Magic | السحر | Sorcery; Black magic
 Bribery | الرشوة | Bribes
-Drugs | المخدرات | Narcotics; Weed
 Carrion | الميتة | Dead meat; Non-halal meat
 Blood | الدم | Drinking blood
-Suicide | الانتحار | Killing oneself
-Disrespecting parents | عقوق الوالدين | Disobeying parents
-Cheating | الغش | Fraud; Deception
+Disrespecting parents | عقوق الوالدين | Disobeying parents; Cursing parents; Swearing at parents
+Cheating | الغش | Fraud; Deception; Cheating in weights; Tatfif; Hiding the defects of goods; Hiding defects |  |  | cheating+in; cheating+test; cheating+exam
 Oppression | الظلم | Injustice
 Pornography | المواد الإباحية | Looking at the forbidden; Porn
+Tattoos | الوشم | Tattoo
+Abandoning prayer | ترك الصلاة | Missing prayer; Not praying
+Arrogance | الكبر | Pride
+Envy | الحسد | Hasad
+Plucking eyebrows | النمص | Nams; Eyebrows
+Gold for men | الذهب للرجال | Men wearing gold; Gold ring
+Silk for men | الحرير للرجال | Silk; Men wearing silk
 level: 3
 Slander | القذف | Qadhf; False accusation; Buhtan
 False testimony | شهادة الزور | False witness; Perjury
-Consuming orphans' wealth | أكل مال اليتيم | Orphans' wealth
+Consuming orphans' wealth | أكل مال اليتيم | Orphans' wealth; Stealing from orphans; Stealing orphans' wealth
 Fortune-telling | الكهانة | Astrology; Horoscopes; Fortune teller
-Silk for men | الحرير للرجال | Silk; Men wearing silk
-Gold for men | الذهب للرجال | Men wearing gold; Gold ring
 Tale-bearing | النميمة | Namimah
 Breaking family ties | قطيعة الرحم | Cutting ties of kinship
-Homosexual acts | اللواط | Sodomy; Liwat
-Arrogance | الكبر | Pride
 Spying | التجسس
 Wine selling | بيع الخمر | Selling alcohol
 Mocking religion | الاستهزاء بالدين | Mockery; Insulting religion
-Abandoning prayer | ترك الصلاة | Missing prayer; Not praying
 Eating in Ramadan without excuse | الفطر في رمضان | Breaking the fast on purpose
-Tattoos | الوشم | Tattoo
-Plucking eyebrows | النمص | Nams; Eyebrows
+Torturing animals | تعذيب الحيوان | Animal cruelty; Letting a cat starve; Starving an animal; Hurting animals
 level: 4
 Hoarding goods | الاحتكار | Hoarding; Monopoly
 Eating from gold and silver vessels | آنية الذهب والفضة | Gold plates; Silver vessels; Gold cutlery
 Fleeing the battlefield | الفرار من الزحف | Desertion
-Marrying a mahram | نكاح المحارم | Marrying one's sister
 Highway robbery | الحرابة | Hirabah; Banditry
 Predators' meat | أكل السباع | Lion meat; Eating dogs; Beasts with fangs
 Mut'ah marriage | نكاح المتعة | Mutah; Temporary marriage
 Seclusion with a non-mahram | الخلوة | Khalwah; Being alone
 Wailing over the dead | النياحة | Niyahah; Wailing
-False oath | اليمين الغموس | Lying oath; Yamin ghamus
+False oath | اليمين الغموس | Lying oath; Yamin ghamus; Lying under oath
 Imitating the other sex | التشبه بالجنس الآخر | Men dressing like women; Cross-dressing
 Betraying a trust | الخيانة | Betrayal; Khiyanah
-Torturing animals | تعذيب الحيوان | Animal cruelty
 Hair extensions | وصل الشعر | Wasl; Wigs
 Consuming others' wealth unjustly | أكل أموال الناس بالباطل | Taking wealth unjustly; Extortion
 Breaking a promise as a habit | الغدر بالعهد | Breaking promises |  | Sahih al-Bukhari 34; Sahih Muslim 58
-Cursing parents | لعن الوالدين |  |  | Sahih al-Bukhari 5973; Sahih Muslim 90
-Envy | الحسد | Hasad
 Hatred between Muslims | البغضاء والتدابر | Turning backs on one another |  | Sahih al-Bukhari 6065; Sahih Muslim 2559
 Boycotting a Muslim beyond three days | هجر المسلم فوق ثلاث | Not speaking for over three days |  | Sahih al-Bukhari 6077; Sahih Muslim 2560
 Mocking others | السخرية | Ridicule |  | Q49:11
 Bad nicknames | التنابز بالألقاب | Name-calling |  | Q49:11
 Showing off | الرياء | Riya'
-Cheating in weights | التطفيف | Tatfif |  | Q83:1
 Extravagance | الإسراف | Waste; Israf |  | Q7:31
 Hiding knowledge | كتمان العلم |  |  | Q2:159
-Letting a cat starve | حبس الحيوان وتجويعه | Starving an animal |  | Sahih al-Bukhari 3318; Sahih Muslim 2242
 level: 5
 Tahlil marriage | نكاح التحليل | Halala; Tahlil
 Shighar marriage | نكاح الشغار | Shighar; Exchange marriage
 Zihar | الظهار
 Intercourse in menstruation | وطء الحائض | Sex during periods
 Selling what one doesn't own | بيع ما لا يملك | Selling what you do not own
-Usurping land | الغصب | Ghasb; Taking land; Land theft
+Usurping land | الغصب | Ghasb; Taking land; Land theft; Stealing land
 Proposing over another's proposal | الخطبة على الخطبة | Proposal upon a proposal
 Making statues | صنع التماثيل | Statues; Idols; Images of living beings
 Swearing by other than Allah | الحلف بغير الله | Oath by other than Allah
 Eating donkey meat | لحم الحمر الأهلية | Donkey meat
 Fasting on Eid | صوم يوم العيد | Eid fasting
-Hiding the defects of goods | كتمان عيب السلعة | Hiding defects
 Cutting the trees of the Haram | قطع شجر الحرم |  |  | Sahih al-Bukhari 1834; Sahih Muslim 1353
 Hunting in the Haram | صيد الحرم |  |  | Sahih al-Bukhari 1834; Sahih Muslim 1353
 Marrying two sisters at once | الجمع بين الأختين | Two sisters together |  | Q4:23
