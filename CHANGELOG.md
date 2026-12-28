@@ -25,7 +25,8 @@ checked them.
   cat is *Torturing animals*; those five are no longer answers of their own. Acts with their own ruling stay. The wording is unchanged.
   Whatever is wrong by common ethics is now level 1 (torturing animals, bribery, cheating, slander, envy, breaking promises, unpaid wages
   and the like), and so are homosexual acts, lying, backbiting, shirk, drugs and suicide. To level 2: tattoos, abandoning prayer, plucking
-  eyebrows, gold and silk for men.
+  eyebrows, gold and silk for men. To 3, so that level 6 stays the smallest: showing off, extravagance, hair extensions, imitating the
+  other sex.
 - **Poets** (`arabic-poets`): "a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)". Modern free verse and teaching
   poems count. Ibn Abi Dawud added (4) for his *Ha'iyyah*.
 - **To check:** *Iqaz al-Himam* and *al-Tafsir al-Mazhari* (authors died 1809 and 1810; were they finished before 1800?), and Arbad among

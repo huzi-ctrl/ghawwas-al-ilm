@@ -86,4 +86,9 @@ describe("questions with a clear edge", () => {
       expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 2$/);
     }
   });
+
+  it("keeps level 6 the smallest group of forbidden things", () => {
+    const sizes = [1, 2, 3, 4, 5, 6].map((level) => getQuestion("fiqh-haram-things")!.answers.filter((a) => a.level === level).length);
+    expect(sizes[5]).toBeLessThan(Math.min(...sizes.slice(0, 5)));
+  });
 });
