@@ -1271,7 +1271,7 @@ ibn-al-banna | ابن البناء
 harb-al-kirmani | حرب کرمانی
 
 === scholars-sufis
-prompt: تزکیہ (نفس کی پاکیزگی) میں مشہور کسی عالم کا نام بتائیں
+prompt: کسی ایسے عالم کا نام بتائیں جو تزکیہ (نفس کی پاکیزگی) سکھانے یا اس پر لکھنے کے لیے مشہور ہوں
 stopwords: خواجہ, صوفی, امام, شیخ, علامہ, حافظ, مفتی, مولانا, قاضی, سیدی
 answers:
 jalal-al-din-rumi | جلال الدین رومی | رومی; مولانا روم; مولانا رومی; مولانا جلال الدین رومی; مولوی
@@ -1610,7 +1610,7 @@ near:
 Al-Ghazali | غزالی; امام غزالی | امام ابو حامد غزالی 505 ہجری (1111ء) میں فوت ہوئے۔
 
 === scholars-subcontinent
-prompt: برصغیر کے کسی عالم کا نام بتائیں
+prompt: کسی ایسے عالم کا نام بتائیں جو برصغیر میں پیدا ہوئے یا وہاں رہے ہوں
 stopwords: شاہ, شیخ, امام, مولانا, مفتی, علامہ
 answers:
 shah-waliullah-dehlawi | شاہ ولی اللہ دہلوی | شاہ ولی اللہ; شاہ ولی اللہ محدث دہلوی
@@ -1740,6 +1740,7 @@ muhammad-ghawth-kakorawi | محمد غوث کاکوروی | ملا غوث کاک
 fasih-al-din-phulwarwi | فصیح الدین پھلواروی | ملا فصیح الدین
 muhammad-shafi-sirhindi | محمد شفیع سرہندی
 wajih-al-rabb | وجیہ الرب | ملا وجیہ الرب
+abu-turab-al-zahiri | ابو تراب ظاہری
 
 === scholars-andalus
 prompt: اندلس کے کسی عالم، سائنس دان یا شاعر کا نام بتائیں
@@ -1922,7 +1923,7 @@ al-hajj-salim-suwari | الحاج سالم سواری
 al-bashir-al-ibrahimi | بشیر ابراہیمی
 
 === scholars-persia-central-asia
-prompt: فارس، خراسان یا وسطی ایشیا کے کسی عالم کا نام بتائیں
+prompt: کسی ایسے عالم کا نام بتائیں جو فارس، خراسان یا وسطی ایشیا میں رہے ہوں یا وہاں پڑھاتے رہے ہوں
 stopwords: امام
 answers:
 al-bukhari | بخاری | امام بخاری; محمد بن اسماعیل بخاری
@@ -2020,6 +2021,7 @@ abu-mansur-al-tha-alibi | ابو منصور ثعالبی
 abu-zayd-al-balkhi | ابو زید بلخی
 shams-al-din-al-kirmani | شمس الدین کرمانی
 abu-mansur-al-azhari | ابو منصور ازہری
+ibn-abi-dawud | ابن ابی داؤد
 
 === scholars-egypt-levant
 prompt: کسی ایسے عالم کا نام بتائیں جو مصر یا شام میں رہے اور پڑھایا

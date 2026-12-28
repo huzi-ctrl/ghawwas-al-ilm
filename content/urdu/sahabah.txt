@@ -155,7 +155,7 @@ Abu Jahl | ابو جہل | اس نے قریش کی قیادت کی اور بدر
 === sahabah-kunyas
 prompt: کسی ایسے صحابی یا صحابیہ کا نام بتائیں جو کنیت سے زیادہ مشہور ہیں (ابو… یا ام…)
 answers:
-abu-bakr | ابوبکرؓ | صدیق اکبر; ابوبکر الصدیق
+abu-bakr | ابوبکرؓ | ابوبکر الصدیق
 abu-hurayrah | ابو ہریرہؓ
 abu-ubaydah | ابو عبیدہؓ
 abu-dharr | ابو ذرؓ
@@ -459,75 +459,51 @@ Abu Hurayrah | ابو ہریرہ | یمن کے قبیلہ دوس سے تھے، �
 Salman al-Farisi | سلمان فارسی; سلمان | فارس سے تھے، انصار سے نہیں۔
 
 === sahabah-served-the-prophet
-prompt: نبی ﷺ کی خدمت کرنے والے کسی شخص کا نام بتائیں: کاتب، خادم، آزاد کردہ غلام یا باندی، قاصد، محافظ یا مؤذن
+prompt: نبی ﷺ کے کسی خادم کا نام بتائیں
 answers:
-zayd-ibn-thabit | زید بن ثابتؓ
 anas-ibn-malik | انس بن مالکؓ | انس
 bilal-ibn-rabah | بلال بن رباحؓ | بلال حبشی; بلال
-zayd-ibn-harithah | زید بن حارثہؓ
-ali-ibn-abi-talib | علی بن ابی طالبؓ | علی; علی المرتضیٰ; مولا علی; حیدر کرار
 abdullah-ibn-mas-ud | عبد اللہ بن مسعودؓ | ابن مسعود
-umm-ayman | ام ایمنؓ
-uthman-ibn-affan | عثمان بن عفانؓ | عثمان; عثمان غنی; عثمان ذو النورین
-mu-awiyah-ibn-abi-sufyan | معاویہ بن ابی سفیانؓ | معاویہ; امیر معاویہ
-ubayy-ibn-ka-b | ابی بن کعبؓ
-dihyah-al-kalbi | دحیہ کلبیؓ | دحیہ
-thawban | ثوبانؓ
-abu-rafi | ابو رافعؓ
-abdullah-ibn-hudhafah-al-sahmi | عبد اللہ بن حذافہ سہمیؓ | ابن حذافہ
-amr-ibn-umayyah-al-damri | عمرو بن امیہ ضمریؓ | عمرو بن امیہ
-hatib-ibn-abi-balta-ah | حاطب بن ابی بلتعہؓ | حاطب
-amr-ibn-al-as | عمرو بن عاصؓ
-ibn-umm-maktum | ابن ام مکتومؓ
-abu-mahdhurah | ابو محذورہؓ
-sa-d-al-qaraz | سعد قرظؓ
-muhammad-ibn-maslamah | محمد بن مسلمہؓ
-sa-d-ibn-abi-waqqas | سعد بن ابی وقاصؓ | سعد
-abbad-ibn-bishr | عباد بن بشرؓ
-abu-ayyub-al-ansari | ابو ایوب انصاریؓ | ابو ایوب
+abu-dharr-al-ghifari | ابو ذر غفاری
+abu-bakr-al-siddiq | ابو بکر صدیق
 rabi-ah-ibn-ka-b-al-aslami | ربیعہ بن کعب اسلمیؓ | ربیعہ بن کعب
 uqbah-ibn-amir | عقبہ بن عامرؓ
-ayman-ibn-ubayd | ایمن بن عبیدؓ
-mu-ayqib-ibn-abi-fatimah | معیقیب بن ابی فاطمہؓ | معیقیب
-hanzalah-al-usaydi | حنظلہ اسیدیؓ
-abdullah-ibn-al-arqam | عبد اللہ بن ارقمؓ
-khalid-ibn-sa-id-ibn-al-as | خالد بن سعیدؓ
-al-mughirah-ibn-shu-bah | مغیرہ بن شعبہؓ | مغیرہ
-thabit-ibn-qays-ibn-shammas | ثابت بن قیس بن شماسؓ | ثابت بن قیس
-shuja-ibn-wahb | شجاع بن وہبؓ
-salit-ibn-amr | سلیط بن عمروؓ | سلیط
-al-ala-ibn-al-hadrami | علاء بن حضرمیؓ
-al-muhajir-ibn-abi-umayyah | مہاجر بن ابی امیہؓ | مہاجر
-shuqran | شقرانؓ
-safinah | سفینہؓ
-abu-kabshah | ابو کبشہؓ
-abu-muwayhibah | ابو مویہبہؓ
-abu-dharr-al-ghifari | ابو ذر غفاری
-umar-ibn-al-khattab | عمر بن خطاب
-abu-bakr-al-siddiq | ابو بکر صدیق
-al-zubayr-ibn-al-awwam | زبیر بن عوام
-khalid-ibn-al-walid | خالد بن ولید
 abdullah-ibn-rawahah | عبد اللہ بن رواحہ
-sa-d-ibn-mu-adh | سعد بن معاذ
-amir-ibn-fuhayrah | عامر بن فہیرہ
-anjashah | انجشہ
-amir-ibn-al-akwa | عامر بن اکوع
+al-mughirah-ibn-shu-bah | مغیرہ بن شعبہؓ | مغیرہ
 al-miqdad-ibn-al-aswad | مقداد بن اسود
 qays-ibn-sa-d-ibn-ubadah | قیس بن سعد بن عبادہ
-rabah | رباح
-anasah | انسہ
+ayman-ibn-ubayd | ایمن بن عبیدؓ
+mu-ayqib-ibn-abi-fatimah | معیقیب بن ابی فاطمہؓ | معیقیب
 asla-ibn-sharik | اسلع بن شریک
-mid-am | مدعم
-kirkirah | کرکرہ
-yasar-the-nubian | یسار نوبی
+asma-ibn-harithah | اسماء بن حارثہ
+hind-ibn-harithah | ہند بن حارثہ
+dhu-mikhmar | ذو مخمر
+sa-d-mawla-abi-bakr | سعد مولیٰ ابی بکر
+muhajir-mawla-umm-salamah | مہاجر مولیٰ ام سلمہ
+safinah | سفینہؓ
+abu-al-samh | ابو السمح
 salma-umm-rafi | سلمیٰ ام رافع
 maymunah-bint-sa-d | میمونہ بنت سعد
-abu-asib | ابو عسیب
-radwa | رضویٰ
-fadalah-al-yamani | فضالہ یمانی
-tahman | طہمان
+khawlah | خولہ
+umm-ayyash | ام عیاش
+razinah | رزینہ
+hunayn | حنین
+bukayr-ibn-al-shaddakh | بکیر بن شداخ
+abu-al-hamra | ابو الحمراء
+al-bara-ibn-malik | براء بن مالک
+hassan-al-aslami | حسان اسلمی
+al-aswad-ibn-malik | اسود بن مالک
+abu-sallam-al-hashimi | ابو سلام ہاشمی
+nu-aym-ibn-rabi-ah | نعیم بن ربیعہ
+arbad | اربد
+khalid-ibn-sayyar | خالد بن سیار
+juday-ibn-nudhayr | جدیع بن نذیر
 near:
-Hassan ibn Thabit | حسان بن ثابت; حسان | نبی ﷺ کے شاعر، جنہوں نے شعر سے دفاع کیا؛ عام طور پر آپ کے کاتبوں، خادموں یا قاصدوں میں شمار نہیں ہوتے۔
+Hassan ibn Thabit | حسان بن ثابت; حسان | نبی ﷺ کے شاعر، جنہوں نے شعر سے دفاع کیا؛ آپ کے خادموں میں شمار نہیں ہوتے۔
+Zayd ibn Harithah | زید بن حارثہ; زید | نبی ﷺ کے آزاد کردہ غلام اور کچھ عرصہ منہ بولے بیٹے۔ یہاں خادم پوچھے گئے ہیں۔
+Zayd ibn Thabit | زید بن ثابت | کاتبِ وحی۔ یہاں خادم پوچھے گئے ہیں۔
+Thawban | ثوبان | نبی ﷺ کے آزاد کردہ غلاموں میں شمار ہوتے ہیں۔ یہاں خادم پوچھے گئے ہیں۔
+Umm Ayman | ام ایمن; برکہ | برکہ، جنہوں نے نبی ﷺ کو پالا اور جنہیں آپ نے آزاد کیا۔ یہاں خادم پوچھے گئے ہیں۔
 
 === sahabah-governors
 prompt: کسی ایسے صحابی کا نام بتائیں جو گورنر (والی) رہے
@@ -709,7 +685,7 @@ Hamzah ibn 'Abd al-Muttalib | حمزہ بن عبد المطلب; حمزہ | چھ
 Abu Talib | ابو طالب | نبی ﷺ کے چچا اور محافظ، جنہوں نے اسلام قبول نہیں کیا۔
 
 === sahabah-titles
-prompt: کوئی ایسا لقب بتائیں جس سے کوئی صحابی مشہور تھے
+prompt: کوئی ایسا لقب یا کنیت بتائیں جس سے کوئی صحابی مشہور تھے
 stopwords: لقب
 answers:
 al-siddiq | صدیق | صدیق اکبر
@@ -765,7 +741,6 @@ rayhanat-al-nabi | ریحانۃ النبی
 dhu-al-shimalayn | ذو الشمالین
 al-musta-jab-al-da-wah | مستجاب الدعوات
 near:
-Abu Bakr | ابوبکر صدیق; ابوبکر | یہ خود صحابی کا نام ہے: ان کا لقب بتائیں، جیسے صدیق۔
 'Umar ibn al-Khattab | عمر بن خطاب; عمر | یہ خود صحابی کا نام ہے: ان کا لقب بتائیں، جیسے فاروق۔
 Khalid ibn al-Walid | خالد بن ولید; خالد | یہ خود صحابی کا نام ہے: ان کا لقب بتائیں، جیسے سیف اللہ۔
 Al-Amin | الامین; امین; امانت دار | یہ نبوت سے پہلے خود نبی ﷺ کا لقب تھا۔

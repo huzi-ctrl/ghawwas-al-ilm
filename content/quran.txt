@@ -235,10 +235,11 @@ Al-Shatibi | Author of the famous poem on the seven readings, not one of the rea
 'Abd al-Basit 'Abd al-Samad | A celebrated modern reciter, not one of the canonical readers. | Abdul Basit |  | قارئ مشهور من العصر الحديث، وليس من القراء العشرة.
 
 === quran-ulum-terms
-prompt: Name a term from the sciences of the Qur'an ('ulum al-Qur'an)
-ar: اذكر مصطلحًا من مصطلحات علوم القرآن
+prompt: Name a term used in the sciences of the Qur'an ('ulum al-Qur'an)
+ar: اذكر مصطلحًا مستعملًا في علوم القرآن
 difficulty: hard
 source: Al-Zarkashi, al-Burhan fi 'Ulum al-Qur'an; al-Suyuti, al-Itqan fi 'Ulum al-Qur'an
+note: Terms shared with other sciences count when the books of 'ulum al-Qur'an use them too, such as the terms of usul al-fiqh on wording ('amm, mutlaq, muqayyad, mujmal). The name of a whole other science, such as fiqh or grammar, does not count.
 answers:
 level: 1
 Tafsir | تفسير | Exegesis; Commentary | Explaining the meanings of the Qur'an
@@ -282,7 +283,7 @@ Amthal al-Qur'an | أمثال القرآن | Parables of the Qur'an |
 Aqsam al-Qur'an | أقسام القرآن | Oaths of the Qur'an |
 Qasas al-Qur'an | قصص القرآن | Stories of the Qur'an |
 'Amm and khass | العام والخاص | Al-Amm wa al-khass | General and specific wording
-Mutlaq and muqayyad | المطلق والمقيد | Al-Mutlaq wa al-muqayyad | Unrestricted and restricted wording
+Mutlaq and muqayyad | المطلق والمقيد | Al-Mutlaq wa al-muqayyad; Mutlaq; Muqayyad; المطلق; المقيد | Unrestricted and restricted wording
 Mujmal and mubayyan | المجمل والمبين | Al-Mujmal wa al-mubayyan | What is brief and what is explained
 Tartib al-suwar | ترتيب السور | Tartib al-suwar wa al-ayat; Tawqifi | The order of the surahs
 Fada'il al-Qur'an | فضائل القرآن | Fadail | The virtues of the Qur'an
