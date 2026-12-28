@@ -1,5 +1,18 @@
 # Changelog
 
+## 28 December 2026: "a scholar of hadith" no longer means any narrator
+
+**Deploy on 29 December or later (UK time)**: the question is in dive 15 (28 December).
+
+- `scholars-muhaddithun` now asks **"Name a scholar famous for collecting, grading or teaching hadith"**, where it said "a great scholar
+  of hadith (muhaddith)" (an owner's call). The checker had taken one narrator of the Tabi'un ('Ata' ibn Yasar) and refused another
+  (Muhammad ibn al-Munkadir), because the old words did not say whether narrators count.
+- **The answer checker is told the same**, in the question's `note:`: having narrated hadith is not enough. Narrators have
+  `hadith-early-narrators` and `hadith-chain-narrators`.
+- The listed answers and their levels are unchanged, and so are the dives. No Arabic or Urdu reader has checked the new wording.
+- **Verdicts already saved are not changed by this.** 'Ata' ibn Yasar, 'A'ishah, Ibn Mas'ud and others stay accepted on this question
+  until someone rejects them on the review page.
+
 ## 27 December 2026: do players come back?
 
 - **The owners can now see, by the day people first played, how many came back** the next day, on day 3, on day 7 and on any of the

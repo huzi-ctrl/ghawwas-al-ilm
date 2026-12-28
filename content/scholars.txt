@@ -232,10 +232,11 @@ Ibn 'Abbas | The foremost early exegete, but he wrote no tafsir book; Tanwir al-
 Ibn Taymiyyah | Wrote on the principles of tafsir and on many verses, but no complete tafsir. | Ibn Taimiyya |  | كتب في أصول التفسير وفي آيات كثيرة، لكنه لم يؤلف تفسيرًا كاملًا.
 
 === scholars-muhaddithun
-prompt: Name a great scholar of hadith (muhaddith)
-ar: اذكر عالمًا من علماء الحديث
+prompt: Name a scholar famous for collecting, grading or teaching hadith
+ar: اذكر عالمًا اشتهر بجمع الحديث أو الحكم عليه أو تدريسه
 difficulty: medium
 source: Scholars renowned for collecting, criticising or teaching hadith.
+note: To have narrated or passed on hadith is not enough, because narrators have their own questions. A Companion, a Successor or a jurist counts only if also famous for collecting hadith, for judging hadith or their narrators, or as a leading teacher of hadith.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
 answers:
 level: 1
