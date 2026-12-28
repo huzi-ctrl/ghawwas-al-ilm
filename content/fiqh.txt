@@ -2019,7 +2019,6 @@ Abandoning prayer | ترك الصلاة | Missing prayer; Not praying
 Plucking eyebrows | النمص | Nams; Eyebrows
 Gold for men | الذهب للرجال | Men wearing gold; Gold ring
 Silk for men | الحرير للرجال | Silk; Men wearing silk
-level: 2
 Magic | السحر | Sorcery; Black magic
 Carrion | الميتة | Dead meat; Non-halal meat
 Blood | الدم | Drinking blood
@@ -2029,48 +2028,49 @@ Wine selling | بيع الخمر | Selling alcohol
 Mocking religion | الاستهزاء بالدين | Mockery; Insulting religion
 Eating in Ramadan without excuse | الفطر في رمضان | Breaking the fast on purpose
 Showing off | الرياء | Riya'
-level: 3
 Extravagance | الإسراف | Waste; Israf |  | Q7:31
-Hair extensions | وصل الشعر | Wasl; Wigs
 Imitating the other sex | التشبه بالجنس الآخر | Men dressing like women; Cross-dressing
 Seclusion with a non-mahram | الخلوة | Khalwah; Being alone
-Eating from gold and silver vessels | آنية الذهب والفضة | Gold plates; Silver vessels; Gold cutlery
-Fleeing the battlefield | الفرار من الزحف | Desertion
-Mut'ah marriage | نكاح المتعة | Mutah; Temporary marriage
 Making statues | صنع التماثيل | Statues; Idols; Images of living beings
+level: 2
+Hair extensions | وصل الشعر | Wasl; Wigs
+Eating from gold and silver vessels | آنية الذهب والفضة | Gold plates; Silver vessels; Gold cutlery
+Mut'ah marriage | نكاح المتعة | Mutah; Temporary marriage
 Swearing by other than Allah | الحلف بغير الله | Oath by other than Allah
-level: 4
 Predators' meat | أكل السباع | Lion meat; Eating dogs; Beasts with fangs
+Intercourse in menstruation | وطء الحائض | Sex during periods
+Fasting on Eid | صوم يوم العيد | Eid fasting
+level: 3
+Fleeing the battlefield | الفرار من الزحف | Desertion
 Wailing over the dead | النياحة | Niyahah; Wailing
 Boycotting a Muslim beyond three days | هجر المسلم فوق ثلاث | Not speaking for over three days |  | Sahih al-Bukhari 6077; Sahih Muslim 2560
 Hiding knowledge | كتمان العلم |  |  | Q2:159
 Tahlil marriage | نكاح التحليل | Halala; Tahlil
-Intercourse in menstruation | وطء الحائض | Sex during periods
-Fasting on Eid | صوم يوم العيد | Eid fasting
 Marrying two sisters at once | الجمع بين الأختين | Two sisters together |  | Q4:23
-Hunting in the Haram | صيد الحرم |  |  | Sahih al-Bukhari 1834; Sahih Muslim 1353
-level: 5
-Shighar marriage | نكاح الشغار | Shighar; Exchange marriage
-Zihar | الظهار
-Selling what one doesn't own | بيع ما لا يملك | Selling what you do not own
-Proposing over another's proposal | الخطبة على الخطبة | Proposal upon a proposal
 Eating donkey meat | لحم الحمر الأهلية | Donkey meat
+level: 4
+Hunting in the Haram | صيد الحرم |  |  | Sahih al-Bukhari 1834; Sahih Muslim 1353
+Zihar | الظهار
+Proposing over another's proposal | الخطبة على الخطبة | Proposal upon a proposal
 Cutting the trees of the Haram | قطع شجر الحرم |  |  | Sahih al-Bukhari 1834; Sahih Muslim 1353
 Marrying a woman with her aunt | الجمع بين المرأة وعمتها |  |  | Sahih al-Bukhari 5109; Sahih Muslim 1408
 Taking back a gift | الرجوع في الهبة |  |  | Sahih al-Bukhari 2589; Sahih Muslim 1622
+Urinating in still water | البول في الماء الراكد |  |  | Sahih al-Bukhari 239; Sahih Muslim 282
+level: 5
+Shighar marriage | نكاح الشغار | Shighar; Exchange marriage
+Selling what one doesn't own | بيع ما لا يملك | Selling what you do not own
 Drawing lots with arrows | الاستقسام بالأزلام | Azlam |  | Q5:3
 Naming oneself "King of kings" | التسمي بملك الأملاك | Shahanshah |  | Sahih al-Bukhari 6205; Sahih Muslim 2143
 Withholding surplus water | منع فضل الماء |  |  | Sahih al-Bukhari 2353; Sahih Muslim 1566
-Urinating in still water | البول في الماء الراكد |  |  | Sahih al-Bukhari 239; Sahih Muslim 282
+Marriage in the 'iddah | نكاح المعتدة | Proposing to a woman in iddah
+Burning by fire as a punishment | التعذيب بالنار |  |  | Sahih al-Bukhari 3016
 level: 6
 Najsh | النجش | False bidding; Fake bidding
 Tasriyah | التصرية | Leaving milk in the udder to deceive
 Filing the teeth | التفليج | Tafalluj; Teeth filing
-Marriage in the 'iddah | نكاح المعتدة | Proposing to a woman in iddah
 Ila' beyond four months | الإيلاء | Ila
 Walking away from the ranks of the community (baghy) | البغي | Baghy; Rebellion
 Wisal fasting | صوم الوصال | Wisal; Fasting without breaking
-Burning by fire as a punishment | التعذيب بالنار |  |  | Sahih al-Bukhari 3016
 
 === fiqh-invalid-sales
 prompt: Name a sale, deal or trade practice that Islamic law forbids, or a fault that spoils a sale
