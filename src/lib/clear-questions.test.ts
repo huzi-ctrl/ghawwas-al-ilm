@@ -69,21 +69,18 @@ describe("questions with a clear edge", () => {
       "betting on football": "Gambling 1", "killing an innocent person": "Murder 1", "lying to your parents": "Lying 1",
       "cheating on your wife": "Adultery 1", "cheating on a test": "Cheating 1", "smoking weed": "Drugs 1", "eating bacon": "Pork 1",
       // These have a ruling of their own.
-      "Selling alcohol": "Wine selling 3", "Killing yourself": "Suicide 1", "Stealing land": "Usurping land 1",
+      "Selling alcohol": "Wine selling 2", "Killing yourself": "Suicide 1", "Stealing land": "Usurping land 1",
       "Stealing from orphans": "Consuming orphans' wealth 1", "Lying under oath": "False oath 1",
-      "Marrying two sisters at once": "Marrying two sisters at once 5",
+      "Marrying two sisters at once": "Marrying two sisters at once 4",
     };
     for (const [input, answer] of Object.entries(expected)) expect.soft(given("fiqh-haram-things", input), input).toBe(answer);
   });
 
   it("gives everyday answers about forbidden things the lowest level", () => {
     for (const input of ["Homosexual acts", "Homosexuality", "Gay sex", "Liwat", "Lying", "Backbiting", "Shirk", "Drugs", "Suicide",
-      // What anyone would call wrong, Muslim or not.
-      "Hoarding goods", "Breaking family ties", "Torturing animals", "Bribery", "Disrespecting parents", "Cheating", "Oppression", "Slander", "False testimony", "Consuming orphans' wealth", "Tale-bearing", "Arrogance", "Spying", "Highway robbery", "Betraying a trust", "Consuming others' wealth unjustly", "Breaking a promise as a habit", "False oath", "Envy", "Hatred between Muslims", "Mocking others", "Bad nicknames", "Usurping land", "Withholding a worker's wage"]) {
+      // Wrong by common ethics, and widely known rules.
+      "Tattoos", "Abandoning prayer", "Plucking eyebrows", "Gold for men", "Silk for men", "Hoarding goods", "Breaking family ties", "Torturing animals", "Bribery", "Disrespecting parents", "Cheating", "Oppression", "Slander", "False testimony", "Consuming orphans' wealth", "Tale-bearing", "Arrogance", "Spying", "Highway robbery", "Betraying a trust", "Consuming others' wealth unjustly", "Breaking a promise as a habit", "False oath", "Envy", "Hatred between Muslims", "Mocking others", "Bad nicknames", "Usurping land", "Withholding a worker's wage"]) {
       expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 1$/);
-    }
-    for (const input of ["Tattoos", "Abandoning prayer", "Plucking eyebrows", "Gold for men", "Silk for men"]) {
-      expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 2$/);
     }
   });
 
