@@ -63,24 +63,26 @@ describe("questions with a clear edge", () => {
 
   it("folds a specific type of a sin into the sin, whichever sin it is", () => {
     const expected: Record<string, string> = {
-      "Cheating in weights": "Cheating 2", "Hiding the defects of goods": "Cheating 2", "cheating in an exam": "Cheating 2",
-      "Cursing parents": "Disrespecting parents 2", "Letting a cat starve": "Torturing animals 3",
+      "Cheating in weights": "Cheating 1", "Hiding the defects of goods": "Cheating 1", "cheating in an exam": "Cheating 1",
+      "Cursing parents": "Disrespecting parents 1", "Letting a cat starve": "Torturing animals 1",
       "stealing a car": "Stealing 1", "stealing from a shop": "Stealing 1", "drinking beer": "Alcohol 1", vodka: "Alcohol 1",
       "betting on football": "Gambling 1", "killing an innocent person": "Murder 1", "lying to your parents": "Lying 1",
-      "cheating on your wife": "Adultery 1", "cheating on a test": "Cheating 2", "smoking weed": "Drugs 1", "eating bacon": "Pork 1",
+      "cheating on your wife": "Adultery 1", "cheating on a test": "Cheating 1", "smoking weed": "Drugs 1", "eating bacon": "Pork 1",
       // These have a ruling of their own.
-      "Selling alcohol": "Wine selling 3", "Killing yourself": "Suicide 1", "Stealing land": "Usurping land 5",
-      "Stealing from orphans": "Consuming orphans' wealth 3", "Lying under oath": "False oath 4",
+      "Selling alcohol": "Wine selling 3", "Killing yourself": "Suicide 1", "Stealing land": "Usurping land 1",
+      "Stealing from orphans": "Consuming orphans' wealth 1", "Lying under oath": "False oath 1",
       "Marrying two sisters at once": "Marrying two sisters at once 5",
     };
     for (const [input, answer] of Object.entries(expected)) expect.soft(given("fiqh-haram-things", input), input).toBe(answer);
   });
 
   it("gives everyday answers about forbidden things the lowest level", () => {
-    for (const input of ["Homosexual acts", "Homosexuality", "Gay sex", "Liwat", "Lying", "Backbiting", "Shirk", "Drugs", "Suicide"]) {
+    for (const input of ["Homosexual acts", "Homosexuality", "Gay sex", "Liwat", "Lying", "Backbiting", "Shirk", "Drugs", "Suicide",
+      // What anyone would call wrong, Muslim or not.
+      "Torturing animals", "Bribery", "Disrespecting parents", "Cheating", "Oppression", "Slander", "False testimony", "Consuming orphans' wealth", "Tale-bearing", "Arrogance", "Spying", "Highway robbery", "Betraying a trust", "Consuming others' wealth unjustly", "Breaking a promise as a habit", "False oath", "Envy", "Hatred between Muslims", "Mocking others", "Bad nicknames", "Usurping land", "Withholding a worker's wage"]) {
       expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 1$/);
     }
-    for (const input of ["Tattoos", "Abandoning prayer", "Arrogance", "Envy", "Plucking eyebrows", "Gold for men", "Silk for men"]) {
+    for (const input of ["Tattoos", "Abandoning prayer", "Plucking eyebrows", "Gold for men", "Silk for men"]) {
       expect.soft(given("fiqh-haram-things", input), input).toMatch(/ 2$/);
     }
   });

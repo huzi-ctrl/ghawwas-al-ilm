@@ -23,8 +23,9 @@ checked them.
 - **Something forbidden** (`fiqh-haram-things`): a more specific type of a sin counts as the sin itself. Zina with a relative and marrying a
   mahram are *Adultery* (1), cheating in weights and hiding defects are *Cheating*, cursing parents is *Disrespecting parents*, starving a
   cat is *Torturing animals*; those five are no longer answers of their own. Acts with their own ruling stay. The wording is unchanged.
-  Levels lowered for everyday answers. To 1: homosexual acts, lying, backbiting, shirk, drugs, suicide. To 2: tattoos, abandoning prayer,
-  arrogance, envy, plucking eyebrows, gold and silk for men. To 3: torturing animals.
+  Whatever is wrong by common ethics is now level 1 (torturing animals, bribery, cheating, slander, envy, breaking promises, unpaid wages
+  and the like), and so are homosexual acts, lying, backbiting, shirk, drugs and suicide. To level 2: tattoos, abandoning prayer, plucking
+  eyebrows, gold and silk for men.
 - **Poets** (`arabic-poets`): "a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)". Modern free verse and teaching
   poems count. Ibn Abi Dawud added (4) for his *Ha'iyyah*.
 - **To check:** *Iqaz al-Himam* and *al-Tafsir al-Mazhari* (authors died 1809 and 1810; were they finished before 1800?), and Arbad among
