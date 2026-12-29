@@ -1,5 +1,31 @@
 # Changelog
 
+## 29 December 2026: nine waiting pull requests joined into one
+
+**Merge and deploy on 31 December or 1 January (UK time), soon after midnight if possible.** Not on 29 December (al-Qa'nabi's question is
+in dive 16), 30 December (`history-scientists` is in dive 17) or 2 January (`quran-named-verses` is in dive 20). After 5 January, run
+`npm run schedule` again first.
+
+- **Pull requests #57, #58, #60, #61, #62, #64, #65, #66 and #67** conflicted with each other. They are merged here together, with the
+  conflicts resolved. Their own sections are below; where a section gives another merge order or day, this one replaces it.
+- **Where #57 and #64 gave an answer different levels, #64's stands**, as the later one: six answers of `fiqh-haram-things` (envy, making statues,
+  swearing by other than Allah, intercourse in menstruation, fasting on Eid, marriage in the 'iddah) and Safinah in `sahabah-served-the-prophet`.
+- **Two kunyas in `sahabah-titles`** (Umm Ma'bad, Abu Lubabah) are level 4, not 6: #64 borrows them from `sahabah-kunyas`, where #57 moved them.
+- **Daily dives:** those up to 5 January (dive 23) are unchanged; later days were dealt again from all the questions, so the mix of two easy,
+  three medium and two hard begins with dive 24 (6 January).
+- **Not included:** #31 (changes asked for) and #59 (a draft).
+
+## 27 December 2026: every daily dive has two easy questions and at most two hard ones
+
+- **From dive 24 (6 January)** a normal daily dive has two easy questions, then three medium, then two hard, by the `difficulty:` line in
+  the content files (an owner's call). Before, about 1 dive in 5 had no easy question and 1 in 2 had three or more hard ones. Every question
+  is still asked within the year, and a dive still has seven categories. Dives up to 5 January and practice are unchanged.
+- **Easy questions come back sooner:** each about every 48 days (38 at the soonest) where it was about 64 (57 at the soonest), because there are
+  only 96 of them. Hard ones rest longer, about 82 days. Medium ones stay at about 65 (52 at the soonest). New easy questions lengthen the wait.
+- The mix is `DAILY_MIX` in `src/lib/dailyDeal.ts`. `npm run check` fails if a day more than a week ahead does not have it.
+- **When merging with other changes to the questions:** whichever goes in second takes main's `src/data/daily-schedule.json` and runs
+  `npm run schedule` again. Deploy by 3 January; later than that, do the same first.
+
 ## 29 December 2026: nothing jumps between a question and its answer (phones)
 
 From an owner's screen recording on an iPhone. No question, answer or level changed.
@@ -12,10 +38,12 @@ From an owner's screen recording on an iPhone. No question, answer or level chan
   the card stays put. On narrow phones the header leaves out the stage's Arabic name where it does not fit (the banner still shows it).
 - **As Safari's bars come and go**, the card stays where it is (`svh` instead of `dvh`), and the question keeps one text size throughout.
 - The speaker button is there from the start instead of coming a moment later and pushing "Dive on" down.
+
 ## 29 December 2026: a simpler language page
 
 - **The first-visit language page is now only three buttons**: English, العربية, اردو. The title and the explanation in three languages are
   gone (an owner's call). Screen readers still hear "Choose your language". Settings still explains what the language changes.
+
 ## 27 December 2026: new players are offered easy mode
 
 - After choosing a language on the first visit, a new player is asked once how to start: **Easy mode** or **Normal mode**, each with a
@@ -23,6 +51,7 @@ From an owner's screen recording on an iPhone. No question, answer or level chan
 - **Players from before are not asked and keep their mode.** Someone who opens a friend's challenge or a Halaqa room is asked only when
   they are back on the boat. The switch in Settings stays.
 - The Arabic and Urdu lines were written with AI and have not been read by an Arabic or Urdu reader.
+
 ## 27 December 2026: the review page, question by question
 
 - **The review page (`/review/`) opens on one question at a time**, with Previous and Next, a search, and filters by category and by
@@ -33,6 +62,7 @@ From an owner's screen recording on an iPhone. No question, answer or level chan
   `npm run review:merge` and deployed. For an answer the checker or a reviewer accepted, the new level counts at once, as before.
 - The page warns when a question has no level 1 or no level 6 answer, or when level 6 has too many (the rule `npm run bank` uses).
 - **Database migration `0009_level_changes.sql`** (one new table, nothing existing changes). The deploy workflow applies it.
+
 ## 29 December 2026: al-Qa'nabi to level 3
 
 - **"Name a student of one of the four imams"** (`scholars-students-of-the-imams`) and **"Name a great scholar of hadith"**
@@ -41,6 +71,7 @@ From an owner's screen recording on an iPhone. No question, answer or level chan
   `scholars-died-3` and `scholars-nisbahs`.
 - **Deploy on 30 December or later** (UK time): the first question is in dive 16 (29 December), and levels apply to a dive as soon as
   they are live. None of the three is in another dive before February 2027.
+
 ## 28 December 2026: twelve broad questions made clearer
 
 **Deploy on 29 December, or from 31 December (UK time)**: `history-scientists` is in dive 17 (30 December). All are an owner's calls. Each
@@ -84,6 +115,7 @@ checked them.
 - The listed answers and their levels are unchanged, and so are the dives. No Arabic or Urdu reader has checked the new wording.
 - **Verdicts already saved are not changed by this.** 'Ata' ibn Yasar, 'A'ishah, Ibn Mas'ud and others stay accepted on this question
   until someone rejects them on the review page.
+
 ## 27 December 2026: 27 more questions, and 123 answers for nine short ones
 
 **Merge after pull request #57**, on which this is built. Daily dives up to 3 January are the same as before; the new questions are dealt
