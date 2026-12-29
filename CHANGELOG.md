@@ -11,7 +11,7 @@ in dive 16), 30 December (`history-scientists` is in dive 17) or 2 January (`qur
 - **Where #57 and #64 gave an answer different levels, #64's stands**, as the later one: six answers of `fiqh-haram-things` (envy, making statues,
   swearing by other than Allah, intercourse in menstruation, fasting on Eid, marriage in the 'iddah) and Safinah in `sahabah-served-the-prophet`.
 - **Then moved to level 1**, an owner's call of 29 December: swearing by other than Allah, intercourse in menstruation and fasting on Eid (`fiqh-haram-things`).
-  That leaves four answers at level 2, so filing the teeth and wisal fasting move from 6 to 5 to keep level 6 the smallest group (3).
+  Wisal fasting moves from 6 to 2, also an owner's call: the hadith collections treat it as a topic of its own under fasting.
 - **Two kunyas in `sahabah-titles`** (Umm Ma'bad, Abu Lubabah) are level 4, not 6: #64 borrows them from `sahabah-kunyas`, where #57 moved them.
 - **Daily dives:** those up to 5 January (dive 23) are unchanged; later days were dealt again from all the questions, so the mix of two easy,
   three medium and two hard begins with dive 24 (6 January).
@@ -98,7 +98,7 @@ checked them.
   mahram are *Adultery* (1), cheating in weights and hiding defects are *Cheating*, cursing parents is *Disrespecting parents*, starving a
   cat is *Torturing animals*; those five are no longer answers of their own. Acts with their own ruling stay. The wording is unchanged.
   Level 1 is now everything a normal person with little knowledge of Islam would know is haram, including whatever is wrong by common
-  ethics (58 of the 89 answers). The other 31 are spread again over levels 2 to 6, with level 6 the smallest group (3).
+  ethics (58 of the 89 answers). The other 31 are spread again over levels 2 to 6, with level 6 the smallest group (4).
 - **Poets** (`arabic-poets`): "a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)". Modern free verse and teaching
   poems count. Ibn Abi Dawud added (4) for his *Ha'iyyah*.
 - **To check:** *Iqaz al-Himam* and *al-Tafsir al-Mazhari* (authors died 1809 and 1810; were they finished before 1800?), and Arbad among
