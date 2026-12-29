@@ -12,7 +12,7 @@ import { AnswerBox, BreathMeter, Checking, DiveHud, DiverLog, QuestionCard, Read
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
 import { DiveWorld } from "../scene/DiveWorld";
-import { useKeyboardOpen, useSettleWhileKeyboardOpen } from "../useKeyboard";
+import { useKeyboardOpen, useSettleOnCard, useSettleWhileKeyboardOpen } from "../useKeyboard";
 
 function Notice({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -102,7 +102,10 @@ export function GameScreen() {
     resumeBreath();
   };
   const t = useT();
-  const keyboard = useKeyboardOpen();
+  // The screen unfolds in the same moment as the answer shows, not when the keyboard has finished
+  // sliding away: that moved the answer down a moment after it appeared (29 December 2026).
+  const keyboardOpen = useKeyboardOpen();
+  const keyboard = keyboardOpen && state.phase !== "reveal";
   useSettleWhileKeyboardOpen(keyboard);
   const entered = useStageEntered(state);
   // A dive opens aboard the dhow; halfway through the opening the diver goes over the side,
@@ -110,6 +113,7 @@ export function GameScreen() {
   const intro = introLeft(state);
   const aboard = intro > DIVE_INTRO_MS / 2;
   const jumping = intro > 0 && !aboard;
+  useSettleOnCard(`${state.startedAt}|${state.round}`, state.phase === "reveal" ? "answer" : state.phase === "preview" && intro === 0 ? "question" : null);
 
   if (state.phase === "idle") {
     return (
@@ -259,9 +263,9 @@ export function GameScreen() {
             )}
           </QuestionCard>
         )}
-        {!keyboard && intro === 0 && (state.phase === "preview" || state.phase === "reveal") && (
-          <DiverLog seed={state.startedAt} round={state.round} />
-        )}
+        {/* Hidden while the player answers, but its room is kept: without it the page got shorter, and
+            a page scrolled down jumped just as the answer box opened. */}
+        {!keyboard && intro === 0 && <DiverLog seed={state.startedAt} round={state.round} hidden={answeringNow} />}
         {result?.grade && (
           <p className="sr-only" role="status">
             {t.srResult(t.titles[result.grade], result.points)}

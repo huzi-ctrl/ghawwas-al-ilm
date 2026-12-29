@@ -988,3 +988,76 @@ test("a new player who opens a friend's challenge gets the challenge first, then
   await page.getByRole("button", { name: "Not now" }).click();
   await expect(page.getByRole("dialog", { name: "How would you like to start?" })).toBeVisible();
 });
+
+// ── Nothing jumps between a question and its answer (an iPhone recording, 29 December 2026) ──
+
+/** Where the question card is on the screen, to the nearest pixel. */
+const cardTop = (page: Page) => page.locator(".qcard").evaluate((el) => Math.round(el.getBoundingClientRect().top));
+
+for (const height of [553, 647, 760]) {
+  test(`on a phone ${height} px tall, the question card stays put from the question to the answer`, async ({ page }) => {
+    await page.setViewportSize({ width: 375, height });
+    await open(page);
+    await begin(page);
+    const start = await cardTop(page);
+    const size = () => page.locator("#question-prompt").evaluate((el) => getComputedStyle(el).fontSize);
+    const asked = await size();
+    const boxTop = () => page.locator("#answer-input").evaluate((el) => Math.round(el.getBoundingClientRect().top));
+    const box = await boxTop();
+    await openAnswers(page);
+    // (The box used to scroll the card smoothly a moment after it got focus.)
+    await page.clock.runFor(1_000);
+    expect(await cardTop(page), "as the answer box opens").toBe(start);
+    expect(await boxTop(), "the answer box itself").toBe(box);
+
+    // The rarest kind of answer takes the diver into the Pearl Banks: a new stage name in the header, and its banner.
+    await submit(page, answerOfLevel(await currentQuestion(page), 5).text);
+    await expect(page.locator(".reveal")).toBeVisible();
+    const revealed = await cardTop(page);
+    expect(await size(), "the question's letters keep their size").toBe(asked);
+    // It may move once, as the answer shows, and only as far as "Dive on" needs.
+    if (revealed !== start) {
+      const button = (await page.locator(".reveal-next").boundingBox())!;
+      expect(Math.abs(button.y + button.height + 8 - height)).toBeLessThanOrEqual(1);
+    }
+    await page.clock.runFor(2_500);
+    await expect(page.locator(".stage-banner")).toBeVisible();
+    expect(await cardTop(page), "as the depth counts up and the stage changes").toBe(revealed);
+    const banner = (await page.locator(".stage-banner").boundingBox())!;
+    const verdict = (await page.locator(".reveal").boundingBox())!;
+    expect(banner.y + banner.height, "the banner is clear of the answer").toBeLessThanOrEqual(verdict.y);
+    if (revealed === start) expect(banner.y + banner.height, "and of the question").toBeLessThanOrEqual(start);
+  });
+}
+
+test("on a phone, a page scrolled down to the diver's log does not jump when the answer box opens", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await page.evaluate(() => window.scrollTo(0, 10_000));
+  const start = await cardTop(page);
+  await openAnswers(page);
+  await page.clock.runFor(1_000);
+  expect(await cardTop(page)).toBe(start);
+});
+
+test("on a small iPhone, the screen unfolds together with the answer, not after it, and Dive on is in view", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  await page.locator("#answer-input").focus();
+  await page.setViewportSize({ width: 375, height: 300 });
+  await expect(page.locator(".dive")).toHaveAttribute("data-compact", "true");
+  await submit(page, answerOfLevel(await currentQuestion(page), 1).text);
+  await expect(page.locator(".reveal")).toBeVisible();
+  // The keyboard is still up, but the screen already has the shape it will keep.
+  await expect(page.locator(".dive")).not.toHaveAttribute("data-compact", "true");
+  await expect(page.locator(".topbar")).toBeVisible();
+  const before = await cardTop(page);
+  await page.setViewportSize({ width: 375, height: 553 });
+  await page.clock.runFor(1_000);
+  expect(await cardTop(page), "nothing moves as the keyboard goes").toBe(before);
+  const button = (await page.locator(".reveal-next").boundingBox())!;
+  expect(button.y + button.height).toBeLessThanOrEqual(553);
+});
