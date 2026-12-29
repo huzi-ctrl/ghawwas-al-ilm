@@ -51,12 +51,33 @@
   th:first-child, td:first-child { text-align: left; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .flag { background: #fff4d6; color: #6b4a00; border-left: 4px solid #e0a800; padding: 0.4rem 0.6rem; margin: 0.4rem 0; }
+  .views button { flex: 1 1 160px; padding: 10px 12px; }
+  .qpick select, .qpick input { flex: 1 1 220px; min-width: 0; max-width: 100%; }
+  .qpick #q-select { flex-basis: 100%; }
+  .qnav button { flex: 1 1 120px; padding: 10px 12px; }
+  .qhead { margin: 14px 0; padding: 14px; background: var(--panel); box-shadow: inset 4px 0 0 var(--gold); }
+  .qhead h2 { margin: 0; font-size: 20px; }
+  .qhead [lang="ar"], .qhead [lang="ur"] { color: var(--soft); font-size: 17px; }
+  .chips button { padding: 6px 10px; font-size: 13px; }
+  .warn { color: var(--bad); font-size: 13px; }
+  h3 { margin: 20px 0 6px; font-size: 16px; color: var(--gold); }
+  .ans { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; padding: 9px 12px; background: var(--panel); border-bottom: 1px solid var(--edge); }
+  .ans strong { overflow-wrap: anywhere; }
+  .ans [lang="ar"], .ans [lang="ur"] { display: block; width: fit-content; color: var(--soft); }
+  .ans .meta { grid-column: 1; color: var(--faint); font-size: 12px; overflow-wrap: anywhere; }
+  .ans select { grid-column: 2; grid-row: 1 / span 3; max-width: 44vw; }
+  .ans.changed { box-shadow: inset 4px 0 0 var(--cyan); }
+  .ans .was { grid-column: 1; color: var(--cyan); font-size: 13px; }
+  .ans .was button { display: block; margin-top: 4px; padding: 6px 12px; }
+  .by-question #status:not(:empty) { position: fixed; z-index: 2; left: 12px; right: 12px; bottom: 12px; max-width: 980px; margin: 0 auto; padding: 10px 14px; background: #123063; box-shadow: 0 0 0 2px var(--cyan); }
+  .checked .ans { background: transparent; padding: 8px 0; }
+  input, select, textarea { font-size: 16px; }
 </style>
 </head>
 <body>
 <section id="lock" class="lock" aria-labelledby="lock-title">
   <h1 id="lock-title">Answer review</h1>
-  <p class="muted">Enter the review password to see the answers players gave that are not in the bank yet.</p>
+  <p class="muted">Enter the review password to go through the questions, their answers and levels, and the answers players gave.</p>
   <form id="lock-form" class="row">
     <label for="token" class="sr-only">Review password</label>
     <input id="token" type="password" autocomplete="current-password" placeholder="Review password" required>
@@ -70,8 +91,12 @@
     <h1>Answer review</h1>
     <button id="lock-again" type="button" class="ghost">Lock</button>
   </div>
-  <p class="muted">Answers players gave that are not on a question's list. Verify the right ones and reject the wrong ones; verified answers count in the game straight away. Download them now and then to add them to the question files.</p>
-  <div class="row" role="group" aria-label="Show answers">
+  <div class="row views" role="group" aria-label="What to show">
+    <button type="button" class="ghost" data-view="questions" aria-pressed="true">Question by question</button>
+    <button type="button" class="ghost" data-view="answers" aria-pressed="false">Players' answers</button>
+  </div>
+  <p class="muted view-answers" hidden>Answers players gave that are not on a question's list. Verify the right ones and reject the wrong ones; verified answers count in the game straight away. Download them now and then to add them to the question files.</p>
+  <div class="row view-answers" role="group" aria-label="Show answers" hidden>
     <button type="button" class="ghost" data-status="pending">Awaiting review</button>
     <button type="button" class="ghost" data-status="ai_accepted" data-checker>Accepted by the checker</button>
     <button type="button" class="ghost" data-status="ai_rejected" data-checker>Rejected by the checker</button>
@@ -79,7 +104,7 @@
     <button type="button" class="ghost" data-status="reviewer_rejected">Rejected</button>
     <button type="button" class="ghost" data-status="alias">Other spellings</button>
   </div>
-  <div class="row filters">
+  <div class="row filters view-answers" hidden>
     <label for="question-filter" class="sr-only">Question</label>
     <select id="question-filter"><option value="">All questions</option></select>
     <label for="search" class="sr-only">Search answers</label>
@@ -88,9 +113,9 @@
   <div class="row">
     <label for="reviewer" class="muted">Your name (recorded with your decisions)</label>
     <input id="reviewer" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Aisha">
-    <button type="button" class="ghost" id="export">Download reviewed answers</button>
+    <button type="button" class="ghost" id="export">Download reviewed answers and levels</button>
   </div>
-  <details>
+  <details class="view-answers" hidden>
     <summary>Visitors and players</summary>
     <p id="people-total" class="muted"></p>
     <table id="people">
@@ -99,7 +124,7 @@
     </table>
     <p class="muted">Each browser counts once a day. Someone using two devices counts twice.</p>
   </details>
-  <details>
+  <details class="view-answers" hidden>
     <summary>Do players come back?</summary>
     <p id="retention-total" class="muted"></p>
     <table id="cohorts">
@@ -112,7 +137,7 @@
       <tbody></tbody>
     </table>
   </details>
-  <details>
+  <details class="view-answers" hidden>
     <summary>Daily dives begun and finished</summary>
     <table id="dives">
       <thead><tr><th>Day (UK)</th><th>Begun</th><th>Finished</th><th>Easy begun</th><th>Easy finished</th></tr></thead>
@@ -120,7 +145,7 @@
     </table>
     <p class="muted">Each browser counts once a dive, and a finish counts only if its start did.</p>
   </details>
-  <details>
+  <details class="view-answers" hidden>
     <summary>What the answer checker cost</summary>
     <table id="costs">
       <thead><tr><th>Day (UTC)</th><th>Checks</th><th>Searches</th><th>Tokens</th><th>Estimated cost</th></tr></thead>
@@ -139,10 +164,35 @@
     <button type="button" class="ghost" id="bulk-clear">Clear</button>
   </div>
 <main>
-  <div id="list"></div>
-  <div class="row"><button type="button" class="ghost" id="more" hidden>Show more</button></div>
+  <section id="view-questions" aria-label="Question by question">
+    <div class="row qpick">
+      <label for="q-category" class="sr-only">Category</label>
+      <select id="q-category"><option value="">All categories</option></select>
+      <label for="q-show" class="sr-only">Which questions</label>
+      <select id="q-show">
+        <option value="all">All questions</option>
+        <option value="checked">With answers the checker judged</option>
+        <option value="pending">With answers awaiting review</option>
+        <option value="levels">With level changes waiting</option>
+      </select>
+      <label for="q-search" class="sr-only">Search questions</label>
+      <input id="q-search" type="search" placeholder="Search questions" autocomplete="off">
+      <label for="q-select" class="sr-only">Question</label>
+      <select id="q-select"></select>
+    </div>
+    <div class="row qnav">
+      <button type="button" class="ghost" id="q-prev">Previous</button>
+      <span id="q-place" class="muted"></span>
+      <button type="button" class="ghost" id="q-next">Next</button>
+    </div>
+    <p id="q-waiting" class="muted"></p>
+    <div id="q-body"></div>
+  </section>
+  <div id="list" class="view-answers" hidden></div>
+  <div class="row view-answers" hidden><button type="button" class="ghost" id="more" hidden>Show more</button></div>
 </main>
 </div>
+<script src="/review/questions.js" defer></script>
 <script src="/review/review.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,15 @@
 # Changelog
 
+## 27 December 2026: the review page, question by question
+
+- **The review page (`/review/`) opens on one question at a time**, with Previous and Next, a search, and filters by category and by
+  what needs attention. Each question shows its answers grouped by level, in English, Arabic and Urdu, with their sources and the wrong
+  answers ruled out, and the answers players gave that the answer checker judged. The old lists are under "Players' answers".
+- **Levels can be changed there.** For an answer on the list, the choice is saved and marked "Waiting to be added to the game": the game,
+  today's dive included, does not change until the choices are downloaded ("Download reviewed answers and levels"), merged with
+  `npm run review:merge` and deployed. For an answer the checker or a reviewer accepted, the new level counts at once, as before.
+- The page warns when a question has no level 1 or no level 6 answer, or when level 6 has too many (the rule `npm run bank` uses).
+- **Database migration `0009_level_changes.sql`** (one new table, nothing existing changes). The deploy workflow applies it.
 ## 29 December 2026: al-Qa'nabi to level 3
 
 - **"Name a student of one of the four imams"** (`scholars-students-of-the-imams`) and **"Name a great scholar of hadith"**
