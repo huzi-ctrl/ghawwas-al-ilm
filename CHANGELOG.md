@@ -9,13 +9,15 @@ pull request below (nine joined into one, #68) and goes in after it.
 as they are live, and every day's dives ask a few of the questions changed here, so a deploy in the middle of a day would score that day's
 players differently. Dives up to 5 January are the same as in #68. After 5 January, run `npm run schedule` again first.
 
-- **Levels:** about 610 answers move to an easier level and five books to a harder one (below). A famous answer is level 1 wherever the same kind of thing is
+- **Levels:** about 830 answers move to an easier level and about 100, all of them books, to a harder one (below). A famous answer is level 1 wherever the same kind of thing is
   asked for, and a more general question is at most one level harder than a narrower one. Larger gaps stay only where the questions ask
   about different things. An owner will review the list, so some may move again.
-- **Commentaries on fiqh books** (an owner's rule): a well-known commentary takes the level of the book it explains, or 2 when that book is
-  level 1, and a hard book comes down when a famous scholar wrote a well-known commentary on it. 45 commentaries move, such as
-  *al-Bahr al-Ra'iq* (4 to 2, with *Kanz al-Daqa'iq*) and *al-Mughni* (4 to 3). *Mukhtasar al-Karkhi* goes from 6 to 3, because al-Quduri explained it.
-  This replaces level 4 for *Radd al-Muhtar*, *al-Mughni* and *al-Majmu'* from the curriculum audit of 21 December.
+- **Commentaries, by how likely a player is to name them** (an owner's rule, approved 29 December): all 186 commentaries on fiqh books and 327
+  others (hadith, tafsir, 'aqidah, usul, grammar) were scored on whether the title is studied, known outside its own madhhab or subject,
+  explains a famous book, or comes with a famous author. *Radd al-Muhtar*, *al-Mughni*, *al-Majmu'* and *Sharh al-'Aqa'id al-Nasafiyyah* are
+  now 2. Books known mainly inside one madhhab, such as *al-Bahr al-Ra'iq* and *Fath al-Mu'in*, are 3. A general question may be one level
+  harder, and a question on the author's own books may be easier. *Mukhtasar al-Karkhi* goes from 6 to 3, because al-Quduri explained it.
+  This replaces the levels from the curriculum audit of 21 December. The game does not record which listed answers players give, so no level rests on that.
 - **Nine commentaries an owner set (29 December), the same in every question that lists them:** *Sabil al-Falah*, *al-Tadhhib*, *al-Siraj
   al-Wahhaj* and *Ashal al-Madarik* go from 2 to 3, *Hidayat al-Raghib* from 5 to 3, and *al-Nafi' al-Kabir*, *Jawahir al-Durar* and
   *Fath al-Jawad* from 5 to 4. *Durar al-Hukkam* of Molla Khusraw stays at 3. The aim is how likely a player from any madhhab is to name the

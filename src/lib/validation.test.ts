@@ -207,7 +207,7 @@ describe("typos and plurals", () => {
     expect(level("Fath al-Qadir")).toBe(2); // taught with al-Hidayah in the Dars-i Nizami
     expect(level("Al-Hidayah")).toBe(2);
     expect(level("Al-Siyar al-Kabir")).toBe(3);
-    expect(level("Radd al-Muhtar")).toBe(3); // level with al-Durr al-Mukhtar, the book it explains
+    expect(level("Radd al-Muhtar")).toBe(2); // an owner approved 2 on 29 December: known far outside the Hanafi madhhab
     expect(level("Al-'Utbiyyah")).toBe(6);
     // Deobandi fatwa collections are known to most students in that curriculum
     expect(level("Fatawa Rashidiyyah")).toBe(2);
