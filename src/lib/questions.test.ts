@@ -370,7 +370,9 @@ describe("pickGameQuestions", () => {
         asked.push(q.id);
       }
     }
-    expect(new Set(asked.slice(0, pool.length)).size).toBe(pool.length);
+    // The dive that takes the last fresh questions is filled up with old ones and shuffled, so count whole dives.
+    const firstRound = Math.ceil(pool.length / QUESTIONS_PER_GAME) * QUESTIONS_PER_GAME;
+    expect(new Set(asked.slice(0, firstRound)).size).toBe(pool.length);
   });
 
   it("does not repeat a question in 50 dives of every category", () => {

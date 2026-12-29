@@ -1,5 +1,29 @@
 # Changelog
 
+## 27 December 2026: 27 more questions, and 123 answers for nine short ones
+
+**Merge after pull request #57**, on which this is built. Daily dives up to 3 January are the same as before; the new questions are dealt
+into the days after that. Do not deploy on 2 January itself: that day asks "Name a verse … known by its own name", which grows here. If it waits longer, take main's `src/data/daily-schedule.json` and run `npm run schedule` again first.
+
+- **25 new questions**, each with 40 to 133 answers, an Arabic and an Urdu prompt, Urdu answers and a level for every answer:
+  - Qur'an: words some scholars traced to other languages, pairs named side by side, stories, and things named in Surat al-Nahl.
+  - Fiqh: stations of the heart in *Madarij al-Salikin*, the sins in al-Dhahabi's *al-Kaba'ir*, and al-Bayhaqi's branches of faith.
+  - Hadith and books: chapters of *Riyad al-Salihin*, the forty books of the *Ihya'*, books by al-Albani and by Ibn 'Uthaymin.
+  - Scholars: Shaykhs al-Azhar, Ottoman Shaykhs al-Islam, imams of al-Masjid al-Haram since 1924, winners of the King Faisal Prize for
+    Service to Islam, and Sufi orders named after a teacher.
+  - History and geography: people who embraced Islam, city gates, and gates of the two Holy Mosques.
+  - Arabic: modern things, shapes and mathematics, sports and games, metals and gems, and Arabic words in Malay and in Turkish.
+- **Two retired questions are back**, now with enough answers: Companions martyred at Uhud (46) and Companions known for the Qur'an (36).
+  Hafsah was a near miss in the second; she is now an answer, because Abu 'Ubayd counts her among the reciters (al-Suyuti, *al-Itqan*, type 20).
+- **123 answers added** to nine of the questions with the fewest: named verses, named hadith, kinds of hadith book, calligraphy, books by
+  al-Ghazali and by al-Nawawi, materials in the Qur'an, Companions called 'Abdullah, and money.
+- **Chapters of *Riyad al-Salihin*:** each level is how unlikely someone is to give that chapter as an answer, as an owner asked on
+  29 December. 18 of the 83 were moved for that.
+- **A test was put right:** "asks every question once before any comes back" cut its list in the middle of a dive, so it failed when a
+  category's size was not a round number of dives. It now counts whole dives. The game code is unchanged.
+- **For a reviewer:** the levels, the Urdu (no Urdu reader has checked it), and every answer whose source begins "Check in:", which rests on
+  general knowledge and names the book to look in.
+
 ## 27 December 2026: do players come back?
 
 - **The owners can now see, by the day people first played, how many came back** the next day, on day 3, on day 7 and on any of the
@@ -14,6 +38,32 @@
 - **From the day this goes live**, not before: people who first played earlier are not in the return figures, and day 7 needs eight
   days. "Play" is any dive or a Halaqa. These are browsers, not people.
 - **New migration `0010_retention.sql`** (the deploy workflow applies it; 0009 is in pull request #60, and either may go first).
+
+## 26 December 2026: 490 levels put right, 57 famous books added, nine double entries joined
+
+**Merge and deploy on 28 December or later (UK time).** Dives of 26 and 27 December ask questions changed here, and levels apply as
+soon as they are live. Every day of the week after asks some too, so deploy soon after midnight UK time if you can. If it waits past
+2 January, take main's `src/data/daily-schedule.json` and run `npm run schedule` again first.
+
+- **Levels:** the changes of two levels or more from a check of every answer (one reader's judgements, applied at an owner's request):
+  490 of 502. Most answers were marked too rare: 449 move to an easier level, 41 to a rarer one. The one-level changes are not applied,
+  except two that keep a level 6 answer in a question that would have lost its only one ("Hearing a dog bark at night", al-Mutalammis).
+- **Left as they were:** Ibn Taymiyyah in `scholars-tazkiyah-authors`, Abul Kalam Azad, 'Umar al-Mukhtar (two questions), Dhu al-Faqar,
+  and the seven entries of scholars whose level pull request #31 changes: Shabbir Ahmad 'Uthmani, Zakariyya Kandhlawi (two questions),
+  Husayn Ahmad Madani, Mahmud al-Hasan Deobandi, Rahmatullah Kairanawi and Rafi' 'Uthmani. The Barelvi entries are untouched.
+- **Borrowed answers** (`include:` lines) keep the level they had in the question that borrows them, unless the check named them there.
+  Four are now listed in the wider question itself (`mufti`, `muhr`, `layth`, `the-family-of-imran`), as `content/README.md` asks.
+- **57 famous books** that the ten "book by century" questions did not list, from Sahih al-Bukhari to Fiqh al-Zakah. Each has Arabic,
+  Urdu, a level and a source, and its author and death year were checked against al-Maktaba al-Shamela or Wikipedia. The levels
+  follow the same books in other questions; *Sharh Mushkil al-Athar*, *Nasb al-Rayah*, *al-Hisn al-Hasin* and *Kashf al-Khafa'* are new to the game.
+- **Nine double entries joined:** the same man was listed twice in one question. The easier level stays, and every spelling of both is accepted.
+- **Five answers an owner graded on 27 December:** *Sahib al-Na'layn* (from 6) and the new *Sahib al-Wisadah* and *Ibn Umm
+  'Abd* are level 3 in "Name a title or nickname (laqab) by which a Companion was known"; all three are 'Abdullah ibn Mas'ud (Sahih al-Bukhari
+  3761 and 3762). *Istifham* moves from 5 to 2 in `arabic-balaghah`. *Al-Muwatta'* moves from 3 to 1 in
+  `books-maliki` only.
+- **Daily dives:** those up to 2 January are unchanged. "Name a famous Muslim military commander" now has enough well-known answers for easy mode, so
+  the later days were dealt again.
+- **For a reviewer:** the levels, and the Urdu of the new books, which no Urdu reader has checked.
 
 ## 26 December 2026: levels of hadith terms
 
