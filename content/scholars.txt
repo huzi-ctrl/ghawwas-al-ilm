@@ -232,10 +232,11 @@ Ibn 'Abbas | The foremost early exegete, but he wrote no tafsir book; Tanwir al-
 Ibn Taymiyyah | Wrote on the principles of tafsir and on many verses, but no complete tafsir. | Ibn Taimiyya |  | كتب في أصول التفسير وفي آيات كثيرة، لكنه لم يؤلف تفسيرًا كاملًا.
 
 === scholars-muhaddithun
-prompt: Name a great scholar of hadith (muhaddith)
-ar: اذكر عالمًا من علماء الحديث
+prompt: Name a scholar famous for collecting, grading or teaching hadith
+ar: اذكر عالمًا اشتهر بجمع الحديث أو الحكم عليه أو تدريسه
 difficulty: medium
 source: Scholars renowned for collecting, criticising or teaching hadith.
+note: To have narrated or passed on hadith is not enough, because narrators have their own questions. A Companion, a Successor or a jurist counts only if also famous for collecting hadith, for judging hadith or their narrators, or as a leading teacher of hadith.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, allama, hazrat, hadrat
 answers:
 level: 1
@@ -1332,11 +1333,12 @@ Abu Nasr al-Sijzi | أبو نصر السجزي | Al-Sijzi | His letter to the pe
 Ibn al-Banna' | ابن البناء الحنبلي | Abu 'Ali ibn al-Banna | Al-Mukhtar fi Usul al-Sunnah.
 Harb al-Kirmani | حرب الكرماني |  | Kitab al-Sunnah in his Masa'il.
 === scholars-sufis
-prompt: Name a scholar known for tazkiyah (purifying the soul)
-ar: اذكر عالمًا اشتهر بتزكية النفس
+prompt: Name a scholar famous for teaching or writing on tazkiyah (purifying the soul)
+ar: اذكر عالمًا اشتهر بتعليم تزكية النفس أو التأليف فيها
 difficulty: medium
 source: Scholars and masters known for tazkiyah (purifying the soul), most of them from the history of tasawwuf.
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, mufti, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, sayyidi, sidi, khwaja, hazrat, mawlana, allama, hadrat
+note: Being pious, or a famous scholar of another subject, is not enough: he or she must be famous for teaching tazkiyah or for writing on it.
 answers:
 level: 1
 Jalal al-Din Rumi | جلال الدين الرومي | Rumi; Mawlana Rumi | Poet of the Masnavi. Many scholars criticised parts of his poetry as innovation.
@@ -1697,11 +1699,12 @@ near:
 Al-Ghazali | Abu Hamid al-Ghazali died in 505 AH (1111 CE). | Abu Hamid al-Ghazali; Imam Ghazali |  | توفي أبو حامد الغزالي سنة 505 هـ (1111 م).
 
 === scholars-subcontinent
-prompt: Name a scholar from the Indian subcontinent
-ar: اذكر عالمًا من علماء شبه القارة الهندية
+prompt: Name a scholar who was born or lived in the Indian subcontinent
+ar: اذكر عالمًا وُلد أو عاش في شبه القارة الهندية
 difficulty: medium
 source: 'Abd al-Hayy al-Hasani, Nuzhat al-Khawatir; standard biographies. Years are death years CE.
 stopwords: shaykh, imam, mawlana, mufti, allamah, shah, hazrat, allama, hadrat, العلامة
+note: Born there, or lived there for a good part of his or her life. A visit, or a few years there as a student, is not enough.
 answers:
 level: 1
 Shah Waliullah Dehlawi | شاه ولي الله الدهلوي | Shah Waliullah; Shah Wali Allah | Author of Hujjat Allah al-Balighah (d. 1762)
@@ -1831,6 +1834,7 @@ Baha' al-Din Zakariyya | بهاء الدين زكريا الملتاني | Bahau
 Nasir al-Din Chiragh Dihlawi | نصير الدين جراغ الدهلوي | Chiragh Dehlavi; Nasiruddin Mahmud | d. 757 AH | Scholars and masters known for tazkiyah (purifying the soul), most of them from the history of tasawwuf
 Sayyid 'Ali Hamadani | علي الهمداني | Shah-i Hamadan; Mir Sayyid Ali Hamadani | Of Kashmir (d. 786) | Scholars and masters known for tazkiyah (purifying the soul), most of them from the history of tasawwuf
 Baqi Billah | باقي بالله | Khwaja Baqi Billah | Teacher of Ahmad Sirhindi (d. 1012) | Scholars and masters known for tazkiyah (purifying the soul), most of them from the history of tasawwuf
+Abu Turab al-Zahiri | أبو تراب الظاهري | Abu Turab al-Dhahiri | Born in Ahmadpur East, taught in Makkah (d. 2002) | en.wikipedia.org/wiki/Abu_Turab_al-Zahiri
 level: 6
 'Ali al-Muttaqi al-Hindi | علي المتقي الهندي | Al-Muttaqi al-Hindi | Compiler of Kanz al-'Ummal (d. 1567)
 Muhammad Tahir Patni | محمد طاهر الفتني | Al-Fattani | Author of Majma' Bihar al-Anwar (d. 1578)
@@ -2033,11 +2037,12 @@ Ibn Rushayd al-Sabti | ابن رشيد السبتي | Ibn Rushayd | d. 721 AH | 
 Al-Manjur | المنجور | Ahmad al-Manjur | d. 995 AH | Scholars of the Maliki school
 Al-Hajj Salim Suwari | الحاج سالم سواري | Suwari | Founder of the Jakhanke tradition of learning
 === scholars-persia-central-asia
-prompt: Name a scholar from Persia, Khurasan or Central Asia
-ar: اذكر عالمًا من فارس أو خراسان أو بلاد ما وراء النهر
+prompt: Name a scholar who lived or taught in Persia, Khurasan or Central Asia
+ar: اذكر عالمًا عاش أو درّس في فارس أو خراسان أو بلاد ما وراء النهر
 difficulty: medium
 source: Al-Sam'ani, al-Ansab; al-Dhahabi, Siyar A'lam al-Nubala'. Years are death years AH.
 stopwords: imam, al
+note: The scholar must have lived or taught there, even if only for a part of his or her life. A family that came from there, or a name taken from a place there, is not enough.
 answers:
 level: 1
 Al-Bukhari | البخاري | Imam Bukhari; Muhammad ibn Isma'il al-Bukhari | Of Bukhara (d. 256)
@@ -2091,6 +2096,7 @@ Al-Buzjani | أبو الوفاء البوزجاني | Abu al-Wafa al-Buzjani | M
 Al-Farghani | الفرغاني | Alfraganus | Astronomer from Farghanah
 'Ali al-Qushji | علي القوشجي | Ali Qushji | Astronomer of Samarqand, later Istanbul (d. 879)
 Abu Mansur al-Tha'alibi | أبو منصور الثعالبي |  | Author of Yatimat al-Dahr (d. 429)
+Ibn Abi Dawud | ابن أبي داود | Abu Bakr ibn Abi Dawud; Ibn Abu Dawood | Born in Sijistan, where he later taught hadith from memory (d. 316) | Ibn Hajar, Lisan al-Mizan, vol. 4, p. 490; al-Maktaba al-Shamela, narrator 11579
 level: 5
 Abu Hafs 'Umar al-Nasafi | أبو حفص عمر النسفي | Najm al-Din al-Nasafi | Author of al-'Aqa'id al-Nasafiyyah (d. 537)
 Abu al-Barakat al-Nasafi | أبو البركات النسفي | Hafiz al-Din al-Nasafi | Author of Kanz al-Daqa'iq (d. 710)

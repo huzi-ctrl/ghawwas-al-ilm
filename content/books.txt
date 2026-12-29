@@ -2,26 +2,24 @@
 # Format: see content/README.md
 
 === scholars-classic-books
-prompt: Name a classic Islamic book (not the Qur'an or a hadith collection)
-ar: اذكر كتابًا إسلاميًّا مشهورًا غير القرآن وكتب الحديث
+prompt: Name a classic Islamic book written before 1800 (not the Qur'an or a hadith collection)
+ar: اذكر كتابًا إسلاميًّا مشهورًا أُلّف قبل سنة 1800م، غير القرآن وكتب الحديث
 difficulty: medium
 source: Each book with its author.
 stopwords: kitab, the, book, of
-include: books-tafsir=own+1 -fi-zilal-al-qur-an -tafsir-al-sa-di -ma-arif-al-qur-an -tafhim-al-qur-an -al-tahrir-wa-al-tanwir -adwa-al-bayan -tafsir-al-manar -safwat-al-tafasir -tafsir-al-sha-rawi -tafsir-al-maraghi -aysar-al-tafasir -al-tafsir-al-muyassar -ahsan-al-bayan -tadabbur-e-qur-an -tarjuman-al-qur-an -al-tafsir-al-munir -tafsir-al-uthaymin -al-tafsir-al-wasit-of-tantawi -mukhtasar-tafsir-ibn-kathir -tafsir-al-azhar -tafsir-al-mishbah -hak-dini-kur-an-dili -tafsir-e-majidi -anwar-al-bayan -zubdat-al-tafsir -umdat-al-tafsir -al-misbah-al-munir -mahasin-al-ta-wil -fath-al-bayan-fi-maqasid-al-qur-an -marah-labid -zahrat-al-tafasir -daf-iham-al-idtirab -al-asas-fi-al-tafsir -al-tafsir-al-bayani-li-al-qur-an-al-karim -i-rab-al-qur-an-wa-bayanuh -mawsu-at-al-tafsir-al-ma-thur -al-mukhtasar-fi-tafsir-al-qur-an-al-karim -al-muntakhab-fi-tafsir-al-qur-an-al-karim -bayan-al-qur-an -tafsir-e-uthmani -awdah-al-tafasir -safwat-al-bayan -taysir-al-ali-al-qadir -tafsir-ibn-badis -al-tafsir-al-qur-ani-li-al-qur-an -al-adhb-al-namir -taysir-al-tafsir-of-al-qattan -al-tafsir-al-hadith -al-tafsir-al-wadih -al-jadwal-fi-i-rab-al-qur-an -hada-iq-al-ruh-wa-al-rayhan -al-tafsir-al-wasit-of-al-zuhayli -ma-arif-al-qur-an-of-idris-kandhlawi, books-aqidah=own+1 -kitab-al-tawhid-of-muhammad-ibn-abd-al-wahhab -izhar-al-haqq -ma-arij-al-qabul -qatf-al-thamar -jala-al-aynayn -mukhtasar-al-tuhfah-al-ithna-ashariyyah -al-muhannad-ala-al-mufannad, books-spirituality=own+1 -fada-il-e-a-mal -minhaj-al-abidin -ta-lim-al-muta-allim -nasa-ih-al-ibad, books-history=own+1 -hayat-al-sahabah -akhbar-makkah-of-al-azraqi -al-bayan-al-mughrib -al-istiqsa, books-sirah=own+1 -al-rahiq-al-makhtum -muhammad-his-life-based-on-the-earliest-sources -fiqh-al-sirah-of-al-ghazali -fiqh-al-sirah-of-al-buti -hayat-muhammad -nur-al-yaqin -sirat-al-nabi -al-sirah-al-nabawiyyah-of-abu-al-hasan-al-nadwi -rahmatan-lil-alamin -al-sirah-al-nabawiyyah-al-sahihah -al-sirah-al-nabawiyyah-durus-wa-ibar -al-risalah-al-muhammadiyyah -sirat-khatam-al-anbiya -khatam-al-nabiyyin -when-the-moon-split -al-sirah-al-nabawiyyah-of-al-sallabi -al-nabi-al-khatam -wasa-il-al-wusul-ila-shama-il-al-rasul -muhammad-at-mecca -sirat-al-mustafa -sahih-al-sirah-al-nabawiyyah-of-al-albani -nashr-al-tib -asahh-al-siyar -muhammad-rasul-allah-of-muhammad-rida -al-lu-lu-al-maknun -al-jami-al-sahih-li-al-sirah-al-nabawiyyah -al-shama-il-al-muhammadiyyah
+include: books-tafsir=own+1 -fi-zilal-al-qur-an -tafsir-al-sa-di -ma-arif-al-qur-an -tafhim-al-qur-an -al-tahrir-wa-al-tanwir -adwa-al-bayan -tafsir-al-manar -safwat-al-tafasir -tafsir-al-sha-rawi -tafsir-al-maraghi -aysar-al-tafasir -al-tafsir-al-muyassar -ahsan-al-bayan -tadabbur-e-qur-an -tarjuman-al-qur-an -al-tafsir-al-munir -tafsir-al-uthaymin -al-tafsir-al-wasit-of-tantawi -mukhtasar-tafsir-ibn-kathir -tafsir-al-azhar -tafsir-al-mishbah -hak-dini-kur-an-dili -tafsir-e-majidi -anwar-al-bayan -zubdat-al-tafsir -umdat-al-tafsir -al-misbah-al-munir -mahasin-al-ta-wil -fath-al-bayan-fi-maqasid-al-qur-an -marah-labid -zahrat-al-tafasir -daf-iham-al-idtirab -al-asas-fi-al-tafsir -al-tafsir-al-bayani-li-al-qur-an-al-karim -i-rab-al-qur-an-wa-bayanuh -mawsu-at-al-tafsir-al-ma-thur -al-mukhtasar-fi-tafsir-al-qur-an-al-karim -al-muntakhab-fi-tafsir-al-qur-an-al-karim -bayan-al-qur-an -tafsir-e-uthmani -awdah-al-tafasir -safwat-al-bayan -taysir-al-ali-al-qadir -tafsir-ibn-badis -al-tafsir-al-qur-ani-li-al-qur-an -al-adhb-al-namir -taysir-al-tafsir-of-al-qattan -al-tafsir-al-hadith -al-tafsir-al-wadih -al-jadwal-fi-i-rab-al-qur-an -hada-iq-al-ruh-wa-al-rayhan -al-tafsir-al-wasit-of-al-zuhayli -ma-arif-al-qur-an-of-idris-kandhlawi -ruh-al-ma-ani -fath-al-qadir -hashiyat-al-sawi -al-bahr-al-madid, books-aqidah=own+1 -kitab-al-tawhid-of-muhammad-ibn-abd-al-wahhab -izhar-al-haqq -ma-arij-al-qabul -qatf-al-thamar -jala-al-aynayn -mukhtasar-al-tuhfah-al-ithna-ashariyyah -al-muhannad-ala-al-mufannad -fath-al-majid -taysir-al-aziz-al-hamid -taqwiyat-al-iman -al-tuhaf-fi-madhahib-al-salaf -al-tuhfah-al-madaniyyah -qurrat-uyun-al-muwahhidin -minhaj-al-ta-sis-wa-al-taqdis -sharh-al-sudur-bi-tahrim-raf-al-qubur, books-spirituality=own+1 -minhaj-al-abidin -ta-lim-al-muta-allim -riyad-al-salihin -al-adab-al-mufrad, books-history=own+1 -hayat-al-sahabah -akhbar-makkah-of-al-azraqi -al-bayan-al-mughrib -al-istiqsa -aja-ib-al-athar -al-badr-al-tali, books-sirah=own+1 -al-rahiq-al-makhtum -muhammad-his-life-based-on-the-earliest-sources -fiqh-al-sirah-of-al-ghazali -fiqh-al-sirah-of-al-buti -hayat-muhammad -nur-al-yaqin -sirat-al-nabi -al-sirah-al-nabawiyyah-of-abu-al-hasan-al-nadwi -rahmatan-lil-alamin -al-sirah-al-nabawiyyah-al-sahihah -al-sirah-al-nabawiyyah-durus-wa-ibar -al-risalah-al-muhammadiyyah -sirat-khatam-al-anbiya -khatam-al-nabiyyin -when-the-moon-split -al-sirah-al-nabawiyyah-of-al-sallabi -al-nabi-al-khatam -wasa-il-al-wusul-ila-shama-il-al-rasul -muhammad-at-mecca -sirat-al-mustafa -sahih-al-sirah-al-nabawiyyah-of-al-albani -nashr-al-tib -asahh-al-siyar -muhammad-rasul-allah-of-muhammad-rida -al-lu-lu-al-maknun -al-jami-al-sahih-li-al-sirah-al-nabawiyyah -al-shama-il-al-muhammadiyyah -nihayat-al-ijaz-fi-sirat-sakin-al-hijaz
+note: Written before 1800 CE (about 1215 AH). A kind of book, such as "tafsir" or "al-nasikh wa al-mansukh", is not a title.
 answers:
 level: 1
 Ihya' 'Ulum al-Din | إحياء علوم الدين | Ihya; Ihya Ulum al-Din; Revival of the Religious Sciences |  | Al-Ghazali
 Al-Muqaddimah | المقدمة | Muqaddimah; Muqaddimah of Ibn Khaldun |  | Ibn Khaldun
 Kitab al-Tawhid | كتاب التوحيد | Tawhid |  | Muhammad ibn 'Abd al-Wahhab (also the title of works by al-Maturidi and Ibn Khuzaymah)
 Tafsir Ibn Kathir | تفسير ابن كثير | Tafsir al-Quran al-Azim |  | Ibn Kathir
-Al-Raheeq al-Makhtum | الرحيق المختوم | Raheeq al-Makhtoom; The Sealed Nectar; Sealed Nectar |  | Safi al-Rahman al-Mubarakpuri
-Hisn al-Muslim | حصن المسلم | Fortress of the Muslim; Hisnul Muslim |  | Sa'id al-Qahtani
 level: 2
 @zad-al-maad Zad al-Ma'ad | زاد المعاد | Zad al-Maad; Zaad al-Maad |  | Ibn al-Qayyim
 @al-risalah-al-shafii Al-Risalah (al-Shafi'i) | الرسالة | Risalah; Ar-Risala; Risala of al-Shafi'i |  | Al-Shafi'i
 Al-Adhkar | الأذكار | Adhkar; Kitab al-Adhkar |  | Al-Nawawi
 @the-masnavi-mathnawi The Masnavi (Mathnawi) | المثنوي | Masnavi; Mathnawi |  | Jalal al-Din Rumi
-Fiqh al-Sunnah | فقه السنة | Fiqh us Sunnah |  | Sayyid Sabiq
 @al-sirah-al-nabawiyyah-ibn-hisham Al-Sirah al-Nabawiyyah (Ibn Hisham) | السيرة النبوية لابن هشام | Sirat Ibn Hisham; Sirah of Ibn Hisham |  | Ibn Hisham
 level: 3
 Al-Hidayah | الهداية | Hidayah; Hidaya |  | Al-Marghinani
@@ -54,7 +52,6 @@ level: 4
 Al-Mabsut | المبسوط | Mabsut |  | Al-Sarakhsi
 Al-Majmu' | المجموع | Majmu Sharh al-Muhadhdhab |  | Al-Nawawi
 Tahafut al-Tahafut | تهافت التهافت | Incoherence of the Incoherence |  | Ibn Rushd
-Radd al-Muhtar | رد المحتار | Hashiyat Ibn Abidin |  | Ibn 'Abidin
 Al-Mudawwanah | المدونة | Mudawwana |  | Sahnun
 Mukhtasar Khalil | مختصر خليل |  |  | Khalil ibn Ishaq
 Al-Ahkam al-Sultaniyyah | الأحكام السلطانية |  |  | Al-Mawardi
@@ -90,6 +87,12 @@ near:
 Sahih al-Bukhari | A hadith collection; this question asks for other books. | Bukhari |  | من كتب الحديث، والسؤال عن غيرها من الكتب.
 Riyad as-Salihin | A hadith collection; this question asks for other books. | Riyadh us Saliheen |  | من كتب الحديث، والسؤال عن غيرها من الكتب.
 One Thousand and One Nights | A collection of folk tales, not a work of Islamic scholarship. | Arabian Nights; Alf Layla wa Layla |  | مجموعة حكايات شعبية، وليست من كتب العلم الإسلامي.
+Al-Raheeq al-Makhtum | A modern biography of the Prophet ﷺ, by Safi al-Rahman Mubarakpuri (d. 2006). | Al-Rahiq al-Makhtum; Raheeq al-Makhtoom; The Sealed Nectar; Sealed Nectar |  | سيرة نبوية حديثة لصفي الرحمن المباركفوري (ت 2006).
+Hisn al-Muslim | A modern collection of du'as, by Sa'id al-Qahtani (d. 2018). | Fortress of the Muslim; Hisnul Muslim |  | كتاب أذكار حديث لسعيد القحطاني (ت 2018).
+Fiqh al-Sunnah | A modern book of fiqh, by Sayyid Sabiq (d. 2000). | Fiqh us-Sunnah |  | كتاب فقه حديث لسيد سابق (ت 2000).
+Radd al-Muhtar | By Ibn 'Abidin (d. 1836), written after 1800. | Hashiyat Ibn 'Abidin; Radd al-Mukhtar |  | لابن عابدين (ت 1836)، أُلّف بعد سنة 1800.
+Ruh al-Ma'ani | By al-Alusi (d. 1854), written after 1800. | Tafsir al-Alusi |  | للآلوسي (ت 1854)، أُلّف بعد سنة 1800.
+Fath al-Majid | By 'Abd al-Rahman ibn Hasan (d. 1869), written after 1800. |  |  | لعبد الرحمن بن حسن (ت 1869)، أُلّف بعد سنة 1800.
 
 === books-tafsir
 prompt: Name a tafsir (commentary on the Qur'an) by its title
@@ -959,22 +962,24 @@ near:
 Sahih al-Bukhari | A collection of hadith, not a book about narrators; al-Bukhari's book on narrators is al-Tarikh al-Kabir. | Bukhari |  | كتاب حديث، لا كتاب في الرواة؛ وكتاب البخاري في الرواة هو التاريخ الكبير.
 
 === books-spirituality
-prompt: Name a classic book on spirituality, character or purifying the soul
-ar: اذكر كتابًا مشهورًا في الرقائق أو السلوك أو تزكية النفس
+prompt: Name a book on spirituality, character or purifying the soul, written before 1800
+ar: اذكر كتابًا في الرقائق أو السلوك أو تزكية النفس، أُلّف قبل سنة 1800م
 difficulty: medium
 source: Hajji Khalifah, Kashf al-Zunun; histories of Sufism and of the literature of zuhd. Years are the authors' death years AH.
 stopwords: kitab, al
+note: Written before 1800 CE (about 1215 AH). A hadith book counts if it is mainly about spirituality, character or manners, such as Riyad al-Salihin; a general hadith collection such as Sahih al-Bukhari does not.
 answers:
 level: 1
 Ihya' 'Ulum al-Din | إحياء علوم الدين | Ihya; Revival of the Religious Sciences | By al-Ghazali (d. 505)
 Masnavi | المثنوي | Mathnawi; Masnavi-yi Ma'navi | By Jalal al-Din Rumi (d. 672)
+Riyad al-Salihin | رياض الصالحين | Riyadh as-Saliheen; Riyad as-Salihin; Riyadus Salihin; Gardens of the Righteous | Hadith on character, chosen by al-Nawawi (d. 676)
 level: 2
 Madarij al-Salikin | مدارج السالكين | Madarij | By Ibn al-Qayyim (d. 751)
 Al-Hikam | الحكم العطائية | Hikam of Ibn 'Ata'illah | By Ibn 'Ata'illah (d. 709)
 Al-Risalah al-Qushayriyyah | الرسالة القشيرية | Risalah Qushayriyyah | By al-Qushayri (d. 465)
 Al-Jawab al-Kafi | الجواب الكافي | Al-Da' wa al-Dawa'; The Disease and the Cure | By Ibn al-Qayyim (d. 751)
 Al-Burdah | البردة | Qasidat al-Burdah | Poem in praise of the Prophet ﷺ, by al-Busiri (d. 696)
-Fada'il-e-A'mal | فضائل الأعمال | Fazail e Amaal; Fazail-e-Amal; Fadail al-Amal; Teachings of Islam | By Muhammad Zakariyya Kandhlawi (d. 1982) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Al-Adab al-Mufrad | الأدب المفرد | Adab al-Mufrad; Adab ul Mufrad | Hadith on manners, by al-Bukhari (d. 256)
 level: 3
 Talbis Iblis | تلبيس إبليس | The Devil's Deception | By Ibn al-Jawzi (d. 597)
 Bidayat al-Hidayah | بداية الهداية | Beginning of Guidance | By al-Ghazali (d. 505)
@@ -1048,13 +1053,13 @@ Al-Hathth 'ala Talab al-'Ilm | الحث على طلب العلم |  | By Abu Hil
 Al-Tanwir fi Isqat al-Tadbir | التنوير في إسقاط التدبير |  | By Ibn 'Ata'illah (d. 709)
 Lata'if al-Minan | لطائف المنن |  | By Ibn 'Ata'illah (d. 709)
 Qawa'id al-Tasawwuf | قواعد التصوف |  | By Ahmad Zarruq (d. 899)
-Iqaz al-Himam | إيقاظ الهمم |  | By Ibn 'Ajibah (d. 1224), on al-Hikam
+? Iqaz al-Himam | إيقاظ الهمم |  | By Ibn 'Ajibah (d. 1224), on al-Hikam
 Risalat al-Mu'awanah | رسالة المعاونة | The Book of Assistance | By 'Abdullah al-Haddad (d. 1132)
 Al-Nasa'ih al-Diniyyah | النصائح الدينية |  | By 'Abdullah al-Haddad (d. 1132)
 Rawd al-Rayahin | روض الرياحين |  | By al-Yafi'i (d. 768)
 Tadhkirat al-Sami' wa al-Mutakallim | تذكرة السامع والمتكلم |  | By Badr al-Din Ibn Jama'ah (d. 733)
 Ghidha' al-Albab | غذاء الألباب |  | By al-Saffarini (d. 1188)
-Nasa'ih al-'Ibad | نصائح العباد |  | By Nawawi al-Jawi (d. 1316)
+@taj-al-arus-iskandari Taj al-'Arus (Ibn 'Ata'illah) | تاج العروس الحاوي لتهذيب النفوس | Taj al-'Arus; Taj al-'Arus al-Hawi li-Tahdhib al-Nufus | By Ibn 'Ata'illah (d. 709)
 level: 6
 Kitab al-Zuhd of Asad ibn Musa | الزهد لأسد بن موسى |  | By Asad ibn Musa (d. 212) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Kitab al-Zuhd of al-Mu'afa | الزهد للمعافى بن عمران |  | By al-Mu'afa ibn 'Imran al-Mawsili (d. 185) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
@@ -1077,7 +1082,8 @@ Adab al-Majalasah wa Hamd al-Lisan | أدب المجالسة وحمد اللسا
 Al-Mustaghithin bi-Allah | المستغيثين بالله |  | By Ibn Bashkuwal (d. 578) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 Al-Tawakkul of Abu Ya'la | التوكل لأبي يعلى |  | By al-Qadi Abu Ya'la (d. 458) | al-Maktaba al-Shamela, raqa'iq and manners (shamela.ws/category/23)
 near:
-Riyad al-Salihin | Al-Nawawi's anthology of hadith on character, counted here as a hadith collection. | Riyadh as-Saliheen |  | مختارات النووي من أحاديث الأخلاق، ويُعدّ هنا من كتب الحديث.
+Fada'il-e-A'mal | A modern book, by Muhammad Zakariyya Kandhlawi (d. 1982). | Fazail e Amaal; Fazail-e-Amal; Fadail Amal |  | كتاب حديث لمحمد زكريا الكاندهلوي (ت 1982).
+The Ideal Muslim | A modern book, by Muhammad 'Ali al-Hashimi. | Ideal Muslim |  | كتاب حديث لمحمد علي الهاشمي.
 
 === books-matns
 prompt: Name a short text (matn) or teaching poem that students commit to memory

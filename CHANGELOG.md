@@ -1,5 +1,48 @@
 # Changelog
 
+## 28 December 2026: twelve broad questions made clearer
+
+**Deploy on 29 December, or from 31 December (UK time)**: `history-scientists` is in dive 17 (30 December). All are an owner's calls. Each
+question has a new wording in the three languages and a `note:` with the same limit for the answer checker. No Arabic or Urdu reader has
+checked them.
+
+- **Persia, Khurasan, Central Asia** (`scholars-persia-central-asia`): "who lived or taught in". Ibn Abi Dawud added (4): born in Sijistan
+  and taught there (*Lisan al-Mizan* 4/490).
+- **Indian subcontinent** (`scholars-subcontinent`): "born or lived in". Abu Turab al-Zahiri added (5).
+- **Titles of the Companions** (`sahabah-titles`): a kunya counts, so it takes the 116 answers of `sahabah-kunyas` at their levels there. Abu
+  Bakr and Abu Hurayrah are level 1.
+- **Sciences of the Qur'an** (`quran-ulum-terms`): terms shared with usul al-fiqh count; *mutlaq* or *muqayyad* alone is enough.
+- **Offices and institutions** (`history-institutions`): "government office or public institution", with two examples.
+- **Classic Islamic books** (`scholars-classic-books`): written before 1800. 19 later books are out, among them *al-Rahiq al-Makhtum*, *Hisn
+  al-Muslim*, *Fiqh al-Sunnah*, *Radd al-Muhtar* and *Ruh al-Ma'ani*. *Al-Bahr al-Madid* is out because its author finished it in 1221 AH (1806).
+- **Spirituality and character** (`books-spirituality`): written before 1800, and hadith books on the subject count. *Riyad al-Salihin* (1),
+  *al-Adab al-Mufrad* (2) and Ibn 'Ata'illah's *Taj al-'Arus* (5) added; *Fada'il-e-A'mal* and *Nasa'ih al-'Ibad* are out.
+- **Science and travel** (`history-scientists`) and **tazkiyah** (`scholars-sufis`): the person must be known for that.
+- **Who served the Prophet ﷺ** (`sahabah-served-the-prophet`): now only his servants (khadim), from the chapter on them in *Subul al-Huda wa
+  al-Rashad* (11/414-417): 37 answers, 20 of them new. His scribes, envoys, guards and freedmen are all still in `prophets-scribes-staff`.
+- **Something forbidden** (`fiqh-haram-things`): a more specific type of a sin counts as the sin itself. Zina with a relative and marrying a
+  mahram are *Adultery* (1), cheating in weights and hiding defects are *Cheating*, cursing parents is *Disrespecting parents*, starving a
+  cat is *Torturing animals*; those five are no longer answers of their own. Acts with their own ruling stay. The wording is unchanged.
+  Level 1 is now everything a normal person with little knowledge of Islam would know is haram, including whatever is wrong by common
+  ethics (55 of the 89 answers). The other 34 are spread again over levels 2 to 6, with level 6 the smallest group (6).
+- **Poets** (`arabic-poets`): "a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)". Modern free verse and teaching
+  poems count. Ibn Abi Dawud added (4) for his *Ha'iyyah*.
+- **To check:** *Iqaz al-Himam* and *al-Tafsir al-Mazhari* (authors died 1809 and 1810; were they finished before 1800?), and Arbad among
+  the servants (a weak report).
+- `npm run schedule` was run: easy dives change from 5 January, the others from 8 February.
+
+## 28 December 2026: "a scholar of hadith" no longer means any narrator
+
+**Deploy on 29 December or later (UK time)**: the question is in dive 15 (28 December).
+
+- `scholars-muhaddithun` now asks **"Name a scholar famous for collecting, grading or teaching hadith"**, where it said "a great scholar
+  of hadith (muhaddith)" (an owner's call). The checker had taken one narrator of the Tabi'un ('Ata' ibn Yasar) and refused another
+  (Muhammad ibn al-Munkadir), because the old words did not say whether narrators count.
+- **The answer checker is told the same**, in the question's `note:`: having narrated hadith is not enough. Narrators have
+  `hadith-early-narrators` and `hadith-chain-narrators`.
+- The listed answers and their levels are unchanged, and so are the dives. No Arabic or Urdu reader has checked the new wording.
+- **Verdicts already saved are not changed by this.** 'Ata' ibn Yasar, 'A'ishah, Ibn Mas'ud and others stay accepted on this question
+  until someone rejects them on the review page.
 ## 27 December 2026: 27 more questions, and 123 answers for nine short ones
 
 **Merge after pull request #57**, on which this is built. Daily dives up to 3 January are the same as before; the new questions are dealt

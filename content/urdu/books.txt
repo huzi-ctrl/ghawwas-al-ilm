@@ -2,20 +2,17 @@
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
 === scholars-classic-books
-prompt: کسی پرانی اسلامی کتاب کا نام بتائیں (قرآن یا حدیث کے مجموعے کے علاوہ)
+prompt: 1800ء سے پہلے لکھی گئی کسی مشہور اسلامی کتاب کا نام بتائیں (قرآن یا حدیث کے مجموعے کے علاوہ)
 stopwords: کتاب
 answers:
 ihya-ulum-al-din | احیاء علوم الدین | احیاء العلوم
 al-muqaddimah | مقدمہ ابن خلدون | المقدمۃ; مقدمہ
 kitab-al-tawhid | کتاب التوحید | التوحید
 tafsir-ibn-kathir | تفسیر ابن کثیر | ابن کثیر
-al-raheeq-al-makhtum | الرحیق المختوم
-hisn-al-muslim | حصن المسلم
 zad-al-maad | زاد المعاد
 al-risalah-al-shafii | الرسالہ
 al-adhkar | الاذکار
 the-masnavi-mathnawi | المثنوی
-fiqh-al-sunnah | فقہ السنہ
 al-sirah-al-nabawiyyah-ibn-hisham | السیرۃ النبویۃ لابن ہشام | السیرۃ النبویۃ
 al-hidayah | الہدایہ
 al-mughni | المغنی
@@ -40,7 +37,6 @@ kitab-al-jabr-wa-al-muqabalah | کتاب الجبر والمقابلہ | الج�
 al-mabsut | المبسوط
 al-majmu | المجموع
 tahafut-al-tahafut | تہافت التہافت
-radd-al-muhtar | رد المحتار | فتاویٰ شامی; شامی; رد المحتار علی الدر المختار
 al-mudawwanah | المدونہ
 mukhtasar-khalil | مختصر خلیل
 al-ahkam-al-sultaniyyah | الاحکام السلطانیہ
@@ -80,6 +76,12 @@ near:
 Sahih al-Bukhari | صحیح بخاری; بخاری | حدیث کی کتاب ہے؛ یہاں دوسری کتابیں پوچھی گئی ہیں۔
 Riyad as-Salihin | ریاض الصالحین | حدیث کی کتاب ہے؛ یہاں دوسری کتابیں پوچھی گئی ہیں۔
 One Thousand and One Nights | الف لیلہ; الف لیلہ و لیلہ | عوامی کہانیوں کا مجموعہ، اسلامی علم کی کتاب نہیں۔
+Al-Raheeq al-Makhtum | الرحیق المختوم | نبی ﷺ کی جدید سیرت، از صفی الرحمن مبارکپوری (وفات 2006)۔
+Hisn al-Muslim | حصن المسلم | دعاؤں کی جدید کتاب، از سعید القحطانی (وفات 2018)۔
+Fiqh al-Sunnah | فقہ السنہ | فقہ کی جدید کتاب، از سید سابق (وفات 2000)۔
+Radd al-Muhtar | رد المحتار; حاشیہ ابن عابدین | از ابن عابدین (وفات 1836)، 1800 کے بعد لکھی گئی۔
+Ruh al-Ma'ani | روح المعانی | از آلوسی (وفات 1854)، 1800 کے بعد لکھی گئی۔
+Fath al-Majid | فتح المجید | از عبد الرحمن بن حسن (وفات 1869)، 1800 کے بعد لکھی گئی۔
 
 === books-tafsir
 prompt: کسی تفسیر کا نام بتائیں
@@ -886,7 +888,7 @@ near:
 Sahih al-Bukhari | صحیح بخاری; بخاری | حدیث کی کتاب ہے، راویوں کی نہیں؛ راویوں پر امام بخاری کی کتاب التاریخ الکبیر ہے۔
 
 === books-spirituality
-prompt: روحانیت، اخلاق یا تزکیۂ نفس کی کسی مشہور کتاب کا نام بتائیں
+prompt: روحانیت، اخلاق یا تزکیۂ نفس کی کوئی ایسی کتاب بتائیں جو 1800ء سے پہلے لکھی گئی ہو
 stopwords: کتاب
 answers:
 ihya-ulum-al-din | احیاء علوم الدین | احیاء العلوم
@@ -896,7 +898,6 @@ al-hikam | الحکم العطائیہ | الحکم
 al-risalah-al-qushayriyyah | الرسالۃ القشیریہ
 al-jawab-al-kafi | الجواب الکافی
 al-burdah | قصیدۂ بردہ | قصیدہ بردہ شریف; البردۃ; بردہ
-fada-il-e-a-mal | فضائل الاعمال
 talbis-iblis | تلبیس ابلیس
 bidayat-al-hidayah | بدایۃ الہدایہ
 ayyuha-al-walad | ایہا الولد
@@ -993,9 +994,12 @@ al-nasa-ih-al-diniyyah | النصائح الدینیہ
 rawd-al-rayahin | روض الریاحین
 tadhkirat-al-sami-wa-al-mutakallim | تذکرۃ السامع والمتکلم
 ghidha-al-albab | غذاء الالباب
-nasa-ih-al-ibad | نصائح العباد
+riyad-al-salihin | ریاض الصالحین
+al-adab-al-mufrad | الادب المفرد
+taj-al-arus-iskandari | تاج العروس (ابن عطاء اللہ) | تاج العروس
 near:
-Riyad al-Salihin | ریاض الصالحین | اخلاق پر امام نووی کا حدیثوں کا انتخاب، یہاں حدیث کی کتاب شمار ہوتی ہے۔
+Fada'il-e-A'mal | فضائل اعمال | جدید کتاب، از محمد زکریا کاندھلوی (وفات 1982)۔
+The Ideal Muslim | مثالی مسلمان | جدید کتاب، از محمد علی الہاشمی۔
 
 === books-matns
 prompt: کسی مختصر متن یا تعلیمی نظم کا نام بتائیں جسے طلبہ یاد کرتے ہیں
