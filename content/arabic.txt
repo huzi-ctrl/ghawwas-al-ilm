@@ -5815,7 +5815,7 @@ Sahab | سحاب | Sahaab; Sahabah; سحابة | Clouds
 level: 2
 Ra'd | رعد | Raad; Rad | Thunder
 Barq | برق | Bark | Lightning
-Hawa' | هواء | Hawa; Hawaa | Air, breeze | Check in: Hans Wehr, h-w-y
+Hawa' | هواء | Hawa; Hawaa | Air, breeze | en.wiktionary.org/wiki/هواء
 Ghaym | غيم | Ghaim; Ghuyum; غيوم | Clouds
 level: 3
 Ghayth | غيث | Ghaith; Gaith | Rain that comes when it is needed
@@ -5824,7 +5824,7 @@ Nasim | نسيم | Naseem | A gentle breeze
 Sa'iqah | صاعقة | Saiqa; Sa'iqa; Sawa'iq | A thunderbolt | Qur'an 2:55
 Ghamam | غمام | Ghamamah; Ghamaam | Clouds that change the look of the sky
 Muzn | مزن | Al-muzn; Mozn | White rain cloud | Qur'an 56:69; Fiqh al-Lughah p. 189
-Thalj | ثلج | Thalg; Salj | Snow | Check in: Hans Wehr, th-l-j
+Thalj | ثلج | Thalg; Salj | Snow | Lisan al-'Arab 2:222
 Barad | برد | Hail; Barrad | Hail | Qur'an 24:43
 I'sar | إعصار | Isar; Iisaar; أعاصير | A whirlwind | Qur'an 2:266; Fiqh al-Lughah p. 188
 Saba | صبا | Al-saba; As-saba | The east wind
@@ -5892,10 +5892,10 @@ Walah | وله | Walaha; Waleh | Losing one's mind in love
 Huyam | هيام | Hiyam; Hayam; Huyaam | Wandering madly in love
 Khullah | خلة | Khulla; Khillah | The closest friendship | Qur'an 2:254; Rawdat al-Muhibbin p. 26
 Shaghaf | شغف | Shagaf; Shaghafa | Love that reaches the core of the heart | Qur'an 12:30; Rawdat al-Muhibbin p. 25
-Ulfah | ألفة | Ulfa; Ulfat | Closeness, being at ease together | Check in: Hans Wehr, '-l-f
-Uns | أنس | Unsiyyah; Unsiyat | Warmth in someone's company | Check in: Hans Wehr, '-n-s
+Ulfah | ألفة | Ulfa; Ulfat | Closeness, being at ease together | Lisan al-'Arab 9:11
+Uns | أنس | Unsiyyah; Unsiyat | Warmth in someone's company | Lisan al-'Arab 6:12-13
 Junun | جنون | Junoon; Junoun | Madness of love
-'Atf | عطف | Atf; Atifah; عاطفة | Tenderness | Check in: Hans Wehr, '-t-f
+'Atf | عطف | Atf; Atifah; عاطفة | Tenderness | Lisan al-'Arab 9:249
 Huzn | حزن | Hozn | The sorrow of lovers
 level: 4
 Sababah | صبابة | Sababa | Tender longing
@@ -5937,7 +5937,7 @@ Wahal | وهل | Wahl | Being startled at the thought of the beloved
 prompt: Name a Swahili word that comes from Arabic (like kitabu, "book")
 ar: اذكر كلمة سواحيلية أصلها عربي (مثل kitabu من «كتاب»)
 difficulty: medium
-source: Check in: Charles Rechenbach, Swahili-English Dictionary (Washington, 1967), which marks words from Arabic
+source: en.wiktionary.org, the Swahili word; Schadeberg, Swahili vocabulary, World Loanword Database (wold.clld.org/vocabulary/1); Baldi, Lingua Posnaniensis 53/1 (2011), pp. 7-24
 stopwords: word
 answers:
 level: 1
@@ -5959,9 +5959,9 @@ dini | دين | din; deen | From دين: religion
 sala | صلاة | swala; salah; swalah | From صلاة: prayer
 msikiti | مسجد | masjid; misikiti | From مسجد: mosque
 level: 3
-marhaba | مرحبا | marahaba | From مرحبا: the reply to an elder's greeting
+marahaba | مرحبا | marhaba | From مرحبا: the reply to an elder's greeting
 tafadhali | تفضل | tafadhal | From تفضل: please
-samahani | سماح | samahan; samahanini | From سماح: excuse me
+samahani | سامحني | samahan; samahanini | From سامحني: excuse me
 karibu | قريب | qarib; karibuni | From قريب: near; "come close", welcome
 baraka | بركة | barakah | From بركة: blessing
 sukari | سكر | sukar | From سكر: sugar
@@ -5989,7 +5989,7 @@ sheria | شريعة | sharia; shariah | From شريعة: law
 hakimu | حاكم | hakim; mahakimu | From حاكم: judge
 waziri | وزير | wazir; mawaziri | From وزير: minister
 rais | رئيس | raisi; marais | From رئيس: president
-katiba | كتابة | katibu; katib | From كتب, to write: constitution (katibu: secretary)
+katiba | كتيبة | katibu; katib | From كتب, to write: constitution (katibu: secretary)
 hesabu | حساب | hisabu; hisab | From حساب: arithmetic
 elimu | علم | ilimu; ilm | From علم: knowledge
 mwalimu | معلم | walimu; muallim | From معلم: teacher
@@ -6004,7 +6004,7 @@ hasira | حسرة | hasra | From حسرة: anger
 subira | صبر | saburi; sabr | From صبر: patience
 bustani | بستان | bustan | From بستان: garden
 tajiri | تاجر | tajir; matajiri | From تاجر: rich person
-futari | فطور | iftar; futuru | From فطور: the meal that breaks the fast
+futari | إفطار | iftar; futuru | From إفطار: the meal that breaks the fast
 sahara | صحراء | jangwa la sahara | From صحراء: desert
 level: 5
 adhabu | عذاب | adhab; azabu | From عذاب: punishment
@@ -6013,22 +6013,22 @@ amri | أمر | amr; amiri | From أمر: command
 sababu | سبب | sabab | From سبب: reason
 thamani | ثمن | thaman | From ثمن: value
 fahamu | فهم | fahm | From فهم: to understand
-jibu | جواب | jawabu; jawab; majibu | From جواب: answer
+jibu | أجاب | jawabu; jawab; majibu | From أجاب, to answer: answer
 swali | سؤال | suali; maswali | From سؤال: question
 taarifa | تعريف | taarif | From تعريف: report
 almasi | ألماس | almas | From ألماس: diamond
 lulu | لؤلؤ | luulu | From لؤلؤ: pearl
-shimali | شمال | shamali | From شمال: north (an older word)
+shemali | شمال | shimali; shamali | From شمال: north, left (an old word)
 level: 6
 falaki | فلك | falak | From فلك: astronomy
-nahodha | ناخذاه | nakhodha; nakhuda | From ناخذاه, itself Persian: ship's captain
+nahodha | ناخوذاة | nakhodha; nakhuda | From ناخوذاة, itself Persian: ship's captain
 bandari | بندر | bandar | From بندر, itself Persian: harbour
 
 === arabic-persian-words
 prompt: Name a Persian (Farsi) word that comes from Arabic (like ketab, "book")
 ar: اذكر كلمة فارسية أصلها عربي (مثل كتاب)
 difficulty: easy
-source: Check in: Dehkhoda or Mo'in, Persian dictionaries; en.wiktionary.org, Persian terms derived from Arabic
+source: en.wiktionary.org, the word in Persian script (Etymology); Perry, "Arabic Elements in Persian", Encyclopaedia Iranica
 stopwords: word, persian, farsi
 answers:
 level: 1
@@ -6106,7 +6106,7 @@ Tejarat | تجارة | Tijarat | "Trade"
 Vatan | وطن | Watan | "Homeland"
 Vaz' | وضع | Vaziyat; Vaz; Vaz'iyat | "Situation"
 level: 5
-? Qalyan | غليان | Ghalyan; Ghelyan; Qalyoon | "Water pipe", said to be from "boiling"; check the origin in Dehkhoda
+Qalyan | غليون | Ghalyan; Ghelyan; Qalyoon | "Water pipe"
 Sarraf | صراف | Sarrafi | "Money changer"
 Teflak | طفل | Tefl; Tifl; Teflaki | "Poor thing", from tefl, "child"
 Mahalleh | محلة | Mahalle; Mahalla | "Neighbourhood"

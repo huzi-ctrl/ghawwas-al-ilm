@@ -15,10 +15,15 @@ After 5 January, run `npm run schedule` again first. No game code, existing answ
   - Geography: UNESCO sites, Istanbul.
 - **54 more answers to six questions:** `sahabah-uhud-martyrs` 46 to 64, `sahabah-freed` 49 to 60, `books-albani` 49 to 59,
   `scholars-tariqas` 45 to 54, `quran-animals` 35 to 38, `books-ibn-rajab` 46 to 49.
-- **Main sources:** the Qur'an text and the Quranic Arabic Corpus; the hadith collections, by number; Ibn Hisham, Zad al-Ma'ad, Fiqh al-Lughah
-  and Rawdat al-Muhibbin on Shamela; Shamela's author pages; English Wikipedia for modern people, places and dates. "Check in:" marks
-  answers from general knowledge that still need a look in the book named.
-- **Flagged "?":** one answer, Qalyan in `arabic-persian-words` (its origin in Arabic is not certain).
+- **Every new answer has been looked up** (the page, entry or, for some Southeast Asian scholars, the paper's abstract) and carries its source; none of them says "Check in:" any more. Sources: the Qur'an text and the
+  Quranic Arabic Corpus; the hadith collections, by number; Ibn Hisham, Zad al-Ma'ad, Ibn Kathir, al-Zirikli's al-A'lam, Lisan al-'Arab, Fiqh al-Lughah
+  and Rawdat al-Muhibbin on Shamela; the TDV İslâm Ansiklopedisi; journal papers; English Wikipedia for modern people, places and dates;
+  Wiktionary, the World Loanword Database and Baldi (2011) for the Swahili and Persian words.
+- **Corrected while checking**, among others: Ibn Battutah's death (779 AH), al-Kafiyaji's home (Saruhan), Husein Djozo (scholar, not mufti),
+  Kavazović (2012-2026), the spelling of Swahili *marahaba* and *shemali*.
+- **Levels decided by Mahmood** in `prophets-mothers-of-believers-story`: every wife, Mariyah, Abu Bakr, 'Umar and Abu Sufyan are level 1;
+  Zayd ibn Harithah, the Battle of the Camel, the verse of hijab and the lost necklace are level 2. Keep them.
+- **Flagged "?":** one answer, "Imam al-Mufassirin: al-Tabari" in `scholars-titles` (no old book found yet that gives him this exact title).
 - **Daily dives** up to 5 January (dive 23) are unchanged; later days were dealt again with the new questions in.
 
 ## 29 December 2026: nine waiting pull requests joined into one
