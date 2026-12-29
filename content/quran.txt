@@ -209,7 +209,7 @@ Hamzah al-Zayyat | حمزة الزيات | Hamzah; Hamzah ibn Habib; Hamzah al-K
 Al-Kisa'i | الكسائي | Kisai; 'Ali ibn Hamzah al-Kisa'i; علي الكسائي; علي بن حمزة الكسائي | One of the seven readers and a founder of Kufan grammar (d. 189)
 level: 4
 Shu'bah | شعبة | Abu Bakr Shu'bah; Shu'bah ibn 'Ayyash | Transmitter of 'Asim (d. 193)
-Al-Duri | الدوري | Hafs al-Duri; Abu 'Umar al-Duri | Transmitter of both Abu 'Amr and al-Kisa'i; read in Sudan (d. 246)
+Al-Duri | الدوري | Hafs al-Duri; Abu 'Umar al-Duri; حفص بن عمر الدوري | Transmitter of both Abu 'Amr and al-Kisa'i; read in Sudan (d. 246)
 Al-Susi | السوسي | Salih al-Susi; Abu Shu'ayb al-Susi | Transmitter of Abu 'Amr (d. 261)
 Abu Ja'far al-Madani | أبو جعفر المدني | Abu Ja'far; Yazid ibn al-Qa'qa'; أبو جعفر; يزيد بن القعقاع | One of the ten readers, of Madinah (d. 130)
 Ya'qub al-Hadrami | يعقوب الحضرمي | Ya'qub; يعقوب | One of the ten readers, of Basra (d. 205)
@@ -415,7 +415,7 @@ level: 2
 Al-Dhikr | الذكر | The Reminder; Dhikr; Zikr |  | Al-Hijr 15:9
 Al-Huda | الهدى | Guidance; Huda |  | Al-Baqarah 2:2
 Al-Nur | النور | The Light |  | Al-Nisa' 4:174
-Al-Shifa' | الشفاء | Healing; Shifa |  | Yunus 10:57; Al-Isra' 17:82
+Al-Shifa' | الشفاء | Healing; Shifa; The Cure |  | Yunus 10:57; Al-Isra' 17:82
 Al-Rahmah | الرحمة | Mercy |  | Yunus 10:57
 Kalam Allah | كلام الله | Kalamullah; The Speech of Allah; The Word of Allah |  | Al-Tawbah 9:6
 level: 3
@@ -538,8 +538,8 @@ Dar al-Bawar | دار البوار | The house of ruin |  | Qur'an 14:28
 Dar al-Qarar | دار القرار | The lasting home |  | Qur'an 40:39
 Seat of truth (maq'ad sidq) | مقعد صدق | Maqad sidq |  | Qur'an 54:55
 'Abqari carpets | عبقري | Abqari |  | Qur'an 55:76
-level: 6
 Al-Namariq | النمارق | Cushions; Namariq |  | Al-Ghashiyah 88:15
+level: 6
 Al-Zarabi | الزرابي | Carpets; Zarabiy |  | Al-Ghashiyah 88:16
 Rafraf | رفرف | Green cushions |  | Al-Rahman 55:76
 near:
@@ -705,9 +705,9 @@ Qari Khushi Muhammad | خوشي محمد
 Qari Sadaqat Ali | صداقت علي | Sadaqat Ali
 Qari Waheed Zafar Qasmi | وحيد ظفر قاسمي | Waheed Zafar Qasmi
 level: 6
-Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad bin Hanbal; Ibn Hanbal | Imam of the Hanbali school, who had his own chosen reading (ikhtiyar), read by his son 'Abdullah and taught to his students | Al-Hudhali, al-Kamil fi al-Qira'at; as cited by Dr Mustafa 'Alyan, lesson on the Hanbali usul al-fiqh
+Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad bin Hanbal; Ibn Hanbal; الإمام أحمد; ابن حنبل | Imam of the Hanbali school, who had his own chosen reading (ikhtiyar), read by his son 'Abdullah and taught to his students | Al-Hudhali, al-Kamil fi al-Qira'at; as cited by Dr Mustafa 'Alyan, lesson on the Hanbali usul al-fiqh
 Ibn al-Jazari | ابن الجزري | Shams al-Din Ibn al-Jazari; Muhammad ibn Muhammad al-Jazari | Master of the ten readings and author of al-Nashr and the Jazariyyah (d. 833 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
-Al-Shatibi | الشاطبي | Imam al-Shatibi; Al-Qasim ibn Firruh al-Shatibi | Master reciter of al-Andalus and Cairo, author of the Shatibiyyah on the seven readings (d. 590 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
+Al-Shatibi | الشاطبي | Imam al-Shatibi; Al-Qasim ibn Firruh al-Shatibi; القاسم بن فيره الشاطبي | Master reciter of al-Andalus and Cairo, author of the Shatibiyyah on the seven readings (d. 590 AH) | Ibn al-Jazari, Ghayat al-Nihayah fi Tabaqat al-Qurra'
 === quran-makki-surahs
 prompt: Name a Makki surah (revealed before the Hijrah)
 ar: اذكر سورة مكية
@@ -1970,7 +1970,7 @@ Deafness to truth | الصمم عن الحق | Deaf dumb and blind; Deaf; Blind 
 Haste for the punishment | استعجال العذاب | Asking for the punishment |  | Qur'an 22:47
 Boasting of wealth and children | التفاخر بالمال والولد | Pride in wealth; Boasting |  | Qur'an 34:35
 Swearing false oaths | الأيمان الكاذبة | False oaths; Oaths as a shield |  | Qur'an 63:2
-Envy | حسدا | Jealousy |  | Qur'an 2:109
+Envy | حسدا | Jealousy; Hasad |  | Qur'an 2:109
 Taking desires as a god | إلهه هواه | Worshipping desire |  | Qur'an 45:23
 Saying "We only believe with our tongues" | بأفواههم ما ليس في قلوبهم | Saying what is not in the heart |  | Qur'an 3:167
 Fear of people more than Allah | يخشون الناس كخشية الله | Fearing people |  | Qur'an 4:77
@@ -2182,7 +2182,7 @@ Two highways | النجدان | Najdayn; Two ways |  | Qur'an 90:10
 Wealth | مالا | Mal |  | Qur'an 104:2
 Male and female | الذكر والأنثى |  |  | Qur'an 92:3
 Dust | غبرة | Ghabarah |  | Qur'an 80:40
-Springs | عين جارية | Flowing spring |  | Qur'an 88:12
+Springs | عين جارية | Flowing spring; Fountains; العيون |  | Qur'an 88:12
 Winter and summer | الشتاء والصيف | Winter; Summer |  | Qur'an 106:2
 Hunger | جوع |  |  | Qur'an 106:4
 Whip of punishment | سوط عذاب | Whip |  | Qur'an 89:13
@@ -3230,7 +3230,7 @@ Magician | ساحر | Sorcerer; Magicians |  | Qur'an 7:112
 Poet | شاعر | Poets |  | Qur'an 26:224
 Trader | تاجر | Merchant; Business |  | Qur'an 24:37
 Scribe | كاتب | Writer |  | Qur'an 2:282
-Judge | حاكم | Ruler; Judges |  | Qur'an 2:188
+Judge | حاكم | Ruler; Judges; Hakim |  | Qur'an 2:188
 Leader | إمام | Imam |  | Qur'an 2:124
 Witness | شهيد | Shahid |  | Qur'an 2:282
 Teacher | معلم | Teaching the Book |  | Qur'an 62:2
@@ -3465,6 +3465,7 @@ The heedless | الغافلون | Ghafilun |  | Qur'an 7:179
 Usurers | الذين يأكلون الربا | People who take interest |  | Qur'an 2:275
 Penitents | التائبون | Repentant; Taibun |  | Qur'an 9:112
 Divorced women | المطلقات | Divorcees |  | Qur'an 2:228
+The family of 'Imran | آل عمران | Al Imran; Aal Imran |  | Qur'an 3:33
 level: 4
 Magians | المجوس | Zoroastrians; Majus |  | Qur'an 22:17
 Sabians | الصابئون | Sabiun |  | Qur'an 2:62
@@ -3484,7 +3485,6 @@ Slanderers | الذين يرمون المحصنات | Accusers of chaste women |
 Monks and priests | القسيسون والرهبان | Monks; Priests |  | Qur'an 5:82
 The unlettered | الأميون | Ummiyyun |  | Qur'an 62:2
 Disciples | الحواريون | Hawariyyun |  | Qur'an 61:14
-The family of 'Imran | آل عمران | Al Imran; Aal Imran |  | Qur'an 3:33
 level: 5
 Women accused falsely | المحصنات الغافلات | Chaste women |  | Qur'an 24:23
 Wives of Lut and Nuh | امرأة نوح وامرأة لوط | Wife of Nuh |  | Qur'an 66:10

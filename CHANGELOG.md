@@ -26,13 +26,51 @@ After 5 January, run `npm run schedule` again first. No game code, existing answ
 - **Flagged "?":** one answer, "Imam al-Mufassirin: al-Tabari" in `scholars-titles` (no old book found yet that gives him this exact title).
 - **Daily dives** up to 5 January (dive 23) are unchanged; later days were dealt again with the new questions in.
 
-## 29 December 2026: nine waiting pull requests joined into one
+## 27 December 2026: the same answer treated alike in every question
+
+An owner asked for a check of answers that do not agree when the same thing is asked in more than one question. This was
+pull request #59 and is now part of #68, an owner's choice of 29 December.
+
+**Merge and deploy with the rest of #68: 31 December or 1 January (UK time), soon after midnight.** Levels apply as soon
+as they are live, and every day's dives ask a few of the questions changed here, so a deploy in the middle of a day would score that day's
+players differently. Dives up to 5 January are unchanged. After 5 January, run `npm run schedule` again first.
+
+- **Levels:** about 830 answers move to an easier level and about 100, all of them books, to a harder one (below). A famous answer is level 1 wherever the same kind of thing is
+  asked for, and a more general question is at most one level harder than a narrower one. Larger gaps stay only where the questions ask
+  about different things. An owner will review the list, so some may move again.
+- **Commentaries, by how likely a player is to name them** (an owner's rule, approved 29 December): all 186 commentaries on fiqh books and 327
+  others (hadith, tafsir, 'aqidah, usul, grammar) were scored on whether the title is studied, known outside its own madhhab or subject,
+  explains a famous book, or comes with a famous author. *Radd al-Muhtar*, *al-Mughni*, *al-Majmu'* and *Sharh al-'Aqa'id al-Nasafiyyah* are
+  now 2. Books known mainly inside one madhhab, such as *al-Bahr al-Ra'iq* and *Fath al-Mu'in*, are 3. A general question may be one level
+  harder, and a question on the author's own books may be easier. *Mukhtasar al-Karkhi* goes from 6 to 3, because al-Quduri explained it.
+  This replaces the levels from the curriculum audit of 21 December. The game does not record which listed answers players give, so no level rests on that.
+- **Nine commentaries an owner set (29 December), the same in every question that lists them:** *Sabil al-Falah*, *al-Tadhhib*, *al-Siraj
+  al-Wahhaj* and *Ashal al-Madarik* go from 2 to 3, *Hidayat al-Raghib* from 5 to 3, and *al-Nafi' al-Kabir*, *Jawahir al-Durar* and
+  *Fath al-Jawad* from 5 to 4. *Durar al-Hukkam* of Molla Khusraw stays at 3. The aim is how likely a player from any madhhab is to name the
+  title, not how important the book is.
+- **One lost book goes up:** *al-Muntaqa* of al-Hakim al-Shahid, a lost book, is now 6 in `books-hanafi` and `books-fiqh`, so that the Hanafi
+  question keeps a level 6 answer.
+- **Six books in `books-maliki`** an owner approved: *Mukhtasar Khalil*, *al-Risalah* of Ibn Abi Zayd and *al-Sharh al-Saghir* are now 1;
+  *al-Sharh al-Kabir* of al-Dardir, *Hashiyat al-Dusuqi* and *Hashiyat al-'Adawi* are now 2. *Al-Muwatta'* is 1 in `books-fiqh` too.
+- **Names:** about 400 names that one question accepted and another refused now count in both, and so do about 1,800 short Arabic names
+  (عمر, ابن عباس). Names that credited the wrong person or thing are fixed.
+- **Checker (`src/lib/validation.ts`):** a leading ابن, أبو, أبي, بنت or عبد no longer counts towards the typos allowed, as was already so in
+  Latin letters. "أبو بكرة" is no longer taken for a slip of "أبو بكر".
+- **Missing answers:** 202 books and 212 scholars and Companions that one question had and another lacked, each with Arabic, Urdu, a level
+  and a source.
+- **Facts that disagreed:** Khalid ibn Qays and the *Mufradat* were listed twice and are joined; the Great Mosque of Kairouan is no longer
+  confused with the Mosque of Sidi Okba in Algeria; the deaths of Ibn Sallam al-Jumahi and al-Nu'man ibn Bashir now read the same everywhere;
+  *al-Majmu'* is no longer called a mukhtasar; and "Name a scholar who died ..." for the second century now says "by 200 AH".
+- **For a reviewer:** whether al-Dahhak ibn Qays, al-Nu'man ibn Bashir and Sulayman ibn Surad count as martyrs; whether Umm 'Amir and Asma'
+  bint Yazid are one woman; whether Sawdah and Umm Habibah belong among the first Muslims. The new Urdu has not been checked by an Urdu reader.
+
+## 29 December 2026: ten waiting pull requests joined into one
 
 **Merge and deploy on 31 December or 1 January (UK time), soon after midnight if possible.** Not on 29 December (al-Qa'nabi's question is
 in dive 16), 30 December (`history-scientists` is in dive 17) or 2 January (`quran-named-verses` is in dive 20). After 5 January, run
 `npm run schedule` again first.
 
-- **Pull requests #57, #58, #60, #61, #62, #64, #65, #66 and #67** conflicted with each other. They are merged here together, with the
+- **Pull requests #57, #58, #59, #60, #61, #62, #64, #65, #66 and #67** conflicted with each other. They are merged here together, with the
   conflicts resolved. Their own sections are below; where a section gives another merge order or day, this one replaces it.
 - **Where #57 and #64 gave an answer different levels, #64's stands**, as the later one: six answers of `fiqh-haram-things` (envy, making statues,
   swearing by other than Allah, intercourse in menstruation, fasting on Eid, marriage in the 'iddah) and Safinah in `sahabah-served-the-prophet`.
@@ -41,7 +79,7 @@ in dive 16), 30 December (`history-scientists` is in dive 17) or 2 January (`qur
 - **Two kunyas in `sahabah-titles`** (Umm Ma'bad, Abu Lubabah) are level 4, not 6: #64 borrows them from `sahabah-kunyas`, where #57 moved them.
 - **Daily dives:** those up to 5 January (dive 23) are unchanged; later days were dealt again from all the questions, so the mix of two easy,
   three medium and two hard begins with dive 24 (6 January).
-- **Not included:** #31 (changes asked for) and #59 (a draft).
+- **Not included:** #31 (changes asked for).
 
 ## 27 December 2026: every daily dive has two easy questions and at most two hard ones
 

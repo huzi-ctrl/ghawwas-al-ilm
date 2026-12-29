@@ -243,9 +243,12 @@ export function editDistance(a: string, b: string, max = Infinity): number {
   return prev[cols - 1];
 }
 
-/** Typos allowed for a name of this length; leading ibn/abu/umm/bint/abd don't count. */
+/**
+ * Typos allowed for a name of this length; leading ibn/abu/umm/bint/abd don't count, in either script:
+ * "أبو بكر" and "أبو بكرة" are two Companions.
+ */
 export function allowedEdits(key: string): number {
-  const len = key.replace(/^(ibn|abu|um|bint|abd)/, "").length;
+  const len = key.replace(/^(ibn|abu|um|bint|abd|ابن|ابو|ابي|بنت|عبد)/, "").length;
   if (len <= 4) return 0;
   if (len <= 7) return 1;
   if (len <= 12) return 2;
