@@ -113,6 +113,11 @@ marked verified unless a person verified it on the review page (`/review/`). Rev
 by question, search, decide on many answers at once, and see what the checker has cost; each
 decision records who made it.
 
+The review page opens on **Question by question**: each question with its answers, their levels and
+what the checker said about players' answers to it. A level can be changed there. For a listed answer
+the choice waits in the database until it is merged into `content/` (`npm run review:merge`); for an
+answer the checker or a reviewer accepted it counts in the game at once.
+
 ## Running it
 
 Requirements: Node.js 22.6 or later (the schedule script runs TypeScript directly).
@@ -139,7 +144,7 @@ key the checker is off; to try it, put `GEMINI_API_KEY=…` (or `ANTHROPIC_API_K
 | `npm run deploy` | Build and deploy to Cloudflare (DEPLOYMENT.md) |
 | `npm run db:backup` | Save the live database to `backups/` |
 | `npm run review:export` | The question bank as a sheet for reviewers |
-| `npm run review:merge -- <file>` | Adds answers verified on the review page to `content/` (`--dry-run` to preview) |
+| `npm run review:merge -- <file>` | Adds answers verified and levels chosen on the review page to `content/` (`--dry-run` to preview) |
 
 ## Project layout
 
@@ -168,8 +173,9 @@ from earlier versions of the game are converted when loaded (internal storage ke
 original `islamic-krillion.` prefix for that reason). The server stores the answers typed that are not on
 the list, and rate-limit counters keyed by a salted, daily-changing hash of the network address,
 never the address itself. Errors the game hits are reported to the Worker's logs (message and page
-path only). Visits and plays are added up per day (`worker/visitors.ts`): each browser says which day
-of its own tally it is, with no id. The in-game **Privacy** sheet (Menu → Privacy) says this to players; keep it true to
+path only). Visits, plays, and daily dives begun and finished are added up
+(`worker/visitors.ts`): each browser says which day of its own tally it is and how many days ago it first and
+last played, with no id, and players can switch it off in the Privacy sheet. The in-game **Privacy** sheet (Menu → Privacy) says this to players; keep it true to
 the code. A challenge link carries only question ids and a score.
 
 ## Content status

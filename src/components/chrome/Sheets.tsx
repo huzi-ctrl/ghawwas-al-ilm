@@ -302,7 +302,7 @@ function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }
         label={t.easyMode}
         hint={t.easyModeHint(EASY_READ_SECONDS, EASY_ANSWER_SECONDS)}
         on={settings.easy}
-        onChange={(on) => updateSettings({ easy: on })}
+        onChange={(on) => updateSettings({ easy: on, offerEasy: false })}
       />
       <div className="sheet-section">
         <p className="toggle-label">{t.yourDivesHere}</p>
@@ -396,7 +396,7 @@ function AboutSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
 const PRIVACY_CONTACT = "privacy@ghawwas-al-ilm.co.uk";
 
 function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void }) {
-  const { api } = useGame();
+  const { api, settings, updateSettings } = useGame();
   const t = useT();
   return (
     <Sheet open={open} onClose={onClose} title={t.privacy}>
@@ -412,6 +412,7 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
           <p className="sheet-text">{t.privacyStrings}</p>
           <p className="sheet-text">{t.privacyTally}</p>
           <p className="sheet-text">{t.privacyVisits}</p>
+          <Toggle label={t.countMe} hint={t.countMeHint} on={settings.counted} onChange={(on) => updateSettings({ counted: on })} />
           <p className="sheet-text">{t.privacyErrors}</p>
           <p className="sheet-text">{t.privacyContact(<a href={`mailto:${PRIVACY_CONTACT}`}>{PRIVACY_CONTACT}</a>)}</p>
         </>

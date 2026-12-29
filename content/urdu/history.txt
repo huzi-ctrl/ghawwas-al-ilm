@@ -277,7 +277,7 @@ Harun al-Rashid | ہارون الرشید; ہارون | عباسی خلیفہ۔
 Al-Mansur ibn Abi 'Amir | منصور بن ابی عامر; المنصور; ابن ابی عامر | قرطبہ کا سب سے طاقتور حاجب، مگر خلیفہ کبھی نہیں رہا۔
 
 === history-scientists
-prompt: قرونِ وسطیٰ کی اسلامی دنیا کے کسی سائنس دان، طبیب، فلسفی یا سیاح کا نام بتائیں
+prompt: قرونِ وسطیٰ کی اسلامی دنیا کے کسی ایسے شخص کا نام بتائیں جو سائنس، طب، فلسفے یا سیاحت کے لیے مشہور ہو
 stopwords: حکیم, امام, شیخ, علامہ, حافظ, مفتی, مولانا, قاضی
 answers:
 ibn-sina-avicenna | ابن سینا | بو علی سینا; شیخ الرئیس ابن سینا
@@ -907,7 +907,7 @@ Muhammad 'Ali Pasha | محمد علی پاشا; محمد علی | 1805 سے عث
 Ahmad ibn Tulun | احمد بن طولون; ابن طولون | طولونی ریاست (868 تا 905) کا بانی، فاطمیوں سے پہلے۔
 
 === history-institutions
-prompt: پرانی اسلامی ریاست یا معاشرے کے کسی عہدے یا ادارے کا نام بتائیں
+prompt: پرانی اسلامی دنیا کے کسی سرکاری عہدے یا عوامی ادارے کا نام بتائیں (جیسے مفتی یا مدرسہ)
 answers:
 caliph | خلیفہ
 sultan | سلطان | سلطنت
@@ -4818,3 +4818,67 @@ near:
 Al-Muqaddimah | مقدمہ ابن خلدون; المقدمہ | ابن خلدون کا تاریخ کا مقدمہ؛ یہاں تاریخ شمار نہیں
 Kitab al-'Ashr Maqalat fi al-'Ayn | العشر مقالات فی العین | حنین بن اسحاق کی، جو عیسائی تھے
 Dalalat al-Ha'irin | دلالۃ الحائرین | ابن میمون کی، جو یہودی عالم تھے
+
+=== history-converts
+prompt: 1800 کے بعد پیدا ہونے والی کوئی مشہور شخصیت بتائیں جس نے اسلام قبول کیا
+stopwords: محترمہ, ڈاکٹر, سر
+answers:
+malcolm-x | میلکم ایکس | مالکم ایکس
+muhammad-ali | محمد علی | محمد علی کلے
+yusuf-islam | یوسف اسلام | کیٹ اسٹیونز
+mike-tyson | مائیک ٹائسن
+kareem-abdul-jabbar | کریم عبدالجبار
+muhammad-asad | محمد اسد | لیوپولڈ ویس
+marmaduke-pickthall | مارماڈیوک پکتھال | پکتھال
+paul-pogba | پال پوگبا
+franck-ribery | فرینک ریبیری
+mohammad-yousuf | محمد یوسف | یوسف یوحنا
+a-r-rahman | اے آر رحمان
+maryam-jameelah | مریم جمیلہ
+yvonne-ridley | ایوان ریڈلی | ایوون رڈلی
+yusuf-estes | یوسف ایسٹس
+hamza-yusuf | حمزہ یوسف
+roger-garaudy | روجر گارودی
+martin-lings | مارٹن لنگز | ابوبکر سراج الدین
+murad-hofmann | مراد ہوفمین
+nicolas-anelka | نکولس انیلکا
+eric-abidal | ایرک ابیدال
+sonny-bill-williams | سونی بل ولیمز
+dave-chappelle | ڈیو شاپیل
+jermaine-jackson | جرمین جیکسن
+abdullah-quilliam | عبداللہ کوئلیم
+keith-ellison | کیتھ ایلیسن
+lauren-booth | لورین بوتھ
+mahmoud-abdul-rauf | محمود عبدالرؤف
+bilal-philips | بلال فلپس
+gai-eaton | گائی ایٹن
+rene-guenon | رینے گینوں | عبدالواحد یحییٰ
+evelyn-cobbold | ایولین کوبولڈ
+lord-headley | لارڈ ہیڈلے
+etienne-dinet | ایتین دینے | ناصر الدین دینیہ
+isabelle-eberhardt | ازابیل ایبرہارٹ
+kristiane-backer | کرسٹیانے بیکر
+aisha-bewley | عائشہ بیولی
+philippe-grenier | فلپ گرینیئر
+ingrid-mattson | انگرڈ میٹسن
+timothy-winter | عبدالحکیم مراد | ٹموتھی ونٹر
+arnoud-van-doorn | ارنود وان ڈورن
+omar-bongo | عمر بونگو
+ahmad-faris-al-shidyaq | احمد فارس شدیاق
+aminah-assilmi | امینہ السلمی
+joram-van-klaveren | جورم وان کلیورن
+titus-burckhardt | ٹائٹس برکھارڈٹ
+knud-holmboe | کنود ہولمبو
+umar-rolf-von-ehrenfels | عمر رولف ایرنفیلز
+gyula-germanus | عبدالکریم جرمانوس
+ivan-agueli | ایوان آگیلی
+david-benjamin-keldani | عبدالاحد داؤد
+archibald-hamilton | آرچیبالڈ ہملٹن
+frederic-kanoute | فریڈرک کانوتے
+t-b-irving | ٹی بی ارونگ
+mohammed-knut-bernstrom | محمد کنوت برنسٹروم
+fatima-cates | فاطمہ کیٹس
+alexander-russell-webb | الیگزینڈر رسل ویب
+fatima-grimm | فاطمہ گریم
+jules-gervais-courtellemont | ژول ژرویہ کورتلموں
+carl-eduard-hammerschmidt | کارل ایڈورڈ ہیمرشمٹ

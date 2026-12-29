@@ -590,6 +590,54 @@ describe("reviewing at scale", () => {
   });
 });
 
+describe("reviewing question by question", () => {
+  const admin = { token: ADMIN };
+  const reciters = () => getQuestion("quran-reciters")!;
+  const choose = (answerId: string, level: unknown, id = "quran-reciters") => call("POST", `/api/admin/questions/${id}/level`, { answerId, level, reviewer: "Aisha" }, admin);
+
+  it("is for reviewers only", async () => {
+    expect((await call("GET", "/api/admin/questions")).status).toBe(401);
+    expect((await call("GET", "/api/admin/questions/quran-reciters")).status).toBe(401);
+    expect((await call("POST", "/api/admin/questions/quran-reciters/level", { answerId: "warsh", level: 1 })).status).toBe(401);
+  });
+
+  it("keeps a chosen level for the export, and leaves the game's level alone", async () => {
+    const warsh = reciters().answers.find((a) => a.id === "warsh")!;
+    const level = warsh.level === 6 ? 5 : warsh.level + 1;
+    const change = { answerId: "warsh", level, from: warsh.level };
+    expect((await choose("warsh", level)).body).toEqual({ ok: true, change });
+    expect((await call("GET", "/api/admin/questions/quran-reciters", undefined, admin)).body.levels).toEqual([change]);
+    expect((await call("GET", "/api/admin/questions", undefined, admin)).body.questions).toEqual({ "quran-reciters": { archive: {}, levels: [change] } });
+    expect((await call("GET", "/api/admin/export", undefined, admin)).body.questions["quran-reciters"].levels).toEqual([change]);
+    expect((await call("GET", "/api/answers?q=quran-reciters")).body.questions["quran-reciters"].answers).toEqual([]);
+    expect(db.raw.prepare("SELECT changed_by FROM level_changes").get()).toEqual({ changed_by: "Aisha" });
+    // The list's own level again: nothing is waiting any more.
+    expect((await choose("warsh", warsh.level)).body).toEqual({ ok: true, change: null });
+    expect((await call("GET", "/api/admin/questions", undefined, admin)).body.questions).toEqual({});
+  });
+
+  it("refuses unknown questions and answers, and levels outside 1 to 6", async () => {
+    expect((await choose("warsh", 1, "no-such-question")).status).toBe(404);
+    expect((await choose("nobody", 1)).status).toBe(400);
+    for (const level of [0, 7, "3", null]) expect((await choose("warsh", level)).status).toBe(400);
+  });
+
+  it("gives every checked answer of one question, and changes the level of an accepted one at once", async () => {
+    const verifier = fakeVerifier(verdict({ canonical: "Rahmat al-Ummah", familiarity: 4 }), verdict({ verdict: "incorrect", reason: "Not a book." }));
+    await call("POST", "/api/check", { questionId: "books-fiqh", answer: "Rahmat al-Ummah" }, { deps: deps(verifier) });
+    await call("POST", "/api/check", { questionId: "books-fiqh", answer: "Zzz qqq" }, { deps: deps(verifier) });
+    const { answers } = (await call("GET", "/api/admin/questions/books-fiqh", undefined, admin)).body;
+    expect(answers.map((a: any) => a.status).sort()).toEqual(["ai_accepted", "ai_rejected"]);
+    const accepted = answers.find((a: any) => a.status === "ai_accepted");
+    const rejected = answers.find((a: any) => a.status === "ai_rejected");
+    const r = await call("POST", `/api/admin/answers/${accepted.id}`, { action: "level", level: 2 }, admin);
+    expect(r.body.answer).toMatchObject({ status: "ai_accepted", level: 2, canonical: "Rahmat al-Ummah" });
+    expect((await call("GET", "/api/answers?q=books-fiqh")).body.questions["books-fiqh"].answers[0].level).toBe(2);
+    expect((await call("POST", `/api/admin/answers/${rejected.id}`, { action: "level", level: 2 }, admin)).status).toBe(409);
+    expect((await call("POST", `/api/admin/answers/${accepted.id}`, { action: "level", level: 9 }, admin)).status).toBe(400);
+  });
+});
+
 describe("errors from players' browsers", () => {
   it("logs the error and the page's path only, and stops logging a flood", async () => {
     const logged: string[] = [];
@@ -630,6 +678,56 @@ describe("visitors and players", () => {
       expect((await count("2026-12-20", bad)).status).toBe(400);
     }
     expect((await call("GET", "/api/admin/stats")).status).toBe(401);
+  });
+});
+
+describe("players who come back", () => {
+  const send = (day: string, body: unknown) => call("POST", "/api/count", body, { deps: { ...deps(), now: () => new Date(`${day}T12:00:00Z`) } });
+  const stats = async (day: string) => (await call("GET", "/api/admin/stats", undefined, { token: ADMIN, deps: { ...deps(), now: () => new Date(`${day}T12:00:00Z`) } })).body.visitors;
+  const back = (days: number, sinceFirst: number, sinceLast: number) => ({ event: "play", days, first: false, sinceFirst, sinceLast });
+
+  it("counts returns by the day of first play, and says nothing before the day is over", async () => {
+    // Four new players on the 20th; an old player whose first day is unknown plays too.
+    for (let i = 0; i < 4; i++) await send("2026-12-20", { event: "play", days: 1, first: true });
+    await send("2026-12-20", { event: "play", days: 5, first: false, sinceLast: 1 });
+    // A comes back on days 1, 3 and 7; B on day 3 only; C on day 5; D never.
+    await send("2026-12-21", back(2, 1, 1));
+    await send("2026-12-23", back(3, 3, 2));
+    await send("2026-12-23", back(2, 3, 3));
+    await send("2026-12-25", back(2, 5, 5));
+    await send("2026-12-27", back(4, 7, 4));
+    const { retention } = await stats("2026-12-28");
+    expect(retention.since).toBe("2026-12-20");
+    expect(retention.cohorts).toEqual([{ day: "2026-12-20", players: 4, day1: 1, day3: 2, day7: 1, within7: 3 }]);
+    expect(retention.overall.day3).toEqual({ of: 4, back: 2 });
+    // Last played on the 20th: the old player and D. On the 23rd both came back after a break.
+    expect(retention.days.find((d: { day: string }) => d.day === "2026-12-20")).toEqual({ day: "2026-12-20", afterBreak: 0, notSince: 2 });
+    expect(retention.days.find((d: { day: string }) => d.day === "2026-12-23")).toEqual({ day: "2026-12-23", afterBreak: 2, notSince: 1 });
+    expect((await stats("2026-12-23")).retention.cohorts[0]).toMatchObject({ day1: 1, day3: null, day7: null, within7: null });
+  });
+
+  it("counts daily dives begun and finished, easy ones apart, only on their day", async () => {
+    await send("2026-12-16", { event: "start", dive: 3, easy: false });
+    await send("2026-12-16", { event: "start", dive: 3, easy: false });
+    await send("2026-12-16", { event: "start", dive: 3, easy: true });
+    expect((await send("2026-12-17", { event: "finish", dive: 3, easy: false })).status).toBe(200);
+    expect((await send("2026-12-18", { event: "finish", dive: 3, easy: false })).status).toBe(409);
+    expect((await send("2026-12-16", { event: "start", dive: 4, easy: false })).status).toBe(409);
+    expect((await stats("2026-12-18")).dives).toEqual([{ dive: 3, day: "2026-12-16", started: 2, finished: 1, easyStarted: 1, easyFinished: 0 }]);
+  });
+
+  it("refuses numbers that cannot be", async () => {
+    for (const bad of [
+      { event: "play", days: 1, first: true, sinceFirst: 1 },
+      { event: "visit", days: 2, first: false, sinceLast: 1 },
+      back(2, 1, 2),
+      back(5, 2, 1),
+      back(2, 1, 0),
+      { event: "start", dive: 3 },
+      { event: "finish", dive: 0, easy: false },
+    ]) {
+      expect((await send("2026-12-16", bad)).status).toBe(400);
+    }
   });
 });
 

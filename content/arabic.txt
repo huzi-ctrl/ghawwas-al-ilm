@@ -1093,10 +1093,11 @@ near:
 Nathr | Nathr is prose, the opposite of verse: it has no metre, so it is not a term of prosody. | Prose; النثر |  | النثر ضد الشعر: لا وزن له، فليس من مصطلحات العروض.
 
 === arabic-poets
-prompt: Name a poet who wrote in Arabic
-ar: اذكر شاعرًا نظم بالعربية
+prompt: Name a poet, or a scholar known for a poem, in Arabic (a poem is verse with a metre)
+ar: اذكر شاعرًا، أو عالمًا اشتهر بقصيدة، بالعربية (القصيدة كلام موزون على أوزان الشعر)
 difficulty: medium
 source: Ibn Qutaybah, al-Shi'r wa al-Shu'ara'; Abu al-Faraj al-Isfahani, Kitab al-Aghani; standard literary histories
+note: A poem is verse with a metre: classical rhymed verse, modern free verse (shi'r al-taf'ilah) and teaching poems such as Alfiyyat Ibn Malik all count; prose and rhymed prose (saj') do not. The poet may be of any people, but the poetry must be in Arabic. A scholar counts only if one of his or her poems, or a diwan, is well known; having written a few lines is not enough.
 answers:
 level: 1
 Al-Mutanabbi | المتنبي | Mutanabbi | Abbasid poet (d. 965 CE)
@@ -1124,10 +1125,10 @@ Al-Nabighah al-Dhubyani | النابغة الذبياني | Nabigha | Pre-Islami
 Majnun Layla | مجنون ليلى | Qays ibn al-Mulawwah; Majnun | Umayyad love poet
 Khalil Mutran | خليل مطران |  | "Poet of the two lands"
 Khalil Gibran | جبران خليل جبران | Gibran; Jibran Khalil Jibran; Kahlil Gibran | Lebanese writer in Arabic and English
-Abu Firas al-Hamdani | أبو فراس الحمداني | Abu Firas | Hamdanid poet and prince
-Abu Tammam | أبو تمام | Abu Tammam | Abbasid poet and compiler of al-Hamasah
 Abu al-'Atahiyah | أبو العتاهية | Abul Atahiya | Abbasid poet of asceticism
+Abu Tammam | أبو تمام | Abu Tammam | Abbasid poet and compiler of al-Hamasah
 Al-Buhturi | البحتري | Buhturi | Abbasid poet
+Abu Firas al-Hamdani | أبو فراس الحمداني | Abu Firas | Hamdanid poet and prince
 Ibn Zaydun | ابن زيدون | Ibn Zaidun | Andalusi poet
 level: 4
 Al-Harith ibn Hillizah | الحارث بن حلزة | Harith ibn Hilliza | Pre-Islamic poet of the Mu'allaqat
@@ -1154,6 +1155,7 @@ Al-Muhalhil | المهلهل بن ربيعة | Muhalhil ibn Rabiah; Al-Zir Salim
 Ilya Abu Madi | إيليا أبو ماضي | Elia Abu Madi
 Fadwa Tuqan | فدوى طوقان |  | A Palestinian woman poet
 Samih al-Qasim | سميح القاسم |  | Palestinian poet
+Ibn Abi Dawud | ابن أبي داود | Abu Bakr ibn Abi Dawud; Ibn Abu Dawood | Author of al-Ha'iyyah, a poem on creed (d. 316) | Al-Dhahabi, al-'Uluw lil-'Aliyy al-Ghaffar
 Ibn al-Farid | ابن الفارض | Ibn Farid | Sufi poet of Cairo
 level: 5
 Ibn Nubatah al-Misri | ابن نباتة المصري |  | (d. 768)
@@ -1214,6 +1216,14 @@ Ibn al-Bawwab | ابن البواب | Ibn Bawwab | Calligrapher of Baghdad (d. 1
 Nabataean script | الخط النبطي | Nabati; Nabataean | The older script that Arabic writing grew from
 Muallah | المعلى | Mualla | A modern Iranian style
 Siyaqat | خط السياقة | Siyakat | The script of Ottoman account books
+Foliated Kufic | الكوفي المورق | Floriated Kufic; Leafy Kufic | Kufic with leaves growing from the letters | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Andalusi script | الخط الأندلسي | Andalusi; Andalusian | The fine script of Muslim Spain | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Eastern Kufic | الكوفي المشرقي | Persian Kufic; Broken Kufic | The slanting Kufic of Iran and beyond | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Hassan Massoudy | حسن المسعود | Hassan Massoudi; Massoudy | Iraqi calligrapher in Paris, born 1944 | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Sadequain | صادقين | Sadiqain; Sadequain Naqqash | Pakistani painter and calligrapher (d. 1987) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Shafiq al-Zaman | شفيق الزمان | Shafiq uz Zaman; Shafiq-uz-Zaman | Pakistani calligrapher of the Prophet's Mosque ﷺ | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Mohamed Zakariya | محمد زكريا | Muhammad Zakariya; Zakariya | American calligrapher; wrote the "Eid Greetings" stamp | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Hasan Çelebi | حسن جلبي | Hasan Celebi; Hassan Chalabi | Turkish master of thuluth and naskh, a student of Hamid Aytaç | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
 level: 5
 Bihari | البهاري | Bihari | A script of medieval India
 Sudani | السوداني | Sudani | A script of West Africa
@@ -1230,6 +1240,24 @@ Zuhdi Effendi | عبد الله زهدي | Abdullah Zuhdi | Wrote the inscriptio
 Seyyid Kasim Gubari | قاسم غباري | Kasim Gubari
 Mehmed Es'ad Yesari | محمد أسعد اليساري | Yesari | Ottoman master of nasta'liq, who wrote with his left hand
 Muhammad Husayn Kashmiri | محمد حسين الكشميري | Zarrin Qalam | Akbar's calligrapher, "Golden Pen"
+Qayrawani script | الخط القيرواني | Qayrawani; Kairouani | The early script of Kairouan | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Knotted Kufic | الكوفي المضفور | Plaited Kufic; Interlaced Kufic | Kufic with its tall letters plaited | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Mujawhar | المجوهر | Mujawhar Maghribi | The quick Maghribi hand of letters and decrees | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Mabsut Maghribi | المبسوط المغربي | Mabsut | The rounded Maghribi hand for Qur'ans | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Sayyid Ibrahim | سيد إبراهيم | Sayed Ibrahim | Egyptian calligrapher (d. 1994) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Muhammad Badawi al-Dirani | بدوي الديراني | Badawi al-Dirani; Badawi Dirani | Calligrapher of Damascus (d. 1967) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Nafees al-Husayni | نفيس الحسيني | Syed Nafees al-Hussaini; Nafees Shah; Nafis al-Husayni | Pakistani master of nasta'liq (d. 2008) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Necmeddin Okyay | نجم الدين أوقياي | Necmettin Okyay; Najm al-Din Okyay | Turkish calligrapher and master of marbled paper (d. 1976) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Halim Özyazıcı | حليم أوزيازجي | Mustafa Halim Ozyazici; Halim Effendi; Halim Ozyazici | Turkish calligrapher (d. 1964) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Mahmud Celaleddin | محمود جلال الدين | Mahmud Jalal al-Din; Mahmud Celaleddin Efendi | Ottoman calligrapher (d. 1829), husband of Esma Ibret | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Esma İbret | أسماء عبرت | Esma Ibret Hanim; Asma Ibrat | Ottoman woman calligrapher | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Sultan 'Ali Mashhadi | سلطان علي المشهدي | Sultan Ali Mashhadi | Master of nasta'liq at Herat (d. 1520) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Mir 'Ali Haravi | مير علي الهروي | Mir Ali Heravi; Mir Ali Harawi | Master of nasta'liq (d. c. 1544) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+'Ali Riza 'Abbasi | علي رضا عباسي | Ali Reza Abbasi | Calligrapher of Shah 'Abbas at Isfahan | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Darwish 'Abd al-Majid Taliqani | درويش عبد المجيد الطالقاني | Darvish Abdolmajid Taleqani; Abd al-Majid Taliqani | The great master of shikasta (d. 1771) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Mirza Riza Kalhur | ميرزا رضا كلهر | Mirza Reza Kalhor; Kalhor | Qajar master of nasta'liq (d. 1892) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Shuhdah al-Katibah | شهدة الكاتبة | Shuhda al-Katiba; Shuhdah bint al-Ibari | Woman scholar and calligrapher of Baghdad (d. 574 AH) | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
+Arghun al-Kamili | أرغون الكاملي | Arghun Kamili | Student in the school of Yaqut, at Baghdad | Check in: Sheila Blair, Islamic Calligraphy; Uğur Derman, Letters in Gold; Encyclopaedia of Islam, Khatt
 level: 6
 Mir 'Ali Tabrizi | مير علي التبريزي | Mir Ali | Credited with shaping Nasta'liq (fl. 14th century)
 Mir 'Imad | مير عماد الحسني | Mir Emad | Master of Nasta'liq (d. 1615 CE)
@@ -5223,3 +5251,565 @@ near:
 He | Say it in Arabic. |  |  | اذكر الكلمة بالعربية.
 Fi | A preposition, not a pronoun. | Fee |  | حرف جر، لا ضمير.
 Hal | A question particle (harf), not a noun or pronoun. |  |  | حرف استفهام، لا اسم ولا ضمير.
+
+=== arabic-malay-words
+prompt: Name a Malay or Indonesian word that comes from Arabic (like dunia, "world")
+ar: اذكر كلمة ملايوية أو إندونيسية أصلها عربي (مثل dunia من «دنيا»)
+difficulty: medium
+source: List of loanwords in Indonesian (from Arabic), en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian
+note: Spellings differ a little between Malaysia and Indonesia.
+stopwords: word
+answers:
+level: 1
+kitab | كتاب |  | From كتاب: book
+dunia | دنيا |  | From دنيا: world
+masjid | مسجد |  | From مسجد: mosque
+selamat | سلامة | slamat | From سلامة: safe; used in greetings
+doa | دعاء | do'a; dua | From دعاء: supplication
+halal | حلال |  | From حلال: lawful
+level: 2
+sabar | صبر |  | From صبر: patient
+ilmu | علم | ilmu pengetahuan | From علم: knowledge
+hukum | حكم | hukom | From حكم: law
+akhirat | آخرة |  | From آخرة: the Hereafter
+zaman | زمن | jaman | From زمن: era, time
+waktu | وقت | waktu solat | From وقت: time
+hadiah | هدية |  | From هدية: gift
+nabi | نبي |  | From نبي: prophet
+salat | صلاة | solat; shalat; sholat | From صلاة: prayer
+haram | حرام |  | From حرام: forbidden
+kursi | كرسي | kerusi | From كرسي: chair
+sedekah | صدقة | sedekah jariah | From صدقة: charity
+Jumat | الجمعة | Jumaat; Jum'at | From الجمعة: Friday
+sultan | سلطان |  | From سلطان: king
+level: 3
+adat | عادة |  | From عادة: custom
+akal | عقل |  | From عقل: reason
+akhir | آخر |  | From آخر: end
+akhlak | أخلاق |  | From أخلاق: character
+alam | عالم |  | From عالم: nature, world
+aljabar | الجبر | algebra | From الجبر: algebra
+aman | أمان |  | From أمان: safe
+asal | أصل |  | From أصل: origin
+awal | أول |  | From أول: beginning
+badan | بدن |  | From بدن: body
+berkat | بركة | berkah | From بركة: blessing
+daftar | دفتر |  | From دفتر: list
+fajar | فجر |  | From فجر: dawn
+faedah | فائدة | faidah | From فائدة: benefit
+fakir | فقير | faqir | From فقير: poor person
+hewan | حيوان | haiwan | From حيوان: animal
+hikmah | حكمة | hikmat | From حكمة: wisdom
+huruf | حروف |  | From حروف: letter of the alphabet
+ijazah | إجازة |  | From إجازة: diploma
+ikhlas | إخلاص |  | From إخلاص: sincere
+izin | إذن | ijin | From إذن: permission
+jawab | جواب |  | From جواب: answer
+kabar | خبر | khabar | From خبر: news
+kertas | قرطاس |  | From قرطاس: paper
+makna | معنى |  | From معنى: meaning
+malaikat | ملائكة |  | From ملائكة: angel
+miskin | مسكين |  | From مسكين: poor
+musim | موسم |  | From موسم: season
+nasihat | نصيحة | nasehat | From نصيحة: advice
+nikah | نكاح |  | From نكاح: to marry
+rahmat | رحمة |  | From رحمة: mercy, blessing
+rakyat | رعية |  | From رعية: people, citizens
+rasul | رسول |  | From رسول: messenger
+Sabtu | السبت |  | From السبت: Saturday
+sahabat | صحابة |  | From صحابة: close friend
+sehat | صحة | sihat | From صحة: healthy
+soal | سؤال |  | From سؤال: question
+zakat | زكاة |  | From زكاة: alms
+level: 4
+abdi | عبد |  | From عبد: servant
+adab | أدب |  | From أدب: good manners
+ahad | الأحد |  | From الأحد: Sunday
+ajaib | عجائب |  | From عجائب: magical
+ajal | أجل |  | From أجل: death
+amal | عمل |  | From عمل: good deed
+asas | أساس |  | From أساس: foundation
+asli | أصلي |  | From أصلي: original
+batin | بطن |  | From بطن: inner self
+daerah | دائرة |  | From دائرة: district
+derajat | درجة | darjat | From درجة: degree
+hafal | حفظ | hafaz | From حفظ: to memorise
+hak | حق |  | From حق: right
+hakim | حاكم |  | From حاكم: judge
+istirahat | استراحة |  | From استراحة: rest
+jadwal | جدول | jadual | From جدول: schedule
+jenazah | جنازة |  | From جنازة: corpse
+Kamis | الخميس | Khamis | From الخميس: Thursday
+kamus | قاموس |  | From قاموس: dictionary
+khusus | خصوص |  | From خصوص: special
+kuliah | كلية |  | From كلية: lecture
+lahir | ظاهر |  | From ظاهر: born; outward
+lezat | لذة | lazat | From لذة: delicious
+maaf | معاف |  | From معاف: sorry
+majelis | مجلس | majlis | From مجلس: council
+makhluk | مخلوق |  | From مخلوق: creature
+masalah | مسألة |  | From مسألة: problem
+menara | منارة |  | From منارة: tower
+mungkin | ممكن |  | From ممكن: maybe
+nafas | تنفس | napas | From تنفس: breath
+paham | فهم | faham | From فهم: to understand
+pikir | فكر | fikir | From فكر: to think
+Rabu | الأربعاء |  | From الأربعاء: Wednesday
+sebab | سبب |  | From سبب: cause
+Selasa | الثلاثاء |  | From الثلاثاء: Tuesday
+Senin | الإثنين | Isnin | From الإثنين: Monday
+syukur | شكر |  | From شكر: gratitude
+tabib | طبيب |  | From طبيب: healer
+takdir | تقدير |  | From تقدير: destiny
+umum | عموم |  | From عموم: public, common
+umur | عمر |  | From عمر: age
+wajah | وجه |  | From وجه: face
+wajib | واجب |  | From واجب: required
+level: 5
+akad | عقد | aqad | From عقد: contract
+dahsyat | دهشة |  | From دهشة: awesome
+ikrar | إقرار |  | From إقرار: pledge
+istilah | اصطلاح |  | From اصطلاح: term
+kafan | كفن |  | From كفن: shroud
+kaidah | قاعدة |  | From قاعدة: rule
+khayal | خيال |  | From خيال: imagination
+khianat | خيانة |  | From خيانة: betrayal
+korban | قربان |  | From قربان: victim
+mahkamah | محكمة |  | From محكمة: court of law
+maksud | مقصود |  | From مقصود: purpose
+mufakat | موافقة |  | From موافقة: agreement
+mujizat | المعجزات | mukjizat | From المعجزات: miracle
+musyawarah | مشاورة |  | From مشاورة: discussion
+mustahil | مستحيل |  | From مستحيل: impossible
+sabun | صابون |  | From صابون: soap
+serikat | شركة | syarikat | From شركة: company, union
+siasat | سياسة |  | From سياسة: strategy
+sifat | صفة |  | From صفة: quality, trait
+tertib | ترتيب |  | From ترتيب: orderly
+unsur | عنصر |  | From عنصر: element
+yakin | يقين |  | From يقين: certainty
+zamrud | زمرد |  | From زمرد: emerald
+harfiah | حرفية |  | From حرفية: literal
+laskar | العسكر |  | From العسكر: soldier
+mubazir | مبذر |  | From مبذر: wasteful, useless
+level: 6
+muflis | مفلس |  | From مفلس: bankrupt
+petuah | فتوى | fatwa | From فتوى: advice, lesson
+pondok | فندق |  | From فندق: hut, lodge
+salju | ثلج |  | From ثلج: snow
+saraf | صرف |  | From صرف: nerve
+takabur | تكبر |  | From تكبر: arrogant
+
+=== arabic-metals-gems
+prompt: Give the Arabic word for a metal, gem, stone or mineral (like dhahab, gold)
+ar: اذكر بالعربية اسم معدن أو جوهرة أو حجر (مثل الذهب)
+difficulty: medium
+source: Check in: al-Tifashi, Azhar al-Afkar fi Jawahir al-Ahjar; al-Biruni, al-Jamahir fi Ma'rifat al-Jawahir; Hans Wehr
+stopwords: word, stone, hajar, حجر
+answers:
+level: 1
+Dhahab | ذهب | Zahab; Thahab; Dahab | Gold
+Fiddah | فضة | Fidda; Fizza; Fidhah | Silver
+Hadid | حديد | Hadeed | Iron
+Lu'lu' | لؤلؤ | Lulu; Lu'lu; Loulou | Pearl
+level: 2
+Almas | ألماس | Mas; ماس; Almaas; Almaz | Diamond
+Yaqut | ياقوت | Yaqoot; Yakut | Ruby, corundum
+Nuhas | نحاس | Nahas; Nuhaas | Copper
+Zumurrud | زمرد | Zumurud; Zumrud; Zamrud | Emerald
+'Aqiq | عقيق | Aqeeq; Akik; Aqiq | Agate, carnelian
+Marjan | مرجان | Marjaan | Coral
+Milh | ملح | Milah; Malh | Salt
+Turab | تراب | Turaab | Earth, dust
+Fulath | فولاذ | Fulaz; Fuladh; Sulb; صلب | Steel
+level: 3
+Rasas | رصاص | Rasaas; Rassas | Lead
+Zi'baq | زئبق | Zibaq; Zaybaq; Zeebaq | Mercury
+Qasdir | قصدير | Qasdeer; Kasdir | Tin
+Fayruz | فيروز | Fayruzaj; فيروزج; Fairuz; Firuz | Turquoise
+Kibrit | كبريت | Kibreet | Sulphur
+Fahm | فحم | Faham | Coal
+Rukham | رخام | Rukhaam | Marble
+Raml | رمل | Ramal | Sand
+Zujaj | زجاج | Zujaaj; Zajaj | Glass
+Durr | در | Durrah; درة; Dur | Large pearls
+Kuhl | كحل | Kohl; Ithmid; إثمد | Kohl, antimony
+Naft | نفط | Naft oil; Petrol; بترول | Petroleum
+Tin | طين | Teen; Teen clay | Clay
+Barunz | برونز | Bronz | Bronze
+level: 4
+Lazaward | لازورد | Lazuward; Lazward | Lapis lazuli
+Zabarjad | زبرجد | Zabarjud; Zabargad | Peridot, chrysolite
+Sufr | صفر | Shabah; شبه; Nuhas asfar; نحاس أصفر | Brass
+Aluminyum | ألمنيوم | Aluminium in Arabic; Alminyum | Aluminium
+Zink | زنك | Kharsin; خارصين; Tutiya; توتياء | Zinc
+Billawr | بلور | Ballur; Billaur; Bilawr | Rock crystal
+Yaqut azraq | ياقوت أزرق | Al-yaqut al-azraq | Sapphire
+Yashm | يشم | Yashb; يشب; Yashm jade | Jade
+Jibs | جبس | Jiss; جص; Gibs | Gypsum, plaster
+Granit | غرانيت | Jaranit; جرانيت; Sawwan | Granite
+Yuraniyum | يورانيوم | Uranium in Arabic | Uranium
+Blatin | بلاتين | Platin; Platinum in Arabic | Platinum
+Sabaj | سبج | Sabag | Jet, a black stone
+Mughnatis | مغناطيس | Maghnatis; Mighnatis | Magnet, lodestone
+level: 5
+Jaz' | جزع | Jaza | Onyx
+Dahnaj | دهنج | Dihnaj; Malakit; ملاكيت | Malachite
+Zirnikh | زرنيخ | Zarnikh; Zirneekh | Arsenic, orpiment
+Shabb | شب | Shab | Alum
+Bawraq | بورق | Buraq borax; Bawrak | Borax
+Natrun | نطرون | Natroon | Natron
+Talq | طلق | Talk; Talak | Talc, mica
+Amatist | أماتيست | Jamast; جمست; Jamasht | Amethyst
+Bijadi | بجادي | Banafsh; Aqiq ahmar bijadi | Garnet
+level: 6
+Balakhsh | بلخش | Balkhash; Lal; لعل | Spinel, the balas ruby of Badakhshan
+'Ayn al-hirr | عين الهر | Ayn al-hirr; Ayn al-qitt; عين القط | Cat's eye
+Marqashitha | مرقشيثا | Marqashita | Marcasite, pyrite
+Mumiya' | موميا | Mumiya; Mumiyai | Bitumen used as medicine
+
+=== arabic-modern-things
+prompt: Give the Arabic word for a machine, device or modern invention (like sayyarah, a car)
+ar: اذكر بالعربية اسم آلة أو جهاز أو اختراع حديث (مثل سيارة)
+difficulty: medium
+source: The Arabic name of each article on Wikipedia, linked from its English one (en.wikipedia.org)
+note: Words differ between Arab countries; the common written word is given first.
+stopwords: word
+answers:
+level: 1
+Sayyarah | سيارة | Sayyara; Sayara | Car
+Hatif | هاتف | Haatif; Telefon; تليفون; Tilifun | Telephone
+Kumbyutar | كمبيوتر | Computer in Arabic; Kombyuter; Kambyutar | Computer
+level: 2
+Hasub | حاسوب | Hasoob; Haasoob | Computer, the pure Arabic word
+Ta'irah | طائرة | Tayyarah; Tayyara; Taira; Ta'ira; طيارة | Aeroplane
+Qitar | قطار | Qitaar; Gitar train | Train
+Hafilah | حافلة | Hafila; Bas; باص; Otobis; أتوبيس | Bus
+Darrajah | دراجة | Darraja; Daraja bicycle | Bicycle
+Jawwal | جوال | Jawal; Mahmul; محمول; Mubayl; موبايل; Hatif mahmul | Mobile phone
+Tilfaz | تلفاز | Tilifizyun; Televizyon; تلفزيون; Telfaz | Television
+Thallajah | ثلاجة | Thallaja; Thalaja; Barrad; براد | Refrigerator
+Mukayyif | مكيف | Mukayif; Mukayyef; تكييف; Takyif | Air conditioner
+Kahraba' | كهرباء | Kahraba; Kahrabaa | Electricity
+Internet | إنترنت | Intarnat; Shabakah; الشبكة | Internet
+level: 3
+Ghassalah | غسالة | Ghassala; Ghasala | Washing machine
+Kamira | كاميرا | Alat taswir; آلة تصوير | Camera
+Tabi'ah | طابعة | Tabia; Taabi'a; Tabiah | Printer
+Battariyyah | بطارية | Battariya; Batariya | Battery
+Shahinah | شاحنة | Shahina; Shaahina | Lorry
+Mis'ad | مصعد | Misad; Asansir; أسانسير | Lift, elevator
+Tilskub | تلسكوب | Miqrab; مقراب; Telescope in Arabic | Telescope
+Mijhar | مجهر | Mijhaar; Mikruskub; ميكروسكوب | Microscope
+Sarukh | صاروخ | Sarookh; Saroukh | Rocket, missile
+Ghawwasah | غواصة | Ghawwasa; Ghawasa | Submarine
+Miknasah kahraba'iyyah | مكنسة كهربائية | Miknasa kahrabaiyya; Miknasah | Vacuum cleaner
+Barid iliktruni | بريد إلكتروني | Bareed electroni; Barid electroni; Imayl; إيميل | Email
+Mawqi' | موقع ويب | Mawqi; Mawqa'; Mawqi' iliktruni; موقع | Website
+Midhya' | مذياع | Radyu; راديو; Midhya; Radio in Arabic | Radio
+Alah hasibah | آلة حاسبة | Ala hasiba; Hasibah; Alat hasiba | Calculator
+Darrajah nariyyah | دراجة نارية | Darraja nariya; Daraja nariyya | Motorcycle
+Mirwahiyyah | مروحية | Mirwahiya; Hilikubtar; هليكوبتر | Helicopter
+Misbah kahraba'i | مصباح كهربائي | Misbah; Lambah; لمبة; Misbah kahrabai | Electric lamp
+Mirwahah | مروحة | Mirwaha; Marwaha | Fan
+Rubut | روبوت | Robot in Arabic; Insan ali; إنسان آلي | Robot
+Liqah | لقاح | Luqah; Laqah; Laqaah | Vaccine
+Jaridah | جريدة | Jarida; Sahifah; صحيفة; Sahifa | Newspaper
+level: 4
+Lawhat mafatih | لوحة مفاتيح | Lawhat al-mafatih; Loha mafateeh; Lohat mafatih | Keyboard
+Fa'rah | فأرة الحاسوب | Fara computer mouse; Fa'ra; فأرة | Computer mouse
+Shashah | شاشة | Shasha; Shaasha | Screen
+Samma'ah | سماعة | Sammaa; Samma'a; Sama'a | Earphone, receiver
+Mukabbir sawt | مكبر صوت | Mukabbir al-sawt; Mukabir sawt | Loudspeaker
+Mikrufun | ميكروفون | Mikrofon; Laqit sawt | Microphone
+Muharrik | محرك | Muharik; Motor; موتور | Engine
+Muwallid kahraba'i | مولد كهربائي | Muwallid; Mowallid | Electric generator
+Jarrar | جرار | Jarrar zira'i; Traktor; تراكتور | Tractor
+Jarrafah | جرافة | Jarrafa; Bulduzir | Bulldozer
+Qamar istina'i | قمر اصطناعي | Qamar sina'i; قمر صناعي; Qamar sinai | Satellite
+Dhaka' istina'i | ذكاء اصطناعي | Dhaka istinai; Zaka istinai; Al-dhaka' al-istina'i | Artificial intelligence
+Alat khiyatah | آلة خياطة | Ala khiyata; Makinat khiyatah; ماكينة خياطة | Sewing machine
+Alah katibah | آلة كاتبة | Ala katiba | Typewriter
+Kalimat al-sirr | كلمة السر | Kalimat sirr; Kalimat al-murur; كلمة المرور | Password
+Isharah daw'iyyah | إشارة ضوئية | Isharat al-murur; إشارة المرور; Ishara; Ishara dawiya | Traffic light
+Sullam mutaharrik | سلم متحرك | Sullam kahraba'i; سلم كهربائي | Escalator
+Bitaqat i'timan | بطاقة ائتمان | Bitaqat itiman; Bitaqah i'timaniyyah | Credit card
+Ashi''ah siniyyah | أشعة سينية | Ashi'a siniyya; Ashi'ah; أشعة | X-rays
+Midhallat hubut | مظلة هبوط | Mizallat hubut; Parashut; باراشوت; Mazallah | Parachute
+level: 5
+Miqyas hararah | مقياس حرارة | Miqyas al-hararah; Mizan hararah; Tirmumitr; ترمومتر; ميزان حرارة | Thermometer
+Lu'bat fidyu | لعبة فيديو | Lubat video; Lu'bat video | Video game
+Lawh shamsi | لوح شمسي | Alwah shamsiyyah; ألواح شمسية; Khaliyyah shamsiyyah | Solar panel
+Tiba'ah thulathiyyat al-ab'ad | طباعة ثلاثية الأبعاد | Tibaa thulathiyat al-abaad | 3D printing
+Ta'irah musayyarah | طائرة مسيرة | Musayyarah; Musayyara; درون; Ta'irah bidun tayyar | Drone
+Sayyarah kahraba'iyyah | سيارة كهربائية | Sayyara kahrabaiyya | Electric car
+Wasa'il al-tawasul al-ijtima'i | وسائل التواصل الاجتماعي | Wasail tawasul; Al-tawasul al-ijtimai | Social media
+level: 6
+Mu'inah sam'iyyah | معينة سمعية | Muinah samiyyah; Muina samiyya | Hearing aid
+Rammaz qudbani | رماز قضباني | Barkud; باركود; Rammaz | Barcode
+Furn al-amwaj al-sughra | فرن الأمواج الصغرية | Mikruwif; ميكروويف; Furn mikruwif | Microwave oven
+
+=== arabic-shapes-maths
+prompt: Give an Arabic word for a shape, or a word used in arithmetic, algebra or geometry (like da'irah, a circle)
+ar: اذكر بالعربية اسم شكل هندسي أو كلمة من الحساب أو الجبر أو الهندسة (مثل دائرة)
+difficulty: medium
+source: The Arabic name of each article on Wikipedia, linked from its English one (en.wikipedia.org)
+stopwords: word
+answers:
+level: 1
+Da'irah | دائرة | Daira; Da'ira; Dairah | Circle
+Muthallath | مثلث | Musallas; Muthalath | Triangle
+Murabba' | مربع | Murabba; Muraba | Square
+Al-Jabr | الجبر | Jabr; Aljabr | Algebra
+Sifr | صفر | Sifir; Cifr | Zero
+level: 2
+Handasah | هندسة | Handasa; Hindasa | Geometry
+Mustatil | مستطيل | Mustateel | Rectangle
+Khatt | خط | Khat; Khatt mustaqim; مستقيم | Line
+Nuqtah | نقطة | Nuqta; Nokta | Point
+Kurah | كرة | Kura; Kurrah | Sphere, ball
+Zawiyah | زاوية | Zawiya; Zaawiya | Angle
+'Adad | عدد | Adad; Adaad | Number
+Jam' | جمع | Jam; Jama'; Jama | Addition
+Darb | ضرب | Zarb; Dharb | Multiplication
+Hisab | حساب | Hisaab; Hesab | Arithmetic
+level: 3
+Riyadiyyat | رياضيات | Riyadiyat; Riyadhiyat | Mathematics
+Tarh | طرح | Tarah | Subtraction
+Qismah | قسمة | Qisma; Taqsim; تقسيم | Division
+Kasr | كسر | Kasar | Fraction
+Misahah | مساحة | Masaha; Misaha; Masahah | Area
+Hajm | حجم | Hajam; Hajem | Volume, size
+Haram | هرم | Harem; Ahram | Pyramid
+Muka''ab | مكعب | Mukaab; Muka'ab; Mukaaab | Cube
+Mu'adalah | معادلة | Muadala; Mu'adala | Equation
+Qutr | قطر | Qutur | Diameter
+Majmu' | مجموع | Majmu; Majmoo | Sum, total
+Mi'ah | مئة | Miah; Mia; Hundred | One hundred
+Hilal | هلال | Hilaal | Crescent
+Najmah | نجمة | Najma | Star shape
+level: 4
+Nisf al-qutr | نصف القطر | Nisf qutr; Nisf kutr | Radius
+Muhit | محيط | Muheet; Mohit | Perimeter, circumference
+Makhrut | مخروط | Makhroot | Cone
+Ustuwanah | أسطوانة | Ustuwana; Istiwanah | Cylinder
+Mudalla' | مضلع | Mudalla; Mudala | Polygon
+Dil' | ضلع | Dila; Dhil'; Dila' | Side of a shape
+Khumasi | خماسي الأضلاع | Mukhammas; مخمس; Khumasi al-adla' | Pentagon
+Sudasi | سداسي الأضلاع | Musaddas; مسدس; Sudasi al-adla' | Hexagon
+Muthamman | مثمن | Musamman; Thumani | Octagon
+Nisbah | نسبة | Nisba | Ratio
+Nisbah mi'awiyyah | نسبة مئوية | Nisba miawiya; Bi al-mi'ah; Fil miyah | Percentage
+Jadhr | جذر | Jazr; Jadhar; Jadhr tarbi'i; جذر تربيعي | Root, square root
+Burhan | برهان | Burhaan | Proof
+Hisab al-muthallathat | حساب المثلثات | Hisab al-muthallathaat; علم المثلثات | Trigonometry
+Zawiyah qa'imah | زاوية قائمة | Zawiya qaima; Zawiya qa'ima | Right angle
+Ihsa' | إحصاء | Ihsa; Ihsaa | Statistics
+Ihtimal | احتمال | Ihtimaal | Probability
+Majmu'ah | مجموعة | Majmua; Majmu'a | Set, group
+'Adad awwali | عدد أولي | Adad awwali; Adad awali | Prime number
+Mutasawi | متساو | Yusawi; يساوي; Musawi | Equal
+level: 5
+Shibh munharif | شبه منحرف | Shibh munharaf | Trapezium
+Mutawazi al-adla' | متوازي الأضلاع | Mutawazi adla; Mutawazi al-adlaa | Parallelogram
+Mu'ayyan | معين | Muayyan | Rhombus
+Watar | وتر | Watr of a triangle | Hypotenuse, chord
+La nihayah | لانهاية | Ma la nihayah; ما لا نهاية; La nihaya | Infinity
+Tanazur | تناظر | Tanaazur; Tamathul | Symmetry
+Dallah | دالة | Dalla; Daallah | Function
+Masfufah | مصفوفة | Masfufa; Masfoofa | Matrix
+Muttajih | متجه | Mutajih; Mutajjih | Vector
+Mubarhanah | مبرهنة | Mubarhana; Nazariyyah; نظرية | Theorem
+Mushtaqq | مشتق | Mushtaq derivative | Derivative
+Takamul | تكامل | Takaamul | Integration
+Uss | أس | Us; Raf' ussi; رفع أسي | Exponent, power
+Lugharitm | لوغاريتم | Lughartim; لغارتم; Logarithm in Arabic | Logarithm
+level: 6
+Qat' naqis | قطع ناقص | Qat naqis; Qata naqis | Ellipse
+Qat' mukafi' | قطع مكافئ | Qat mukafi; Qata mukafi | Parabola
+Mawshur | موشور | Manshur; منشور; Mawshoor | Prism
+Musabba' | مسبع | Musabba; Suba'i al-adla' | Heptagon
+
+=== arabic-sports-games
+prompt: Give the Arabic name of a sport or a game, or a word used in one (like kurat al-qadam, football)
+ar: اذكر بالعربية اسم رياضة أو لعبة، أو كلمة تُستعمل فيها (مثل كرة القدم)
+difficulty: medium
+source: The Arabic name of each article on Wikipedia, linked from its English one (en.wikipedia.org)
+stopwords: word, riyadah, رياضة, لعبة
+answers:
+level: 1
+Kurat al-qadam | كرة القدم | Kurat al qadam; Kura al-qadam; Kurat qadam | Football
+Kurat al-sallah | كرة السلة | Kurat as-salla; Kurat salla; Kurat al-salla | Basketball
+Sibahah | سباحة | Sibaha; Sebaha; Sabaha | Swimming
+Kurah | كرة | Kura; Koora; Kora | Ball
+level: 2
+Al-Kurah al-ta'irah | الكرة الطائرة | Kurat al-ta'irah; Kura taira; Al-kura at-ta'ira | Volleyball
+Shatranj | شطرنج | Shitranj; Shatranc | Chess
+Rimayah | رماية | Rimaya; Ramaya | Shooting, archery
+Furusiyyah | فروسية | Furusiya; Rukub al-khayl; ركوب الخيل | Horse riding
+Musabaqah | مسابقة | Musabaqa | Competition
+Sibaq | سباق | Sibaaq | Race
+Mal'ab | ملعب | Malab; Mal'aab | Pitch, stadium
+La'ib | لاعب | Laib; Laa'ib | Player
+Fariq | فريق | Fareeq; Farik | Team
+Hadaf | هدف | Gol; جول; Hadaf goal | Goal
+Mulakamah | ملاكمة | Malakama; Mulakama | Boxing
+Musara'ah | مصارعة | Musaraa; Musara'a | Wrestling
+Tinis | تنس | Tennis in Arabic; Kurat al-madrab; كرة المضرب | Tennis
+Kriket | كريكت | Cricket in Arabic; Krikit | Cricket
+Sayd al-samak | صيد السمك | Sayd samak; Sayd al-asmak; صيد الأسماك | Fishing
+Sayd | صيد | Said hunting; Qans; قنص | Hunting
+Rakd | ركض | Jary; جري; Rakdh | Running
+Mashy | مشي | Mashi; Mashee | Walking
+level: 3
+Kurat al-yad | كرة اليد | Kurat yad | Handball
+Kurat al-tawilah | كرة الطاولة | Kurat tawila; Tinis al-tawilah; تنس الطاولة | Table tennis
+Sibaq al-khayl | سباق الخيل | Sibaq khayl | Horse racing
+Sibaq al-hijn | سباق الهجن | Sibaq al-ibil; Sibaq hijn | Camel racing
+Ghaws | غوص | Ghows; Ghaus | Diving
+Hakam | حكم | Hakam referee | Referee
+Haris al-marma | حارس المرمى | Haris marma; Haaris al-marma | Goalkeeper
+Ka's | كأس | Kas; Kaas; Kass | Cup, trophy
+Mudarrib | مدرب | Mudarib | Coach, trainer
+Tamrin | تمرين | Tamreen; Tadrib; تدريب | Exercise, training
+Mubarah | مباراة | Mubara; Mubaraah | Match
+Jumbaz | جمباز | Jimnaz; Gumbaz | Gymnastics
+Rukub al-darrajat | ركوب الدراجات | Rukub al-darajat | Cycling
+Tasalluq al-jibal | تسلق الجبال | Tasalluq; Tasaluq al-jibal | Mountain climbing
+Urjuhah | أرجوحة | Urjuha; Marjuhah; مرجوحة | Swing
+Tayyarat waraq | طيارة ورق | Ta'irah waraqiyyah; طائرة ورقية; Tayara waraq | Kite
+Raf' al-athqal | رفع الأثقال | Raf athqal; Rafa al-athqal | Weightlifting
+Al-Al'ab al-ulimbiyyah | الألعاب الأولمبية | Alab olimbiyya; Olimbiyad; أولمبياد | The Olympic Games
+Funun qitaliyyah | فنون قتالية | Funoon qitaliya | Martial arts
+Nard | نرد | Tawilah; Lu'bat al-tawilah; لعبة الطاولة | Dice, backgammon; dicing is warned against in hadith
+level: 4
+Al-Rishah al-ta'irah | الريشة الطائرة | Risha taira; Al-risha at-taira | Badminton
+Mubarazah | مبارزة | Mubaraza | Fencing
+Wathb | وثب | Qafz; قفز | Jumping
+Wathb 'ali | وثب عال | Al-wathb al-ali; الوثب العالي | High jump
+Al-Wathb al-tawil | الوثب الطويل | Al-wathb al-taweel; وثب طويل | Long jump
+Rami al-rumh | رمي الرمح | Ramy al-rumh; Rami rumh | Javelin throw
+Rami al-qurs | رمي القرص | Ramy al-qurs; Rami qurs | Discus throw
+Tajdif | تجديف | Tajdeef | Rowing
+Tazalluj | تزلج | Tazaluj | Skiing, skating
+Shadd al-habl | شد الحبل | Shad al-habl; Shad habl | Tug of war
+Natt al-habl | نط الحبل | Nat al-habl; Natt habl | Skipping
+Kamal al-ajsam | كمال الأجسام | Kamal ajsam | Bodybuilding
+Hawajiz | حواجز | Sibaq al-hawajiz; سباق الحواجز; Sibaq hawajiz | Hurdles
+Lughz | لغز | Uhjiyyah; أحجية; Lughz puzzle | Puzzle, riddle
+Kurat al-ma' | كرة الماء | Kurat maa | Water polo
+Difa' 'an al-nafs | دفاع عن النفس | Difa an al-nafs; Difaa an nafs | Self-defence
+level: 5
+Siqarah | صقارة | Saqqarah; Al-sayd bi al-suqur; الصيد بالصقور | Falconry
+Ghummaydah | غميضة | Ghumayda; Istighmayah; استغماية | Hide and seek
+Kurat al-qa'idah | كرة القاعدة | Baysbul; بيسبول; Kurat al-qaida | Baseball
+Bilyardu | بلياردو | Bilyardo | Billiards
+Rami al-jullah | رمي الجلة | Ramy al-julla; Daf' al-jullah | Shot put
+Hubut bi al-mizallat | الهبوط بالمظلات | Qafz bi al-mizallat; Hubut mizalli | Parachuting
+Milahah shira'iyyah | ملاحة شراعية | Milaha shiraiyya; Ibhar | Sailing
+level: 6
+Nibalah | نبالة | Nibala; Al-Nabl | Archery, the older word
+Rukmajah | ركمجة | Rukmaja; Rukub al-amwaj; ركوب الأمواج | Surfing
+Al-Wathb bi al-zanah | الوثب بالزانة | Al-wathb biz-zana; Qafz bi al-zanah; القفز بالزانة | Pole vault
+
+=== arabic-turkish-words
+prompt: Name a Turkish word that comes from Arabic (like kitap, "book")
+ar: اذكر كلمة تركية أصلها عربي (مثل kitap من «كتاب»)
+difficulty: medium
+source: Check in: Nişanyan Sözlük (nisanyansozluk.com), the etymological dictionary of Turkish
+note: Some of these words are used less today, because the language reform of the 1930s put Turkish words beside them.
+stopwords: word
+answers:
+level: 1
+kitap | كتاب | kitab | From كتاب: book
+selam | سلام | selamun aleykum | From سلام: greeting
+kalem | قلم |  | From قلم: pen, pencil
+dünya | دنيا | dunya | From دنيا: world
+level: 2
+kelime | كلمة |  | From كلمة: word
+insan | إنسان |  | From إنسان: human being
+saat | ساعة |  | From ساعة: hour, clock
+zaman | زمان |  | From زمان: time
+hayat | حياة |  | From حياة: life
+kahve | قهوة | kahva | From قهوة: coffee
+merhaba | مرحبا |  | From مرحبا: hello
+cami | جامع | camii; jami | From جامع: mosque
+asker | عسكر |  | From عسكر: soldier
+aile | عائلة |  | From عائلة: family
+ders | درس |  | From درس: lesson
+tamam | تمام |  | From تمام: all right
+dua | دعاء |  | From دعاء: supplication
+sabah | صباح |  | From صباح: morning
+hediye | هدية |  | From هدية: gift
+level: 3
+hayvan | حيوان |  | From حيوان: animal
+misafir | مسافر |  | From مسافر: guest
+cevap | جواب |  | From جواب: answer
+kalp | قلب | kalb | From قلب: heart
+akıl | عقل | akil | From عقل: reason
+fikir | فكر |  | From فكر: idea
+ilim | علم |  | From علم: knowledge
+millet | ملة |  | From ملة: nation
+devlet | دولة |  | From دولة: state
+vatan | وطن |  | From وطن: homeland
+adalet | عدالة |  | From عدالة: justice
+hak | حق |  | From حق: right
+cumhuriyet | جمهورية |  | From جمهورية: republic; made in Ottoman Turkish
+mektup | مكتوب |  | From مكتوب: letter
+tarih | تاريخ |  | From تاريخ: history, date
+resim | رسم |  | From رسم: picture
+sahil | ساحل |  | From ساحل: shore
+nehir | نهر |  | From نهر: river
+hava | هواء |  | From هواء: air, weather
+sene | سنة |  | From سنة: year
+meydan | ميدان |  | From ميدان: square
+fakir | فقير |  | From فقير: poor
+sabır | صبر | sabir | From صبر: patience
+şükür | شكر | sukur | From شكر: thankfulness
+helal | حلال |  | From حلال: lawful
+haram | حرام |  | From حرام: forbidden
+sadaka | صدقة |  | From صدقة: charity
+level: 4
+dakika | دقيقة |  | From دقيقة: minute
+mahkeme | محكمة |  | From محكمة: court
+hakim | حاكم | hâkim | From حاكم: judge
+mesela | مثلا |  | From مثلا: for example
+şiir | شعر | siir | From شعر: poem
+hikâye | حكاية | hikaye | From حكاية: story
+cümle | جملة | cumle | From جملة: sentence
+edebiyat | أدبيات |  | From أدبيات: literature
+tabiat | طبيعة |  | From طبيعة: nature
+mevsim | موسم |  | From موسم: season
+merkez | مركز |  | From مركز: centre
+taraf | طرف |  | From طرف: side
+miktar | مقدار |  | From مقدار: amount
+fiyat | فيئات |  | From فيئات: price
+ticaret | تجارة |  | From تجارة: trade
+sebep | سبب |  | From سبب: reason
+şart | شرط | sart | From شرط: condition
+netice | نتيجة |  | From نتيجة: result
+kuvvet | قوة |  | From قوة: strength
+kanun | قانون |  | From قانون: law
+memur | مأمور |  | From مأمور: official
+meşhur | مشهور | meshur | From مشهور: famous
+hürriyet | حرية | hurriyet | From حرية: freedom
+teşekkür | تشكر | tesekkur | From تشكر: thanks
+elbise | ألبسة |  | From ألبسة: clothes, dress
+sabun | صابون |  | From صابون: soap
+level: 5
+sıhhat | صحة | sihhat | From صحة: health
+şark | شرق | sark | From شرق: east
+şimal | شمال | simal | From شمال: north
+lügat | لغات | lugat | From لغات: dictionary
+hudut | حدود |  | From حدود: border
+ecnebi | أجنبي |  | From أجنبي: foreigner
+sema | سماء |  | From سماء: sky
+mektep | مكتب |  | From مكتب: school
+muallim | معلم |  | From معلم: teacher
+talebe | طلبة |  | From طلبة: student
+ehemmiyet | أهمية |  | From أهمية: importance
+seyahat | سياحة |  | From سياحة: journey
+level: 6
+tayyare | طيارة |  | From طيارة: aeroplane, the older word
+vasıta | واسطة | vasita | From واسطة: means, vehicle
+zelzele | زلزلة |  | From زلزلة: earthquake, the older word

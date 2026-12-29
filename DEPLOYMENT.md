@@ -304,7 +304,8 @@ run it before deploying a version that has it.)
 **The daily schedule.** Each day's questions are frozen in `src/data/daily-schedule.json`, so
 editing the bank never changes a scheduled dive. Newly dealt days run from the easiest question to the
 hardest. `npm run check` fails if a day still to come
-uses a retired question or repeats one within 30 days, or if fewer than 14 days are left; it warns under 60. Run
+uses a retired question or repeats one within 30 days, if a day more than a week ahead does not have two easy
+questions and at most two hard ones, or if fewer than 14 days are left; it warns under 60. Run
 `npm run schedule` after retiring a question and every few months to extend it, then deploy.
 
 To roll back a bad deploy: dashboard → the Worker → **Deployments**, pick the previous version,
@@ -314,6 +315,12 @@ Reviewed answers from the review page (**Download reviewed answers**) are added 
 files with `npm run review:merge -- reviewed-answers-<date>.json` (add `--dry-run` first to see
 what would change), then `npm run bank`. Each answer goes in at the rarity its reviewer gave it;
 answers already listed under any spelling are skipped.
+
+The same file holds the **levels chosen on the review page** (Question by question) for answers on a
+question's list. The merge moves each answer to its chosen level, unless its level in the content
+files has changed since the choice: those are listed and left alone. It also warns about questions in
+today's or tomorrow's daily dive, because a level counts as soon as it is deployed: deploy after that
+dive. Run `npm run schedule` as well as `npm run bank` afterwards.
 
 **Errors in players' browsers** are written to the Worker's logs (dashboard → the Worker →
 **Logs**, or `npx wrangler tail`), as lines with `"kind":"client-error"`: the message, the stack,

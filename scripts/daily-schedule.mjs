@@ -6,18 +6,20 @@
 //   npm run schedule -- --days 500   deal 500 days ahead instead
 //   npm run schedule -- --check      fail if the schedule names unknown questions, uses a
 //                                    retired question on a day still to come, never uses a
-//                                    question in play, repeats one too soon, or runs out soon
+//                                    question in play, repeats one too soon, has a day more than a
+//                                    week ahead without the mix, or runs out soon
 //
 // Days up to and including today are never changed. The HOLD_DAYS after it are kept too, so a
 // pull request may wait that long before it is merged; there only a question that is no longer
 // asked (or, in the easy schedule, no longer easy) is swapped, and from two days after today a
 // question asked less than CLOSE_REPEAT days before. If a pull request has waited
-// longer, take main's schedule file and run this again before merging. "easy" holds the easy-mode
+// longer, take main's schedule file and run this again before merging. Every normal dive dealt has
+// at least two easy questions and at most two hard ones (DAILY_MIX, src/lib/dailyDeal.ts). "easy" holds the easy-mode
 // daily dives (src/lib/easy.ts), dealt the same way from the easy questions only.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { CLOSE_REPEAT, dealSchedule, diveNumberFor } from "../src/lib/dailyDeal.ts";
+import { CLOSE_REPEAT, DAILY_MIX, dealSchedule, diveNumberFor } from "../src/lib/dailyDeal.ts";
 import { isEasyQuestion } from "../src/lib/easy.ts";
 import { createLookalikes } from "../src/lib/lookalikes.ts";
 
@@ -73,6 +75,14 @@ if (args.includes("--check")) {
       }
     });
   }
+  // The days this script would deal again: the ones before were dealt already, some without the mix.
+  schedule.dives.forEach((ids, i) => {
+    if (i + 1 <= today + HOLD_DAYS) return;
+    const has = (difficulty) => ids.filter((id) => known.get(id)?.difficulty === difficulty).length;
+    if (has("easy") < DAILY_MIX.easy || has("hard") > DAILY_MIX.hard) {
+      problems.push(`dive ${i + 1}: has ${has("easy")} easy and ${has("hard")} hard questions; run npm run schedule`);
+    }
+  });
   if (schedule.easy.length < schedule.dives.length) problems.push("the easy schedule is shorter than the normal one: run npm run schedule");
   const left = schedule.dives.length - today;
   if (left < MIN_DAYS) problems.push(`only ${Math.max(0, left)} days are scheduled after today: run npm run schedule`);
@@ -86,7 +96,7 @@ if (args.includes("--check")) {
 }
 
 const alike = createLookalikes();
-const deal = (previous, pool) => {
+const deal = (previous, pool, mix) => {
   const dives = dealSchedule(previous, pool, {
     today,
     keep: today + HOLD_DAYS,
@@ -94,11 +104,12 @@ const deal = (previous, pool) => {
     count: QUESTIONS_PER_DIVE,
     categoryOf: (id) => known.get(id)?.category,
     alike,
+    mix,
   });
   return { dives, kept: dives.filter((ids, i) => String(ids) === String(previous[i])).length };
 };
 
-const normal = deal(schedule.dives, active);
+const normal = deal(schedule.dives, active, DAILY_MIX);
 const easy = deal(schedule.easy, easyPool);
 const lines = (list) => JSON.stringify(list).replace(/\],\[/g, "],\n[");
 writeFileSync(

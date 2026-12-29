@@ -43,7 +43,6 @@ export const en = {
 
   // ── Language choice ──
   chooseTitle: "Choose your language",
-  chooseHint: "This sets the buttons, menus and help. Questions appear in English and Arabic, and you can answer in either. Choose Urdu to have the questions in Urdu too.",
   languageLabel: "Language",
   languageHint: "The language of buttons, menus and help. Questions stay in both English and Arabic, except in Urdu, where the questions are in Urdu too.",
 
@@ -78,6 +77,11 @@ export const en = {
     `For newcomers: the daily dive and practice ask only questions with many well-known answers, with ${read} seconds to read and ${answer} of breath. Easy dives have their own daily dive, streak and comparison, and count half towards your rank. It takes effect from your next dive.`,
   easyDiveNumber: (n: number | null) => `Easy dive #${n}`,
   easyTag: "Easy",
+  modeTitle: "How would you like to start?",
+  modeEasyHint: (read: number, answer: number) => `New to this? Questions with many well-known answers, ${read} seconds to read and ${answer} to answer.`,
+  normalMode: "Normal mode",
+  modeNormalHint: (read: number, answer: number) => `All questions, hard ones too, with ${read} seconds to read and ${answer} to answer.`,
+  modeNote: "Easy dives count half towards your rank and do not appear on friends’ boards. You can change this at any time in Settings.",
   room: {
     title: "Halaqa: dive together, live",
     intro:
@@ -568,7 +572,9 @@ export const en = {
   privacyTally:
     "When you finish a daily dive, its number and your total (for example “Dive #3, 145 points”) are added to an anonymous tally, so the game can tell you how deep you went compared with everyone. An easy-mode dive is marked as such and counted apart. Nothing else is sent with it.",
   privacyVisits:
-    "To know how many people use the game, your browser tells the site once a day that it was opened, and once that you played, with how many different days it has done so (for example “a dive, 3rd day”). The site only adds these up. Nothing that identifies you or your device is sent with them, though a scrambled network address limits abuse as above. Browsers with Global Privacy Control turned on are not counted.",
+    "To see how many people use the game and whether they come back, your browser tells the site once a day that it was opened, and once that you played: on how many different days, and how many days ago you first and last played (for example “a dive, 3rd day, first played 5 days ago”). It also tells the site when you begin and when you finish a daily dive. This browser keeps those dates itself, and the site only adds the numbers up, to improve the game. You are given no player number, and nothing that identifies you or your device is sent with them, though a scrambled network address limits abuse as above. Browsers with Global Privacy Control turned on are not counted, and you can switch this off here:",
+  countMe: "Count my visits",
+  countMeHint: "Off: this browser sends none of these counts and deletes the ones it kept. The game works the same.",
   privacyErrors:
     "If the game hits an error, it may send the error message and the page it happened on (never what you typed) to the site’s logs, which are kept for a few days. The site is hosted by Cloudflare, which handles requests as any web host does.",
   privacyContact: (link: ReactNode): ReactNode => (
@@ -652,7 +658,6 @@ export const ar: Messages = {
   secs: (s: number) => `${s} ث`,
 
   chooseTitle: "اختر لغتك",
-  chooseHint: "تحدّد اللغة الأزرار والقوائم والتعليمات. تظهر الأسئلة بالعربية والإنجليزية، ويمكنك الإجابة بأيٍّ منهما. واختر الأردية لتكون الأسئلة بالأردية أيضًا.",
   languageLabel: "اللغة",
   languageHint: "لغة الأزرار والقوائم والتعليمات. تبقى الأسئلة بالعربية والإنجليزية معًا، إلا في الأردية فتكون الأسئلة بالأردية أيضًا.",
 
@@ -685,6 +690,11 @@ export const ar: Messages = {
     `للمبتدئين: لا تسأل الغوصة اليومية والتدريب إلا أسئلة لها إجابات مشهورة كثيرة، مع ${read} ثوانٍ للقراءة و${answer} ثانية من النَّفَس. وللغوصات السهلة غوصتها اليومية وسلسلتها ومقارنتها الخاصة، وتُحتسب بنصف النقاط في رتبتك. ويسري ذلك من غوصتك التالية.`,
   easyDiveNumber: (n: number | null) => `الغوصة السهلة رقم ${n}`,
   easyTag: "سهلة",
+  modeTitle: "كيف تحب أن تبدأ؟",
+  modeEasyHint: (read: number, answer: number) => `جديد على اللعبة؟ أسئلة لها إجابات مشهورة كثيرة، مع ${read} ثوانٍ للقراءة و${answer} ثانية للإجابة.`,
+  normalMode: "الوضع العادي",
+  modeNormalHint: (read: number, answer: number) => `كل الأسئلة، ومنها الصعبة، مع ${read} ثوانٍ للقراءة و${answer} ثانية للإجابة.`,
+  modeNote: "تُحتسب الغوصات السهلة بنصف النقاط في رتبتك، ولا تظهر في لوحات الأصدقاء. ويمكنك تغيير ذلك في أي وقت من الإعدادات.",
   room: {
     title: "الحلقة: غوصوا معًا مباشرة",
     intro:
@@ -1189,7 +1199,9 @@ export const ar: Messages = {
   privacyTally:
     "حين تُكمل غوصة يومية، يُضاف رقمها ومجموعك (مثلًا «الغوصة رقم 3، 145 نقطة») إلى إحصاء مجهول الهوية، لتخبرك اللعبة بعمق غوصك مقارنةً بالجميع. والغوصة في الوضع السهل تُعلَّم بذلك وتُحصى وحدها. ولا يُرسل معه شيء آخر.",
   privacyVisits:
-    "ولمعرفة عدد من يستعملون اللعبة، يُخبر متصفحك الموقع مرة في اليوم بأنه فتحها، ومرة بأنك لعبت، مع عدد الأيام المختلفة التي حدث فيها ذلك (مثلًا «غوصة، اليوم الثالث»). ولا يفعل الموقع إلا جمع هذه الأعداد. ولا يُرسل معها ما يدل عليك أو على جهازك، غير أن صيغة مشوَّشة من عنوان الشبكة تُستعمل لمنع إساءة الاستعمال كما سبق. ولا تُحصى المتصفحات التي فُعّل فيها خيار التحكم العالمي في الخصوصية.",
+    "ولمعرفة عدد من يستعملون اللعبة وهل يعودون إليها، يُخبر متصفحك الموقع مرة في اليوم بأنه فتحها، ومرة بأنك لعبت: في كم يوم مختلف، وقبل كم يوم لعبت أول مرة وآخر مرة (مثلًا «غوصة، اليوم الثالث، أول لعب قبل 5 أيام»). ويخبره كذلك حين تبدأ غوصة يومية وحين تُكملها. وهذه التواريخ يحتفظ بها هذا المتصفح نفسه، ولا يفعل الموقع إلا جمع الأعداد، لتحسين اللعبة. ولا يُعطى لك رقم لاعب، ولا يُرسل معها ما يدل عليك أو على جهازك، غير أن صيغة مشوَّشة من عنوان الشبكة تُستعمل لمنع إساءة الاستعمال كما سبق. ولا تُحصى المتصفحات التي فُعّل فيها خيار التحكم العالمي في الخصوصية، ويمكنك إيقاف ذلك من هنا:",
+  countMe: "احتساب زياراتي",
+  countMeHint: "عند الإيقاف: لا يرسل هذا المتصفح شيئًا من هذه الأعداد، ويحذف ما احتفظ به منها. وتعمل اللعبة كما هي.",
   privacyErrors:
     "إن واجهت اللعبة خطأً، فقد ترسل رسالة الخطأ والصفحة التي وقع فيها (لا ما كتبتَه أبدًا) إلى سجلات الموقع، وتُحفظ بضعة أيام. والموقع مستضاف لدى Cloudflare، وهي تتعامل مع الطلبات كما يفعل أيّ مستضيف للمواقع.",
   privacyContact: (link: ReactNode): ReactNode => (

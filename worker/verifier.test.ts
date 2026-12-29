@@ -116,6 +116,13 @@ describe("the request to Claude", () => {
     expect(message).toContain("Mishary Rashid al-'Afasy");
   });
 
+  it("tells the checker that narrating hadith does not make someone a scholar of hadith", () => {
+    // 'Ata' ibn Yasar was accepted here as "a known transmitter of hadith" and Ibn al-Munkadir ruled out (28 December 2026).
+    const message = buildUserMessage(getQuestion("scholars-muhaddithun")!, "Ata ibn Yasar");
+    expect(message).toContain("QUESTION: Name a scholar famous for collecting, grading or teaching hadith");
+    expect(message).toMatch(/NOTE: .*narrated or passed on hadith is not enough/);
+  });
+
   it("gives the question in Urdu as well, where the bank has it", () => {
     const promptUr = "کسی مشہور قاری کا نام بتائیں";
     expect(buildUserMessage({ ...reciters, promptUr }, "عاصم")).toContain(`QUESTION IN URDU: ${promptUr}`);

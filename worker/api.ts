@@ -8,12 +8,15 @@
 //   GET  /api/dives/<n>/scores       how many players finished that dive with each total
 //   POST /api/check                  check an answer that is not on a question's list
 //   GET  /api/answers?q=id,id        answers accepted since the bank was written, for some questions
-//   POST /api/count                  count a visit or a play today (anonymous; worker/visitors.ts)
+//   POST /api/count                  count a visit, a play, or a daily dive begun or finished (anonymous; worker/visitors.ts)
 //   POST /api/client-error           an error the game hit in a player's browser (logged only)
 //   GET  /api/admin/answers          (reviewer) list archive answers by status, question or search
 //   POST /api/admin/answers/<id>     (reviewer) verify, reject, or link an answer
 //   POST /api/admin/answers/bulk     (reviewer) verify or reject several answers at once
-//   GET  /api/admin/export           (reviewer) reviewed answers, ready to add to the content files
+//   GET  /api/admin/questions        (reviewer) per question: how many answers were checked, and the levels chosen
+//   GET  /api/admin/questions/<id>   (reviewer) every archive answer of one question, and the levels chosen for its list
+//   POST /api/admin/questions/<id>/level  (reviewer) choose a listed answer's level (merged into the content files later)
+//   GET  /api/admin/export           (reviewer) reviewed answers and chosen levels, ready for the content files
 //   GET  /api/admin/stats            (reviewer) archive and checker usage totals, visitors and players
 //   /api/groups…                     friends' groups and their boards (worker/groups.ts)
 //
@@ -30,7 +33,7 @@ import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
 import { boardFor, cleanName, CODE_PATTERN, createGroup, findGroup, isMember, joinGroup, leaveGroup, normaliseCode, recordGroupScore } from "./groups";
 import { diveDate, diveNumberAt } from "../src/lib/dailyDeal";
-import { dayFigures, recordCount, validCount, visitorTotals } from "./visitors";
+import { dayFigures, diveFigures, recordCount, recordDiveCount, retention, validCount, visitorTotals } from "./visitors";
 import { REVIEW_FROM_LEVEL, type Source, type Verdict, type Verifier } from "./verifier";
 
 export interface Env {
@@ -898,12 +901,17 @@ async function applyReview(env: Env, deps: Deps, id: number, body: Record<string
     )
       .bind(target.id, target.text, `Another way of writing ${target.text}.`, stamp, reviewer, note, stamp, id)
       .run();
+  } else if (action === "level") {
+    // Only the rarity of an answer that already counts: who accepted it stays as it was.
+    if (row.status !== "ai_accepted" && row.status !== "verified") return { ok: false, status: 409, error: "not_accepted", message: "Only an accepted answer has a level to change." };
+    if (!isLevel(body?.level)) return { ok: false, status: 400, error: "bad_request", message: "level is a number from 1 to 6." };
+    await env.DB.prepare("UPDATE archive_answers SET level = ?, updated_at = ? WHERE id = ?").bind(body!.level, stamp, id).run();
   } else if (action === "reopen") {
     await env.DB.prepare("UPDATE archive_answers SET status = 'pending', reviewed_at = NULL, reviewed_by = NULL, reviewer_note = ?, updated_at = ? WHERE id = ?")
       .bind(note, stamp, id)
       .run();
   } else {
-    return { ok: false, status: 400, error: "bad_request", message: "action is one of verify, reject, alias, reopen." };
+    return { ok: false, status: 400, error: "bad_request", message: "action is one of verify, reject, alias, level, reopen." };
   }
   const updated = await env.DB.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
   return { ok: true, row: updated! };
@@ -938,6 +946,76 @@ async function reviewMany(request: Request, env: Env, deps: Deps): Promise<Respo
   return json({ ok: failed.length === 0, done, failed });
 }
 
+// ── Question by question: the list's levels, and what was checked ──
+
+interface LevelChangeRow {
+  question_id: string;
+  answer_id: string;
+  level: number;
+  from_level: number;
+  changed_by: string;
+  changed_at: string;
+}
+
+/** A level a reviewer chose for a listed answer, as the review page and the export give it. */
+export interface LevelChange {
+  answerId: string;
+  level: number;
+  /** The level the list gave the answer when this one was chosen. */
+  from: number;
+}
+
+const toChange = (r: LevelChangeRow): LevelChange => ({ answerId: r.answer_id, level: r.level, from: r.from_level });
+
+async function questionOverview(env: Env): Promise<Response> {
+  const [counts, changes] = await Promise.all([
+    env.DB.prepare("SELECT question_id, status, COUNT(*) AS n FROM archive_answers GROUP BY question_id, status").all<{ question_id: string; status: string; n: number }>(),
+    env.DB.prepare("SELECT * FROM level_changes ORDER BY question_id, answer_id").all<LevelChangeRow>(),
+  ]);
+  const questions: Record<string, { archive: Record<string, number>; levels: LevelChange[] }> = {};
+  const entry = (id: string) => (questions[id] ??= { archive: {}, levels: [] });
+  for (const r of counts.results) entry(r.question_id).archive[r.status] = Number(r.n);
+  for (const r of changes.results) entry(r.question_id).levels.push(toChange(r));
+  return json({ questions });
+}
+
+/** Most archive answers given for one question at once. */
+const QUESTION_ANSWERS_LIMIT = 1000;
+
+async function questionDetail(env: Env, id: string): Promise<Response> {
+  const [rows, changes] = await Promise.all([
+    env.DB.prepare("SELECT * FROM archive_answers WHERE question_id = ? ORDER BY times_submitted DESC, id LIMIT ?").bind(id, QUESTION_ANSWERS_LIMIT).all<ArchiveRow>(),
+    env.DB.prepare("SELECT * FROM level_changes WHERE question_id = ? ORDER BY answer_id").bind(id).all<LevelChangeRow>(),
+  ]);
+  return json({ id, answers: rows.results.map(forReview), levels: changes.results.map(toChange) });
+}
+
+/**
+ * Keeps the level a reviewer chose for an answer on the question's own list: {"answerId", "level"}.
+ * The game keeps the list's level until the choice is merged into the content files, so no daily
+ * dive changes while it is being played. Choosing the list's own level again drops the choice.
+ */
+async function chooseLevel(request: Request, env: Env, deps: Deps, id: string): Promise<Response> {
+  const body = await readJson(request);
+  const question = await deps.loadQuestion(id);
+  if (!question) return problem(404, "unknown_question", "There is no such question.");
+  const answer = question.answers.find((a) => a.id === body?.answerId);
+  if (!answer) return problem(400, "bad_request", "answerId must be the id of one of the question's listed answers.");
+  const level = body?.level;
+  if (!isLevel(level)) return problem(400, "bad_request", "level is a number from 1 to 6.");
+  if (level === answer.level) {
+    await env.DB.prepare("DELETE FROM level_changes WHERE question_id = ? AND answer_id = ?").bind(id, answer.id).run();
+    return json({ ok: true, change: null });
+  }
+  await env.DB.prepare(
+    `INSERT INTO level_changes (question_id, answer_id, level, from_level, changed_by, changed_at) VALUES (?, ?, ?, ?, ?, ?)
+     ON CONFLICT (question_id, answer_id) DO UPDATE SET level = excluded.level, from_level = excluded.from_level, changed_by = excluded.changed_by, changed_at = excluded.changed_at`
+  )
+    .bind(id, answer.id, level, answer.level, reviewerName(request, body), deps.now().toISOString())
+    .run();
+  return json({ ok: true, change: { answerId: answer.id, level, from: answer.level } satisfies LevelChange });
+}
+
 /** One verified answer, ready to add to a content file (scripts/merge-reviewed.mjs). */
 export interface ExportedEntry {
   archiveId: number;
@@ -953,9 +1031,12 @@ export interface ExportedEntry {
 
 async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
   const rows = await env.DB.prepare("SELECT * FROM archive_answers WHERE status IN ('verified', 'reviewer_rejected', 'alias') ORDER BY question_id, id").all<ArchiveRow>();
-  const byQuestion: Record<string, { verified: string[]; rejected: string[]; aliases: string[]; entries: ExportedEntry[] }> = {};
+  const byQuestion: Record<string, { verified: string[]; rejected: string[]; aliases: string[]; entries: ExportedEntry[]; levels?: LevelChange[] }> = {};
+  const entry = (id: string) => (byQuestion[id] ??= { verified: [], rejected: [], aliases: [], entries: [] });
+  const changes = await env.DB.prepare("SELECT * FROM level_changes ORDER BY question_id, answer_id").all<LevelChangeRow>();
+  for (const c of changes.results) (entry(c.question_id).levels ??= []).push(toChange(c));
   for (const r of rows.results) {
-    const q = (byQuestion[r.question_id] ??= { verified: [], rejected: [], aliases: [], entries: [] });
+    const q = entry(r.question_id);
     const sources = parseJsonArray<Source>(r.sources);
     if (r.status === "verified") {
       const aliases = parseJsonArray<string>(r.aliases);
@@ -981,19 +1062,21 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
   return json({ exportedAt: deps.now().toISOString(), questions: byQuestion });
 }
 
-async function stats(env: Env): Promise<Response> {
-  const [byStatus, usage, flagged, days, totals] = await Promise.all([
+async function stats(env: Env, deps: Deps): Promise<Response> {
+  const [byStatus, usage, flagged, days, totals, dives, returns] = await Promise.all([
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers GROUP BY status").all<{ status: string; n: number }>(),
     env.DB.prepare("SELECT * FROM checker_usage ORDER BY day DESC LIMIT 30").all(),
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers WHERE flagged = 1 GROUP BY status").all<{ status: string; n: number }>(),
     dayFigures(env.DB),
     visitorTotals(env.DB),
+    diveFigures(env.DB),
+    retention(env.DB, diveNumberAt(deps.now().getTime())),
   ]);
   return json({
     archive: Object.fromEntries(byStatus.results.map((r) => [r.status, Number(r.n)])),
     flagged: Object.fromEntries(flagged.results.map((r) => [r.status, Number(r.n)])),
     checkerUsage: usage.results,
-    visitors: { days, totals },
+    visitors: { days, totals, dives, retention: returns },
   });
 }
 
@@ -1043,14 +1126,18 @@ const COUNTS_PER_CALLER_PER_DAY = 200;
 
 async function countVisit(request: Request, env: Env, deps: Deps): Promise<Response> {
   const count = validCount(await readJson(request, 1024));
-  if (!count) return problem(400, "bad_request", "Send event (visit or play), days and first.");
+  if (!count) return problem(400, "bad_request", "Send event (visit or play), days and first; or event (start or finish), dive and easy.");
   const now = deps.now();
+  const today = diveNumberAt(now.getTime());
+  // Only today's dive, or yesterday's for a dive finished just after midnight.
+  if ("dive" in count && (count.dive > today || count.dive < today - 1)) return problem(409, "dive_closed", "Dives are only counted on their day.");
   const caller = await callerHash(request, env, now);
   await env.DB.prepare("DELETE FROM rate_limits WHERE expires_at < ?").bind(now.getTime()).run();
   if (!(await allow(env.DB, `count:${count.event}:${caller}`, COUNTS_PER_CALLER_PER_DAY, 86_400_000, now.getTime()))) {
     return problem(429, "too_many_counts", "Too many visits counted from here today.");
   }
-  await recordCount(env.DB, diveDate(diveNumberAt(now.getTime())), count);
+  if ("dive" in count) await recordDiveCount(env.DB, count);
+  else await recordCount(env.DB, diveDate(today), count);
   return json({ ok: true });
 }
 
@@ -1276,8 +1363,12 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
       if (path === "/api/admin/answers/bulk" && method === "POST") return await reviewMany(request, env, deps);
       const match = /^\/api\/admin\/answers\/(\d{1,12})$/.exec(path);
       if (match && method === "POST") return await reviewAnswer(request, env, deps, Number(match[1]));
+      if (path === "/api/admin/questions" && method === "GET") return await questionOverview(env);
+      const asked = /^\/api\/admin\/questions\/([a-z0-9-]{1,80})(\/level)?$/.exec(path);
+      if (asked && !asked[2] && method === "GET") return await questionDetail(env, asked[1]);
+      if (asked && asked[2] && method === "POST") return await chooseLevel(request, env, deps, asked[1]);
       if (path === "/api/admin/export" && method === "GET") return await exportReviewed(env, deps);
-      if (path === "/api/admin/stats" && method === "GET") return await stats(env);
+      if (path === "/api/admin/stats" && method === "GET") return await stats(env, deps);
     }
     return problem(404, "not_found", "No such API route.");
   } catch (error) {
