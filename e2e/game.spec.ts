@@ -670,6 +670,9 @@ test("asks for a language on the first visit, and Arabic turns the interface rig
   await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
   const gate = page.getByRole("dialog", { name: /Choose your language/ });
   await expect(gate).toBeVisible();
+  // Three buttons and no other words.
+  await expect(gate.getByRole("button")).toHaveText(["English", "العربية", "اردو"]);
+  expect((await gate.innerText()).split(/\s+/).filter(Boolean)).toHaveLength(3);
   await gate.getByRole("button", { name: "العربية" }).click();
   await expect(gate).toHaveCount(0);
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");

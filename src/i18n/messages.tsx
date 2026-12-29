@@ -43,7 +43,6 @@ export const en = {
 
   // ── Language choice ──
   chooseTitle: "Choose your language",
-  chooseHint: "This sets the buttons, menus and help. Questions appear in English and Arabic, and you can answer in either. Choose Urdu to have the questions in Urdu too.",
   languageLabel: "Language",
   languageHint: "The language of buttons, menus and help. Questions stay in both English and Arabic, except in Urdu, where the questions are in Urdu too.",
 
@@ -654,7 +653,6 @@ export const ar: Messages = {
   secs: (s: number) => `${s} ث`,
 
   chooseTitle: "اختر لغتك",
-  chooseHint: "تحدّد اللغة الأزرار والقوائم والتعليمات. تظهر الأسئلة بالعربية والإنجليزية، ويمكنك الإجابة بأيٍّ منهما. واختر الأردية لتكون الأسئلة بالأردية أيضًا.",
   languageLabel: "اللغة",
   languageHint: "لغة الأزرار والقوائم والتعليمات. تبقى الأسئلة بالعربية والإنجليزية معًا، إلا في الأردية فتكون الأسئلة بالأردية أيضًا.",
 

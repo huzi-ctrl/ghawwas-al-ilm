@@ -1,5 +1,10 @@
 # Changelog
 
+## 29 December 2026: a simpler language page
+
+- **The first-visit language page is now only three buttons**: English, العربية, اردو. The title and the explanation in three languages are
+  gone (an owner's call). Screen readers still hear "Choose your language". Settings still explains what the language changes.
+
 ## 27 December 2026: do players come back?
 
 - **The owners can now see, by the day people first played, how many came back** the next day, on day 3, on day 7 and on any of the
