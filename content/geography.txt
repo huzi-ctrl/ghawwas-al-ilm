@@ -5263,3 +5263,192 @@ level: 6
 Bab al-Suddah | باب السدة | Bab as-Sudda; Bab al-Sudda | Al-Masjid al-Haram, on the north side
 Bab al-Basitiyyah | باب الباسطية | Bab al-Basitiyya | Al-Masjid al-Haram, on the north side
 Bab al-Mujahidiyyah | باب المجاهدية | Bab al-Mujahidiyya | Al-Masjid al-Haram, on the south side
+
+=== geography-unesco
+prompt: Name a UNESCO World Heritage Site in a Muslim land, or one built by Muslims (like the Taj Mahal)
+ar: اذكر موقعًا من مواقع التراث العالمي لليونسكو في بلاد المسلمين أو من بنائهم (مثل تاج محل)
+difficulty: medium
+source: UNESCO World Heritage List (whc.unesco.org); en.wikipedia.org, List of World Heritage Sites, under the country
+note: Sites on the World Heritage List itself. Places that are only on a country's waiting (tentative) list do not count.
+stopwords: historic, old, city, town, medina, centre, center, site, ruins
+answers:
+level: 1
+Taj Mahal | تاج محل | Tajmahal | India
+The Pyramids of Giza | أهرامات الجيزة | Pyramids; Giza; Memphis and its Necropolis; Great Pyramid | Egypt
+The Alhambra | قصر الحمراء | Alhambra; Al-Hamra palace; Alhambra Palace; Granada | Spain
+Petra | البتراء | Al-Batra | Jordan
+Old Jerusalem | القدس القديمة | Jerusalem; Al-Quds; Old City of Jerusalem | With its walls
+level: 2
+Istanbul | إسطنبول | Historic Istanbul; Hagia Sophia; Blue Mosque area | Türkiye
+Cairo | القاهرة التاريخية | Historic Cairo; Islamic Cairo; Al-Qahirah | Egypt
+Damascus | دمشق القديمة | Old Damascus; Dimashq; Ancient City of Damascus | Syria
+Cordoba | قرطبة | Great Mosque of Cordoba; Mezquita; Qurtubah; Historic Centre of Cordoba | Spain
+Hegra | الحجر (مدائن صالح) | Mada'in Salih; Al-Hijr; Madain Saleh | Saudi Arabia
+Fez | فاس | Fes; Medina of Fez; Fas | Morocco
+Marrakesh | مراكش | Marrakech; Medina of Marrakesh | Morocco
+Samarkand | سمرقند | Samarqand; Registan | Uzbekistan
+Timbuktu | تمبكتو | Tombouctou; Timbuctoo | Mali
+Lahore Fort | قلعة لاهور | Fort and Shalamar Gardens; Shalimar Gardens; Shalamar Gardens; Shahi Qila | Pakistan, with the Shalamar Gardens
+Red Fort | القلعة الحمراء بدلهي | Lal Qila; Delhi Red Fort; Red Fort Complex | India
+Qutb Minar | قطب منار | Qutub Minar; Qutb complex | India
+Cappadocia | كبادوكيا | Goreme; Göreme; Kapadokya | Türkiye
+Mohenjo-daro | موهينجو دارو | Moenjodaro; Mohenjodaro; Moen jo Daro | Pakistan
+level: 3
+Aleppo | حلب القديمة | Halab; Ancient City of Aleppo | Syria
+Sana'a | صنعاء القديمة | Sanaa; Old City of Sana'a | Yemen
+Palmyra | تدمر | Tadmur; Tadmor | Syria
+Kairouan | القيروان | Qayrawan; Kairawan | Tunisia
+Tunis | مدينة تونس العتيقة | Medina of Tunis | Tunisia
+Carthage | قرطاج | Qartaj | Tunisia
+Bukhara | بخارى | Bukhara centre; Bokhara | Uzbekistan
+Khiva | خيوة (إيتشان قلعة) | Itchan Kala; Ichan Qala | Uzbekistan
+Persepolis | برسبوليس | Takht-e Jamshid; Parsa | Iran
+Naqsh-e Jahan Square | ميدان نقش جهان | Isfahan; Meidan Emam; Imam Square; Esfahan | Isfahan, Iran
+Agra Fort | قلعة أغرة | Fort of Agra | India
+Fatehpur Sikri | فاتحبور سيكري | Fatehpur | India
+Humayun's Tomb | ضريح همايون | Tomb of Humayun; Humayuns Tomb | India
+Historic Jeddah | جدة التاريخية | Jeddah; Al-Balad; Jidda | Saudi Arabia
+Zanzibar Stone Town | المدينة الحجرية في زنجبار | Stone Town; Zanzibar | Tanzania
+Djenné | جنّي | Djenne; Jenne; Old Towns of Djenne | Mali
+Bosra | بصرى الشام | Busra; Ancient City of Bosra | Syria
+Babylon | بابل | Babil | Iraq
+Samarra | سامراء | Samarra Archaeological City | Iraq
+Borobudur | بوروبودور | Borobodur | A Buddhist temple in Indonesia
+Baalbek | بعلبك | Balbek | Lebanon
+Troy | طروادة | Truva; Ilium | Türkiye
+Ephesus | أفسس | Efes | Türkiye
+Luxor | الأقصر | Ancient Thebes; Thebes; Valley of the Kings; Karnak | Egypt
+Abu Simbel | أبو سمبل | Nubian Monuments; Philae | Egypt
+level: 4
+Bagerhat | باغرهات | Mosque City of Bagerhat; Khalifatabad | Bangladesh
+Selimiye Mosque | مسجد السليمية | Edirne; Selimiye of Edirne | Edirne, Türkiye
+Safranbolu | صفرانبولو | City of Safranbolu | Türkiye
+Bursa | بورصة | Bursa and Cumalikizik | Türkiye
+Diyarbakır | ديار بكر | Diyarbakir; Diyarbakir Fortress; Hevsel Gardens | Türkiye
+Göbekli Tepe | غوبكلي تبه | Gobekli Tepe; Gobeklitepe | Türkiye
+Mount Nemrut | جبل نمرود | Nemrut Dag; Nemrut Dağ; Nemrut | Türkiye
+Tetouan | تطوان | Tetuan; Medina of Tetouan; Titawin | Morocco
+Meknes | مكناس | Miknas; Historic City of Meknes | Morocco
+Essaouira | الصويرة | Mogador; Medina of Essaouira | Morocco
+Aït Benhaddou | آيت بن حدو | Ait Ben Haddou; Ait Benhaddou; Ksar of Ait-Ben-Haddou | Morocco
+Algiers Kasbah | قصبة الجزائر | Kasbah of Algiers; Casbah; Kasbah | Algeria
+Sousse | سوسة | Medina of Sousse | Tunisia
+Shibam | شبام حضرموت | Old Walled City of Shibam; Shibam Hadramawt | Yemen
+Zabid | زبيد | Historic Town of Zabid | Yemen
+Erbil Citadel | قلعة أربيل | Erbil; Arbil; Hawler | Iraq
+Hatra | الحضر | Al-Hadr | Iraq
+Hebron | الخليل القديمة | Al-Khalil; Hebron Old Town | Palestine
+Lamu | لامو | Lamu Old Town | Kenya
+Harar | هرر | Harar Jugol | Ethiopia
+Agadez | أغاديز | Agades; Historic Centre of Agadez | Niger
+Tomb of Askia | ضريح أسكيا | Askia; Gao; Tomb of the Askia | Gao, Mali
+Baku | باكو | Walled City of Baku; Icherisheher; Maiden Tower | Azerbaijan
+Tabriz Bazaar | بازار تبريز | Bazaar of Tabriz; Tabriz | Iran
+Bam | بم | Arg-e Bam; Bam Citadel | Iran
+Bahla Fort | قلعة بهلاء | Bahla; Bahla Fort Oman | Oman
+Diriyah | الدرعية (حي الطريف) | At-Turaif; Ad-Diriyah; At-Turaif District | Saudi Arabia
+Taxila | تاكسيلا | Taksila | Pakistan
+Makli | مكلي | Thatta; Makli Necropolis; Makli Hill | Thatta, Pakistan
+Rohtas Fort | قلعة روهتاس | Qila Rohtas; Rohtas | Pakistan
+Mostar | موستار | Stari Most; Old Bridge of Mostar; Mostar Bridge | Bosnia
+Berat | بيرات | Berat and Gjirokastra; Gjirokaster; Gjirokastër | Albania
+Malacca | ملقا | Melaka; George Town; Penang; Melaka and George Town | Malaysia
+level: 5
+Soltaniyeh | السلطانية | Sultaniyya; Sultaniyeh; Dome of Soltaniyeh | Iran
+Ardabil shrine | ضريح صفي الدين الأردبيلي | Sheikh Safi al-Din Shrine; Ardabil; Shaykh Safi shrine | Iran
+Turkistan | ضريح أحمد يسوي | Mausoleum of Khoja Ahmed Yasawi; Ahmed Yasawi; Yasawi mausoleum | Kazakhstan
+Merv | مرو | Ancient Merv; Marw | Turkmenistan
+Kunya-Urgench | كهنة أوركنج | Konye-Urgench; Old Urgench; Gurganj | Turkmenistan
+Minaret of Jam | منارة جام | Jam; Jam minaret | Afghanistan
+Divriği | المسجد الكبير ومستشفى ديوريغي | Divrigi; Great Mosque and Hospital of Divrigi | Türkiye
+Bolghar | بلغار | Bolgar; Bulgar | Tatarstan, Russia
+Kazan Kremlin | كرملين قازان | Kazan | Tatarstan, Russia
+Quseir 'Amra | قصير عمرة | Qusayr Amra; Quseir Amra | Jordan
+Al-Salt | السلط | As-Salt; Salt | Jordan
+Anjar | عنجر | Aanjar | Lebanon
+Ghadames | غدامس | Old Town of Ghadames | Libya
+M'Zab Valley | وادي مزاب | Mzab; Ghardaia; M'zab | Algeria
+Al Zubarah | الزبارة | Zubarah; Al-Zubara | Qatar
+Al Ain | العين | Cultural Sites of Al Ain; Hili | United Arab Emirates
+Champaner | تشامبانير | Champaner-Pavagadh; Pavagadh | India
+Ahmedabad | أحمد آباد | Historic City of Ahmadabad; Ahmadabad | India
+level: 6
+Beni Hammad Fort | قلعة بني حماد | Qal'at Bani Hammad; Al Qal'a of Beni Hammad; Qala of Beni Hammad | Algeria
+Chinguetti | شنقيط | Shinqit; Ouadane; Ancient Ksour of Mauritania | Mauritania
+Xanthos | زانثوس | Xanthos-Letoon; Letoon | Türkiye
+Sudanese mosques of Côte d'Ivoire | المساجد السودانية في ساحل العاج | Kong; Tengrela; Sudanese style mosques | Ivory Coast
+
+=== geography-istanbul
+prompt: Name a mosque, palace, district or landmark of Istanbul
+ar: اذكر مسجدًا أو قصرًا أو حيًا أو معلمًا في إسطنبول
+difficulty: medium
+source: Check in: en.wikipedia.org, Istanbul and List of mosques in Istanbul, or under the name
+stopwords: mosque, palace, district, istanbul, cami, camii, مسجد, قصر
+answers:
+level: 1
+Hagia Sophia | آيا صوفيا | Ayasofya; Aya Sofia; Aya Sofya; Ayasofia
+Blue Mosque | مسجد السلطان أحمد | Sultan Ahmed Mosque; Sultanahmet Mosque; Sultanahmet
+Topkapi Palace | قصر توب كابي | Topkapi; Topkapı; Topkapı Sarayı
+Grand Bazaar | البازار الكبير | Kapalı Çarşı; Kapali Carsi; Covered Bazaar
+Bosphorus | مضيق البوسفور | Bosporus; Bosphorus Strait; Istanbul Strait
+level: 2
+Süleymaniye Mosque | جامع السليمانية | Suleymaniye; Sulaymaniyah; Suleiman's Mosque
+Taksim Square | ميدان تقسيم | Taksim
+Galata Tower | برج غلطة | Galata; Galata Kulesi
+Dolmabahçe Palace | قصر دولمة باهجة | Dolmabahce
+Golden Horn | القرن الذهبي | Haliç; Halic
+Fatih | الفاتح | Fatih Mosque; Fatih district; Fatih Camii
+Eyüp Sultan | أيوب سلطان | Eyup; Eyup Sultan Mosque; Abu Ayyub al-Ansari's tomb; Eyüpsultan | Where Abu Ayyub al-Ansari is buried
+Üsküdar | أسكدار | Uskudar; Scutari
+Istiklal Street | شارع الاستقلال | Istiklal; Istiklal Avenue; İstiklal Caddesi
+Spice Bazaar | سوق التوابل | Egyptian Bazaar; Mısır Çarşısı; Misir Carsisi
+Çamlıca Mosque | مسجد تشامليجا | Camlica; Camlica Mosque; Çamlıca | The largest mosque in Türkiye
+level: 3
+Kadıköy | قاضي كوي | Kadikoy; Chalcedon
+Beşiktaş | بشكتاش | Besiktas
+Eminönü | أمينونو | Eminonu
+Maiden's Tower | برج الفتاة | Kız Kulesi; Kiz Kulesi; Leander's Tower
+Basilica Cistern | صهريج البازيليك | Yerebatan; Yerebatan Sarnıcı; Sunken Palace
+Ortaköy | أورطه كوي | Ortakoy; Ortakoy Mosque; Büyük Mecidiye Mosque
+Princes' Islands | جزر الأميرات | Büyükada; Buyukada; Adalar
+Yıldız Palace | قصر يلدز | Yildiz; Yildiz Palace | Seat of Abdulhamid II
+Galata Bridge | جسر غلطة | Galata Köprüsü
+Hippodrome | ميدان الخيل | At Meydanı; Sultanahmet Square; Hippodrome of Constantinople
+Theodosian Walls | أسوار ثيودوسيوس | Walls of Constantinople; Walls; City walls; Land walls
+Bosphorus Bridge | جسر البوسفور | 15 July Martyrs Bridge; First Bridge; 15 Temmuz Şehitler Köprüsü
+Beyoğlu | بيوغلو | Beyoglu; Pera
+Bayezid Mosque | جامع بايزيد | Beyazit; Beyazıt Mosque; Beyazit Square; Bayezid II Mosque
+Gülhane Park | حديقة كلخانة | Gulhane; Gulhane Park
+Marmaray | مرمراي | Marmaray tunnel | The rail tunnel under the Bosphorus
+level: 4
+Yeni Cami | الجامع الجديد | New Mosque; Yeni Camii; Yeni Valide Mosque Eminonu
+Şehzade Mosque | مسجد شهزاده | Sehzade; Shehzade Mosque; Prince's Mosque
+Rüstem Pasha Mosque | مسجد رستم باشا | Rustem Pasha; Rustem Pasha Mosque
+Mihrimah Sultan Mosque | مسجد مهرماه سلطان | Mihrimah; Mihrimah Mosque
+Rumeli Fortress | روملي حصار | Rumelihisarı; Rumelihisari; Rumeli Hisari
+Anadolu Fortress | أناضولو حصار | Anadoluhisarı; Anadolu Hisari; Anatolian Fortress
+Beylerbeyi Palace | قصر بيلربي | Beylerbeyi
+Chora | مسجد كاريه | Kariye Mosque; Chora Church; Kariye
+Balat | بلاط | Balat district
+Fener | فنار | Phanar; Fener district
+Nuruosmaniye Mosque | جامع نور عثمانية | Nuruosmaniye; Nur-u Osmaniye
+Istanbul Archaeology Museums | متاحف إسطنبول الأثرية | Archaeology Museum; Istanbul Archaeological Museum
+Hagia Irene | آيا إيرين | Aya Irini; Aya Irene; Saint Irene
+Valens Aqueduct | قناة فالنس | Aqueduct of Valens; Bozdoğan Kemeri; Aqueduct
+Haydarpaşa Station | محطة حيدر باشا | Haydarpasa; Haydarpaşa
+Çırağan Palace | قصر جراغان | Ciragan; Ciragan Palace
+Sirkeci | سركجي | Sirkeci Station; Orient Express station
+Pierre Loti Hill | تلة بيير لوتي | Pierre Loti
+level: 5
+Küçük Ayasofya | آيا صوفيا الصغرى | Little Hagia Sophia; Kucuk Ayasofya
+Laleli Mosque | جامع لاله لي | Laleli
+Sokollu Mehmed Pasha Mosque | مسجد صوقوللي محمد باشا | Sokollu Mosque; Sokollu Mehmet Pasa
+Şakirin Mosque | مسجد شاكرين | Sakirin; Sakirin Mosque
+Yedikule | يدي قلة | Yedikule Fortress; Seven Towers
+Karacaahmet Cemetery | مقبرة قرجه أحمد | Karacaahmet; Karaca Ahmed
+Atik Valide Mosque | مسجد عتيق والدة | Atik Valide; Old Valide Mosque
+Arap Mosque | جامع العرب | Arap Camii; Arab Mosque; Galata Arab Mosque
+level: 6
+Şemsi Pasha Mosque | مسجد شمسي باشا | Semsi Pasha; Shemsi Pasha Mosque; Kuşkonmaz Camii
+Zeyrek Mosque | مسجد زيرك | Zeyrek; Pantokrator; Molla Zeyrek Mosque
+Tekfur Palace | قصر تكفور | Tekfur; Palace of the Porphyrogenitus

@@ -4456,3 +4456,64 @@ Spying on Muslims for the enemy | من جس على المسلمين ودل عل�
 Praying alone without excuse | تارك الجماعة فيصلي وحده من غير عذر | leaving congregational prayer; leaving jamaah
 near:
 Backbiting | A grave sin, but it has no chapter of its own in this book's headings. | gheebah; ghibah; gossip |  | ذنب عظيم، لكن ليس له باب مستقل في عناوين هذا الكتاب.
+
+=== fiqh-islamic-finance
+prompt: Name a product, contract, rule or institution of modern Islamic finance (like sukuk)
+ar: اذكر منتجًا أو عقدًا أو حكمًا أو مؤسسة في المالية الإسلامية المعاصرة (مثل الصكوك)
+difficulty: hard
+source: AAOIFI, Shari'ah Standards; en.wikipedia.org, "Islamic finance products, services and contracts"
+stopwords: islamic, contract, عقد, إسلامي, اسلامی
+answers:
+level: 1
+Riba | الربا | Interest; Usury; Ban on interest | Interest, which the whole system avoids
+Islamic bank | البنك الإسلامي | Islamic banks; Sharia bank; Interest free bank
+Zakat | الزكاة | Zakah; Zakat calculation
+level: 2
+Mudarabah | المضاربة | Mudaraba; Profit sharing; Muzarabah | One side gives the money, the other the work; profit is shared
+Murabahah | المرابحة | Murabaha; Cost plus sale; Cost plus financing | Sale at cost plus a stated profit
+Musharakah | المشاركة | Musharaka; Partnership; Joint venture | Partnership in capital, profit and loss
+Takaful | التكافل | Islamic insurance; Takaful insurance | Mutual cover in place of insurance
+Ijarah | الإجارة | Ijara; Leasing; Lease; Rent | Leasing
+Sukuk | الصكوك | Islamic bonds; Sakk; Sukuk certificates | Certificates of shared ownership in assets
+Qard hasan | القرض الحسن | Interest free loan; Good loan; Qarz-e-hasana; Qard al-hasan
+Halal mortgage | التمويل العقاري الإسلامي | Islamic mortgage; Home purchase plan; HPP; Islamic home finance
+level: 3
+Gharar | الغرر | Uncertainty; Excessive risk | Uncertainty that spoils a contract
+Maysir | الميسر | Gambling; Speculation; Maisir; Qimar | Gambling
+Shari'ah board | هيئة الرقابة الشرعية | Sharia supervisory board; Shariah scholars; Shariah advisor; Shariah committee
+Salam | بيع السلم | Bai salam; Forward sale; Advance payment sale; Salaf | Full payment now for goods later
+Istisna' | الاستصناع | Istisna; Manufacturing contract; Made to order | Ordering something to be made
+Diminishing musharakah | المشاركة المتناقصة | Musharakah mutanaqisah; Diminishing partnership; Declining partnership | The buyer buys out the bank's share bit by bit
+Wakalah | الوكالة | Wakala; Agency | Agency
+Stock screening | تنقية الأسهم | Halal stocks; Share screening; Shariah compliant shares; Halal investing
+Islamic Development Bank | البنك الإسلامي للتنمية | IsDB; IDB | Based in Jeddah | Islamic Development Bank, isdb.org
+Waqf | الوقف | Endowment; Cash waqf; Awqaf
+Murabahah car finance | تمويل السيارات بالمرابحة | Car finance; Islamic car finance; Halal car finance
+level: 4
+Rahn | الرهن | Pledge; Collateral; Pawn; Mortgage pledge | Pledge given as security
+Kafalah | الكفالة | Kafala; Guarantee; Surety | Guarantee
+Hawalah | الحوالة | Hawala; Debt transfer | Moving a debt to another person
+Wadi'ah | الوديعة | Wadiah; Safekeeping; Deposit; Amanah | Safekeeping
+AAOIFI | هيئة المحاسبة والمراجعة للمؤسسات المالية الإسلامية | Accounting and Auditing Organisation for Islamic Financial Institutions | Sets standards; based in Bahrain | AAOIFI, aaoifi.com
+Tawarruq | التورق | Commodity murabaha; Reverse murabaha; Tawarruk | Buying on credit and selling for cash to a third party
+'Inah | بيع العينة | Bai al-inah; Inah; Sale and buy back; Bay al-inah | Selling and buying back to hide a loan; most schools forbid it
+Musawamah | المساومة | Musawama; Bargaining sale | Sale by bargaining, without naming the cost
+Late payment to charity | صرف غرامة التأخير في الخيرات | Late fees to charity; Penalty to charity; Donating late fees
+Purifying income | تطهير الدخل | Dividend purification; Giving away impure income; Cleansing income
+Lease ending in ownership | الإجارة المنتهية بالتمليك | Ijarah muntahia bittamleek; Hire purchase; Rent to own; Ijara wa iqtina
+Dow Jones Islamic Market Index | مؤشر داو جونز الإسلامي | Islamic index; Dow Jones Islamic; Shariah index; FTSE Shariah
+Tabarru' | التبرع | Tabarru; Donation in takaful | The gift each member pays into a takaful fund
+level: 5
+Parallel salam | السلم الموازي | Parallel salam contract; Back to back salam
+Parallel istisna' | الاستصناع الموازي | Parallel istisna contract; Back to back istisna
+Wa'd | الوعد الملزم | Promise; Binding promise; Unilateral promise | A one-sided binding promise
+Ju'alah | الجعالة | Jualah; Reward for a task; Commission | Pay on completing a task
+Islamic Financial Services Board | مجلس الخدمات المالية الإسلامية | IFSB | Based in Kuala Lumpur | IFSB, ifsb.org
+Mit Ghamr | بنك الادخار المحلي في ميت غمر | Mit Ghamr savings bank; Ahmad al-Najjar; First Islamic bank experiment | The savings bank opened in Egypt in 1963
+Ujrah | الأجرة | Fee; Service fee; Ujra | A fee for a service
+'Urbun | العربون | Arbun; Urbun; Deposit on a sale; Down payment | A deposit the seller keeps if the buyer withdraws; the schools differ
+Dubai Islamic Bank | بنك دبي الإسلامي | DIB | Founded in 1975
+level: 6
+Sukuk al-ijarah | صكوك الإجارة | Ijarah sukuk; Lease certificates; Ijara sukuk | Certificates paid from the rent of an asset
+Profit equalisation reserve | احتياطي معدل الأرباح | PER; Profit equalization reserve; Investment risk reserve | Money held back to smooth savers' profit
+Hamish jiddiyyah | هامش الجدية | Hamish jiddiyah; Security deposit; Earnest margin | A deposit showing the customer means to buy

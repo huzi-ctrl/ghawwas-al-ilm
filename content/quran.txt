@@ -42,10 +42,13 @@ Frog | ضفادع | Frogs; Dafadi; Difda |  | Qur'an 7:133
 Goat | معز | Goats; Maz; Ma'z |  | Qur'an 6:143
 Wild beasts (wuhush) | وحوش | Wild beasts; Wild animals; Wuhush | Gathered together on the Last Day | Qur'an 81:5
 Lion | قسورة | Lions; Qaswarah; Qaswara | Many exegetes read qaswarah as 'lion'; others understand it as hunters or archers. | Qur'an 74:51
+Game animals (sayd) | الصيد | Sayd; Game; Hunted animals; Prey | Forbidden to hunt in ihram | Qur'an 5:95
+The Beast of the earth (dabbah) | دابة من الأرض تكلمهم | The Beast; Dabbah; Beast of the Last Days | It speaks to people near the Hour | Qur'an 27:82
 level: 5
 Lice | قمل | Louse; Qummal; Vermin |  | Qur'an 7:133
 Termite / woodworm | دابة الأرض | Termite; Termites; Woodworm; Dabbat al-Ard | The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm. | Qur'an 34:14
 Trained hunting animals (al-jawarih) | الجوارح | Jawarih; Birds of prey; Hunting animals |  | Qur'an 5:4
+Sacrificial animals (hady and budn) | الهدي والبدن | Hady; Budn; Sacrificial camels; Garlanded animals | Brought to the Ka'bah as offerings | Qur'an 22:36
 level: 6
 Beast of prey (sabu') | سبع | Beast of prey; Predator; Wild beast; Sabu' | "What a wild beast has eaten" is forbidden | Qur'an 5:3
 Bahirah, sa'ibah, wasilah and ham | بحيرة | Bahirah; Saibah; Wasilah; Ham |  | Qur'an 5:103
@@ -4355,3 +4358,330 @@ The man who cast off Allah's signs | الذي آتيناه آياتنا فانس
 The thousands who fled death | الذين خرجوا من ديارهم وهم ألوف | Those who left their homes in thousands |  | Qur'an 2:243
 The seventy men chosen by Musa | السبعون الذين اختارهم موسى | Musa's seventy men; The seventy men |  | Qur'an 7:155
 The body on Sulayman's throne | الجسد على كرسي سليمان | The body on the throne |  | Qur'an 38:34
+
+=== quran-once-words
+prompt: Name a word of the Qur'an whose root appears only once in the whole Qur'an (like al-Samad)
+ar: اذكر كلمة قرآنية لم يرد جذرها في القرآن كله إلا مرة واحدة (مثل الصمد)
+difficulty: hard
+source: The Qur'an text; roots counted in the Quranic Arabic Corpus morphology (github.com/mustafa0x/quran-morphology). The verse is given with each answer.
+note: The root (the three or four base letters) must occur in one place only. A word whose root also appears in another form elsewhere does not count.
+stopwords: word
+answers:
+level: 1
+Ramadan | رمضان | Ramadhan; Ramzan | The month of fasting | Qur'an 2:185
+Al-Samad | الصمد | Samad; As-Samad | The One all depend on | Qur'an 112:2
+Fil | فيل | Al-fil; Feel; Elephant | Elephant | Qur'an 105:1
+Quraysh | قريش | Quraish; Qureshi tribe | The Prophet's ﷺ tribe | Qur'an 106:1
+level: 2
+Tin | التين | At-tin; Teen; Fig; Figs | Fig | Qur'an 95:1
+Shita' | الشتاء | Shitaa; Winter | Winter | Qur'an 106:2
+Sayf | الصيف | Saif; Summer | Summer | Qur'an 106:2
+Marwah | المروة | Marwa; Al-Marwa | The hill beside Safa | Qur'an 2:158
+Hudhud | الهدهد | Hud hud; Hoopoe | Hoopoe | Qur'an 27:20
+Basal | بصل | Onion; Onions | Onion | Qur'an 2:61
+'Adas | عدس | Adas; Lentil; Lentils | Lentils | Qur'an 2:61
+'Asal | عسل | Asal; Honey | Honey; it comes only in the rivers of Paradise | Qur'an 47:15
+Al-Muzzammil | المزمل | Muzammil; Muzzammil; The wrapped one | The one wrapped in his cloak | Qur'an 73:1
+Al-Muddaththir | المدثر | Mudathir; Mudassir; The cloaked one | The one covered in his cloak | Qur'an 74:1
+Kufuwan | كفوًا | Kufu; Kufuwan ahad; Kufwan | Equal | Qur'an 112:4
+Masad | مسد | Palm fibre | Twisted palm fibre | Qur'an 111:5
+Al-Abtar | الأبتر | Abtar; Cut off | The one cut off | Qur'an 108:3
+level: 3
+Khubz | خبزًا | Khubuz; Bread | Bread | Qur'an 12:36
+Dafadi' | الضفادع | Dafadi; Difda; Frog; Frogs | Frogs | Qur'an 7:133
+Qummal | القمل | Al-qummal; Lice | Lice | Qur'an 7:133
+Dinar | دينار | Deenar | A gold coin | Qur'an 3:75
+Dirham | دراهم | Darahim; Dirhams | Silver coins | Qur'an 12:20
+Fum | فوم | Foom; Garlic | Garlic, or wheat as others say | Qur'an 2:61
+Qiththa' | قثاء | Qitha; Cucumber; Cucumbers | Cucumber | Qur'an 2:61
+'Ifrit | عفريت | Ifreet; Afrit | A strong jinn | Qur'an 27:39
+Sahil | الساحل | Saahil; Shore; Coast | Shore | Qur'an 20:39
+Bi'r | بئر | Bir; Well; A deserted well | Well | Qur'an 22:45
+Majus | المجوس | Majoos; Magians; Zoroastrians | The Magians | Qur'an 22:17
+Lihyah | لحيتي | Lihya; Beard | Beard; Harun speaks of his | Qur'an 20:94
+Bighal | البغال | Baghl; Mule; Mules | Mules | Qur'an 16:8
+Na'layn | نعليك | Nalayn; Na'l; Sandals; Shoes; Your sandals | Sandals; Musa was told to take his off | Qur'an 20:12
+Tahajjud | تهجد | Tahajud; Fatahajjad | To rise from sleep for prayer | Qur'an 17:79
+Rahiq | رحيق | Raheeq; Raheeq makhtum | A pure drink of Paradise | Qur'an 83:25
+Tasnim | تسنيم | Tasneem | A spring of Paradise | Qur'an 83:27
+Khiyam | الخيام | Khayyam; Khaymah; Tents; Tent | Tents | Qur'an 55:72
+Tafsir | تفسيرًا | Tafseer; Tafsira; Explanation | Explanation | Qur'an 25:33
+Al-Zabaniyah | الزبانية | Zabaniya; Zabaniyah; The guards of Hell | The angels of punishment | Qur'an 96:18
+Jid | جيدها | Jeed; Jidiha; Neck | Neck | Qur'an 111:5
+Taghabun | التغابن | At-taghabun; Mutual loss | Gain and loss made plain; a name of the Last Day | Qur'an 64:9
+Wuhush | الوحوش | Wuhoosh; Wild beasts; Wild animals | Wild beasts | Qur'an 81:5
+level: 4
+Laqab | الألقاب | Alqab; Nicknames; Nickname | Nicknames | Qur'an 49:11
+Tajassus | تجسسوا | Tajassasu; Spying | Spying on people | Qur'an 49:12
+Tabassum | تبسم | Fatabassama; Smile; Smiling | To smile; Sulayman smiled at the ant's words | Qur'an 27:19
+Maw'udah | الموءودة | Mauuda; The girl buried alive | The baby girl buried alive | Qur'an 81:8
+Nahr | انحر | Wanhar; Sacrifice | To slaughter a sacrifice | Qur'an 108:2
+Al-Ahqaf | الأحقاف | Ahqaf; The sand dunes | The land of 'Ad | Qur'an 46:21
+Zamharir | زمهرير | Zamhareer; Bitter cold | Bitter cold | Qur'an 76:13
+Qaswarah | قسورة | Qaswara | A lion, or hunters as others say | Qur'an 74:51
+Rumh | رماحكم | Rimah; Spear; Spears | Spears | Qur'an 5:94
+Qaws | قوسين | Qaws; Qawsayn; Bow; Two bows' length | Bow; "two bows' length" | Qur'an 53:9
+Ramad | رماد | Ashes; Ash | Ashes | Qur'an 14:18
+Aqfal | أقفالها | Qufl; Locks; Lock | Locks, on hearts | Qur'an 47:24
+Majalis | المجالس | Majlis; Gatherings | Gatherings | Qur'an 58:11
+Fulan | فلانًا | So and so; Fulanan | So-and-so | Qur'an 25:28
+Da'n | الضأن | Dan; Sheep | Sheep | Qur'an 6:143
+Ma'z | المعز | Maz; Goats; Goat | Goats | Qur'an 6:143
+Qissisin | قسيسين | Qissis; Priests; Priest | Priests | Qur'an 5:82
+Sawami' | صوامع | Sawami; Sawma'ah; Monasteries; Monastery | Monasteries | Qur'an 22:40
+Sinah | سنة | Sina; Drowsiness; Slumber | Drowsiness; in Ayat al-Kursi | Qur'an 2:255
+Suwa' | صواع | Suwa; The king's cup; Measuring cup | The king's cup | Qur'an 12:72
+Nasr | نسرًا | Nasra; Nasran | An idol of the people of Nuh | Qur'an 71:23
+Shafatayn | شفتين | Shafah; Lips; Two lips | Two lips | Qur'an 90:9
+level: 5
+Khurtum | الخرطوم | Khartoum; Snout; Trunk | Snout | Qur'an 68:16
+'Urjun | العرجون | Urjoon; Old palm stalk | An old date stalk, for the thin moon | Qur'an 36:39
+Qitmir | قطمير | Qitmeer; The skin of a date stone | The thin skin of a date stone | Qur'an 35:13
+Ghazl | غزلها | Ghazlaha; Yarn | Spun yarn | Qur'an 16:92
+Ramz | رمزًا | Ramza; Sign; Gesture | A gesture; the sign given to Zakariyya | Qur'an 3:41
+Mudhabdhabin | مذبذبين | Muzabzabin; Wavering | Wavering, said of the hypocrites | Qur'an 4:143
+Al-Jibt | الجبت | Jibt | Idols or magic | Qur'an 4:51
+Al-Safinat | الصافنات | Safinat; Standing horses | Fine horses shown to Sulayman | Qur'an 38:31
+Al-'Arim | العرم | Arim; Sayl al-arim; The dam flood | The flood of Saba' | Qur'an 34:16
+Athl | أثل | Tamarisk; Tamarisks | Tamarisk | Qur'an 34:16
+Talh | طلح | Banana; Acacia | Bananas, or acacia | Qur'an 56:29
+Namariq | نمارق | Cushions; Pillows | Cushions of Paradise | Qur'an 88:15
+Zarabi | زرابي | Zarabiyy; Fine carpets | Fine carpets of Paradise | Qur'an 88:16
+Rafraf | رفرف | Green cushions | Green cushions of Paradise | Qur'an 55:76
+Lawaqih | لواقح | Fertilising winds | Winds that carry pollen or rain | Qur'an 15:22
+Hafadah | حفدة | Hafada; Grandchildren | Grandchildren | Qur'an 16:72
+Al-Sakhkhah | الصاخة | Sakhkha; Sakhkhah; The deafening blast | The deafening blast; a name of the Last Day | Qur'an 80:33
+Al-Tammah | الطامة | Tammah; Tamma; At-Tammat al-Kubra | The overwhelming event; a name of the Last Day | Qur'an 79:34
+Kanud | كنود | Kanood; Ungrateful | Ungrateful | Qur'an 100:6
+Ghussah | غصة | Dha ghussah; Food that chokes | Choking, said of the food of Hell | Qur'an 73:13
+Al-Naffathat | النفاثات | Naffathat; Those who blow on knots | Those who blow on knots | Qur'an 113:4
+Diza | ضيزى | Qismatun diza; Dheeza; Unfair division | Unfair | Qur'an 53:22
+'As'asa | عسعس | Asas; Asasa | Said of the night as it closes in or leaves | Qur'an 81:17
+level: 6
+Shuwaz | شواظ | Shuwaaz; Smokeless flame | A flame without smoke | Qur'an 55:35
+Hashasa | حصحص | Hashasa al-haqq; Hashas | To come to light, as the truth did about Yusuf | Qur'an 12:51
+'Abqari | عبقري | Abqariyy; Abqari | Rich carpets of Paradise | Qur'an 55:76
+Amshaj | أمشاج | Amshaaj; Mingled drop | A mingled drop, from which man is created | Qur'an 76:2
+
+=== quran-al-imran
+prompt: Name a person, place, thing or event mentioned in Surat Al 'Imran
+ar: اذكر شخصًا أو مكانًا أو شيئًا أو حدثًا ذُكر في سورة آل عمران
+difficulty: medium
+source: The Qur'an, Surat Al 'Imran (3); the verse is given with each answer.
+answers:
+level: 1
+Maryam | مريم | Mary; Mariam |  | Qur'an 3:36
+'Isa | عيسى | Isa; Jesus; Eesa; Al-Masih; Messiah |  | Qur'an 3:45
+Badr | بدر | Battle of Badr; Ghazwah Badr |  | Qur'an 3:123
+Ibrahim | إبراهيم | Abraham |  | Qur'an 3:67
+Muhammad ﷺ | محمد ﷺ | Muhammad; The Prophet |  | Qur'an 3:144
+level: 2
+Zakariyya | زكريا | Zakariya; Zechariah; Zachariah |  | Qur'an 3:37
+The family of 'Imran | آل عمران | Imran; Al Imran; Ale Imran; House of Imran |  | Qur'an 3:33
+Uhud | غزوة أحد | Battle of Uhud; Ghazwah Uhud | Not named; many verses speak of that day | Qur'an 3:121
+Makkah | بكة | Bakkah; Becca; Mecca | Called Bakkah here | Qur'an 3:96
+The Ka'bah | البيت | Kaaba; The first House; The House; Bayt |  | Qur'an 3:96
+Adam | آدم | Aadam |  | Qur'an 3:33
+Yahya | يحيى | John; John the Baptist; Yahya |  | Qur'an 3:39
+Musa | موسى | Moses |  | Qur'an 3:84
+The Tawrah | التوراة | Torah; Taurat; Tawrat |  | Qur'an 3:3
+The Injil | الإنجيل | Gospel; Injeel; Bible |  | Qur'an 3:3
+Angels | الملائكة | Malaikah; Mala'ikah; Three thousand angels |  | Qur'an 3:124
+Hajj | حج البيت | Pilgrimage |  | Qur'an 3:97
+level: 3
+The rope of Allah | حبل الله | Hablullah; Habl Allah; Holding fast to the rope of Allah |  | Qur'an 3:103
+Nuh | نوح | Noah |  | Qur'an 3:33
+The disciples | الحواريون | Hawariyyun; Apostles; Disciples of Isa; Hawariyun |  | Qur'an 3:52
+The mother of Maryam | امرأة عمران | Wife of Imran; Hannah; Hanna; Imraat Imran |  | Qur'an 3:35
+Pharaoh's people | آل فرعون | Firawn; Pharaoh; Firaun |  | Qur'an 3:11
+Gold and silver | الذهب والفضة | Gold; Silver; Treasures; Heaped up treasures |  | Qur'an 3:14
+Horses | الخيل المسومة | Branded horses; Horse; Khayl |  | Qur'an 3:14
+The station of Ibrahim | مقام إبراهيم | Maqam Ibrahim; Maqam-e-Ibrahim |  | Qur'an 3:97
+Ya'qub | يعقوب | Jacob; Israil; Israel; Yaqub |  | Qur'an 3:84
+Ishaq | إسحاق | Isaac |  | Qur'an 3:84
+Isma'il | إسماعيل | Ishmael; Ismail |  | Qur'an 3:84
+Usury | الربا | Riba; Interest; Doubled interest |  | Qur'an 3:130
+Death | الموت | Every soul will taste death; Mawt; Tasting death |  | Qur'an 3:185
+The Fire | النار | Hell; Jahannam; Hellfire |  | Qur'an 3:10
+Paradise | الجنة | Jannah; Gardens; A garden as wide as the heavens and the earth |  | Qur'an 3:133
+The martyrs | الذين قتلوا في سبيل الله | Shuhada; Martyr; Alive with their Lord |  | Qur'an 3:169
+Night and day | الليل والنهار | Night; Day; Alternation of night and day |  | Qur'an 3:190
+level: 4
+The clear and the unclear verses | المحكمات والمتشابهات | Muhkamat; Mutashabihat; Muhkam and mutashabih; Clear verses |  | Qur'an 3:7
+The People of the Book | أهل الكتاب | Ahl al-Kitab; Jews and Christians; Ahle Kitab |  | Qur'an 3:64
+The best community | خير أمة | Khayr ummah; Khaira ummah; Best nation |  | Qur'an 3:110
+The bird of clay | الطير من الطين | Clay bird; Bird |  | Qur'an 3:49
+Healing the blind and the leper | إبراء الأكمه والأبرص | Healing the blind; The leper; Curing the sick; The blind |  | Qur'an 3:49
+Raising the dead | إحياء الموتى | Giving life to the dead |  | Qur'an 3:49
+The prayer niche | المحراب | Mihrab; Prayer chamber; Sanctuary |  | Qur'an 3:37
+The provision that came to Maryam | الرزق عند مريم | Food in the mihrab; Provision; Rizq; Fruit out of season |  | Qur'an 3:37
+Mutual consultation | الشورى | Shura; Consulting; Shawirhum |  | Qur'an 3:159
+The mubahalah | المباهلة | Mubahala; Invoking Allah's curse on the liars | Praying together for Allah's curse on whoever lies | Qur'an 3:61
+Five thousand angels | خمسة آلاف من الملائكة | 5000 angels; Marked angels |  | Qur'an 3:125
+Aws and Khazraj united | التأليف بين القلوب | Enemies made brothers; Hearts joined; Brotherhood | "You were enemies and He joined your hearts"; the two tribes of Madinah in the tafsirs | Qur'an 3:103
+The covenant of the prophets | ميثاق النبيين | Mithaq al-nabiyyin; Pledge of the prophets |  | Qur'an 3:81
+Swallowing anger | كظم الغيظ | Restraining anger; Controlling anger; Kazim |  | Qur'an 3:134
+level: 5
+Drawing lots with pens | إلقاء الأقلام | Casting pens; Pens; Drawing lots; Aqlam | To decide who would care for Maryam | Qur'an 3:44
+The two armies | الفئتان | Two groups that met; Fi'atayn | The two sides at Badr | Qur'an 3:13
+The dinar | الدينار | Dinar; Gold coin |  | Qur'an 3:75
+A qintar | القنطار | Qintar; Heap of gold |  | Qur'an 3:75
+The food Israil forbade himself | ما حرم إسرائيل على نفسه | What Israel forbade himself; Food forbidden by Yaqub |  | Qur'an 3:93
+The Rabbaniyyun | الربانيون | Rabbaniyun; Rabbis; Men of the Lord; Rabbiyyun |  | Qur'an 3:79
+The drowsiness that brought calm | النعاس | Sleep; Slumber; Nu'as | It came over the believers at Uhud | Qur'an 3:154
+The icy wind on the crop | ريح فيها صر | Freezing wind; Wind; Cold wind; Frost | What the disbelievers spend is likened to it | Qur'an 3:117
+The edge of a pit of fire | شفا حفرة من النار | Brink of the pit; Pit of fire |  | Qur'an 3:103
+Tilled land | الحرث | Crops; Farms; Harth; Fields |  | Qur'an 3:14
+level: 6
+The collars of hoarded wealth | سيطوقون ما بخلوا به | Collar of what they withheld; Neck collar; Misers' wealth hung round their necks | Misers will wear what they held back | Qur'an 3:180
+The offering eaten by fire | قربان تأكله النار | Sacrifice consumed by fire; Qurban eaten by fire |  | Qur'an 3:183
+The two groups who nearly lost heart | طائفتان منكم | Banu Salimah and Banu Harithah; Banu Salima; Banu Haritha | Banu Salimah and Banu Harithah at Uhud (Sahih al-Bukhari 4051) | Qur'an 3:122
+
+=== quran-maidah
+prompt: Name a person, thing, rule or story found in Surat al-Ma'idah (the Table)
+ar: اذكر شخصًا أو شيئًا أو حكمًا أو قصة وردت في سورة المائدة
+difficulty: medium
+source: The Qur'an, Surat al-Ma'idah (5); the verse is given with each answer.
+answers:
+level: 1
+The table from heaven | المائدة من السماء | Ma'idah; Table; Table spread; The table of food; Maida |  | Qur'an 5:114
+Pork | لحم الخنزير | Pig; Swine; Flesh of swine; Khinzir |  | Qur'an 5:3
+Wine | الخمر | Khamr; Alcohol; Intoxicants |  | Qur'an 5:90
+Gambling | الميسر | Maysir; Maisir; Games of chance |  | Qur'an 5:90
+Wudu | الوضوء | Ablution; Wudhu; Washing for prayer |  | Qur'an 5:6
+level: 2
+The two sons of Adam | ابنا آدم | Habil and Qabil; Cain and Abel; Qabil; Habil; Sons of Adam |  | Qur'an 5:27
+The crow | الغراب | Raven; Ghurab |  | Qur'an 5:31
+'Isa | عيسى | Isa; Jesus; Eesa; Messiah; Masih |  | Qur'an 5:110
+Musa | موسى | Moses |  | Qur'an 5:20
+Blood | الدم | Dam; Flowing blood |  | Qur'an 5:3
+Carrion | الميتة | Dead animals; Dead meat; Maytah |  | Qur'an 5:3
+Cutting the thief's hand | قطع يد السارق | Theft; Thief; Stealing; Punishment for theft |  | Qur'an 5:38
+Tayammum | التيمم | Dry ablution; Clean earth |  | Qur'an 5:6
+The Ka'bah | الكعبة | Kaaba; The Sacred House |  | Qur'an 5:97
+Maryam | مريم | Mary; Mother of Isa |  | Qur'an 5:75
+The disciples | الحواريون | Hawariyyun; Apostles; Hawariyun |  | Qur'an 5:112
+level: 3
+The perfection of the religion | إكمال الدين | Today I have perfected your religion; Al-yawma akmaltu; Completion of religion |  | Qur'an 5:3
+Hunting in ihram | الصيد في الإحرام | Hunting; Game; Killing game in ihram; Sayd |  | Qur'an 5:95
+Trained hunting animals | الجوارح المعلمة | Hunting dogs; Hunting birds; Mukallibin; Hounds |  | Qur'an 5:4
+The food of the People of the Book | طعام أهل الكتاب | Food of Jews and Christians; Ahl al-Kitab's food |  | Qur'an 5:5
+Marrying women of the People of the Book | نكاح المحصنات من أهل الكتاب | Marrying Christian or Jewish women; Marriage to chaste women |  | Qur'an 5:5
+The holy land | الأرض المقدسة | Palestine; Al-Ard al-Muqaddasah; Jerusalem |  | Qur'an 5:21
+Wandering for forty years | التيه أربعين سنة | Forty years in the desert; Tih; Forty years |  | Qur'an 5:26
+Killing one soul is like killing all people | من قتل نفسًا فكأنما قتل الناس جميعًا | Saving one life is like saving mankind; Killing mankind; Saving a life |  | Qur'an 5:32
+Clay bird | الطير من الطين | Bird of clay; Bird made of clay |  | Qur'an 5:110
+Broken oath | كفارة اليمين | Expiation of an oath; Kaffarah; Oaths; Kaffarat al-yamin |  | Qur'an 5:89
+Idols' altars | الأنصاب | Ansab; Stone altars; Stones set up for idols |  | Qur'an 5:90
+Fulfilling contracts | الوفاء بالعقود | Awfu bil uqud; Contracts; Keeping agreements; Uqud |  | Qur'an 5:1
+Justice even to enemies | العدل مع الأعداء | Justice; Be just; Standing for justice |  | Qur'an 5:8
+Helping one another in good | التعاون على البر والتقوى | Ta'awun; Cooperation; Cooperate in righteousness |  | Qur'an 5:2
+The Tawrah | التوراة | Torah; Taurat |  | Qur'an 5:44
+The Injil | الإنجيل | Gospel; Injeel |  | Qur'an 5:46
+level: 4
+Divining arrows | الأزلام | Azlam; Arrows of chance |  | Qur'an 5:90
+Highway robbery | الحرابة | Hirabah; Waging war on Allah and His Messenger; Bandits |  | Qur'an 5:33
+A life for a life | النفس بالنفس | Eye for an eye; Retaliation; Qisas; Tooth for a tooth |  | Qur'an 5:45
+The twelve chiefs | اثنا عشر نقيبًا | Twelve leaders; Naqibs; Chiefs of Bani Israil |  | Qur'an 5:12
+Wasilah | الوسيلة | Waseela; Means of nearness; Seeking a means to Allah |  | Qur'an 5:35
+Animals strangled or fallen | المنخنقة والمتردية | Strangled animals; Fallen animals; Munkhaniqah; Beaten to death |  | Qur'an 5:3
+What wild beasts have eaten | ما أكل السبع | Eaten by a wild animal; Sabu' |  | Qur'an 5:3
+The brother of Musa | هارون | Harun; Aaron | Meant in "myself and my brother" | Qur'an 5:25
+Priests and monks | القسيسون والرهبان | Monks; Priests; Ruhban |  | Qur'an 5:82
+Eyes overflowing with tears | الأعين تفيض من الدمع | Tears; Weeping on hearing the Qur'an; Crying |  | Qur'an 5:83
+Witnesses to a will | الشهادة على الوصية | Will; Bequest; Wasiyyah; Two witnesses |  | Qur'an 5:106
+The trinity | التثليث | Third of three; Thalith thalathah |  | Qur'an 5:73
+The people of tyrants | القوم الجبارون | Jabbarin; Giants; Mighty people |  | Qur'an 5:22
+Asking too many questions | السؤال عن أشياء | Do not ask about things; Needless questions |  | Qur'an 5:101
+Feeding ten poor people | إطعام عشرة مساكين | Ten needy; Feeding the poor |  | Qur'an 5:89
+Three days' fast | صيام ثلاثة أيام | Fasting three days |  | Qur'an 5:89
+Seafood | صيد البحر | Fish; Sea game; Catch of the sea; Hunting from the sea |  | Qur'an 5:96
+level: 5
+The two men who feared Allah | رجلان من الذين يخافون | Two God fearing men; Yusha and Kalib; Joshua and Caleb | Many exegetes name them Yusha' and Kalib | Qur'an 5:23
+Bahirah | البحيرة | Bahira; Slit eared she camel | A she-camel the pagans set apart for idols | Qur'an 5:103
+Sa'ibah | السائبة | Saiba; Saibah | An animal let loose for idols | Qur'an 5:103
+Changed into apes and swine | القردة والخنازير | Apes and pigs; Monkeys; Apes |  | Qur'an 5:60
+The garlanded offerings | الهدي والقلائد | Qala'id; Hady; Garlands; Sacrificial animals |  | Qur'an 5:97
+Allah's hand is not tied | يد الله مغلولة | The hand of Allah is tied; Allah's hands are outstretched | The answer to a saying of some Jews | Qur'an 5:64
+Hiding part of the Scripture | تحريف الكلم | Tahrif; Distorting words; Changing the scripture |  | Qur'an 5:13
+Eating what is unlawful | أكل السحت | Suht; Suht earnings; Unlawful gain |  | Qur'an 5:42
+A law and a way for each people | الشرعة والمنهاج | Shir'ah and minhaj; Shirah; Minhaj |  | Qur'an 5:48
+level: 6
+The Wasilah animal | وصيلة | Wasila animal; Wasilah sheep; Twin bearing ewe | An animal of the pagans; not the "means" of verse 35 | Qur'an 5:103
+Ham | الحام | Haam; Hami; Stallion camel set free | A stallion camel the pagans set free | Qur'an 5:103
+The oath after prayer | الحبس بعد الصلاة | Witnesses held after prayer; Swearing after the prayer | Two witnesses to a traveller's will are held to swear | Qur'an 5:106
+
+=== quran-isra
+prompt: Name a person, thing or topic found in Surat al-Isra' (17), the Night Journey
+ar: اذكر شخصًا أو شيئًا أو موضوعًا ورد في سورة الإسراء (17)
+difficulty: medium
+source: Qur'an 17
+stopwords: surah, surat, verse
+answers:
+level: 1
+The Night Journey | الإسراء | Isra; Al-Isra; Night journey |  | Qur'an 17:1
+Al-Masjid al-Aqsa | المسجد الأقصى | Aqsa; Masjid Aqsa; Aqsa mosque; Farthest mosque |  | Qur'an 17:1
+Kindness to parents | بر الوالدين | Parents; Honour parents; Uff; Do not say uff |  | Qur'an 17:23
+Al-Masjid al-Haram | المسجد الحرام | Masjid Haram; Sacred mosque |  | Qur'an 17:1
+Musa | موسى | Moses; Prophet Musa |  | Qur'an 17:2
+level: 2
+The Children of Israel | بنو إسرائيل | Bani Israel; Banu Israil; Israelites |  | Qur'an 17:4
+Do not go near zina | النهي عن الزنا | Zina; Adultery; Fornication |  | Qur'an 17:32
+Do not kill your children | النهي عن قتل الأولاد | Killing children; Children; Fear of poverty |  | Qur'an 17:31
+The orphan's property | مال اليتيم | Orphan; Orphans; Yatim |  | Qur'an 17:34
+Nuh | نوح | Noah; Prophet Nuh |  | Qur'an 17:3
+Iblis | إبليس | Satan; Shaytan; Devil |  | Qur'an 17:61
+Adam | آدم | Prophet Adam; Prostration to Adam |  | Qur'an 17:61
+Tahajjud | التهجد | Night prayer; Qiyam al-layl |  | Qur'an 17:79
+The soul | الروح | Ruh; Spirit |  | Qur'an 17:85
+Healing and mercy | شفاء ورحمة | Shifa; Healing; Quran as a healing |  | Qur'an 17:82
+Prayer times | إقامة الصلاة لدلوك الشمس | Salah; Prayer; Prayer at sunset; Decline of the sun |  | Qur'an 17:78
+Pharaoh | فرعون | Firawn; Fir'awn |  | Qur'an 17:101
+Angels | الملائكة | Angel; Malaika |  | Qur'an 17:40
+Night and day | الليل والنهار | Night; Day; Two signs |  | Qur'an 17:12
+Dawud | داود | David; Prophet Dawud |  | Qur'an 17:55
+level: 3
+The Fajr recitation | قرآن الفجر | Fajr; Quran at dawn; Dawn prayer |  | Qur'an 17:78
+Wastefulness | التبذير | Waste; Tabdhir; Spendthrifts; Squandering |  | Qur'an 17:26
+Brothers of the devils | إخوان الشياطين | Ikhwan al-shayatin; Brothers of Satan |  | Qur'an 17:27
+Full measure | إيفاء الكيل | Measure; Scales; Fair weighing; Balance |  | Qur'an 17:35
+Walking with pride | المشي مرحا | Arrogance; Pride; Walk arrogantly; Do not walk proudly |  | Qur'an 17:37
+The Zabur | الزبور | Psalms; Zabur |  | Qur'an 17:55
+Thamud | ثمود | People of Thamud; Samud |  | Qur'an 17:59
+The she-camel | ناقة ثمود | Camel; Naqah; She camel of Salih |  | Qur'an 17:59
+A praised station | المقام المحمود | Maqam Mahmud; Maqaman Mahmuda; Praised position |  | Qur'an 17:79
+Truth has come | جاء الحق وزهق الباطل | Truth and falsehood; Jaa al-haqq; Falsehood perishes |  | Qur'an 17:81
+The challenge to bring its like | التحدي بمثل القرآن | Jinn and mankind; Challenge of the Quran; Produce the like of this Quran |  | Qur'an 17:88
+Knowledge given only a little | وما أوتيتم من العلم إلا قليلا | Little knowledge; Knowledge |  | Qur'an 17:85
+Ships at sea | الفلك في البحر | Ships; Sea; Ship |  | Qur'an 17:66
+Honouring the children of Adam | تكريم بني آدم | Bani Adam; Karramna bani Adam; Human dignity |  | Qur'an 17:70
+Hearing, sight and heart | السمع والبصر والفؤاد | Hearing; Sight; Heart; Fuad |  | Qur'an 17:36
+level: 4
+The wing of humility | جناح الذل | Wing; Lower the wing; Janah al-dhull |  | Qur'an 17:24
+The hand chained to the neck | غل اليد إلى العنق | Miserliness; Hand tied to neck; Stinginess |  | Qur'an 17:29
+Nine signs | تسع آيات بينات | Nine clear signs; Nine miracles |  | Qur'an 17:101
+Everything glorifies Allah | تسبيح كل شيء | Seven heavens glorify; Tasbih |  | Qur'an 17:44
+Retribution for a killing | القصاص لولي المقتول | Murder; Killing a soul; Heir of the slain; Do not kill |  | Qur'an 17:33
+The record round the neck | طائره في عنقه | Book of deeds; Read your book; Iqra kitabak |  | Qur'an 17:13
+Corruption twice in the land | الإفساد مرتين | Two corruptions; Corruption twice; Fasad |  | Qur'an 17:4
+The cursed tree | الشجرة الملعونة | Tree; Zaqqum |  | Qur'an 17:60
+A spring from the ground | ينبوع من الأرض | Spring; Yanbu; Demand for a spring |  | Qur'an 17:90
+A garden of palms and grapes | جنة من نخيل وعنب | Dates and grapes; Palm garden; Grapes; Date palms |  | Qur'an 17:91
+A house of gold | بيت من زخرف | Gold house; House of ornament; Gold |  | Qur'an 17:93
+Entry and exit of truth | مدخل صدق ومخرج صدق | Mudkhala sidq; Truthful entry; Dua of entry |  | Qur'an 17:80
+Hasty mankind | وكان الإنسان عجولا | Haste; Hasty; Ajul; Impatience |  | Qur'an 17:11
+Call on Allah or al-Rahman | ادعوا الله أو ادعوا الرحمن | Al-Rahman; Beautiful names; Asma al-husna |  | Qur'an 17:110
+Weeping in prostration | يخرون للأذقان يبكون | Weeping; Fall on their chins; Prostration; Sajdah |  | Qur'an 17:109
+level: 5
+Bones and dust | عظام ورفات | Bones; Rufat; Resurrection |  | Qur'an 17:49
+Stone or iron | حجارة أو حديد | Iron; Stones; Be stones or iron |  | Qur'an 17:50
+The thread on a date stone | فتيل | Fatil; Fateel; Thread |  | Qur'an 17:71
+Called by their leader | يوم ندعو كل أناس بإمامهم | Imam; People called with their imam |  | Qur'an 17:71
+Horses and foot soldiers | خيلك ورجلك | Cavalry; Horses; Infantry; Iblis's cavalry |  | Qur'an 17:64
+Neither loud nor silent in prayer | ولا تجهر بصلاتك ولا تخافت بها | Loud and quiet prayer; Middle way in prayer; Voice in prayer |  | Qur'an 17:110
+Veil over the disbelievers | حجاب مستور | Hidden veil; Hijab mastur; Hidden barrier |  | Qur'an 17:45
+A sandstorm of stones | حاصب | Hasib; Storm of stones |  | Qur'an 17:68
+level: 6
+A breaking gale | قاصف من الريح | Qasif; Hurricane; Qasifan min al-rih |  | Qur'an 17:69
+Iblis's vow to master Adam's offspring | لأحتنكن ذريته | Ahtanikanna; Mastery over Adam's offspring |  | Qur'an 17:62
+A treasury of mercy withheld | خزائن رحمة ربي | Treasuries of mercy; Treasures of my Lord's mercy; Khaza'in |  | Qur'an 17:100

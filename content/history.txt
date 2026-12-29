@@ -5229,3 +5229,264 @@ level: 6
 Fatima Grimm | فاطمة غريم | Grimm | German translator and writer
 Jules Gervais-Courtellemont | جول جيرفيه كورتيلمون | Gervais-Courtellemont; Courtellemont | French photographer who went to Makkah in 1894
 Carl Eduard Hammerschmidt | كارل إدوارد هامرشميت | Abdullah Bey; Hammerschmidt | Austrian geologist and doctor in Istanbul
+
+=== history-mosque-builders
+prompt: Name a person who founded, built or rebuilt a famous mosque (like Suleiman the Magnificent in Istanbul)
+ar: اذكر شخصًا أسس مسجدًا مشهورًا أو بناه أو جدد بناءه (مثل سليمان القانوني في إسطنبول)
+difficulty: medium
+source: The mosque is named in the note; check in: en.wikipedia.org, under the mosque's name
+note: The founder, patron or architect. A person who only prayed or taught there does not count.
+stopwords: sultan, caliph, king, sheikh, السلطان, سلطان
+answers:
+level: 1
+Prophet Muhammad ﷺ | محمد ﷺ | Muhammad; The Prophet; Rasulullah | Quba' and al-Masjid al-Nabawi in Madinah | Sahih al-Bukhari 3906
+Ibrahim | إبراهيم عليه السلام | Abraham; Prophet Ibrahim | Raised the Ka'bah with Isma'il | Qur'an 2:127
+Suleiman the Magnificent | سليمان القانوني | Suleiman; Sulayman al-Qanuni; Suleiman I | The Süleymaniye, Istanbul
+Shah Jahan | شاه جهان | Shahjahan; Shah Jehan | The Jama Masjid of Delhi
+level: 2
+Isma'il | إسماعيل عليه السلام | Ishmael; Ismail; Prophet Ismail | Raised the Ka'bah with his father | Qur'an 2:127
+'Umar ibn al-Khattab | عمر بن الخطاب | Umar; Omar | Built the first mosque on the al-Aqsa plateau; widened the Prophet's mosque
+Mimar Sinan | معمار سنان | Sinan; Sinan the architect; Koca Sinan | Architect of the Süleymaniye and the Selimiye
+Sultan Ahmed I | السلطان أحمد الأول | Ahmed I; Sultan Ahmet; Ahmad I | The Blue Mosque, Istanbul
+Aurangzeb | أورنكزيب عالمكير | Alamgir; Aurangzeb Alamgir | The Badshahi Mosque, Lahore
+'Amr ibn al-'As | عمرو بن العاص | Amr ibn al-As; Amr bin Aas | The first mosque in Egypt, at al-Fustat
+Sheikh Zayed | الشيخ زايد بن سلطان آل نهيان | Zayed bin Sultan; Shaykh Zayid | The Grand Mosque of Abu Dhabi
+Uthman ibn 'Affan | عثمان بن عفان | Uthman; Usman | Rebuilt the Prophet's mosque in stone
+level: 3
+'Abd al-Malik ibn Marwan | عبد الملك بن مروان | Abdul Malik; Abd al-Malik | The Dome of the Rock, Jerusalem
+Al-Walid I | الوليد بن عبد الملك | Walid ibn Abd al-Malik; Al-Walid ibn Abd al-Malik; Walid I | The Umayyad Mosque, Damascus
+Ibn Tulun | أحمد بن طولون | Ahmad ibn Tulun; Ahmad bin Tulun | His mosque in Cairo
+'Uqbah ibn Nafi' | عقبة بن نافع | Uqba ibn Nafi; Uqbah bin Nafi | The Great Mosque of Kairouan
+'Abd al-Rahman I | عبد الرحمن الداخل | Abdur Rahman I; Abd al-Rahman al-Dakhil; Abdurrahman the Falcon | The Great Mosque of Cordoba
+Hassan II | الحسن الثاني | King Hassan II; Hasan II | His mosque in Casablanca
+Muhammad 'Ali Pasha | محمد علي باشا | Muhammad Ali of Egypt; Mehmet Ali Pasha | His mosque in the Cairo citadel
+Faisal of Saudi Arabia | الملك فيصل بن عبد العزيز | King Faisal; Shah Faisal | Paid for the Faisal Mosque, Islamabad
+Mansa Musa | منسا موسى | Musa of Mali; Mansa Musa I | The Djinguereber Mosque, Timbuktu
+Mehmed the Conqueror | محمد الفاتح | Muhammad al-Fatih; Mehmed II; Sultan Fatih | The Fatih Mosque, Istanbul
+Selim II | سليم الثاني | Sultan Selim II | The Selimiye, Edirne
+Babur | بابر | Zahir al-Din Babur | The Kabuli Bagh Mosque, Panipat
+Harun al-Rashid | هارون الرشيد | Haroon Rashid | Rebuilt the mosque of al-Mansur in Baghdad
+level: 4
+Al-Mutawakkil | المتوكل على الله | Mutawakkil | The spiral-minaret mosque of Samarra
+Jawhar | جوهر الصقلي | Jawhar al-Siqilli; Jawhar the Sicilian | Al-Azhar, Cairo
+Fatimah al-Fihri | فاطمة الفهرية | Fatima al-Fihri; Fatima al-Fihriya | Al-Qarawiyyin, Fez
+Sultan Hasan | السلطان الناصر حسن | Hasan of Egypt; Al-Nasir Hasan | His mosque and madrasah in Cairo
+Al-Mansur | أبو جعفر المنصور | Abu Ja'far al-Mansur; Mansur | The first great mosque of Baghdad
+Shah 'Abbas I | الشاه عباس الأول | Shah Abbas; Abbas the Great | The Shah Mosque, Isfahan
+Ya'qub al-Mansur | يعقوب المنصور | Abu Yusuf Yaqub al-Mansur; Yaqub al-Mansur | The Hassan Tower mosque, Rabat
+'Abd al-Mu'min | عبد المؤمن بن علي | Abd al-Mumin; Abdul Mumin | The Kutubiyyah, Marrakesh
+Qutb al-Din Aybak | قطب الدين أيبك | Qutbuddin Aibak; Qutb ud-Din Aybak | Quwwat al-Islam mosque, Delhi
+Timur | تيمور لنك | Tamerlane; Timur Lang; Amir Timur | The Bibi Khanum mosque, Samarkand
+Sa'd ibn Abi Waqqas | سعد بن أبي وقاص | Saad bin Abi Waqqas; Sad ibn Abi Waqqas | The first mosque of Kufa
+'Utbah ibn Ghazwan | عتبة بن غزوان | Utba ibn Ghazwan; Utbah bin Ghazwan | The first mosque of Basra
+Bayezid II | بايزيد الثاني | Bayazid II; Sultan Bayezid | The Bayezid Mosque, Istanbul
+Al-Hakim | الحاكم بأمر الله | Al-Hakim bi-Amr Allah | Finished the al-Hakim Mosque, Cairo
+Mihrimah Sultan | مهرماه سلطان | Mihrimah; Mihr-i Mah | Two mosques in Istanbul
+level: 5
+Wazir Khan | الحكيم علم الدين الأنصاري وزير خان | Hakim Ilmuddin Ansari; Ilam-ud-din Ansari | The Wazir Khan Mosque, Lahore
+Goharshad | كوهر شاد | Gawhar Shad; Gowhar Shad Begum | Her mosque in Mashhad
+Khan Jahan 'Ali | خان جهان علي | Khan Jahan Ali; Ulugh Khan Jahan | The Sixty Dome Mosque, Bagerhat
+Al-Ma'mun al-Bata'ihi | المأمون البطائحي | Al-Mamun al-Bataihi | The Aqmar Mosque, Cairo
+Isma'il Traoré | إسماعيلا تراوري | Ismaila Traore; Ismaila Traoré | Led the 1907 rebuilding of the mosque of Djenne
+Sedefkar Mehmed Agha | صدفكار محمد آغا | Mehmed Agha; Sedefkar Mehmed Aga | Architect of the Blue Mosque
+Vedat Dalokay | ودات دالوكاي | Dalokay | Architect of the Faisal Mosque, Islamabad
+G. W. Leitner | لايتنر | Leitner; Gottlieb Leitner; Gottlieb Wilhelm Leitner | Founded the Shah Jahan Mosque, Woking, in 1889; he was not a Muslim
+level: 6
+Abu Ishaq al-Sahili | أبو إسحاق الساحلي | Al-Sahili; Es-Saheli | Andalusi builder linked with the Djinguereber Mosque
+Davud Agha | داود آغا | Davut Aga; Davud Aga; Davut Ağa | Architect who began the Yeni Cami, Istanbul, in the 1590s
+
+=== history-sailors
+prompt: Name a Muslim sailor, admiral, corsair, navigator or sea commander of history
+ar: اذكر بحارًا أو أميرًا للبحر أو ملاحًا أو قائدًا بحريًا مسلمًا من التاريخ
+difficulty: hard
+source: Check in: en.wikipedia.org, List of admirals in the Ottoman Empire and List of Kapudan Pashas; or under the name
+stopwords: admiral, captain, reis, pasha, kapudan
+answers:
+level: 1
+Hayreddin Barbarossa | خير الدين بربروس | Barbarossa; Khayr al-Din Barbarossa; Hayreddin Pasha; Khizr Reis | Ottoman grand admiral; won at Preveza, 1538
+Ibn Majid | أحمد بن ماجد | Ahmad ibn Majid; Ahmad bin Majid | Navigator and writer of the Gulf
+level: 2
+Piri Reis | بيري ريس | Piri Rais; Piri | Drew the world map of 1513
+Zheng He | تشنغ خه | Cheng Ho; Zheng; Ma He | Admiral of the Ming treasure fleets
+Turgut Reis | طرغد | Dragut; Turgut; Turgut Pasha | Ottoman admiral; killed at the siege of Malta
+Mu'awiyah | معاوية بن أبي سفيان | Muawiyah; Muawiya | Built the first Muslim fleet as governor of al-Sham
+level: 3
+Oruç Reis | عروج بربروس | Aruj; Oruc Reis; Aruj Barbarossa; Baba Oruc | Elder brother of Hayreddin
+Seydi Ali Reis | سيدي علي ريس | Sidi Ali Reis; Seydi Ali | Admiral; wrote the Mirror of Countries
+Kemal Reis | كمال ريس | Kamal Reis; Kemal | Uncle of Piri Reis; carried refugees from al-Andalus
+Kılıç Ali Pasha | قلج علي باشا | Kilic Ali; Occhiali; Uluj Ali; Uluç Ali Reis | Saved part of the fleet at Lepanto
+Piyale Pasha | بيالي باشا | Piali Pasha; Piyale | Won at Djerba, 1560
+Murat Reis | مراد ريس | Murat Reis the Elder; Murad Reis | Ottoman captain of the sixteenth century
+Kunjali Marakkar | كنجالي مرکار | Kunjali; Kunhali Marakkar; Kunjali Marakkars | Title of the Zamorin's admirals at Calicut
+'Abdullah ibn Sa'd | عبد الله بن سعد بن أبي السرح | Ibn Abi Sarh; Abdullah ibn Abi al-Sarh; Abdullah bin Saad | Led the fleet at the Battle of the Masts
+Selman Reis | سلمان ريس | Salman Reis; Selman | Fought the Portuguese in the Red Sea
+Sulayman the Merchant | سليمان التاجر | Sulayman al-Tajir; Sulaiman al-Tajir; Sulaiman the Merchant | Sailed to India and China in the ninth century
+level: 4
+Malahayati | ملاهياتي | Keumalahayati; Admiral Malahayati; Laksamana Malahayati | Woman admiral of Aceh
+Malik Ayyaz | مالك إياس | Malik Ayaz; Malik Ayyaz of Diu | Governor of Diu; fought the Portuguese
+Kurtoğlu Muslihiddin Reis | مصلح الدين كورت أوغلو | Kurtoglu; Kurdoglu Muslihiddin | Corsair and Ottoman admiral
+Kurtoğlu Hızır Reis | خضر ريس كورت أوغلو | Kurtoglu Hizir; Hizir Reis | Led the Ottoman expedition to Aceh
+Salah Rais | صالح ريس | Salih Reis; Sala Reis; Salah Reis | Admiral and governor of Algiers
+Müezzinzade Ali Pasha | مؤذن زاده علي باشا | Muezzinzade Ali; Ali Pasha at Lepanto | Killed at Lepanto, 1571
+Hasan Pasha | حسن باشا بن خير الدين | Hasan ibn Hayreddin; Hasan Pasha son of Barbarossa | Son of Hayreddin; governor of Algiers
+Cezayirli Gazi Hasan Pasha | جزايرلي غازي حسن باشا | Gazi Hasan Pasha; Hasan Pasha of Algiers | Grand admiral with a pet lion
+Rais Hamidou | الريس حميدو | Hamidou ibn Ali; Reis Hamidou; Raïs Hamidou | Algerian captain killed in 1815
+Gedik Ahmed Pasha | كديك أحمد باشا | Gedik Ahmed; Gedik Ahmet Pasha | Took Otranto in 1480
+Sinan Pasha | سنان باشا | Sinanuddin Yusuf Pasha; Sinan Pasha the admiral | Took Tripoli in 1551
+Sulayman al-Mahri | سليمان المهري | Sulaiman al-Mahri | Wrote on sailing the Indian Ocean
+Sayyida al-Hurra | السيدة الحرة | Al-Sayyida al-Hurra; Sayyidah al-Hurrah | Ruler of Tetouan who sent out corsairs
+level: 5
+Aydın Reis | آيدين ريس | Aydin Reis; Cachidiablo; Aydin Rais | Barbarossa's captain
+Sefer Reis | سفر ريس | Sefer Rais; Safar Reis | Fought the Portuguese in the Indian Ocean
+Mezzo Morto Hüseyin Pasha | ميزومورتو حسين باشا | Mezzomorto; Mezzo Morto | Grand admiral of the 1690s
+Arnaut Mami | أرناؤوط مامي | Arnaut Mami Reis; Mami Arnaut | His men captured Cervantes
+Baltaoğlu Süleyman | بلطة أوغلو سليمان | Baltaoglu; Suleiman Baltoghlu | Led the fleet at Constantinople in 1453
+Yusuf Reis | يوسف ريس | Jack Ward; John Ward; Yusuf Rais | English corsair who embraced Islam in Tunis
+Murat Reis the Younger | مراد ريس الأصغر | Jan Janszoon; Murad Reis the Younger | Dutch corsair who embraced Islam
+Hang Tuah | هانغ تواه | Laksamana Hang Tuah | Admiral of Malacca in Malay tradition
+Rahmah ibn Jabir | رحمة بن جابر الجلهمي | Rahmah bin Jabir; Rahma ibn Jabir al-Jalahimah | Gulf raider killed in 1826
+Amir Husayn al-Kurdi | حسين الكردي | Amir Husain al-Kurdi; Mirocem; Hussein al-Kurdi | Mamluk admiral at Chaul and Diu
+Küçük Hüseyin Pasha | كوجك حسين باشا | Kucuk Huseyin Pasha; Huseyin the Small | Rebuilt the Ottoman navy in the 1790s
+Kara Mürsel | قره مرسل بك | Kara Mursel Bey; Karamursel | Counted as the first Ottoman admiral
+level: 6
+Saruca Pasha | صاروجه باشا | Saruja Pasha; Sarica Pasha | Admiral of the fourteenth century
+Junadah ibn Abi Umayyah | جنادة بن أبي أمية | Junada ibn Abi Umayya; Junadah al-Azdi | Raided Rhodes for Mu'awiyah
+
+=== history-kabah
+prompt: Name a person, thing or event from the history of the Ka'bah and al-Masjid al-Haram
+ar: اذكر شخصًا أو شيئًا أو حدثًا من تاريخ الكعبة والمسجد الحرام
+difficulty: easy
+source: Check in: al-Azraqi, Akhbar Makkah; en.wikipedia.org, Kaaba and Masjid al-Haram
+answers:
+level: 1
+Ibrahim | إبراهيم عليه السلام | Abraham; Prophet Ibrahim |  | Qur'an 2:127
+Isma'il | إسماعيل عليه السلام | Ishmael; Ismail; Prophet Ismail |  | Qur'an 2:127
+The Black Stone | الحجر الأسود | Hajar al-Aswad; Hajr-e-Aswad; Black stone |  | Sahih al-Bukhari 1597
+Zamzam | زمزم | Zam zam; Well of Zamzam |  | Sahih al-Bukhari 3364
+Prophet Muhammad ﷺ | محمد ﷺ | Muhammad; The Prophet; Placing the Black Stone
+The kiswah | كسوة الكعبة | Kiswa; Ghilaf; Black cloth; Covering of the Kaaba
+level: 2
+Abrahah | أبرهة | Abraha; Year of the Elephant; Army of the Elephant | Marched on Makkah with elephants | Qur'an 105:1
+The conquest of Makkah | فتح مكة | Fath Makkah; Conquest of Mecca; Fathe Makkah |  | Sahih al-Bukhari 4287
+Hajar | هاجر | Hagar; Hajra; Mother of Ismail |  | Sahih al-Bukhari 3364
+'Abd al-Muttalib | عبد المطلب | Abdul Muttalib | Dug Zamzam again
+Bilal | بلال بن رباح | Bilal ibn Rabah; Bilal's adhan; Adhan from the Kaaba | Gave the adhan from its roof
+Safa and Marwah | الصفا والمروة | Safa; Marwa; Sa'i; Mas'a |  | Qur'an 2:158
+The 360 idols | الأصنام الثلاثمئة والستون | Idols; 360 idols; Breaking the idols |  | Sahih al-Bukhari 4287
+Maqam Ibrahim | مقام إبراهيم | Station of Ibrahim; Maqam-e-Ibrahim |  | Qur'an 2:125
+Change of the qiblah | تحويل القبلة | Qiblah; Qibla change; Change of qibla |  | Qur'an 2:144
+level: 3
+Hijr Isma'il | حجر إسماعيل | Hatim; Al-Hateem; Hijr Ismail |  | Sahih al-Bukhari 1584
+Hubal | هبل | Hobal | The chief idol of Quraysh
+Quraysh's rebuilding | بناء قريش للكعبة | Quraysh; Rebuilding by Quraish; Rebuilding before prophethood |  | Sahih al-Bukhari 1584
+'Umar's expansion | توسعة عمر بن الخطاب | Umar ibn al-Khattab; Umar; First expansion
+'Abdullah ibn al-Zubayr | عبد الله بن الزبير | Ibn al-Zubayr; Abdullah ibn Zubair | Rebuilt the Ka'bah on the foundations of Ibrahim | Sahih Muslim 1333
+Al-Hajjaj | الحجاج بن يوسف | Hajjaj ibn Yusuf; Hajjaj bin Yusuf | Besieged Makkah and undid Ibn al-Zubayr's change | Sahih Muslim 1333
+The Qarmatians | القرامطة | Qaramita; Qaramitah; Theft of the Black Stone; Qarmatian raid | Took the Black Stone in 317 AH (930)
+The 1979 siege | حادثة الحرم المكي 1979 | Grand Mosque seizure; Juhayman; Juhayman al-Otaybi; Siege of Mecca 1979
+The door of the Ka'bah | باب الكعبة | Door; Gold door; Kaaba door; Bab al-Kaaba
+The key of the Ka'bah | مفتاح الكعبة | Key; Kaaba key; Banu Shaybah; Sidanah
+Clock Tower | برج الساعة | Abraj al-Bait; Makkah Clock Tower; Royal Clock Tower
+Qusayy | قصي بن كلاب | Qusayy ibn Kilab; Qusai | Brought Quraysh together around the House
+level: 4
+'Uthman ibn Talhah | عثمان بن طلحة | Uthman bin Talha; Uthman ibn Talha | The Prophet ﷺ left the key with him
+Al-Mahdi | المهدي العباسي | Caliph al-Mahdi; Abbasid Mahdi | Great expansion of the mosque
+King 'Abd al-'Aziz | الملك عبد العزيز آل سعود | Ibn Saud; King Abdulaziz; Kiswah factory | Set up a kiswah factory in Makkah
+King Fahd's expansion | توسعة الملك فهد | King Fahd; Fahd expansion
+King 'Abdullah's expansion | توسعة الملك عبد الله | King Abdullah; Abdullah expansion
+The flood of 1941 | سيل 1941 | Flood; Swimming around the Kaaba; 1941 flood
+Sultan Murad IV | السلطان مراد الرابع | Murad IV; Rebuilding of 1631; Ottoman rebuilding | The Ka'bah was rebuilt in his reign after a flood
+The Mizab | ميزاب الرحمة | Mizab al-Rahmah; Rain spout; Golden spout; Meezab
+The Shadharwan | الشاذروان | Shadherwan; Shazarwan | The slanting base at the foot of the Ka'bah
+The Multazam | الملتزم | Multazim | Between the door and the Black Stone
+Jurhum | جرهم | Jurhum tribe; Banu Jurhum |  | Sahih al-Bukhari 3364
+Khuza'ah | خزاعة | Khuzaa; Banu Khuzaah | Kept the House before Quraysh
+'Amr ibn Luhayy | عمرو بن لحي | Amr bin Luhay; Amr ibn Luhay | First to bring idols to Makkah
+Crane collapse | سقوط الرافعة 2015 | 2015 crane collapse; Crane; Mecca crane
+The mataf | المطاف | Tawaf area; Mataf
+level: 5
+Baqum | باقوم الرومي | Baqum the Roman; Bakum; Baqoom | The builder who worked on it for Quraysh
+Tubba' | تبع الحميري | Tubba As'ad; Tubba; As'ad Abu Karib | Said to be the first to cover the Ka'bah
+The mahmal | المحمل | Mahmal; Egyptian mahmal | The litter that came each year with the caravan from Egypt
+Al-Husayn ibn Numayr | الحصين بن نمير | Husayn ibn Numayr; Siege of 683; Al-Husayn bin Numair | Led the siege in which the Ka'bah burned
+Dar al-Nadwah | دار الندوة | Darun Nadwa; Dar an-Nadwa | Quraysh's council house beside it
+Abu Tahir al-Jannabi | أبو طاهر الجنابي | Abu Tahir; Abu Tahir al-Qarmati | Led the Qarmatians who took the Black Stone
+The Four Maqams | المقامات الأربعة | Four prayer stations; Maqam al-Hanafi; Four imams' stations | Where the four schools once prayed separately
+level: 6
+Asaf and Na'ilah | إساف ونائلة | Isaf and Naila; Isaf; Nailah | Two idols that stood near Zamzam
+Ghazal al-Ka'bah | غزال الكعبة | The gold gazelle; Golden gazelles; Two gold gazelles | The gold gazelles found when Zamzam was dug
+Shajar al-Durr's howdah | هودج شجر الدر | Shajar al-Durr; Shajarat al-Durr | Tradition traces the Egyptian mahmal to her Hajj
+
+=== history-killed-rulers
+prompt: Name a caliph, ruler, vizier or head of state of the Muslim world who was assassinated or executed
+ar: اذكر خليفة أو حاكمًا أو وزيرًا أو رئيسًا في العالم الإسلامي اغتيل أو أُعدم
+difficulty: medium
+source: en.wikipedia.org, List of heads of state and government who were assassinated or executed; Category: Assassinated caliphs; or check under the name
+note: Killed on purpose, not in open battle. A ruler of a land, or the chief minister of one.
+stopwords: caliph, sultan, king, president, shah, sheikh, prime, minister
+answers:
+level: 1
+'Umar ibn al-Khattab | عمر بن الخطاب | Umar; Omar; Umar al-Faruq | Stabbed at Fajr, 23 AH | Sahih al-Bukhari 3700
+'Uthman ibn 'Affan | عثمان بن عفان | Uthman; Usman | Killed in his house, 35 AH
+'Ali ibn Abi Talib | علي بن أبي طالب | Ali; Aly | Struck at Kufa, 40 AH
+Anwar Sadat | أنور السادات | Sadat; Anwar el-Sadat | Egypt, 1981
+King Faisal | الملك فيصل بن عبد العزيز | Faisal of Saudi Arabia; Shah Faisal | Saudi Arabia, 1975
+level: 2
+Saddam Hussein | صدام حسين | Saddam; Saddam Husain | Iraq, 2006
+Mu'ammar al-Qadhafi | معمر القذافي | Gaddafi; Qaddafi; Muammar Gaddafi | Libya, 2011
+Zulfikar 'Ali Bhutto | ذو الفقار علي بوتو | Bhutto; Zulfiqar Ali Bhutto; ZA Bhutto | Pakistan, 1979
+Liaquat 'Ali Khan | لياقت علي خان | Liaqat Ali Khan; Liaquat Ali | Pakistan, 1951
+Benazir Bhutto | بينظير بوتو | Benazir | Former prime minister of Pakistan, 2007
+Mujibur Rahman | مجيب الرحمن | Sheikh Mujib; Bangabandhu; Sheikh Mujibur Rahman | Bangladesh, 1975
+Qutuz | سيف الدين قطز | Sayf al-Din Qutuz; Qutuz of Egypt; Saif ad-Din Qutuz | Killed after 'Ayn Jalut, 1260
+Nizam al-Mulk | نظام الملك | Nizam ul-Mulk; Nizam al-Mulk al-Tusi | Seljuk vizier, 1092
+level: 3
+Al-Musta'sim | المستعصم بالله | Mustasim; Al-Mustasim Billah | Last caliph of Baghdad, killed by the Mongols in 1258
+Al-Amin | الأمين العباسي | Muhammad al-Amin; Caliph al-Amin | Killed in his brother's war, 813
+Al-Mutawakkil | المتوكل على الله | Mutawakkil | Killed by his guards, 861
+Marwan II | مروان بن محمد | Marwan ibn Muhammad; Marwan al-Himar | Last Umayyad of Damascus, 750; hunted down in Egypt
+Al-Walid II | الوليد بن يزيد | Walid ibn Yazid; Walid II | Umayyad caliph, 744
+Osman II | عثمان الثاني | Genc Osman; Young Osman; Uthman II | Ottoman sultan, 1622
+Selim III | سليم الثالث | Salim III | Ottoman sultan, 1808
+Nader Shah | نادر شاه أفشار | Nadir Shah; Nadir Shah Afshar | Iran, 1747
+Ja'far al-Barmaki | جعفر البرمكي | Jafar ibn Yahya; Ja'far the Barmakid; Jafar Barmaki | Harun al-Rashid's vizier, 803
+Abdullah I of Jordan | الملك عبد الله الأول | King Abdullah of Jordan; Abdullah I | Shot at al-Aqsa, 1951
+Faisal II | الملك فيصل الثاني | Faisal II of Iraq; King Faisal II | Iraq, 1958
+Adnan Menderes | عدنان مندريس | Menderes | Turkey, 1961
+Ziaur Rahman | ضياء الرحمن | Zia ur Rahman | Bangladesh, 1981
+Shajar al-Durr | شجر الدر | Shajarat al-Durr; Shajar ad-Durr | Queen of Egypt, 1257
+Dara Shikoh | دارا شكوه | Dara Shukoh | Heir to the Mughal throne, 1659
+Mahmud Gawan | محمود كاوان | Mahmud Gavan; Mahmood Gawan | Bahmani chief minister, 1481
+level: 4
+Al-Muhtadi | المهتدي بالله | Muhtadi; Al-Muhtadi Billah | Abbasid caliph, 870
+Al-Mustarshid | المسترشد بالله | Mustarshid | Abbasid caliph, 1135
+Sokollu Mehmed Pasha | صوقوللي محمد باشا | Sokollu; Mehmed Pasha Sokolovic | Ottoman grand vizier, 1579
+Imad al-Din Zengi | عماد الدين زنكي | Zengi; Zangi; Imad ad-Din Zengi | Killed in his tent, 1146
+Al-Afdal | الأفضل شاهنشاه | Al-Afdal Shahanshah; Afdal ibn Badr al-Jamali | Fatimid vizier, 1121
+Al-Amir | الآمر بأحكام الله | Al-Amir bi-Ahkam Allah | Fatimid caliph, 1130
+Muhammad of Ghor | محمد الغوري | Shihab al-Din Ghori; Muhammad Ghori; Mu'izz al-Din Ghori | Ghurid sultan, 1206
+Kara Mustafa Pasha | قره مصطفى باشا | Merzifonlu Kara Mustafa Pasha | Executed after Vienna, 1683
+Pargali Ibrahim Pasha | إبراهيم باشا الفرنجي | Ibrahim Pasha; Ibrahim Pasha of Parga; Pargalı İbrahim | Suleiman's grand vizier, 1536
+Tuman Bay II | طومان باي | Tumanbay; Tuman Bay; Tumanbey | Last Mamluk sultan, 1517
+Naser al-Din Shah | ناصر الدين شاه القاجاري | Nasir al-Din Shah; Naser al-Din Shah Qajar | Iran, 1896
+Mohamed Boudiaf | محمد بوضياف | Muhammad Boudiaf; Boudiaf | Algeria, 1992
+Imam Yahya | الإمام يحيى حميد الدين | Yahya Hamid al-Din; Yahya Muhammad Hamid ed-Din | Yemen, 1948
+Daoud Khan | محمد داود خان | Mohammed Daoud Khan; Sardar Daoud | Afghanistan, 1978
+Rafiq al-Hariri | رفيق الحريري | Rafic Hariri; Hariri | Former prime minister of Lebanon, 2005
+Najibullah | نجيب الله | Mohammad Najibullah; Dr Najib | Former president of Afghanistan, 1996
+level: 5
+Nadir Shah of Afghanistan | محمد نادر شاه | Mohammed Nadir Shah | King of Afghanistan, 1933
+Habibullah Khan | حبيب الله خان | Amir Habibullah; Emir Habibullah | Emir of Afghanistan, 1919
+Mahmud Shevket Pasha | محمود شوكت باشا | Mahmut Sevket Pasha; Mahmud Sevket Pasa | Ottoman grand vizier, 1913
+Boutros Ghali | بطرس غالي باشا | Boutros Ghali Pasha | Prime minister of Egypt, 1910; a Copt
+Al-Nuqrashi | محمود فهمي النقراشي | Mahmoud an-Nukrashi Pasha; Nokrashy Pasha | Prime minister of Egypt, 1948
+Abdirashid Shermarke | عبد الرشيد شارماركي | Shermarke; Sharmarke; Abdirashid Ali Shermarke | Somalia, 1969
+Wasfi Tal | وصفي التل | Wasfi al-Tall; Wasfi Tell | Prime minister of Jordan, 1971
+Husni al-Za'im | حسني الزعيم | Husni al-Zaim | Syria, 1949
+Ibrahim al-Hamdi | إبراهيم الحمدي | Al-Hamdi | North Yemen, 1977
+Mahmud II of Johor | محمود شاه الثاني | Sultan Mahmud Shah II | Sultan of Johor, 1699
+Razmara | علي رزم آرا | Haj Ali Razmara; Ali Razmara | Prime minister of Iran, 1951
+level: 6
+Saru Taqi | سارو تقي | Mirza Muhammad Taqi; Saru Taghi | Safavid grand vizier, 1645
+Al-Rashid Billah | الراشد بالله | Rashid Billah; Al-Rashid ibn al-Mustarshid | Abbasid caliph, 1138; not Harun al-Rashid
+Ahmed Abdallah | أحمد عبد الله | Ahmed Abdallah Abderemane | Comoros, 1989

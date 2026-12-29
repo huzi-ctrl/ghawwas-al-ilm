@@ -5800,3 +5800,320 @@ level: 6
 tayyare | طيارة |  | From طيارة: aeroplane, the older word
 vasıta | واسطة | vasita | From واسطة: means, vehicle
 zelzele | زلزلة |  | From زلزلة: earthquake, the older word
+
+=== arabic-rain-wind
+prompt: Give an Arabic word for rain, a cloud, a wind, thunder or lightning (like matar, rain)
+ar: اذكر كلمة عربية للمطر أو السحاب أو الريح أو الرعد أو البرق (مثل مطر)
+difficulty: medium
+source: al-Tha'alibi, Fiqh al-Lughah, chapter 25 (shamela.ws/book/11235, pp. 188-191)
+stopwords: word
+answers:
+level: 1
+Matar | مطر | Mattar; Matr | Rain
+Rih | ريح | Reeh; Riyah; رياح | Wind
+Sahab | سحاب | Sahaab; Sahabah; سحابة | Clouds
+level: 2
+Ra'd | رعد | Raad; Rad | Thunder
+Barq | برق | Bark | Lightning
+Hawa' | هواء | Hawa; Hawaa | Air, breeze | Check in: Hans Wehr, h-w-y
+Ghaym | غيم | Ghaim; Ghuyum; غيوم | Clouds
+level: 3
+Ghayth | غيث | Ghaith; Gaith | Rain that comes when it is needed
+Nasim | نسيم | Naseem | A gentle breeze
+'Asifah | عاصفة | Asifa; Asif; عاصف; Aasifah | A storm wind
+Sa'iqah | صاعقة | Saiqa; Sa'iqa; Sawa'iq | A thunderbolt | Qur'an 2:55
+Ghamam | غمام | Ghamamah; Ghamaam | Clouds that change the look of the sky
+Muzn | مزن | Al-muzn; Mozn | White rain cloud | Qur'an 56:69; Fiqh al-Lughah p. 189
+Thalj | ثلج | Thalg; Salj | Snow | Check in: Hans Wehr, th-l-j
+Barad | برد | Hail; Barrad | Hail | Qur'an 24:43
+I'sar | إعصار | Isar; Iisaar; أعاصير | A whirlwind | Qur'an 2:266; Fiqh al-Lughah p. 188
+Saba | صبا | Al-saba; As-saba | The east wind
+level: 4
+Wabil | وابل | Waabil | Heavy rain with big drops | Qur'an 2:264; Fiqh al-Lughah p. 191
+Tall | طل | Tal; Al-tall | The lightest rain, dew | Qur'an 2:265; Fiqh al-Lughah p. 190
+Wadq | ودق | Wadaq | Steady rain | Qur'an 24:43; Fiqh al-Lughah p. 191
+Radhadh | رذاذ | Razaz; Rathath; Radhaz | Drizzle
+Simum | سموم | Samum; Samoom; Simoom | A burning hot wind | Qur'an 15:27; Fiqh al-Lughah p. 188
+Sarsar | صرصر | Sar sar; Rih sarsar | A bitterly cold wind | Qur'an 69:6; Fiqh al-Lughah p. 188
+Zawba'ah | زوبعة | Zawbaa; Zoba'a; Zawbaah | A whirling wind like a pillar
+Sayyib | صيب | Sayib; Kasayyib | A pouring cloud | Qur'an 2:19; Fiqh al-Lughah p. 189
+'Arid | عارض | Aarid; Arid | A cloud across the sky | Qur'an 46:24; Fiqh al-Lughah p. 189
+Lawaqih | لواقح | Lawaqeh | Winds that pollinate trees | Qur'an 15:22; Fiqh al-Lughah p. 189
+Mu'sirat | معصرات | Musirat; Al-mu'sirat | Winds, or clouds, that bring rain | Qur'an 78:14; Fiqh al-Lughah p. 189
+Janub | جنوب | Janoob; Rih al-janub | The south wind
+Dimah | ديمة | Deema; Dima | Quiet, lasting rain
+Harur | حرور | Haroor; Al-harur | A hot wind | Qur'an 35:21; Fiqh al-Lughah p. 188
+Hasib | حاصب | Haasib; Hasibah; حاصبة | A wind that throws pebbles | Qur'an 17:68; Fiqh al-Lughah p. 188
+level: 5
+Ghadaq | غدق | Gadaq; Ma'an ghadaqa | Plentiful rain | Qur'an 72:16; Fiqh al-Lughah p. 191
+Hatl | هطل | Hatal | Steady pouring rain
+Rabab | رباب | Al-rabab | A cloud hanging below other clouds
+Nakba' | نكباء | Nakba; Nakbaa | A wind between two of the main winds
+Qaza' | قزع | Qaza; Qazaa | Scattered scraps of cloud
+Wasmi | وسمي | Al-wasmi; Wasmiyy | The first rain of the season
+Wali | ولي | Al-wali rain; Waliyy | Rain that follows rain
+'Aqim | عقيم | Aqeem; Al-rih al-aqim | A barren wind with no rain | Qur'an 51:41; Fiqh al-Lughah p. 188
+Zaza' | زعزع | Zaazaa; Za'za'; زعزاع | A wind that shakes the trees
+Jawd | جود | Jaud; Al-jawd | Rain that waters everything
+Dajn | دجن | Dujn | A cloud that darkens the land
+Khullab | خلب | Barq khullab; Khulab | Lightning with no rain after it | Fiqh al-Lughah p. 190
+Jaham | جهام | Jahaam | A cloud that has let go of its water
+Tahtan | تهتان | Tahtaan; Hatalan; هتلان | Steady rain
+Shu'bub | شؤبوب | Shubub; Sha'abib; شآبيب | A burst of rain
+Harjaf | حرجف | Harjaf wind | A cold wind
+Jirbiya' | جربياء | Jirbiya; Jirbiyaa | A wind between the south and the east winds
+level: 6
+Hayf | هيف | Haif | A hot wind from the direction of Yemen
+Rihmah | رهمة | Rihma; Riham | A light shower
+Kanahwar | كنهور | Kanhawar; Kanahwarah | Clouds like pieces of mountains
+
+=== arabic-love-words
+prompt: Give an Arabic word for love, longing or affection (Arabic has dozens, like hubb)
+ar: اذكر كلمة عربية من أسماء المحبة والشوق والمودة (مثل الحب)
+difficulty: medium
+source: Ibn al-Qayyim, Rawdat al-Muhibbin, chapter 1 (shamela.ws/book/417, pp. 25-26)
+stopwords: word, love
+answers:
+level: 1
+Hubb | حب | Hub; Houb; Al-hubb | Love
+Mahabbah | محبة | Mahabba; Muhabbat; Mahabbat | Love
+'Ishq | عشق | Ishq; Ishk; Eshq | Passionate love
+level: 2
+Shawq | شوق | Shauq; Shouq; Ashwaq | Longing
+Hawa | هوى | Hawaa; Al-hawa | Desire, love
+Wudd | ود | Wud; Widd | Affection
+Mawaddah | مودة | Mawadda; Mawaddat; Muwaddah | Affection between husband and wife | Qur'an 30:21
+Rahmah | رحمة | Rahma; Rahmat | Mercy, tenderness | Qur'an 30:21
+level: 3
+Gharam | غرام | Garam; Gharaam | Love that will not let go
+Hanin | حنين | Haneen | Yearning
+Wajd | وجد | Wajed; Wagd | Love with the pain of missing someone
+Walah | وله | Walaha; Waleh | Losing one's mind in love
+Huyam | هيام | Hiyam; Hayam; Huyaam | Wandering madly in love
+Khullah | خلة | Khulla; Khillah | The closest friendship | Qur'an 2:254; Rawdat al-Muhibbin p. 26
+Shaghaf | شغف | Shagaf; Shaghafa | Love that reaches the core of the heart | Qur'an 12:30; Rawdat al-Muhibbin p. 25
+Ulfah | ألفة | Ulfa; Ulfat | Closeness, being at ease together | Check in: Hans Wehr, '-l-f
+Uns | أنس | Unsiyyah; Unsiyat | Warmth in someone's company | Check in: Hans Wehr, '-n-s
+Junun | جنون | Junoon; Junoun | Madness of love
+'Atf | عطف | Atf; Atifah; عاطفة | Tenderness | Check in: Hans Wehr, '-t-f
+Huzn | حزن | Hozn | The sorrow of lovers
+level: 4
+Sababah | صبابة | Sababa | Tender longing
+'Alaqah | علاقة | Alaqa; Alaqah; Ilaqah | The heart's attachment
+Tatayyum | تتيم | Taym; Mutayyam; تيم | Being enslaved by love
+Jawa | جوى | Al-jawa; Jawaa | Burning inside from love
+Law'ah | لوعة | Lawah; Lawa; Lau'ah | The burning pain of love
+Shajan | شجن | Shajn; Ashjan | Sorrowful longing
+Lahaf | لهف | Lahfah; Lahfa; لهفة | Aching for what one misses
+Suhd | سهد | Suhad; Sohd; سهاد | Lost sleep
+Araq | أرق | Araq | Sleeplessness
+Futun | فتون | Futoon; Iftitan | Being captivated
+Ta'abbud | تعبد | Taabbud; Ubudiyyah | Love that becomes worship; for Allah alone
+Kalaf | كلف | Kalif; Al-kalaf | Being strongly taken with someone
+Miqah | مقة | Miqa; Wamq; ومق | Affection
+Sabwah | صبوة | Sabwa | Youthful leaning towards love
+level: 5
+Danaf | دنف | Danif | Lovesickness that lasts
+Tadlih | تدليه | Tadleeh; Mudallah; دله | Losing one's senses from love
+Kamad | كمد | Kamed | Hidden grief
+Wasab | وصب | Wasb | The pain of love
+La'ij | لاعج | Laij; Lawa'ij | The burning of desire
+Tabarih | تباريح | Tabareeh; Tabrih | The torments of longing
+Balabil | بلابل | Balbalah; Bilbal | Restless thoughts of love
+Khilabah | خلابة | Khilaba | Love that wins the heart by charm
+Shajw | شجو | Shaju; Shajwu | Grief of love
+Istikanah | استكانة | Istikana | Humbling oneself
+Khabal | خبل | Khabl | Losing one's mind
+Hurqah | حرقة | Hurqa; Huraq; حرق | Burning
+Ikti'ab | اكتئاب | Iktiab; Kaabah | Heaviness of heart
+Rasis | رسيس | Rasees | Love that has settled in and stays
+Lamam | لمم | Lamm | A touch of madness
+level: 6
+Tabalah | تبالة | Tabala | Love that wastes one away
+Sadam | سدم | Sadim | Regret and distress in love
+Wahal | وهل | Wahl | Being startled at the thought of the beloved
+
+=== arabic-swahili-words
+prompt: Name a Swahili word that comes from Arabic (like kitabu, "book")
+ar: اذكر كلمة سواحيلية أصلها عربي (مثل kitabu من «كتاب»)
+difficulty: medium
+source: Check in: Charles Rechenbach, Swahili-English Dictionary (Washington, 1967), which marks words from Arabic
+stopwords: word
+answers:
+level: 1
+kitabu | كتاب | kitab; vitabu | From كتاب: book
+salama | سلامة | salaam; salamu | From سلامة: safe
+safari | سفر | safar | From سفر: journey
+dunia | دنيا | dunya | From دنيا: world
+level: 2
+Swahili | سواحل | kiswahili; sawahili | From سواحل: of the coasts
+asante | أحسنت | ahsante; asanteni | From أحسنت: thank you
+rafiki | رفيق | rafiq; marafiki | From رفيق: friend
+habari | خبر | khabari; khabar | From خبر: news; also a greeting
+saa | ساعة | sa'a | From ساعة: hour, clock
+samaki | سمك | samak | From سمك: fish
+sita | ستة | sitta | From ستة: six
+saba | سبعة | sabaa | From سبعة: seven
+tisa | تسعة | tisaa | From تسعة: nine
+dini | دين | din; deen | From دين: religion
+sala | صلاة | swala; salah; swalah | From صلاة: prayer
+msikiti | مسجد | masjid; misikiti | From مسجد: mosque
+level: 3
+marhaba | مرحبا | marahaba | From مرحبا: the reply to an elder's greeting
+tafadhali | تفضل | tafadhal | From تفضل: please
+samahani | سماح | samahan; samahanini | From سماح: excuse me
+karibu | قريب | qarib; karibuni | From قريب: near; "come close", welcome
+baraka | بركة | barakah | From بركة: blessing
+sukari | سكر | sukar | From سكر: sugar
+asali | عسل | asal | From عسل: honey
+bahari | بحر | bahr | From بحر: sea
+tiba | طب | tibabu; tibb | From طب: medicine
+damu | دم | dam | From دم: blood
+roho | روح | ruhu; ruh | From روح: soul
+wakati | وقت | waqti; waqt | From وقت: time
+dakika | دقيقة | daqiqa | From دقيقة: minute
+alfajiri | الفجر | fajiri; fajr | From الفجر: dawn
+adhuhuri | الظهر | dhuhuri; zuhuri | From الظهر: noon
+alasiri | العصر | asiri; asr | From العصر: afternoon
+magharibi | مغرب | maghrib | From مغرب: west, sunset
+mashariki | مشرق | mashriq | From مشرق: east
+Alhamisi | الخميس | hamisi; khamis | From الخميس: Thursday
+Ijumaa | الجمعة | jumaa; jumuah | From الجمعة: Friday
+elfu | ألف | alfu; alf | From ألف: thousand
+mia | مئة | miya | From مئة: hundred
+ishirini | عشرون | ishrin | From عشرون: twenty
+harusi | عروس | arusi; arus | From عروس: wedding
+level: 4
+serikali | سركار | sirkali | From سركار, through Persian: government
+sheria | شريعة | sharia; shariah | From شريعة: law
+hakimu | حاكم | hakim; mahakimu | From حاكم: judge
+waziri | وزير | wazir; mawaziri | From وزير: minister
+rais | رئيس | raisi; marais | From رئيس: president
+katiba | كتابة | katibu; katib | From كتب, to write: constitution (katibu: secretary)
+hesabu | حساب | hisabu; hisab | From حساب: arithmetic
+elimu | علم | ilimu; ilm | From علم: knowledge
+mwalimu | معلم | walimu; muallim | From معلم: teacher
+kalamu | قلم | qalam | From قلم: pen
+karatasi | قرطاس | qirtas | From قرطاس: paper
+askari | عسكري | askar | From عسكري: soldier
+hatari | خطر | khatari; khatar | From خطر: danger
+ghali | غالي | gali | From غالي: expensive
+rahisi | رخيص | rakhisi; rakhis | From رخيص: cheap, easy
+furaha | فرح | farah; furahi | From فرح: joy
+hasira | حسرة | hasra | From حسرة: anger
+subira | صبر | saburi; sabr | From صبر: patience
+bustani | بستان | bustan | From بستان: garden
+tajiri | تاجر | tajir; matajiri | From تاجر: rich person
+futari | فطور | iftar; futuru | From فطور: the meal that breaks the fast
+sahara | صحراء | jangwa la sahara | From صحراء: desert
+level: 5
+adhabu | عذاب | adhab; azabu | From عذاب: punishment
+aibu | عيب | ayb; aib | From عيب: shame
+amri | أمر | amr; amiri | From أمر: command
+sababu | سبب | sabab | From سبب: reason
+thamani | ثمن | thaman | From ثمن: value
+fahamu | فهم | fahm | From فهم: to understand
+jibu | جواب | jawabu; jawab; majibu | From جواب: answer
+swali | سؤال | suali; maswali | From سؤال: question
+taarifa | تعريف | taarif | From تعريف: report
+almasi | ألماس | almas | From ألماس: diamond
+lulu | لؤلؤ | luulu | From لؤلؤ: pearl
+shimali | شمال | shamali | From شمال: north (an older word)
+level: 6
+falaki | فلك | falak | From فلك: astronomy
+nahodha | ناخذاه | nakhodha; nakhuda | From ناخذاه, itself Persian: ship's captain
+bandari | بندر | bandar | From بندر, itself Persian: harbour
+
+=== arabic-persian-words
+prompt: Name a Persian (Farsi) word that comes from Arabic (like ketab, "book")
+ar: اذكر كلمة فارسية أصلها عربي (مثل كتاب)
+difficulty: easy
+source: Check in: Dehkhoda or Mo'in, Persian dictionaries; en.wiktionary.org, Persian terms derived from Arabic
+stopwords: word, persian, farsi
+answers:
+level: 1
+Ketab | كتاب | Kitab; Kitaab; Ketabe | "Book"
+Salam | سلام | Salaam | "Peace", a greeting
+Donya | دنيا | Dunya; Duniya; Donia | "World"
+Ensan | إنسان | Insan | "Human being"
+Elm | علم | Ilm | "Knowledge"
+Vaqt | وقت | Waqt; Vaght | "Time"
+Masjed | مسجد | Masjid | "Mosque"
+Qalam | قلم | Ghalam | "Pen"
+level: 2
+Eshq | عشق | Ishq; Eshgh | "Love"
+Hayat | حياة | Hayaat | "Life"
+Mo'allem | معلم | Moallem; Muallim | "Teacher"
+Madreseh | مدرسة | Madrese; Madrasa | "School"
+Adab | أدب | Adabe | "Manners"
+Haqiqat | حقيقة | Haghighat; Haqeeqat | "Truth"
+Zolm | ظلم | Zulm | "Injustice"
+Fekr | فكر | Fikr | "Thought"
+Hekayat | حكاية | Hikayat; Hikaya | "Story"
+Sabr | صبر | Sabre | "Patience"
+Mellat | ملة | Millat | "Nation"
+Safar | سفر | Safare | "Journey"
+Tarikh | تاريخ | Tareekh | "History; date"
+Khabar | خبر | Khabare | "News"
+Mosafer | مسافر | Musafir | "Traveller"
+Hava | هواء | Hawa; Havaa | "Air, weather"
+Dars | درس | Darse | "Lesson"
+Qahveh | قهوة | Ghahveh; Qahwa | "Coffee"
+level: 3
+Tolu' | طلوع | Tolu; Tulu | "Rising" of the sun
+Hal | حال | Haal; Ahval; Hale shoma | "State", as in "how are you?"
+Lotf | لطف | Lotfan; Lutf | "Kindness"; lotfan is "please"
+Tashakkor | تشكر | Tashakor; Tashakkur | "Thanks"
+Mamnun | ممنون | Mamnoon; Mamnoun | "Grateful"
+Motashakker | متشكر | Moteshaker; Motshakeram | "Thankful"
+Ettefaq | اتفاق | Etefagh; Ittifaq | "Event, happening"
+Mo'allef | مؤلف | Moallef; Muallif | "Author"
+Loghat | لغة | Lughat; Loghatnameh | "Word"
+She'r | شعر | Sher; Shi'r | "Poetry"
+Sha'er | شاعر | Shaer; Shair | "Poet"
+Jom'eh | جمعة | Jomeh; Jumah | "Friday"
+Mosibat | مصيبة | Musibat | "Misfortune"
+Maraz | مرض | Mariz; Mareez | "Illness"; mariz is "ill"
+Matn | متن | Matne | "Text"
+Hokm | حكم | Hukm | "Order, ruling"
+Qanun | قانون | Ghanoon; Qanoon | "Law"; Greek before Arabic
+Qesseh | قصة | Ghesse; Qissa | "Tale"
+Hesab | حساب | Hisab; Mashin hesab | "Account, sum"
+Mokhtalef | مختلف | Mukhtalif | "Different"
+Tabi'at | طبيعة | Tabiat; Tabiyat | "Nature"
+Taqriban | تقريبا | Taghriban; Taqreeban | "About, nearly"
+Hatman | حتما | Hatmaan | "Surely"
+Ba'd | بعد | Baad; Ba'dan; Badan | "After"
+Qabl | قبل | Ghabl; Qablan | "Before"
+Zarar | ضرر | Zarare; Dharar | "Harm, loss"
+Molk | ملك | Mulk; Molke | "Realm; property"
+level: 4
+Ta'til | تعطيل | Tatil; Taatil | "Closed; holiday"
+Mosahebeh | مصاحبة | Mosahebe; Musahaba | "Interview"
+Ejazeh | إجازة | Ejaze; Ijazah | "Permission"
+Entezar | انتظار | Intizar | "Waiting"
+Emtehan | امتحان | Imtihan | "Exam"
+Estefadeh | استفادة | Estefade; Istifada | "Use"
+Tasmim | تصميم | Tasmeem | "Decision"; in Arabic "design"
+Eshtebah | اشتباه | Eshtebaah; Ishtibah | "Mistake"
+Taraf | طرف | Tarafe | "Side"
+Edareh | إدارة | Edare; Idara | "Office"
+San'at | صنعة | Sanat; Sanaat | "Industry"
+Najjar | نجار | Najar | "Carpenter"
+Zarf | ظرف | Zarfe | "Dish, vessel"
+Sobhaneh | صبح | Sobhane; Sobh | "Breakfast", from sobh, "morning"
+Tejarat | تجارة | Tijarat | "Trade"
+Vatan | وطن | Watan | "Homeland"
+Vaz' | وضع | Vaziyat; Vaz; Vaz'iyat | "Situation"
+level: 5
+? Qalyan | غليان | Ghalyan; Ghelyan; Qalyoon | "Water pipe", said to be from "boiling"; check the origin in Dehkhoda
+Sarraf | صراف | Sarrafi | "Money changer"
+Teflak | طفل | Tefl; Tifl; Teflaki | "Poor thing", from tefl, "child"
+Mahalleh | محلة | Mahalle; Mahalla | "Neighbourhood"
+Tahavvol | تحول | Tahavol | "Change"
+Enqelab | انقلاب | Enghelab; Inqilab | "Revolution"
+Jomhuri | جمهورية | Jomhouri; Jumhuri | "Republic"
+level: 6
+Ehtiyat | احتياط | Ehtiat; Ihtiyat | "Caution"
+Moqavemat | مقاومة | Moghavemat; Muqawamat | "Resistance"
+Mozakhraf | مزخرف | Mozakhrafat | "Nonsense"; in Arabic "decorated"

@@ -1,5 +1,26 @@
 # Changelog
 
+## 29 December 2026: 24 new questions, and more answers to six short ones
+
+**Merge after #68, from 1 to 5 January (UK time).** Not on 31 December: `sahabah-freed`, which grew, is in dive 18 that day.
+After 5 January, run `npm run schedule` again first. No game code, existing answer or level changed.
+
+- **24 new questions, 1,388 answers**, each in English, Arabic and Urdu:
+  - Qur'an: words whose root comes only once (`quran-once-words`), Surat Al 'Imran, Surat al-Ma'idah, Surat al-Isra'.
+  - Hadith: the angels, Shaytan, the Dajjal and the signs near him.
+  - Prophets and fiqh: the lives of the Mothers of the Believers; words of Islamic finance.
+  - Scholars: of Anatolia and the Balkans, of Southeast Asia, grand muftis since 1850, titles of honour.
+  - Books and history: books of travel and lands; mosque builders, sailors, the Ka'bah, rulers who were killed.
+  - Arabic: rain and wind, love and longing, Swahili words and Persian words from Arabic.
+  - Geography: UNESCO sites, Istanbul.
+- **54 more answers to six questions:** `sahabah-uhud-martyrs` 46 to 64, `sahabah-freed` 49 to 60, `books-albani` 49 to 59,
+  `scholars-tariqas` 45 to 54, `quran-animals` 35 to 38, `books-ibn-rajab` 46 to 49.
+- **Main sources:** the Qur'an text and the Quranic Arabic Corpus; the hadith collections, by number; Ibn Hisham, Zad al-Ma'ad, Fiqh al-Lughah
+  and Rawdat al-Muhibbin on Shamela; Shamela's author pages; English Wikipedia for modern people, places and dates. "Check in:" marks
+  answers from general knowledge that still need a look in the book named.
+- **Flagged "?":** one answer, Qalyan in `arabic-persian-words` (its origin in Arabic is not certain).
+- **Daily dives** up to 5 January (dive 23) are unchanged; later days were dealt again with the new questions in.
+
 ## 29 December 2026: nine waiting pull requests joined into one
 
 **Merge and deploy on 31 December or 1 January (UK time), soon after midnight if possible.** Not on 29 December (al-Qa'nabi's question is
