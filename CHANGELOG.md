@@ -1,5 +1,12 @@
 # Changelog
 
+## 27 December 2026: new players are offered easy mode
+
+- After choosing a language on the first visit, a new player is asked once how to start: **Easy mode** or **Normal mode**, each with a
+  line saying what it means. Until now easy mode was only a switch in Settings, and had 6 finished daily dives since 18 December.
+- **Players from before are not asked and keep their mode.** Someone who opens a friend's challenge or a Halaqa room is asked only when
+  they are back on the boat. The switch in Settings stays.
+- The Arabic and Urdu lines were written with AI and have not been read by an Arabic or Urdu reader.
 ## 27 December 2026: the review page, question by question
 
 - **The review page (`/review/`) opens on one question at a time**, with Previous and Next, a search, and filters by category and by
