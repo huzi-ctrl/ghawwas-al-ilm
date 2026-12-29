@@ -1,5 +1,9 @@
 # Changelog
 
+## 29 December 2026: a simpler language page
+
+- **The first-visit language page is now only three buttons**: English, العربية, اردو. The title and the explanation in three languages are
+  gone (an owner's call). Screen readers still hear "Choose your language". Settings still explains what the language changes.
 ## 27 December 2026: new players are offered easy mode
 
 - After choosing a language on the first visit, a new player is asked once how to start: **Easy mode** or **Normal mode**, each with a
