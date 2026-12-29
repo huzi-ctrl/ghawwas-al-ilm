@@ -1,5 +1,12 @@
 # Changelog
 
+## 29 December 2026: al-Qa'nabi to level 3
+
+- **"Name a student of one of the four imams"** (`scholars-students-of-the-imams`): al-Qa'nabi moves from level 5 to 3, an owner's
+  call. His levels in the other questions are unchanged.
+- **Deploy on 30 December or later** (UK time): the question is in dive 16 (29 December), and levels apply to a dive as soon as
+  they are live. It is next asked in a daily dive on 1 March 2027 (dive 78).
+
 ## 27 December 2026: do players come back?
 
 - **The owners can now see, by the day people first played, how many came back** the next day, on day 3, on day 7 and on any of the
