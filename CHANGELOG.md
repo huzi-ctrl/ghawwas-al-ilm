@@ -1,5 +1,18 @@
 # Changelog
 
+## 29 December 2026: nothing jumps between a question and its answer (phones)
+
+From an owner's screen recording on an iPhone. No question, answer or level changed.
+
+- **As the answer shows with the keyboard open**, the screen unfolds in the same moment and "Dive on" is brought into view once. It used
+  to unfold a moment after the keyboard had gone, which pushed "Dive on" under Safari's bar.
+- **As the answer box opens**, the page no longer jumps: the diver's log keeps its room while hidden, the countdown and the breath take
+  the same height, and the extra smooth scroll on focus is gone.
+- **On reaching a new stage**, the banner sits over the header for its few seconds, not over the question; the header keeps one line, so
+  the card stays put. On narrow phones the header leaves out the stage's Arabic name where it does not fit (the banner still shows it).
+- **As Safari's bars come and go**, the card stays where it is (`svh` instead of `dvh`), and the question keeps one text size throughout.
+- The speaker button is there from the start instead of coming a moment later and pushing "Dive on" down.
+
 ## 27 December 2026: do players come back?
 
 - **The owners can now see, by the day people first played, how many came back** the next day, on day 3, on day 7 and on any of the

@@ -64,7 +64,7 @@ export function StageName({ stage }: { stage: Pick<Stage, keyof Named> }) {
   if (t.lang !== "en") return <span lang={t.lang}>{inLanguage(t.lang, stage)}</span>;
   return (
     <>
-      {stage.name} <span lang="ar">{stage.nameAr}</span>
+      <span>{stage.name}</span> <span lang="ar">{stage.nameAr}</span>
     </>
   );
 }
