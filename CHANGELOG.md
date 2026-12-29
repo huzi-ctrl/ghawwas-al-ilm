@@ -2,12 +2,12 @@
 
 ## 27 December 2026: the same answer treated alike in every question
 
-An owner asked for a check of answers that do not agree when the same thing is asked in more than one question. This sits on the
-pull request below (nine joined into one, #68) and goes in after it.
+An owner asked for a check of answers that do not agree when the same thing is asked in more than one question. This was
+pull request #59 and is now part of #68, an owner's choice of 29 December.
 
-**Merge and deploy after #68, on the same night if possible: 31 December or 1 January (UK time), soon after midnight.** Levels apply as soon
+**Merge and deploy with the rest of #68: 31 December or 1 January (UK time), soon after midnight.** Levels apply as soon
 as they are live, and every day's dives ask a few of the questions changed here, so a deploy in the middle of a day would score that day's
-players differently. Dives up to 5 January are the same as in #68. After 5 January, run `npm run schedule` again first.
+players differently. Dives up to 5 January are unchanged. After 5 January, run `npm run schedule` again first.
 
 - **Levels:** about 830 answers move to an easier level and about 100, all of them books, to a harder one (below). A famous answer is level 1 wherever the same kind of thing is
   asked for, and a more general question is at most one level harder than a narrower one. Larger gaps stay only where the questions ask
@@ -38,13 +38,13 @@ players differently. Dives up to 5 January are the same as in #68. After 5 Janua
 - **For a reviewer:** whether al-Dahhak ibn Qays, al-Nu'man ibn Bashir and Sulayman ibn Surad count as martyrs; whether Umm 'Amir and Asma'
   bint Yazid are one woman; whether Sawdah and Umm Habibah belong among the first Muslims. The new Urdu has not been checked by an Urdu reader.
 
-## 29 December 2026: nine waiting pull requests joined into one
+## 29 December 2026: ten waiting pull requests joined into one
 
 **Merge and deploy on 31 December or 1 January (UK time), soon after midnight if possible.** Not on 29 December (al-Qa'nabi's question is
 in dive 16), 30 December (`history-scientists` is in dive 17) or 2 January (`quran-named-verses` is in dive 20). After 5 January, run
 `npm run schedule` again first.
 
-- **Pull requests #57, #58, #60, #61, #62, #64, #65, #66 and #67** conflicted with each other. They are merged here together, with the
+- **Pull requests #57, #58, #59, #60, #61, #62, #64, #65, #66 and #67** conflicted with each other. They are merged here together, with the
   conflicts resolved. Their own sections are below; where a section gives another merge order or day, this one replaces it.
 - **Where #57 and #64 gave an answer different levels, #64's stands**, as the later one: six answers of `fiqh-haram-things` (envy, making statues,
   swearing by other than Allah, intercourse in menstruation, fasting on Eid, marriage in the 'iddah) and Safinah in `sahabah-served-the-prophet`.
@@ -53,7 +53,7 @@ in dive 16), 30 December (`history-scientists` is in dive 17) or 2 January (`qur
 - **Two kunyas in `sahabah-titles`** (Umm Ma'bad, Abu Lubabah) are level 4, not 6: #64 borrows them from `sahabah-kunyas`, where #57 moved them.
 - **Daily dives:** those up to 5 January (dive 23) are unchanged; later days were dealt again from all the questions, so the mix of two easy,
   three medium and two hard begins with dive 24 (6 January).
-- **Not included:** #31 (changes asked for) and #59 (a draft).
+- **Not included:** #31 (changes asked for).
 
 ## 27 December 2026: every daily dive has two easy questions and at most two hard ones
 
