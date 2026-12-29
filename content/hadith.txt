@@ -3280,7 +3280,7 @@ ar: اذكر راويًا من رواة الكتب الستة ليس من الص
 difficulty: hard
 source: Check in: Ibn Hajar, Taqrib al-Tahdhib; al-Mizzi, Tahdhib al-Kamal
 stopwords: imam
-include: hadith-early-narrators=own+1 @abu-hanifah=5, hadith-bukhari-teachers=own+1
+include: hadith-early-narrators=own+1 @abu-hanifah=5, hadith-bukhari-teachers=own+1 @abdullah-ibn-maslamah-al-qa-nabi=3
 answers:
 level: 1
 Malik ibn Anas | مالك بن أنس | Imam Malik

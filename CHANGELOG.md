@@ -2,10 +2,12 @@
 
 ## 29 December 2026: al-Qa'nabi to level 3
 
-- **"Name a student of one of the four imams"** (`scholars-students-of-the-imams`): al-Qa'nabi moves from level 5 to 3, an owner's
-  call. His levels in the other questions are unchanged.
-- **Deploy on 30 December or later** (UK time): the question is in dive 16 (29 December), and levels apply to a dive as soon as
-  they are live. It is next asked in a daily dive on 1 March 2027 (dive 78).
+- **"Name a student of one of the four imams"** (`scholars-students-of-the-imams`) and **"Name a great scholar of hadith"**
+  (`scholars-muhaddithun`): al-Qa'nabi moves from level 5 to 3. **"Name a narrator found in the chains of the six books"**
+  (`hadith-chain-narrators`): from 4 to 3. All an owner's call. He stays at 3 among al-Bukhari's teachers and at 5 in
+  `scholars-died-3` and `scholars-nisbahs`.
+- **Deploy on 30 December or later** (UK time): the first question is in dive 16 (29 December), and levels apply to a dive as soon as
+  they are live. None of the three is in another dive before February 2027.
 
 ## 27 December 2026: do players come back?
 
