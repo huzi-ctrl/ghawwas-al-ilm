@@ -1749,7 +1749,7 @@ answers:
 alcohol | شراب | شراب نوشی; شراب پینا
 pork | سور کا گوشت | خنزیر; سور
 usury | سود | ربا
-adultery | زنا | بدکاری
+adultery | زنا | بدکاری; محرم سے نکاح
 murder | قتل
 stealing | چوری
 gambling | جوا
@@ -1762,8 +1762,8 @@ drugs | منشیات | نشہ آور چیزیں
 carrion | مردار
 blood | خون | لہو
 suicide | خودکشی
-disrespecting-parents | والدین کی نافرمانی
-cheating | دھوکا | ملاوٹ
+disrespecting-parents | والدین کی نافرمانی | والدین پر لعنت
+cheating | دھوکا | ملاوٹ; ناپ تول میں کمی; چیز کا عیب چھپانا; عیب چھپانا
 oppression | ظلم
 pornography | فحش مواد
 slander | تہمت | قذف; بہتان
@@ -1785,7 +1785,6 @@ tattoos | گودنا | ٹیٹو
 hoarding-goods | ذخیرہ اندوزی
 eating-from-gold-and-silver-vessels | سونے چاندی کے برتن | چاندی کے برتن
 fleeing-the-battlefield | میدانِ جنگ سے بھاگنا
-marrying-a-mahram | محرم سے نکاح
 highway-robbery | رہزنی | ڈاکا
 predators-meat | درندوں کا گوشت
 mut-ah-marriage | متعہ | نکاحِ متعہ
@@ -1794,7 +1793,7 @@ wailing-over-the-dead | نوحہ | میت پر بین کرنا
 false-oath | جھوٹی قسم
 imitating-the-other-sex | مخالف جنس کی مشابہت
 betraying-a-trust | امانت میں خیانت
-torturing-animals | جانوروں پر ظلم
+torturing-animals | جانوروں پر ظلم | جانور کو بھوکا رکھنا
 hair-extensions | نقلی بال لگانا
 consuming-others-wealth-unjustly | لوگوں کا مال ناحق کھانا
 tahlil-marriage | حلالے کا نکاح
@@ -1809,7 +1808,6 @@ making-statues | مجسمے بنانا | بت بنانا; مجسمے; بت
 swearing-by-other-than-allah | غیر اللہ کی قسم کھانا
 eating-donkey-meat | پالتو گدھے کا گوشت
 fasting-on-eid | عید کے دن روزہ
-hiding-the-defects-of-goods | چیز کا عیب چھپانا | عیب چھپانا
 najsh | نجش | بولی بڑھانا; جھوٹی بولی لگانا
 tasriyah | تصریہ | جانور کا دودھ روک کر بیچنا
 filing-the-teeth | دانتوں میں خلا بنوانا
@@ -1818,17 +1816,14 @@ ila-beyond-four-months | چار ماہ سے زیادہ ایلاء
 walking-away-from-the-ranks-of-the-community | بغاوت
 wisal-fasting | صومِ وصال | مسلسل روزہ
 breaking-a-promise-as-a-habit | عہد شکنی
-cursing-parents | والدین پر لعنت
 envy | حسد
 hatred-between-muslims | آپس کا بغض
 boycotting-a-muslim-beyond-three-days | تین دن سے زیادہ قطع تعلق
 mocking-others | مذاق اڑانا
 bad-nicknames | برے القاب
 showing-off | ریا
-cheating-in-weights | ناپ تول میں کمی
 extravagance | اسراف
 hiding-knowledge | علم چھپانا
-letting-a-cat-starve | جانور کو بھوکا رکھنا
 cutting-the-trees-of-the-haram | حرم کے درخت کاٹنا
 hunting-in-the-haram | حرم میں شکار
 marrying-two-sisters-at-once | دو بہنوں کو جمع کرنا
@@ -3398,6 +3393,7 @@ khiyar-al-majlis | خیار مجلس
 qismah | تقسیم | قسمت
 muzabanah | مزابنہ
 hukumat-adl | حکومتِ عدل
+mufti | مفتی
 
 === fiqh-differences
 prompt: کوئی ایسا مسئلہ بتائیں جس میں چاروں فقہی مذاہب کا اختلاف ہے (جیسے نماز میں رفع یدین)
@@ -3748,3 +3744,236 @@ khuluww | خلو
 near:
 Mirath | میراث; وراثت | مقررہ حصوں کی وراثت وصیت یا ہبہ نہیں
 Zakat | زکوۃ; زکات | فرض زکوٰۃ، ہبہ یا وقف نہیں
+
+=== fiqh-branches-of-faith
+prompt: امام بیہقی کی گنوائی ہوئی ایمان کی ستتر شاخوں میں سے کوئی شاخ بتائیں
+stopwords: شاخ, ایمان, پر
+answers:
+belief-in-allah | اللہ پر ایمان
+the-five-prayers | پانچ نمازیں | نماز
+zakah | زکوٰۃ
+fasting | روزہ | روزے
+hajj | حج
+belief-in-the-angels | فرشتوں پر ایمان
+modesty | حیا | شرم
+kindness-to-parents | والدین سے حسنِ سلوک | والدین کی خدمت
+belief-in-the-messengers | رسولوں پر ایمان | نبیوں پر ایمان
+belief-in-the-qur-an-and-the-earlier-books | قرآن اور آسمانی کتابوں پر ایمان | کتابوں پر ایمان
+belief-in-the-decree | تقدیر پر ایمان
+belief-in-the-last-day | آخرت پر ایمان | یومِ آخرت پر ایمان
+good-character | حسنِ اخلاق | اچھے اخلاق
+seeking-knowledge | علم حاصل کرنا | طلبِ علم
+purification | طہارت | پاکی
+repentance | توبہ
+patience | صبر | مصیبت پر صبر
+trust-in-allah | اللہ پر توکل | توکل
+love-of-allah | اللہ کی محبت
+love-of-the-prophet | نبی ﷺ کی محبت | حضور کی محبت
+keeping-family-ties | صلہ رحمی
+kindness-to-the-neighbour | پڑوسی کا اکرام | پڑوسی سے حسنِ سلوک
+honouring-the-guest | مہمان نوازی | مہمان کا اکرام
+visiting-the-sick | بیمار کی عیادت | عیادت
+returning-the-greeting-of-salam | سلام کا جواب دینا
+commanding-good-and-forbidding-evil | نیکی کا حکم اور برائی سے روکنا | امر بالمعروف
+jihad | جہاد
+fear-of-allah | اللہ کا خوف
+hope-in-allah | اللہ سے امید
+sincerity | اخلاص
+thanking-allah-for-his-blessings | اللہ کی نعمتوں پر شکر | شکر
+guarding-the-tongue | زبان کی حفاظت
+generosity | سخاوت
+loving-for-your-brother-what-you-love-for-yourself | بھائی کے لیے وہی پسند کرنا جو اپنے لیے پسند ہو
+belief-in-resurrection | مرنے کے بعد اٹھائے جانے پر ایمان
+honesty-with-trusts | امانت داری | امانت ادا کرنا
+i-tikaf | اعتکاف
+spreading-knowledge | علم پھیلانا | علم سکھانا
+honouring-the-qur-an | قرآن کی تعظیم
+honouring-the-prophet | نبی ﷺ کی تعظیم
+belief-in-paradise-and-hell | جنت اور دوزخ پر ایمان
+making-peace-between-people | لوگوں میں صلح کرانا
+answering-one-who-sneezes | چھینکنے والے کو جواب دینا
+the-funeral-prayer | نمازِ جنازہ
+mercy-to-the-young-and-respect-for-the-old | چھوٹوں پر رحم اور بڑوں کا ادب
+keeping-contracts | عہد پورا کرنا
+leaving-envy-and-hatred | حسد اور کینہ چھوڑنا
+helping-one-another-in-good | نیکی میں تعاون
+zuhd-and-short-hopes | زہد
+judging-with-justice | انصاف سے فیصلہ کرنا | عدل
+covering-people-s-faults | عیب پوشی
+chastity | پاک دامنی
+not-taking-a-life | قتل سے بچنا
+the-rights-of-children-and-family | اولاد اور گھر والوں کے حقوق
+moderation-in-spending | خرچ میں میانہ روی
+turning-from-idle-talk | فضول باتوں سے بچنا
+offering-sacrifices | قربانی
+freeing-slaves | غلام آزاد کرنا
+guarding-the-frontier | سرحد کی حفاظت | رباط
+standing-firm-in-battle | جنگ میں ثابت قدمی
+expiations | کفارے | کفارہ
+holding-to-the-main-body-of-muslims | جماعت سے جڑے رہنا
+obeying-those-in-authority | اولی الامر کی اطاعت
+care-over-food-and-drink | کھانے پینے میں احتیاط | حلال کھانا
+not-taking-others-property | دوسروں کے مال سے ہاتھ روکنا
+joy-at-good-deeds-and-sorrow-at-bad | نیکی پر خوشی اور گناہ پر غم
+protecting-people-s-honour | لوگوں کی عزت کی حفاظت
+gathering-on-the-day-of-judgement | حشر پر ایمان
+good-treatment-of-slaves | غلاموں سے اچھا سلوک
+paying-the-fifth-of-the-spoils | مالِ غنیمت کا پانچواں حصہ | خمس
+a-slave-s-duty-to-the-master | غلاموں پر آقا کا حق
+avoiding-forbidden-clothes-and-vessels | ممنوع لباس اور برتنوں سے بچنا
+avoiding-forbidden-games | ناجائز کھیلوں سے بچنا
+protective-jealousy | غیرت
+love-for-people-of-religion | دین داروں سے محبت
+preferring-fire-to-unbelief | کفر سے آگ کو بہتر سمجھنا | دین پر جمے رہنا
+
+=== fiqh-heart-stations
+prompt: ابن القیم کی «مدارج السالکین» میں دل کی منزلوں میں سے کوئی منزل بتائیں
+stopwords: منزل, منزلہ
+answers:
+sabr | الصبر
+tawbah | التوبہ
+tawakkul | التوکل
+shukr | الشکر
+ikhlas | الاخلاص
+khawf | الخوف
+raja | الرجاء
+mahabbah | المحبہ
+zuhd | الزہد
+rida | الرضا
+yaqin | الیقین
+ihsan | الاحسان
+dhikr | الذکر
+tawhid | التوحید
+sidq | الصدق
+haya | الحیاء
+tawadu | التواضع
+inabah | الانابہ
+wara | الورع
+muraqabah | المراقبہ
+istiqamah | الاستقامہ
+huzn | الحزن
+adab | الادب
+ilm | العلم
+hikmah | الحکمہ
+khuluq | الخلق
+sakinah | السکینہ
+tuma-ninah | الطمانینہ
+ithar | الایثار
+shawq | الشوق
+taslim | التسلیم
+faqr | الفقر
+tadhakkur | التذکر
+i-tisam | الاعتصام
+firar | الفرار
+riyadah | الریاضہ
+sama | السماع
+ikhbat | الاخبات
+tabattul | التبتل
+raghbah | الرغبہ
+tafwid | التفویض
+futuwwah | الفتوہ
+muru-ah | المروءہ
+azm | العزم
+iradah | الارادہ
+uns | الانس باللہ
+firasah | الفراسہ
+ta-zim | التعظیم
+himmah | الہمہ
+ghayrah | الغیرہ
+ghurbah | الغربہ
+ma-rifah | المعرفہ
+surur | السرور
+fana | الفناء
+ishfaq | الاشفاق
+ri-ayah | الرعایہ
+thiqah | الثقہ باللہ
+tahdhib | التہذیب والتصفیہ
+inbisat | الانبساط
+ghina | الغنیٰ العالی
+dhawq | الذوق
+baqa | البقاء
+mushahadah | المشاہدہ
+mukashafah | المکاشفہ
+hayah | الحیاہ
+wajd | الوجد
+safa | الصفاء
+waqt | الوقت
+atash | العطش
+dahash | الدہش
+barq | البرق
+sahw | الصحو
+tajrid | التجرید
+tafrid | التفرید
+
+=== fiqh-major-sins
+prompt: امام ذہبی کی کتاب «الکبائر» میں ذکر کیا گیا کوئی کبیرہ گناہ بتائیں
+stopwords: گناہ, کرنا, کبیرہ
+answers:
+shirk | شرک | اللہ کے ساتھ شریک ٹھہرانا
+murder | قتل | ناحق قتل
+leaving-the-prayer | نماز چھوڑنا | ترکِ نماز
+zina | زنا | بدکاری
+drinking-alcohol | شراب پینا | شراب نوشی
+stealing | چوری
+disrespect-to-parents | والدین کی نافرمانی
+riba | سود | سود خوری
+magic | جادو
+not-paying-zakah | زکوٰۃ نہ دینا
+gambling | جوا | قمار
+lying | جھوٹ | جھوٹ بولنا
+pride | تکبر | غرور
+tale-bearing | چغلی | چغل خوری
+oppression | ظلم
+breaking-the-ramadan-fast-without-excuse | بلا عذر رمضان کا روزہ چھوڑنا
+leaving-hajj-when-able | استطاعت کے باوجود حج نہ کرنا
+cutting-off-relatives | رشتہ داروں سے قطع تعلق | قطع رحمی
+taking-an-orphan-s-property | یتیم کا مال کھانا
+false-witness | جھوٹی گواہی
+suicide | خودکشی
+showing-off | ریاکاری | دکھاوا
+betraying-trust | خیانت
+slandering-chaste-women | پاک دامن عورتوں پر تہمت | تہمت لگانا
+bribery | رشوت | رشوت لینا
+fleeing-from-battle | میدانِ جنگ سے بھاگنا
+lying-about-allah-and-his-messenger | اللہ اور رسول ﷺ پر جھوٹ باندھنا | جھوٹی حدیث گھڑنا
+harming-a-neighbour | پڑوسی کو تکلیف دینا
+unlawful-earnings | حرام کھانا | حرام کمائی
+homosexual-acts | عملِ قومِ لوط | لواطت
+cheating-in-weights | ناپ تول میں کمی
+breaking-one-s-word | وعدہ خلافی | عہد توڑنا
+believing-fortune-tellers | کاہن اور نجومی کی تصدیق | نجومی کو سچا ماننا
+reminding-people-of-favours | احسان جتانا
+denying-the-decree | تقدیر کا انکار
+eavesdropping | کن سوئیاں لینا | چھپ کر باتیں سننا
+cursing | لعنت کرنا
+wailing-over-the-dead | میت پر نوحہ کرنا | نوحہ
+not-keeping-clean-from-urine | پیشاب کے چھینٹوں سے نہ بچنا
+men-and-women-imitating-each-other | مردوں اور عورتوں کا ایک دوسرے کی مشابہت کرنا
+highway-robbery | ڈاکہ | راہزنی
+men-wearing-silk-and-gold | مردوں کا ریشم اور سونا پہننا
+trailing-the-clothes-in-pride | تکبر سے کپڑا لٹکانا | اسبال
+slaughtering-for-other-than-allah | غیر اللہ کے لیے ذبح
+insulting-the-companions | صحابہ کو برا کہنا | سبِ صحابہ
+image-making | تصویر بنانا | تصویر سازی
+leaving-friday-prayer | جمعہ چھوڑنا
+scheming-and-deceit | مکر اور دھوکا | دھوکا دینا
+hurting-and-insulting-muslims | مسلمانوں کو تکلیف دینا اور گالی دینا
+endless-arguing | جھگڑا اور بحث بازی
+false-oath | جھوٹی قسم
+taking-from-the-spoils | مالِ غنیمت میں خیانت
+a-ruler-cheating-his-people | حاکم کا رعایا سے دھوکا | ظالم حاکم
+the-unjust-judge | ظالم قاضی | برا قاضی
+unjust-taxes | ناجائز ٹیکس | ٹیکس وصول کرنے والا
+allowing-indecency-in-one-s-family | دیوثیت | دیوث
+a-wife-s-defiance | بیوی کی نافرمانی | نشوز
+feeling-safe-from-allah-s-plan | اللہ کی تدبیر سے بے خوف ہونا
+transgression | سرکشی | بغی
+claiming-a-false-father | باپ کے سوا کسی اور کی طرف نسبت
+being-harsh-to-the-weak | کمزور پر زیادتی
+withholding-spare-water | زائد پانی روکنا
+harm-through-a-will | وصیت میں نقصان پہنچانا
+a-slave-running-away | غلام کا بھاگ جانا
+spying-on-muslims-for-the-enemy | مسلمانوں کی جاسوسی
+praying-alone-without-excuse | بلا عذر جماعت چھوڑنا | ترکِ جماعت
+near:
+Backbiting | غیبت | یہ سخت گناہ ہے، مگر اس کتاب کے عنوانوں میں اس کا الگ باب نہیں۔

@@ -43,7 +43,6 @@ export const en = {
 
   // ── Language choice ──
   chooseTitle: "Choose your language",
-  chooseHint: "This sets the buttons, menus and help. Questions appear in English and Arabic, and you can answer in either. Choose Urdu to have the questions in Urdu too.",
   languageLabel: "Language",
   languageHint: "The language of buttons, menus and help. Questions stay in both English and Arabic, except in Urdu, where the questions are in Urdu too.",
 
@@ -78,6 +77,11 @@ export const en = {
     `For newcomers: the daily dive and practice ask only questions with many well-known answers, with ${read} seconds to read and ${answer} of breath. Easy dives have their own daily dive, streak and comparison, and count half towards your rank. It takes effect from your next dive.`,
   easyDiveNumber: (n: number | null) => `Easy dive #${n}`,
   easyTag: "Easy",
+  modeTitle: "How would you like to start?",
+  modeEasyHint: (read: number, answer: number) => `New to this? Questions with many well-known answers, ${read} seconds to read and ${answer} to answer.`,
+  normalMode: "Normal mode",
+  modeNormalHint: (read: number, answer: number) => `All questions, hard ones too, with ${read} seconds to read and ${answer} to answer.`,
+  modeNote: "Easy dives count half towards your rank and do not appear on friends’ boards. You can change this at any time in Settings.",
   room: {
     title: "Halaqa: dive together, live",
     intro:
@@ -654,7 +658,6 @@ export const ar: Messages = {
   secs: (s: number) => `${s} ث`,
 
   chooseTitle: "اختر لغتك",
-  chooseHint: "تحدّد اللغة الأزرار والقوائم والتعليمات. تظهر الأسئلة بالعربية والإنجليزية، ويمكنك الإجابة بأيٍّ منهما. واختر الأردية لتكون الأسئلة بالأردية أيضًا.",
   languageLabel: "اللغة",
   languageHint: "لغة الأزرار والقوائم والتعليمات. تبقى الأسئلة بالعربية والإنجليزية معًا، إلا في الأردية فتكون الأسئلة بالأردية أيضًا.",
 
@@ -687,6 +690,11 @@ export const ar: Messages = {
     `للمبتدئين: لا تسأل الغوصة اليومية والتدريب إلا أسئلة لها إجابات مشهورة كثيرة، مع ${read} ثوانٍ للقراءة و${answer} ثانية من النَّفَس. وللغوصات السهلة غوصتها اليومية وسلسلتها ومقارنتها الخاصة، وتُحتسب بنصف النقاط في رتبتك. ويسري ذلك من غوصتك التالية.`,
   easyDiveNumber: (n: number | null) => `الغوصة السهلة رقم ${n}`,
   easyTag: "سهلة",
+  modeTitle: "كيف تحب أن تبدأ؟",
+  modeEasyHint: (read: number, answer: number) => `جديد على اللعبة؟ أسئلة لها إجابات مشهورة كثيرة، مع ${read} ثوانٍ للقراءة و${answer} ثانية للإجابة.`,
+  normalMode: "الوضع العادي",
+  modeNormalHint: (read: number, answer: number) => `كل الأسئلة، ومنها الصعبة، مع ${read} ثوانٍ للقراءة و${answer} ثانية للإجابة.`,
+  modeNote: "تُحتسب الغوصات السهلة بنصف النقاط في رتبتك، ولا تظهر في لوحات الأصدقاء. ويمكنك تغيير ذلك في أي وقت من الإعدادات.",
   room: {
     title: "الحلقة: غوصوا معًا مباشرة",
     intro:

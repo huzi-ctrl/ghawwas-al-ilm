@@ -132,6 +132,10 @@ describe("daily progress and settings", () => {
     expect(loadSettings()).toEqual({ sound: false, scanlines: true, arabic: false, language: "ar", easy: false, counted: true });
     saveSettings({ sound: false, scanlines: true, arabic: false, language: "ur", easy: false, counted: true });
     expect(loadSettings().language).toBe("ur");
+    // A new player still to be offered easy mode; nobody else has the mark.
+    expect(loadSettings().offerEasy).toBeUndefined();
+    saveSettings({ ...loadSettings(), offerEasy: true });
+    expect(loadSettings().offerEasy).toBe(true);
     localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ sound: "loud", language: "fr" }));
     expect(loadSettings()).toEqual({ sound: true, scanlines: true, arabic: true, language: null, easy: false, counted: true });
     // Settings saved before the language choice existed load with no language chosen yet.

@@ -207,7 +207,7 @@ describe("typos and plurals", () => {
     expect(level("Fath al-Qadir")).toBe(2); // taught with al-Hidayah in the Dars-i Nizami
     expect(level("Al-Hidayah")).toBe(2);
     expect(level("Al-Siyar al-Kabir")).toBe(3);
-    expect(level("Radd al-Muhtar")).toBe(4);
+    expect(level("Radd al-Muhtar")).toBe(2); // an owner approved 2 on 29 December: known far outside the Hanafi madhhab
     expect(level("Al-'Utbiyyah")).toBe(6);
     // Deobandi fatwa collections are known to most students in that curriculum
     expect(level("Fatawa Rashidiyyah")).toBe(2);
@@ -334,6 +334,13 @@ describe("rejections", () => {
 
     expect(validateAnswer(q("quran-animals"), "Cat")).toMatchObject({ status: "rejected", nearMiss: { text: "Cat" } });
     expect(validateAnswer(q("quran-animals"), "Penguin")).toEqual({ status: "rejected", nearMiss: null });
+  });
+
+  it("does not take one Companion's Arabic kunya for a slip of another's", () => {
+    const only = { ...q("sahabah-badr"), answers: q("sahabah-badr").answers.filter((a) => a.id === "abu-bakr-al-siddiq") };
+    expect(only.answers).toHaveLength(1);
+    expect(validateAnswer(only, "أبو بكر").status).toBe("accepted");
+    expect(validateAnswer(only, "أبو بكرة").status).toBe("rejected");
   });
 
   it("treats blank input as empty and stopwords alone as wrong", () => {

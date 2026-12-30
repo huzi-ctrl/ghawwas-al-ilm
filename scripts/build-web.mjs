@@ -308,6 +308,11 @@ ${bootMessage}
   // The reviewers' page (answers awaiting review), served at /review/.
   mkdirSync(join(outDir, "review"), { recursive: true });
   cpSync(join(root, "review-app"), join(outDir, "review"), { recursive: true });
+  // Its list of questions, with each answer's level: far smaller than questions.json on a phone.
+  const index = questions
+    .filter((q) => !q.retired)
+    .map((q) => ({ id: q.id, category: q.category, prompt: q.prompt, levels: Object.fromEntries(q.answers.map((a) => [a.id, a.level])) }));
+  writeFileSync(join(outDir, "review", "questions.json"), JSON.stringify(index));
 
   console.log(`dist/site/index.html         ${kb(html)}`);
   console.log(`dist/site/${jsName}  ${kb(appJs)}`);

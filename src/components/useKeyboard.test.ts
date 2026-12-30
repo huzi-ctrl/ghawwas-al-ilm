@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { settledScroll } from "./useKeyboard";
+import { buttonsScroll, settledScroll } from "./useKeyboard";
 
 describe("settledScroll", () => {
   it("puts the top of the dive at the top of what can be seen when it all fits", () => {
@@ -14,5 +14,19 @@ describe("settledScroll", () => {
 
   it("never scrolls above the page", () => {
     expect(settledScroll(-20, 100, 300)).toBe(0);
+  });
+});
+
+describe("buttonsScroll", () => {
+  it("leaves the page at its top when the buttons are in view", () => {
+    expect(buttonsScroll(200, 500, 553)).toBe(0);
+  });
+
+  it("goes down only as far as the buttons need", () => {
+    expect(buttonsScroll(200, 600, 553)).toBe(55);
+  });
+
+  it("never pushes the start of a long answer off the top", () => {
+    expect(buttonsScroll(200, 1_200, 553)).toBe(192);
   });
 });

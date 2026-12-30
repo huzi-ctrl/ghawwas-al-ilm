@@ -64,7 +64,7 @@ export function StageName({ stage }: { stage: Pick<Stage, keyof Named> }) {
   if (t.lang !== "en") return <span lang={t.lang}>{inLanguage(t.lang, stage)}</span>;
   return (
     <>
-      {stage.name} <span lang="ar">{stage.nameAr}</span>
+      <span>{stage.name}</span> <span lang="ar">{stage.nameAr}</span>
     </>
   );
 }
@@ -91,34 +91,24 @@ export function DocumentLanguage() {
 }
 
 /**
- * The first thing a new player sees: English, العربية or اردو. Shown once, until a choice is
- * saved; the choice can be changed later in Settings.
+ * The first thing a new player sees: English, العربية or اردو, three buttons and no other words
+ * (screen readers hear "Choose your language"). Shown once, until a choice is saved; the choice
+ * can be changed later in Settings. Someone with no finished dives is then offered easy mode
+ * (EasyOffer); a player from before the language choice is not.
  */
 export function LanguageGate() {
-  const { settings, settingsLoaded, updateSettings } = useGame();
+  const { settings, settingsLoaded, updateSettings, history } = useGame();
   if (!settingsLoaded || settings.language) return null;
   return (
-    <div className="lang-gate" role="dialog" aria-modal="true" aria-labelledby="lang-gate-title">
+    <div className="lang-gate" role="dialog" aria-modal="true" aria-label={LANGUAGES.map(({ id }) => MESSAGES[id].chooseTitle).join(" / ")}>
       <div className="lang-gate-box panel">
-        <h2 id="lang-gate-title" className="lang-gate-title">
-          {LANGUAGES.map(({ id }) => (
-            <span key={id} lang={id} dir={MESSAGES[id].dir}>
-              {MESSAGES[id].chooseTitle}
-            </span>
-          ))}
-        </h2>
         <div className="lang-gate-choices">
           {LANGUAGES.map(({ id, name }) => (
-            <button key={id} type="button" className="px-btn lang-choice" lang={id} dir={MESSAGES[id].dir} onClick={() => updateSettings({ language: id })}>
+            <button key={id} type="button" className="px-btn lang-choice" lang={id} dir={MESSAGES[id].dir} onClick={() => updateSettings({ language: id, ...(history.length === 0 ? { offerEasy: true } : {}) })}>
               {name}
             </button>
           ))}
         </div>
-        {LANGUAGES.map(({ id }) => (
-          <p key={id} className="lang-gate-hint" lang={id} dir={MESSAGES[id].dir}>
-            {MESSAGES[id].chooseHint}
-          </p>
-        ))}
       </div>
     </div>
   );

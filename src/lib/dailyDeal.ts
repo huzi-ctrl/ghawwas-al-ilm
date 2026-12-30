@@ -7,6 +7,7 @@
 // Within a category it prefers questions not asked yet, then the ones that have waited longest,
 // and keeps questions that nearly ask the same thing (src/lib/lookalikes.ts) some days apart.
 // The copy of the game with no server (dealDailyQuestions) takes the categories in turn instead.
+// A normal daily dive also has a set mix (DAILY_MIX): two easy questions, three medium, two hard.
 // The seven questions of a dive are then asked from the easiest to the hardest (easierFirst).
 
 /** Seeded PRNG (mulberry32) for repeatable selections in tests and shared dives. */
@@ -122,11 +123,77 @@ function pickRested<Q extends { id: string }>(list: readonly Q[], last: LastUsed
   return from[hash(`islamic-krillion/pick/${n}/${from.length}/${from[0]?.id ?? ""}`) % from.length];
 }
 
+/** How many easy and hard questions a dive has; the rest are medium. */
+export interface Mix {
+  easy: number;
+  hard: number;
+}
+
+/**
+ * The mix of a normal daily dive of seven. Two easy questions a day, not three: there are about a
+ * hundred, so three would bring each one back every month.
+ */
+export const DAILY_MIX: Mix = { easy: 2, hard: 2 };
+
+type Difficulty = keyof typeof DIFFICULTY_ORDER;
+const difficultyOf = (q: Graded): Difficulty => q.difficulty ?? "medium";
+
+/** The questions of one category and one difficulty. */
+interface Slot<Q> {
+  category: string;
+  difficulty: Difficulty;
+  questions: Q[];
+  /** How many of its questions a dive should have on average, so that all of one difficulty rest equally long. */
+  share: number;
+  /** How many it is owed: it gains its share every dive and pays one when asked. */
+  owed: number;
+}
+
+function slotsOf<Q extends { category: string } & Graded>(pool: readonly Q[], count: number, mix: Mix): Slot<Q>[] {
+  const perDive = { easy: mix.easy, hard: mix.hard, medium: count - mix.easy - mix.hard };
+  const total = { easy: 0, medium: 0, hard: 0 };
+  const slots = new Map<string, Slot<Q>>();
+  for (const q of pool) {
+    const difficulty = difficultyOf(q);
+    const key = `${q.category}/${difficulty}`;
+    if (!slots.has(key)) slots.set(key, { category: q.category, difficulty, questions: [], share: 0, owed: 0 });
+    slots.get(key)!.questions.push(q);
+    total[difficulty]++;
+  }
+  for (const s of slots.values()) s.share = (perDive[s.difficulty] * s.questions.length) / total[s.difficulty];
+  return [...slots.keys()].sort().map((key) => slots.get(key)!);
+}
+
+/**
+ * The slots a dive draws from: the ones owed most that together give the mix from `count`
+ * different categories. Null when the questions cannot give it.
+ */
+function pickSlots<Q>(slots: readonly Slot<Q>[], categories: readonly string[], count: number, mix: Mix): Slot<Q>[] | null {
+  // Category by category, the best choice for each number of easy, medium and hard questions so far.
+  let best = new Map<string, { owed: number; left: Record<Difficulty, number>; picked: Slot<Q>[] }>();
+  best.set("start", { owed: 0, left: { easy: mix.easy, medium: count - mix.easy - mix.hard, hard: mix.hard }, picked: [] });
+  for (const category of categories) {
+    const next = new Map(best); // this category sits the dive out
+    for (const state of best.values()) {
+      for (const slot of slots) {
+        if (slot.category !== category || state.left[slot.difficulty] === 0) continue;
+        const left = { ...state.left, [slot.difficulty]: state.left[slot.difficulty] - 1 };
+        const owed = state.owed + slot.owed;
+        const key = `${left.easy}/${left.medium}/${left.hard}`;
+        if (owed > (next.get(key)?.owed ?? -Infinity) + 1e-9) next.set(key, { owed, left, picked: [...state.picked, slot] });
+      }
+    }
+    best = next;
+  }
+  return best.get("0/0/0")?.picked ?? null;
+}
+
 /**
  * The schedule from dive 1 to `until`. Dives up to `keep` stay as `previous` has them, except
  * that after `today` a question that can no longer be asked is swapped for another of its
  * category, and from two days after today so is a close repeat (CLOSE_REPEAT). Every dive after
  * `keep` is dealt from the whole pool, so new questions join on their own, and asked from easy to hard.
+ * With `mix`, every dive dealt has that mix where the questions allow it, and a swap keeps to it.
  */
 export function dealSchedule<Q extends { id: string; category: string } & Graded>(
   previous: readonly (readonly string[])[],
@@ -138,9 +205,10 @@ export function dealSchedule<Q extends { id: string; category: string } & Graded
     count: number;
     categoryOf: (id: string) => string | undefined;
     alike?: Alike<Q>;
+    mix?: Mix;
   }
 ): string[][] {
-  const { today, keep, until, count, categoryOf, alike = () => false } = options;
+  const { today, keep, until, count, categoryOf, alike = () => false, mix } = options;
   const byCategory = new Map<string, Q[]>();
   for (const q of pool) byCategory.set(q.category, [...(byCategory.get(q.category) ?? []), q]);
   const categories = seededShuffle([...byCategory.keys()].sort(), "islamic-krillion/categories");
@@ -148,6 +216,7 @@ export function dealSchedule<Q extends { id: string; category: string } & Graded
   const last: LastUsed = new Map();
   /** How many questions each category is owed: it gains its share every dive and pays one when asked. */
   const owed = new Map(categories.map((c) => [c, 0]));
+  const slots = mix ? slotsOf(pool, count, mix) : [];
   const dives: string[][] = [];
   for (let n = 1; n <= until; n++) {
     const existing = previous[n - 1];
@@ -156,6 +225,7 @@ export function dealSchedule<Q extends { id: string; category: string } & Graded
       .flat()
       .flatMap((id) => byId.get(id) ?? []);
     for (const c of categories) owed.set(c, owed.get(c)! + Math.min(1, (count * byCategory.get(c)!.length) / pool.length));
+    for (const s of slots) s.owed += s.share;
     let ids: string[];
     if (n <= today && existing) {
       ids = [...existing];
@@ -169,19 +239,39 @@ export function dealSchedule<Q extends { id: string; category: string } & Graded
         if (canStay(id)) return;
         const free = pool.filter((q) => !ids.includes(q.id) && !taken.has(q.id));
         const near = [...recent, ...ids.flatMap((other) => (other !== id && byId.get(other)) || [])];
-        const swap = pickRested(free.filter((q) => q.category === categoryOf(id)), last, n, near, alike) ?? pickRested(free, last, n, near, alike);
+        const pick = (list: Q[]) => pickRested(list, last, n, near, alike);
+        const sameCategory = free.filter((q) => q.category === categoryOf(id));
+        let swap: Q | undefined;
+        if (mix) {
+          // What the other six leave room for, from this category or one the dive does not have yet.
+          const others = ids.filter((other) => other !== id);
+          const has = (d: Difficulty) => others.filter((other) => byId.has(other) && difficultyOf(byId.get(other)!) === d).length;
+          const wanted = has("easy") < mix.easy ? "easy" : has("hard") < mix.hard ? "hard" : "medium";
+          const fits = (q: Q) => difficultyOf(q) === wanted;
+          const taking = new Set(others.map(categoryOf));
+          swap = pick(sameCategory.filter(fits)) ?? pick(free.filter((q) => fits(q) && !taking.has(q.category)));
+        }
+        swap ??= pick(sameCategory) ?? pick(free);
         if (swap) ids[i] = swap.id;
       });
       if (n >= EASIER_FIRST_FROM && String(ids) !== String(existing)) ids = easierFirst(ids.map((id) => byId.get(id)!)).map((q) => q.id);
     } else {
       const picked: Q[] = [];
-      const asked = new Set<string>();
-      for (let i = 0; i < count; i++) {
-        const open = categories.filter((c) => !asked.has(c));
-        const category = (open.length ? open : categories).reduce((best, c) => (owed.get(c)! > owed.get(best)! + 1e-9 ? c : best));
-        asked.add(category);
-        const q = pickRested(byCategory.get(category)!.filter((x) => !picked.includes(x)), last, n, [...recent, ...picked], alike);
+      const take = (list: readonly Q[]) => {
+        const q = pickRested(list.filter((x) => !picked.includes(x)), last, n, [...recent, ...picked], alike);
         if (q) picked.push(q);
+      };
+      const chosen = mix && pickSlots(slots, categories, count, mix);
+      if (chosen) {
+        for (const slot of chosen) take(slot.questions);
+      } else {
+        const asked = new Set<string>();
+        for (let i = 0; i < count; i++) {
+          const open = categories.filter((c) => !asked.has(c));
+          const category = (open.length ? open : categories).reduce((best, c) => (owed.get(c)! > owed.get(best)! + 1e-9 ? c : best));
+          asked.add(category);
+          take(byCategory.get(category)!);
+        }
       }
       ids = easierFirst(seededShuffle(picked, `islamic-krillion/dive/${n}`)).map((q) => q.id);
     }
@@ -190,6 +280,8 @@ export function dealSchedule<Q extends { id: string; category: string } & Graded
       const c = byId.get(id)?.category;
       // Never more than one behind, so days dealt under other rules don't keep a category away for long.
       if (c !== undefined) owed.set(c, Math.max(-1, owed.get(c)! - 1));
+      const slot = slots.find((s) => s.questions.some((q) => q.id === id));
+      if (slot) slot.owed = Math.max(-1, slot.owed - 1);
     }
     dives.push(ids);
   }

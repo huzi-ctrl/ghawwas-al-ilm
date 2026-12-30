@@ -1,9 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 
 /** How much shorter the visible screen must get, while a text box has focus, to count as a keyboard. */
 const KEYBOARD_MIN_PX = 150;
+
+/** The tallest visible height seen at the current width: how much shows with no keyboard. */
+let fullHeight = 0;
 
 /**
  * True while the phone's on-screen keyboard is open over the answer box, so the dive screen can
@@ -38,6 +41,7 @@ export function useKeyboardOpen(): boolean {
       // iOS keeps window.innerHeight when the keyboard opens and shrinks only the visual viewport;
       // Android (resizes-content) shrinks both, so the remembered height is what the keyboard is measured against.
       tallest = Math.max(tallest, window.innerHeight, visible);
+      fullHeight = tallest;
       window.clearTimeout(later);
       if (typing && visible < tallest - KEYBOARD_MIN_PX) setOpen(true);
       else later = window.setTimeout(() => setOpen(false), 350);
@@ -118,4 +122,56 @@ export function useSettleWhileKeyboardOpen(open: boolean): void {
       vv?.removeEventListener("resize", later);
     };
   }, [open]);
+}
+
+/** Room kept above the verdict or the question when the page is scrolled for the buttons below it. */
+const TOP_GAP_PX = 8;
+
+/**
+ * Where to scroll so that the bottom of the buttons shows, but never so far that `topY` (what has
+ * to be read first) goes off the top. Pure, for tests: all numbers in page coordinates.
+ */
+export function buttonsScroll(topY: number, bottomY: number, visibleHeight: number): number {
+  return Math.max(0, Math.min(settledScroll(0, bottomY, visibleHeight), topY - TOP_GAP_PX));
+}
+
+/**
+ * On phones, puts the page in its place once for each question and once for each answer, in the
+ * same frame as they appear, so nothing slides about while the player reads. A question starts from
+ * the top of the page; an answer leaves the page alone if its button is already in view. Either way
+ * the page is lowered only as far as the buttons need.
+ *
+ * The answer usually shows while the keyboard is still sliding away, so it is measured against the
+ * whole screen, and checked once more when the keyboard has gone (Safari may have brought its bars
+ * back over the button), unless the player has touched the screen by then.
+ */
+export function useSettleOnCard(card: string, step: "question" | "answer" | null): void {
+  useLayoutEffect(() => {
+    if (!step || !window.matchMedia("(max-width: 1099px)").matches) return;
+    const vv = window.visualViewport;
+    const settle = (first: boolean) => {
+      const top = document.querySelector<HTMLElement>(step === "answer" ? ".reveal" : ".qcard");
+      const buttons = document.querySelector<HTMLElement>(step === "answer" ? ".reveal-next" : ".answer-actions");
+      if (!top || !buttons) return;
+      const seen = vv ? vv.height : window.innerHeight;
+      const keyboardUp = seen < fullHeight - KEYBOARD_MIN_PX;
+      const height = keyboardUp ? fullHeight : seen;
+      const topBox = top.getBoundingClientRect();
+      const bottom = buttons.getBoundingClientRect().bottom;
+      // (With the keyboard up, the page was scrolled for the folded screen: that place means nothing now.)
+      const start = first && (step === "question" || keyboardUp);
+      if (!start && topBox.top >= 0 && bottom <= height) return;
+      window.scrollTo({ top: buttonsScroll(topBox.top + window.scrollY, bottom + window.scrollY, height), behavior: "auto" });
+    };
+    settle(true);
+    const again = window.setTimeout(() => settle(false), 500);
+    const leave = () => window.clearTimeout(again);
+    window.addEventListener("touchstart", leave, { passive: true });
+    window.addEventListener("wheel", leave, { passive: true });
+    return () => {
+      leave();
+      window.removeEventListener("touchstart", leave);
+      window.removeEventListener("wheel", leave);
+    };
+  }, [card, step]);
 }

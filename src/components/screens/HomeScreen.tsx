@@ -10,6 +10,7 @@ import { dailyStreakInfo, STREAK_SAVER_DIVES } from "@/lib/stats";
 import { dailyDiveId, EASY_ANSWER_SECONDS, EASY_READ_SECONDS } from "@/lib/easy";
 import { pearlText, stageText, useT } from "@/i18n";
 import { Logo } from "../brand/Logo";
+import { EasyOffer } from "../chrome/EasyOffer";
 import { useSheets } from "../chrome/Sheets";
 import { TopBar } from "../chrome/TopBar";
 import { diveDate } from "@/lib/dailyDeal";
@@ -427,6 +428,7 @@ export function HomeScreen() {
           </p>
         </div>
       </main>
+      <EasyOffer />
     </>
   );
 }

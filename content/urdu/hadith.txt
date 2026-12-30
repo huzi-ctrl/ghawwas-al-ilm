@@ -314,6 +314,28 @@ asbab-wurud-al-hadith | اسبابِ ورودِ حدیث
 al-wuhdan | وحدان
 al-akabir-an-al-asaghir | روایۃ الاکابر عن الاصاغر
 fitan | کتبِ فتن
+mutawatir | متواتر
+qudsiyyat | احادیثِ قدسیہ | قدسی
+adhkar-and-du-as | اذکار اور دعائیں | اذکار
+maghazi-and-siyar | مغازی و سیر | مغازی
+tibb-al-nabawi | طبِ نبوی
+al-sunnah | کتب السنہ | السنہ
+al-ahadith-al-mushtahirah | احادیثِ مشتہرہ | مشہور احادیث
+marasil | مراسیل | مرسل
+nasikh-wa-mansukh | ناسخ و منسوخ
+asma-al-sahabah | کتبِ صحابہ | معرفۃ الصحابہ
+al-asma-wa-al-kuna | الاسماء والکنیٰ | کنیتیں
+al-mu-talif-wa-al-mukhtalif | المؤتلف والمختلف
+al-muttafiq-wa-al-muftariq | المتفق والمفترق
+mubhamat | مبہمات
+tashifat | تصحیفات
+mudallisun | مدلسین
+mukhtalitun | مختلطین
+al-mudabbaj-wa-riwayat-al-aqran | مدبج اور روایتِ اقران | مدبج
+al-aba-an-al-abna | روایۃ الآباء عن الابناء
+ruba-iyyat | رباعیات
+buldaniyyat | بلدانیات
+mudraj | مدرج
 
 === hadith-signs-of-the-hour
 prompt: حدیث میں بیان کی گئی قیامت کی کوئی چھوٹی یا بڑی نشانی بتائیں
@@ -550,6 +572,27 @@ hadith-barirah | حدیثِ بریرہ
 hadith-al-ru-yah | حدیثِ رؤیت
 hadith-al-najwa | حدیثِ نجویٰ
 hadith-thumamah | حدیثِ ثمامہ
+hadith-al-istikharah | حدیثِ استخارہ | استخارہ
+hadith-al-sab-al-mubiqat | حدیثِ سبع موبقات | سات ہلاک کرنے والے گناہ
+hadith-al-safinah | حدیثِ سفینہ | کشتی والی حدیث
+hadith-al-manzilah | حدیثِ منزلت
+hadith-al-rayah | حدیثِ رایت | خیبر کا جھنڈا
+hadith-al-ukhdud | حدیثِ اخدود | لڑکے اور بادشاہ کی حدیث
+hadith-al-khadir | حدیثِ خضر | موسیٰ اور خضر
+hadith-wafd-abd-al-qays | حدیثِ وفدِ عبد القیس | عبد القیس
+hadith-jabir-on-the-farewell-hajj | حدیثِ جابر (حج) | حدیثِ جابر
+hadith-al-dhubabah | حدیثِ ذباب | مکھی والی حدیث
+hadith-ma-iz | حدیثِ ماعز | ماعز
+hadith-dimam-ibn-tha-labah | حدیثِ ضمام بن ثعلبہ | ضمام
+hadith-al-ghamidiyyah | حدیثِ غامدیہ | غامدیہ
+hadith-al-qasamah | حدیثِ قسامہ | قسامت
+hadith-fatimah-bint-qays | حدیثِ فاطمہ بنت قیس | فاطمہ بنت قیس
+hadith-abi-humayd-al-sa-idi | حدیثِ ابو حمید ساعدی | ابو حمید
+hadith-malik-ibn-al-huwayrith | حدیثِ مالک بن حویرث | مالک بن حویرث
+hadith-samurah-on-the-dream | حدیثِ سمرہ (خواب) | لمبا خواب
+hadith-dhi-al-khuwaysirah | حدیثِ ذوالخویصرہ | ذوالخویصرہ; خوارج کی حدیث
+hadith-jamal-jabir | حدیثِ جملِ جابر | جابر کا اونٹ
+hadith-salat-al-tasbih | حدیثِ صلاۃ التسبیح | صلاۃ التسبیح
 
 === hadith-transmission-terms
 prompt: حدیث کے حاصل کرنے، آگے پہنچانے یا لکھنے کی کوئی اصطلاح بتائیں
@@ -3681,3 +3724,91 @@ qudsi-28 | میرے بندے نے اپنی جان لینے میں جلدی کی:
 qudsi-22 | تم میں سے کوئی اپنے آپ کو حقیر نہ سمجھے | لا یحقر احدکم نفسہ
 qudsi-7 | میرے اس بندے کو دیکھو: پہاڑ پر اذان دینے والا چرواہا | پہاڑ پر اذان دینے والا چرواہا
 qudsi-26 | میرے دوستوں میں سب سے زیادہ قابل رشک وہ مومن ہے جس کا سامان تھوڑا ہو | اغبط اولیائی
+
+=== hadith-riyad-chapters
+prompt: امام نووی کی «ریاض الصالحین» کا کوئی باب بتائیں
+stopwords: باب, بیان, فضیلت
+answers:
+sincerity-and-intention | اخلاص اور نیت | اخلاص; نیت
+patience | صبر
+repentance | توبہ
+kindness-to-parents-and-relatives | والدین اور رشتہ داروں سے حسنِ سلوک | والدین; صلہ رحمی
+backbiting | غیبت | زبان کی حفاظت
+truthfulness | سچائی | صدق
+taqwa | تقویٰ
+certainty-and-trust-in-allah | یقین اور توکل | توکل
+good-character | حسنِ اخلاق | اچھے اخلاق
+lying | جھوٹ | جھوٹ کی حرمت
+fear-of-allah | اللہ کا خوف | خوف
+hope-in-allah | اللہ سے امید | امید
+manners-of-eating | کھانے کے آداب
+dress | لباس
+rights-of-the-neighbour | پڑوسی کا حق | پڑوسی کے حقوق
+commanding-good-and-forbidding-evil | نیکی کا حکم اور برائی سے روکنا | امر بالمعروف
+humility | تواضع | عاجزی
+pride | تکبر | غرور
+remembering-death | موت کی یاد
+showing-off | ریاکاری | دکھاوا
+watchfulness | مراقبہ | اللہ کی نگرانی
+striving | مجاہدہ
+rushing-to-do-good | نیکیوں میں جلدی کرنا
+the-many-ways-of-doing-good | نیکی کے بہت سے راستے
+moderation-in-worship | عبادت میں میانہ روی
+keeping-to-the-sunnah | سنت کی پابندی
+helping-one-another-in-good | نیکی میں تعاون
+giving-back-trusts | امانت ادا کرنا | امانت
+oppression | ظلم | ظلم کی حرمت
+making-peace-between-people | لوگوں میں صلح کرانا
+kindness-to-orphans-and-the-weak | یتیموں اور کمزوروں سے نرمی
+good-treatment-of-women | عورتوں سے اچھا سلوک
+rights-of-the-husband | شوہر کا حق
+spending-on-the-family | گھر والوں پر خرچ
+honouring-scholars-and-elders | علما اور بڑوں کا ادب
+loving-for-the-sake-of-allah | اللہ کے لیے محبت
+weeping-from-fear-of-allah | اللہ کے خوف سے رونا
+doing-without-the-world | زہد | دنیا سے بے رغبتی
+generosity | سخاوت
+miserliness | بخل | کنجوسی
+gentleness-and-patience | بردباری اور نرمی | نرمی
+forgiveness | عفو و درگزر | معافی
+obeying-the-rulers | حکمرانوں کی اطاعت
+false-witness | جھوٹی گواہی
+reflecting-on-creation | اللہ کی مخلوق پر غور | تفکر
+doing-more-good-late-in-life | عمر کے آخری حصے میں زیادہ نیکی
+starting-a-good-or-bad-practice | اچھا یا برا طریقہ شروع کرنا
+guiding-others-to-good | بھلائی کی طرف رہنمائی
+meeting-people-s-needs | مسلمانوں کی حاجتیں پوری کرنا
+the-virtue-of-poor-and-unknown-muslims | کمزور اور غریب مسلمانوں کی فضیلت
+mistreating-parents-and-cutting-ties | والدین کی نافرمانی اور قطع رحمی
+between-fear-and-hope | خوف اور امید کو جمع کرنا
+hunger-and-simple-living | بھوک اور سادہ زندگی کی فضیلت
+contentment | قناعت
+eating-from-one-s-own-work | اپنے ہاتھ کی کمائی کھانا
+putting-others-first | ایثار
+visiting-graves | قبروں کی زیارت
+leaving-doubtful-things | شبہات چھوڑنا | ورع
+the-just-ruler | عادل حاکم
+not-asking-for-office | عہدہ نہ مانگنا
+visiting-good-people | نیک لوگوں سے ملاقات | نیک صحبت
+the-two-faced-person | دو رخا آدمی
+spying-and-listening-in | جاسوسی
+breaking-one-s-word | وعدہ خلافی | غدر
+omens | بدشگونی
+fortune-tellers | کاہن اور نجومی
+wailing-over-the-dead | میت پر نوحہ | نوحہ
+images-of-living-things | جاندار کی تصویر | تصویر
+signs-that-allah-loves-someone | اللہ کی محبت کی نشانیاں
+judging-people-by-what-is-seen | لوگوں کو ظاہر پر پرکھنا
+living-apart-in-bad-times | فساد کے زمانے میں تنہائی | عزلت
+anger-for-the-sake-of-the-law | دین کی خاطر غصہ
+kindness-to-parents-friends | والدین کے دوستوں سے حسنِ سلوک
+the-thankful-rich-person | شکر گزار مال دار
+two-whispering-beside-a-third | تیسرے کے سامنے دو کی سرگوشی | سرگوشی
+taking-back-a-gift | تحفہ واپس لینا
+rejoicing-at-another-s-trouble | دوسرے کی مصیبت پر خوش ہونا
+harming-others | دوسروں کو تکلیف دینا
+leaving-a-fire-lit-while-asleep | سوتے وقت آگ جلتی چھوڑنا
+spitting-in-the-mosque | مسجد میں تھوکنا
+when-backbiting-is-allowed | غیبت کب جائز ہے
+hair-extensions-and-tattoos | بالوں میں جوڑ اور گودنا
+imitating-shaytan-and-the-unbelievers | شیطان اور کفار کی مشابہت

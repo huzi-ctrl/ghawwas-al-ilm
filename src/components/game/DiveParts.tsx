@@ -258,11 +258,6 @@ export function AnswerBox({
             setValue(e.target.value);
             onType?.(e.target.value);
           }}
-          onFocus={(e) => {
-            // Once the on-screen keyboard has opened, keep the answer box and its buttons in view.
-            const field = e.currentTarget;
-            window.setTimeout(() => field.closest(".qcard")?.scrollIntoView({ block: "nearest", behavior: "smooth" }), 320);
-          }}
           disabled={disabled}
           maxLength={MAX_ANSWER_LENGTH}
           placeholder={disabled ? t.getReady : notice ? t.tryDifferentPlaceholder : t.typeYourAnswer}
@@ -345,12 +340,19 @@ export function Checking({ input }: { input: string }) {
   );
 }
 
+function arabicVoice(): SpeechSynthesisVoice | null {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return null;
+  return window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith("ar")) ?? null;
+}
+
 /** An Arabic voice on this device, if it has one (voices load after the page, so it is watched). */
 function useArabicVoice(): SpeechSynthesisVoice | null {
-  const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(null);
+  // Looked up before the first paint: the speaker button can take a line of its own, and coming a
+  // moment later it pushed "Dive on" down.
+  const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(arabicVoice);
   useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const pick = () => setVoice(window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith("ar")) ?? null);
+    if (!("speechSynthesis" in window)) return;
+    const pick = () => setVoice(arabicVoice());
     pick();
     window.speechSynthesis.addEventListener("voiceschanged", pick);
     return () => window.speechSynthesis.removeEventListener("voiceschanged", pick);
@@ -603,11 +605,11 @@ export function Reveal({
 }
 
 /** A line from the diver's log: pearling history, the sea, or a tip. */
-export function DiverLog({ seed, round }: { seed: number; round: number }) {
+export function DiverLog({ seed, round, hidden = false }: { seed: number; round: number; hidden?: boolean }) {
   const tip = tipFor(seed, round);
   const t = useT();
   return (
-    <aside className="divelog-tip" aria-label={t.fromDiversLog}>
+    <aside className="divelog-tip" aria-label={t.fromDiversLog} style={hidden ? { visibility: "hidden" } : undefined}>
       <p>
         <span className="divelog-tip-mark" aria-hidden>
           ۞

@@ -1033,13 +1033,17 @@ bdi:lang(ar), bdi { unicode-bidi: isolate; }
   background: rgb(3 10 30 / 0.88);
   font: 12px/1.2 var(--font-label);
 }
-.hud-stage-name { color: var(--nacre); }
+/* One line, whatever the stage: a second line pushed the question card down as the diver reached a new
+   stage. Where the Arabic name does not fit beside the English it wraps out of sight (the banner has it). */
+.hud-stage-name { height: 17px; color: var(--nacre); line-height: 17px; overflow: hidden; }
+.hud-stage-name > span { white-space: nowrap; }
+html:is([lang="ar"], [lang="ur"]) .hud-stage-name { overflow: visible; }
 .hud-stage-name :is([lang="ar"], [lang="ur"]) { margin-inline-start: 4px; font-size: 14px; color: var(--ink-soft); }
 .hud-stage-bar { height: 8px; background: rgb(255 255 255 / 0.1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.2); }
 .hud-stage-bar > span { display: block; height: 100%; background: var(--cyan); }
-.hud-stage-next { color: var(--ink-soft); text-align: end; }
+.hud-stage-next { min-width: 0; overflow: hidden; color: var(--ink-soft); text-align: end; text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 480px) {
-  .hud-stage { grid-template-columns: 1fr auto; }
+  .hud-stage { grid-template-columns: minmax(min-content, 1fr) minmax(0, auto); }
   .hud-stage-bar { grid-column: 1 / -1; grid-row: 2; }
   .hud-num { font-size: 17px; }
 }
@@ -1311,7 +1315,8 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
 /* ── Phones, tablets and narrow windows: the question sits below a band of open sea, where the diver hangs on
    the rope, so the descent stays in view. The band shrinks to nothing on short screens. ── */
 @media (max-width: 1099px) {
-  :root { --band: clamp(0px, calc(100dvh - 560px), 170px); }
+  /* svh, not dvh: dvh changes as Safari's bars come and go, and the card moved with it. */
+  :root { --band: clamp(0px, calc(100svh - 560px), 170px); }
   .world { --anchor: calc(114px + var(--band)); --diver-x: 50%; --label-fade: 160px; }
   .world-grade { display: none; }
   /* The depth notes keep to the right of the diver, and the answer's bubble goes on the left,
@@ -1334,17 +1339,23 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
   .world-marker { max-width: calc(50% - 76px); }
   .dive > .qcard { margin-top: var(--band); }
   .dive[data-compact] > .qcard { margin-top: 0; }
-  .dive[data-phase="reveal"] .qcard-prompt { font-size: 19px; }
-  .dive[data-phase="reveal"] .qcard-prompt-ar { font-size: 17px; line-height: 1.45; }
+  /* The countdown and the breath that replaces it take the same room, so the answer box does not
+     move up under the player's finger as it opens. */
+  .dive:not([data-compact]) .readout, .dive:not([data-compact]) .breath { min-height: 44px; }
+  .readout-digit { height: 44px; }
+  .readout-text { font-size: 14px; line-height: 1.4; }
+  html[lang="ur"] .dive:not([data-compact]) :is(.readout, .breath) { min-height: 64px; }
+  /* One size for the question before and after the answer, so its lines never re-wrap. */
+  .qcard-prompt-ar { font-size: 18px; line-height: 1.5; }
   .dive[data-phase="reveal"] .divelog-tip { display: none; }
   .dive { padding-bottom: 32px; }
 }
 @media (min-width: 1100px) { .world { --label-fade: 120px; } }
-/* Bug fix, short phones only (an iPhone SE shows about 553 px, where the band of sea is gone): the
-   answer's bubble beside the diver sat half under the stage bar. The answer is in the card, so the
-   bubble is left out there; taller phones keep it on the left of the diver. */
-@media (max-width: 1099px) and (max-height: 640px) {
-  .world-sinking { display: none; }
+/* Short phones: where the band of sea is too thin, the answer's bubble beside the diver sat half under
+   the stage bar. The answer is in the card, so the bubble is clipped away there. It goes by the band
+   itself, not the screen's height, which changes as Safari's bars come and go. */
+@media (max-width: 1099px) {
+  .world .world-sinking { clip-path: inset(-4px -4px clamp(-4px, calc((76px - var(--band)) * 100), 100%) -4px); }
 }
 
 /* Wide screens: the sea beside the question card. Beside the diver there is room only for the
@@ -1354,9 +1365,12 @@ html[dir="rtl"] .ar-inline { margin-inline-start: 0; margin-right: 0.3em; }
   .world .world-sinking > .world-sinking-text { display: none; }
   .stage-banner { left: 24px; top: 20dvh; width: calc(50% - 400px); min-width: 200px; transform: none; }
 }
-/* Narrower screens: the banner sits in the band of sea under the HUD, over the diver, not the answer. */
+/* Narrower screens: the banner is short and sits over the header for its few seconds. In the band of
+   sea it covered the question and answer on small phones, where that band is only a few pixels. */
 @media (max-width: 1099px) {
-  .stage-banner { top: 184px; transform: translateX(-50%); }
+  .stage-banner { top: calc(6px + env(safe-area-inset-top)); gap: 2px; padding: 10px 14px 11px; transform: translateX(-50%); }
+  .stage-banner-name { font-size: 20px; }
+  .stage-banner-name :is([lang="ar"], [lang="ur"]) { display: inline; font-size: 20px; }
 }
 
 .chart-basis { display: block; margin-top: 2px; color: var(--ink-faint); font-size: 13px; }
@@ -1488,6 +1502,11 @@ html[lang="ur"] .answer-input { font-size: 19px; }
 .lang-gate-title [lang="ur"] { font: 700 24px/1.4 var(--font-urdu-label); }
 .lang-choice[lang="ur"] { font: 700 21px/1.2 var(--font-urdu-label); }
 .lang-gate-hint[lang="ur"] { font: 16px/1.5 var(--font-urdu-label); }
+/* Then, for a new player: easy or normal (EasyOffer). */
+.mode-choices { display: grid; gap: 12px; }
+.mode-choice { display: grid; gap: 6px; }
+.mode-hint { margin: 0; color: var(--ink); font: 15px/1.5 var(--font-read); }
+.lang-gate-box:focus { outline: none; }
 .lang-picker { display: flex; gap: 10px; flex-wrap: wrap; }
 .lang-pick[aria-checked="true"] { box-shadow: inset 0 0 0 2px var(--gold); color: var(--gold); }
 .lang-pick[lang="ar"] { font-family: var(--font-arabic); font-size: 17px; }

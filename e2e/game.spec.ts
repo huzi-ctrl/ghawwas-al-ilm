@@ -670,8 +670,12 @@ test("asks for a language on the first visit, and Arabic turns the interface rig
   await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
   const gate = page.getByRole("dialog", { name: /Choose your language/ });
   await expect(gate).toBeVisible();
+  // Three buttons and no other words.
+  await expect(gate.getByRole("button")).toHaveText(["English", "العربية", "اردو"]);
+  expect((await gate.innerText()).split(/\s+/).filter(Boolean)).toHaveLength(3);
   await gate.getByRole("button", { name: "العربية" }).click();
   await expect(gate).toHaveCount(0);
+  await page.getByRole("dialog", { name: "كيف تحب أن تبدأ؟" }).getByRole("button", { name: "الوضع العادي" }).click();
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
   await expect(page.locator("html")).toHaveAttribute("lang", "ar");
   await expect(page.getByRole("heading", { name: "الغوصة رقم 1" })).toBeVisible();
@@ -700,6 +704,7 @@ test("English on the first visit: the interface stays as it was, left to right",
   await page.goto("/");
   await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
   await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await page.getByRole("dialog", { name: "How would you like to start?" }).getByRole("button", { name: "Normal mode" }).click();
   await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByRole("button", { name: /Begin descent/ })).toBeVisible();
@@ -817,6 +822,7 @@ test("Urdu on the first visit: the interface, the questions and the answers are 
   // Nobody downloads the questions' Urdu, or its reading font, before choosing Urdu.
   expect(fetched.filter((path) => /questions\.ur|nastaliq/.test(path))).toEqual([]);
   await gate.getByRole("button", { name: "اردو" }).click();
+  await page.getByRole("dialog", { name: "آپ کیسے شروع کرنا چاہیں گے؟" }).getByRole("button", { name: "عام موڈ" }).click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ur");
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
   await expect.poll(() => fetched.filter((path) => /questions\.ur|nastaliq/.test(path)).length).toBe(2);
@@ -930,4 +936,128 @@ test("the Urdu interface fits a small iPhone, with the keyboard open too", async
   }
   await expect(page.getByRole("heading", { name: "غوطے کی رپورٹ" })).toBeVisible();
   await noSidewaysScroll(page);
+});
+
+test("a new player is offered easy mode after the language, once, and it starts the easy dive", async ({ page }) => {
+  await fakeApi(page, { language: null });
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  const offer = page.getByRole("dialog", { name: "How would you like to start?" });
+  await expect(offer).toHaveCount(0);
+  await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await expect(offer).toBeVisible();
+  // Leaving without choosing does not lose the offer.
+  await page.reload();
+  await expect(offer).toBeVisible();
+  await noSidewaysScroll(page);
+  await offer.getByRole("button", { name: "Easy mode" }).click();
+  await expect(offer).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Easy dive #1" })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "Easy dive #1" })).toBeVisible();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await begin(page);
+  await expect(page.getByText("Easy dive #1")).toBeVisible();
+});
+
+test("players from before are not offered easy mode, and keep their mode", async ({ page }) => {
+  // One who has chosen a language but finished no dive.
+  await fakeApi(page);
+  await page.goto("/");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await expect(page.getByRole("heading", { name: "Dive #1", exact: true })).toBeVisible();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  // One with a finished dive from before the language choice: asked for the language only.
+  await page.evaluate(() => {
+    localStorage.setItem("islamic-krillion.settings.v1", JSON.stringify({ language: null }));
+    localStorage.setItem("islamic-krillion.dives.v2", JSON.stringify([{ id: "practice-1", mode: "practice", diveNumber: null, at: 1, points: 0, grades: [null] }]));
+  });
+  await page.reload();
+  await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Dive #1", exact: true })).toBeVisible();
+});
+
+test("a new player who opens a friend's challenge gets the challenge first, then the offer", async ({ page }) => {
+  await fakeApi(page, { language: null });
+  await page.goto("/#challenge=quran-animals.sahabah-badr&score=5");
+  await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
+  await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
+  await expect(page.getByRole("button", { name: "Not now" })).toBeVisible();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await page.getByRole("button", { name: "Not now" }).click();
+  await expect(page.getByRole("dialog", { name: "How would you like to start?" })).toBeVisible();
+});
+
+// ── Nothing jumps between a question and its answer (an iPhone recording, 29 December 2026) ──
+
+/** Where the question card is on the screen, to the nearest pixel. */
+const cardTop = (page: Page) => page.locator(".qcard").evaluate((el) => Math.round(el.getBoundingClientRect().top));
+
+for (const height of [553, 647, 760]) {
+  test(`on a phone ${height} px tall, the question card stays put from the question to the answer`, async ({ page }) => {
+    await page.setViewportSize({ width: 375, height });
+    await open(page);
+    await begin(page);
+    const start = await cardTop(page);
+    const size = () => page.locator("#question-prompt").evaluate((el) => getComputedStyle(el).fontSize);
+    const asked = await size();
+    const boxTop = () => page.locator("#answer-input").evaluate((el) => Math.round(el.getBoundingClientRect().top));
+    const box = await boxTop();
+    await openAnswers(page);
+    // (The box used to scroll the card smoothly a moment after it got focus.)
+    await page.clock.runFor(1_000);
+    expect(await cardTop(page), "as the answer box opens").toBe(start);
+    expect(await boxTop(), "the answer box itself").toBe(box);
+
+    // The rarest kind of answer takes the diver into the Pearl Banks: a new stage name in the header, and its banner.
+    await submit(page, answerOfLevel(await currentQuestion(page), 5).text);
+    await expect(page.locator(".reveal")).toBeVisible();
+    const revealed = await cardTop(page);
+    expect(await size(), "the question's letters keep their size").toBe(asked);
+    // It may move once, as the answer shows, and only as far as "Dive on" needs.
+    if (revealed !== start) {
+      const button = (await page.locator(".reveal-next").boundingBox())!;
+      expect(Math.abs(button.y + button.height + 8 - height)).toBeLessThanOrEqual(1);
+    }
+    await page.clock.runFor(2_500);
+    await expect(page.locator(".stage-banner")).toBeVisible();
+    expect(await cardTop(page), "as the depth counts up and the stage changes").toBe(revealed);
+    const banner = (await page.locator(".stage-banner").boundingBox())!;
+    const verdict = (await page.locator(".reveal").boundingBox())!;
+    expect(banner.y + banner.height, "the banner is clear of the answer").toBeLessThanOrEqual(verdict.y);
+    if (revealed === start) expect(banner.y + banner.height, "and of the question").toBeLessThanOrEqual(start);
+  });
+}
+
+test("on a phone, a page scrolled down to the diver's log does not jump when the answer box opens", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await page.evaluate(() => window.scrollTo(0, 10_000));
+  const start = await cardTop(page);
+  await openAnswers(page);
+  await page.clock.runFor(1_000);
+  expect(await cardTop(page)).toBe(start);
+});
+
+test("on a small iPhone, the screen unfolds together with the answer, not after it, and Dive on is in view", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 553 });
+  await open(page);
+  await begin(page);
+  await openAnswers(page);
+  await page.locator("#answer-input").focus();
+  await page.setViewportSize({ width: 375, height: 300 });
+  await expect(page.locator(".dive")).toHaveAttribute("data-compact", "true");
+  await submit(page, answerOfLevel(await currentQuestion(page), 1).text);
+  await expect(page.locator(".reveal")).toBeVisible();
+  // The keyboard is still up, but the screen already has the shape it will keep.
+  await expect(page.locator(".dive")).not.toHaveAttribute("data-compact", "true");
+  await expect(page.locator(".topbar")).toBeVisible();
+  const before = await cardTop(page);
+  await page.setViewportSize({ width: 375, height: 553 });
+  await page.clock.runFor(1_000);
+  expect(await cardTop(page), "nothing moves as the keyboard goes").toBe(before);
+  const button = (await page.locator(".reveal-next").boundingBox())!;
+  expect(button.y + button.height).toBeLessThanOrEqual(553);
 });

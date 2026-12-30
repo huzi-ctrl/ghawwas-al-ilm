@@ -87,6 +87,8 @@ export interface Settings {
   language: "en" | "ar" | "ur" | null;
   /** Easy mode (src/lib/easy.ts): the daily dive and practice switch to their easy versions. */
   easy: boolean;
+  /** A new player who has not yet chosen between easy and normal: asked once on the boat (EasyOffer). Absent for everyone else. */
+  offerEasy?: boolean;
   /** Counted among the site's visitors and players (src/lib/dayCount.ts); switched off in the Privacy sheet. */
   counted: boolean;
 }
@@ -318,6 +320,7 @@ export function loadSettings(): Settings {
     arabic: typeof v.arabic === "boolean" ? v.arabic : DEFAULT_SETTINGS.arabic,
     language: v.language === "en" || v.language === "ar" || v.language === "ur" ? v.language : DEFAULT_SETTINGS.language,
     easy: typeof v.easy === "boolean" ? v.easy : DEFAULT_SETTINGS.easy,
+    ...(v.offerEasy === true ? { offerEasy: true } : {}),
     counted: typeof v.counted === "boolean" ? v.counted : DEFAULT_SETTINGS.counted,
   };
 }

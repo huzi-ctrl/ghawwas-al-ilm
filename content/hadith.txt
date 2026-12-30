@@ -29,10 +29,11 @@ Sahih Ibn Hibban | صحيح ابن حبان | Ibn Hibban |  | Compiled by Ibn Hi
 Sahih Ibn Khuzaymah | صحيح ابن خزيمة | Ibn Khuzaymah; Ibn Khuzaima |  | Compiled by Ibn Khuzaymah (d. 311 AH)
 Al-Mustadrak | المستدرك على الصحيحين | Mustadrak; Mustadrak al-Hakim; Al-Hakim |  | Compiled by al-Hakim al-Naysaburi (d. 405 AH)
 Al-Adab al-Mufrad | الأدب المفرد | Adab al-Mufrad; Adab ul Mufrad |  | Compiled by al-Bukhari (d. 256 AH)
-Al-Sunan al-Kubra of al-Bayhaqi | السنن الكبرى للبيهقي | Sunan al-Bayhaqi; Bayhaqi; Baihaqi; Sunan al-Kubra al-Bayhaqi |  | Compiled by al-Bayhaqi (d. 458 AH)
+Al-Sunan al-Kubra of al-Bayhaqi | السنن الكبرى للبيهقي | Sunan al-Bayhaqi; Bayhaqi; Baihaqi; Sunan al-Kubra al-Bayhaqi; Al-Sunan al-Kubra |  | Compiled by al-Bayhaqi (d. 458 AH)
 'Umdat al-Ahkam | عمدة الأحكام | Umdat al-Ahkam; Umdatul Ahkam |  | Compiled by 'Abd al-Ghani al-Maqdisi (d. 600 AH)
 @al-shamail-al-muhammadiyyah Al-Shama'il al-Muhammadiyyah | الشمائل المحمدية | Shamail; Shama'il; Shamail Tirmidhi; Shama'il al-Tirmidhi |  | Compiled by al-Tirmidhi (d. 279 AH)
 Al-Targhib wa al-Tarhib | الترغيب والترهيب | Targhib wa Tarhib; At-Targheeb wat-Tarheeb |  | Compiled by al-Mundhiri (d. 656 AH)
+@sharh-maani-al-athar Sharh Ma'ani al-Athar | شرح معاني الآثار | Sharh Maani al-Athar; Tahawi |  | Compiled by al-Tahawi (d. 321 AH)
 level: 4
 Sunan ad-Daraqutni | سنن الدارقطني | Daraqutni; Daraqutni Sunan |  | Compiled by al-Daraqutni (d. 385 AH)
 Musannaf 'Abd al-Razzaq | مصنف عبد الرزاق | Musannaf Abdur Razzaq; Musannaf Abd ar-Razzaq; Abd al-Razzaq |  | Compiled by 'Abd al-Razzaq al-San'ani (d. 211 AH)
@@ -40,7 +41,6 @@ Musannaf Ibn Abi Shaybah | مصنف ابن أبي شيبة | Ibn Abi Shaybah; Ib
 @al-mujam-al-kabir Al-Mu'jam al-Kabir | المعجم الكبير | Mujam al-Kabir; Tabarani; Mu'jam al-Tabarani |  | Compiled by al-Tabarani (d. 360 AH)
 @shuab-al-iman Shu'ab al-Iman | شعب الإيمان | Shuab al-Iman; Shu'ab ul Iman |  | Compiled by al-Bayhaqi (d. 458 AH)
 @majma-al-zawaid Majma' al-Zawa'id | مجمع الزوائد | Majma al-Zawaid; Majma uz Zawaid |  | Compiled by Nur al-Din al-Haythami (d. 807 AH)
-@sharh-maani-al-athar Sharh Ma'ani al-Athar | شرح معاني الآثار | Sharh Maani al-Athar; Tahawi |  | Compiled by al-Tahawi (d. 321 AH)
 Kanz al-'Ummal | كنز العمال | Kanz ul Ummal; Kanz al-Ummal |  | Compiled by al-Muttaqi al-Hindi (d. 975 AH)
 Al-Jami' al-Saghir | الجامع الصغير | Jami al-Saghir; Al-Jami as-Saghir |  | Compiled by al-Suyuti (d. 911 AH)
 Al-Mu'jam al-Awsat | المعجم الأوسط |  | By al-Tabarani (d. 360) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
@@ -82,7 +82,7 @@ Musnad Ibn al-Mubarak | مسند ابن المبارك |  | By 'Abdullah ibn al-
 Ta'zim Qadr al-Salah | تعظيم قدر الصلاة |  | By Muhammad ibn Nasr al-Marwazi (d. 294) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Al-Ahadith al-Mukhtarah | الأحاديث المختارة | Al-Mukhtarah | By Diya' al-Din al-Maqdisi (d. 643)
 Al-Muntaqa of Majd al-Din Ibn Taymiyyah | منتقى الأخبار | Muntaqa al-Akhbar | The book Nayl al-Awtar explains (d. 652)
-Al-Matalib al-'Aliyah | المطالب العالية |  | By Ibn Hajar (d. 852)
+Al-Matalib al-'Aliyah | المطالب العالية | المطالب العالية بزوائد المسانيد الثمانية | By Ibn Hajar (d. 852)
 Ithaf al-Khiyarah al-Maharah | إتحاف الخيرة المهرة |  | By al-Busiri (d. 840)
 I'la' al-Sunan | إعلاء السنن | Ila al-Sunan | By Zafar Ahmad 'Uthmani (d. 1394)
 Athar al-Sunan | آثار السنن |  | By al-Nimawi (d. 1322)
@@ -101,7 +101,7 @@ Sunan al-Athram | سنن الأثرم |  | By Abu Bakr al-Athram (d. 273) | al-M
 Mashyakhat Ibn Tahman | مشيخة ابن طهمان |  | By Ibrahim ibn Tahman (d. 168) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Makarim al-Akhlaq of Ibn Abi al-Dunya | مكارم الأخلاق لابن أبي الدنيا |  | By Ibn Abi al-Dunya (d. 281) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Muhasabat al-Nafs | محاسبة النفس |  | By Ibn Abi al-Dunya (d. 281) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
-Qasr al-Amal | قصر الأمل |  | By Ibn Abi al-Dunya (d. 281) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
+Qasr al-Amal | قصر الأمل | Qisar al-Amal | By Ibn Abi al-Dunya (d. 281) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Mukhtasar Qiyam al-Layl | مختصر قيام الليل |  | By Muhammad ibn Nasr al-Marwazi (d. 294), abridged by al-Maqrizi | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Kitab al-'Azamah | العظمة |  | By Abu al-Shaykh al-Isbahani (d. 369) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
 Al-Afrad of al-Daraqutni | الأفراد للدارقطني |  | By al-Daraqutni (d. 385) | al-Maktaba al-Shamela, hadith collections (shamela.ws/category/6)
@@ -155,6 +155,8 @@ Muhmal | المهمل |  | A name not enough to know who is meant
 Muttafaq 'alayh | متفق عليه | Muttafaqun alayh | Agreed on by al-Bukhari and Muslim
 Ziyadat al-thiqah | زيادة الثقة |  | An addition by a trustworthy narrator
 Mukhtalif al-hadith | مختلف الحديث |  | Sound hadith that seem to differ
+@isnad-ali-high-chain Isnad 'ali (high chain) | عالٍ | High chain; Ali chain; Isnad aali; Ali isnad; عالي | A chain with fewer narrators to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
+@isnad-nazil-low-chain Isnad nazil (low chain) | نازل | Nazil; Naazil; Low chain | A chain with more narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 @maruf Ma'ruf | معروف | Maruf; Maroof | The reliable narration set against a munkar one. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Muttafiq and muftariq | المتفق والمفترق |  | Different men with the same name
 Mudabbaj | مدبج | Mudabaj | Two peers narrate from one another. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
@@ -178,8 +180,6 @@ level: 6
 Mutabi' | متابع | Mutabi; Mutaba'ah; Corroborating chain | A corroborating chain through the same Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Shahid | شاهد | Shaahid; Witness | A supporting narration through a different Companion. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Mursal khafi | مرسل خفي | Mursal khafiy; Hidden mursal | Narrating from a contemporary one never met, as if heard. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
-@isnad-ali-high-chain Isnad 'ali (high chain) | عالٍ | High chain; Ali chain; Isnad aali; Ali isnad; عالي | A chain with fewer narrators to the Prophet ﷺ. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
-@isnad-nazil-low-chain Isnad nazil (low chain) | نازل | Nazil; Naazil; Low chain | A chain with more narrators. | Ibn al-Salah, Muqaddimah; Ibn Hajar, Nukhbat al-Fikar
 Al-sabiq wa al-lahiq | السابق واللاحق | Sabiq and lahiq; Sabiq wal-lahiq; Sabiq wa lahiq | Two who narrate from one teacher, one of whom died long before the other | Ibn Hajar, Nukhbat al-Fikar
 near:
 Isnad | The chain of narrators itself, not a grade. | Sanad; Chain |  | هو سلسلة الرواة نفسها، لا درجة للحديث.
@@ -193,8 +193,8 @@ source: Each commentary with its author and the collection it explains.
 stopwords: sharh, commentary, the, of, on
 answers:
 level: 1
-Fath al-Bari | فتح الباري | Fathul Bari; Fath ul Bari |  | Ibn Hajar al-'Asqalani, on Sahih al-Bukhari
-@al-minhaj-sharh-sahih-muslim Al-Minhaj (Sharh Sahih Muslim) | المنهاج شرح صحيح مسلم | Sharh Sahih Muslim; Sharh Muslim; Al-Minhaj; Nawawi's commentary on Muslim; Sharh al-Nawawi; Al-Nawawi; Imam Nawawi |  | Al-Nawawi, on Sahih Muslim
+Fath al-Bari | فتح الباري | Fathul Bari; Fath ul Bari; فتح الباري بشرح صحيح البخاري |  | Ibn Hajar al-'Asqalani, on Sahih al-Bukhari
+@al-minhaj-sharh-sahih-muslim Al-Minhaj (Sharh Sahih Muslim) | المنهاج شرح صحيح مسلم | Sharh Sahih Muslim; Sharh Muslim; Al-Minhaj; Nawawi's commentary on Muslim; Sharh al-Nawawi; Al-Nawawi; Imam Nawawi; المنهاج شرح صحيح مسلم بن الحجاج |  | Al-Nawawi, on Sahih Muslim
 level: 2
 Tuhfat al-Ahwadhi | تحفة الأحوذي | Tuhfatul Ahwadhi |  | Al-Mubarakpuri, on Jami' at-Tirmidhi
 @awn-al-mabud 'Awn al-Ma'bud | عون المعبود | Awn al-Mabud; Aun ul Mabud |  | Al-'Azimabadi, on Sunan Abi Dawud
@@ -216,71 +216,71 @@ Fath al-Mulhim | فتح الملهم | Fathul Mulhim; Takmilat Fath al-Mulhim | 
 Badhl al-Majhud | بذل المجهود | Badhl al-Majhud fi Hall Abi Dawud; Bazlul Majhood | On Abu Dawud, by Khalil Ahmad Saharanpuri
 Awjaz al-Masalik | أوجز المسالك | Awjaz al-Masalik ila Muwatta' Malik | On the Muwatta', by Muhammad Zakariyya Kandhlawi
 Ihkam al-Ahkam | إحكام الأحكام شرح عمدة الأحكام | Ihkam al-Ahkam Sharh 'Umdat al-Ahkam | On 'Umdat al-Ahkam, by Ibn Daqiq al-'Id (d. 702)
+Al-Muntaqa Sharh al-Muwatta' | المنتقى شرح الموطأ | Al-Muntaqa; Muntaqa al-Baji | On the Muwatta', by Abu al-Walid al-Baji (d. 474)
+Al-Istidhkar | الاستذكار | Istidhkar |  | Ibn 'Abd al-Barr, on the Muwatta
+@ikmal-al-mulim Ikmal al-Mu'lim | إكمال المعلم | Ikmal al-Mulim |  | Al-Qadi 'Iyad, on Sahih Muslim
+Al-Mufhim | المفهم | Mufhim |  | Abu al-'Abbas al-Qurtubi, on Sahih Muslim
+'Aridat al-Ahwadhi | عارضة الأحوذي | Aridat al-Ahwadhi; Aridatul Ahwazi | On al-Tirmidhi, by Abu Bakr ibn al-'Arabi (d. 543)
+Sharh al-Zurqani 'ala al-Muwatta' | شرح الزرقاني على الموطأ | Sharh al-Zurqani; Al-Zurqani on the Muwatta' | By Muhammad ibn 'Abd al-Baqi al-Zurqani (d. 1122)
+Sharh al-Arba'in of Ibn Daqiq al-'Id | شرح الأربعين النووية لابن دقيق العيد |  | By Ibn Daqiq al-'Id (d. 702) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Sharh Riyad al-Salihin | شرح رياض الصالحين |  | By Ibn 'Uthaymin (d. 1421)
 level: 4
 Al-Kawakib al-Darari | الكواكب الدراري | Kawakib al-Darari |  | Al-Kirmani, on Sahih al-Bukhari
-@ikmal-al-mulim Ikmal al-Mu'lim | إكمال المعلم | Ikmal al-Mulim |  | Al-Qadi 'Iyad, on Sahih Muslim
 @alam-al-hadith A'lam al-Hadith | أعلام الحديث | Alam al-Hadith |  | Al-Khattabi, on Sahih al-Bukhari
-Al-Istidhkar | الاستذكار | Istidhkar |  | Ibn 'Abd al-Barr, on the Muwatta
-Al-Mufhim | المفهم | Mufhim |  | Abu al-'Abbas al-Qurtubi, on Sahih Muslim
 Al-Tawdih li-Sharh al-Jami' al-Sahih | التوضيح لشرح الجامع الصحيح | Al-Tawdih; Tawdih; Ibn al-Mulaqqin's commentary | On al-Bukhari, by Ibn al-Mulaqqin (d. 804)
 Al-Mu'lim bi-Fawa'id Muslim | المعلم بفوائد مسلم | Al-Mu'lim; Mu'lim; Al-Mazari's commentary | On Muslim, by al-Mazari (d. 536)
-'Aridat al-Ahwadhi | عارضة الأحوذي | Aridat al-Ahwadhi; Aridatul Ahwazi | On al-Tirmidhi, by Abu Bakr ibn al-'Arabi (d. 543)
 Ma'arif al-Sunan | معارف السنن | Maarif al-Sunan; Maariful Sunan | On al-Tirmidhi, by Muhammad Yusuf al-Banuri
 Hashiyat al-Sindi 'ala al-Nasa'i | حاشية السندي على النسائي | Hashiyat al-Sindi; Al-Sindi's notes on al-Nasa'i | By Abu al-Hasan al-Sindi (d. 1138)
-Al-Muntaqa Sharh al-Muwatta' | المنتقى شرح الموطأ | Al-Muntaqa; Muntaqa al-Baji | On the Muwatta', by Abu al-Walid al-Baji (d. 474)
-Sharh al-Zurqani 'ala al-Muwatta' | شرح الزرقاني على الموطأ | Sharh al-Zurqani; Al-Zurqani on the Muwatta' | By Muhammad ibn 'Abd al-Baqi al-Zurqani (d. 1122)
 Jam' al-Wasa'il | جمع الوسائل في شرح الشمائل | Jam' al-Wasa'il fi Sharh al-Shama'il | On al-Tirmidhi's Shama'il, by 'Ali al-Qari (d. 1014)
-Sharh al-Arba'in of Ibn Daqiq al-'Id | شرح الأربعين النووية لابن دقيق العيد |  | By Ibn Daqiq al-'Id (d. 702) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Dars-e-Tirmidhi | درس ترمذي | Dars-e-Tirmizi; Dars-i Tirmidhi | Dars-e-Tirmidhi is a well-known commentary and set of lecture notes on Jami' al-Tirmidhi by Mufti Taqi Usmani. Verified by Claude (for the owners).
 In'am al-Bari | إنعام الباري | Inam al-Bari | Lessons on al-Bukhari by Muhammad Taqi 'Uthmani, in Urdu
 Mir'at al-Mafatih | مرعاة المفاتيح | Miraat al-Mafatih | On Mishkat, by 'Ubaydullah Mubarakpuri (d. 1414)
 Kashf al-Bari | كشف الباري |  | On al-Bukhari, by Salimullah Khan, in Urdu
-Sharh Riyad al-Salihin | شرح رياض الصالحين |  | By Ibn 'Uthaymin (d. 1421)
 Al-Fath al-Rabbani li-Tartib Musnad al-Imam Ahmad | الفتح الرباني | Al-Fath al-Rabbani | By Ahmad al-Banna (d. 1378), on the Musnad
-level: 5
 Ikmal Ikmal al-Mu'lim | إكمال إكمال المعلم | Sharh al-Ubbi; Al-Ubbi's commentary | On Muslim, by al-Ubbi (d. 827)
 Al-Dibaj 'ala Sahih Muslim | الديباج على صحيح مسلم | Al-Dibaj; Dibaj | Al-Suyuti's short commentary on Muslim
-Zahr al-Ruba 'ala al-Mujtaba | زهر الربى على المجتبى | Zahr al-Ruba; Zahr ar-Ruba | Al-Suyuti's notes on al-Nasa'i
+Zahr al-Ruba 'ala al-Mujtaba | زهر الربى على المجتبى | Zahr al-Ruba; Zahr ar-Ruba; زهر الربى | Al-Suyuti's notes on al-Nasa'i
 Al-Kashif 'an Haqa'iq al-Sunan | الكاشف عن حقائق السنن | Sharh al-Tibi; Al-Kashif | On Mishkat al-Masabih, by al-Tibi (d. 743)
 Al-Fath al-Mubin | الفتح المبين بشرح الأربعين | Al-Fath al-Mubin bi-Sharh al-Arba'in | On al-Nawawi's Forty, by Ibn Hajar al-Haytami (d. 974)
 Tarh al-Tathrib | طرح التثريب في شرح التقريب |  | By Zayn al-Din al-'Iraqi (d. 806) and his son | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Tahdhib Sunan Abi Dawud | تهذيب سنن أبي داود | Hashiyat Ibn al-Qayyim | By Ibn al-Qayyim (d. 751) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-I'lam bi-Fawa'id 'Umdat al-Ahkam | الإعلام بفوائد عمدة الأحكام |  | By Ibn al-Mulaqqin (d. 804) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Kashf al-Mushkil min Hadith al-Sahihayn | كشف المشكل من حديث الصحيحين |  | By Ibn al-Jawzi (d. 597) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-Masalik fi Sharh Muwatta' Malik | المسالك في شرح موطأ مالك |  | By Abu Bakr Ibn al-'Arabi (d. 543) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-Qabas | القبس في شرح موطأ مالك بن أنس |  | By Abu Bakr Ibn al-'Arabi (d. 543) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Minhat al-'Allam fi Sharh Bulugh al-Maram | منحة العلام في شرح بلوغ المرام |  | By 'Abdullah al-Fawzan | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-'Arf al-Shadhi | العرف الشذي | Al-Arf al-Shazi; Arf ash-Shadhi | Anwar Shah Kashmiri's lessons on al-Tirmidhi (d. 1933) | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
-Bughyat al-Ra'id | بغية الرائد لما تضمنه حديث أم زرع من الفوائد |  | By al-Qadi 'Iyad (d. 544), on the hadith of Umm Zar' | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-Ifsah 'an Ma'ani al-Sihah | الإفصاح عن معاني الصحاح |  | By Ibn Hubayrah (d. 560) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Al-Shafi fi Sharh Musnad al-Shafi'i | الشافي في شرح مسند الشافعي |  | By Majd al-Din Ibn al-Athir (d. 606) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-Ijaz fi Sharh Sunan Abi Dawud | الإيجاز في شرح سنن أبي داود |  | By al-Nawawi (d. 676), unfinished | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Tuhfat al-Abrar Sharh Masabih al-Sunnah | تحفة الأبرار شرح مصابيح السنة |  | By al-Baydawi (d. 685) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Sharh al-Ilmam bi-Ahadith al-Ahkam | شرح الإلمام بأحاديث الأحكام |  | By Ibn Daqiq al-'Id (d. 702) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-Ta'yin fi Sharh al-Arba'in | التعيين في شرح الأربعين |  | By Najm al-Din al-Tufi (d. 716) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Ikhtiyar al-Awla | اختيار الأولى في شرح حديث اختصام الملأ الأعلى |  | By Ibn Rajab (d. 795) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Fath al-Qawi al-Matin | فتح القوي المتين في شرح الأربعين وتتمة الخمسين |  | By 'Abd al-Muhsin al-'Abbad | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Amani al-Ahbar | أماني الأحبار | Amani al-Ahbar fi Sharh Ma'ani al-Athar | By Muhammad Yusuf Kandhlawi (d. 1965), on al-Tahawi's Sharh Ma'ani al-Athar | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
 Al-Ta'liq al-Sabih | التعليق الصبيح | At-Taliq as-Sabih; Al-Ta'liq al-Sabih 'ala Mishkat al-Masabih | By Muhammad Idris Kandhlawi (d. 1974), on Mishkat al-Masabih | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
-Al-Taysir bi-Sharh al-Jami' al-Saghir | التيسير بشرح الجامع الصغير |  | By al-Munawi (d. 1031)
 Tanwir al-Hawalik | تنوير الحوالك |  | On the Muwatta', by al-Suyuti (d. 911)
 Al-Taliq al-Mumajjad | التعليق الممجد | Taliq al-Mumajjad | On Muhammad's Muwatta', by 'Abd al-Hayy Lakhnawi (d. 1304)
 Al-Manhal al-'Adhb al-Mawrud | المنهل العذب المورود |  | On Abu Dawud, by Mahmud Khattab al-Subki (d. 1352)
 Lam'at al-Tanqih | لمعات التنقيح | Lamaat al-Tanqih | On Mishkat, by 'Abd al-Haqq Dehlawi (d. 1052)
 Al-Bahr al-Muhit al-Thajjaj | البحر المحيط الثجاج |  | On Muslim, by Muhammad 'Ali Adam al-Ithyubi (d. 1442)
-level: 6
+level: 5
+Tahdhib Sunan Abi Dawud | تهذيب سنن أبي داود | Hashiyat Ibn al-Qayyim | By Ibn al-Qayyim (d. 751) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Bughyat al-Ra'id | بغية الرائد لما تضمنه حديث أم زرع من الفوائد |  | By al-Qadi 'Iyad (d. 544), on the hadith of Umm Zar' | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Shafi fi Sharh Musnad al-Shafi'i | الشافي في شرح مسند الشافعي |  | By Majd al-Din Ibn al-Athir (d. 606) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Tuhfat al-Abrar Sharh Masabih al-Sunnah | تحفة الأبرار شرح مصابيح السنة |  | By al-Baydawi (d. 685) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Sharh al-Ilmam bi-Ahadith al-Ahkam | شرح الإلمام بأحاديث الأحكام |  | By Ibn Daqiq al-'Id (d. 702) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Ikhtiyar al-Awla | اختيار الأولى في شرح حديث اختصام الملأ الأعلى |  | By Ibn Rajab (d. 795) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Fath al-Qawi al-Matin | فتح القوي المتين في شرح الأربعين وتتمة الخمسين |  | By 'Abd al-Muhsin al-'Abbad | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Amani al-Ahbar | أماني الأحبار | Amani al-Ahbar fi Sharh Ma'ani al-Athar | By Muhammad Yusuf Kandhlawi (d. 1965), on al-Tahawi's Sharh Ma'ani al-Athar | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
+Al-Taysir bi-Sharh al-Jami' al-Saghir | التيسير بشرح الجامع الصغير |  | By al-Munawi (d. 1031)
 Tafsir al-Muwatta' of al-Qanazi'i | تفسير الموطأ للقنازعي |  | By al-Qanazi'i (d. 413) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Mutawari 'ala Abwab al-Bukhari | المتواري على أبواب البخاري |  | By Ibn al-Munayyir (d. 683) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Al-Nafh al-Shadhi | النفح الشذي في شرح جامع الترمذي |  | By Ibn Sayyid al-Nas (d. 734) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+Masabih al-Jami' | مصابيح الجامع |  | By Badr al-Din al-Damamini (d. 827) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
+level: 6
 Mutali' al-Anwar 'ala Sihah al-Athar | مطالع الأنوار على صحاح الآثار |  | By Ibn Qurqul (d. 569) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Sharh Musnad al-Shafi'i of al-Rafi'i | شرح مسند الشافعي للرافعي |  | By 'Abd al-Karim al-Rafi'i (d. 623) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-Muyassar fi Sharh Masabih al-Sunnah | الميسر في شرح مصابيح السنة |  | By Fadl Allah al-Turibishti (d. 661) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Shawahid al-Tawdih | شواهد التوضيح والتصحيح لمشكلات الجامع الصحيح |  | By Ibn Malik (d. 672) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Al-Mutawari 'ala Abwab al-Bukhari | المتواري على أبواب البخاري |  | By Ibn al-Munayyir (d. 683) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-'Uddah fi Sharh al-'Umdah | العدة في شرح العمدة |  | By Ibn al-'Attar (d. 724) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-Mafatih fi Sharh al-Masabih | المفاتيح في شرح المصابيح |  | By al-Muzhir al-Zaydani (d. 727) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Al-Nafh al-Shadhi | النفح الشذي في شرح جامع الترمذي |  | By Ibn Sayyid al-Nas (d. 734) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Riyad al-Afham fi Sharh 'Umdat al-Ahkam | رياض الأفهام في شرح عمدة الأحكام |  | By Taj al-Din al-Fakihani (d. 734) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Al-I'lam bi-Sunnatih | الإعلام بسنته عليه السلام شرح سنن ابن ماجه |  | By 'Ala' al-Din Mughultay (d. 762) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
-Masabih al-Jami' | مصابيح الجامع |  | By Badr al-Din al-Damamini (d. 827) | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Mashariq al-Anwar al-Wahhajah | مشارق الأنوار الوهاجة في شرح سنن ابن ماجه |  | By Muhammad ibn 'Ali Adam al-Ithyubi | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Tawfiq al-Rabb al-Mun'im | توفيق الرب المنعم بشرح صحيح الإمام مسلم |  | By 'Abd al-'Aziz al-Rajihi | al-Maktaba al-Shamela, hadith commentaries (shamela.ws/category/7)
 Lami' al-Darari | لامع الدراري | Lami al-Darari; Lamiud Darari | Rashid Ahmad Gangohi's lessons on al-Bukhari, edited by Muhammad Zakariyya Kandhlawi | Check in: Muhammad Taqi Usmani, The Great Scholars of the Deoband Islamic Seminary (Turath, 2013)
@@ -319,6 +319,10 @@ Shama'il | شمائل | Shamail; Characteristics of the Prophet | e.g. al-Tirmid
 Targhib wa Tarhib | الترغيب والترهيب | Targhib; Al-Targhib wa al-Tarhib; Encouragement and warning | e.g. al-Mundhiri's al-Targhib wa al-Tarhib
 Ahkam (legal hadith) | أحاديث الأحكام | Ahkam; Ahadith al-Ahkam; Legal hadith | e.g. Bulugh al-Maram and 'Umdat al-Ahkam
 Mawdu'at (fabrications) | الموضوعات | Mawdu'at; Mawduat; Fabricated hadith | e.g. Ibn al-Jawzi's al-Mawdu'at
+Mutawatir (mass-transmitted hadith) | المتواتر | Mutawatirat; Mutawatir; الأحاديث المتواترة | Gathers hadith passed on by very many at every stage | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Qudsiyyat | الأحاديث القدسية | Qudsi; Hadith qudsi; Qudsiyat | Gathers the hadith in which the Prophet ﷺ tells what Allah said | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Adhkar and du'as | الأدعية والأذكار | Dua books; Ad'iyah; Dhikr books; Adhkar | Gathers words of remembrance and supplication | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Maghazi and Siyar | المغازي والسير | Maghazi; Siyar; Sirah | Gathers reports of the Prophet's life and campaigns ﷺ | Check in: al-Kattani, al-Risalah al-Mustatrafah
 level: 4
 Dala'il al-Nubuwwah | دلائل النبوة | Dalail al-Nubuwwah; Proofs of prophethood | e.g. by al-Bayhaqi and Abu Nu'aym
 Zuhd (asceticism) | الزهد | Zuhd; Kitab al-Zuhd; Asceticism | e.g. by Ibn al-Mubarak and Ahmad ibn Hanbal
@@ -335,6 +339,13 @@ Fada'il | الفضائل | Fadail | Books of merits
 Adab | الآداب |  | Books of manners
 Tafsir bil-ma'thur | التفسير المأثور |  | Reports that explain the Qur'an
 Asbab wurud al-hadith | أسباب ورود الحديث |  | Why a hadith was said
+Tibb al-Nabawi | الطب النبوي | Prophetic medicine; Tibb; Medicine | Gathers hadith on health and cures | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Al-Sunnah (creed) | كتب السنة | Kutub al-Sunnah; Books of the Sunnah on creed | Gathers reports on belief, against the sects | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Al-Ahadith al-Mushtahirah | الأحاديث المشتهرة | Famous hadith; Mushtahirah; Hadith on people's tongues | Checks the sayings that people repeat as hadith | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Marasil | المراسيل | Mursal hadith; Mursal | Gathers hadith whose chain leaves out the Companion | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Nasikh wa Mansukh | ناسخ الحديث ومنسوخه | Abrogating and abrogated hadith; Naskh | On which hadith replaced an earlier ruling | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Asma' al-Sahabah | كتب الصحابة | Books on the Companions; Companions; Ma'rifat al-Sahabah | Names the Companions and what is known of them | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Al-Asma' wa al-Kuna | الأسماء والكنى | Kuna; Names and kunyahs | Matches narrators' names with their kunyahs | Check in: al-Kattani, al-Risalah al-Mustatrafah
 level: 5
 Mustakhraj | مستخرج |  | Gives new chains for the hadith of an earlier book.
 Gharib al-Hadith | غريب الحديث | Gharib | Explains rare words found in hadith.
@@ -346,6 +357,17 @@ Mashyakhah | مشيخة |  | A scholar's list of teachers and what he took from 
 Al-Wuhdan | الوحدان |  | Those with only one narrator from them
 Al-Akabir 'an al-asaghir | رواية الأكابر عن الأصاغر |  | Elders who narrate from the younger
 Fitan | كتب الفتن |  | Tribulations and the last days
+Al-Mu'talif wa al-Mukhtalif | المؤتلف والمختلف | Mutalif wa Mukhtalif | Names written alike but said differently | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Al-Muttafiq wa al-Muftariq | المتفق والمفترق | Muttafiq wa Muftariq | Different narrators who share one name | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Mubhamat | المبهمات | Mubham; Unnamed people | Finds out who the unnamed people in hadith were | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Tashifat | التصحيفات | Tashif; Misreadings; Tashifat al-muhaddithin | Gathers slips in reading names and words | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Mudallisun | المدلسون | Tadlis; Books on tadlis | Names the narrators who hid a gap in the chain | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Mukhtalitun | المختلطون | Ikhtilat; Those who became confused | Names the narrators whose memory failed late in life | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Al-Mudabbaj wa Riwayat al-Aqran | المدبج ورواية الأقران | Mudabbaj; Aqran | Narrators of one age who took from each other | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Al-Aba' 'an al-Abna' | رواية الآباء عن الأبناء | Fathers from sons; Riwayat al-Aba | Fathers who narrated from their sons | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Ruba'iyyat | الرباعيات | Rubaiyat al-hadith; Four-man chains | Hadith with only four men between the author and the Prophet ﷺ | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Buldaniyyat | البلدانيات | Al-Arba'in al-Buldaniyyah; Hadith by town | Hadith each heard in a different town | Check in: al-Kattani, al-Risalah al-Mustatrafah
+Mudraj | المدرج | Idraj; Added words | Shows the narrators' own words that slipped into hadith | Check in: al-Kattani, al-Risalah al-Mustatrafah
 level: 6
 Mukhtalif al-Hadith | مختلف الحديث | Mukhtalif; Ta'wil Mukhtalif al-Hadith; Reconciling hadith | Reconciling hadith that seem to conflict, e.g. Ibn Qutaybah's
 Su'alat | سؤالات | Suaalat; Questions | Questions put to a critic about narrators, with his answers
@@ -378,6 +400,8 @@ Time passing quickly | تقارب الزمان | Taqarub al-zaman; Time speeding
 Loss of trust (amanah) | تضييع الأمانة | Amanah lost; Trust lost; Betrayal of trust | "When trust is lost, await the Hour." | Bukhari 59 | trust+lost; amanah; trust+betray; trustworth
 Wine drunk openly | شرب الخمر | Drinking wine; Alcohol spreading; Wine |  | Bukhari 81 | wine; alcohol; khamr; intoxicant
 Women outnumbering men | كثرة النساء وقلة الرجال | More women than men; Fifty women to one man |  | Bukhari 81 | women+outnumber; more+women; fifty+women; few+men
+Abundant wealth | استفاضة المال | Abundance of wealth; Wealth overflowing; Nobody to accept charity |  | Bukhari 3176; Bukhari 1036 | wealth; money+plenty; abundance; charity+refuse; nobody+charity
+The sending of the Prophet ﷺ | بعثة النبي ﷺ | The Prophet's mission; Coming of the Prophet; Prophethood of Muhammad | "I and the Hour have been sent like these two." | Bukhari 6504 | prophet+sent; sending+prophet; coming+prophet; bithah; bi'thah
 level: 4
 The fire that drives people to their gathering | نار تحشر الناس | The fire; Fire from Yemen; Great fire |  |  | fire
 The Euphrates uncovering a mountain of gold | انحسار الفرات عن جبل من ذهب | Euphrates gold; Mountain of gold; Euphrates drying up |  | Bukhari 7119; Muslim 2894 | euphrates; mountain+gold; furat
@@ -396,11 +420,10 @@ Leadership given to those unfit for it | وسد الأمر إلى غير أهل�
 Clothed yet naked women | كاسيات عاريات | Kasiyat ariyat |  | Sahih Muslim 2128
 Following the ways of earlier nations | سنن من قبلكم | Lizard hole |  | Sahih al-Bukhari 7320
 People with whips like cows' tails | سياط كأذناب البقر | Whips like cow tails |  | Sahih Muslim 2128
+Competing over mosques | التباهي في المساجد | Boasting about mosques; Decorated mosques; Competing in building mosques |  | Abu Dawud 449; Ibn Majah 739 | mosque+compet; mosque+boast; mosque+decorat; masjid+boast
 level: 5
 The death of the Prophet ﷺ | موت النبي ﷺ | Death of the Prophet; Passing of the Prophet | The first of six signs in the hadith of 'Awf ibn Malik | Bukhari 3176 | death+prophet; prophet+die; prophet+pass
-The sending of the Prophet ﷺ | بعثة النبي ﷺ | The Prophet's mission; Coming of the Prophet; Prophethood of Muhammad | "I and the Hour have been sent like these two." | Bukhari 6504 | prophet+sent; sending+prophet; coming+prophet; bithah; bi'thah
 The conquest of Jerusalem | فتح بيت المقدس | Conquest of Jerusalem; Bayt al-Maqdis conquered |  | Bukhari 3176 | jerusalem; bayt+maqdis; quds
-Abundant wealth | استفاضة المال | Abundance of wealth; Wealth overflowing; Nobody to accept charity |  | Bukhari 3176; Bukhari 1036 | wealth; money+plenty; abundance; charity+refuse; nobody+charity
 A fire in the Hijaz | نار تخرج من أرض الحجاز | Fire in the Hijaz; Fire lighting up the necks of camels in Busra | Many link it to the volcanic eruption near Madinah in 654 AH | Bukhari 7118; Muslim 2902 | fire+hijaz; fire+busra; fire+madinah; fire+camel
 A plague like the murrain of sheep | موتان كقعاص الغنم | Plague; Plague of 'Amwas; Murrain | Often linked to the plague of 'Amwas (18 AH) | Bukhari 3176 | plague; amwas; murrain; pestilence; epidemic
 A man wishing he were in the grave | تمني الموت عند القبر | Wishing to be in the grave |  | Bukhari 7115 | grave+wish; wish+grave; wish+dead
@@ -415,7 +438,6 @@ A caliph who pours out money without counting | يحثي المال | Caliph who
 The House no longer visited for Hajj | لا يحج البيت | No Hajj |  | Sahih al-Bukhari 1593
 level: 6
 Fighting the Turks | قتال الترك | Turks; Small eyes and flat noses |  | Bukhari 2928 | turk
-Competing over mosques | التباهي في المساجد | Boasting about mosques; Decorated mosques; Competing in building mosques |  | Abu Dawud 449; Ibn Majah 739 | mosque+compet; mosque+boast; mosque+decorat; masjid+boast
 The man from Qahtan | خروج رجل من قحطان | Qahtani; The Qahtani; Man of Qahtan | A man from Qahtan who drives people with his staff | Bukhari 3517 | qahtan
 The Romans becoming most numerous | الروم أكثر الناس | Romans the majority; Rome most numerous |  | Muslim 2898 | romans+most; romans+majority; rome+numerous; romans+numerous
 The rule of al-Jahjah | ملك الجهجاه | Jahjah; Al-Jahjah |  | Muslim 2911 | jahjah
@@ -500,43 +522,43 @@ source: Ibn Hajar, al-Isabah and Tahdhib al-Tahdhib (narrators of the six books)
 stopwords: umm al-mu'minin, sayyidah
 answers:
 level: 1
-'A'ishah | عائشة | Aisha; Ayesha; Aishah bint Abi Bakr | Narrated over two thousand hadith
+'A'ishah | عائشة | Aisha; Ayesha; Aishah bint Abi Bakr; عائشة بنت أبي بكر | Narrated over two thousand hadith
 Umm Salamah | أم سلمة | Umm Salama; Hind bint Abi Umayyah |
 level: 2
-Hafsah | حفصة | Hafsa bint 'Umar |
-Fatimah al-Zahra' | فاطمة الزهراء | Fatimah bint Muhammad; Fatima | Narrated a small number of hadith
+Hafsah | حفصة | Hafsa bint 'Umar; حفصة بنت عمر
+Fatimah al-Zahra' | فاطمة الزهراء | Fatimah bint Muhammad; Fatima; فاطمة | Narrated a small number of hadith
 Asma' bint Abi Bakr | أسماء بنت أبي بكر | Asma bint Abu Bakr; Dhat al-Nitaqayn |
 Maymunah | ميمونة | Maimuna bint al-Harith |
-Umm Habibah | أم حبيبة | Ramlah bint Abi Sufyan |
+Umm Habibah | أم حبيبة | Ramlah bint Abi Sufyan; أم حبيبة رملة بنت أبي سفيان
 level: 3
 Umm Sulaym | أم سليم | Umm Sulaim | Mother of Anas ibn Malik
 Asma' bint 'Umays | أسماء بنت عميس | Asma bint Umays |
 Zaynab bint Jahsh | زينب بنت جحش | Zainab bint Jahsh |
 Safiyyah bint Huyayy | صفية بنت حيي | Safiyya |
-Juwayriyah | جويرية بنت الحارث | Juwayriya bint al-Harith |
-Umm 'Atiyyah | أم عطية | Nusaybah bint al-Harith | Narrated the washing of the Prophet's daughter
-Umm Hani' | أم هانئ | Umm Hani; Fakhitah bint Abi Talib |
+Juwayriyah | جويرية بنت الحارث | Juwayriya bint al-Harith; جويرية
+Umm 'Atiyyah | أم عطية | Nusaybah bint al-Harith; Umm 'Atiyyah al-Ansariyyah; أم عطية الأنصارية | Narrated the washing of the Prophet's daughter
+Umm Hani' | أم هانئ | Umm Hani; Fakhitah bint Abi Talib; Umm Hani' bint Abi Talib
 Fatimah bint Qays | فاطمة بنت قيس | Fatima bint Qais | Narrated the hadith of al-Jassasah
-level: 4
-Umm al-Fadl | أم الفضل | Lubabah bint al-Harith | Wife of al-'Abbas
 Umm Ayman | أم أيمن | Barakah | The Prophet's nurse
+level: 4
+Umm al-Fadl | أم الفضل | Lubabah bint al-Harith; أم الفضل بنت الحارث | Wife of al-'Abbas
 Al-Rubayyi' bint Mu'awwidh | الربيع بنت معوذ | Rubayyi; Rubayyi bint Muawwidh |
-Asma' bint Yazid | أسماء بنت يزيد | Asma bint Yazid | Called the spokeswoman of women
+Asma' bint Yazid | أسماء بنت يزيد | Asma bint Yazid; أسماء بنت يزيد بن السكن | Called the spokeswoman of women
 Zaynab bint Abi Salamah | زينب بنت أبي سلمة | Zainab bint Abi Salama | The Prophet's stepdaughter
 Umm Kulthum bint 'Uqbah | أم كلثوم بنت عقبة | Umm Kulthum bint Uqbah |
 Busrah bint Safwan | بسرة بنت صفوان | Busra | Narrated the hadith on wudu' after touching the private part
 Umm Qays bint Mihsan | أم قيس بنت محصن | Umm Qais |
 Al-Shifa' bint 'Abdullah | الشفاء بنت عبد الله | Shifa | She taught women to write
 Khawlah bint Hakim | خولة بنت حكيم | Khawla bint Hakim |
-Umm al-Darda' al-Sughra | أم الدرداء الصغرى | Umm al-Darda; Hujaymah | Taught in Damascus (d. c. 81)
+Umm al-Darda' al-Sughra | أم الدرداء الصغرى | Umm al-Darda; Hujaymah; أم الدرداء | Taught in Damascus (d. c. 81)
 Subay'ah al-Aslamiyyah | سبيعة الأسلمية | Subaya al-Aslamiyya; Subayah | Narrated the 'iddah of the pregnant widow
 Hamnah bint Jahsh | حمنة بنت جحش | Hamna bint Jahsh | Narrated the hadith on prolonged bleeding (istihadah)
-Umm Ma'qil | أم معقل |  | On 'Umrah in Ramadan | Sunan Abi Dawud 1988; Jami' at-Tirmidhi 939
-Umm al-Husayn al-Ahmasiyyah | أم الحصين | Umm al-Husayn | On the Farewell Hajj | Sahih Muslim 1298; Sunan Abi Dawud 1834
+Umm Ma'qil | أم معقل | أم معقل الأسدية | On 'Umrah in Ramadan | Sunan Abi Dawud 1988; Jami' at-Tirmidhi 939
+Umm al-Husayn al-Ahmasiyyah | أم الحصين | Umm al-Husayn; أم الحصين الأحمسية | On the Farewell Hajj | Sahih Muslim 1298; Sunan Abi Dawud 1834
 Umm Khalid bint Khalid | أم خالد بنت خالد | Umm Khalid |  | Sahih al-Bukhari 3874; Sunan Abi Dawud 4024
-Umm al-'Ala' al-Ansariyyah | أم العلاء | Umm al-Ala | On 'Uthman ibn Maz'un | Sahih al-Bukhari 1243; Sahih Muslim 936
-Umm Kurz al-Ka'biyyah | أم كرز | Umm Kurz | On the 'aqiqah | Sunan Abi Dawud 2834; Jami' at-Tirmidhi 1513
-Umm Mubashshir | أم مبشر |  |  | Sahih Muslim 1552; Sunan Abi Dawud 4513
+Umm al-'Ala' al-Ansariyyah | أم العلاء | Umm al-Ala; أم العلاء الأنصارية | On 'Uthman ibn Maz'un | Sahih al-Bukhari 1243; Sahih Muslim 936
+Umm Kurz al-Ka'biyyah | أم كرز | Umm Kurz; أم كرز الكعبية | On the 'aqiqah | Sunan Abi Dawud 2834; Jami' at-Tirmidhi 1513
+Umm Mubashshir | أم مبشر | أم مبشر الأنصارية |  | Sahih Muslim 1552; Sunan Abi Dawud 4513
 level: 5
 Umm Waraqah | أم ورقة | Umm Waraqa |
 'Amrah bint 'Abd al-Rahman | عمرة بنت عبد الرحمن | Amra bint Abd al-Rahman | 'A'ishah's student (d. 98)
@@ -591,6 +613,9 @@ Hadith al-Iftiraq | حديث الافتراق | Seventy-three sects; Iftiraq | T
 Hadith al-Tajdid | حديث التجديد | The renewer; Mujaddid | A renewer every hundred years | Abu Dawud 4291 | renew; mujaddid; tajdid
 Hadith al-sab'ah | حديث السبعة الذين يظلهم الله | The seven shaded; Seven under the shade | Seven whom Allah shades on the Day of Judgement | Al-Bukhari 660 | seven+shade; shade+throne
 Hadith Ibn 'Abbas "Be mindful of Allah" | حديث ابن عباس: احفظ الله | Ihfaz Allah; O boy, I will teach you words | "Be mindful of Allah and He will protect you" | Al-Tirmidhi 2516 | ihfaz; mindful; protect+you; young+boy
+Hadith al-Istikharah | حديث الاستخارة | Istikharah; Istikhara; Dua of istikharah | The prayer and du'a for making a choice | Al-Bukhari 1166
+Hadith al-sab' al-mubiqat | حديث السبع الموبقات | Seven destructive sins; Seven deadly sins; Mubiqat | The seven sins that destroy | Al-Bukhari 2766; Muslim 89
+Hadith al-Safinah | حديث السفينة | People of the ship; The ship; Hadith of the ship | Those above and below on one ship | Al-Bukhari 2493
 level: 4
 Hadith al-Wali | حديث الولي | Whoever shows enmity to an ally of Mine | A hadith qudsi | Al-Bukhari 6502 | enmity+ally; wali; declare+war
 Hadith Hiraql | حديث هرقل | Heraclius; Hiraql | Heraclius questions Abu Sufyan | Al-Bukhari 7 | heraclius; hiraql
@@ -603,6 +628,14 @@ Hadith Abu Dharr "O My servants" | حديث أبي ذر: يا عبادي | O My 
 Hadith Mu'adh | حديث معاذ | Mu'adh to Yemen; By what will you judge | Mu'adh asked how he would judge in Yemen; many critics grade it weak | Abu Dawud 3592 | muadh+yemen; how+judge
 Hadith al-'Asharah al-Mubashsharun | حديث العشرة المبشرين | The ten promised Paradise | The ten named as people of Paradise | Al-Tirmidhi 3747 | ten+paradise; ten+promised
 Hadith "Convey from me" | حديث بلغوا عني | Ballighu 'anni; Convey even one verse | "Convey from me, even one verse" | Al-Bukhari 3461 | convey; ballighu; one+verse
+Hadith al-Manzilah | حديث المنزلة | Manzilah; Harun to Musa; Hadith of the position | "You are to me as Harun was to Musa", said to 'Ali | Al-Bukhari 4416; Muslim 2404
+Hadith al-Rayah | حديث الراية | Hadith of the banner; The banner of Khaybar | The banner given to 'Ali at Khaybar | Al-Bukhari 4210; Muslim 2406
+Hadith al-Ukhdud | حديث أصحاب الأخدود | The boy and the king; People of the ditch; The boy, the monk and the sorcerer | The boy, the monk, the sorcerer and the king | Muslim 3005
+Hadith al-Khadir | حديث موسى والخضر | Musa and al-Khidr; Hadith of Khidr; Khidr | The long story of Musa and al-Khadir | Al-Bukhari 122
+Hadith Wafd 'Abd al-Qays | حديث وفد عبد القيس | Delegation of Abd al-Qays; Abd al-Qays | Four things ordered and four forbidden | Al-Bukhari 53; Muslim 17
+Hadith Jabir on the Farewell Hajj | حديث جابر في صفة الحج | Hadith of Jabir; Jabir's hajj hadith; The hajj of the Prophet | The fullest account of the Prophet's hajj ﷺ | Muslim 1218
+Hadith al-Dhubabah | حديث الذبابة | Hadith of the fly; The fly; Hadith al-Dhubab | The fly that falls into a drink | Al-Bukhari 3320
+Hadith Ma'iz | حديث ماعز | Ma'iz ibn Malik; Maiz | The man who came four times to confess | Al-Bukhari 6824; Muslim 1695
 level: 5
 Hadith shu'ab al-iman | حديث شعب الإيمان | Branches of faith; Shu'ab al-iman | Faith has seventy-odd branches | Muslim 35 | branches+faith; seventy+branches; shuab
 Hadith al-ahruf al-sab'ah | حديث الأحرف السبعة | Seven ahruf; Seven modes | The Qur'an revealed in seven modes | Al-Bukhari 4992 | seven+ahruf; seven+modes; ahruf
@@ -620,6 +653,16 @@ Hadith al-'Asif | حديث العسيف |  | The hired man and his employer's wi
 Hadith Barirah | حديث بريرة |  | "The wala' belongs to the one who frees" | Sahih al-Bukhari 456; Sahih Muslim 1504
 Hadith al-Ru'yah | حديث الرؤية |  | "You will see your Lord as you see the full moon" | Sahih al-Bukhari 554; Sahih Muslim 633
 Hadith al-Najwa | حديث النجوى |  | Allah speaks privately to a believer about his sins | Sahih al-Bukhari 2441; Sahih Muslim 2768
+Hadith Dimam ibn Tha'labah | حديث ضمام بن ثعلبة | Dimam ibn Tha'labah; Dimam | The bedouin who asked, "Did Allah send you?" | Al-Bukhari 63
+Hadith al-Ghamidiyyah | حديث الغامدية | The woman of Ghamid; Ghamidiyyah | The woman of Ghamid, who repented | Muslim 1695
+Hadith al-Qasamah | حديث القسامة | Qasamah; Fifty oaths | The fifty oaths over a man found killed | Al-Bukhari 6898; Muslim 1669
+Hadith Fatimah bint Qays | حديث فاطمة بنت قيس | Fatimah bint Qays | On the divorced wife's housing and keep | Muslim 1480
+Hadith Abi Humayd al-Sa'idi | حديث أبي حميد الساعدي | Abu Humayd; Abu Humayd al-Sa'idi | How the Prophet ﷺ prayed | Al-Bukhari 828
+Hadith Malik ibn al-Huwayrith | حديث مالك بن الحويرث | Malik ibn al-Huwayrith; Pray as you have seen me pray | "Pray as you have seen me pray" | Al-Bukhari 631
+Hadith Samurah on the dream | حديث سمرة في الرؤيا | The long dream; Samurah's hadith; Dream of Samurah | The long dream of those punished and rewarded | Al-Bukhari 7047
+Hadith Dhi al-Khuwaysirah | حديث ذي الخويصرة | Dhu al-Khuwaysirah; Hadith of the Khawarij | The man who said "be just", and those who would come after him | Al-Bukhari 3610
+Hadith jamal Jabir | حديث جمل جابر | Jabir's camel; The camel of Jabir | The camel the Prophet ﷺ bought from Jabir | Al-Bukhari 2718
+Hadith Salat al-Tasbih | حديث صلاة التسبيح | Salat al-Tasabih; Tasbih prayer | The prayer of glorification; the scholars differ over its chain | Abu Dawud 1297
 level: 6
 Hadith Bi'r Buda'ah | حديث بئر بضاعة | Bi'r Buda'ah; Water is pure | "Water is pure; nothing makes it impure" | Abu Dawud 66 | budaah; buda'ah
 Hadith Thumamah | حديث ثمامة |  | The captive chief of al-Yamamah who became Muslim | Sahih al-Bukhari 462; Sahih Muslim 1764
@@ -645,6 +688,7 @@ Haddathana | حدثنا | Haddathana; Haddathani | "He narrated to us"
 Akhbarana | أخبرنا | Akhbarana; Akhbarani | "He informed us"
 Sami'tu | سمعت | Samitu; I heard | "I heard"
 Talib al-hadith | طالب الحديث | Student of hadith |
+Musalsal | المسلسل | Chain with a shared feature | Every narrator repeats the same act or words
 level: 4
 'Ard | العرض | Ard; Qira'ah 'ala al-shaykh; Reading to the teacher | The student reads, the teacher listens
 Anba'ana | أنبأنا | Anbaana | "He told us", often used for ijazah
@@ -681,7 +725,6 @@ Muqabalah | المقابلة | Muaradah | Comparing a copy with the original
 Taswiyah | تدليس التسوية | Tadlis al-taswiyah | Dropping a weak man between two sound ones
 Lahiq | اللحق | Lahaq | Words added in the margin of a hadith copy
 level: 6
-Musalsal | المسلسل | Chain with a shared feature | Every narrator repeats the same act or words
 Mushafahah | المشافهة | Face to face | Receiving directly by word of mouth
 Musnid | المسند | Holder of chains | One who narrates hadith with their chains
 near:
@@ -704,15 +747,16 @@ Whoever innovates in this affair of ours | من أحدث في أمرنا هذا 
 The halal is clear and the haram is clear | إن الحلال بين وإن الحرام بين | Halal is clear; Doubtful matters | No. 6, from al-Nu'man ibn Bashir |  | halal+clear; haram+clear; doubtful; lump+flesh
 Religion is sincere counsel | الدين النصيحة | Deen is naseehah; Nasihah | No. 7, from Tamim al-Dari |  | nasihah; naseeha; counsel; sincer
 Allah is good and accepts only what is good | إن الله طيب لا يقبل إلا طيبا | Allah is pure; Allah is tayyib | No. 10, from Abu Hurayrah |  | good+accept; pure+accept; tayyib; dishevel
+Purification is half of faith | الطهور شطر الإيمان | Cleanliness is half of faith; Alhamdulillah fills the scale | No. 23, from Abu Malik al-Ash'ari |  | half+faith; purif+half; clean+half; fills+scale
+None of you believes until he loves for his brother | لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه | Love for your brother | No. 13, from Anas |  | love+brother; loves+brother; want+brother
+Do not become angry | لا تغضب | La taghdab; Don't get angry | No. 16, from Abu Hurayrah |  | angry; anger; taghdab
 level: 3
 I have been ordered to fight people | أمرت أن أقاتل الناس | Ordered to fight | No. 8, from Ibn 'Umar |  | ordered+fight; commanded+fight
 What I forbid you, avoid | ما نهيتكم عنه فاجتنبوه | Do what you are able; Too many questions | No. 9, from Abu Hurayrah |  | forbid+avoid; forbade+avoid; command+able; many+questions
 Leave what makes you doubt | دع ما يريبك إلى ما لا يريبك | Da' ma yuribuk | No. 11, from al-Hasan ibn 'Ali |  | doubt; yuribuk
 Leaving what does not concern him | من حسن إسلام المرء تركه ما لا يعنيه | Leave what does not concern you | No. 12, from Abu Hurayrah |  | concern; yanihi; excellence+islam
-None of you believes until he loves for his brother | لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه | Love for your brother | No. 13, from Anas |  | love+brother; loves+brother; want+brother
 The blood of a Muslim is lawful only in three cases | لا يحل دم امرئ مسلم إلا بإحدى ثلاث | Blood of a Muslim | No. 14, from Ibn Mas'ud |  | blood+muslim; blood+three
 Speak good or keep silent | من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت | Speak good or be silent; Honour your guest | No. 15, from Abu Hurayrah |  | speak+good; say+good; silent; guest; neighbour
-Do not become angry | لا تغضب | La taghdab; Don't get angry | No. 16, from Abu Hurayrah |  | angry; anger; taghdab
 Allah has prescribed excellence in everything | إن الله كتب الإحسان على كل شيء | Ihsan in everything; Sharpen your blade | No. 17, from Shaddad ibn Aws |  | ihsan+everything; excellence+everything; sharpen; slaughter
 Fear Allah wherever you are | اتق الله حيثما كنت | Follow a bad deed with a good one | No. 18, from Abu Dharr and Mu'adh |  | fear+wherever; taqwa+wherever; bad+deed; wipe+out
 Be mindful of Allah and He will protect you | احفظ الله يحفظك | O boy, I will teach you some words; Ihfaz Allah | No. 19, from Ibn 'Abbas |  | mindful; ihfaz; protect+you; pens+lifted; ink+dry
@@ -723,7 +767,6 @@ Be in the world as a stranger or a traveller | كن في الدنيا كأنك �
 level: 4
 Say "I believe in Allah", then be upright | قل آمنت بالله ثم استقم | Istiqamah; Be steadfast | No. 21, from Sufyan ibn 'Abdullah |  | steadfast; istiqam; upright
 If I pray the obligatory prayers, will I enter Paradise? | أرأيت إذا صليت المكتوبات | Obligations and Paradise | No. 22, from Jabir |  | obligatory+paradise; prayed+paradise; enter+paradise
-Purification is half of faith | الطهور شطر الإيمان | Cleanliness is half of faith; Alhamdulillah fills the scale | No. 23, from Abu Malik al-Ash'ari |  | half+faith; purif+half; clean+half; fills+scale
 O My servants, I have forbidden injustice for Myself | يا عبادي إني حرمت الظلم على نفسي | Injustice forbidden; Ya 'ibadi | No. 24, from Abu Dharr |  | injustice; oppression; zulm; my+servants
 The wealthy have taken the rewards | ذهب أهل الدثور بالأجور | Every tasbih is charity | No. 25, from Abu Dharr |  | wealthy+reward; dathur; tasbih+charity
 Every joint owes charity each day | كل سلامى من الناس عليه صدقة | Charity for every joint; Removing harm from the road | No. 26, from Abu Hurayrah |  | joint; sulama; remov+road; bone+charity
@@ -1268,7 +1311,7 @@ stopwords: imam, shaykh, al, الإمام, الشيخ
 answers:
 level: 1
 Al-Humaydi | الحميدي عبد الله بن الزبير | Humaydi; Humaidi; Al-Humaidi; Abdullah ibn al-Zubayr al-Humaydi; Abu Bakr al-Humaydi | The first shaykh of the Sahih: hadith 1 opens "haddathana al-Humaydi 'Abdullah ibn al-Zubayr" | sunnah.com/bukhari:1
-Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad ibn Muhammad ibn Hanbal; Ibn Hanbal | His teacher, though named directly in the Sahih only rarely, as in hadith 5879 | sunnah.com/bukhari:5879 (read on en.tohed.com/hadith/rawi/488/bukhari)
+Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ahmad ibn Muhammad ibn Hanbal; Ibn Hanbal; الإمام أحمد; ابن حنبل | His teacher, though named directly in the Sahih only rarely, as in hadith 5879 | sunnah.com/bukhari:5879 (read on en.tohed.com/hadith/rawi/488/bukhari)
 'Ali ibn al-Madini | علي بن المديني | Ibn al-Madini; Ali ibn al-Madini; Ali ibn Abdullah al-Madini; Ali ibn Abd Allah ibn Jafar al-Madini; Ibn al-Madeeni | Named in the Sahih as "'Ali ibn 'Abdullah" or "'Ali" | sunnah.com/bukhari:113 (حدثنا علي بن عبد الله)
 level: 2
 Ishaq ibn Rahawayh | إسحاق بن راهويه | Ibn Rahawayh; Ishaq ibn Rahwayh; Ishaq ibn Rahuyah; Ishaq ibn Ibrahim al-Hanzali; Ishaq al-Hanzali | Named in the Sahih as "Ishaq ibn Ibrahim al-Hanzali" | sunnah.com/bukhari:135 (حدثنا إسحاق بن إبراهيم الحنظلي)
@@ -1276,11 +1319,11 @@ Yahya ibn Ma'in | يحيى بن معين | Ibn Ma'in; Ibn Main; Yahya ibn Main |
 Abu Bakr ibn Abi Shaybah | أبو بكر بن أبي شيبة | Abdullah ibn Abi Shaybah; Abdullah ibn Muhammad ibn Abi Shaybah; Abu Bakr ibn Abi Shaiba | Author of the Musannaf; named in the Sahih as "'Abdullah ibn Abi Shaybah" (not his brother 'Uthman) | sunnah.com/bukhari:1216 (read on en.tohed.com/hadith/rawi/5049/bukhari)
 Qutaybah ibn Sa'id | قتيبة بن سعيد | Qutaybah; Qutaiba; Qutaiba ibn Said; Qutayba ibn Sa'id al-Thaqafi; Abu Raja' Qutaybah | | sunnah.com/bukhari:133 (حدثنا قتيبة بن سعيد)
 'Abdullah ibn Yusuf al-Tinnisi | عبد الله بن يوسف التنيسي | Abdullah ibn Yusuf; Abdullah bin Yusuf; Al-Tinnisi; Tinnisi | | sunnah.com/bukhari:2 (حدثنا عبد الله بن يوسف)
-Yahya ibn Bukayr | يحيى بن بكير | Ibn Bukayr; Yahya ibn Bukair; Yahya bin Bukair; Yahya ibn Abdullah ibn Bukayr | | sunnah.com/bukhari:3 (حدثنا يحيى بن بكير)
+Yahya ibn Bukayr | يحيى بن بكير | Ibn Bukayr; Yahya ibn Bukair; Yahya bin Bukair; Yahya ibn Abdullah ibn Bukayr; يحيى بن عبد الله بن بكير |  | sunnah.com/bukhari:3 (حدثنا يحيى بن بكير)
 Makki ibn Ibrahim | مكي بن إبراهيم | Makki; Al-Makki ibn Ibrahim; Makki ibn Ibrahim al-Balkhi | Several of al-Bukhari's chains with only three narrators up to the Prophet (thulathiyyat) are through him | sunnah.com/bukhari:109 (حدثنا مكي بن إبراهيم)
 Abu Nu'aym al-Fadl ibn Dukayn | أبو نعيم الفضل بن دكين | Abu Nuaym; Abu Nuaim; Al-Fadl ibn Dukayn; Fadl ibn Dukain | | sunnah.com/bukhari:112 (حدثنا أبو نعيم الفضل بن دكين)
 level: 3
-Muhammad ibn Bashshar | محمد بن بشار بندار | Bundar; Bundaar; Bindar; Muhammad ibn Bashar | | sunnah.com/bukhari:69 (حدثنا محمد بن بشار)
+Muhammad ibn Bashshar | محمد بن بشار بندار | Bundar; Bundaar; Bindar; Muhammad ibn Bashar; محمد بن بشار |  | sunnah.com/bukhari:69 (حدثنا محمد بن بشار)
 Muhammad ibn al-Muthanna | محمد بن المثنى | Ibn al-Muthanna; Muhammad ibn Muthanna; Abu Musa al-Anazi; Abu Musa al-Zaman | | sunnah.com/bukhari:16 (حدثنا محمد بن المثنى)
 Musaddad | مسدد بن مسرهد | Musaddad ibn Musarhad; Musadad | | sunnah.com/bukhari:13 (حدثنا مسدد)
 Musa ibn Isma'il al-Tabudhaki | موسى بن إسماعيل التبوذكي | Musa ibn Ismail; Musa bin Ismail; Al-Tabudhaki; Tabudhaki; Abu Salamah al-Tabudhaki | | sunnah.com/bukhari:5 (حدثنا موسى بن إسماعيل)
@@ -1288,10 +1331,10 @@ Adam ibn Abi Iyas | آدم بن أبي إياس | Adam ibn Abi Ayas; Adam bin Ab
 'Abdullah ibn Maslamah al-Qa'nabi | عبد الله بن مسلمة القعنبي | Al-Qanabi; Qanabi; Al-Qa'nabi; Abdullah ibn Maslamah; Abdullah bin Maslama | | sunnah.com/bukhari:19 (حدثنا عبد الله بن مسلمة)
 Abu al-Yaman al-Hakam ibn Nafi' | أبو اليمان الحكم بن نافع | Abu al-Yaman; Abul Yaman; Al-Hakam ibn Nafi; Hakam ibn Nafi | | sunnah.com/bukhari:7 (حدثنا أبو اليمان الحكم بن نافع)
 'Abdan | عبدان | Abdan; Abdullah ibn Uthman al-Marwazi; Abdan al-Marwazi | 'Abdan is the nickname of 'Abdullah ibn 'Uthman al-Marwazi | sunnah.com/bukhari:6 (حدثنا عبدان)
-Abu 'Asim al-Nabil | أبو عاصم النبيل الضحاك بن مخلد | Abu Asim; Abu Aasim; Al-Dahhak ibn Makhlad; Dahhak ibn Makhlad; Abu Asim al-Nabil | One of the shaykhs of al-Bukhari's chains with only three narrators (thulathiyyat) | sunnah.com/bukhari:1395 (حدثنا أبو عاصم الضحاك بن مخلد; read on en.tohed.com/hadith/rawi/1494/bukhari)
+Abu 'Asim al-Nabil | أبو عاصم النبيل الضحاك بن مخلد | Abu Asim; Abu Aasim; Al-Dahhak ibn Makhlad; Dahhak ibn Makhlad; Abu Asim al-Nabil; Al-Nabil; أبو عاصم النبيل | One of the shaykhs of al-Bukhari's chains with only three narrators (thulathiyyat) | sunnah.com/bukhari:1395 (حدثنا أبو عاصم الضحاك بن مخلد; read on en.tohed.com/hadith/rawi/1494/bukhari)
 Isma'il ibn Abi Uways | إسماعيل بن أبي أويس | Ismail ibn Abi Uways; Ibn Abi Uways; Ismail ibn Abi Owais; Ismail ibn Abdullah ibn Abi Uways | | sunnah.com/bukhari:76 (حدثنا إسماعيل بن أبي أويس)
 Sulayman ibn Harb | سليمان بن حرب | Sulaiman ibn Harb; Sulayman bin Harb | | sunnah.com/bukhari:21 (حدثنا سليمان بن حرب)
-Abu al-Walid al-Tayalisi | أبو الوليد الطيالسي هشام بن عبد الملك | Abu al-Walid; Abul Walid; Hisham ibn Abd al-Malik; Hisham ibn Abdul Malik al-Tayalisi | | sunnah.com/bukhari:150 (حدثنا أبو الوليد هشام بن عبد الملك)
+Abu al-Walid al-Tayalisi | أبو الوليد الطيالسي هشام بن عبد الملك | Abu al-Walid; Abul Walid; Hisham ibn Abd al-Malik; Hisham ibn Abdul Malik al-Tayalisi; أبو الوليد الطيالسي |  | sunnah.com/bukhari:150 (حدثنا أبو الوليد هشام بن عبد الملك)
 'Ubaydullah ibn Musa | عبيد الله بن موسى | Ubaydullah ibn Musa; Ubaidullah ibn Musa; Ubaidullah bin Musa al-Absi | | sunnah.com/bukhari:8 (حدثنا عبيد الله بن موسى)
 Muhammad ibn Yusuf al-Firyabi | محمد بن يوسف الفريابي | Al-Firyabi; Firyabi; Al-Faryabi; Faryabi | Named in the Sahih only as "Muhammad ibn Yusuf"; en.tohed.com identifies the shaykh of these chains as al-Firyabi (another Muhammad ibn Yusuf, al-Baykandi, also taught al-Bukhari, so a bare "Muhammad ibn Yusuf" is not taken) | sunnah.com/bukhari:68 (read on en.tohed.com/hadith/rawi/7345/bukhari)
 level: 4
@@ -1300,7 +1343,7 @@ Khallad ibn Yahya | خلاد بن يحيى | Khallad; Khalad ibn Yahya; Khallad 
 Muhammad ibn Salam al-Baykandi | محمد بن سلام البيكندي | Muhammad ibn Salam; Muhammad ibn Sallam; Al-Baykandi; Baykandi; Paykandi | | sunnah.com/bukhari:20 (حدثنا محمد بن سلام)
 'Abdullah ibn Muhammad al-Musnadi | عبد الله بن محمد المسندي | Al-Musnadi; Musnadi; Abdullah ibn Muhammad al-Jufi; Abdullah ibn Muhammad al-Musnadi | | sunnah.com/bukhari:25 (حدثنا عبد الله بن محمد المسندي)
 Sa'id ibn Abi Maryam | سعيد بن أبي مريم | Said ibn Abi Maryam; Ibn Abi Maryam; Saeed ibn Abi Maryam | | sunnah.com/bukhari:103 (حدثنا سعيد بن أبي مريم)
-'Arim | عارم أبو النعمان محمد بن الفضل | Arim; Aarim; Abu al-Numan; Abu al-Nu'man Arim; Muhammad ibn al-Fadl Arim | | sunnah.com/bukhari:60 (حدثنا أبو النعمان عارم بن الفضل)
+'Arim | عارم أبو النعمان محمد بن الفضل | Arim; Aarim; Abu al-Numan; Abu al-Nu'man Arim; Muhammad ibn al-Fadl Arim; عارم |  | sunnah.com/bukhari:60 (حدثنا أبو النعمان عارم بن الفضل)
 Qabisah ibn 'Uqbah | قبيصة بن عقبة | Qabisah; Qabisa; Qabisa ibn Uqba; Qabeesah | | sunnah.com/bukhari:34 (حدثنا قبيصة بن عقبة)
 Hajjaj ibn Minhal | حجاج بن منهال | Hajjaj ibn al-Minhal; Al-Hajjaj ibn Minhal | | sunnah.com/bukhari:55 (حدثنا حجاج بن منهال; read on en.tohed.com/hadith/rawi/2291/bukhari)
 'Amr ibn 'Ali al-Fallas | عمرو بن علي الفلاس | Amr ibn Ali; Amr ibn Ali al-Fallas; Al-Fallas; Fallas | | sunnah.com/bukhari:182 (حدثنا عمرو بن علي)
@@ -1315,7 +1358,7 @@ Ahmad ibn Yunus | أحمد بن يونس | Ahmad bin Yunus; Ahmad ibn Abdullah i
 Malik ibn Isma'il | مالك بن إسماعيل | Malik ibn Ismail; Abu Ghassan Malik ibn Ismail; Abu Ghassan al-Nahdi | | sunnah.com/bukhari:170 (حدثنا مالك بن إسماعيل)
 Muhammad ibn Muqatil | محمد بن مقاتل | Muhammad ibn Muqatil al-Marwazi; Abu al-Hasan Muhammad ibn Muqatil | | sunnah.com/bukhari:65 (حدثنا محمد بن مقاتل أبو الحسن)
 'Abd al-'Aziz ibn 'Abdullah al-Uwaysi | عبد العزيز بن عبد الله الأويسي | Abd al-Aziz ibn Abdullah; Abdul Aziz ibn Abdullah al-Uwaysi; Al-Uwaysi; Uwaysi | | sunnah.com/bukhari:159 (حدثنا عبد العزيز بن عبد الله الأويسي)
-Abu Mus'ab al-Zuhri | أبو مصعب أحمد بن أبي بكر | Abu Musab; Abu Mus'ab; Ahmad ibn Abi Bakr; Ahmad ibn Abi Bakr Abu Musab | Transmitter of Malik's Muwatta' | sunnah.com/bukhari:119 (حدثنا أحمد بن أبي بكر أبو مصعب)
+Abu Mus'ab al-Zuhri | أبو مصعب أحمد بن أبي بكر | Abu Musab; Abu Mus'ab; Ahmad ibn Abi Bakr; Ahmad ibn Abi Bakr Abu Musab; أبو مصعب الزهري | Transmitter of Malik's Muwatta' | sunnah.com/bukhari:119 (حدثنا أحمد بن أبي بكر أبو مصعب)
 Abu al-Rabi' al-Zahrani | أبو الربيع سليمان بن داود الزهراني | Abu al-Rabi; Abul Rabi; Sulayman Abu al-Rabi; Sulayman ibn Dawud al-Zahrani; Sulayman ibn Dawud al-Ataki | Named in the Sahih as "Sulayman Abu al-Rabi'" | sunnah.com/bukhari:33 (حدثنا سليمان أبو الربيع)
 Muhammad ibn Yahya al-Dhuhli | محمد بن يحيى الذهلي | Al-Dhuhli | Al-Bukhari names him only as Muhammad, or Muhammad ibn Khalid | Sahih al-Bukhari 1952
 Ibrahim ibn Hamzah | إبراهيم بن حمزة |  |  | Sahih al-Bukhari 51
@@ -1369,6 +1412,8 @@ Removing harm from the road | إماطة الأذى عن الطريق | Removing
 Jihad | الجهاد في سبيل الله | Striving in the way of Allah; Fighting in the path of Allah
 Kindness to neighbours | الإحسان إلى الجار | Being good to neighbours; Helping neighbours; Neighbour
 Du'a | الدعاء | Supplication; Making dua; Asking Allah
+Forgiving others | العفو | Forgiveness; Pardoning people
+Praying in the night of Ramadan | قيام رمضان | Tarawih |  | Sahih al-Bukhari 37; Sahih Muslim 759
 level: 3
 Visiting the sick | عيادة المريض | Visit the sick; Visiting ill people
 Keeping family ties | صلة الرحم | Silat al-rahim; Maintaining kinship; Family ties; Visiting relatives
@@ -1387,6 +1432,8 @@ Fasting the Day of 'Arafah | صيام يوم عرفة | Fasting Arafah; Arafah f
 Using the siwak | السواك | Miswak; Siwak
 Digging a well | حفر البئر | Giving water; Providing water; Well
 Calling the adhan | الأذان | Being a muadhin; Adhan
+The duha prayer | صلاة الضحى | Duha; Salat al-duha; Ishraq
+The rawatib prayers | السنن الرواتب | Rawatib; Sunnah prayers; Twelve rakahs
 level: 4
 Following a funeral | اتباع الجنازة | Attending a funeral; Janazah prayer; Funeral prayer
 Planting a tree | غرس الشجر | Planting; Planting trees
@@ -1398,19 +1445,15 @@ Controlling anger | كظم الغيظ | Not getting angry; Holding back anger
 Humility | التواضع | Being humble; Tawadu
 Reconciling people | الإصلاح بين الناس | Making peace between people; Islah; Peacemaking
 Fasting six days of Shawwal | صيام ست من شوال | Six fasts of Shawwal; Shawwal fasts
-Forgiving others | العفو | Forgiveness; Pardoning people
 Praying in the first row | الصف الأول | First row; First saff
 Saying "bless you" to one who sneezes | تشميت العاطس | Tashmit; Replying to a sneeze
 Fasting Mondays and Thursdays | صيام الاثنين والخميس | Monday fast |  | Jami' at-Tirmidhi 747; Sunan an-Nasa'i 2393
 Fasting three days a month | صيام ثلاثة أيام | Ayyam al-bid |  | Jami' at-Tirmidhi 761; Sunan an-Nasa'i 2408
-Praying in the night of Ramadan | قيام رمضان | Tarawih |  | Sahih al-Bukhari 37; Sahih Muslim 759
 Memorising the names of Allah | إحصاء أسماء الله | Ninety-nine names |  | Sahih al-Bukhari 2736; Sahih Muslim 2677
 Reciting Surat al-Mulk | سورة الملك | Al-Mulk |  | Jami' at-Tirmidhi 2891; Sunan Ibn Majah 3786
 Washing and shrouding the dead | تغسيل الميت | Ghusl of the dead |  | Sunan Ibn Majah 1462
 Waiting for the next prayer | انتظار الصلاة | Sitting in the mosque |  | Sahih Muslim 251; Jami' at-Tirmidhi 51
 level: 5
-The rawatib prayers | السنن الرواتب | Rawatib; Sunnah prayers; Twelve rakahs
-The duha prayer | صلاة الضحى | Duha; Salat al-duha; Ishraq
 Raising daughters well | تربية البنات | Bringing up daughters; Raising girls
 Freeing a slave | عتق الرقبة | Freeing slaves; Manumission
 Loving one another for Allah's sake | الحب في الله | Loving for the sake of Allah; Hubb fillah
@@ -1453,6 +1496,7 @@ Magic | السحر | Sihr; Sorcery; Witchcraft; Black magic
 Oppression | الظلم | Zulm; Injustice; Wronging people
 Swearing | السب | Cursing; Insulting; Bad language; Abusing a Muslim
 Breaking promises | إخلاف الوعد | Breaking a promise; Not keeping your word
+Hypocrisy | النفاق | Nifaq; Being two-faced
 level: 3
 Suspicion | سوء الظن | Bad suspicion; Su al-zann; Suspecting others
 Spying | التجسس | Tajassus; Spying on people
@@ -1469,6 +1513,7 @@ Gold and silk for men | لبس الذهب والحرير للرجال | Men wear
 Tattooing | الوشم | Tattoos; Tattoo
 Being alone with an unrelated woman | الخلوة بالأجنبية | Khalwah; Seclusion with a non-mahram
 Going to fortune-tellers | إتيان الكهان | Fortune telling; Soothsayers; Kahin
+Passing in front of one who is praying | المرور بين يدي المصلي | Walking before the praying |  | Sahih al-Bukhari 510; Sahih Muslim 507
 level: 4
 Consuming an orphan's wealth | أكل مال اليتيم | Taking orphans' money; Eating orphans property
 Fleeing the battle | التولي يوم الزحف | Running from the battlefield; Fleeing the battlefield
@@ -1480,7 +1525,6 @@ Begging without need | المسألة | Begging; Asking people for money
 Lying about the Prophet ﷺ | الكذب على النبي | Lying upon the Prophet; Fabricating hadith; Inventing hadith
 Harming animals | إيذاء الحيوان | Cruelty to animals; Starving an animal; Animal cruelty
 Stinginess | البخل | Miserliness; Greed; Shuhh; Bukhl
-Hypocrisy | النفاق | Nifaq; Being two-faced
 Hoarding goods | الاحتكار | Ihtikar; Hoarding; Monopoly
 Blowing into a drink | النفخ في الشراب | Breathing into the vessel; Blowing on food
 Racing ahead of the imam | مسابقة الإمام | Going before the imam; Preceding the imam in prayer
@@ -1493,6 +1537,7 @@ Whispering in twos before a third | تناجي اثنين دون الثالث | 
 Plucking the eyebrows | النمص | Namisah |  | Sahih al-Bukhari 5931; Sahih Muslim 2125
 Sitting between the shade and the sun | الجلوس بين الظل والشمس | Half in the sun |  | Sunan Ibn Majah 3722
 Hitting the face | ضرب الوجه | Slapping the face |  | Sahih al-Bukhari 2559; Sahih Muslim 2612
+Uncertainty in sales | الغرر | Gharar; Bay al-gharar
 level: 5
 Wailing over the dead | النياحة | Niyahah; Wailing; Tearing clothes in grief
 Trailing the garment in pride | إسبال الإزار خيلاء | Isbal; Trailing clothes
@@ -1506,10 +1551,8 @@ Shaving part of the head (qaza') | القزع | Qaza |  | Sahih al-Bukhari 5920;
 Wishing for death | تمني الموت | Hoping to die |  | Sahih al-Bukhari 5671; Sahih Muslim 2680
 Living beings used as targets | اتخاذ الروح غرضا | Animals as targets |  | Sahih Muslim 1957; Jami' at-Tirmidhi 1475
 Taking back a gift | العائد في هبته | Returning to one's vomit |  | Sahih al-Bukhari 2589; Sahih Muslim 1622
-Passing in front of one who is praying | المرور بين يدي المصلي | Walking before the praying |  | Sahih al-Bukhari 510; Sahih Muslim 507
 level: 6
 Selling what one does not own | بيع ما ليس عندك | Selling what you do not have
-Uncertainty in sales | الغرر | Gharar; Bay al-gharar
 Wearing one shoe | المشي في نعل واحدة | Walking in one shoe; One sandal
 Continuous fasting | الوصال | Wisal; Fasting without breaking at night
 
@@ -1539,6 +1582,7 @@ Ant | النمل | Ants; Naml
 Chicken | الدجاج | Hen; Dajaj; Hens
 Pig | الخنزير | Pigs; Swine; Khinzir; Boar
 Scorpion | العقرب | Scorpions; Aqrab
+Buraq | البراق |  |  | Sahih al-Bukhari 3207; Sahih Muslim 162
 level: 3
 Mouse | الفأرة | Rat; Mice; Rats; Farah
 Rooster | الديك | Cock; Dik; Cockerel
@@ -1566,7 +1610,6 @@ Moth | الفراش | Moths; Butterfly; Farash
 Lice | القمل | Louse; Qaml
 Duck or goose | البط | Duck |  | Sunan an-Nasa'i 1385
 She-camel of the Prophet ﷺ | القصواء | Al-Qaswa; Adba |  | Sahih al-Bukhari 2731; Sahih Muslim 1218
-Buraq | البراق |  |  | Sahih al-Bukhari 3207; Sahih Muslim 162
 Bird of prey with talons | ذي مخلب من الطير | Birds with talons |  | Sahih Muslim 1934; Sunan Abi Dawud 3803
 level: 5
 Leopard | النمر | Panther; Tiger; Namir; Leopard skins
@@ -1699,6 +1742,7 @@ Entering the bathroom left foot first | دخول الخلاء باليسرى | L
 Entering the mosque right foot first | دخول المسجد باليمنى | Right foot into the masjid; Right foot mosque
 Du'a before sleep | أذكار النوم | Dua before sleeping; Bedtime dua; Sleep adhkar
 Du'a on leaving home | دعاء الخروج من المنزل | Dua on leaving the house; Leaving home dua
+Ghusl on Friday | غسل يوم الجمعة | Bathing on Friday |  | Sahih al-Bukhari 879; Sahih Muslim 846
 level: 3
 Saying "Yarhamuk Allah" to one who sneezes | تشميت العاطس | Yarhamukallah; Replying to a sneeze
 Wudu before sleeping | الوضوء قبل النوم | Sleep with wudu; Ablution before bed
@@ -1734,7 +1778,6 @@ Du'a on wearing new clothes | دعاء لبس الثوب الجديد | New clot
 Du'a for ending a gathering | كفارة المجلس | Kaffarat al-majlis; Dua ending a gathering
 Two rak'ahs on entering the mosque | تحية المسجد | Tahiyyat al-masjid |  | Sahih al-Bukhari 444; Sahih Muslim 714
 Telling someone you love him for Allah's sake | إني أحبك في الله | Uhibbuka fillah |  | Sunan Abi Dawud 5124
-Ghusl on Friday | غسل يوم الجمعة | Bathing on Friday |  | Sahih al-Bukhari 879; Sahih Muslim 846
 Rinsing the mouth after milk | المضمضة من اللبن | Rinsing after milk |  | Sahih al-Bukhari 211; Jami' at-Tirmidhi 89
 Lowering the voice when sneezing | غض الصوت عند العطاس | Covering the face when sneezing |  | Sunan Abi Dawud 5029
 Going out and returning by another road on 'Eid | خالف الطريق | Changing the road on Eid |  | Sahih al-Bukhari 986
@@ -1838,7 +1881,7 @@ ar: اذكر أداة أو متاعًا أو لباسًا ورد ذكره في �
 difficulty: medium
 source: Check in: Sahih al-Bukhari (Clothing, Drinks, Food, Jihad, Prayer); al-Tirmidhi, al-Shama'il
 stopwords: the, a, some
-include: hadith-household=own -socks -leather-mat -camel-litter
+include: hadith-household=own -socks -leather-mat -camel-litter @duff=5
 answers:
 level: 1
 Sword | السيف | Swords; Sayf
@@ -1859,10 +1902,10 @@ Shirt | القميص | Qamis; Thawb; Tunic
 Mat | الحصير | Prayer mat; Hasir; Straw mat
 Well | البئر | Wells; Bir
 Lamp | السراج | Lamps; Misbah; Siraj
+Perfume | الطيب | Musk; Misk; Tib
 level: 3
 Comb | المشط | Combs; Musht
 Mirror | المرآة | Mirat
-Perfume | الطيب | Musk; Misk; Tib
 Knife | السكين | Knives; Sikkin; Blade
 Pillow | الوسادة | Cushion; Wisadah; Pillows
 Rope | الحبل | Habl; Ropes
@@ -1872,11 +1915,12 @@ Izar | الإزار | Waist-wrap; Lower garment; Loincloth
 Water-skin | القربة | Waterskin; Qirbah; Siqa
 Cooking pot | القدر | Pot; Qidr; Pots
 Leather socks | الخف | Khuff; Khuffayn; Khuffs
+Shroud | الكفن | Kafan
+Bowl | الصحفة | Dish; Qasah; Jafnah; Bowls
 level: 4
 Kohl jar | المكحلة | Kohl; Mukhulah; Ithmid
 Saddle | الرحل | Rahl; Sarj
 Staff | العصا | Stick; Asa; Cane
-Bowl | الصحفة | Dish; Qasah; Jafnah; Bowls
 Scales | الميزان | Balance; Mizan; Weighing scale
 Dinar | الدينار | Gold coin; Dinars
 Dirham | الدرهم | Silver coin; Dirhams
@@ -1890,16 +1934,17 @@ Mat of leather | نطع | Nit |  | Sahih al-Bukhari 2235; Sahih Muslim 27
 Plough | السكة | Farming tool |  | Sahih al-Bukhari 2321
 Hammer | مطرقة | Mitraqah |  | Sahih al-Bukhari 1338
 Hooks | كلاليب | Kalalib |  | Sahih al-Bukhari 6573; Sahih Muslim 182
-level: 5
-Shroud | الكفن | Kafan
+Mudd measure | المد | Mudd
+Sa' measure | الصاع | Sa
 Bucket | الدلو | Dalw; Pail
+Basket | المكتل | Miktal; Zanbil
+Tent | القبة | Qubbah; Khaymah; Leather tent
+level: 5
 Whip | السوط | Sawt; Lash
 Banner | الراية | Flag; Rayah; Liwa
 Necklace | القلادة | Qiladah; Necklaces; Aishah's necklace
 Bracelet | السوار | Bracelets; Siwar; Bangles
 Spade | المسحاة | Shovel; Mishah
-Basket | المكتل | Miktal; Zanbil
-Tent | القبة | Qubbah; Khaymah; Leather tent
 Sieve | المنخل | Munkhul; Sifter
 Dining cloth | السفرة | Sufrah; Khiwan; Dining table
 Millstone | الرحى | Raha; Hand mill; Quern; Grinding stone
@@ -1910,8 +1955,6 @@ Stirrup | الغرز | Rikab; Gharz |  | Sahih al-Bukhari 2865; Sahih Muslim 118
 Arrowhead | نصال | Nisal |  | Sahih al-Bukhari 451; Sahih Muslim 2614
 Sheath | جفن سيفه | Jafn; Scabbard |  | Sahih Muslim 1902; Jami' at-Tirmidhi 1659
 level: 6
-Mudd measure | المد | Mudd
-Sa' measure | الصاع | Sa
 Gourd vessel | الدباء | Hantam; Muzaffat; Naqir; Dubba
 Velvet cloth (qatifah) | القطيفة | Velvet; Qatifah; Qatifa; Khamilah
 Cupping tool | المحجم | Mihjam; Cupping blade; Hijama tool
@@ -1924,7 +1967,7 @@ difficulty: easy
 source: The collection given with each answer
 note: The hadith need not be given word for word. Only hadith found in a collection of standing count.
 stopwords: the, a, prophet, said, hadith, of
-include: hadith-short-sayings=own+1 -speak-good-or-stay-silent -halal-is-clear-and-haram-is-clear -believers-are-like-one-body -the-most-beloved-deeds-are-regular -whoever-thanks-not-people-thanks-not-allah, hadith-nawawi-forty=own+1 -the-halal-is-clear-and-the-haram-is-clear -none-of-you-believes-until-he-loves-for-his-brother -whoever-sees-an-evil-let-him-change-it-with-his-hand -be-in-the-world-as-a-stranger-or-a-traveller -say-i-believe-in-allah-then-be-upright
+include: hadith-short-sayings=own+1 -speak-good-or-stay-silent -halal-is-clear-and-haram-is-clear -believers-are-like-one-body -the-most-beloved-deeds-are-regular -whoever-thanks-not-people-thanks-not-allah @good-company-like-a-perfume-seller=5 @proof-lies-on-the-claimant=6, hadith-nawawi-forty=own+1 -the-halal-is-clear-and-the-haram-is-clear -none-of-you-believes-until-he-loves-for-his-brother -whoever-sees-an-evil-let-him-change-it-with-his-hand -be-in-the-world-as-a-stranger-or-a-traveller -say-i-believe-in-allah-then-be-upright @the-hadith-of-jibril=1
 answers:
 level: 1
 Actions are by intentions | إنما الأعمال بالنيات | Innamal amalu bin niyyat; Intentions |  | Al-Bukhari 1; Muslim 1907
@@ -1933,11 +1976,11 @@ The strong man is the one who controls his anger | ليس الشديد بالص�
 The best of you learn the Qur'an and teach it | خيركم من تعلم القرآن وعلمه | Khayrukum man taallamal Quran; Best of you learn Quran |  | Al-Bukhari 5027
 Smiling at your brother is charity | تبسمك في وجه أخيك صدقة | Smiling is charity; Smile is sadaqah |  | Al-Tirmidhi 1956
 Cleanliness is half of faith | الطهور شطر الإيمان | Purity is half of faith; At-tuhuru shatrul iman |  | Muslim 223
-level: 2
 Islam is built on five | بني الإسلام على خمس | Five pillars; Buniyal Islam |  | Al-Bukhari 8; Muslim 16
 Religion is sincere advice | الدين النصيحة | Ad-dinun nasihah; Religion is sincerity |  | Muslim 55
-Speak good or be silent | من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت | Say good or keep silent; Whoever believes in Allah and the Last Day |  | Al-Bukhari 6018; Muslim 47
 Do not be angry | لا تغضب | La taghdab; Dont get angry |  | Al-Bukhari 6116
+level: 2
+Speak good or be silent | من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت | Say good or keep silent; Whoever believes in Allah and the Last Day |  | Al-Bukhari 6018; Muslim 47
 Whoever shows no mercy is shown no mercy | من لا يرحم لا يرحم | No mercy; Man la yarham |  | Al-Bukhari 5997; Muslim 2318
 The best of you are the best to their families | خيركم خيركم لأهله | Best to your wives; Best to family |  | Al-Tirmidhi 3895
 Seeking knowledge is an obligation | طلب العلم فريضة | Seek knowledge; Talabul ilmi faridah |  | Ibn Majah 224
@@ -1945,6 +1988,7 @@ Your mother, your mother, your mother | أمك ثم أمك ثم أمك | Your mo
 The one who cheats us is not one of us | من غشنا فليس منا | Whoever cheats; Cheating |  | Muslim 101
 Modesty is part of faith | الحياء من الإيمان | Haya; Modesty; Shyness is faith |  | Al-Bukhari 24; Muslim 36
 The upper hand is better than the lower hand | اليد العليا خير من اليد السفلى | Giving hand; Upper hand |  | Al-Bukhari 1429; Muslim 1033
+Charity does not decrease wealth | ما نقصت صدقة من مال | Charity never reduces wealth |  | Muslim 2588
 level: 3
 A Muslim is one from whose tongue and hand people are safe | المسلم من سلم المسلمون من لسانه ويده | Safe from tongue and hand; Al-Muslimu man salima |  | Al-Bukhari 10; Muslim 40
 Pray as you have seen me pray | صلوا كما رأيتموني أصلي | Sallu kama raaytumuni usalli |  | Al-Bukhari 631
@@ -1973,7 +2017,6 @@ Gentleness beautifies everything | إن الرفق لا يكون في شيء إ�
 The world is a prison for the believer | الدنيا سجن المؤمن | Dunya is a prison |  | Muslim 2956
 Whoever travels a path seeking knowledge | من سلك طريقا يلتمس فيه علما | Path of knowledge; Path to Paradise |  | Muslim 2699
 When a person dies, his deeds end except three | إذا مات الإنسان انقطع عمله | Three things after death; Ongoing charity |  | Muslim 1631
-Charity does not decrease wealth | ما نقصت صدقة من مال | Charity never reduces wealth |  | Muslim 2588
 Whoever does not thank people | من لا يشكر الناس لا يشكر الله | Thank people |  | Al-Tirmidhi 1954
 Leaving what does not concern you | من حسن إسلام المرء تركه ما لا يعنيه | Min husni islamil mar; What doesnt concern him |  | Al-Tirmidhi 2317
 Amazing is the affair of the believer | عجبا لأمر المؤمن | Ajaban li amril mumin; Wonder of the believer |  | Muslim 2999
@@ -1992,9 +2035,9 @@ Visit the graves | زوروا القبور | Visiting graves |  | Muslim 976
 Mention often the destroyer of pleasures | أكثروا ذكر هاذم اللذات | Remember death |  | Al-Tirmidhi 2307
 Help your brother, whether oppressor or oppressed | انصر أخاك ظالما أو مظلوما | Help your brother |  | Al-Bukhari 2444
 Beware of envy | إياكم والحسد | Envy eats good deeds |  | Abu Dawud 4903
+Be restrained in worldly things | ازهد في الدنيا يحبك الله | Izhad fid dunya; Zuhd |  | Ibn Majah 4102
 level: 6
 Consult your heart | استفت قلبك | Istafti qalbak |  | Ahmad 18001
-Be restrained in worldly things | ازهد في الدنيا يحبك الله | Izhad fid dunya; Zuhd |  | Ibn Majah 4102
 
 === hadith-places
 prompt: Name a place mentioned in the hadith
@@ -2025,6 +2068,8 @@ Constantinople | القسطنطينية | Istanbul
 Zamzam | زمزم | Well of Zamzam
 Safa | الصفا
 Marwah | المروة
+Al-Firdaws | الفردوس | Firdaus
+The Black Stone | الحجر الأسود | Hajar Aswad |  | Sahih al-Bukhari 1597; Sahih Muslim 1263
 level: 3
 Hira' | حراء | Cave of Hira
 Khaybar | خيبر
@@ -2061,10 +2106,8 @@ Khorasan | خراسان | Khurasan
 The valley of al-'Aqiq | العقيق | Aqiq
 Al-Hijr | الحجر | Dwellings of Thamud
 Lake Tiberias | بحيرة طبرية | Tiberias; Sea of Galilee
-Al-Firdaws | الفردوس | Firdaus
 Dhat al-Riqa' | ذات الرقاع | Dhat al-Riqa |  | Sahih al-Bukhari 4125; Sahih Muslim 842
 The station of Ibrahim | مقام إبراهيم | Maqam Ibrahim |  | Sahih al-Bukhari 402; Sahih Muslim 1218
-The Black Stone | الحجر الأسود | Hajar Aswad |  | Sahih al-Bukhari 1597; Sahih Muslim 1263
 Tihamah | تهامة | Tihama |  | Sahih al-Bukhari 2507; Sahih Muslim 449
 Oman | عمان | Uman |  | Sahih Muslim 2544
 The Jamrah of al-'Aqabah | جمرة العقبة | Jamrat al-Aqabah |  | Sahih al-Bukhari 1543; Sahih Muslim 1281
@@ -2152,6 +2195,8 @@ Covering food and water | تغطية الإناء | Covering vessels
 Sleeping on the right side | النوم على الشق الأيمن | Right side sleep
 Circumcision | الختان | Khitan
 Stomach ache | وجع البطن | Stomach pain; Diarrhoea
+Al-Mu'awwidhat blown over the body | النفث بالمعوذات | Blowing; Muawwidhat; Falaq and Nas
+Contagion | لا عدوى | Adwa; No contagion |  | Sahih al-Bukhari 2099; Sahih Muslim 2220
 level: 4
 Camel milk | ألبان الإبل | Camel urine and milk
 Eye infection | الرمد | Ophthalmia; Eye disease; Sore eyes
@@ -2188,11 +2233,9 @@ Baldness | القرع | Bald man
 Blindness | العمى | Blind man
 Not urinating in still water | ترك البول في الماء الراكد | Still water
 Closing doors and putting out lamps | إغلاق الأبواب | Putting out lamps
-Al-Mu'awwidhat blown over the body | النفث بالمعوذات | Blowing; Muawwidhat; Falaq and Nas
 Lying flat on the stomach | النوم على البطن | Sleeping on the stomach
 Nosebleed | الرعاف
 Istihadah (irregular bleeding) | الاستحاضة | Istihada |  | Sahih al-Bukhari 320; Sahih Muslim 334
-Contagion | لا عدوى | Adwa; No contagion |  | Sahih al-Bukhari 2099; Sahih Muslim 2220
 The unskilled healer, who is liable | من تطبب | Unskilled healer |  | Sunan Abi Dawud 4586; Sunan an-Nasa'i 4830
 Haram cures, which are forbidden | الدواء الخبيث | Haram medicine |  | Sunan Abi Dawud 3870; Jami' at-Tirmidhi 2045
 level: 6
@@ -2213,10 +2256,10 @@ stopwords: imam, the
 answers:
 level: 1
 Al-Hasan al-Basri | الحسن البصري | Hasan Basri
-Malik ibn Anas | مالك بن أنس | Imam Malik; Malik
+Malik ibn Anas | مالك بن أنس | Imam Malik; Malik; مالك; الإمام مالك
 Sa'id ibn al-Musayyib | سعيد بن المسيب | Said ibn al-Musayyib
-Abu Hanifah | أبو حنيفة النعمان | Imam Abu Hanifa | He saw Anas ibn Malik, by the common view
-Muhammad ibn Sirin | محمد بن سيرين | Ibn Sirin
+Abu Hanifah | أبو حنيفة النعمان | Imam Abu Hanifa; أبو حنيفة | He saw Anas ibn Malik, by the common view
+Muhammad ibn Sirin | محمد بن سيرين | Ibn Sirin; ابن سيرين
 Ibn Shihab al-Zuhri | ابن شهاب الزهري | Al-Zuhri; Zuhri
 level: 2
 'Umar ibn 'Abd al-'Aziz | عمر بن عبد العزيز | Umar II
@@ -2225,15 +2268,15 @@ Nafi' mawla Ibn 'Umar | نافع مولى ابن عمر | Nafi
 Mujahid ibn Jabr | مجاهد بن جبر | Mujahid
 Sa'id ibn Jubayr | سعيد بن جبير | Said ibn Jubair
 'Ata' ibn Abi Rabah | عطاء بن أبي رباح | Ata ibn Abi Rabah; Ata
-Qatadah ibn Di'amah | قتادة بن دعامة | Qatadah
-Al-Qasim ibn Muhammad | القاسم بن محمد | Qasim ibn Muhammad
+Qatadah ibn Di'amah | قتادة بن دعامة | Qatadah; قتادة
+Al-Qasim ibn Muhammad | القاسم بن محمد | Qasim ibn Muhammad; القاسم بن محمد بن أبي بكر
 Sufyan al-Thawri | سفيان الثوري
 'Abdullah ibn al-Mubarak | عبد الله بن المبارك | Ibn al-Mubarak
 Ja'far al-Sadiq | جعفر الصادق
 level: 3
 'Ikrimah mawla Ibn 'Abbas | عكرمة مولى ابن عباس | Ikrimah
 Tawus ibn Kaysan | طاووس بن كيسان | Tawus; Taus
-Al-Sha'bi | الشعبي | Amir al-Sha'bi; Ash-Sha'bi
+Al-Sha'bi | الشعبي | Amir al-Sha'bi; Ash-Sha'bi; عامر الشعبي
 Ibrahim al-Nakha'i | إبراهيم النخعي | Al-Nakhai
 Al-A'mash | الأعمش | Sulayman al-A'mash
 Salim ibn 'Abdullah ibn 'Umar | سالم بن عبد الله بن عمر | Salim ibn Abdullah
@@ -2252,15 +2295,15 @@ Al-Layth ibn Sa'd | الليث بن سعد | Layth ibn Saad
 Fudayl ibn 'Iyad | الفضيل بن عياض | Fudayl
 Shurayh al-Qadi | شريح القاضي
 Musa ibn 'Uqbah | موسى بن عقبة
-Ibn Ishaq | محمد بن إسحاق
+Ibn Ishaq | محمد بن إسحاق | Muhammad ibn Ishaq; ابن إسحاق
 level: 4
 Thabit al-Bunani | ثابت البناني | Thabit
 Abu Salih al-Samman | أبو صالح السمان | Dhakwan; Abu Salih
-Al-A'raj | الأعرج عبد الرحمن بن هرمز | Abd al-Rahman ibn Hurmuz; Araj
+Al-A'raj | الأعرج عبد الرحمن بن هرمز | Abd al-Rahman ibn Hurmuz; Araj; الأعرج
 Hammam ibn Munabbih | همام بن منبه
 Wahb ibn Munabbih | وهب بن منبه
 Abu Salamah ibn 'Abd al-Rahman | أبو سلمة بن عبد الرحمن
-Abu Bakr ibn 'Abd al-Rahman | أبو بكر بن عبد الرحمن بن الحارث
+Abu Bakr ibn 'Abd al-Rahman | أبو بكر بن عبد الرحمن بن الحارث | أبو بكر بن عبد الرحمن
 Sulayman ibn Yasar | سليمان بن يسار
 'Ubaydullah ibn 'Abdullah ibn 'Utbah | عبيد الله بن عبد الله بن عتبة | Ubaydullah ibn Abdullah
 Kharijah ibn Zayd ibn Thabit | خارجة بن زيد بن ثابت
@@ -2294,9 +2337,9 @@ Ibn Abi Dhi'b | ابن أبي ذئب
 Al-Hakam ibn 'Utaybah | الحكم بن عتيبة
 Hammad ibn Abi Sulayman | حماد بن أبي سليمان
 Mis'ar ibn Kidam | مسعر بن كدام
-Hushaym ibn Bashir | هشيم بن بشير
+Hushaym ibn Bashir | هشيم بن بشير | Hushaym
 Jarir ibn 'Abd al-Hamid | جرير بن عبد الحميد
-Mutarrif ibn 'Abdullah | مطرف بن عبد الله بن الشخير
+Mutarrif ibn 'Abdullah | مطرف بن عبد الله بن الشخير | مطرف بن عبد الله
 Abu 'Abd al-Rahman al-Sulami | أبو عبد الرحمن السلمي
 Al-Rabi' ibn Khuthaym | الربيع بن خثيم
 Khalid ibn Ma'dan | خالد بن معدان
@@ -2305,10 +2348,10 @@ Yahya ibn Ya'mar | يحيى بن يعمر
 level: 5
 Yahya ibn Sa'id al-Ansari | يحيى بن سعيد الأنصاري
 Abu al-Zubayr al-Makki | أبو الزبير المكي
-Abu Ishaq al-Sabi'i | أبو إسحاق السبيعي
+Abu Ishaq al-Sabi'i | أبو إسحاق السبيعي | Al-Sabi'i
 Mansur ibn al-Mu'tamir | منصور بن المعتمر
-Abu Qilabah | أبو قلابة الجرمي | Abu Qilabah al-Jarmi
-Abu al-'Aliyah | أبو العالية الرياحي | Abu al-Aliya
+Abu Qilabah | أبو قلابة الجرمي | Abu Qilabah al-Jarmi; أبو قلابة
+Abu al-'Aliyah | أبو العالية الرياحي | Abu al-Aliya; أبو العالية
 Abu Wa'il Shaqiq ibn Salamah | أبو وائل شقيق بن سلمة | Abu Wail; Shaqiq
 'Abidah al-Salmani | عبيدة السلماني | Ubaydah al-Salmani
 Zirr ibn Hubaysh | زر بن حبيش
@@ -2319,8 +2362,8 @@ Humayd al-Tawil | حميد الطويل
 Abu Idris al-Khawlani | أبو إدريس الخولاني
 Abu 'Uthman al-Nahdi | أبو عثمان النهدي
 Abu Raja' al-'Utaridi | أبو رجاء العطاردي
-Yunus ibn Yazid al-Ayli | يونس بن يزيد الأيلي
-'Uqayl ibn Khalid | عقيل بن خالد الأيلي
+Yunus ibn Yazid al-Ayli | يونس بن يزيد الأيلي | Yunus ibn Yazid
+'Uqayl ibn Khalid | عقيل بن خالد الأيلي | عقيل بن خالد
 Shu'ayb ibn Abi Hamzah | شعيب بن أبي حمزة
 Salamah ibn Kuhayl | سلمة بن كهيل
 Za'idah ibn Qudamah | زائدة بن قدامة
@@ -2329,19 +2372,19 @@ Abu 'Awanah al-Waddah | أبو عوانة الوضاح
 Yazid ibn Zuray' | يزيد بن زريع
 Abu Nadrah al-'Abdi | أبو نضرة العبدي
 Abu Mijlaz | أبو مجلز
-'Amr ibn Maymun al-Awdi | عمرو بن ميمون الأودي
+'Amr ibn Maymun al-Awdi | عمرو بن ميمون الأودي | 'Amr ibn Maymun
 Suwayd ibn Ghafalah | سويد بن غفلة
 'Abdullah ibn Buraydah | عبد الله بن بريدة
 Shahr ibn Hawshab | شهر بن حوشب
 Jubayr ibn Nufayr | جبير بن نفير
 Safiyyah bint Abi 'Ubayd | صفية بنت أبي عبيد
-'A'ishah bint Sa'd | عائشة بنت سعد بن أبي وقاص
+'A'ishah bint Sa'd | عائشة بنت سعد بن أبي وقاص | 'A'ishah bint Sa'd ibn Abi Waqqas
 Fatimah bint al-Mundhir | فاطمة بنت المنذر
-level: 6
 Sa'id al-Maqburi | سعيد المقبري | Al-Maqburi
+level: 6
 Abu Hazim Salamah ibn Dinar | أبو حازم سلمة بن دينار | Abu Hazim
 Raja' ibn Haywah | رجاء بن حيوة
-'Abd al-Rahman ibn al-Qasim | عبد الرحمن بن القاسم بن محمد
+'Abd al-Rahman ibn al-Qasim | عبد الرحمن بن القاسم بن محمد | عبد الرحمن بن القاسم
 Bukayr ibn al-Ashajj | بكير بن الأشج
 Mu'adhah al-'Adawiyyah | معاذة العدوية
 Khilas ibn 'Amr | خلاس بن عمرو الهجري
@@ -2376,6 +2419,8 @@ Subhana Rabbiya al-'Azim | سبحان ربي العظيم | Subhana Rabbiyal Aze
 Subhana Rabbiya al-A'la | سبحان ربي الأعلى | Subhana Rabbiyal Ala
 Yahdikumullah wa yuslihu balakum | يهديكم الله ويصلح بالكم | Yahdikumullah
 Jazakallahu khayran | جزاك الله خيرا | Jazakallah
+Alhamdulillah alladhi ahyana | الحمد لله الذي أحيانا | Waking dua; Dua on waking
+Allahumma laka sumtu | اللهم لك صمت | Allahumma laka sumtu wa ala rizqika aftartu |  | Sunan Abi Dawud 2358
 level: 3
 Subhan Allah al-'Azim | سبحان الله العظيم | Subhanallahil Azeem
 La ilaha illa Allah wahdahu la sharika lah | لا إله إلا الله وحده لا شريك له | La ilaha illallah wahdahu
@@ -2398,6 +2443,8 @@ Allahumma rabba hadhihi al-da'wah | اللهم رب هذه الدعوة التا
 Allahumma inni as'aluka 'ilman nafi'a | اللهم إني أسألك علما نافعا | Beneficial knowledge
 Allahumma inni zalamtu nafsi | اللهم إني ظلمت نفسي ظلما كثيرا | Dua of Abu Bakr
 Ya Hayyu ya Qayyum | يا حي يا قيوم برحمتك أستغيث | Ya Hayyu Ya Qayyum
+Baraka Allahu laka wa baraka 'alayk | بارك الله لك وبارك عليك | Wedding dua
+Bismillahi awwalahu wa akhirah | بسم الله أوله وآخره | Forgot Bismillah
 level: 4
 Asbahna wa asbaha al-mulku lillah | أصبحنا وأصبح الملك لله | Morning dua; Asbahna
 Amsayna wa amsa al-mulku lillah | أمسينا وأمسى الملك لله | Evening dua; Amsayna
@@ -2412,7 +2459,6 @@ Allahumma rabba al-nas | اللهم رب الناس أذهب البأس | Dua fo
 La ilaha illa Allah al-'Azim al-Halim | لا إله إلا الله العظيم الحليم | Dua of distress
 Allahumma barik lana fihi | اللهم بارك لنا فيه | Dua after milk; Food dua
 Allahumma sayyiban nafi'a | اللهم صيبا نافعا | Rain dua
-Alhamdulillah alladhi ahyana | الحمد لله الذي أحيانا | Waking dua; Dua on waking
 Tawakkaltu 'ala Allah | بسم الله توكلت على الله | Leaving home; Bismillahi tawakkaltu
 Subhan Allahi 'adada khalqih | سبحان الله وبحمده عدد خلقه | Adada khalqihi
 Bismika Rabbi wada'tu janbi | باسمك ربي وضعت جنبي | Bismika rabbi wadatu janbi |  | Sahih al-Bukhari 6320; Sahih Muslim 2714
@@ -2420,7 +2466,6 @@ Allahumma aslamtu nafsi ilayk | اللهم أسلمت نفسي إليك | Allahu
 Allahumma inni a'udhu bika min 'adhab al-qabr | اللهم إني أعوذ بك من عذاب القبر | Allahumma inni audhu bika min adhab al-qabr |  | Sahih al-Bukhari 1377; Sahih Muslim 589
 Allahumma inni as'aluka min khayriha | اللهم إني أسألك خيرها | Allahumma inni asaluka khayraha |  | Sahih Muslim 899; Sunan Abi Dawud 2160
 Allahumma ighfir lahu warhamhu | اللهم اغفر له وارحمه | Funeral prayer dua |  | Sahih al-Bukhari 3229; Sahih Muslim 963
-Allahumma laka sumtu | اللهم لك صمت | Allahumma laka sumtu wa ala rizqika aftartu |  | Sunan Abi Dawud 2358
 Rabbi qini 'adhabaka yawma tab'athu 'ibadak | رب قني عذابك يوم تبعث عبادك | Allahumma qini adhabaka |  | Sahih Muslim 709; Sunan Abi Dawud 5045
 Allahumma mussarif al-qulub | اللهم مصرف القلوب | Musarrif al-qulub sarrif qulubana |  | Sahih Muslim 2655; Sunan an-Nasa'i 3762
 Al-salamu 'alaykum ahl al-diyar | السلام عليكم أهل الديار | Graveyard dua |  | Sahih Muslim 975; Sunan an-Nasa'i 2040
@@ -2430,10 +2475,8 @@ Subbuhun quddus | سبوح قدوس رب الملائكة والروح | Subbuhu
 Allahumma inni as'aluka al-huda | اللهم إني أسألك الهدى والتقى | Huda wat-tuqa
 Allahumma 'afini fi badani | اللهم عافني في بدني | Afini fi badani
 Allahumma inni as'aluka al-'afiyah | اللهم إني أسألك العفو والعافية | Afiyah
-Bismillahi awwalahu wa akhirah | بسم الله أوله وآخره | Forgot Bismillah
 Allahumma ahillahu 'alayna | اللهم أهله علينا | New moon dua
 Allahumma hasanta khalqi | اللهم حسنت خلقي | Mirror dua
-Baraka Allahu laka wa baraka 'alayk | بارك الله لك وبارك عليك | Wedding dua
 Ayibuna ta'ibuna | آيبون تائبون عابدون | Returning from travel dua
 Astawdi'ukum Allah | أستودع الله دينك | Farewell dua; Astawdiullah
 Allahumma inni a'udhu bika min zawal ni'matik | أعوذ بك من زوال نعمتك | Zawal nimatik |  | Sahih Muslim 2739; Sunan Abi Dawud 1545
@@ -2495,6 +2538,9 @@ A hundred levels | مئة درجة | Hundred degrees; Levels
 Whale liver | زيادة كبد الحوت | Fish liver; First food
 Al-Wasilah | الوسيلة | Wasilah; Station of the Prophet
 Poor people | الفقراء | The poor
+'Adn | جنة عدن | Adn; Eden
+Al-Hasan and al-Husayn, leaders of the youth | سيدا شباب أهل الجنة | Hasan and Husayn; Hasan; Husayn
+Fatimah, leader of the women | فاطمة سيدة نساء أهل الجنة | Fatimah; Fatimah al-Zahra
 level: 4
 Horses | الخيل | Horse of ruby
 Al-Rumaysa' | الرميصاء | Umm Sulaym; Rumaysa
@@ -2525,8 +2571,6 @@ level: 5
 Sayhan, Jayhan, Euphrates and Nile | سيحان وجيحان والفرات والنيل | Nile; Euphrates
 The river of life | نهر الحياة | Water of life
 The two eyes safe from fire | عينان لا تمسهما النار | Eye that wept; Weeping eye
-Fatimah, leader of the women | فاطمة سيدة نساء أهل الجنة | Fatimah; Fatimah al-Zahra
-Al-Hasan and al-Husayn, leaders of the youth | سيدا شباب أهل الجنة | Hasan and Husayn; Hasan; Husayn
 Tuba | طوبى | Tuba tree
 Khabal: the pus of its people | طينة الخبال | Tinat al-khabal; Pus
 Ghassaq | الغساق
@@ -2545,7 +2589,6 @@ Ibrahim with the children who died young | إبراهيم والولدان حو�
 The man who swims in a river of blood | نهر من دم | River of blood |  | Sahih al-Bukhari 1386
 level: 6
 Bariq | بارق | River at the gate
-'Adn | جنة عدن | Adn; Eden
 Sa'ud: the mountain of fire | صعود | Saud
 Ibn Jud'an | ابن جدعان
 Hijab of light | حجاب النور | Veil lifted
@@ -2796,6 +2839,7 @@ Bone | العظم | Bones
 Palm | الكف | Palms
 Thumb | الإبهام
 Index finger | السبابة | Forefinger; Pointing finger
+@clot-in-the-heart The lump of flesh (the heart) | المضغة | Mudghah; Morsel of flesh; Lump of flesh |  | Al-Bukhari 52; Muslim 1599
 level: 4
 Joints | المفاصل | Joint; 360 joints; Sulama
 Tailbone | عجب الذنب | Coccyx
@@ -2843,7 +2887,6 @@ Tip of the nose | أرنبته | Arnabah |  | Sahih al-Bukhari 2036; Sahih Musli
 Breath | خلوف فم | Khaluf; Smell of the mouth |  | Sahih al-Bukhari 1894; Sahih Muslim 1151
 level: 6
 Sole of the foot | أخمص القدم | Sole; Embers under the sole
-@clot-in-the-heart The lump of flesh (the heart) | المضغة | Mudghah; Morsel of flesh; Lump of flesh |  | Al-Bukhari 52; Muslim 1599
 Middle finger | الوسطى
 Eyelashes | أشفار العين | Eyelash
 Pupil of the eye | الحدقة | Pupil
@@ -2899,6 +2942,7 @@ Barley | الشعير
 Desert | الصحراء | Wilderness
 Lightning | البرق
 Black seed | الحبة السوداء | Nigella
+Earthquake | الزلازل | Earthquakes
 level: 4
 Foam of the sea | زبد البحر | Sea foam
 Drought | الجدب | Famine
@@ -2926,7 +2970,6 @@ Wave | موج | Mawj |  | Sahih al-Bukhari 1435; Sahih Muslim 144
 Iron | الحديد | Hadid; Iron ore |  | Sahih al-Bukhari 1871; Sahih Muslim 1381
 level: 5
 Barren land | القيعان | Hard ground
-Earthquake | الزلازل | Earthquakes
 Horizon | الأفق | Star on the horizon
 Pleiades | الثريا | Thurayya
 Idhkhir | الإذخر | Lemongrass
@@ -2999,6 +3042,8 @@ Image-maker | المصور | Picture maker; Musawwir
 Unjust judge | القاضي الجائر | Bad judge
 Hoarder | المحتكر | Muhtakir; Monopoly
 Eater of haram | آكل الحرام | Haram earnings
+Bankrupt on Judgement Day | المفلس | Bankrupt
+Man wearing gold or silk | لابس الذهب والحرير | Men wearing silk
 level: 4
 Trailer of his garment | المسبل | Musbil; Trousers below ankles
 Wailing woman | النائحة | Wailing at funerals
@@ -3027,6 +3072,7 @@ Seeker of the ways of Jahiliyyah | مبتغ في الإسلام سنة الجا�
 Killer of himself | قتل نفسه | Suicide |  | Sahih al-Bukhari 6652; Sahih Muslim 110
 Killer of one under treaty | قتل معاهدا | Killer of a mu'ahad |  | Sahih al-Bukhari 3166; Sunan Abi Dawud 2760
 Teller of false dreams | تحلم بحلم لم يره | Inventor of dreams |  | Sahih al-Bukhari 7042
+Muhallil | المحلل والمحلل له | Halala
 level: 5
 @slave-seller-of-a-free-man Seller of a free person | بائع الحر | Sells a free person; Selling a free person |  | Al-Bukhari 2227
 Plucker of eyebrows | النامصة | Eyebrow plucking
@@ -3044,9 +3090,7 @@ Withholder of spare water | مانع فضل الماء | Refuses water
 User of gold and silver dishes | الشارب في آنية الذهب والفضة | Gold and silver vessels
 Loiterer who relieves himself on the road | المتخلي في طريق الناس | Urinates on the path
 Wife-tempter | من خبب امرأة على زوجها | Breaks up a marriage
-Bankrupt on Judgement Day | المفلس | Bankrupt
 Beggar with no need | السائل من غير حاجة | Begging without need
-Man wearing gold or silk | لابس الذهب والحرير | Men wearing silk
 Runaway slave | العبد الآبق | Abiq |  | Sahih Muslim 68; Sunan an-Nasa'i 4054
 Hair-dyer with pure black | يخضبون في آخر الزمان بالسواد | Black dye |  | Sunan Abi Dawud 4212
 Judge without knowledge | قضى للناس على جهل | Ignorant judge |  | Sunan Abi Dawud 3573; Sunan Ibn Majah 2315
@@ -3054,7 +3098,6 @@ Imam whom the people dislike | إماما وهم له كارهون | Disliked im
 Muslim who shuns his brother for a year | هجر أخاه سنة | Shunning for a year |  | Sunan Abi Dawud 4915
 level: 6
 Tax extortioner | صاحب المكس | Maks collector
-Muhallil | المحلل والمحلل له | Halala
 Teeth-filer | المتفلجة | Gap in the teeth
 Grave robber | النباش | Grave digger
 Hater of the Ansar | مبغض الأنصار | Hates the Ansar
@@ -3065,14 +3108,14 @@ ar: اذكر لباسًا أو أداة أو متاعًا من متاع البي
 difficulty: medium
 source: Check in: al-Bukhari, Kitab al-Libas (book 77); al-Tirmidhi, al-Shama'il
 stopwords: the, a, an, of
-include: hadith-objects=own -mat-of-leather -kohl-jar -dining-cloth -mudd-measure
+include: hadith-objects=own -mat-of-leather -kohl-jar -dining-cloth -mudd-measure @shroud=5
 answers:
 level: 1
 Siwak | السواك | Miswak; Toothstick
 Shoes | النعلان | Sandals; Sandal
 Ring | الخاتم | Silver ring
 Bed | الفراش | Mattress
-Lamp | السراج | Lamps; Light
+Lamp | السراج | Lamps; Light; Misbah
 Perfume | الطيب | Attar
 Sword | السيف
 level: 2
@@ -3113,17 +3156,19 @@ Scales | الميزان | Scale
 Bag | الجراب | Pouch; Purse
 Staff | العصا | Stick
 Pen | القلم | Pens
+Duff | الدف | Drum; Tambourine
+Bow | القوس | Bows
+Shield | الترس | Shields
+Spear | العنزة | Short spear; Sutrah
 level: 4
 Burdah | البردة | Striped cloak; Burd
 Jubbah | الجبة | Gown
 Anklet | الخلخال | Anklets
 Necklace | القلادة | Aishah's necklace; Necklaces
 Earring | القرط | Earrings
-Bracelet | السوار | Bangles; Bracelets
+Bracelet | السوار | Bangles; Bracelets; Siwar
 Pitcher | الإبريق | Jug; Ewer
 Basin | الطست | Washbasin; Washtub
-Spear | العنزة | Short spear; Sutrah
-Shield | الترس | Shields
 Leather mat | النطع | Table spread; Sufrah
 Hand-mill | الرحى | Millstone; Hand mill
 Bell | الجرس | Bells
@@ -3141,8 +3186,6 @@ Khamisah | الخميصة | Khamisah of Abu Jahm; Patterned cloak
 Bellows | الكير | Blacksmith's bellows
 Tray | الخوان | Dining table
 Amulet | التميمة | Taweez; Amulets
-Bow | القوس | Bows
-Duff | الدف | Drum; Tambourine
 Anbijaniyyah | الأنبجانية
 Hullah | الحلة | Suit; Red suit
 Burnous | البرنس | Hooded cloak
@@ -3195,6 +3238,7 @@ Knocking at doors | الاستئذان | Asking permission; Knocking
 Wearing shoes | لبس النعل | Shoes; Shoes right foot first
 Anger | الغضب | Controlling anger
 Shaking hands | المصافحة | Handshake
+Using a siwak | السواك | Brushing teeth; Siwak
 level: 3
 Making du'a | الدعاء | Dua
 Walking | المشي | Walking to prayer
@@ -3217,11 +3261,12 @@ Sitting by the road | الجلوس في الطرقات | Rights of the road; Roa
 Slaughtering | الذبح | Slaughter; Sharpening the knife
 Keeping secrets | حفظ السر | Secrets
 Hearing the adhan | سماع الأذان | Adhan
+Licking the fingers | لعق الأصابع | Fingers; Cleaning the plate
+Playing with children | يا أبا عمير | Kindness to children |  | Sahih al-Bukhari 6129; Sunan Abi Dawud 4969
 level: 4
 Dreams | الرؤيا | Bad dreams
 Fasting | الصيام | Iftar
 Sitting between two people | التفريق بين اثنين | Separating two people
-Using a siwak | السواك | Brushing teeth; Siwak
 Condoling | التعزية | Consoling the bereaved; Condolences
 Advising | النصيحة | Giving advice; Naseehah
 Shared food | الأكل من الجماعة | Eating together; Eating what is nearest
@@ -3246,9 +3291,9 @@ Asking questions | كثرة السؤال | Too many questions |  | Sahih al-Bukh
 Keeping company | يخالل | Friends; Company |  | Sunan Abi Dawud 4833; Jami' at-Tirmidhi 2378
 Looking at a woman one means to marry | انظر إليها | Proposal |  | Jami' at-Tirmidhi 1087; Sunan Ibn Majah 1865
 Comforting the sick | لا بأس طهور |  |  | Sahih al-Bukhari 3616
+Dusting the bed | نفض الفراش | Dusting the bed first
 level: 5
 Spitting | البصاق | Spit
-Licking the fingers | لعق الأصابع | Fingers; Cleaning the plate
 Fallen morsel | اللقمة الساقطة | Dropped food
 Blowing on food | النفخ في الطعام | Blowing on drinks
 Leaving a gathering | القيام من المجلس | Ending a gathering
@@ -3264,7 +3309,6 @@ Oaths | الحلف | Swearing
 Returning from travel at night | طروق الأهل ليلا | Coming home at night
 Taking off shoes | بالشمال | Left shoe first |  | Sahih al-Bukhari 5855; Sunan Abi Dawud 4139
 Riding with someone behind | رديف | Radif |  | Sahih al-Bukhari 1855; Sunan Abi Dawud 4982
-Playing with children | يا أبا عمير | Kindness to children |  | Sahih al-Bukhari 6129; Sunan Abi Dawud 4969
 Racing with one's wife | سابقته فسبقته | Racing |  | Sunan Abi Dawud 2578
 Caring for one's animals | العضباء | Animals |  | Sunan Abi Dawud 2548
 level: 6
@@ -3272,7 +3316,6 @@ Drinking from the mouth of the water-skin | الشرب من في السقاء | 
 Sitting half in the sun | الجلوس بين الظل والشمس | Between sun and shade
 Eating dates in twos | القران بين التمر | Two dates at once
 Lying with one leg over the other | وضع رجل على رجل | Crossing legs
-Dusting the bed | نفض الفراش | Dusting the bed first
 
 === hadith-chain-narrators
 prompt: Name a narrator found in the chains of the six books who was not a Companion
@@ -3280,13 +3323,13 @@ ar: اذكر راويًا من رواة الكتب الستة ليس من الص
 difficulty: hard
 source: Check in: Ibn Hajar, Taqrib al-Tahdhib; al-Mizzi, Tahdhib al-Kamal
 stopwords: imam
-include: hadith-early-narrators=own+1 @abu-hanifah=5, hadith-bukhari-teachers=own+1
+include: hadith-early-narrators=own+1 @abu-hanifah=5, hadith-bukhari-teachers=own+1 @abdullah-ibn-maslamah-al-qa-nabi=3
 answers:
 level: 1
-Malik ibn Anas | مالك بن أنس | Imam Malik
+Malik ibn Anas | مالك بن أنس | Imam Malik; مالك; الإمام مالك
 Ibn Shihab al-Zuhri | ابن شهاب الزهري | Al-Zuhri; Zuhri
 Al-Hasan al-Basri | الحسن البصري | Hasan Basri
-Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad
+Ahmad ibn Hanbal | أحمد بن حنبل | Imam Ahmad; Ibn Hanbal; الإمام أحمد; ابن حنبل
 Sufyan al-Thawri | سفيان الثوري
 level: 2
 Nafi' mawla Ibn 'Umar | نافع مولى ابن عمر | Nafi
@@ -3295,35 +3338,39 @@ Shu'bah ibn al-Hajjaj | شعبة بن الحجاج | Shubah
 Sufyan ibn 'Uyaynah | سفيان بن عيينة
 'Abdullah ibn al-Mubarak | عبد الله بن المبارك | Ibn al-Mubarak
 'Urwah ibn al-Zubayr | عروة بن الزبير
-Ibn Sirin | محمد بن سيرين | Muhammad ibn Sirin
+Ibn Sirin | محمد بن سيرين | Muhammad ibn Sirin; ابن سيرين
 Mujahid | مجاهد بن جبر | Mujahid ibn Jabr
 'Ikrimah mawla Ibn 'Abbas | عكرمة مولى ابن عباس | Ikrimah
 Al-Awza'i | الأوزاعي
 Al-Layth ibn Sa'd | الليث بن سعد
 Al-A'mash | الأعمش
-Qatadah | قتادة بن دعامة | Qatadah ibn Diamah
+Qatadah | قتادة بن دعامة | Qatadah ibn Diamah; قتادة
+'Ali ibn al-Madini | علي بن المديني
 level: 3
 Hisham ibn 'Urwah | هشام بن عروة
 Abu al-Zinad | أبو الزناد
-Al-A'raj | الأعرج | Abd al-Rahman al-Araj
-Salim ibn 'Abdullah | سالم بن عبد الله بن عمر
-Al-Qasim ibn Muhammad | القاسم بن محمد بن أبي بكر
-'Ata' ibn Abi Rabah | عطاء بن أبي رباح
-Tawus | طاووس بن كيسان
-Al-Sha'bi | عامر الشعبي
+Al-A'raj | الأعرج | Abd al-Rahman al-Araj; الأعرج عبد الرحمن بن هرمز
+Salim ibn 'Abdullah | سالم بن عبد الله بن عمر | Salim ibn 'Abdullah ibn 'Umar
+Al-Qasim ibn Muhammad | القاسم بن محمد بن أبي بكر | القاسم بن محمد
+'Ata' ibn Abi Rabah | عطاء بن أبي رباح | Ata
+Tawus | طاووس بن كيسان | Tawus ibn Kaysan
+Al-Sha'bi | عامر الشعبي | 'Amir al-Sha'bi; الشعبي
 Ibrahim al-Nakha'i | إبراهيم النخعي
 'Alqamah | علقمة بن قيس النخعي | Alqamah ibn Qays
 Abu Salamah ibn 'Abd al-Rahman | أبو سلمة بن عبد الرحمن
 Hammam ibn Munabbih | همام بن منبه
 Ma'mar ibn Rashid | معمر بن راشد
-'Abd al-Razzaq | عبد الرزاق الصنعاني
+'Abd al-Razzaq | عبد الرزاق الصنعاني | 'Abd al-Razzaq al-San'ani
 Yahya ibn Sa'id al-Qattan | يحيى بن سعيد القطان
 Waki' ibn al-Jarrah | وكيع بن الجراح
 Yahya ibn Ma'in | يحيى بن معين
-'Ali ibn al-Madini | علي بن المديني
 Ishaq ibn Rahwayh | إسحاق بن راهويه
 Qutaybah ibn Sa'id | قتيبة بن سعيد
 'Amrah bint 'Abd al-Rahman | عمرة بنت عبد الرحمن
+Yahya ibn Bukayr | يحيى بن عبد الله بن بكير | يحيى بن بكير
+Makki ibn Ibrahim | مكي بن إبراهيم
+Abu Bakr ibn Abi Shaybah | أبو بكر بن أبي شيبة
+Abu Nu'aym al-Fadl ibn Dukayn | أبو نعيم الفضل بن دكين | Al-Fadl ibn Dukayn
 level: 4
 Thabit al-Bunani | ثابت البناني
 Ayyub al-Sakhtiyani | أيوب السختياني
@@ -3332,10 +3379,10 @@ Hammad ibn Salamah | حماد بن سلمة
 'Abd al-Rahman ibn Mahdi | عبد الرحمن بن مهدي
 Ibn Jurayj | ابن جريج
 'Amr ibn Dinar | عمرو بن دينار
-Abu Ishaq al-Sabi'i | أبو إسحاق السبيعي
+Abu Ishaq al-Sabi'i | أبو إسحاق السبيعي | Al-Sabi'i
 Mansur ibn al-Mu'tamir | منصور بن المعتمر
-Abu Wa'il | أبو وائل شقيق بن سلمة | Shaqiq ibn Salamah
-Masruq | مسروق بن الأجدع
+Abu Wa'il | أبو وائل شقيق بن سلمة | Shaqiq ibn Salamah; Abu Wa'il Shaqiq ibn Salamah
+Masruq | مسروق بن الأجدع | Masruq ibn al-Ajda'
 Al-Aswad ibn Yazid | الأسود بن يزيد
 Yahya ibn Sa'id al-Ansari | يحيى بن سعيد الأنصاري
 Abu Salih al-Samman | أبو صالح السمان
@@ -3345,39 +3392,36 @@ Zayd ibn Aslam | زيد بن أسلم
 Yahya ibn Abi Kathir | يحيى بن أبي كثير
 Muhammad ibn al-Munkadir | محمد بن المنكدر
 'Abdullah ibn Dinar | عبد الله بن دينار
-Abu Bakr ibn Abi Shaybah | أبو بكر بن أبي شيبة
-Abu Kurayb | أبو كريب محمد بن العلاء
+Abu Kurayb | أبو كريب محمد بن العلاء | Abu Kurayb Muhammad ibn al-'Ala'
 Al-Humaydi | الحميدي
 Al-Fudayl ibn 'Iyad | الفضيل بن عياض
 Yazid ibn Harun | يزيد بن هارون
-level: 5
-Muhammad ibn Bashshar | محمد بن بشار | Bundar
+Musaddad | مسدد بن مسرهد | Musaddad ibn Musarhad
+Muhammad ibn Bashshar | محمد بن بشار | Bundar; محمد بن بشار بندار
 Muhammad ibn al-Muthanna | محمد بن المثنى
+Adam ibn Abi Iyas | آدم بن أبي إياس
+Musa ibn 'Uqbah | موسى بن عقبة |  |  | Sahih al-Bukhari 139; Sahih Muslim 526
+level: 5
 Zuhayr ibn Harb | زهير بن حرب
 'Affan ibn Muslim | عفان بن مسلم
-Abu Nu'aym al-Fadl ibn Dukayn | أبو نعيم الفضل بن دكين | Al-Fadl ibn Dukayn
 'Abdullah ibn Wahb | عبد الله بن وهب | Ibn Wahb
-Yunus ibn Yazid | يونس بن يزيد الأيلي
-'Uqayl ibn Khalid | عقيل بن خالد
-Al-Zubaydi | محمد بن الوليد الزبيدي
+Yunus ibn Yazid | يونس بن يزيد الأيلي | Yunus ibn Yazid al-Ayli
+'Uqayl ibn Khalid | عقيل بن خالد | عقيل بن خالد الأيلي
+Al-Zubaydi | محمد بن الوليد الزبيدي | أبو بكر الزبيدي
 Khalid al-Hadhdha' | خالد الحذاء
 Sulayman al-Taymi | سليمان التيمي
 Humayd al-Tawil | حميد الطويل
-Hushaym | هشيم بن بشير
+Hushaym | هشيم بن بشير | Hushaym ibn Bashir
 Jarir ibn 'Abd al-Hamid | جرير بن عبد الحميد
-Ghundar | غندر محمد بن جعفر | Muhammad ibn Jafar
+Ghundar | غندر محمد بن جعفر | Muhammad ibn Jafar; غندر
 Abu Usamah | أبو أسامة حماد بن أسامة
 'Ubaydullah ibn 'Umar al-'Umari | عبيد الله بن عمر العمري
-Abu Qilabah | أبو قلابة
+Abu Qilabah | أبو قلابة | Abu Qilabah al-Jarmi; أبو قلابة الجرمي
 Rawh ibn 'Ubadah | روح بن عبادة
-Adam ibn Abi Iyas | آدم بن أبي إياس
 Ibn Abi Dhi'b | ابن أبي ذئب
-Musaddad | مسدد بن مسرهد
-Makki ibn Ibrahim | مكي بن إبراهيم
 'Amr ibn Shu'ayb | عمرو بن شعيب
 Sa'id ibn Abi 'Arubah | سعيد بن أبي عروبة | Ibn Abi Arubah |  | Sahih al-Bukhari 2225; Sahih Muslim 18
 Hisham al-Dastuwa'i | هشام الدستوائي | Hisham ibn Abi Abdullah |  | Sahih al-Bukhari 2069; Sahih Muslim 267
-Musa ibn 'Uqbah | موسى بن عقبة |  |  | Sahih al-Bukhari 139; Sahih Muslim 526
 Yazid ibn Abi Habib | يزيد بن أبي حبيب |  |  | Sahih al-Bukhari 28; Sahih Muslim 39
 Sulayman ibn Bilal | سليمان بن بلال |  |  | Sahih al-Bukhari 9; Sahih Muslim 35
 Shu'ayb ibn Abi Hamzah | شعيب بن أبي حمزة |  |  | Sahih al-Bukhari 1399; Sunan Abi Dawud 192
@@ -3395,15 +3439,14 @@ Mu'tamir ibn Sulayman | معتمر بن سليمان |  |  | Sahih al-Bukhari 60
 Hafs ibn Ghiyath | حفص بن غياث |  |  | Sahih al-Bukhari 259; Sahih Muslim 21
 'Abdah ibn Sulayman | عبدة بن سليمان |  |  | Sahih Muslim 127; Sunan Abi Dawud 1231
 Harmalah ibn Yahya | حرملة بن يحيى |  |  | Sahih Muslim 21; Sunan Ibn Majah 192
-Yahya ibn Yahya al-Tamimi | يحيى بن يحيى التميمي | Yahya ibn Yahya al-Naysaburi |  | Sahih Muslim 14
+Yahya ibn Yahya al-Tamimi | يحيى بن يحيى التميمي | Yahya ibn Yahya al-Naysaburi; يحيى بن يحيى التميمي النيسابوري |  | Sahih Muslim 14
 Ibn Abi Mulaykah | ابن أبي مليكة |  |  | Sahih al-Bukhari 103; Sahih Muslim 485
 'Abdullah ibn Muhammad ibn 'Aqil | عبد الله بن محمد بن عقيل | Ibn Aqil |  | Sunan Abi Dawud 126; Jami' at-Tirmidhi 3
+'Asim al-Ahwal | عاصم الأحول
 level: 6
 Hannad ibn al-Sari | هناد بن السري
 Bahz ibn Hakim | بهز بن حكيم
 Simak ibn Harb | سماك بن حرب
-'Asim al-Ahwal | عاصم الأحول
-Yahya ibn Bukayr | يحيى بن عبد الله بن بكير
 Ibn 'Ulayyah | إسماعيل ابن علية | Ismail ibn Ulayyah
 Abu Mu'awiyah al-Darir | أبو معاوية الضرير
 Al-'Ala' ibn 'Abd al-Rahman | العلاء بن عبد الرحمن |  |  | Sahih Muslim 21; Sunan Abi Dawud 25
@@ -3437,10 +3480,10 @@ Whoever cheats us is not one of us | من غشنا فليس منا | Cheating
 The upper hand is better than the lower | اليد العليا خير من اليد السفلى | Upper hand; Giving hand
 Prayer is light | الصلاة نور | Salah is light
 Du'a is worship | الدعاء هو العبادة | Dua is the essence of worship
+The strong man controls himself in anger | ليس الشديد بالصرعة | Strong person; Strong is not the wrestler
 level: 3
 Show mercy and you will be shown mercy | ارحموا من في الأرض | Be merciful; Whoever shows no mercy is shown none
 A Muslim is one from whose tongue and hand people are safe | المسلم من سلم المسلمون من لسانه ويده | Safe from tongue and hand
-The strong man controls himself in anger | ليس الشديد بالصرعة | Strong person; Strong is not the wrestler
 Make things easy, not hard | يسروا ولا تعسروا | Make it easy; Yassiru
 Exchange gifts and love one another | تهادوا تحابوا | Give gifts
 Spread peace | أفشوا السلام | Spread salam
@@ -3459,6 +3502,7 @@ Paradise is under the shade of swords | الجنة تحت ظلال السيوف
 The deen is ease | إن الدين يسر | Religion is easy
 The best among you is the best in character | خياركم أحاسنكم أخلاقا | Best in character |  | Sahih al-Bukhari 6035; Sahih Muslim 2321
 Whoever believes in Allah, let him honour his guest | فليكرم ضيفه | Honour your guest |  | Sahih al-Bukhari 6475; Sahih Muslim 47
+Good company like a perfume seller | مثل الجليس الصالح | Perfume seller and blacksmith
 level: 4
 The believer is a mirror to his brother | المؤمن مرآة المؤمن | Mirror
 Believers are like one body | مثل المؤمنين كمثل الجسد | One body
@@ -3487,6 +3531,7 @@ He is not one of us who does not show mercy to our young | لم يرحم صغي�
 Envy only two people | لا حسد إلا في اثنتين | La hasada illa fi ithnatayn |  | Sahih al-Bukhari 73; Sahih Muslim 815
 All of my nation will be forgiven except those who sin openly | كل أمتي معافى | Except the mujahirin |  | Sahih al-Bukhari 6069
 Two blessings many people lose: health and free time | الصحة والفراغ | Health and free time |  | Sahih al-Bukhari 6412; Jami' at-Tirmidhi 2304
+Proof lies on the claimant | البينة على المدعي | Burden of proof
 level: 5
 Eloquence can be magic | إن من البيان لسحرا | Magic in speech
 Patience is at the first blow | الصبر عند الصدمة الأولى | Patience at first strike
@@ -3494,7 +3539,6 @@ The one consulted is trusted | المستشار مؤتمن | Consulted
 Richness is richness of the soul | الغنى غنى النفس | True wealth
 Allah's hand is with the group | يد الله مع الجماعة | Jamaah
 Take benefit of five before five | اغتنم خمسا قبل خمس | Five before five
-Good company like a perfume seller | مثل الجليس الصالح | Perfume seller and blacksmith
 Be detached from the world and Allah will love you | ازهد في الدنيا يحبك الله | Zuhd
 Two hungry wolves | ما ذئبان جائعان | Two wolves
 No obedience in disobedience to Allah | لا طاعة لمخلوق في معصية الخالق | No obedience in sin
@@ -3505,78 +3549,6 @@ The cure of ignorance is to ask | شفاء العي السؤال | Asking is the
 level: 6
 The oath is by what your companion believes | اليمين على نية المستحلف | Oath
 The one with a right may speak | إن لصاحب الحق مقالا | Right to speak
-Proof lies on the claimant | البينة على المدعي | Burden of proof
-
-=== hadith-shamail-chapters
-prompt: Name a chapter of al-Tirmidhi's al-Shama'il al-Muhammadiyyah, the book on the Prophet's ﷺ looks and ways (like his hair, his ring or his laughter)
-ar: اذكر بابًا من أبواب الشمائل المحمدية للترمذي (مثل شعره أو خاتمه أو ضحكه ﷺ)
-difficulty: hard
-source: Al-Tirmidhi, al-Shama'il al-Muhammadiyyah, chapters as numbered on sunnah.com/shamail (56 chapters and 8b, read 25 December 2026); each answer gives its chapter there.
-note: The subject of the chapter is enough ("his hair", "his ring"). Chapters 8b and 52 share one title (his way of living) and count once.
-stopwords: bab, chapter, the, his, of, prophet, rasulullah, messenger, al, ma, ja, fi, باب, ما, جاء, في, رسول, الله
-answers:
-level: 1
-@shamail-3 His hair | شعر رسول الله ﷺ | Hair; Sha'r; Shar; The hair of the Prophet | Chapter 3 | sunnah.com/shamail/3
-@shamail-11 His ring | خاتم رسول الله ﷺ | Ring; Khatam; Signet ring | Chapter 11 | sunnah.com/shamail/11
-@shamail-13 His sword | سيف رسول الله ﷺ | Sword; Sayf; Saif | Chapter 13 | sunnah.com/shamail/13
-@shamail-1 His appearance (khalq) | صفة خلق رسول الله ﷺ | Appearance; Features; Physical description; Description of the Prophet; Khalq; Noble features | Chapter 1 | sunnah.com/shamail/1
-@shamail-48 His character (khuluq) | أخلاق رسول الله ﷺ | Character; Manners; Akhlaq; Khuluq; Noble character | Chapter 48 | sunnah.com/shamail/48
-@shamail-8 His clothes | لباس رسول الله ﷺ | Clothes; Clothing; Dress; Libas | Chapter 8 | sunnah.com/shamail/8
-@shamail-23 His eating | أكل رسول الله ﷺ | Eating; How he ate; Akl | Chapter 23 | sunnah.com/shamail/23
-@shamail-51 His names | أسماء رسول الله ﷺ | Names; Asma'; Names of the Prophet | Chapter 51 | sunnah.com/shamail/51
-level: 2
-@shamail-2 The seal of prophethood | خاتم النبوة | Seal of prophethood; Khatam al-nubuwwah; Khatam an-nubuwwa; Seal of nubuwwah | Chapter 2 | sunnah.com/shamail/2
-@shamail-34 His laughter | ضحك رسول الله ﷺ | Laughter; Laughing; Smiling; Dahik | Chapter 34 | sunnah.com/shamail/34
-@shamail-35 His joking | مزاح رسول الله ﷺ | Joking; Jokes; Jesting; Humour; Mizah; Muzah | Chapter 35 | sunnah.com/shamail/35
-@shamail-39 His sleep | نوم رسول الله ﷺ | Sleep; Sleeping; Nawm | Chapter 39 | sunnah.com/shamail/39
-@shamail-40 His worship | عبادة النبي ﷺ | Worship; Devotion; Ibadah | Chapter 40 | sunnah.com/shamail/40
-@shamail-47 His humility | تواضع رسول الله ﷺ | Humility; Humbleness; Tawadu' | Chapter 47 | sunnah.com/shamail/47
-@shamail-54 His death | وفاة رسول الله ﷺ | Death; Passing away; Wafat | Chapter 54 | sunnah.com/shamail/54
-@shamail-10 His sandals | نعل رسول الله ﷺ | Sandals; Shoes; Na'l; Nal; Footwear | Chapter 10 | sunnah.com/shamail/10
-@shamail-16 His turban | عمامة رسول الله ﷺ | Turban; Imamah; Amamah | Chapter 16 | sunnah.com/shamail/16
-@shamail-7 His kohl | كحل رسول الله ﷺ | Kohl; Kuhl; Surma; Antimony | Chapter 7 | sunnah.com/shamail/7
-@shamail-43 His fasting | صوم رسول الله ﷺ | Fasting; Sawm; Siyam | Chapter 43 | sunnah.com/shamail/43
-@shamail-32 His perfume | تعطر رسول الله ﷺ | Perfume; Scent; 'Itr; Itr; Fragrance | Chapter 32 | sunnah.com/shamail/32
-level: 3
-@shamail-33 His speech | كلام رسول الله ﷺ | Speech; How he spoke; Kalam; Way of speaking | Chapter 33 | sunnah.com/shamail/33
-@shamail-44 His recitation | قراءة رسول الله ﷺ | Recitation; Recital; Qira'ah; Reading the Qur'an | Chapter 44 | sunnah.com/shamail/44
-@shamail-45 His weeping | بكاء رسول الله ﷺ | Weeping; Crying; Tears; Buka' | Chapter 45 | sunnah.com/shamail/45
-@shamail-49 His modesty | حياء رسول الله ﷺ | Modesty; Shyness; Haya' | Chapter 49 | sunnah.com/shamail/49
-@shamail-50 His cupping | حجامة رسول الله ﷺ | Cupping; Hijamah; Hijama | Chapter 50 | sunnah.com/shamail/50
-@shamail-53 His age | سن رسول الله ﷺ | Age; How old he was; Sinn | Chapter 53 | sunnah.com/shamail/53
-@shamail-24 His bread | خبز رسول الله ﷺ | Bread; Khubz | Chapter 24 | sunnah.com/shamail/24
-@shamail-29 His fruit | فاكهة رسول الله ﷺ | Fruit; Fruits; Fakihah | Chapter 29 | sunnah.com/shamail/29
-@shamail-56 Seeing him in a dream | رؤية رسول الله ﷺ في المنام | Dream; Seeing the Prophet in a dream; Ru'yah | Chapter 56 | sunnah.com/shamail/56
-@shamail-14 His armour | درع رسول الله ﷺ | Armour; Armor; Coat of mail; Dir' | Chapter 14 | sunnah.com/shamail/14
-@shamail-15 His helmet | مغفر رسول الله ﷺ | Helmet; Mighfar | Chapter 15 | sunnah.com/shamail/15
-@shamail-5 His grey hair | شيب رسول الله ﷺ | Grey hair; Gray hair; White hair; Shayb | Chapter 5 | sunnah.com/shamail/5
-@shamail-38 The hadith of Umm Zar' | حديث أم زرع | Umm Zar'; Umm Zar; Umm Zara | Chapter 38 | sunnah.com/shamail/38
-level: 4
-@shamail-4 Combing his hair | ترجل رسول الله ﷺ | Combing; Combing the hair; Tarajjul; Grooming | Chapter 4 | sunnah.com/shamail/4
-@shamail-6 His dye | خضاب رسول الله ﷺ | Dye; Dyeing; Hair dye; Khidab; Henna | Chapter 6 | sunnah.com/shamail/6
-@shamail-9 His leather socks | خف رسول الله ﷺ | Khuff; Khuffs; Leather socks; Leather slippers | Chapter 9 | sunnah.com/shamail/9
-@shamail-12 Wearing the ring on his right hand | تختم رسول الله ﷺ | Wearing the ring; Takhattum; Ring on the right hand | Chapter 12 | sunnah.com/shamail/12
-@shamail-17 His lower garment | إزار رسول الله ﷺ | Izar; Lower garment; Lungi; Waist wrap | Chapter 17 | sunnah.com/shamail/17
-@shamail-18 His walk | مشية رسول الله ﷺ | Walk; Walking; Gait; Mishyah | Chapter 18 | sunnah.com/shamail/18
-@shamail-20 His sitting | جلسة رسول الله ﷺ | Sitting; How he sat; Jilsah | Chapter 20 | sunnah.com/shamail/20
-@shamail-28 His cup | قدح رسول الله ﷺ | Cup; Drinking cup; Qadah | Chapter 28 | sunnah.com/shamail/28
-@shamail-30 His drinks | شراب رسول الله ﷺ | Drinks; What he drank; Sharab | Chapter 30 | sunnah.com/shamail/30
-@shamail-36 His words on poetry | كلام رسول الله ﷺ في الشعر | Poetry; Poems; Shi'r | Chapter 36 | sunnah.com/shamail/36
-@shamail-41 The Duha prayer | صلاة الضحى | Duha; Salat al-Duha; Chasht; Forenoon prayer | Chapter 41 | sunnah.com/shamail/41
-@shamail-46 His bed | فراش رسول الله ﷺ | Bed; Bedding; Mattress; Firash | Chapter 46 | sunnah.com/shamail/46
-@shamail-52 His way of living | عيش رسول الله ﷺ | Way of living; Standard of living; Living; 'Aysh; Livelihood | Chapters 8b and 52 | sunnah.com/shamail/52
-@shamail-55 His legacy | ميراث رسول الله ﷺ | Legacy; Inheritance; What he left; Mirath | Chapter 55 | sunnah.com/shamail/55
-level: 5
-@shamail-19 Covering his head (qina') | تقنع رسول الله ﷺ | Qina'; Qina; Taqannu'; Head cover; Covering the head | Chapter 19 | sunnah.com/shamail/19
-@shamail-21 His pillow | تكأة رسول الله ﷺ | Pillow; Cushion; Tuka'ah | Chapter 21 | sunnah.com/shamail/21
-@shamail-25 What he ate with bread (idam) | إدام رسول الله ﷺ | Idam; Condiments; What he ate with bread | Chapter 25 | sunnah.com/shamail/25
-@shamail-27 His words before and after eating | قول رسول الله ﷺ قبل الطعام وبعد الفراغ منه | Words before eating; Dua before eating; Saying before and after food | Chapter 27 | sunnah.com/shamail/27
-@shamail-31 How he drank | شرب رسول الله ﷺ | How he drank; Drinking; Manner of drinking | Chapter 31 | sunnah.com/shamail/31
-@shamail-37 His talk at night (samar) | كلام رسول الله ﷺ في السمر | Samar; Night talk; Storytelling at night | Chapter 37 | sunnah.com/shamail/37
-@shamail-42 Voluntary prayer at home | صلاة التطوع في البيت | Nafl at home; Voluntary prayer at home; Nawafil at home | Chapter 42 | sunnah.com/shamail/42
-level: 6
-@shamail-22 Leaning on something other than a pillow | اتكاء رسول الله ﷺ | Leaning; Ittika' | Chapter 22 | sunnah.com/shamail/22
-@shamail-26 Wudu at mealtimes | وضوء رسول الله ﷺ عند الطعام | Wudu at eating; Washing hands before food; Wudu before food | Chapter 26 | sunnah.com/shamail/26
 
 === hadith-adab-mufrad-books
 prompt: Name a book (kitab) of al-Bukhari's al-Adab al-Mufrad, the 57 books it is divided into on sunnah.com
@@ -3679,6 +3651,7 @@ level: 3
 @mishkat-book-27 Al-Fitan | الفتن | Fitan; Trials; Tribulations | Book 27 | sunnah.com/mishkat/27
 @mishkat-book-29 Al-Fada'il wa al-Shama'il | الفضائل والشمائل | Excellent qualities and description of the Prophet; Shama'il; Fada'il and Shama'il | Book 29 | sunnah.com/mishkat/29
 @mishkat-book-30 Al-Manaqib | المناقب | Fine qualities; Manaqib; Virtues of the Companions | Book 30 | sunnah.com/mishkat/30
+? @mishkat-book-25 Al-Adab | الآداب | Manners; Etiquette; Adab | Book 25: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
 level: 4
 @mishkat-book-12 Al-Fara'id wa al-Wasaya | الفرائض والوصايا | Inheritance and wills; Inheritance; Wills; Fara'id; Wasaya | Book 12 | sunnah.com/mishkat/12
 @mishkat-book-14 Al-'Itq | العتق | Emancipation; Freeing slaves; 'Itq | Book 14 | sunnah.com/mishkat/14
@@ -3691,7 +3664,6 @@ level: 5
 @mishkat-book-18 Al-Imarah wa al-Qada' | الإمارة والقضاء | Offices of commander and qadi; Leadership and judgeship; Imarah; Qada | Book 18 | sunnah.com/mishkat/18
 @mishkat-book-20 Al-Sayd wa al-Dhaba'ih | الصيد والذبائح | Game and slaughter; Hunting; Slaughtering; Sayd; Dhaba'ih | Book 20 | sunnah.com/mishkat/20
 @mishkat-book-28 Ahwal al-Qiyamah wa Bad' al-Khalq | أحوال القيامة وبدء الخلق | Day of Resurrection and the beginning of creation; Qiyamah; Beginning of creation | Book 28 | sunnah.com/mishkat/28
-? @mishkat-book-25 Al-Adab | الآداب | Manners; Etiquette; Adab | Book 25: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
 level: 6
 ? @mishkat-book-26 Al-Riqaq | الرقاق | Softening of hearts; Riqaq | Book 26: not shown on sunnah.com's index when read; check its title and number in a printed Mishkat | Check in: al-Tabrizi, Mishkat al-Masabih, ed. al-Albani (al-Maktab al-Islami)
 near:
@@ -3816,6 +3788,7 @@ A bad neighbour | جار السوء | Evil neighbour; Bad neighbors |  | Sunan a
 The trial of this world | فتنة الدنيا | The dunya; Worldly temptation |  | Sahih al-Bukhari 6365
 The Pit of Sorrow | جب الحزن | Jubb al-Huzn | A valley in Hell | Jami' al-Tirmidhi 2383
 The evil in a new wife, servant or mount | شر ما جبلت عليه الزوجة أو الخادم أو الدابة | An animal's evil; A camel |  | Sunan Abi Dawud 2160
+Bad character | منكرات الأخلاق | Bad manners; Evil morals |  | Jami' at-Tirmidhi 3591
 level: 5
 Sudden punishment | فجاءة النقمة | Allah's sudden vengeance; Unexpected punishment |  | Sahih Muslim 2739
 Losing one's health | تحول العافية | Loss of wellbeing; Losing afiyah; Sickness |  | Sahih Muslim 2739
@@ -3832,7 +3805,6 @@ level: 6
 Decline after increase | الحور بعد الكور | Hawr after kawr; Becoming worse after being good |  | Sahih Muslim 1343
 Being overtaken by misery | درك الشقاء | Darak al-shaqa; Wretchedness |  | Sahih al-Bukhari 6347
 Dying of a snakebite | الموت لديغا | Being stung; Snake bite; Scorpion sting |  | Sunan Abi Dawud 1552
-Bad character | منكرات الأخلاق | Bad manners; Evil morals |  | Jami' at-Tirmidhi 3591
 The trial of the heart | فتنة الصدر | Fitnat al-sadr; Doubts in the chest |  | Sunan an-Nasa'i 5443
 Standing in distress on the Day of Rising | ضيق المقام يوم القيامة | The hard standing on Judgement Day |  | Sunan Abi Dawud 766
 near:
@@ -3978,6 +3950,7 @@ Saying the truth to a tyrant | كلمة عدل عند سلطان جائر | Trut
 A long life with good deeds | من طال عمره وحسن عمله | Long life | The best of people | Jami' al-Tirmidhi 2329
 Giving charity while healthy | الصدقة وأنت صحيح | Charity in good health | The charity with the greatest reward | Sahih al-Bukhari 1419
 A good companion | خير الأصحاب | Good friend | The best companion is the best to his companion | Jami' al-Tirmidhi 1944
+The strong believer | المؤمن القوي | Strong Muslim; Strength | Better and more beloved to Allah than the weak believer | Sahih Muslim 2664
 level: 4
 Cupping | الحجامة | Hijama; Hijamah | The best treatment you use | Sahih al-Bukhari 5696; Sahih Muslim 1577
 White clothes | الثياب البيض | White; White garments; Wearing white | Among the best of your clothes | Sunan Abi Dawud 3878; Jami' at-Tirmidhi 994
@@ -3995,7 +3968,6 @@ Freeing the dearest slave | أغلاها ثمنا | Freeing slaves; Freeing an e
 A witness who comes before he is asked | الشاهد قبل أن يسأل | Giving testimony | The best of witnesses | Sahih Muslim 1719
 Sea costus | القسط البحري | Costus | Named with cupping as the best treatment | Sahih al-Bukhari 5696
 level: 5
-The strong believer | المؤمن القوي | Strong Muslim; Strength | Better and more beloved to Allah than the weak believer | Sahih Muslim 2664
 The women of Quraysh | نساء قريش | Quraysh women; Quraishi women | The best women to ride camels | Sahih al-Bukhari 5082; Sahih Muslim 2527
 Rulers you love and who love you | الأئمة الذين تحبونهم ويحبونكم | Leaders loved by their people; Loved leaders; Good rulers | The best of your leaders | Sahih Muslim 1855
 Ithmid kohl | الإثمد | Ithmid; Kohl; Antimony; Surma | The best kohl | Sunan Abi Dawud 3878
@@ -4079,3 +4051,101 @@ near:
 Seventy-two | "Seventy-two virgins" is in Jami' at-Tirmidhi 1663, for the martyr; the seventy-three groups are the better-known hadith. | 72 |  | ذِكر اثنتين وسبعين من الحور العين في جامع الترمذي 1663، وهو للشهيد؛ والأشهر حديث الفرق الثلاث والسبعين.
 786 | A number used for the Basmalah by adding up letters; it is not in any hadith. | Seven hundred and eighty-six |  | عدد يُستعمل للبسملة بجمع قيم حروفها، ولم يرد في أي حديث.
 19 | That is in the Qur'an (74:30). | Nineteen |  | هذا في القرآن (74:30).
+
+=== hadith-riyad-chapters
+prompt: Name a chapter of al-Nawawi's Riyad al-Salihin
+ar: اذكر بابًا من أبواب «رياض الصالحين» للنووي
+difficulty: easy
+source: Al-Nawawi, Riyad al-Salihin, chapter headings (ed. al-Fahl, shamela.ws/book/2348)
+note: Give the subject of the chapter. Long headings are shortened here.
+stopwords: chapter, on, of, the, bab, باب
+answers:
+level: 1
+Sincerity and intention | الإخلاص وإحضار النية | ikhlas; niyyah; intention; intentions; sincerity | The first chapter
+Patience | الصبر | sabr; being patient
+Repentance | التوبة | tawbah; tawba
+Kindness to parents and relatives | بر الوالدين وصلة الأرحام | birr al-walidayn; parents; silat al-rahim; ties of kinship; dutifulness to parents
+Backbiting | تحريم الغيبة والأمر بحفظ اللسان | ghibah; guarding the tongue; prohibition of backbiting
+Truthfulness | الصدق | sidq; honesty; truth
+level: 2
+Taqwa | التقوى | piety; mindfulness of Allah; god-consciousness
+Certainty and trust in Allah | اليقين والتوكل | yaqin; tawakkul; reliance on Allah; certainty
+Good character | حسن الخلق | good manners; husn al-khuluq; akhlaq
+Lying | تحريم الكذب | prohibition of lying; kadhib; falsehood
+Fear of Allah | الخوف | khawf; fear
+Hope in Allah | الرجاء | raja; hope
+Manners of eating | كتاب أدب الطعام | food; eating; etiquette of eating | A whole book within the work
+Dress | كتاب اللباس | clothing; clothes; libas | A whole book within the work
+Rights of the neighbour | حق الجار والوصية به | neighbours; the neighbour; neighbor
+Commanding good and forbidding evil | الأمر بالمعروف والنهي عن المنكر | enjoining good; forbidding wrong; amr bil maruf
+Humility | التواضع وخفض الجناح للمؤمنين | tawadu; humbleness; lowering the wing
+Pride | تحريم الكبر والإعجاب | arrogance; kibr; prohibition of pride; self-admiration
+Remembering death | ذكر الموت وقصر الأمل | death; short hopes; remembrance of death
+Showing off | تحريم الرياء | riya; ostentation
+Generosity | الكرم والجود والإنفاق في وجوه الخير | spending in charity; giving; charity
+Doing without the world | فضل الزهد في الدنيا | zuhd; asceticism; poverty; abstinence
+Keeping to the Sunnah | الأمر بالمحافظة على السنة وآدابها | following the sunnah; the sunnah
+level: 3
+Watchfulness | المراقبة | muraqabah; muraqaba; Allah watching us
+Striving | المجاهدة | mujahadah; struggle against the self
+Rushing to do good | المبادرة إلى الخيرات | hastening to good deeds; hurrying to good
+The many ways of doing good | بيان كثرة طرق الخير | many ways to good; paths of goodness
+Moderation in worship | الاقتصاد في العبادة | balance in worship; not overdoing worship
+Helping one another in good | التعاون على البر والتقوى | cooperation; helping in righteousness
+Giving back trusts | الأمر بأداء الأمانة | trust; amanah; trustworthiness; returning trusts
+Oppression | تحريم الظلم والأمر برد المظالم | zulm; injustice; prohibition of oppression
+Making peace between people | الإصلاح بين الناس | reconciliation; settling disputes
+Kindness to orphans and the weak | ملاطفة اليتيم والبنات وسائر الضعفة والمساكين | orphans; kindness to orphans; girls and the poor
+Good treatment of women | الوصية بالنساء | advice about women; kindness to women; women
+Rights of the husband | حق الزوج على المرأة | husbands rights; husband
+Spending on the family | النفقة على العيال | maintenance of the family; providing for family
+Honouring scholars and elders | توقير العلماء والكبار وأهل الفضل | respect for elders; respecting scholars
+Loving for the sake of Allah | فضل الحب في الله | love for Allah's sake; brotherly love
+Weeping from fear of Allah | فضل البكاء من خشية الله تعالى | crying; weeping for Allah
+Miserliness | النهي عن البخل والشح | stinginess; bukhl; greed
+Gentleness and patience | الحلم والأناة والرفق | hilm; forbearance; clemency; kindness
+Forgiveness | العفو والإعراض عن الجاهلين | afw; pardoning; overlooking the ignorant
+Obeying the rulers | وجوب طاعة ولاة الأمر في غير معصية | obedience to leaders; obeying those in authority
+False witness | بيان غلظ تحريم شهادة الزور | false testimony
+Visiting graves | استحباب زيارة القبور | ziyarah of graves; graveyard; cemetery
+Contentment | القناعة والعفاف | qanaah; not begging; being content
+Mistreating parents and cutting ties | تحريم العقوق وقطيعة الرحم | disobedience to parents; uquq; cutting kinship
+level: 4
+Reflecting on creation | التفكر في عظيم مخلوقات الله | tafakkur; pondering creation; contemplation
+Guiding others to good | الدلالة على خير | calling to guidance; pointing to good
+Meeting people's needs | قضاء حوائج المسلمين | helping muslims; fulfilling needs
+Hunger and simple living | فضل الجوع وخشونة العيش | virtue of hunger; simple life
+Eating from one's own work | الحث على الأكل من عمل يده | working for a living; earning; manual work
+Putting others first | الإيثار والمواساة | ithar; selflessness; sharing
+Leaving doubtful things | الورع وترك الشبهات | wara; doubtful matters; scrupulousness
+The just ruler | الوالي العادل | just leader; justice
+Not asking for office | النهي عن سؤال الإمارة | asking for leadership; seeking office
+Visiting good people | زيارة أهل الخير ومجالستهم | company of the pious; good company
+The two-faced person | ذم ذي الوجهين | two-faced people; double-faced
+Spying and listening in | النهي عن التجسس والتسمع | spying; eavesdropping; tajassus
+Breaking one's word | تحريم الغدر | treachery; ghadr; betrayal
+Omens | النهي عن التطير | tiyarah; superstition; bad omens
+Fortune tellers | النهي عن إتيان الكهان والمنجمين والعراف | soothsayers; astrologers
+Wailing over the dead | تحريم النياحة على الميت | niyahah; mourning loudly
+Images of living things | تحريم تصوير الحيوان | pictures; image making
+When backbiting is allowed | ما يباح من الغيبة | permitted backbiting
+Hair extensions and tattoos | تحريم وصل الشعر والوشم | wasl; tattoos; tattooing; wigs
+Harming others | النهي عن الإيذاء | hurting people
+level: 5
+Signs that Allah loves someone | علامات حب الله تعالى للعبد | signs of Allah's love
+Living apart in bad times | استحباب العزلة عند فساد الناس والزمان | seclusion; uzlah; isolation
+Anger for the sake of the law | الغضب إذا انتهكت حرمات الشرع | anger for Allah
+The thankful rich person | فضل الغني الشاكر | the grateful wealthy
+Two whispering beside a third | النهي عن تناجي اثنين دون الثالث | private talk between two; secret talk
+Taking back a gift | كراهة عود الإنسان في هبة | going back on a gift
+Rejoicing at another's trouble | النهي عن إظهار الشماتة بالمسلم | shamatah; gloating
+Spitting in the mosque | النهي عن البصاق في المسجد | spitting
+Imitating Shaytan and the unbelievers | النهي عن التشبه بالشيطان والكفار | imitating the devil
+Starting a good or bad practice | من سن سنة حسنة أو سيئة | starting a good sunnah
+The virtue of poor and unknown Muslims | فضل ضعفة المسلمين والفقراء والخاملين | the weak and poor; virtue of the poor
+Between fear and hope | الجمع بين الخوف والرجاء | joining fear and hope
+level: 6
+Leaving a fire lit while asleep | النهي عن ترك النار في البيت عند النوم | fire at night; leaving fire burning
+Judging people by what is seen | إجراء أحكام الناس على الظاهر | judging by the outward
+Kindness to parents' friends | فضل بر أصدقاء الأب والأم | friends of ones parents
+Doing more good late in life | الحث على الازدياد من الخير في أواخر العمر | good deeds in old age

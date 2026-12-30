@@ -166,6 +166,58 @@ describe("the frozen schedule", () => {
   });
 });
 
+describe("the mix of a dive", () => {
+  const levels = ["easy", "medium", "hard"] as const;
+  // Like the bank: few easy questions, many hard ones, and a category ("j") with no easy question at all.
+  const sizes = { easy: 10, medium: 20, hard: 17 };
+  const pool = [..."abcdefghij"].flatMap((category) =>
+    levels
+      .filter((difficulty) => !(category === "j" && difficulty === "easy"))
+      .flatMap((difficulty) => Array.from({ length: sizes[difficulty] }, (_, i) => ({ id: `${category}-${difficulty}-${i}`, category, difficulty })))
+  );
+  const options = { today: 0, keep: 0, until: 300, count: 7, categoryOf: (id: string) => id[0], mix: { easy: 2, hard: 2 } };
+  const mixOf = (ids: string[]) => ids.map((id) => id.split("-")[1]);
+  const gentle = ["easy", "easy", "medium", "medium", "medium", "hard", "hard"];
+
+  it("starts with two easy questions and ends with no more than two hard ones, from seven categories", () => {
+    const dives = dealSchedule([], pool, options);
+    dives.forEach((ids, i) => {
+      expect(mixOf(ids), `dive ${i + 1}`).toEqual(gentle);
+      expect(new Set(ids.map((id) => id[0])).size, `dive ${i + 1}`).toBe(7);
+    });
+  });
+
+  it("still asks every question, and rests each nearly as long as its difficulty allows", () => {
+    const dives = dealSchedule([], pool, options);
+    expect(new Set(dives.flat()).size).toBe(pool.length);
+    const best = { easy: 90 / 2, medium: 200 / 3, hard: 170 / 2 };
+    const last = new Map<string, number>();
+    dives.forEach((ids, i) => {
+      for (const id of ids) {
+        const difficulty = id.split("-")[1] as keyof typeof best;
+        if (last.has(id)) expect(i - last.get(id)!, id).toBeGreaterThanOrEqual(best[difficulty] * 0.75);
+        last.set(id, i);
+      }
+    });
+  });
+
+  it("keeps the mix and the seven categories when a kept day loses a question", () => {
+    const previous = dealSchedule([], pool, { ...options, until: 20 });
+    for (const gone of previous[9]) {
+      const dives = dealSchedule(previous, pool.filter((q) => q.id !== gone), { ...options, today: 5, keep: 12, until: 20 });
+      expect(dives[9]).not.toContain(gone);
+      expect(dives[9].filter((id) => previous[9].includes(id))).toHaveLength(6);
+      expect(mixOf(dives[9]), gone).toEqual(gentle);
+      expect(new Set(dives[9].map((id) => id[0])).size, gone).toBe(7);
+    }
+  });
+
+  it("deals without the mix when the questions cannot give it", () => {
+    const noEasy = pool.filter((q) => q.difficulty !== "easy");
+    for (const ids of dealSchedule([], noEasy, { ...options, until: 20 })) expect(new Set(ids).size).toBe(7);
+  });
+});
+
 describe("the order of a dive", () => {
   const answers = (common: number) => [
     ...Array.from({ length: common }, () => ({ level: 1 })),

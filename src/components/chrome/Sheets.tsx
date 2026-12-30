@@ -302,7 +302,7 @@ function SettingsSheet({ open, onClose }: { open: boolean; onClose: () => void }
         label={t.easyMode}
         hint={t.easyModeHint(EASY_READ_SECONDS, EASY_ANSWER_SECONDS)}
         on={settings.easy}
-        onChange={(on) => updateSettings({ easy: on })}
+        onChange={(on) => updateSettings({ easy: on, offerEasy: false })}
       />
       <div className="sheet-section">
         <p className="toggle-label">{t.yourDivesHere}</p>

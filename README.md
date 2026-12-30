@@ -113,6 +113,11 @@ marked verified unless a person verified it on the review page (`/review/`). Rev
 by question, search, decide on many answers at once, and see what the checker has cost; each
 decision records who made it.
 
+The review page opens on **Question by question**: each question with its answers, their levels and
+what the checker said about players' answers to it. A level can be changed there. For a listed answer
+the choice waits in the database until it is merged into `content/` (`npm run review:merge`); for an
+answer the checker or a reviewer accepted it counts in the game at once.
+
 ## Running it
 
 Requirements: Node.js 22.6 or later (the schedule script runs TypeScript directly).
@@ -139,7 +144,7 @@ key the checker is off; to try it, put `GEMINI_API_KEY=…` (or `ANTHROPIC_API_K
 | `npm run deploy` | Build and deploy to Cloudflare (DEPLOYMENT.md) |
 | `npm run db:backup` | Save the live database to `backups/` |
 | `npm run review:export` | The question bank as a sheet for reviewers |
-| `npm run review:merge -- <file>` | Adds answers verified on the review page to `content/` (`--dry-run` to preview) |
+| `npm run review:merge -- <file>` | Adds answers verified and levels chosen on the review page to `content/` (`--dry-run` to preview) |
 
 ## Project layout
 

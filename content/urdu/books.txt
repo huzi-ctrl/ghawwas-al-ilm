@@ -2,20 +2,17 @@
 # answer-id | Urdu shown to players | other Urdu forms that count ; ...
 
 === scholars-classic-books
-prompt: کسی پرانی اسلامی کتاب کا نام بتائیں (قرآن یا حدیث کے مجموعے کے علاوہ)
+prompt: 1800ء سے پہلے لکھی گئی کسی مشہور اسلامی کتاب کا نام بتائیں (قرآن یا حدیث کے مجموعے کے علاوہ)
 stopwords: کتاب
 answers:
 ihya-ulum-al-din | احیاء علوم الدین | احیاء العلوم
 al-muqaddimah | مقدمہ ابن خلدون | المقدمۃ; مقدمہ
 kitab-al-tawhid | کتاب التوحید | التوحید
 tafsir-ibn-kathir | تفسیر ابن کثیر | ابن کثیر
-al-raheeq-al-makhtum | الرحیق المختوم
-hisn-al-muslim | حصن المسلم
 zad-al-maad | زاد المعاد
 al-risalah-al-shafii | الرسالہ
 al-adhkar | الاذکار
 the-masnavi-mathnawi | المثنوی
-fiqh-al-sunnah | فقہ السنہ
 al-sirah-al-nabawiyyah-ibn-hisham | السیرۃ النبویۃ لابن ہشام | السیرۃ النبویۃ
 al-hidayah | الہدایہ
 al-mughni | المغنی
@@ -40,7 +37,6 @@ kitab-al-jabr-wa-al-muqabalah | کتاب الجبر والمقابلہ | الج�
 al-mabsut | المبسوط
 al-majmu | المجموع
 tahafut-al-tahafut | تہافت التہافت
-radd-al-muhtar | رد المحتار | فتاویٰ شامی; شامی; رد المحتار علی الدر المختار
 al-mudawwanah | المدونہ
 mukhtasar-khalil | مختصر خلیل
 al-ahkam-al-sultaniyyah | الاحکام السلطانیہ
@@ -80,6 +76,12 @@ near:
 Sahih al-Bukhari | صحیح بخاری; بخاری | حدیث کی کتاب ہے؛ یہاں دوسری کتابیں پوچھی گئی ہیں۔
 Riyad as-Salihin | ریاض الصالحین | حدیث کی کتاب ہے؛ یہاں دوسری کتابیں پوچھی گئی ہیں۔
 One Thousand and One Nights | الف لیلہ; الف لیلہ و لیلہ | عوامی کہانیوں کا مجموعہ، اسلامی علم کی کتاب نہیں۔
+Al-Raheeq al-Makhtum | الرحیق المختوم | نبی ﷺ کی جدید سیرت، از صفی الرحمن مبارکپوری (وفات 2006)۔
+Hisn al-Muslim | حصن المسلم | دعاؤں کی جدید کتاب، از سعید القحطانی (وفات 2018)۔
+Fiqh al-Sunnah | فقہ السنہ | فقہ کی جدید کتاب، از سید سابق (وفات 2000)۔
+Radd al-Muhtar | رد المحتار; حاشیہ ابن عابدین | از ابن عابدین (وفات 1836)، 1800 کے بعد لکھی گئی۔
+Ruh al-Ma'ani | روح المعانی | از آلوسی (وفات 1854)، 1800 کے بعد لکھی گئی۔
+Fath al-Majid | فتح المجید | از عبد الرحمن بن حسن (وفات 1869)، 1800 کے بعد لکھی گئی۔
 
 === books-tafsir
 prompt: کسی تفسیر کا نام بتائیں
@@ -886,7 +888,7 @@ near:
 Sahih al-Bukhari | صحیح بخاری; بخاری | حدیث کی کتاب ہے، راویوں کی نہیں؛ راویوں پر امام بخاری کی کتاب التاریخ الکبیر ہے۔
 
 === books-spirituality
-prompt: روحانیت، اخلاق یا تزکیۂ نفس کی کسی مشہور کتاب کا نام بتائیں
+prompt: روحانیت، اخلاق یا تزکیۂ نفس کی کوئی ایسی کتاب بتائیں جو 1800ء سے پہلے لکھی گئی ہو
 stopwords: کتاب
 answers:
 ihya-ulum-al-din | احیاء علوم الدین | احیاء العلوم
@@ -896,7 +898,6 @@ al-hikam | الحکم العطائیہ | الحکم
 al-risalah-al-qushayriyyah | الرسالۃ القشیریہ
 al-jawab-al-kafi | الجواب الکافی
 al-burdah | قصیدۂ بردہ | قصیدہ بردہ شریف; البردۃ; بردہ
-fada-il-e-a-mal | فضائل الاعمال
 talbis-iblis | تلبیس ابلیس
 bidayat-al-hidayah | بدایۃ الہدایہ
 ayyuha-al-walad | ایہا الولد
@@ -993,9 +994,12 @@ al-nasa-ih-al-diniyyah | النصائح الدینیہ
 rawd-al-rayahin | روض الریاحین
 tadhkirat-al-sami-wa-al-mutakallim | تذکرۃ السامع والمتکلم
 ghidha-al-albab | غذاء الالباب
-nasa-ih-al-ibad | نصائح العباد
+riyad-al-salihin | ریاض الصالحین
+al-adab-al-mufrad | الادب المفرد
+taj-al-arus-iskandari | تاج العروس (ابن عطاء اللہ) | تاج العروس
 near:
-Riyad al-Salihin | ریاض الصالحین | اخلاق پر امام نووی کا حدیثوں کا انتخاب، یہاں حدیث کی کتاب شمار ہوتی ہے۔
+Fada'il-e-A'mal | فضائل اعمال | جدید کتاب، از محمد زکریا کاندھلوی (وفات 1982)۔
+The Ideal Muslim | مثالی مسلمان | جدید کتاب، از محمد علی الہاشمی۔
 
 === books-matns
 prompt: کسی مختصر متن یا تعلیمی نظم کا نام بتائیں جسے طلبہ یاد کرتے ہیں
@@ -1116,6 +1120,13 @@ mukashafat-al-qulub | مکاشفۃ القلوب
 qanun-al-ta-wil | قانون التاویل
 sirr-al-alamayn | سر العالمین
 ghayat-al-ghawr | غایۃ الغور
+fatawa-al-ghazali | فتاویٰ غزالی
+asas-al-qiyas | اساس القیاس
+haqiqat-al-qawlayn | حقیقۃ القولین
+tahsin-al-ma-akhidh | تحصین المآخذ
+al-radd-al-jamil | الرد الجمیل
+zad-i-akhirat | زادِ آخرت
+fatihat-al-ulum | فاتحۃ العلوم
 near:
 Tahafut al-Tahafut | تہافت التہافت | غزالی کے جواب میں ابن رشد کی کتاب۔
 Al-Shifa | الشفا; کتاب الشفا | ابن سینا کی انسائیکلوپیڈیا یا نبی ﷺ پر قاضی عیاض کی کتاب۔
@@ -2346,6 +2357,11 @@ juz-fi-i-tiqad-al-salaf-fi-al-huruf-wa-al-aswat | جزء فیہ ذکر اعتق�
 tabaqat-al-fuqaha-al-shafi-iyyah | طبقات الفقہاء الشافعیہ
 hizb-al-nawawi | حزب الامام النووی
 al-maqasid | المقاصد فی بیان ما یجب معرفتہ من الدین | المقاصد
+manaqib-al-shafi-i | مناقب الشافعی
+mas-alat-takhmis-al-ghana-im | مسئلۃ تخمیس الغنائم
+al-nukat-ala-al-wasit | النکت علی الوسیط
+muhimmat-al-ahkam | مہمات الاحکام
+jami-al-sunnah | جامع السنہ
 near:
 Fath al-Bari | فتح الباری | بخاری پر ابن حجر عسقلانی کی شرح؛ امام نووی کی بڑی شرح مسلم پر ہے۔
 Bulugh al-Maram | بلوغ المرام | ابن حجر عسقلانی کی ہے، نووی کی نہیں۔
@@ -2681,6 +2697,63 @@ al-fawa-id-al-bahiyyah | الفوائد البہیہ
 abjad-al-ulum | ابجد العلوم
 mir-at-al-mafatih | مرعاۃ المفاتیح
 athar-al-sunan | آثار السنن
+hisn-al-muslim | حصن المسلم | حصن مسلم
+fada-il-e-a-mal | فضائل اعمال | تبلیغی نصاب; فضائل الاعمال
+hayat-al-sahabah | حیات الصحابہ | حیاۃ الصحابہ
+ma-alim-fi-al-tariq | معالم فی الطریق | جادہ و منزل
+al-silsilah-al-sahihah | سلسلہ احادیث صحیحہ | السلسلۃ الصحیحہ
+safwat-al-tafasir | صفوۃ التفاسیر
+al-lu-lu-wa-al-marjan | اللؤلؤ والمرجان | لؤلؤ و مرجان
+al-nahw-al-wadih | النحو الواضح
+fiqh-al-zakah | فقہ الزکاۃ | فقہ زکوۃ
+al-halal-wa-al-haram-fi-al-islam | الحلال والحرام فی الاسلام | اسلام میں حلال و حرام
+ahsan-al-fatawa | احسن الفتاویٰ
+bayan-al-qur-an | بیان القرآن
+fatawa-mahmudiyyah | فتاویٰ محمودیہ
+fatawa-rashidiyyah | فتاویٰ رشیدیہ
+imdad-al-fatawa | امداد الفتاویٰ
+kifayat-al-mufti | کفایۃ المفتی
+mabahith-fi-ulum-al-qur-an | مباحث فی علوم القرآن
+fatawa-rahimiyyah | فتاویٰ رحیمیہ | رحیمیہ
+qasas-al-nabiyyin | قصص النبیین
+sirat-al-mustafa | سیرۃ المصطفیٰ
+tafsir-e-uthmani | التفسیر العثمانی
+tarjuman-al-qur-an | ترجمان القرآن
+al-fatawa-al-shar-iyyah-of-shaltut | الفتاویٰ، شلتوت
+al-fath-al-rabbani-li-tartib-musnad-al-imam-ahmad | الفتح الربانی
+al-muhannad-ala-al-mufannad | المہند علیٰ المفند | المہند
+al-naba-al-azim | النبا العظیم
+al-nabi-al-khatam | النبی الخاتم
+al-sunnah-wa-makanatuha | السنۃ ومکانتہا
+ap-ke-masa-il-aur-un-ka-hall | آپ کے مسائل اور ان کا حل
+awjaz-al-masalik | اوجز المسالک
+bughyat-al-mustarshidin | بغیۃ المسترشدین
+fatawa-khaliliyyah | فتاویٰ خلیلیہ
+fatawa-mu-asirah | فتاویٰ معاصرہ
+khatam-al-nabiyyin | خاتم النبیین
+ma-arij-al-qabul | معارج القبول
+sharh-riyad-al-salihin | شرح ریاض الصالحین
+sirat-khatam-al-anbiya | سیرتِ خاتم الانبیاء
+when-the-moon-split | جب چاند شق ہوا
+al-arf-al-shadhi | العرف الشذی
+al-bahr-al-muhit-al-thajjaj | البحر المحیط الثجاج
+al-fatawa-al-sa-diyyah | الفتاویٰ السعدیہ
+al-istiqsa | الاستقصا
+al-manhal-al-adhb-al-mawrud | المنہل العذب المورود
+al-risalah-al-mustatrafah | الرسالۃ المستطرفہ
+al-si-ayah | السعایہ
+al-ta-liq-al-sabih | التعلیق الصبیح
+al-taliq-al-mumajjad | التعلیق الممجد
+amani-al-ahbar | امانی الاحبار
+fatawa-muhammad-ibn-ibrahim | فتاویٰ محمد بن ابراہیم
+jawahir-al-adab | جواہر الادب
+manhaj-al-naqd-fi-ulum-al-hadith | منہج النقد فی علوم الحدیث
+mu-jam-al-lughah-al-arabiyyah-al-mu-asirah | معجم اللغۃ العربیۃ المعاصرۃ
+muhammad-rasul-allah-of-muhammad-rida | محمد رسول اللہ، محمد رضا
+nasa-ih-al-ibad | نصائح العباد
+nashr-al-tib | نشر الطیب
+sullam-al-wusul | سلم الوصول
+zujajat-al-masabih | زجاجۃ المصابیح
 
 === books-sharh
 prompt: کسی ایسی کتاب کا نام بتائیں جو کسی کتاب یا حدیث کی شرح یا حاشیہ ہو
@@ -3227,6 +3300,25 @@ makarim-al-akhlaq-of-ibn-abi-al-dunya | مکارم الاخلاق لابن اب�
 muhasabat-al-nafs | محاسبۃ النفس
 qasr-al-amal | قصر الامل
 mukhtasar-qiyam-al-layl | مختصر قیام اللیل
+sahih-al-bukhari | صحیح بخاری | بخاری; بخاری شریف
+sahih-muslim | صحیح مسلم | مسلم; مسلم شریف
+sunan-abi-dawud | سنن ابی داؤد | ابو داؤد; ابو داؤد شریف; سنن ابو داؤد
+jami-al-tirmidhi | جامع ترمذی | ترمذی; ترمذی شریف; سنن ترمذی
+sunan-ibn-majah | سنن ابن ماجہ | ابن ماجہ; ابن ماجہ شریف
+musnad-ahmad | مسند احمد | مسند
+al-adab-al-mufrad | الادب المفرد
+sunan-al-darimi | سنن دارمی | مسند دارمی
+musannaf-abd-al-razzaq | مصنف عبد الرزاق
+muqaddimat-sahih-muslim | مقدمہ صحیح مسلم
+akhbar-makkah-of-al-azraqi | اخبارِ مکہ (ازرقی)
+al-du-afa-al-saghir | الضعفاء الصغیر
+ikhtilaf-al-hadith | اختلاف الحدیث
+ta-wil-mukhtalif-al-hadith | تاویل مختلف الحدیث
+tarikh-al-madinah-of-ibn-shabbah | تاریخِ مدینہ (ابن شبہ)
+al-majmu-ah-of-ibn-abdus | المجموعہ از ابن عبدوس
+al-nasikh-wa-al-mansukh-of-abu-ubayd | الناسخ والمنسوخ، ابو عبید
+al-tamyiz-of-muslim | التمییز، مسلم
+fi-al-falsafah-al-ula | فی الفلسفہ الاولیٰ
 
 === books-century-4
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف چوتھی صدی ہجری (913 تا 1010ء) میں فوت ہوئے
@@ -3409,6 +3501,30 @@ al-afrad-of-al-daraqutni | الافراد للدارقطنی
 dala-il-al-nubuwwah-of-al-firyabi | دلائل النبوۃ للفریابی
 tabaqat-al-asma-al-mufradah | طبقات الاسماء المفردہ
 al-nawazil-of-abu-al-layth | النوازل | نوازل سمرقندی
+sunan-al-nasa-i | سنن نسائی | نسائی; مجتبیٰ; نسائی شریف
+sahih-ibn-khuzaymah | صحیح ابن خزیمہ | ابن خزیمہ
+sahih-ibn-hibban | صحیح ابن حبان | ابن حبان
+al-mu-jam-al-kabir | المعجم الکبیر | معجم طبرانی
+sunan-al-daraqutni | سنن دارقطنی | دارقطنی
+musnad-abi-ya-la | مسند ابی یعلیٰ
+sharh-ma-ani-al-athar | شرح معانی الآثار
+sharh-mushkil-al-athar | شرح مشکل الآثار | مشکل الآثار
+al-hawi-fi-al-tibb | الحاوی فی الطب | الحاوی
+al-zij-al-sabi | الزیج الصابئ
+ara-ahl-al-madinah-al-fadilah | آراء اہل المدینہ الفاضلہ | المدینۃ الفاضلہ
+ahsan-al-taqasim-fi-ma-rifat-al-aqalim | احسن التقاسیم فی معرفۃ الاقالیم | احسن التقاسیم
+mashahir-ulama-al-amsar | مشاہیر علماء الامصار
+al-ilal-of-ibn-abi-hatim | العلل، ابن ابی حاتم
+al-ilal-of-al-daraqutni | العلل، دارقطنی
+al-diyarat | الدیارات
+al-marasil-of-ibn-abi-hatim | المراسیل، ابن ابی حاتم
+al-muntaqa-of-al-hakim-al-shahid | المنتقیٰ از حاکم شہید
+al-sunnah-of-al-khallal | السنہ، خلال
+al-wulah-wa-al-qudah | الولاۃ والقضاۃ
+al-zij-al-hakimi-al-kabir | الزیج الحاکمی الکبیر
+muntakhab-al-ahkam | منتخب الاحکام
+tabaqat-al-muhaddithin-bi-asbahan | طبقات المحدثین باصبہان
+tarikh-bukhara | تاریخِ بخارا
 
 === books-century-5
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف پانچویں صدی ہجری (1010 تا 1107ء) میں فوت ہوئے
@@ -3581,6 +3697,30 @@ musnad-abi-hanifah | مسند ابی حنیفہ
 al-tibb-al-nabawi-of-abu-nu-aym | الطب النبوی لابی نعیم
 al-musnad-al-mustakhraj-ala-sahih-muslim | المسند المستخرج علیٰ صحیح مسلم
 tafsir-al-muwatta-of-al-qanazi-i | تفسیر الموطا للقنازعی
+al-mustadrak | المستدرک علیٰ الصحیحین | المستدرک; مستدرک حاکم
+al-sunan-al-kubra-of-al-bayhaqi | السنن الکبریٰ للبیہقی | السنن الکبریٰ; سنن بیہقی
+al-qanun-fi-al-tibb | القانون فی الطب | القانون
+kitab-al-manazir | کتاب المناظر | المناظر
+aqidat-al-salaf-ashab-al-hadith | عقیدۃ السلف واصحاب الحدیث
+al-qanun-al-mas-udi | القانون المسعودی
+al-awamil-al-mi-ah | العوامل المائۃ
+al-amali-of-al-murtada | امالی مرتضیٰ
+al-jam-bayn-al-sahihayn | الجمع بین الصحیحین
+al-shamil-of-ibn-al-sabbagh | الشامل از ابن الصباغ
+al-aqidah-al-nizamiyyah | العقیدۃ النظامیہ
+al-fusul-wa-al-ghayat | الفصول والغایات
+al-ibanah-of-al-furani | الابانہ از فورانی
+al-insaf-of-al-baqillani | الانصاف، باقلانی
+al-jami-al-saghir-of-abu-ya-la | الجامع الصغیر از ابو یعلیٰ
+al-muktafa-fi-al-waqf-wa-al-ibtida | المکتفیٰ فی الوقف والابتدا
+al-risalah-al-hazliyyah | الرسالۃ الہزلیہ
+al-shamil-fi-usul-al-din | الشامل فی اصول الدین
+jami-al-bayan-fi-al-qira-at-al-sab | جامع البیان فی القراءات السبع
+risalat-al-tawabi-wa-al-zawabi | التوابع والزوابع
+sharaf-al-mustafa | شرف المصطفیٰ
+sharh-al-luma | شرح اللمع
+tarikh-jurjan | تاریخِ جرجان
+tatimmat-al-ibanah | تتمۃ الابانہ
 
 === books-mukhtasar
 prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام سے ظاہر ہو کہ اس میں بات سمیٹی، چھانٹی یا نکھاری گئی ہے (مختصر، تلخیص، تہذیب…)
@@ -3602,7 +3742,6 @@ taqrib-al-tahdhib | تقریب التہذیب | تقریب
 al-taqrib-wa-al-taysir | التقریب والتیسیر
 ikhtisar-ulum-al-hadith | اختصار علوم الحدیث
 talkhis-al-mustadrak | تلخیص المستدرک
-al-majmu-sharh-al-muhadhdhab | المجموع شرح المہذب | المجموع
 mukhtar-al-sihah | مختار الصحاح
 tahdhib-al-kamal | تہذیب الکمال
 al-muhadhdhab | المہذب
@@ -3758,7 +3897,6 @@ kimiya-yi-sa-adat | کیمیاء السعادہ
 al-mufradat-fi-gharib-al-qur-an | المفردات فی غریب القرآن | المفردات
 majma-al-amthal | مجمع الامثال
 asas-al-balaghah | اساس البلاغہ | اساس
-mufradat-alfaz-al-qur-an | مفردات الفاظ القرآن
 al-muharrar-al-wajiz | المحرر الوجیز
 zad-al-masir | زاد المسیر
 ahkam-al-qur-an-of-ibn-al-arabi | احکام القرآن لابن العربی
@@ -3892,6 +4030,22 @@ al-ma-arif-al-aqliyyah | المعارف العقلیہ
 risalat-al-tayr | رسالۃ الطیر | الطیر
 yaqut-al-ta-wil | یاقوت التاویل فی تفسیر التنزیل | یاقوت التاویل
 al-waqf-wa-al-ibtida-of-al-ghazali | الوقف والابتداء للغزالی
+tahafut-al-falasifah | تہافت الفلاسفہ
+tahafut-al-tahafut | تہافت التہافت
+masabih-al-sunnah | مصابیح السنہ
+hayy-ibn-yaqzan | حی بن یقظان
+al-wafa-bi-ahwal-al-mustafa | الوفا باحوال المصطفیٰ
+bahr-al-dumu | بحر الدموع
+tartib-al-madarik | ترتیب المدارک
+al-anwar-fi-shama-il-al-nabi-al-mukhtar | الانوار فی شمائل النبی المختار
+al-bidayah-fi-usul-al-din | البدایہ فی اصول الدین
+al-fusul | الفصول از ابن عقیل
+al-hujjah-fi-bayan-al-mahajjah | الحجۃ فی بیان المحجہ
+al-ilma | الالماع
+bahr-al-kalam | بحر الکلام
+nihayat-al-iqdam | نہایۃ الاقدام
+risalah-fi-barahin-masa-il-al-jabr-wa-al-muqabalah | رسالہ فی براہین مسائل الجبر والمقابلہ
+tabsirat-al-adillah | تبصرۃ الادلہ
 
 === books-century-7
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف ساتویں صدی ہجری (1204 تا 1301ء) میں فوت ہوئے
@@ -4036,6 +4190,32 @@ sharh-musnad-al-shafi-i-of-al-rafi-i | شرح مسند الشافعی للراف
 al-muyassar-fi-sharh-masabih-al-sunnah | المیسر فی شرح مصابیح السنہ
 shawahid-al-tawdih | شواہد التوضیح والتصحیح لمشکلات الجامع الصحیح | شواہد التوضیح
 al-mutawari-ala-abwab-al-bukhari | المتواری علیٰ ابواب البخاری
+riyad-al-salihin | ریاض الصالحین
+al-arba-in-al-nawawiyyah | الاربعون النوویہ | اربعین نووی; چالیس حدیثیں; الاربعین النوویہ
+al-adhkar | الاذکار
+sharh-sahih-muslim | المنہاج شرح صحیح مسلم بن الحجاج | شرح صحیح مسلم; المنہاج شرح صحیح مسلم
+al-targhib-wa-al-tarhib | ترغیب و ترہیب | الترغیب والترہیب
+al-jami-bayn-al-ilm-wa-al-amal-al-nafi-fi-sina-at-al-hiyal | الجامع بین العلم والعمل النافع فی صناعۃ الحیل | کتاب الجزری
+uyun-al-anba-fi-tabaqat-al-atibba | عیون الانباء فی طبقات الاطباء
+al-husami | الحسامی
+al-jami-li-mufradat-al-adwiyah-wa-al-aghdhiyah | الجامع لمفردات الادویہ والاغذیہ | مفردات ابن بیطار
+al-tadhkirah-fi-ilm-al-hay-ah | التذکرہ فی علم الہیئہ
+al-tadhkirah-of-al-qurtubi | التذکرہ، قرطبی
+jami-al-usul | جامع الاصول
+kitab-al-tawwabin | کتاب التوابین
+mu-jam-al-buldan | معجم البلدان
+sharh-tashrih-al-qanun | شرح تشریح القانون
+abkar-al-afkar | ابکار الافکار
+al-izzi-fi-al-tasrif | تصریف العزی
+al-ahadith-al-mukhtarah | الاحادیث المختارہ
+al-hasil-min-al-mahsul | الحاصل من المحصول
+al-muntaqa-of-majd-al-din-ibn-taymiyyah | منتقی الاخبار
+al-tadwin-fi-akhbar-qazwin | التدوین فی اخبار قزوین
+al-takmilah-wa-al-dhayl-wa-al-silah | التکملۃ والذیل والصلۃ
+asas-al-taqdis | اساس التقدیس
+bulghat-al-saghib | بلغۃ الساغب
+kitab-al-mukhtarat-fi-al-tibb | المختارات فی الطب
+tawali-al-anwar | طوالع الانوار
 
 === books-century-8
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف آٹھویں صدی ہجری (1301 تا 1398ء) میں فوت ہوئے
@@ -4264,6 +4444,40 @@ raf-al-yadayn-fi-al-salah | رفع الیدین فی الصلاۃ
 sifat-al-munafiqin | صفات المنافقین
 sigh-al-hamd | صیغ الحمد
 fa-idah-jalilah-fi-qawa-id-al-asma-al-husna | فائدۃ جلیلۃ فی قواعد الاسماء الحسنیٰ
+al-ajurrumiyyah | الآجرومیہ | آجرومیہ
+mishkat-al-masabih | مشکاۃ المصابیح | مشکوٰۃ المصابیح; مشکوٰۃ; مشکوٰۃ شریف; مشکاۃ
+jami-al-ulum-wa-al-hikam | جامع العلوم والحکم | جامع العلوم
+al-kaba-ir | الکبائر
+al-tibb-al-nabawi | الطب النبوی | طب نبوی
+sharh-ibn-aqil | شرح ابن عقیل | ابن عقیل
+nasb-al-rayah | نصب الرایہ
+al-fawa-id | الفوائد
+lata-if-al-ma-arif | لطائف المعارف
+minhaj-al-sunnah | منہاج السنہ
+sharh-al-aqa-id-al-nasafiyyah | شرح العقائد النسفیہ
+al-uluw-lil-aliyy-al-ghaffar | العلو للعلی الغفار
+al-adab-al-shar-iyyah | الآداب الشرعیہ
+al-dibaj-al-mudhahhab | الدیباج المذہب
+al-jawahir-al-mudiyyah | الجواہر المضیہ
+al-ruh | الروح
+hadi-al-arwah | حادی الارواح
+kitab-al-iman-of-ibn-taymiyyah | کتاب الایمان، ابن تیمیہ
+miftah-dar-al-sa-adah | مفتاح دار السعادہ
+muqaddimah-fi-usul-al-tafsir | مقدمہ فی اصول التفسیر
+shifa-al-alil | شفاء العلیل
+al-fa-iq-of-ibn-qadi-al-jabal | الفائق از ابن قاضی الجبل
+al-ihatah-fi-akhbar-gharnatah | الاحاطہ فی اخبار غرناطہ
+al-mukhtalitin | المختلطین
+al-nahr-al-madd | النہر الماد
+al-takmil-fi-al-jarh-wa-al-ta-dil | التکمیل فی الجرح والتعدیل
+al-tanwir-fi-isqat-al-tadbir | التنویر فی اسقاط التدبیر
+ghayat-al-bayan-of-al-itqani | غایۃ البیان از اتقانی
+ikmal-tahdhib-al-kamal | اکمال تہذیب الکمال
+jami-al-tahsil | جامع التحصیل
+lata-if-al-minan | لطائف المنن
+rawd-al-rayahin | روض الریاحین
+tadhkirat-al-sami-wa-al-mutakallim | تذکرۃ السامع والمتکلم
+tajrid-asma-al-sahabah | تجرید اسماء الصحابہ
 
 === books-guide-titles
 prompt: کسی ایسی کتاب کا نام بتائیں جس کے نام میں آغاز، بنیاد، راستے، منزل، کنجی، رہنمائی یا کفایت کا وعدہ ہو (بدایہ، اساس، نہایہ، غایہ، مفتاح، کفایہ…)
@@ -4596,6 +4810,26 @@ al-i-lam-bi-fawa-id-umdat-al-ahkam | الاعلام بفوائد عمدۃ الا
 fatawa-al-burzuli | فتاویٰ برزلی | نوازل برزلی
 majma-al-bahrayn-fi-zawa-id-al-mu-jamayn | مجمع البحرین فی زوائد المعجمین
 masabih-al-jami | مصابیح الجامع
+fath-al-bari | فتح الباری
+bulugh-al-maram | بلوغ المرام
+umdat-al-qari | عمدۃ القاری
+al-hisn-al-hasin | الحصن الحصین | حصن حصین
+iqd-al-juman | عقد الجمان
+al-iqd-al-thamin | العقد الثمین
+al-fawa-id-al-diya-iyyah | الفوائد الضیائیہ
+al-musayarah | المسایرہ
+hayat-al-hayawan-al-kubra | حیاۃ الحیوان الکبریٰ
+miftah-al-hisab | مفتاح الحساب
+nazm-al-durar | نظم الدرر
+tabaqat-al-mudallisin | طبقات المدلسین
+al-kashf-al-hathith | الکشف الحثیث
+al-matalib-al-aliyah | المطالب العالیہ
+irshad-al-ghawi | ارشاد الغاوی
+ithaf-al-khiyarah-al-maharah | اتحاف الخیرۃ المہرۃ
+ma-athir-al-inafah | مآثر الانافہ
+qawa-id-al-tasawwuf | قواعد التصوف
+sharh-al-mawaqif | شرح المواقف
+tuhfat-al-tahsil | تحفۃ التحصیل
 
 === books-century-10
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف دسویں صدی ہجری (1495 تا 1592ء) میں فوت ہوئے
@@ -4727,6 +4961,22 @@ al-shamarikh-fi-ilm-al-tarikh | الشماریخ فی علم التاریخ
 al-mudraj-ila-al-mudraj | المدرج الیٰ المدرج
 dhamm-al-maks | ذم المکس
 lubb-al-lubab-fi-tahrir-al-ansab | لب اللباب فی تحریر الانساب
+al-jami-al-saghir | الجامع الصغیر
+irshad-al-sari | ارشاد الساری
+al-zawajir | الزواجر
+alfiyyat-al-suyuti | الفیۃ السیوطی
+bada-i-al-zuhur | بدائع الزہور
+ghayat-al-wusul | غایۃ الوصول
+idah-al-masalik | ایضاح المسالک
+wafa-al-wafa | وفاء الوفا
+al-ayat-al-bayyinat | الآیات البینات
+al-tawdih-of-al-shuwayki | التوضیح از شویکی
+fath-al-ghaffar | فتح الغفار
+fath-al-jawad | فتح الجواد
+lubb-al-usul | لب الاصول
+mawahib-al-rahman-fi-madhhab-al-nu-man | مواہب الرحمن فی مذہب النعمان
+tanwir-al-hawalik | تنویر الحوالک
+tuhfat-al-tullab | تحفۃ الطلاب
 
 === books-century-12
 prompt: کسی ایسی اسلامی یا عربی کتاب کا نام بتائیں جس کے مصنف 1000 سے 1300 ہجری (1592 تا 1883ء) کے درمیان فوت ہوئے
@@ -4897,6 +5147,29 @@ akhbar-al-akhyar | اخبار الاخیار
 sullam-al-ulum | سلم العلوم
 sawati-al-ilham | سواطع الالہام
 al-shams-al-bazighah | الشمس البازغہ
+nayl-al-awtar | نیل الاوطار
+subul-al-salam | سبل السلام
+thalathat-al-usul | ثلاثۃ الاصول
+mirqat-al-mafatih | مرقاۃ المفاتیح | مرقات
+fayd-al-qadir | فیض القدیر
+kashf-al-khafa | کشف الخفاء
+sharh-al-fiqh-al-akbar | شرح الفقہ الاکبر
+ilm-al-sighah | علم الصیغہ
+al-badr-al-tali | البدر الطالع
+al-bahjah-fi-sharh-al-tuhfah | البہجہ فی شرح التحفہ
+lawami-al-anwar-al-bahiyyah | لوامع الانوار البہیہ
+al-fatawa-al-anqarawiyyah | فتاویٰ انقرویہ
+al-futuhat-al-ilahiyyah | الفتوحات الالٰہیہ
+al-itqan-wa-al-ihkam | الاتقان والاحکام
+al-nasa-ih-al-diniyyah | النصائح الدینیہ
+al-taysir-bi-sharh-al-jami-al-saghir | التیسیر بشرح الجامع الصغیر
+fawatih-al-rahamut | فواتح الرحموت
+ghidha-al-albab | غذاء الالباب
+lam-at-al-tanqih | لمعات التنقیح
+nashr-al-bunud | نشر البنود
+nasim-al-riyad | نسیم الریاض
+rasa-il-al-arkan | رسائل الارکان
+risalat-al-mu-awanah | رسالۃ المعاونہ
 
 === books-fatawa
 prompt: فتاویٰ کے کسی مجموعے کا نام بتائیں
@@ -5183,3 +5456,159 @@ ghusl-al-jumu-ah | غسل الجمعہ
 mu-jam-al-ruwah-an-shu-bah | معجم الرواۃ عن شعبہ
 near:
 Al-Sunan al-Kubra (al-Nasa'i) | نسائی کی سنن کبریٰ | نسائی کی السنن الکبریٰ کا بھی یہی نام ہے؛ بیہقی کی کتاب زیادہ بڑی ہے
+
+=== books-albani
+prompt: محمد ناصر الدین البانی کی کوئی کتاب بتائیں
+stopwords: کتاب
+answers:
+silsilat-al-ahadith-al-sahihah | سلسلۃ الاحادیث الصحیحہ | سلسلہ صحیحہ
+sifat-salat-al-nabi | صفۃ صلاۃ النبی | نمازِ نبوی
+silsilat-al-ahadith-al-da-ifah | سلسلۃ الاحادیث الضعیفہ | سلسلہ ضعیفہ
+irwa-al-ghalil | ارواء الغلیل
+sahih-al-targhib-wa-al-tarhib | صحیح الترغیب والترہیب
+sahih-al-jami-al-saghir | صحیح الجامع الصغیر | صحیح الجامع
+adab-al-zifaf | آداب الزفاف
+ahkam-al-jana-iz | احکام الجنائز
+da-if-al-jami-al-saghir | ضعیف الجامع الصغیر | ضعیف الجامع
+da-if-al-targhib-wa-al-tarhib | ضعیف الترغیب والترہیب
+sahih-al-adab-al-mufrad | صحیح الادب المفرد
+tamam-al-minnah | تمام المنہ
+tahdhir-al-sajid | تحذیر الساجد
+qiyam-ramadan | قیام رمضان
+salat-al-tarawih | صلاۃ التراویح
+al-tawassul | التوسل | توسل
+jilbab-al-mar-ah-al-muslimah | جلباب المراۃ المسلمہ
+ghayat-al-maram | غایۃ المرام
+hajjat-al-nabi | حجۃ النبی
+mukhtasar-sahih-al-bukhari | مختصر صحیح بخاری
+sahih-sunan-abi-dawud | صحیح سنن ابی داؤد
+tahrim-alat-al-tarab | تحریم آلات الطرب
+manasik-al-hajj-wa-al-umrah | مناسک الحج والعمرہ
+khutbat-al-hajah | خطبۃ الحاجہ
+da-if-sunan-abi-dawud | ضعیف سنن ابی داؤد | ضعیف ابی داؤد
+sahih-sunan-al-nasa-i | صحیح سنن نسائی
+da-if-sunan-al-tirmidhi | ضعیف سنن ترمذی
+da-if-al-adab-al-mufrad | ضعیف الادب المفرد
+al-ta-liqat-al-hisan | التعلیقات الحسان
+hukm-tarik-al-salah | حکم تارک الصلاۃ
+fitnat-al-takfir | فتنۃ التکفیر
+qissat-al-masih-al-dajjal | قصۃ المسیح الدجال
+al-isra-wa-al-mi-raj | الاسراء والمعراج
+manzilat-al-sunnah-fi-al-islam | منزلۃ السنہ فی الاسلام
+al-hadith-hujjah-bi-nafsih | الحدیث حجۃ بنفسہ
+al-thamar-al-mustatab | الثمر المستطاب
+al-ajwibah-al-nafi-ah | الاجوبۃ النافعہ
+nasb-al-majaniq | نصب المجانیق
+al-radd-al-mufhim | الرد المفحم
+fiqh-al-waqi | فقہ الواقع
+takhrij-mushkilat-al-faqr | تخریج مشکلۃ الفقر
+takhrij-fada-il-al-sham | تخریج احادیث فضائل الشام
+sahih-mawarid-al-zam-an | صحیح موارد الظمآن
+sahih-al-sirah-al-nabawiyyah | صحیح السیرۃ النبویہ
+salat-al-idayn-fi-al-musalla | صلاۃ العیدین فی المصلی
+kashf-al-niqab | کشف النقاب
+al-radd-ala-al-ta-aqqub-al-hathith | الرد علی التعقیب الحثیث
+naqd-nusus-hadithiyyah | نقد نصوص حدیثیہ
+difa-an-al-hadith-al-nabawi | دفاع عن الحدیث النبوی
+
+=== books-ibn-uthaymin
+prompt: محمد بن صالح العثیمین کی کوئی کتاب بتائیں، ان کی لکھی ہوئی یا ان کے دروس سے جمع کی گئی
+stopwords: کتاب, شرح
+answers:
+sharh-riyad-al-salihin | شرح ریاض الصالحین
+sharh-thalathat-al-usul | شرح ثلاثۃ الاصول
+al-sharh-al-mumti | الشرح الممتع
+al-qawl-al-mufid | القول المفید
+sharh-al-aqidah-al-wasitiyyah | شرح عقیدہ واسطیہ
+al-qawa-id-al-muthla | القواعد المثلیٰ
+sharh-al-arba-in-al-nawawiyyah | شرح اربعین نوویہ
+al-usul-min-ilm-al-usul | الاصول من علم الاصول
+majalis-shahr-ramadan | مجالس شہر رمضان | مجالس رمضان
+usul-fi-al-tafsir | اصول فی التفسیر
+mustalah-al-hadith | مصطلح الحدیث
+kitab-al-ilm | کتاب العلم
+fatawa-arkan-al-islam | فتاویٰ ارکان الاسلام
+aqidat-ahl-al-sunnah-wa-al-jama-ah | عقیدہ اہل السنہ والجماعہ
+risalat-al-hijab | رسالۃ الحجاب
+makarim-al-akhlaq | مکارم الاخلاق
+fiqh-al-ibadat | فقہ العبادات
+tafsir-juz-amma | تفسیر جزء عم
+majmu-fatawa-wa-rasa-il-al-uthaymin | مجموع فتاویٰ و رسائل العثیمین
+fath-dhi-al-jalal-wa-al-ikram | فتح ذی الجلال والاکرام | شرح بلوغ المرام
+sharh-kashf-al-shubuhat | شرح کشف الشبہات
+sharh-al-safariniyyah | شرح عقیدہ سفارینیہ
+sharh-al-bayquniyyah | شرح منظومہ بیقونیہ
+sharh-muqaddimat-al-tafsir | شرح مقدمۃ التفسیر
+liqa-al-bab-al-maftuh | لقاء الباب المفتوح
+al-liqa-al-shahri | اللقاء الشہری
+zad-al-da-iyah-ila-allah | زاد الداعیہ الی اللہ
+hukm-tarik-al-salah | حکم تارک الصلاۃ
+al-zawaj | الزواج
+al-manahi-al-lafziyyah | المناہی اللفظیہ
+al-khilaf-bayna-al-ulama | الخلاف بین العلماء
+risalah-fi-al-dima-al-tabi-iyyah | رسالہ فی الدماء الطبیعیہ
+al-diya-al-lami | الضیاء اللامع
+fatawa-nur-ala-al-darb | فتاویٰ نور علی الدرب
+tashil-al-fara-id | تسہیل الفرائض
+fath-rabb-al-bariyyah | فتح رب البریہ
+ahkam-al-udhiyah-wa-al-dhakah | احکام الاضحیہ والذکاۃ
+taqrib-al-tadmuriyyah | تقریب التدمریہ
+al-ibda-fi-kamal-al-shar | الابداع فی کمال الشرع
+sharh-alfiyyat-ibn-malik | شرح الفیہ ابن مالک
+risalah-fi-sujud-al-sahw | رسالہ فی سجود السہو
+risalah-fi-zakat-al-huliyy | رسالہ فی زکاۃ الحلی
+risalah-fi-al-qada-wa-al-qadar | رسالہ فی القضاء والقدر
+al-mudayanah | المداینہ
+al-muntaqa-min-fara-id-al-fawa-id | المنتقیٰ من فرائد الفوائد
+minhaj-ahl-al-sunnah-fi-al-aqidah-wa-al-amal | منہاج اہل السنہ والجماعہ
+al-manhaj-li-murid-al-umrah-wa-al-hajj | المنہج لمرید العمرۃ والحج
+mukhtasar-mughni-al-labib | مختصر مغنی اللبیب
+al-dhikr-al-thamin | الذکر الثمین
+buhuth-fi-al-mash-ala-al-khuffayn | بحوث فی المسح علی الخفین
+al-fatawa-al-dhahabiyyah | الفتاویٰ الذہبیہ
+ta-awun-al-du-at | تعاون الدعاۃ
+
+=== books-ihya
+prompt: امام غزالی کی «احیاء علوم الدین» کی چالیس کتابوں میں سے کوئی ایک بتائیں
+stopwords: کتاب, بیان, آداب, مذمت
+answers:
+the-book-of-knowledge | علم
+repentance | توبہ
+remembrance-of-death | موت کی یاد | ذکرِ موت
+secrets-of-prayer | نماز کے اسرار | نماز
+secrets-of-fasting | روزے کے اسرار | روزہ
+secrets-of-zakah | زکوٰۃ کے اسرار | زکوٰۃ
+secrets-of-hajj | حج کے اسرار | حج
+patience-and-thankfulness | صبر اور شکر | صبر; شکر
+fear-and-hope | خوف اور امید
+purification-and-its-secrets | طہارت کے اسرار | طہارت
+foundations-of-belief | عقائد کے اصول | قواعد العقائد
+manners-of-reciting-the-qur-an | تلاوتِ قرآن کے آداب | تلاوت
+remembrance-and-supplications | اذکار اور دعائیں | ذکر; دعا
+manners-of-eating | کھانے کے آداب | کھانا
+manners-of-marriage | نکاح کے آداب | نکاح
+harms-of-the-tongue | زبان کی آفتیں | زبان
+love-longing-and-contentment | محبت، شوق، انس اور رضا | محبت
+poverty-and-doing-without | فقر اور زہد | زہد
+tawhid-and-trust-in-allah | توحید اور توکل | توکل
+intention-sincerity-and-truth | نیت، صدق اور اخلاص | نیت; اخلاص
+earning-and-livelihood | کمائی کے احکام | کسبِ معاش
+the-lawful-and-the-unlawful | حلال اور حرام
+commanding-good-and-forbidding-evil | نیکی کا حکم اور برائی سے روکنا | امر بالمعروف
+manners-of-travel | سفر کے آداب | سفر
+friendship-and-company | دوستی اور میل جول کے آداب | صحبت
+wonders-of-the-heart | دل کے عجائبات | عجائب القلب
+training-the-self | نفس کی تربیت | ریاضتِ نفس
+anger-hatred-and-envy | غصہ، کینہ اور حسد | غصہ; حسد
+blame-of-the-world | دنیا کی مذمت
+pride-and-self-admiration | تکبر اور خود پسندی | تکبر
+reflection | غور و فکر | تفکر
+status-and-showing-off | جاہ اور ریا | ریا
+living-apart | عزلت | تنہائی
+breaking-the-two-desires | پیٹ اور شرم گاہ کی شہوت | شہوتیں
+wealth-and-miserliness | مال اور بخل کی مذمت | بخل
+watching-and-calling-oneself-to-account | مراقبہ اور محاسبہ | محاسبہ
+manners-of-living-and-the-prophet-s-character | رہن سہن کے آداب اور اخلاقِ نبوی | اخلاقِ نبوت
+self-delusion | غرور کی مذمت | خود فریبی; دھوکا
+listening-and-ecstasy | سماع اور وجد | سماع
+order-of-daily-litanies | اوراد کی ترتیب | اوراد
