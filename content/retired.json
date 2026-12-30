@@ -16280,5 +16280,1665 @@
    }
   ],
   "nearMisses": []
+ },
+ {
+  "id": "arabic-islamic-phrases",
+  "category": "arabic",
+  "prompt": "Name a common Islamic phrase in Arabic",
+  "promptAr": "اذكر عبارة إسلامية شائعة بالعربية",
+  "difficulty": "easy",
+  "status": "draft",
+  "source": "Everyday phrases of dhikr, greeting and prayer.",
+  "note": null,
+  "stopwords": [],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "bismillah",
+    "text": "Bismillah",
+    "textAr": "بسم الله",
+    "level": 1,
+    "aliases": [
+     "Bismillah",
+     "Bismillahir Rahmanir Rahim",
+     "In the name of Allah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "alhamdulillah",
+    "text": "Alhamdulillah",
+    "textAr": "الحمد لله",
+    "level": 1,
+    "aliases": [
+     "Al-hamdu lillah",
+     "Hamdulillah",
+     "Praise be to Allah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "as-salamu-alaykum",
+    "text": "As-salamu 'alaykum",
+    "textAr": "السلام عليكم",
+    "level": 1,
+    "aliases": [
+     "Assalamu alaikum",
+     "Salam alaykum",
+     "Salam",
+     "Salaam",
+     "Peace be upon you"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "in-sha-allah",
+    "text": "In sha' Allah",
+    "textAr": "إن شاء الله",
+    "level": 1,
+    "aliases": [
+     "Inshallah",
+     "Insha Allah",
+     "God willing"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "allahu-akbar",
+    "text": "Allahu akbar",
+    "textAr": "الله أكبر",
+    "level": 1,
+    "aliases": [
+     "Allah hu akbar",
+     "Takbir",
+     "God is great"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "subhan-allah",
+    "text": "Subhan Allah",
+    "textAr": "سبحان الله",
+    "level": 1,
+    "aliases": [
+     "Subhanallah",
+     "Glory be to Allah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "ma-sha-allah",
+    "text": "Ma sha' Allah",
+    "textAr": "ما شاء الله",
+    "level": 1,
+    "aliases": [
+     "Mashallah",
+     "Masha Allah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "astaghfirullah",
+    "text": "Astaghfirullah",
+    "textAr": "أستغفر الله",
+    "level": 1,
+    "aliases": [
+     "Astaghfirullah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "amin",
+    "text": "Amin",
+    "textAr": "آمين",
+    "level": 1,
+    "aliases": [
+     "Ameen",
+     "Aameen",
+     "Amen"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "jazak-allahu-khayran",
+    "text": "Jazak Allahu khayran",
+    "textAr": "جزاك الله خيرًا",
+    "level": 2,
+    "aliases": [
+     "Jazakallah",
+     "Jazakallah khair",
+     "Jazakallahu khairan",
+     "Jazakumullah khayran"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "la-ilaha-illa-allah",
+    "text": "La ilaha illa Allah",
+    "textAr": "لا إله إلا الله",
+    "level": 2,
+    "aliases": [
+     "La ilaha illallah",
+     "Tahlil",
+     "Shahada"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "inna-lillahi-wa-inna-ilayhi-rajiun",
+    "text": "Inna lillahi wa inna ilayhi raji'un",
+    "textAr": "إنا لله وإنا إليه راجعون",
+    "level": 2,
+    "aliases": [
+     "Inna lillahi",
+     "Innalillahi wa inna ilaihi rajiun"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "barak-allahu-fik",
+    "text": "Barak Allahu fik",
+    "textAr": "بارك الله فيك",
+    "level": 2,
+    "aliases": [
+     "Barakallahu feek",
+     "Barakallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "wa-alaykum-al-salam",
+    "text": "Wa 'alaykum al-salam",
+    "textAr": "وعليكم السلام",
+    "level": 2,
+    "aliases": [
+     "Walaikum assalam",
+     "Wa alaikum salam"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "yarhamuk-allah",
+    "text": "Yarhamuk Allah",
+    "textAr": "يرحمك الله",
+    "level": 2,
+    "aliases": [
+     "Yarhamukallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said to someone who sneezes and praises Allah."
+   },
+   {
+    "id": "la-hawla-wa-la-quwwata-illa-billah",
+    "text": "La hawla wa la quwwata illa billah",
+    "textAr": "لا حول ولا قوة إلا بالله",
+    "level": 2,
+    "aliases": [
+     "La hawla wala quwwata illa billah",
+     "Hawqalah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "ramadan-mubarak",
+    "text": "Ramadan Mubarak",
+    "textAr": "رمضان مبارك",
+    "level": 2,
+    "aliases": [
+     "Ramadan Kareem",
+     "Ramadan Karim"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "eid-mubarak",
+    "text": "'Eid Mubarak",
+    "textAr": "عيد مبارك",
+    "level": 2,
+    "aliases": [
+     "Eid Mubarak"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "allahu-alam",
+    "text": "Allahu a'lam",
+    "textAr": "الله أعلم",
+    "level": 2,
+    "aliases": [
+     "Allahu alam",
+     "Allah knows best"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "subhanahu-wa-ta-ala",
+    "text": "Subhanahu wa ta'ala",
+    "textAr": "سبحانه وتعالى",
+    "level": 2,
+    "aliases": [
+     "Subhanahu wa taala",
+     "SWT"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of Allah"
+   },
+   {
+    "id": "ashhadu-anna-muhammadan-rasul-allah",
+    "text": "Ashhadu anna Muhammadan rasul Allah",
+    "textAr": "أشهد أن محمدًا رسول الله",
+    "level": 2,
+    "aliases": [
+     "Ashhadu anna Muhammadar rasulullah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "From the shahadah and the adhan"
+   },
+   {
+    "id": "allahumma-salli-ala-muhammad",
+    "text": "Allahumma salli 'ala Muhammad",
+    "textAr": "اللهم صل على محمد",
+    "level": 2,
+    "aliases": [
+     "Allahumma salli ala Muhammad"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "rabbana-atina-fi-al-dunya-hasanah",
+    "text": "Rabbana atina fi al-dunya hasanah",
+    "textAr": "ربنا آتنا في الدنيا حسنة",
+    "level": 2,
+    "aliases": [
+     "Rabbana atina fid dunya hasanah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Al-Baqarah 2:201"
+   },
+   {
+    "id": "rabbi-zidni-ilma",
+    "text": "Rabbi zidni 'ilma",
+    "textAr": "رب زدني علمًا",
+    "level": 2,
+    "aliases": [
+     "Rabbi zidni ilma"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Ta-Ha 20:114"
+   },
+   {
+    "id": "allahumma-barik",
+    "text": "Allahumma barik",
+    "textAr": "اللهم بارك",
+    "level": 2,
+    "aliases": [
+     "Allahumma barik lahu",
+     "Allahumma baarik"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Asking Allah to bless what one admires"
+   },
+   {
+    "id": "sadaqa-allahu-al-azim",
+    "text": "Sadaqa Allahu al-'azim",
+    "textAr": "صدق الله العظيم",
+    "level": 2,
+    "aliases": [
+     "Sadaqallahul azeem",
+     "Sadaqallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said by many after reciting the Qur'an"
+   },
+   {
+    "id": "la-ilaha-illa-allah-wahdahu-la-sharika-lah",
+    "text": "La ilaha illa Allah wahdahu la sharika lah",
+    "textAr": "لا إله إلا الله وحده لا شريك له",
+    "level": 2,
+    "aliases": [
+     "La ilaha illallahu wahdahu la sharika lah",
+     "Fourth kalimah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "\"There is no god but Allah alone, with no partner\""
+   },
+   {
+    "id": "na-udhu-billah",
+    "text": "Na'udhu billah",
+    "textAr": "نعوذ بالله",
+    "level": 2,
+    "aliases": [
+     "Naudhubillah",
+     "Nauzubillah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "\"We seek refuge with Allah\""
+   },
+   {
+    "id": "subhan-allahi-wa-bihamdihi",
+    "text": "Subhan Allahi wa bihamdihi",
+    "textAr": "سبحان الله وبحمده",
+    "level": 3,
+    "aliases": [
+     "Subhanallahi wa bihamdihi"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "hasbunallahu-wa-nima-al-wakil",
+    "text": "Hasbunallahu wa ni'ma al-wakil",
+    "textAr": "حسبنا الله ونعم الوكيل",
+    "level": 3,
+    "aliases": [
+     "Hasbunallah",
+     "Hasbiyallah",
+     "Hasbunallahu wa nimal wakeel"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "audhu-billahi-min-al-shaytan-al-rajim",
+    "text": "A'udhu billahi min al-shaytan al-rajim",
+    "textAr": "أعوذ بالله من الشيطان الرجيم",
+    "level": 3,
+    "aliases": [
+     "Audhu billah",
+     "Auzubillah",
+     "Ta'awwudh"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "tawakkaltu-ala-allah",
+    "text": "Tawakkaltu 'ala Allah",
+    "textAr": "توكلت على الله",
+    "level": 3,
+    "aliases": [
+     "Tawakkaltu alallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "sallallahu-alayhi-wa-sallam",
+    "text": "Sallallahu 'alayhi wa sallam",
+    "textAr": "صلى الله عليه وسلم",
+    "level": 3,
+    "aliases": [
+     "Sallallahu alaihi wasallam",
+     "Salallahu alayhi wasalam",
+     "SAW"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "radiyallahu-anhu",
+    "text": "Radiyallahu 'anhu",
+    "textAr": "رضي الله عنه",
+    "level": 3,
+    "aliases": [
+     "Radiallahu anhu",
+     "Radiyallahu anha"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "tabarak-allah",
+    "text": "Tabarak Allah",
+    "textAr": "تبارك الله",
+    "level": 3,
+    "aliases": [
+     "Tabarakallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "rabbana-wa-laka-al-hamd",
+    "text": "Rabbana wa laka al-hamd",
+    "textAr": "ربنا ولك الحمد",
+    "level": 3,
+    "aliases": [
+     "Rabbana lakal hamd"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "sami-allahu-liman-hamidah",
+    "text": "Sami' Allahu liman hamidah",
+    "textAr": "سمع الله لمن حمده",
+    "level": 3,
+    "aliases": [
+     "Samiallahu liman hamidah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "wa-iyyakum",
+    "text": "Wa iyyakum",
+    "textAr": "وإياكم",
+    "level": 3,
+    "aliases": [
+     "Wa iyyak",
+     "Waiyyakum"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "The reply to Jazak Allahu khayran"
+   },
+   {
+    "id": "rahimahullah",
+    "text": "Rahimahullah",
+    "textAr": "رحمه الله",
+    "level": 3,
+    "aliases": [
+     "Rahimahu Allah",
+     "Allah yarhamuh",
+     "Rahimahallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of someone who has died"
+   },
+   {
+    "id": "azza-wa-jall",
+    "text": "'Azza wa jall",
+    "textAr": "عز وجل",
+    "level": 3,
+    "aliases": [
+     "Azza wa jal",
+     "Azzawajal"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of Allah"
+   },
+   {
+    "id": "alayhi-al-salam",
+    "text": "'Alayhi al-salam",
+    "textAr": "عليه السلام",
+    "level": 3,
+    "aliases": [
+     "Alayhis salam",
+     "Alaihis salam"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of a prophet or an angel"
+   },
+   {
+    "id": "subhana-rabbiya-al-azim",
+    "text": "Subhana rabbiya al-'azim",
+    "textAr": "سبحان ربي العظيم",
+    "level": 3,
+    "aliases": [
+     "Subhana rabbiyal azim"
+    ],
+    "source": "Check in: Sahih Muslim 772",
+    "note": "Said in ruku'"
+   },
+   {
+    "id": "subhana-rabbiya-al-a-la",
+    "text": "Subhana rabbiya al-a'la",
+    "textAr": "سبحان ربي الأعلى",
+    "level": 3,
+    "aliases": [
+     "Subhana rabbiyal ala"
+    ],
+    "source": "Check in: Sahih Muslim 772",
+    "note": "Said in sujud"
+   },
+   {
+    "id": "subhanaka-allahumma-wa-bihamdik",
+    "text": "Subhanaka Allahumma wa bihamdik",
+    "textAr": "سبحانك اللهم وبحمدك",
+    "level": 3,
+    "aliases": [
+     "Subhanakallahumma wa bihamdika",
+     "Kaffarat al-majlis"
+    ],
+    "source": "sunnah.com/tirmidhi:3433",
+    "note": "Begins the expiation of a gathering (and the opening supplication of the prayer)"
+   },
+   {
+    "id": "la-ilaha-illa-anta-subhanaka-inni-kuntu-min-al-zalimin",
+    "text": "La ilaha illa anta subhanaka inni kuntu min al-zalimin",
+    "textAr": "لا إله إلا أنت سبحانك إني كنت من الظالمين",
+    "level": 3,
+    "aliases": [
+     "Dua of Yunus",
+     "La ilaha illa anta subhanaka"
+    ],
+    "source": "Al-Anbiya' 21:87",
+    "note": "The supplication of Yunus"
+   },
+   {
+    "id": "labbayk-allahumma-labbayk",
+    "text": "Labbayk Allahumma labbayk",
+    "textAr": "لبيك اللهم لبيك",
+    "level": 3,
+    "aliases": [
+     "Labbaik",
+     "Labbayk",
+     "Talbiyah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "The talbiyah of Hajj and 'Umrah"
+   },
+   {
+    "id": "jumu-ah-mubarakah",
+    "text": "Jumu'ah mubarakah",
+    "textAr": "جمعة مباركة",
+    "level": 3,
+    "aliases": [
+     "Jumma mubarak",
+     "Jumuah mubarak"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "A Friday greeting"
+   },
+   {
+    "id": "rahmatullahi-wa-barakatuh",
+    "text": "Rahmatullahi wa barakatuh",
+    "textAr": "ورحمة الله وبركاته",
+    "level": 3,
+    "aliases": [
+     "Wa rahmatullahi wa barakatuh",
+     "Wa rahmatullah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "The fuller end of the greeting"
+   },
+   {
+    "id": "allahumma-inni-as-aluka-al-jannah",
+    "text": "Allahumma inni as'aluka al-jannah",
+    "textAr": "اللهم إني أسألك الجنة",
+    "level": 3,
+    "aliases": [
+     "Allahumma inni asalukal jannah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "\"O Allah, I ask You for Paradise\""
+   },
+   {
+    "id": "allahumma-ajirni-min-al-nar",
+    "text": "Allahumma ajirni min al-nar",
+    "textAr": "اللهم أجرني من النار",
+    "level": 3,
+    "aliases": [
+     "Allahumma ajirni minan nar"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "\"O Allah, save me from the Fire\""
+   },
+   {
+    "id": "fi-amanillah",
+    "text": "Fi amanillah",
+    "textAr": "في أمان الله",
+    "level": 4,
+    "aliases": [
+     "Fi amanillah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "hayya-ala-al-salah",
+    "text": "Hayya 'ala al-salah",
+    "textAr": "حي على الصلاة",
+    "level": 4,
+    "aliases": [
+     "Hayya alas salah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "qad-qamat-al-salah",
+    "text": "Qad qamat al-salah",
+    "textAr": "قد قامت الصلاة",
+    "level": 4,
+    "aliases": [
+     "Qad qamatis salah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": null
+   },
+   {
+    "id": "taqabbal-allahu-minna-wa-minkum",
+    "text": "Taqabbal Allahu minna wa minkum",
+    "textAr": "تقبل الله منا ومنكم",
+    "level": 4,
+    "aliases": [
+     "Taqabbalallahu minna wa minkum"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "The traditional Eid greeting."
+   },
+   {
+    "id": "hayya-ala-al-falah",
+    "text": "Hayya 'ala al-falah",
+    "textAr": "حي على الفلاح",
+    "level": 4,
+    "aliases": [
+     "Hayya alal falah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "From the adhan"
+   },
+   {
+    "id": "al-salatu-khayrun-min-al-nawm",
+    "text": "Al-salatu khayrun min al-nawm",
+    "textAr": "الصلاة خير من النوم",
+    "level": 4,
+    "aliases": [
+     "As-salatu khairum minan naum"
+    ],
+    "source": "Check in: Sunan Abi Dawud 500",
+    "note": "Said in the adhan of Fajr"
+   },
+   {
+    "id": "yahdikumullah-wa-yuslihu-balakum",
+    "text": "Yahdikumullah wa yuslihu balakum",
+    "textAr": "يهديكم الله ويصلح بالكم",
+    "level": 4,
+    "aliases": [
+     "Yahdikumullah"
+    ],
+    "source": "sunnah.com/bukhari:6224",
+    "note": "The sneezer's reply to Yarhamuk Allah"
+   },
+   {
+    "id": "allahu-al-musta-an",
+    "text": "Allahu al-musta'an",
+    "textAr": "الله المستعان",
+    "level": 4,
+    "aliases": [
+     "Allahul mustaan",
+     "Wallahul mustaan"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Yusuf 12:18"
+   },
+   {
+    "id": "shafakallah",
+    "text": "Shafakallah",
+    "textAr": "شفاك الله",
+    "level": 4,
+    "aliases": [
+     "Shafak Allah",
+     "Shafakallahu"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said to someone who is ill"
+   },
+   {
+    "id": "hafizahullah",
+    "text": "Hafizahullah",
+    "textAr": "حفظه الله",
+    "level": 4,
+    "aliases": [
+     "Hafidhahullah",
+     "Hafizahallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of a living scholar"
+   },
+   {
+    "id": "jalla-jalaluh",
+    "text": "Jalla jalaluh",
+    "textAr": "جل جلاله",
+    "level": 4,
+    "aliases": [
+     "Jalla jalaluhu"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of Allah"
+   },
+   {
+    "id": "ahlan-wa-sahlan",
+    "text": "Ahlan wa sahlan",
+    "textAr": "أهلا وسهلا",
+    "level": 4,
+    "aliases": [
+     "Ahlan",
+     "Marhaba",
+     "Marhaban"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "A welcome"
+   },
+   {
+    "id": "kull-am-wa-antum-bi-khayr",
+    "text": "Kull 'am wa antum bi-khayr",
+    "textAr": "كل عام وأنتم بخير",
+    "level": 4,
+    "aliases": [
+     "Kullu am wa antum bikhair"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "An 'Eid greeting"
+   },
+   {
+    "id": "rabbi-ighfir-li",
+    "text": "Rabbi ighfir li",
+    "textAr": "رب اغفر لي",
+    "level": 4,
+    "aliases": [
+     "Rabbighfirli",
+     "Rabbi ighfirli"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "\"My Lord, forgive me\", said between the two prostrations"
+   },
+   {
+    "id": "ghufranak",
+    "text": "Ghufranak",
+    "textAr": "غفرانك",
+    "level": 4,
+    "aliases": [
+     "Ghufranaka"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said on leaving the toilet"
+   },
+   {
+    "id": "ma-adh-allah",
+    "text": "Ma'adh Allah",
+    "textAr": "معاذ الله",
+    "level": 4,
+    "aliases": [
+     "Maazallah",
+     "Maadhallah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "\"Allah forbid\""
+   },
+   {
+    "id": "karrama-allahu-wajhah",
+    "text": "Karrama Allahu wajhah",
+    "textAr": "كرم الله وجهه",
+    "level": 4,
+    "aliases": [
+     "Karramallahu wajhah"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of 'Ali"
+   },
+   {
+    "id": "la-ba-sa-tahurun-in-sha-allah",
+    "text": "La ba'sa tahurun in sha' Allah",
+    "textAr": "لا بأس طهور إن شاء الله",
+    "level": 5,
+    "aliases": [
+     "La bas tahurun inshallah"
+    ],
+    "source": "sunnah.com/bukhari:3616",
+    "note": "Said when visiting the sick"
+   },
+   {
+    "id": "ya-muqallib-al-qulub-thabbit-qalbi-ala-dinik",
+    "text": "Ya muqallib al-qulub thabbit qalbi 'ala dinik",
+    "textAr": "يا مقلب القلوب ثبت قلبي على دينك",
+    "level": 5,
+    "aliases": [
+     "Ya muqallibal qulub"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "sunnah.com/tirmidhi:2140"
+   },
+   {
+    "id": "ahsan-allahu-aza-akum",
+    "text": "Ahsan Allahu 'aza'akum",
+    "textAr": "أحسن الله عزاءكم",
+    "level": 5,
+    "aliases": [
+     "Ahsanallahu azaakum"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "A condolence"
+   },
+   {
+    "id": "quddisa-sirruh",
+    "text": "Quddisa sirruh",
+    "textAr": "قدس سره",
+    "level": 5,
+    "aliases": [
+     "Quddisa sirruhu"
+    ],
+    "source": "Everyday phrases of dhikr, greeting and prayer.",
+    "note": "Said after the name of a saintly scholar who has died"
+   },
+   {
+    "id": "subbuhun-quddus",
+    "text": "Subbuhun quddus",
+    "textAr": "سبوح قدوس",
+    "level": 6,
+    "aliases": [
+     "Subbuhun quddusun",
+     "Subbuh quddus",
+     "Subbuhun quddusun rabbul mala'ikati war-ruh"
+    ],
+    "source": "Sahih Muslim 487",
+    "note": "Said in ruku' and sujud: \"Subbuhun quddusun, rabb al-mala'ikati wa al-ruh\""
+   }
+  ],
+  "nearMisses": []
+ },
+ {
+  "id": "hadith-shamail-chapters",
+  "category": "hadith",
+  "prompt": "Name a chapter of al-Tirmidhi's al-Shama'il al-Muhammadiyyah, the book on the Prophet's ﷺ looks and ways (like his hair, his ring or his laughter)",
+  "promptAr": "اذكر بابًا من أبواب الشمائل المحمدية للترمذي (مثل شعره أو خاتمه أو ضحكه ﷺ)",
+  "difficulty": "hard",
+  "status": "draft",
+  "source": "Al-Tirmidhi, al-Shama'il al-Muhammadiyyah, chapters as numbered on sunnah.com/shamail (56 chapters and 8b, read 25 December 2026); each answer gives its chapter there.",
+  "note": "The subject of the chapter is enough (\"his hair\", \"his ring\"). Chapters 8b and 52 share one title (his way of living) and count once.",
+  "stopwords": [
+   "bab",
+   "chapter",
+   "the",
+   "his",
+   "of",
+   "prophet",
+   "rasulullah",
+   "messenger",
+   "al",
+   "ma",
+   "ja",
+   "fi",
+   "باب",
+   "ما",
+   "جاء",
+   "في",
+   "رسول",
+   "الله"
+  ],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "shamail-3",
+    "text": "His hair",
+    "textAr": "شعر رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Hair",
+     "Sha'r",
+     "Shar",
+     "The hair of the Prophet"
+    ],
+    "source": "sunnah.com/shamail/3",
+    "note": "Chapter 3"
+   },
+   {
+    "id": "shamail-11",
+    "text": "His ring",
+    "textAr": "خاتم رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Ring",
+     "Khatam",
+     "Signet ring"
+    ],
+    "source": "sunnah.com/shamail/11",
+    "note": "Chapter 11"
+   },
+   {
+    "id": "shamail-13",
+    "text": "His sword",
+    "textAr": "سيف رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Sword",
+     "Sayf",
+     "Saif"
+    ],
+    "source": "sunnah.com/shamail/13",
+    "note": "Chapter 13"
+   },
+   {
+    "id": "shamail-1",
+    "text": "His appearance (khalq)",
+    "textAr": "صفة خلق رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Appearance",
+     "Features",
+     "Physical description",
+     "Description of the Prophet",
+     "Khalq",
+     "Noble features"
+    ],
+    "source": "sunnah.com/shamail/1",
+    "note": "Chapter 1"
+   },
+   {
+    "id": "shamail-48",
+    "text": "His character (khuluq)",
+    "textAr": "أخلاق رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Character",
+     "Manners",
+     "Akhlaq",
+     "Khuluq",
+     "Noble character"
+    ],
+    "source": "sunnah.com/shamail/48",
+    "note": "Chapter 48"
+   },
+   {
+    "id": "shamail-8",
+    "text": "His clothes",
+    "textAr": "لباس رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Clothes",
+     "Clothing",
+     "Dress",
+     "Libas"
+    ],
+    "source": "sunnah.com/shamail/8",
+    "note": "Chapter 8"
+   },
+   {
+    "id": "shamail-23",
+    "text": "His eating",
+    "textAr": "أكل رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Eating",
+     "How he ate",
+     "Akl"
+    ],
+    "source": "sunnah.com/shamail/23",
+    "note": "Chapter 23"
+   },
+   {
+    "id": "shamail-51",
+    "text": "His names",
+    "textAr": "أسماء رسول الله ﷺ",
+    "level": 1,
+    "aliases": [
+     "Names",
+     "Asma'",
+     "Names of the Prophet"
+    ],
+    "source": "sunnah.com/shamail/51",
+    "note": "Chapter 51"
+   },
+   {
+    "id": "shamail-2",
+    "text": "The seal of prophethood",
+    "textAr": "خاتم النبوة",
+    "level": 2,
+    "aliases": [
+     "Seal of prophethood",
+     "Khatam al-nubuwwah",
+     "Khatam an-nubuwwa",
+     "Seal of nubuwwah"
+    ],
+    "source": "sunnah.com/shamail/2",
+    "note": "Chapter 2"
+   },
+   {
+    "id": "shamail-34",
+    "text": "His laughter",
+    "textAr": "ضحك رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Laughter",
+     "Laughing",
+     "Smiling",
+     "Dahik"
+    ],
+    "source": "sunnah.com/shamail/34",
+    "note": "Chapter 34"
+   },
+   {
+    "id": "shamail-35",
+    "text": "His joking",
+    "textAr": "مزاح رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Joking",
+     "Jokes",
+     "Jesting",
+     "Humour",
+     "Mizah",
+     "Muzah"
+    ],
+    "source": "sunnah.com/shamail/35",
+    "note": "Chapter 35"
+   },
+   {
+    "id": "shamail-39",
+    "text": "His sleep",
+    "textAr": "نوم رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Sleep",
+     "Sleeping",
+     "Nawm"
+    ],
+    "source": "sunnah.com/shamail/39",
+    "note": "Chapter 39"
+   },
+   {
+    "id": "shamail-40",
+    "text": "His worship",
+    "textAr": "عبادة النبي ﷺ",
+    "level": 2,
+    "aliases": [
+     "Worship",
+     "Devotion",
+     "Ibadah"
+    ],
+    "source": "sunnah.com/shamail/40",
+    "note": "Chapter 40"
+   },
+   {
+    "id": "shamail-47",
+    "text": "His humility",
+    "textAr": "تواضع رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Humility",
+     "Humbleness",
+     "Tawadu'"
+    ],
+    "source": "sunnah.com/shamail/47",
+    "note": "Chapter 47"
+   },
+   {
+    "id": "shamail-54",
+    "text": "His death",
+    "textAr": "وفاة رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Death",
+     "Passing away",
+     "Wafat"
+    ],
+    "source": "sunnah.com/shamail/54",
+    "note": "Chapter 54"
+   },
+   {
+    "id": "shamail-10",
+    "text": "His sandals",
+    "textAr": "نعل رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Sandals",
+     "Shoes",
+     "Na'l",
+     "Nal",
+     "Footwear"
+    ],
+    "source": "sunnah.com/shamail/10",
+    "note": "Chapter 10"
+   },
+   {
+    "id": "shamail-16",
+    "text": "His turban",
+    "textAr": "عمامة رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Turban",
+     "Imamah",
+     "Amamah"
+    ],
+    "source": "sunnah.com/shamail/16",
+    "note": "Chapter 16"
+   },
+   {
+    "id": "shamail-7",
+    "text": "His kohl",
+    "textAr": "كحل رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Kohl",
+     "Kuhl",
+     "Surma",
+     "Antimony"
+    ],
+    "source": "sunnah.com/shamail/7",
+    "note": "Chapter 7"
+   },
+   {
+    "id": "shamail-43",
+    "text": "His fasting",
+    "textAr": "صوم رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Fasting",
+     "Sawm",
+     "Siyam"
+    ],
+    "source": "sunnah.com/shamail/43",
+    "note": "Chapter 43"
+   },
+   {
+    "id": "shamail-32",
+    "text": "His perfume",
+    "textAr": "تعطر رسول الله ﷺ",
+    "level": 2,
+    "aliases": [
+     "Perfume",
+     "Scent",
+     "'Itr",
+     "Itr",
+     "Fragrance"
+    ],
+    "source": "sunnah.com/shamail/32",
+    "note": "Chapter 32"
+   },
+   {
+    "id": "shamail-33",
+    "text": "His speech",
+    "textAr": "كلام رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Speech",
+     "How he spoke",
+     "Kalam",
+     "Way of speaking"
+    ],
+    "source": "sunnah.com/shamail/33",
+    "note": "Chapter 33"
+   },
+   {
+    "id": "shamail-44",
+    "text": "His recitation",
+    "textAr": "قراءة رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Recitation",
+     "Recital",
+     "Qira'ah",
+     "Reading the Qur'an"
+    ],
+    "source": "sunnah.com/shamail/44",
+    "note": "Chapter 44"
+   },
+   {
+    "id": "shamail-45",
+    "text": "His weeping",
+    "textAr": "بكاء رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Weeping",
+     "Crying",
+     "Tears",
+     "Buka'"
+    ],
+    "source": "sunnah.com/shamail/45",
+    "note": "Chapter 45"
+   },
+   {
+    "id": "shamail-49",
+    "text": "His modesty",
+    "textAr": "حياء رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Modesty",
+     "Shyness",
+     "Haya'"
+    ],
+    "source": "sunnah.com/shamail/49",
+    "note": "Chapter 49"
+   },
+   {
+    "id": "shamail-50",
+    "text": "His cupping",
+    "textAr": "حجامة رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Cupping",
+     "Hijamah",
+     "Hijama"
+    ],
+    "source": "sunnah.com/shamail/50",
+    "note": "Chapter 50"
+   },
+   {
+    "id": "shamail-53",
+    "text": "His age",
+    "textAr": "سن رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Age",
+     "How old he was",
+     "Sinn"
+    ],
+    "source": "sunnah.com/shamail/53",
+    "note": "Chapter 53"
+   },
+   {
+    "id": "shamail-24",
+    "text": "His bread",
+    "textAr": "خبز رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Bread",
+     "Khubz"
+    ],
+    "source": "sunnah.com/shamail/24",
+    "note": "Chapter 24"
+   },
+   {
+    "id": "shamail-29",
+    "text": "His fruit",
+    "textAr": "فاكهة رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Fruit",
+     "Fruits",
+     "Fakihah"
+    ],
+    "source": "sunnah.com/shamail/29",
+    "note": "Chapter 29"
+   },
+   {
+    "id": "shamail-56",
+    "text": "Seeing him in a dream",
+    "textAr": "رؤية رسول الله ﷺ في المنام",
+    "level": 3,
+    "aliases": [
+     "Dream",
+     "Seeing the Prophet in a dream",
+     "Ru'yah"
+    ],
+    "source": "sunnah.com/shamail/56",
+    "note": "Chapter 56"
+   },
+   {
+    "id": "shamail-14",
+    "text": "His armour",
+    "textAr": "درع رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Armour",
+     "Armor",
+     "Coat of mail",
+     "Dir'"
+    ],
+    "source": "sunnah.com/shamail/14",
+    "note": "Chapter 14"
+   },
+   {
+    "id": "shamail-15",
+    "text": "His helmet",
+    "textAr": "مغفر رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Helmet",
+     "Mighfar"
+    ],
+    "source": "sunnah.com/shamail/15",
+    "note": "Chapter 15"
+   },
+   {
+    "id": "shamail-5",
+    "text": "His grey hair",
+    "textAr": "شيب رسول الله ﷺ",
+    "level": 3,
+    "aliases": [
+     "Grey hair",
+     "Gray hair",
+     "White hair",
+     "Shayb"
+    ],
+    "source": "sunnah.com/shamail/5",
+    "note": "Chapter 5"
+   },
+   {
+    "id": "shamail-38",
+    "text": "The hadith of Umm Zar'",
+    "textAr": "حديث أم زرع",
+    "level": 3,
+    "aliases": [
+     "Umm Zar'",
+     "Umm Zar",
+     "Umm Zara"
+    ],
+    "source": "sunnah.com/shamail/38",
+    "note": "Chapter 38"
+   },
+   {
+    "id": "shamail-4",
+    "text": "Combing his hair",
+    "textAr": "ترجل رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Combing",
+     "Combing the hair",
+     "Tarajjul",
+     "Grooming"
+    ],
+    "source": "sunnah.com/shamail/4",
+    "note": "Chapter 4"
+   },
+   {
+    "id": "shamail-6",
+    "text": "His dye",
+    "textAr": "خضاب رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Dye",
+     "Dyeing",
+     "Hair dye",
+     "Khidab",
+     "Henna"
+    ],
+    "source": "sunnah.com/shamail/6",
+    "note": "Chapter 6"
+   },
+   {
+    "id": "shamail-9",
+    "text": "His leather socks",
+    "textAr": "خف رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Khuff",
+     "Khuffs",
+     "Leather socks",
+     "Leather slippers"
+    ],
+    "source": "sunnah.com/shamail/9",
+    "note": "Chapter 9"
+   },
+   {
+    "id": "shamail-12",
+    "text": "Wearing the ring on his right hand",
+    "textAr": "تختم رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Wearing the ring",
+     "Takhattum",
+     "Ring on the right hand"
+    ],
+    "source": "sunnah.com/shamail/12",
+    "note": "Chapter 12"
+   },
+   {
+    "id": "shamail-17",
+    "text": "His lower garment",
+    "textAr": "إزار رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Izar",
+     "Lower garment",
+     "Lungi",
+     "Waist wrap"
+    ],
+    "source": "sunnah.com/shamail/17",
+    "note": "Chapter 17"
+   },
+   {
+    "id": "shamail-18",
+    "text": "His walk",
+    "textAr": "مشية رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Walk",
+     "Walking",
+     "Gait",
+     "Mishyah"
+    ],
+    "source": "sunnah.com/shamail/18",
+    "note": "Chapter 18"
+   },
+   {
+    "id": "shamail-20",
+    "text": "His sitting",
+    "textAr": "جلسة رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Sitting",
+     "How he sat",
+     "Jilsah"
+    ],
+    "source": "sunnah.com/shamail/20",
+    "note": "Chapter 20"
+   },
+   {
+    "id": "shamail-28",
+    "text": "His cup",
+    "textAr": "قدح رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Cup",
+     "Drinking cup",
+     "Qadah"
+    ],
+    "source": "sunnah.com/shamail/28",
+    "note": "Chapter 28"
+   },
+   {
+    "id": "shamail-30",
+    "text": "His drinks",
+    "textAr": "شراب رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Drinks",
+     "What he drank",
+     "Sharab"
+    ],
+    "source": "sunnah.com/shamail/30",
+    "note": "Chapter 30"
+   },
+   {
+    "id": "shamail-36",
+    "text": "His words on poetry",
+    "textAr": "كلام رسول الله ﷺ في الشعر",
+    "level": 4,
+    "aliases": [
+     "Poetry",
+     "Poems",
+     "Shi'r"
+    ],
+    "source": "sunnah.com/shamail/36",
+    "note": "Chapter 36"
+   },
+   {
+    "id": "shamail-41",
+    "text": "The Duha prayer",
+    "textAr": "صلاة الضحى",
+    "level": 4,
+    "aliases": [
+     "Duha",
+     "Salat al-Duha",
+     "Chasht",
+     "Forenoon prayer"
+    ],
+    "source": "sunnah.com/shamail/41",
+    "note": "Chapter 41"
+   },
+   {
+    "id": "shamail-46",
+    "text": "His bed",
+    "textAr": "فراش رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Bed",
+     "Bedding",
+     "Mattress",
+     "Firash"
+    ],
+    "source": "sunnah.com/shamail/46",
+    "note": "Chapter 46"
+   },
+   {
+    "id": "shamail-52",
+    "text": "His way of living",
+    "textAr": "عيش رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Way of living",
+     "Standard of living",
+     "Living",
+     "'Aysh",
+     "Livelihood"
+    ],
+    "source": "sunnah.com/shamail/52",
+    "note": "Chapters 8b and 52"
+   },
+   {
+    "id": "shamail-55",
+    "text": "His legacy",
+    "textAr": "ميراث رسول الله ﷺ",
+    "level": 4,
+    "aliases": [
+     "Legacy",
+     "Inheritance",
+     "What he left",
+     "Mirath"
+    ],
+    "source": "sunnah.com/shamail/55",
+    "note": "Chapter 55"
+   },
+   {
+    "id": "shamail-19",
+    "text": "Covering his head (qina')",
+    "textAr": "تقنع رسول الله ﷺ",
+    "level": 5,
+    "aliases": [
+     "Qina'",
+     "Qina",
+     "Taqannu'",
+     "Head cover",
+     "Covering the head"
+    ],
+    "source": "sunnah.com/shamail/19",
+    "note": "Chapter 19"
+   },
+   {
+    "id": "shamail-21",
+    "text": "His pillow",
+    "textAr": "تكأة رسول الله ﷺ",
+    "level": 5,
+    "aliases": [
+     "Pillow",
+     "Cushion",
+     "Tuka'ah"
+    ],
+    "source": "sunnah.com/shamail/21",
+    "note": "Chapter 21"
+   },
+   {
+    "id": "shamail-25",
+    "text": "What he ate with bread (idam)",
+    "textAr": "إدام رسول الله ﷺ",
+    "level": 5,
+    "aliases": [
+     "Idam",
+     "Condiments",
+     "What he ate with bread"
+    ],
+    "source": "sunnah.com/shamail/25",
+    "note": "Chapter 25"
+   },
+   {
+    "id": "shamail-27",
+    "text": "His words before and after eating",
+    "textAr": "قول رسول الله ﷺ قبل الطعام وبعد الفراغ منه",
+    "level": 5,
+    "aliases": [
+     "Words before eating",
+     "Dua before eating",
+     "Saying before and after food"
+    ],
+    "source": "sunnah.com/shamail/27",
+    "note": "Chapter 27"
+   },
+   {
+    "id": "shamail-31",
+    "text": "How he drank",
+    "textAr": "شرب رسول الله ﷺ",
+    "level": 5,
+    "aliases": [
+     "How he drank",
+     "Drinking",
+     "Manner of drinking"
+    ],
+    "source": "sunnah.com/shamail/31",
+    "note": "Chapter 31"
+   },
+   {
+    "id": "shamail-37",
+    "text": "His talk at night (samar)",
+    "textAr": "كلام رسول الله ﷺ في السمر",
+    "level": 5,
+    "aliases": [
+     "Samar",
+     "Night talk",
+     "Storytelling at night"
+    ],
+    "source": "sunnah.com/shamail/37",
+    "note": "Chapter 37"
+   },
+   {
+    "id": "shamail-42",
+    "text": "Voluntary prayer at home",
+    "textAr": "صلاة التطوع في البيت",
+    "level": 5,
+    "aliases": [
+     "Nafl at home",
+     "Voluntary prayer at home",
+     "Nawafil at home"
+    ],
+    "source": "sunnah.com/shamail/42",
+    "note": "Chapter 42"
+   },
+   {
+    "id": "shamail-22",
+    "text": "Leaning on something other than a pillow",
+    "textAr": "اتكاء رسول الله ﷺ",
+    "level": 6,
+    "aliases": [
+     "Leaning",
+     "Ittika'"
+    ],
+    "source": "sunnah.com/shamail/22",
+    "note": "Chapter 22"
+   },
+   {
+    "id": "shamail-26",
+    "text": "Wudu at mealtimes",
+    "textAr": "وضوء رسول الله ﷺ عند الطعام",
+    "level": 6,
+    "aliases": [
+     "Wudu at eating",
+     "Washing hands before food",
+     "Wudu before food"
+    ],
+    "source": "sunnah.com/shamail/26",
+    "note": "Chapter 26"
+   }
+  ],
+  "nearMisses": []
  }
 ]
