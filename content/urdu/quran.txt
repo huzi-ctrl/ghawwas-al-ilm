@@ -272,33 +272,33 @@ prompt: تجوید یعنی قرآن پڑھنے کے فن کا کوئی قاعد
 answers:
 idgham | ادغام
 ikhfa | اخفاء | اخفا
-iqlab | اقلاب
+iqlab | اقلاب | قلب
 izhar | اظہار
 ghunnah | غنہ
 qalqalah | قلقلہ
 madd | مد
 tafkhim | تفخیم | پر پڑھنا
 tarqiq | ترقیق | باریک پڑھنا
-makharij | مخارج | مخارج حروف
-sifat-al-huruf | صفات حروف | صفات
-madd-tabi-i | مد طبعی | مد اصلی
-madd-muttasil | مد متصل
-madd-munfasil | مد منفصل
+makharij | مخارج | مخارج حروف; مخرج
+sifat-al-huruf | صفاتِ حروف | صفات
+madd-tabi-i | مد طبعی | مد اصلی; مد ذاتی
+madd-muttasil | مد متصل | مد واجب
+madd-munfasil | مد منفصل | مد جائز
 madd-lazim | مد لازم
-madd-arid-lil-sukun | مد عارض | مد عارض وقفی
+madd-arid-lil-sukun | مد عارض | مد عارض وقفی; مد وقفی
 madd-badal | مد بدل | بدل
 madd-silah | مد صلہ | صلہ
 madd-al-lin | مد لین | لین
 waqf | وقف | ٹھہرنا
 ibtida | ابتدا | ابتداء
 sakt | سکتہ | سکت
-lam-shamsiyyah | لام شمسی | شمسی
-lam-qamariyyah | لام قمری | قمری
-lahn | لحن | قراءت کی غلطی
-lahn-jaliyy | لحن جلی | کھلی غلطی
-idgham-shafawi | ادغام شفوی
-ikhfa-shafawi | اخفاء شفوی | اخفائے شفوی
-izhar-shafawi | اظہار شفوی
+lam-shamsiyyah | لام شمسی | شمسی; حروف شمسیہ
+lam-qamariyyah | لام قمری | قمری; حروف قمریہ
+lahn | لحن | قراءت کی غلطی; لحن خفی
+lahn-jaliyy | لحنِ جلی | کھلی غلطی
+idgham-shafawi | ادغامِ شفوی
+ikhfa-shafawi | اخفائے شفوی | اخفاء شفوی
+izhar-shafawi | اظہارِ شفوی
 imalah | امالہ
 ishmam | اشمام
 rawm | روم
@@ -313,9 +313,9 @@ tafashshi | تفشی
 istitalah | استطالت
 takrir | تکریر | تکرار
 tartil | ترتیل
-izhar-halqi | اظہارِ حلقی
+izhar-halqi | اظہارِ حلقی | اظہار حقیقی
 ikhfa-haqiqi | اخفائے حقیقی
-idgham-bi-ghunnah | ادغام مع الغنہ
+idgham-bi-ghunnah | ادغام مع الغنہ | ادغام بالغنہ
 idgham-bila-ghunnah | ادغام بلا غنہ
 nun-sakinah | نون ساکن
 mim-sakinah | میم ساکن
@@ -324,7 +324,7 @@ qalqalah-sughra | قلقلہ صغریٰ
 madd-iwad | مدِ عوض
 harakah | حرکت
 shiddah | شدت
-rakhawah | رخاوت
+rakhawah | رخاوت | رخوت
 infitah | انفتاح
 hadr | حدر
 tadwir | تدویر
@@ -333,7 +333,7 @@ al-halq | حلق
 al-khayshum | خیشوم
 hamzat-al-wasl | ہمزۂ وصل
 waqf-lazim | وقفِ لازم
-idgham-mutamathilayn | ادغامِ متماثلین
+idgham-mutamathilayn | ادغامِ متماثلین | ادغام مثلین
 idgham-mutajanisayn | ادغامِ متجانسین
 idgham-mutaqaribayn | ادغامِ متقاربین
 izhar-mutlaq | اظہارِ مطلق
@@ -344,7 +344,7 @@ ismat | اصمات
 inhiraf | انحراف
 naql | نقل
 near:
-Tarannum | ترنم; مقام; مقامات | یہ قاری کا سُر ہے، تجوید کا قاعدہ نہیں۔
+Tarannum | ترنم; مقام; مقامات | یہ خوش آوازی کا انداز ہے، تجوید کا قاعدہ نہیں۔
 
 === quran-names-of-the-quran
 prompt: قرآن نے خود کو جن ناموں یا صفات سے یاد کیا ہے، ان میں سے کوئی ایک بتائیں

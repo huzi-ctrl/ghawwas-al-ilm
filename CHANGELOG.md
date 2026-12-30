@@ -1,5 +1,17 @@
 # Changelog
 
+## 30 December 2026: the Urdu of the tajwid question, and real sources for eleven answers
+
+**Merge after #69, and not on 30 December (UK time):** `quran-tajwid` is in that day's dive. No answer, level or dive changed.
+
+- Eleven answers said "Verified by Claude (for the owners)" in the note players see. That is gone (an owner's call), and each now has a
+  source that was opened and read. Notes that said more than their source were reworded (Mawsim, Dars-e-Tirmidhi, Lahn, Raad al-Kurdi,
+  Abdul Rahman al-Ossi, Abdulwadud Haneef).
+- The Urdu of `quran-tajwid` was checked against Urdu tajwid books (*Jamal al-Qur'an*, *Mu'allim al-Tajwid*, *Kamal al-Furqan*).
+  ادغام بالغنہ (with ghunnah) was taken for the idgham *without* ghunnah; it now counts for the right one. Twelve more names used in those
+  books are accepted, and fourteen Urdu notes are clearer. *Waqf lazim* now says why the stop is needed, in English too.
+- ? Not found in the pages read, so left as they were: مد بدل، مد صلہ، مدِ عوض، مدِ فرق، قلقلہ کبریٰ، قلقلہ صغریٰ، نقل.
+
 ## 30 December 2026: Lahn jaliyy to level 2
 
 - In "Name a rule or term of tajwid" (`quran-tajwid`), *Lahn jaliyy* is now a listed answer at level 2 (an owner's call). The answer checker had
