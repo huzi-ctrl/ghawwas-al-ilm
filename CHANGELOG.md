@@ -1,5 +1,13 @@
 # Changelog
 
+## 31 December 2026: 18 saved answers rejected that no longer fit their questions
+
+- Migration `0011_reject_outdated_answers.sql` rejects answers the checker had accepted before the broad questions were made clearer
+  (an owner's decision). Hadith: 'Ata' ibn Yasar, 'A'ishah, Ibn Mas'ud, Abu Hanifah. Persia: al-Shafi'i, Abu Hanifah, al-Quduri. Science:
+  al-Suyuti, Ibn Taymiyyah. Served the Prophet ﷺ: Mus'ab, Ibn 'Abbas, Ka'b ibn Malik, Mariyah, Thuwaybah. Books: al-Fiqh al-Muyassar, The
+  Ideal Muslim, "al-Nasikh wal-Mansukh". Subcontinent: Mufti Menk. No code changes; a reviewer can reopen any of them.
+- **Deploy on 31 December or later:** the science question is in the dive of 30 December.
+
 ## 30 December 2026: Lahn jaliyy to level 2
 
 - In "Name a rule or term of tajwid" (`quran-tajwid`), *Lahn jaliyy* is now a listed answer at level 2 (an owner's call). The answer checker had
