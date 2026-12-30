@@ -1,8 +1,15 @@
 # Changelog
 
+## 30 December 2026: the animals question retired, Donkeys added
+
+- `quran-animals` ("Name an animal mentioned in the Qur'an") is no longer asked (an owner's call): too few of its answers are rare.
+  509 questions are in play with #69. Past dives that used it still show their results. It was next due on 30 January, so no normal dive
+  before 7 January changes; the later days are dealt again without it (`npm run schedule`).
+- `quran-creation-signs` ("Name something in the natural world…") has *Donkeys* at level 1 (an owner's call; Qur'an 16:8). It had counted as Mule.
+
 ## 30 December 2026: wrong Urdu words that counted as right answers
 
-**Merge after #69, and not on 30 December (UK time).** No answer, level or dive changed.
+**Merge after #69, and not on 30 December (UK time).**
 
 - The Urdu of the other questions was checked, and 45 wrong Urdu forms were removed (an owner's call). Most came from translating an English
   word on its own: the "calf" of the leg had become بچھڑا (the animal), and "Drinking", a good manner, also took شراب پینا (drinking alcohol).

@@ -1,64 +1,6 @@
 # Ghawwas al-Ilm question bank: Qur'an (القرآن)
 # Format: see content/README.md
 
-=== quran-animals
-prompt: Name an animal mentioned in the Qur'an
-ar: اذكر حيوانًا ورد ذكره في القرآن
-difficulty: medium
-source: Verse references are given for each accepted animal.
-stopwords: a, an
-answers:
-level: 1
-Cow | بقرة | Cows; Heifer; Baqarah; Cattle |  | Qur'an 2:67
-Elephant | فيل | Elephants; Fil; Feel |  | Qur'an 105:1
-Ant | نملة | Ants; Naml; Namla; نمل |  | Qur'an 27:18
-Bee | نحل | Bees; Honeybee; Honey bee; Nahl |  | Qur'an 16:68
-Spider | عنكبوت | Spiders; Ankabut |  | Qur'an 29:41
-level: 2
-Camel | إبل | Camels; She-camel; She camel; Naqah; Naqa; Jamal; Ibil; ناقة; جمل |  | Qur'an 88:17; 7:73; 7:40
-Dog | كلب | Dogs; Kalb |  | Qur'an 18:18; 7:176
-Whale / large fish | حوت | Whale; Fish; Big fish; Large fish; Hut; Hoot | The fish (al-hut) that swallowed Yunus, and Musa's fish at the junction of the two seas. | Qur'an 37:142; 18:61
-Birds | طير | Bird; Tayr; Ababil; Ababeel; Ababil birds |  | Qur'an 67:19; 105:3
-Pig | خنزير | Pigs; Swine; Pork; Khinzir; Hog |  | Qur'an 2:173; 5:60
-Hoopoe | هدهد | Hudhud; Hud-hud; Hoopoe bird |  | Qur'an 27:20
-Calf | عجل | Golden calf; Ijl; Calves |  | Qur'an 2:51; 11:69
-Livestock (an'am) | أنعام | Livestock; Cattle and sheep; An'am; Grazing livestock | Camels, cattle, sheep and goats together | Qur'an 6:142; 16:5
-level: 3
-Snake | حية | Snakes; Serpent; Hayyah; Thuban; Thu'ban; ثعبان |  | Qur'an 20:20; 7:107
-Horse | خيل | Horses; Khayl; Khail; Steed; Steeds |  | Qur'an 16:8; 3:14
-Donkey | حمار | Donkeys; Ass; Himar; Hamir |  | Qur'an 62:5; 2:259; 31:19
-Monkey / ape | قردة | Monkey; Monkeys; Ape; Apes; Qird; Qiradah |  | Qur'an 2:65; 7:166
-Wolf | ذئب | Wolves; Dhib; Dhi'b; Zeeb |  | Qur'an 12:13-17
-Raven / crow | غراب | Raven; Crow; Ghurab; Ghuraab |  | Qur'an 5:31
-Sheep | ضأن | Ewe; Ewes; Ghanam; Da'n; Naja; نعجة; غنم |  | Qur'an 6:143; 20:18; 38:23
-Quail | سلوى | Quails; Salwa |  | Qur'an 2:57; 7:160; 20:80
-Moth | فراش | Moths; Butterfly; Butterflies; Farash |  | Qur'an 101:4
-level: 4
-Mule | بغال | Mules; Bighal; Baghl |  | Qur'an 16:8
-Fly | ذباب | Flies; Housefly; Dhubab; Zubab |  | Qur'an 22:73
-Mosquito / gnat | بعوضة | Mosquito; Mosquitoes; Gnat; Gnats; Baudah; Ba'udah |  | Qur'an 2:26
-Locust | جراد | Locusts; Jarad |  | Qur'an 7:133; 54:7
-Frog | ضفادع | Frogs; Dafadi; Difda |  | Qur'an 7:133
-Goat | معز | Goats; Maz; Ma'z |  | Qur'an 6:143
-Wild beasts (wuhush) | وحوش | Wild beasts; Wild animals; Wuhush | Gathered together on the Last Day | Qur'an 81:5
-Lion | قسورة | Lions; Qaswarah; Qaswara | Many exegetes read qaswarah as 'lion'; others understand it as hunters or archers. | Qur'an 74:51
-Game animals (sayd) | الصيد | Sayd; Game; Hunted animals; Prey | Forbidden to hunt in ihram | Qur'an 5:95
-The Beast of the earth (dabbah) | دابة من الأرض تكلمهم | The Beast; Dabbah; Beast of the Last Days | It speaks to people near the Hour | Qur'an 27:82
-level: 5
-Lice | قمل | Louse; Qummal; Vermin |  | Qur'an 7:133
-Termite / woodworm | دابة الأرض | Termite; Termites; Woodworm; Dabbat al-Ard | The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm. | Qur'an 34:14
-Trained hunting animals (al-jawarih) | الجوارح | Jawarih; Birds of prey; Hunting animals |  | Qur'an 5:4
-Sacrificial animals (hady and budn) | الهدي والبدن | Hady; Budn; Sacrificial camels; Garlanded animals | Brought to the Ka'bah as offerings | Qur'an 22:36
-level: 6
-Beast of prey (sabu') | سبع | Beast of prey; Predator; Wild beast; Sabu' | "What a wild beast has eaten" is forbidden | Qur'an 5:3
-Bahirah, sa'ibah, wasilah and ham | بحيرة | Bahirah; Saibah; Wasilah; Ham |  | Qur'an 5:103
-near:
-Cat | Cats appear in hadith (e.g. the hadith of the woman and the cat), not in the Qur'an. | Cats; Kitten |  | ذُكرت القطة في الحديث (كحديث المرأة والهرة)، لا في القرآن.
-Ram | Qur'an 37:107 speaks of 'a great sacrifice' without naming the animal. | Sheep ram |  | جاء في القرآن (37:107) «بذبح عظيم» دون تسمية الحيوان.
-Pigeon | The pigeons at the cave of Thawr come from sirah reports, not the Qur'an. | Dove; Doves; Pigeons |  | حمام غار ثور ورد في روايات السيرة، لا في القرآن.
-Scorpion | Scorpions appear in hadith, not the Qur'an. | Scorpions |  | ذُكرت العقرب في الحديث، لا في القرآن.
-Lizard | The lizard (dabb) appears in hadith, not the Qur'an. | Lizards; Dabb |  | ذُكر الضب في الحديث، لا في القرآن.
-
 === quran-plants
 prompt: Name a plant, food or drink mentioned in the Qur'an
 ar: اذكر نباتًا أو طعامًا أو شرابًا ذُكر في القرآن
@@ -1674,6 +1616,7 @@ Earth | الأرض | Ard; Land |  | Qur'an 51:48
 Mountains | الجبال | Mountain; Jibal |  | Qur'an 78:7
 Sea | البحر | Ocean; Seas; Bahr |  | Qur'an 16:14
 Rain | المطر | Water from the sky; Ghayth; Matar |  | Qur'an 42:28
+Donkeys | الحمير | Donkey; Hamir |  | Qur'an 16:8
 level: 2
 Night | الليل | Layl; Night and day |  | Qur'an 78:10
 Day | النهار | Nahar; Daytime |  | Qur'an 78:11

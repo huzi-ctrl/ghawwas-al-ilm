@@ -17940,5 +17940,600 @@
    }
   ],
   "nearMisses": []
+ },
+ {
+  "id": "quran-animals",
+  "category": "quran",
+  "prompt": "Name an animal mentioned in the Qur'an",
+  "promptAr": "اذكر حيوانًا ورد ذكره في القرآن",
+  "difficulty": "medium",
+  "status": "draft",
+  "source": "Verse references are given for each accepted animal.",
+  "note": null,
+  "stopwords": [
+   "a",
+   "an"
+  ],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "cow",
+    "text": "Cow",
+    "textAr": "بقرة",
+    "level": 1,
+    "aliases": [
+     "Cows",
+     "Heifer",
+     "Baqarah",
+     "Cattle"
+    ],
+    "source": "Qur'an 2:67",
+    "note": null
+   },
+   {
+    "id": "elephant",
+    "text": "Elephant",
+    "textAr": "فيل",
+    "level": 1,
+    "aliases": [
+     "Elephants",
+     "Fil",
+     "Feel"
+    ],
+    "source": "Qur'an 105:1",
+    "note": null
+   },
+   {
+    "id": "ant",
+    "text": "Ant",
+    "textAr": "نملة",
+    "level": 1,
+    "aliases": [
+     "Ants",
+     "Naml",
+     "Namla",
+     "نمل"
+    ],
+    "source": "Qur'an 27:18",
+    "note": null
+   },
+   {
+    "id": "bee",
+    "text": "Bee",
+    "textAr": "نحل",
+    "level": 1,
+    "aliases": [
+     "Bees",
+     "Honeybee",
+     "Honey bee",
+     "Nahl"
+    ],
+    "source": "Qur'an 16:68",
+    "note": null
+   },
+   {
+    "id": "spider",
+    "text": "Spider",
+    "textAr": "عنكبوت",
+    "level": 1,
+    "aliases": [
+     "Spiders",
+     "Ankabut"
+    ],
+    "source": "Qur'an 29:41",
+    "note": null
+   },
+   {
+    "id": "camel",
+    "text": "Camel",
+    "textAr": "إبل",
+    "level": 2,
+    "aliases": [
+     "Camels",
+     "She-camel",
+     "She camel",
+     "Naqah",
+     "Naqa",
+     "Jamal",
+     "Ibil",
+     "ناقة",
+     "جمل"
+    ],
+    "source": "Qur'an 88:17; 7:73; 7:40",
+    "note": null
+   },
+   {
+    "id": "dog",
+    "text": "Dog",
+    "textAr": "كلب",
+    "level": 2,
+    "aliases": [
+     "Dogs",
+     "Kalb"
+    ],
+    "source": "Qur'an 18:18; 7:176",
+    "note": null
+   },
+   {
+    "id": "whale-large-fish",
+    "text": "Whale / large fish",
+    "textAr": "حوت",
+    "level": 2,
+    "aliases": [
+     "Whale",
+     "Fish",
+     "Big fish",
+     "Large fish",
+     "Hut",
+     "Hoot"
+    ],
+    "source": "Qur'an 37:142; 18:61",
+    "note": "The fish (al-hut) that swallowed Yunus, and Musa's fish at the junction of the two seas."
+   },
+   {
+    "id": "birds",
+    "text": "Birds",
+    "textAr": "طير",
+    "level": 2,
+    "aliases": [
+     "Bird",
+     "Tayr",
+     "Ababil",
+     "Ababeel",
+     "Ababil birds"
+    ],
+    "source": "Qur'an 67:19; 105:3",
+    "note": null
+   },
+   {
+    "id": "pig",
+    "text": "Pig",
+    "textAr": "خنزير",
+    "level": 2,
+    "aliases": [
+     "Pigs",
+     "Swine",
+     "Pork",
+     "Khinzir",
+     "Hog"
+    ],
+    "source": "Qur'an 2:173; 5:60",
+    "note": null
+   },
+   {
+    "id": "hoopoe",
+    "text": "Hoopoe",
+    "textAr": "هدهد",
+    "level": 2,
+    "aliases": [
+     "Hudhud",
+     "Hud-hud",
+     "Hoopoe bird"
+    ],
+    "source": "Qur'an 27:20",
+    "note": null
+   },
+   {
+    "id": "calf",
+    "text": "Calf",
+    "textAr": "عجل",
+    "level": 2,
+    "aliases": [
+     "Golden calf",
+     "Ijl",
+     "Calves"
+    ],
+    "source": "Qur'an 2:51; 11:69",
+    "note": null
+   },
+   {
+    "id": "livestock",
+    "text": "Livestock (an'am)",
+    "textAr": "أنعام",
+    "level": 2,
+    "aliases": [
+     "Livestock",
+     "Cattle and sheep",
+     "An'am",
+     "Grazing livestock"
+    ],
+    "source": "Qur'an 6:142; 16:5",
+    "note": "Camels, cattle, sheep and goats together"
+   },
+   {
+    "id": "snake",
+    "text": "Snake",
+    "textAr": "حية",
+    "level": 3,
+    "aliases": [
+     "Snakes",
+     "Serpent",
+     "Hayyah",
+     "Thuban",
+     "Thu'ban",
+     "ثعبان"
+    ],
+    "source": "Qur'an 20:20; 7:107",
+    "note": null
+   },
+   {
+    "id": "horse",
+    "text": "Horse",
+    "textAr": "خيل",
+    "level": 3,
+    "aliases": [
+     "Horses",
+     "Khayl",
+     "Khail",
+     "Steed",
+     "Steeds"
+    ],
+    "source": "Qur'an 16:8; 3:14",
+    "note": null
+   },
+   {
+    "id": "donkey",
+    "text": "Donkey",
+    "textAr": "حمار",
+    "level": 3,
+    "aliases": [
+     "Donkeys",
+     "Ass",
+     "Himar",
+     "Hamir"
+    ],
+    "source": "Qur'an 62:5; 2:259; 31:19",
+    "note": null
+   },
+   {
+    "id": "monkey-ape",
+    "text": "Monkey / ape",
+    "textAr": "قردة",
+    "level": 3,
+    "aliases": [
+     "Monkey",
+     "Monkeys",
+     "Ape",
+     "Apes",
+     "Qird",
+     "Qiradah"
+    ],
+    "source": "Qur'an 2:65; 7:166",
+    "note": null
+   },
+   {
+    "id": "wolf",
+    "text": "Wolf",
+    "textAr": "ذئب",
+    "level": 3,
+    "aliases": [
+     "Wolves",
+     "Dhib",
+     "Dhi'b",
+     "Zeeb"
+    ],
+    "source": "Qur'an 12:13-17",
+    "note": null
+   },
+   {
+    "id": "raven-crow",
+    "text": "Raven / crow",
+    "textAr": "غراب",
+    "level": 3,
+    "aliases": [
+     "Raven",
+     "Crow",
+     "Ghurab",
+     "Ghuraab"
+    ],
+    "source": "Qur'an 5:31",
+    "note": null
+   },
+   {
+    "id": "sheep",
+    "text": "Sheep",
+    "textAr": "ضأن",
+    "level": 3,
+    "aliases": [
+     "Ewe",
+     "Ewes",
+     "Ghanam",
+     "Da'n",
+     "Naja",
+     "نعجة",
+     "غنم"
+    ],
+    "source": "Qur'an 6:143; 20:18; 38:23",
+    "note": null
+   },
+   {
+    "id": "quail",
+    "text": "Quail",
+    "textAr": "سلوى",
+    "level": 3,
+    "aliases": [
+     "Quails",
+     "Salwa"
+    ],
+    "source": "Qur'an 2:57; 7:160; 20:80",
+    "note": null
+   },
+   {
+    "id": "moth",
+    "text": "Moth",
+    "textAr": "فراش",
+    "level": 3,
+    "aliases": [
+     "Moths",
+     "Butterfly",
+     "Butterflies",
+     "Farash"
+    ],
+    "source": "Qur'an 101:4",
+    "note": null
+   },
+   {
+    "id": "mule",
+    "text": "Mule",
+    "textAr": "بغال",
+    "level": 4,
+    "aliases": [
+     "Mules",
+     "Bighal",
+     "Baghl"
+    ],
+    "source": "Qur'an 16:8",
+    "note": null
+   },
+   {
+    "id": "fly",
+    "text": "Fly",
+    "textAr": "ذباب",
+    "level": 4,
+    "aliases": [
+     "Flies",
+     "Housefly",
+     "Dhubab",
+     "Zubab"
+    ],
+    "source": "Qur'an 22:73",
+    "note": null
+   },
+   {
+    "id": "mosquito-gnat",
+    "text": "Mosquito / gnat",
+    "textAr": "بعوضة",
+    "level": 4,
+    "aliases": [
+     "Mosquito",
+     "Mosquitoes",
+     "Gnat",
+     "Gnats",
+     "Baudah",
+     "Ba'udah"
+    ],
+    "source": "Qur'an 2:26",
+    "note": null
+   },
+   {
+    "id": "locust",
+    "text": "Locust",
+    "textAr": "جراد",
+    "level": 4,
+    "aliases": [
+     "Locusts",
+     "Jarad"
+    ],
+    "source": "Qur'an 7:133; 54:7",
+    "note": null
+   },
+   {
+    "id": "frog",
+    "text": "Frog",
+    "textAr": "ضفادع",
+    "level": 4,
+    "aliases": [
+     "Frogs",
+     "Dafadi",
+     "Difda"
+    ],
+    "source": "Qur'an 7:133",
+    "note": null
+   },
+   {
+    "id": "goat",
+    "text": "Goat",
+    "textAr": "معز",
+    "level": 4,
+    "aliases": [
+     "Goats",
+     "Maz",
+     "Ma'z"
+    ],
+    "source": "Qur'an 6:143",
+    "note": null
+   },
+   {
+    "id": "wild-beasts",
+    "text": "Wild beasts (wuhush)",
+    "textAr": "وحوش",
+    "level": 4,
+    "aliases": [
+     "Wild beasts",
+     "Wild animals",
+     "Wuhush"
+    ],
+    "source": "Qur'an 81:5",
+    "note": "Gathered together on the Last Day"
+   },
+   {
+    "id": "lion",
+    "text": "Lion",
+    "textAr": "قسورة",
+    "level": 4,
+    "aliases": [
+     "Lions",
+     "Qaswarah",
+     "Qaswara"
+    ],
+    "source": "Qur'an 74:51",
+    "note": "Many exegetes read qaswarah as 'lion'; others understand it as hunters or archers."
+   },
+   {
+    "id": "game-animals",
+    "text": "Game animals (sayd)",
+    "textAr": "الصيد",
+    "level": 4,
+    "aliases": [
+     "Sayd",
+     "Game",
+     "Hunted animals",
+     "Prey"
+    ],
+    "source": "Qur'an 5:95",
+    "note": "Forbidden to hunt in ihram"
+   },
+   {
+    "id": "the-beast-of-the-earth",
+    "text": "The Beast of the earth (dabbah)",
+    "textAr": "دابة من الأرض تكلمهم",
+    "level": 4,
+    "aliases": [
+     "The Beast",
+     "Dabbah",
+     "Beast of the Last Days"
+    ],
+    "source": "Qur'an 27:82",
+    "note": "It speaks to people near the Hour"
+   },
+   {
+    "id": "lice",
+    "text": "Lice",
+    "textAr": "قمل",
+    "level": 5,
+    "aliases": [
+     "Louse",
+     "Qummal",
+     "Vermin"
+    ],
+    "source": "Qur'an 7:133",
+    "note": null
+   },
+   {
+    "id": "termite-woodworm",
+    "text": "Termite / woodworm",
+    "textAr": "دابة الأرض",
+    "level": 5,
+    "aliases": [
+     "Termite",
+     "Termites",
+     "Woodworm",
+     "Dabbat al-Ard"
+    ],
+    "source": "Qur'an 34:14",
+    "note": "The 'creature of the earth' that gnawed Sulayman's staff, usually understood as a termite or woodworm."
+   },
+   {
+    "id": "trained-hunting-animals",
+    "text": "Trained hunting animals (al-jawarih)",
+    "textAr": "الجوارح",
+    "level": 5,
+    "aliases": [
+     "Jawarih",
+     "Birds of prey",
+     "Hunting animals"
+    ],
+    "source": "Qur'an 5:4",
+    "note": null
+   },
+   {
+    "id": "sacrificial-animals",
+    "text": "Sacrificial animals (hady and budn)",
+    "textAr": "الهدي والبدن",
+    "level": 5,
+    "aliases": [
+     "Hady",
+     "Budn",
+     "Sacrificial camels",
+     "Garlanded animals"
+    ],
+    "source": "Qur'an 22:36",
+    "note": "Brought to the Ka'bah as offerings"
+   },
+   {
+    "id": "beast-of-prey",
+    "text": "Beast of prey (sabu')",
+    "textAr": "سبع",
+    "level": 6,
+    "aliases": [
+     "Beast of prey",
+     "Predator",
+     "Wild beast",
+     "Sabu'"
+    ],
+    "source": "Qur'an 5:3",
+    "note": "\"What a wild beast has eaten\" is forbidden"
+   },
+   {
+    "id": "bahirah-sa-ibah-wasilah-and-ham",
+    "text": "Bahirah, sa'ibah, wasilah and ham",
+    "textAr": "بحيرة",
+    "level": 6,
+    "aliases": [
+     "Bahirah",
+     "Saibah",
+     "Wasilah",
+     "Ham"
+    ],
+    "source": "Qur'an 5:103",
+    "note": null
+   }
+  ],
+  "nearMisses": [
+   {
+    "text": "Cat",
+    "aliases": [
+     "Cats",
+     "Kitten"
+    ],
+    "note": "Cats appear in hadith (e.g. the hadith of the woman and the cat), not in the Qur'an.",
+    "noteAr": "ذُكرت القطة في الحديث (كحديث المرأة والهرة)، لا في القرآن."
+   },
+   {
+    "text": "Ram",
+    "aliases": [
+     "Sheep ram"
+    ],
+    "note": "Qur'an 37:107 speaks of 'a great sacrifice' without naming the animal.",
+    "noteAr": "جاء في القرآن (37:107) «بذبح عظيم» دون تسمية الحيوان."
+   },
+   {
+    "text": "Pigeon",
+    "aliases": [
+     "Dove",
+     "Doves",
+     "Pigeons"
+    ],
+    "note": "The pigeons at the cave of Thawr come from sirah reports, not the Qur'an.",
+    "noteAr": "حمام غار ثور ورد في روايات السيرة، لا في القرآن."
+   },
+   {
+    "text": "Scorpion",
+    "aliases": [
+     "Scorpions"
+    ],
+    "note": "Scorpions appear in hadith, not the Qur'an.",
+    "noteAr": "ذُكرت العقرب في الحديث، لا في القرآن."
+   },
+   {
+    "text": "Lizard",
+    "aliases": [
+     "Lizards",
+     "Dabb"
+    ],
+    "note": "The lizard (dabb) appears in hadith, not the Qur'an.",
+    "noteAr": "ذُكر الضب في الحديث، لا في القرآن."
+   }
+  ]
  }
 ]
