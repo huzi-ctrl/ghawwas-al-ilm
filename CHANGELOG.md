@@ -1,5 +1,13 @@
 # Changelog
 
+## 30 December 2026: two questions retired, common phrases and the chapters of al-Shama'il
+
+- `arabic-islamic-phrases` ("Name a common Islamic phrase in Arabic") and `hadith-shamail-chapters` ("Name a chapter of al-Tirmidhi's
+  al-Shama'il") are no longer asked (an owner's call): there is no fair way to say which answers are rare. One chapter is as easy to think
+  of as another (food, drink), and nearly every phrase is known to any Muslim. 486 questions are in play.
+- Past dives that used them, dive 16 (29 December) included, stay as they were and still show their results. No dive before 7 January
+  changes; the later days are dealt again without them (`npm run schedule`).
+
 ## 27 December 2026: the same answer treated alike in every question
 
 An owner asked for a check of answers that do not agree when the same thing is asked in more than one question. This was
