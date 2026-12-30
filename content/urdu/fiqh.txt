@@ -587,7 +587,7 @@ faqid-al-tahurayn | فاقد الطہورین
 prompt: زکوٰۃ کے مسائل کی کوئی اصطلاح بتائیں، زکوٰۃ کے حق دار بھی شامل ہیں
 answers:
 nisab | نصاب
-zakat-al-fitr | صدقہ فطر | زکوٰۃ فطر; فطرانہ
+zakat-al-fitr | صدقہ فطر | زکوٰۃ فطر; فطرانہ; فطرہ
 hawl | سال گزرنا | حولان حول
 sadaqah | صدقہ
 fuqara | فقیر | فقراء; غریب
@@ -826,7 +826,7 @@ ijarah-muntahiyah-bi-al-tamlik | ملکیت پر ختم ہونے والا اجا
 musharakah-mutanaqisah | شرکتِ متناقصہ
 talaqqi-al-rukban | تلقی رکبان
 bay-hadir-li-bad | شہری کا دیہاتی کے لیے بیچنا
-samsarah | سمسرہ
+samsarah | سمسرہ | دلالی
 khiyar-al-ru-yah | خیارِ رؤیت
 khiyar-al-ghabn | خیارِ غبن
 bay-al-wadi-ah | بیع وضیعہ
@@ -892,13 +892,13 @@ al-jadd-wa-al-ikhwah | دادا اور بھائی
 nephew | بھتیجا
 paternal-cousin | چچا زاد
 bayt-al-mal | بیت المال
-haml | حمل کی میراث
+haml | حمل کی میراث | حمل
 asabah-bi-al-nafs | عصبہ بنفسہ
 asabah-bi-al-ghayr | عصبہ بغیرہ
 asabah-ma-a-al-ghayr | عصبہ مع غیرہ
 takharuj | تخارج
 khuntha | خنثیٰ
-mafqud | مفقود کی میراث
+mafqud | مفقود کی میراث | مفقود
 gharqa | ڈوبنے اور دبنے والے
 iqrar-bi-al-nasab | نسب کا اقرار
 al-kharqa | الخرقاء
@@ -916,7 +916,7 @@ zina | زنا
 qadhf | قذف | تہمت زنا; تہمت
 shurb-al-khamr | شراب نوشی | شراب پینا
 riddah | ارتداد
-hirabah | ڈاکہ | حرابہ; راہزنی; رہزنی
+hirabah | ڈاکہ | حرابہ; راہزنی; رہزنی; ڈکیتی
 jinayah | جنایت | جرم
 qatl-al-amd | قتل عمد | جان بوجھ کر قتل
 qatl-al-khata | قتل خطا
@@ -924,7 +924,7 @@ kaffarah | کفارہ | کفارے
 li-an | لعان
 afw | معافی | معاف کرنا
 shibh-al-amd | شبہ عمد
-rajm | رجم | سنگسار کرنا; رمی جمار
+rajm | رجم | سنگسار کرنا; سنگساری
 jald | کوڑے مارنا | کوڑے
 qat-al-yad | ہاتھ کاٹنا | قطع ید
 nisab-al-sariqah | چوری کا نصاب
@@ -1360,7 +1360,7 @@ rabbana-laka-al-hamd | ربنا لک الحمد | تحمید
 rising-from-bowing | قومہ | رکوع سے کھڑا ہونا
 calmness | اطمینان | تعدیلِ ارکان
 du-a-in-prostration | سجدے میں دعا
-turning-the-head-right-and-left | سلام میں دائیں بائیں منہ پھیرنا | دائیں بائیں کروٹ بدلنا
+turning-the-head-right-and-left | سلام میں دائیں بائیں منہ پھیرنا
 raising-the-index-finger | شہادت کی انگلی اٹھانا
 looking-at-the-place-of-prostration | سجدے کی جگہ پر نظر رکھنا
 humility | خشوع | عاجزی; فروتنی
@@ -1416,7 +1416,7 @@ holding-a-stick-for-support-in-long-standing | طویل قیام میں لاٹھ
 prompt: کوئی ایسی چیز بتائیں جس سے وضو، نماز، روزہ یا احرام ٹوٹ جاتا ہے (چار مذاہب میں سے کم از کم ایک میں)
 answers:
 eating | کھانا کھانا | کھانا; کھانا پینا
-drinking | پینا | شراب نوشی; شراب پینا
+drinking | پینا
 sleeping | سونا | نیند
 passing-wind | ہوا خارج ہونا | ریح خارج ہونا; ہوا
 going-to-the-toilet | پیشاب پاخانہ | بول و براز; پیشاب; پاخانہ; پیشاب کرنا
@@ -2114,7 +2114,7 @@ chicken | مرغی | مرغ
 camel | اونٹ | اونٹنی
 fish | مچھلی
 duck | بطخ
-turkey | ٹرکی | پیرو; ترکیہ; ترکی
+turkey | ٹرکی | پیرو
 rabbit | خرگوش
 deer | ہرن | بارہ سنگھا
 buffalo | بھینس

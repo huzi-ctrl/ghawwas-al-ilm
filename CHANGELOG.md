@@ -1,5 +1,20 @@
 # Changelog
 
+## 30 December 2026: wrong Urdu words that counted as right answers
+
+**Merge after #69, and not on 30 December (UK time).** No answer, level or dive changed.
+
+- The Urdu of the other questions was checked, and 45 wrong Urdu forms were removed (an owner's call). Most came from translating an English
+  word on its own: the "calf" of the leg had become بچھڑا (the animal), and "Drinking", a good manner, also took شراب پینا (drinking alcohol).
+- 14 right forms were added: فطرہ، سنگساری، ڈکیتی، دلالی، تثنیہ، واحد، حمل، مفقود، مسافت، جامعہ اشرفیہ (it was taken for a school in Damascus),
+  راستہ دکھانے والا (the guide of the Hijrah), and صواع (the king's cup) in three questions, where سواع, an idol's name, stood before.
+- Shown to players: Shaddah is now تشدید and the citron of the parable ترنج; the notes of Muqasah and Khiyar al-ghabn are clearer.
+- English forms removed for the same reason: "Ankles" (Heel), "Mudd" (Sa' measure in `hadith-household`), "Donkey" (Mule), "Poisoned sheep"
+  (Ajwah against poison), "Hantam", "Muzaffat" and "Naqir" (Gourd vessel), "Jilbab" (Headscarf).
+- The matcher ignores حضرت and ؑ, so حضرت ہارونؑ still counts for Harun al-Rashid through his short name ہارون (likewise صالح and سارہ).
+- ? Left as they were, to check with an Urdu reader: مکئی (Millet), کرمان (Karaman), سارس (Stork), جوئیں and پسو (Tick), مخنث (Khuntha),
+  ہوکنا (the wolf's howl). Not every Urdu note has been read.
+
 ## 30 December 2026: the Urdu of the tajwid question, and real sources for eleven answers
 
 **Merge after #69, and not on 30 December (UK time):** `quran-tajwid` is in that day's dive. No answer, level or dive changed.
