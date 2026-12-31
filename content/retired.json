@@ -17942,6 +17942,1444 @@
   "nearMisses": []
  },
  {
+  "id": "prophets-musa-story",
+  "category": "prophets",
+  "prompt": "Name a person, place, thing or event from the story of Musa (Moses) in the Qur'an",
+  "promptAr": "اذكر شخصًا أو مكانًا أو شيئًا أو حدثًا من قصة موسى عليه السلام في القرآن",
+  "difficulty": "medium",
+  "status": "draft",
+  "source": "The Qur'an; the verse is given with each answer (the Arabic words were checked in the Uthmani text of each verse; Saheeh International translation).",
+  "note": "Only what the Qur'an itself tells; names given only by the commentators are not counted unless the Qur'an mentions the person.",
+  "stopwords": [
+   "the",
+   "a",
+   "an",
+   "of",
+   "his",
+   "musa",
+   "moses",
+   "musa's",
+   "moses'"
+  ],
+  "strictSpelling": false,
+  "answers": [
+   {
+    "id": "musa-firawn",
+    "text": "Fir'awn (Pharaoh)",
+    "textAr": "فرعون",
+    "level": 1,
+    "aliases": [
+     "Pharaoh",
+     "Firaun",
+     "Firawn",
+     "Firon"
+    ],
+    "source": "Qur'an 20:24; 28:3",
+    "note": null
+   },
+   {
+    "id": "musa-harun",
+    "text": "Harun (Aaron)",
+    "textAr": "هارون",
+    "level": 1,
+    "aliases": [
+     "Aaron",
+     "Harun",
+     "Haroon",
+     "His brother Harun"
+    ],
+    "source": "Qur'an 20:29-36",
+    "note": null
+   },
+   {
+    "id": "musa-staff",
+    "text": "The staff",
+    "textAr": "العصا",
+    "level": 1,
+    "aliases": [
+     "Staff",
+     "Stick",
+     "Rod",
+     "Asa"
+    ],
+    "source": "Qur'an 20:18; 26:32; 26:63",
+    "note": "It became a snake and struck the sea and the rock",
+    "keywords": [
+     [
+      "staff"
+     ],
+     [
+      "stick"
+     ],
+     [
+      "rod"
+     ]
+    ]
+   },
+   {
+    "id": "musa-sea",
+    "text": "The parting of the sea",
+    "textAr": "انفلاق البحر",
+    "level": 1,
+    "aliases": [
+     "Splitting of the sea",
+     "Parting of the Red Sea",
+     "Crossing the sea",
+     "Red Sea",
+     "The sea"
+    ],
+    "source": "Qur'an 26:63; 2:50",
+    "note": null,
+    "keywords": [
+     [
+      "sea",
+      "split"
+     ],
+     [
+      "sea",
+      "part"
+     ],
+     [
+      "red",
+      "sea"
+     ],
+     [
+      "sea",
+      "cross"
+     ]
+    ]
+   },
+   {
+    "id": "musa-calf",
+    "text": "The calf",
+    "textAr": "العجل",
+    "level": 1,
+    "aliases": [
+     "Golden calf",
+     "Calf",
+     "Worship of the calf",
+     "Ijl"
+    ],
+    "source": "Qur'an 2:51; 20:88",
+    "note": null,
+    "keywords": [
+     [
+      "calf"
+     ]
+    ]
+   },
+   {
+    "id": "musa-tur",
+    "text": "Mount Tur (Sinai)",
+    "textAr": "الطور",
+    "level": 1,
+    "aliases": [
+     "Mount Sinai",
+     "Sinai",
+     "Tur",
+     "Mount Tur",
+     "The mountain"
+    ],
+    "source": "Qur'an 19:52; 28:46",
+    "note": null,
+    "keywords": [
+     [
+      "sinai"
+     ],
+     [
+      "tur"
+     ]
+    ]
+   },
+   {
+    "id": "musa-bani-israil",
+    "text": "Bani Isra'il",
+    "textAr": "بنو إسرائيل",
+    "level": 1,
+    "aliases": [
+     "Children of Israel",
+     "Israelites",
+     "Bani Israel",
+     "Banu Israil"
+    ],
+    "source": "Qur'an 20:47; 26:17",
+    "note": null,
+    "keywords": [
+     [
+      "israel"
+     ],
+     [
+      "israelites"
+     ]
+    ]
+   },
+   {
+    "id": "musa-haman",
+    "text": "Haman",
+    "textAr": "هامان",
+    "level": 2,
+    "aliases": [
+     "Haamaan"
+    ],
+    "source": "Qur'an 28:6; 28:38",
+    "note": null
+   },
+   {
+    "id": "musa-qarun",
+    "text": "Qarun (Korah)",
+    "textAr": "قارون",
+    "level": 2,
+    "aliases": [
+     "Korah",
+     "Qaroon",
+     "Qarun"
+    ],
+    "source": "Qur'an 28:76-82",
+    "note": null
+   },
+   {
+    "id": "musa-magicians",
+    "text": "Pharaoh's magicians",
+    "textAr": "السحرة",
+    "level": 2,
+    "aliases": [
+     "Magicians",
+     "Sorcerers",
+     "The magicians who believed",
+     "Sahara"
+    ],
+    "source": "Qur'an 7:113-126; 20:70",
+    "note": null,
+    "keywords": [
+     [
+      "magicians"
+     ],
+     [
+      "sorcerers"
+     ]
+    ]
+   },
+   {
+    "id": "musa-hand",
+    "text": "The white hand",
+    "textAr": "اليد البيضاء",
+    "level": 2,
+    "aliases": [
+     "White hand",
+     "His hand shining white",
+     "Shining hand"
+    ],
+    "source": "Qur'an 20:22; 28:32",
+    "note": null,
+    "keywords": [
+     [
+      "hand",
+      "white"
+     ]
+    ]
+   },
+   {
+    "id": "musa-tablets",
+    "text": "The tablets",
+    "textAr": "الألواح",
+    "level": 2,
+    "aliases": [
+     "Tablets",
+     "Tablets of the law",
+     "Alwah",
+     "Torah tablets"
+    ],
+    "source": "Qur'an 7:145; 7:150",
+    "note": null,
+    "keywords": [
+     [
+      "tablets"
+     ]
+    ]
+   },
+   {
+    "id": "musa-manna",
+    "text": "Manna and quails",
+    "textAr": "المن والسلوى",
+    "level": 2,
+    "aliases": [
+     "Manna",
+     "Quails",
+     "Al-Mann wa al-Salwa"
+    ],
+    "source": "Qur'an 2:57; 20:80",
+    "note": null,
+    "keywords": [
+     [
+      "manna"
+     ],
+     [
+      "quail"
+     ],
+     [
+      "quails"
+     ]
+    ]
+   },
+   {
+    "id": "musa-cow",
+    "text": "The cow of Bani Isra'il",
+    "textAr": "البقرة",
+    "level": 2,
+    "aliases": [
+     "The cow",
+     "Cow",
+     "Yellow cow",
+     "Baqarah"
+    ],
+    "source": "Qur'an 2:67-73",
+    "note": null,
+    "keywords": [
+     [
+      "cow"
+     ]
+    ]
+   },
+   {
+    "id": "musa-samiri",
+    "text": "Al-Samiri",
+    "textAr": "السامري",
+    "level": 2,
+    "aliases": [
+     "Samiri",
+     "Samaritan"
+    ],
+    "source": "Qur'an 20:85-97",
+    "note": null
+   },
+   {
+    "id": "musa-mother",
+    "text": "Musa's mother",
+    "textAr": "أم موسى",
+    "level": 2,
+    "aliases": [
+     "Mother",
+     "His mother",
+     "Umm Musa"
+    ],
+    "source": "Qur'an 28:7-13; 20:38-39",
+    "note": null,
+    "keywords": [
+     [
+      "mother"
+     ]
+    ]
+   },
+   {
+    "id": "musa-madyan",
+    "text": "Madyan",
+    "textAr": "مدين",
+    "level": 2,
+    "aliases": [
+     "Midian",
+     "Madian"
+    ],
+    "source": "Qur'an 28:22-28; 20:40",
+    "note": null
+   },
+   {
+    "id": "musa-fire",
+    "text": "The fire (the burning bush)",
+    "textAr": "النار",
+    "level": 2,
+    "aliases": [
+     "Burning bush",
+     "Fire",
+     "The bush",
+     "The tree"
+    ],
+    "source": "Qur'an 20:10; 28:29-30",
+    "note": null,
+    "keywords": [
+     [
+      "fire"
+     ],
+     [
+      "bush"
+     ],
+     [
+      "tree"
+     ]
+    ]
+   },
+   {
+    "id": "musa-tuwa",
+    "text": "The valley of Tuwa",
+    "textAr": "طوى",
+    "level": 2,
+    "aliases": [
+     "Tuwa",
+     "Sacred valley",
+     "Valley of Tuwa",
+     "Taking off the sandals"
+    ],
+    "source": "Qur'an 20:12; 79:16",
+    "note": null,
+    "keywords": [
+     [
+      "tuwa"
+     ],
+     [
+      "valley",
+      "sacred"
+     ],
+     [
+      "sandals"
+     ]
+    ]
+   },
+   {
+    "id": "musa-khidr",
+    "text": "Al-Khidr (the servant whom Allah taught)",
+    "textAr": "الخضر",
+    "level": 2,
+    "aliases": [
+     "Khidr",
+     "Khidir",
+     "Al-Khadir",
+     "The servant of Allah"
+    ],
+    "source": "Qur'an 18:65-82; Sahih al-Bukhari 122",
+    "note": "The Qur'an calls him \"one of Our servants\"; al-Bukhari names him al-Khidr",
+    "keywords": [
+     [
+      "khidr"
+     ],
+     [
+      "khadir"
+     ]
+    ]
+   },
+   {
+    "id": "musa-sister",
+    "text": "Musa's sister",
+    "textAr": "أخت موسى",
+    "level": 3,
+    "aliases": [
+     "Sister",
+     "His sister"
+    ],
+    "source": "Qur'an 28:11-12; 20:40",
+    "note": null,
+    "keywords": [
+     [
+      "sister"
+     ]
+    ]
+   },
+   {
+    "id": "musa-asiyah",
+    "text": "Pharaoh's wife",
+    "textAr": "امرأة فرعون",
+    "level": 3,
+    "aliases": [
+     "Asiyah",
+     "Asiya",
+     "Wife of Pharaoh"
+    ],
+    "source": "Qur'an 28:9; 66:11",
+    "note": "The Qur'an does not name her; the hadith name her Asiyah",
+    "keywords": [
+     [
+      "wife",
+      "pharaoh"
+     ],
+     [
+      "asiya"
+     ],
+     [
+      "asiyah"
+     ]
+    ]
+   },
+   {
+    "id": "musa-springs",
+    "text": "The twelve springs",
+    "textAr": "اثنتا عشرة عينا",
+    "level": 3,
+    "aliases": [
+     "Twelve springs",
+     "Water from the rock",
+     "Striking the rock",
+     "Springs"
+    ],
+    "source": "Qur'an 2:60; 7:160",
+    "note": null,
+    "keywords": [
+     [
+      "twelve",
+      "springs"
+     ],
+     [
+      "rock",
+      "water"
+     ],
+     [
+      "springs"
+     ]
+    ]
+   },
+   {
+    "id": "musa-flood",
+    "text": "The flood (one of the plagues)",
+    "textAr": "الطوفان",
+    "level": 3,
+    "aliases": [
+     "Flood",
+     "Tufan"
+    ],
+    "source": "Qur'an 7:133",
+    "note": null,
+    "keywords": [
+     [
+      "flood"
+     ]
+    ]
+   },
+   {
+    "id": "musa-locusts",
+    "text": "The locusts",
+    "textAr": "الجراد",
+    "level": 3,
+    "aliases": [
+     "Locusts",
+     "Locust"
+    ],
+    "source": "Qur'an 7:133",
+    "note": null,
+    "keywords": [
+     [
+      "locust"
+     ],
+     [
+      "locusts"
+     ]
+    ]
+   },
+   {
+    "id": "musa-lice",
+    "text": "The lice",
+    "textAr": "القمل",
+    "level": 3,
+    "aliases": [
+     "Lice",
+     "Qummal",
+     "Vermin"
+    ],
+    "source": "Qur'an 7:133",
+    "note": null,
+    "keywords": [
+     [
+      "lice"
+     ]
+    ]
+   },
+   {
+    "id": "musa-frogs",
+    "text": "The frogs",
+    "textAr": "الضفادع",
+    "level": 3,
+    "aliases": [
+     "Frogs",
+     "Frog"
+    ],
+    "source": "Qur'an 7:133",
+    "note": null,
+    "keywords": [
+     [
+      "frog"
+     ],
+     [
+      "frogs"
+     ]
+    ]
+   },
+   {
+    "id": "musa-blood",
+    "text": "The blood",
+    "textAr": "الدم",
+    "level": 3,
+    "aliases": [
+     "Blood",
+     "Water turned to blood"
+    ],
+    "source": "Qur'an 7:133",
+    "note": null,
+    "keywords": [
+     [
+      "blood"
+     ]
+    ]
+   },
+   {
+    "id": "musa-believer",
+    "text": "The believer of Pharaoh's family",
+    "textAr": "مؤمن آل فرعون",
+    "level": 3,
+    "aliases": [
+     "Believing man",
+     "The believer from Pharaoh's people",
+     "Mu'min Al Fir'awn"
+    ],
+    "source": "Qur'an 40:28-45",
+    "note": null,
+    "keywords": [
+     [
+      "believer",
+      "pharaoh"
+     ],
+     [
+      "believing",
+      "man"
+     ]
+    ]
+   },
+   {
+    "id": "musa-man-running",
+    "text": "The man who came running from the end of the city",
+    "textAr": "رجل من أقصى المدينة",
+    "level": 3,
+    "aliases": [
+     "Man from the far end of the city",
+     "The man who warned Musa"
+    ],
+    "source": "Qur'an 28:20",
+    "note": null,
+    "keywords": [
+     [
+      "man",
+      "running"
+     ],
+     [
+      "man",
+      "warned"
+     ],
+     [
+      "far",
+      "city"
+     ]
+    ]
+   },
+   {
+    "id": "musa-two-women",
+    "text": "The two women of Madyan",
+    "textAr": "المرأتان",
+    "level": 3,
+    "aliases": [
+     "Two women",
+     "Two daughters",
+     "Daughters of Madyan",
+     "The woman who walked shyly"
+    ],
+    "source": "Qur'an 28:23-27",
+    "note": null,
+    "keywords": [
+     [
+      "two",
+      "women"
+     ],
+     [
+      "daughters"
+     ]
+    ]
+   },
+   {
+    "id": "musa-old-man",
+    "text": "The women's aged father",
+    "textAr": "الشيخ الكبير",
+    "level": 3,
+    "aliases": [
+     "Old man",
+     "The father",
+     "Father-in-law",
+     "Old father"
+    ],
+    "source": "Qur'an 28:23-28",
+    "note": "Many said he was the prophet Shu'ayb; others said he was another man",
+    "keywords": [
+     [
+      "old",
+      "man"
+     ],
+     [
+      "father",
+      "law"
+     ]
+    ]
+   },
+   {
+    "id": "musa-fata",
+    "text": "His young companion (Yusha')",
+    "textAr": "فتاه",
+    "level": 3,
+    "aliases": [
+     "Yusha",
+     "Joshua",
+     "Yusha' ibn Nun",
+     "Young man",
+     "Servant boy"
+    ],
+    "source": "Qur'an 18:60-64; Sahih al-Bukhari 122",
+    "note": "The Qur'an says \"his young man\"; al-Bukhari names him Yusha' ibn Nun",
+    "keywords": [
+     [
+      "yusha"
+     ],
+     [
+      "joshua"
+     ],
+     [
+      "young",
+      "man"
+     ]
+    ]
+   },
+   {
+    "id": "musa-fish",
+    "text": "The fish",
+    "textAr": "الحوت",
+    "level": 3,
+    "aliases": [
+     "Fish",
+     "Hut",
+     "The fish that escaped"
+    ],
+    "source": "Qur'an 18:61-63",
+    "note": null,
+    "keywords": [
+     [
+      "fish"
+     ]
+    ]
+   },
+   {
+    "id": "musa-majma",
+    "text": "The junction of the two seas",
+    "textAr": "مجمع البحرين",
+    "level": 3,
+    "aliases": [
+     "Junction of two seas",
+     "Majma al-Bahrayn",
+     "Meeting of the two seas"
+    ],
+    "source": "Qur'an 18:60",
+    "note": null,
+    "keywords": [
+     [
+      "two",
+      "seas"
+     ],
+     [
+      "junction"
+     ],
+     [
+      "majma"
+     ]
+    ]
+   },
+   {
+    "id": "musa-ship",
+    "text": "The ship that al-Khidr damaged",
+    "textAr": "السفينة",
+    "level": 3,
+    "aliases": [
+     "Ship",
+     "Boat",
+     "Hole in the boat",
+     "The boat"
+    ],
+    "source": "Qur'an 18:71; 18:79",
+    "note": null,
+    "keywords": [
+     [
+      "ship"
+     ],
+     [
+      "boat"
+     ]
+    ]
+   },
+   {
+    "id": "musa-boy",
+    "text": "The boy al-Khidr killed",
+    "textAr": "الغلام",
+    "level": 3,
+    "aliases": [
+     "Boy",
+     "The boy",
+     "Ghulam"
+    ],
+    "source": "Qur'an 18:74; 18:80",
+    "note": null,
+    "keywords": [
+     [
+      "boy"
+     ]
+    ]
+   },
+   {
+    "id": "musa-wall",
+    "text": "The wall al-Khidr rebuilt",
+    "textAr": "الجدار",
+    "level": 3,
+    "aliases": [
+     "Wall",
+     "The wall",
+     "Treasure under the wall"
+    ],
+    "source": "Qur'an 18:77; 18:82",
+    "note": null,
+    "keywords": [
+     [
+      "wall"
+     ]
+    ]
+   },
+   {
+    "id": "musa-egyptian",
+    "text": "The man Musa struck",
+    "textAr": "الرجل الذي وكزه موسى",
+    "level": 3,
+    "aliases": [
+     "Killing the Egyptian",
+     "Man from Pharaoh's people",
+     "The Copt",
+     "The Egyptian"
+    ],
+    "source": "Qur'an 28:15",
+    "note": null,
+    "keywords": [
+     [
+      "struck",
+      "man"
+     ],
+     [
+      "killed",
+      "man"
+     ],
+     [
+      "egyptian"
+     ],
+     [
+      "copt"
+     ]
+    ]
+   },
+   {
+    "id": "musa-serpent",
+    "text": "The serpent (from the staff)",
+    "textAr": "الحية",
+    "level": 3,
+    "aliases": [
+     "Snake",
+     "Serpent",
+     "Thu'ban",
+     "Huge snake"
+    ],
+    "source": "Qur'an 7:107; 20:20",
+    "note": null,
+    "keywords": [
+     [
+      "snake"
+     ],
+     [
+      "serpent"
+     ]
+    ]
+   },
+   {
+    "id": "musa-nine-signs",
+    "text": "The nine signs",
+    "textAr": "تسع آيات",
+    "level": 3,
+    "aliases": [
+     "Nine signs",
+     "Nine clear signs",
+     "Nine miracles"
+    ],
+    "source": "Qur'an 17:101; 27:12",
+    "note": null,
+    "keywords": [
+     [
+      "nine",
+      "signs"
+     ],
+     [
+      "nine",
+      "miracles"
+     ]
+    ]
+   },
+   {
+    "id": "musa-prayer",
+    "text": "His prayer: open my chest, untie my tongue",
+    "textAr": "رب اشرح لي صدري",
+    "level": 3,
+    "aliases": [
+     "Rabbi ishrah li sadri",
+     "Open my chest",
+     "Expand my chest",
+     "Untie my tongue",
+     "The knot of his tongue",
+     "His speech",
+     "His stammer"
+    ],
+    "source": "Qur'an 20:25-28",
+    "note": "He prayed so before going to Pharaoh",
+    "keywords": [
+     [
+      "open",
+      "chest"
+     ],
+     [
+      "expand",
+      "chest"
+     ],
+     [
+      "untie",
+      "tongue"
+     ],
+     [
+      "knot",
+      "tongue"
+     ],
+     [
+      "tongue"
+     ],
+     [
+      "stammer"
+     ],
+     [
+      "speech"
+     ]
+    ]
+   },
+   {
+    "id": "musa-torah",
+    "text": "The Torah",
+    "textAr": "التوراة",
+    "level": 3,
+    "aliases": [
+     "Torah",
+     "Tawrat",
+     "The Book of Musa"
+    ],
+    "source": "Qur'an 3:3",
+    "note": null
+   },
+   {
+    "id": "musa-cloud",
+    "text": "The cloud that shaded them",
+    "textAr": "الغمام",
+    "level": 3,
+    "aliases": [
+     "Cloud",
+     "Shade of clouds"
+    ],
+    "source": "Qur'an 2:57",
+    "note": null
+   },
+   {
+    "id": "musa-drowned-army",
+    "text": "The drowned army of Pharaoh",
+    "textAr": "إغراق جنود فرعون",
+    "level": 3,
+    "aliases": [
+     "Pharaoh's army"
+    ],
+    "source": "Qur'an 2:50",
+    "note": null
+   },
+   {
+    "id": "musa-seventy",
+    "text": "The seventy men",
+    "textAr": "سبعون رجلا",
+    "level": 4,
+    "aliases": [
+     "Seventy men",
+     "70 men",
+     "The seventy chosen"
+    ],
+    "source": "Qur'an 7:155",
+    "note": null,
+    "keywords": [
+     [
+      "seventy"
+     ],
+     [
+      "70"
+     ]
+    ]
+   },
+   {
+    "id": "musa-holy-land",
+    "text": "The Holy Land",
+    "textAr": "الأرض المقدسة",
+    "level": 4,
+    "aliases": [
+     "Holy land",
+     "Promised land",
+     "Al-Ard al-Muqaddasah"
+    ],
+    "source": "Qur'an 5:21",
+    "note": null,
+    "keywords": [
+     [
+      "holy",
+      "land"
+     ],
+     [
+      "promised",
+      "land"
+     ]
+    ]
+   },
+   {
+    "id": "musa-wandering",
+    "text": "The forty years of wandering",
+    "textAr": "التيه",
+    "level": 4,
+    "aliases": [
+     "Wandering",
+     "Forty years",
+     "Tih",
+     "Wandering in the desert"
+    ],
+    "source": "Qur'an 5:26",
+    "note": null,
+    "keywords": [
+     [
+      "wandering"
+     ],
+     [
+      "forty",
+      "years"
+     ]
+    ]
+   },
+   {
+    "id": "musa-chest",
+    "text": "The chest on the river",
+    "textAr": "التابوت",
+    "level": 4,
+    "aliases": [
+     "Chest",
+     "Basket",
+     "Ark",
+     "Tabut",
+     "The basket in the river"
+    ],
+    "source": "Qur'an 20:39; 28:7",
+    "note": null,
+    "keywords": [
+     [
+      "chest"
+     ],
+     [
+      "basket"
+     ],
+     [
+      "tabut"
+     ]
+    ]
+   },
+   {
+    "id": "musa-river",
+    "text": "The river (al-yamm)",
+    "textAr": "اليم",
+    "level": 4,
+    "aliases": [
+     "River",
+     "Nile",
+     "Yamm",
+     "Cast into the river"
+    ],
+    "source": "Qur'an 20:39; 28:7",
+    "note": null,
+    "keywords": [
+     [
+      "river"
+     ],
+     [
+      "nile"
+     ]
+    ]
+   },
+   {
+    "id": "musa-mountain-raised",
+    "text": "The mountain raised over them",
+    "textAr": "رفع الطور",
+    "level": 4,
+    "aliases": [
+     "Mountain raised",
+     "Mountain lifted",
+     "Mountain over their heads"
+    ],
+    "source": "Qur'an 2:63; 7:171",
+    "note": null,
+    "keywords": [
+     [
+      "mountain",
+      "raised"
+     ],
+     [
+      "mountain",
+      "lifted"
+     ]
+    ]
+   },
+   {
+    "id": "musa-crumbled",
+    "text": "The mountain that crumbled to dust",
+    "textAr": "دك الجبل",
+    "level": 4,
+    "aliases": [
+     "Crumbled mountain",
+     "Musa fainted",
+     "Musa asked to see Allah"
+    ],
+    "source": "Qur'an 7:143",
+    "note": "When Musa asked to see Allah",
+    "keywords": [
+     [
+      "crumbled"
+     ],
+     [
+      "mountain",
+      "dust"
+     ],
+     [
+      "see",
+      "allah"
+     ]
+    ]
+   },
+   {
+    "id": "musa-thunderbolt",
+    "text": "The thunderbolt",
+    "textAr": "الصاعقة",
+    "level": 4,
+    "aliases": [
+     "Thunderbolt",
+     "Lightning",
+     "Saiqah"
+    ],
+    "source": "Qur'an 2:55",
+    "note": null,
+    "keywords": [
+     [
+      "thunderbolt"
+     ]
+    ]
+   },
+   {
+    "id": "musa-ropes",
+    "text": "The magicians' ropes and staffs",
+    "textAr": "حبالهم وعصيهم",
+    "level": 4,
+    "aliases": [
+     "Ropes",
+     "Ropes and staffs",
+     "Ropes and sticks"
+    ],
+    "source": "Qur'an 20:66; 26:44",
+    "note": null,
+    "keywords": [
+     [
+      "ropes"
+     ]
+    ]
+   },
+   {
+    "id": "musa-tower",
+    "text": "Haman's tower",
+    "textAr": "الصرح",
+    "level": 4,
+    "aliases": [
+     "Tower",
+     "Sarh",
+     "Lofty tower",
+     "Fired bricks",
+     "Baked bricks"
+    ],
+    "source": "Qur'an 28:38; 40:36",
+    "note": null,
+    "keywords": [
+     [
+      "tower"
+     ],
+     [
+      "bricks"
+     ]
+    ]
+   },
+   {
+    "id": "musa-body",
+    "text": "Pharaoh's body preserved",
+    "textAr": "بدن فرعون",
+    "level": 4,
+    "aliases": [
+     "Pharaoh's body",
+     "Body of Pharaoh",
+     "Drowning of Pharaoh",
+     "Pharaoh drowned"
+    ],
+    "source": "Qur'an 10:90-92",
+    "note": null,
+    "keywords": [
+     [
+      "body",
+      "pharaoh"
+     ],
+     [
+      "pharaoh",
+      "drowned"
+     ],
+     [
+      "drowning"
+     ]
+    ]
+   },
+   {
+    "id": "musa-sons-killed",
+    "text": "Pharaoh killing their sons",
+    "textAr": "تذبيح الأبناء",
+    "level": 4,
+    "aliases": [
+     "Killing the newborn boys"
+    ],
+    "source": "Qur'an 2:49",
+    "note": null
+   },
+   {
+    "id": "musa-see-you",
+    "text": "\"Show me Yourself\"",
+    "textAr": "رب أرني أنظر إليك",
+    "level": 4,
+    "aliases": [
+     "Asking to see Allah"
+    ],
+    "source": "Qur'an 7:143",
+    "note": null
+   },
+   {
+    "id": "musa-vegetables",
+    "text": "Asking for cucumbers, garlic, lentils and onions",
+    "textAr": "البقل والقثاء والفوم والعدس والبصل",
+    "level": 4,
+    "aliases": [
+     "Garlic, lentils and onions",
+     "Vegetables of the earth"
+    ],
+    "source": "Qur'an 2:61",
+    "note": null
+   },
+   {
+    "id": "musa-eight-years",
+    "text": "Eight or ten years of service in Madyan",
+    "textAr": "ثماني حجج أو عشر",
+    "level": 4,
+    "aliases": [
+     "Working for his marriage"
+    ],
+    "source": "Qur'an 28:27",
+    "note": null
+   },
+   {
+    "id": "musa-drought",
+    "text": "The years of drought",
+    "textAr": "السنين ونقص الثمرات",
+    "level": 4,
+    "aliases": [
+     "Drought"
+    ],
+    "source": "Qur'an 7:130",
+    "note": null
+   },
+   {
+    "id": "musa-pharaoh-belief",
+    "text": "Pharaoh's belief as he drowned",
+    "textAr": "إيمان فرعون عند الغرق",
+    "level": 4,
+    "aliases": [],
+    "source": "Qur'an 10:90",
+    "note": null
+   },
+   {
+    "id": "musa-sabbath",
+    "text": "The Sabbath",
+    "textAr": "السبت",
+    "level": 4,
+    "aliases": [
+     "Saturday"
+    ],
+    "source": "Qur'an 4:154",
+    "note": null
+   },
+   {
+    "id": "musa-hittah",
+    "text": "The word hittah at the gate",
+    "textAr": "حطة",
+    "level": 4,
+    "aliases": [
+     "Hittatun",
+     "Changing the word at the gate"
+    ],
+    "source": "Qur'an 2:58",
+    "note": null
+   },
+   {
+    "id": "musa-forty-nights",
+    "text": "The forty nights",
+    "textAr": "أربعون ليلة",
+    "level": 5,
+    "aliases": [
+     "Forty nights",
+     "40 nights",
+     "Thirty nights and ten"
+    ],
+    "source": "Qur'an 2:51; 7:142",
+    "note": null,
+    "keywords": [
+     [
+      "forty",
+      "nights"
+     ],
+     [
+      "40",
+      "nights"
+     ]
+    ]
+   },
+   {
+    "id": "musa-festival-day",
+    "text": "The day of the festival",
+    "textAr": "يوم الزينة",
+    "level": 5,
+    "aliases": [
+     "Yawm al-Zinah"
+    ],
+    "source": "Qur'an 20:59",
+    "note": null
+   },
+   {
+    "id": "musa-la-misas",
+    "text": "\"No touching\": Samiri's punishment",
+    "textAr": "لا مساس",
+    "level": 5,
+    "aliases": [
+     "La misas"
+    ],
+    "source": "Qur'an 20:97",
+    "note": null
+   },
+   {
+    "id": "musa-handful",
+    "text": "Samiri's handful from the messenger's track",
+    "textAr": "قبضة من أثر الرسول",
+    "level": 5,
+    "aliases": [
+     "Handful of dust"
+    ],
+    "source": "Qur'an 20:96",
+    "note": null
+   },
+   {
+    "id": "musa-giants",
+    "text": "The mighty people of the Holy Land",
+    "textAr": "قوما جبارين",
+    "level": 5,
+    "aliases": [
+     "The giants",
+     "Jabbarin"
+    ],
+    "source": "Qur'an 5:22",
+    "note": null
+   },
+   {
+    "id": "musa-two-men",
+    "text": "The two God-fearing men who urged entry",
+    "textAr": "رجلان من الذين يخافون",
+    "level": 5,
+    "aliases": [],
+    "source": "Qur'an 5:23",
+    "note": null
+   },
+   {
+    "id": "musa-twelve-chiefs",
+    "text": "The twelve chiefs",
+    "textAr": "اثني عشر نقيبا",
+    "level": 5,
+    "aliases": [
+     "Nuqaba'"
+    ],
+    "source": "Qur'an 5:12",
+    "note": null
+   },
+   {
+    "id": "musa-calf-burnt",
+    "text": "The calf burnt and scattered in the sea",
+    "textAr": "لنحرقنه ثم لننسفنه في اليم",
+    "level": 5,
+    "aliases": [],
+    "source": "Qur'an 20:97",
+    "note": null
+   },
+   {
+    "id": "musa-dry-path",
+    "text": "The dry path through the sea",
+    "textAr": "طريقا في البحر يبسا",
+    "level": 5,
+    "aliases": [],
+    "source": "Qur'an 20:77",
+    "note": null
+   },
+   {
+    "id": "musa-hut-forgot",
+    "text": "Forgetting the fish at the rock",
+    "textAr": "الصخرة",
+    "level": 6,
+    "aliases": [
+     "The rock",
+     "Rock",
+     "Sakhrah"
+    ],
+    "source": "Qur'an 18:63",
+    "note": null,
+    "keywords": [
+     [
+      "rock"
+     ]
+    ]
+   },
+   {
+    "id": "musa-gardens-left",
+    "text": "The gardens and springs left behind",
+    "textAr": "جنات وعيون",
+    "level": 6,
+    "aliases": [],
+    "source": "Qur'an 26:57",
+    "note": null
+   }
+  ],
+  "nearMisses": [
+   {
+    "text": "Shu'ayb",
+    "aliases": [
+     "Shuaib",
+     "Jethro"
+    ],
+    "note": "The Qur'an does not name the father of the two women of Madyan; whether he was Shu'ayb is disputed. Answer \"the old father of the two women\" instead.",
+    "noteAr": "لم يسمِّ القرآن والد المرأتين في مدين؛ وفي كونه شعيبًا عليه السلام خلاف. اكتب بدلًا منه «الشيخ الكبير»."
+   }
+  ]
+ },
+ {
   "id": "quran-animals",
   "category": "quran",
   "prompt": "Name an animal mentioned in the Qur'an",

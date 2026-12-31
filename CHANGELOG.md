@@ -1,10 +1,16 @@
 # Changelog
 
+## 31 December 2026: the story of Musa retired
+
+- `prophets-musa-story` ("Name a person, place, thing or event from the story of Musa (Moses) in the Qur'an") is no longer asked (an owner's
+  call). It was in dive 17 (30 December, normal and easy), which stays as it was and still shows its results.
+- The later days that had it are dealt again (`npm run schedule`); dives up to 7 January are unchanged. 509 questions are in play.
+
 ## 30 December 2026: the animals question retired, Donkeys added
 
 - `quran-animals` ("Name an animal mentioned in the Qur'an") is no longer asked (an owner's call): too few of its answers are rare.
-  509 questions are in play with #69. Past dives that used it still show their results. It was next due on 30 January, so no normal dive
-  before 7 January changes; the later days are dealt again without it (`npm run schedule`).
+  508 questions are in play. Past dives that used it still show their results. It was next due on 30 January, so no normal dive
+  before 8 January changes; the later days are dealt again without it (`npm run schedule`).
 - `quran-creation-signs` ("Name something in the natural world…") has *Donkeys* at level 1 (an owner's call; Qur'an 16:8). It had counted as Mule.
 
 ## 30 December 2026: wrong Urdu words that counted as right answers
