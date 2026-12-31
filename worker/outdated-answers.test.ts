@@ -19,5 +19,5 @@ it("rejects only the listed answers, and only while they stand as the checker ac
   expect(rows.map((r) => [r.id, r.status])).toEqual([[1620, "ai_accepted"], [1943, "verified"], [3022, "reviewer_rejected"], [5000, "ai_accepted"]]);
   expect(rows[2].reason).toMatch(/not famous for collecting/);
   expect(rows[2].reason_ur).toBeNull();
-  expect((sql.match(/id IN \(([^)]*)\)/g) ?? []).join().match(/\d+/g)).toHaveLength(18);
+  expect((sql.match(/id IN \(([^)]*)\)/g) ?? []).join().match(/\d+/g)).toHaveLength(20);
 });
