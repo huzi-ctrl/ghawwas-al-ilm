@@ -1,9 +1,16 @@
 # Changelog
 
+## 31 December 2026: the story of Musa retired
+
+- `prophets-musa-story` ("Name a person, place, thing or event from the story of Musa (Moses) in the Qur'an") is no longer asked (an owner's
+  call). It was in dive 17 (30 December, normal and easy), which stays as it was and still shows its results.
+- The later days that had it are dealt again (`npm run schedule`); dives up to 7 January are unchanged. 509 questions are in play.
+
 ## 30 December 2026: Lahn jaliyy to level 2
 
 - In "Name a rule or term of tajwid" (`quran-tajwid`), *Lahn jaliyy* is now a listed answer at level 2 (an owner's call). The answer checker had
   given it level 4; a listed answer comes before the checker's saved verdicts. It was a spelling of *Lahn*, which stays at level 3.
+  Its note says it is a major mistake that can void the salah when it changes the meaning.
 - The question is in today's dive (dive 17), so this is one more reason to deploy on 31 December or later. It is next asked in dive 105.
 
 ## 30 December 2026: two questions retired, common phrases and the chapters of al-Shama'il
