@@ -513,3 +513,29 @@ describe("found in play, 17 December 2026 (bug hunt)", () => {
     expect(accepted("books-rijal", "Tahdhib al-Tahdhib")).toBe("Tahdhib al-Tahdhib");
   });
 });
+
+describe("Islamic months in the hadith times question", () => {
+  it("gives every listed month level 1, however it is typed", () => {
+    const question = q("hadith-numbers-times");
+    const typed: Record<string, string> = {
+      Muharram: "Muharram",
+      Safar: "Safar",
+      "Rabi al-Awwal": "Rabi' al-Awwal",
+      "Jumada al-Ula": "Jumada",
+      "Jumada al-Akhirah": "Jumada",
+      Rajab: "Rajab",
+      Shaban: "Sha'ban",
+      Ramadan: "Ramadan",
+      Shawwal: "Shawwal",
+      شوال: "Shawwal",
+      "Dhul Qadah": "Dhu al-Qa'dah",
+      "Dhul Hijjah": "Dhu al-Hijjah",
+    };
+    for (const [input, text] of Object.entries(typed)) {
+      expect(accepted("hadith-numbers-times", input), input).toBe(text);
+      expect(question.answers.find((a) => a.text === text)?.level, text).toBe(1);
+    }
+    expect(accepted("hadith-numbers-times", "Six days of Shawwal")).toBe("Six days of Shawwal");
+    expect(accepted("hadith-numbers-times", "Rabi al-Thani")).not.toBe("Rabi' al-Awwal");
+  });
+});
