@@ -89,4 +89,9 @@ describe("questions with a clear edge", () => {
     const sizes = [1, 2, 3, 4, 5, 6].map((level) => getQuestion("fiqh-haram-things")!.answers.filter((a) => a.level === level).length);
     expect(sizes[5]).toBeLessThan(Math.min(...sizes.slice(0, 5)));
   });
+
+  it("counts Ibn al-Qayyim among the scientists for his book on medicine, but not Fatima al-Fihri", () => {
+    for (const input of ["Ibn Al Qayyim", "Ibn Qayyim al-Jawziyya", "ابن القيم"]) expect.soft(given("history-scientists", input), input).toBe("Ibn al-Qayyim 5");
+    expect(given("history-scientists", "Fatimah Al Fihri")).toBeNull();
+  });
 });

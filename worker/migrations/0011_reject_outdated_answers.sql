@@ -1,4 +1,4 @@
--- Rejects 20 saved answers that the checker accepted before their questions were made clearer
+-- Rejects 19 saved answers that the checker accepted before their questions were made clearer
 -- (28 to 31 December 2026, an owner's decision; the list is in CHANGELOG.md). It writes what the review
 -- page's Reject button writes. An answer reviewed since, or a database without these rows, is left
 -- as it is. Apply with: npm run db:migrate
@@ -19,7 +19,7 @@ UPDATE archive_answers SET status = 'reviewer_rejected', reason = 'Lived and tau
   WHERE question_id = 'scholars-persia-central-asia' AND status = 'ai_accepted' AND id IN (1950);
 UPDATE archive_answers SET status = 'reviewer_rejected', reason = 'A great scholar, but not known for science, medicine, philosophy or travel.', reason_ar = NULL, reason_ur = NULL, flagged = 0,
   reviewed_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now'), updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now'), reviewed_by = 'owner', reviewer_note = 'No longer fits the clearer question'
-  WHERE question_id = 'history-scientists' AND status = 'ai_accepted' AND id IN (960, 1695, 3631);
+  WHERE question_id = 'history-scientists' AND status = 'ai_accepted' AND id IN (960, 1695);
 UPDATE archive_answers SET status = 'reviewer_rejected', reason = 'Known for founding the Qarawiyyin mosque in Fez, not for science, medicine, philosophy or travel.', reason_ar = NULL, reason_ur = NULL, flagged = 0,
   reviewed_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now'), updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now'), reviewed_by = 'owner', reviewer_note = 'No longer fits the clearer question'
   WHERE question_id = 'history-scientists' AND status = 'ai_accepted' AND id IN (3704);
