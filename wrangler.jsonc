@@ -42,7 +42,7 @@
     "CHECKER_EFFORT": "low",
     "CHECKER_DAILY_LIMIT": "500",
     // Workers AI checks a day, inside Workers AI's free allowance; "0" turns that backup off.
-    "BACKUP_DAILY_LIMIT": "40",
+    "BACKUP_DAILY_LIMIT": "100",
     "CHECKER_PER_IP_HOURLY": "60",
     "SUBMIT_PER_IP_HOURLY": "120"
   },
@@ -59,8 +59,8 @@
     { "tag": "rooms-v1", "new_sqlite_classes": ["DiveRoom"] },
     { "tag": "relay-v1", "new_sqlite_classes": ["CheckerRelay"] }
   ],
-  // Workers AI, the first backup answer checker when Google is busy (worker/backup.ts). The others need
-  // the secrets GROQ_API_KEY and OPENROUTER_API_KEY.
+  // Workers AI, the first backup answer checker when Google is busy (worker/backup.ts). The other needs
+  // the secret OPENROUTER_API_KEY.
   "ai": { "binding": "AI" },
   // Hourly: answers waiting only because of a checker glitch are checked again. 20:00 UTC: that, then
   // the owners' daily summary email (worker/index.ts tells them apart by the cron string).

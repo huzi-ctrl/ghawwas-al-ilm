@@ -45,7 +45,7 @@ export interface Verifier {
   service?: string;
   /** Whether it searches the web for sources. */
   searches?: boolean;
-  /** Who runs the backup checkers, if any ("Cloudflare, Groq"), for the privacy sheet. */
+  /** Who runs the backup checkers, if any ("Cloudflare, OpenRouter"), for the privacy sheet. */
   backup?: string;
 }
 

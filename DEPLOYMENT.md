@@ -156,15 +156,11 @@ npx wrangler secret put GEMINI_API_KEY
 
 With a Gemini key set, the checker uses Gemini (`CHECKER_PROVIDER` picks when both keys are set).
 
-**Free backups** for when Gemini is busy, slow or refuses. Cloudflare Workers AI needs nothing. Two more are used once their
-keys are set; both are free and need no card, so do not add one:
-
-1. Groq: sign in at https://console.groq.com, then **API Keys** → **Create API Key**. About 100 checks a day.
-2. OpenRouter: sign in at https://openrouter.ai, then **Keys** → **Create Key**, and allow free models in its privacy settings.
-   About 50 checks a day.
+**Free backups** for when Gemini is busy, slow or refuses. Cloudflare Workers AI needs nothing. OpenRouter is used once its
+key is set; it is free and needs no card, so do not add one. Sign in at https://openrouter.ai, then **Keys** → **Create Key**, and allow
+free models in its privacy settings. About 50 checks a day.
 
 ```sh
-npx wrangler secret put GROQ_API_KEY
 npx wrangler secret put OPENROUTER_API_KEY
 ```
 
@@ -203,10 +199,10 @@ npx wrangler secret put MAIL_FORWARD_TO     # e.g. one@example.com,two@example.c
 | Setting | Default | Meaning |
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | The Gemini model that checks answers (with `GEMINI_API_KEY`) |
-| `GEMINI_FALLBACK_MODEL` | `gemini-3.1-flash-lite` | Tried when the main model is busy (503); empty for none |
-| `BACKUP_DAILY_LIMIT` | `40` | Most checks a day by the first backup checker, Cloudflare Workers AI; keeps it inside the free allowance; `0` turns it off |
-| `BACKUP_MODEL` | `@cf/openai/gpt-oss-120b` | The Workers AI model it uses |
-| `GROQ_MODEL`, `OPENROUTER_MODELS` | (see `worker/backup.ts`) | The models of the other two backups; only OpenRouter models ending in `:free` are used |
+| `GEMINI_FALLBACK_MODEL` | `gemini-3.1-flash-lite,gemini-3.5-flash` | Tried in turn when the main model is busy or slow; empty for none |
+| `BACKUP_DAILY_LIMIT` | `100` | Most checks a day by the first backup checker, Cloudflare Workers AI; keeps it inside the free allowance; `0` turns it off |
+| `BACKUP_MODEL` | `@cf/google/gemma-4-26b-a4b-it` | The Workers AI model it uses |
+| `OPENROUTER_MODELS` | `google/gemma-4-26b-a4b-it:free` | The other backup's models, comma-separated; only ones ending in `:free` are used |
 | `CHECKER_SEARCH` | `false` | `true` lets Gemini search Google (paid tier only for Gemini 3+) |
 | `CHECKER_PROVIDER` | (unset) | `gemini` or `anthropic`, when both keys are set; Gemini wins otherwise |
 | `CHECKER_MODEL` | `claude-haiku-5-5` | The Claude model that checks answers (with `ANTHROPIC_API_KEY`) |

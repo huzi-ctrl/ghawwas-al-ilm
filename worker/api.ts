@@ -47,7 +47,7 @@ export interface Env {
   CHECKER_PROVIDER?: string;
   /** The Gemini model (default gemini-3.5-flash-lite). CHECKER_MODEL is the Claude model. */
   GEMINI_MODEL?: string;
-  /** Tried when GEMINI_MODEL is busy (default gemini-3.1-flash-lite; "" for none). */
+  /** Tried in turn when GEMINI_MODEL is busy or slow, comma-separated (default in worker/gemini.ts; "" for none). */
   GEMINI_FALLBACK_MODEL?: string;
   /** "true" lets Gemini use Google Search (needs the paid tier for Gemini 3 and newer). Claude always searches. */
   CHECKER_SEARCH?: string;
@@ -75,15 +75,13 @@ export interface Env {
   CHECKER_RELAY?: RelayBinding;
   /** Cloudflare Workers AI, the first backup checker (worker/backup.ts). */
   AI?: AiBinding;
-  /** Free Groq and OpenRouter keys (secrets): the second and third backups, each skipped without its key. */
-  GROQ_API_KEY?: string;
+  /** A free OpenRouter key (secret): the second backup, skipped without it. */
   OPENROUTER_API_KEY?: string;
-  /** Their models (defaults in worker/backup.ts). OPENROUTER_MODELS is comma-separated; only ":free" ones are used. */
-  GROQ_MODEL?: string;
+  /** Its models, comma-separated (default in worker/backup.ts); only ":free" ones are used. */
   OPENROUTER_MODELS?: string;
-  /** The Workers AI model (default @cf/openai/gpt-oss-120b). */
+  /** The Workers AI model (default @cf/google/gemma-4-26b-a4b-it). */
   BACKUP_MODEL?: string;
-  /** Most Workers AI checks per UTC day (default 40, inside the free allowance; 0 turns that backup off). */
+  /** Most Workers AI checks per UTC day (default 100, inside the free allowance; 0 turns that backup off). */
   BACKUP_DAILY_LIMIT?: string;
   /** Most fresh answer checks live rooms may use per UTC day (default 200), within CHECKER_DAILY_LIMIT. */
   ROOM_CHECKS_DAILY?: string;

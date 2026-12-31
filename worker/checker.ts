@@ -3,7 +3,7 @@
 // Calls to other companies are sent from the EU (worker/relay.ts).
 
 import { reserveCheck, type Env } from "./api";
-import { cloudflareBackup, groqBackup, MAIN_TIMEOUT_MS, openRouterBackup, withBackup, type Backup } from "./backup";
+import { cloudflareBackup, MAIN_TIMEOUT_MS, openRouterBackup, withBackup, type Backup } from "./backup";
 import { GEMINI_SERVICE, geminiVerifier } from "./gemini";
 import { utcDay } from "./db";
 import { relayFetch } from "./relayFetch";
@@ -30,10 +30,9 @@ export function chooseVerifier(env: Env, country?: string): Verifier | null {
 
 function chooseBackups(env: Env): Backup[] {
   const send: typeof fetch = env.CHECKER_RELAY ? relayFetch(env.CHECKER_RELAY) : (input, init) => fetch(input, init);
-  const limit = Number(env.BACKUP_DAILY_LIMIT ?? 40) || 0;
+  const limit = Number(env.BACKUP_DAILY_LIMIT ?? 100) || 0;
   return [
     env.AI && limit > 0 ? cloudflareBackup(env.AI, env.BACKUP_MODEL, () => reserveCheck(env.DB, `backup:${utcDay(new Date())}`, limit)) : null,
-    env.GROQ_API_KEY ? groqBackup(env.GROQ_API_KEY, env.GROQ_MODEL, send) : null,
     env.OPENROUTER_API_KEY ? openRouterBackup(env.OPENROUTER_API_KEY, env.OPENROUTER_MODELS, send) : null,
   ].filter((b): b is Backup => b !== null);
 }
@@ -44,7 +43,7 @@ function mainVerifier(env: Env, timeoutMs: number | undefined): Verifier | null 
     return geminiVerifier({
       apiKey: env.GEMINI_API_KEY,
       model: env.GEMINI_MODEL || undefined,
-      fallbackModel: env.GEMINI_FALLBACK_MODEL,
+      fallbackModels: env.GEMINI_FALLBACK_MODEL,
       search: env.CHECKER_SEARCH === "true",
       apiUrl: env.GEMINI_API_URL || undefined,
       timeoutMs,

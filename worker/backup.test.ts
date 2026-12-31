@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { getQuestion } from "../src/lib/questions";
 import { CHECK_TIMEOUT_MS } from "../src/config/rules";
-import { BACKUP_TIMEOUT_MS, GROQ_URL, groqBackup, MAIN_TIMEOUT_MS, OPENROUTER_URL, openRouterBackup, readBackupVerdict, withBackup, type Backup } from "./backup";
+import { BACKUP_TIMEOUT_MS, MAIN_TIMEOUT_MS, OPENROUTER_URL, openRouterBackup, readBackupVerdict, withBackup, type Backup } from "./backup";
 import { chooseVerifier } from "./checker";
 import { relayFetch, type RelayBinding } from "./relayFetch";
 import { testDatabase } from "./test/sqlite-d1";
@@ -58,20 +58,19 @@ describe("the backup checkers", () => {
     expect(MAIN_TIMEOUT_MS + BACKUP_TIMEOUT_MS).toBeLessThan(CHECK_TIMEOUT_MS - 2_000);
   });
 
-  it("send Groq and OpenRouter the key in a header, and OpenRouter only free models", async () => {
+  it("send OpenRouter the key in a header and ask it only for free models", async () => {
     const sent: { url: string; init: RequestInit }[] = [];
     const send = (async (url: string, init: RequestInit) => (sent.push({ url, init }), new Response(JSON.stringify(chat(good))))) as unknown as typeof fetch;
     const signal = new AbortController().signal;
-    await groqBackup("g-key", undefined, send).ask([], signal);
     await openRouterBackup("o-key", undefined, send)!.ask([], signal);
     await openRouterBackup("o-key", "paid/model, x/y:free", send)!.ask([], signal);
-    expect(sent.map((s) => s.url)).toEqual([GROQ_URL, OPENROUTER_URL, OPENROUTER_URL]);
-    expect((sent[0].init.headers as Record<string, string>).authorization).toBe("Bearer g-key");
-    expect(JSON.parse(sent[1].init.body as string).models.every((m: string) => m.endsWith(":free"))).toBe(true);
-    expect(JSON.parse(sent[2].init.body as string).models).toEqual(["x/y:free"]);
+    expect(sent.map((s) => s.url)).toEqual([OPENROUTER_URL, OPENROUTER_URL]);
+    expect((sent[0].init.headers as Record<string, string>).authorization).toBe("Bearer o-key");
+    expect(JSON.parse(sent[0].init.body as string).models.every((m: string) => m.endsWith(":free"))).toBe(true);
+    expect(JSON.parse(sent[1].init.body as string).models).toEqual(["x/y:free"]);
     expect(openRouterBackup("o-key", "paid/model", send)).toBeNull();
     const refused = (async () => new Response("limit", { status: 429 })) as unknown as typeof fetch;
-    await expect(groqBackup("k", undefined, refused).ask([], signal)).rejects.toThrow("429");
+    await expect(openRouterBackup("k", undefined, refused)!.ask([], signal)).rejects.toThrow("429");
   });
 });
 
@@ -94,8 +93,8 @@ describe("choosing the backups", () => {
       expect(urls).toEqual([]);
 
       const names = (extra: object) => chooseVerifier({ DB, GEMINI_API_KEY: "g", ...extra })!.backup;
-      expect(names({ AI, GROQ_API_KEY: "q", OPENROUTER_API_KEY: "o" })).toBe("Cloudflare, Groq, OpenRouter");
-      expect(names({ AI, BACKUP_DAILY_LIMIT: "0", GROQ_API_KEY: "q" })).toBe("Groq");
+      expect(names({ AI, OPENROUTER_API_KEY: "o" })).toBe("Cloudflare, OpenRouter");
+      expect(names({ AI, BACKUP_DAILY_LIMIT: "0", OPENROUTER_API_KEY: "o" })).toBe("OpenRouter");
       expect(names({})).toBeUndefined();
       expect(chooseVerifier({ DB, AI })).toBeNull();
     } finally {

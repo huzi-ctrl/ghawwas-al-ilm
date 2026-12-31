@@ -106,7 +106,7 @@ describe("calling Gemini", () => {
       return new Response("high demand", { status: 503 });
     }) as unknown as typeof fetch;
     await expect(geminiVerifier({ apiKey: "k", fetch: busy, retryDelayMs: 0 }).check(reciters, "x")).rejects.toThrow(/503/);
-    expect(urls.map((u) => u.match(/models\/([^:]+)/)![1])).toEqual(["gemini-3.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]);
+    expect(urls.map((u) => u.match(/models\/([^:]+)/)![1])).toEqual(["gemini-3.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.5-flash"]);
 
     let calls = 0;
     const busyThenFine = (async () => (++calls === 1 ? new Response("busy", { status: 503 }) : new Response(JSON.stringify(reply(good)), { status: 200 }))) as unknown as typeof fetch;
@@ -119,6 +119,24 @@ describe("calling Gemini", () => {
     const forbidden = (async () => (bad++, new Response("bad key", { status: 403 }))) as unknown as typeof fetch;
     await expect(geminiVerifier({ apiKey: "k", fetch: forbidden, retryDelayMs: 0 }).check(reciters, "x")).rejects.toThrow(/403/);
     expect(bad).toBe(1);
+  });
+});
+
+describe("a slow Gemini", () => {
+  it("moves to the next model when one hangs, and gives up when the whole time is up", async () => {
+    const urls: string[] = [];
+    const hang = (init: RequestInit) => new Promise<Response>((_, fail) => init.signal!.addEventListener("abort", () => fail(init.signal!.reason)));
+    const firstHangs = (async (url: string, init: RequestInit) => {
+      urls.push(url.match(/models\/([^:]+)/)![1]);
+      return urls.length === 1 ? hang(init) : new Response(JSON.stringify(reply(good)));
+    }) as unknown as typeof fetch;
+    const v = await geminiVerifier({ apiKey: "k", fetch: firstHangs, tryTimeoutMs: 15 }).check(reciters, "Nafi");
+    expect(v).toMatchObject({ verdict: "correct", model: "gemini-3.1-flash-lite" });
+    expect(urls).toEqual(["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]);
+
+    const allHang = (async (_url: string, init: RequestInit) => hang(init)) as unknown as typeof fetch;
+    await expect(geminiVerifier({ apiKey: "k", fetch: allHang, tryTimeoutMs: 15, timeoutMs: 60 }).check(reciters, "x")).rejects.toThrow(/timeout/i);
+    await expect(geminiVerifier({ apiKey: "k", fetch: allHang, tryTimeoutMs: 15, timeoutMs: 60, fallbackModels: "" }).check(reciters, "x")).rejects.toThrow(/timeout/i);
   });
 });
 

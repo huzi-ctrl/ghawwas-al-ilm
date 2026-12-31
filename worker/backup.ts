@@ -1,9 +1,10 @@
 // The backup answer checkers, asked only when the main checker (gemini.ts or verifier.ts) could
 // not be reached: busy, too slow or refused. All free, as the owners want no cost:
 //   1. Cloudflare Workers AI (binding AI, no key). 10,000 neurons a day are free and one check takes at
-//      most about 220, so BACKUP_DAILY_LIMIT keeps it inside that.
-//   2. Groq (secret GROQ_API_KEY). Its free plan, without a card, refuses calls past its limit.
-//   3. OpenRouter (secret OPENROUTER_API_KEY). Only its ":free" models are ever asked.
+//      most about 80, so BACKUP_DAILY_LIMIT keeps it inside that.
+//   2. OpenRouter (secret OPENROUTER_API_KEY). Only its ":free" models are ever asked.
+// Both run Gemma 4, the strongest open model found there on Arabic and Urdu Islamic questions (it got 78%
+// of the Islamic studies part of UrduMMLU, arXiv 2606.07167; Gemini 3.1 Flash-Lite got 91%).
 // A backup without its binding or key is skipped. Same instructions and checks on the reply.
 
 import type { Question } from "../src/lib/questions";
@@ -27,11 +28,9 @@ export interface Backup {
   ask(messages: Message[], signal: AbortSignal): Promise<unknown>;
 }
 
-export const BACKUP_DEFAULT_MODEL = "@cf/openai/gpt-oss-120b";
-export const GROQ_DEFAULT_MODEL = "openai/gpt-oss-120b";
-/** The second is asked by OpenRouter itself if the first is down. */
-export const OPENROUTER_DEFAULT_MODELS = "nvidia/nemotron-3-ultra-550b-a55b:free,z-ai/glm-5.3:free";
-export const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
+export const BACKUP_DEFAULT_MODEL = "@cf/google/gemma-4-26b-a4b-it";
+/** Comma-separated: OpenRouter itself asks the next one if the first is down. */
+export const OPENROUTER_DEFAULT_MODELS = "google/gemma-4-26b-a4b-it:free";
 export const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
 /** The main checker's time when there is a backup. With BACKUP_TIMEOUT_MS it stays below the game's own wait. */
 export const MAIN_TIMEOUT_MS = 12_000;
@@ -64,11 +63,6 @@ async function chat(doFetch: typeof fetch, url: string, key: string, body: Recor
   });
   if (!response.ok) throw new Error(`${response.status}: ${(await response.text().catch(() => "")).slice(0, 160)}`);
   return response.json();
-}
-
-export function groqBackup(key: string, model: string | undefined, doFetch: typeof fetch): Backup {
-  const name = model || GROQ_DEFAULT_MODEL;
-  return { name: "Groq", model: name, ask: (messages, signal) => chat(doFetch, GROQ_URL, key, { model: name, messages }, signal) };
 }
 
 /** Null if no free model is named: a paid model must never be asked. */
