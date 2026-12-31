@@ -35,6 +35,8 @@ export interface Verdict {
   sources: Source[];
   usage: { searches: number; inputTokens: number; outputTokens: number };
   model: string;
+  /** True when the backup checker (backup.ts) gave it, because the main one could not be reached. */
+  backup?: boolean;
 }
 
 export interface Verifier {
@@ -43,6 +45,8 @@ export interface Verifier {
   service?: string;
   /** Whether it searches the web for sources. */
   searches?: boolean;
+  /** Who runs the backup checker, if there is one ("Cloudflare"), for the privacy sheet. */
+  backup?: string;
 }
 
 export interface AnthropicOptions {

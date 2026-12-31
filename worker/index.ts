@@ -92,3 +92,5 @@ export default worker;
 
 // Live multiplayer rooms (one Durable Object per room code; binding ROOMS in wrangler.jsonc).
 export { DiveRoom } from "./room";
+// The answer checker's calls to Google, sent from the EU (binding CHECKER_RELAY).
+export { CheckerRelay } from "./relay";

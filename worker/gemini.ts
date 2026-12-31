@@ -20,6 +20,7 @@ export interface GeminiOptions {
   /** The API's base address; change it only to route calls through a gateway (or a test server). */
   apiUrl?: string;
   maxTokens?: number;
+  /** One limit for all the tries together (default 22 s; shorter when a backup checker waits behind it). */
   timeoutMs?: number;
   /** Pause before trying a busy model again (default 700 ms). */
   retryDelayMs?: number;
