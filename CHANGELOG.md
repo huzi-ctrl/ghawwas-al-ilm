@@ -6,7 +6,8 @@
   level 1 (an owner's call). Muharram, Dhu al-Hijjah and Sha'ban were 2, Rajab and Safar 3, Dhu al-Qa'dah and Jumada 4.
 - *Shawwal* is its own answer (Sahih Muslim 1423); it used to count as "Six days of Shawwal", which stays at 3. *Rabi' al-Awwal* is
   added (Sahih al-Bukhari 3906). *Jumada* also accepts Jumada al-Akhirah, the one meant in Sahih al-Bukhari 3197.
-- *Rabi' al-Akhir* is not listed: no hadith naming it was found.
+- *Rabi' al-Akhir* is not listed there: no hadith naming it was found.
+- In "Name a word for a time in Arabic" (`arabic-time-words`) all twelve months are level 1 too. Muharram was 2 and the other ten 3.
 
 ## 30 December 2026: Lahn jaliyy to level 2
 
