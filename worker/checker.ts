@@ -13,7 +13,7 @@ import { anthropicVerifier, type Verifier } from "./verifier";
 export function chooseVerifier(env: Env): Verifier | null {
   if (env.CHECKER_ENABLED === "false") return null;
   const { AI: ai } = env;
-  const limit = Number(env.BACKUP_DAILY_LIMIT ?? 80) || 0;
+  const limit = Number(env.BACKUP_DAILY_LIMIT ?? 40) || 0;
   const main = mainVerifier(env, ai && limit > 0 ? MAIN_TIMEOUT_MS : undefined);
   if (!main || !ai || limit <= 0) return main;
   return withBackup(main, { ai, model: env.BACKUP_MODEL }, () => reserveCheck(env.DB, `backup:${utcDay(new Date())}`, limit));

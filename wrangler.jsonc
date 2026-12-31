@@ -42,7 +42,7 @@
     "CHECKER_EFFORT": "low",
     "CHECKER_DAILY_LIMIT": "500",
     // Backup checks a day, inside Workers AI's free allowance; "0" turns the backup off.
-    "BACKUP_DAILY_LIMIT": "80",
+    "BACKUP_DAILY_LIMIT": "40",
     "CHECKER_PER_IP_HOURLY": "60",
     "SUBMIT_PER_IP_HOURLY": "120"
   },

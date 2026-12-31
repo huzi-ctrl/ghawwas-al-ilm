@@ -6,7 +6,7 @@
   failed ("User location is not supported", 25 and 31 December). Calls to Gemini now go through a small Durable Object that always
   runs in the EU (`worker/relay.ts`, binding `CHECKER_RELAY`), wherever the player is.
 - **Google busy or slow:** when Gemini fails, or has not answered in 12 seconds, a second AI on Cloudflare Workers AI is asked
-  (`worker/backup.ts`, binding `AI`, model gpt-oss-120b). It needs no key. `BACKUP_DAILY_LIMIT` (80 checks a day) keeps it inside the free daily
+  (`worker/backup.ts`, binding `AI`, model gpt-oss-120b). It needs no key. `BACKUP_DAILY_LIMIT` (40 checks a day) keeps it inside the free daily
   allowance. If it is unsure or fails too, the answer is saved and Gemini is asked again within the hour, as before.
 - The backup's verdicts count at once, but are **flagged on the review page** for a person to confirm, because its accuracy on this
   game's questions has not been measured.

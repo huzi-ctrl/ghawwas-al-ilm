@@ -1,7 +1,7 @@
 // The backup answer checker: an open model on Cloudflare's own Workers AI (binding AI), asked only
 // when the main checker (gemini.ts or verifier.ts) could not be reached: busy, too slow or refused.
-// It needs no key and has a free daily allowance (10,000 neurons, about 100 checks of this
-// size); BACKUP_DAILY_LIMIT keeps it inside that. Same instructions and checks on the reply.
+// It needs no key and has a free daily allowance (10,000 neurons; one check takes at most about 220);
+// BACKUP_DAILY_LIMIT keeps it inside that, as the owners want no cost. Same instructions and checks on the reply.
 
 import type { Question } from "../src/lib/questions";
 import { buildUserMessage, extractJson, systemPrompt, verdictFromJson, type Verdict, type Verifier } from "./verifier";

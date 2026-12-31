@@ -77,7 +77,7 @@ export interface Env {
   AI?: AiBinding;
   /** The backup's model (default @cf/openai/gpt-oss-120b). */
   BACKUP_MODEL?: string;
-  /** Most backup checks per UTC day (default 80, inside the free allowance; 0 turns the backup off). */
+  /** Most backup checks per UTC day (default 40, inside the free allowance; 0 turns the backup off). */
   BACKUP_DAILY_LIMIT?: string;
   /** Most fresh answer checks live rooms may use per UTC day (default 200), within CHECKER_DAILY_LIMIT. */
   ROOM_CHECKS_DAILY?: string;
