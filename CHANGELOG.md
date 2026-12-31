@@ -13,6 +13,7 @@
 - Sources were opened and read: the verses and hadith themselves, al-Shamela, Wiktionary's etymologies and Wikipedia's lists and pages.
 - For a reviewer: `prophets-names` takes people whose prophethood scholars differ on (like al-Khidr, Luqman and Maryam) or know only from the histories, and `books-four-imams` takes
   books only attributed to an imam; the notes say so. The Arabic spelling of some date varieties and of mosques in the West is ours.
+- All twelve Islamic months are level 1 in `arabic-months` (an owner's call).
 - Ahmadi mosques are left out of `geography-west-mosques`, and so is the Nation of Islam's.
 
 ## 31 December 2026: the story of Musa retired
