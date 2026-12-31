@@ -1,6 +1,6 @@
 # Changelog
 
-## 31 December 2026: Zahid al-Kawthari to level 2
+## 31 December 2026: Zahid al-Kawthari to level 2, no working notes shown to players
 
 **Merge and deploy from 1 January (UK time), not on 31 December:** "Name a Hanafi scholar" is in the dive of 31 December (dive 18).
 
@@ -8,6 +8,9 @@
   1900 (`scholars-modern`) (an owner's call: level 2 at most). Neither question is due again before late February.
 - The source line of `scholars-hanafi` no longer shows players how the levels were set; it names the two books only. The rule is kept as
   a comment in `content/scholars.txt`.
+- Two other working notes are gone from what players see (an owner's call): "read through a summarising tool" in the sources of `hadith-qudsi`,
+  `books-bayhaqi-khatib` and `geography-al-aqsa`, now a comment for reviewers in the content files, and "Verified by the owners" on *At-Taghut*.
+  The "Verified by Claude" notes go with #71.
 
 ## 30 December 2026: Lahn jaliyy to level 2
 
