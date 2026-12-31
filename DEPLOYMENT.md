@@ -155,6 +155,19 @@ npx wrangler secret put GEMINI_API_KEY
 ```
 
 With a Gemini key set, the checker uses Gemini (`CHECKER_PROVIDER` picks when both keys are set).
+
+**Free backups** for when Gemini is busy, slow or refuses. Cloudflare Workers AI needs nothing. Two more are used once their
+keys are set; both are free and need no card, so do not add one:
+
+1. Groq: sign in at https://console.groq.com, then **API Keys** → **Create API Key**. About 100 checks a day.
+2. OpenRouter: sign in at https://openrouter.ai, then **Keys** → **Create Key**, and allow free models in its privacy settings.
+   About 50 checks a day.
+
+```sh
+npx wrangler secret put GROQ_API_KEY
+npx wrangler secret put OPENROUTER_API_KEY
+```
+
 On the **free tier** Gemini cannot search the web (Gemini 3 and newer), so it judges from what it
 knows: only answers it is sure of are accepted, and the rest wait for a reviewer. Google may use
 free-tier requests (the question and the typed answer, nothing about the player) to improve its
@@ -191,8 +204,9 @@ npx wrangler secret put MAIL_FORWARD_TO     # e.g. one@example.com,two@example.c
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | The Gemini model that checks answers (with `GEMINI_API_KEY`) |
 | `GEMINI_FALLBACK_MODEL` | `gemini-3.1-flash-lite` | Tried when the main model is busy (503); empty for none |
-| `BACKUP_DAILY_LIMIT` | `40` | Most checks a day by the backup checker (Cloudflare Workers AI, asked when the main one is busy, slow or refused); keeps it inside the free allowance; `0` turns it off |
-| `BACKUP_MODEL` | `@cf/openai/gpt-oss-120b` | The Workers AI model the backup uses |
+| `BACKUP_DAILY_LIMIT` | `40` | Most checks a day by the first backup checker, Cloudflare Workers AI; keeps it inside the free allowance; `0` turns it off |
+| `BACKUP_MODEL` | `@cf/openai/gpt-oss-120b` | The Workers AI model it uses |
+| `GROQ_MODEL`, `OPENROUTER_MODELS` | (see `worker/backup.ts`) | The models of the other two backups; only OpenRouter models ending in `:free` are used |
 | `CHECKER_SEARCH` | `false` | `true` lets Gemini search Google (paid tier only for Gemini 3+) |
 | `CHECKER_PROVIDER` | (unset) | `gemini` or `anthropic`, when both keys are set; Gemini wins otherwise |
 | `CHECKER_MODEL` | `claude-haiku-5-5` | The Claude model that checks answers (with `ANTHROPIC_API_KEY`) |

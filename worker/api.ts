@@ -73,11 +73,17 @@ export interface Env {
   ROOMS?: { idFromName(name: string): unknown; get(id: unknown): { fetch(request: Request): Promise<Response> } };
   /** Sends Gemini calls from the EU (worker/relay.ts). */
   CHECKER_RELAY?: RelayBinding;
-  /** Cloudflare Workers AI, for the backup checker (worker/backup.ts); without it there is no backup. */
+  /** Cloudflare Workers AI, the first backup checker (worker/backup.ts). */
   AI?: AiBinding;
-  /** The backup's model (default @cf/openai/gpt-oss-120b). */
+  /** Free Groq and OpenRouter keys (secrets): the second and third backups, each skipped without its key. */
+  GROQ_API_KEY?: string;
+  OPENROUTER_API_KEY?: string;
+  /** Their models (defaults in worker/backup.ts). OPENROUTER_MODELS is comma-separated; only ":free" ones are used. */
+  GROQ_MODEL?: string;
+  OPENROUTER_MODELS?: string;
+  /** The Workers AI model (default @cf/openai/gpt-oss-120b). */
   BACKUP_MODEL?: string;
-  /** Most backup checks per UTC day (default 40, inside the free allowance; 0 turns the backup off). */
+  /** Most Workers AI checks per UTC day (default 40, inside the free allowance; 0 turns that backup off). */
   BACKUP_DAILY_LIMIT?: string;
   /** Most fresh answer checks live rooms may use per UTC day (default 200), within CHECKER_DAILY_LIMIT. */
   ROOM_CHECKS_DAILY?: string;

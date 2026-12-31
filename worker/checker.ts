@@ -1,22 +1,41 @@
 // Picks the answer checker from the Worker's settings: Gemini (worker/gemini.ts) or Claude
-// (worker/verifier.ts), or none; with the AI binding, a backup on Cloudflare's Workers AI behind it
-// (worker/backup.ts), and Gemini's calls sent from the EU (worker/relay.ts).
+// (worker/verifier.ts), or none, with the free backups behind it (worker/backup.ts).
+// Calls to other companies are sent from the EU (worker/relay.ts).
 
 import { reserveCheck, type Env } from "./api";
-import { MAIN_TIMEOUT_MS, withBackup } from "./backup";
-import { geminiVerifier } from "./gemini";
+import { cloudflareBackup, groqBackup, MAIN_TIMEOUT_MS, openRouterBackup, withBackup, type Backup } from "./backup";
+import { GEMINI_SERVICE, geminiVerifier } from "./gemini";
 import { utcDay } from "./db";
 import { relayFetch } from "./relayFetch";
 import { anthropicVerifier, type Verifier } from "./verifier";
 
-/** The answer checker the settings ask for, or null when it is off or has no key. */
-export function chooseVerifier(env: Env): Verifier | null {
+/**
+ * Places Google does not offer Gemini in, and may not be asked for (its terms, and its list of
+ * available regions, read 31 December 2026; only places likely to have players are here). Players there
+ * are answered by the backups instead.
+ */
+const NO_GEMINI = new Set(["AF", "CN", "HK", "IR", "RU", "SY"]);
+
+/** The answer checker the settings ask for, or null when it is off or has no key. `country` is the player's, if known. */
+export function chooseVerifier(env: Env, country?: string): Verifier | null {
   if (env.CHECKER_ENABLED === "false") return null;
-  const { AI: ai } = env;
+  const backups = chooseBackups(env);
+  const main = mainVerifier(env, backups.length ? MAIN_TIMEOUT_MS : undefined);
+  if (!main || !backups.length) return main;
+  if (main.service === GEMINI_SERVICE && country && NO_GEMINI.has(country)) {
+    return withBackup({ ...main, check: () => Promise.reject(new Error(`Gemini is not offered in ${country}`)) }, backups);
+  }
+  return withBackup(main, backups);
+}
+
+function chooseBackups(env: Env): Backup[] {
+  const send: typeof fetch = env.CHECKER_RELAY ? relayFetch(env.CHECKER_RELAY) : (input, init) => fetch(input, init);
   const limit = Number(env.BACKUP_DAILY_LIMIT ?? 40) || 0;
-  const main = mainVerifier(env, ai && limit > 0 ? MAIN_TIMEOUT_MS : undefined);
-  if (!main || !ai || limit <= 0) return main;
-  return withBackup(main, { ai, model: env.BACKUP_MODEL }, () => reserveCheck(env.DB, `backup:${utcDay(new Date())}`, limit));
+  return [
+    env.AI && limit > 0 ? cloudflareBackup(env.AI, env.BACKUP_MODEL, () => reserveCheck(env.DB, `backup:${utcDay(new Date())}`, limit)) : null,
+    env.GROQ_API_KEY ? groqBackup(env.GROQ_API_KEY, env.GROQ_MODEL, send) : null,
+    env.OPENROUTER_API_KEY ? openRouterBackup(env.OPENROUTER_API_KEY, env.OPENROUTER_MODELS, send) : null,
+  ].filter((b): b is Backup => b !== null);
 }
 
 function mainVerifier(env: Env, timeoutMs: number | undefined): Verifier | null {
@@ -44,3 +63,8 @@ function mainVerifier(env: Env, timeoutMs: number | undefined): Verifier | null 
   return null;
 }
 
+
+/** The player's country, as Cloudflare tells it with the request. Used for this check only, never stored with it. */
+export function countryOf(request: Request): string | undefined {
+  return (request as Request & { cf?: { country?: string } }).cf?.country;
+}

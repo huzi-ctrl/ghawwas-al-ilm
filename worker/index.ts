@@ -5,7 +5,7 @@
 import type { Question } from "../src/lib/questions";
 import { clearOldCounts, handleApi, recheckPending, type Env } from "./api";
 import { forwardAddresses, forwardEmail, type IncomingEmail } from "./mail";
-import { chooseVerifier } from "./checker";
+import { chooseVerifier, countryOf } from "./checker";
 import { buildMime, formatSummary, gatherSummary } from "./summary";
 import { diveNumberAt } from "../src/lib/dailyDeal";
 
@@ -64,7 +64,7 @@ const worker = {
     return handleApi(request, env, {
       now: () => new Date(),
       loadQuestion: (id) => loadQuestion(env, url.origin, id),
-      verifier: chooseVerifier(env),
+      verifier: chooseVerifier(env, countryOf(request)),
     });
   },
 

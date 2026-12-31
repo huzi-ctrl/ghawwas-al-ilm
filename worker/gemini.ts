@@ -27,6 +27,7 @@ export interface GeminiOptions {
   fetch?: typeof fetch;
 }
 
+export const GEMINI_SERVICE = "Google's Gemini";
 export const GEMINI_DEFAULT_MODEL = "gemini-3.5-flash-lite";
 /** Tried when the main model is busy (free-tier requests are turned away with 503 at busy times). */
 export const GEMINI_FALLBACK_MODEL = "gemini-3.1-flash-lite";
@@ -98,7 +99,7 @@ export function geminiVerifier(options: GeminiOptions): Verifier {
   const doFetch = options.fetch ?? fetch;
   const base = (options.apiUrl || GEMINI_API_URL).replace(/\/$/, "");
   return {
-    service: "Google's Gemini",
+    service: GEMINI_SERVICE,
     searches: search,
     async check(question: Question, input: string) {
       const body = {

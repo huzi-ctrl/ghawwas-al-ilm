@@ -1,16 +1,19 @@
 # Changelog
 
-## 31 December 2026: the answer checker works from everywhere, and has a backup
+## 31 December 2026: the answer checker works from everywhere, and has backups
 
 - **Refused by location:** some players in the UAE reach Cloudflare in Hong Kong, where Google does not offer Gemini, so all their checks
   failed ("User location is not supported", 25 and 31 December). Calls to Gemini now go through a small Durable Object that always
   runs in the EU (`worker/relay.ts`, binding `CHECKER_RELAY`), wherever the player is.
-- **Google busy or slow:** when Gemini fails, or has not answered in 12 seconds, a second AI on Cloudflare Workers AI is asked
-  (`worker/backup.ts`, binding `AI`, model gpt-oss-120b). It needs no key. `BACKUP_DAILY_LIMIT` (40 checks a day) keeps it inside the free daily
-  allowance. If it is unsure or fails too, the answer is saved and Gemini is asked again within the hour, as before.
-- The backup's verdicts count at once, but are **flagged on the review page** for a person to confirm, because its accuracy on this
+- **Google busy or slow:** when Gemini fails, or has not answered in 12 seconds, up to three free backups are asked in turn (`worker/backup.ts`):
+  Cloudflare Workers AI (binding `AI`, no key), Groq (secret `GROQ_API_KEY`) and OpenRouter (secret `OPENROUTER_API_KEY`, free models only). The
+  last two are skipped until an owner adds their keys (DEPLOYMENT.md). Nothing here costs money: `BACKUP_DAILY_LIMIT` (40 checks a day) keeps
+  Workers AI inside its free allowance, and the other two refuse calls past theirs. If the backup is unsure, or all fail, the
+  answer is saved and Gemini is asked again within the hour, as before.
+- **Every country:** players in Afghanistan, China, Hong Kong, Iran, Russia and Syria, where Google does not offer Gemini, are answered by the backups.
+- A backup's verdicts count at once, but are **flagged on the review page** for a person to confirm, because its accuracy on this
   game's questions has not been measured.
-- The privacy sheet names the backup, in all three languages. No database migration is needed.
+- The privacy sheet names the backups, in all three languages. No database migration is needed.
 
 
 ## 30 December 2026: Lahn jaliyy to level 2

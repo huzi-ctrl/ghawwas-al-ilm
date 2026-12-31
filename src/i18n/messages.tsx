@@ -563,7 +563,7 @@ export const en = {
     "When you give an answer that is not on a question’s list, this site keeps the text you typed and which question it was for, so it can be checked and added for everyone. It is not linked to you: no name, account or address is kept with it.",
   privacyChecker: (service: string | null, searches: boolean, gemini: boolean) =>
     `To check such an answer, the site sends the question and your answer, and nothing about you, to an AI service (${service || "an AI provider"})${searches ? ", which searches the web for sources" : ""}.${gemini ? " Google may keep what it is sent and use it to improve its products, so do not type anything personal as an answer." : ""}`,
-  privacyBackup: (service: string) => `If that service is busy, the same goes to a second AI service (${service}) instead.`,
+  privacyBackup: (service: string) => `If that service is busy, the same goes to another AI service (${service}) instead.`,
   privacyAbuse:
     "To stop abuse, the site counts how much comes from each network address: answers, error reports, new halaqas and groups joined in an hour, and visits, scores and new groups in a day. It uses a scrambled form of the address that changes every day, and never stores the address in the clear. Each count is deleted within about an hour of its hour or day ending.",
   privacyStrings:
@@ -1191,7 +1191,7 @@ export const ar: Messages = {
     "حين تعطي إجابة ليست في قائمة السؤال، يحتفظ الموقع بالنص الذي كتبتَه وبالسؤال الذي كان له، ليُفحص ويُضاف للجميع. ولا يُربط بك: لا يُحفظ معه اسم ولا حساب ولا عنوان.",
   privacyChecker: (service: string | null, searches: boolean, gemini: boolean) =>
     `ولفحص مثل هذه الإجابة، يرسل الموقع السؤال وإجابتك، ولا شيء عنك، إلى خدمة ذكاء اصطناعي (${service || "مزوّد ذكاء اصطناعي"})${searches ? " تبحث في الإنترنت عن مصادر" : ""}.${gemini ? " وقد تحتفظ Google بما يُرسل إليها وتستعمله لتحسين منتجاتها، فلا تكتب شيئًا شخصيًّا في إجابتك." : ""}`,
-  privacyBackup: (service: string) => `وإن كانت تلك الخدمة مشغولة، أُرسل الشيء نفسه إلى خدمة ذكاء اصطناعي ثانية (${service}) بدلًا منها.`,
+  privacyBackup: (service: string) => `وإن كانت تلك الخدمة مشغولة، أُرسل الشيء نفسه إلى خدمة ذكاء اصطناعي أخرى (${service}) بدلًا منها.`,
   privacyAbuse:
     "ولمنع إساءة الاستعمال، يعدّ الموقع ما يرد من كل عنوان شبكة: الإجابات وتقارير الأخطاء والحلقات الجديدة والانضمام إلى المجموعات في الساعة، والزيارات والنتائج والمجموعات الجديدة في اليوم. ويستعمل صيغة مشوَّشة من العنوان تتغيّر كل يوم، ولا يخزّن العنوان نفسه أبدًا. ويُحذف كل عدد خلال ساعة تقريبًا من انتهاء ساعته أو يومه.",
   privacyStrings:
