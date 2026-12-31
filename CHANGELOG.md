@@ -5,7 +5,7 @@
 **Merge and deploy from 1 January (UK time), not on 31 December:** "Name a Hanafi scholar" is in the dive of 31 December (dive 18).
 
 - Zahid al-Kawthari goes from level 5 to 2 in "Name a Hanafi scholar" (`scholars-hanafi`), and in the question on scholars who died after
-  1900 (`scholars-modern`) (an owner's call: level 2 at most). Both questions are next asked in dive 77 or later.
+  1900 (`scholars-modern`) (an owner's call: level 2 at most). Neither question is due again before late February.
 - The source line of `scholars-hanafi` no longer shows players how the levels were set; it names the two books only. The rule is kept as
   a comment in `content/scholars.txt`.
 
