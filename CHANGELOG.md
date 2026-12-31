@@ -1,5 +1,14 @@
 # Changelog
 
+## 31 December 2026: Zahid al-Kawthari to level 2
+
+**Merge and deploy from 1 January (UK time), not on 31 December:** "Name a Hanafi scholar" is in the dive of 31 December (dive 18).
+
+- Zahid al-Kawthari goes from level 5 to 2 in "Name a Hanafi scholar" (`scholars-hanafi`), and in the question on scholars who died after
+  1900 (`scholars-modern`) (an owner's call: level 2 at most). Both questions are next asked in dive 77 or later.
+- The source line of `scholars-hanafi` no longer shows players how the levels were set; it names the two books only. The rule is kept as
+  a comment in `content/scholars.txt`.
+
 ## 30 December 2026: Lahn jaliyy to level 2
 
 - In "Name a rule or term of tajwid" (`quran-tajwid`), *Lahn jaliyy* is now a listed answer at level 2 (an owner's call). The answer checker had
