@@ -1,5 +1,20 @@
 # Changelog
 
+## 31 December 2026: 19 new questions, and 34 more answers for four short ones
+
+**Merge after #69 and #71, by 7 January.** No dive before 8 January changes. If it waits longer, run `npm run schedule` again.
+
+- 19 new questions with 1,086 answers in English, Arabic and Urdu; 527 questions are in play. Qur'an: `quran-nisa`, `quran-nur`, `quran-ahzab`,
+  `quran-tawbah`, `quran-araf` (each surah's people, things and rules, by verse), `quran-manners` (al-Nawawi's *al-Tibyan*). Hadith: `hadith-dreams`.
+  Prophets: `prophets-names`. Books: `books-four-imams`, `books-six-imams`, `books-ali-qari`. Arabic: `arabic-french-words`, `arabic-bengali-words`,
+  `arabic-somali-words`, `arabic-dates` (dates and the palm), `arabic-months`. Geography: `geography-afghanistan`, `geography-sudan-horn`,
+  `geography-west-mosques`.
+- More answers: `hadith-qudsi` (+10, now also outside the forty of sunnah.com), `hadith-angels` (+8), `hadith-shaytan` (+6), `history-sailors` (+10).
+- Sources were opened and read: the verses and hadith themselves, al-Shamela, Wiktionary's etymologies and Wikipedia's lists and pages.
+- For a reviewer: `prophets-names` takes people whose prophethood scholars differ on (like al-Khidr, Luqman and Maryam) or know only from the histories, and `books-four-imams` takes
+  books only attributed to an imam; the notes say so. The Arabic spelling of some date varieties and of mosques in the West is ours.
+- Ahmadi mosques are left out of `geography-west-mosques`, and so is the Nation of Islam's.
+
 ## 31 December 2026: the story of Musa retired
 
 - `prophets-musa-story` ("Name a person, place, thing or event from the story of Musa (Moses) in the Qur'an") is no longer asked (an owner's

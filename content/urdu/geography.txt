@@ -4982,3 +4982,188 @@ arap-mosque | عرب مسجد
 semsi-pasha-mosque | شمسی پاشا مسجد
 zeyrek-mosque | زیرک مسجد
 tekfur-palace | تکفور محل
+
+=== geography-afghanistan
+prompt: افغانستان کا کوئی شہر، صوبہ، علاقہ یا مشہور مقام بتائیں
+answers:
+kabul | کابل
+kandahar | قندھار
+herat | ہرات
+mazar-i-sharif | مزار شریف | مزار
+jalalabad | جلال آباد
+kunduz | قندوز
+ghazni | غزنی | غزنہ
+balkh | بلخ
+bamyan | بامیان
+helmand | ہلمند
+khost | خوست
+badakhshan | بدخشاں
+hindu-kush | ہندوکش
+khyber-pass | درۂ خیبر | درہ خیبر; طورخم
+panjshir | پنجشیر
+lashkargah | لشکرگاہ
+nangarhar | ننگرہار
+farah | فراہ
+paktia | پکتیا
+paktika | پکتیکا
+kunar | کنڑ | کنر
+nuristan | نورستان | کافرستان
+baghlan | بغلان
+logar | لوگر
+zabul | زابل
+takhar | تخار
+minaret-of-jam | مینار جام | جام کا مینار
+band-e-amir | بند امیر
+amu-darya | آمو دریا | جیحون; دریائے آمو
+bagram | بگرام
+tora-bora | تورا بورا
+taloqan | طالقان
+pul-e-khumri | پل خمری
+sheberghan | شبرغان
+maymana | میمنہ
+gardez | گردیز
+charikar | چاریکار
+zaranj | زرنج
+ghor | غور
+nimruz | نیمروز
+laghman | لغمان
+wardak | وردک | میدان وردک
+parwan | پروان
+faryab | فاریاب
+samangan | سمنگان
+spin-boldak | سپین بولدک
+wakhan | واخان | واخان راہداری
+salang | سالنگ | سالانگ
+bagh-e-babur | باغ بابر
+great-mosque-of-herat | جامع مسجد ہرات
+blue-mosque-of-mazar-i-sharif | روضۂ شریف | روضہ شریف; نیلی مسجد
+jowzjan | جوزجان
+badghis | بادغیس
+kapisa | کاپیسا
+uruzgan | ارزگان | اروزگان
+daykundi | دایکندی
+tarinkot | ترین کوٹ
+darul-aman-palace | دارالامان محل | دار الامان
+bala-hissar | بالا حصار
+hari-rud | ہری رود | دریائے ہری رود
+sar-e-pol | سرپل | سرِ پل
+noshaq | نوشاق | نوشاخ
+aybak | ایبک
+shahr-e-gholghola | شہر غلغلہ
+lashkari-bazar | لشکری بازار
+haji-piyada | حاجی پیادہ | نو گنبد
+
+=== geography-sudan-horn
+prompt: سوڈان، صومالیہ، جبوتی، اریٹیریا یا ایتھوپیا کا کوئی شہر، علاقہ یا مشہور مقام بتائیں
+answers:
+khartoum | خرطوم
+mogadishu | موگادیشو | مقدیشو
+addis-ababa | ادیس ابابا | عدیس ابابا
+darfur | دارفور
+djibouti-city | جبوتی | جبوتی شہر
+omdurman | ام درمان
+port-sudan | پورٹ سوڈان | پورٹ سودان
+hargeisa | ہرگیسا
+asmara | اسمارا | اسمرہ
+somaliland | صومالی لینڈ
+blue-nile | نیلا نیل | نیل; سفید نیل
+harar | ہرر
+kismayo | کسمایو
+berbera | بربرہ
+el-fasher | الفاشر
+kassala | کسلا
+massawa | مصوع | مساوا
+bosaso | بوصاصو | بوساسو
+puntland | پنٹ لینڈ
+al-nejashi-mosque | مسجد نجاشی | نجاشی مسجد
+wad-madani | ود مدنی
+el-obeid | الابیض
+nyala | نیالا
+kordofan | کردفان
+suakin | سواکن
+zeila | زیلع
+baidoa | بیدوا
+merca | مرکا
+dire-dawa | دیرے داوا
+jijiga | جیجیگا
+keren | کرن
+assab | عصب
+meroe | میروئی | مروی
+dongola | دنقلا
+atbara | عطبرہ
+sennar | سنار
+gezira | جزیرہ | الجزیرہ
+shendi | شندی
+barawa | براوہ
+beledweyne | بلدوین
+burao | برعو
+galkayo | گالکعیو
+garowe | گاروے
+tadjoura | تاجورہ
+lake-assal | جھیل عسل | عسل جھیل
+dahlak-islands | جزائر دہلک | دہلک
+jimma | جیما
+wadi-halfa | وادی حلفا
+jebel-marra | جبل مرہ
+mosque-of-the-companions-massawa | مسجد صحابہ، مصوع | مسجد صحابہ
+tuti-island | جزیرہ توتی | توتی
+laas-geel | لاس گیل
+agordat | اغردات
+
+=== geography-west-mosques
+prompt: مغربی یا وسطی یورپ، امریکا یا آسٹریلیا کی کسی مسجد کا نام بتائیں
+answers:
+east-london-mosque | ایسٹ لندن مسجد | وائٹ چیپل مسجد
+regent-s-park-mosque | ریجنٹس پارک مسجد | لندن سنٹرل مسجد
+great-mosque-of-cordoba | جامع مسجد قرطبہ | مسجد قرطبہ
+grand-mosque-of-paris | جامع مسجد پیرس | پیرس مسجد
+birmingham-central-mosque | برمنگھم سنٹرل مسجد | برمنگھم مسجد
+green-lane-masjid | گرین لین مسجد
+finsbury-park-mosque | فنسبری پارک مسجد
+cambridge-central-mosque | کیمبرج سنٹرل مسجد | کیمبرج مسجد
+mosque-of-rome | روم کی مسجد | جامع مسجد روم
+shah-jahan-mosque-woking | شاہ جہاں مسجد ووکنگ | ووکنگ مسجد; شاہ جہاں مسجد
+glasgow-central-mosque | گلاسگو سنٹرل مسجد | گلاسگو مسجد
+manchester-central-mosque | مانچسٹر سنٹرل مسجد | وکٹوریہ پارک مسجد
+edinburgh-central-mosque | ایڈنبرا سنٹرل مسجد | ایڈنبرا مسجد
+brick-lane-mosque | برک لین مسجد | برک لین جامع مسجد
+cologne-central-mosque | کولون سنٹرل مسجد | کولون مسجد
+lakemba-mosque | لیکمبا مسجد
+auburn-gallipoli-mosque | آبرن گیلی پولی مسجد | گیلی پولی مسجد
+islamic-center-of-washington | اسلامک سینٹر واشنگٹن | واشنگٹن مسجد
+islamic-cultural-center-of-new-york | اسلامک کلچرل سینٹر نیویارک | نیویارک مسجد
+masjid-malcolm-shabazz | میلکم شباز مسجد | ہارلم مسجد
+great-mosque-of-granada | جامع مسجد غرناطہ | غرناطہ مسجد
+great-mosque-of-brussels | جامع مسجد برسلز | برسلز مسجد
+stockholm-mosque | سٹاک ہوم مسجد | اسٹاک ہوم مسجد
+dublin-mosque | ڈبلن مسجد
+al-rashid-mosque | الرشید مسجد | ایڈمنٹن مسجد
+mother-mosque-of-america | مدر ماسک آف امریکا | سیڈر ریپڈز مسجد
+islamic-center-of-america | اسلامک سینٹر آف امریکا | ڈیئربورن مسجد
+vienna-islamic-centre | ویانا اسلامک سینٹر | ویانا مسجد
+lisbon-central-mosque | لزبن سنٹرل مسجد | لزبن مسجد
+sehitlik-mosque | شہیدلک مسجد | برلن مسجد
+westermoskee | ویسٹر موسکے | ایمسٹرڈیم مسجد
+adelaide-mosque | ایڈیلیڈ مسجد
+perth-mosque | پرتھ مسجد
+preston-mosque | پریسٹن مسجد | میلبورن مسجد
+zagreb-mosque | زغرب مسجد
+suleymaniye-mosque-london | سلیمانیہ مسجد لندن | سلیمانیہ مسجد
+bab-al-mardum-mosque | مسجد باب المردوم | طلیطلہ مسجد
+didsbury-mosque | ڈڈزبری مسجد
+malmo-mosque | مالمو مسجد
+gothenburg-mosque | گوتھنبرگ مسجد
+geneva-mosque | جنیوا مسجد
+midnight-sun-mosque | مڈنائٹ سن مسجد | اینووک مسجد
+ibrahim-al-ibrahim-mosque | ابراہیم الابراہیم مسجد | جبل الطارق مسجد; جبرالٹر مسجد
+liverpool-muslim-institute | لیورپول مسلم انسٹی ٹیوٹ | عبداللہ کوئلیم مسجد
+blue-mosque-hamburg | نیلی مسجد ہیمبرگ | امام علی مسجد; ہیمبرگ مسجد
+great-mosque-of-strasbourg | جامع مسجد سٹراسبرگ | سٹراسبرگ مسجد
+ljubljana-mosque | لیوبلیانا مسجد
+kruszyniany-mosque | کروشینیانی مسجد
+mevlana-mosque-rotterdam | مولانا مسجد روٹرڈیم | مولانا مسجد; روٹرڈیم مسجد
+broken-hill-mosque | بروکن ہل مسجد
+honolulu-mosque | ہونولولو مسجد | ہوائی مسجد
+bohoniki-mosque | بوہونیکی مسجد
+telfs-mosque | ٹیلفس مسجد
+almonaster-mosque | المناستر مسجد

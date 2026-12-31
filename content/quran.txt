@@ -4629,3 +4629,442 @@ level: 6
 A breaking gale | قاصف من الريح | Qasif; Hurricane; Qasifan min al-rih |  | Qur'an 17:69
 Iblis's vow to master Adam's offspring | لأحتنكن ذريته | Ahtanikanna; Mastery over Adam's offspring |  | Qur'an 17:62
 A treasury of mercy withheld | خزائن رحمة ربي | Treasuries of mercy; Treasures of my Lord's mercy; Khaza'in |  | Qur'an 17:100
+
+=== quran-ahzab
+prompt: Name a person, thing, event or rule found in Surat al-Ahzab (33), the Allied Groups
+ar: اذكر شخصًا أو شيئًا أو حدثًا أو حكمًا ورد في سورة الأحزاب (33)
+difficulty: medium
+source: Qur'an 33
+note: A person or event the verses speak of without naming, such as Zaynab, counts.
+stopwords: surah, surat, verse
+answers:
+level: 1
+The Battle of the Trench | غزوة الخندق | Khandaq; Trench; Battle of the Confederates; Battle of Ahzab; Ahzab; Confederates | The surah speaks of the allied groups; it does not use the word "trench" | Qur'an 33:9
+The Prophet's ﷺ wives | أزواج النبي ﷺ | Wives of the Prophet; Mothers of the Believers; Ummahat al-Muminin; Prophet's wives |  | Qur'an 33:6
+Hijab | الحجاب | Jilbab; Veil; Outer garment; Screen; Curtain; Behind a curtain; Jalabib |  | Qur'an 33:59
+Muhammad ﷺ | محمد ﷺ | Prophet Muhammad; Messenger of Allah |  | Qur'an 33:40
+Sending blessings on the Prophet ﷺ | الصلاة على النبي ﷺ | Salawat; Durood; Darood; Salat on the Prophet; Salah upon the Prophet |  | Qur'an 33:56
+level: 2
+Zayd ibn Harithah | زيد بن حارثة | Zayd; Zaid; Zaid bin Haritha | The only Companion named in the Qur'an | Qur'an 33:37
+Zaynab bint Jahsh | زينب بنت جحش | Zaynab; Zainab | Her marriage is meant, though she is not named | Qur'an 33:37
+The Seal of the Prophets | خاتم النبيين | Khatam an-Nabiyyin; Last prophet; Seal of prophethood; Finality of prophethood |  | Qur'an 33:40
+The good example | الأسوة الحسنة | Uswah Hasanah; Excellent example; Role model; Uswatun hasanah |  | Qur'an 33:21
+Angels | الملائكة | Malaikah; Angel |  | Qur'an 33:56
+Ahl al-Bayt | أهل البيت | Ahlul Bayt; People of the House; The Prophet's household; Household |  | Qur'an 33:33
+Remembering Allah often | ذكر الله كثيرا | Dhikr; Zikr; Remembrance of Allah |  | Qur'an 33:41
+Hypocrites | المنافقون | Munafiqun; Munafiq; Hypocrisy |  | Qur'an 33:12
+Divorce | الطلاق | Talaq |  | Qur'an 33:49
+Adopted sons | الأدعياء | Adoption; Adopted children; Ad'iya'; Adopted son |  | Qur'an 33:4
+The trust | الأمانة | Amanah; Amana; Trust offered to the heavens |  | Qur'an 33:72
+The Hour | الساعة | Day of Judgement; Last Day; Qiyamah; Sa'ah |  | Qur'an 33:63
+level: 3
+A lamp that gives light | السراج المنير | Siraj Munir; Sirajan munira; Illuminating lamp; Lamp |  | Qur'an 33:46
+Yathrib | يثرب | Madinah; Medina | The old name of Madinah; it comes in the Qur'an only here | Qur'an 33:13
+The wind | الريح | Winds; Storm; Unseen armies; Hosts you could not see |  | Qur'an 33:9
+Hearts reaching the throats | بلوغ القلوب الحناجر | Throats; Hearts in throats; Hanajir; Fear |  | Qur'an 33:10
+Musa | موسى | Moses | Harmed by his people, and cleared by Allah | Qur'an 33:69
+Nuh, Ibrahim, Musa and 'Isa | نوح وإبراهيم وموسى وعيسى | Covenant of the prophets; Nuh; Ibrahim; Isa; Noah; Abraham; Jesus; Mithaq | The covenant taken from the prophets | Qur'an 33:7
+Banu Qurayzah | بنو قريظة | Qurayza; Banu Quraiza; People of the Book; Those who came down from their fortresses | Meant by "the People of the Book" who helped the enemy | Qur'an 33:26
+The heavens, the earth and the mountains | السماوات والأرض والجبال | Mountains; Heavens; Earth | They refused to carry the trust | Qur'an 33:72
+Staying in the home | وقرن في بيوتكن | Stay in your houses; Staying at home; Houses |  | Qur'an 33:33
+Muslim men and women | المسلمون والمسلمات | Believing men and women; Truthful men and women; Muslims; Those who fast; Fasting men and women |  | Qur'an 33:35
+Speaking the right word | القول السديد | Qawl Sadid; Qawlan sadida; Upright speech; Straight talk; Speak the truth |  | Qur'an 33:70
+Entering the Prophet's ﷺ houses | دخول بيوت النبي ﷺ | Invitation to a meal; Eating at the Prophet's house; Do not enter the houses of the Prophet; Leave after eating |  | Qur'an 33:53
+The first age of ignorance | الجاهلية الأولى | Jahiliyyah; Tabarruj; Ignorance; Displaying beauty |  | Qur'an 33:33
+level: 4
+Two hearts in one breast | قلبان في جوف | Two hearts; Heart; No man has two hearts |  | Qur'an 33:4
+Zihar | الظهار | Dhihar; Saying your wife is like your mother |  | Qur'an 33:4
+Men true to their covenant | رجال صدقوا ما عاهدوا الله عليه | Men who were true to Allah; Those who fulfilled their vow; Anas ibn al-Nadr; Sadaqu |  | Qur'an 33:23
+The choice given to the wives | آية التخيير | Takhyir; Choice; Verse of choice; This world or the Hereafter |  | Qur'an 33:28
+Soft speech | الخضوع بالقول | Do not be soft in speech; Softness in speech; Way of speaking |  | Qur'an 33:32
+Our houses are exposed | إن بيوتنا عورة | Exposed houses; Excuse of the hypocrites; Awrah; Fleeing; Running away |  | Qur'an 33:13
+Faces turned about in the Fire | تقلب وجوههم في النار | Hell; Fire; Blaze; Hellfire |  | Qur'an 33:66
+Leaders who led them astray | السادة والكبراء | Leaders; Chiefs; Masters; Great men |  | Qur'an 33:67
+Blood relatives | أولو الأرحام | Ulu al-arham; Relatives; Womb relations; Kin; Inheritance |  | Qur'an 33:6
+Witness, bearer of good news and warner | شاهدا ومبشرا ونذيرا | Shahid; Mubashshir; Nadhir; Warner; Bringer of good news |  | Qur'an 33:45
+The hypocrites of Madinah who spread rumours | المرجفون | Murjifun; Rumour mongers; Rumours; Spreaders of rumours |  | Qur'an 33:60
+The Prophet's ﷺ daughters | بنات النبي ﷺ | Daughters; Fatimah; Daughters of the Prophet |  | Qur'an 33:59
+level: 5
+Eyes rolling like one dying | تدور أعينهم كالذي يغشى عليه من الموت | Rolling eyes; Eyes; Fear of death; Fainting |  | Qur'an 33:19
+Sharp tongues | ألسنة حداد | Sharp tongue; Tongues |  | Qur'an 33:19
+Cousins who emigrated | بنات عمك وبنات عماتك | Cousins; Daughters of uncles and aunts; Paternal cousins |  | Qur'an 33:50
+A woman who offers herself to the Prophet ﷺ | المرأة التي وهبت نفسها للنبي ﷺ | Woman who gave herself; Wahabat nafsaha |  | Qur'an 33:50
+Double punishment and double reward | مضاعفة العذاب والأجر | Double reward; Double punishment |  | Qur'an 33:30
+Fortresses | الصياصي | Sayasi; Strongholds; Forts; Castles |  | Qur'an 33:26
+A land not yet trodden | أرضا لم تطؤوها | Land you have not trodden; Khaybar; Land and houses |  | Qur'an 33:27
+level: 6
+Wishing to be among the bedouins | بادون في الأعراب | Bedouins; Desert Arabs; A'rab | The hypocrites would wish it if the enemy came back | Qur'an 33:20
+Waiting for the meal to be ready | غير ناظرين إناه | Watching the cooking; Inah |  | Qur'an 33:53
+Fulfilling one's vow by death | قضى نحبه | Qada nahbah; Nahb |  | Qur'an 33:23
+
+=== quran-araf
+prompt: Name a person, people, thing or topic found in Surat al-A'raf (7), the Heights
+ar: اذكر شخصًا أو قومًا أو شيئًا أو موضوعًا ورد في سورة الأعراف (7)
+difficulty: medium
+source: Qur'an 7
+stopwords: surah, surat, verse
+answers:
+level: 1
+Adam | آدم | Prophet Adam |  | Qur'an 7:11
+Musa | موسى | Moses |  | Qur'an 7:103
+Iblis | إبليس | Satan; Shaytan; Devil |  | Qur'an 7:11
+Pharaoh | فرعون | Firawn; Fir'awn; Firaun |  | Qur'an 7:103
+Nuh | نوح | Noah |  | Qur'an 7:59
+Paradise | الجنة | Jannah; The Garden |  | Qur'an 7:19
+The people of the Heights | أصحاب الأعراف | Ashab al-A'raf; Araf; A'raf; Heights | Those on the heights between Paradise and the Fire | Qur'an 7:46
+level: 2
+Hawwa' | حواء | Eve; Hawwa; Adam's wife; Wife of Adam | "Your wife"; the Qur'an does not give her name | Qur'an 7:19
+The forbidden tree | الشجرة | Tree; Tree of Paradise |  | Qur'an 7:19
+Hud | هود | Prophet Hud |  | Qur'an 7:65
+Salih | صالح | Prophet Salih; Saleh |  | Qur'an 7:73
+Lut | لوط | Lot; Loot |  | Qur'an 7:80
+Shu'ayb | شعيب | Shuaib; Shoaib |  | Qur'an 7:85
+Harun | هارون | Aaron; Haroon |  | Qur'an 7:122
+Musa's staff | عصا موسى | Staff; Asa; Stick; Rod |  | Qur'an 7:107
+The snake | الثعبان | Serpent; Thu'ban; Snake of Musa |  | Qur'an 7:107
+The magicians | السحرة | Sorcerers; Magician; Magic; Sihr; Sahara |  | Qur'an 7:113
+The she-camel | ناقة الله | She camel of Salih; Camel; Naqah; Camel of Allah |  | Qur'an 7:73
+The golden calf | العجل | Calf; Calf worship |  | Qur'an 7:148
+The Children of Israel | بنو إسرائيل | Bani Israel; Banu Isra'il; Israelites |  | Qur'an 7:105
+Hell | جهنم | Jahannam; The Fire; Hellfire |  | Qur'an 7:179
+'Ad | عاد | Aad; People of Hud |  | Qur'an 7:65
+Thamud | ثمود | People of Salih; Samud |  | Qur'an 7:73
+level: 3
+Madyan | مدين | Midian; Madian; People of Shu'ayb |  | Qur'an 7:85
+The white hand | اليد البيضاء | Hand of Musa; Shining hand; Yad bayda |  | Qur'an 7:108
+Locusts | الجراد | Locust; Jarad |  | Qur'an 7:133
+Frogs | الضفادع | Frog |  | Qur'an 7:133
+Blood | الدم | Dam; Water turned to blood |  | Qur'an 7:133
+The flood | الطوفان | Flood; Tufan |  | Qur'an 7:133
+Lice | القمل | Qummal |  | Qur'an 7:133
+The ark | الفلك | Noah's ark; Ship; Nuh's ship |  | Qur'an 7:64
+The Tablets | الألواح | Alwah; Tablets of Musa |  | Qur'an 7:145
+The mountain that crumbled | الجبل الذي صار دكا | Mount Tur; Mount Sinai; Mountain; Tur; Musa asking to see Allah |  | Qur'an 7:143
+Forty nights | أربعين ليلة | Thirty nights; 40 nights; Forty |  | Qur'an 7:142
+Manna and quails | المن والسلوى | Manna; Quail; Salwa; Mann |  | Qur'an 7:160
+The twelve springs | اثنتا عشرة عينا | Twelve springs; Springs; Rock; Water from the rock |  | Qur'an 7:160
+The Sabbath-breakers | أصحاب السبت | Sabbath; Ashab al-Sabt; Fish; People of the Sabbath; Town by the sea; Saturday |  | Qur'an 7:163
+Apes | قردة | Monkeys; Qiradah; Monkey |  | Qur'an 7:166
+Clothing | اللباس | Clothes; Libas; Garment; Garment of taqwa; Raiment |  | Qur'an 7:26
+The most beautiful names | الأسماء الحسنى | Asma al-Husna; Names of Allah; Beautiful names |  | Qur'an 7:180
+The unlettered Prophet ﷺ | النبي الأمي | Ummi; Prophet Muhammad; Muhammad; Al-Nabi al-Ummi |  | Qur'an 7:157
+The covenant of Adam's children | ميثاق بني آدم | Am I not your Lord; Alastu bi rabbikum; Covenant; Mithaq; Day of alast |  | Qur'an 7:172
+The Throne | العرش | Arsh; Allah's Throne |  | Qur'an 7:54
+The six days of creation | ستة أيام | Six days; Creation of the heavens and earth |  | Qur'an 7:54
+The Tawrah and the Injil | التوراة والإنجيل | Torah; Gospel; Tawrat; Injeel |  | Qur'an 7:157
+level: 4
+The scales | الموازين | Mizan; Mawazin; Balance; Weighing of deeds |  | Qur'an 7:8
+The camel and the eye of the needle | الجمل وسم الخياط | Eye of a needle; Needle; Camel through the eye of a needle |  | Qur'an 7:40
+The panting dog | الكلب اللاهث | Dog; Dog that pants |  | Qur'an 7:176
+Lut's wife | امرأة لوط | Wife of Lut |  | Qur'an 7:83
+Leaves of Paradise | ورق الجنة | Leaves; Covering with leaves |  | Qur'an 7:22
+Seventy men | سبعون رجلا | Seventy; 70 men |  | Qur'an 7:155
+The sea crossing | مجاوزة البحر | Sea; Crossing the sea; Drowning of Pharaoh; Red Sea |  | Qur'an 7:138
+Fair weights and measures | إيفاء الكيل والميزان | Measure; Weights; Cheating in weights; Measuring |  | Qur'an 7:85
+Winds before the rain | الرياح بشرا | Winds; Clouds; Rain; Good news of rain |  | Qur'an 7:57
+Good land and bad land | البلد الطيب والذي خبث | Good soil; Good land; Bad soil |  | Qur'an 7:58
+Those worse than cattle | كالأنعام بل هم أضل | Cattle; Like cattle; Livestock |  | Qur'an 7:179
+Listening to the Qur'an | الاستماع للقرآن | Listen when the Quran is recited; Silence |  | Qur'an 7:204
+Calling on Allah humbly | الدعاء تضرعا وخفية | Dua; Quiet supplication; Supplication; Call upon your Lord |  | Qur'an 7:55
+Eating and drinking without excess | كلوا واشربوا ولا تسرفوا | Eat and drink; Israf; Wastefulness; Excess |  | Qur'an 7:31
+The Hour | الساعة | Day of Judgement; When is the Hour |  | Qur'an 7:187
+level: 5
+A barrier | الحجاب بين الفريقين | Hijab; Partition; Wall between Paradise and Hell |  | Qur'an 7:46
+The man who shed the signs | الذي انسلخ من الآيات | Bal'am; Balaam; Bal'am ibn Ba'ura | Not named; many commentators say Bal'am | Qur'an 7:175
+The light pregnancy | حملت حملا خفيفا | Pregnancy; Light burden |  | Qur'an 7:189
+The earthquake | الرجفة | Rajfah; Rajfa; Quake |  | Qur'an 7:78
+Castles and homes in the mountains | القصور والبيوت في الجبال | Castles; Palaces; Houses carved in mountains; Homes in the mountains |  | Qur'an 7:74
+Water asked of the people of Paradise | أفيضوا علينا من الماء | Water; People of the Fire asking for water |  | Qur'an 7:50
+level: 6
+Musa seizing his brother's head | أخذ موسى برأس أخيه | Pulling Harun's head; Harun's head |  | Qur'an 7:150
+Beds and coverings of fire | لهم من جهنم مهاد ومن فوقهم غواش | Mihad; Ghawash; Bed of fire |  | Qur'an 7:41
+The word "Hittah" at the gate | قولوا حطة | Hittah; Hitta; Enter the gate bowing |  | Qur'an 7:161
+
+=== quran-manners
+prompt: Name a manner or rule for reciting, learning or handling the Qur'an
+ar: اذكر أدبًا أو حكمًا يتعلق بتلاوة القرآن أو تعلمه أو حمل المصحف
+difficulty: easy
+source: al-Nawawi, al-Tibyan fi adab hamalat al-Qur'an, ch. 6; shamela.ws/book/1969
+note: From al-Nawawi's book on the manners of the people of the Qur'an. He writes as a Shafi'i, so a few rulings differ in the other schools.
+stopwords: qur'an, quran, reciting, recite, reading, read, manner, rule
+answers:
+level: 1
+Being in wudu | أن يكون على طهارة | Wudu; Having wudu; Ablution; Purity; Tahara; Being clean; Being pure |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/67
+Saying a'udhu billah | الاستعاذة | Isti'adha; Ta'awwudh; Seeking refuge; Audhubillah; A'udhu; Seeking refuge from Shaytan | Seeking refuge from Shaytan before starting | al-Nawawi, al-Tibyan, ch. 6; Qur'an 16:98
+Saying bismillah | البسملة | Bismillah; Basmala; Tasmiyah; Saying Bismillah at the start of a surah | At the start of every surah except al-Tawbah | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Reciting slowly | الترتيل | Tartil; Tarteel; Slowly; Not rushing; Not reading too fast; Measured recitation; Reciting clearly | Tartil, as in Qur'an 73:4 | al-Nawawi, al-Tibyan, ch. 6; Qur'an 73:4
+level: 2
+Pondering the meaning | التدبر | Tadabbur; Reflecting; Contemplation; Thinking about the meaning; Understanding; Reflection; Pondering |  | al-Nawawi, al-Tibyan, ch. 6; Qur'an 4:82
+Facing the qiblah | استقبال القبلة | Qibla; Qiblah; Facing the Kaaba; Facing Makkah | When reciting outside the prayer | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Beautifying the voice | تحسين الصوت بالقراءة | Beautiful voice; Good voice; Reciting beautifully; Melodious voice; Nice voice |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Humility | الخشوع | Khushu; Khushoo; Humbleness; Concentration; Focus; Being attentive |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Listening in silence | الاستماع والإنصات | Listening; Listen; Silence; Being quiet; Not talking; Not speaking; Listening quietly; Keep quiet | No idle talk or laughter while it is recited | al-Nawawi, al-Tibyan, ch. 6, shamela.ws/book/1969/87; Qur'an 7:204
+Sincerity | الإخلاص | Ikhlas; For Allah's sake; Good intention; Intention; Niyyah; Pure intention; Not showing off | Seeking only Allah's pleasure by it | al-Nawawi, al-Tibyan, ch. 4 and 6; shamela.ws/book/1969
+Not touching the mushaf without wudu | لا يمس المصحف محدث | Wudu to touch it; Touching with wudu; Not touching without ablution; Touch the mushaf with purity; Not touching it without purity |  | al-Nawawi, al-Tibyan, ch. 9; shamela.ws/book/1969/188
+level: 3
+Using the siwak | السواك | Siwak; Miswak; Brushing teeth; Cleaning the mouth; Clean mouth; Clean teeth | Cleaning the mouth before reciting | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/67
+A clean place | مكان نظيف | Clean place; Reciting in a clean place; Mosque; In the mosque; Pure place | The mosque is best | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Weeping | البكاء | Crying; Weep; Tears; Trying to weep |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Prostration of recitation | سجود التلاوة | Sajdah; Sajda tilawah; Sujud al-Tilawah; Sajdah of recitation; Sajdat al-tilawah; Sujood; Prostrating at the sajdah verses; Prostrating | At the verses of prostration | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Respecting the mushaf | احترام المصحف | Respect; Honouring the mushaf; Putting it in a high place; Not putting it on the floor; Taking care of it; Honour; Respecting the book | Guarding and honouring it is a duty by consensus | al-Nawawi, al-Tibyan, ch. 9; shamela.ws/book/1969
+Reciting from the mushaf | القراءة من المصحف | Looking at the mushaf; Reading from the mushaf; Looking in the mushaf | Better, he says, than from memory, as looking at it is worship | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Du'a after completing it | الدعاء عند الختم | Dua at khatm; Khatm dua; Dua after khatm; Dua on completion; Supplication after finishing; Dua |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/156
+Reciting regularly | المحافظة على التلاوة | Daily recitation; Regularly; Every day; Reading daily; Consistency; Wird; Reviewing it; Revision; Keeping it fresh; Reading every day; Not forgetting it | Keeping it up so that it is not forgotten | al-Nawawi, al-Tibyan, ch. 5; shamela.ws/book/1969
+Learning from a qualified teacher | التعلم من أهل العلم | Teacher; A good teacher; Learning from a teacher; Finding a teacher; Qualified teacher |  | al-Nawawi, al-Tibyan, ch. 4; shamela.ws/book/1969/42
+Reciting at night | القراءة بالليل | Night; At night; Reading at night; Tahajjud; Night prayer; Qiyam; Reciting in tahajjud |  | al-Nawawi, al-Tibyan, ch. 5; shamela.ws/book/1969
+level: 4
+Asking for mercy at a verse of mercy | السؤال عند آية الرحمة | Asking Allah for mercy; Asking for Paradise; Asking at verses of mercy; Asking for mercy; Seeking refuge at verses of punishment; Making dua at the verses | And seeking refuge at a verse of punishment | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Reciting in the order of the mushaf | على ترتيب المصحف | In order; Order of the surahs; Following the order; Keeping the order |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Not fidgeting | ترك العبث | Not playing with the hands; Not being distracted; Avoiding distractions; No distractions; Not looking around; Sitting still |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/88
+Not reciting while bowing or prostrating | ترك القراءة في الركوع والسجود | Not in ruku; Not in sujud; Not in ruku or sajdah; Not reciting in bowing; Not in prostration |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/112
+Not reciting in the toilet | ترك القراءة على الخلاء | Not in the bathroom; Toilet; Bathroom; Not in the toilet; Not when relieving oneself |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/112
+Stopping when sleepy | ترك القراءة عند النعاس | Not when sleepy; Not reciting when tired; Drowsiness; Sleepy; Tired; Not when drowsy |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/112
+Saying amin after al-Fatihah | التأمين بعد الفاتحة | Amin; Ameen; Saying ameen; Amen |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Gathering to recite | الاجتماع على التلاوة | Reciting together; Reciting in a group; Group recitation; Gathering; Studying it together; In a gathering |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Reciting aloud | رفع الصوت بالقراءة | Loudly; Raising the voice; Out loud; Aloud; Reading out loud | Unless one fears showing off or disturbs others | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Not explaining it without knowledge | تحريم التفسير بغير علم | No tafsir without knowledge; Not interpreting without knowledge; Not giving your own tafsir; Not explaining by opinion |  | al-Nawawi, al-Tibyan, ch. 7; shamela.ws/book/1969/160
+Surat al-Kahf on Friday | سورة الكهف يوم الجمعة | Kahf on Friday; Reciting al-Kahf on Friday; Surah Kahf on Fridays; Al-Kahf on Jumu'ah; Surah Kahf |  | al-Nawawi, al-Tibyan, ch. 8; shamela.ws/book/1969/174
+Ayat al-Kursi before sleep | آية الكرسي عند النوم | Ayatul Kursi before sleeping; Ayat al-Kursi at bedtime; Ayatul Kursi; Mu'awwidhatayn before sleep; Three quls before sleep; Reciting before sleeping | With al-Ikhlas, al-Falaq and al-Nas | al-Nawawi, al-Tibyan, ch. 8; shamela.ws/book/1969/175
+level: 5
+Repeating a verse | ترديد الآية | Repeating; Repetition; Repeating verses; Repeating an ayah | To reflect on it | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Stopping to yawn | الإمساك عند التثاؤب | Yawning; Not reciting while yawning; Covering the mouth when yawning; Stop when yawning |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/115
+Rising for a scholar who enters | القيام لأهل الفضل | Standing for a scholar; Standing up for elders; Standing for a teacher; Rising for people of virtue | He allows the reciter to stand out of respect | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Greeting people one passes | السلام على من يمر بهم | Giving salam; Salam; Stopping to give salam; Replying to salam; Saying salam | When reciting while walking | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Not using it as a pillow | تحريم توسد المصحف | Not leaning on it; Not lying on it; Not sleeping on it; Not resting on the mushaf |  | al-Nawawi, al-Tibyan, ch. 9; shamela.ws/book/1969
+Standing up for the mushaf | القيام للمصحف | Standing when the mushaf is brought; Rising for the mushaf; Standing for the Qur'an |  | al-Nawawi, al-Tibyan, ch. 9; shamela.ws/book/1969
+Not arguing over it without right | تحريم المراء في القرآن | Not arguing about it; No arguing; Not disputing; Avoiding arguments |  | al-Nawawi, al-Tibyan, ch. 7; shamela.ws/book/1969
+Not writing it with anything impure | لا يكتب بشيء نجس | Writing it with clean ink; Not writing with impurity; Pure ink; Clean ink |  | al-Nawawi, al-Tibyan, ch. 9; shamela.ws/book/1969
+Not taking it as a trade | لا يتخذ القرآن معيشة | Not earning from it; Not using it for worldly gain; Not for money; Not making money from it; Not begging with it |  | al-Nawawi, al-Tibyan, ch. 5; shamela.ws/book/1969/50
+Not reciting during the khutbah | ترك القراءة حال الخطبة | Not during the sermon; Khutbah; Listening to the khutbah instead; Not in the Friday sermon |  | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/112
+Not taking it to enemy land | لا يسافر به إلى أرض العدو | Not travelling with it to enemy land; Not taking it to the land of the enemy; Not carrying it into enemy territory | When it may fall into their hands | al-Nawawi, al-Tibyan, ch. 9; shamela.ws/book/1969/187
+Starting early in the day with the teacher | التبكير بالقراءة على الشيخ | Early morning; Learning early in the morning; Reading in the morning; Going early to the teacher |  | al-Nawawi, al-Tibyan, ch. 4; shamela.ws/book/1969
+level: 6
+Lowering the voice at the words of unbelief | خفض الصوت بأقوال الكفار | Lowering the voice; Lowering the voice at certain verses; Quiet at the sayings of the disbelievers | As Ibrahim al-Nakha'i did at "'Uzayr is the son of Allah" | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969/115
+Saying "I was made to forget" | قول أنسيتها لا نسيتها | Not saying I forgot a verse; Not saying nasitu; Unsituha; Saying I was caused to forget | Not "I forgot such a verse" | al-Nawawi, al-Tibyan, ch. 7; shamela.ws/book/1969
+Keeping to one qira'ah in a passage | الاستمرار على قراءة واحدة | Not mixing qira'at; One reading; Sticking to one qira'ah; Not mixing readings; Not mixing the recitations | While the words are connected | al-Nawawi, al-Tibyan, ch. 6; shamela.ws/book/1969
+Putting vowels and dots on the script | نقط المصحف وشكله | Vowel marks; Dots; Harakat; Writing the vowels; Adding tashkeel; Tashkil | To guard it from mistakes | al-Nawawi, al-Tibyan, ch. 9; shamela.ws/book/1969
+
+=== quran-nisa
+prompt: Name a person, thing, rule or topic found in Surat al-Nisa' (4), the Women
+ar: اذكر شخصًا أو شيئًا أو حكمًا أو موضوعًا ورد في سورة النساء (4)
+difficulty: medium
+source: Qur'an 4
+stopwords: surah, surat, verse
+answers:
+level: 1
+Women | النساء | Nisa; Nisaa; Woman |  | Qur'an 4:1
+Marriage | النكاح | Nikah; Marry; Four wives; Polygamy; Wives |  | Qur'an 4:3
+Inheritance | الميراث | Mirath; Shares of inheritance; Heirs; Inheritance shares |  | Qur'an 4:11
+Orphans | اليتامى | Orphan; Yatim; Property of orphans; Orphans' property |  | Qur'an 4:2
+'Isa | عيسى | Jesus; Isa; Isa ibn Maryam; Messiah; Masih |  | Qur'an 4:157
+level: 2
+The dowry | المهر | Mahr; Dowry; Saduqat; Bridal gift |  | Qur'an 4:4
+Parents | الوالدان | Kindness to parents; Father and mother |  | Qur'an 4:36
+Maryam | مريم | Mary; Mariam |  | Qur'an 4:156
+Ibrahim | إبراهيم | Abraham; Khalil; Friend of Allah; Khalilullah | Allah took him as a close friend | Qur'an 4:125
+Musa | موسى | Moses; Kalimullah | Allah spoke to him directly | Qur'an 4:164
+Prayer in danger | صلاة الخوف | Salat al-khawf; Fear prayer; Prayer of fear; Prayer in battle |  | Qur'an 4:102
+Shortening the prayer | قصر الصلاة | Qasr; Travel prayer; Prayer of the traveller |  | Qur'an 4:101
+Alcohol before prayer | لا تقربوا الصلاة وأنتم سكارى | Drunkenness; Intoxication; Do not pray drunk; Alcohol; Wine; Khamr |  | Qur'an 4:43
+Tayammum | التيمم | Clean earth; Dry ablution |  | Qur'an 4:43
+Hypocrites | المنافقون | Munafiqun; Munafiq; Hypocrisy |  | Qur'an 4:145
+Shirk | الشرك | Associating partners; Unforgivable sin; Polytheism |  | Qur'an 4:48
+Obeying those in authority | طاعة أولي الأمر | Ulu al-amr; Obedience; Leaders; Obey Allah and obey the Messenger; Those in authority |  | Qur'an 4:59
+Justice | العدل | Adl; Qist; Standing firm in justice; Fairness; Witnesses for Allah |  | Qur'an 4:135
+Shaytan | الشيطان | Satan; Devil; Iblis |  | Qur'an 4:119
+Repentance | التوبة | Tawbah; Tawba; Repent |  | Qur'an 4:17
+Greeting with a better greeting | رد التحية | Greeting; Salam; Returning a greeting; Tahiyyah |  | Qur'an 4:86
+level: 3
+Adam and Hawwa' | آدم وحواء | One soul; Single soul; Adam; Hawwa; Eve | "One soul, and created from it its mate"; the names are not given in the verse | Qur'an 4:1
+Nuh | نوح | Noah |  | Qur'an 4:163
+Ayyub | أيوب | Job; Ayub |  | Qur'an 4:163
+Yunus | يونس | Jonah; Yunus ibn Matta |  | Qur'an 4:163
+Isma'il | إسماعيل | Ishmael; Ismail |  | Qur'an 4:163
+Ishaq | إسحاق | Isaac |  | Qur'an 4:163
+Ya'qub | يعقوب | Jacob; Yaqoob |  | Qur'an 4:163
+Harun | هارون | Aaron; Haroon |  | Qur'an 4:163
+Dawud and the Zabur | داود والزبور | Dawud; David; Zabur; Psalms |  | Qur'an 4:163
+Sulayman | سليمان | Solomon; Sulaiman |  | Qur'an 4:163
+The crucifixion denied | وما قتلوه وما صلبوه | Crucifixion; They did not kill him; Cross |  | Qur'an 4:157
+Women forbidden in marriage | المحرمات من النساء | Mahram; Muharramat; Mothers, daughters and sisters; Forbidden women |  | Qur'an 4:23
+Kalalah | الكلالة | Kalala; One who leaves no parent or child |  | Qur'an 4:176
+Arbiters for a couple | الحكمان | Arbiter; Arbitration; Two arbiters; Marriage counselling; Hakam |  | Qur'an 4:35
+Killing by mistake | قتل الخطأ | Manslaughter; Accidental killing; Blood money; Diyah |  | Qur'an 4:92
+Killing on purpose | القتل العمد | Murder; Intentional killing; Killing a believer |  | Qur'an 4:93
+Emigration | الهجرة | Hijrah; Hijra; Migrating for Allah; Emigrants |  | Qur'an 4:100
+Jihad | الجهاد | Mujahidin; Fighting in the way of Allah; Mujahideen |  | Qur'an 4:95
+The poor and the traveller | المساكين وابن السبيل | Poor; Needy; Traveller; Wayfarer; Neighbour; Neighbours |  | Qur'an 4:36
+Men as guardians of women | قوامة الرجال | Qawwamun; Qiwamah; Men are in charge of women; Protectors of women |  | Qur'an 4:34
+Bequest and debt | الوصية والدين | Will; Wasiyyah; Debt; Wills; Bequest |  | Qur'an 4:11
+Major sins | الكبائر | Kabair; Great sins; Avoiding major sins |  | Qur'an 4:31
+Trusts | الأمانات | Amanah; Amanat; Returning trusts |  | Qur'an 4:58
+Reflecting on the Qur'an | تدبر القرآن | Tadabbur; Pondering the Quran |  | Qur'an 4:82
+level: 4
+Lofty towers | البروج المشيدة | Towers; Buruj; Death will reach you; Death |  | Qur'an 4:78
+Envy | الحسد | Hasad; Jealousy; Coveting |  | Qur'an 4:54
+Stinginess | البخل | Misers; Miserliness; Bukhl; Greed |  | Qur'an 4:37
+Usury | الربا | Riba; Interest |  | Qur'an 4:161
+The calf | العجل | Golden calf; Calf worship |  | Qur'an 4:153
+Mount Sinai raised over them | رفع الطور | Tur; Mount Tur; Mount Sinai; Mountain |  | Qur'an 4:154
+The Sabbath | السبت | Sabt; Saturday |  | Qur'an 4:154
+The Trinity | لا تقولوا ثلاثة | Three; Do not say three; Tathlith |  | Qur'an 4:171
+The lowest depth of the Fire | الدرك الأسفل من النار | Lowest level of Hell; Darak; Hellfire; Hell; Dark al-asfal |  | Qur'an 4:145
+Skins replaced in the Fire | تبديل الجلود | Skin; Skins; New skins |  | Qur'an 4:56
+Taghut | الطاغوت | Taghoot; False gods; Jibt; Jibt and Taghut |  | Qur'an 4:60
+Reconciling a couple | الصلح خير | Sulh; Settlement; Reconciliation is best; Peace between husband and wife |  | Qur'an 4:128
+Prophets, truthful, martyrs and righteous | النبيون والصديقون والشهداء والصالحون | Siddiqun; Martyrs; Righteous; Those whom Allah has blessed; Shuhada |  | Qur'an 4:69
+level: 5
+The speck on a date stone | النقير | Naqir; Naqeer; Speck; Date stone |  | Qur'an 4:124
+The thread of a date stone | الفتيل | Fatil; Fateel; Thread |  | Qur'an 4:49
+An atom's weight | مثقال ذرة | Atom; Dharrah; Mithqal dharrah |  | Qur'an 4:40
+Good and bad intercession | الشفاعة الحسنة والسيئة | Intercession; Shafa'ah; Shafaah |  | Qur'an 4:85
+Secret talk | النجوى | Najwa; Private conversation; Whispering |  | Qur'an 4:114
+Changing Allah's creation | تغيير خلق الله | Cutting the ears of cattle; Slitting the ears of livestock; Cattle ears |  | Qur'an 4:119
+The weak-minded | السفهاء | Sufaha; Foolish; Do not give the foolish your wealth |  | Qur'an 4:5
+level: 6
+Turning faces back | طمس الوجوه | Effacing faces; Tams; Faces wiped out |  | Qur'an 4:47
+Remembering Allah standing, sitting and lying | ذكر الله قياما وقعودا وعلى جنوبكم | Dhikr after prayer; On your sides |  | Qur'an 4:103
+Obscene words said aloud | الجهر بالسوء من القول | Speaking evil aloud; Public mention of evil; Except one who is wronged |  | Qur'an 4:148
+
+=== quran-nur
+prompt: Name a person, thing, rule or topic found in Surat al-Nur (24), the Light
+ar: اذكر شخصًا أو شيئًا أو حكمًا أو موضوعًا ورد في سورة النور (24)
+difficulty: medium
+source: Qur'an 24
+stopwords: surah, surat, verse
+answers:
+level: 1
+Light | النور | Nur; Noor; Verse of light; Ayat al-Nur; Allah is the Light of the heavens and the earth |  | Qur'an 24:35
+Zina | الزنا | Adultery; Fornication; Unlawful intercourse |  | Qur'an 24:2
+Hijab | الحجاب | Headscarf; Khimar; Veil; Covering; Headcover | Drawing the khimar over the chest | Qur'an 24:31
+Lowering the gaze | غض البصر | Lower the gaze; Lower your eyes; Gaze |  | Qur'an 24:30
+level: 2
+A hundred lashes | مئة جلدة | Lashes; 100 lashes; Flogging; Whipping |  | Qur'an 24:2
+The slander | حادثة الإفك | Ifk; Slander of Aisha; Hadithat al-Ifk; Story of the slander; The great lie | The lie told about 'A'ishah, may Allah be pleased with her | Qur'an 24:11
+Four witnesses | أربعة شهداء | Witnesses; 4 witnesses |  | Qur'an 24:4
+Accusing chaste women | القذف | Qadhf; False accusation; Accusation of zina; Slandering women |  | Qur'an 24:4
+The olive tree | شجرة الزيتون | Olive; Olive oil; Blessed tree; Oil |  | Qur'an 24:35
+The lamp | المصباح | Lamp; Misbah; Lantern |  | Qur'an 24:35
+Asking permission to enter | الاستئذان | Permission; Seeking permission; Istidhan; Entering houses; Knocking |  | Qur'an 24:27
+Marriage | النكاح | Nikah; Marry; Marrying off the single |  | Qur'an 24:32
+Prayer | الصلاة | Salah; Salat; Establish prayer |  | Qur'an 24:56
+Zakah | الزكاة | Zakat; Giving zakah |  | Qur'an 24:56
+Shaytan's footsteps | خطوات الشيطان | Footsteps of Satan; Satan; Shaytan; Devil |  | Qur'an 24:21
+Repentance | التوبة | Tawbah; Repent; Tawba |  | Qur'an 24:31
+level: 3
+The niche | المشكاة | Mishkat; Mishkah; Niche for a lamp |  | Qur'an 24:35
+Glass | الزجاجة | Zujajah; Glass lamp |  | Qur'an 24:35
+A shining star | كوكب دري | Star; Pearly star; Kawkab durri |  | Qur'an 24:35
+Li'an | اللعان | Lian; Husband accusing his wife; Mutual cursing; Four oaths | When a husband accuses his wife without witnesses | Qur'an 24:6
+The mirage | السراب | Mirage; Sarab |  | Qur'an 24:39
+The deep sea | البحر اللجي | Sea; Dark sea; Waves; Ocean |  | Qur'an 24:40
+Layers of darkness | ظلمات بعضها فوق بعض | Darkness; Darknesses; Zulumat |  | Qur'an 24:40
+Birds in flight | الطير صافات | Birds; Bird; Wings |  | Qur'an 24:41
+Clouds | السحاب | Cloud; Sahab |  | Qur'an 24:43
+Rain | الودق | Wadq; Raindrops |  | Qur'an 24:43
+Hail | البرد | Barad; Mountains of hail |  | Qur'an 24:43
+Lightning | البرق | Barq; Flash of lightning |  | Qur'an 24:43
+Adornment | الزينة | Zinah; Beauty; Ornament; Jewellery |  | Qur'an 24:31
+Chastity | حفظ الفرج | Guarding the private parts; Modesty; Private parts |  | Qur'an 24:30
+Houses where Allah is remembered | بيوت أذن الله أن ترفع | Mosques; Masjid; Houses of Allah |  | Qur'an 24:36
+Greeting with salam | السلام على أهل البيت | Salam; Greeting; Greetings |  | Qur'an 24:61
+Night and day | الليل والنهار | Night; Day; Alternation of night and day |  | Qur'an 24:44
+Children | الأطفال | Kids; Child; Children reaching puberty |  | Qur'an 24:59
+Hearing and obeying | سمعنا وأطعنا | We hear and we obey; Sami'na wa ata'na; Obedience |  | Qur'an 24:51
+Good women for good men | الطيبات للطيبين | Good for the good; Bad women for bad men; Evil women for evil men; Al-khabithat |  | Qur'an 24:26
+level: 4
+Three times of privacy | ثلاث عورات | Three times; Before fajr; Three private times; Noon rest; After isha | Before Fajr, at the noon rest and after 'Isha' | Qur'an 24:58
+Creatures made from water | خلق كل دابة من ماء | Water; Every creature from water; Animals; Crawling creatures |  | Qur'an 24:45
+Trade that does not distract | لا تلهيهم تجارة | Trade; Business; Buying and selling; Men not distracted by trade |  | Qur'an 24:37
+Tongues, hands and feet as witnesses | شهادة الألسنة والأيدي والأرجل | Tongues; Hands; Feet; Limbs testify; Limbs bearing witness |  | Qur'an 24:24
+Pardoning and overlooking | العفو والصفح | Forgiveness; Forgive; Pardon; Would you not love that Allah should forgive you |  | Qur'an 24:22
+Eighty lashes | ثمانون جلدة | 80 lashes; Eighty | For accusing chaste women without four witnesses | Qur'an 24:4
+Hypocrites | المنافقون | Munafiqun; Hypocrisy; Disease in their hearts |  | Qur'an 24:47
+Succession on earth | الاستخلاف في الأرض | Khilafah; Caliphate; Promise of succession; Istikhlaf |  | Qur'an 24:55
+The blind, the lame and the sick | الأعمى والأعرج والمريض | Blind; Lame; Sick; Disabled |  | Qur'an 24:61
+Old women | القواعد من النساء | Elderly women; Post-menstrual women; Women past marriage |  | Qur'an 24:60
+Fathers and brothers | الآباء والإخوة | Mahram; Mahrams; Fathers; Brothers; Sons | Those before whom a woman may show her adornment | Qur'an 24:31
+level: 5
+Stamping the feet | الضرب بالأرجل | Striking the feet; Anklets; Hidden adornment |  | Qur'an 24:31
+A contract of freedom | المكاتبة | Mukatabah; Kitabah; Freeing slaves; Slaves; Contract of emancipation |  | Qur'an 24:33
+Relatives' houses | بيوت الأقارب | Eating at relatives' houses; Uncles; Aunts; Houses of your fathers |  | Qur'an 24:61
+Forcing slave girls into zina | الإكراه على البغاء | Prostitution; Do not force slave girls; Bigha |  | Qur'an 24:33
+Uninhabited houses | بيوت غير مسكونة | Empty houses |  | Qur'an 24:29
+Spreading immorality | إشاعة الفاحشة | Those who love immorality to spread; Fahishah; Gossip |  | Qur'an 24:19
+Calling the Messenger ﷺ like one another | دعاء الرسول كدعاء بعضكم بعضا | Calling the Messenger; Calling the Prophet |  | Qur'an 24:63
+level: 6
+A matter that gathers them | أمر جامع | Amr jami; Common matter; Leaving without permission | The believers do not leave it without the Prophet's ﷺ permission | Qur'an 24:62
+Slipping away | التسلل لواذا | Those who slip away; Tasallul; Liwadha |  | Qur'an 24:63
+Neither of the east nor of the west | لا شرقية ولا غربية | East and west; Neither east nor west | Said of the olive tree in the parable of the light | Qur'an 24:35
+
+=== quran-tawbah
+prompt: Name a person, place, thing, event or rule found in Surat al-Tawbah (9), the Repentance
+ar: اذكر شخصًا أو مكانًا أو شيئًا أو حدثًا أو حكمًا ورد في سورة التوبة (9)
+difficulty: hard
+source: Qur'an 9
+note: A person or event the verses speak of without naming, such as Abu Bakr in the cave, counts.
+stopwords: surah, surat, verse
+answers:
+level: 1
+Repentance | التوبة | Tawbah; Tawba; Repent |  | Qur'an 9:104
+Abu Bakr | أبو بكر | Companion in the cave; Second of two; Abu Bakr al-Siddiq | Meant by "the second of two", though he is not named | Qur'an 9:40
+The cave | الغار | Ghar; Cave of Thawr; Ghar Thawr |  | Qur'an 9:40
+Hypocrites | المنافقون | Munafiqun; Munafiq; Hypocrisy |  | Qur'an 9:67
+Al-Masjid al-Haram | المسجد الحرام | Masjid Haram; Sacred Mosque; Kaaba |  | Qur'an 9:19
+level: 2
+Zakah | الزكاة | Zakat; Sadaqah; Charity; Sadaqat |  | Qur'an 9:60
+The eight who receive zakah | مصارف الزكاة الثمانية | Eight categories; Zakat recipients; Poor; Needy; Faqir; Miskin |  | Qur'an 9:60
+Jihad | الجهاد | Fighting in the way of Allah; Striving; Mujahidin |  | Qur'an 9:41
+The Battle of Hunayn | غزوة حنين | Hunayn; Hunain; Day of Hunayn | One of the few battles the Qur'an names | Qur'an 9:25
+The expedition to Tabuk | غزوة تبوك | Tabuk; Battle of Tabuk; Hour of difficulty; Army of hardship | "The hour of hardship"; the surah does not name Tabuk | Qur'an 9:117
+Masjid Quba | مسجد قباء | Quba; Quba Mosque; Mosque founded on taqwa | "A mosque founded on piety from the first day"; a hadith gives the name to the Prophet's Mosque | Qur'an 9:108
+The polytheists | المشركون | Mushrikun; Idolaters; Mushrikin |  | Qur'an 9:28
+No basmalah at its start | عدم البسملة | Bismillah; No bismillah; Basmalah; Surah without bismillah | The only surah written without it | the written Qur'an, where surah 9 has no basmalah
+Hajj | الحج | The greater Hajj; Hajj al-akbar; Pilgrimage |  | Qur'an 9:3
+Muhajirun and Ansar | المهاجرون والأنصار | Muhajirun; Ansar; Emigrants; Helpers; Foremost |  | Qur'an 9:100
+level: 3
+The mosque of harm | مسجد الضرار | Masjid al-Dirar; Masjid Dirar; Dirar; Mosque of the hypocrites |  | Qur'an 9:107
+The three who stayed behind | الثلاثة الذين خلفوا | Ka'b ibn Malik; Kab ibn Malik; Three left behind; Hilal ibn Umayyah; Murarah ibn al-Rabi | Ka'b ibn Malik, Hilal ibn Umayyah and Murarah ibn al-Rabi' | Qur'an 9:118
+The four sacred months | الأشهر الحرم | Sacred months; Four months; Twelve months; Ashhur al-hurum |  | Qur'an 9:36
+Jizyah | الجزية | Jizya; Poll tax |  | Qur'an 9:29
+'Uzayr | عزير | Ezra; Uzair; Uzayr |  | Qur'an 9:30
+The Messiah | المسيح | Isa; Jesus; Isa ibn Maryam; Masih |  | Qur'an 9:30
+Ibrahim | إبراهيم | Abraham; Ibrahim's prayer for his father; Father of Ibrahim |  | Qur'an 9:114
+Rabbis and monks | الأحبار والرهبان | Monks; Rabbis; Ahbar; Ruhban |  | Qur'an 9:31
+Hoarding gold and silver | كنز الذهب والفضة | Gold and silver; Gold; Silver; Hoarding; Kanz |  | Qur'an 9:34
+Tranquillity | السكينة | Sakinah; Sakina; Calm |  | Qur'an 9:26
+Unseen soldiers | جنود لم تروها | Angels; Troops you did not see; Invisible army |  | Qur'an 9:26
+Building mosques | عمارة المساجد | Maintaining mosques; Mosques |  | Qur'an 9:18
+Prayer | الصلاة | Salah; Salat; Establishing prayer |  | Qur'an 9:71
+Treaties | العهود | Treaty; Covenant; Pacts; Breaking treaties; Ahd |  | Qur'an 9:4
+The believing men and women | المؤمنون والمؤمنات | Believers; Allies of one another |  | Qur'an 9:71
+A messenger from among yourselves | رسول من أنفسكم | Laqad jaakum rasul; Prophet Muhammad; Muhammad; The Messenger |  | Qur'an 9:128
+Paradise | الجنة | Jannah; Gardens; Gardens of Eden; Allah's purchase of the believers |  | Qur'an 9:111
+Hell | جهنم | Jahannam; Fire; Fire of Hell |  | Qur'an 9:81
+level: 4
+The bedouins | الأعراب | A'rab; Desert Arabs; Bedouin |  | Qur'an 9:97
+Taking sides against family | موالاة الآباء والإخوة | Fathers and brothers; Family; Loving family more than Allah |  | Qur'an 9:24
+Trade you fear will decline | تجارة تخشون كسادها | Trade; Business; Commerce; Wealth |  | Qur'an 9:24
+'Ad and Thamud | عاد وثمود | Ad; Thamud; Aad; People of Nuh; Nuh |  | Qur'an 9:70
+Madyan | مدين | Midian; People of Madyan; People of Shu'ayb |  | Qur'an 9:70
+Those who wept for lack of mounts | البكاؤون | Those who wept; Weepers; Al-bakka'un; Tears; Eyes overflowing with tears |  | Qur'an 9:92
+Excuses for not going out | الاعتذار عن الجهاد | Excuses; Staying behind; Those who stayed behind; Heat; Do not go out in the heat |  | Qur'an 9:81
+Praying over the dead hypocrites | الصلاة على المنافقين | Funeral prayer; Janazah; Do not stand at his grave; Abdullah ibn Ubayy; Grave |  | Qur'an 9:84
+Learning the religion | التفقه في الدين | Tafaqquh; Studying the religion; Seeking knowledge; Fiqh |  | Qur'an 9:122
+The Tawrah, the Injil and the Qur'an | التوراة والإنجيل والقرآن | Torah; Gospel; Tawrat; Injeel; Quran |  | Qur'an 9:111
+Asylum for a polytheist | إجارة المشرك | Protection; Asylum; Giving protection; Let him hear the word of Allah |  | Qur'an 9:6
+Mocking Allah and His verses | الاستهزاء بالله وآياته | Mockery; Joking about religion; Istihza; Jesting |  | Qur'an 9:65
+The Mighty Throne | العرش العظيم | Throne; Arsh |  | Qur'an 9:129
+level: 5
+Giving water to the pilgrims | سقاية الحاج | Siqayah; Siqayat al-hajj; Watering the pilgrims |  | Qur'an 9:19
+Postponing the sacred months | النسيء | Nasi'; Nasi; Intercalation |  | Qur'an 9:37
+Foreheads branded with gold | تكوى بها جباههم | Branding; Foreheads, sides and backs; Foreheads |  | Qur'an 9:35
+Hearts brought together | المؤلفة قلوبهم | Mu'allafat al-qulub; Muallafah qulubuhum; New Muslims |  | Qur'an 9:60
+Debtors | الغارمون | Gharimun; People in debt; Gharimin |  | Qur'an 9:60
+"He is an ear" | هو أذن | Ear; Udhun; He listens to everyone | What the hypocrites said of the Prophet ﷺ | Qur'an 9:61
+Crumbling edge of a bank | شفا جرف هار | Crumbling cliff; Edge of a cliff; Juruf har |  | Qur'an 9:109
+Seventy times | سبعين مرة | Seventy; Asking forgiveness seventy times |  | Qur'an 9:80
+level: 6
+Overturned towns | المؤتفكات | Mu'tafikat; Mutafikat; Cities of Lut; People of Lut |  | Qur'an 9:70
+A refuge, caves or a place to crawl into | ملجأ أو مغارات أو مدخلا | Maghara; Caves to hide in; Muddakhal; Refuge | What the hypocrites would run to | Qur'an 9:57
+Neither thirst, nor tiredness, nor hunger | لا ظمأ ولا نصب ولا مخمصة | Thirst; Hunger; Tiredness; Makhmasah | Each is written as a good deed for those who go out for Allah | Qur'an 9:120

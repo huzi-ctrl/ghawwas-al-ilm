@@ -4251,3 +4251,55 @@ Khadijah's friends | صدائق خديجة | Friends of Khadijah; Sending mutton
 level: 6
 Sarif | سرف | Saraf; Where Maymunah was married and buried | A place near Makkah where Maymunah was married and died | Sahih al-Bukhari 4258; Sunan Abi Dawud 1843; Jami' al-Tirmidhi 845
 Thabit ibn Qays | ثابت بن قيس | Thabit bin Qais; Thabit ibn Qays ibn Shammas | Juwayriyah asked for help to buy her freedom from him | Sunan Abi Dawud 3931
+
+=== prophets-names
+prompt: Name a prophet, or someone some scholars counted as a prophet
+ar: اذكر نبيًا، أو شخصًا عدّه بعض العلماء نبيًا
+difficulty: easy
+source: The Qur'an; Ibn Kathir, al-Bidaya wa al-nihaya, the stories of the prophets
+note: The 25 prophets named in the Qur'an count, with those known from the hadith and the histories. Where scholars differ, the note says so.
+stopwords: prophet, hazrat, nabi
+answers:
+level: 1
+Adam | آدم | Aadam | The first man and prophet | Qur'an 3:33
+Nuh (Noah) | نوح | Nuh; Nooh; Noah | He built the ark | Qur'an 71:1
+Ibrahim (Abraham) | إبراهيم | Ibrahim; Ebrahim; Abraham; Ibraheem | The friend of Allah; he built the Ka'bah with Isma'il | Qur'an 4:125; Qur'an 2:127
+Musa (Moses) | موسى | Musa; Moosa; Moses | Sent to Pharaoh, given the Tawrat | Qur'an 7:103
+'Isa (Jesus) | عيسى | 'Isa; Isa; Eesa; Jesus; Isa ibn Maryam | Son of Maryam, given the Injil | Qur'an 57:27
+Muhammad ﷺ | محمد ﷺ | Muhammad; Prophet Muhammad; Mohammed; Ahmad; Mohammad | The last of the prophets | Qur'an 33:40
+Yusuf (Joseph) | يوسف | Yusuf; Yousuf; Joseph; Yoosuf | Son of Ya'qub, who ruled the stores of Egypt | Qur'an 12:4
+level: 2
+Isma'il (Ishmael) | إسماعيل | Isma'il; Ismail; Ishmael; Ismaeel | Son of Ibrahim and Hajar | Qur'an 19:54
+Dawud (David) | داود | Dawud; Dawood; David; Daud | A king given the Zabur | Qur'an 17:55
+Sulayman (Solomon) | سليمان | Sulayman; Sulaiman; Solomon; Suleiman; Sulaymaan | Son of Dawud; the wind and jinn served him | Qur'an 27:16; Qur'an 34:12
+Yunus (Jonah) | يونس | Yunus; Younus; Jonah; Dhu al-Nun; Yoonus | Swallowed by the great fish | Qur'an 37:139
+Ishaq (Isaac) | إسحاق | Ishaq; Isaac; Ishaaq; Is-haq | Son of Ibrahim and Sarah | Qur'an 37:112
+Ya'qub (Jacob) | يعقوب | Ya'qub; Yaqub; Jacob; Yaqoob; Isra'il; Israel | Father of Yusuf, also called Isra'il | Qur'an 19:49; Qur'an 3:93
+Yahya (John) | يحيى | Yahya; John; John the Baptist; Yahyaa | Son of Zakariyya | Qur'an 19:12
+level: 3
+Harun (Aaron) | هارون | Harun; Haroon; Aaron; Haaroon | Brother of Musa | Qur'an 19:53
+Lut (Lot) | لوط | Lut; Lot; Loot | Nephew of Ibrahim, sent to Sodom | Qur'an 37:133
+Ayyub (Job) | أيوب | Ayyub; Ayub; Job; Ayoub | Known for patience in illness | Qur'an 21:83
+Zakariyya (Zechariah) | زكريا | Zakariyya; Zakariya; Zechariah; Zachariah; Zakaria | Guardian of Maryam and father of Yahya | Qur'an 19:2; Qur'an 3:37
+Hud | هود | Hood; Eber | Sent to 'Ad | Qur'an 11:50
+Salih | صالح | Saleh; Saalih; Prophet Salih | Sent to Thamud, with the she-camel | Qur'an 11:61
+Shu'ayb | شعيب | Shuayb; Shoaib; Shuaib; Jethro; Shu'aib | Sent to Madyan | Qur'an 11:84
+Idris (Enoch) | إدريس | Idris; Idrees; Enoch | Raised to a high place | Qur'an 19:56
+level: 4
+Ilyas (Elijah) | إلياس | Ilyas; Elias; Elijah; Ilyasin; Ilyaas | He called his people away from Ba'l | Qur'an 37:123
+Al-Yasa' (Elisha) | اليسع | Al-Yasa'; Al Yasa; Elisha; Alyasa; Yasa; Alyasaa | Named with the prophets in al-An'am and Sad | Qur'an 6:86; Qur'an 38:48
+Dhu al-Kifl | ذو الكفل | Dhul Kifl; Dhulkifl; Zul Kifl; Zulkifl; Dhu'l-Kifl | Named among the patient; most count him a prophet | Qur'an 21:85; Ibn Kathir, al-Bidaya wa al-nihaya, the story of Dhu al-Kifl; shamela.ws/book/932
+Shith (Seth) | شيث | Shith; Seth; Sheeth; Shees | Son of Adam, a prophet by the hadith in Ibn Hibban | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/86
+Al-Khidr | الخضر | Khidr; Khizr; Khidhr; al-Khadir; Khizar; Khader | The teacher of Musa; scholars differ, and Ibn Kathir held he was a prophet | Qur'an 18:65; Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/634
+'Uzayr (Ezra) | عزير | 'Uzayr; Uzayr; Uzair; Ezra; Ozair | The well-known view is that he was a prophet of Banu Isra'il | Qur'an 9:30; Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/758
+Yusha' ibn Nun (Joshua) | يوشع بن نون | Yusha; Yusha ibn Nun; Joshua; Yusha'; Yoosha | He led Banu Isra'il after Musa | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/613
+level: 5
+Daniyal (Daniel) | دانيال | Daniyal; Daniel; Danyal; Danial | Held captive in Babylon in the histories | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/745
+Irmiya (Jeremiah) | أرميا | Irmiya; Jeremiah; Armiya; Irmia | He warned Banu Isra'il before Nebuchadnezzar came | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/733
+Hizqil (Ezekiel) | حزقيل | Hizqil; Ezekiel; Hizkil; Hazqil; Hizqeel | Linked with the thousands brought back to life (Qur'an 2:243) | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/663
+Shamwil (Samuel) | شمويل | Shamwil; Samuel; Shamuel; Samu'il; Ishmuil; Shamweel | The prophet who announced Talut as king, for most commentators | Qur'an 2:246-247; Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/671
+Luqman | لقمان | Luqman the Wise; Luqman al-Hakim; Lokman; Lukman | The wise man of surah 31; a few counted him a prophet, most did not | Qur'an 31:12; en.wikipedia.org, Prophets and messengers in Islam
+level: 6
+Sha'ya (Isaiah) | شعيا | Sha'ya; Shaya; Isaiah; Ash'iya; Ashiya; Shia ibn Amsiya | A prophet of Jerusalem in the time of King Hizqiya | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/729
+Dhu al-Qarnayn | ذو القرنين | Dhul Qarnayn; Zulqarnain; Dhul Qarnain; Zul Qarnain | The just king of al-Kahf; a few counted him a prophet | Qur'an 18:83; en.wikipedia.org, Prophets and messengers in Islam
+Maryam (Mary) | مريم | Maryam; Mary; Mariam; Maryam bint Imran | Counted a prophet by Ibn Hazm and al-Qurtubi; most scholars say no woman was one | Qur'an 3:42; en.wikipedia.org, Prophets and messengers in Islam
