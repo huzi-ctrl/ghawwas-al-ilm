@@ -17,7 +17,16 @@ interface NodeDatabase {
   prepare(sql: string): NodeStatement;
 }
 
+/** D1 refuses a LIKE pattern over 50 bytes, which plain SQLite allows. Patterns here are written in the SQL. */
+function checkPatterns(sql: string): void {
+  for (const [, pattern] of sql.matchAll(/\bLIKE\s+'((?:[^']|'')*)'/gi)) {
+    if (Buffer.byteLength(pattern) > 50) throw new Error("D1_ERROR: LIKE or GLOB pattern too complex: SQLITE_ERROR");
+  }
+  if (/\bLIKE\s+\?/i.test(sql)) throw new Error("A bound LIKE pattern can pass D1's 50 bytes: use instr().");
+}
+
 function statement(db: NodeDatabase, sql: string, values: unknown[] = []): SqlStatement {
+  checkPatterns(sql);
   const params = values.map((v) => (v === undefined ? null : typeof v === "boolean" ? Number(v) : v));
   return {
     bind: (...next) => statement(db, sql, next),
