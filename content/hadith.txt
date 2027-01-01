@@ -232,7 +232,7 @@ Al-Mu'lim bi-Fawa'id Muslim | المعلم بفوائد مسلم | Al-Mu'lim; Mu
 Ma'arif al-Sunan | معارف السنن | Maarif al-Sunan; Maariful Sunan | On al-Tirmidhi, by Muhammad Yusuf al-Banuri
 Hashiyat al-Sindi 'ala al-Nasa'i | حاشية السندي على النسائي | Hashiyat al-Sindi; Al-Sindi's notes on al-Nasa'i | By Abu al-Hasan al-Sindi (d. 1138)
 Jam' al-Wasa'il | جمع الوسائل في شرح الشمائل | Jam' al-Wasa'il fi Sharh al-Shama'il | On al-Tirmidhi's Shama'il, by 'Ali al-Qari (d. 1014)
-Dars-e-Tirmidhi | درس ترمذي | Dars-e-Tirmizi; Dars-i Tirmidhi | Dars-e-Tirmidhi is a well-known commentary and set of lecture notes on Jami' al-Tirmidhi by Mufti Taqi Usmani. Verified by Claude (for the owners).
+Dars-e-Tirmidhi | درس ترمذي | Dars-e-Tirmizi; Dars-i Tirmidhi | Mufti Taqi Usmani's lectures on Jami' al-Tirmidhi, in Urdu, compiled by Rashid Ashraf Saifi | Dars-i Tirmizi (Karachi: Maktabah al-Rashid, 1414/1993-), University of Pennsylvania Libraries catalogue record
 In'am al-Bari | إنعام الباري | Inam al-Bari | Lessons on al-Bukhari by Muhammad Taqi 'Uthmani, in Urdu
 Mir'at al-Mafatih | مرعاة المفاتيح | Miraat al-Mafatih | On Mishkat, by 'Ubaydullah Mubarakpuri (d. 1414)
 Kashf al-Bari | كشف الباري |  | On al-Bukhari, by Salimullah Khan, in Urdu
@@ -1925,7 +1925,7 @@ Scales | الميزان | Balance; Mizan; Weighing scale
 Dinar | الدينار | Gold coin; Dinars
 Dirham | الدرهم | Silver coin; Dirhams
 Curtain | الستر | Curtains; Sitr; Door curtain
-Headscarf | الخمار | Khimar; Hijab; Veil; Jilbab
+Headscarf | الخمار | Khimar; Hijab; Veil
 Needle | المخيط | Mikhyat; Ibrah; Needle dipped in the sea
 Axe | الفأس | Fas; Hatchet; Qadum; Adze
 Bell | الجرس | Bells; Jaras
@@ -1955,7 +1955,7 @@ Stirrup | الغرز | Rikab; Gharz |  | Sahih al-Bukhari 2865; Sahih Muslim 118
 Arrowhead | نصال | Nisal |  | Sahih al-Bukhari 451; Sahih Muslim 2614
 Sheath | جفن سيفه | Jafn; Scabbard |  | Sahih Muslim 1902; Jami' at-Tirmidhi 1659
 level: 6
-Gourd vessel | الدباء | Hantam; Muzaffat; Naqir; Dubba
+Gourd vessel | الدباء | Dubba
 Velvet cloth (qatifah) | القطيفة | Velvet; Qatifah; Qatifa; Khamilah
 Cupping tool | المحجم | Mihjam; Cupping blade; Hijama tool
 Straw prayer mat (khumrah) | الخمرة | Khumrah; Khumra
@@ -2227,7 +2227,7 @@ Tonsil pain (udhrah) | العذرة | Udhrah; Throat pain; Tonsillitis
 Dropsy or belly illness | المبطون | Belly disease; Stomach disease
 Sheep's tail fat for sciatica | ألية شاة | Sciatica; Sheep tail
 @smallpox-and-wounds-bandaged Bandaging a wound | الجبيرة | Bandage; Splint; Bandaging wounds
-Ajwah against poison | العجوة من السم | Poison; Poisoned sheep
+Ajwah against poison | العجوة من السم | Poison
 Leucoderma | البرص | Vitiligo; White patches; Baras
 Baldness | القرع | Bald man
 Blindness | العمى | Blind man
@@ -2827,7 +2827,7 @@ Nails | الأظفار | Fingernails; Nail
 Armpit | الإبط | Armpits
 Forehead | الجبهة
 Shoulder | المنكب | Shoulders; Shoulder to shoulder
-Heel | العقب | Heels; Ankles
+Heel | العقب | Heels
 Elbow | المرفق | Elbows
 Chest | الصدر
 Arm | العضد | Arms
@@ -3192,7 +3192,7 @@ Burnous | البرنس | Hooded cloak
 Reins | الزمام | Bridle; Halter
 Nose ring | الخزامة
 Dried gourd | الدباء | Gourd vessels
-Sa' measure | الصاع | Sa; Mudd
+Sa' measure | الصاع | Sa
 Toothpick | الخلال | Khilal
 Palm-fibre stuffing | الليف | Palm fibre
 Hasir wall screen | الحجرة من الحصير | Partition
@@ -3674,7 +3674,7 @@ prompt: Give a hadith qudsi (in which the Prophet ﷺ tells what Allah said), by
 ar: اذكر حديثًا قدسيًا بلفظه أو بمعناه
 difficulty: medium
 source: Al-Nawawi's and others' collection of Forty Hadith Qudsi as numbered on sunnah.com/qudsi40 (read 25 December 2026; hadith 21 to 40 read through a summarising tool); each answer names its number there and the main collections it gives.
-note: The words need not be exact; the theme is enough when it is clear. Only the forty hadith of this collection are listed.
+note: The words need not be exact; the theme is enough when it is clear. The forty hadith of this collection are listed, with a few more from al-Bukhari and Muslim.
 stopwords: the, a, of, allah, said, says, hadith, qudsi, my, i, am, o
 answers:
 level: 1
@@ -3694,6 +3694,7 @@ level: 2
 @qudsi-4 The son of Adam insults time, and I am time | يسب بنو آدم الدهر وأنا الدهر | Do not curse time; Ana al-dahr; I am time | No. 4 | sunnah.com/qudsi40/4; al-Bukhari, Muslim | time+dahr; curse+time; insults+time; ana+dahr
 @qudsi-5 I am the most free of need of partners | أنا أغنى الشركاء عن الشرك | Ana aghna al-shuraka'; Showing off; Riya | No. 5 | sunnah.com/qudsi40/5; Muslim | partners+need; aghna+shuraka; shirk+partner
 @qudsi-24 When Allah loves a servant He calls Jibril | إن الله إذا أحب عبدا دعا جبريل | Allah loves a servant and calls Jibril; Acceptance on earth | No. 24 | sunnah.com/qudsi40/24; Muslim, al-Bukhari | loves+jibril; loves+gabriel
+They are five prayers, and fifty in reward; My word does not change | هي خمس وهي خمسون لا يبدل القول لدي | Five prayers equal to fifty; My word does not change; Fifty prayers made five; Fifty prayers | Said on the night of the Mi'raj | Sahih al-Bukhari 349
 level: 3
 @qudsi-23 Where are those who love one another for My glory? | أين المتحابون بجلالي | Ayna al-mutahabbuna bi-jalali; I will shade them in My shade | No. 23 | sunnah.com/qudsi40/23; al-Bukhari (as given), Malik | love+one+another+glory; mutahabbun; shade+love
 @qudsi-16 Allah has written down good and bad deeds | إن الله كتب الحسنات والسيئات | Intends a good deed; Ten times to seven hundred | No. 16 | sunnah.com/qudsi40/16; al-Bukhari, Muslim | good+deed+intends; ten+seven+hundred; hasanat+sayyi'at
@@ -3704,6 +3705,9 @@ level: 3
 @qudsi-33 My servant sinned and knew he has a Lord who forgives: do what you will, I have forgiven you | اعمل ما شئت فقد غفرت لك | Sinned and repented again and again; Do what you will I have forgiven | No. 33 | sunnah.com/qudsi40/33; Muslim, al-Bukhari | sinned+forgives+lord; do+what+you+will
 @qudsi-38 Paradise is surrounded by hardships and Hell by desires | حفت الجنة بالمكاره وحفت النار بالشهوات | Huffat al-jannah bil-makarih; Surrounded by hardships | No. 38 | sunnah.com/qudsi40/38; al-Tirmidhi, Abu Dawud, al-Nasa'i | surrounded+hardships; surrounded+desires; huffat
 @qudsi-30 Whoever loves to meet Me, I love to meet him | إذا أحب عبدي لقائي أحببت لقاءه | Loves to meet Allah; Liqa' | No. 30 | sunnah.com/qudsi40/30; al-Bukhari, Malik | loves+meet
+I am the King: where are the kings of the earth? | أنا الملك أين ملوك الأرض | I am the King; Where are the kings; Ana al-Malik |  | Sahih al-Bukhari 4812
+Who does more wrong than one who tries to create like My creation? | ومن أظلم ممن ذهب يخلق كخلقي | Creating like My creation; Let them create an ant; Let them create a grain; The picture makers |  | Sahih al-Bukhari 7559
+I will keep ties with whoever keeps ties with you (said to the womb) | أصل من وصلك وأقطع من قطعك | Kinship; The womb; Ties of kinship; I cut off whoever cuts you off; Rahim; Asilu man wasalak |  | Sahih al-Bukhari 5987
 level: 4
 @qudsi-21 There are three whose opponent I shall be on the Day of Resurrection | ثلاثة أنا خصمهم يوم القيامة | Three I will be adversary to; Withheld a worker's wage; Sold a free man | No. 21 | sunnah.com/qudsi40/21; al-Bukhari | three+opponent; three+adversary; khasmuhum; worker+wage
 @qudsi-39 Paradise and Hell argued | احتجت الجنة والنار | Paradise and the Fire disputed; Jannah and Nar argued | No. 39 | sunnah.com/qudsi40/39; Muslim, al-Bukhari | paradise+hell+argued; paradise+fire+disputed; ihtajjat
@@ -3713,6 +3717,10 @@ level: 4
 @qudsi-36 The intercession: raise your head, ask and you will be given | ارفع رأسك وسل تعطه | Great intercession; Shafa'ah; Raise your head | No. 36 | sunnah.com/qudsi40/36; al-Bukhari, Muslim | raise+head+ask; intercession; shafa'ah
 @qudsi-27 The souls of the martyrs are inside green birds | أرواحهم في جوف طير خضر | Martyrs in green birds; Green birds | No. 27 | sunnah.com/qudsi40/27; Muslim | green+birds; martyrs+birds
 @qudsi-29 My believing servant whose dearest one I take, and who is patient, has no reward but Paradise | إذا قبضت صفيه | Patience at the loss of a loved one; Safiyy | No. 29 | sunnah.com/qudsi40/29; al-Bukhari | loved+one+paradise; dearest+patient
+Bring out of the Fire whoever has a mustard seed's weight of faith | أخرجوا من كان في قلبه مثقال حبة من خردل من إيمان | Mustard seed of faith; A mustard seed; Take out of Hell those with faith |  | Sahih al-Bukhari 22
+If I take his two beloved eyes and he is patient, I give him Paradise for them | إذا ابتليت عبدي بحبيبتيه فصبر | Losing the eyes; Patience with blindness; Two beloved things; Blindness; The blind man's reward |  | Sahih al-Bukhari 5653
+How did you leave My servants? (asked of the angels of night and day) | كيف تركتم عبادي | How did you leave My servants; We left them praying; Angels of night and day; Angels at Fajr and Asr |  | Sahih al-Bukhari 555
+We shall please you concerning your Ummah | إنا سنرضيك في أمتك ولا نسوءك | We will please you about your Ummah; The Prophet weeping for his Ummah; My Ummah, my Ummah |  | Sahih Muslim 202
 level: 5
 @qudsi-9 The first deed for which a servant is reckoned is his prayer | إن أول ما يحاسب به العبد يوم القيامة من عمله صلاته | Prayer is the first thing reckoned; Look at my servant's voluntary prayers | No. 9 | sunnah.com/qudsi40/9; al-Tirmidhi, Abu Dawud | first+reckoned+prayer; first+judged+prayer
 @qudsi-12 We are more worthy of that than you: pass over him (the man who let debtors off) | نحن أحق بذلك منك تجاوزوا عنه | Forgave his debtors; Let off those in difficulty | No. 12 | sunnah.com/qudsi40/12; Muslim | debtors+forgave; debts+overlook
@@ -3720,6 +3728,8 @@ level: 5
 @qudsi-20 Delay these two until they make peace (the gates of Paradise on Monday and Thursday) | أنظروا هذين حتى يصطلحا | Gates of Paradise open Monday and Thursday; Two who are at odds | No. 20 | sunnah.com/qudsi40/20; Muslim | monday+thursday; delay+reconcile; until+make+peace
 @qudsi-28 My servant hastened to Me with his own life: I have forbidden Paradise to him | بادرني عبدي بنفسه حرمت عليه الجنة | The wounded man who killed himself; Hastened to me | No. 28 | sunnah.com/qudsi40/28; al-Bukhari | killed+himself; hastened+himself
 @qudsi-22 Let none of you belittle himself | لا يحقر أحدكم نفسه | Fear of people; I was more deserving to be feared | No. 22 | sunnah.com/qudsi40/22; Ibn Majah | belittle+himself; deserving+feared
+I created My servants upright (hunafa') | إني خلقت عبادي حنفاء | Hunafa; Khalaqtu ibadi hunafa; The devils turned them from their religion; Created upon the fitrah |  | Sahih Muslim 2865
+Adam, bring out the people of the Fire: 999 of every thousand | يا آدم أخرج بعث النار | Nine hundred and ninety-nine of every thousand; Ba'th al-nar; Of every thousand, 999; O Adam |  | Sahih al-Bukhari 6530
 level: 6
 @qudsi-7 Look at this servant of Mine: the shepherd who calls the adhan on a mountain | انظروا إلى عبدي هذا | Shepherd on a mountain top; Adhan in the mountains | No. 7 | sunnah.com/qudsi40/7; al-Nasa'i | shepherd+mountain; shepherd+adhan
 @qudsi-26 The most enviable of My friends to Me is a believer of light means | إن أغبط أوليائي عندي | Aghbat awliya'i; Unknown among people | No. 26 | sunnah.com/qudsi40/26; al-Tirmidhi | enviable+friends; aghbat
@@ -4149,3 +4159,264 @@ Leaving a fire lit while asleep | النهي عن ترك النار في الب�
 Judging people by what is seen | إجراء أحكام الناس على الظاهر | judging by the outward
 Kindness to parents' friends | فضل بر أصدقاء الأب والأم | friends of ones parents
 Doing more good late in life | الحث على الازدياد من الخير في أواخر العمر | good deeds in old age
+
+=== hadith-angels
+prompt: Name an angel from the hadith, or something the hadith say angels do (like shading a martyr with their wings)
+ar: اذكر ملكًا ورد في الحديث، أو شيئًا تفعله الملائكة كما جاء في الحديث (مثل إظلال الشهيد بأجنحتهم)
+difficulty: medium
+source: The hadith collection and number are given with each answer.
+stopwords: angel, angels, the, ملك, الملائكة, فرشتہ, فرشتے
+answers:
+level: 1
+Jibril | جبريل | Gabriel; Jibreel; Jibrail; Bringing revelation |  | Sahih al-Bukhari 3231
+Mika'il | ميكائيل | Michael; Mikail; Mikaeel |  | Sahih Muslim 770
+Israfil | إسرافيل | Israfeel; Raphael |  | Sahih Muslim 770
+The angel of death | ملك الموت | Malak al-Mawt; Azrael; Izrail; Azra'il; Taking the soul |  | Sahih al-Bukhari 1339
+Writing down deeds | كتابة الحسنات والسيئات | Recording deeds; Writing good deeds; Writing sins; Kiraman Katibin; Raqib and Atid |  | Sahih al-Bukhari 6491
+level: 2
+Munkar and Nakir | منكر ونكير | Munkar; Nakir; Questioning in the grave; The angels of the grave |  | Jami' al-Tirmidhi 1071
+Malik, keeper of Hell | مالك خازن النار | Malik; Guardian of Hell; Keeper of the Fire; Guarding Hell |  | Sahih al-Bukhari 1386
+Avoiding a house with a dog | لا تدخل بيتًا فيه كلب | Not entering a house with a dog; Dogs; Not entering where there is a dog |  | Sahih Muslim 2106
+Avoiding a house with pictures | لا تدخل بيتًا فيه صورة | Not entering a house with pictures; Pictures; Images; Statues |  | Sahih al-Bukhari 2105
+Saying Amin | قول آمين | Saying ameen; Amin with the imam; Amen; Ameen |  | Sahih al-Bukhari 6402
+Breathing the soul into the unborn | نفخ الروح | Blowing the soul; Breathing the soul; The angel of the womb; Entering the womb |  | Jami' al-Tirmidhi 2137
+Writing a person's provision and life span | كتابة الرزق والأجل | Writing rizq; Writing destiny; Writing one's lifespan; Writing provision |  | Sahih al-Bukhari 3208
+level: 3
+Lowering wings for the student of knowledge | وضع الأجنحة لطالب العلم | Lowering their wings; Wings for students; Honouring the seeker of knowledge |  | Sunan Abi Dawud 3641
+Gathering at Fajr and 'Asr | الاجتماع في الفجر والعصر | Meeting at fajr; Night and day angels; Taking turns night and day; Asr and Fajr |  | Sahih al-Bukhari 555
+Seeking gatherings of dhikr | التماس مجالس الذكر | Looking for circles of dhikr; Attending dhikr; Gatherings of remembrance |  | Sahih al-Bukhari 6408
+Guarding Madinah from the Dajjal | حراسة المدينة من الدجال | Guarding Madinah; Protecting Medina; Guarding Makkah and Madinah; Keeping the plague out |  | Sahih al-Bukhari 1880
+Writing who comes early to Jumu'ah | كتابة المبكرين إلى الجمعة | Standing at the mosque door on Friday; Friday register; Listening to the khutbah |  | Sahih al-Bukhari 929
+Praying for one who stays where he prayed | الدعاء لمن بقي في مصلاه | Asking forgiveness for those waiting for prayer; Asking for forgiveness; Praying for people in the mosque |  | Sahih al-Bukhari 445
+Entering al-Bayt al-Ma'mur | دخول البيت المعمور | Bayt al-Mamur; Seventy thousand a day; Visiting the house in heaven |  | Sahih Muslim 162
+Fighting at Badr | القتال يوم بدر | Battle of Badr; Helping at Badr; Helping in battle |  | Sahih al-Bukhari 3995
+Coming to hear the Qur'an | الاستماع إلى القرآن | Listening to Quran; Coming down like lamps in a cloud; Listening to Usayd ibn Hudayr |  | Sahih al-Bukhari 5018
+The angel of the mountains | ملك الجبال | Mountain angel; Crushing Ta'if between two mountains; Malak al-Jibal |  | Sahih al-Bukhari 3231
+Praying for one who visits the sick | الصلاة على عائد المريض | Seventy thousand praying for the visitor; Visiting the sick |  | Jami' al-Tirmidhi 969
+Praying for one who prays for his absent brother | قول «ولك بمثل» | Saying "and the same for you"; Dua for an absent brother; For you the same |  | Sunan Abi Dawud 1534
+Cursing one who refuses her husband's bed | لعن من أبت فراش زوجها حتى تصبح | Cursing the wife till morning; Cursing the wife who refuses; Cursing a woman until morning |  | Sahih al-Bukhari 3237
+level: 4
+Praying for the one who gives | الدعاء للمنفق | O Allah compensate the giver; Two angels each morning; Praying against the miser; Praying for the generous |  | Sahih al-Bukhari 1442
+Being hurt by the smell of garlic | التأذي من ريح الثوم | Garlic and onion; Bad smells; Harmed by what harms people; Onions |  | Sahih Muslim 564
+Cursing one who points iron at his brother | لعن من أشار إلى أخيه بحديدة | Pointing a weapon; Cursing one who points a weapon; Weapon |  | Jami' al-Tirmidhi 2162
+Announcing whom Allah loves | النداء بمن أحبه الله | Loving whom Allah loves; Calling out in heaven that Allah loves him; Love placed on earth |  | Sahih al-Bukhari 3209
+Keeping away from a caravan with a bell | ترك الرفقة التي فيها جرس | Not accompanying travellers with a bell; Bells; Bell |  | Sahih Muslim 2113
+Pulling Hell by its bridles | جر جهنم بالأزمة | Dragging Hell; Seventy thousand bridles; Bringing Hell |  | Sahih Muslim 2842
+Carrying the Throne | حمل العرش | Bearers of the Throne; Hamalat al-Arsh; Throne bearers |  | Sunan Abi Dawud 4727
+Showing shyness before 'Uthman | الاستحياء من عثمان | Shy of Uthman; Modesty before Uthman |  | Sahih Muslim 2401
+Conveying salam to the Prophet ﷺ | تبليغ السلام إلى النبي ﷺ | Travelling the earth with salam; Carrying greetings to the Prophet; Conveying salawat |  | Sunan al-Nasa'i 1282
+Calling from the gates of Paradise | سؤال خزنة الجنة | Keepers of Paradise; Ridwan; Guarding the gates of Paradise |  | Sahih al-Bukhari 2841
+Beating their wings when Allah decrees a matter | ضرب الأجنحة خضعانا لقول الله | Beating their wings; Wings like a chain on a rock; Beating wings in obedience; Chain on a rock |  | Sahih al-Bukhari 4701
+Prostrating in every four fingers of the sky | السجود في كل موضع أربع أصابع من السماء | Prostrating in heaven; Filling the heavens; Sujud in the sky; Worshipping in the heavens |  | Jami' al-Tirmidhi 2312
+Praying for one who teaches people good | الصلاة على معلم الناس الخير | Praying for teachers; Blessing the teacher; Blessing one who teaches good |  | Jami' al-Tirmidhi 2685
+Bringing white silk for the believer's soul | الإتيان بحريرة بيضاء لروح المؤمن | White silk; Welcoming the believer's soul; Taking the soul in silk; Angels of mercy at death |  | Sunan al-Nasa'i 1833
+Blessing those in the first rows | الصلاة على الصفوف الأول | First row; Praying for the first row; Blessing the front rows; Front row |  | Sunan Abi Dawud 664
+level: 5
+Spreading wings over al-Sham | بسط الأجنحة على الشام | Wings over Syria; Wings over Sham; Sham |  | Jami' al-Tirmidhi 3954
+Being seen by the rooster | رؤية الديك للملائكة | Rooster; Cock crowing; Seen by a cock |  | Sahih al-Bukhari 3303
+Shaking hands with those who always remember | مصافحة أهل الذكر | Shaking hands; Hadith of Hanzalah; Shaking hands on the roads |  | Sahih Muslim 2750
+Opening the Prophet's ﷺ chest | شق الصدر | Splitting the chest; Washing his heart with Zamzam |  | Sahih Muslim 162
+Arguing over the man who killed a hundred | الاختصام في قاتل المئة | Killer of 99; The man who killed ninety nine; Angels of mercy and of punishment |  | Sahih Muslim 2766
+Testing the leper, the bald and the blind | ابتلاء الأبرص والأقرع والأعمى | Leper bald and blind; Three men of Bani Israil; Coming as a poor man |  | Sahih al-Bukhari 3464
+Waiting for a man on the road | الرجل الذي زار أخًا له في قرية | Man who visited his brother in another town; Visiting a brother for Allah's sake; Telling a man that Allah loves him |  | Sahih Muslim 2567
+Driving the clouds (the thunder) | سوق السحاب (الرعد) | Thunder; Ar-Ra'd; Al-Ra'd; The angel of the clouds; Driving the clouds; Angel of thunder |  | Jami' al-Tirmidhi 3117
+Completing their rows before Allah | إتمام الصفوف عند ربهم | Standing in rows; Filling the rows; Lining up; Standing in rows before Allah |  | Sunan Abi Dawud 661
+level: 6
+Placing his mouth on the reciter's mouth | وضع الفم على فم القارئ | Mouth to mouth in night prayer |  | al-Bayhaqi, Shu'ab al-Iman 2117; Sahih al-Jami' 720
+Racing to write one phrase of praise | ابتدار كتابة «ربنا ولك الحمد حمدًا كثيرًا» | Racing to write a praise; Over thirty angels racing; Rabbana wa lakal hamd hamdan kathiran |  | Sahih al-Bukhari 799
+
+=== hadith-shaytan
+prompt: Name something the hadith say Shaytan does, or something that keeps him away
+ar: اذكر شيئًا يفعله الشيطان كما جاء في الحديث، أو شيئًا يطرده
+difficulty: easy
+source: The hadith collection and number are given with each answer.
+stopwords: shaytan, satan, devil, the, he, الشيطان, شیطان
+answers:
+level: 1
+Whispering | الوسوسة | Waswasa; Whispers; Waswas; Evil thoughts |  | Sunan Abi Dawud 5112
+Fleeing from the adhan | الفرار من الأذان | Adhan; Running from the adhan; Call to prayer; Azan |  | Sahih al-Bukhari 1222
+Seeking refuge in Allah | الاستعاذة بالله | A'udhu billah; Taawwudh; Auzubillah; Seeking refuge |  | Sahih al-Bukhari 3276
+Ayat al-Kursi | آية الكرسي | Ayatul Kursi; The throne verse; Reciting Ayat al-Kursi at bedtime |  | Sahih al-Bukhari 2311
+Being chained in Ramadan | تصفيد الشياطين في رمضان | Ramadan; Chained up; Locked up in Ramadan |  | Sahih al-Bukhari 1899
+Eating with the left hand | الأكل بالشمال | Left hand; Drinking with the left hand |  | Sahih Muslim 2019
+Saying bismillah | التسمية | Bismillah; Mentioning Allah's name; Eating without bismillah; Sharing food when bismillah is not said |  | Sahih Muslim 2018
+level: 2
+Reciting Surat al-Baqarah | قراءة سورة البقرة | Surah Baqarah; Al-Baqarah; Baqara |  | Sahih Muslim 780
+Yawning | التثاؤب | Yawn; Laughing at a yawn; Entering the mouth of one who yawns |  | Sahih al-Bukhari 3289
+Bad dreams | الحلم من الشيطان | Nightmares; Bad dream; Hulm; Dreams |  | Sahih al-Bukhari 3292
+Tying three knots on the sleeper | عقد ثلاث عقد على النائم | Three knots; Knots at the back of the head; Tying knots |  | Sahih al-Bukhari 1142
+Running through people like blood | الجري مجرى الدم | Flowing in the blood; Blood; Moving like blood |  | Sahih al-Bukhari 2035
+Anger | الغضب | Making people angry; Getting angry; Seeking refuge when angry |  | Sahih al-Bukhari 3282
+Distracting people in prayer | الوسواس في الصلاة | Making you forget how many rak'ahs; Distracting in salah; Forgetting in prayer; Confusing prayer |  | Sahih al-Bukhari 1222
+Causing enmity between Muslims | التحريش بين المصلين | Division; Setting people against each other; Quarrels; Tahrish |  | Sahih Muslim 2812
+Separating husband and wife | التفريق بين المرء وزوجته | Divorce; Breaking marriages; Causing divorce |  | Sahih Muslim 2813
+The last three surahs | المعوذات | Falaq and Nas; Mu'awwidhat; Surah Falaq; Surah Nas; Surah Ikhlas |  | Sunan Abi Dawud 5082
+level: 3
+Urinating in the ear of one who sleeps past prayer | البول في الأذن | Urinating in ears; Sleeping through Fajr; Missing Fajr; Peeing in the ear |  | Sahih al-Bukhari 1144
+Asking "who created your Lord?" | من خلق ربك | Who created Allah; Who created your Lord; Doubts about Allah |  | Sahih al-Bukhari 3276
+Dhikr on entering the home | ذكر الله عند دخول البيت | Entering the house with Allah's name; Spending the night in the house; Remembering Allah at home |  | Sahih Muslim 2018
+Stealing a glance from the prayer | الاختلاس من الصلاة | Looking around in prayer; Turning the head in prayer; Ikhtilas |  | Sahih al-Bukhari 751
+Haste | العجلة | Hurry; Rushing; Hastiness |  | Jami' al-Tirmidhi 2012
+Poking the newborn | نخس المولود | Touching a newborn; Making the baby cry; Pricking the baby at birth |  | Sahih al-Bukhari 3431
+La ilaha illa Allah a hundred times | التهليل مئة مرة | 100 times la ilaha illallah wahdahu; Tahlil; La ilaha illallah |  | Sahih al-Bukhari 3293
+Fleeing from 'Umar | الفرار من عمر | Avoiding Umar's path; Umar; Taking another road from Umar |  | Sahih al-Bukhari 3294
+The bell | الجرس | Bells; Musical instrument of Shaytan; Bell |  | Sahih Muslim 2114
+Being the third with a man and woman alone | الخلوة بالمرأة | Khalwa; A man alone with a woman; Being alone with a woman; Third of two |  | Jami' al-Tirmidhi 2165
+Taking the lone sheep | أخذ من فارق الجماعة | Being with the one who is alone; Leaving the jama'ah; Wolf and the lone sheep; Staying with the congregation |  | Sunan Abi Dawud 547
+A companion (qarin) for every person | لكل إنسان قرين | Qarin; Qareen; Being assigned to everyone; A jinn with every person; Companion jinn |  | Sahih Muslim 2814
+Saying "if only" | قول لو | If only; Law; Saying if only I had done that; Regret over the past; Lau taftahu amal al-shaytan | "If" opens the door to his work | Sahih Muslim 2664
+level: 4
+Entering through the gaps in the rows | الدخول من خلل الصفوف | Gaps in the prayer rows; Filling gaps; Closing the rows |  | Sunan al-Nasa'i 815
+Placing his throne on water | نصب العرش على الماء | Throne on the sea; Throne upon water; Sending his troops |  | Sahih Muslim 2813
+Eating the morsel that falls | أكل اللقمة الساقطة | Dropped food; Fallen food; Leaving food for shaytan |  | Sahih Muslim 2033
+Weeping when a person prostrates | البكاء عند سجود ابن آدم | Crying at sajdah; Prostration of recitation; Sajdah |  | Sahih Muslim 81
+Being unable to look like the Prophet ﷺ | لا يتمثل بالنبي ﷺ | Cannot imitate the Prophet in dreams; Appearing in dreams as the Prophet |  | Sahih al-Bukhari 6994
+Being seen by the braying donkey | نهيق الحمار | Donkey; Braying of donkeys |  | Sahih al-Bukhari 3303
+Bringing the sun up between his horns | طلوع الشمس بين قرني الشيطان | Horns of Shaytan; Sunrise and sunset; Two horns |  | Sahih al-Bukhari 3273
+Holding children in at nightfall | كف الصبيان عند الليل | Keeping children indoors at dusk; Devils spread at nightfall; Evening |  | Sahih al-Bukhari 3280
+Closing doors with Allah's name | إغلاق الأبواب بالبسملة | Closed doors; Not opening a closed door; Shutting doors |  | Sahih al-Bukhari 3280
+Du'a before intimacy | الدعاء عند الجماع | Dua before intercourse; Allahumma jannibna al-shaytan; Dua for children |  | Sahih al-Bukhari 141
+Spitting lightly to the left | التفل عن اليسار | Spitting to the left three times; Spitting after a bad dream |  | Sahih al-Bukhari 3292
+Spending the night in the nose | المبيت على الخيشوم | Rinsing the nose on waking; Sleeping in the nose; Istinthar |  | Sahih al-Bukhari 3295
+Tempting a hand that points a weapon | نزغ يد من أشار بالسلاح | Pointing a weapon; Making the hand slip; Weapon pointed at a Muslim; Pointing a weapon at a brother |  | Sahih al-Bukhari 7072
+The du'a on leaving home | دعاء الخروج من المنزل | Bismillah tawakkaltu ala Allah; Dua when leaving the house; Leaving the house dua; Tawakkaltu 'ala Allah |  | Sunan Abi Dawud 5095
+level: 5
+Travelling alone | الراكب شيطان | Lone traveller; One rider is a devil; Lone rider |  | Sunan Abi Dawud 2607
+Sitting between sun and shade | الجلوس بين الظل والشمس | Half in shade; Shaytan's seat |  | Sunan Ibn Majah 3722 (the ban); check in: Musnad Ahmad, for "the seat of Shaytan"
+Stealing dates from the zakat | سرقة تمر الصدقة | Stealing food from Abu Hurayrah; The thief of Abu Hurayrah; Stealing zakat |  | Sahih al-Bukhari 2311
+Coming with a flame to the Prophet ﷺ in prayer | الشهاب في وجه النبي ﷺ | Trying to break the Prophet's prayer; Flame of fire; Being nearly tied to a pillar |  | Sahih Muslim 542
+Appearing as Suraqah | الظهور في صورة سراقة | Suraqah ibn Malik; Fleeing at Badr |  | Tafsir Ibn Kathir 4:73-74, on Qur'an 8:48
+Sitting on the paths of the son of Adam | القعود لابن آدم بأطرقه | Blocking the path to Islam; Sitting in wait on the paths; Turning people from hijrah and jihad; Blocking the way to Islam |  | Sunan al-Nasa'i 3134
+Swelling when one says "may Shaytan perish" | تعاظمه إذا قيل تعس الشيطان | Swelling up like a house; Saying may Shaytan perish; Swelling when cursed; Growing when insulted | Saying bismillah makes him shrink like a fly | Sunan Abi Dawud 4982
+level: 6
+Khinzab | خنزب | Khanzab; Khinzib; The devil of prayer | The name of the devil who disturbs prayer | Sahih Muslim 2203
+Planting his flag in the market | نصب راية الشيطان في السوق | Market; First to enter the market; Flag in the marketplace |  | Sahih Muslim 2451
+
+=== hadith-dajjal
+prompt: Name a person, place, thing or event in the hadith about the Dajjal, the Mahdi, the return of 'Isa or Gog and Magog
+ar: اذكر شخصًا أو مكانًا أو شيئًا أو حدثًا في أحاديث الدجال أو المهدي أو نزول عيسى أو يأجوج ومأجوج
+difficulty: medium
+source: The hadith collection and number are given with each answer.
+answers:
+level: 1
+One eye | أعور | One eyed; Blind in one eye; Awar; His eye |  | Sahih al-Bukhari 3056
+The Dajjal | المسيح الدجال | Antichrist; Dajjal; Al-Masih al-Dajjal; False messiah |  | Sahih al-Bukhari 1880
+'Isa | عيسى ابن مريم | Isa; Jesus; Son of Maryam; Descent of Isa |  | Sahih al-Bukhari 2222
+Gog and Magog | يأجوج ومأجوج | Yajuj and Majuj; Yajuj Majuj; Yajooj Majooj |  | Sahih Muslim 2880
+The Mahdi | المهدي | Imam Mahdi; Mehdi; Mahdi |  | Sunan Abi Dawud 4284
+level: 2
+Kafir written between his eyes | مكتوب بين عينيه كافر | Kafir on his forehead; Kaf fa ra; K F R; The word kafir; Kafir |  | Sahih Muslim 2933
+Surat al-Kahf | سورة الكهف | Surah Kahf; First ten verses of al-Kahf; Kahf |  | Sahih Muslim 2937
+Damascus | دمشق | Dimashq |  | Sahih Muslim 2937
+Madinah | المدينة | Medina; He cannot enter Madinah |  | Sahih al-Bukhari 1880
+Makkah | مكة | Mecca; He cannot enter Makkah |  | Sahih al-Bukhari 1881
+His Paradise and Fire | جنته وناره | His paradise is hell; Water and fire; His hell; His river of fire; River of water |  | Sahih Muslim 2934
+Breaking the cross | كسر الصليب | Cross; Breaks the cross |  | Sahih al-Bukhari 2222
+Forty days | أربعون يومًا | 40 days; He stays forty days |  | Sahih Muslim 2937
+The angels guarding the gates | الملائكة على أنقاب المدينة | Angels; Angels guarding Madinah; Seven gates |  | Sahih al-Bukhari 1879
+The barrier | ردم يأجوج ومأجوج | Wall of Dhul-Qarnayn; The wall; Dam; Digging through the wall |  | Sahih Muslim 2880
+level: 3
+The white minaret | المنارة البيضاء | Minaret; White minaret east of Damascus |  | Sahih Muslim 2937
+The gate of Ludd | باب لد | Ludd; Lod; Bab Ludd; Lydda |  | Sahih Muslim 2937
+A day like a year | يوم كسنة | Long day; Day as long as a year |  | Sahih Muslim 2937
+Killing the swine | قتل الخنزير | Pigs; Kill the pigs; Swine |  | Sahih al-Bukhari 2222
+Ending the jizyah | وضع الجزية | Jizya; Abolishing jizyah |  | Sahih al-Bukhari 2222
+The young man he kills and brings back | الشاب الذي يقتله ثم يحييه | Killing a man and reviving him; Cut in two; Man brought back to life; Believing young man |  | Sahih al-Bukhari 1882
+Rain and crops at his command | يأمر السماء فتمطر | Rain; Commanding the sky; Making crops grow |  | Sahih Muslim 2937
+Khurasan | خراسان | Khorasan |  | Jami' al-Tirmidhi 2237
+Isfahan | أصبهان | Esfahan; Seventy thousand Jews of Isfahan; Seventy thousand followers |  | Sahih Muslim 2944
+Tamim al-Dari | تميم الداري | Tamim ad-Dari; Tamim Dari |  | Sahih Muslim 2942
+Constantinople | القسطنطينية | Istanbul; Conquest of Constantinople |  | Sahih Muslim 2897
+Seeking refuge from him in prayer | الاستعاذة من فتنته | Dua before salam; Seeking refuge from the trial of the Dajjal; Fitnat al-Masih al-Dajjal |  | Sahih al-Bukhari 6376
+Two saffron-dyed garments | مهرودتان | Two yellow garments; Saffron garments; Mahrudatayn |  | Sahih Muslim 2937
+Between al-Sham and Iraq | خلة بين الشام والعراق | Between Syria and Iraq; Iraq; Sham; Syria |  | Sahih Muslim 2937
+Peace and plenty after him | البركة بعد نزول عيسى | Blessing; Abundant wealth; Wealth overflowing; Milk and pomegranates |  | Sahih Muslim 2937
+level: 4
+The Jassasah | الجساسة | Jassasa; Al-Jassasah; Hairy beast on the island |  | Sahih Muslim 2942
+Ibn Sayyad | ابن صياد | Ibn Said; Saf; Ibn Sayyaad |  | Sahih al-Bukhari 1354
+Lake Tiberias | بحيرة طبرية | Sea of Galilee; Tabariyyah; Lake Tabariyya |  | Sahih Muslim 2937
+Mount al-Tur | الطور | Tur; Mount Sinai; Mount Tur; Taking the believers to al-Tur |  | Sahih Muslim 2937
+The worms that kill Gog and Magog | النغف | Naghaf; Worms in their necks; Insects |  | Sahih Muslim 2937
+Birds with necks like camels | طير كأعناق البخت | Birds carrying bodies; Birds; Birds like camels |  | Sahih Muslim 2937
+Banu Tamim | بنو تميم | Tamim tribe; Bani Tamim |  | Sahih al-Bukhari 2543
+Three tremors of Madinah | ثلاث رجفات | Earthquakes; Madinah shakes three times; Three earthquakes |  | Sahih al-Bukhari 1881
+The Mahdi's name like the Prophet's ﷺ | اسمه يواطئ اسم النبي ﷺ | Muhammad ibn Abdullah; His name is Muhammad; Same name as the Prophet |  | Sunan Abi Dawud 4282
+The family of Fatimah | من ولد فاطمة | Fatimah; Descendant of Fatima; Children of Fatima |  | Sunan Abi Dawud 4284
+Gharqad | الغرقد | Gharqad tree; Boxthorn; The tree that will not speak |  | Sunan Ibn Majah 4077
+The pleasant wind | الريح الطيبة | Gentle wind; Wind that takes believers' souls; Wind |  | Sahih Muslim 2937
+level: 5
+The palms of Baysan | نخل بيسان | Baysan; Date palms of Baysan; Beisan |  | Sahih Muslim 2942
+The spring of Zughar | عين زغر | Zughar; Zoar; Ayn Zughar |  | Sahih Muslim 2942
+Fatimah bint Qays | فاطمة بنت قيس | Fatima bint Qais; Narrator of the Jassasah hadith |  | Sahih Muslim 2942
+Al-Nawwas ibn Sam'an | النواس بن سمعان | Nawwas bin Saman; Nawas ibn Saman |  | Sahih Muslim 2937
+Treasures that follow him like bees | كيعاسيب النحل | Bees; Treasures of the ruins; Swarm of bees; Treasures |  | Sahih Muslim 2937
+'Isa praying behind the imam of the Muslims | صلاة عيسى خلف إمام المسلمين | Isa refuses to lead; Jesus prays behind the Mahdi; Your imam from among you |  | Sahih Muslim 156
+The arrows shot at the sky | النشاب إلى السماء | Arrows; Bloodied arrows; Arrows coming back with blood |  | Jami' al-Tirmidhi 2240
+Black banners | الرايات السود | Black flags from the east; Black flags from Khurasan | Scholars differ over whether these reports are sound | Sunan Ibn Majah 4084
+level: 6
+'Abd al-'Uzza ibn Qatan | عبد العزى بن قطن | Ibn Qatan; Abdul Uzza bin Qatan | The man the Dajjal is said to look like | Sahih al-Bukhari 3439
+Fajj al-Rawha' | فج الروحاء | Rawha; Fajj ar-Rawha; Isa's ihram | Where 'Isa will enter ihram for Hajj or 'Umrah | Sahih Muslim 1252
+Al-Jurf | الجرف | Jurf; Sabkhat al-Jurf | The salt flat outside Madinah where he camps | Sahih Muslim 2943
+
+=== hadith-dreams
+prompt: Name something or someone seen in a dream in the Qur'an or the hadith (like the eleven stars Yusuf saw)
+ar: اذكر شيئًا أو شخصًا رُئي في المنام في القرآن أو الحديث (كالكواكب الأحد عشر التي رآها يوسف)
+difficulty: medium
+source: Qur'an 12, 37 and 48; Sahih al-Bukhari, the book of interpreting dreams (6982-7047)
+stopwords: dream, seen, saw
+answers:
+level: 1
+Eleven stars | أحد عشر كوكبا | Stars; 11 stars | The dream of Yusuf | Qur'an 12:4
+The sun | الشمس | Sun and moon; Sun | The dream of Yusuf | Qur'an 12:4
+The moon | القمر | Moon | The dream of Yusuf | Qur'an 12:4
+Seven fat cows | سبع بقرات سمان | Fat cows; Seven cows; Lean cows; Seven lean cows; Cows and the king of Egypt | The dream of the king of Egypt | Qur'an 12:43
+Sacrificing a son | ذبح الابن | Slaughtering Isma'il; Ismail; Isma'il; Ibrahim sacrificing his son; Slaughter of the son; Ibrahim's sacrifice | The dream of Ibrahim | Qur'an 37:102
+level: 2
+Seven ears of corn | سبع سنبلات | Ears of corn; Ears of grain; Seven green ears; Dry ears of corn; Wheat; Grain | The dream of the king of Egypt | Qur'an 12:43
+The Prophet ﷺ | النبي ﷺ | Prophet Muhammad; Muhammad; Seeing the Prophet; Rasulullah | "Whoever sees me in a dream has truly seen me" | Sahih al-Bukhari 6994
+Pressing wine | عصر الخمر | Wine; Pressing grapes; Grapes; Khamr | The dream of Yusuf's fellow prisoner | Qur'an 12:36
+Bread eaten by birds | خبز تأكل الطير منه | Bread; Birds; Bread on the head; Birds eating bread | The dream of Yusuf's other fellow prisoner | Qur'an 12:36
+Milk | اللبن | Bowl of milk; Cup of milk; Drinking milk | The Prophet ﷺ gave the rest to 'Umar; it meant knowledge | Sahih al-Bukhari 7006
+Entering al-Masjid al-Haram | دخول المسجد الحرام | Masjid al-Haram; Entering Makkah; Shaved heads; Umrah; Makkah | The Prophet's ﷺ vision before the conquest of Makkah | Qur'an 48:27
+The words of the adhan | الأذان | Adhan; Azan; Call to prayer; Athan | Taught in a dream to 'Abdullah ibn Zayd | Sunan Abi Dawud 499
+level: 3
+The Dajjal | الدجال | Antichrist; One-eyed man; Blind in the right eye | Seen by the Prophet ﷺ near the Ka'bah | Sahih al-Bukhari 7026
+'Isa ibn Maryam | عيسى ابن مريم | Isa; Jesus; Son of Mary; Messiah | Seen making tawaf, water dripping from his hair | Sahih al-Bukhari 7026
+The Ka'bah | الكعبة | Tawaf; Kaaba; Kaba; Circling the Ka'bah |  | Sahih al-Bukhari 7026
+'A'ishah | عائشة | Aisha; Aisha in silk | Shown to the Prophet ﷺ twice in a piece of silk before he married her | Sahih al-Bukhari 7012
+Two gold bangles | سواران من ذهب | Gold bracelets; Bracelets; Bangles; Gold bangles; Two bracelets | They meant two liars who would claim prophethood | Sahih al-Bukhari 7034
+A sword | السيف | Sword; Broken sword; Sword breaking | It broke, then became better than before: Uhud, then the conquest of Makkah | Sahih al-Bukhari 7041
+A palace in Paradise | قصر في الجنة | Umar's palace; Palace; Palace of 'Umar; Palace of gold | It was 'Umar's | Sahih al-Bukhari 7023
+The keys of the earth's treasures | مفاتيح خزائن الأرض | Keys; Treasures; Keys of the treasures; Treasures of the earth |  | Sahih al-Bukhari 6998
+Cows slaughtered | بقر تذبح | Slaughtered cows; Cows being slaughtered | The believers killed at Uhud | Sahih al-Bukhari 7035
+A land of palm trees | أرض بها نخل | Date palms; Palm trees; Madinah; Yathrib; Land with date palms; Land of the Hijrah | The land of the Hijrah: Madinah | Sahih al-Bukhari 7035
+A well and a bucket | البئر والدلو | Well; Bucket; Drawing water; Abu Bakr and Umar drawing water | Abu Bakr drew one or two buckets, then 'Umar drew with great strength | Sahih al-Bukhari 7019
+Shirts | القمص | Shirt; Umar's long shirt; Qamis; People wearing shirts | 'Umar's trailed behind him; it meant religion | Sahih al-Bukhari 7008
+Hellfire | النار | Hell; Fire; Fire of Hell; Jahannam | Shown to Ibn 'Umar by angels, built round like a well | Sahih al-Bukhari 7030
+Two angels | الملكان | Angels; Angel; Jibril and Mika'il; Two men who took the Prophet | They took Ibn 'Umar, and in another dream the Prophet ﷺ | Sahih al-Bukhari 7030
+Laylat al-Qadr | ليلة القدر | Night of Power; Night of Decree; Laylatul Qadr | Several Companions dreamt it was in the last seven nights | Sahih Muslim 1165a
+level: 4
+Warriors sailing the sea | غزاة يركبون البحر | Ships; Sea; Fighters at sea; Umm Haram; Kings on thrones; Sailing | "Like kings on thrones": the dream told to Umm Haram | Sahih al-Bukhari 7001
+A handhold on a pillar | العروة في العمود | Handhold; Pillar; Firm handhold; Garden and pillar; Urwah al-wuthqa; Green garden | The dream of 'Abdullah ibn Salam: he will hold to Islam until he dies | Sahih al-Bukhari 7014
+A piece of silk that flew | سرقة من حرير | Silk; Silk cloth; Flying silk; Piece of silk | It carried Ibn 'Umar wherever he wished in Paradise | Sahih al-Bukhari 7015
+A river of blood | نهر من دم | River; Blood; Man swimming in blood; Usurer | The one swimming in it had lived on usury | Sahih al-Bukhari 7047
+A head being crushed with a rock | رأس يشدخ بالحجر | Rock; Stone; Crushed head; Man hit with a rock | For one who took the Qur'an and slept through the prayer | Sahih al-Bukhari 7047
+A cloud dripping honey and ghee | ظلة تنطف السمن والعسل | Honey; Ghee; Butter; Cloud; Honey and butter; Cloud raining honey | Interpreted by Abu Bakr | Sahih al-Bukhari 7046
+A rope to the sky | سبب واصل إلى السماء | Rope; Rope from earth to heaven; Rope from the sky |  | Sahih al-Bukhari 7046
+A woman making wudu by a palace | امرأة تتوضأ | Wudu; Woman making wudu; Ablution |  | Sahih al-Bukhari 7023
+Waraqah ibn Nawfal in white | ورقة بن نوفل في ثياب بيض | Waraqah; Waraqa; White clothes; White garments |  | Jami' al-Tirmidhi 2288
+A rooster pecking | ديك ينقر | Rooster; Cock; Pecking rooster | 'Umar's dream before his death | Sahih Muslim 567a
+Prostrating in water and mud | السجود في ماء وطين | Mud; Water and mud; Clay; Sujud in mud; Rain | The sign of Laylat al-Qadr that year | Sahih Muslim 1167a
+level: 5
+A black woman leaving Madinah | امرأة سوداء ثائرة الرأس | Black woman; Woman with unkempt hair; Fever leaving Madinah | The plague of Madinah moving to al-Juhfah | Sahih al-Bukhari 7038
+A flowing spring | عين تجري | Spring; Spring of 'Uthman ibn Maz'un; Running spring; Stream | Umm al-'Ala' saw it for 'Uthman ibn Maz'un: his good deeds | Sahih al-Bukhari 7004
+Scales from the sky | ميزان نزل من السماء | Scales; Balance; Scale; Mizan; Abu Bakr and Umar weighed | The Prophet ﷺ, Abu Bakr, 'Umar and 'Uthman were weighed in turn | Sunan Abi Dawud 4634
+Fetters | القيد | Shackles; Chains; Foot chains | Liked in a dream: they mean firmness in religion | Sahih Muslim 2263a
+Ibrahim with children around him | إبراهيم وحوله الولدان | Children; Ibrahim; Tall man in a garden; Abraham | A very tall man in a garden | Sahih al-Bukhari 7047
+An oven of fire | مثل التنور | Oven; Tannur; Furnace; Naked men and women | For adulterers | Sahih al-Bukhari 7047
+An iron hook | كلوب من حديد | Hook; Man torn by a hook; Liar's punishment | For one who spread lies | Sahih al-Bukhari 7047
+City of gold and silver bricks | مدينة مبنية بلبن ذهب ولبن فضة | City; Gold and silver bricks; Garden of Eden; Bricks |  | Sahih al-Bukhari 7047
+level: 6
+Ripe dates of Ibn Tab | رطب ابن طاب | Dates of Ibn Tab; Fresh dates; Dates; Rutab; House of 'Uqbah ibn Rafi' | In the house of 'Uqbah ibn Rafi' | Sahih Muslim 2270
+A severed head | رأس مقطوع | Head cut off; Chasing one's own head; Beheading | "Do not tell people of Satan's playing with you" | Sahih Muslim 2268
+A man selling a bell | رجل يحمل ناقوسا | Bell; Naqus; Man carrying a bell; Man in green garments | He taught 'Abdullah ibn Zayd the adhan instead | Sunan Abi Dawud 499

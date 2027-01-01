@@ -6696,6 +6696,8 @@ Sabiriyyah | الصابرية | Sabiri; Sabiriyya; Chishti Sabiri | After 'Ala' 
 Khalidiyyah | الخالدية | Khalidi; Khalidiyya; Naqshbandi Khalidi | After Khalid al-Baghdadi, a branch of the Naqshbandis
 Shattariyyah | الشطارية | Shattari; Shattariyya | After 'Abdullah al-Shattar
 Idrisiyyah | الإدريسية | Idrisi; Idrisiyya; Ahmadiyya Idrisiyya | After Ahmad ibn Idris al-Fasi
+Khatmiyyah | الختمية | Khatmiyya; Mirghaniyya; Mirghani | After Muhammad 'Uthman al-Mirghani, called al-Khatim, of Sudan | en.wikipedia.org/wiki/Khatmiyya
+Haqqaniyyah | النقشبندية الحقانية | Haqqani; Naqshbandi Haqqani; Haqqaniyya | After Nazim al-Haqqani of Cyprus, a Naqshbandi branch | en.wikipedia.org/wiki/Naqshbandi_Haqqani_Sufi_Order
 level: 4
 Yasawiyyah | اليسوية | Yasavi; Yasawi; Yesevi; Yasaviyya | After Ahmad Yasawi of Turkestan
 Ba 'Alawiyyah | الباعلوية | Ba Alawi; Ba Alawiyya; Alawi; العلوية الحضرمية | Of the Ba 'Alawi family of Hadramawt
@@ -6707,6 +6709,10 @@ Jarrahiyyah | الجراحية | Jerrahi; Halveti Jerrahi; Jerrahiyya | After Nu
 Rahmaniyyah | الرحمانية | Rahmani; Rahmaniyya | After Muhammad ibn 'Abd al-Rahman al-Azhari of Algeria
 Madariyyah | المدارية | Madari; Madariyya | After Badi' al-Din Shah Madar
 Akbariyyah | الأكبرية | Akbari; Akbariyya | From al-Shaykh al-Akbar, Ibn 'Arabi
+Kasnazaniyyah | الكسنزانية | Kasnazani; Kasnazaniyya | After 'Abd al-Karim al-Kasnazan, a Qadiri branch in Iraq | en.wikipedia.org/wiki/Kasnazani
+Layene | اللاينية | Layenne; Layeniyya | After Seydina Limamou Laye of Senegal (d. 1909) | en.wikipedia.org/wiki/Layene
+Kattaniyyah | الكتانية | Kattani; Kattaniyya | Of the Kattani family of Fez | en.wikipedia.org/wiki/Muhammad_ibn_Ja'far_al-Kattani
+Jazuliyyah | الجزولية | Jazuli; Jazuliyya | After Muhammad al-Jazuli, author of Dala'il al-Khayrat | islamansiklopedisi.org.tr/sazeliyye
 level: 5
 Ashrafiyyah | الأشرفية | Ashrafi; Ashrafiyya; Chishti Ashrafi | After Ashraf Jahangir Simnani
 Firdawsiyyah | الفردوسية | Firdausi; Firdawsi; Firdausiyya | After Badr al-Din Firdawsi
@@ -6721,6 +6727,9 @@ Uwaysiyyah | الأويسية | Uwaysi; Uwaisi; Owaisi; Oveyssi | After Uways al
 Hamaliyyah | الحمالية | Hamallayya; Hamalliyya; Hamawiyya | After Shaykh Hamallah, a Tijani branch in West Africa
 Hansaliyyah | الحنصالية | Hansaliyya; Hansali | After Sa'id ibn Yusuf al-Hansali of Morocco
 Sunbuliyyah | السنبلية | Sunbuli; Sunbuliyya | After Sunbul Sinan, a Khalwati branch in Istanbul
+Sha'baniyyah | الشعبانية | Shabaniyya; Shabani; Şabaniyye | After Sha'ban Wali of Kastamonu, a Khalwati branch | en.wikipedia.org/wiki/Shaban_Veli
+Bayyumiyyah | البيومية | Bayyumi; Bayyumiyya | After 'Ali al-Bayyumi of Egypt | islamansiklopedisi.org.tr/sazeliyye; islamansiklopedisi.org.tr/bedeviyye
+Yashrutiyyah | اليشرطية | Yashruti; Yashrutiyya | After 'Ali Nur al-Din al-Yashruti, a Shadhili branch in Acre | islamansiklopedisi.org.tr/sazeliyye; archnet.org/sites/3519
 level: 6
 Zayniyyah | الزينية | Zayni; Zayniyya | After Zayn al-Din al-Khwafi
 Madyaniyyah | المدينية | Madyaniyya; Madyani | After Abu Madyan of Tlemcen
@@ -6728,3 +6737,259 @@ Gulshaniyyah | الكلشنية | Gulshani; Gulsheni; Gulshaniyya | After Ibrahi
 near:
 Chishtiyyah | Named after the town of Chisht in Khurasan, not after a person. | Chishti; Chishtiyya |  | سُمِّيت باسم مدينة جشت في خراسان، لا باسم شخص.
 Khalwatiyyah | Named after khalwah, going apart for worship, not after a person. | Khalwati; Halveti; Khalwatiyya |  | سُمِّيت نسبةً إلى الخلوة للعبادة، لا إلى شخص.
+
+=== scholars-anatolia-balkans
+prompt: Name a scholar or Sufi teacher of Anatolia, Istanbul or the Balkans, from the Seljuk age to today
+ar: اذكر عالمًا أو شيخًا من شيوخ التصوف في الأناضول أو إسطنبول أو البلقان، من عهد السلاجقة إلى اليوم
+difficulty: hard
+source: The page of each scholar is given with the answer
+note: Someone born there, or who lived and taught there for a good part of their life.
+stopwords: molla, mulla, efendi, hoca, pasha, sheikh, shaykh, imam
+answers:
+level: 1
+Rumi | جلال الدين الرومي | Mawlana Rumi; Jalal al-Din Rumi; Mevlana; Maulana Rumi | Lived and died in Konya | en.wikipedia.org/wiki/Rumi
+Said Nursi | بديع الزمان سعيد النورسي | Bediuzzaman; Badiuzzaman Said Nursi; Nursi | Wrote the Risale-i Nur | en.wikipedia.org/wiki/Said_Nursi
+level: 2
+Al-Albani | محمد ناصر الدين الألباني | Nasir al-Din al-Albani; Albani | Hadith scholar, born in Shkoder, Albania | en.wikipedia.org/wiki/Al-Albani
+Shams al-Tabrizi | شمس الدين التبريزي | Shams Tabrizi; Shams of Tabriz | Rumi's teacher in Konya | en.wikipedia.org/wiki/Shams_Tabrizi
+Yunus Emre | يونس أمره | Yunus Emreh | Sufi poet in Turkish | en.wikipedia.org/wiki/Yunus_Emre
+Al-Kawthari | محمد زاهد الكوثري | Zahid al-Kawthari; Kawthari; Zahid Kevseri | Hanafi scholar from Duzce; died in Cairo | en.wikipedia.org/wiki/al‑Kawthari
+Aq Shams al-Din | آق شمس الدين | Akshamsaddin; Aksemseddin; Ak Shamsuddin | Teacher of Mehmed the Conqueror | en.wikipedia.org/wiki/Akshamsaddin
+Edebali | الشيخ أده بالي | Sheikh Edebali; Shaykh Edebali | Teacher and father-in-law of Osman I | en.wikipedia.org/wiki/Sheikh_Edebali
+level: 3
+Abu al-Su'ud | أبو السعود أفندي | Ebussuud Efendi; Abussuud; Ebu Suud | Shaykh al-Islam under Suleiman; wrote a tafsir | en.wikipedia.org/wiki/Ebussuud_Efendi
+Ibn Kemal | ابن كمال باشا | Kemalpashazade; Ibn Kamal Pasha; Kemalpasazade | Shaykh al-Islam and historian | al-Zirikli, al-A'lam 1:133
+Birgivi | محمد البركوي | Birgiwi; Imam Birgivi; Al-Birkawi; Al-Birgiwi | Wrote al-Tariqah al-Muhammadiyyah | al-Zirikli, al-A'lam 6:61
+Al-Fanari | شمس الدين الفناري | Molla Fenari; Mulla Fanari; Shams al-Din al-Fanari | Counted by some as the first chief mufti of the Ottomans | islamansiklopedisi.org.tr/molla-fenari
+Molla Gurani | شمس الدين الكوراني | Al-Gurani; Molla Gürani; Al-Kurani | Taught Mehmed the Conqueror | al-Zirikli, al-A'lam 1:97
+Ismail Haqqi Bursevi | إسماعيل حقي البروسوي | Ismail Hakki Bursevi; Isma'il Haqqi; Bursawi | Wrote the tafsir Ruh al-Bayan | al-Zirikli, al-A'lam 1:313
+Elmalili Hamdi Yazir | محمد حمدي يازر | Elmalili; Hamdi Yazir; Muhammed Hamdi Yazır | Wrote a Turkish tafsir | en.wikipedia.org/wiki/Muhammed_Hamdi_Yazır
+Shu'ayb al-Arna'ut | شعيب الأرناؤوط | Shuaib al-Arnaut; Shu'aib al-Arna'oot | Hadith editor of an Albanian family | en.wikipedia.org/wiki/Shu'ayb_al-Arna'ut
+Kâtip Çelebi | حاجي خليفة | Hajji Khalifa; Haji Khalifah; Katib Celebi | Wrote Kashf al-Zunun | en.wikipedia.org/wiki/Kâtip_Çelebi
+Mustafa Sabri | مصطفى صبري | Mustafa Sabri Efendi | One of the last Shaykhs al-Islam | al-Zirikli, al-A'lam 7:236
+Haji Bayram | حاجي بيرم ولي | Haci Bayram Veli; Hacı Bayram-ı Veli; Haji Bayram Veli | Sufi teacher of Ankara | en.wikipedia.org/wiki/Haji_Bayram_Veli
+Sadr al-Din al-Qunawi | صدر الدين القونوي | Qunawi; Sadreddin Konevi; Konevi | Student of Ibn 'Arabi in Konya | en.wikipedia.org/wiki/Sadr_al-Din_al-Qunawi
+Haji Bektash | حاجي بكتاش ولي | Haci Bektas Veli; Haji Bektash Veli |  | en.wikipedia.org/wiki/Haji_Bektash_Veli
+level: 4
+Tashkubrizadah | طاش كبري زاده | Taskopruzade; Tashköprüzade; Taşköprülüzade | Wrote al-Shaqa'iq al-Nu'maniyyah | al-Zirikli, al-A'lam 1:257
+Molla Khusraw | ملا خسرو | Molla Hüsrev; Mulla Khusraw; Molla Husrev | Wrote Durar al-Hukkam | al-Zirikli, al-A'lam 6:328
+Kinalizadah | قنالي زاده علي أفندي | Kinalizade Ali; Kınalızade Ali Efendi | Wrote Akhlaq-i 'Ala'i | islamansiklopedisi.org.tr/kinalizade-ali-efendi
+Khojazadah | خواجه زاده | Hocazade; Hocazade Muslihuddin; Khwajazadah | Wrote a Tahafut at Mehmed II's request | islamansiklopedisi.org.tr/hocazade-muslihuddin-efendi
+Aziz Mahmud Hudayi | عزيز محمود هدائي | Aziz Mahmud Hüdayi; Hudayi | Sufi teacher of Uskudar | en.wikipedia.org/wiki/Aziz_Mahmud_Hudayi
+Ahmed Cevdet Pasha | أحمد جودت باشا | Ahmad Jawdat Pasha; Cevdet Pasha | Led the drafting of the Majallah | en.wikipedia.org/wiki/Ahmed_Cevdet_Pasha
+Omer Nasuhi Bilmen | عمر نصوحي بيلمن | Ömer Nasuhi Bilmen; Bilmen | Wrote a well-known Turkish 'ilmihal | en.wikipedia.org/wiki/Ömer_Nasuhi_Bilmen
+Suleyman Hilmi Tunahan | سليمان حلمي طوناخان | Süleyman Hilmi Tunahan; Tunahan | Taught the Qur'an when it was restricted | en.wikipedia.org/wiki/Süleyman_Hilmi_Tunahan
+Mahmud Ustaosmanoglu | محمود أسطى عثمان أوغلو | Mahmut Ustaosmanoğlu; Mahmud Efendi | Naqshbandi teacher in Istanbul | en.wikipedia.org/wiki/Mahmut_Ustaosmanoğlu
+Iskilipli Atif | محمد عاطف الإسكليبي | İskilipli Mehmed Atıf Hoca; Atif Hoca | Hanged in 1926 | en.wikipedia.org/wiki/İskilipli_Mehmed_Atıf_Hoca
+Mustafa Ceric | مصطفى تسيريتش | Mustafa Cerić; Ceric | Former Grand Mufti of Bosnia | en.wikipedia.org/wiki/Mustafa_Cerić
+'Abd al-Qadir al-Arna'ut | عبد القادر الأرناؤوط | Abdul Qadir al-Arnaut | Hadith scholar born in Kosovo | en.wikipedia.org/wiki/Abd_al-Qadir_al-Arna'ut
+Mehmet Gormez | محمد غورماز | Mehmet Görmez; Görmez | Former head of the Diyanet | en.wikipedia.org/wiki/Mehmet_Görmez
+Suleyman Celebi | سليمان جلبي | Süleyman Çelebi; Sulayman Chelebi | Wrote the Turkish Mevlid | islamansiklopedisi.org.tr/mevlid
+Mehmed Zahid Kotku | محمد زاهد كوتكو | Mehmet Zahit Kotku; Zahid Kotku | Naqshbandi teacher in Istanbul | islamansiklopedisi.org.tr/kotku-mehmet-zahit
+level: 5
+Dawud al-Qaysari | داود القيصري | Davud-i Kayseri; Dawud of Kayseri; Qaysari | First teacher at Orhan's madrasah in Iznik | al-Zirikli, al-A'lam 2:335
+Khidr Bey | خضر بك | Hızır Bey; Hizir Bey; Khizr Bey | First judge of Ottoman Istanbul | al-Zirikli, al-A'lam 2:306
+Al-Khayali | شمس الدين الخيالي | Hayali; Khayali; Ahmad al-Khayali | Known for a gloss on al-Taftazani's commentary on al-Nasafi's creed | al-Zirikli, al-A'lam 1:262
+Al-Kafiyaji | محيي الدين الكافيجي | Kafiyaji; Kafiyeci; Kafiyaci | From Saruhan in Anatolia; taught al-Suyuti in Cairo | islamansiklopedisi.org.tr/kafiyeci
+Hasan Kafi al-Aqhisari | حسن كافي الأقحصاري | Hasan Kafi Pruscak; Prusac; Kafi of Prusac | Bosnian judge and writer | al-Zirikli, al-A'lam 2:194
+Al-Khadimi | أبو سعيد الخادمي | Hadimi; Abu Sa'id al-Khadimi; Muhammad Hadimi | Wrote on the maxims of fiqh | al-Zirikli, al-A'lam 7:68
+Zenbilli Ali Cemali | علي الجمالي | Zenbilli Ali Efendi; Ali Jamali | Shaykh al-Islam for three sultans | en.wikipedia.org/wiki/Zenbilli_Ali_Cemali_Efendi
+Wahbi Sulayman Ghawji | وهبي سليمان غاوجي | Wahbi Ghawji; Vehbi Sulejman Gavoçi | Hanafi scholar born in Shkoder | en.wikipedia.org/wiki/Wahbi_Sulayman_Ghawji
+Dzemaludin Causevic | جمال الدين تشاوشيفيتش | Džemaludin Čaušević; Causevic | Grand Mufti of Bosnia | en.wikipedia.org/wiki/Džemaludin_Čaušević
+Mehmed Handzic | محمد الخانجي البوسنوي | Mehmed Handžić; Handzic; Al-Khanji al-Busnawi | Bosnian scholar taught at al-Azhar | en.wikipedia.org/wiki/Mehmed_Handžić
+Shaban-i Veli | شعبان ولي | Şaban-ı Veli; Shaban Veli | Khalwati teacher of Kastamonu | en.wikipedia.org/wiki/Shaban_Veli
+Somuncu Baba | حميد الدين أقسرايي | Somunju Baba; Hamid Aksarayi; Hamiduddin Aksarayi | Teacher of Haji Bayram | en.wikipedia.org/wiki/Somunju_Baba
+Hoca Sadeddin | خوجه سعد الدين أفندي | Hoca Sadeddin Efendi; Khoja Sa'd al-Din | Shaykh al-Islam and historian | en.wikipedia.org/wiki/Hoca_Sadeddin_Efendi
+'Ali Dede al-Bosnawi | علي دده البوسنوي | Ali Dede; Ali Dede Bosnevi; Ali Dede al-Sigetvari | Keeper of Suleiman's tomb at Szigetvar | islamansiklopedisi.org.tr/ali-dede-bosnevi
+level: 6
+Uftade | أفتاده | Üftade; Muhammad Uftade; Mehmed Muhyiddin Üftade | Sufi of Bursa; teacher of Hudayi | en.wikipedia.org/wiki/Üftade
+Husein Djozo | حسين جوزو | Husein Đozo; Dozo; Husein Dzozo | Bosnian scholar of the twentieth century | en.wikipedia.org/wiki/Husein_Đozo
+
+=== scholars-southeast-asia
+prompt: Name a scholar of Islam from Indonesia, Malaysia, southern Thailand or the lands around them
+ar: اذكر عالمًا من إندونيسيا أو ماليزيا أو جنوب تايلاند أو ما حولها
+difficulty: hard
+source: The source is given with each answer
+note: Someone born there, or who taught there for a good part of their life.
+stopwords: kyai, kiai, haji, tuan, guru, syekh, sheikh, shaykh, imam
+answers:
+level: 1
+Nawawi al-Bantani | نووي الجاوي البنتني | Nawawi al-Jawi; Imam Nawawi al-Bantani; Nawawi Banten | From Banten; taught in Makkah | al-Zirikli, al-A'lam 6:318
+Hamka | حمكا | Buya Hamka; Haji Abdul Malik Karim Amrullah | Wrote Tafsir al-Azhar | en.wikipedia.org/wiki/Hamka
+level: 2
+Hasyim Asy'ari | هاشم أشعري | Hashim Ash'ari; Hasyim Ashari; Hashim Asyari | Founder of Nahdlatul Ulama, 1926 | en.wikipedia.org/wiki/Hasyim_Asy'ari
+Ahmad Dahlan | أحمد دحلان | Kyai Ahmad Dahlan; Dahlan | Founder of Muhammadiyah, 1912 | en.wikipedia.org/wiki/Ahmad_Dahlan
+Quraish Shihab | قريش شهاب | Muhammad Quraish Shihab; Quraysh Shihab | Wrote Tafsir al-Misbah | en.wikipedia.org/wiki/Quraish_Shihab
+Sunan Kalijaga | سونن كاليجاكا | Kalijaga | One of the nine saints of Java | en.wikipedia.org/wiki/Sunan_Kalijaga
+Nik Abdul Aziz | نيك عبد العزيز | Nik Aziz; Nik Abdul Aziz Nik Mat; Tok Guru Nik Aziz | Scholar and chief minister of Kelantan | en.wikipedia.org/wiki/Nik_Abdul_Aziz_Nik_Mat
+Abdurrahman Wahid | عبد الرحمن واحد | Gus Dur | Head of Nahdlatul Ulama, then president | en.wikipedia.org/wiki/Abdurrahman_Wahid
+level: 3
+Yusuf al-Makassari | يوسف المقاسري | Syekh Yusuf; Sheikh Yusuf of Macassar; Yusuf al-Maqassari | Exiled to the Cape, where he died in 1699 | en.wikipedia.org/wiki/Sheikh_Yusuf
+'Abd al-Ra'uf al-Sinkili | عبد الرؤوف السنكلي | Abdurrauf Singkil; Abdul Rauf Singkili; Syiah Kuala | Wrote the first full Malay tafsir | en.wikipedia.org/wiki/Abd_al-Rauf_al-Fansuri
+Hamzah Fansuri | حمزة الفنسوري | Hamza Fansuri | Sufi poet in Malay | en.wikipedia.org/wiki/Hamzah_Fansuri
+Nur al-Din al-Raniri | نور الدين الرانيري | Nuruddin al-Raniri; Ar-Raniri; Raniri | From Gujarat; chief scholar of Aceh | en.wikipedia.org/wiki/Nur_al-Din_al-Raniri
+Muhammad Arshad al-Banjari | محمد أرشد البنجري | Arsyad al-Banjari; Arshad al-Banjari | Wrote Sabil al-Muhtadin | doaj.org, "Kitab Sabilal Muhtadin by Sheikh Muhammad Arsyad al-Banjari"
+'Abd al-Samad al-Falimbani | عبد الصمد الفلمباني | Abdul Samad al-Palimbani; Palimbani | Wrote Siyar al-Salikin | Feener, Southeast Asian Studies 4/2 (2015)
+Dawud al-Fatani | داود بن عبد الله الفطاني | Daud al-Fatani; Daud Abdullah al-Fatani | Shafi'i scholar of Patani | Feener, Southeast Asian Studies 4/2 (2015)
+Yasin al-Fadani | محمد ياسين الفاداني | Yasin Padang; Muhammad Yasin al-Fadani | Known for his chains of hadith; taught in Makkah | en.wikipedia.org/wiki/Yasin_al-Fadani
+Ahmad Khatib al-Minangkabawi | أحمد خطيب المنكابوي | Ahmad Khatib; Ahmad Khatib Minangkabau | Shafi'i imam in al-Masjid al-Haram | en.wikipedia.org/wiki/Ahmad_Khatib_al-Minangkabawi
+Sunan Ampel | سونن أمبيل | Raden Rahmat; Ampel | One of the nine saints of Java | en.wikipedia.org/wiki/Sunan_Ampel
+Sunan Giri | سونن غيري | Giri | One of the nine saints of Java | en.wikipedia.org/wiki/Sunan_Giri
+Sunan Bonang | سونن بونانغ | Bonang | One of the nine saints of Java | en.wikipedia.org/wiki/Sunan_Bonang
+Sunan Gunung Jati | سونن غونونغ جاتي | Gunung Jati; Syarif Hidayatullah | One of the nine saints; ruler of Cirebon | en.wikipedia.org/wiki/Sunan_Gunungjati
+Mohammad Natsir | محمد ناصر | Natsir; Muhammad Natsir | Thinker and prime minister | en.wikipedia.org/wiki/Mohammad_Natsir
+level: 4
+Mahfuz al-Tarmasi | محفوظ الترمسي | Mahfudz Termas; Mahfuz Termas; Mahfuz at-Tarmasi | From Java; hadith teacher in Makkah | JUSAN 2/1 (2024), pp. 111-128
+Kholil Bangkalan | خليل البنكلاني | Khalil Bangkalan; Syaikhona Kholil; Kholil of Bangkalan | From Madura; teacher of Hasyim Asy'ari | JUSAN 1/2 (2023)
+Shams al-Din al-Sumatrani | شمس الدين السمطراني | Syamsuddin al-Sumatrani; Shamsuddin of Pasai; Syamsuddin Pasai | Chief scholar of Aceh; died 1630 | islamansiklopedisi.org.tr/semseddin-i-sumatrani
+Tok Kenali | توء كنالي | Muhammad Yusof Ahmad; To' Kenali | Teacher of Kelantan | harakahdaily.net, 13 April 2021
+Ahmad al-Fatani | أحمد الفطاني | Ahmad ibn Muhammad Zayn al-Fatani; Wan Ahmad al-Fatani | Ran the Malay press in Makkah | ulamanusantara.org/scholars/syeikh-ahmad-al-fatani
+Ahmad Surkati | أحمد السوركتي | Ahmad Soorkati; Ahmad Surkatti | Sudanese founder of al-Irshad in Java | en.wikipedia.org/wiki/Ahmad_Surkati
+Ahmad Hassan | أحمد حسن البندونجي | A. Hassan; Hassan Bandung; Ahmad Hassan Bandung | Leading writer of Persatuan Islam | ulamanusantara.org/scholars/ahmad-hassan
+Wahab Hasbullah | عبد الوهاب حسب الله | Abdul Wahab Hasbullah; Wahab Chasbullah | A founder of Nahdlatul Ulama | en.wikipedia.org/wiki/Abdul_Wahab_Hasbullah
+Bisri Mustofa | بشري مصطفى | Bisri Mustafa | Wrote the Javanese tafsir al-Ibriz | Gusmian, Suhuf 9/1 (2016), pp. 141-168
+Maimun Zubair | ميمون زبير | Maimoen Zubair; Mbah Moen | Teacher of Sarang, Java | en.wikipedia.org/wiki/Maimun_Zubair
+Nurcholish Madjid | نور خالص مجيد | Cak Nur; Nurcholis Madjid | Indonesian thinker | en.wikipedia.org/wiki/Nurcholish_Madjid
+Harun Nasution | هارون ناسوتيون | Haroon Nasution | Taught theology in Jakarta | en.wikipedia.org/wiki/Harun_Nasution
+Sayyid Uthman | عثمان بن يحيى | Uthman bin Yahya; Habib Utsman bin Yahya; Sayyid Usman | Mufti of Batavia | en.wikipedia.org/wiki/Uthman_bin_Yahya
+Zulkifli al-Bakri | ذو الكفل البكري | Zulkifli Mohamad al-Bakri | Former mufti of Malaysia's Federal Territories | en.wikipedia.org/wiki/Zulkifli_Mohamad_Al-Bakri
+Haji Sulong | الحاج سولونغ | Sulong Abdulkadir; Haji Sulong al-Fatani | Patani scholar who vanished in 1954 | en.wikipedia.org/wiki/Haji_Sulong
+Mustofa Bisri | مصطفى بشري | Gus Mus; Mustafa Bisri | Scholar and poet of Rembang | en.wikipedia.org/wiki/Mustofa_Bisri
+level: 5
+Abdul Karim Amrullah | عبد الكريم أمر الله | Haji Rasul; Inyiak Rasul; Inyiak Doctor | Reformer of West Sumatra; father of Hamka | en.wikipedia.org/wiki/Abdul_Karim_Amrullah
+Tahir Jalaluddin | طاهر جلال الدين | Muhammad Tahir Jalaluddin; Tahir Jalal al-Din | A founder of the journal al-Imam in Singapore | en.wikipedia.org/wiki/Al-Imam_(magazine)
+Muhammad Nafis al-Banjari | محمد نفيس البنجري | Nafis al-Banjari | Wrote al-Durr al-Nafis | Borneo Research Journal 5 (2011), pp. 87-99
+Ihsan Jampes | إحسان الجمفسي | Ihsan al-Jampesi; Ihsan Dahlan; Ihsan al-Jamfasi | Wrote Siraj al-Talibin | JUSAN 1/2 (2023)
+Ahmad Rifa'i | أحمد الرفاعي الكالي سالاك | Ahmad Rifai Kalisalak; Ahmad Rifai of Kalisalak | Javanese teacher exiled by the Dutch | jejakislam.net, under the name
+Muhammad Zainuddin Abdul Madjid | محمد زين الدين عبد المجيد | Tuan Guru Pancor; Zainuddin Abdul Madjid | Founder of Nahdlatul Wathan in Lombok | en.wikipedia.org/wiki/Nahdlatul_Wathan
+Karimul Makhdum | كريم المخدوم | Sheikh Karimul Makhdum; Makhdum Karim; Tuan Sharif Awliya | Brought Islam to Sulu | en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum
+Sunan Kudus | سونن قدس | Ja'far Sadiq; Jafar Shodiq | One of the nine saints; mosque at Kudus | en.wikipedia.org/wiki/Sunan_Kudus
+Ahmad Khatib al-Sambasi | أحمد خطيب السمباسي | Khatib Sambas; Ahmad Khatib Sambas | Joined the Qadiri and Naqshbandi paths; died in Makkah | islamansiklopedisi.org.tr/sambasi
+level: 6
+Salih Darat | صالح دارات | Sholeh Darat; Soleh Darat; Muhammad Salih al-Samarani | Semarang teacher; wrote Fayd al-Rahman in Javanese | Gusmian, Suhuf 9/1 (2016), pp. 141-168
+'Abd al-Malik ibn 'Abdullah | عبد الملك بن عبد الله الترنغاني | Tok Pulau Manis; Abdul Malik Terengganu | Teacher of Terengganu; translated the Hikam | Asian Social Science 11/1 (2015)
+
+=== scholars-grand-muftis
+prompt: Name a grand mufti or chief mufti of a country or city since 1850
+ar: اذكر مفتيًا عامًا لبلد أو مدينة منذ عام 1850
+difficulty: hard
+source: en.wikipedia.org; the page is given with each answer
+note: The holder of an official post, not only a famous mufti. The Ottoman Shaykh al-Islams have their own question.
+stopwords: sheikh, shaykh, mufti, shaikh, dr, الشيخ, الدكتور
+answers:
+level: 1
+Ibn Baz | عبد العزيز بن باز | Abd al-Aziz ibn Baz; Bin Baz; Abdul Aziz bin Baz | Saudi Arabia, 1993-1999 | en.wikipedia.org/wiki/Grand_Mufti_of_Saudi_Arabia
+Mufti Menk | إسماعيل منك | Ismail Menk; Ismail ibn Musa Menk; Menk | Zimbabwe | en.wikipedia.org/wiki/Grand_Mufti
+Abdul-Aziz Al al-Shaykh | عبد العزيز آل الشيخ | Abdulaziz Al Sheikh; Abdul Aziz ash-Shaikh; Abd al-Aziz Al al-Shaykh | Saudi Arabia, 1999-2025 | en.wikipedia.org/wiki/Grand_Mufti_of_Saudi_Arabia
+level: 2
+Salih al-Fawzan | صالح الفوزان | Saleh al-Fawzan; Fawzan; Salih ibn Fawzan | Saudi Arabia, since 2025 | en.wikipedia.org/wiki/Grand_Mufti_of_Saudi_Arabia
+Ali Gomaa | علي جمعة | Ali Juma; Ali Jumah; Ali Gomaa of Egypt | Egypt, 2003-2013 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Muhammad ibn Ibrahim Al al-Shaykh | محمد بن إبراهيم آل الشيخ | Muhammad ibn Ibrahim; Mohammed bin Ibrahim | Saudi Arabia, 1953-1969 | en.wikipedia.org/wiki/Grand_Mufti_of_Saudi_Arabia
+Muhammad Abduh | محمد عبده | Muhammad 'Abduh; Mohammed Abduh; Abduh | Egypt, 1899-1905 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Amin al-Husayni | أمين الحسيني | Amin al-Husseini; Haj Amin al-Husseini; Hajj Amin | Jerusalem, from 1921 | en.wikipedia.org/wiki/Amin_al-Husseini
+Mufti Muhammad Shafi | محمد شفيع العثماني | Muhammad Shafi; Mufti Shafi; Muhammad Shafi Usmani | Called the Grand Mufti of Pakistan | en.wikipedia.org/wiki/Grand_Mufti
+level: 3
+Muhammad Sayyid Tantawi | محمد سيد طنطاوي | Tantawi; Sayyid Tantawi; Muhammad Tantawy | Egypt, 1986-1996; later Shaykh al-Azhar | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Ahmed el-Tayeb | أحمد الطيب | Ahmad al-Tayyib; Ahmed al-Tayeb | Egypt, 2002-2003; later Shaykh al-Azhar | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Shawki Allam | شوقي علام | Shawky Allam; Shawqi Allam | Egypt, 2013-2024 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Ahmad Kuftaro | أحمد كفتارو | Kuftaro; Ahmed Kuftaro | Syria, 1964-2004 | en.wikipedia.org/wiki/Grand_Mufti_of_Syria
+Ahmad al-Khalili | أحمد بن حمد الخليلي | Ahmed bin Hamad al-Khalili; Al-Khalili | Oman | en.wikipedia.org/wiki/Ahmed_bin_Hamad_al-Khalili
+Ekrima Sabri | عكرمة صبري | Ikrima Sabri; Ekrima Said Sabri | Jerusalem, 1994-2006 | en.wikipedia.org/wiki/Ekrima_Sa'id_Sabri
+Muhammad Bakhit al-Muti'i | محمد بخيت المطيعي | Bakhit al-Mutii; Muhammad Bakhit | Egypt, 1914-1920 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Mustafa Cerić | مصطفى تسيريتش | Mustafa Ceric; Ceric | Bosnia, 1993-2012 | en.wikipedia.org/wiki/Mustafa_Cerić
+Osama al-Rifai | أسامة الرفاعي | Usamah al-Rifa'i; Osama Rifai; Usama al-Rifai | Syria, since 2025 | en.wikipedia.org/wiki/Grand_Mufti_of_Syria
+Muhammad Taqi Usmani | محمد تقي العثماني | Taqi Usmani; Mufti Taqi Usmani; Taqi Uthmani | Named Grand Mufti of Pakistan by the Deobandi scholars | en.wikipedia.org/wiki/Grand_Mufti
+Rafi Usmani | محمد رفيع العثماني | Muhammad Rafi Usmani; Mufti Rafi Usmani | Called the Grand Mufti of Pakistan until 2022 | en.wikipedia.org/wiki/Rafi_Usmani
+Kifayatullah Dehlawi | كفاية الله الدهلوي | Kifayatullah; Mufti Kifayatullah | Called the Grand Mufti of India | en.wikipedia.org/wiki/Kifayatullah_Dehlawi
+level: 4
+Ahmad Badr al-Din Hassoun | أحمد بدر الدين حسون | Ahmad Hassoun; Ahmad Badreddin Hassoun | Syria, 2005-2021 | en.wikipedia.org/wiki/Grand_Mufti_of_Syria
+Hasanayn Makhluf | حسنين محمد مخلوف | Hasanayn Muhammad Makhluf; Hassanein Makhlouf | Egypt, 1946-1950 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Jad al-Haqq | جاد الحق علي جاد الحق | Gad al-Haq; Jad al-Haqq Ali Jad al-Haqq | Egypt, 1978-1982 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Nasr Farid Wasil | نصر فريد واصل | Nasr Farid; Nasr Wasil | Egypt, 1996-2002 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Nazir Ayyad | نظير عياد | Nazir Muhammad Ayyad; Nazeer Ayad | Egypt, since 2024 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Hassunah al-Nawawi | حسونة النواوي | Hassuna al-Nawawi; Hasunah al-Nawawi | Egypt, 1895-1899 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Muhammad Ahmad Husayn | محمد أحمد حسين | Muhammad Ahmad Hussein; Mohammed Hussein | Jerusalem, since 2006 | en.wikipedia.org/wiki/Grand_Mufti_of_Jerusalem
+Kamil al-Husayni | كامل الحسيني | Kamil al-Husseini | Jerusalem, until 1921 | en.wikipedia.org/wiki/Grand_Mufti_of_Jerusalem
+Husayn Kavazović | حسين كوازوفيتش | Husein Kavazovic; Kavazovic | Bosnia, 2012-2026 | en.wikipedia.org/wiki/Husein_Kavazović
+Hassan Khaled | حسن خالد | Hasan Khalid; Hassan Khalid | Lebanon, killed in 1989 | en.wikipedia.org/wiki/Hassan_Khaled
+Mohammed Rashid Qabbani | محمد رشيد قباني | Rashid Qabbani; Muhammad Rashid Qabbani | Lebanon, until 2014 | en.wikipedia.org/wiki/Mohammed_Rashid_Qabbani
+Abdul Latif Derian | عبد اللطيف دريان | Abdellatif Derian; Abdul Latif Daryan | Lebanon, since 2014 | en.wikipedia.org/wiki/Abdul_Latif_Derian
+Ravil Gaynutdin | راوي عين الدين | Rawil Gaynutdin; Ravil Gainutdin | Russia | en.wikipedia.org/wiki/Rawil_Ğaynetdin
+Talgat Tadzhuddin | طلعت تاج الدين | Talgat Tajuddin; Talgat Tadjuddin | Russia | en.wikipedia.org/wiki/Talgat_Tadzhuddin
+level: 5
+'Abd al-Majid Salim | عبد المجيد سليم | Abdul Majid Salim; Abd al-Majid Selim | Egypt, 1928-1945 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+'Abd al-Rahman Qurra'ah | عبد الرحمن قراعة | Abd al-Rahman Qurraah; Abdul Rahman Qurra'a | Egypt, 1921-1928 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Muhammad Khatir | محمد خاطر | Muhammad Khatir Muhammad | Egypt, 1970-1978 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+'Abd al-Qadir al-Rafi'i | عبد القادر الرافعي | Abdel Kader El Rafei; Abd al-Qadir al-Rafii | Egypt, 1905 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+Muhammad 'Ata Allah al-Kasm | محمد عطا الله الكسم | Muhammad Atallah al-Kasm; Ata al-Kasm | Syria, 1920-1938 | en.wikipedia.org/wiki/Grand_Mufti_of_Syria
+Husam al-Din Jarallah | حسام الدين جار الله | Husam ad-Din Jarallah; Hussam al-Din Jarallah | Jerusalem, from 1948 | en.wikipedia.org/wiki/Hussam_ad-Din_Jarallah
+Sa'd al-Din al-'Alami | سعد الدين العلمي | Saad al-Alami; Sa'd al-Alami | Jerusalem | en.wikipedia.org/wiki/Sa'ad_al-Din_al-Alami
+Mehmed Džemaludin Čaušević | محمد جمال الدين تشاوشيفيتش | Dzemaludin Causevic; Causevic | Bosnia, 1914-1930 | en.wikipedia.org/wiki/Džemaludin_Čaušević
+Taj El-Din Hilaly | تاج الدين الهلالي | Taj al-Din al-Hilali; Taj Aldin al-Hilali | Australia | en.wikipedia.org/wiki/Taj_El-Din_Hilaly
+Ibrahim Abu Mohamed | إبراهيم أبو محمد | Ibrahim Abu Muhammad | Australia | en.wikipedia.org/wiki/Ibrahim_Abu_Mohammed
+Shaban Ramadan Mubaje | شعبان رمضان موباجي | Shaban Mubaje; Sheikh Mubaje | Uganda | en.wikipedia.org/wiki/Shaban_Ramadhan_Mubaje
+level: 6
+Mehmed Teufik Azabagić | محمد توفيق عزاباغيتش | Azabagic; Teufik Azabagic | Bosnia, 1893-1909 | en.wikipedia.org/wiki/Mehmed_Teufik_Azabagić
+Mustafa Hilmi Hadžiomerović | مصطفى حلمي حاجي عمروفيتش | Hadziomerovic; Mustafa Hadziomerovic | Bosnia, the first, from 1882 | en.wikipedia.org/wiki/Mustafa_Hilmi_Hadžiomerović
+Muhammad al-Bardisi | محمد إسماعيل البرديسي | Muhammad Ismail al-Bardisi; Bardisi | Egypt, for some months in 1920 | en.wikipedia.org/wiki/Dar_al-Ifta_al-Misriyyah
+
+=== scholars-titles
+prompt: Name a title of honour of a scholar or Companion, or its owner (like Hujjat al-Islam, al-Ghazali)
+ar: اذكر لقبًا تشريفيًا لعالم أو صحابي أو صاحب اللقب (مثل حجة الإسلام، الغزالي)
+difficulty: medium
+source: The source is given with each answer
+note: The title or the scholar's name is accepted. Where several people carried a title, the best known one is given.
+stopwords: imam, title, scholar, الإمام, امام
+answers:
+level: 1
+Hujjat al-Islam: al-Ghazali | حجة الإسلام الغزالي | Hujjat al-Islam; Al-Ghazali; Hujjatul Islam; Proof of Islam | "The Proof of Islam" | en.wikipedia.org/wiki/Al-Ghazali
+Shaykh al-Islam: Ibn Taymiyyah | شيخ الإسلام ابن تيمية | Shaykh al-Islam; Ibn Taymiyyah; Sheikhul Islam | "The Shaykh of Islam"; many others were called this too | en.wikipedia.org/wiki/Ibn_Taymiyya
+Al-Imam al-A'zam: Abu Hanifah | الإمام الأعظم أبو حنيفة | Al-Imam al-Azam; Abu Hanifah; Imam Azam; Greatest Imam | "The Greatest Imam" | en.wikipedia.org/wiki/Abu_Hanifa
+Imam Dar al-Hijrah: Malik | إمام دار الهجرة مالك | Imam Dar al-Hijra; Malik; Malik ibn Anas; Imam of Madinah | "Imam of the Abode of Migration" | en.wikipedia.org/wiki/Malik_ibn_Anas
+level: 2
+Hibr al-Ummah: Ibn 'Abbas | حبر الأمة ابن عباس | Hibr al-Ummah; Ibn Abbas; Tarjuman al-Quran; Habr al-Ummah | "The learned man of the nation" | al-Zirikli, al-A'lam 4:95
+Al-Siddiq: Abu Bakr | الصديق أبو بكر | As-Siddiq; Abu Bakr; Siddiq | "The one who affirms the truth" | en.wikipedia.org/wiki/Abu_Bakr
+Amir al-Mu'minin fi al-Hadith: al-Bukhari | أمير المؤمنين في الحديث البخاري | Amir al-Muminin fil Hadith; Al-Bukhari; Commander of the Faithful in Hadith | Also used for Sufyan al-Thawri and Shu'bah | islamansiklopedisi.org.tr/emirul-muminin-fil-hadis
+Nasir al-Sunnah: al-Shafi'i | ناصر السنة الشافعي | Nasir al-Sunnah; Nasir al-Hadith; Al-Shafi'i; Helper of the Sunnah | "The helper of the Sunnah" | islamansiklopedisi.org.tr/safii (bibliography: 'Abd al-Halim al-Jundi, Nasir al-Sunnah)
+Imam Ahl al-Sunnah: Ahmad ibn Hanbal | إمام أهل السنة أحمد بن حنبل | Imam Ahl al-Sunnah; Ahmad ibn Hanbal; Imam of Ahl al-Sunnah wal-Jama'ah | "Imam of the people of the Sunnah" | islamonline.net, Ahmad ibn Hanbal, Imam Ahl al-Sunnah
+Muhyi al-Din: al-Nawawi | محيي الدين النووي | Muhyi al-Din; Al-Nawawi; Muhyiddin | "Reviver of the religion"; others carried it too | al-Zirikli, al-A'lam 8:149
+Jalal al-Din: al-Suyuti | جلال الدين السيوطي | Jalal al-Din; Al-Suyuti; Jalaluddin | "Majesty of the religion"; also al-Mahalli and Rumi | en.wikipedia.org/wiki/Al-Suyuti
+Mawlana: Rumi | مولانا جلال الدين الرومي | Mawlana; Rumi; Mevlana; Maulana Rumi | "Our master" | en.wikipedia.org/wiki/Rumi
+level: 3
+Al-Hafiz: Ibn Hajar | الحافظ ابن حجر العسقلاني | Al-Hafiz; Ibn Hajar; Hafiz Ibn Hajar al-Asqalani; Amir al-Hafiz | "The preserver"; used for the great hadith masters | en.wikipedia.org/wiki/Ibn_Hajar_al-Asqalani
+Imam al-Haramayn: al-Juwayni | إمام الحرمين الجويني | Imam al-Haramayn; Al-Juwayni; Imamul Haramain | "Imam of the two sanctuaries" | en.wikipedia.org/wiki/al-Juwayni
+Sultan al-'Ulama': al-'Izz ibn 'Abd al-Salam | سلطان العلماء العز بن عبد السلام | Sultan al-Ulama; Izz ibn Abd al-Salam; Sultan of the Scholars | "The sultan of the scholars" | en.wikipedia.org/wiki/Izz_al-Din_ibn_'Abd_al-Salam
+Musnid al-Hind: Shah Waliullah | مسند الهند الشاه ولي الله الدهلوي | Waliullah; Shah Waliullah; Musnid al-Hind; Shah Wali Allah | "The hadith authority of India" | marefa.org/Shah_Waliullah_Dehlawi
+Sayyid al-Tabi'in: Sa'id ibn al-Musayyib | سيد التابعين سعيد بن المسيب | Sayyid al-Tabi'in; Sa'id ibn al-Musayyab; Said ibn al-Musayyib | "The master of the Successors" | al-Zirikli, al-A'lam 3:102
+Shams al-Din: al-Dhahabi | شمس الدين الذهبي | Shams al-Din; Al-Dhahabi; Shamsuddin | "Sun of the religion"; also Ibn al-Qayyim | en.wikipedia.org/wiki/Al-Dhahabi
+Taqi al-Din: al-Subki | تقي الدين السبكي | Taqi al-Din; Al-Subki; Taqiuddin | "The pious one of the religion"; also Ibn Taymiyyah | en.wikipedia.org/wiki/Taqi_al-Din_al-Subki
+Fakhr al-Din: al-Razi | فخر الدين الرازي | Fakhr al-Din; Al-Razi; Fakhruddin Razi | "Pride of the religion" | en.wikipedia.org/wiki/Fakhr_al-Din_al-Razi
+Mujaddid Alf Thani: Ahmad Sirhindi | مجدد الألف الثاني أحمد السرهندي | Mujaddid Alf Thani; Ahmad Sirhindi; Mujaddid-e-Alf-e-Sani; Imam Rabbani | "Reviver of the second thousand years" | al-Zirikli, al-A'lam 1:143
+Al-Faruq: 'Umar | الفاروق عمر بن الخطاب | Al-Farooq; Umar ibn al-Khattab; Faruq | "The one who separates right from wrong" | en.wikipedia.org/wiki/Umar
+Dhu al-Nurayn: 'Uthman | ذو النورين عثمان بن عفان | Dhun Nurayn; Uthman ibn Affan; Zun Nurain | "The one of two lights" | en.wikipedia.org/wiki/Uthman
+Amin al-Ummah: Abu 'Ubaydah | أمين الأمة أبو عبيدة بن الجراح | Ameen al-Ummah; Abu Ubaydah; Abu Ubaidah ibn al-Jarrah; Trustworthy one of the ummah | "The trustworthy one of this nation" | Sahih al-Bukhari 3744
+level: 4
+Malik al-'Ulama': al-Kasani | ملك العلماء الكاساني | Malik al-Ulama; Al-Kasani; King of the scholars | "The king of the scholars" | en.wikipedia.org/wiki/Al-Kasani
+Shams al-A'immah: al-Sarakhsi | شمس الأئمة السرخسي | Shams al-A'imma; Al-Sarakhsi; Sun of the Imams | "The sun of the imams" | en.wikipedia.org/wiki/Al-Sarakhsi
+Muhyi al-Sunnah: al-Baghawi | محيي السنة البغوي | Muhyi al-Sunnah; Al-Baghawi; Muhyis Sunnah | "The reviver of the Sunnah" | al-Zirikli, al-A'lam 2:259
+Muwaffaq al-Din: Ibn Qudamah | موفق الدين ابن قدامة | Muwaffaq al-Din; Ibn Qudamah; Al-Muwaffaq | "The one given success in the religion" | en.wikipedia.org/wiki/Ibn_Qudama
+Sayyid al-Ta'ifah: al-Junayd | سيد الطائفة الجنيد | Sayyid al-Ta'ifah; Al-Junayd; Junayd al-Baghdadi | "Master of the group", the Sufis | islamansiklopedisi.org.tr/cuneyd-i-bagdadi
+Badr al-Din: al-'Ayni | بدر الدين العيني | Badr al-Din; Al-'Ayni; Badruddin | "Full moon of the religion" | en.wikipedia.org/wiki/Badr_al-Din_al-Ayni
+'Imad al-Din: Ibn Kathir | عماد الدين ابن كثير | Imad al-Din; Ibn Kathir; Imaduddin | "Pillar of the religion" | en.wikipedia.org/wiki/Ibn_Kathir
+Burhan al-Din: al-Marghinani | برهان الدين المرغيناني | Burhan al-Din; Al-Marghinani; Burhanuddin | "Proof of the religion" | en.wikipedia.org/wiki/Burhan_al-Din_al-Marghinani
+Siraj al-Din: al-Bulqini | سراج الدين البلقيني | Siraj al-Din; Al-Bulqini; Sirajuddin | "Lamp of the religion" | al-Zirikli, al-A'lam 5:46
+Zayn al-Din: al-'Iraqi | زين الدين العراقي | Zayn al-Din; Al-'Iraqi; Zainuddin | "Beauty of the religion"; also Ibn Rajab | en.wikipedia.org/wiki/Zain_al-Din_al-'Iraqi
+? Imam al-Mufassirin: al-Tabari | إمام المفسرين الطبري | Imam al-Mufassirin; Al-Tabari; Ibn Jarir al-Tabari | "Imam of the commentators" | No old book found yet that gives him this exact title; look in the biographies of al-Tabari
+Shaykh al-Hind: Mahmud Hasan | شيخ الهند محمود حسن الديوبندي | Shaykh al-Hind; Mahmud Hasan; Shaikhul Hind | "The Shaykh of India" | en.wikipedia.org/wiki/Mahmud_Hasan_Deobandi
+Hakim al-Ummah: Ashraf 'Ali Thanwi | حكيم الأمة أشرف علي التهانوي | Hakim al-Ummah; Ashraf Ali Thanwi; Hakimul Ummat | "The physician of the nation" | en.wikipedia.org/wiki/Ashraf_Ali_Thanwi
+Lisan al-Din: Ibn al-Khatib | لسان الدين بن الخطيب | Lisan al-Din; Ibn al-Khatib; Lisanuddin | "Tongue of the religion" | en.wikipedia.org/wiki/Ibn_al-Khatib
+level: 5
+Majd al-Din: al-Fayruzabadi | مجد الدين الفيروزآبادي | Majd al-Din; Al-Fayruzabadi; Majduddin | "Glory of the religion" | al-Zirikli, al-A'lam 7:146
+Qawam al-Sunnah: al-Asbahani | قوام السنة الأصبهاني | Qawam al-Sunnah; Isma'il al-Asbahani; Qiwam al-Sunnah | "The upholder of the Sunnah" | al-Zirikli, al-A'lam 1:323
+Diya' al-Din: al-Maqdisi | ضياء الدين المقدسي | Diya al-Din; Diya al-Din al-Maqdisi; Ziauddin al-Maqdisi | "Light of the religion" | al-Zirikli, al-A'lam 6:255
+Fakhr al-Islam: al-Bazdawi | فخر الإسلام البزدوي | Fakhr al-Islam; Al-Bazdawi; Pazdawi | "Pride of Islam" | en.wikipedia.org/wiki/Al-Bazdawi
+Jar Allah: al-Zamakhshari | جار الله الزمخشري | Jar Allah; Al-Zamakhshari; Jarullah | "Neighbour of Allah", for living in Makkah | en.wikipedia.org/wiki/Al-Zamakhshari
+level: 6
+Imam al-Huda: al-Maturidi | إمام الهدى الماتريدي | Imam al-Huda; Al-Maturidi; Abu Mansur al-Maturidi | "The imam of guidance" | en.wikipedia.org/wiki/Abu_Mansur_al-Maturidi
+Sadr al-Shari'ah: 'Ubayd Allah al-Mahbubi | صدر الشريعة المحبوبي | Sadr al-Shari'ah; Al-Mahbubi; Sadr al-Sharia | "The foremost of the Shari'ah" | al-Zirikli, al-A'lam 4:197
+Shams al-A'immah: al-Halwani | شمس الأئمة الحلواني | Al-Halwani; Shams al-Aimmah al-Halwani; Abd al-Aziz al-Halwani | Teacher of al-Sarakhsi, with the same title | al-Zirikli, al-A'lam 4:13

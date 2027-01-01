@@ -1,5 +1,61 @@
 # Changelog
 
+## 31 December 2026: 19 new questions, and 34 more answers for four short ones
+
+**Merge after #69 and #71, by 7 January.** No dive before 8 January changes. If it waits longer, run `npm run schedule` again.
+
+- 19 new questions with 1,086 answers in English, Arabic and Urdu; 527 questions are in play. Qur'an: `quran-nisa`, `quran-nur`, `quran-ahzab`,
+  `quran-tawbah`, `quran-araf` (each surah's people, things and rules, by verse), `quran-manners` (al-Nawawi's *al-Tibyan*). Hadith: `hadith-dreams`.
+  Prophets: `prophets-names`. Books: `books-four-imams`, `books-six-imams`, `books-ali-qari`. Arabic: `arabic-french-words`, `arabic-bengali-words`,
+  `arabic-somali-words`, `arabic-dates` (dates and the palm), `arabic-months`. Geography: `geography-afghanistan`, `geography-sudan-horn`,
+  `geography-west-mosques`.
+- More answers: `hadith-qudsi` (+10, now also outside the forty of sunnah.com), `hadith-angels` (+8), `hadith-shaytan` (+6), `history-sailors` (+10).
+- Sources were opened and read: the verses and hadith themselves, al-Shamela, Wiktionary's etymologies and Wikipedia's lists and pages.
+- For a reviewer: `prophets-names` takes people whose prophethood scholars differ on (like al-Khidr, Luqman and Maryam) or know only from the histories, and `books-four-imams` takes
+  books only attributed to an imam; the notes say so. The Arabic spelling of some date varieties and of mosques in the West is ours.
+- All twelve Islamic months are level 1 in `arabic-months` (an owner's call).
+- Ahmadi mosques are left out of `geography-west-mosques`, and so is the Nation of Islam's.
+
+## 31 December 2026: the story of Musa retired
+
+- `prophets-musa-story` ("Name a person, place, thing or event from the story of Musa (Moses) in the Qur'an") is no longer asked (an owner's
+  call). It was in dive 17 (30 December, normal and easy), which stays as it was and still shows its results.
+- The later days that had it are dealt again (`npm run schedule`); dives up to 7 January are unchanged. 509 questions are in play.
+
+## 30 December 2026: the animals question retired, Donkeys added
+
+- `quran-animals` ("Name an animal mentioned in the Qur'an") is no longer asked (an owner's call): too few of its answers are rare.
+  508 questions are in play. Past dives that used it still show their results. It was next due on 30 January, so no normal dive
+  before 8 January changes; the later days are dealt again without it (`npm run schedule`).
+- `quran-creation-signs` ("Name something in the natural world…") has *Donkeys* at level 1 (an owner's call; Qur'an 16:8). It had counted as Mule.
+
+## 30 December 2026: wrong Urdu words that counted as right answers
+
+**Merge after #69, and not on 30 December (UK time).**
+
+- The Urdu of the other questions was checked, and 45 wrong Urdu forms were removed (an owner's call). Most came from translating an English
+  word on its own: the "calf" of the leg had become بچھڑا (the animal), and "Drinking", a good manner, also took شراب پینا (drinking alcohol).
+- 14 right forms were added: فطرہ، سنگساری، ڈکیتی، دلالی، تثنیہ، واحد، حمل، مفقود، مسافت، جامعہ اشرفیہ (it was taken for a school in Damascus),
+  راستہ دکھانے والا (the guide of the Hijrah), and صواع (the king's cup) in three questions, where سواع, an idol's name, stood before.
+- Shown to players: Shaddah is now تشدید and the citron of the parable ترنج; the notes of Muqasah and Khiyar al-ghabn are clearer.
+- English forms removed for the same reason: "Ankles" (Heel), "Mudd" (Sa' measure in `hadith-household`), "Donkey" (Mule), "Poisoned sheep"
+  (Ajwah against poison), "Hantam", "Muzaffat" and "Naqir" (Gourd vessel), "Jilbab" (Headscarf).
+- The matcher ignores حضرت and ؑ, so حضرت ہارونؑ still counts for Harun al-Rashid through his short name ہارون (likewise صالح and سارہ).
+- ? Left as they were, to check with an Urdu reader: مکئی (Millet), کرمان (Karaman), سارس (Stork), جوئیں and پسو (Tick), مخنث (Khuntha),
+  ہوکنا (the wolf's howl). Not every Urdu note has been read.
+
+## 30 December 2026: the Urdu of the tajwid question, and real sources for eleven answers
+
+**Merge after #69, and not on 30 December (UK time):** `quran-tajwid` is in that day's dive. No answer, level or dive changed.
+
+- Eleven answers said "Verified by Claude (for the owners)" in the note players see. That is gone (an owner's call), and each now has a
+  source that was opened and read. Notes that said more than their source were reworded (Mawsim, Dars-e-Tirmidhi, Lahn, Raad al-Kurdi,
+  Abdul Rahman al-Ossi, Abdulwadud Haneef).
+- The Urdu of `quran-tajwid` was checked against Urdu tajwid books (*Jamal al-Qur'an*, *Mu'allim al-Tajwid*, *Kamal al-Furqan*).
+  ادغام بالغنہ (with ghunnah) was taken for the idgham *without* ghunnah; it now counts for the right one. Twelve more names used in those
+  books are accepted, and fourteen Urdu notes are clearer. *Waqf lazim* now says why the stop is needed, in English too.
+- ? Not found in the pages read, so left as they were: مد بدل، مد صلہ، مدِ عوض، مدِ فرق، قلقلہ کبریٰ، قلقلہ صغریٰ، نقل.
+
 ## 30 December 2026: Lahn jaliyy to level 2
 
 - In "Name a rule or term of tajwid" (`quran-tajwid`), *Lahn jaliyy* is now a listed answer at level 2 (an owner's call). The answer checker had
@@ -14,6 +70,32 @@
   of as another (food, drink), and nearly every phrase is known to any Muslim. 486 questions are in play.
 - Past dives that used them, dive 16 (29 December) included, stay as they were and still show their results. No dive before 7 January
   changes; the later days are dealt again without them (`npm run schedule`).
+
+## 29 December 2026: 24 new questions, and more answers to six short ones
+
+**Merge after #68, from 1 to 5 January (UK time).** Not on 31 December: `sahabah-freed`, which grew, is in dive 18 that day.
+After 5 January, run `npm run schedule` again first. No game code, existing answer or level changed.
+
+- **24 new questions, 1,388 answers**, each in English, Arabic and Urdu:
+  - Qur'an: words whose root comes only once (`quran-once-words`), Surat Al 'Imran, Surat al-Ma'idah, Surat al-Isra'.
+  - Hadith: the angels, Shaytan, the Dajjal and the signs near him.
+  - Prophets and fiqh: the lives of the Mothers of the Believers; words of Islamic finance.
+  - Scholars: of Anatolia and the Balkans, of Southeast Asia, grand muftis since 1850, titles of honour.
+  - Books and history: books of travel and lands; mosque builders, sailors, the Ka'bah, rulers who were killed.
+  - Arabic: rain and wind, love and longing, Swahili words and Persian words from Arabic.
+  - Geography: UNESCO sites, Istanbul.
+- **54 more answers to six questions:** `sahabah-uhud-martyrs` 46 to 64, `sahabah-freed` 49 to 60, `books-albani` 49 to 59,
+  `scholars-tariqas` 45 to 54, `quran-animals` 35 to 38, `books-ibn-rajab` 46 to 49.
+- **Every new answer has been looked up** (the page, entry or, for some Southeast Asian scholars, the paper's abstract) and carries its source; none of them says "Check in:" any more. Sources: the Qur'an text and the
+  Quranic Arabic Corpus; the hadith collections, by number; Ibn Hisham, Zad al-Ma'ad, Ibn Kathir, al-Zirikli's al-A'lam, Lisan al-'Arab, Fiqh al-Lughah
+  and Rawdat al-Muhibbin on Shamela; the TDV İslâm Ansiklopedisi; journal papers; English Wikipedia for modern people, places and dates;
+  Wiktionary, the World Loanword Database and Baldi (2011) for the Swahili and Persian words.
+- **Corrected while checking**, among others: Ibn Battutah's death (779 AH), al-Kafiyaji's home (Saruhan), Husein Djozo (scholar, not mufti),
+  Kavazović (2012-2026), the spelling of Swahili *marahaba* and *shemali*.
+- **Levels decided by Mahmood** in `prophets-mothers-of-believers-story`: every wife, Mariyah, Abu Bakr, 'Umar and Abu Sufyan are level 1;
+  Zayd ibn Harithah, the Battle of the Camel, the verse of hijab and the lost necklace are level 2. Keep them.
+- **Flagged "?":** one answer, "Imam al-Mufassirin: al-Tabari" in `scholars-titles` (no old book found yet that gives him this exact title).
+- **Daily dives** up to 5 January (dive 23) are unchanged; later days were dealt again with the new questions in.
 
 ## 27 December 2026: the same answer treated alike in every question
 

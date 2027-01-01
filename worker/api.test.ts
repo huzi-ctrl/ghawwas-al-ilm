@@ -312,12 +312,12 @@ describe("checking an answer", () => {
 
   it("knows the list's Urdu names, and the notes on wrong answers, without asking the checker", async () => {
     // The question files the site serves (q/<id>.json) have their Urdu in them.
-    const animals = structuredClone(getQuestion("quran-animals")) as Question;
-    addUrdu([animals], urdu as unknown as UrduBank);
+    const plants = structuredClone(getQuestion("quran-plants")) as Question;
+    addUrdu([plants], urdu as unknown as UrduBank);
     const v = fakeVerifier(new Error("the checker should not be asked"));
-    const served: Deps = { ...deps(v), loadQuestion: async () => animals };
-    expect((await check("quran-animals", "شہد کی مکھی", { deps: served })).body).toMatchObject({ status: "listed", answerId: "bee" });
-    expect((await check("quran-animals", "بلی", { deps: served })).body).toMatchObject({ status: "rejected", verdict: "near_miss", reasonUr: expect.stringMatching(/قرآن/) });
+    const served: Deps = { ...deps(v), loadQuestion: async () => plants };
+    expect((await check("quran-plants", "انجیر", { deps: served })).body).toMatchObject({ status: "listed", answerId: "fig" });
+    expect((await check("quran-plants", "سیب", { deps: served })).body).toMatchObject({ status: "rejected", verdict: "near_miss", reasonUr: expect.stringMatching(/قرآن/) });
     expect(v.calls).toBe(0);
   });
 

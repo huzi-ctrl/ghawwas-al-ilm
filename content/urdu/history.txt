@@ -385,7 +385,7 @@ Aristotle | ارسطو; جالینوس; بطلیموس; افلاطون | یون�
 prompt: بغداد کے کسی عباسی خلیفہ کا نام بتائیں (750 تا 1258)
 stopwords: خلیفہ
 answers:
-harun-al-rashid | ہارون الرشید | ہارون رشید; ہارون; الرشید; حضرت ہارونؑ
+harun-al-rashid | ہارون الرشید | ہارون رشید; ہارون; الرشید
 al-mansur | المنصور | ابو جعفر منصور
 al-mamun | المامون | مامون الرشید
 al-saffah | السفاح | ابو العباس السفاح
@@ -619,7 +619,7 @@ Shivaji | شیواجی | مرہٹہ ریاست کا بانی، مسلمان حک
 prompt: کسی عثمانی سلطان کا نام بتائیں
 stopwords: سلطان, خان
 answers:
-mehmed-ii | سلطان محمد فاتح | محمد فاتح; محمد دوم; محمد ثانی; فاتح; محمد; محمد المہدی; سلطان فاتح
+mehmed-ii | سلطان محمد فاتح | محمد فاتح; محمد دوم; محمد ثانی; فاتح; محمد; سلطان فاتح
 suleiman-i | سلیمان اعظم | سلیمان قانونی; سلیمان عالیشان; سلیمان اول; سلیمان; قانونی
 osman-i | عثمان اول | عثمان
 selim-i | سلیم اول | یاوز سلیم; یاوز; سلیم
@@ -1909,7 +1909,7 @@ history | تاریخ
 poetry | شاعری
 literature | ادب
 grammar | نحو | گرامر
-pharmacy | دوا سازی | فارمیسی; منشیات
+pharmacy | دوا سازی | فارمیسی
 trigonometry | مثلثات | ٹرگنومیٹری
 map-making | نقشہ سازی | نقشے
 navigation | جہاز رانی
@@ -4882,3 +4882,233 @@ alexander-russell-webb | الیگزینڈر رسل ویب
 fatima-grimm | فاطمہ گریم
 jules-gervais-courtellemont | ژول ژرویہ کورتلموں
 carl-eduard-hammerschmidt | کارل ایڈورڈ ہیمرشمٹ
+
+=== history-mosque-builders
+prompt: کسی ایسی شخصیت کا نام بتائیں جس نے کوئی مشہور مسجد قائم کی، بنوائی یا دوبارہ تعمیر کرائی (جیسے استنبول میں سلیمانِ اعظم)
+answers:
+prophet-muhammad | حضرت محمد ﷺ
+ibrahim | حضرت ابراہیمؑ
+suleiman-the-magnificent | سلیمانِ اعظم | سلیمان قانونی
+shah-jahan | شاہ جہاں
+isma-il | حضرت اسماعیلؑ
+umar-ibn-al-khattab | حضرت عمرؓ
+mimar-sinan | معمار سنان
+sultan-ahmed-i | سلطان احمد اول
+aurangzeb | اورنگزیب عالمگیر
+amr-ibn-al-as | حضرت عمرو بن العاصؓ
+sheikh-zayed | شیخ زاید
+uthman-ibn-affan | حضرت عثمانؓ
+abd-al-malik-ibn-marwan | عبد الملک بن مروان
+al-walid-i | ولید بن عبد الملک
+ibn-tulun | احمد بن طولون
+uqbah-ibn-nafi | عقبہ بن نافع
+abd-al-rahman-i | عبد الرحمن الداخل
+hassan-ii | شاہ حسن دوم
+muhammad-ali-pasha | محمد علی پاشا
+faisal-of-saudi-arabia | شاہ فیصل
+mansa-musa | منسا موسیٰ
+mehmed-the-conqueror | محمد فاتح
+selim-ii | سلیم دوم
+babur | بابر
+harun-al-rashid | ہارون الرشید
+al-mutawakkil | المتوکل
+jawhar | جوہر صقلی
+fatimah-al-fihri | فاطمہ الفہریہ
+sultan-hasan | سلطان حسن
+al-mansur | ابو جعفر منصور
+shah-abbas-i | شاہ عباس اول
+ya-qub-al-mansur | یعقوب المنصور
+abd-al-mu-min | عبد المومن
+qutb-al-din-aybak | قطب الدین ایبک
+timur | تیمور
+sa-d-ibn-abi-waqqas | حضرت سعد بن ابی وقاصؓ
+utbah-ibn-ghazwan | حضرت عتبہ بن غزوانؓ
+bayezid-ii | بایزید دوم
+al-hakim | الحاکم بامر اللہ
+mihrimah-sultan | مہرماہ سلطان
+wazir-khan | وزیر خان
+goharshad | گوہر شاد
+khan-jahan-ali | خان جہان علی
+al-ma-mun-al-bata-ihi | مامون البطائحی
+isma-il-traore | اسماعیلا تراورے
+sedefkar-mehmed-agha | صدفکار محمد آغا
+vedat-dalokay | وداد دلوکے
+g-w-leitner | لائٹنر
+abu-ishaq-al-sahili | ابو اسحاق ساحلی
+davud-agha | داؤد آغا
+
+=== history-sailors
+prompt: تاریخ کے کسی مسلمان ملاح، امیر البحر، بحری قزاق یا بحری سپہ سالار کا نام بتائیں
+answers:
+hayreddin-barbarossa | خیر الدین باربروسا
+ibn-majid | ابن ماجد
+piri-reis | پیری رئیس
+zheng-he | ژینگ ہی
+turgut-reis | طورغوت رئیس
+mu-awiyah | حضرت معاویہؓ
+oruc-reis | عروج رئیس
+seydi-ali-reis | سیدی علی رئیس
+kemal-reis | کمال رئیس
+k-l-c-ali-pasha | قلیچ علی پاشا
+piyale-pasha | پیالہ پاشا
+murat-reis | مراد رئیس
+kunjali-marakkar | کنجالی مرکار
+abdullah-ibn-sa-d | حضرت عبد اللہ بن سعدؓ
+selman-reis | سلمان رئیس
+sulayman-the-merchant | سلیمان تاجر
+malahayati | ملاہیاتی
+malik-ayyaz | ملک ایاز
+kurtoglu-muslihiddin-reis | مصلح الدین کورت اوغلو
+kurtoglu-h-z-r-reis | خضر رئیس کورت اوغلو
+salah-rais | صالح رئیس
+muezzinzade-ali-pasha | مؤذن زادہ علی پاشا
+hasan-pasha | حسن پاشا بن خیر الدین
+cezayirli-gazi-hasan-pasha | غازی حسن پاشا
+rais-hamidou | رئیس حمیدو
+gedik-ahmed-pasha | گدیک احمد پاشا
+sinan-pasha | سنان پاشا
+sulayman-al-mahri | سلیمان مہری
+sayyida-al-hurra | سیدہ الحرہ
+ayd-n-reis | آیدین رئیس
+sefer-reis | سفر رئیس
+mezzo-morto-huseyin-pasha | میزومورتو حسین پاشا
+arnaut-mami | ارناؤوط مامی
+baltaoglu-suleyman | بلطہ اوغلو سلیمان
+yusuf-reis | یوسف رئیس | جیک وارڈ
+murat-reis-the-younger | مراد رئیس اصغر | جان جانسزون
+hang-tuah | ہانگ تواہ
+rahmah-ibn-jabir | رحمہ بن جابر
+amir-husayn-al-kurdi | امیر حسین الکردی
+kucuk-huseyin-pasha | کوچک حسین پاشا
+kara-mursel | قرہ مرسل بیگ
+saruca-pasha | صاروجہ پاشا
+junadah-ibn-abi-umayyah | جنادہ بن ابی امیہ
+umur-bey | عمر بے | امور بے
+caka-bey | چاکا بے
+had-m-suleiman-pasha | خادم سلیمان پاشا
+leo-of-tripoli | لیو طرابلسی | رشیق الوردامی; غلام زرافہ
+abu-al-a-war | ابو الاعور سلمی | ابو الاعور
+ali-bitchin | علی بتشین | علی بچین
+damian-of-tarsus | دمیان طرسوسی | دمیانہ
+can-m-hoca-mehmed-pasha | جانم خواجہ محمد پاشا | جانم خواجہ
+usta-murad | استاد مراد | اسطیٰ مراد
+thamal-al-dulafi | ثمل الدلفی | ثمل
+
+=== history-kabah
+prompt: خانہ کعبہ اور مسجدِ حرام کی تاریخ سے کسی شخصیت، چیز یا واقعے کا نام بتائیں
+answers:
+ibrahim | حضرت ابراہیمؑ
+isma-il | حضرت اسماعیلؑ
+the-black-stone | حجرِ اسود
+zamzam | زمزم | آبِ زمزم
+prophet-muhammad | حضرت محمد ﷺ
+the-kiswah | غلافِ کعبہ | کسوہ
+abrahah | ابرہہ | ہاتھی والے; عام الفیل
+the-conquest-of-makkah | فتحِ مکہ
+hajar | حضرت ہاجرہؑ
+abd-al-muttalib | عبد المطلب
+bilal | حضرت بلالؓ
+safa-and-marwah | صفا اور مروہ | صفا; مروہ
+the-360-idols | تین سو ساٹھ بت | بت توڑنا
+maqam-ibrahim | مقامِ ابراہیم
+change-of-the-qiblah | قبلے کی تبدیلی | تحویلِ قبلہ
+hijr-isma-il | حطیم | حجرِ اسماعیل
+hubal | ہبل
+quraysh-s-rebuilding | قریش کی تعمیر | قریش
+umar-s-expansion | حضرت عمرؓ کی توسیع | حضرت عمرؓ
+abdullah-ibn-al-zubayr | حضرت عبد اللہ بن زبیرؓ
+al-hajjaj | حجاج بن یوسف
+the-qarmatians | قرامطہ | حجرِ اسود کی چوری
+the-1979-siege | 1979 کا محاصرہ | جہیمان
+the-door-of-the-ka-bah | کعبے کا دروازہ | بابِ کعبہ
+the-key-of-the-ka-bah | کعبے کی چابی | بنو شیبہ
+clock-tower | کلاک ٹاور | ابراج البیت
+qusayy | قصی بن کلاب
+uthman-ibn-talhah | حضرت عثمان بن طلحہؓ
+al-mahdi | خلیفہ مہدی
+king-abd-al-aziz | شاہ عبد العزیز
+king-fahd-s-expansion | شاہ فہد کی توسیع | شاہ فہد
+king-abdullah-s-expansion | شاہ عبد اللہ کی توسیع | شاہ عبد اللہ
+the-flood-of-1941 | 1941 کا سیلاب | سیلاب
+sultan-murad-iv | سلطان مراد چہارم
+the-mizab | میزابِ رحمت | میزاب
+the-shadharwan | شاذروان
+the-multazam | ملتزم
+jurhum | قبیلہ جرہم | جرہم
+khuza-ah | خزاعہ
+amr-ibn-luhayy | عمرو بن لحی
+crane-collapse | کرین حادثہ | 2015 کا کرین حادثہ
+the-mataf | مطاف
+baqum | باقوم رومی
+tubba | تبع
+the-mahmal | محمل
+al-husayn-ibn-numayr | حصین بن نمیر
+dar-al-nadwah | دار الندوہ
+abu-tahir-al-jannabi | ابو طاہر جنابی
+the-four-maqams | چار مصلے | مقاماتِ اربعہ
+asaf-and-na-ilah | اساف اور نائلہ
+ghazal-al-ka-bah | سونے کے ہرن
+shajar-al-durr-s-howdah | شجر الدر کا ہودج
+
+=== history-killed-rulers
+prompt: عالمِ اسلام کے کسی ایسے خلیفہ، حکمران، وزیر یا سربراہِ مملکت کا نام بتائیں جسے قتل کیا گیا یا سزائے موت دی گئی
+answers:
+umar-ibn-al-khattab | حضرت عمرؓ
+uthman-ibn-affan | حضرت عثمانؓ
+ali-ibn-abi-talib | حضرت علیؓ
+anwar-sadat | انور سادات
+king-faisal | شاہ فیصل
+saddam-hussein | صدام حسین
+mu-ammar-al-qadhafi | معمر قذافی
+zulfikar-ali-bhutto | ذوالفقار علی بھٹو
+liaquat-ali-khan | لیاقت علی خان
+benazir-bhutto | بینظیر بھٹو
+mujibur-rahman | شیخ مجیب الرحمن
+qutuz | سیف الدین قطز
+nizam-al-mulk | نظام الملک
+al-musta-sim | مستعصم باللہ
+al-amin | خلیفہ امین
+al-mutawakkil | متوکل
+marwan-ii | مروان دوم
+al-walid-ii | ولید دوم
+osman-ii | عثمان دوم
+selim-iii | سلیم سوم
+nader-shah | نادر شاہ
+ja-far-al-barmaki | جعفر برمکی
+abdullah-i-of-jordan | اردن کے شاہ عبد اللہ اول
+faisal-ii | عراق کے شاہ فیصل دوم
+adnan-menderes | عدنان مندریس
+ziaur-rahman | ضیاء الرحمن
+shajar-al-durr | شجر الدر
+dara-shikoh | دارا شکوہ
+mahmud-gawan | محمود گاوان
+al-muhtadi | مہتدی باللہ
+al-mustarshid | مسترشد باللہ
+sokollu-mehmed-pasha | صوقوللی محمد پاشا
+imad-al-din-zengi | عماد الدین زنگی
+al-afdal | افضل شاہنشاہ
+al-amir | آمر باحکام اللہ
+muhammad-of-ghor | محمد غوری | شہاب الدین غوری
+kara-mustafa-pasha | قرہ مصطفیٰ پاشا
+pargali-ibrahim-pasha | ابراہیم پاشا
+tuman-bay-ii | طومان بای
+naser-al-din-shah | ناصر الدین شاہ قاجار
+mohamed-boudiaf | محمد بوضیاف
+imam-yahya | امام یحییٰ
+daoud-khan | داؤد خان
+rafiq-al-hariri | رفیق حریری
+najibullah | نجیب اللہ
+nadir-shah-of-afghanistan | افغانستان کے نادر شاہ
+habibullah-khan | حبیب اللہ خان
+mahmud-shevket-pasha | محمود شوکت پاشا
+boutros-ghali | بطرس غالی
+al-nuqrashi | نقراشی پاشا
+abdirashid-shermarke | عبد الرشید شرمارکے
+wasfi-tal | وصفی التل
+husni-al-za-im | حسنی الزعیم
+ibrahim-al-hamdi | ابراہیم الحمدی
+mahmud-ii-of-johor | جوہور کے محمود دوم
+razmara | علی رزم آرا
+saru-taqi | سارو تقی
+al-rashid-billah | راشد باللہ
+ahmed-abdallah | احمد عبد اللہ
