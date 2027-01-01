@@ -524,7 +524,10 @@ Ibn Rushd | A Maliki scholar. | Averroes |  | عالم مالكي.
 prompt: Name a Hanafi scholar
 ar: اذكر عالمًا حنفيًّا
 difficulty: hard
-source: Scholars of the Hanafi school; al-Laknawi, al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya (Cairo, 1324 AH; OpenITI text of Shamela 132617); al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017; shamela.ws/book/30081). Levels: Wikipedia's List of Hanafis = 3, al-Zirikli's al-A'lam = 4, otherwise 5. Level 6 is only for a scholar with no death year and no works who was found in at most two biographical dictionaries.
+# How the levels were set (not shown to players): on Wikipedia's List of Hanafis = 3, in al-Zirikli's al-A'lam = 4, otherwise 5.
+# Level 6 is only for a scholar with no death year and no works who was found in at most two biographical dictionaries.
+# An owner's own choice comes first: Zahid al-Kawthari is 2.
+source: al-Laknawi, al-Fawa'id al-Bahiyya fi Tarajim al-Hanafiyya (Cairo, 1324 AH; OpenITI text of Shamela 132617); al-Kafawi, Kata'ib A'lam al-Akhyar (Istanbul: Maktabat al-Irshad, 2017; shamela.ws/book/30081).
 stopwords: imam, shaykh, sheikh, shaikh, allamah, hafiz, maulana, mawlana, qadi, al-imam, الإمام, الشيخ, شيخ, العلامة, hanafi, al-hanafi, allama, hazrat, hadrat
 answers:
 level: 1
@@ -535,6 +538,7 @@ level: 2
 Al-Tahawi | الطحاوي | Tahawi
 Ibn 'Abidin | ابن عابدين | Ibn Abidin
 Al-Marghinani | المرغيناني | Marghinani
+Zahid al-Kawthari | زاهد الكوثري | Al-Kawthari; Muhammad Zahid al-Kawthari; الكوثري; محمد زاهد الكوثري
 'Abd al-Ghani al-Maydani | عبد الغني الميداني | Al-Maydani; Al-Ghunaymi al-Maydani | Author of al-Lubab fi Sharh al-Kitab (d. 1298) | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 Sadid al-Din al-Kashghari | سديد الدين الكاشغري |  | Author of Munyat al-Musalli (d. 705) | Ibn Qutlubugha, Taj al-Tarajim; al-Laknawi, al-Fawa'id al-Bahiyyah; Hajji Khalifah, Kashf al-Zunun. Years are the authors' death years AH.
 level: 3
@@ -736,7 +740,6 @@ Mulla Jiwan | ملا جيون |  | Author of Nur al-Anwar (d. 1130) | 'Abd al-Ha
 Qasim ibn Qutlubugha | قاسم بن قطلوبغا |  | Author of al-Tashih wa al-Tarjih (d. 879) | al-Maktaba al-Shamela, Hanafi fiqh (shamela.ws/category/14)
 Shihab al-Din al-Shilbi | شهاب الدين الشلبي |  | Author of Hashiyat al-Shilbi on Tabyin al-Haqa'iq (d. 1021) | Turath library, Hanafi fiqh (turath.io/category/14)
 level: 5
-Zahid al-Kawthari | زاهد الكوثري | Al-Kawthari; Muhammad Zahid al-Kawthari; الكوثري; محمد زاهد الكوثري
 Al-Dabusi | الدبوسي
 Fakhr al-Islam al-Bazdawi | البزدوي | Al-Bazdawi
 Abu al-Layth al-Samarqandi | أبو الليث السمرقندي
@@ -1636,6 +1639,7 @@ Shibli Nu'mani | شبلي النعماني | Shibli Nomani | Author of Sirat al-
 Israr Ahmad | إسرار أحمد | Dr Israr Ahmed | (d. 2010)
 Muhammad Ilyas Kandhlawi | محمد إلياس الكاندهلوي | Maulana Ilyas | Founder of Tablighi Jamaat (d. 1944)
 Safi al-Rahman Mubarakpuri | صفي الرحمن المباركفوري | Safiur Rahman Mubarakpuri | Author of al-Rahiq al-Makhtum (d. 2006)
+Muhammad Zahid al-Kawthari | محمد زاهد الكوثري | Kawthari; Zahid al-Kawthari; الكوثري; زاهد الكوثري | (d. 1952)
 'Ashiq Ilahi Bulandshahri | عاشق إلهي البرني |  | Author of al-Tashil al-Daruri li-Masa'il al-Quduri (d. 1422 AH) | Turath library, Hanafi fiqh (turath.io/category/14)
 'Abd al-Rahman al-Jaziri | عبد الرحمن الجزيري |  | Author of al-Fiqh 'ala al-Madhahib al-Arba'ah (d. 1360 AH) | Hajji Khalifah, Kashf al-Zunun; the standard histories of each school. Years are the authors' death years AH.
 Muhammad 'Abd al-'Azim al-Zurqani | محمد عبد العظيم الزرقاني |  | Author of Manahil al-'Irfan (d. 1367 AH) | Check in: al-Maktaba al-Shamela, category علوم القرآن
@@ -1718,7 +1722,6 @@ Sana'ullah Amritsari | ثناء الله الأمرتسري |  | (d. 1948)
 Sa'id Hawwa | سعيد حوى |  | Author of al-Asas fi al-Tafsir (d. 1409 AH) | al-Maktaba al-Shamela, tafsir (shamela.ws/category/3)
 Tahir al-Jaza'iri | طاهر الجزائري |  | Author of Tawjih al-Nazar (d. 1338 AH) | OpenITI 1338TahirJazairiDimashqi.TawjihNazar
 level: 5
-Muhammad Zahid al-Kawthari | محمد زاهد الكوثري | Kawthari; Zahid al-Kawthari; الكوثري; زاهد الكوثري | (d. 1952)
 Mustafa Sabri | مصطفى صبري | Mustafa Sabri Efendi | The last Ottoman Shaykh al-Islam (d. 1954)
 Muhammad al-Bashir al-Ibrahimi | محمد البشير الإبراهيمي | Al-Ibrahimi | (d. 1965)
 Muqbil ibn Hadi al-Wadi'i | مقبل بن هادي الوادعي | Muqbil | Yemeni hadith scholar (d. 2001)

@@ -5575,7 +5575,8 @@ Al-Shams al-Bazighah | الشمس البازغة | Shams al-Bazigha | Philosophy
 prompt: Name a book by al-Bayhaqi or by al-Khatib al-Baghdadi, the two great Shafi'i hadith masters of the fifth century AH
 ar: اذكر كتابًا للبيهقي أو للخطيب البغدادي
 difficulty: hard
-source: The Shamela author pages of al-Bayhaqi (shamela.ws/author/74, d. 458 AH) and al-Khatib al-Baghdadi (shamela.ws/author/246, d. 463 AH), read 25 December 2026 through a summarising tool; each answer names its book page there.
+# For reviewers: the author pages were read through a summarising tool, so open the page before confirming a book.
+source: The Shamela author pages of al-Bayhaqi (shamela.ws/author/74, d. 458 AH) and al-Khatib al-Baghdadi (shamela.ws/author/246, d. 463 AH), read 25 December 2026; each answer names its book page there.
 note: The note says whose book it is. Several editions of one book count once.
 stopwords: kitab, book, the, of, al, fi, li, كتاب, للبيهقي, للخطيب, البغدادي
 answers:

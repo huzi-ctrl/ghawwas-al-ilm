@@ -4772,7 +4772,9 @@ Al-Jabiyah | الجابية | Jabiya
 prompt: Name a gate, dome, minaret, prayer hall or other landmark of al-Masjid al-Aqsa in Jerusalem (the whole sanctuary, not only the Qibli mosque)
 ar: اذكر بابًا أو قبة أو مئذنة أو مصلى أو معلمًا من معالم المسجد الأقصى المبارك (الحرم كله، لا الجامع القبلي وحده)
 difficulty: medium
-source: Wikipedia, Al-Aqsa and Minarets of Al-Aqsa (read 25 December 2026, partly through a summarising tool); Check in: Mujir al-Din al-'Ulaymi, al-Uns al-Jalil bi-Tarikh al-Quds wa al-Khalil, and the Jerusalem Islamic Waqf.
+# For reviewers: the answers whose source is "Wikipedia, Al-Aqsa" were read through a summarising tool, so open the page before confirming one,
+# except Dome of the Prophet, Sabil Qaytbay, Islamic Museum, Bab al-Rahmah Cemetery, Sabil Qasim Pasha, The Women's Mosque and Pool of Raranj.
+source: Wikipedia, Al-Aqsa and Minarets of Al-Aqsa (read 25 December 2026); Check in: Mujir al-Din al-'Ulaymi, al-Uns al-Jalil bi-Tarikh al-Quds wa al-Khalil, and the Jerusalem Islamic Waqf.
 note: In Arabic or English. The gates of the sanctuary count, open or sealed; the gates of the Old City walls do not.
 stopwords: the, of, al, masjid, aqsa, al-aqsa, bab, gate, المسجد, الأقصى, باب
 answers:
@@ -4782,41 +4784,41 @@ Qibli Mosque | الجامع القبلي | Al-Jami' al-Qibli; Qibli; Al-Jami' al
 level: 2
 Dome of the Chain | قبة السلسلة | Qubbat al-Silsilah | Beside the Dome of the Rock, to its east
 Marwani Prayer Hall | المصلى المرواني | Al-Musalla al-Marwani; Marwani; Solomon's Stables | Under the south-east corner; opened for prayer in 1996
-Bab al-Asbat | باب الأسباط | Gate of the Tribes; Asbat | In the north-east corner | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Maghariba | باب المغاربة | Moroccan Gate; Maghrebi Gate; Bab al-Magharbeh; Maghariba | In the western wall, south of the others | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Rahmah | باب الرحمة | Golden Gate; Gate of Mercy; Bab al-Dhahabi | In the eastern wall, sealed; its prayer hall reopened in 2019 | Wikipedia, Al-Aqsa (through a summarising tool)
+Bab al-Asbat | باب الأسباط | Gate of the Tribes; Asbat | In the north-east corner | Wikipedia, Al-Aqsa
+Bab al-Maghariba | باب المغاربة | Moroccan Gate; Maghrebi Gate; Bab al-Magharbeh; Maghariba | In the western wall, south of the others | Wikipedia, Al-Aqsa
+Bab al-Rahmah | باب الرحمة | Golden Gate; Gate of Mercy; Bab al-Dhahabi | In the eastern wall, sealed; its prayer hall reopened in 2019 | Wikipedia, Al-Aqsa
 Bab al-Silsilah | باب السلسلة | Silsilah; Silsila | In the western wall | Wikipedia, Minarets of Al-Aqsa
-Dome of the Ascension | قبة المعراج | Qubbat al-Mi'raj; Dome of the Miraj | The present building dated 1200–1201 | Wikipedia, Al-Aqsa (through a summarising tool)
+Dome of the Ascension | قبة المعراج | Qubbat al-Mi'raj; Dome of the Miraj | The present building dated 1200–1201 | Wikipedia, Al-Aqsa
 The minbar of Salah al-Din | منبر صلاح الدين | Minbar of Nur al-Din; Saladin's minbar; Nur al-Din's minbar | Made for Nur al-Din, set up by Salah al-Din in 1187; burnt in 1969 and replaced in 2007
 level: 3
-Bab Huttah | باب حطة | Gate of Remission; Huttah; Hitta | In the northern wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-'Atm | باب العتم | Bab Faysal; Bab al-Atim; Atm | In the northern wall | Wikipedia, Al-Aqsa (through a summarising tool)
+Bab Huttah | باب حطة | Gate of Remission; Huttah; Hitta | In the northern wall | Wikipedia, Al-Aqsa
+Bab al-'Atm | باب العتم | Bab Faysal; Bab al-Atim; Atm | In the northern wall | Wikipedia, Al-Aqsa
 Bab al-Ghawanimah | باب الغوانمة | Ghawanima Gate; Ghawanimah | In the north-west corner | Wikipedia, Minarets of Al-Aqsa
-Bab al-Nazir | باب الناظر | Bab al-Majlis; Council Gate; Bab al-Nadhir; Nazir | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Hadid | باب الحديد | Iron Gate; Hadid | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Qattanin | باب القطانين | Cotton Merchants' Gate; Qattanin | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Mathara | باب المطهرة | Gate of Ablution; Bab al-Matarah; Mathara | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Salam | باب السلام | Bab al-Sakinah; Gate of Peace | Beside Bab al-Silsilah | Wikipedia, Al-Aqsa (through a summarising tool)
+Bab al-Nazir | باب الناظر | Bab al-Majlis; Council Gate; Bab al-Nadhir; Nazir | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Hadid | باب الحديد | Iron Gate; Hadid | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Qattanin | باب القطانين | Cotton Merchants' Gate; Qattanin | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Mathara | باب المطهرة | Gate of Ablution; Bab al-Matarah; Mathara | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Salam | باب السلام | Bab al-Sakinah; Gate of Peace | Beside Bab al-Silsilah | Wikipedia, Al-Aqsa
 Ghawanima Minaret | مئذنة الغوانمة | Al-Ghawanimah minaret | About 1298, under Sultan Lajin; the tallest on the sanctuary | Wikipedia, Minarets of Al-Aqsa
 Bab al-Silsilah Minaret | مئذنة باب السلسلة | Chain Gate Minaret; Mahkamah Minaret | 1329, by the governor Tankiz | Wikipedia, Minarets of Al-Aqsa
 Fakhriyya Minaret | المئذنة الفخرية | Al-Fakhriyyah minaret; Fakhriyya | In the south-west corner; rebuilt in 1920 | Wikipedia, Minarets of Al-Aqsa
 Bab al-Asbat Minaret | مئذنة باب الأسباط | Minaret of the Tribes' Gate | 1367 | Wikipedia, Minarets of Al-Aqsa
 Dome of the Prophet | قبة النبي | Qubbat al-Nabi | Ottoman, 1538 or 1539 | Wikipedia, Al-Aqsa
 Sabil Qaytbay | سبيل قايتباي | Fountain of Qaytbay; Qaytbay fountain | 1480s, for the Mamluk sultan Qaytbay | Wikipedia, Al-Aqsa
-Al-Kas | الكأس | The Cup; Ablution fountain | The ablution fountain between the Qibli mosque and the Dome of the Rock | Wikipedia, Al-Aqsa (through a summarising tool)
+Al-Kas | الكأس | The Cup; Ablution fountain | The ablution fountain between the Qibli mosque and the Dome of the Rock | Wikipedia, Al-Aqsa
 Islamic Museum | المتحف الإسلامي | Islamic Museum of al-Aqsa | In the south-west, in a former Templar hall | Wikipedia, Al-Aqsa
 Bab al-Rahmah Cemetery | مقبرة باب الرحمة | Rahmah cemetery | Along the outside of the eastern wall | Wikipedia, Al-Aqsa
 Well of Souls | مغارة الأرواح | Bir al-Arwah; Magharat al-Arwah; The cave under the Rock | The cave beneath the Rock
 Old Aqsa | الأقصى القديم | Al-Aqsa al-Qadim | The vaults under the Qibli hall
 level: 4
-Al-Mawazin | الموازين | Mawazin; Qanatir; The arcades; The scales | The arched gateways at the tops of the stairs to the platform of the Dome of the Rock | Wikipedia, Al-Aqsa (through a summarising tool)
+Al-Mawazin | الموازين | Mawazin; Qanatir; The arcades; The scales | The arched gateways at the tops of the stairs to the platform of the Dome of the Rock | Wikipedia, Al-Aqsa
 Madrasa al-Ashrafiyya | المدرسة الأشرفية | Ashrafiyyah; Ashrafiya | Built by Sultan Qaytbay, about 1480–1482 | Wikipedia, Al-Aqsa; Minarets of Al-Aqsa
 Madrasa al-Tankiziyya | المدرسة التنكزية | Tankiziyyah; Tankiziya | Built by Tankiz beside Bab al-Silsilah; a court under the Ottomans | Wikipedia, Minarets of Al-Aqsa
-Dome of the Spirits | قبة الأرواح | Qubbat al-Arwah; Kubbat al-Ruh | Sixteenth century | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of Yusuf | قبة يوسف | Qubbat Yusuf | Its inscription is dated 587 AH (1191) with Salah al-Din's name | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of al-Khalili | قبة الخليلي | Qubbat al-Khalili | Early eighteenth century | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of Literature | القبة النحوية | Al-Qubbah al-Nahwiyyah; Nahwiyya; Dome of grammar | 1208 | Wikipedia, Al-Aqsa (through a summarising tool)
-Mosque of 'Umar | مصلى عمر | Musalla 'Umar; Mihrab 'Umar | Within the Qibli mosque | Wikipedia, Al-Aqsa (through a summarising tool)
+Dome of the Spirits | قبة الأرواح | Qubbat al-Arwah; Kubbat al-Ruh | Sixteenth century | Wikipedia, Al-Aqsa
+Dome of Yusuf | قبة يوسف | Qubbat Yusuf | Its inscription is dated 587 AH (1191) with Salah al-Din's name | Wikipedia, Al-Aqsa
+Dome of al-Khalili | قبة الخليلي | Qubbat al-Khalili | Early eighteenth century | Wikipedia, Al-Aqsa
+Dome of Literature | القبة النحوية | Al-Qubbah al-Nahwiyyah; Nahwiyya; Dome of grammar | 1208 | Wikipedia, Al-Aqsa
+Mosque of 'Umar | مصلى عمر | Musalla 'Umar; Mihrab 'Umar | Within the Qibli mosque | Wikipedia, Al-Aqsa
 Sabil Qasim Pasha | سبيل قاسم باشا | Fountain of Qasim Pasha | 1527 | Wikipedia, Al-Aqsa
 Al-Buraq Wall | حائط البراق | Buraq Wall; Western Wall; Wailing Wall | Part of the sanctuary's western wall, where the Buraq is said to have been tied | Check in: Wikipedia, Al-Aqsa; Mujir al-Din, al-Uns al-Jalil
 ? Bab al-Tawbah | باب التوبة | Gate of Repentance; Tawbah | The second opening of the sealed Golden Gate, beside Bab al-Rahmah; check its name in a local source | Check in: Mujir al-Din, al-Uns al-Jalil
@@ -4828,9 +4830,9 @@ Bab al-Jana'iz | باب الجنائز | Gate of the Funerals | A sealed eastern
 Mihrab of Zakariyya | محراب زكريا |  | In the Qibli hall
 Al-Aqsa Library | مكتبة المسجد الأقصى |  | In the sanctuary
 level: 5
-Madrasa al-'Uthmaniyya | المدرسة العثمانية | Uthmaniyyah | 1437 | Wikipedia, Al-Aqsa (through a summarising tool)
-Madrasa al-Malikiyya | المدرسة الملكية | Malikiyyah | 1340 | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of Yusuf Agha | قبة يوسف آغا | Qubbat Yusuf Agha | 1681; today the ticket office | Wikipedia, Al-Aqsa (through a summarising tool)
+Madrasa al-'Uthmaniyya | المدرسة العثمانية | Uthmaniyyah | 1437 | Wikipedia, Al-Aqsa
+Madrasa al-Malikiyya | المدرسة الملكية | Malikiyyah | 1340 | Wikipedia, Al-Aqsa
+Dome of Yusuf Agha | قبة يوسف آغا | Qubbat Yusuf Agha | 1681; today the ticket office | Wikipedia, Al-Aqsa
 The Women's Mosque | جامع النساء | Jami' al-Nisa' | The western annex of the Qibli mosque | Wikipedia, Al-Aqsa
 Pool of Raranj | بركة الرارنج | Birkat al-Raranj | Restored under the Ottomans | Wikipedia, Al-Aqsa
 Madrasa al-Arghuniyya | المدرسة الأرغونية | Arghuniyya | Mamluk, by Bab al-Hadid
@@ -4842,7 +4844,7 @@ Dawadariyya | المدرسة الدوادارية | Khanqah al-Dawadariyya | By 
 Sabil al-Shaykh Budayr | سبيل الشيخ بدير | Sabil Budayr | Ottoman fountain near Bab al-Nazir
 Sabil Sha'lan | سبيل شعلان |  | At the steps near Bab al-Nazir
 level: 6
-Madrasa al-Is'ardiyya | المدرسة الإسعردية | Is'ardiyyah; Isardiyya | Before 1345 | Wikipedia, Al-Aqsa (through a summarising tool)
+Madrasa al-Is'ardiyya | المدرسة الإسعردية | Is'ardiyyah; Isardiyya | Before 1345 | Wikipedia, Al-Aqsa
 Al-Buraq Mosque | مسجد البراق | Masjid al-Buraq | Inside the western wall, near Bab al-Maghariba | Check in: Mujir al-Din, al-Uns al-Jalil; the Jerusalem Islamic Waqf
 Mihrab of Dawud | محراب داود |  | In the southern wall
 near:
