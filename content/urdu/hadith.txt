@@ -426,7 +426,7 @@ muttaham-bil-kadhib | متہم بالکذب | جس پر جھوٹ کی تہمت �
 laysa-bil-qawi | لیس بالقوی | قوی نہیں
 majhul-al-hal | مجہول الحال
 maqbul | مقبول
-salih-al-hadith | صالح الحدیث | صالح; حضرت صالحؑ
+salih-al-hadith | صالح الحدیث | صالح
 amir-al-mu-minin-fil-hadith | امیر المومنین فی الحدیث
 mahalluhu-al-sidq | محلہ الصدق
 shaykh | شیخ
@@ -1137,7 +1137,7 @@ ibnmajah-book-35 | خوابوں کی تعبیر | خواب
 ibnmajah-book-11 | کفارے | کفارات; کفارہ
 ibnmajah-book-18 | لقطہ | گری پڑی چیز
 ibnmajah-book-28 | شکار
-ibnmajah-book-16 | رہن | گروی; ہوم لون
+ibnmajah-book-16 | رہن | گروی
 ibnmajah-book-17 | شفعہ | حق شفعہ
 
 === hadith-bukhari-teachers
@@ -1659,7 +1659,7 @@ turban | عمامہ | پگڑی
 sandals | جوتے | جوتا
 bed | بستر | بچھونا
 pulpit | منبر
-cup | پیالی | جام; شیشہ
+cup | پیالی | جام
 bow | کمان
 arrow | تیر
 shield | ڈھال
@@ -1689,7 +1689,7 @@ scales | ترازو
 dinar | دینار
 dirham | درہم | چاندی کا سکہ
 curtain | پردہ
-headscarf | اوڑھنی | دوپٹہ; جلباب
+headscarf | اوڑھنی | دوپٹہ
 needle | سوئی
 axe | کلہاڑی
 bell | گھنٹی
@@ -1708,7 +1708,7 @@ dining-cloth | دسترخوان
 millstone | چکی
 mudd-measure | مد
 sa-measure | صاع
-gourd-vessel | کدو کا برتن | تونبا; تارکول لگا برتن
+gourd-vessel | کدو کا برتن | تونبا
 velvet-cloth | مخملی چادر
 cupping-tool | سینگی | پچھنے کا آلہ
 straw-prayer-mat | چھوٹی چٹائی | خمرہ
@@ -1838,7 +1838,7 @@ the-euphrates | دریائے فرات | فرات
 the-nile | دریائے نیل | نیل
 bahrain | بحرین
 najran | نجران
-al-hawd | حوض | حوضِ کوثر; کوثر; طشت
+al-hawd | حوض | حوضِ کوثر; کوثر
 the-sirat | پل صراط | صراط
 sidrat-al-muntaha | سدرۃ المنتہیٰ | بیری
 al-abwa | ابواء
@@ -1946,13 +1946,13 @@ gourd | کدو | لوکی
 swimming | تیراکی | تیرنا
 shaving-body-hair | زیرِ ناف بال صاف کرنا
 worms | کیڑے | پیٹ کے کیڑے
-depression-and-grief | غم اور پریشانی | فکر و غم; غم; بے صبری
+depression-and-grief | غم اور پریشانی | فکر و غم; غم
 pleurisy | ذات الجنب | پسلی کا درد
 tonsil-pain | گلے کا درد | حلق کی سوجن; عذرہ
 dropsy-or-belly-illness | پیٹ کی بیماری
 sheep-s-tail-fat-for-sciatica | عرق النساء کے لیے دنبے کی چکی
 smallpox-and-wounds-bandaged | زخم پر پٹی باندھنا | زخم کی پٹی; پٹی; جبیرہ
-ajwah-against-poison | زہر کے لیے عجوہ کھجور | زہر آلود بکری
+ajwah-against-poison | زہر کے لیے عجوہ کھجور
 leucoderma | برص | پھلبہری
 baldness | گنج | گنجا پن
 blindness | اندھا پن | نابینائی; اندھا
@@ -2416,10 +2416,12 @@ muharram | محرم
 dhu-al-hijjah | ذوالحجہ | ذی الحجہ
 morning-and-evening | صبح و شام | صبح; شام
 sha-ban | شعبان
+shawwal | شوال
+rabi-al-awwal | ربیع الاول
 the-white-days | ایامِ بیض
 the-first-ten-days-of-dhu-al-hijjah | ذوالحجہ کے پہلے دس دن | عشرۂ ذوالحجہ
 the-last-ten-nights | آخری دس راتیں | آخری عشرہ
-six-days-of-shawwal | شوال کے چھ روزے | شوال
+six-days-of-shawwal | شوال کے چھ روزے
 the-days-of-tashriq | ایام تشریق | تشریق
 the-day-of-sacrifice | یوم النحر | قربانی کا دن
 the-hour-on-friday | جمعہ کی قبولیت کی گھڑی
@@ -2452,7 +2454,7 @@ the-week-after-birth | ساتواں دن | پیدائش کا ساتواں دن
 the-hundredth-year | صدی کا آغاز | ہر سو سال
 half-of-sha-ban | پندرہ شعبان | شبِ برات
 a-day-like-a-year | ایک سال جیسا دن
-mid-morning-when-camels-calves-feel-the-heat | چاشت کا وقت جب اونٹنی کے بچوں کے پاؤں جلیں | پاؤں; اوابین
+mid-morning-when-camels-calves-feel-the-heat | چاشت کا وقت جب اونٹنی کے بچوں کے پاؤں جلیں | اوابین
 the-twilight | شفق
 day-of-doubt | شک کا دن | یومِ شک
 four-months-and-ten-days | چار مہینے اور دس دن | سوگ
@@ -2473,7 +2475,7 @@ nayruz-and-mihrajan | جاہلیت میں کھیل کود کے دو دن | نو�
 the-year-of-the-elephant | عام الفیل
 before-sunset | سورج ڈوبنے سے پہلے
 after-fajr-till-sunrise | فجر کے بعد سورج نکلنے تک
-jumada | جمادیٰ
+jumada | جمادیٰ | جمادی الاولیٰ; جمادی الاول; جمادی الثانی; جمادی الاخریٰ
 the-odd-nights | طاق راتیں
 the-year-of-the-farewell-hajj | حجۃ الوداع کا سال
 the-day-of-aqabah | عقبہ کی رات
@@ -2507,7 +2509,7 @@ nails | ناخن
 armpit | بغل
 forehead | پیشانی | ماتھا
 shoulder | کندھا
-heel | ایڑی | ٹخنہ
+heel | ایڑی
 elbow | کہنی
 chest | سینہ | چھاتی
 arm | بازو
@@ -2543,7 +2545,7 @@ nostrils | نتھنے
 jaw | جبڑا
 collarbone | ہنسلی | ہنسلی کی ہڈی
 toes | پاؤں کی انگلیاں | پاؤں کی انگلیوں کا خلال
-shin | پنڈلی | بچھڑا
+shin | پنڈلی
 waist | کمر | کوکھ; پہلو
 back-of-the-neck | گدی
 veins | رگیں | رگ
@@ -2767,7 +2769,7 @@ siwak | مسواک
 shoes | جوتے | جوتا
 ring | انگوٹھی
 bed | بستر | بچھونا
-lamp | چراغ | نور
+lamp | چراغ
 perfume | خوشبو | عطر
 sword | تلوار
 turban | عمامہ | پگڑی
@@ -2781,7 +2783,7 @@ pillow | تکیہ
 blanket | لحاف | کمبل
 silk | ریشم
 gold | سونا | زر
-cup | پیالہ | شیشہ; پانی پینے کا پیالہ
+cup | پیالہ | پانی پینے کا پیالہ
 plate | پلیٹ | رکابی
 cooking-pot | ہانڈی | دیگچی; دیگ
 door | دروازہ
@@ -2838,7 +2840,7 @@ burnous | برنس | ٹوپی والا لبادہ
 reins | لگام | مہار
 nose-ring | نکیل | نتھ
 dried-gourd | کدو کا برتن | تونبا
-sa-measure | صاع | مد
+sa-measure | صاع
 toothpick | خلال
 palm-fibre-stuffing | کھجور کی چھال
 hasir-wall-screen | چٹائی کا حجرہ | چٹائی کی اوٹ
@@ -2861,7 +2863,7 @@ prompt: کوئی ایسا موقع یا کام بتائیں جس کے لیے ن�
 stopwords: آداب
 answers:
 eating | کھانا کھانا | کھانا; دائیں ہاتھ سے کھانا
-drinking | پینا | شراب نوشی; شراب پینا
+drinking | پینا
 greeting | سلام کرنا | سلام
 sleeping | سونا | نیند
 entering-the-toilet | بیت الخلا میں جاتے وقت | بیت الخلا
@@ -2882,7 +2884,7 @@ anger | غصے کے وقت | غصہ; غصہ پی جانا
 shaking-hands | مصافحہ | ہاتھ ملانا
 making-du-a | دعا کرنا | دعا
 walking | چلنا
-sitting-in-a-gathering | مجلس میں بیٹھنا | قعدہ
+sitting-in-a-gathering | مجلس میں بیٹھنا
 giving-gifts | تحفہ دینا | ہدیہ دینا; تحفے
 joking | مذاق کرنا | مزاح
 laughing | ہنسنا | مسکرانا; ہنسی
@@ -3333,7 +3335,7 @@ the-full-moon | چودھویں کا چاند | پورا چاند; چاند; بد
 fire | آگ | آگ اور پروانے; پروانے; پتنگے
 the-last-brick | آخری اینٹ | عمارت کی خالی جگہ; ایک اینٹ کی جگہ
 hot-coals | انگارہ | انگارے پکڑنا; جلتا کوئلہ
-citron | نارنگی | ترنج; اترج; سنگترہ
+citron | ترنج | اترج
 a-date | کھجور کا پھل | چھوہارا
 basil | ریحان | نازبو; تلسی
 a-tethered-camel | بندھا ہوا اونٹ | اونٹ; رسی سے بندھے اونٹ
@@ -3724,6 +3726,16 @@ qudsi-28 | میرے بندے نے اپنی جان لینے میں جلدی کی:
 qudsi-22 | تم میں سے کوئی اپنے آپ کو حقیر نہ سمجھے | لا یحقر احدکم نفسہ
 qudsi-7 | میرے اس بندے کو دیکھو: پہاڑ پر اذان دینے والا چرواہا | پہاڑ پر اذان دینے والا چرواہا
 qudsi-26 | میرے دوستوں میں سب سے زیادہ قابل رشک وہ مومن ہے جس کا سامان تھوڑا ہو | اغبط اولیائی
+they-are-five-prayers-and-fifty-in-reward-my-word-does-not-change | یہ پانچ نمازیں ہیں اور ثواب میں پچاس، میری بات نہیں بدلتی | پچاس نمازیں پانچ ہو گئیں; پچاس نمازیں
+i-am-the-king-where-are-the-kings-of-the-earth | میں بادشاہ ہوں، زمین کے بادشاہ کہاں ہیں؟ | میں بادشاہ ہوں; زمین کے بادشاہ کہاں ہیں
+who-does-more-wrong-than-one-who-tries-to-create-like-my-creation | اس سے بڑا ظالم کون جو میری تخلیق جیسا بنانے چلے؟ | ایک چیونٹی ہی بنا کر دکھائیں; ایک دانہ بنا کر دکھائیں
+bring-out-of-the-fire-whoever-has-a-mustard-seed-s-weight-of-faith | جس کے دل میں رائی کے دانے برابر ایمان ہو اسے آگ سے نکال لو | رائی کے دانے برابر ایمان; رائی کا دانہ
+if-i-take-his-two-beloved-eyes-and-he-is-patient-i-give-him-paradise-for-them | جب میں بندے کی دو پیاری آنکھیں لے لوں اور وہ صبر کرے تو بدلے میں جنت دوں گا | آنکھیں چلی جائیں اور صبر کرے; نابینا کا صبر
+how-did-you-leave-my-servants | تم نے میرے بندوں کو کس حال میں چھوڑا؟ | رات اور دن کے فرشتے; ہم نے انھیں نماز پڑھتے چھوڑا
+we-shall-please-you-concerning-your-ummah | ہم تمھیں تمھاری امت کے بارے میں راضی کریں گے | امت کے بارے میں راضی کرنا; میری امت میری امت
+i-created-my-servants-upright | میں نے اپنے بندوں کو حنیف پیدا کیا | حنفاء; بندوں کو سیدھے دین پر پیدا کیا
+adam-bring-out-the-people-of-the-fire-999-of-every-thousand | اے آدم، آگ والوں کو نکالو، ہر ہزار میں سے نو سو ننانوے | ہزار میں سے نو سو ننانوے
+i-will-keep-ties-with-whoever-keeps-ties-with-you | جو تجھے جوڑے گا میں اسے جوڑوں گا (رحم سے فرمایا) | صلہ رحمی; رشتہ داری; رحم
 
 === hadith-riyad-chapters
 prompt: امام نووی کی «ریاض الصالحین» کا کوئی باب بتائیں
@@ -3812,3 +3824,225 @@ spitting-in-the-mosque | مسجد میں تھوکنا
 when-backbiting-is-allowed | غیبت کب جائز ہے
 hair-extensions-and-tattoos | بالوں میں جوڑ اور گودنا
 imitating-shaytan-and-the-unbelievers | شیطان اور کفار کی مشابہت
+
+=== hadith-angels
+prompt: حدیث میں آنے والے کسی فرشتے کا نام، یا کوئی ایسا کام بتائیں جو حدیث کے مطابق فرشتے کرتے ہیں (جیسے شہید پر اپنے پروں سے سایہ کرنا)
+answers:
+jibril | جبریلؑ | وحی لانا
+mika-il | میکائیلؑ
+israfil | اسرافیلؑ
+the-angel-of-death | ملک الموت | موت کا فرشتہ; عزرائیل; روح قبض کرنا
+writing-down-deeds | اعمال لکھنا | نیکیاں لکھنا; گناہ لکھنا; کراماً کاتبین
+munkar-and-nakir | منکر نکیر | منکر; نکیر; قبر میں سوال کرنا
+malik-keeper-of-hell | مالک | دوزخ کا داروغہ
+avoiding-a-house-with-a-dog | کتے والے گھر میں داخل نہ ہونا | کتا
+avoiding-a-house-with-pictures | تصویر والے گھر میں داخل نہ ہونا | تصویر
+saying-amin | آمین کہنا | آمین
+breathing-the-soul-into-the-unborn | ماں کے پیٹ میں روح پھونکنا | روح پھونکنا
+writing-a-person-s-provision-and-life-span | رزق اور عمر لکھنا | رزق لکھنا; تقدیر لکھنا
+lowering-wings-for-the-student-of-knowledge | طالبِ علم کے لیے پر بچھانا | پر بچھانا
+gathering-at-fajr-and-asr | فجر اور عصر میں جمع ہونا | رات اور دن کے فرشتے
+seeking-gatherings-of-dhikr | ذکر کی مجلسیں ڈھونڈنا | ذکر کی مجلس
+guarding-madinah-from-the-dajjal | دجال سے مدینہ کی حفاظت | مدینہ کا پہرہ
+writing-who-comes-early-to-jumu-ah | جمعہ کو پہلے آنے والوں کے نام لکھنا | مسجد کے دروازے پر کھڑے ہونا
+praying-for-one-who-stays-where-he-prayed | نماز کی جگہ بیٹھنے والے کے لیے دعا | مغفرت کی دعا کرنا
+entering-al-bayt-al-ma-mur | بیت المعمور میں داخل ہونا | بیت المعمور
+fighting-at-badr | بدر میں لڑنا | جنگ میں مدد کرنا
+coming-to-hear-the-qur-an | قرآن سننے کے لیے اترنا | قرآن سننا
+the-angel-of-the-mountains | پہاڑوں کا فرشتہ
+praying-for-one-who-visits-the-sick | بیمار کی عیادت کرنے والے کے لیے دعا
+praying-for-one-who-prays-for-his-absent-brother | غائب بھائی کے لیے دعا کرنے والے کو "تمہارے لیے بھی" کہنا
+praying-for-the-one-who-gives | خرچ کرنے والے کے لیے دعا | سخی کے لیے دعا
+being-hurt-by-the-smell-of-garlic | لہسن کی بو سے تکلیف پانا | بدبو سے تکلیف
+cursing-one-who-points-iron-at-his-brother | بھائی پر ہتھیار تاننے والے پر لعنت | ہتھیار تاننا
+announcing-whom-allah-loves | اللہ کے محبوب بندے کا اعلان کرنا
+keeping-away-from-a-caravan-with-a-bell | گھنٹی والے قافلے سے دور رہنا | گھنٹی
+pulling-hell-by-its-bridles | جہنم کو لگاموں سے کھینچنا | جہنم کو لانا
+carrying-the-throne | عرش اٹھانا | حاملینِ عرش
+showing-shyness-before-uthman | حضرت عثمانؓ سے حیا کرنا
+conveying-salam-to-the-prophet | نبی ﷺ تک سلام پہنچانا
+calling-from-the-gates-of-paradise | جنت کے دروازوں سے پکارنا | جنت کے داروغے
+spreading-wings-over-al-sham | شام پر پر پھیلانا
+being-seen-by-the-rooster | مرغ کو نظر آنا | مرغ کی اذان
+shaking-hands-with-those-who-always-remember | ہمیشہ ذکر کرنے والوں سے مصافحہ | مصافحہ کرنا
+opening-the-prophet-s-chest | نبی ﷺ کا سینہ چاک کرنا | شقِ صدر
+arguing-over-the-man-who-killed-a-hundred | سو آدمیوں کے قاتل پر جھگڑنا | رحمت اور عذاب کے فرشتے
+testing-the-leper-the-bald-and-the-blind | کوڑھی، گنجے اور اندھے کا امتحان
+waiting-for-a-man-on-the-road | راستے میں آدمی کا انتظار کرنا | اللہ کے لیے بھائی سے ملنے والا
+placing-his-mouth-on-the-reciter-s-mouth | رات کی نماز میں قاری کے منہ پر منہ رکھنا
+racing-to-write-one-phrase-of-praise | ایک حمد لکھنے کو تیس سے زائد فرشتوں کا دوڑنا
+beating-their-wings-when-allah-decrees-a-matter | اللہ کے فیصلے پر عاجزی سے پر مارنا | پر مارنا; چٹان پر زنجیر جیسی آواز
+cursing-one-who-refuses-her-husband-s-bed | شوہر کے بستر سے انکار کرنے والی پر لعنت | صبح تک لعنت کرنا
+prostrating-in-every-four-fingers-of-the-sky | آسمان کی ہر چار انگل جگہ پر سجدہ | آسمان میں سجدہ کرنا; آسمان کو بھر دینا
+praying-for-one-who-teaches-people-good | لوگوں کو بھلائی سکھانے والے کے لیے دعا | استاد کے لیے دعا; معلم کے لیے دعا
+bringing-white-silk-for-the-believer-s-soul | مومن کی روح کے لیے سفید ریشم لانا | سفید ریشم; مومن کی روح کا استقبال
+blessing-those-in-the-first-rows | پہلی صفوں والوں کے لیے رحمت کی دعا | پہلی صف; اگلی صفوں کے لیے دعا
+driving-the-clouds | بادلوں کو ہانکنا (رعد) | رعد; بادلوں کا فرشتہ; گرج
+completing-their-rows-before-allah | اپنے رب کے سامنے صفیں پوری کرنا | صفوں میں کھڑے ہونا; صف بنانا
+
+=== hadith-shaytan
+prompt: کوئی ایسا کام بتائیں جو حدیث کے مطابق شیطان کرتا ہے، یا کوئی ایسی چیز جو اسے دور کرتی ہے
+answers:
+whispering | وسوسہ ڈالنا | وسوسہ
+fleeing-from-the-adhan | اذان سے بھاگنا | اذان
+seeking-refuge-in-allah | اللہ کی پناہ مانگنا | اعوذ باللہ; تعوذ
+ayat-al-kursi | آیت الکرسی
+being-chained-in-ramadan | رمضان میں قید ہونا | رمضان
+eating-with-the-left-hand | بائیں ہاتھ سے کھانا | بایاں ہاتھ
+saying-bismillah | بسم اللہ کہنا | بسم اللہ
+reciting-surat-al-baqarah | سورۂ بقرہ پڑھنا | سورۂ بقرہ
+yawning | جمائی | جماہی
+bad-dreams | برے خواب | ڈراؤنا خواب
+tying-three-knots-on-the-sleeper | سونے والے پر تین گرہیں لگانا | تین گرہیں
+running-through-people-like-blood | انسان میں خون کی طرح دوڑنا | خون کی طرح دوڑنا
+anger | غصہ | غصہ دلانا
+distracting-people-in-prayer | نماز میں بھلانا | نماز میں دھیان ہٹانا
+causing-enmity-between-muslims | مسلمانوں میں لڑائی کرانا | پھوٹ ڈالنا
+separating-husband-and-wife | میاں بیوی میں جدائی ڈالنا | طلاق
+the-last-three-surahs | معوذات | سورۂ فلق اور ناس; معوذتین
+urinating-in-the-ear-of-one-who-sleeps-past-prayer | نماز سے سوتے رہنے والے کے کان میں پیشاب کرنا
+asking-who-created-your-lord | پوچھنا کہ تمہارے رب کو کس نے پیدا کیا
+dhikr-on-entering-the-home | گھر میں داخل ہوتے وقت ذکر | گھر میں رات گزارنا
+stealing-a-glance-from-the-prayer | نماز میں ادھر ادھر دیکھنا
+haste | جلد بازی
+poking-the-newborn | نومولود کو چھونا | نومولود کو کچوکا دینا
+la-ilaha-illa-allah-a-hundred-times | سو بار لا الہ الا اللہ | تہلیل
+fleeing-from-umar | حضرت عمرؓ سے بھاگنا | حضرت عمرؓ کا راستہ چھوڑنا
+the-bell | گھنٹی
+being-the-third-with-a-man-and-woman-alone | تنہائی میں مرد و عورت کے ساتھ تیسرا ہونا | خلوت
+taking-the-lone-sheep | جماعت چھوڑنے والے پر قابو پانا
+entering-through-the-gaps-in-the-rows | صفوں کی خالی جگہوں سے گھسنا
+placing-his-throne-on-water | پانی پر تخت بچھانا
+eating-the-morsel-that-falls | گرا ہوا لقمہ کھانا
+weeping-when-a-person-prostrates | سجدے پر رونا | سجدہ
+being-unable-to-look-like-the-prophet | نبی ﷺ کی شکل اختیار نہ کر سکنا
+being-seen-by-the-braying-donkey | گدھے کا رینکنا
+bringing-the-sun-up-between-his-horns | سورج کا شیطان کے سینگوں کے درمیان نکلنا | شیطان کے سینگ
+holding-children-in-at-nightfall | شام کو بچوں کو گھر میں رکھنا
+closing-doors-with-allah-s-name | اللہ کا نام لے کر دروازے بند کرنا
+du-a-before-intimacy | ہم بستری سے پہلے کی دعا
+spitting-lightly-to-the-left | بائیں طرف تھوکنا
+spending-the-night-in-the-nose | ناک میں رات گزارنا
+travelling-alone | اکیلے سفر کرنا | اکیلا سوار
+sitting-between-sun-and-shade | دھوپ اور چھاؤں کے درمیان بیٹھنا
+stealing-dates-from-the-zakat | صدقے کی کھجوریں چرانا | ابو ہریرہؓ کا چور
+coming-with-a-flame-to-the-prophet-in-prayer | نماز میں نبی ﷺ کے پاس شعلہ لانا
+appearing-as-suraqah | سراقہ کی شکل میں آنا | بدر سے بھاگنا
+khinzab | خنزب
+planting-his-flag-in-the-market | بازار میں جھنڈا گاڑنا | بازار
+tempting-a-hand-that-points-a-weapon | ہتھیار تاننے والے ہاتھ کو بہکانا | ہتھیار سے اشارہ کرنا; بھائی پر ہتھیار تاننا
+a-companion-for-every-person | ہر انسان کے ساتھ ایک قرین | قرین; ہر ایک کے ساتھ شیطان
+the-du-a-on-leaving-home | گھر سے نکلنے کی دعا | بسم اللہ توکلت علی اللہ
+sitting-on-the-paths-of-the-son-of-adam | ابن آدم کے راستوں پر بیٹھنا | اسلام کے راستے سے روکنا; راستے روکنا
+saying-if-only | «اگر» کہنا | کاش کہنا; لو کہنا; اگر میں ایسا کرتا
+swelling-when-one-says-may-shaytan-perish | «شیطان ہلاک ہو» کہنے پر پھول جانا | پھول کر گھر جتنا ہو جانا
+
+=== hadith-dajjal
+prompt: دجال، مہدی، نزولِ عیسیٰؑ یا یاجوج ماجوج کی احادیث میں آنے والی کسی شخصیت، جگہ، چیز یا واقعے کا نام بتائیں
+answers:
+one-eye | ایک آنکھ | کانا
+the-dajjal | دجال
+isa | حضرت عیسیٰؑ
+gog-and-magog | یاجوج ماجوج
+the-mahdi | امام مہدی | مہدی
+kafir-written-between-his-eyes | آنکھوں کے درمیان کافر لکھا ہونا | کافر
+surat-al-kahf | سورۂ کہف
+damascus | دمشق
+madinah | مدینہ
+makkah | مکہ
+his-paradise-and-fire | اس کی جنت اور دوزخ | اس کی آگ اور پانی
+breaking-the-cross | صلیب توڑنا | صلیب
+forty-days | چالیس دن
+the-angels-guarding-the-gates | پہرہ دینے والے فرشتے | فرشتے
+the-barrier | یاجوج ماجوج کی دیوار | دیوار
+the-white-minaret | سفید مینار | مینار
+the-gate-of-ludd | بابِ لد | لد
+a-day-like-a-year | ایک دن سال کے برابر
+killing-the-swine | خنزیر کو قتل کرنا
+ending-the-jizyah | جزیہ ختم کرنا | جزیہ
+the-young-man-he-kills-and-brings-back | وہ نوجوان جسے وہ مار کر زندہ کرے گا
+rain-and-crops-at-his-command | اس کے حکم پر بارش اور کھیتی | بارش
+khurasan | خراسان
+isfahan | اصفہان | اصفہان کے ستر ہزار یہودی
+tamim-al-dari | تمیم داریؓ
+constantinople | قسطنطنیہ | استنبول
+seeking-refuge-from-him-in-prayer | نماز میں اس کے فتنے سے پناہ مانگنا
+two-saffron-dyed-garments | زعفرانی رنگ کے دو کپڑے
+between-al-sham-and-iraq | شام اور عراق کے درمیان | عراق; شام
+peace-and-plenty-after-him | ان کے بعد امن اور برکت | مال کی کثرت
+the-jassasah | جساسہ
+ibn-sayyad | ابنِ صیاد
+lake-tiberias | بحیرۂ طبریہ | طبریہ
+mount-al-tur | کوہِ طور | طور
+the-worms-that-kill-gog-and-magog | یاجوج ماجوج کو مارنے والے کیڑے | کیڑے
+birds-with-necks-like-camels | اونٹوں جیسی گردنوں والے پرندے | پرندے
+banu-tamim | بنو تمیم
+three-tremors-of-madinah | مدینہ کے تین زلزلے | زلزلہ
+the-mahdi-s-name-like-the-prophet-s | مہدی کا نام نبی ﷺ کے نام جیسا ہونا | محمد بن عبد اللہ
+the-family-of-fatimah | اولادِ فاطمہؓ | فاطمہؓ
+gharqad | غرقد کا درخت | غرقد
+the-pleasant-wind | خوشگوار ہوا | ہوا
+the-palms-of-baysan | بیسان کی کھجوریں | بیسان
+the-spring-of-zughar | عینِ زغر | زغر
+fatimah-bint-qays | فاطمہ بنت قیسؓ
+al-nawwas-ibn-sam-an | نواس بن سمعانؓ
+treasures-that-follow-him-like-bees | شہد کی مکھیوں کی طرح پیچھے آنے والے خزانے | خزانے
+isa-praying-behind-the-imam-of-the-muslims | عیسیٰؑ کا مسلمانوں کے امام کے پیچھے نماز پڑھنا
+the-arrows-shot-at-the-sky | آسمان کی طرف تیر چلانا | تیر
+black-banners | کالے جھنڈے
+abd-al-uzza-ibn-qatan | عبد العزیٰ بن قطن
+fajj-al-rawha | فج الروحاء
+al-jurf | جرف
+
+=== hadith-dreams
+prompt: کوئی ایسی چیز یا شخص بتائیں جو قرآن یا حدیث میں کسی خواب میں دیکھا گیا ہو (جیسے وہ گیارہ ستارے جو یوسفؑ نے دیکھے)
+answers:
+eleven-stars | گیارہ ستارے | ستارے
+the-sun | سورج | سورج اور چاند
+the-moon | چاند
+seven-fat-cows | سات موٹی گائیں | سات دبلی گائیں; سات گائیں
+sacrificing-a-son | بیٹے کی قربانی | اسماعیلؑ کی قربانی; اسماعیل
+seven-ears-of-corn | سات بالیاں | سات سبز بالیاں; خوشے
+the-prophet | نبی ﷺ | حضرت محمد ﷺ; نبی ﷺ کی زیارت
+pressing-wine | شراب نچوڑنا | شراب; انگور نچوڑنا
+bread-eaten-by-birds | روٹی جسے پرندے کھا رہے تھے | روٹی; پرندے
+milk | دودھ | دودھ کا پیالہ
+entering-al-masjid-al-haram | مسجدِ حرام میں داخل ہونا | مکہ میں داخل ہونا; عمرہ
+the-words-of-the-adhan | اذان | اذان کے کلمات
+the-dajjal | دجال | کانا آدمی
+isa-ibn-maryam | حضرت عیسیٰ ابنِ مریمؑ | عیسیٰ
+the-ka-bah | کعبہ | طواف
+a-ishah | حضرت عائشہؓ | عائشہ
+two-gold-bangles | سونے کے دو کنگن | کنگن; سونا
+a-sword | تلوار | ٹوٹی تلوار
+a-palace-in-paradise | جنت میں محل | محل; عمرؓ کا محل
+the-keys-of-the-earth-s-treasures | زمین کے خزانوں کی کنجیاں | کنجیاں; خزانے
+cows-slaughtered | ذبح ہوتی گائیں
+a-land-of-palm-trees | کھجوروں والی زمین | کھجور کے درخت; مدینہ
+a-well-and-a-bucket | کنواں اور ڈول | کنواں; ڈول; پانی کھینچنا
+shirts | قمیصیں | قمیص; عمرؓ کی لمبی قمیص
+hellfire | جہنم کی آگ | جہنم; آگ
+two-angels | دو فرشتے | فرشتے
+laylat-al-qadr | شبِ قدر | لیلۃ القدر
+warriors-sailing-the-sea | سمندر میں سفر کرتے مجاہد | بحری جہاد; سمندر; ام حرام
+a-handhold-on-a-pillar | ستون پر کڑا | ستون; مضبوط کڑا; سبز باغ
+a-piece-of-silk-that-flew | اڑتا ہوا ریشم کا ٹکڑا | ریشم
+a-river-of-blood | خون کی نہر | خون
+a-head-being-crushed-with-a-rock | پتھر سے کچلا جاتا سر | پتھر
+a-cloud-dripping-honey-and-ghee | شہد اور گھی ٹپکاتا بادل | شہد; گھی; بادل
+a-rope-to-the-sky | آسمان تک رسی | رسی
+a-woman-making-wudu-by-a-palace | محل کے پاس وضو کرتی عورت | وضو
+waraqah-ibn-nawfal-in-white | سفید لباس میں ورقہ بن نوفل | ورقہ; سفید کپڑے
+a-rooster-pecking | چونچ مارتا مرغ | مرغ; مرغا
+prostrating-in-water-and-mud | پانی اور کیچڑ میں سجدہ | کیچڑ
+a-black-woman-leaving-madinah | مدینہ سے نکلتی سیاہ فام عورت | بکھرے بالوں والی عورت
+a-flowing-spring | بہتا چشمہ | چشمہ
+scales-from-the-sky | آسمان سے اترا ترازو | ترازو; میزان
+fetters | پاؤں کی بیڑی | بیڑیاں
+ibrahim-with-children-around-him | بچوں کے درمیان ابراہیمؑ | بچے; ابراہیم
+an-oven-of-fire | آگ کا تنور | تنور
+an-iron-hook | لوہے کا آنکڑا | آنکڑا
+city-of-gold-and-silver-bricks | سونے چاندی کی اینٹوں کا شہر | سونے چاندی کی اینٹیں
+ripe-dates-of-ibn-tab | ابنِ طاب کی تازہ کھجوریں | تازہ کھجوریں; رطب
+a-severed-head | کٹا ہوا سر | سر کٹنا
+a-man-selling-a-bell | ناقوس اٹھائے آدمی | ناقوس; گھنٹی

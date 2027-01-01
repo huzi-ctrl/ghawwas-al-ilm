@@ -199,6 +199,19 @@ describe("question bank integrity", () => {
     }
   });
 
+  it("shows players no working notes: how levels were set, or how a source was read", () => {
+    const working = /\bLevels:|summarising tool|verified by the owners/i;
+    const shown = QUESTION_BANK.questions.flatMap((q) => [
+      { at: q.id, text: q.source },
+      { at: q.id, text: q.note },
+      ...q.answers.flatMap((a) => [
+        { at: `${q.id}/${a.id}`, text: a.source },
+        { at: `${q.id}/${a.id}`, text: a.note },
+      ]),
+    ]);
+    expect(shown.filter(({ text }) => text && working.test(text)).map(({ at }) => at)).toEqual([]);
+  });
+
   it("gives every keyword group at least one word to match", () => {
     for (const q of QUESTIONS) {
       for (const item of [...q.answers, ...q.nearMisses]) {

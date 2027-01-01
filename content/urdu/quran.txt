@@ -40,6 +40,9 @@ beast-of-prey | درندہ
 lion | شیر
 trained-hunting-animals | سدھائے ہوئے شکاری جانور
 bahirah-sa-ibah-wasilah-and-ham | بحیرہ، سائبہ، وصیلہ اور حام
+game-animals | شکار کے جانور
+the-beast-of-the-earth | زمین سے نکلنے والا جانور (دابہ)
+sacrificial-animals | قربانی کے جانور (ہدی اور بُدن)
 near:
 Cat | بلی; بلیاں | بلی کا ذکر حدیث میں ہے (جیسے عورت اور بلی والی حدیث)، قرآن میں نہیں۔
 Ram | مینڈھا | قرآن 37:107 میں "بڑی قربانی" کا ذکر ہے، جانور کا نام نہیں۔
@@ -178,7 +181,7 @@ ya-qub-al-hadrami | یعقوب حضرمی
 khalaf-al-bazzar | خلف بزار
 al-bazzi | بزی
 qunbul | قنبل
-hisham-ibn-ammar | ہشام بن عمار | ہشام; ہشام بن عبد الملک
+hisham-ibn-ammar | ہشام بن عمار | ہشام
 ibn-dhakwan | ابن ذکوان
 khallad | خلاد
 abu-al-harith | ابو الحارث
@@ -269,33 +272,33 @@ prompt: تجوید یعنی قرآن پڑھنے کے فن کا کوئی قاعد
 answers:
 idgham | ادغام
 ikhfa | اخفاء | اخفا
-iqlab | اقلاب
+iqlab | اقلاب | قلب
 izhar | اظہار
 ghunnah | غنہ
 qalqalah | قلقلہ
 madd | مد
 tafkhim | تفخیم | پر پڑھنا
 tarqiq | ترقیق | باریک پڑھنا
-makharij | مخارج | مخارج حروف
-sifat-al-huruf | صفات حروف | صفات
-madd-tabi-i | مد طبعی | مد اصلی
-madd-muttasil | مد متصل
-madd-munfasil | مد منفصل
+makharij | مخارج | مخارج حروف; مخرج
+sifat-al-huruf | صفاتِ حروف | صفات
+madd-tabi-i | مد طبعی | مد اصلی; مد ذاتی
+madd-muttasil | مد متصل | مد واجب
+madd-munfasil | مد منفصل | مد جائز
 madd-lazim | مد لازم
-madd-arid-lil-sukun | مد عارض | مد عارض وقفی
+madd-arid-lil-sukun | مد عارض | مد عارض وقفی; مد وقفی
 madd-badal | مد بدل | بدل
 madd-silah | مد صلہ | صلہ
 madd-al-lin | مد لین | لین
 waqf | وقف | ٹھہرنا
 ibtida | ابتدا | ابتداء
 sakt | سکتہ | سکت
-lam-shamsiyyah | لام شمسی | شمسی
-lam-qamariyyah | لام قمری | قمری
-lahn | لحن | قراءت کی غلطی
-lahn-jaliyy | لحن جلی | کھلی غلطی
-idgham-shafawi | ادغام شفوی
-ikhfa-shafawi | اخفاء شفوی | اخفائے شفوی
-izhar-shafawi | اظہار شفوی
+lam-shamsiyyah | لام شمسی | شمسی; حروف شمسیہ
+lam-qamariyyah | لام قمری | قمری; حروف قمریہ
+lahn | لحن | قراءت کی غلطی; لحن خفی
+lahn-jaliyy | لحنِ جلی | کھلی غلطی
+idgham-shafawi | ادغامِ شفوی
+ikhfa-shafawi | اخفائے شفوی | اخفاء شفوی
+izhar-shafawi | اظہارِ شفوی
 imalah | امالہ
 ishmam | اشمام
 rawm | روم
@@ -310,9 +313,9 @@ tafashshi | تفشی
 istitalah | استطالت
 takrir | تکریر | تکرار
 tartil | ترتیل
-izhar-halqi | اظہارِ حلقی
+izhar-halqi | اظہارِ حلقی | اظہار حقیقی
 ikhfa-haqiqi | اخفائے حقیقی
-idgham-bi-ghunnah | ادغام مع الغنہ
+idgham-bi-ghunnah | ادغام مع الغنہ | ادغام بالغنہ
 idgham-bila-ghunnah | ادغام بلا غنہ
 nun-sakinah | نون ساکن
 mim-sakinah | میم ساکن
@@ -321,7 +324,7 @@ qalqalah-sughra | قلقلہ صغریٰ
 madd-iwad | مدِ عوض
 harakah | حرکت
 shiddah | شدت
-rakhawah | رخاوت
+rakhawah | رخاوت | رخوت
 infitah | انفتاح
 hadr | حدر
 tadwir | تدویر
@@ -330,7 +333,7 @@ al-halq | حلق
 al-khayshum | خیشوم
 hamzat-al-wasl | ہمزۂ وصل
 waqf-lazim | وقفِ لازم
-idgham-mutamathilayn | ادغامِ متماثلین
+idgham-mutamathilayn | ادغامِ متماثلین | ادغام مثلین
 idgham-mutajanisayn | ادغامِ متجانسین
 idgham-mutaqaribayn | ادغامِ متقاربین
 izhar-mutlaq | اظہارِ مطلق
@@ -341,7 +344,7 @@ ismat | اصمات
 inhiraf | انحراف
 naql | نقل
 near:
-Tarannum | ترنم; مقام; مقامات | یہ قاری کا سُر ہے، تجوید کا قاعدہ نہیں۔
+Tarannum | ترنم; مقام; مقامات | یہ خوش آوازی کا انداز ہے، تجوید کا قاعدہ نہیں۔
 
 === quran-names-of-the-quran
 prompt: قرآن نے خود کو جن ناموں یا صفات سے یاد کیا ہے، ان میں سے کوئی ایک بتائیں
@@ -1127,7 +1130,7 @@ qm-iron | لوہا
 qm-clay | مٹی | گارا
 qm-silk | ریشم
 qm-pearls | موتی
-qm-dust | خاک | دھول; گرد; زمین
+qm-dust | خاک | دھول; گرد
 qm-stone | پتھر
 qm-wood | لکڑی
 qm-coral | مرجان | مونگا
@@ -1150,7 +1153,7 @@ qm-istabraq | دبیز ریشم | اطلس; استبرق
 qm-salsal | کھنکھناتی مٹی | بجنے والی مٹی
 qm-pottery | ٹھیکری | ٹھیکرا
 qm-awbar | اونٹ کی پشم | پشم; روئیں
-qm-tar | تارکول | گندھک; قطران
+qm-tar | تارکول | قطران
 qm-nuhas | پگھلا ہوا پیتل | پیتل; نحاس
 qm-hama | کیچڑ | سڑا ہوا گارا
 qm-muhl | تیل کی تلچھٹ
@@ -1581,6 +1584,7 @@ earth | زمین
 mountains | پہاڑ
 sea | سمندر
 rain | بارش | مینہ
+donkeys | گدھے | گدھا; خر
 night | رات | رات اور دن
 day | دن
 animals | جانور | چوپائے
@@ -1621,7 +1625,7 @@ date-palms | کھجور کے درخت | کھجوریں; کھجور
 olives | زیتون
 dawn | فجر | صبح
 the-womb | رحم | بچہ دانی
-mule | خچر | گدھا
+mule | خچر
 clay | مٹی | گارا
 a-drop-of-fluid | نطفہ
 clinging-clot | خون کا لوتھڑا | علقہ
@@ -2449,7 +2453,7 @@ the-shirt-torn-from-behind | پیچھے سے پھٹی ہوئی قمیص
 wine | شراب
 bread-and-birds | روٹی اور پرندے | روٹی; پرندے
 the-youngest-brother | چھوٹا بھائی | بنیامین
-the-king-s-cup | بادشاہ کا پیمانہ | بادشاہ کا گلاس; پیالہ; پانی پینے کا پیالہ; سواع
+the-king-s-cup | بادشاہ کا پیمانہ | بادشاہ کا گلاس; پیالہ; پانی پینے کا پیالہ; صواع
 a-camel-load | ایک اونٹ کا بوجھ | بارِ شتر; اونٹ
 ibrahim | حضرت ابراہیمؑ | ابراہیم
 ishaq | حضرت اسحاقؑ | اسحاق
@@ -2800,7 +2804,7 @@ prison | قید خانہ | جیل; قید
 town | بستی | گاؤں; شہر
 market | بازار
 palace | محل
-ship | کشتی | جہاز; تابوت
+ship | کشتی | جہاز
 valley | وادی | میدان; وادیاں
 grave | قبر | قبریں
 door | دروازہ
@@ -2901,7 +2905,7 @@ houris | حوریں | حورِ عین
 the-people-of-the-town | بستی والے | گاؤں والے; بستی
 three-messengers | تین پیغمبر | تین رسول; قاصد
 the-man-who-came-running | دوڑتا ہوا آنے والا آدمی
-the-loaded-ark | بھری ہوئی کشتی | تابوت; حضرت نوحؑ کی کشتی
+the-loaded-ark | بھری ہوئی کشتی | حضرت نوحؑ کی کشتی
 mouths-sealed | منہ پر مہر
 zaqqum | زقوم | تھوہر
 boiling-water | کھولتا پانی | کھولتا ہوا پانی
@@ -4281,3 +4285,667 @@ the-man-who-cast-off-allah-s-signs | اللہ کی آیتوں سے نکل بھا
 the-thousands-who-fled-death | موت سے بھاگنے والے ہزاروں
 the-seventy-men-chosen-by-musa | موسیٰ کے چنے ہوئے ستر آدمی
 the-body-on-sulayman-s-throne | سلیمان کی کرسی پر جسد
+
+=== quran-once-words
+prompt: قرآن کا کوئی ایسا لفظ بتائیں جس کا مادہ پورے قرآن میں صرف ایک بار آیا ہو (جیسے الصمد)
+answers:
+ramadan | رمضان
+al-samad | الصمد | بے نیاز
+fil | فیل | ہاتھی
+quraysh | قریش
+tin | تین | انجیر
+shita | شتاء
+sayf | صیف
+marwah | مروہ
+hudhud | ہدہد
+basal | بصل | پیاز
+adas | عدس | مسور
+asal | عسل | شہد
+al-muzzammil | المزمل
+al-muddaththir | المدثر
+kufuwan | کفو | ہمسر
+masad | مسد
+al-abtar | ابتر
+khubz | خبز | روٹی
+dafadi | ضفادع | مینڈک
+qummal | قمل | جوئیں
+dinar | دینار
+dirham | درہم
+fum | فوم
+qiththa | قثاء | ککڑی
+ifrit | عفریت | طاقتور جن
+sahil | ساحل
+bi-r | بئر | کنواں
+majus | مجوس
+lihyah | لحیہ | داڑھی
+bighal | بغال | خچر
+na-layn | نعلین | جوتے
+tahajjud | تہجد
+rahiq | رحیق | خالص شراب
+tasnim | تسنیم
+khiyam | خیام | خیمے
+tafsir | تفسیر
+al-zabaniyah | زبانیہ
+jid | جید | گردن
+taghabun | تغابن | ہار جیت
+wuhush | وحوش | جنگلی جانور
+laqab | القاب
+tajassus | تجسس
+tabassum | تبسم | مسکرانا
+maw-udah | موءودہ
+nahr | نحر | قربانی کرنا
+al-ahqaf | احقاف
+zamharir | زمہریر | سخت سردی
+qaswarah | قسورہ | شیر
+rumh | رماح | نیزے
+qaws | قوس | کمان
+ramad | رماد | راکھ
+aqfal | اقفال | تالے
+majalis | مجالس
+fulan | فلاں
+da-n | ضان | بھیڑ
+ma-z | معز | بکری
+qissisin | قسیسین | پادری
+sawami | صوامع
+sinah | سنہ | اونگھ
+suwa | صواع
+nasr | نسر
+shafatayn | شفتین | دو ہونٹ
+khurtum | خرطوم
+urjun | عرجون
+qitmir | قطمیر
+ghazl | غزل
+ramz | رمز | اشارہ
+mudhabdhabin | مذبذبین | ڈانواں ڈول
+al-jibt | جبت
+al-safinat | صافنات | عمدہ گھوڑے
+al-arim | عرم
+athl | اثل | جھاؤ
+talh | طلح | کیلا
+namariq | نمارق | گاؤ تکیے
+zarabi | زرابی | قالین
+rafraf | رفرف | سبز قالین
+lawaqih | لواقح | بارآور ہوائیں
+hafadah | حفدہ | پوتے نواسے
+al-sakhkhah | صاخہ
+al-tammah | طامہ | بڑی آفت
+kanud | کنود | ناشکرا
+ghussah | غصہ
+al-naffathat | نفاثات
+diza | ضیزیٰ | ظالمانہ تقسیم
+as-asa | عسعس
+shuwaz | شواظ
+hashasa | حصحص
+abqari | عبقری | نفیس قالین
+amshaj | امشاج
+
+=== quran-al-imran
+prompt: سورۂ آلِ عمران میں ذکر کی گئی کسی شخصیت، جگہ، چیز یا واقعے کا نام بتائیں
+answers:
+maryam | حضرت مریمؑ
+isa | حضرت عیسیٰؑ | مسیح
+badr | بدر | غزوہ بدر
+ibrahim | حضرت ابراہیمؑ
+muhammad | حضرت محمد ﷺ
+zakariyya | حضرت زکریاؑ
+the-family-of-imran | آلِ عمران | عمران
+uhud | غزوہ احد
+makkah | مکہ | بکہ
+the-ka-bah | خانہ کعبہ | بیت اللہ
+adam | حضرت آدمؑ
+yahya | حضرت یحییٰؑ
+musa | حضرت موسیٰؑ
+the-tawrah | تورات
+the-injil | انجیل
+angels | فرشتے
+hajj | حج
+the-rope-of-allah | اللہ کی رسی | حبل اللہ
+nuh | حضرت نوحؑ
+the-disciples | حواری
+the-mother-of-maryam | عمران کی بیوی | حنہ; مریمؑ کی والدہ
+pharaoh-s-people | آلِ فرعون | فرعون
+gold-and-silver | سونا اور چاندی | سونا; چاندی
+horses | گھوڑے
+the-station-of-ibrahim | مقامِ ابراہیم
+ya-qub | حضرت یعقوبؑ | اسرائیل
+ishaq | حضرت اسحاقؑ
+isma-il | حضرت اسماعیلؑ
+usury | سود | ربا
+death | موت | ہر جان کو موت چکھنی ہے
+the-fire | دوزخ | جہنم; آگ
+paradise | جنت
+the-martyrs | شہداء | شہید
+night-and-day | رات اور دن | رات; دن
+the-clear-and-the-unclear-verses | محکمات اور متشابہات | محکم آیات
+the-people-of-the-book | اہلِ کتاب
+the-best-community | بہترین امت | خیرِ امت
+the-bird-of-clay | مٹی کا پرندہ | پرندہ
+healing-the-blind-and-the-leper | اندھے اور کوڑھی کو شفا دینا | اندھا; کوڑھی
+raising-the-dead | مردوں کو زندہ کرنا
+the-prayer-niche | محراب
+the-provision-that-came-to-maryam | مریمؑ کے پاس آنے والا رزق | رزق
+mutual-consultation | مشورہ | شوریٰ
+the-mubahalah | مباہلہ
+five-thousand-angels | پانچ ہزار فرشتے
+aws-and-khazraj-united | اوس اور خزرج کا ملاپ | دلوں کو جوڑنا
+the-covenant-of-the-prophets | انبیاء کا عہد | میثاق
+swallowing-anger | غصہ پی جانا
+drawing-lots-with-pens | قلموں سے قرعہ ڈالنا | قلم
+the-two-armies | دو لشکر
+the-dinar | دینار
+a-qintar | قنطار | مال کا ڈھیر
+the-food-israil-forbade-himself | وہ کھانا جو اسرائیلؑ نے خود پر حرام کیا
+the-rabbaniyyun | ربانی | اللہ والے
+the-drowsiness-that-brought-calm | اونگھ
+the-icy-wind-on-the-crop | کھیتی پر پالے والی ہوا | ہوا
+the-edge-of-a-pit-of-fire | آگ کے گڑھے کا کنارہ
+tilled-land | کھیتی
+the-collars-of-hoarded-wealth | بخل کے مال کا طوق
+the-offering-eaten-by-fire | قربانی جسے آگ کھا جائے
+the-two-groups-who-nearly-lost-heart | دو گروہ جو ہمت ہارنے لگے | بنو سلمہ اور بنو حارثہ
+
+=== quran-maidah
+prompt: سورۂ مائدہ میں آنے والی کسی شخصیت، چیز، حکم یا قصے کا نام بتائیں
+answers:
+the-table-from-heaven | آسمان سے اترنے والا دسترخوان | مائدہ; دسترخوان
+pork | سور کا گوشت | خنزیر
+wine | شراب | خمر
+gambling | جوا | میسر
+wudu | وضو
+the-two-sons-of-adam | آدمؑ کے دو بیٹے | ہابیل اور قابیل; ہابیل; قابیل
+the-crow | کوا
+isa | حضرت عیسیٰؑ | مسیح
+musa | حضرت موسیٰؑ
+blood | خون
+carrion | مردار
+cutting-the-thief-s-hand | چور کا ہاتھ کاٹنا | چوری; چور
+tayammum | تیمم
+the-ka-bah | خانہ کعبہ
+maryam | حضرت مریمؑ
+the-disciples | حواری
+the-perfection-of-the-religion | دین کا مکمل ہونا | تکمیلِ دین
+hunting-in-ihram | احرام میں شکار | شکار
+trained-hunting-animals | سدھائے ہوئے شکاری جانور | شکاری کتے
+the-food-of-the-people-of-the-book | اہلِ کتاب کا کھانا
+marrying-women-of-the-people-of-the-book | اہلِ کتاب کی عورتوں سے نکاح
+the-holy-land | ارضِ مقدس
+wandering-for-forty-years | چالیس سال بھٹکنا | تیہ
+killing-one-soul-is-like-killing-all-people | ایک جان کا قتل ساری انسانیت کا قتل ہے
+clay-bird | مٹی کا پرندہ
+broken-oath | قسم کا کفارہ | قسم
+idols-altars | انصاب | بتوں کے تھان
+fulfilling-contracts | عہد و پیمان پورے کرنا | عقود
+justice-even-to-enemies | دشمن کے ساتھ بھی انصاف | انصاف
+helping-one-another-in-good | نیکی میں ایک دوسرے کی مدد
+the-tawrah | تورات
+the-injil | انجیل
+divining-arrows | ازلام | فال کے تیر
+highway-robbery | ڈاکہ زنی | حرابہ; راہزنی
+a-life-for-a-life | جان کے بدلے جان | قصاص; آنکھ کے بدلے آنکھ
+the-twelve-chiefs | بارہ سردار | بارہ نقیب
+wasilah | وسیلہ
+animals-strangled-or-fallen | گلا گھٹ کر یا گر کر مرنے والے جانور
+what-wild-beasts-have-eaten | جسے درندے نے کھایا ہو
+the-brother-of-musa | حضرت ہارونؑ | موسیٰؑ کے بھائی
+priests-and-monks | قسیس اور راہب | راہب; پادری
+eyes-overflowing-with-tears | آنسوؤں سے بہتی آنکھیں | آنسو
+witnesses-to-a-will | وصیت کے گواہ | وصیت
+the-trinity | تثلیث | تین میں کا تیسرا
+the-people-of-tyrants | زبردست قوم | جبارین
+asking-too-many-questions | فضول سوال کرنا
+feeding-ten-poor-people | دس مسکینوں کو کھانا کھلانا
+three-days-fast | تین دن کے روزے
+seafood | سمندر کا شکار | مچھلی
+the-two-men-who-feared-allah | اللہ سے ڈرنے والے دو آدمی | یوشع اور کالب
+bahirah | بحیرہ
+sa-ibah | سائبہ
+changed-into-apes-and-swine | بندر اور سور بنا دیے جانا | بندر
+the-garlanded-offerings | قربانی کے جانور اور پٹے | ہدی; قلائد
+allah-s-hand-is-not-tied | اللہ کا ہاتھ بندھا ہوا نہیں
+hiding-part-of-the-scripture | کلام میں تحریف | تحریف
+eating-what-is-unlawful | سحت | حرام کھانا
+a-law-and-a-way-for-each-people | شرعہ اور منہاج | شریعت اور راستہ
+the-wasilah-animal | وصیلہ (بکری)
+ham | حام
+the-oath-after-prayer | نماز کے بعد گواہوں کی قسم
+
+=== quran-isra
+prompt: سورۃ الاسراء (17) میں آنے والی کسی شخصیت، چیز یا موضوع کا نام بتائیں
+answers:
+the-night-journey | اسراء | شب کا سفر
+al-masjid-al-aqsa | مسجدِ اقصیٰ
+kindness-to-parents | والدین سے حسنِ سلوک | والدین; اُف نہ کہو
+al-masjid-al-haram | مسجدِ حرام
+musa | حضرت موسیٰؑ
+the-children-of-israel | بنی اسرائیل
+do-not-go-near-zina | زنا کے قریب نہ جاؤ | زنا
+do-not-kill-your-children | اولاد کو قتل نہ کرو | اولاد کا قتل
+the-orphan-s-property | یتیم کا مال | یتیم
+nuh | حضرت نوحؑ
+iblis | ابلیس | شیطان
+adam | حضرت آدمؑ
+tahajjud | تہجد
+the-soul | روح
+healing-and-mercy | شفا اور رحمت | شفا
+prayer-times | نماز | نماز کے اوقات
+pharaoh | فرعون
+angels | فرشتے
+night-and-day | رات اور دن | رات; دن
+dawud | حضرت داؤدؑ
+the-fajr-recitation | فجر کا قرآن | فجر
+wastefulness | فضول خرچی | تبذیر
+brothers-of-the-devils | شیطانوں کے بھائی
+full-measure | پورا ناپ | ناپ تول
+walking-with-pride | اکڑ کر چلنا | تکبر
+the-zabur | زبور
+thamud | ثمود
+the-she-camel | اونٹنی
+a-praised-station | مقامِ محمود
+truth-has-come | حق آ گیا اور باطل مٹ گیا | جاء الحق
+the-challenge-to-bring-its-like | قرآن جیسا لانے کا چیلنج | جن و انس
+knowledge-given-only-a-little | تھوڑا علم | علم
+ships-at-sea | سمندر میں کشتیاں | کشتی; سمندر
+honouring-the-children-of-adam | بنی آدم کی تکریم
+hearing-sight-and-heart | کان، آنکھ اور دل | کان; آنکھ; دل
+the-wing-of-humility | عاجزی کا بازو | بازو جھکانا
+the-hand-chained-to-the-neck | گردن سے بندھا ہاتھ | کنجوسی
+nine-signs | نو نشانیاں
+everything-glorifies-allah | ہر چیز کی تسبیح | تسبیح
+retribution-for-a-killing | قتلِ نفس | مقتول کا ولی
+the-record-round-the-neck | گردن میں نامۂ اعمال | اپنی کتاب پڑھو
+corruption-twice-in-the-land | دو مرتبہ فساد | فساد
+the-cursed-tree | ملعون درخت | زقوم
+a-spring-from-the-ground | زمین سے چشمہ | چشمہ
+a-garden-of-palms-and-grapes | کھجور اور انگور کا باغ | انگور; کھجور
+a-house-of-gold | سونے کا گھر
+entry-and-exit-of-truth | سچا داخلہ اور نکلنا | مدخلِ صدق
+hasty-mankind | جلد باز انسان | جلد بازی
+call-on-allah-or-al-rahman | اللہ کہو یا رحمٰن | رحمٰن; اسمائے حسنیٰ
+weeping-in-prostration | سجدے میں رونا | ٹھوڑیوں کے بل گرنا
+bones-and-dust | ہڈیاں اور چورا | ہڈیاں
+stone-or-iron | پتھر یا لوہا | لوہا; پتھر
+the-thread-on-a-date-stone | کھجور کی گٹھلی کا دھاگا | فتیل
+called-by-their-leader | اپنے امام کے ساتھ بلانا | امام
+horses-and-foot-soldiers | سوار اور پیادے | گھوڑے
+neither-loud-nor-silent-in-prayer | نماز میں نہ بہت بلند نہ بہت پست
+veil-over-the-disbelievers | چھپا ہوا پردہ | حجابِ مستور
+a-sandstorm-of-stones | کنکریوں کی آندھی | حاصب
+a-breaking-gale | کشتی توڑ طوفان | قاصف
+iblis-s-vow-to-master-adam-s-offspring | اولادِ آدم کو قابو کرنا | لاحتنکن
+a-treasury-of-mercy-withheld | رب کی رحمت کے خزانے
+
+=== quran-ahzab
+prompt: سورۃ الاحزاب (33) میں آنے والی کسی شخصیت، چیز، واقعے یا حکم کا نام بتائیں
+answers:
+the-battle-of-the-trench | غزوۂ خندق | غزوۂ احزاب; خندق; احزاب
+the-prophet-s-wives | نبی ﷺ کی ازواج | امہات المؤمنین; ازواجِ مطہرات
+hijab | حجاب | پردہ; جلباب; چادر
+muhammad | حضرت محمد ﷺ | محمد
+sending-blessings-on-the-prophet | درود | نبی ﷺ پر درود; درود شریف; صلوٰۃ و سلام
+zayd-ibn-harithah | زید بن حارثہؓ | زید
+zaynab-bint-jahsh | زینب بنت جحشؓ | زینب
+the-seal-of-the-prophets | خاتم النبیین | آخری نبی; ختمِ نبوت
+the-good-example | اسوۂ حسنہ | بہترین نمونہ
+angels | فرشتے | ملائکہ
+ahl-al-bayt | اہلِ بیت | نبی کا گھرانہ
+remembering-allah-often | کثرت سے اللہ کا ذکر | ذکر
+hypocrites | منافقین | منافق
+divorce | طلاق
+adopted-sons | منہ بولے بیٹے | لے پالک; گود لیے بیٹے
+the-trust | امانت
+the-hour | قیامت | ساعت
+a-lamp-that-gives-light | سراجِ منیر | روشن چراغ; چراغ
+yathrib | یثرب | مدینہ
+the-wind | آندھی | ہوا; نظر نہ آنے والے لشکر
+hearts-reaching-the-throats | دلوں کا گلے تک آنا | کلیجے منہ کو آنا; خوف
+musa | حضرت موسیٰؑ
+nuh-ibrahim-musa-and-isa | انبیاء کا عہد | نوح; ابراہیم; عیسیٰ
+banu-qurayzah | بنو قریظہ
+the-heavens-the-earth-and-the-mountains | آسمان، زمین اور پہاڑ | پہاڑ; آسمان; زمین
+staying-in-the-home | گھروں میں رہنا | گھروں میں ٹھہری رہو; گھر
+muslim-men-and-women | مسلمان مرد اور عورتیں | مومن مرد اور عورتیں; روزہ رکھنے والے
+speaking-the-right-word | سیدھی بات | قولِ سدید
+entering-the-prophet-s-houses | نبی ﷺ کے گھروں میں داخل ہونا | کھانے کی دعوت; کھانے کے بعد چلے جانا
+the-first-age-of-ignorance | پہلی جاہلیت | جاہلیت; تبرج
+two-hearts-in-one-breast | ایک سینے میں دو دل | دو دل
+zihar | ظہار | بیوی کو ماں کہنا
+men-true-to-their-covenant | عہد کے سچے مرد | اپنا عہد سچا کر دکھانے والے
+the-choice-given-to-the-wives | ازواج کو اختیار | تخییر; آیتِ تخییر
+soft-speech | نرم لہجہ | بات میں لوچ
+our-houses-are-exposed | ہمارے گھر غیر محفوظ ہیں | منافقوں کا بہانہ; بھاگنا
+faces-turned-about-in-the-fire | آگ میں چہروں کا الٹ پلٹ ہونا | جہنم; آگ
+leaders-who-led-them-astray | گمراہ کرنے والے سردار | سردار; بڑے
+blood-relatives | خونی رشتہ دار | رشتہ دار; اولو الارحام
+witness-bearer-of-good-news-and-warner | گواہ، خوش خبری دینے والا اور ڈرانے والا | مبشر; نذیر; شاہد
+the-hypocrites-of-madinah-who-spread-rumours | افواہیں پھیلانے والے | افواہیں
+the-prophet-s-daughters | نبی ﷺ کی بیٹیاں | بیٹیاں
+eyes-rolling-like-one-dying | موت کی غشی جیسی گھومتی آنکھیں | گھومتی آنکھیں
+sharp-tongues | تیز زبانیں | زبانیں
+cousins-who-emigrated | ہجرت کرنے والی چچا زاد بہنیں | چچا کی بیٹیاں; پھوپھی کی بیٹیاں
+a-woman-who-offers-herself-to-the-prophet | نبی ﷺ کو خود کو ہبہ کرنے والی عورت
+double-punishment-and-double-reward | دگنی سزا اور دگنا اجر | دگنا اجر; دگنی سزا
+fortresses | قلعے | صیاصی
+a-land-not-yet-trodden | وہ زمین جس پر قدم نہیں رکھا
+wishing-to-be-among-the-bedouins | بدوؤں میں ہونے کی تمنا | بدو; دیہاتی
+waiting-for-the-meal-to-be-ready | کھانا پکنے کا انتظار
+fulfilling-one-s-vow-by-death | اپنی نذر پوری کر چکا
+
+=== quran-araf
+prompt: سورۃ الاعراف (7) میں آنے والی کسی شخصیت، قوم، چیز یا موضوع کا نام بتائیں
+answers:
+adam | حضرت آدمؑ
+musa | حضرت موسیٰؑ
+iblis | ابلیس | شیطان
+pharaoh | فرعون
+nuh | حضرت نوحؑ
+paradise | جنت
+the-people-of-the-heights | اعراف والے | اصحاب الاعراف; اعراف
+hawwa | حضرت حواؑ | حوا; آدمؑ کی بیوی
+the-forbidden-tree | ممنوعہ درخت | درخت
+hud | حضرت ہودؑ
+salih | حضرت صالحؑ
+lut | حضرت لوطؑ
+shu-ayb | حضرت شعیبؑ
+harun | حضرت ہارونؑ
+musa-s-staff | موسیٰؑ کا عصا | عصا; لاٹھی
+the-snake | سانپ | اژدہا
+the-magicians | جادوگر | جادو
+the-she-camel | اونٹنی | صالحؑ کی اونٹنی
+the-golden-calf | سونے کا بچھڑا | بچھڑا
+the-children-of-israel | بنی اسرائیل
+hell | جہنم | آگ; دوزخ
+ad | عاد | قومِ عاد
+thamud | ثمود | قومِ ثمود
+madyan | مدین
+the-white-hand | چمکتا ہاتھ | یدِ بیضا; سفید ہاتھ
+locusts | ٹڈیاں | ٹڈی
+frogs | مینڈک
+blood | خون
+the-flood | طوفان
+lice | جوئیں | قمل
+the-ark | کشتی | نوحؑ کی کشتی
+the-tablets | تختیاں | الواح
+the-mountain-that-crumbled | ریزہ ریزہ ہونے والا پہاڑ | کوہِ طور; پہاڑ; طور
+forty-nights | چالیس راتیں | تیس راتیں; چالیس
+manna-and-quails | من و سلویٰ | من; سلویٰ
+the-twelve-springs | بارہ چشمے | چشمے; پتھر
+the-sabbath-breakers | سبت والے | اصحاب السبت; مچھلیاں; سمندر کے کنارے کی بستی
+apes | بندر
+clothing | لباس | کپڑے; تقویٰ کا لباس
+the-most-beautiful-names | اسمائے حسنیٰ | اللہ کے نام
+the-unlettered-prophet | نبی امی ﷺ | حضرت محمد ﷺ
+the-covenant-of-adam-s-children | اولادِ آدم کا عہد | الست بربکم; عہدِ الست
+the-throne | عرش
+the-six-days-of-creation | چھ دن | آسمان و زمین کی تخلیق
+the-tawrah-and-the-injil | تورات اور انجیل | تورات; انجیل
+the-scales | ترازو | میزان; اعمال کا وزن
+the-camel-and-the-eye-of-the-needle | سوئی کا ناکہ اور اونٹ | سوئی; سوئی کا ناکہ
+the-panting-dog | ہانپتا کتا | کتا
+lut-s-wife | لوطؑ کی بیوی
+leaves-of-paradise | جنت کے پتے | پتے
+seventy-men | ستر آدمی | ستر
+the-sea-crossing | سمندر پار کرنا | سمندر; فرعون کا ڈوبنا
+fair-weights-and-measures | ناپ تول پورا کرنا | ناپ تول
+winds-before-the-rain | بارش سے پہلے کی ہوائیں | ہوائیں; بارش; بادل
+good-land-and-bad-land | اچھی زمین اور خراب زمین | اچھی زمین
+those-worse-than-cattle | چوپایوں سے بدتر لوگ | چوپائے
+listening-to-the-qur-an | قرآن خاموشی سے سننا | قرآن سننا
+calling-on-allah-humbly | عاجزی سے دعا | دعا
+eating-and-drinking-without-excess | کھاؤ پیو اور اسراف نہ کرو | اسراف
+the-hour | قیامت | ساعت
+a-barrier | جنت اور جہنم کے درمیان پردہ | پردہ; دیوار
+the-man-who-shed-the-signs | وہ شخص جو آیتوں سے نکل بھاگا | بلعم; بلعم باعورا
+the-light-pregnancy | ہلکا حمل | حمل
+the-earthquake | زلزلہ
+castles-and-homes-in-the-mountains | محلات اور پہاڑوں میں گھر | محل
+water-asked-of-the-people-of-paradise | جنت والوں سے پانی مانگنا | پانی
+musa-seizing-his-brother-s-head | موسیٰؑ کا بھائی کے سر کے بال پکڑنا
+beds-and-coverings-of-fire | آگ کا بچھونا اور اوڑھنا
+the-word-hittah-at-the-gate | حطہ | دروازے سے جھک کر داخل ہونا
+
+=== quran-manners
+prompt: قرآن کی تلاوت، اسے سیکھنے یا مصحف کو اٹھانے کا کوئی ادب یا حکم بتائیں
+answers:
+being-in-wudu | باوضو ہونا | وضو; وضو کرنا; پاکی; طہارت
+saying-a-udhu-billah | اعوذ باللہ پڑھنا | تعوذ; استعاذہ
+saying-bismillah | بسم اللہ پڑھنا | بسم اللہ; تسمیہ
+reciting-slowly | ٹھہر ٹھہر کر پڑھنا | ترتیل; آہستہ پڑھنا; جلدی نہ کرنا
+pondering-the-meaning | معنی پر غور کرنا | تدبر; غور و فکر; سمجھ کر پڑھنا
+facing-the-qiblah | قبلہ رخ ہونا | قبلہ; قبلے کی طرف رخ
+beautifying-the-voice | خوش الحانی | اچھی آواز سے پڑھنا; آواز خوبصورت بنانا
+humility | خشوع | عاجزی; توجہ
+listening-in-silence | خاموشی سے سننا | سننا; خاموش رہنا; باتیں نہ کرنا
+sincerity | اخلاص | نیت; اللہ کی رضا کے لیے پڑھنا
+not-touching-the-mushaf-without-wudu | بغیر وضو مصحف نہ چھونا | وضو کے بغیر قرآن نہ چھونا; بے وضو نہ چھونا
+using-the-siwak | مسواک کرنا | مسواک; منہ صاف کرنا; دانت صاف کرنا
+a-clean-place | صاف جگہ | پاک جگہ; صاف جگہ پر پڑھنا; مسجد
+weeping | رونا | آنسو; آنسو بہانا
+prostration-of-recitation | سجدۂ تلاوت | سجدہ تلاوت; سجدہ
+respecting-the-mushaf | مصحف کا احترام | اونچی جگہ رکھنا; احترام
+reciting-from-the-mushaf | مصحف دیکھ کر پڑھنا | دیکھ کر پڑھنا
+du-a-after-completing-it | ختمِ قرآن پر دعا | ختم کی دعا; ختم کے بعد دعا; دعا
+reciting-regularly | باقاعدہ تلاوت | روزانہ تلاوت; روز پڑھنا; دہرائی; پابندی سے پڑھنا; نہ بھولنا
+learning-from-a-qualified-teacher | اہل استاد سے سیکھنا | استاد; استاد سے پڑھنا
+reciting-at-night | رات کو پڑھنا | تہجد میں پڑھنا; رات کی تلاوت; تہجد
+asking-for-mercy-at-a-verse-of-mercy | رحمت کی آیت پر رحمت مانگنا | رحمت مانگنا; عذاب کی آیت پر پناہ مانگنا
+reciting-in-the-order-of-the-mushaf | مصحف کی ترتیب سے پڑھنا | ترتیب سے پڑھنا; ترتیب
+not-fidgeting | ہاتھوں سے نہ کھیلنا | اِدھر اُدھر نہ دیکھنا; توجہ نہ بٹنا
+not-reciting-while-bowing-or-prostrating | رکوع اور سجدے میں نہ پڑھنا | رکوع میں نہ پڑھنا; سجدے میں نہ پڑھنا
+not-reciting-in-the-toilet | بیت الخلا میں نہ پڑھنا | بیت الخلاء; غسل خانے میں نہ پڑھنا
+stopping-when-sleepy | نیند آئے تو رک جانا | نیند میں نہ پڑھنا; اونگھ
+saying-amin-after-al-fatihah | فاتحہ کے بعد آمین کہنا | آمین; آمین کہنا
+gathering-to-recite | مل کر تلاوت کرنا | جمع ہو کر پڑھنا; اجتماعی تلاوت
+reciting-aloud | بلند آواز سے پڑھنا | اونچی آواز; جہر
+not-explaining-it-without-knowledge | بغیر علم تفسیر نہ کرنا | اپنی رائے سے تفسیر نہ کرنا; بغیر علم کے معنی نہ بتانا
+surat-al-kahf-on-friday | جمعہ کو سورۂ کہف پڑھنا | سورہ کہف; جمعہ کو سورہ کہف
+ayat-al-kursi-before-sleep | سونے سے پہلے آیت الکرسی | آیت الکرسی; سونے سے پہلے پڑھنا
+repeating-a-verse | آیت دہرانا | آیت کو بار بار پڑھنا; دہرانا
+stopping-to-yawn | جمائی آئے تو رکنا | جمائی; جمائی پر رک جانا
+rising-for-a-scholar-who-enters | عالم کے لیے کھڑا ہونا | استاد کے لیے کھڑا ہونا; بزرگ کے لیے کھڑا ہونا
+greeting-people-one-passes | گزرتے ہوئے سلام کرنا | سلام کرنا; سلام کا جواب
+not-using-it-as-a-pillow | مصحف کو تکیہ نہ بنانا | اس پر ٹیک نہ لگانا; اس پر سر نہ رکھنا
+standing-up-for-the-mushaf | مصحف کے لیے کھڑا ہونا | قرآن کے لیے کھڑا ہونا
+not-arguing-over-it-without-right | قرآن میں جھگڑا نہ کرنا | بحث نہ کرنا; جھگڑا نہ کرنا
+not-writing-it-with-anything-impure | ناپاک چیز سے نہ لکھنا | پاک سیاہی سے لکھنا; ناپاک سیاہی سے نہ لکھنا
+not-taking-it-as-a-trade | قرآن کو کمائی کا ذریعہ نہ بنانا | پیسے کے لیے نہ پڑھنا; دنیا کے لیے نہ پڑھنا
+not-reciting-during-the-khutbah | خطبے کے وقت نہ پڑھنا | خطبہ; خطبے میں خاموشی
+not-taking-it-to-enemy-land | دشمن کی سرزمین میں نہ لے جانا | دشمن کے ملک نہ لے جانا
+starting-early-in-the-day-with-the-teacher | استاد کے پاس صبح سویرے پڑھنا | صبح سویرے پڑھنا; صبح کو سبق
+lowering-the-voice-at-the-words-of-unbelief | کفریہ اقوال پر آواز پست کرنا | آواز پست کرنا
+saying-i-was-made-to-forget | «میں بھول گیا» نہ کہنا | «بھلا دیا گیا» کہنا
+keeping-to-one-qira-ah-in-a-passage | ایک ہی قراءت پر رہنا | قراءتیں نہ ملانا; قراءت نہ بدلنا
+putting-vowels-and-dots-on-the-script | مصحف پر نقطے اور اعراب لگانا | اعراب لگانا; نقطے لگانا
+
+=== quran-nisa
+prompt: سورۃ النساء (4) میں آنے والی کسی شخصیت، چیز، حکم یا موضوع کا نام بتائیں
+answers:
+women | عورتیں | خواتین
+marriage | نکاح | شادی; چار شادیاں
+inheritance | وراثت | میراث; ترکہ
+orphans | یتیم | یتیموں کا مال
+isa | حضرت عیسیٰؑ | مسیح
+the-dowry | مہر | حق مہر
+parents | والدین | ماں باپ
+maryam | حضرت مریمؑ
+ibrahim | حضرت ابراہیمؑ | خلیل اللہ
+musa | حضرت موسیٰؑ | کلیم اللہ
+prayer-in-danger | نمازِ خوف
+shortening-the-prayer | قصر نماز | سفر کی نماز
+alcohol-before-prayer | نشے کی حالت میں نماز | نشہ; شراب
+tayammum | تیمم
+hypocrites | منافقین | منافق
+shirk | شرک
+obeying-those-in-authority | اولی الامر کی اطاعت | اولی الامر; اطاعت; حکمران
+justice | انصاف | عدل
+shaytan | شیطان | ابلیس
+repentance | توبہ
+greeting-with-a-better-greeting | سلام کا بہتر جواب | سلام; سلام کا جواب
+adam-and-hawwa | آدمؑ اور حواؑ | ایک جان; آدم; حوا
+nuh | حضرت نوحؑ
+ayyub | حضرت ایوبؑ
+yunus | حضرت یونسؑ
+isma-il | حضرت اسماعیلؑ
+ishaq | حضرت اسحاقؑ
+ya-qub | حضرت یعقوبؑ
+harun | حضرت ہارونؑ
+dawud-and-the-zabur | حضرت داؤدؑ اور زبور | داؤد; زبور
+sulayman | حضرت سلیمانؑ
+the-crucifixion-denied | صلیب کا انکار | صلیب; سولی; نہ قتل کیا نہ سولی دی
+women-forbidden-in-marriage | وہ عورتیں جن سے نکاح حرام ہے | محرمات; محرم
+kalalah | کلالہ
+arbiters-for-a-couple | میاں بیوی کے لیے حَکَم | ثالث; دو حکم
+killing-by-mistake | قتلِ خطا | دیت; خون بہا
+killing-on-purpose | قتلِ عمد | قتل; مومن کا قتل
+emigration | ہجرت | مہاجر
+jihad | جہاد | مجاہدین
+the-poor-and-the-traveller | مسکین اور مسافر | پڑوسی; مسافر; مسکین
+men-as-guardians-of-women | مردوں کی قوامیت | قوام; مرد عورتوں کے نگران
+bequest-and-debt | وصیت اور قرض | وصیت; قرض
+major-sins | کبیرہ گناہ | کبائر
+trusts | امانتیں | امانت
+reflecting-on-the-qur-an | قرآن میں غور و فکر | تدبر
+lofty-towers | مضبوط قلعے | برج; موت
+envy | حسد
+stinginess | بخل | کنجوسی
+usury | سود | ربا
+the-calf | بچھڑا | سونے کا بچھڑا
+mount-sinai-raised-over-them | کوہِ طور | طور
+the-sabbath | سبت | ہفتہ
+the-trinity | تثلیث | تین نہ کہو
+the-lowest-depth-of-the-fire | جہنم کا سب سے نچلا درجہ | جہنم
+skins-replaced-in-the-fire | کھالیں بدلنا | کھال
+taghut | طاغوت | جبت
+reconciling-a-couple | صلح | میاں بیوی میں صلح
+prophets-truthful-martyrs-and-righteous | انبیاء، صدیقین، شہداء اور صالحین | شہداء; صدیقین; صالحین
+the-speck-on-a-date-stone | کھجور کی گٹھلی کا نقطہ | نقیر; تل برابر
+the-thread-of-a-date-stone | کھجور کی گٹھلی کا دھاگا | فتیل
+an-atom-s-weight | ذرہ برابر | ذرہ
+good-and-bad-intercession | اچھی اور بری سفارش | سفارش; شفاعت
+secret-talk | سرگوشی | نجویٰ
+changing-allah-s-creation | اللہ کی بنائی صورت بدلنا | جانوروں کے کان کاٹنا
+the-weak-minded | نادان | کم عقل; سفہاء
+turning-faces-back | چہرے مٹا دینا
+remembering-allah-standing-sitting-and-lying | کھڑے، بیٹھے اور لیٹے اللہ کا ذکر | نماز کے بعد ذکر
+obscene-words-said-aloud | بری بات اونچی آواز سے کہنا
+
+=== quran-nur
+prompt: سورۃ النور (24) میں آنے والی کسی شخصیت، چیز، حکم یا موضوع کا نام بتائیں
+answers:
+light | نور | آیتِ نور
+zina | زنا | بدکاری
+hijab | حجاب | پردہ; اوڑھنی; دوپٹہ
+lowering-the-gaze | نظر نیچی رکھنا | نگاہ نیچی رکھنا; نگاہیں جھکانا
+a-hundred-lashes | سو کوڑے | کوڑے
+the-slander | واقعۂ افک | افک; بہتان
+four-witnesses | چار گواہ | گواہ
+accusing-chaste-women | تہمت لگانا | قذف; پاک دامن عورتوں پر تہمت
+the-olive-tree | زیتون کا درخت | زیتون; مبارک درخت
+the-lamp | چراغ | مصباح
+asking-permission-to-enter | اجازت لے کر داخل ہونا | اجازت لینا; استئذان
+marriage | نکاح | شادی
+prayer | نماز
+zakah | زکوٰۃ
+shaytan-s-footsteps | شیطان کے قدم | شیطان
+repentance | توبہ
+the-niche | طاق | مشکوٰۃ
+glass | شیشہ | فانوس; زجاجہ
+a-shining-star | چمکتا ستارہ | ستارہ; موتی جیسا ستارہ
+li-an | لعان | شوہر کا بیوی پر الزام
+the-mirage | سراب
+the-deep-sea | گہرا سمندر | سمندر; موجیں
+layers-of-darkness | تہ بہ تہ اندھیرے | اندھیرے; تاریکیاں
+birds-in-flight | پر پھیلائے پرندے | پرندے
+clouds | بادل
+rain | بارش
+hail | اولے | ژالہ
+lightning | بجلی | بجلی کی چمک
+adornment | زینت | زیور
+chastity | شرم گاہ کی حفاظت | پاک دامنی; عفت
+houses-where-allah-is-remembered | اللہ کے گھر | مسجدیں
+greeting-with-salam | گھر والوں کو سلام | سلام
+night-and-day | رات اور دن | رات; دن
+children | بچے
+hearing-and-obeying | سننا اور ماننا | ہم نے سنا اور مانا; اطاعت
+good-women-for-good-men | پاک عورتیں پاک مردوں کے لیے | خبیث عورتیں خبیث مردوں کے لیے
+three-times-of-privacy | پردے کے تین وقت | تین وقت
+creatures-made-from-water | پانی سے بنے جاندار | پانی; جاندار
+trade-that-does-not-distract | تجارت | خرید و فروخت; تجارت جو غافل نہ کرے
+tongues-hands-and-feet-as-witnesses | زبان، ہاتھ اور پاؤں کی گواہی | زبانیں; ہاتھ; پاؤں
+pardoning-and-overlooking | معاف کرنا | درگزر; معافی
+eighty-lashes | اسّی کوڑے
+hypocrites | منافقین | منافق
+succession-on-earth | زمین میں خلافت | خلافت
+the-blind-the-lame-and-the-sick | اندھا، لنگڑا اور بیمار | نابینا; بیمار
+old-women | بوڑھی عورتیں | بڑی عمر کی عورتیں
+fathers-and-brothers | باپ اور بھائی | محرم; باپ; بھائی
+stamping-the-feet | پاؤں مار کر چلنا | پازیب
+a-contract-of-freedom | مکاتبت | غلام آزاد کرنا; غلام
+relatives-houses | رشتہ داروں کے گھر | چچا کے گھر; پھوپھی کے گھر
+forcing-slave-girls-into-zina | لونڈیوں کو بدکاری پر مجبور کرنا | بدکاری پر مجبور کرنا
+uninhabited-houses | غیر آباد گھر | خالی گھر
+spreading-immorality | بے حیائی پھیلانا | فحاشی
+calling-the-messenger-like-one-another | رسول ﷺ کو ایک دوسرے کی طرح پکارنا | رسول کو پکارنا
+a-matter-that-gathers-them | اجتماعی کام | امر جامع
+slipping-away | چپکے سے کھسک جانا
+neither-of-the-east-nor-of-the-west | نہ مشرقی نہ مغربی | مشرق و مغرب
+
+=== quran-tawbah
+prompt: سورۃ التوبہ (9) میں آنے والی کسی شخصیت، جگہ، چیز، واقعے یا حکم کا نام بتائیں
+answers:
+repentance | توبہ
+abu-bakr | حضرت ابوبکرؓ | ابوبکر; غار کا ساتھی
+the-cave | غار | غارِ ثور
+hypocrites | منافقین | منافق
+al-masjid-al-haram | مسجدِ حرام
+zakah | زکوٰۃ | صدقہ; صدقات
+the-eight-who-receive-zakah | زکوٰۃ کے آٹھ مصارف | زکوٰۃ کے مستحق; فقیر; مسکین
+jihad | جہاد
+the-battle-of-hunayn | غزوۂ حنین | حنین
+the-expedition-to-tabuk | غزوۂ تبوک | تبوک; تنگی کی گھڑی
+masjid-quba | مسجدِ قبا | قبا; تقویٰ پر بنی مسجد
+the-polytheists | مشرکین | مشرک
+no-basmalah-at-its-start | شروع میں بسم اللہ نہ ہونا | بسم اللہ; بسملہ
+hajj | حج | حجِ اکبر
+muhajirun-and-ansar | مہاجرین اور انصار | مہاجرین; انصار
+the-mosque-of-harm | مسجدِ ضرار | ضرار
+the-three-who-stayed-behind | پیچھے رہ جانے والے تین | کعب بن مالک; ہلال بن امیہ
+the-four-sacred-months | چار حرمت والے مہینے | حرمت والے مہینے; بارہ مہینے
+jizyah | جزیہ
+uzayr | حضرت عزیرؑ | عزیر
+the-messiah | حضرت عیسیٰؑ | مسیح
+ibrahim | حضرت ابراہیمؑ | ابراہیمؑ کے والد
+rabbis-and-monks | علماء اور راہب | راہب; احبار
+hoarding-gold-and-silver | سونا چاندی جمع کرنا | سونا; چاندی
+tranquillity | سکینت | سکون
+unseen-soldiers | نظر نہ آنے والے لشکر | فرشتے
+building-mosques | مسجدیں آباد کرنا | مسجدیں
+prayer | نماز
+treaties | معاہدے | عہد
+the-believing-men-and-women | مومن مرد اور عورتیں | مومنین
+a-messenger-from-among-yourselves | تم ہی میں سے ایک رسول | رسول اللہ ﷺ
+paradise | جنت | باغات
+hell | جہنم | آگ
+the-bedouins | بدو | دیہاتی; اعراب
+taking-sides-against-family | اللہ سے زیادہ اہل و عیال کی محبت | باپ اور بھائی
+trade-you-fear-will-decline | وہ تجارت جس کے ماند پڑنے کا ڈر ہو | تجارت; مال
+ad-and-thamud | عاد اور ثمود | عاد; ثمود; قومِ نوح
+madyan | مدین | اہلِ مدین
+those-who-wept-for-lack-of-mounts | سواری نہ ملنے پر رونے والے | آنسو; رونے والے
+excuses-for-not-going-out | نہ نکلنے کے بہانے | بہانے; پیچھے رہ جانے والے; گرمی
+praying-over-the-dead-hypocrites | منافقوں کی نمازِ جنازہ | نمازِ جنازہ; قبر; عبداللہ بن ابی
+learning-the-religion | دین کی سمجھ حاصل کرنا | تفقہ; علم حاصل کرنا
+the-tawrah-the-injil-and-the-qur-an | تورات، انجیل اور قرآن | تورات; انجیل
+asylum-for-a-polytheist | مشرک کو پناہ دینا | پناہ
+mocking-allah-and-his-verses | اللہ اور اس کی آیتوں کا مذاق | مذاق اڑانا
+the-mighty-throne | عرشِ عظیم | عرش
+giving-water-to-the-pilgrims | حاجیوں کو پانی پلانا | سقایہ
+postponing-the-sacred-months | مہینوں کو آگے پیچھے کرنا | نسیء
+foreheads-branded-with-gold | پیشانیاں داغی جانا | پیشانی; داغنا
+hearts-brought-together | تالیفِ قلب | مؤلفۃ القلوب
+debtors | قرض دار | غارمین
+he-is-an-ear | «وہ تو کان ہیں» | کان
+crumbling-edge-of-a-bank | گرتی ہوئی کھائی کا کنارہ | کھائی کا کنارہ
+seventy-times | ستر بار | ستر
+overturned-towns | الٹی ہوئی بستیاں | مؤتفکات; قومِ لوط
+a-refuge-caves-or-a-place-to-crawl-into | پناہ گاہ، غار یا گھسنے کی جگہ | پناہ گاہ
+neither-thirst-nor-tiredness-nor-hunger | نہ پیاس نہ تھکن نہ بھوک | پیاس; بھوک; تھکن

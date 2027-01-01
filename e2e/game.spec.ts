@@ -980,7 +980,7 @@ test("players from before are not offered easy mode, and keep their mode", async
 
 test("a new player who opens a friend's challenge gets the challenge first, then the offer", async ({ page }) => {
   await fakeApi(page, { language: null });
-  await page.goto("/#challenge=quran-animals.sahabah-badr&score=5");
+  await page.goto("/#challenge=quran-plants.sahabah-badr&score=5");
   await page.clock.pauseAt(new Date(DIVE_ONE.getTime() + 2_000));
   await page.getByRole("dialog", { name: /Choose your language/ }).getByRole("button", { name: "English" }).click();
   await expect(page.getByRole("button", { name: "Not now" })).toBeVisible();

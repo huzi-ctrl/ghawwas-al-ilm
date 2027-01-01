@@ -114,7 +114,7 @@ Zayd | زيد | Zayd ibn Harithah; Zaid; Zaid bin Haritha | The only Companion n
 Azar | آزر | Aazar | Named as Ibrahim's father. | Qur'an 6:74
 @talut-saul Talut (Saul) | طالوت | Talut; Saul |  | Qur'an 2:247
 @yajuj-and-majuj Ya'juj and Ma'juj | يأجوج ومأجوج | Yajuj Majuj; Gog and Magog; Gog; Magog |  | Qur'an 18:94
-At-Taghut | الطاغوت | Taghut; Taaghut; Al-Taghut | Named in the Qur'an (2:256, 4:51, 4:60) as what is worshipped besides Allah; some mufassirun say it named an idol. Verified by the owners (17 December).
+At-Taghut | الطاغوت | Taghut; Taaghut; Al-Taghut | Named in the Qur'an (2:256, 4:51, 4:60) as what is worshipped besides Allah; some mufassirun say it named an idol.
 level: 4
 'Imran | عمران | Imran |  | Qur'an 3:35; 66:12
 Harut and Marut | هاروت وماروت | Harut; Marut | Angels. | Qur'an 2:102
@@ -1110,98 +1110,6 @@ Banu al-Dil | بنو الديل | Dil; Banu al-Du'il | Of Kinanah
 Al-Ahabish | الأحابيش
 near:
 Banu Isra'il | The Children of Israel, not a tribe of the Prophet's time in Arabia. | Bani Israel; Israelites |  | بنو إسرائيل ليسوا قبيلة من قبائل جزيرة العرب في عهد النبي ﷺ.
-
-=== prophets-musa-story
-prompt: Name a person, place, thing or event from the story of Musa (Moses) in the Qur'an
-ar: اذكر شخصًا أو مكانًا أو شيئًا أو حدثًا من قصة موسى عليه السلام في القرآن
-difficulty: medium
-source: The Qur'an; the verse is given with each answer (the Arabic words were checked in the Uthmani text of each verse; Saheeh International translation).
-note: Only what the Qur'an itself tells; names given only by the commentators are not counted unless the Qur'an mentions the person.
-stopwords: the, a, an, of, his, musa, moses, musa's, moses'
-answers:
-level: 1
-@musa-firawn Fir'awn (Pharaoh) | فرعون | Pharaoh; Firaun; Firawn; Firon |  | Qur'an 20:24; 28:3
-@musa-harun Harun (Aaron) | هارون | Aaron; Harun; Haroon; His brother Harun |  | Qur'an 20:29-36
-@musa-staff The staff | العصا | Staff; Stick; Rod; Asa | It became a snake and struck the sea and the rock | Qur'an 20:18; 26:32; 26:63 | staff; stick; rod
-@musa-sea The parting of the sea | انفلاق البحر | Splitting of the sea; Parting of the Red Sea; Crossing the sea; Red Sea; The sea |  | Qur'an 26:63; 2:50 | sea+split; sea+part; red+sea; sea+cross
-@musa-calf The calf | العجل | Golden calf; Calf; Worship of the calf; Ijl |  | Qur'an 2:51; 20:88 | calf
-@musa-tur Mount Tur (Sinai) | الطور | Mount Sinai; Sinai; Tur; Mount Tur; The mountain |  | Qur'an 19:52; 28:46 | sinai; tur
-@musa-bani-israil Bani Isra'il | بنو إسرائيل | Children of Israel; Israelites; Bani Israel; Banu Israil |  | Qur'an 20:47; 26:17 | israel; israelites
-level: 2
-@musa-haman Haman | هامان | Haamaan |  | Qur'an 28:6; 28:38
-@musa-qarun Qarun (Korah) | قارون | Korah; Qaroon; Qarun |  | Qur'an 28:76-82
-@musa-magicians Pharaoh's magicians | السحرة | Magicians; Sorcerers; The magicians who believed; Sahara |  | Qur'an 7:113-126; 20:70 | magicians; sorcerers
-@musa-hand The white hand | اليد البيضاء | White hand; His hand shining white; Shining hand |  | Qur'an 20:22; 28:32 | hand+white
-@musa-tablets The tablets | الألواح | Tablets; Tablets of the law; Alwah; Torah tablets |  | Qur'an 7:145; 7:150 | tablets
-@musa-manna Manna and quails | المن والسلوى | Manna; Quails; Al-Mann wa al-Salwa |  | Qur'an 2:57; 20:80 | manna; quail; quails
-@musa-cow The cow of Bani Isra'il | البقرة | The cow; Cow; Yellow cow; Baqarah |  | Qur'an 2:67-73 | cow
-@musa-samiri Al-Samiri | السامري | Samiri; Samaritan |  | Qur'an 20:85-97
-@musa-mother Musa's mother | أم موسى | Mother; His mother; Umm Musa |  | Qur'an 28:7-13; 20:38-39 | mother
-@musa-madyan Madyan | مدين | Midian; Madian |  | Qur'an 28:22-28; 20:40
-@musa-fire The fire (the burning bush) | النار | Burning bush; Fire; The bush; The tree |  | Qur'an 20:10; 28:29-30 | fire; bush; tree
-@musa-tuwa The valley of Tuwa | طوى | Tuwa; Sacred valley; Valley of Tuwa; Taking off the sandals |  | Qur'an 20:12; 79:16 | tuwa; valley+sacred; sandals
-@musa-khidr Al-Khidr (the servant whom Allah taught) | الخضر | Khidr; Khidir; Al-Khadir; The servant of Allah | The Qur'an calls him "one of Our servants"; al-Bukhari names him al-Khidr | Qur'an 18:65-82; Sahih al-Bukhari 122 | khidr; khadir
-level: 3
-@musa-sister Musa's sister | أخت موسى | Sister; His sister |  | Qur'an 28:11-12; 20:40 | sister
-@musa-asiyah Pharaoh's wife | امرأة فرعون | Asiyah; Asiya; Wife of Pharaoh | The Qur'an does not name her; the hadith name her Asiyah | Qur'an 28:9; 66:11 | wife+pharaoh; asiya; asiyah
-@musa-springs The twelve springs | اثنتا عشرة عينا | Twelve springs; Water from the rock; Striking the rock; Springs |  | Qur'an 2:60; 7:160 | twelve+springs; rock+water; springs
-@musa-flood The flood (one of the plagues) | الطوفان | Flood; Tufan |  | Qur'an 7:133 | flood
-@musa-locusts The locusts | الجراد | Locusts; Locust |  | Qur'an 7:133 | locust; locusts
-@musa-lice The lice | القمل | Lice; Qummal; Vermin |  | Qur'an 7:133 | lice
-@musa-frogs The frogs | الضفادع | Frogs; Frog |  | Qur'an 7:133 | frog; frogs
-@musa-blood The blood | الدم | Blood; Water turned to blood |  | Qur'an 7:133 | blood
-@musa-believer The believer of Pharaoh's family | مؤمن آل فرعون | Believing man; The believer from Pharaoh's people; Mu'min Al Fir'awn |  | Qur'an 40:28-45 | believer+pharaoh; believing+man
-@musa-man-running The man who came running from the end of the city | رجل من أقصى المدينة | Man from the far end of the city; The man who warned Musa |  | Qur'an 28:20 | man+running; man+warned; far+city
-@musa-two-women The two women of Madyan | المرأتان | Two women; Two daughters; Daughters of Madyan; The woman who walked shyly |  | Qur'an 28:23-27 | two+women; daughters
-@musa-old-man The women's aged father | الشيخ الكبير | Old man; The father; Father-in-law; Old father | Many said he was the prophet Shu'ayb; others said he was another man | Qur'an 28:23-28 | old+man; father+law
-@musa-fata His young companion (Yusha') | فتاه | Yusha; Joshua; Yusha' ibn Nun; Young man; Servant boy | The Qur'an says "his young man"; al-Bukhari names him Yusha' ibn Nun | Qur'an 18:60-64; Sahih al-Bukhari 122 | yusha; joshua; young+man
-@musa-fish The fish | الحوت | Fish; Hut; The fish that escaped |  | Qur'an 18:61-63 | fish
-@musa-majma The junction of the two seas | مجمع البحرين | Junction of two seas; Majma al-Bahrayn; Meeting of the two seas |  | Qur'an 18:60 | two+seas; junction; majma
-@musa-ship The ship that al-Khidr damaged | السفينة | Ship; Boat; Hole in the boat; The boat |  | Qur'an 18:71; 18:79 | ship; boat
-@musa-boy The boy al-Khidr killed | الغلام | Boy; The boy; Ghulam |  | Qur'an 18:74; 18:80 | boy
-@musa-wall The wall al-Khidr rebuilt | الجدار | Wall; The wall; Treasure under the wall |  | Qur'an 18:77; 18:82 | wall
-@musa-egyptian The man Musa struck | الرجل الذي وكزه موسى | Killing the Egyptian; Man from Pharaoh's people; The Copt; The Egyptian |  | Qur'an 28:15 | struck+man; killed+man; egyptian; copt
-@musa-serpent The serpent (from the staff) | الحية | Snake; Serpent; Thu'ban; Huge snake |  | Qur'an 7:107; 20:20 | snake; serpent
-@musa-nine-signs The nine signs | تسع آيات | Nine signs; Nine clear signs; Nine miracles |  | Qur'an 17:101; 27:12 | nine+signs; nine+miracles
-@musa-prayer His prayer: open my chest, untie my tongue | رب اشرح لي صدري | Rabbi ishrah li sadri; Open my chest; Expand my chest; Untie my tongue; The knot of his tongue; His speech; His stammer | He prayed so before going to Pharaoh | Qur'an 20:25-28 | open+chest; expand+chest; untie+tongue; knot+tongue; tongue; stammer; speech
-@musa-torah The Torah | التوراة | Torah; Tawrat; The Book of Musa |  | Qur'an 3:3
-@musa-cloud The cloud that shaded them | الغمام | Cloud; Shade of clouds |  | Qur'an 2:57
-@musa-drowned-army The drowned army of Pharaoh | إغراق جنود فرعون | Pharaoh's army |  | Qur'an 2:50
-level: 4
-@musa-seventy The seventy men | سبعون رجلا | Seventy men; 70 men; The seventy chosen |  | Qur'an 7:155 | seventy; 70
-@musa-holy-land The Holy Land | الأرض المقدسة | Holy land; Promised land; Al-Ard al-Muqaddasah |  | Qur'an 5:21 | holy+land; promised+land
-@musa-wandering The forty years of wandering | التيه | Wandering; Forty years; Tih; Wandering in the desert |  | Qur'an 5:26 | wandering; forty+years
-@musa-chest The chest on the river | التابوت | Chest; Basket; Ark; Tabut; The basket in the river |  | Qur'an 20:39; 28:7 | chest; basket; tabut
-@musa-river The river (al-yamm) | اليم | River; Nile; Yamm; Cast into the river |  | Qur'an 20:39; 28:7 | river; nile
-@musa-mountain-raised The mountain raised over them | رفع الطور | Mountain raised; Mountain lifted; Mountain over their heads |  | Qur'an 2:63; 7:171 | mountain+raised; mountain+lifted
-@musa-crumbled The mountain that crumbled to dust | دك الجبل | Crumbled mountain; Musa fainted; Musa asked to see Allah | When Musa asked to see Allah | Qur'an 7:143 | crumbled; mountain+dust; see+allah
-@musa-thunderbolt The thunderbolt | الصاعقة | Thunderbolt; Lightning; Saiqah |  | Qur'an 2:55 | thunderbolt
-@musa-ropes The magicians' ropes and staffs | حبالهم وعصيهم | Ropes; Ropes and staffs; Ropes and sticks |  | Qur'an 20:66; 26:44 | ropes
-@musa-tower Haman's tower | الصرح | Tower; Sarh; Lofty tower; Fired bricks; Baked bricks |  | Qur'an 28:38; 40:36 | tower; bricks
-@musa-body Pharaoh's body preserved | بدن فرعون | Pharaoh's body; Body of Pharaoh; Drowning of Pharaoh; Pharaoh drowned |  | Qur'an 10:90-92 | body+pharaoh; pharaoh+drowned; drowning
-@musa-sons-killed Pharaoh killing their sons | تذبيح الأبناء | Killing the newborn boys |  | Qur'an 2:49
-@musa-see-you "Show me Yourself" | رب أرني أنظر إليك | Asking to see Allah |  | Qur'an 7:143
-@musa-vegetables Asking for cucumbers, garlic, lentils and onions | البقل والقثاء والفوم والعدس والبصل | Garlic, lentils and onions; Vegetables of the earth |  | Qur'an 2:61
-@musa-eight-years Eight or ten years of service in Madyan | ثماني حجج أو عشر | Working for his marriage |  | Qur'an 28:27
-@musa-drought The years of drought | السنين ونقص الثمرات | Drought |  | Qur'an 7:130
-@musa-pharaoh-belief Pharaoh's belief as he drowned | إيمان فرعون عند الغرق |  |  | Qur'an 10:90
-@musa-sabbath The Sabbath | السبت | Saturday |  | Qur'an 4:154
-@musa-hittah The word hittah at the gate | حطة | Hittatun; Changing the word at the gate |  | Qur'an 2:58
-level: 5
-@musa-forty-nights The forty nights | أربعون ليلة | Forty nights; 40 nights; Thirty nights and ten |  | Qur'an 2:51; 7:142 | forty+nights; 40+nights
-@musa-festival-day The day of the festival | يوم الزينة | Yawm al-Zinah |  | Qur'an 20:59
-@musa-la-misas "No touching": Samiri's punishment | لا مساس | La misas |  | Qur'an 20:97
-@musa-handful Samiri's handful from the messenger's track | قبضة من أثر الرسول | Handful of dust |  | Qur'an 20:96
-@musa-giants The mighty people of the Holy Land | قوما جبارين | The giants; Jabbarin |  | Qur'an 5:22
-@musa-two-men The two God-fearing men who urged entry | رجلان من الذين يخافون |  |  | Qur'an 5:23
-@musa-twelve-chiefs The twelve chiefs | اثني عشر نقيبا | Nuqaba' |  | Qur'an 5:12
-@musa-calf-burnt The calf burnt and scattered in the sea | لنحرقنه ثم لننسفنه في اليم |  |  | Qur'an 20:97
-@musa-dry-path The dry path through the sea | طريقا في البحر يبسا |  |  | Qur'an 20:77
-level: 6
-@musa-hut-forgot Forgetting the fish at the rock | الصخرة | The rock; Rock; Sakhrah |  | Qur'an 18:63 | rock
-@musa-gardens-left The gardens and springs left behind | جنات وعيون |  |  | Qur'an 26:57
-near:
-Shu'ayb | The Qur'an does not name the father of the two women of Madyan; whether he was Shu'ayb is disputed. Answer "the old father of the two women" instead. | Shuaib; Jethro |  | لم يسمِّ القرآن والد المرأتين في مدين؛ وفي كونه شعيبًا عليه السلام خلاف. اكتب بدلًا منه «الشيخ الكبير».
 
 === prophets-yusuf-story
 prompt: Name a person, place, thing or event from the story of Yusuf (Joseph) in Surat Yusuf
@@ -4280,3 +4188,118 @@ Al-'Abbas ibn Mirdas | العباس بن مرداس
 near:
 The Emperor of China | No sound report says the Prophet ﷺ wrote to China. | China; Chinese emperor |  | لا يوجد خبر صحيح يقول إن النبي ﷺ كتب إلى الصين.
 Queen of Sheba | It was Sulayman who wrote to her (Qur'an 27:28–30). | Bilqis |  | الذي كتب إليها هو سليمان عليه السلام (القرآن 27:28–30).
+
+=== prophets-mothers-of-believers-story
+prompt: Name a wife of the Prophet ﷺ, or a person, thing or event from the lives of his wives
+ar: اذكر زوجة من زوجات النبي ﷺ، أو شخصًا أو شيئًا أو حدثًا من حياتهن
+difficulty: easy
+source: The hadith number is given with each answer; for the wives' names, Ibn Hisham, al-Sirah al-Nabawiyyah 2:643-648 (the chapter on his wives).
+answers:
+level: 1
+Khadijah | خديجة بنت خويلد | Khadija; Khadijah bint Khuwaylid; Khadeeja
+'A'ishah | عائشة بنت أبي بكر | Aisha; Ayesha; Aishah bint Abi Bakr
+Hafsah | حفصة بنت عمر | Hafsa; Hafsah bint Umar
+Umm Salamah | أم سلمة | Umm Salama; Hind bint Abi Umayyah; Um Salamah
+Sawdah | سودة بنت زمعة | Sawda; Sawdah bint Zam'ah; Sauda
+Zaynab bint Jahsh | زينب بنت جحش | Zainab bint Jahsh; Zaynab; Zainab
+Safiyyah | صفية بنت حيي | Safiyya; Safiyyah bint Huyayy
+Umm Habibah | أم حبيبة | Umm Habiba; Ramlah bint Abi Sufyan; Ramla
+Maymunah | ميمونة بنت الحارث | Maimuna; Maymuna; Maymunah bint al-Harith
+Juwayriyah | جويرية بنت الحارث | Juwairiya; Juwayriya; Juwayriyah bint al-Harith
+Zaynab bint Khuzaymah | زينب بنت خزيمة | Umm al-Masakin; Mother of the poor; Zainab bint Khuzaima | Called the mother of the poor
+Mariyah | مارية القبطية | Maria al-Qibtiyya; Mariyah the Copt; Maria | Mother of his son Ibrahim; scholars differ on whether she was a wife or a bondwoman | Al-Hakim, al-Mustadrak 6818 and 6819; Ibn al-Qayyim, Zad al-Ma'ad 1:111
+Abu Bakr | أبو بكر الصديق | Father of Aisha; Abu Bakr al-Siddiq |  | Sahih al-Bukhari 334
+'Umar | عمر بن الخطاب | Umar ibn al-Khattab; Father of Hafsah; Omar |  | Sahih al-Bukhari 5145
+Abu Sufyan | أبو سفيان بن حرب | Father of Umm Habibah |  | Ibn Hisham, al-Sirah al-Nabawiyyah 2:645
+level: 2
+The slander | حادثة الإفك | Ifk; Al-ifk; The false accusation; Hadith of the slander; Slander of Aisha |  | Sahih al-Bukhari 2661
+The Prophet's ﷺ rooms | حجرات النبي ﷺ | Hujurat; His wives' rooms; Hujrah; Apartments | The rooms where his wives lived beside the mosque | Qur'an 49:4
+The lost necklace | عقد عائشة | Necklace; Aisha's necklace; Necklace of onyx | The search for it led to the verse of tayammum | Sahih al-Bukhari 334
+The verse of hijab | آية الحجاب | Hijab; Curtain; Ayat al-hijab; Veil |  | Sahih al-Bukhari 4793
+Zayd ibn Harithah | زيد بن حارثة | Zayd; Zaid bin Haritha | Married to Zaynab bint Jahsh before the Prophet ﷺ | Qur'an 33:37
+The Battle of the Camel | وقعة الجمل | Jamal; Battle of Jamal; Camel |  | Sahih al-Bukhari 3129
+level: 3
+Waraqah ibn Nawfal | ورقة بن نوفل | Waraqa; Khadijah's cousin |  | Sahih al-Bukhari 3
+The house of pearl | بيت من قصب | House in Paradise; Palace of qasab; Hollow pearl | Promised to Khadijah in Paradise | Sahih al-Bukhari 1791
+Jibril's salam | سلام جبريل | Gabriel's greeting; Greeting of Jibril; Jibril |  | Sahih al-Bukhari 3217
+The dolls | لعب عائشة | Dolls; Playing with dolls; Winged horse |  | Sahih al-Bukhari 6130
+The siwak | السواك | Miswak; Toothstick; Softening the siwak |  | Sahih al-Bukhari 890
+level: 4
+The advice at Hudaybiyah | مشورة أم سلمة يوم الحديبية | Umm Salamah's advice; Shave and slaughter first; Hudaybiyah |  | Sahih al-Bukhari 2731
+The Negus | النجاشي | Najashi; King of Abyssinia; Ashamah | He gave Umm Habibah's dowry | Sunan Abi Dawud 2107
+The honey | قصة العسل | Maghafir; Drinking honey; Honey at Zaynab's house |  | Sahih al-Bukhari 5267
+The broken bowl | القصعة المكسورة | Broken dish; Breaking the plate; Bowl; Jealousy over a dish |  | Sahih al-Bukhari 2481
+A month away | الإيلاء شهرًا | Ila; One month apart; Staying in the upper room; Mashrubah |  | Sahih al-Bukhari 1910
+The choice | آية التخيير | Takhyir; Verse of choice; Choosing Allah and His Messenger |  | Sahih al-Bukhari 4785
+The banquet of Zaynab | وليمة زينب | Walimah; Wedding feast; Bread and meat; Guests who stayed too long |  | Sahih Muslim 1428
+Safwan ibn al-Mu'attal | صفوان بن المعطل | Safwan; Safwan bin Muattal | He found 'A'ishah when the army had left | Sahih al-Bukhari 2661
+The howdah | الهودج | Hawdaj; Litter; Hodaj |  | Sahih al-Bukhari 2661
+Khaybar | خيبر | Khaibar | Safiyyah was captured there | Sahih al-Bukhari 371
+Banu al-Mustaliq | بنو المصطلق | Bani Mustaliq; Mustaliq | Juwayriyah's tribe | Sahih al-Bukhari 2541
+Abu Salamah | أبو سلمة بن عبد الأسد | Abu Salama; First husband of Umm Salamah |  | Sahih Muslim 918
+Racing on foot | سباق عائشة والنبي ﷺ | Race; Racing with Aisha; Footrace |  | Sunan Abi Dawud 2578
+level: 5
+Tharid | الثريد | Thareed; Superiority of Aisha like tharid | The Prophet ﷺ compared 'A'ishah's merit to it | Sahih al-Bukhari 3411
+Barirah | بريرة | Bareera; Barira | The woman 'A'ishah bought and freed | Sahih al-Bukhari 456
+Mistah | مسطح بن أثاثة | Mistah ibn Uthathah; Umm Mistah |  | Sahih Muslim 2770
+The longest hand | أطولكن يدًا | Longest hand; Most generous; Longest arm | It meant the most generous: Zaynab bint Jahsh | Sahih Muslim 2452
+Sawdah's day | يوم سودة | Giving up her day; Sawdah gave her turn; Gift of her night | She gave her turn to 'A'ishah | Sunan Abi Dawud 2138
+Hays | الحيس | Hais; Dates butter and dried curd; Wedding dish of Safiyyah | The dish at Safiyyah's wedding feast | Sahih al-Bukhari 371
+The swing | الأرجوحة | Swing; Aisha's swing |  | Sahih al-Bukhari 3894
+Hala bint Khuwaylid | هالة بنت خويلد | Halah; Khadijah's sister; Hala | Her voice reminded him of Khadijah | Sahih al-Bukhari 3821
+Khadijah's friends | صدائق خديجة | Friends of Khadijah; Sending mutton to Khadijah's friends |  | Sahih al-Bukhari 3816
+level: 6
+Sarif | سرف | Saraf; Where Maymunah was married and buried | A place near Makkah where Maymunah was married and died | Sahih al-Bukhari 4258; Sunan Abi Dawud 1843; Jami' al-Tirmidhi 845
+Thabit ibn Qays | ثابت بن قيس | Thabit bin Qais; Thabit ibn Qays ibn Shammas | Juwayriyah asked for help to buy her freedom from him | Sunan Abi Dawud 3931
+
+=== prophets-names
+prompt: Name a prophet, or someone some scholars counted as a prophet
+ar: اذكر نبيًا، أو شخصًا عدّه بعض العلماء نبيًا
+difficulty: easy
+source: The Qur'an; Ibn Kathir, al-Bidaya wa al-nihaya, the stories of the prophets
+note: The 25 prophets named in the Qur'an count, with those known from the hadith and the histories. Where scholars differ, the note says so.
+stopwords: prophet, hazrat, nabi
+answers:
+level: 1
+Adam | آدم | Aadam | The first man and prophet | Qur'an 3:33
+Nuh (Noah) | نوح | Nuh; Nooh; Noah | He built the ark | Qur'an 71:1
+Ibrahim (Abraham) | إبراهيم | Ibrahim; Ebrahim; Abraham; Ibraheem | The friend of Allah; he built the Ka'bah with Isma'il | Qur'an 4:125; Qur'an 2:127
+Musa (Moses) | موسى | Musa; Moosa; Moses | Sent to Pharaoh, given the Tawrat | Qur'an 7:103
+'Isa (Jesus) | عيسى | 'Isa; Isa; Eesa; Jesus; Isa ibn Maryam | Son of Maryam, given the Injil | Qur'an 57:27
+Muhammad ﷺ | محمد ﷺ | Muhammad; Prophet Muhammad; Mohammed; Ahmad; Mohammad | The last of the prophets | Qur'an 33:40
+Yusuf (Joseph) | يوسف | Yusuf; Yousuf; Joseph; Yoosuf | Son of Ya'qub, who ruled the stores of Egypt | Qur'an 12:4
+level: 2
+Isma'il (Ishmael) | إسماعيل | Isma'il; Ismail; Ishmael; Ismaeel | Son of Ibrahim and Hajar | Qur'an 19:54
+Dawud (David) | داود | Dawud; Dawood; David; Daud | A king given the Zabur | Qur'an 17:55
+Sulayman (Solomon) | سليمان | Sulayman; Sulaiman; Solomon; Suleiman; Sulaymaan | Son of Dawud; the wind and jinn served him | Qur'an 27:16; Qur'an 34:12
+Yunus (Jonah) | يونس | Yunus; Younus; Jonah; Dhu al-Nun; Yoonus | Swallowed by the great fish | Qur'an 37:139
+Ishaq (Isaac) | إسحاق | Ishaq; Isaac; Ishaaq; Is-haq | Son of Ibrahim and Sarah | Qur'an 37:112
+Ya'qub (Jacob) | يعقوب | Ya'qub; Yaqub; Jacob; Yaqoob; Isra'il; Israel | Father of Yusuf, also called Isra'il | Qur'an 19:49; Qur'an 3:93
+Yahya (John) | يحيى | Yahya; John; John the Baptist; Yahyaa | Son of Zakariyya | Qur'an 19:12
+level: 3
+Harun (Aaron) | هارون | Harun; Haroon; Aaron; Haaroon | Brother of Musa | Qur'an 19:53
+Lut (Lot) | لوط | Lut; Lot; Loot | Nephew of Ibrahim, sent to Sodom | Qur'an 37:133
+Ayyub (Job) | أيوب | Ayyub; Ayub; Job; Ayoub | Known for patience in illness | Qur'an 21:83
+Zakariyya (Zechariah) | زكريا | Zakariyya; Zakariya; Zechariah; Zachariah; Zakaria | Guardian of Maryam and father of Yahya | Qur'an 19:2; Qur'an 3:37
+Hud | هود | Hood; Eber | Sent to 'Ad | Qur'an 11:50
+Salih | صالح | Saleh; Saalih; Prophet Salih | Sent to Thamud, with the she-camel | Qur'an 11:61
+Shu'ayb | شعيب | Shuayb; Shoaib; Shuaib; Jethro; Shu'aib | Sent to Madyan | Qur'an 11:84
+Idris (Enoch) | إدريس | Idris; Idrees; Enoch | Raised to a high place | Qur'an 19:56
+level: 4
+Ilyas (Elijah) | إلياس | Ilyas; Elias; Elijah; Ilyasin; Ilyaas | He called his people away from Ba'l | Qur'an 37:123
+Al-Yasa' (Elisha) | اليسع | Al-Yasa'; Al Yasa; Elisha; Alyasa; Yasa; Alyasaa | Named with the prophets in al-An'am and Sad | Qur'an 6:86; Qur'an 38:48
+Dhu al-Kifl | ذو الكفل | Dhul Kifl; Dhulkifl; Zul Kifl; Zulkifl; Dhu'l-Kifl | Named among the patient; most count him a prophet | Qur'an 21:85; Ibn Kathir, al-Bidaya wa al-nihaya, the story of Dhu al-Kifl; shamela.ws/book/932
+Shith (Seth) | شيث | Shith; Seth; Sheeth; Shees | Son of Adam, a prophet by the hadith in Ibn Hibban | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/86
+Al-Khidr | الخضر | Khidr; Khizr; Khidhr; al-Khadir; Khizar; Khader | The teacher of Musa; scholars differ, and Ibn Kathir held he was a prophet | Qur'an 18:65; Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/634
+'Uzayr (Ezra) | عزير | 'Uzayr; Uzayr; Uzair; Ezra; Ozair | The well-known view is that he was a prophet of Banu Isra'il | Qur'an 9:30; Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/758
+Yusha' ibn Nun (Joshua) | يوشع بن نون | Yusha; Yusha ibn Nun; Joshua; Yusha'; Yoosha | He led Banu Isra'il after Musa | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/613
+level: 5
+Daniyal (Daniel) | دانيال | Daniyal; Daniel; Danyal; Danial | Held captive in Babylon in the histories | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/745
+Irmiya (Jeremiah) | أرميا | Irmiya; Jeremiah; Armiya; Irmia | He warned Banu Isra'il before Nebuchadnezzar came | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/733
+Hizqil (Ezekiel) | حزقيل | Hizqil; Ezekiel; Hizkil; Hazqil; Hizqeel | Linked with the thousands brought back to life (Qur'an 2:243) | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/663
+Shamwil (Samuel) | شمويل | Shamwil; Samuel; Shamuel; Samu'il; Ishmuil; Shamweel | The prophet who announced Talut as king, for most commentators | Qur'an 2:246-247; Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/671
+Luqman | لقمان | Luqman the Wise; Luqman al-Hakim; Lokman; Lukman | The wise man of surah 31; a few counted him a prophet, most did not | Qur'an 31:12; en.wikipedia.org, Prophets and messengers in Islam
+level: 6
+Sha'ya (Isaiah) | شعيا | Sha'ya; Shaya; Isaiah; Ash'iya; Ashiya; Shia ibn Amsiya | A prophet of Jerusalem in the time of King Hizqiya | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/729
+Dhu al-Qarnayn | ذو القرنين | Dhul Qarnayn; Zulqarnain; Dhul Qarnain; Zul Qarnain | The just king of al-Kahf; a few counted him a prophet | Qur'an 18:83; en.wikipedia.org, Prophets and messengers in Islam
+Maryam (Mary) | مريم | Maryam; Mary; Mariam; Maryam bint Imran | Counted a prophet by Ibn Hazm and al-Qurtubi; most scholars say no woman was one | Qur'an 3:42; en.wikipedia.org, Prophets and messengers in Islam
