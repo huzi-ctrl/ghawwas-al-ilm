@@ -114,6 +114,16 @@ describe("hourly rechecks", () => {
   });
 });
 
+describe("an answer held back as a spelling", () => {
+  it("is asked about again", async () => {
+    const held = fakeVerifier(verdict({ sameAsListed: getQuestion("sahabah-women")!.answers[0].text, sources: [] }));
+    expect((await check("sahabah-women", "Zzqx Bbbb", { deps: deps(held) })).body.reason).toMatch(/^The checker thinks this is another way of writing /);
+    const { recheckPending } = await import("./api");
+    now = new Date(now.getTime() + 60 * 60_000);
+    expect(await recheckPending(env(), deps(fakeVerifier(verdict({ verdict: "incorrect", reason: "No." }))))).toEqual({ checked: 1, decided: 1 });
+  });
+});
+
 describe("answers that can no longer be rechecked", () => {
   it("settles one its question has since listed, and gives up on one whose question is retired", async () => {
     const { recheckPending } = await import("./api");

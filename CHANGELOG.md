@@ -1,5 +1,14 @@
 # Changelog
 
+## 1 January 2027: the hourly rechecks and the nightly email work again
+
+- The hourly job that asks the checker again about saved answers failed on every run (all 175 in the week to 1 January, by the logs): its
+  query used a text pattern longer than Cloudflare's database allows (50 bytes). The nightly summary email is sent by the same
+  job after the rechecks, so it was not sent either. Both now work, and a failed recheck no longer stops the email.
+- About 120 answers saved since 23 December are checked again, up to 30 an hour, once this is live.
+- The review page's search had the same limit for long words, Arabic ones above all; it no longer does.
+- The test database now refuses such patterns too, so the tests would catch this.
+
 ## 31 December 2026: the answer checker works from everywhere, and has backups
 
 - **Refused by location:** some players in the UAE reach Cloudflare in Hong Kong, where Google does not offer Gemini, so all their checks

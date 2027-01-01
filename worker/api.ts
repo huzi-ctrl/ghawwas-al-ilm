@@ -163,6 +163,9 @@ export const GLITCH_REASONS = [
   "The answer checker has reached today's limit: saved for a reviewer instead.",
 ];
 
+/** How the reason starts when a spelling the checker named was held back. (D1 refuses a LIKE pattern this long: over 50 bytes.) */
+const SPELLING_HELD = "The checker thinks this is another way of writing ";
+
 // ── Responses ──────────────────────────────────────────────────────────────────────────────
 
 const BASE_HEADERS = {
@@ -419,9 +422,9 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
   const due = new Date(deps.now().getTime() - RETRY_AFTER_MS).toISOString();
   const marks = GLITCH_REASONS.map(() => "?").join(", ");
   const rows = await env.DB.prepare(
-    `SELECT id, question_id, input FROM archive_answers WHERE status = 'pending' AND attempts < ? AND updated_at <= ? AND (reason IN (${marks}) OR reason LIKE 'The checker thinks this is another way of writing %') ORDER BY updated_at LIMIT ?`
+    `SELECT id, question_id, input FROM archive_answers WHERE status = 'pending' AND attempts < ? AND updated_at <= ? AND (reason IN (${marks}) OR substr(reason, 1, ${SPELLING_HELD.length}) = ?) ORDER BY updated_at LIMIT ?`
   )
-    .bind(MAX_ATTEMPTS, due, ...GLITCH_REASONS, limit)
+    .bind(MAX_ATTEMPTS, due, ...GLITCH_REASONS, SPELLING_HELD, limit)
     .all<{ id: number; question_id: string; input: string }>();
   let decided = 0;
   for (const row of rows.results) {
@@ -673,7 +676,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
     const said = verdict.sameAsListed ? validateAnswer(question, verdict.sameAsListed) : null;
     const match = said?.status === "accepted" ? said.answer : sameName;
     if (match && said?.status === "accepted" && !aliasIsSupported(question, match, input, verdict)) {
-      const suggestion = `The checker thinks this is another way of writing ${match.text}: saved for a reviewer to confirm.`;
+      const suggestion = `${SPELLING_HELD}${match.text}: saved for a reviewer to confirm.`;
       return savePending(suggestion, true, suggestion, verdict);
     }
     if (match) {
@@ -826,11 +829,6 @@ function forReview(row: ArchiveRow) {
   return { ...row, aliases: parseJsonArray<string>(row.aliases), sources: parseJsonArray<Source>(row.sources) };
 }
 
-/** LIKE pattern for a search word, with LIKE's own wildcards taken literally. */
-function likePattern(text: string): string {
-  return `%${text.toLowerCase().replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
-}
-
 async function listAnswers(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const status = url.searchParams.get("status") ?? "pending";
@@ -848,9 +846,9 @@ async function listAnswers(request: Request, env: Env): Promise<Response> {
   if (url.searchParams.get("flagged") === "1") where.push("flagged = 1");
   const search = cleanInput(url.searchParams.get("q"));
   if (search) {
-    where.push("(LOWER(input) LIKE ? ESCAPE '\\' OR LOWER(COALESCE(canonical, '')) LIKE ? ESCAPE '\\' OR LOWER(COALESCE(reason, '')) LIKE ? ESCAPE '\\')");
-    const pattern = likePattern(search);
-    values.push(pattern, pattern, pattern);
+    where.push("(instr(LOWER(input), ?) OR instr(LOWER(COALESCE(canonical, '')), ?) OR instr(LOWER(COALESCE(reason, '')), ?))");
+    const word = search.toLowerCase();
+    values.push(word, word, word);
   }
   const clause = where.join(" AND ");
   const [rows, total] = await Promise.all([
