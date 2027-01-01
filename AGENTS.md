@@ -66,6 +66,7 @@ When you finish a change that the other person should know about, add a line to
 | Rarity check | `npm run rarity:check` (`scripts/rarity-check.mjs`, `src/lib/rarityCheck.ts`) | Advisory: compares levels with Wikipedia page views; writes `reports/rarity-<date>.md`. |
 | Site email | `worker/mail.ts` | Mail to privacy@ghawwas-al-ilm.co.uk reaches the Worker's `email()` handler (Email Routing rule "Send to a Worker") and is forwarded to the addresses in the `MAIL_FORWARD_TO` secret. |
 | Answer checker | `worker/checker.ts` picks `worker/gemini.ts` or `worker/verifier.ts` | Gemini (`GEMINI_API_KEY`, model `gemini-3.5-flash-lite`, Google Search only if `CHECKER_SEARCH` is `true`) or Claude (`ANTHROPIC_API_KEY`, `claude-haiku-5-5`, web search), by raw `fetch`. Off without a key. Grades answers 1–6. Accepted answers are final (no review) and listed in the nightly summary email; only unsure answers wait for review (glitches are rechecked hourly by `recheckPending`). Accepted answers stay in the database unless an owner asks to merge them into `content/`. |
+| Checker's route and backups | `worker/relay.ts`, `worker/relayFetch.ts`, `worker/backup.ts` | Checker calls go out from a Durable Object in the EU (binding `CHECKER_RELAY`), because Google refuses calls from some places a player's connection may pass through (Hong Kong). If every Gemini model is busy, slow (12 s in all) or refuses, or Gemini is not offered in the player's country (`NO_GEMINI` in `checker.ts`), free backups are asked in turn: Gemma 4 on Cloudflare Workers AI (binding `AI`, `BACKUP_DAILY_LIMIT` a day), then on OpenRouter (`OPENROUTER_API_KEY`). Their verdicts are flagged on the review page. Free only: ask before anything paid. |
 | Database schema | `worker/migrations/*.sql` | Add a new numbered file; never edit an applied one. Tests apply all of them. |
 | Review page | `review-app/` (served at `/review/`) | Reviewers verify or reject unlisted answers. Needs `ADMIN_TOKEN`; Cloudflare Access recommended. |
 | Reviewed answers back into content | `npm run review:merge -- <export.json>` | Then `npm run bank`. |
@@ -88,7 +89,7 @@ never commit it.
 
 ## Rules
 
-- **Secrets** (`ADMIN_TOKEN`, `HASH_SALT`, `GEMINI_API_KEY`, `ANTHROPIC_API_KEY`, `MAIL_FORWARD_TO`) live only in Cloudflare
+- **Secrets** (`ADMIN_TOKEN`, `HASH_SALT`, `GEMINI_API_KEY`, `ANTHROPIC_API_KEY`, `OPENROUTER_API_KEY`, `MAIL_FORWARD_TO`) live only in Cloudflare
   (`npx wrangler secret put NAME`) and in `.dev.vars` locally. Never write them into code, docs,
   commits or chat.
 - **Spending money** (Anthropic credits, a domain, paid Cloudflare plans) is the owners' decision:

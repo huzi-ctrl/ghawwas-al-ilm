@@ -42,7 +42,7 @@ import {
   type RoomState,
 } from "../src/lib/room";
 import { callerHash, roomCheck, type CheckReply, type Env } from "./api";
-import { chooseVerifier } from "./checker";
+import { chooseVerifier, countryOf } from "./checker";
 
 interface RoomEnv extends Env {
   ASSETS: { fetch(request: Request): Promise<Response> };
@@ -54,6 +54,8 @@ const IDLE_MS = 60 * 60_000;
 const DECK_SIZE = Math.max(...ROOM_QUESTION_COUNTS);
 
 interface Attachment {
+  /** The player's country, to pick a checker offered there (checker.ts); gone when they leave. */
+  country?: string;
   playerId?: string;
   /** The connection's callerHash (daily-changing, salted), for the hourly limit on new answers. */
   caller?: string;
@@ -130,7 +132,7 @@ export class DiveRoom extends DurableObject<RoomEnv> {
     const caller = await callerHash(request, this.env, new Date());
     const pair = new WebSocketPair();
     this.ctx.acceptWebSocket(pair[1]);
-    pair[1].serializeAttachment({ caller } satisfies Attachment);
+    pair[1].serializeAttachment({ caller, country: countryOf(request) } satisfies Attachment);
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
 
@@ -187,17 +189,17 @@ export class DiveRoom extends DurableObject<RoomEnv> {
       if (outcome.kind === "ignored") return;
       await this.save(outcome.state);
       if (outcome.kind === "done") return;
-      const verdict = await this.check(question, outcome.text, attachment.caller ?? "unknown");
+      const verdict = await this.check(question, outcome.text, attachment.caller ?? "unknown", attachment.country);
       return this.save(checked(this.room!, playerId, outcome.text, verdict, Date.now()));
     }
   }
 
   /** The checker's verdict, or "too slow" past ROOM_CHECK_CAP_MS (the check still finishes and is kept). */
-  private async check(question: Question, text: string, caller: string): Promise<CheckVerdict> {
+  private async check(question: Question, text: string, caller: string, country?: string): Promise<CheckVerdict> {
     const deps = {
       now: () => new Date(),
       loadQuestion: (id: string) => this.question(id),
-      verifier: chooseVerifier(this.env),
+      verifier: chooseVerifier(this.env, country),
     };
     const verdict = roomCheck(this.env, deps, question.id, text, caller)
       .then((reply) => verdictFrom(reply, question))
