@@ -8,7 +8,7 @@ import type { CheckInfo, CheckOutcome } from "./game";
 import type { Answer, Question } from "./questions";
 import { cleanArabicName, cleanArabicText } from "./arabic";
 import { isLevel } from "./rarity";
-import { answerNamed, validateAnswer } from "./validation";
+import { listedAs, validateAnswer } from "./validation";
 import { loadReviewQueue, queueForReview, saveReviewQueue } from "./storage";
 
 export interface ArchiveAnswerDto {
@@ -197,11 +197,12 @@ export function withArchiveAnswers(question: Question, dtos: readonly ArchiveAns
   const added: Answer[] = [];
   const spellings = new Map<string, string[]>();
   for (const answer of dtos.filter((d) => !known.has(d.id)).map(archiveAnswer)) {
-    const listed = answerNamed(question, answer.text);
+    // A reviewer who verified it as an answer of its own has settled that the Arabic name is not enough.
+    const listed = listedAs(question, answer.text, answer.archive?.status === "verified" ? null : answer.textAr);
     if (!listed) added.push(answer);
     else {
       // Only spellings the list does not know: one may be another answer's name.
-      const extra = [answer.textAr, answer.textUr, ...answer.aliases].filter((s): s is string => {
+      const extra = [answer.text, answer.textAr, answer.textUr, ...answer.aliases].filter((s): s is string => {
         const known = s ? validateAnswer(question, s) : null;
         return known?.status === "rejected" && !known.nearMiss;
       });

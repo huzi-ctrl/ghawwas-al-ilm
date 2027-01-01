@@ -7,6 +7,16 @@
   Its note says it is a major mistake that can void the salah when it changes the meaning.
 - The question is in today's dive (dive 17), so this is one more reason to deploy on 31 December or later. It is next asked in dive 105.
 
+## 1 January 2027: the answer checker sees every listed answer and its level
+
+- **Why:** "Reciting in ruku" was scored as a new answer at level 3, though `fiqh-prayer-disliked` lists it as *Reciting in bowing* at level 6.
+  The checker was shown only the first 40 answers of a question, and this one is number 80.
+- The checker now gets the whole list, each answer under its level, and is told to look for the same answer in other words and to
+  give a new answer a level that fits the listed ones. The longest list makes a request of about 6,000 tokens; it stays on the free services.
+- **Arabic names are compared too:** an answer the checker accepts under the Arabic name of a listed answer is that answer, at its level. This also
+  puts right answers saved before, except those a reviewer verified. Not for book questions, where different books share an Arabic title.
+- No question content changes and no database migration.
+
 ## 30 December 2026: two questions retired, common phrases and the chapters of al-Shama'il
 
 - `arabic-islamic-phrases` ("Name a common Islamic phrase in Arabic") and `hadith-shamail-chapters` ("Name a chapter of al-Tirmidhi's

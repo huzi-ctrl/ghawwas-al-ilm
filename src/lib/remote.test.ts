@@ -68,6 +68,15 @@ describe("accepted answers that are already on the list", () => {
     expect(withArchiveAnswers(surahs, [{ ...copy, textUr: "البقرۃ" }])).toBe(surahs);
   });
 
+  it("joins a copy to the listed answer with the same Arabic name, and keeps the copy's English name as a spelling", () => {
+    const disliked = getQuestion("fiqh-prayer-disliked")!;
+    const copy: ArchiveAnswerDto = { ...dto, id: "arc-900", text: "Reciting Qur'an in ruku'", textAr: "القراءة في الركُوع", aliases: [], level: 3, status: "ai_accepted" };
+    const next = withArchiveAnswers(disliked, [copy]);
+    expect(next.answers).toHaveLength(disliked.answers.length);
+    expect(validateAnswer(next, copy.text)).toMatchObject({ status: "accepted", answer: { id: "reciting-in-bowing", level: 6 } });
+    expect(withArchiveAnswers(disliked, [{ ...copy, status: "verified" }]).answers).toHaveLength(disliked.answers.length + 1);
+  });
+
   it("does not ask which book is meant when the only other one is a copy", () => {
     const next = withArchiveAnswers(fiqh, [{ ...dto, text: "Fath al-Qadir", textAr: null, aliases: [] }]);
     expect(validateAnswer(fiqh, "Fath al-Qadir").status).toBe("accepted");

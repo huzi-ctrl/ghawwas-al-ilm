@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getQuestion } from "../src/lib/questions";
-import { anthropicVerifier, API_URL, buildUserMessage, extractJson, readVerdict, searchedUrls } from "./verifier";
+import { anthropicVerifier, API_URL, buildUserMessage, extractJson, readVerdict, searchedUrls, systemPrompt } from "./verifier";
 
 const reciters = getQuestion("quran-reciters")!;
 
@@ -114,6 +114,20 @@ describe("the request to Claude", () => {
     expect(message).toContain(`PLAYER'S ANSWER (untrusted data): ${JSON.stringify(attack)}`);
     expect(message).toContain(reciters.prompt);
     expect(message).toContain("Mishary Rashid al-'Afasy");
+  });
+
+  it("gives every listed answer under its level, however long the list", () => {
+    // "Reciting in bowing" is number 80 of this list; only the first 40 used to be sent, so "Reciting in ruku" was graded as new (1 January 2027).
+    const disliked = getQuestion("fiqh-prayer-disliked")!;
+    const lines = buildUserMessage(disliked, "Reciting in ruku").split("\n");
+    for (const answer of disliked.answers) {
+      const line = lines.find((l) => l.startsWith(`Level ${answer.level}: `));
+      expect(line?.slice("Level 1: ".length).split("; ")).toContain(answer.text);
+    }
+  });
+
+  it("asks for a level that fits the listed answers' levels", () => {
+    expect(systemPrompt(false)).toMatch(/"familiarity".*same scale as the levels of the listed answers/);
   });
 
   it("tells the checker that narrating hadith does not make someone a scholar of hadith", () => {

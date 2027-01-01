@@ -27,7 +27,7 @@ import { cleanArabicName, cleanArabicText } from "../src/lib/arabic";
 import { NEW_ANSWER_DEFAULT_LEVEL } from "../src/config/rules";
 import type { Question } from "../src/lib/questions";
 import { isLevel } from "../src/lib/rarity";
-import { answerNamed, editDistance, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
+import { editDistance, listedAs, looseKey, MAX_ANSWER_LENGTH, stopwordSet, tokenize, validateAnswer } from "../src/lib/validation";
 import { parseJsonArray, utcDay, type SqlDatabase } from "./db";
 import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
@@ -332,7 +332,8 @@ async function insertRow(db: SqlDatabase, row: Omit<ArchiveRow, "id" | "times_su
 function replyFor(row: ArchiveRow, cached: boolean, question: Question): CheckReply {
   if (row.status === "ai_accepted" || row.status === "verified") {
     // Its name may be on the question's list (added since): then it is that answer, at its level.
-    const listed = answerNamed(question, row.canonical ?? row.input);
+    // (by its Arabic name too, unless a reviewer verified it as an answer of its own).
+    const listed = listedAs(question, row.canonical ?? row.input, row.status === "verified" ? null : cleanArabicName(row.canonical_ar));
     if (listed) return { status: "listed", answerId: listed.id, reason: `Another way of writing ${listed.text}.` };
   }
   switch (row.status) {
@@ -650,15 +651,15 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   }
   await recordUsage(db, day, verdict);
 
-  // The checker is shown only some of a long list, so it may accept an answer under a name that is
-  // on the list without saying so. That is the listed answer, at the listed answer's level.
-  const sameName = verdict.verdict === "correct" && verdict.canonical ? answerNamed(question, verdict.canonical) : null;
+  // The checker may accept an answer under a name that is on the list, in English or in Arabic,
+  // without saying so. That is the listed answer, at the listed answer's level.
+  const sameName = verdict.verdict === "correct" ? listedAs(question, verdict.canonical, verdict.canonicalAr) : null;
 
   // Another spelling of a listed answer: file the spelling, score the listed answer.
   if (verdict.sameAsListed || sameName) {
     const said = verdict.sameAsListed ? validateAnswer(question, verdict.sameAsListed) : null;
     const match = said?.status === "accepted" ? said.answer : sameName;
-    if (match && said?.status === "accepted" && !aliasIsSupported(question, match, input, verdict)) {
+    if (match && said?.status === "accepted" && match.id !== sameName?.id && !aliasIsSupported(question, match, input, verdict)) {
       const suggestion = `The checker thinks this is another way of writing ${match.text}: saved for a reviewer to confirm.`;
       return savePending(suggestion, true, suggestion, verdict);
     }
