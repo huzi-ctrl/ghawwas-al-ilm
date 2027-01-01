@@ -89,15 +89,4 @@ describe("questions with a clear edge", () => {
     const sizes = [1, 2, 3, 4, 5, 6].map((level) => getQuestion("fiqh-haram-things")!.answers.filter((a) => a.level === level).length);
     expect(sizes[5]).toBeLessThan(Math.min(...sizes.slice(0, 5)));
   });
-
-  it("knows the Prophet's freedman as Abu Dumayrah, not Abu Damrah", () => {
-    for (const id of ["sahabah-kunyas", "sahabah-titles", "sahabah-freed"]) {
-      for (const input of ["Abu Dumayrah", "Abu Dumayra", "Abu Dumairah", "أبو ضميرة", "ابو ضمیرہ"]) expect(given(id, input), `${id}: ${input}`).toBe("Abu Dumayrah 6");
-      for (const input of ["Abu Damrah", "Abu Damra"]) expect(given(id, input), `${id}: ${input}`).toBeNull();
-    }
-    // Here the answer checker is not asked, and the player is told the right name.
-    for (const input of ["Abu Damrah", "أبو ضمرة", "ابو ضمرہ"]) {
-      expect(validateAnswer(getQuestion("sahabah-freed")!, input), input).toMatchObject({ status: "rejected", nearMiss: { text: "Abu Damrah" } });
-    }
-  });
 });

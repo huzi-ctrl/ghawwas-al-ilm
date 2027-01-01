@@ -1,18 +1,18 @@
 # Changelog
 
-## 1 January 2027: Abu Dumayrah, not Abu Damrah
-
-- The Prophet's ﷺ freedman أبو ضميرة is now spelled *Abu Dumayrah*, and *Abu Damrah* no longer counts for him (an owner's call). This is in
-  `sahabah-freed`, `sahabah-kunyas` and `sahabah-titles`. His level (6) and his answer id (`abu-damrah`) stay, so saved results still work.
-- In `sahabah-freed`, *Abu Damrah* is now a near miss that gives the right name. In the other two it goes to the answer checker, because
-  Abu Damrah ibn al-'Is (أبو ضمرة) is a different man in the books of Companions; a note tells the checker not to mix them up.
-
 ## 30 December 2026: Lahn jaliyy to level 2
 
 - In "Name a rule or term of tajwid" (`quran-tajwid`), *Lahn jaliyy* is now a listed answer at level 2 (an owner's call). The answer checker had
   given it level 4; a listed answer comes before the checker's saved verdicts. It was a spelling of *Lahn*, which stays at level 3.
   Its note says it is a major mistake that can void the salah when it changes the meaning.
 - The question is in today's dive (dive 17), so this is one more reason to deploy on 31 December or later. It is next asked in dive 105.
+
+## 1 January 2027: Abu Dumayrah, not Abu Damrah
+
+- The Prophet's ﷺ freedman أبو ضميرة is now spelled *Abu Dumayrah*, and *Abu Damrah* no longer counts for him (an owner's call). This is in
+  `sahabah-freed`, `sahabah-kunyas` and `sahabah-titles`. His level (6) and his answer id (`abu-damrah`) stay, so saved results still work.
+- In `sahabah-freed`, *Abu Damrah* is now a near miss that gives the right name. In the other two it goes to the answer checker, because
+  Abu Damrah ibn al-'Is (أبو ضمرة) is a different man in the books of Companions; a note tells the checker not to mix them up.
 
 ## 30 December 2026: two questions retired, common phrases and the chapters of al-Shama'il
 
