@@ -87,12 +87,14 @@
   ادغام بالغنہ (with ghunnah) was taken for the idgham *without* ghunnah; it now counts for the right one. Twelve more names used in those
   books are accepted, and fourteen Urdu notes are clearer. *Waqf lazim* now says why the stop is needed, in English too.
 - ? Not found in the pages read, so left as they were: مد بدل، مد صلہ، مدِ عوض، مدِ فرق، قلقلہ کبریٰ، قلقلہ صغریٰ، نقل.
-## 1 January 2027: four early Hanbali books at easier levels
+## 1 January 2027: new levels for nine Hanbali books
 
 - An owner's call, the same in every question that lists them: *Masa'il al-Imam Ahmad* goes from 4 to 3 (`books-hanbali`, `books-fiqh`,
   `books-century-3`, `books-four-imams`). The versions of Abu Dawud and of Ahmad's son 'Abdullah go from 5 to 4 (the first three).
 - *Al-Jami'* of al-Khallal goes from 6 to 2 (`books-hanbali`, `books-fiqh`, `books-century-4`), as serious Hanbali students know it. That leaves
   *al-Shafi* of Ghulam al-Khallal as the only level 6 answer in `books-hanbali`.
+- Ibn Qudamah's fiqh books: *al-Mughni* is level 1, and *'Umdat al-Fiqh* (was 1), *al-Muqni'*, *al-Kafi* (both were 3) and *'Umdat al-Hazim*
+  (was 5) are level 2. His books on other subjects keep their levels.
 
 ## 1 January 2027: real sources for four later books
 
