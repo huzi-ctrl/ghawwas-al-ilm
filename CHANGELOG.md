@@ -32,9 +32,12 @@
   Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
   Pakistan).
 
-## 1 January 2027: real sources for four later books
+## 1 January 2027: two collections of Ahmad's answers one level easier
 
-**Merge after #79**, which it is built on.
+- An owner's call, the same in every question that lists them: *Masa'il al-Imam Ahmad* goes from 4 to 3 (`books-hanbali`, `books-fiqh`,
+  `books-century-3`, `books-four-imams`), and Abu Dawud's version, *Masa'il al-Imam Ahmad riwayat Abi Dawud*, from 5 to 4 (the first three).
+
+## 1 January 2027: real sources for four later books
 
 - *I'la' al-Sunan*, *Bahishti Zewar*, *Safinat al-Naja* and *al-Yaqut al-Nafis* cited reference works written before the books existed. Each now names
   a page that was opened and read, in the seven questions that used the old sources. Only sources change: no answer, level or dive does.
