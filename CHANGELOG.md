@@ -1,5 +1,12 @@
 # Changelog
 
+## 1 January 2027: #69, #71, #72, #73, #74 and #75 joined, three entries left out
+
+- The six pull requests go live together; each has its own heading below. #76 follows on its own.
+- Three of the new answers did not fit their question and are left out: Shu'ayb al-Arna'ut in `scholars-anatolia-balkans` (born in Damascus),
+  Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
+  Pakistan).
+
 ## 31 December 2026: 19 new questions, and 34 more answers for four short ones
 
 **Merge after #69 and #71, by 7 January.** No dive before 8 January changes. If it waits longer, run `npm run schedule` again.
