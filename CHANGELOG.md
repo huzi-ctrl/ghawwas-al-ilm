@@ -87,6 +87,27 @@
   ادغام بالغنہ (with ghunnah) was taken for the idgham *without* ghunnah; it now counts for the right one. Twelve more names used in those
   books are accepted, and fourteen Urdu notes are clearer. *Waqf lazim* now says why the stop is needed, in English too.
 - ? Not found in the pages read, so left as they were: مد بدل، مد صلہ، مدِ عوض، مدِ فرق، قلقلہ کبریٰ، قلقلہ صغریٰ، نقل.
+## 1 January 2027: new levels for 13 Hanbali books
+
+- An owner's call, the same in every question that lists them: *Masa'il al-Imam Ahmad* goes from 4 to 3 (`books-hanbali`, `books-fiqh`,
+  `books-century-3`, `books-four-imams`). The versions of Abu Dawud and of Ahmad's son 'Abdullah go from 5 to 4 (the first three).
+- *Al-Jami'* of al-Khallal goes from 6 to 2 (`books-hanbali`, `books-fiqh`, `books-century-4`), as serious Hanbali students know it. That leaves
+  *al-Shafi* of Ghulam al-Khallal as the only level 6 answer in `books-hanbali`.
+- Ibn Qudamah's fiqh books: *al-Mughni* is level 1, and *'Umdat al-Fiqh* (was 1), *al-Muqni'*, *al-Kafi* (both were 3) and *'Umdat al-Hazim*
+  (was 5) are level 2. His books on other subjects keep their levels.
+- *Al-Insaf* of al-Mardawi goes to level 2, as a common reference for students (was 3 in `books-hanbali` and `books-fiqh`, 4 in `books-century-9`).
+- *Al-Iqna'* of al-Hajjawi, *Muntaha al-Iradat* and al-Buhuti's commentary on it go to level 2 (were 3 or 4).
+
+## 1 January 2027: real sources for 104 later books
+
+- *I'la' al-Sunan*, *Bahishti Zewar*, *Safinat al-Naja* and *al-Yaqut al-Nafis* cited reference works written before the books existed. Each now names
+  a page that was opened and read, in the seven questions that used the old sources. Only sources change: no answer, level or dive does.
+- So do 100 more books by authors who died after 1067 AH, which cited *Kashf al-Zunun* (its author died that year) or a general list. Most now name
+  the book's own page on al-Maktaba al-Shamela; the rest a dictionary of authors, an encyclopedia or a library record that names the book.
+- Shaltut's fatwas are now shown as *Al-Fatawa of Shaltut*, the printed title; *al-Fatawa al-Shar'iyyah* is still accepted.
+
+**Do not deploy on 5, 9, 13, 15 or 16 January (UK time):** a question with a new level is in the dive of each of those days.
+
 ## 31 December 2026: 19 saved answers rejected, Ibn al-Qayyim added to the scientists
 
 - Migration `0011_reject_outdated_answers.sql` rejects answers the checker had accepted before the broad questions were made clearer
