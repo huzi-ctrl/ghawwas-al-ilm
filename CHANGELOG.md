@@ -15,16 +15,6 @@
 - Past dives that used them, dive 16 (29 December) included, stay as they were and still show their results. No dive before 7 January
   changes; the later days are dealt again without them (`npm run schedule`).
 
-## 1 January 2027: the answer checker sees every listed answer and its level
-
-- **Why:** "Reciting in ruku" was scored as a new answer at level 3, though `fiqh-prayer-disliked` lists it as *Reciting in bowing* at level 6.
-  The checker was shown only the first 40 answers of a question, and this one is number 80.
-- The checker now gets the whole list, each answer under its level, and is told to look for the same answer in other words and to
-  give a new answer a level that fits the listed ones. The longest list makes a request of about 6,000 tokens; it stays on the free services.
-- **Arabic names are compared too:** an answer the checker accepts under the Arabic name of a listed answer is that answer, at its level. This also
-  puts right answers saved before, except those a reviewer verified. Not for book questions, where different books share an Arabic title.
-- No question content changes and no database migration.
-
 ## 27 December 2026: the same answer treated alike in every question
 
 An owner asked for a check of answers that do not agree when the same thing is asked in more than one question. This was
@@ -62,6 +52,16 @@ players differently. Dives up to 5 January are unchanged. After 5 January, run `
   *al-Majmu'* is no longer called a mukhtasar; and "Name a scholar who died ..." for the second century now says "by 200 AH".
 - **For a reviewer:** whether al-Dahhak ibn Qays, al-Nu'man ibn Bashir and Sulayman ibn Surad count as martyrs; whether Umm 'Amir and Asma'
   bint Yazid are one woman; whether Sawdah and Umm Habibah belong among the first Muslims. The new Urdu has not been checked by an Urdu reader.
+
+## 1 January 2027: the answer checker sees every listed answer and its level
+
+- **Why:** "Reciting in ruku" was scored as a new answer at level 3, though `fiqh-prayer-disliked` lists it as *Reciting in bowing* at level 6.
+  The checker was shown only the first 40 answers of a question, and this one is number 80.
+- The checker now gets the whole list, each answer under its level, and is told to look for the same answer in other words and to
+  give a new answer a level that fits the listed ones. The longest list makes a request of about 6,000 tokens; it stays on the free services.
+- **Arabic names are compared too:** an answer the checker accepts under the Arabic name of a listed answer is that answer, at its level. This also
+  puts right answers saved before, except those a reviewer verified. Not for book questions, where different books share an Arabic title.
+- No question content changes and no database migration.
 
 ## 29 December 2026: ten waiting pull requests joined into one
 
