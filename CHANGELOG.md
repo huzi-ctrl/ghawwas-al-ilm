@@ -7,6 +7,14 @@
   Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
   Pakistan).
 
+## 1 January 2027: real sources for four later books
+
+**Merge after #79**, which it is built on.
+
+- *I'la' al-Sunan*, *Bahishti Zewar*, *Safinat al-Naja* and *al-Yaqut al-Nafis* cited reference works written before the books existed. Each now names
+  a page that was opened and read, in the seven questions that used the old sources. Only sources change: no answer, level or dive does.
+- For a reviewer: 87 other books whose authors died after 1100 AH still cite *Kashf al-Zunun* (its author died in 1067), and need the same check.
+
 ## 31 December 2026: 19 new questions, and 34 more answers for four short ones
 
 **Merge after #69 and #71, by 7 January.** No dive before 8 January changes. If it waits longer, run `npm run schedule` again.
