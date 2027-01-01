@@ -96,11 +96,17 @@
 - Ibn Qudamah's fiqh books: *al-Mughni* is level 1, and *'Umdat al-Fiqh* (was 1), *al-Muqni'*, *al-Kafi* (both were 3) and *'Umdat al-Hazim*
   (was 5) are level 2. His books on other subjects keep their levels.
 
-## 1 January 2027: real sources for four later books
+## 1 January 2027: real sources for 94 later books
 
 - *I'la' al-Sunan*, *Bahishti Zewar*, *Safinat al-Naja* and *al-Yaqut al-Nafis* cited reference works written before the books existed. Each now names
   a page that was opened and read, in the seven questions that used the old sources. Only sources change: no answer, level or dive does.
-- For a reviewer: 87 other books whose authors died after 1100 AH still cite *Kashf al-Zunun* (its author died in 1067), and need the same check.
+- So do 90 more books by authors who died after 1100 AH, which cited *Kashf al-Zunun* (its author died in 1067) or a general list. Most now name the book's own
+  page on al-Maktaba al-Shamela; the rest a dictionary of authors or a library record that names the book.
+- For a reviewer: *Fatawa 'Aziziyyah* and *Fatawa Nadhiriyyah* are backed by *Nuzhat al-Khawatir*, which speaks of these scholars' collected fatwas but
+  not of the printed titles. The library record for Shaltut's fatwas calls the book *al-Fatawa*, not *al-Fatawa al-Shar'iyyah*.
+- Not changed: about a dozen books by authors who died between 1068 and 1100 AH (like *al-Durr al-Mukhtar*) also cite *Kashf al-Zunun*.
+
+**Do not deploy on 5, 9, 15 or 16 January (UK time):** a question with a new level is in the dive of each of those days.
 
 ## 31 December 2026: 19 saved answers rejected, Ibn al-Qayyim added to the scientists
 
