@@ -114,6 +114,16 @@ describe("hourly rechecks", () => {
   });
 });
 
+describe("an answer held back as a spelling", () => {
+  it("is asked about again", async () => {
+    const held = fakeVerifier(verdict({ sameAsListed: getQuestion("sahabah-women")!.answers[0].text, sources: [] }));
+    expect((await check("sahabah-women", "Zzqx Bbbb", { deps: deps(held) })).body.reason).toMatch(/^The checker thinks this is another way of writing /);
+    const { recheckPending } = await import("./api");
+    now = new Date(now.getTime() + 60 * 60_000);
+    expect(await recheckPending(env(), deps(fakeVerifier(verdict({ verdict: "incorrect", reason: "No." }))))).toEqual({ checked: 1, decided: 1 });
+  });
+});
+
 describe("answers that can no longer be rechecked", () => {
   it("settles one its question has since listed, and gives up on one whose question is retired", async () => {
     const { recheckPending } = await import("./api");
@@ -227,7 +237,7 @@ describe("an answer accepted under a listed Arabic name", () => {
 
 describe("health", () => {
   it("says whether the checker and the database are there", async () => {
-    expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, checkerService: null, checkerSearches: null, database: true, review: true });
+    expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, checkerService: null, checkerSearches: null, checkerBackup: null, database: true, review: true });
     expect((await call("GET", "/api/health", undefined, { deps: deps(fakeVerifier(verdict({})))})).body.checker).toBe(true);
   });
 });
@@ -340,12 +350,12 @@ describe("checking an answer", () => {
 
   it("knows the list's Urdu names, and the notes on wrong answers, without asking the checker", async () => {
     // The question files the site serves (q/<id>.json) have their Urdu in them.
-    const animals = structuredClone(getQuestion("quran-animals")) as Question;
-    addUrdu([animals], urdu as unknown as UrduBank);
+    const plants = structuredClone(getQuestion("quran-plants")) as Question;
+    addUrdu([plants], urdu as unknown as UrduBank);
     const v = fakeVerifier(new Error("the checker should not be asked"));
-    const served: Deps = { ...deps(v), loadQuestion: async () => animals };
-    expect((await check("quran-animals", "شہد کی مکھی", { deps: served })).body).toMatchObject({ status: "listed", answerId: "bee" });
-    expect((await check("quran-animals", "بلی", { deps: served })).body).toMatchObject({ status: "rejected", verdict: "near_miss", reasonUr: expect.stringMatching(/قرآن/) });
+    const served: Deps = { ...deps(v), loadQuestion: async () => plants };
+    expect((await check("quran-plants", "انجیر", { deps: served })).body).toMatchObject({ status: "listed", answerId: "fig" });
+    expect((await check("quran-plants", "سیب", { deps: served })).body).toMatchObject({ status: "rejected", verdict: "near_miss", reasonUr: expect.stringMatching(/قرآن/) });
     expect(v.calls).toBe(0);
   });
 
@@ -376,6 +386,14 @@ describe("checking an answer", () => {
     const r = await check("sahabah-women", "Umm Waraqah bint Nawfal", { deps: deps(v) });
     expect(r.body).toEqual({ status: "pending", reason: "The answer checker could not be reached: saved for a reviewer instead." });
     expect(db.raw.prepare("SELECT calls FROM checker_usage").get()).toEqual({ calls: 1 });
+  });
+
+  it("flags what the backup checker decided, right or wrong, but not the main checker's verdicts", async () => {
+    const v = fakeVerifier(verdict({ canonical: "Qqone Testname", backup: true }), verdict({ verdict: "incorrect", reason: "No.", backup: true }), verdict({ canonical: "Vvtwo Othername" }));
+    for (const name of ["Qqone Testname", "Zzyx Qqq", "Vvtwo Othername"]) await check("sahabah-women", name, { deps: deps(v) });
+    const rows = db.raw.prepare("SELECT status, flagged, flag_reason FROM archive_answers ORDER BY id").all() as any[];
+    expect(rows.map((r) => [r.status, r.flagged])).toEqual([["ai_accepted", 1], ["ai_rejected", 1], ["ai_accepted", 0]]);
+    expect(rows[0].flag_reason).toMatch(/^Judged by the backup checker/);
   });
 
   it("limits checks per player and per day", async () => {

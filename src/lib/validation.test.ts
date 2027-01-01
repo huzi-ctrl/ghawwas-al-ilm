@@ -513,3 +513,39 @@ describe("found in play, 17 December 2026 (bug hunt)", () => {
     expect(accepted("books-rijal", "Tahdhib al-Tahdhib")).toBe("Tahdhib al-Tahdhib");
   });
 });
+
+describe("Islamic months at level 1", () => {
+  it("gives every listed month level 1, however it is typed", () => {
+    const question = q("hadith-numbers-times");
+    const typed: Record<string, string> = {
+      Muharram: "Muharram",
+      Safar: "Safar",
+      "Rabi al-Awwal": "Rabi' al-Awwal",
+      "Jumada al-Ula": "Jumada",
+      "Jumada al-Akhirah": "Jumada",
+      Rajab: "Rajab",
+      Shaban: "Sha'ban",
+      Ramadan: "Ramadan",
+      Shawwal: "Shawwal",
+      شوال: "Shawwal",
+      "Dhul Qadah": "Dhu al-Qa'dah",
+      "Dhul Hijjah": "Dhu al-Hijjah",
+    };
+    for (const [input, text] of Object.entries(typed)) {
+      expect(accepted("hadith-numbers-times", input), input).toBe(text);
+      expect(question.answers.find((a) => a.text === text)?.level, text).toBe(1);
+    }
+    expect(accepted("hadith-numbers-times", "Six days of Shawwal")).toBe("Six days of Shawwal");
+    expect(accepted("hadith-numbers-times", "Rabi al-Thani")).not.toBe("Rabi' al-Awwal");
+  });
+
+  it("gives all twelve months level 1 in the Arabic time words question", () => {
+    const question = q("arabic-time-words");
+    const months = ["Muharram", "Safar", "Rabi' al-Awwal", "Rabi' al-Akhir", "Jumada al-Ula", "Jumada al-Akhirah", "Rajab",
+      "Sha'ban", "Ramadan", "Shawwal", "Dhu al-Qa'dah", "Dhu al-Hijjah"];
+    for (const text of months) {
+      expect(accepted("arabic-time-words", text), text).toBe(text);
+      expect(question.answers.find((a) => a.text === text)?.level, text).toBe(1);
+    }
+  });
+});

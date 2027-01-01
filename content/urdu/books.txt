@@ -2417,6 +2417,9 @@ al-qawl-al-sawab-fi-tazwij-ummahat-awlad-al-ghiyab | القول الصواب ف�
 qa-idah-fi-ikhraj-al-zakah-ala-al-fawr | قاعدۃ فی اخراج الزکاۃ علیٰ الفور | قاعدۃ فی اخراج الزکاۃ; اخراج الزکاۃ علیٰ الفور
 mukhtasar-fi-mu-amalat-al-zalim-al-sariq | مختصر فی معاملۃ الظالم السارق
 muqaddimah-fi-anna-jami-al-rusul-kana-dinuhum-al-islam | مقدمۃ تشتمل علیٰ ان جمیع الرسل کان دینہم الاسلام
+tafsir-ibn-rajab | تفسیر ابن رجب
+tafsir-surat-al-fatihah | تفسیر سورۃ الفاتحہ
+majmu-rasa-il-ibn-rajab | مجموع رسائل ابن رجب
 near:
 Tabaqat al-Hanabilah | طبقات الحنابلہ | ابن ابی یعلیٰ کی ہے؛ ابن رجب نے اس کا تکملہ "ذیل طبقات الحنابلہ" لکھا۔
 Zad al-Ma'ad | زاد المعاد | ابن رجب کے استاد ابن القیم کی ہے۔
@@ -5510,6 +5513,16 @@ kashf-al-niqab | کشف النقاب
 al-radd-ala-al-ta-aqqub-al-hathith | الرد علی التعقیب الحثیث
 naqd-nusus-hadithiyyah | نقد نصوص حدیثیہ
 difa-an-al-hadith-al-nabawi | دفاع عن الحدیث النبوی
+kayfa-yajibu-alayna-an-nufassir-al-qur-an | کیف یجب علینا ان نفسر القرآن
+al-tawhid-awwalan-ya-du-at-al-islam | التوحید اولاً یا دعاۃ الاسلام
+da-if-sunan-al-nasa-i | ضعیف سنن نسائی
+talkhis-sifat-salat-al-nabi | تلخیص صفۃ صلاۃ النبی
+asl-sifat-salat-al-nabi | اصل صفۃ صلاۃ النبی
+talkhis-ahkam-al-jana-iz | تلخیص احکام الجنائز
+da-if-mawarid-al-zam-an | ضعیف موارد الظمآن
+al-nasihah | النصیحہ
+tashih-hadith-iftar-al-sa-im | تصحیح حدیث افطار الصائم
+takhrij-musajalah-ilmiyyah | تخریج مساجلہ علمیہ
 
 === books-ibn-uthaymin
 prompt: محمد بن صالح العثیمین کی کوئی کتاب بتائیں، ان کی لکھی ہوئی یا ان کے دروس سے جمع کی گئی
@@ -5612,3 +5625,200 @@ manners-of-living-and-the-prophet-s-character | رہن سہن کے آداب او
 self-delusion | غرور کی مذمت | خود فریبی; دھوکا
 listening-and-ecstasy | سماع اور وجد | سماع
 order-of-daily-litanies | اوراد کی ترتیب | اوراد
+
+=== books-travel-lands
+prompt: سفر، جغرافیہ یا کسی ایک شہر یا ملک کی تاریخ پر کوئی قدیم کتاب بتائیں
+answers:
+rihlat-ibn-battutah | رحلہ ابن بطوطہ | سفرنامہ ابن بطوطہ
+tarikh-baghdad | تاریخ بغداد
+tarikh-dimashq | تاریخ دمشق
+mu-jam-al-buldan | معجم البلدان
+rihlat-ibn-jubayr | رحلہ ابن جبیر | سفرنامہ ابن جبیر
+safarnama | سفرنامہ | سفرنامہ ناصر خسرو
+akhbar-makkah | اخبارِ مکہ
+futuh-al-buldan | فتوح البلدان
+tahqiq-ma-lil-hind | تحقیق ما للہند | کتاب الہند
+nuzhat-al-mushtaq | نزہۃ المشتاق
+ahsan-al-taqasim | احسن التقاسیم
+surat-al-ard | صورۃ الارض
+al-masalik-wal-mamalik | المسالک والممالک
+nafh-al-tib | نفح الطیب
+al-ihatah-fi-akhbar-gharnatah | الاحاطہ فی اخبار غرناطہ
+wafa-al-wafa | وفاء الوفا
+husn-al-muhadarah | حسن المحاضرہ
+al-khitat | الخطط | خططِ مقریزی
+al-buldan | البلدان | کتاب البلدان
+seyahatname | سیاحت نامہ
+risalat-ibn-fadlan | رسالہ ابن فضلان | سفرنامہ ابن فضلان
+futuh-misr | فتوحِ مصر
+futuh-al-sham | فتوح الشام
+taqwim-al-buldan | تقویم البلدان
+athar-al-bilad | آثار البلاد
+aja-ib-al-makhluqat | عجائب المخلوقات
+al-rawd-al-mi-tar | الروض المعطار
+sifat-jazirat-al-arab | صفۃ جزیرۃ العرب
+al-iklil | الاکلیل
+tarikh-jurjan | تاریخ جرجان
+dhikr-akhbar-isbahan | ذکر اخبار اصبہان | تاریخ اصبہان
+tarikh-naysabur | تاریخ نیشاپور
+tarikh-bukhara | تاریخ بخارا
+al-iqd-al-thamin | العقد الثمین
+shifa-al-gharam | شفاء الغرام
+al-bayan-al-mughrib | البیان المغرب
+bughyat-al-talab | بغیۃ الطلب
+rihlat-al-abdari | رحلہ عبدری
+mir-at-al-mamalik | مرآۃ الممالک
+takhlis-al-ibriz | تخلیص الابریز
+tarikh-madinah | تاریخِ مدینہ
+hudud-al-alam | حدود العالم
+al-a-laq-al-nafisah | الاعلاق النفیسہ
+mu-jam-ma-ista-jam | معجم ما استعجم
+marasid-al-ittila | مراصد الاطلاع
+nukhbat-al-dahr | نخبۃ الدہر
+tuhfat-al-albab | تحفۃ الالباب
+al-istibsar | الاستبصار
+tarikh-darayya | تاریخ داریا
+tarikh-al-sudan | تاریخ السودان
+tarikh-al-fattash | تاریخ الفتاش
+tarikh-wasit | تاریخ واسط
+al-isharat-ila-ma-rifat-al-ziyarat | الاشارات الی معرفۃ الزیارات
+tarikh-al-mawsil | تاریخ الموصل
+tarikh-al-raqqah | تاریخ الرقہ
+
+=== books-ali-qari
+prompt: ملا علی قاری (مکہ کے حنفی عالم، مرقاۃ المفاتیح کے مصنف) کی کسی کتاب کا نام بتائیں
+answers:
+mirqat-al-mafatih | مرقاۃ المفاتیح | مرقاۃ; شرح مشکوٰۃ
+al-hizb-al-a-zam | الحزب الاعظم | حزب اعظم
+minah-al-rawd-al-azhar | منح الروض الازہر | شرح الفقہ الاکبر
+sharh-al-shifa | شرح الشفا | شرح شفا
+jam-al-wasa-il | جمع الوسائل | شرح شمائل
+al-asrar-al-marfu-ah | الاسرار المرفوعہ | موضوعات کبیر
+al-masnu | المصنوع
+fath-bab-al-inayah | فتح باب العنایہ | شرح النقایہ
+al-minah-al-fikriyyah | المنح الفکریہ | شرح جزریہ
+sharh-nukhbat-al-fikar | شرح نخبۃ الفکر
+al-ahadith-al-qudsiyyah-al-arba-iniyyah | الاحادیث القدسیہ الاربعینیہ | چالیس احادیثِ قدسیہ
+sharh-musnad-abi-hanifah | شرح مسند ابی حنیفہ | سند الانام
+daw-al-ma-ali | ضوء المعالی | شرح بدء الامالی
+al-hirz-al-thamin | الحرز الثمین | شرح حصن حصین
+al-athmar-al-janiyyah | الاثمار الجنیہ | طبقات القاری
+al-radd-ala-al-qa-ilin-bi-wahdat-al-wujud | الرد علی القائلین بوحدۃ الوجود
+sharh-al-arba-in-al-nawawiyyah | شرح الاربعین النوویہ | شرح اربعین نووی
+al-jamalayn | الجمالین | حاشیہ جلالین
+anwar-al-qur-an | انوار القرآن | تفسیر ملا علی قاری
+sharh-muwatta-muhammad | شرح موطا محمد | شرح مشکلات الموطا
+nuzhat-al-khatir-al-fatir | نزہۃ الخاطر الفاتر
+sharh-ayn-al-ilm | شرح عین العلم
+al-namus | الناموس
+al-zubdah | الزبدہ | شرح بردہ
+sharh-al-shatibiyyah | شرح شاطبیہ
+bidayat-al-salik | بدایۃ السالک
+sharh-thulathiyyat-al-bukhari | شرح ثلاثیات البخاری | ثلاثیات بخاری
+fayd-al-mu-in | فیض المعین
+shamm-al-awarid | شم العوارض
+tawdih-al-mabani | توضیح المبانی
+tazyin-al-ibarah | تزیین العبارہ
+al-hazz-al-awfar | الحظ الاوفر
+fath-al-asma | فتح الاسماع
+kashf-al-khidr | کشف الخدر
+bahjat-al-insan | بہجۃ الانسان
+al-ma-dan-al-adani | المعدن العدنی
+tasliyat-al-a-ma | تسلیۃ الاعمیٰ
+al-hibat-al-saniyyah | الہبات السنیہ
+
+=== books-four-imams
+prompt: چار ائمہ (ابو حنیفہ، مالک، شافعی، احمد بن حنبل) میں سے کسی کی لکھی ہوئی یا ان سے روایت کی گئی کتاب کا نام بتائیں
+answers:
+al-muwatta | موطا | موطا امام مالک
+musnad-ahmad | مسند احمد
+al-umm | الام | کتاب الام
+al-risalah | الرسالہ
+al-fiqh-al-akbar | الفقہ الاکبر
+kitab-al-athar | کتاب الآثار
+musnad-abi-hanifah | مسند ابی حنیفہ | مسند امام اعظم
+musnad-al-shafi-i | مسند شافعی
+al-mudawwanah | المدونہ | مدونہ کبریٰ
+kitab-al-zuhd | کتاب الزہد | الزہد
+fada-il-al-sahabah | فضائل الصحابہ
+usul-al-sunnah | اصول السنہ
+al-wasiyyah | الوصیہ | وصیت امام ابو حنیفہ
+al-radd-ala-al-jahmiyyah-wa-al-zanadiqah | الرد علی الجہمیہ والزنادقہ | الرد علی الجہمیہ
+al-ilal-wa-ma-rifat-al-rijal | العلل ومعرفۃ الرجال | کتاب العلل
+ikhtilaf-al-hadith | اختلاف الحدیث
+al-fiqh-al-absat | الفقہ الابسط
+al-alim-wa-al-muta-allim | العالم والمتعلم
+al-hujjah | الحجہ | کتاب الحجہ
+masa-il-al-imam-ahmad | مسائل امام احمد | مسائل
+ahkam-al-qur-an | تفسیر امام شافعی | احکام القرآن
+al-ashribah | الاشربہ | کتاب الاشربہ
+jima-al-ilm | جماع العلم
+al-sunan-al-ma-thurah | السنن الماثورہ
+ibtal-al-istihsan | ابطال الاستحسان
+ikhtilaf-malik-wa-al-shafi-i | اختلاف مالک والشافعی | اختلاف مالک
+siyar-al-awza-i | سیر الاوزاعی
+kitab-al-iman | کتاب الایمان
+al-manasik | المناسک | کتاب المناسک
+tafsir-ahmad | تفسیر احمد
+al-asami-wa-al-kuna | الاسامی والکنیٰ
+su-alat-abi-dawud | سوالات ابی داؤد
+al-radd-ala-muhammad-ibn-al-hasan | الرد علی محمد بن الحسن
+ikhtilaf-al-iraqiyyin | اختلاف العراقیین
+malik-s-letter-on-the-sunnahs-and-manners | سنن، نصیحتوں اور آداب پر امام مالک کا رسالہ | رسالہ امام مالک
+ta-at-al-rasul | طاعۃ الرسول
+al-nasikh-wa-al-mansukh | الناسخ والمنسوخ
+ikhtilaf-ali-wa-ibn-mas-ud | اختلاف علی وابن مسعود
+al-radd-ala-al-qadariyyah | الرد علی القدریہ
+
+=== books-six-imams
+prompt: صحاحِ ستہ کے مصنفین (بخاری، مسلم، ابو داؤد، ترمذی، نسائی، ابن ماجہ) میں سے کسی کی کوئی بھی کتاب بتائیں، مشہور ہو یا ناپید
+answers:
+sahih-al-bukhari | صحیح بخاری | بخاری شریف
+sahih-muslim | صحیح مسلم | مسلم شریف
+sunan-abi-dawud | سنن ابی داؤد | ابو داؤد شریف
+jami-al-tirmidhi | جامع ترمذی | سنن ترمذی; ترمذی شریف
+sunan-al-nasa-i | سنن نسائی | نسائی شریف; المجتبیٰ
+sunan-ibn-majah | سنن ابن ماجہ | ابن ماجہ
+al-adab-al-mufrad | الادب المفرد
+al-shama-il-al-muhammadiyyah | شمائل ترمذی | الشمائل المحمدیہ
+al-tarikh-al-kabir | التاریخ الکبیر
+al-sunan-al-kubra | السنن الکبریٰ
+amal-al-yawm-wa-al-laylah | عمل الیوم واللیلہ
+khasa-is-ali | خصائصِ علی
+khalq-af-al-al-ibad | خلق افعال العباد
+raf-al-yadayn | جزء رفع الیدین | رفع الیدین; قرۃ العینین
+al-qira-ah-khalf-al-imam | القراءۃ خلف الامام | جزء القراءۃ
+al-marasil | المراسیل | مراسیل ابی داؤد
+abu-dawud-s-letter-to-the-people-of-makkah | رسالہ ابی داؤد الی اہل مکہ | اہلِ مکہ کے نام خط
+al-ilal-al-kabir | العلل الکبیر
+al-tarikh-al-awsat | التاریخ الاوسط
+birr-al-walidayn | بر الوالدین
+al-du-afa-al-saghir | الضعفاء الصغیر
+al-tamyiz | التمییز
+al-kuna-wa-al-asma | الکنیٰ والاسماء | الکنیٰ
+al-du-afa-wa-al-matrukun | الضعفاء والمتروکون
+fada-il-al-sahabah | فضائل الصحابہ
+fada-il-al-qur-an | فضائل القرآن
+al-nasa-i-s-tafsir | تفسیر نسائی
+ibn-majah-s-tafsir | تفسیر ابن ماجہ
+kitab-al-zuhd | کتاب الزہد | الزہد
+al-ilal-al-saghir | العلل الصغیر
+al-munfaridat-wa-al-wuhdan | المنفردات والوحدان
+al-musnad-al-kabir | المسند الکبیر
+al-tabaqat | الطبقات
+al-ilal | العلل | کتاب العلل
+al-jumu-ah | الجمعہ
+musnad-ali | مسندِ علی
+musnad-malik | مسندِ مالک
+al-nu-ut | النعوت
+al-wafah | الوفاۃ | وفاۃ النبی
+dhikr-al-mudallisin | ذکر المدلسین
+awlad-al-sahabah | اولاد الصحابہ
+al-aqran | الاقران
+mashayikh-al-thawri | مشایخ الثوری
+tasmiyat-al-ikhwah | تسمیۃ الاخوہ
+al-intifa-bi-uhub-al-siba | الانتفاع باہب السباع
+al-mukhadramin | المخضرمین
+al-ighrab | الاغراب
+qadaya-al-sahabah-wa-al-tabi-in | قضایا الصحابہ والتابعین
+afrad-al-shamiyyin | افراد الشامیین

@@ -33,6 +33,8 @@ export interface Health {
   checkerService?: string | null;
   /** Whether the checker searches the web. */
   checkerSearches?: boolean | null;
+  /** Who runs the backup checker, asked when the main one cannot be reached; null when there is none. */
+  checkerBackup?: string | null;
 }
 
 let apiBase = "/api";
@@ -166,6 +168,7 @@ export function apiHealth(): Promise<Health | null> {
       database: !!h.database,
       checkerService: typeof h.checkerService === "string" ? h.checkerService.slice(0, 60) : null,
       checkerSearches: typeof h.checkerSearches === "boolean" ? h.checkerSearches : null,
+      checkerBackup: typeof h.checkerBackup === "string" ? h.checkerBackup.slice(0, 60) : null,
     };
   });
   return healthCheck;

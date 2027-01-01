@@ -4772,7 +4772,9 @@ Al-Jabiyah | الجابية | Jabiya
 prompt: Name a gate, dome, minaret, prayer hall or other landmark of al-Masjid al-Aqsa in Jerusalem (the whole sanctuary, not only the Qibli mosque)
 ar: اذكر بابًا أو قبة أو مئذنة أو مصلى أو معلمًا من معالم المسجد الأقصى المبارك (الحرم كله، لا الجامع القبلي وحده)
 difficulty: medium
-source: Wikipedia, Al-Aqsa and Minarets of Al-Aqsa (read 25 December 2026, partly through a summarising tool); Check in: Mujir al-Din al-'Ulaymi, al-Uns al-Jalil bi-Tarikh al-Quds wa al-Khalil, and the Jerusalem Islamic Waqf.
+# For reviewers: the answers whose source is "Wikipedia, Al-Aqsa" were read through a summarising tool, so open the page before confirming one,
+# except Dome of the Prophet, Sabil Qaytbay, Islamic Museum, Bab al-Rahmah Cemetery, Sabil Qasim Pasha, The Women's Mosque and Pool of Raranj.
+source: Wikipedia, Al-Aqsa and Minarets of Al-Aqsa (read 25 December 2026); Check in: Mujir al-Din al-'Ulaymi, al-Uns al-Jalil bi-Tarikh al-Quds wa al-Khalil, and the Jerusalem Islamic Waqf.
 note: In Arabic or English. The gates of the sanctuary count, open or sealed; the gates of the Old City walls do not.
 stopwords: the, of, al, masjid, aqsa, al-aqsa, bab, gate, المسجد, الأقصى, باب
 answers:
@@ -4782,41 +4784,41 @@ Qibli Mosque | الجامع القبلي | Al-Jami' al-Qibli; Qibli; Al-Jami' al
 level: 2
 Dome of the Chain | قبة السلسلة | Qubbat al-Silsilah | Beside the Dome of the Rock, to its east
 Marwani Prayer Hall | المصلى المرواني | Al-Musalla al-Marwani; Marwani; Solomon's Stables | Under the south-east corner; opened for prayer in 1996
-Bab al-Asbat | باب الأسباط | Gate of the Tribes; Asbat | In the north-east corner | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Maghariba | باب المغاربة | Moroccan Gate; Maghrebi Gate; Bab al-Magharbeh; Maghariba | In the western wall, south of the others | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Rahmah | باب الرحمة | Golden Gate; Gate of Mercy; Bab al-Dhahabi | In the eastern wall, sealed; its prayer hall reopened in 2019 | Wikipedia, Al-Aqsa (through a summarising tool)
+Bab al-Asbat | باب الأسباط | Gate of the Tribes; Asbat | In the north-east corner | Wikipedia, Al-Aqsa
+Bab al-Maghariba | باب المغاربة | Moroccan Gate; Maghrebi Gate; Bab al-Magharbeh; Maghariba | In the western wall, south of the others | Wikipedia, Al-Aqsa
+Bab al-Rahmah | باب الرحمة | Golden Gate; Gate of Mercy; Bab al-Dhahabi | In the eastern wall, sealed; its prayer hall reopened in 2019 | Wikipedia, Al-Aqsa
 Bab al-Silsilah | باب السلسلة | Silsilah; Silsila | In the western wall | Wikipedia, Minarets of Al-Aqsa
-Dome of the Ascension | قبة المعراج | Qubbat al-Mi'raj; Dome of the Miraj | The present building dated 1200–1201 | Wikipedia, Al-Aqsa (through a summarising tool)
+Dome of the Ascension | قبة المعراج | Qubbat al-Mi'raj; Dome of the Miraj | The present building dated 1200–1201 | Wikipedia, Al-Aqsa
 The minbar of Salah al-Din | منبر صلاح الدين | Minbar of Nur al-Din; Saladin's minbar; Nur al-Din's minbar | Made for Nur al-Din, set up by Salah al-Din in 1187; burnt in 1969 and replaced in 2007
 level: 3
-Bab Huttah | باب حطة | Gate of Remission; Huttah; Hitta | In the northern wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-'Atm | باب العتم | Bab Faysal; Bab al-Atim; Atm | In the northern wall | Wikipedia, Al-Aqsa (through a summarising tool)
+Bab Huttah | باب حطة | Gate of Remission; Huttah; Hitta | In the northern wall | Wikipedia, Al-Aqsa
+Bab al-'Atm | باب العتم | Bab Faysal; Bab al-Atim; Atm | In the northern wall | Wikipedia, Al-Aqsa
 Bab al-Ghawanimah | باب الغوانمة | Ghawanima Gate; Ghawanimah | In the north-west corner | Wikipedia, Minarets of Al-Aqsa
-Bab al-Nazir | باب الناظر | Bab al-Majlis; Council Gate; Bab al-Nadhir; Nazir | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Hadid | باب الحديد | Iron Gate; Hadid | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Qattanin | باب القطانين | Cotton Merchants' Gate; Qattanin | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Mathara | باب المطهرة | Gate of Ablution; Bab al-Matarah; Mathara | In the western wall | Wikipedia, Al-Aqsa (through a summarising tool)
-Bab al-Salam | باب السلام | Bab al-Sakinah; Gate of Peace | Beside Bab al-Silsilah | Wikipedia, Al-Aqsa (through a summarising tool)
+Bab al-Nazir | باب الناظر | Bab al-Majlis; Council Gate; Bab al-Nadhir; Nazir | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Hadid | باب الحديد | Iron Gate; Hadid | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Qattanin | باب القطانين | Cotton Merchants' Gate; Qattanin | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Mathara | باب المطهرة | Gate of Ablution; Bab al-Matarah; Mathara | In the western wall | Wikipedia, Al-Aqsa
+Bab al-Salam | باب السلام | Bab al-Sakinah; Gate of Peace | Beside Bab al-Silsilah | Wikipedia, Al-Aqsa
 Ghawanima Minaret | مئذنة الغوانمة | Al-Ghawanimah minaret | About 1298, under Sultan Lajin; the tallest on the sanctuary | Wikipedia, Minarets of Al-Aqsa
 Bab al-Silsilah Minaret | مئذنة باب السلسلة | Chain Gate Minaret; Mahkamah Minaret | 1329, by the governor Tankiz | Wikipedia, Minarets of Al-Aqsa
 Fakhriyya Minaret | المئذنة الفخرية | Al-Fakhriyyah minaret; Fakhriyya | In the south-west corner; rebuilt in 1920 | Wikipedia, Minarets of Al-Aqsa
 Bab al-Asbat Minaret | مئذنة باب الأسباط | Minaret of the Tribes' Gate | 1367 | Wikipedia, Minarets of Al-Aqsa
 Dome of the Prophet | قبة النبي | Qubbat al-Nabi | Ottoman, 1538 or 1539 | Wikipedia, Al-Aqsa
 Sabil Qaytbay | سبيل قايتباي | Fountain of Qaytbay; Qaytbay fountain | 1480s, for the Mamluk sultan Qaytbay | Wikipedia, Al-Aqsa
-Al-Kas | الكأس | The Cup; Ablution fountain | The ablution fountain between the Qibli mosque and the Dome of the Rock | Wikipedia, Al-Aqsa (through a summarising tool)
+Al-Kas | الكأس | The Cup; Ablution fountain | The ablution fountain between the Qibli mosque and the Dome of the Rock | Wikipedia, Al-Aqsa
 Islamic Museum | المتحف الإسلامي | Islamic Museum of al-Aqsa | In the south-west, in a former Templar hall | Wikipedia, Al-Aqsa
 Bab al-Rahmah Cemetery | مقبرة باب الرحمة | Rahmah cemetery | Along the outside of the eastern wall | Wikipedia, Al-Aqsa
 Well of Souls | مغارة الأرواح | Bir al-Arwah; Magharat al-Arwah; The cave under the Rock | The cave beneath the Rock
 Old Aqsa | الأقصى القديم | Al-Aqsa al-Qadim | The vaults under the Qibli hall
 level: 4
-Al-Mawazin | الموازين | Mawazin; Qanatir; The arcades; The scales | The arched gateways at the tops of the stairs to the platform of the Dome of the Rock | Wikipedia, Al-Aqsa (through a summarising tool)
+Al-Mawazin | الموازين | Mawazin; Qanatir; The arcades; The scales | The arched gateways at the tops of the stairs to the platform of the Dome of the Rock | Wikipedia, Al-Aqsa
 Madrasa al-Ashrafiyya | المدرسة الأشرفية | Ashrafiyyah; Ashrafiya | Built by Sultan Qaytbay, about 1480–1482 | Wikipedia, Al-Aqsa; Minarets of Al-Aqsa
 Madrasa al-Tankiziyya | المدرسة التنكزية | Tankiziyyah; Tankiziya | Built by Tankiz beside Bab al-Silsilah; a court under the Ottomans | Wikipedia, Minarets of Al-Aqsa
-Dome of the Spirits | قبة الأرواح | Qubbat al-Arwah; Kubbat al-Ruh | Sixteenth century | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of Yusuf | قبة يوسف | Qubbat Yusuf | Its inscription is dated 587 AH (1191) with Salah al-Din's name | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of al-Khalili | قبة الخليلي | Qubbat al-Khalili | Early eighteenth century | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of Literature | القبة النحوية | Al-Qubbah al-Nahwiyyah; Nahwiyya; Dome of grammar | 1208 | Wikipedia, Al-Aqsa (through a summarising tool)
-Mosque of 'Umar | مصلى عمر | Musalla 'Umar; Mihrab 'Umar | Within the Qibli mosque | Wikipedia, Al-Aqsa (through a summarising tool)
+Dome of the Spirits | قبة الأرواح | Qubbat al-Arwah; Kubbat al-Ruh | Sixteenth century | Wikipedia, Al-Aqsa
+Dome of Yusuf | قبة يوسف | Qubbat Yusuf | Its inscription is dated 587 AH (1191) with Salah al-Din's name | Wikipedia, Al-Aqsa
+Dome of al-Khalili | قبة الخليلي | Qubbat al-Khalili | Early eighteenth century | Wikipedia, Al-Aqsa
+Dome of Literature | القبة النحوية | Al-Qubbah al-Nahwiyyah; Nahwiyya; Dome of grammar | 1208 | Wikipedia, Al-Aqsa
+Mosque of 'Umar | مصلى عمر | Musalla 'Umar; Mihrab 'Umar | Within the Qibli mosque | Wikipedia, Al-Aqsa
 Sabil Qasim Pasha | سبيل قاسم باشا | Fountain of Qasim Pasha | 1527 | Wikipedia, Al-Aqsa
 Al-Buraq Wall | حائط البراق | Buraq Wall; Western Wall; Wailing Wall | Part of the sanctuary's western wall, where the Buraq is said to have been tied | Check in: Wikipedia, Al-Aqsa; Mujir al-Din, al-Uns al-Jalil
 ? Bab al-Tawbah | باب التوبة | Gate of Repentance; Tawbah | The second opening of the sealed Golden Gate, beside Bab al-Rahmah; check its name in a local source | Check in: Mujir al-Din, al-Uns al-Jalil
@@ -4828,9 +4830,9 @@ Bab al-Jana'iz | باب الجنائز | Gate of the Funerals | A sealed eastern
 Mihrab of Zakariyya | محراب زكريا |  | In the Qibli hall
 Al-Aqsa Library | مكتبة المسجد الأقصى |  | In the sanctuary
 level: 5
-Madrasa al-'Uthmaniyya | المدرسة العثمانية | Uthmaniyyah | 1437 | Wikipedia, Al-Aqsa (through a summarising tool)
-Madrasa al-Malikiyya | المدرسة الملكية | Malikiyyah | 1340 | Wikipedia, Al-Aqsa (through a summarising tool)
-Dome of Yusuf Agha | قبة يوسف آغا | Qubbat Yusuf Agha | 1681; today the ticket office | Wikipedia, Al-Aqsa (through a summarising tool)
+Madrasa al-'Uthmaniyya | المدرسة العثمانية | Uthmaniyyah | 1437 | Wikipedia, Al-Aqsa
+Madrasa al-Malikiyya | المدرسة الملكية | Malikiyyah | 1340 | Wikipedia, Al-Aqsa
+Dome of Yusuf Agha | قبة يوسف آغا | Qubbat Yusuf Agha | 1681; today the ticket office | Wikipedia, Al-Aqsa
 The Women's Mosque | جامع النساء | Jami' al-Nisa' | The western annex of the Qibli mosque | Wikipedia, Al-Aqsa
 Pool of Raranj | بركة الرارنج | Birkat al-Raranj | Restored under the Ottomans | Wikipedia, Al-Aqsa
 Madrasa al-Arghuniyya | المدرسة الأرغونية | Arghuniyya | Mamluk, by Bab al-Hadid
@@ -4842,7 +4844,7 @@ Dawadariyya | المدرسة الدوادارية | Khanqah al-Dawadariyya | By 
 Sabil al-Shaykh Budayr | سبيل الشيخ بدير | Sabil Budayr | Ottoman fountain near Bab al-Nazir
 Sabil Sha'lan | سبيل شعلان |  | At the steps near Bab al-Nazir
 level: 6
-Madrasa al-Is'ardiyya | المدرسة الإسعردية | Is'ardiyyah; Isardiyya | Before 1345 | Wikipedia, Al-Aqsa (through a summarising tool)
+Madrasa al-Is'ardiyya | المدرسة الإسعردية | Is'ardiyyah; Isardiyya | Before 1345 | Wikipedia, Al-Aqsa
 Al-Buraq Mosque | مسجد البراق | Masjid al-Buraq | Inside the western wall, near Bab al-Maghariba | Check in: Mujir al-Din, al-Uns al-Jalil; the Jerusalem Islamic Waqf
 Mihrab of Dawud | محراب داود |  | In the southern wall
 near:
@@ -5263,3 +5265,408 @@ level: 6
 Bab al-Suddah | باب السدة | Bab as-Sudda; Bab al-Sudda | Al-Masjid al-Haram, on the north side
 Bab al-Basitiyyah | باب الباسطية | Bab al-Basitiyya | Al-Masjid al-Haram, on the north side
 Bab al-Mujahidiyyah | باب المجاهدية | Bab al-Mujahidiyya | Al-Masjid al-Haram, on the south side
+
+=== geography-unesco
+prompt: Name a UNESCO World Heritage Site in a Muslim land, or one built by Muslims (like the Taj Mahal)
+ar: اذكر موقعًا من مواقع التراث العالمي لليونسكو في بلاد المسلمين أو من بنائهم (مثل تاج محل)
+difficulty: medium
+source: UNESCO World Heritage List, as set out in en.wikipedia.org, List of World Heritage Sites in each country; the page is given with each answer
+note: Sites on the World Heritage List itself. Places that are only on a country's waiting (tentative) list do not count.
+stopwords: historic, old, city, town, medina, centre, center, site, ruins
+answers:
+level: 1
+Taj Mahal | تاج محل | Tajmahal | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+The Pyramids of Giza | أهرامات الجيزة | Pyramids; Giza; Memphis and its Necropolis; Great Pyramid | Egypt | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Egypt
+The Alhambra | قصر الحمراء | Alhambra; Al-Hamra palace; Alhambra Palace; Granada | Spain | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Spain
+Petra | البتراء | Al-Batra | Jordan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Jordan
+Old Jerusalem | القدس القديمة | Jerusalem; Al-Quds; Old City of Jerusalem | With its walls | en.wikipedia.org/wiki/Old_City_of_Jerusalem
+level: 2
+Istanbul | إسطنبول | Historic Istanbul; Hagia Sophia; Blue Mosque area | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Cairo | القاهرة التاريخية | Historic Cairo; Islamic Cairo; Al-Qahirah | Egypt | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Egypt
+Damascus | دمشق القديمة | Old Damascus; Dimashq; Ancient City of Damascus | Syria | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Syria
+Cordoba | قرطبة | Great Mosque of Cordoba; Mezquita; Qurtubah; Historic Centre of Cordoba | Spain | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Spain
+Hegra | الحجر (مدائن صالح) | Mada'in Salih; Al-Hijr; Madain Saleh | Saudi Arabia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Saudi_Arabia
+Fez | فاس | Fes; Medina of Fez; Fas | Morocco | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Morocco
+Marrakesh | مراكش | Marrakech; Medina of Marrakesh | Morocco | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Morocco
+Samarkand | سمرقند | Samarqand; Registan | Uzbekistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Uzbekistan
+Timbuktu | تمبكتو | Tombouctou; Timbuctoo | Mali | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Mali
+Lahore Fort | قلعة لاهور | Fort and Shalamar Gardens; Shalimar Gardens; Shalamar Gardens; Shahi Qila | Pakistan, with the Shalamar Gardens | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Pakistan
+Red Fort | القلعة الحمراء بدلهي | Lal Qila; Delhi Red Fort; Red Fort Complex | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+Qutb Minar | قطب منار | Qutub Minar; Qutb complex | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+Cappadocia | كبادوكيا | Goreme; Göreme; Kapadokya | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Mohenjo-daro | موهينجو دارو | Moenjodaro; Mohenjodaro; Moen jo Daro | Pakistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Pakistan
+level: 3
+Aleppo | حلب القديمة | Halab; Ancient City of Aleppo | Syria | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Syria
+Sana'a | صنعاء القديمة | Sanaa; Old City of Sana'a | Yemen | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Yemen
+Palmyra | تدمر | Tadmur; Tadmor | Syria | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Syria
+Kairouan | القيروان | Qayrawan; Kairawan | Tunisia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Tunisia
+Tunis | مدينة تونس العتيقة | Medina of Tunis | Tunisia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Tunisia
+Carthage | قرطاج | Qartaj | Tunisia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Tunisia
+Bukhara | بخارى | Bukhara centre; Bokhara | Uzbekistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Uzbekistan
+Khiva | خيوة (إيتشان قلعة) | Itchan Kala; Ichan Qala | Uzbekistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Uzbekistan
+Persepolis | برسبوليس | Takht-e Jamshid; Parsa | Iran | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran
+Naqsh-e Jahan Square | ميدان نقش جهان | Isfahan; Meidan Emam; Imam Square; Esfahan | Isfahan, Iran | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran
+Agra Fort | قلعة أغرة | Fort of Agra | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+Fatehpur Sikri | فاتحبور سيكري | Fatehpur | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+Humayun's Tomb | ضريح همايون | Tomb of Humayun; Humayuns Tomb | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+Historic Jeddah | جدة التاريخية | Jeddah; Al-Balad; Jidda | Saudi Arabia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Saudi_Arabia
+Zanzibar Stone Town | المدينة الحجرية في زنجبار | Stone Town; Zanzibar | Tanzania | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Tanzania
+Djenné | جنّي | Djenne; Jenne; Old Towns of Djenne | Mali | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Mali
+Bosra | بصرى الشام | Busra; Ancient City of Bosra | Syria | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Syria
+Babylon | بابل | Babil | Iraq | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iraq
+Samarra | سامراء | Samarra Archaeological City | Iraq | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iraq
+Borobudur | بوروبودور | Borobodur | A Buddhist temple in Indonesia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Indonesia
+Baalbek | بعلبك | Balbek | Lebanon | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon
+Troy | طروادة | Truva; Ilium | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Ephesus | أفسس | Efes | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Luxor | الأقصر | Ancient Thebes; Thebes; Valley of the Kings; Karnak | Egypt | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Egypt
+Abu Simbel | أبو سمبل | Nubian Monuments; Philae | Egypt | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Egypt
+level: 4
+Bagerhat | باغرهات | Mosque City of Bagerhat; Khalifatabad | Bangladesh | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Bangladesh
+Selimiye Mosque | مسجد السليمية | Edirne; Selimiye of Edirne | Edirne, Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Safranbolu | صفرانبولو | City of Safranbolu | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Bursa | بورصة | Bursa and Cumalikizik | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Diyarbakır | ديار بكر | Diyarbakir; Diyarbakir Fortress; Hevsel Gardens | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Göbekli Tepe | غوبكلي تبه | Gobekli Tepe; Gobeklitepe | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Mount Nemrut | جبل نمرود | Nemrut Dag; Nemrut Dağ; Nemrut | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Tetouan | تطوان | Tetuan; Medina of Tetouan; Titawin | Morocco | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Morocco
+Meknes | مكناس | Miknas; Historic City of Meknes | Morocco | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Morocco
+Essaouira | الصويرة | Mogador; Medina of Essaouira | Morocco | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Morocco
+Aït Benhaddou | آيت بن حدو | Ait Ben Haddou; Ait Benhaddou; Ksar of Ait-Ben-Haddou | Morocco | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Morocco
+Algiers Kasbah | قصبة الجزائر | Kasbah of Algiers; Casbah; Kasbah | Algeria | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Algeria
+Sousse | سوسة | Medina of Sousse | Tunisia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Tunisia
+Shibam | شبام حضرموت | Old Walled City of Shibam; Shibam Hadramawt | Yemen | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Yemen
+Zabid | زبيد | Historic Town of Zabid | Yemen | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Yemen
+Erbil Citadel | قلعة أربيل | Erbil; Arbil; Hawler | Iraq | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iraq
+Hatra | الحضر | Al-Hadr | Iraq | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iraq
+Hebron | الخليل القديمة | Al-Khalil; Hebron Old Town | Palestine | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Palestine
+Lamu | لامو | Lamu Old Town | Kenya | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kenya
+Harar | هرر | Harar Jugol | Ethiopia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Ethiopia
+Agadez | أغاديز | Agades; Historic Centre of Agadez | Niger | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Niger
+Tomb of Askia | ضريح أسكيا | Askia; Gao; Tomb of the Askia | Gao, Mali | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Mali
+Baku | باكو | Walled City of Baku; Icherisheher; Maiden Tower | Azerbaijan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Azerbaijan
+Tabriz Bazaar | بازار تبريز | Bazaar of Tabriz; Tabriz | Iran | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran
+Bam | بم | Arg-e Bam; Bam Citadel | Iran | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran
+Bahla Fort | قلعة بهلاء | Bahla; Bahla Fort Oman | Oman | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Oman
+Diriyah | الدرعية (حي الطريف) | At-Turaif; Ad-Diriyah; At-Turaif District | Saudi Arabia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Saudi_Arabia
+Taxila | تاكسيلا | Taksila | Pakistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Pakistan
+Makli | مكلي | Thatta; Makli Necropolis; Makli Hill | Thatta, Pakistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Pakistan
+Rohtas Fort | قلعة روهتاس | Qila Rohtas; Rohtas | Pakistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Pakistan
+Mostar | موستار | Stari Most; Old Bridge of Mostar; Mostar Bridge | Bosnia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Bosnia_and_Herzegovina
+Berat | بيرات | Berat and Gjirokastra; Gjirokaster; Gjirokastër | Albania | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Albania
+Malacca | ملقا | Melaka; George Town; Penang; Melaka and George Town | Malaysia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Malaysia
+level: 5
+Soltaniyeh | السلطانية | Sultaniyya; Sultaniyeh; Dome of Soltaniyeh | Iran | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran
+Ardabil shrine | ضريح صفي الدين الأردبيلي | Sheikh Safi al-Din Shrine; Ardabil; Shaykh Safi shrine | Iran | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran
+Turkistan | ضريح أحمد يسوي | Mausoleum of Khoja Ahmed Yasawi; Ahmed Yasawi; Yasawi mausoleum | Kazakhstan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan
+Merv | مرو | Ancient Merv; Marw | Turkmenistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkmenistan
+Kunya-Urgench | كهنة أوركنج | Konye-Urgench; Old Urgench; Gurganj | Turkmenistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkmenistan
+Minaret of Jam | منارة جام | Jam; Jam minaret | Afghanistan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Afghanistan
+Divriği | المسجد الكبير ومستشفى ديوريغي | Divrigi; Great Mosque and Hospital of Divrigi | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Bolghar | بلغار | Bolgar; Bulgar | Tatarstan, Russia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Russia
+Kazan Kremlin | كرملين قازان | Kazan | Tatarstan, Russia | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Russia
+Quseir 'Amra | قصير عمرة | Qusayr Amra; Quseir Amra | Jordan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Jordan
+Al-Salt | السلط | As-Salt; Salt | Jordan | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Jordan
+Anjar | عنجر | Aanjar | Lebanon | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon
+Ghadames | غدامس | Old Town of Ghadames | Libya | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Libya
+M'Zab Valley | وادي مزاب | Mzab; Ghardaia; M'zab | Algeria | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Algeria
+Al Zubarah | الزبارة | Zubarah; Al-Zubara | Qatar | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar
+Al Ain | العين | Cultural Sites of Al Ain; Hili | United Arab Emirates | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_Arab_Emirates
+Champaner | تشامبانير | Champaner-Pavagadh; Pavagadh | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+Ahmedabad | أحمد آباد | Historic City of Ahmadabad; Ahmadabad | India | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India
+level: 6
+Beni Hammad Fort | قلعة بني حماد | Qal'at Bani Hammad; Al Qal'a of Beni Hammad; Qala of Beni Hammad | Algeria | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Algeria
+Chinguetti | شنقيط | Shinqit; Ouadane; Ancient Ksour of Mauritania | Mauritania | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Mauritania
+Xanthos | زانثوس | Xanthos-Letoon; Letoon | Türkiye | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey
+Sudanese mosques of Côte d'Ivoire | المساجد السودانية في ساحل العاج | Kong; Tengrela; Sudanese style mosques | Ivory Coast | en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Ivory_Coast
+
+=== geography-istanbul
+prompt: Name a mosque, palace, district or landmark of Istanbul
+ar: اذكر مسجدًا أو قصرًا أو حيًا أو معلمًا في إسطنبول
+difficulty: medium
+source: en.wikipedia.org; the page is given with each answer
+stopwords: mosque, palace, district, istanbul, cami, camii, مسجد, قصر
+answers:
+level: 1
+Hagia Sophia | آيا صوفيا | Ayasofya; Aya Sofia; Aya Sofya; Ayasofia |  | en.wikipedia.org/wiki/Hagia_Sophia
+Blue Mosque | مسجد السلطان أحمد | Sultan Ahmed Mosque; Sultanahmet Mosque; Sultanahmet |  | en.wikipedia.org/wiki/Blue_Mosque,_Istanbul
+Topkapi Palace | قصر توب كابي | Topkapi; Topkapı; Topkapı Sarayı |  | en.wikipedia.org/wiki/Topkapı_Palace
+Grand Bazaar | البازار الكبير | Kapalı Çarşı; Kapali Carsi; Covered Bazaar |  | en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul
+Bosphorus | مضيق البوسفور | Bosporus; Bosphorus Strait; Istanbul Strait |  | en.wikipedia.org/wiki/Bosporus
+level: 2
+Süleymaniye Mosque | جامع السليمانية | Suleymaniye; Sulaymaniyah; Suleiman's Mosque |  | en.wikipedia.org/wiki/Süleymaniye_Mosque
+Taksim Square | ميدان تقسيم | Taksim |  | en.wikipedia.org/wiki/Taksim_Square
+Galata Tower | برج غلطة | Galata; Galata Kulesi |  | en.wikipedia.org/wiki/Galata_Tower
+Dolmabahçe Palace | قصر دولمة باهجة | Dolmabahce |  | en.wikipedia.org/wiki/Dolmabahçe_Palace
+Golden Horn | القرن الذهبي | Haliç; Halic |  | en.wikipedia.org/wiki/Golden_Horn
+Fatih | الفاتح | Fatih Mosque; Fatih district; Fatih Camii |  | en.wikipedia.org/wiki/Fatih
+Eyüp Sultan | أيوب سلطان | Eyup; Eyup Sultan Mosque; Abu Ayyub al-Ansari's tomb; Eyüpsultan | Where Abu Ayyub al-Ansari is buried | en.wikipedia.org/wiki/Eyüp_Sultan_Mosque
+Üsküdar | أسكدار | Uskudar; Scutari |  | en.wikipedia.org/wiki/Üsküdar
+Istiklal Street | شارع الاستقلال | Istiklal; Istiklal Avenue; İstiklal Caddesi |  | en.wikipedia.org/wiki/İstiklal_Avenue
+Spice Bazaar | سوق التوابل | Egyptian Bazaar; Mısır Çarşısı; Misir Carsisi |  | en.wikipedia.org/wiki/Spice_Bazaar
+Çamlıca Mosque | مسجد تشامليجا | Camlica; Camlica Mosque; Çamlıca | The largest mosque in Türkiye | en.wikipedia.org/wiki/Çamlıca_Mosque
+level: 3
+Kadıköy | قاضي كوي | Kadikoy; Chalcedon |  | en.wikipedia.org/wiki/Kadıköy
+Beşiktaş | بشكتاش | Besiktas |  | en.wikipedia.org/wiki/Beşiktaş
+Eminönü | أمينونو | Eminonu |  | en.wikipedia.org/wiki/Eminönü
+Maiden's Tower | برج الفتاة | Kız Kulesi; Kiz Kulesi; Leander's Tower |  | en.wikipedia.org/wiki/Maiden's_Tower
+Basilica Cistern | صهريج البازيليك | Yerebatan; Yerebatan Sarnıcı; Sunken Palace |  | en.wikipedia.org/wiki/Basilica_Cistern
+Ortaköy | أورطه كوي | Ortakoy; Ortakoy Mosque; Büyük Mecidiye Mosque |  | en.wikipedia.org/wiki/Ortaköy
+Princes' Islands | جزر الأميرات | Büyükada; Buyukada; Adalar |  | en.wikipedia.org/wiki/Princes'_Islands
+Yıldız Palace | قصر يلدز | Yildiz; Yildiz Palace | Seat of Abdulhamid II | en.wikipedia.org/wiki/Yıldız_Palace
+Galata Bridge | جسر غلطة | Galata Köprüsü |  | en.wikipedia.org/wiki/Galata_Bridge
+Hippodrome | ميدان الخيل | At Meydanı; Sultanahmet Square; Hippodrome of Constantinople |  | en.wikipedia.org/wiki/Hippodrome_of_Constantinople
+Theodosian Walls | أسوار ثيودوسيوس | Walls of Constantinople; Walls; City walls; Land walls |  | en.wikipedia.org/wiki/Walls_of_Constantinople
+Bosphorus Bridge | جسر البوسفور | 15 July Martyrs Bridge; First Bridge; 15 Temmuz Şehitler Köprüsü |  | en.wikipedia.org/wiki/Bosphorus_Bridge
+Beyoğlu | بيوغلو | Beyoglu; Pera |  | en.wikipedia.org/wiki/Beyoğlu
+Bayezid Mosque | جامع بايزيد | Beyazit; Beyazıt Mosque; Beyazit Square; Bayezid II Mosque |  | en.wikipedia.org/wiki/Bayezid_II_Mosque,_Istanbul
+Gülhane Park | حديقة كلخانة | Gulhane; Gulhane Park |  | en.wikipedia.org/wiki/Gülhane_Park
+Marmaray | مرمراي | Marmaray tunnel | The rail tunnel under the Bosphorus | en.wikipedia.org/wiki/Marmaray
+level: 4
+Yeni Cami | الجامع الجديد | New Mosque; Yeni Camii; Yeni Valide Mosque Eminonu |  | en.wikipedia.org/wiki/New_Mosque,_Istanbul
+Şehzade Mosque | مسجد شهزاده | Sehzade; Shehzade Mosque; Prince's Mosque |  | en.wikipedia.org/wiki/Şehzade_Mosque
+Rüstem Pasha Mosque | مسجد رستم باشا | Rustem Pasha; Rustem Pasha Mosque |  | en.wikipedia.org/wiki/Rüstem_Pasha_Mosque
+Mihrimah Sultan Mosque | مسجد مهرماه سلطان | Mihrimah; Mihrimah Mosque |  | en.wikipedia.org/wiki/Mihrimah_Sultan_Mosque,_Üsküdar
+Rumeli Fortress | روملي حصار | Rumelihisarı; Rumelihisari; Rumeli Hisari |  | en.wikipedia.org/wiki/Rumelihisarı
+Anadolu Fortress | أناضولو حصار | Anadoluhisarı; Anadolu Hisari; Anatolian Fortress |  | en.wikipedia.org/wiki/Anadoluhisarı
+Beylerbeyi Palace | قصر بيلربي | Beylerbeyi |  | en.wikipedia.org/wiki/Beylerbeyi_Palace
+Chora | مسجد كاريه | Kariye Mosque; Chora Church; Kariye |  | en.wikipedia.org/wiki/The_Chora
+Balat | بلاط | Balat district |  | en.wikipedia.org/wiki/Balat,_Fatih
+Fener | فنار | Phanar; Fener district |  | en.wikipedia.org/wiki/Fener
+Nuruosmaniye Mosque | جامع نور عثمانية | Nuruosmaniye; Nur-u Osmaniye |  | en.wikipedia.org/wiki/Nuruosmaniye_Mosque
+Istanbul Archaeology Museums | متاحف إسطنبول الأثرية | Archaeology Museum; Istanbul Archaeological Museum |  | en.wikipedia.org/wiki/Istanbul_Archaeology_Museums
+Hagia Irene | آيا إيرين | Aya Irini; Aya Irene; Saint Irene |  | en.wikipedia.org/wiki/Hagia_Irene
+Valens Aqueduct | قناة فالنس | Aqueduct of Valens; Bozdoğan Kemeri; Aqueduct |  | en.wikipedia.org/wiki/Aqueduct_of_Valens
+Haydarpaşa Station | محطة حيدر باشا | Haydarpasa; Haydarpaşa |  | en.wikipedia.org/wiki/Haydarpaşa_railway_station
+Çırağan Palace | قصر جراغان | Ciragan; Ciragan Palace |  | en.wikipedia.org/wiki/Çırağan_Palace
+Sirkeci | سركجي | Sirkeci Station; Orient Express station |  | en.wikipedia.org/wiki/Sirkeci_railway_station
+Pierre Loti Hill | تلة بيير لوتي | Pierre Loti |  | goturkiye.com/istanbul/pierre-loti-hill
+level: 5
+Küçük Ayasofya | آيا صوفيا الصغرى | Little Hagia Sophia; Kucuk Ayasofya |  | en.wikipedia.org/wiki/Little_Hagia_Sophia
+Laleli Mosque | جامع لاله لي | Laleli |  | en.wikipedia.org/wiki/Laleli_Mosque
+Sokollu Mehmed Pasha Mosque | مسجد صوقوللي محمد باشا | Sokollu Mosque; Sokollu Mehmet Pasa |  | en.wikipedia.org/wiki/Sokollu_Mehmed_Pasha_Mosque,_Kadırga
+Şakirin Mosque | مسجد شاكرين | Sakirin; Sakirin Mosque |  | en.wikipedia.org/wiki/Şakirin_Mosque
+Yedikule | يدي قلة | Yedikule Fortress; Seven Towers |  | en.wikipedia.org/wiki/Yedikule_Fortress
+Karacaahmet Cemetery | مقبرة قرجه أحمد | Karacaahmet; Karaca Ahmed |  | en.wikipedia.org/wiki/Karacaahmet_Cemetery
+Atik Valide Mosque | مسجد عتيق والدة | Atik Valide; Old Valide Mosque |  | lonelyplanet.com, Atik Valide Mosque
+Arap Mosque | جامع العرب | Arap Camii; Arab Mosque; Galata Arab Mosque |  | en.wikipedia.org/wiki/Arap_Mosque
+level: 6
+Şemsi Pasha Mosque | مسجد شمسي باشا | Semsi Pasha; Shemsi Pasha Mosque; Kuşkonmaz Camii |  | en.wikipedia.org/wiki/Şemsi_Pasha_Mosque
+Zeyrek Mosque | مسجد زيرك | Zeyrek; Pantokrator; Molla Zeyrek Mosque |  | en.wikipedia.org/wiki/Zeyrek_Mosque
+Tekfur Palace | قصر تكفور | Tekfur; Palace of the Porphyrogenitus |  | en.wikipedia.org/wiki/Palace_of_the_Porphyrogenitus
+
+=== geography-afghanistan
+prompt: Name a city, province, region or landmark in Afghanistan
+ar: اذكر مدينة أو ولاية أو منطقة أو معلمًا في أفغانستان
+difficulty: medium
+source: en.wikipedia.org, List of cities in Afghanistan; Provinces of Afghanistan
+stopwords: province, city, afghanistan
+answers:
+level: 1
+Kabul | كابل | Kabool; Cabul | The capital
+Kandahar | قندهار | Qandahar; Candahar | A great city of the south
+Herat | هراة | Hirat; Harat | A great city of the west
+Mazar-i-Sharif | مزار شريف | Mazar-e-Sharif; Mazar e Sharif; Mazar Sharif; Mazar | The largest city of the north
+level: 2
+Jalalabad | جلال آباد | Jalal Abad | A city of the east, on the road to the Khyber Pass
+Kunduz | قندوز | Qunduz; Konduz | A city and province of the north
+Ghazni | غزنة | Ghazna; Ghaznah; Ghaznin | A city and province, once the capital of the Ghaznavids
+Balkh | بلخ | Balakh | An old city and province of the north
+Bamyan | باميان | Bamiyan; Bamian; Bamyan Buddhas; Buddhas of Bamiyan | A city, valley and province, where two giant Buddha statues stood until 2001 | en.wikipedia.org, Buddhas of Bamiyan
+Helmand | هلمند | Hilmand; Helmand River | A southern province, named after the country's longest river | en.wikipedia.org, Helmand River
+Khost | خوست | Khowst | A city and province of the south-east
+Badakhshan | بدخشان | Badakshan | A mountain province of the north-east
+Hindu Kush | هندوكوش | Hindukush; Hindoo Kush | The mountain range that crosses the country | en.wikipedia.org, Hindu Kush
+level: 3
+Panjshir | بنجشير | Panjsher; Panjshir Valley; Panjsheer | A valley and province north of Kabul | en.wikipedia.org, Panjshir Valley
+Lashkargah | لشكركاه | Lashkar Gah; Bost | The capital of Helmand
+Nangarhar | ننكرهار | Ningarhar; Nangrahar | An eastern province; its capital is Jalalabad
+Farah | فراه | Farrah | A city and province of the west
+Paktia | باكتيا | Paktiya | A south-eastern province; its capital is Gardez
+Paktika | باكتيكا | Paktikah | A south-eastern province
+Kunar | كونار | Konar | An eastern province
+Nuristan | نورستان | Nooristan; Kafiristan | An eastern province, called Kafiristan until 1896
+Baghlan | بغلان | Baghlaan | A province north of the Hindu Kush
+Logar | لوغر | Loghar; Lowgar | A province south of Kabul
+Zabul | زابل | Zabol | A southern province
+Takhar | تخار | Takhaar | A northern province; its capital is Taloqan
+Minaret of Jam | منارة جام | Jam Minaret; Minaret Jam | A tall Ghurid minaret in Ghor, a World Heritage Site | en.wikipedia.org, Minaret of Jam
+Band-e Amir | بند أمير | Band e Amir; Band-i-Amir; Bande Amir; Band-e-Amir Lakes | Blue lakes in Bamyan, the country's first national park | en.wikipedia.org, Band-e Amir National Park
+Amu Darya | جيحون | Oxus; Jayhun; Amudarya; Jaihun | The river along the northern border, the Oxus of old | en.wikipedia.org, Amu Darya
+Bagram | باغرام | Bagram Airfield; Baghram | A town north of Kabul with a large air base | en.wikipedia.org, Bagram
+Tora Bora | تورا بورا | Torabora | Caves in the mountains of Nangarhar | en.wikipedia.org, Tora Bora
+level: 4
+Taloqan | طالقان | Taliqan; Taluqan | The capital of Takhar
+Pul-e-Khumri | بل خمري | Pul-i-Khumri; Puli Khumri; Pol-e Khomri | The capital of Baghlan
+Sheberghan | شبرغان | Shibarghan; Shebirghan | The capital of Jowzjan
+Maymana | ميمنة | Maimana; Meymaneh | The capital of Faryab
+Gardez | غرديز | Gardiz; Gardeyz | The capital of Paktia
+Charikar | تشاريكار | Charikaar; Chaharikar | The capital of Parwan
+Zaranj | زرنج | Zarang | The capital of Nimruz, near Iran
+Ghor | غور | Ghowr; Ghur | A central province, home of the Ghurids
+Nimruz | نيمروز | Nimroz; Neemroz | A south-western province
+Laghman | لغمان | Laghmaan | An eastern province
+Wardak | وردك | Maidan Wardak; Maidan; Wardag | A province west of Kabul
+Parwan | بروان | Parvan | A province north of Kabul
+Faryab | فارياب | Faryaab | A northern province; its capital is Maymana
+Samangan | سمنكان | Samangaan | A northern province
+Spin Boldak | سبين بولدك | Spinboldak; Speen Boldak | A border town of Kandahar
+Wakhan | واخان | Wakhan Corridor; Vakhan | The narrow strip that reaches to China | en.wikipedia.org, Wakhan Corridor
+Salang | سالنك | Salang Pass; Salang Tunnel | The pass and tunnel through the Hindu Kush | en.wikipedia.org, Salang Pass
+Bagh-e Babur | باغ بابر | Gardens of Babur; Babur's Garden; Bagh-i-Babur; Babur Gardens | The garden in Kabul where Babur is buried | en.wikipedia.org, Gardens of Babur
+Great Mosque of Herat | مسجد هراة الجامع | Friday Mosque of Herat; Jami Masjid of Herat; Jama Masjid Herat; Herat Mosque | The tiled Friday mosque of Herat | en.wikipedia.org, Great Mosque of Herat
+Blue Mosque of Mazar-i-Sharif | الروضة الشريفة بمزار شريف | Shrine of Ali; Blue Mosque; Rawza-e-Sharif; Hazrat Ali Mazar | The blue shrine in Mazar-i-Sharif, held by local tradition to be 'Ali's tomb | en.wikipedia.org, Shrine of Ali
+level: 5
+Jowzjan | جوزجان | Jawzjan; Juzjan | A northern province
+Badghis | بادغيس | Badghees | A north-western province
+Kapisa | كابيسا | Kapisaa | A small province north-east of Kabul
+Uruzgan | أروزغان | Oruzgan; Urozgan | A southern province; its capital is Tarinkot
+Daykundi | دايكندي | Daikundi; Dai Kundi; Daikondi | A central province
+Tarinkot | ترينكوت | Tarin Kowt; Tirin Kot | The capital of Uruzgan
+Darul Aman Palace | قصر دار الأمان | Darulaman; Dar ul-Aman Palace; Darul Aman | A royal palace of the 1920s in Kabul | en.wikipedia.org, Darul Aman Palace
+Bala Hissar | بالا حصار | Bala Hisar; Bala Hissar of Kabul | The old citadel of Kabul | en.wikipedia.org, Bala Hissar, Kabul
+Hari Rud | هريرود | Harirud; Hari River; Hari Rood | The river of Herat | en.wikipedia.org, Hari (Afghanistan)
+Sar-e Pol | سربل | Sar-i-Pul; Saripul; Sari Pul | A northern city and province
+Noshaq | نوشاخ | Noshakh; Nowshak; Mount Noshaq | The highest mountain in the country | en.wikipedia.org, Noshaq
+level: 6
+Aybak | أيبك | Aibak; Haibak | The capital of Samangan
+Shahr-e Gholghola | شهر غلغلة | Shahr-i-Gholghola; City of Screams | A ruined citadel in Bamyan | en.wikipedia.org, Shahr-e Gholghola
+Lashkari Bazar | لشكري بازار | Lashkari Bazaar; Lashkar-i Bazar | A ruined Ghaznavid palace near Lashkargah | en.wikipedia.org, Lashkari Bazar
+Haji Piyada | حاجي بيادة | Noh Gunbad; Nuh Gunbad; Nine Domes Mosque; Masjid-e No Gonbad | The old nine-domed mosque of Balkh | en.wikipedia.org, Haji Piyada
+
+=== geography-sudan-horn
+prompt: Name a city, region or landmark in Sudan, Somalia, Djibouti, Eritrea or Ethiopia
+ar: اذكر مدينة أو منطقة أو معلمًا في السودان أو الصومال أو جيبوتي أو إريتريا أو إثيوبيا
+difficulty: hard
+source: en.wikipedia.org, List of cities in Sudan; List of cities in Somalia; List of cities in Eritrea
+note: Names of the countries themselves do not count, except Djibouti, which is also a city.
+stopwords: city, region
+answers:
+level: 1
+Khartoum | الخرطوم | Khartum; Al-Khartum; Kartoum | The capital of Sudan, where the two Niles meet
+Mogadishu | مقديشو | Muqdisho; Maqdishu; Mogadisho; Xamar | The capital of Somalia
+Addis Ababa | أديس أبابا | Adis Ababa; Addis Abeba; Addis | The capital of Ethiopia | en.wikipedia.org, Addis Ababa
+Darfur | دارفور | Dar Fur | The western region of Sudan | en.wikipedia.org, States of Sudan
+Djibouti City | جيبوتي | Djibouti; Jibuti; Jibouti | The capital of Djibouti | en.wikipedia.org, List of cities in Djibouti
+level: 2
+Omdurman | أم درمان | Umm Durman; Om Durman | The great city across the Nile from Khartoum
+Port Sudan | بورتسودان | Bur Sudan | The main port of Sudan, on the Red Sea
+Hargeisa | هرجيسا | Hargeysa; Hargesa | The largest city of Somaliland
+Asmara | أسمرة | Asmera; Asmarah | The capital of Eritrea
+Somaliland | أرض الصومال | Somali land | The northern region that declared itself separate in 1991 | en.wikipedia.org, Somaliland
+Blue Nile | النيل الأزرق | The Blue Nile; Nile; White Nile; River Nile | It meets the White Nile at Khartoum | en.wikipedia.org, Blue Nile
+level: 3
+Harar | هرر | Harrar; Harer; Harar Jugol | The walled "city of saints" in eastern Ethiopia, a World Heritage Site | en.wikipedia.org, Harar
+Kismayo | كيسمايو | Kismaayo; Kismayu | A port in the south of Somalia
+Berbera | بربرة | Berbara; Barbara | An old port on the Gulf of Aden
+El Fasher | الفاشر | Al-Fashir; Al Fasher; Fasher; El-Fashir | The capital of North Darfur
+Kassala | كسلا | Kasala | A city in the east of Sudan
+Massawa | مصوع | Massaua; Mitsiwa; Musawwa | The old port of Eritrea | en.wikipedia.org, Massawa
+Bosaso | بوصاصو | Bossaso; Boosaaso; Bosasso | A port in the north-east of Somalia
+Puntland | بونتلاند | Puntlaand | A region in the north-east of Somalia | en.wikipedia.org, Puntland
+Al-Nejashi Mosque | مسجد النجاشي | Negash; Nejashi Mosque; Najashi Mosque; Negash Mosque; Tomb of the Najashi | In Negash, Ethiopia, linked with the Companions who migrated to Abyssinia | en.wikipedia.org, Al Nejashi Mosque
+level: 4
+Wad Madani | ود مدني | Wad Medani; Medani; Madani | The main city of the Gezira
+El Obeid | الأبيض | Al-Ubayyid; Al Ubayyid; Obeid | The capital of North Kordofan
+Nyala | نيالا | Niyala | The largest city of Darfur
+Kordofan | كردفان | Kurdufan; North Kordofan; South Kordofan | A region in the middle of Sudan | en.wikipedia.org, States of Sudan
+Suakin | سواكن | Sawakin; Suwakin | The old coral port of Sudan, before Port Sudan | en.wikipedia.org, Suakin
+Zeila | زيلع | Zayla; Zaila; Saylac | An old port, home of the Zayla'i scholars | en.wikipedia.org, Zeila
+Baidoa | بيدوا | Baydhabo; Baydhaba | A city in the south-west of Somalia
+Merca | مركا | Marka; Merka | An old port south of Mogadishu | en.wikipedia.org, Merca
+Dire Dawa | دير داوا | Diredawa; Dirre Dawa | A city in eastern Ethiopia | en.wikipedia.org, Dire Dawa
+Jijiga | جيجيجا | Jigjiga; Jijigga | The capital of Ethiopia's Somali region | en.wikipedia.org, Jijiga
+Keren | كرن | Kerin; Cheren | The second city of Eritrea
+Assab | عصب | Asab; Aseb | A port in the south of Eritrea
+Meroë | مروي | Meroe; Meroe Pyramids; Pyramids of Meroe; Nubian Pyramids | The ancient city of pyramids in Sudan | en.wikipedia.org, Meroë
+Dongola | دنقلا | Dunqula; Donqola; Old Dongola | A city of Nubia on the Nile
+level: 5
+Atbara | عطبرة | Atbarah | A railway city where the Atbara river joins the Nile
+Sennar | سنار | Sinnar; Sannar | The old capital of the Funj sultanate | en.wikipedia.org, Sennar
+Gezira | الجزيرة | Al Jazirah; Jazira; Al-Gezira | The farmland between the Blue and White Nile | en.wikipedia.org, States of Sudan
+Shendi | شندي | Shandi | A town on the Nile north of Khartoum
+Barawa | براوة | Brava; Baraawe; Barawe | An old port of southern Somalia
+Beledweyne | بلدوين | Beletweyne; Belet Weyne; Beledwein | A city on the Shebelle river
+Burao | برعو | Burco; Bur'o | A city of Somaliland
+Galkayo | جالكعيو | Gaalkacyo; Galcaio | A city in the middle of Somalia
+Garowe | جرووي | Garoowe; Garoe | The capital of Puntland
+Tadjoura | تاجورة | Tajura; Tadjourah; Tajoura | An old port of Djibouti | en.wikipedia.org, Tadjoura
+Lake Assal | بحيرة عسل | Lac Assal; Lake Asal | A salt lake in Djibouti, the lowest point in Africa | en.wikipedia.org, Lake Assal (Djibouti)
+Dahlak Islands | جزر دهلك | Dahlak; Dahlak Archipelago; Dahlak Kebir | Red Sea islands off Eritrea, with old Arabic gravestones | en.wikipedia.org, Dahlak Archipelago
+Jimma | جيما | Jima; Jimmah | A city in the south-west of Ethiopia | en.wikipedia.org, Jimma
+Wadi Halfa | وادي حلفا | Halfa | The Sudanese town on the border with Egypt
+Jebel Marra | جبل مرة | Jabal Marra; Marrah Mountains; Jebel Mara | The mountains of Darfur | en.wikipedia.org, Marrah Mountains
+level: 6
+Mosque of the Companions, Massawa | مسجد الصحابة بمصوع | Mosque of the Companions; Masjid al-Sahaba Massawa; Sahaba Mosque | An old mosque said to go back to the first migrants | en.wikipedia.org, Mosque of the Companions, Massawa
+Tuti Island | جزيرة توتي | Tuti; Tooti | The island where the two Niles meet at Khartoum | en.wikipedia.org, Tuti Island
+Laas Geel | لاس جيل | Las Geel; Laas Gaal | Caves with ancient paintings near Hargeisa | en.wikipedia.org, Laas Geel
+Agordat | أغردات | Akordat; Aqurdat | A town in the west of Eritrea
+
+=== geography-west-mosques
+prompt: Name a mosque in Western or Central Europe, the Americas or Australia
+ar: اذكر مسجدًا في أوروبا الغربية أو الوسطى أو الأمريكتين أو أستراليا
+difficulty: medium
+source: en.wikipedia.org, lists of mosques in the United Kingdom, France, Germany, Europe, the United States, Canada and Australia
+note: A mosque built in Muslim Spain counts too, even where it is no longer used for prayer.
+stopwords: mosque, masjid, islamic, centre, center, great, central, grand
+answers:
+level: 1
+East London Mosque | مسجد شرق لندن | ELM; Whitechapel Mosque; East London Masjid; London Muslim Centre | In Whitechapel, one of the largest in Western Europe | en.wikipedia.org, East London Mosque
+Regent's Park Mosque | مسجد لندن المركزي | London Central Mosque; Regents Park; Regent Park Mosque; Central London Mosque | London Central Mosque, at the edge of the park | en.wikipedia.org, London Central Mosque
+Great Mosque of Córdoba | جامع قرطبة | Cordoba Mosque; Mezquita; Mosque of Cordoba; Mosque-Cathedral of Cordoba; Mezquita de Cordoba | The great mosque of al-Andalus, a cathedral since 1236 | en.wikipedia.org, Mosque–Cathedral of Córdoba
+level: 2
+Grand Mosque of Paris | مسجد باريس الكبير | Paris Mosque; Great Mosque of Paris; Grande Mosquee de Paris; Mosquee de Paris | In the Latin Quarter, opened in 1926 | en.wikipedia.org, Grand Mosque of Paris
+Birmingham Central Mosque | مسجد برمنغهام المركزي | Birmingham Mosque | In Highgate, Birmingham | en.wikipedia.org, Birmingham Central Mosque
+Green Lane Masjid | مسجد غرين لين | Green Lane Mosque; GLM; Greenlane | In Small Heath, Birmingham | en.wikipedia.org, Green Lane Masjid
+Finsbury Park Mosque | مسجد فينسبري بارك | North London Central Mosque; Finsbury Mosque | In north London, near Arsenal's stadium | en.wikipedia.org, Finsbury Park Mosque
+Cambridge Central Mosque | مسجد كامبريدج المركزي | Cambridge Mosque; Cambridge Eco Mosque; Eco Mosque | Opened in 2019 with columns of curved wood | en.wikipedia.org, Cambridge Central Mosque
+Mosque of Rome | مسجد روما الكبير | Great Mosque of Rome; Rome Mosque; Grand Mosque of Rome | In the Parioli district | en.wikipedia.org, Mosque of Rome
+Shah Jahan Mosque, Woking | مسجد شاه جهان في ووكينغ | Woking Mosque; Shah Jahan Mosque; Woking | The first purpose-built mosque in the United Kingdom, 1889 | en.wikipedia.org, Shah Jahan Mosque, Woking
+Glasgow Central Mosque | مسجد غلاسكو المركزي | Glasgow Mosque | The main mosque of Glasgow | en.wikipedia.org, Glasgow Central Mosque
+level: 3
+Manchester Central Mosque | مسجد مانشستر المركزي | Victoria Park Mosque; Jamia Mosque Manchester; Manchester Mosque | Also called Victoria Park Mosque | en.wikipedia.org, Manchester Central Mosque
+Edinburgh Central Mosque | مسجد إدنبرة المركزي | Edinburgh Mosque; King Fahd Mosque Edinburgh | Officially the King Fahd Mosque, near the university | en.wikipedia.org, Edinburgh Central Mosque
+Brick Lane Mosque | مسجد بريك لين | Brick Lane Jamme Masjid; Brick Lane; Jamme Masjid | In a building that was first a church and then a synagogue | en.wikipedia.org, Brick Lane Mosque
+Cologne Central Mosque | مسجد كولونيا المركزي | Cologne Mosque; Koln Mosque; DITIB Mosque Cologne | In Ehrenfeld, Germany | en.wikipedia.org, Cologne Central Mosque
+Lakemba Mosque | مسجد لاكمبا | Imam Ali bin Abi Taleb Mosque; Lakemba; Ali bin Abi Taleb Mosque | In western Sydney | en.wikipedia.org, Lakemba Mosque
+Auburn Gallipoli Mosque | مسجد غاليبولي في أوبورن | Gallipoli Mosque; Auburn Mosque | An Ottoman-style mosque in Sydney | en.wikipedia.org, Auburn Gallipoli Mosque
+Islamic Center of Washington | المركز الإسلامي في واشنطن | Washington Mosque; Washington DC Mosque; Islamic Center of Washington DC | On Embassy Row; once the largest in the Western Hemisphere | en.wikipedia.org, Islamic Center of Washington
+Islamic Cultural Center of New York | المركز الثقافي الإسلامي في نيويورك | 96th Street Mosque; New York Mosque; New York Islamic Center; Manhattan Mosque | The mosque of 96th Street, Manhattan | en.wikipedia.org, Islamic Cultural Center of New York
+Masjid Malcolm Shabazz | مسجد مالكوم شباز | Malcolm Shabazz Mosque; Harlem Mosque; Mosque No. 7 | In Harlem, New York, named after Malcolm X | en.wikipedia.org, Malcolm Shabazz Mosque
+Great Mosque of Granada | مسجد غرناطة الكبير | Granada Mosque; Mezquita Mayor de Granada | Opened in 2003, the city's first new mosque since 1492 | en.wikipedia.org, Great Mosque of Granada
+Great Mosque of Brussels | مسجد بروكسل الكبير | Brussels Mosque; Grand Mosque of Brussels | In the Cinquantenaire Park | en.wikipedia.org, Great Mosque of Brussels
+Stockholm Mosque | مسجد ستوكهولم | Zayed bin Sultan Al Nahyan Mosque; Stockholm Grand Mosque; Sodermalm Mosque | The largest mosque in Stockholm | en.wikipedia.org, Stockholm Mosque
+Dublin Mosque | مسجد دبلن | Dublin Central Mosque; South Circular Road Mosque | On the South Circular Road, in Ireland | en.wikipedia.org, Dublin Mosque
+level: 4
+Al-Rashid Mosque | مسجد الرشيد في إدمونتون | Al Rashid Mosque Edmonton; Edmonton Mosque; Rashid Mosque | In Edmonton, the first mosque built in Canada | en.wikipedia.org, Al-Rashid Mosque
+Mother Mosque of America | المسجد الأم في أمريكا | Cedar Rapids Mosque; Mother Mosque | In Cedar Rapids, Iowa, from 1934 | en.wikipedia.org, Mother Mosque of America
+Islamic Center of America | المركز الإسلامي في أمريكا | Dearborn Mosque; Dearborn Islamic Center | In Dearborn, Michigan | en.wikipedia.org, Islamic Center of America
+Vienna Islamic Centre | المركز الإسلامي في فيينا | Vienna Mosque; Wien Mosque | The largest mosque in Austria | en.wikipedia.org, Vienna Islamic Centre
+Lisbon Central Mosque | مسجد لشبونة المركزي | Lisbon Mosque; Central Mosque of Lisbon | The main mosque of Portugal's capital | en.wikipedia.org, Central Mosque of Lisbon
+Şehitlik Mosque | مسجد شهيدلك في برلين | Sehitlik Mosque; Berlin Mosque; Sehitlik Camii | In Neukölln, Berlin | en.wikipedia.org, Şehitlik Mosque
+Westermoskee | مسجد الغرب في أمستردام | Westermoskee Amsterdam; Amsterdam Mosque | The largest mosque in Amsterdam | en.wikipedia.org, Westermoskee
+Adelaide Mosque | مسجد أديلايد | Central Adelaide Mosque; Little Gilbert Street Mosque | One of the oldest mosques in Australia, built for the cameleers | en.wikipedia.org, Adelaide Mosque
+Perth Mosque | مسجد بيرث | Perth Masjid; William Street Mosque Perth | The oldest mosque in Western Australia's capital | en.wikipedia.org, Perth Mosque
+Preston Mosque | مسجد بريستون في ملبورن | Preston Mosque Melbourne; Umar bin al-Khattab Mosque; Melbourne Mosque | In Melbourne | en.wikipedia.org, Preston Mosque
+Zagreb Mosque | مسجد زغرب | Zagreb Islamic Centre | The main mosque of Croatia's capital | en.wikipedia.org, Zagreb Mosque
+Suleymaniye Mosque, London | مسجد السليمانية في لندن | London Suleymaniye; Suleymaniye Haggerston; Shoreditch Suleymaniye | A Turkish mosque in Haggerston, 1999 | en.wikipedia.org, List of mosques in the United Kingdom
+Bab al-Mardum Mosque | مسجد باب المردوم | Cristo de la Luz; Toledo Mosque; Mosque of Cristo de la Luz | A small mosque of Muslim Toledo | en.wikipedia.org, List of mosques in Europe
+Didsbury Mosque | مسجد ديدسبري | Didsbury | In Manchester | en.wikipedia.org, Didsbury Mosque
+Malmö Mosque | مسجد مالمو | Malmo Mosque; Malmo Islamic Center | The second oldest mosque in Sweden | en.wikipedia.org, Malmö Mosque
+Gothenburg Mosque | مسجد غوتنبرغ | Goteborg Mosque; Göteborgs moské | On the island of Hisingen, Sweden | en.wikipedia.org, Gothenburg Mosque
+Geneva Mosque | مسجد جنيف | Petit-Saconnex Mosque; Grand Mosque of Geneva | The largest mosque in Geneva | en.wikipedia.org, Geneva Mosque
+level: 5
+Midnight Sun Mosque | مسجد شمس منتصف الليل | Inuvik Mosque; Little Mosque on the Tundra; Mosque of Inuvik | In Inuvik, in the far north of Canada | en.wikipedia.org, Midnight Sun Mosque
+Ibrahim-al-Ibrahim Mosque | مسجد إبراهيم الإبراهيم | Gibraltar Mosque; King Fahd Mosque Gibraltar; Europa Point Mosque | At Europa Point, Gibraltar | en.wikipedia.org, Ibrahim-al-Ibrahim Mosque
+Liverpool Muslim Institute | معهد ليفربول الإسلامي | Abdullah Quilliam Mosque; Quilliam Mosque; Brougham Terrace; Liverpool Mosque | Founded by Abdullah Quilliam in the 1880s | en.wikipedia.org, Liverpool Muslim Institute
+Blue Mosque, Hamburg | المسجد الأزرق في هامبورغ | Imam Ali Mosque Hamburg; Islamic Centre Hamburg; Hamburg Blue Mosque; Hamburg Mosque | The Imam Ali Mosque, on the Alster lake | en.wikipedia.org, Islamic Centre Hamburg
+Great Mosque of Strasbourg | مسجد ستراسبورغ الكبير | Strasbourg Mosque; Great Strasbourg Mosque; Grande Mosquee de Strasbourg | Opened in 2012 | en.wikipedia.org, List of mosques in France
+Ljubljana Mosque | مسجد ليوبليانا | Slovenia Mosque; Ljubljana Islamic Centre | In the capital of Slovenia | en.wikipedia.org, Ljubljana Mosque
+Kruszyniany Mosque | مسجد كروشينياني | Kruszyniany; Polish Tatar Mosque | A wooden mosque of the Tatars of Poland | en.wikipedia.org, Kruszyniany Mosque
+Mevlana Mosque, Rotterdam | مسجد مولانا في روتردام | Mevlana Mosque; Rotterdam Mosque; Mevlana Camii Rotterdam | A Turkish mosque in the Netherlands | en.wikipedia.org, Mevlana Mosque, Rotterdam
+Broken Hill Mosque | مسجد بروكن هيل | William Street Mosque; Afghan Mosque Broken Hill | Built by Afghan cameleers in the Australian outback, 1887 | en.wikipedia.org, List of mosques in Australia
+Honolulu Mosque | مسجد هونولولو | Hawaii Mosque; Muslim Association of Hawaii | In Hawaii | en.wikipedia.org, List of mosques in the United States
+level: 6
+Bohoniki Mosque | مسجد بوهونيكي | Bohoniki | The other old wooden Tatar mosque of Poland | en.wikipedia.org, List of mosques in Europe
+Telfs Mosque | مسجد تلفس | Eyup Sultan Mosque Telfs; Telfs | In the Tyrol, Austria | en.wikipedia.org, List of mosques in Europe
+Almonaster Mosque | مسجد المنستير | Almonaster la Real; Mosque of Almonaster la Real | A small mosque of Muslim Spain in a hill village | en.wikipedia.org, List of mosques in Europe
