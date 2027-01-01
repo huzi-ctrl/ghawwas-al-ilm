@@ -537,10 +537,7 @@ describe("a dive in Urdu", () => {
     expect(s.notice?.reasonUr).toMatch(/بلی/);
   });
 
-  it("names the books in Urdu when it asks which one is meant, and the answer in 'Did you mean …?'", () => {
-    const books = run(at(1), { type: "submit", input: "al-Mabsut", now: T0 + 1000 }).notice;
-    expect(books?.ambiguousUr).toHaveLength(books!.ambiguous!.length);
-    for (const name of books!.ambiguousUr!) expect(name).toMatch(/\(امام .+\)/); // each with its author
+  it("gives the Urdu name of the answer in 'Did you mean …?'", () => {
     const suggestion = run(at(2), { type: "submit", input: "Umar Khatab", now: T0 + 1000 }).notice?.suggestion;
     expect(suggestion).toMatchObject({ text: "'Umar ibn al-Khattab", textUr: expect.stringMatching(/عمر/) });
   });

@@ -249,9 +249,9 @@ export const ur: Messages = {
         </span>
       </>
     ),
-  ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
+  ambiguousNotice: (typed: ReactNode): ReactNode => (
     <>
-      {typed} ایک سے زیادہ کتابوں کا نام ہو سکتا ہے: {books}۔ مصنف کا نام بھی لکھیں۔
+      {typed} نام کی ایک سے زیادہ کتابیں ہیں۔ براہِ کرم مصنف کا نام بھی لکھیں۔
     </>
   ),
   wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (

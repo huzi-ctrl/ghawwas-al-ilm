@@ -13,12 +13,11 @@
 // the answer checker about answers that are not on the list.
 
 import { MAX_UNLISTED_TRIES } from "../config/rules";
-import { bookLabel, bookLabelUr } from "./game";
 import type { GradeId } from "./grades";
 import type { Answer, Question } from "./questions";
 import { cleanName as cleanChosenName } from "./names";
 import { rarityOf } from "./rarity";
-import { validateAnswer } from "./validation";
+import { validateReply } from "./validation";
 
 export const ROOM_MIN_PLAYERS = 2;
 export const ROOM_MAX_PLAYERS = 10;
@@ -99,7 +98,7 @@ export interface Entry {
   /** Wrong tries so far. */
   wrong: WrongTry[];
   /** Several books share the name just given: the diver should add the author. Not a try. */
-  whichBook?: { text: string; books: string[]; booksUr?: string[] } | null;
+  whichBook?: { text: string } | null;
   /** The answer being checked, and when it was sent. */
   checking: { text: string; sentAt: number } | null;
   /** The right answer, once given (with its Urdu name, if it has one). */
@@ -370,12 +369,12 @@ export function submit(s: RoomState, playerId: string, text: string, question: Q
   if (s.phase !== "question" || !e || e.status !== "thinking" || e.checking || s.endsAt === null || now >= s.endsAt) return { kind: "ignored" };
   const input = text.trim().slice(0, 80);
   if (!input) return { kind: "ignored" };
-  const verdict = validateAnswer(question, input);
+  const verdict = validateReply(question, e.whichBook?.text ?? null, input);
   if (verdict.status === "accepted") return { kind: "done", state: rightAnswer(s, playerId, verdict.answer, false, now, now) };
   if (verdict.status === "empty") return { kind: "ignored" };
   // Several books share the name: the diver is asked which, as in a dive, and it is not a try.
   if (verdict.status === "ambiguous") {
-    const entries = { ...s.entries, [playerId]: { ...e, whichBook: { text: input, books: verdict.answers.map(bookLabel), booksUr: verdict.answers.map(bookLabelUr) } } };
+    const entries = { ...s.entries, [playerId]: { ...e, whichBook: { text: input } } };
     return { kind: "done", state: bump(s, { entries }) };
   }
   if (verdict.status === "rejected" && verdict.nearMiss) {
@@ -389,6 +388,8 @@ export function submit(s: RoomState, playerId: string, text: string, question: Q
 export type CheckVerdict =
   | { kind: "accepted"; answer: Pick<Answer, "id" | "text" | "textUr" | "level"> }
   | { kind: "rejected"; reason: string; reasonAr?: string | null; reasonUr?: string | null }
+  /** A title several books share: the player is asked for the author. */
+  | { kind: "ambiguous" }
   /** The checker could not decide, or took longer than ROOM_CHECK_CAP_MS. */
   | { kind: "unknown"; tooSlow: boolean };
 
@@ -397,6 +398,9 @@ export function checked(s: RoomState, playerId: string, text: string, verdict: C
   const e = s.entries[playerId];
   if (s.phase !== "question" || !e?.checking || e.checking.text !== text) return s;
   if (verdict.kind === "accepted") return rightAnswer(s, playerId, verdict.answer, true, e.checking.sentAt, now);
+  if (verdict.kind === "ambiguous") {
+    return bump(s, { entries: { ...s.entries, [playerId]: { ...e, checking: null, whichBook: { text } } } });
+  }
   if (verdict.kind === "rejected") {
     const { reason, reasonAr, reasonUr } = verdict;
     return wrongTry(s, playerId, { text, reason, ...(reasonAr ? { reasonAr } : {}), ...(reasonUr ? { reasonUr } : {}) }, now);

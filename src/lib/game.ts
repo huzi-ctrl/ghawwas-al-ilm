@@ -15,7 +15,7 @@ import type { GradeId } from "./grades";
 import type { Answer, NearMiss, Question } from "./questions";
 import { answerRarity } from "./rarity";
 import { calculateDepth, calculateTotal } from "./scoring";
-import { suggestAnswer, validateAnswer, type MatchMethod } from "./validation";
+import { suggestAnswer, validateReply, type MatchMethod } from "./validation";
 
 export const PREVIEW_MS = READ_SECONDS * 1000;
 export const ANSWER_MS = ANSWER_SECONDS * 1000;
@@ -136,20 +136,8 @@ export interface Notice {
   suggestion?: { answerId: string; text: string; textUr?: string | null } | null;
   /** The answer was wrong (a known near miss, or the checker rejected it): try another. */
   wrong?: boolean;
-  /** Several books share this name: each with its author, so the player can say which. */
-  ambiguous?: string[];
-  ambiguousUr?: string[];
-}
-
-/** "Al-Asl (Muhammad ibn al-Hasan al-Shaybani)": the title with the author from its note. */
-export function bookLabel(answer: { text: string; note?: string | null }): string {
-  const author = /^By ([^(,]+)/.exec(answer.note ?? "")?.[1]?.trim();
-  return author ? `${answer.text} (${author})` : answer.text;
-}
-
-/** The same in Urdu, where the name of a book that shares its title already gives the author (content/urdu/books.txt). */
-export function bookLabelUr(answer: { text: string; textUr?: string | null; note?: string | null }): string {
-  return answer.textUr ?? bookLabel(answer);
+  /** Several books share this title: the player should add the author. Not a wrong answer, and not a try. */
+  ambiguous?: boolean;
 }
 
 /** The latest wrong answer to the current question, shown if the breath runs out after it. */
@@ -199,6 +187,8 @@ export interface GameState {
 export type CheckOutcome =
   | { kind: "accepted"; answer: Answer; question: Question; check: CheckInfo }
   | { kind: "rejected"; check: CheckInfo }
+  /** It is a title several books share: the player is asked for the author. */
+  | { kind: "ambiguous" }
   | { kind: "unverified"; check: CheckInfo };
 
 export type GameAction =
@@ -355,6 +345,15 @@ function wrongTry(state: GameState, question: Question, wrong: WrongTry, why: Re
   return holdBreath({ ...state, now, unlistedTries, lastWrong: wrong, notice: { input: wrong.input, reason: why.reason, ...translations(why), ...(wrong.nearMiss ? { nearMiss: true } : {}), wrong: true } }, now);
 }
 
+/**
+ * Several books share the title typed: the player is asked to add the author. The breath is held to
+ * read that once; sending a shared title again straight after does not hold it again.
+ */
+function askForAuthor(state: GameState, input: string, now: number): GameState {
+  const asked = { ...state, now, draft: input, notice: { input, reason: null, ambiguous: true } };
+  return state.notice?.ambiguous ? asked : holdBreath(asked, now);
+}
+
 /** The question ends with this answer kept for review: the last unlisted try it takes. */
 function keptForReview(state: GameState, input: string, now: number): GameState {
   const question = state.questions[state.round];
@@ -422,7 +421,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (now >= state.phaseEndsAt) return timeUp(state, now, action.input);
       state = { ...state, draft: "" };
 
-      const verdict = validateAnswer(question, action.input);
+      const verdict = validateReply(question, state.notice?.ambiguous ? state.notice.input : null, action.input);
       if (verdict.status === "empty") return state;
       const elapsedMs = elapsedSince(state, now);
       const input = action.input.trim();
@@ -451,9 +450,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         );
       }
       if (verdict.status === "ambiguous") {
-        // Not a wrong answer: no try is used, and the player is asked to say which book.
-        const books = { ambiguous: verdict.answers.map(bookLabel), ambiguousUr: verdict.answers.map(bookLabelUr) };
-        return { ...state, now, draft: input, notice: { input, reason: null, ...books } };
+        // Not a wrong answer: no try is used.
+        return askForAuthor(state, input, now);
       }
       if (verdict.nearMiss) {
         const { note, noteAr, noteUr } = verdict.nearMiss;
@@ -515,8 +513,13 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       }
       // Sent as the breath ran out (timeUp): nothing is left to try again with. A wrong answer the
       // player may still have been typing counts as running out of breath, nothing worse.
-      if (remainingMs <= 0 && result.kind === "rejected") {
+      if (remainingMs <= 0 && result.kind !== "unverified") {
         return finishRound({ ...state, checking: null, phaseEndsAt: null }, outOfBreath(state, question), now);
+      }
+      if (result.kind === "ambiguous") {
+        // The try was counted when the answer went to the checker; being asked for the author is not one.
+        const unlistedTries = Math.max(0, (state.unlistedTries ?? 0) - 1);
+        return askForAuthor({ ...state, phase: "answering", phaseEndsAt: now + remainingMs, checking: null, unlistedTries }, input, now);
       }
       if (remainingMs <= 0) {
         return finishRound(

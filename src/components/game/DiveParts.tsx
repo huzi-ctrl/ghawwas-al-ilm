@@ -281,7 +281,7 @@ export function AnswerBox({
             {t.answer}
           </button>
           <button type="button" className="px-btn px-btn-ghost answer-skip" disabled={disabled} onClick={onSkip}>
-            {notice && !notice.wrong ? t.keepThisAnswer : t.skip}
+            {notice && !notice.wrong && !notice.ambiguous ? t.keepThisAnswer : t.skip}
           </button>
         </div>
       </form>
@@ -299,7 +299,7 @@ export function AnswerBox({
         </div>
       ) : notice?.ambiguous ? (
         <div className="answer-notice" role="status">
-          <p>{t.ambiguousNotice(<Typed text={notice.input} />, ((t.lang === "ur" && notice.ambiguousUr) || notice.ambiguous).join(t.lang === "ur" ? "؛ " : "; "))}</p>
+          <p>{t.ambiguousNotice(<Typed text={notice.input} />)}</p>
         </div>
       ) : notice?.wrong ? (
         <div className="answer-notice answer-wrong" role="status">

@@ -33,6 +33,7 @@ import { pastDive, today } from "./daily";
 import { recordScore, scoresFor, validPoints } from "./scores";
 import { boardFor, cleanName, CODE_PATTERN, createGroup, findGroup, isMember, joinGroup, leaveGroup, normaliseCode, recordGroupScore } from "./groups";
 import { diveDate, diveNumberAt } from "../src/lib/dailyDeal";
+import { leavesAuthorOpen, listedAnswer } from "../src/lib/validation";
 import { dayFigures, diveFigures, recordCount, recordDiveCount, retention, validCount, visitorTotals } from "./visitors";
 import { REVIEW_FROM_LEVEL, type Source, type Verdict, type Verifier } from "./verifier";
 
@@ -283,7 +284,13 @@ export type CheckReply =
   | { status: "listed"; answerId: string; reason: string | null }
   | { status: "accepted"; answer: ArchiveAnswerDto; verdict: "ai_accepted" | "verified"; cached: boolean }
   | { status: "rejected"; reason: string; reasonAr?: string | null; reasonUr?: string | null; verdict: "ai_rejected" | "reviewer_rejected" | "near_miss"; sources: Source[]; cached: boolean }
+  /** A title several books share: the player is asked for the author. `reason` is for copies of the game that do not know this reply. */
+  | { status: "ambiguous"; reason: string }
   | { status: "pending"; reason: string; reasonAr?: string | null; reasonUr?: string | null };
+
+/** What an answer is filed under when it is only a title that several books share. */
+const NEEDS_AUTHOR = "Several books share this title: the author is needed.";
+const ASK_AUTHOR: CheckReply = { status: "ambiguous", reason: NEEDS_AUTHOR };
 
 async function findByKey(db: SqlDatabase, questionId: string, key: string): Promise<ArchiveRow | null> {
   return db
@@ -334,6 +341,11 @@ function replyFor(row: ArchiveRow, cached: boolean, question: Question): CheckRe
     // Its name may be on the question's list (added since): then it is that answer, at its level.
     const listed = answerNamed(question, row.canonical ?? row.input);
     if (listed) return { status: "listed", answerId: listed.id, reason: `Another way of writing ${listed.text}.` };
+  }
+  if (row.status === "ai_rejected" && row.reason === NEEDS_AUTHOR) return ASK_AUTHOR;
+  if (row.status === "alias") {
+    const book = question.answers.find((a) => a.id === row.alias_of);
+    if (book && leavesAuthorOpen(question, book, row.input)) return ASK_AUTHOR;
   }
   switch (row.status) {
     case "alias":
@@ -428,7 +440,7 @@ export async function recheckPending(env: Env, deps: Deps, limit = 30): Promise<
       decided++;
       // Decided by the question's own list, which has gained this answer since: the row is
       // settled here (checkAnswer looks at the list before the archive, and leaves the row alone).
-      if (reply.status === "listed" || reply.status === "rejected") {
+      if (reply.status === "listed" || reply.status === "rejected" || reply.status === "ambiguous") {
         const listed = reply.status === "listed";
         await env.DB.prepare("UPDATE archive_answers SET status = ?, alias_of = ?, reason = ?, updated_at = ? WHERE id = ? AND status = 'pending'")
           .bind(listed ? "alias" : "ai_rejected", listed ? reply.answerId : null, reply.reason ?? "On the question's list.", deps.now().toISOString(), row.id)
@@ -535,6 +547,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   // 1. The curated list (the game checks this itself; this catches an out-of-date copy).
   const listed = validateAnswer(question, input);
   if (listed.status === "accepted") return json({ status: "listed", answerId: listed.answer.id, reason: null } satisfies CheckReply);
+  if (listed.status === "ambiguous") return json(ASK_AUTHOR);
   if (listed.status === "rejected" && listed.nearMiss) {
     const { note, noteAr, noteUr } = listed.nearMiss;
     return json({ status: "rejected", reason: note, ...(noteAr ? { reasonAr: noteAr } : {}), ...(noteUr ? { reasonUr: noteUr } : {}), verdict: "near_miss", sources: [], cached: true } satisfies CheckReply);
@@ -656,7 +669,7 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
 
   // Another spelling of a listed answer: file the spelling, score the listed answer.
   if (verdict.sameAsListed || sameName) {
-    const said = verdict.sameAsListed ? validateAnswer(question, verdict.sameAsListed) : null;
+    const said = verdict.sameAsListed ? listedAnswer(question, verdict.sameAsListed) : null;
     const match = said?.status === "accepted" ? said.answer : sameName;
     if (match && said?.status === "accepted" && !aliasIsSupported(question, match, input, verdict)) {
       const suggestion = `The checker thinks this is another way of writing ${match.text}: saved for a reviewer to confirm.`;
@@ -691,7 +704,16 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
         });
         await addKeys(db, question, id, [input]);
       }
+      if (leavesAuthorOpen(question, match, input)) return json(ASK_AUTHOR);
       return json({ status: "listed", answerId: match.id, reason } satisfies CheckReply);
+    }
+  }
+
+  // Accepted under a title that listed books share, with no author given: the player is asked for it.
+  if (verdict.verdict === "correct" && verdict.canonical) {
+    const named = validateAnswer(question, verdict.canonical);
+    if (named.status === "ambiguous" && named.answers.every((book) => leavesAuthorOpen(question, book, input))) {
+      verdict = { ...verdict, verdict: "incorrect", reason: NEEDS_AUTHOR, reasonAr: null, reasonUr: null };
     }
   }
 

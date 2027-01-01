@@ -13,7 +13,7 @@ import { ROOM_MIN_PLAYERS, ROOM_QUESTION_COUNTS, ROOM_SECONDS, ROOM_TRIES, type 
 import { markQuestionAsked } from "@/lib/storage";
 import { cleanRoomCode, makeRoom, saveRoomName, savedRoomName, TYPING_SHOWS_MS, useRoom } from "@/lib/roomClient";
 import { TopBar } from "../chrome/TopBar";
-import { BreathMeter } from "../game/DiveParts";
+import { BreathMeter, Typed } from "../game/DiveParts";
 import { useTodayDiveNumber } from "../clock";
 import { useGame } from "../GameProvider";
 import { useGo } from "../Nav";
@@ -384,7 +384,7 @@ function Asking({ view, now, onType, onAnswer }: { view: RoomView; now: number; 
       {mine?.checking && <p className="card-note">{t.room.checking}</p>}
       {mine?.status === "thinking" && mine.whichBook ? (
         <div className="answer-notice" role="alert" dir="auto">
-          {t.ambiguousNotice(<bdi>{mine.whichBook.text}</bdi>, ((t.lang === "ur" && mine.whichBook.booksUr) || mine.whichBook.books).join(t.lang === "ur" ? "؛ " : "; "))}
+          {t.ambiguousNotice(<Typed text={mine.whichBook.text} />)}
         </div>
       ) : (
         mine?.status === "thinking" &&
