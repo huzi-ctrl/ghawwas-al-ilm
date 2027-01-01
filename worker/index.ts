@@ -5,7 +5,7 @@
 import type { Question } from "../src/lib/questions";
 import { clearOldCounts, handleApi, recheckPending, type Env } from "./api";
 import { forwardAddresses, forwardEmail, type IncomingEmail } from "./mail";
-import { chooseVerifier } from "./checker";
+import { chooseVerifier, countryOf } from "./checker";
 import { buildMime, formatSummary, gatherSummary } from "./summary";
 import { diveNumberAt } from "../src/lib/dailyDeal";
 
@@ -64,7 +64,7 @@ const worker = {
     return handleApi(request, env, {
       now: () => new Date(),
       loadQuestion: (id) => loadQuestion(env, url.origin, id),
-      verifier: chooseVerifier(env),
+      verifier: chooseVerifier(env, countryOf(request)),
     });
   },
 
@@ -92,3 +92,5 @@ export default worker;
 
 // Live multiplayer rooms (one Durable Object per room code; binding ROOMS in wrangler.jsonc).
 export { DiveRoom } from "./room";
+// The answer checker's calls to Google, sent from the EU (binding CHECKER_RELAY).
+export { CheckerRelay } from "./relay";

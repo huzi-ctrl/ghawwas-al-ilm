@@ -406,6 +406,7 @@ function PrivacySheet({ open, onClose }: { open: boolean; onClose: () => void })
           <p className="sheet-text">{t.privacyKept}</p>
           <p className="sheet-text">
             {api.checker ? t.privacyChecker(api.checkerService || null, api.checkerSearches !== false, api.checkerService === "Google's Gemini") + " " : ""}
+            {api.checker && api.checkerBackup ? t.privacyBackup(api.checkerBackup) + " " : ""}
             {t.privacyAbuse}
           </p>
           <p className="sheet-text">{t.privacyGroups}</p>
