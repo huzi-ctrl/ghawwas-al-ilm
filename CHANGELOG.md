@@ -55,6 +55,14 @@
   ادغام بالغنہ (with ghunnah) was taken for the idgham *without* ghunnah; it now counts for the right one. Twelve more names used in those
   books are accepted, and fourteen Urdu notes are clearer. *Waqf lazim* now says why the stop is needed, in English too.
 - ? Not found in the pages read, so left as they were: مد بدل، مد صلہ، مدِ عوض، مدِ فرق، قلقلہ کبریٰ، قلقلہ صغریٰ، نقل.
+## 31 December 2026: 19 saved answers rejected, Ibn al-Qayyim added to the scientists
+
+- Migration `0011_reject_outdated_answers.sql` rejects answers the checker had accepted before the broad questions were made clearer
+  (an owner's decision). Hadith: 'Ata' ibn Yasar, 'A'ishah, Ibn Mas'ud, Abu Hanifah. Persia: al-Shafi'i, Abu Hanifah, al-Quduri. Science:
+  al-Suyuti, Ibn Taymiyyah, Fatima al-Fihri. Served the Prophet ﷺ: Mus'ab, Ibn 'Abbas, Ka'b ibn Malik, Mariyah, Thuwaybah. Books: al-Fiqh al-Muyassar, The
+  Ideal Muslim, "al-Nasikh wal-Mansukh". Subcontinent: Mufti Menk. No code changes; a reviewer can reopen any of them.
+- Ibn al-Qayyim is now listed in `history-scientists` at level 5 (an owner's call): he wrote on medicine, *al-Tibb al-Nabawi*.
+- **Deploy on 31 December or later:** the science question is in the dive of 30 December.
 
 ## 30 December 2026: Lahn jaliyy to level 2
 
