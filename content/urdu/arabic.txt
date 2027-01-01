@@ -5881,3 +5881,298 @@ carbuun | carbuun (عربون)
 leben | leben (لبنہ)
 beesad | beesad (بیسہ)
 kiis | kiis (کیس)
+
+=== arabic-capitals
+prompt: کسی ملک کے دارالحکومت کا عربی نام بتائیں (جیسے Cairo کو القاہرہ کہتے ہیں)
+answers:
+al-qahirah | قاہرہ | القاہرہ
+al-riyad | ریاض | الریاض
+landan | لندن
+al-quds | القدس | بیت المقدس; یروشلم
+dimashq | دمشق
+baghdad | بغداد
+bayrut | بیروت
+amman | عمان
+al-dawhah | دوحہ | الدوحہ
+abu-zaby | ابوظہبی
+al-khartum | خرطوم | الخرطوم
+tunis | تونس
+al-kuwayt | کویت | کویت شہر
+baris | پیرس | باریس
+ruma | روم | روما
+islam-abad | اسلام آباد
+madrid | میڈرڈ | مدرید
+tarabulus | طرابلس | تریپولی
+al-jaza-ir | الجزائر | الجزائر شہر
+al-ribat | رباط | الرباط
+al-manamah | منامہ | المنامہ
+masqat | مسقط
+san-a | صنعا | صنعاء
+anqarah | انقرہ
+tihran | تہران | طہران
+kabul | کابل
+dakka | ڈھاکہ | ڈھاکا
+niyu-dilhi | نئی دہلی | دہلی
+musku | ماسکو | موسکو
+washintun | واشنگٹن
+barlin | برلن
+kuwala-lumbur | کوالالمپور | کوالا لمپور
+jakarta | جکارتہ | جکارتا
+tukyu | ٹوکیو
+bikin | بیجنگ | پیکنگ
+muqdishu | موگادیشو | مقدیشو
+nuwakshut | نواکشوط
+tashqand | تاشقند
+athina | ایتھنز | اثینا
+lishbunah | لزبن
+fiyanna | ویانا
+sarayifu | سرائیوو | سراجیوو
+baku | باکو
+bruksil | برسلز
+amstirdam | ایمسٹرڈیم
+nayrubi | نیروبی
+adis-ababa | ادیس ابابا
+dablin | ڈبلن
+uslu | اوسلو
+dakar | ڈاکار | ڈکار
+bilghrad | بلغراد | بلگریڈ
+warsu | وارسا
+budabist | بوداپست | بڈاپسٹ
+bukharist | بخارسٹ
+kubinhaghin | کوپن ہیگن
+stukhulm | اسٹاک ہوم
+hilsinki | ہلسنکی
+birn | برن
+kiyif | کیف | کیئف
+niqusiya | نکوسیا | نیکوسیا
+utawa | اوٹاوا
+brishtina | پرشتینہ | پرسٹینا
+tirana | تیرانہ | تیرانا
+injamina | انجمینا
+bwinus-ayris | بیونس آئرس
+bragh | پراگ
+falitta | والیٹا
+muruni | مورونی
+nyami | نیامی
+tiblisi | تبلیسی | تفلیس
+baramaribu | پاراماریبو
+near:
+Istanbul | استنبول; قسطنطنیہ | یہ عثمانیوں کا دارالحکومت تھا۔ ترکی کا موجودہ دارالحکومت انقرہ ہے۔
+Dubai | دبئی | متحدہ عرب امارات کا دارالحکومت ابوظہبی ہے۔
+
+=== arabic-government-words
+prompt: حکومت، سیاست یا قانون سے متعلق کوئی عربی لفظ بتائیں (جیسے حکومۃ، یعنی حکومت)
+answers:
+hukumah | حکومۃ (حکومت) | حکومت
+malik | ملک (بادشاہ) | بادشاہ
+sultan | سلطان
+khalifah | خلیفہ | خلافت
+amir | امیر
+qadi | قاضی | جج
+qanun | قانون
+wazir | وزیر
+ra-is | رئیس (صدر) | صدر
+dawlah | دولت (ریاست) | دولۃ; ریاست
+jaysh | جیش (فوج) | فوج
+alam | علم (جھنڈا) | جھنڈا; پرچم
+shurtah | شرطہ (پولیس) | شرطہ; پولیس
+siyasah | سیاست | سیاسۃ
+shura | شوریٰ | مشورہ
+hakim | حاکم
+shari-ah | شریعت
+mahkamah | محکمہ (عدالت) | محکمۃ; عدالت
+mamlakah | مملکت | سلطنت
+wizarah | وزارت
+majlis | مجلس
+jumhuriyyah | جمہوریہ
+intikhabat | انتخابات | انتخاب; الیکشن
+safir | سفیر | سفارت
+hizb | حزب (سیاسی جماعت) | حزب; سیاسی جماعت
+asimah | عاصمہ (دارالحکومت) | عاصمہ; دارالحکومت
+muwatin | مواطن (شہری) | مواطن; شہری
+barlaman | برلمان (پارلیمنٹ) | برلمان; پارلیمنٹ
+dustur | دستور | آئین
+dimuqratiyyah | ڈیموکریسی (جمہوریت) | جمہوریت
+jawaz-safar | جواز سفر (پاسپورٹ) | جواز سفر; پاسپورٹ
+hudud | حدود | سرحد
+wilayah | ولایت | صوبہ
+istiqlal | استقلال (آزادی) | استقلال; آزادی
+bay-ah | بیعت
+thawrah | ثورہ (انقلاب) | ثورۃ
+daribah | ضریبہ (ٹیکس) | ضریبہ; ٹیکس
+mu-ahadah | معاہدہ
+hudnah | ہدنہ (جنگ بندی) | ہدنہ; جنگ بندی
+jinsiyyah | جنسیہ (شہریت) | جنسیہ; شہریت; قومیت
+na-ib | نائب
+muhafazah | محافظہ (ضلع، صوبہ) | محافظہ
+baladiyyah | بلدیہ
+imarah | امارت
+murashshah | مرشح (امیدوار) | مرشح; امیدوار
+taswit | تصویت (ووٹ دینا) | تصویت; ووٹ
+mu-aradah | معارضہ (حزب اختلاف) | معارضہ; حزب اختلاف
+qunsul | قونصل | قنصل; قونصل خانہ
+laji | لاجئ (پناہ گزین) | پناہ گزین
+diwan | دیوان
+muzaharah | مظاہرہ | احتجاج
+inqilab | انقلاب
+wali | والی
+umdah | عمدہ (میئر) | میئر
+siyadah | سیادت | خود مختاری
+naqabah | نقابہ (یونین) | نقابہ; یونین
+idrab | اضراب (ہڑتال) | اضراب; ہڑتال
+aghlabiyyah | اغلبیت (اکثریت) | اغلبیہ; اکثریت
+istifta | استفتا | ریفرنڈم
+nakhib | ناخب (ووٹر) | ناخب; ووٹر
+i-tilaf | ائتلاف (سیاسی اتحاد) | ائتلاف
+diktatur | دکتاتور (آمر) | آمر; ڈکٹیٹر
+marsum | مرسوم (سرکاری فرمان) | مرسوم
+aridah | عریضہ | درخواست
+tajnis | تجنیس (شہریت دینا) | تجنیس
+
+=== arabic-portuguese-words
+prompt: پرتگالی زبان کا کوئی ایسا لفظ بتائیں جو عربی سے آیا ہو (جیسے azeite یعنی زیتون کا تیل)
+answers:
+acucar | açúcar (شکر) | acucar
+azeite | azeite (زیتون کا تیل)
+cafe | café (کافی) | cafe
+alcool | álcool (الکحل) | alcool
+sultao | sultão (سلطان) | sultao
+arroz | arroz (چاول)
+algodao | algodão (کپاس) | algodao
+azeitona | azeitona (زیتون)
+limao | limão (لیموں) | limao
+algebra | álgebra (الجبرا) | algebra
+girafa | girafa (زرافہ)
+zero | zero (صفر)
+mesquita | mesquita (مسجد)
+laranja | laranja (مالٹا)
+califa | califa (خلیفہ)
+alface | alface (سلاد پتا)
+almofada | almofada (تکیہ)
+aldeia | aldeia (گاؤں)
+alcachofra | alcachofra (ہاتھی چک)
+algarismo | algarismo (ہندسہ)
+oxala | oxalá (کاش) | oxala
+xadrez | xadrez (شطرنج)
+armazem | armazém (گودام) | armazem
+azulejo | azulejo (ٹائل)
+almirante | almirante (امیرالبحر)
+acafrao | açafrão (زعفران) | acafrao
+tamara | tâmara (کھجور) | tamara
+garrafa | garrafa (بوتل)
+jarra | jarra (مرتبان)
+alfaiate | alfaiate (درزی)
+xarope | xarope (شربت)
+fulano | fulano (فلاں)
+beringela | beringela (بینگن)
+alfandega | alfândega (کسٹم ہاؤس) | alfandega
+almondega | almôndega (کوفتہ) | almondega
+bairro | bairro (محلہ)
+acougue | açougue (گوشت کی دکان) | acougue
+enxaqueca | enxaqueca (آدھے سر کا درد)
+azar | azar (بدقسمتی)
+ate | até (تک) | ate
+acude | açude (بند) | acude
+alfazema | alfazema (لیونڈر)
+alcatrao | alcatrão (تارکول) | alcatrao
+almiscar | almíscar (مشک) | almiscar
+atum | atum (ٹونا مچھلی)
+talco | talco (ٹالک)
+marfim | marfim (ہاتھی دانت)
+mesquinho | mesquinho (کنجوس)
+alecrim | alecrim (روزمیری)
+alicate | alicate (پلاس)
+alfinete | alfinete (پن)
+algema | algema (ہتھکڑی)
+alvara | alvará (اجازت نامہ) | alvara
+refem | refém (یرغمال) | refem
+alfarroba | alfarroba (خرنوب)
+alcaparra | alcaparra (کبر)
+atalaia | atalaia (پہرے کا برج)
+alforje | alforje (خرجی)
+acelga | acelga (چقندر کا ساگ)
+chafariz | chafariz (فوارہ)
+masmorra | masmorra (تہ خانے کی قید)
+javali | javali (جنگلی سؤر)
+algoz | algoz (جلاد)
+alcateia | alcateia (بھیڑیوں کا غول)
+leziria | lezíria (دریائی دلدلی زمین) | leziria
+almoxarife | almoxarife (گودام کا نگران)
+near:
+azul | azul (نیلا) | اس کا مطلب نیلا ہے اور اصل فارسی ہے۔
+
+=== arabic-bosnian-words
+prompt: بوسنیائی زبان کا کوئی ایسا لفظ بتائیں جو عربی سے آیا ہو (جیسے kalem یعنی قلم)
+answers:
+kalem | kalem (قلم)
+imam | imam (امام)
+islam | islam (اسلام)
+ramazan | ramazan (رمضان)
+hadz | hadž (حج) | hadz
+kur-an | Kur'an (قرآن)
+halva | halva (حلوہ)
+sultan | sultan (سلطان)
+kurban | kurban (قربانی)
+dzamija | džamija (مسجد) | dzamija
+kafa | kafa (کافی)
+ezan | ezan (اذان)
+zekat | zekat (زکوٰۃ)
+dova | dova (دعا)
+hidzab | hidžab (حجاب) | hidzab
+merhaba | merhaba (مرحبا)
+cevap | ćevap (کباب) | cevap
+limun | limun (لیموں)
+mujezin | mujezin (مؤذن)
+sadaka | sadaka (صدقہ)
+ducan | dućan (دکان) | ducan
+sat | sat (گھڑی)
+duhan | duhan (تمباکو)
+dzep | džep (جیب) | dzep
+mahala | mahala (محلہ)
+dzehenem | džehenem (جہنم) | dzehenem
+melek | melek (فرشتہ)
+sejtan | šejtan (شیطان) | sejtan
+sabah | sabah (صبح)
+haber | haber (خبر)
+dzemat | džemat (جماعت) | dzemat
+dzenaza | dženaza (جنازہ) | dzenaza
+mekteb | mekteb (مکتب)
+munara | munara (مینار)
+muftija | muftija (مفتی)
+sevdah | sevdah (عشق کی تڑپ)
+inat | inat (ضد)
+merak | merak (شوق، لطف)
+kismet | kismet (قسمت)
+fildzan | fildžan (پیالی) | fildzan
+dzezva | džezva (کافی بنانے کا برتن) | dzezva
+musafir | musafir (مہمان)
+adet | adet (رواج)
+belaj | belaj (بلا)
+ders | ders (درس)
+tespih | tespih (تسبیح)
+majmun | majmun (بندر)
+vakuf | vakuf (وقف)
+sevap | sevap (ثواب)
+kibla | kibla (قبلہ)
+hava | hava (ہوا)
+kasaba | kasaba (قصبہ)
+amanet | amanet (امانت)
+zanat | zanat (ہنر)
+alat | alat (اوزار)
+sanduk | sanduk (صندوق)
+karanfil | karanfil (گلنار)
+hecim | hećim (طبیب) | hecim
+sahan | sahan (تھالی)
+ceif | ćeif (موج، مرضی) | ceif
+mezar | mezar (قبر)
+fajda | fajda (فائدہ)
+kadifa | kadifa (مخمل)
+kavez | kavez (پنجرہ)
+miraz | miraz (جہیز)
+kirija | kirija (کرایہ)
+dzelat | dželat (جلاد) | dzelat
+grimiz | grimiz (قرمزی رنگ)
+mangup | mangup (آوارہ، شرارتی)
+near:
+namaz | namaz (نماز) | نماز کا یہ لفظ فارسی سے آیا ہے، عربی سے نہیں۔
+abdest | abdest (وضو) | وضو کا یہ لفظ فارسی ہے: آب اور دست۔

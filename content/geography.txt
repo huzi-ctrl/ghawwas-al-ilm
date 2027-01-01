@@ -5670,3 +5670,209 @@ level: 6
 Bohoniki Mosque | مسجد بوهونيكي | Bohoniki | The other old wooden Tatar mosque of Poland | en.wikipedia.org, List of mosques in Europe
 Telfs Mosque | مسجد تلفس | Eyup Sultan Mosque Telfs; Telfs | In the Tyrol, Austria | en.wikipedia.org, List of mosques in Europe
 Almonaster Mosque | مسجد المنستير | Almonaster la Real; Mosque of Almonaster la Real | A small mosque of Muslim Spain in a hill village | en.wikipedia.org, List of mosques in Europe
+
+=== geography-cairo
+prompt: Name a mosque, gate, district or landmark of Cairo
+ar: اذكر مسجدًا أو بابًا أو حيًّا أو معلمًا في القاهرة
+difficulty: medium
+source: en.wikipedia.org, the page of each place
+note: Places in Giza, across the Nile, count when they belong to Greater Cairo.
+stopwords: cairo, egypt, mosque, the, masjid, مسجد, جامع, القاهرة
+answers:
+level: 1
+Al-Azhar Mosque | الجامع الأزهر | Al-Azhar; Azhar; Al-Azhar University; Azhar University; Jami al-Azhar | The mosque and university founded by the Fatimids | en.wikipedia.org, Al-Azhar Mosque
+Cairo Citadel | قلعة صلاح الدين | Citadel; Citadel of Saladin; Saladin's Citadel; Salah al-Din Citadel; Qal'at Salah al-Din | Begun by Salah al-Din in 1176 | en.wikipedia.org, Cairo Citadel
+The Nile | النيل | Nile; River Nile; Nile River | The river the city stands on | en.wikipedia.org, Cairo
+The Pyramids of Giza | أهرام الجيزة | Pyramids; Giza; Great Pyramid; Sphinx; Giza Pyramids; Al-Jizah | In Giza, on the edge of Greater Cairo | en.wikipedia.org, Giza
+level: 2
+Khan el-Khalili | خان الخليلي | Khan al-Khalili; Khan Khalili; Khan el Khalili bazaar | The famous bazaar near al-Azhar | en.wikipedia.org, Khan el-Khalili
+Tahrir Square | ميدان التحرير | Tahrir; Midan al-Tahrir; Liberation Square | The square of the 2011 revolution | en.wikipedia.org, Tahrir Square
+Al-Hussein Mosque | مسجد الحسين | Al-Husayn Mosque; Husayn Mosque; Hussein Mosque; Sayyidna al-Husayn | Named after al-Husayn, the grandson of the Prophet ﷺ | en.wikipedia.org, Al-Hussein Mosque
+Muhammad Ali Mosque | مسجد محمد علي | Mosque of Muhammad Ali; Mehmet Ali Mosque; Alabaster Mosque | The Ottoman-style mosque in the Citadel | en.wikipedia.org, Muhammad Ali Mosque
+Egyptian Museum | المتحف المصري | Cairo Museum; Museum of Egyptian Antiquities | On Tahrir Square | en.wikipedia.org, Egyptian Museum
+Cairo Tower | برج القاهرة | Burj al-Qahirah; The Tower | A tower on Gezira Island | en.wikipedia.org, Cairo Tower
+Mosque of 'Amr ibn al-'As | مسجد عمرو بن العاص | Amr ibn al-As Mosque; Amr Mosque; Jami Amr | The first mosque built in Egypt, in Fustat | en.wikipedia.org, Amr ibn al-As Mosque
+Ibn Tulun Mosque | مسجد ابن طولون | Mosque of Ibn Tulun; Ahmad ibn Tulun Mosque; Tulun | Known for its spiral minaret | en.wikipedia.org, Mosque of Ibn Tulun
+level: 3
+Sultan Hasan Mosque | مسجد ومدرسة السلطان حسن | Mosque-Madrasa of Sultan Hasan; Sultan Hassan; Sultan Hassan Mosque; Madrasa of Sultan Hasan | A great Mamluk mosque with a madrasa for each of the four schools | en.wikipedia.org, Mosque-Madrasa of Sultan Hasan
+Al-Rifa'i Mosque | مسجد الرفاعي | Rifai Mosque; Refai Mosque; Al-Rifai | Facing the mosque of Sultan Hasan; Egypt's last kings are buried there | en.wikipedia.org, Al-Rifa'i Mosque
+Al-Hakim Mosque | مسجد الحاكم بأمر الله | Mosque of al-Hakim; Al-Hakim bi-Amr Allah Mosque; Hakim Mosque; Al-Anwar Mosque | Named after a Fatimid caliph | en.wikipedia.org, Al-Hakim Mosque
+Al-Sayyidah Zaynab Mosque | مسجد السيدة زينب | Sayyida Zainab Mosque; Sayeda Zeinab; Sayyidah Zaynab; Zaynab Mosque | It gives its name to a district of the city | en.wikipedia.org, Sayyida Zainab Mosque, Cairo
+Al-Sayyidah Nafisah Mosque | مسجد السيدة نفيسة | Sayyida Nafisa Mosque; Sayeda Nafeesah; Sayyidah Nafisah; Nafisa Mosque | The mosque of the scholar Nafisah bint al-Hasan | en.wikipedia.org, Al-Sayyida Nafisa Mosque
+Mausoleum of Imam al-Shafi'i | قبة الإمام الشافعي | Imam al-Shafi'i; Tomb of Imam Shafi; Imam Shafi'i Mausoleum; Shafi'i's tomb | Its dome was built in the Ayyubid age | en.wikipedia.org, Mausoleum of Imam al-Shafi'i
+Bab Zuwaylah | باب زويلة | Bab Zuweila; Bab Zuwayla; Bab Zuwela; Zuweila Gate; Bab al-Mitwalli | The southern gate of the Fatimid city | en.wikipedia.org, Bab Zuwayla
+Bab al-Futuh | باب الفتوح | Bab al-Futooh; Gate of Conquests; Bab el-Futuh | A northern gate of the Fatimid city | en.wikipedia.org, Bab al-Futuh
+Bab al-Nasr | باب النصر | Gate of Victory; Bab an-Nasr; Bab el-Nasr | A northern gate of the Fatimid city | en.wikipedia.org, Bab al-Nasr (Cairo)
+Al-Mu'izz Street | شارع المعز لدين الله | Muizz Street; Al-Muizz li-Din Allah Street; Shari al-Muizz; Moez Street | A street lined with medieval monuments | en.wikipedia.org, Islamic Cairo
+Fustat | الفسطاط | Al-Fustat; Fostat | The first Muslim capital of Egypt, founded by 'Amr ibn al-'As | en.wikipedia.org, Fustat
+Museum of Islamic Art | متحف الفن الإسلامي | Islamic Museum; Islamic Art Museum; Museum of Islamic Art Cairo | | en.wikipedia.org, Museum of Islamic Art, Cairo
+Cairo University | جامعة القاهرة | University of Cairo; Jami'at al-Qahirah | | en.wikipedia.org, Cairo University
+Old Cairo | مصر القديمة | Misr al-Qadimah; Coptic Cairo; Masr el-Adima | The oldest part of the city | en.wikipedia.org, Old Cairo
+Al-Muqattam | المقطم | Mokattam; Muqattam; Muqattam Hills; Jabal al-Muqattam | The hill east of the city | en.wikipedia.org, Mokattam
+level: 4
+City of the Dead | القرافة | Al-Qarafa; Qarafa; Cairo Necropolis; Al-Qarafah Cemetery; Northern Cemetery; Southern Cemetery | The great old cemeteries of Cairo | en.wikipedia.org, City of the Dead (Cairo)
+Al-Azhar Park | حديقة الأزهر | Azhar Park; Hadiqat al-Azhar | | en.wikipedia.org, Al-Azhar Park
+Zamalek | الزمالك | Al-Zamalik; Zamalik; Gezira Island; Gezira; Al-Jazirah | A district on an island in the Nile | en.wikipedia.org, Zamalek
+Maadi | المعادي | Al-Ma'adi; El Maadi | A suburb in the south of the city | en.wikipedia.org, Maadi
+Nasr City | مدينة نصر | Madinat Nasr; Medinet Nasr | A large district in the east of the city | en.wikipedia.org, Nasr City
+Heliopolis | مصر الجديدة | Misr al-Jadidah; Masr el-Gedida; New Cairo Heliopolis | A suburb begun in the early twentieth century | en.wikipedia.org, Heliopolis, Cairo
+Al-Aqmar Mosque | مسجد الأقمر | Aqmar Mosque; Mosque of al-Aqmar; The Moonlit Mosque | A small Fatimid mosque with a famous façade | en.wikipedia.org, Aqmar Mosque
+Qalawun Complex | مجموعة السلطان قلاوون | Mosque of Qalawun; Sultan Qalawun; Qalawun; Maristan of Qalawun; Bimaristan al-Mansuri | A tomb, a madrasa and a great hospital, built in the 1280s | en.wikipedia.org, Qalawun complex
+Al-Ghuri Complex | مجموعة السلطان الغوري | Sultan al-Ghuri; Ghuriya; Al-Ghuriyya; Mosque of al-Ghuri; Qansuh al-Ghuri; Wikala of al-Ghuri | Built by one of the last Mamluk sultans | en.wikipedia.org, Sultan al-Ghuri Complex
+Ain Shams | عين شمس | Ain Shams University; 'Ayn Shams; Jami'at Ayn Shams | Also the name of a university | en.wikipedia.org, Ain Shams University
+Bulaq | بولاق | Boulaq; Bulak; Boulak | The old river port of Cairo, home of a famous early press | en.wikipedia.org, Boulaq
+Dar al-Ifta | دار الإفتاء المصرية | Dar al-Ifta al-Misriyyah; Egyptian Fatwa House; Dar al Iftaa | Egypt's official fatwa office | en.wikipedia.org, Dar al-Ifta al-Misriyyah
+Museum of Egyptian Civilization | المتحف القومي للحضارة المصرية | National Museum of Egyptian Civilization; NMEC | It now holds the royal mummies | en.wikipedia.org, National Museum of Egyptian Civilization
+level: 5
+Mausoleum of Shajar al-Durr | قبة شجرة الدر | Shajar al-Durr; Tomb of Shajarat al-Durr; Shajarat al-Durr | The tomb of the sultana | en.wikipedia.org, Mausoleum of Shajar al-Durr
+Al-'Askar | العسكر | Al-Askar; Askar | The Abbasid governors' capital in Egypt | en.wikipedia.org, Al-Askar
+Nilometer | مقياس النيل | Nilometer of Roda; Miqyas al-Nil; Al-Miqyas; Roda Island; Rawdah Island; Rhoda Island; Al-Rawdah | On Roda Island; it measured the Nile flood | en.wikipedia.org, Nilometer
+Al-Mu'ayyad Mosque | مسجد المؤيد شيخ | Mosque of Sultan al-Mu'ayyad; Muayyad Shaykh Mosque; Al-Muayyad Shaykh | Mamluk; its minarets stand on Bab Zuwaylah | en.wikipedia.org, Bab Zuwayla
+Qaytbay Complex | مجموعة السلطان قايتباي | Funerary complex of Sultan Qaytbay; Qaytbay Mosque; Sultan Qaitbay; Qaitbay | Mamluk, in the Northern Cemetery | en.wikipedia.org, Funerary complex of Sultan Qaytbay
+Baybars Mosque | مسجد الظاهر بيبرس | Mosque of al-Zahir Baybars; Al-Zahir Baybars; Zahir Baybars Mosque | Built by the sultan who fought at 'Ayn Jalut | en.wikipedia.org, Mosque of al-Zahir Baybars
+The Blue Mosque | مسجد آق سنقر | Aqsunqur Mosque; Mosque of Aqsunqur; Mosque of Ibrahim Agha; Blue Mosque Cairo | Named for its blue tiles | en.wikipedia.org, Aqsunqur Mosque
+Bayt al-Suhaymi | بيت السحيمي | Beit el-Suhaymi; Suhaymi House; House of Suhaymi | An Ottoman-age house, now a museum | en.wikipedia.org, Bayt al-Suhaymi
+Citadel Aqueduct | سور مجرى العيون | Cairo Citadel Aqueduct; Aqueduct; Aqueduct of Saladin; Sur Magra al-Uyun | It carried Nile water to the Citadel | en.wikipedia.org, Cairo Citadel Aqueduct
+Bayn al-Qasrayn | بين القصرين | Between the Two Palaces; Palace Walk | The square between the two Fatimid palaces | en.wikipedia.org, Bayn al-Qasrayn
+Al-Darb al-Ahmar | الدرب الأحمر | Darb al-Ahmar; The Red Road | A historic district south of al-Azhar | en.wikipedia.org, Al-Darb al-Ahmar
+Abdeen Palace | قصر عابدين | Qasr Abdin; Abdin Palace; Abdin | | en.wikipedia.org, Abdeen Palace
+Ramses Station | محطة مصر | Cairo Station; Mahattat Misr; Ramses; Ramses Square; Mahattat Ramsis | The main railway station | en.wikipedia.org, Ramses Station
+Al-Salih Tala'i' Mosque | مسجد الصالح طلائع | Salih Talai Mosque; Al-Salih Talai | Built by a Fatimid vizier | en.wikipedia.org, Al-Salih Tala'i Mosque
+Baybars al-Jashankir Khanqah | خانقاه بيبرس الجاشنكير | Khanqah of Baybars II; Khanqah of Baybars al-Jashnakir | A Mamluk lodge for Sufis | en.wikipedia.org, Khanqah of Baybars II
+level: 6
+Al-Qata'i' | القطائع | Al-Qatai; Qatai; Al-Katai | Ahmad ibn Tulun's capital, before the Fatimid city | en.wikipedia.org, Al-Qata'i
+Al-Juyushi Mosque | مسجد الجيوشي | Juyushi Mosque; Mashhad al-Juyushi; Mosque of Badr al-Jamali | On the Muqattam hills; paid for by the vizier Badr al-Jamali | en.wikipedia.org, Juyushi Mosque
+Madrasa of Umm al-Sultan Sha'ban | مدرسة أم السلطان شعبان | Umm al-Sultan Shaban; Khawand Baraka | Named after a Mamluk sultan's mother | en.wikipedia.org, Madrasa of Umm al-Sultan Sha'ban
+near:
+Library of Alexandria | It is in Alexandria, not in Cairo. | Bibliotheca Alexandrina; Alexandria | | في الإسكندرية، لا في القاهرة.
+Suez Canal | It is about 130 km east of Cairo. | Suez | | تقع على نحو 130 كم شرق القاهرة.
+
+=== geography-damascus
+prompt: Name a mosque, gate, madrasa, district or landmark in or around Damascus
+ar: اذكر مسجدًا أو بابًا أو مدرسةً أو حيًّا أو معلمًا في دمشق أو حولها
+difficulty: hard
+source: en.wikipedia.org, the page of each place
+stopwords: damascus, syria, the, mosque, madrasa, مسجد, جامع, مدرسة, المدرسة, دمشق
+answers:
+level: 1
+Al-Hamidiyyah Souq | سوق الحميدية | Souq al-Hamidiyah; Hamidiyeh; Hamidiyah Souk; Hamidiye Bazaar | The covered market leading to the Umayyad Mosque | en.wikipedia.org, Al-Hamidiyah Souq
+Mount Qasiyun | جبل قاسيون | Qasioun; Jabal Qasiyun; Qasiyun; Mount Qasioun | The mountain above the city | en.wikipedia.org, Mount Qasioun
+Umayyad Mosque | الجامع الأموي | Great Mosque of Damascus; Umayyad; Omayyad Mosque; Jami al-Umawi; Masjid Umawi | Built by the caliph al-Walid | en.wikipedia.org, Umayyad Mosque
+Tomb of Salah al-Din | ضريح صلاح الدين الأيوبي | Mausoleum of Saladin; Saladin's Tomb; Tomb of Saladin; Salahuddin's tomb | Beside the Umayyad Mosque | en.wikipedia.org, Mausoleum of Saladin
+level: 2
+Barada | نهر بردى | Barada River; River Barada; Nahr Barada | The river of the city | en.wikipedia.org, Barada
+Citadel of Damascus | قلعة دمشق | Damascus Citadel; Citadel; Qal'at Dimashq; Damascus Castle | | en.wikipedia.org, Citadel of Damascus
+Al-Ghutah | الغوطة | Ghouta; Ghuta; Eastern Ghouta; Al-Ghouta | The belt of gardens and orchards around the city | en.wikipedia.org, Ghuta
+Sayyidah Zaynab Shrine | مقام السيدة زينب | Sayyida Zaynab Mosque; Sayyidah Zaynab; Sayeda Zainab; Zaynab Shrine | In a town south of the city | en.wikipedia.org, Sayyida Zaynab Mosque, Syria
+level: 3
+Bab al-Saghir | الباب الصغير | Bab as-Saghir; The Small Gate; Bab al-Saghir Cemetery; Maqbarat Bab al-Saghir | A southern gate, known for the cemetery beside it | en.wikipedia.org, Bab al-Saghir
+Bab Tuma | باب توما | Bab Touma; Thomas Gate; Gate of Thomas | A gate and district named after St Thomas | en.wikipedia.org, Bab Tuma
+Bab Sharqi | باب شرقي | Bab al-Sharqi; Eastern Gate; The East Gate | The eastern gate, at the end of the Straight Street | en.wikipedia.org, Bab Sharqi
+Azm Palace | قصر العظم | Al-Azm Palace; Qasr al-Azm; Azem Palace | The house of an Ottoman governor | en.wikipedia.org, Al-Azm Palace
+Al-Salihiyyah | الصالحية | Salihiyya; As-Salihiyah; Salhiyeh | A quarter at the foot of Mount Qasiyun | en.wikipedia.org, Al-Salihiyah, Damascus
+Al-Yarmuk Camp | مخيم اليرموك | Yarmouk Camp; Yarmouk; Mukhayyam al-Yarmuk | A large Palestinian refugee camp | en.wikipedia.org, Yarmouk Camp
+Al-Zahiriyyah Library | المكتبة الظاهرية | Zahiriyya; Zahiriyya Madrasa; Al-Madrasah al-Zahiriyyah; Maktabah Zahiriyyah | The madrasa where Baybars is buried, later a famous library of manuscripts | en.wikipedia.org, Zahiriyya Library
+Sayyidah Ruqayyah Mosque | مقام السيدة رقية | Sayyida Ruqayya Mosque; Ruqayya Shrine; Sayyidah Ruqayyah | | en.wikipedia.org, Sayyida Ruqayya Mosque
+Damascus University | جامعة دمشق | University of Damascus; Syrian University | | en.wikipedia.org, Damascus University
+Umayyad Square | ساحة الأمويين | Sahat al-Umawiyyin; Umawiyeen Square | A great roundabout of the modern city | en.wikipedia.org, Umayyad Square
+level: 4
+Straight Street | الشارع المستقيم | Street called Straight; Al-Shari al-Mustaqim; Midhat Pasha Souq; Medhat Pasha; Souq Midhat Basha | The old Roman road through the city | en.wikipedia.org, Straight Street
+Nur al-Din Bimaristan | البيمارستان النوري | Al-Bimaristan al-Nuri; Nuri Bimaristan; Bimaristan Nur al-Din; Nur al-Din Hospital | A hospital built by Nur al-Din Zangi | en.wikipedia.org, Nur al-Din Bimaristan
+Sulaymaniyyah Takiyyah | التكية السليمانية | Tekkiye Mosque; Takiyya al-Sulaymaniyya; Sulaymaniyya Takiyya; Tekkiye; Takiyyah Sulaymaniyyah | An Ottoman complex planned by Sinan | en.wikipedia.org, Sulaymaniyya Takiyya
+Bab al-Jabiyah | باب الجابية | Bab al-Jabiya; Gate of the Water Trough | The western gate | en.wikipedia.org, Bab al-Jabiyah
+Bab al-Faradis | باب الفراديس | Gate of the Orchards; Gate of Paradises; Bab al-Amara | A northern gate | en.wikipedia.org, Bab al-Faradis
+Al-'Adiliyyah Madrasa | المدرسة العادلية | Adiliyya; Al-Adiliyah; Adiliyah Madrasa | An Ayyubid madrasa where al-Malik al-'Adil is buried | en.wikipedia.org, Al-Adiliyah Madrasa
+Al-Hanabilah Mosque | جامع الحنابلة | Hanabila Mosque; Muzaffari Mosque; Al-Jami al-Muzaffari; Hanbali Mosque | The Hanbalis' mosque, founded by Abu 'Umar ibn Qudamah | en.wikipedia.org, Hanabila Mosque
+Hejaz Station | محطة الحجاز | Hejaz Railway Station; Hijaz Station; Al-Hijaz Station; Hijaz Railway | The station of the railway to Madinah | en.wikipedia.org, Hejaz railway station, Damascus
+Al-Mizzah | المزة | Mezzeh; Mazzeh; Al-Mazzah; Mezze | A western district; the scholar al-Mizzi takes his name from it | en.wikipedia.org, Mezzeh
+Darayya | داريا | Daraya; Darayyah | A town south-west of the city | en.wikipedia.org, Darayya
+Duma | دوما | Douma; Dumah | The main town of the eastern Ghutah | en.wikipedia.org, Douma, Syria
+Khan As'ad Pasha | خان أسعد باشا | Khan Asad Basha; Asad Pasha Khan | A great Ottoman caravanserai | en.wikipedia.org, Khan As'ad Pasha
+National Museum of Damascus | المتحف الوطني بدمشق | National Museum; Damascus Museum | | en.wikipedia.org, National Museum of Damascus
+Marjeh Square | ساحة المرجة | Al-Marjah Square; Al-Marjeh; Martyrs' Square; Merjeh | Also called Martyrs' Square | en.wikipedia.org, Marjeh Square
+level: 5
+Yalbugha Mosque | جامع يلبغا | Yalbugha; Jami Yalbugha | A Mamluk mosque near Marjeh Square | en.wikipedia.org, Yalbugha Mosque
+Bab Kaysan | باب كيسان | Bab Kisan; Kisan Gate | A south-eastern gate, linked in Christian tradition with St Paul | en.wikipedia.org, Bab Kisan
+Bab al-Faraj | باب الفرج | Gate of Deliverance; Bab al-Manakhiliyya | A northern gate opened by Nur al-Din | en.wikipedia.org, Bab al-Faraj (Damascus)
+Dome of the Treasury | قبة الخزنة | Qubbat al-Khazna; Bayt al-Mal Dome; Treasury Dome | In the courtyard of the Umayyad Mosque | en.wikipedia.org, Qubbat al-Khazna
+Nuriyyah Madrasa | المدرسة النورية | Nur al-Din Madrasa; Madrasa al-Nuriyya; Nuriyya; Tomb of Nur al-Din Zangi | Nur al-Din Zangi is buried in it | en.wikipedia.org, Nur al-Din Madrasa
+Sinan Pasha Mosque | جامع سنان باشا | Sinaniyya Mosque; Jami al-Sinaniyya; Al-Sinaniyah | Ottoman, near Bab al-Jabiyah | en.wikipedia.org, Sinan Pasha Mosque (Damascus)
+Darwish Pasha Mosque | جامع درويش باشا | Darwishiyya Mosque; Jami al-Darwishiyya | Ottoman, named after a governor | en.wikipedia.org, Darwish Pasha Mosque
+Jawbar | جوبر | Jobar; Joubar | A suburb in the north-east, known for an old synagogue | en.wikipedia.org, Jobar
+Kafr Sousah | كفر سوسة | Kafr Sousa; Kafar Souseh | | en.wikipedia.org, Kafr Sousa
+Al-Aqsab Mosque | جامع الأقصاب | Aqsab Mosque; Mosque of the Reeds; Masjid al-Qasab; Sadat Mosque | | en.wikipedia.org, Aqsab Mosque
+Tankiz Mosque | جامع تنكز | Tengiz Mosque; Tankiz; Jami Tankiz | Built by a Mamluk governor | en.wikipedia.org, Tankiz Mosque
+Maktab 'Anbar | مكتب عنبر | Maktab Anbar; Beit Anbar; Anbar Palace | A grand house that became a famous school | en.wikipedia.org, Maktab Anbar
+Al-Qadam | القدم | Qadam; Al-Kadam; Hayy al-Qadam | A district in the south of the city | en.wikipedia.org, Qadam
+Shamiyyah Madrasa | المدرسة الشامية | Al-Shamiyah al-Kubra Madrasa; Shamiyya; Al-Madrasah al-Shamiyyah al-Barraniyyah | Founded by Sitt al-Sham, Salah al-Din's sister | en.wikipedia.org, Al-Shamiyah al-Kubra Madrasa
+level: 6
+Al-Sahibah Madrasa | المدرسة الصاحبية | Al-Sahiba Madrasa; Sahibiyya; Sahiba Madrasa | An Ayyubid madrasa in al-Salihiyyah | en.wikipedia.org, Al-Sahiba Madrasa
+Al-Rukniyyah Madrasa | المدرسة الركنية | Rukniyya; Al-Rukniyah | An Ayyubid madrasa on the slope of Qasiyun | en.wikipedia.org, Al-Rukniyah Madrasa
+Al-Mujahidiyyah Madrasa | المدرسة المجاهدية | Mujahidiyya; Al-Mujahidiyah | | en.wikipedia.org, Al-Mujahidiyah Madrasa
+near:
+Crac des Chevaliers | It is near Homs, not Damascus. | Krak des Chevaliers; Qal'at al-Hisn | | قرب حمص، لا دمشق.
+Khalid ibn al-Walid Mosque | It is in Homs. | Mosque of Khalid ibn al-Walid | | في حمص.
+
+=== geography-spain-arabic-names
+prompt: Name a place in Spain or Portugal, or Gibraltar, whose name comes from Arabic
+ar: اذكر مكانًا في إسبانيا أو البرتغال أو جبل طارق جاء اسمه من العربية
+difficulty: hard
+source: en.wikipedia.org, the etymology on the page of each place
+note: The place must have got its present name from, or through, Arabic. An older Latin name that Arabic changed also counts.
+stopwords: spain, portugal, the, river, city, palace
+answers:
+level: 1
+Seville | إشبيلية | Ishbiliyah; Sevilla; Ishbiliya | From إشبيلية, the Arabic form of the older Hispalis | en.wikipedia.org, Seville
+Gibraltar | جبل طارق | Jabal Tariq; Rock of Gibraltar; Jabal al-Tariq | From جبل طارق: the mountain of Tariq | en.wikipedia.org, Gibraltar
+Andalusia | الأندلس | Al-Andalus; Andalucia; Andalus | From الأندلس | en.wikipedia.org, Andalusia
+Alhambra | الحمراء | Al-Hamra; The Alhambra; La Alhambra | From الحمراء: the red one | en.wikipedia.org, Alhambra
+level: 2
+Guadalquivir | الوادي الكبير | Wadi al-Kabir; Guadalquivir River; Al-Wadi al-Kabir | From الوادي الكبير: the great river | en.wikipedia.org, Guadalquivir
+Algeciras | الجزيرة الخضراء | Al-Jazirah al-Khadra; Aljeciras; Algesiras | From الجزيرة الخضراء: the green island | en.wikipedia.org, Algeciras
+Almería | المرية | Almeria; Al-Mariyya | From المرية: the watchtower | en.wikipedia.org, Almería
+Algarve | الغرب | Al-Gharb; The Algarve; Gharb al-Andalus | From الغرب: the west | en.wikipedia.org, Algarve
+level: 3
+Madrid | مجريط | Majrit; Mayrit; Magerit | In Arabic it was مجريط; its origin is disputed, and one view is an Arabic word for a stream | en.wikipedia.org, Madrid
+Guadalajara | وادي الحجارة | Wadi al-Hijarah; Wadi al-Hijara | From وادي الحجارة: the river of stones | en.wikipedia.org, Guadalajara, Spain
+Zaragoza | سرقسطة | Saragossa; Saraqusta; Saraqustah | From سرقسطة, the Arabic form of Caesaraugusta | en.wikipedia.org, Zaragoza
+Alcázar of Seville | القصر | Alcazar; Al-Qasr; Real Alcazar; Royal Alcazar; Alcazar Palace | From القصر: the palace | en.wikipedia.org, Alcázar of Seville
+Murcia | مرسية | Mursiyah; Mursiya | A city founded in 825 with the name مرسية | en.wikipedia.org, Murcia
+Medina-Sidonia | مدينة شذونة | Medina Sidonia; Madinat Shadhuna; Shadhuna | Its first word is مدينة: city | en.wikipedia.org, Medina-Sidonia
+Madinat al-Zahra | مدينة الزهراء | Medina Azahara; Medinat al-Zahra; Azahara; Al-Zahra | From مدينة الزهراء: the radiant city, near Córdoba | en.wikipedia.org, Madinat al-Zahra
+Trafalgar | الطرف الأغر | Cape Trafalgar; Taraf al-Ghar; Taraf al-Gharb | From طرف, edge, with الغار (the cave) or الغرب (the west) | en.wikipedia.org, Cape Trafalgar
+Albaicín | البيازين | Albaicin; Albayzin; Al-Bayyazin | From البيازين; a quarter of Granada | en.wikipedia.org, Albaicín
+Generalife | جنة العريف | Jannat al-Arif; The Generalife; Jannat al-'Arif | From جنة العريف; the gardens beside the Alhambra | en.wikipedia.org, Generalife
+level: 4
+Alcalá de Henares | القلعة | Alcala; Alcala de Henares; Al-Qal'ah | From القلعة: the fortress | en.wikipedia.org, Alcalá de Henares
+Calatayud | قلعة أيوب | Qal'at Ayyub; Qalat Ayyub | From قلعة أيوب: the fortress of Ayyub | en.wikipedia.org, Calatayud
+Calatrava | قلعة رباح | Qal'at Rabah; Qalat Rabah; Calatrava la Vieja | From قلعة رباح: the fortress of Rabah | en.wikipedia.org, Calatrava la Vieja
+Medinaceli | مدينة سالم | Madinat Salim; Medina Celi | From مدينة سالم: the city of Salim | en.wikipedia.org, Medinaceli
+Alcántara | القنطرة | Alcantara; Al-Qantarah | From القنطرة: the bridge | en.wikipedia.org, Alcántara
+Mulhacén | جبل مولاي الحسن | Mulhacen; Mulay Hasan; Mawlay al-Hasan; Mount Mulhacen | A mountain named after Mawlay al-Hasan, a ruler of Granada | en.wikipedia.org, Mulhacén
+Alicante | لقنت | Laqant; Al-Laqant; Alacant | From لقنت, the Arabic form of a Latin name | en.wikipedia.org, Alicante
+Albacete | البسيط | Al-Basit; Al-Baseet | From البسيط: the plain | en.wikipedia.org, Albacete
+Fátima | فاطمة | Fatima; Fatimah | A town in Portugal; from the name فاطمة | en.wikipedia.org, Fátima, Portugal
+Alfama | ألفاما | Alfama Lisbon | A quarter of Lisbon; from الحمّة: hot springs | en.wikipedia.org, Alfama
+Alpujarras | البشرات | Alpujarra; Al-Busharat; Las Alpujarras; Al-Basharat | The mountain valleys near Granada | en.wikipedia.org, Alpujarras
+Guadiana | وادي آنة | Wadi Ana; Wadi Yana; Guadiana River | From وادي آنة: the river Ana | en.wikipedia.org, Guadiana
+Badajoz | بطليوس | Batalyaws; Batalyus | It grew from the Arabic name بطليوس | en.wikipedia.org, Badajoz
+Guadarrama | وادي الرملة | Wadi al-Ramlah; Sierra de Guadarrama; Wadi al-Raml | From وادي الرملة: the sandy river | en.wikipedia.org, Guadarrama
+level: 5
+Almuñécar | المنكب | Almunecar; Al-Munakkab; Al-Munekkab | From المنكّب; where 'Abd al-Rahman al-Dakhil landed | en.wikipedia.org, Almuñécar
+Axarquía | الشرقية | Axarquia; Al-Sharqiyyah; Ash-Sharqiyya | From الشرقية: the eastern part, near Málaga | en.wikipedia.org, Axarquía
+Almadén | المعدن | Almaden; Al-Ma'din | From المعدن: the mine | en.wikipedia.org, Almadén
+Gibralfaro | جبل فارو | Jabal Faro; Gibralfaro Castle; Jabal Faru | The castle hill of Málaga; its first word is جبل | en.wikipedia.org, Gibralfaro
+Albufera | البحيرة | Al-Buhayrah; Albufera de Valencia | From البحيرة: the lagoon | en.wikipedia.org, Albufera
+Alcúdia | الكدية | Alcudia; Al-Kudyah | On Mallorca; from الكدية: the hill | en.wikipedia.org, Alcúdia
+Benicàssim | بني قاسم | Benicasim; Benicassim; Bani Qasim; Banu Qasim | From بني قاسم: the sons of Qasim | en.wikipedia.org, Benicàssim
+Alzira | الجزيرة | Aljazira; Al-Jazirah; Jazirat Shuqr; Alcira | From الجزيرة: the island in the river Júcar | en.wikipedia.org, Alzira, Valencia
+Alcázar de San Juan | قصر سان خوان | Alcazar de San Juan | From القصر, for its old fortress | en.wikipedia.org, Alcázar de San Juan
+Alhama de Granada | الحمة | Alhama; Al-Hamma Granada; Hammat Gharnata | From الحمّة: the hot baths | en.wikipedia.org, Alhama de Granada
+La Rábida | الرابطة | La Rabida; Rabida; Al-Rabitah; La Rabida Friary; Rapita | A monastery named after an older Muslim ribat | en.wikipedia.org, La Rábida Friary
+level: 6
+Aznalcázar | حصن القصر | Aznalcazar; Hisn al-Qasr | From حصن القصر: the fortress of the palace | en.wikipedia.org, Aznalcázar
+Odemira | وادي ميرة | Wadi Mira; Odemira Portugal | In Portugal; its first part is وادي: river valley | en.wikipedia.org, Odemira
+Benalmádena | ابن المعدن | Benalmadena; Ibn al-Ma'din; Bina al-Ma'din | Near Málaga; linked with المعدن, the mine | en.wikipedia.org, Benalmádena
+near:
+Granada | Its name is older than Arabic rule; its origin is disputed. | Gharnata | | اسمها أقدم من الحكم العربي، وأصله مختلف فيه.
+Barcelona | The name comes from the Iberian and Latin Barcino. | Barshaluna | | الاسم من بارسينو الإيبيرية واللاتينية.
