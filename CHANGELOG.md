@@ -1,5 +1,12 @@
 # Changelog
 
+## 1 January 2027: #69, #71, #72, #73, #74 and #75 joined, three entries left out
+
+- The six pull requests go live together; each has its own heading below. #76 follows on its own.
+- Three of the new answers did not fit their question and are left out: Shu'ayb al-Arna'ut in `scholars-anatolia-balkans` (born in Damascus),
+  Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
+  Pakistan).
+
 ## 1 January 2027: a title that several books share needs its author
 
 - In every question about books, a title that two or more of its right answers share is no longer right on its own (an owner's call).
@@ -13,13 +20,6 @@
 - The answer checker follows the same rule when it matches an answer to a listed book. A shared title that is on no list is still judged
   as before. Books are found by `src/lib/bookTitles.ts`; authors' Arabic names are in `src/lib/bookAuthors.ts`.
 - No question, answer, level or dive changed, and there is no migration.
-
-## 1 January 2027: #69, #71, #72, #73, #74 and #75 joined, three entries left out
-
-- The six pull requests go live together; each has its own heading below. #76 follows on its own.
-- Three of the new answers did not fit their question and are left out: Shu'ayb al-Arna'ut in `scholars-anatolia-balkans` (born in Damascus),
-  Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
-  Pakistan).
 
 ## 31 December 2026: 19 new questions, and 34 more answers for four short ones
 
