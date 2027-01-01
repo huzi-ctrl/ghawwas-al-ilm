@@ -190,6 +190,7 @@ ar: اذكر صحابيًّا اشتهر بكنيته
 difficulty: easy
 source: Ibn Hajar, al-Isabah (the section on kunyas).
 stopwords: sayyiduna, hazrat, sayyidah
+note: Abu Dumayrah (أبو ضميرة), the Prophet's ﷺ freedman, and Abu Damrah ibn al-'Is (أبو ضمرة) are two different men: Abu Damrah is never another spelling of Abu Dumayrah.
 answers:
 level: 1
 Abu Bakr | أبو بكر | Abu Bakar; Abu Bakr al-Siddiq; أبو بكر الصديق
@@ -312,7 +313,7 @@ Umm Humayd al-Sa'idiyyah | أم حميد الساعدية | Umm Humayd |  | Chec
 Umm 'Afif | أم عفيف |  |  | Check in: Ibn Hajar, al-Isabah (the kunyas of women); Ibn Sa'd, al-Tabaqat, vol
 Abu Kabshah | أبو كبشة | Abu Kabsha; أبو كبشة مولى النبي | His freedman, who fought at Badr | Ibn al-Qayyim, Zad al-Ma'ad (the sections on his scribes, servants, freedmen, envoys, guards and muezzins); Ibn Sa'd, al-Tabaqat al-Kubra
 Abu Muwayhibah | أبو مويهبة | Abu Muwaihiba | His freedman | Ibn al-Qayyim, Zad al-Ma'ad (the sections on his scribes, servants, freedmen, envoys, guards and muezzins); Ibn Sa'd, al-Tabaqat al-Kubra
-Abu Damrah | أبو ضميرة | Abu Dumayrah; Abu Dumayra |  | Check in: Ibn Hajar, al-Isabah; Ibn Sa'd, al-Tabaqat; Ibn al-Qayyim, Zad al-Ma'ad (the freedmen of the Prophet ﷺ)
+@abu-damrah Abu Dumayrah | أبو ضميرة | Abu Dumayra |  | Check in: Ibn Hajar, al-Isabah; Ibn Sa'd, al-Tabaqat; Ibn al-Qayyim, Zad al-Ma'ad (the freedmen of the Prophet ﷺ)
 Abu Lubabah al-Nabawi | أبو لبابة مولى النبي | Abu Lubaba mawla al-Nabi |  | Check in: Ibn Hajar, al-Isabah; Ibn Sa'd, al-Tabaqat; Ibn al-Qayyim, Zad al-Ma'ad (the freedmen of the Prophet ﷺ)
 Abu Hashim ibn 'Utbah | أبو هاشم بن عتبة |  |  | Check in: al-Baladhuri, Futuh al-Buldan; al-Tabari, Tarikh (years 12 to 23 AH)
 Abu Razin | أبو رزين |  |  | Check in: Abu Nu'aym, Hilyat al-Awliya', vols 1-2; Ahmad ibn Hanbal, al-Zuhd
@@ -827,7 +828,7 @@ ar: اذكر لقبًا أو كنية اشتهر بها أحد الصحابة
 difficulty: hard
 source: Ibn Hajar, al-Isabah; al-Dhahabi, Siyar A'lam al-Nubala'; the hadith behind each title
 stopwords: the
-note: A kunya counts as a nickname. A Companion's own name does not count.
+note: A kunya counts as a nickname. A Companion's own name does not count. Abu Dumayrah (أبو ضميرة), the Prophet's ﷺ freedman, and Abu Damrah ibn al-'Is (أبو ضمرة) are two different men: Abu Damrah is never another spelling of Abu Dumayrah.
 include: sahabah-kunyas=own
 answers:
 level: 1
@@ -1666,10 +1667,11 @@ Kirkirah | كركرة | Kirkira; Karkarah
 Rabah | رباح مولى رسول الله | Rabah al-Aswad; Rabah mawla Rasulillah; رباح الأسود; رباح
 Yasar al-Nubi | يسار الراعي | Yasar; Yasar the shepherd
 Radwa | رضوى مولاة النبي | Radwa mawlat al-Nabi; رضوى
-Abu Damrah | أبو ضميرة | Abu Dumayrah; Abu Dumayra
+@abu-damrah Abu Dumayrah | أبو ضميرة | Abu Dumayra
 Abu Lubabah al-Nabawi | أبو لبابة مولى النبي | Abu Lubaba mawla al-Nabi
 near:
 Abu Bakr al-Siddiq | He was the one who bought and freed many slaves, Bilal among them. | Abu Bakr |  | هو الذي اشترى كثيرًا من العبيد وأعتقهم، ومنهم بلال.
+Abu Damrah | The Prophet's ﷺ freedman is Abu Dumayrah. | Abu Damra; أبو ضمرة |  | مولى النبي ﷺ هو أبو ضميرة.
 
 === sahabah-iraq
 prompt: Name a Companion who settled in Iraq (Kufa, Basra or al-Mada'in) or governed there
