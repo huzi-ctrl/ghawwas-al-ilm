@@ -32,17 +32,6 @@
   Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
   Pakistan).
 
-## 1 January 2027: two collections of Ahmad's answers one level easier
-
-- An owner's call, the same in every question that lists them: *Masa'il al-Imam Ahmad* goes from 4 to 3 (`books-hanbali`, `books-fiqh`,
-  `books-century-3`, `books-four-imams`), and Abu Dawud's version, *Masa'il al-Imam Ahmad riwayat Abi Dawud*, from 5 to 4 (the first three).
-
-## 1 January 2027: real sources for four later books
-
-- *I'la' al-Sunan*, *Bahishti Zewar*, *Safinat al-Naja* and *al-Yaqut al-Nafis* cited reference works written before the books existed. Each now names
-  a page that was opened and read, in the seven questions that used the old sources. Only sources change: no answer, level or dive does.
-- For a reviewer: 87 other books whose authors died after 1100 AH still cite *Kashf al-Zunun* (its author died in 1067), and need the same check.
-
 ## 31 December 2026: 19 new questions, and 34 more answers for four short ones
 
 **Merge after #69 and #71, by 7 January.** No dive before 8 January changes. If it waits longer, run `npm run schedule` again.
@@ -98,6 +87,17 @@
   ادغام بالغنہ (with ghunnah) was taken for the idgham *without* ghunnah; it now counts for the right one. Twelve more names used in those
   books are accepted, and fourteen Urdu notes are clearer. *Waqf lazim* now says why the stop is needed, in English too.
 - ? Not found in the pages read, so left as they were: مد بدل، مد صلہ، مدِ عوض، مدِ فرق، قلقلہ کبریٰ، قلقلہ صغریٰ، نقل.
+## 1 January 2027: two collections of Ahmad's answers one level easier
+
+- An owner's call, the same in every question that lists them: *Masa'il al-Imam Ahmad* goes from 4 to 3 (`books-hanbali`, `books-fiqh`,
+  `books-century-3`, `books-four-imams`), and Abu Dawud's version, *Masa'il al-Imam Ahmad riwayat Abi Dawud*, from 5 to 4 (the first three).
+
+## 1 January 2027: real sources for four later books
+
+- *I'la' al-Sunan*, *Bahishti Zewar*, *Safinat al-Naja* and *al-Yaqut al-Nafis* cited reference works written before the books existed. Each now names
+  a page that was opened and read, in the seven questions that used the old sources. Only sources change: no answer, level or dive does.
+- For a reviewer: 87 other books whose authors died after 1100 AH still cite *Kashf al-Zunun* (its author died in 1067), and need the same check.
+
 ## 31 December 2026: 19 saved answers rejected, Ibn al-Qayyim added to the scientists
 
 - Migration `0011_reject_outdated_answers.sql` rejects answers the checker had accepted before the broad questions were made clearer
