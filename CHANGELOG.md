@@ -1,5 +1,21 @@
 # Changelog
 
+## 31 December 2026: the answer checker works from everywhere, and has backups
+
+- **Refused by location:** some players in the UAE reach Cloudflare in Hong Kong, where Google does not offer Gemini, so all their checks
+  failed ("User location is not supported", 25 and 31 December). Calls to Gemini now go through a small Durable Object that always
+  runs in the EU (`worker/relay.ts`, binding `CHECKER_RELAY`), wherever the player is.
+- **Google busy or slow:** a Gemini model that is busy, or has not answered in 6.5 seconds, is followed by the next: 3.5 Flash-Lite, 3.1 Flash-Lite, then
+  3.5 Flash (each has its own free daily limit). If none answers within 12 seconds, two free backups running Google's open model
+  Gemma 4 are asked (`worker/backup.ts`): Cloudflare Workers AI (binding `AI`, no key), then OpenRouter (secret `OPENROUTER_API_KEY`, free models only;
+  skipped until an owner adds the key, see DEPLOYMENT.md). Nothing here costs money: `BACKUP_DAILY_LIMIT` (100 checks a day) keeps Workers AI inside
+  its free allowance, and OpenRouter refuses calls past its own. If a backup is unsure, or all fail, the answer is saved and Gemini
+  is asked again within the hour, as before.
+- **Every country:** players in Afghanistan, China, Hong Kong, Iran, Russia and Syria, where Google does not offer Gemini, are answered by the backups.
+- A backup's verdicts count at once, but are **flagged on the review page** for a person to confirm, because its accuracy on this
+  game's questions has not been measured.
+- The privacy sheet names the backups, in all three languages. No database migration is needed.
+
 ## 1 January 2027: #69, #71, #72, #73, #74 and #75 joined, three entries left out
 
 - The six pull requests go live together; each has its own heading below. #76 follows on its own.

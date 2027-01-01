@@ -34,6 +34,8 @@ import { recordScore, scoresFor, validPoints } from "./scores";
 import { boardFor, cleanName, CODE_PATTERN, createGroup, findGroup, isMember, joinGroup, leaveGroup, normaliseCode, recordGroupScore } from "./groups";
 import { diveDate, diveNumberAt } from "../src/lib/dailyDeal";
 import { dayFigures, diveFigures, recordCount, recordDiveCount, retention, validCount, visitorTotals } from "./visitors";
+import type { AiBinding } from "./backup";
+import type { RelayBinding } from "./relayFetch";
 import { REVIEW_FROM_LEVEL, type Source, type Verdict, type Verifier } from "./verifier";
 
 export interface Env {
@@ -45,7 +47,7 @@ export interface Env {
   CHECKER_PROVIDER?: string;
   /** The Gemini model (default gemini-3.5-flash-lite). CHECKER_MODEL is the Claude model. */
   GEMINI_MODEL?: string;
-  /** Tried when GEMINI_MODEL is busy (default gemini-3.1-flash-lite; "" for none). */
+  /** Tried in turn when GEMINI_MODEL is busy or slow, comma-separated (default in worker/gemini.ts; "" for none). */
   GEMINI_FALLBACK_MODEL?: string;
   /** "true" lets Gemini use Google Search (needs the paid tier for Gemini 3 and newer). Claude always searches. */
   CHECKER_SEARCH?: string;
@@ -69,6 +71,18 @@ export interface Env {
   HASH_SALT?: string;
   /** Live multiplayer rooms (worker/room.ts), one Durable Object per room code. */
   ROOMS?: { idFromName(name: string): unknown; get(id: unknown): { fetch(request: Request): Promise<Response> } };
+  /** Sends Gemini calls from the EU (worker/relay.ts). */
+  CHECKER_RELAY?: RelayBinding;
+  /** Cloudflare Workers AI, the first backup checker (worker/backup.ts). */
+  AI?: AiBinding;
+  /** A free OpenRouter key (secret): the second backup, skipped without it. */
+  OPENROUTER_API_KEY?: string;
+  /** Its models, comma-separated (default in worker/backup.ts); only ":free" ones are used. */
+  OPENROUTER_MODELS?: string;
+  /** The Workers AI model (default @cf/google/gemma-4-26b-a4b-it). */
+  BACKUP_MODEL?: string;
+  /** Most Workers AI checks per UTC day (default 100, inside the free allowance; 0 turns that backup off). */
+  BACKUP_DAILY_LIMIT?: string;
   /** Most fresh answer checks live rooms may use per UTC day (default 200), within CHECKER_DAILY_LIMIT. */
   ROOM_CHECKS_DAILY?: string;
 }
@@ -360,7 +374,7 @@ function replyFor(row: ArchiveRow, cached: boolean, question: Question): CheckRe
  * Reserves one checker call for the day, if the daily limit allows it. The check and the count
  * are one statement, so requests arriving together can never take the day past its limit.
  */
-async function reserveCheck(db: SqlDatabase, day: string, limit: number): Promise<boolean> {
+export async function reserveCheck(db: SqlDatabase, day: string, limit: number): Promise<boolean> {
   if (limit < 1) return false;
   const result = await db
     .prepare(
@@ -762,9 +776,11 @@ async function checkAnswer(request: Request, env: Env, deps: Deps, internal = fa
   // The owners' decision (18 December 2026): an accepted answer is final and is not flagged for
   // review. What would have made it worth a second look is kept in flag_reason, as a log.
   const note = status === "ai_accepted" ? reviewFlag(verdict) : null;
+  // The backup checker's verdicts stand too, but are flagged: its judgement is less proven.
+  const why = note ?? checkerNote(verdict);
   await db
-    .prepare("UPDATE archive_answers SET flagged = 0, flag_reason = ? WHERE id = ?")
-    .bind(note ?? checkerNote(verdict), id)
+    .prepare("UPDATE archive_answers SET flagged = ?, flag_reason = ? WHERE id = ?")
+    .bind(verdict.backup ? 1 : 0, verdict.backup ? `Judged by the backup checker. ${why ?? ""}`.trim() : why, id)
     .run();
   const row = await db.prepare("SELECT * FROM archive_answers WHERE id = ?").bind(id).first<ArchiveRow>();
   return json(replyFor(row!, false, question));
@@ -1065,7 +1081,7 @@ async function exportReviewed(env: Env, deps: Deps): Promise<Response> {
 async function stats(env: Env, deps: Deps): Promise<Response> {
   const [byStatus, usage, flagged, days, totals, dives, returns] = await Promise.all([
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers GROUP BY status").all<{ status: string; n: number }>(),
-    env.DB.prepare("SELECT * FROM checker_usage ORDER BY day DESC LIMIT 30").all(),
+    env.DB.prepare("SELECT * FROM checker_usage WHERE day NOT LIKE 'backup:%' ORDER BY day DESC LIMIT 30").all(),
     env.DB.prepare("SELECT status, COUNT(*) AS n FROM archive_answers WHERE flagged = 1 GROUP BY status").all<{ status: string; n: number }>(),
     dayFigures(env.DB),
     visitorTotals(env.DB),
@@ -1332,6 +1348,7 @@ export async function handleApi(request: Request, env: Env, deps: Deps): Promise
         checker: deps.verifier !== null,
         checkerService: deps.verifier?.service ?? null,
         checkerSearches: deps.verifier?.searches ?? null,
+        checkerBackup: deps.verifier?.backup ?? null,
         database,
         review: !!env.ADMIN_TOKEN,
       });

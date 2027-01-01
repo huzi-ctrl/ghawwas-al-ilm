@@ -199,7 +199,7 @@ describe("an answer accepted under a listed name", () => {
 
 describe("health", () => {
   it("says whether the checker and the database are there", async () => {
-    expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, checkerService: null, checkerSearches: null, database: true, review: true });
+    expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, checkerService: null, checkerSearches: null, checkerBackup: null, database: true, review: true });
     expect((await call("GET", "/api/health", undefined, { deps: deps(fakeVerifier(verdict({})))})).body.checker).toBe(true);
   });
 });
@@ -348,6 +348,14 @@ describe("checking an answer", () => {
     const r = await check("sahabah-women", "Umm Waraqah bint Nawfal", { deps: deps(v) });
     expect(r.body).toEqual({ status: "pending", reason: "The answer checker could not be reached: saved for a reviewer instead." });
     expect(db.raw.prepare("SELECT calls FROM checker_usage").get()).toEqual({ calls: 1 });
+  });
+
+  it("flags what the backup checker decided, right or wrong, but not the main checker's verdicts", async () => {
+    const v = fakeVerifier(verdict({ canonical: "Qqone Testname", backup: true }), verdict({ verdict: "incorrect", reason: "No.", backup: true }), verdict({ canonical: "Vvtwo Othername" }));
+    for (const name of ["Qqone Testname", "Zzyx Qqq", "Vvtwo Othername"]) await check("sahabah-women", name, { deps: deps(v) });
+    const rows = db.raw.prepare("SELECT status, flagged, flag_reason FROM archive_answers ORDER BY id").all() as any[];
+    expect(rows.map((r) => [r.status, r.flagged])).toEqual([["ai_accepted", 1], ["ai_rejected", 1], ["ai_accepted", 0]]);
+    expect(rows[0].flag_reason).toMatch(/^Judged by the backup checker/);
   });
 
   it("limits checks per player and per day", async () => {
