@@ -7,6 +7,13 @@
   Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
   Pakistan).
 
+## 1 January 2027: the disliked prayer question says what it accepts
+
+**Merge on 2 January (UK time) or later:** `fiqh-prayer-disliked` is in the dive of 1 January.
+
+- It asked only for a "place, time or situation", but its list also has things done in the prayer, like reciting Qur'an in bowing. It now also asks
+  for "something disliked or forbidden during prayer", in English, Arabic and Urdu (an owner's call). No answer, level or dive changed.
+
 ## 31 December 2026: 19 new questions, and 34 more answers for four short ones
 
 **Merge after #69 and #71, by 7 January.** No dive before 8 January changes. If it waits longer, run `npm run schedule` again.
