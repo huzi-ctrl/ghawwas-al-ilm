@@ -5068,3 +5068,81 @@ level: 6
 Overturned towns | المؤتفكات | Mu'tafikat; Mutafikat; Cities of Lut; People of Lut |  | Qur'an 9:70
 A refuge, caves or a place to crawl into | ملجأ أو مغارات أو مدخلا | Maghara; Caves to hide in; Muddakhal; Refuge | What the hypocrites would run to | Qur'an 9:57
 Neither thirst, nor tiredness, nor hunger | لا ظمأ ولا نصب ولا مخمصة | Thirst; Hunger; Tiredness; Makhmasah | Each is written as a good deed for those who go out for Allah | Qur'an 9:120
+
+=== quran-anam
+prompt: Name a person, creature, thing or rule found in Surat al-An'am (6), the Cattle
+ar: اذكر شخصًا أو مخلوقًا أو شيئًا أو حكمًا ورد في سورة الأنعام
+difficulty: medium
+source: The Qur'an, Surat al-An'am; the verse is given with each answer.
+stopwords: the, a, of, and, from, to, not
+answers:
+level: 1
+Ibrahim | إبراهيم | Abraham; Ebrahim | He looked at a star, the moon and the sun, and turned to their Maker | Al-An'am 6:74–79
+Cattle | الأنعام | livestock; an'am; grazing animals | | Al-An'am 6:138–139
+Moon | القمر | qamar; the moon | | Al-An'am 6:77
+Sun | الشمس | shams; the sun | | Al-An'am 6:78
+Musa | موسى | Moses | | Al-An'am 6:84, 91, 154
+Cows | البقر | cow; baqar; ox | Among the eight paired animals | Al-An'am 6:144
+Sheep | الضأن | da'n; ewe; ram; ghanam | Among the eight paired animals | Al-An'am 6:143
+level: 2
+Star | كوكب | kawkab; planet; the star | The first thing Ibrahim looked at in the night | Al-An'am 6:76
+Camels | الإبل | camel; ibil | Among the eight paired animals | Al-An'am 6:144
+Goats | المعز | goat; ma'z | Among the eight paired animals | Al-An'am 6:143
+Flesh of swine | لحم خنزير | pork; pig; swine; khinzir; pig meat | Forbidden to eat | Al-An'am 6:145
+Dead animal | ميتة | carrion; maytah; dead meat; an animal found dead | Forbidden to eat | Al-An'am 6:145
+Jinn | الجن | djinn; devils of jinn | | Al-An'am 6:100, 128, 130
+Angels | الملائكة | angel; mala'ikah | | Al-An'am 6:8, 93, 111
+Isa | عيسى | Jesus; 'Isa | | Al-An'am 6:85
+Nuh | نوح | Noah; Nooh | | Al-An'am 6:84
+Dawud | داود | David; Dawood | | Al-An'am 6:84
+Sulayman | سليمان | Solomon; Sulaiman | | Al-An'am 6:84
+Yusuf | يوسف | Joseph; Yousuf | | Al-An'am 6:84
+Good treatment of parents | الإحسان إلى الوالدين | kindness to parents; be good to parents; parents; honour your parents | | Al-An'am 6:151
+Do not kill your children | لا تقتلوا أولادكم | killing children; not killing children; infanticide; not killing children for fear of poverty | | Al-An'am 6:151
+level: 3
+Ishaq | إسحاق | Isaac; Is'haq | | Al-An'am 6:84
+Ya'qub | يعقوب | Jacob; Yaqoob; Yaqub | | Al-An'am 6:84
+Isma'il | إسماعيل | Ishmael; Ismail | | Al-An'am 6:86
+Harun | هارون | Aaron; Haroon | | Al-An'am 6:84
+Ayyub | أيوب | Job; Ayub; Ayoub | | Al-An'am 6:84
+Yunus | يونس | Jonah; Younus; Yunoos | | Al-An'am 6:86
+Lut | لوط | Lot; Loot | | Al-An'am 6:86
+Zakariyya | زكريا | Zechariah; Zakariya; Zacharias | | Al-An'am 6:85
+Yahya | يحيى | John the Baptist; John; Yahia | | Al-An'am 6:85
+Olives | الزيتون | olive; zaytun | | Al-An'am 6:99, 141
+Pomegranates | الرمان | pomegranate; rumman | | Al-An'am 6:99, 141
+Date palms | النخل | palm trees; palm; nakhl; dates; palm tree | | Al-An'am 6:99, 141
+Grapevines | أعناب | grapes; grape; vines; a'nab | | Al-An'am 6:99
+Birds | طائر | bird; ta'ir; bird flying with two wings | Communities like you | Al-An'am 6:38
+Jews | الذين هادوا | the Jews; alladhina hadu | | Al-An'am 6:146
+Orphan's property | مال اليتيم | orphans; property of the orphan; orphan; orphans' wealth | | Al-An'am 6:152
+Full measure and weight | الكيل والميزان | giving full measure; fair scales; scales; measure and weigh fairly; weights and measures | | Al-An'am 6:152
+The straight path | صراطي مستقيما | sirat mustaqim; straight path; my straight path | "This is My path, straight, so follow it" | Al-An'am 6:153
+level: 4
+Azar | آزر | Aazar; Ibrahim's father; Abraham's father | | Al-An'am 6:74
+Keys of the unseen | مفاتح الغيب | the keys of the unseen; mafatih al-ghayb; keys of the ghayb; unseen | None knows them but Allah | Al-An'am 6:59
+A leaf that falls | ورقة | leaf; falling leaf; waraqah; not a leaf falls | Not one falls without Allah knowing it | Al-An'am 6:59
+Flowing blood | دم مسفوح | blood; poured out blood; spilled blood; dam masfuh | Forbidden to eat | Al-An'am 6:145
+Mother of Cities | أم القرى | Umm al-Qura; Makkah; Mecca | A name for Makkah | Al-An'am 6:92
+Ilyas | إلياس | Elias; Elijah | | Al-An'am 6:85
+Al-Yasa' | اليسع | Elisha; Alyasa; Yasa | | Al-An'am 6:86
+Ten times the like | عشر أمثالها | ten for one; tenfold reward; good deed times ten; ten; tenfold | The reward for a good deed | Al-An'am 6:160
+Zakah on the harvest | حقه يوم حصاده | due of the harvest; harvest; ushr; harvest day; give its due on the day of harvest | "Give its due on the day of its harvest" | Al-An'am 6:141
+Do not insult their idols | لا تسبوا الذين يدعون من دون الله | not insulting others' gods; insulting idols; do not insult those they invoke; cursing idols | Lest they insult Allah without knowledge | Al-An'am 6:108
+No soul bears another's burden | لا تزر وازرة وزر أخرى | bearing another's burden; no one carries another's sin; burden of another; la taziru waziratun wizra ukhra | | Al-An'am 6:164
+Saying Allah's name over meat | ذكر اسم الله على الذبيحة | bismillah over meat; tasmiyah; eat what Allah's name was mentioned over; halal meat; Allah's name on slaughter | | Al-An'am 6:118, 121
+The Home of Peace | دار السلام | Dar al-Salam; abode of peace; Darussalam | Paradise, with their Lord | Al-An'am 6:127
+Horn | الصور | the Trumpet; al-Sur; trumpet; blowing of the horn | | Al-An'am 6:73
+level: 5
+Seed and date stone | الحب والنوى | grain and date seeds; date stone; seed; the splitter of seed; faliq al-habb | Allah splits them open | Al-An'am 6:95
+Daybreak | الإصباح | dawn; faliq al-isbah; break of dawn; morning | Allah is the One who splits the dawn | Al-An'am 6:96
+Clay | طين | tin; created from clay; mud | What man was created from | Al-An'am 6:2
+Claws | كل ذي ظفر | animals with claws; animals with undivided hooves; claw; zufur; uncloven hoof | Animals with them were forbidden to the Jews | Al-An'am 6:146
+Fat | الشحوم | fat of cows and sheep; suet; shuhum | Forbidden to the Jews, except some | Al-An'am 6:146
+My prayer, my sacrifice, my life and my death | صلاتي ونسكي ومحياي ومماتي | inna salati wa nusuki; salati wa nusuki wa mahyaya wa mamati; my prayer and my sacrifice; sacrifice; nusuk | They are all for Allah | Al-An'am 6:162
+Scalding water | حميم | boiling water; hamim; drink of boiling water | | Al-An'am 6:70
+Tunnel or stairway | نفق أو سلم | tunnel in the earth; tunnel; ladder to the sky; ladder; stairway | Ways to seek a sign, in the earth or the sky | Al-An'am 6:35
+level: 6
+Parchment | قرطاس | paper; qirtas; a book on paper; page; papers; written scripture on a page | If a book had come down written on it, they would have called it magic | Al-An'am 6:7
+Breast made tight | ضيق الصدر كأنما يصعد في السماء | climbing into the sky; chest made narrow; tight chest; as if climbing into the sky | As if climbing into the sky | Al-An'am 6:125
+Heart coverings | أكنة على القلوب | akinnah; coverings over their hearts; veils on hearts | | Al-An'am 6:25
