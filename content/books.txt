@@ -6341,3 +6341,73 @@ Al-Mukhadramin | المخضرمين | Mukhadramun; Kitab al-Mukhadramin | Muslim
 Al-Ighrab | الإغراب | Ighrab | Al-Nasa'i, on hadith Shu'bah and Sufyan do not share | shamela.ws/author/49
 Qadaya al-Sahabah wa al-Tabi'in | قضايا الصحابة والتابعين | Qadaya as-Sahabah; Cases of the Companions and Successors | Al-Bukhari's first book, written at eighteen | en.wikipedia.org/wiki/Muhammad_al-Bukhari
 Afrad al-Shamiyyin | أفراد الشاميين | Afradush Shamiyyin | Muslim, on the Syrians' unique narrations; lost | tarajm.com/people/16709 (al-A'lam)
+
+=== books-mushaf
+prompt: Name a part, mark or feature of the written Qur'an (the mushaf), or a person or famous copy from its history (like the juz')
+ar: اذكر جزءًا أو علامة أو سمة من سمات المصحف، أو شخصًا أو نسخة مشهورة من تاريخه (مثل الجزء)
+difficulty: easy
+source: The source is given with each answer.
+stopwords: the, a, of, in, for, to, and, is, quran, mushaf
+answers:
+level: 1
+Surah | السورة | surat; chapter; surahs; chapters; 114 surahs | The Qur'an has 114 | en.wikipedia.org, Surah
+Ayah | الآية | verse; ayat; verses; aya | A verse | en.wikipedia.org, Āyah
+Juz' | الجزء | juz; para; sipara; part; thirty parts; 30 juz; siparah | One of thirty equal parts | en.wikipedia.org, Juz'
+Bismillah | البسملة | basmalah; basmala; bismillah al-rahman al-rahim; Bismillahir Rahmanir Raheem | It opens every surah but al-Tawbah | en.wikipedia.org, Basmala
+'Uthman | عثمان بن عفان | Uthman ibn Affan; Uthmanic codex; mushaf of Uthman; Uthmani script; rasm Uthmani; Usman | He had copies made and sent out | Sahih al-Bukhari 4987
+Dots on letters | نقط الحروف | dots; nuqat; nuqtah; letter dots; i'jam; ijam | The early copies had few or none | en.wikipedia.org, Arabic diacritics
+Fathah, kasrah and dammah | الحركات | harakat; vowel marks; fatha; kasra; damma; tashkeel; tashkil; zabar zer pesh; zabar; i'rab; irab | The signs for short vowels | en.wikipedia.org, Arabic diacritics
+level: 2
+Sajdah mark | علامة السجدة | sajdah; sajda; prostration mark; sajdah tilawat; sajdah sign; places of prostration | Where the reader prostrates | en.wikipedia.org, Tilawa
+Hizb | الحزب | hizb; half a juz; sixty hizbs; 60 hizb | Half a juz'; there are sixty | en.wikipedia.org, Juz'
+Ruku' | الركوع | ruku; rukoo; ruku sign; ayn mark; section | A section marked with the letter 'ayn, used in South Asia above all | en.wikipedia.org, Ruku
+Waqf signs | علامات الوقف | stopping signs; stop signs; waqf; pause marks; meem lazim; signs of stopping; waqf marks | They show where to stop or go on | Check in: the key to signs at the back of the Madinah Mushaf
+Manzil | المنزل | manzils; seven manzils; seven parts; manazil | One of seven parts, to finish in a week | en.wikipedia.org, Manzil
+Shaddah | الشدة | shadda; tashdid; tashdeed; shad | The sign of a doubled letter | en.wikipedia.org, Shadda
+Sukun | السكون | sukoon; jazm; jazam | The sign of a letter without a vowel | en.wikipedia.org, Arabic diacritics
+Tanwin | التنوين | tanween; double zabar; nunation; do zabar | Doubled vowel signs, read with an n | en.wikipedia.org, Nunation
+Madd sign | علامة المد | maddah; madd; long vowel sign; madda; mad | The wavy line that says to draw the sound out | en.wikipedia.org, Arabic diacritics
+Verse numbers | أرقام الآيات | ayah numbers; verse number; numbering of the verses; end of ayah sign; ayah marker | | en.wikipedia.org, Āyah
+Surah headings | أسماء السور | surah names; surah title; heading; title of the surah; surah header; names of surahs | | en.wikipedia.org, Surah
+Zayd ibn Thabit | زيد بن ثابت | Zaid bin Thabit; Zayd; Zaid ibn Thabit | He led the collecting, and the copying for 'Uthman | Sahih al-Bukhari 4986 and 4987
+Abu Bakr | أبو بكر الصديق | Abu Bakr al-Siddiq; Abu Bakar; first collection | He ordered the first collection | Sahih al-Bukhari 4986
+Colours for tajwid | ألوان التجويد | tajweed colours; colour coded tajwid; tajweed Quran; coloured letters; tajwid rules in colour | In some modern printings | en.wikipedia.org, Tajwid
+level: 3
+Hafsah | حفصة بنت عمر | Hafsa; Hafsah bint Umar; mushaf of Hafsah; Hafsah's copy | She kept the first collected pages | Sahih al-Bukhari 4986
+Makki or Madani | مكية أو مدنية | Makkan or Madinan; place of revelation; Meccan; Madani; Makki; revealed in Makkah | Printed beside the surah's name | en.wikipedia.org, Meccan surah
+Rub' al-hizb | ربع الحزب | rub el hizb; quarter; quarter of hizb; eight pointed star; star symbol; rub; rubu | The star sign for a quarter of a hizb | en.wikipedia.org, Rub el Hizb
+Madinah Mushaf | مصحف المدينة النبوية | King Fahd Complex; Medina mushaf; Saudi mushaf; King Fahd Quran printing complex; Madina Quran | Printed by the King Fahd Complex in Madinah | en.wikipedia.org, King Fahd Complex for the Printing of the Holy Quran
+Uthman Taha | عثمان طه | Othman Taha; Usman Taha; calligrapher of the Madinah mushaf | The calligrapher of the Madinah Mushaf | en.wikipedia.org, Uthman Taha
+Hafs | رواية حفص عن عاصم | Hafs an Asim; riwayah of Hafs; riwayat Hafs; Hafs from Asim; qira'at of Asim | The reading printed in most copies today | en.wikipedia.org, Hafs
+Warsh | رواية ورش عن نافع | Warsh an Nafi; riwayah of Warsh; riwayat Warsh; warsh reading | The reading printed in much of North and West Africa | en.wikipedia.org, Warsh
+Kufic script | الخط الكوفي | Kufi; Kufic; kufi script; khatt Kufi | The angular script of early copies | en.wikipedia.org, Kufic
+Naskh script | خط النسخ | Naskh; Naskhi; naskh writing; khatt al-naskh | The clear, rounded script of most printed copies | en.wikipedia.org, Naskh (script)
+IndoPak script | الخط الهندي الباكستاني | Indo-Pak script; South Asian script; Indian script; 15 line Quran; Pakistani script | The style of copies in South Asia | Check in: the King Fahd Complex's copies printed for South Asian readers
+Gold decoration | التذهيب | illumination; gilding; gold leaf; decorated borders; borders; tadhhib; ornament | Illumination of pages and headings | Check in: Encyclopaedia of the Qur'an (Brill), Ornamentation and Illumination
+The Birmingham manuscript | مخطوطة برمنغهام | Birmingham Quran; Birmingham Quran manuscript; Birmingham leaves | Two leaves, among the oldest known | en.wikipedia.org, Birmingham Quran manuscript
+level: 4
+The Samarkand copy | مصحف سمرقند | Samarkand Kufic Quran; Tashkent Quran; Samarkand Quran; Tashkent mushaf | A very old copy kept in Tashkent | en.wikipedia.org, Samarkand Kufic Quran
+The Topkapi copy | مصحف طوب قابي | Topkapi manuscript; Topkapi Quran; Istanbul mushaf; Topkapi mushaf | An old copy in the palace museum of Istanbul | en.wikipedia.org, Topkapi manuscript
+The Sana'a manuscript | مخطوطة صنعاء | Sanaa palimpsest; Sanaa manuscript; Sana'a Quran; Yemen manuscript | Found in the Great Mosque of Sana'a in 1972 | en.wikipedia.org, Sanaa manuscript
+The Blue Qur'an | المصحف الأزرق | Blue Quran; blue and gold Quran; mushaf al-azraq | Gold writing on blue parchment | en.wikipedia.org, Blue Quran
+Abu al-Aswad al-Du'ali | أبو الأسود الدؤلي | Abu al-Aswad; Abul Aswad ad-Duali; Abul Aswad | Credited with the first vowel dots | en.wikipedia.org, Abu al-Aswad al-Du'ali
+Al-Hajjaj | الحجاج بن يوسف | Hajjaj ibn Yusuf; Hajjaj bin Yusuf; al-Hajjaj ibn Yusuf | Governor of Iraq, linked with adding marks to the script | en.wikipedia.org, Al-Hajjaj ibn Yusuf
+The Cairo edition | مصحف الملك فؤاد | 1924 edition; King Fuad Quran; 1924 Cairo edition; Cairo Quran; Azhar edition; Fuad mushaf | The Egyptian printing of 1924 | en.wikipedia.org, Cairo edition
+Dagger alif | الألف الخنجرية | small alif; superscript alif; khari zabar; khara zabar; alif khanjariyah; standing fatha | A small alif above the letter for a long a | en.wikipedia.org, Arabic diacritics
+Hamzat al-wasl | همزة الوصل | wasla; alif wasla; hamzatul wasl; alif wasl; waslah | An alif that is silent when joined to the word before | en.wikipedia.org, Wasla
+Disjointed letters | الحروف المقطعة | muqattaat; huruf muqattaat; alif lam mim; alif laam meem; opening letters; yasin letters | The letters that open 29 surahs | en.wikipedia.org, Muqatta'at
+Leather cover | غلاف المصحف الجلدي | binding; cover; book cover; leather binding; jild; bookbinding | | Check in: Encyclopaedia Iranica, Bookbinding
+Parchment | الرق | vellum; raqq; skin; animal skin; leather pages | The skin that early copies were written on | en.wikipedia.org, Birmingham Quran manuscript
+Palm stalks and bones | العسب واللخاف | palm branches; bones; palm leaves; stones; white stones; shoulder bones | What Zayd collected it from, with men's memories | Sahih al-Bukhari 4986
+level: 5
+Ubayy ibn Ka'b | أبي بن كعب | Ubayy; Ubay bin Kaab; Ubayy's codex; mushaf of Ubayy | A Companion who had his own copy | en.wikipedia.org, Ubayy ibn Ka'b
+Ibn Mas'ud | عبد الله بن مسعود | Abdullah ibn Masud; Ibn Masood; mushaf of Ibn Masud | A Companion who had his own copy | en.wikipedia.org, Abdullah ibn Masud
+Ibn al-Bawwab | ابن البواب | Ibn Bawwab; Ali ibn Hilal; Ibn al-Bawwab Quran | The calligrapher of a famous copy now in Dublin | en.wikipedia.org, Ibn al-Bawwab
+Saktah | السكتة | sakta; saktah sign; small seen; pause without breath | A short pause without taking a breath | Check in: the key to signs at the back of the Madinah Mushaf
+Hijazi script | الخط الحجازي | Hijazi; Hejazi script; Ma'il; Mail script | The slanting script of the oldest copies | en.wikipedia.org, Hijazi script
+level: 6
+The Kazan printing | طبعة قازان | Kazan Quran; Kazan edition; Saint Petersburg Quran; Catherine the Great Quran; Kazan mushaf | Among the first printed by Muslims, from Russia | Check in: Encyclopaedia of the Qur'an (Brill), Printing of the Qur'an
+Paganini's printing | طبعة البندقية | Venice Quran; Paganino Paganini; Paganini Quran; first printed Quran | The first printed Arabic copy, from Venice about 1537 | en.wikipedia.org, Paganino Paganini
+near:
+Hadith | The mushaf holds only the Qur'an. | hadeeth | | ليس في المصحف إلا القرآن.
+Tafsir | Commentary is not part of the mushaf, though some editions print it in the margin. | commentary; exegesis | | ليس التفسير جزءًا من المصحف، وإن طُبع في حاشية بعض الطبعات.

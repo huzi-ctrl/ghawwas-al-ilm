@@ -6807,3 +6807,140 @@ mangup | منكوب | rascal; idler; mankub | From منكوب: afflicted; it mea
 near:
 namaz | The word for prayer came from Persian, not Arabic. | prayer | | كلمة الصلاة هذه فارسية الأصل لا عربية.
 abdest | The word for wudu came from Persian: "water" and "hand". | wudu | | كلمة الوضوء هذه فارسية الأصل: «ماء» و«يد».
+
+=== arabic-adhan-tashahhud-words
+prompt: Say an Arabic word from the adhan, the tashahhud or the salawat of the prayer, and you will see its meaning (like akbar, greater)
+ar: اذكر كلمة من ألفاظ الأذان أو التشهد أو الصلاة الإبراهيمية، وسترى معناها (مثل «أكبر»)
+difficulty: easy
+source: The adhan: Sunan Abi Dawud 499 and 500. The tashahhud: Sahih al-Bukhari 831. The salawat: Sahih al-Bukhari 3370.
+stopwords: word, the
+answers:
+level: 1
+Allah | الله | Allahu; lillah; lillahi | Allah | Sunan Abi Dawud 499
+akbar | أكبر | Allahu akbar; akber; al-akbar | Greater, greatest | Sunan Abi Dawud 499
+salah | الصلاة | salat; as-salah; salaat; assalah; hayya ala al-salah; as-salat | Prayer | Sunan Abi Dawud 499
+falah | الفلاح | al-falah; falaah; alfalah; hayya ala al-falah | Success | Sunan Abi Dawud 499
+ashhadu | أشهد | ash-hadu; ashadu; ash'hadu; ashhad | I bear witness | Sunan Abi Dawud 499
+Muhammad | محمد | Muhammadan; Mohammad; Mohammed; Mohamed | The Prophet's ﷺ name, "the praised one" | Sunan Abi Dawud 499
+rasul | رسول | rasool; rasulullah; rasoolallah; rasulu; rasul Allah; rasoolullah | Messenger | Sunan Abi Dawud 499
+salam | السلام | as-salam; salaam; assalamu; as-salamu; assalam; as-salamu alaykum | Peace | Sahih al-Bukhari 831
+level: 2
+salawat | الصلوات | as-salawat; salawaat; was-salawatu; salawatu | Prayers | Sahih al-Bukhari 831
+hayya | حي | haya; hayy; hayya ala; hayyah | Come! | Sunan Abi Dawud 499
+ilah | إله | ilaha; ilaah; la ilaha | God, one who is worshipped | Sunan Abi Dawud 499
+khayr | خير | khayrun; khair; khairun; khairum; khayr min | Better | Sunan Abi Dawud 500
+nawm | النوم | naum; an-nawm; nawmi; noum; al-nawm | Sleep | Sunan Abi Dawud 500
+al-tahiyyat | التحيات | tahiyyat; attahiyat; at-tahiyyatu; attahiyyatu; tahiyat; tahiyyatu | Greetings | Sahih al-Bukhari 831
+nabi | النبي | nabiyy; an-nabi; ayyuha al-nabi; nabiyyu; nabee; al-nabi | Prophet | Sahih al-Bukhari 831
+rahmah | رحمة | rahmatullah; rahmatullahi; rahmat; rahma; rahmatu | Mercy | Sahih al-Bukhari 831
+barakat | بركات | barakatuh; barakatuhu; barakaat; barakah; baraka | Blessings | Sahih al-Bukhari 831
+'abd | عبد | abduhu; abdu; abduhoo; abdahu | Servant, slave | Sahih al-Bukhari 831
+Ibrahim | إبراهيم | Ibraheem; Abraham; Ibrahima | The prophet Ibrahim | Sahih al-Bukhari 3370
+Allahumma | اللهم | allahuma; Allahhumma; Allaahumma | O Allah | Sahih al-Bukhari 3370
+level: 3
+tayyibat | الطيبات | tayyibaat; at-tayyibat; tayyib; wat-tayyibat; taiyibat; tayibat | Good and pure things | Sahih al-Bukhari 831
+'ibad | عباد | ibaad; ibadillah; ibadillahi; ibadi | Servants | Sahih al-Bukhari 831
+salihin | الصالحين | saliheen; as-salihin; assaliheen; as-saliheen; saalihin; ibadillah al-salihin | The righteous | Sahih al-Bukhari 831
+'alayna | علينا | alaina; alayna; as-salamu alayna; aleyna | On us | Sahih al-Bukhari 831
+'alayka | عليك | alaika; alayk; as-salamu alayka; aleyka; alaik | On you | Sahih al-Bukhari 831
+salli | صل | salli ala; sally; Allahumma salli; sali | Send Your praise and mercy | Sahih al-Bukhari 3370
+barik | بارك | baarik; barik ala; Allahumma barik; bark | Bless | Sahih al-Bukhari 3370
+al | آل | aal; aali; aali Muhammad; ali Muhammad; aal Muhammad | Family, people | Sahih al-Bukhari 3370
+hamid | حميد | hameed; hameedun; hamidun; innaka hamid | Worthy of all praise | Sahih al-Bukhari 3370
+majid | مجيد | majeed; majeedun; majidun; hamidun majid | Glorious | Sahih al-Bukhari 3370
+illa | إلا | illallah; ila Allah; illa Allah | Except | Sunan Abi Dawud 499
+level: 4
+min | من | mina; min al-nawm; minan | Than, from | Sunan Abi Dawud 500
+qad | قد | qad qamat; qad qaamat; kad | Already, indeed | Sunan Abi Dawud 499
+qamat | قامت | qaamat; qamatis salah; qaamatis salah; qamati | Has been established, has begun | Sunan Abi Dawud 499
+kama | كما | kamaa; kama sallayta; kama barakta | As, just as | Sahih al-Bukhari 3370
+sallayta | صليت | sallaita; salayta; sallayt; sallaytah | You sent praise and mercy | Sahih al-Bukhari 3370
+barakta | باركت | baarakta; barakt; baarakt | You blessed | Sahih al-Bukhari 3370
+anna | أن | anna Muhammadan; annah; annaa | That | Sunan Abi Dawud 499
+ayyuha | أيها | ayuha; ayyuhan; ayyuhaa; ya ayyuha | O (when calling someone) | Sahih al-Bukhari 831
+'ala | على | alaa; alal | On, to | Sunan Abi Dawud 499
+level: 5
+innaka | إنك | innak; inaka; innaka Hamidun Majid | Truly You | Sahih al-Bukhari 3370
+la | لا | laa; la ilaha illa | No, there is not | Sunan Abi Dawud 499
+level: 6
+wa 'ala | وعلى | wa ala; wa ala ali; waala | And on | Sahih al-Bukhari 3370
+near:
+subhana | It is said when bowing, prostrating and opening the prayer, not in these. | subhan; subhanaka; subhan Allah | | تقال في الركوع والسجود والاستفتاح، لا في هذه الألفاظ.
+rabb | It is in al-Fatihah and the words of bowing, not in these. | rabbana; rabbi; lord | | هي في الفاتحة وأذكار الركوع، لا في هذه الألفاظ.
+
+=== arabic-nationalities
+prompt: Say a nationality or people in Arabic (like Misri, an Egyptian)
+ar: اذكر جنسية أو نسبة إلى بلد بالعربية (مثل «مصري»)
+difficulty: easy
+source: en.wiktionary.org, the Arabic entry for each word
+stopwords: a, an, the, al
+answers:
+level: 1
+Arabi | عربي | Arab; Araby; al-Arabi; Arabiyy; Arabiyyah | An Arab
+Misri | مصري | Masri; Misriyy; Masry; Misriyyah | Egyptian
+Pakistani | باكستاني | Bakistani; Bakistaani; Pakistaani | Pakistani
+Hindi | هندي | Hindee; Hindiyy; Hendi; al-Hindi | Indian
+Turki | تركي | Turkee; Turkiyy; Torki | Turkish
+Su'udi | سعودي | Saudi; Saoodi; Sa'udi; Saudiyy; Soudi | Saudi
+Amriki | أمريكي | Amreeki; Amrikiyy; Amriky; Amrikani; Ameriki | American
+Maghribi | مغربي | Maghrebi; Moghrabi; Maghribiyy; al-Maghribi | Moroccan
+level: 2
+Suri | سوري | Soori; Souri; Suriyy | Syrian
+'Iraqi | عراقي | Iraqi; Iraqee; Iraqiyy; Iraki | Iraqi
+Filastini | فلسطيني | Falastini; Filistini; Falasteeni; Filasteeni | Palestinian
+Lubnani | لبناني | Lubnaani; Lebnani; Libnani | Lebanese
+Urduni | أردني | Urdunni; Ordoni; Urdoni | Jordanian
+Yamani | يمني | Yemeni; Yamaniyy; Yamany; Yemany | Yemeni
+Sudani | سوداني | Soodani; Soudani; Sudaani | Sudanese
+Irani | إيراني | Eerani; Iraniyy; Iraani | Iranian
+Afghani | أفغاني | Afghan; Afgani; Afghaani | Afghan
+Britani | بريطاني | Biritani; Baritani; Britaani; Breetani | British
+Jaza'iri | جزائري | Jazairi; Jazaery; Jaza'iriyy; Jazayri | Algerian
+Tunisi | تونسي | Tunsi; Toonisi; Tounsi | Tunisian
+Libi | ليبي | Leebi; Libiyy; Lybi | Libyan
+Kuwayti | كويتي | Kuwaiti; Kuwaytiyy; Koweiti | Kuwaiti
+Qatari | قطري | Katari; Qatariyy; Gatari | Qatari
+level: 3
+Farsi | فارسي | Faarisi; Farisi; Parsi | Persian
+Banghladishi | بنغلاديشي | Bangladeshi; Banghaladeshi; Bangladishi | Bangladeshi | Check in: the Arabic Wikipedia page on this people or country
+'Umani | عماني | Omani; Umaani; Umaniyy | Omani
+Bahrayni | بحريني | Bahraini; Bahreini; Bahrani | Bahraini
+Imarati | إماراتي | Emirati; Emarati; Imaraati | Emirati
+Sumali | صومالي | Somali; Soomali; Somaali | Somali
+Faransi | فرنسي | Firansi; Faransawi; Fransi | French
+Almani | ألماني | Alamani; Almaani; Olmani | German
+Sini | صيني | Seeni; Siniyy; Ceeni | Chinese
+Rusi | روسي | Roosi; Roussi; Rusiyy | Russian
+Isbani | إسباني | Ispani; Isbaani; Espani | Spanish
+Andalusi | أندلسي | Andalousi; Andaloosi | Of al-Andalus, Muslim Spain
+Kurdi | كردي | Kurd; Kordi; Koordi | Kurdish
+Indunisi | إندونيسي | Andunisi; Indonisi; Indoneesi | Indonesian
+Malizi | ماليزي | Maleezi; Malayzi; Maalizi | Malaysian
+Habashi | حبشي | Habshi; Habashiyy; al-Habashi; Habeshi | Abyssinian, like Bilal
+Rumi | رومي | Roumi; Roomi; al-Rumi | Roman or Byzantine, like Suhayb
+level: 4
+Itali | إيطالي | Eetali; Itaaly; Italiyy | Italian
+Yabani | ياباني | Yabaani; Yabaniyy | Japanese
+Uzbaki | أوزبكي | Uzbeki; Uzbek; Ozbaki; Uzbakistani | Uzbek
+Ithyubi | إثيوبي | Ithiopi; Ethiopi; Ithyoobi | Ethiopian | Check in: the Arabic Wikipedia page on this people or country
+Nayjiri | نيجيري | Naijiri; Nijiri; Nigeri | Nigerian | Check in: the Arabic Wikipedia page on this people or country
+Yunani | يوناني | Yoonani; Unani; Younani | Greek
+Amazighi | أمازيغي | Amazigh; Tamazight | Amazigh, Berber
+Shishani | شيشاني | Sheeshani; Shishaani | Chechen | Check in: the Arabic Wikipedia page on this people or country
+Albani | ألباني | al-Albani; Albaani | Albanian, like the scholar al-Albani
+Urubbi | أوروبي | Urobbi; Orobi; Uroobi; Awrubbi | European
+Ifriqi | إفريقي | Afriqi; Ifreeqi; Ifriki | African
+level: 5
+Kanadi | كندي | Canadi; Kandi; Kanadiyy | Canadian
+Usturali | أسترالي | Ostorali; Ustrali; Australi | Australian
+Bushnaqi | بوشناقي | Bosniak; Busni; Bosni; Bushnaq | Bosniak | Check in: the Arabic Wikipedia page on this people or country
+Armani | أرمني | Armeni; Armanni | Armenian
+Muritani | موريتاني | Moritani; Mooritani | Mauritanian | Check in: the Arabic Wikipedia page on this people or country
+Hulandi | هولندي | Holandi; Hollandi; Hoolandi | Dutch
+Sinighali | سنغالي | Sinigali; Senegali | Senegalese | Check in: the Arabic Wikipedia page on this people or country
+level: 6
+Sharkasi | شركسي | Cherkess; Sharkassi; Jarkasi | Circassian
+Tatari | تتري | Tatar; Tartar; Tatri; Tattari | Tatar
+Maliti | مالطي | Malti; Maalti | Maltese
+near:
+Muslim | It is a religion, not a nationality. | Muslima | | دين لا جنسية.

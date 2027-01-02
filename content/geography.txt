@@ -5876,3 +5876,103 @@ Benalmádena | ابن المعدن | Benalmadena; Ibn al-Ma'din; Bina al-Ma'din 
 near:
 Granada | Its name is older than Arabic rule; its origin is disputed. | Gharnata | | اسمها أقدم من الحكم العربي، وأصله مختلف فيه.
 Barcelona | The name comes from the Iberian and Latin Barcino. | Barshaluna | | الاسم من بارسينو الإيبيرية واللاتينية.
+
+=== geography-big-cities
+prompt: Name a city with over a million people in a Muslim-majority country
+ar: اذكر مدينة يزيد سكانها على مليون نسمة في بلد ذي أغلبية مسلمة
+difficulty: easy
+source: Each city's page on en.wikipedia.org
+stopwords: the, city, of
+answers:
+level: 1
+Karachi | كراتشي | Karachee; Krachi | Pakistan | en.wikipedia.org, Karachi
+Lahore | لاهور | Lahor | Pakistan | en.wikipedia.org, Lahore
+Istanbul | إسطنبول | Constantinople; Stambul; Istambul | Turkey | en.wikipedia.org, Istanbul
+Cairo | القاهرة | al-Qahirah; Qahira | Egypt | en.wikipedia.org, Cairo
+Dhaka | دكا | Dacca; Daka | Bangladesh | en.wikipedia.org, Dhaka
+Jakarta | جاكرتا | Djakarta | Indonesia | en.wikipedia.org, Jakarta
+Dubai | دبي | Dubay; Dubayy | United Arab Emirates | en.wikipedia.org, Dubai
+Baghdad | بغداد | Bagdad | Iraq | en.wikipedia.org, Baghdad
+level: 2
+Makkah | مكة المكرمة | Mecca; Makka | Saudi Arabia | en.wikipedia.org, Mecca
+Madinah | المدينة المنورة | Medina; Madina | Saudi Arabia | en.wikipedia.org, Medina
+Riyadh | الرياض | Riyad; Reyadh | Saudi Arabia | en.wikipedia.org, Riyadh
+Jeddah | جدة | Jedda; Jidda; Jiddah | Saudi Arabia | en.wikipedia.org, Jeddah
+Tehran | طهران | Teheran; Tahran | Iran | en.wikipedia.org, Tehran
+Damascus | دمشق | Dimashq; Sham city | Syria | en.wikipedia.org, Damascus
+Kuala Lumpur | كوالالمبور | KL; Kualalumpur | Malaysia | en.wikipedia.org, Kuala Lumpur
+Ankara | أنقرة | Angora | Turkey | en.wikipedia.org, Ankara
+Islamabad | إسلام آباد | Islam abad | Pakistan | en.wikipedia.org, Islamabad
+Kabul | كابول | Kabool | Afghanistan | en.wikipedia.org, Kabul
+Abu Dhabi | أبوظبي | Abu Zabi; Abu Dabi | United Arab Emirates | en.wikipedia.org, Abu Dhabi
+Casablanca | الدار البيضاء | Dar al-Bayda; Casa | Morocco | en.wikipedia.org, Casablanca
+Alexandria | الإسكندرية | al-Iskandariyya; Iskandariyah | Egypt | en.wikipedia.org, Alexandria
+Doha | الدوحة | ad-Dawhah; Dawha | Qatar | en.wikipedia.org, Doha
+Amman | عمّان | Aman | Jordan | en.wikipedia.org, Amman
+level: 3
+Peshawar | بيشاور | Pishawar; Peshwar | Pakistan | en.wikipedia.org, Peshawar
+Faisalabad | فيصل آباد | Lyallpur; Faislabad | Pakistan | en.wikipedia.org, Faisalabad
+Rawalpindi | راولبندي | Pindi; Rawal Pindi | Pakistan | en.wikipedia.org, Rawalpindi
+Multan | ملتان | Moltan | Pakistan | en.wikipedia.org, Multan
+Chittagong | شيتاغونغ | Chattogram; Chatgaon | Bangladesh | en.wikipedia.org, Chittagong
+Izmir | إزمير | Smyrna; İzmir | Turkey | en.wikipedia.org, Izmir
+Aleppo | حلب | Halab; Haleb | Syria | en.wikipedia.org, Aleppo
+Basra | البصرة | Basrah; al-Basrah | Iraq | en.wikipedia.org, Basra
+Mosul | الموصل | al-Mawsil; Mousul | Iraq | en.wikipedia.org, Mosul
+Khartoum | الخرطوم | al-Khartum; Khartum | Sudan | en.wikipedia.org, Khartoum
+Mogadishu | مقديشو | Muqdisho; Maqdishu | Somalia | en.wikipedia.org, Mogadishu
+Algiers | الجزائر العاصمة | al-Jaza'ir; Alger | Algeria | en.wikipedia.org, Algiers
+Tripoli | طرابلس الغرب | Tarabulus; Trablus | Libya | en.wikipedia.org, Tripoli, Libya
+Isfahan | أصفهان | Esfahan; Ispahan | Iran | en.wikipedia.org, Isfahan
+Mashhad | مشهد | Mashad; Meshed | Iran | en.wikipedia.org, Mashhad
+Shiraz | شيراز | Sheeraz | Iran | en.wikipedia.org, Shiraz
+Giza | الجيزة | al-Jizah; Gizah | Egypt | en.wikipedia.org, Giza
+Sanaa | صنعاء | San'a; Sana'a | Yemen | en.wikipedia.org, Sanaa
+Sharjah | الشارقة | al-Shariqah; Sharja | United Arab Emirates | en.wikipedia.org, Sharjah
+Dammam | الدمام | ad-Dammam; Damam | Saudi Arabia | en.wikipedia.org, Dammam
+Marrakesh | مراكش | Marrakech; Marakesh | Morocco | en.wikipedia.org, Marrakesh
+Fez | فاس | Fes; Fas | Morocco | en.wikipedia.org, Fez, Morocco
+Bursa | بورصة | Brusa | Turkey | en.wikipedia.org, Bursa
+Baku | باكو | Bakou; Baki | Azerbaijan | en.wikipedia.org, Baku
+Tashkent | طشقند | Toshkent | Uzbekistan | en.wikipedia.org, Tashkent
+level: 4
+Quetta | كويتا | Kwetta | Pakistan | en.wikipedia.org, Quetta
+Gujranwala | غوجرانوالا | Gujranwalla | Pakistan | en.wikipedia.org, Gujranwala
+Hyderabad, Pakistan | حيدر آباد السند | Hyderabad; Haiderabad; Hyderabad Sindh | Pakistan | en.wikipedia.org, Hyderabad, Pakistan
+Tabriz | تبريز | Tabreez | Iran | en.wikipedia.org, Tabriz
+Qom | قم | Qum; Ghom | Iran | en.wikipedia.org, Qom
+Konya | قونية | Konia; Iconium | Turkey | en.wikipedia.org, Konya
+Antalya | أنطاليا | Adalia; Antalia | Turkey | en.wikipedia.org, Antalya
+Erbil | أربيل | Arbil; Irbil; Hawler | Iraq | en.wikipedia.org, Erbil
+Surabaya | سورابايا | Soerabaja; Surabaia | Indonesia | en.wikipedia.org, Surabaya
+Bandung | باندونغ | Bandoeng | Indonesia | en.wikipedia.org, Bandung
+Dakar | داكار | Dakkar | Senegal | en.wikipedia.org, Dakar
+Almaty | ألماتي | Alma Ata; Alma-Ata | Kazakhstan | en.wikipedia.org, Almaty
+Astana | أستانا | Nur-Sultan; Nursultan; Aqmola | Kazakhstan | en.wikipedia.org, Astana
+Bishkek | بيشكيك | Frunze; Pishpek | Kyrgyzstan | en.wikipedia.org, Bishkek
+Dushanbe | دوشنبه | Dushambe; Stalinabad | Tajikistan | en.wikipedia.org, Dushanbe
+Ashgabat | عشق آباد | Ashkhabad; Ashqabad | Turkmenistan | en.wikipedia.org, Ashgabat
+Tangier | طنجة | Tanja; Tangiers | Morocco | en.wikipedia.org, Tangier
+Omdurman | أم درمان | Umm Durman | Sudan | en.wikipedia.org, Omdurman
+level: 5
+Adana | أضنة | Adanah | Turkey | en.wikipedia.org, Adana
+Gaziantep | غازي عنتاب | Antep; Aintab | Turkey | en.wikipedia.org, Gaziantep
+Medan | ميدان | Maidan Indonesia | Indonesia | en.wikipedia.org, Medan
+Semarang | سمارانغ | Samarang | Indonesia | en.wikipedia.org, Semarang
+Makassar | ماكاسار | Ujung Pandang; Macassar | Indonesia | en.wikipedia.org, Makassar
+Palembang | باليمبانغ | Palimbang | Indonesia | en.wikipedia.org, Palembang
+Karaj | كرج | Karadj | Iran | en.wikipedia.org, Karaj
+Bamako | باماكو | Bamaco | Mali | en.wikipedia.org, Bamako
+Conakry | كوناكري | Konakry | Guinea | en.wikipedia.org, Conakry
+N'Djamena | نجامينا | Njamena; Ndjamena; Fort Lamy | Chad | en.wikipedia.org, N'Djamena
+Niamey | نيامي | Niamy | Niger | en.wikipedia.org, Niamey
+Nouakchott | نواكشوط | Nawakshut; Nuakchott | Mauritania | en.wikipedia.org, Nouakchott
+Ouagadougou | واغادوغو | Wagadugu; Ouaga | Burkina Faso | en.wikipedia.org, Ouagadougou
+level: 6
+Shymkent | شيمكنت | Chimkent | Kazakhstan | en.wikipedia.org, Shymkent
+Bekasi | بيكاسي | Bekassi | Indonesia | en.wikipedia.org, Bekasi
+Freetown | فريتاون | Free town | Sierra Leone | en.wikipedia.org, Freetown
+Tangerang | تانغيرانغ | Tanggerang | Indonesia | en.wikipedia.org, Tangerang
+near:
+Kano | It has millions of people, but Nigeria is not counted here: about half its people are Muslims. | Lagos; Kaduna; Ibadan | | سكانها بالملايين، لكن نيجيريا لا تُعدّ هنا: نحو نصف أهلها مسلمون.
+Delhi | India has a very large Muslim community, but most of its people are not Muslims. | New Delhi; Mumbai; Hyderabad Deccan | | في الهند جالية مسلمة كبيرة جدًّا، لكن أكثر أهلها غير مسلمين.
