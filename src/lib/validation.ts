@@ -41,6 +41,17 @@ export function answerNamed(question: Question, name: string): Answer | null {
   return found.status === "accepted" && (found.method === "exact" || found.method === "spelling") ? found.answer : null;
 }
 
+/**
+ * The question's own answer that the answer checker's name for an answer is, by its English name or
+ * else its Arabic one ("Reciting Qur'an in ruku'" is "Reciting in bowing": both القراءة في الركوع).
+ * Books go by the English name alone: different books share a bare Arabic title.
+ */
+export function listedAs(question: Question, name: string | null, nameAr: string | null): Answer | null {
+  const byName = name ? answerNamed(question, name) : null;
+  if (byName || !nameAr || question.id.startsWith("books-")) return byName;
+  return answerNamed(question, nameAr);
+}
+
 /** Whether two names are the same word or words, whatever their marks, article or Arabic or Urdu letters: "صهيل", "صہیل". */
 export function sameWords(a: string, b: string): boolean {
   return canonicalKey(tokenize(a)) === canonicalKey(tokenize(b));

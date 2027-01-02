@@ -207,6 +207,34 @@ describe("an answer accepted under a listed name", () => {
   });
 });
 
+describe("an answer accepted under a listed Arabic name", () => {
+  const ruku = { canonical: "Reciting Qur'an in ruku'", canonicalAr: "القراءة في الركُوع", familiarity: 3 as const };
+  const ask = (v: Verifier | null = null) => check("fiqh-prayer-disliked", "Reciting In Ruku", { deps: deps(v) });
+
+  it("scores the listed answer when only the Arabic is the same", async () => {
+    expect((await ask(fakeVerifier(verdict(ruku)))).body).toMatchObject({ status: "listed", answerId: "reciting-in-bowing" });
+  });
+
+  it("scores the listed answer for a copy saved before, unless a reviewer kept it apart", async () => {
+    await check("fiqh-prayer-disliked", "Reciting In Ruku", { deps: deps(fakeVerifier(verdict({ ...ruku, canonicalAr: null }))) });
+    db.raw.prepare("UPDATE archive_answers SET canonical_ar = ?").run(ruku.canonicalAr);
+    expect((await ask()).body).toMatchObject({ status: "listed", answerId: "reciting-in-bowing" });
+    db.raw.prepare("UPDATE archive_answers SET status = 'verified'").run();
+    expect((await ask()).body).toMatchObject({ status: "accepted", verdict: "verified" });
+  });
+
+  it("believes the checker that it is a listed answer when the Arabic agrees, though no word is shared", async () => {
+    const v = fakeVerifier(verdict({ ...ruku, sameAsListed: "Reciting in bowing", sources: [] }));
+    expect((await check("fiqh-prayer-disliked", "Zzqx Wwqx", { deps: deps(v) })).body).toMatchObject({ status: "listed", answerId: "reciting-in-bowing" });
+  });
+
+  it("does not join two books by their Arabic title, which several books can share", async () => {
+    const book = getQuestion("books-fiqh")!.answers.find((a) => a.textAr)!;
+    const r = await check("books-fiqh", "Zzqx Wwqx", { deps: deps(fakeVerifier(verdict({ canonical: "Zzqx Wwqx", canonicalAr: book.textAr }))) });
+    expect(r.body.status).toBe("accepted");
+  });
+});
+
 describe("health", () => {
   it("says whether the checker and the database are there", async () => {
     expect((await call("GET", "/api/health")).body).toEqual({ ok: true, checker: false, checkerService: null, checkerSearches: null, checkerBackup: null, database: true, review: true });
