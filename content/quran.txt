@@ -5146,3 +5146,205 @@ level: 6
 Parchment | قرطاس | paper; qirtas; a book on paper; page; papers; written scripture on a page | If a book had come down written on it, they would have called it magic | Al-An'am 6:7
 Breast made tight | ضيق الصدر كأنما يصعد في السماء | climbing into the sky; chest made narrow; tight chest; as if climbing into the sky | As if climbing into the sky | Al-An'am 6:125
 Heart coverings | أكنة على القلوب | akinnah; coverings over their hearts; veils on hearts | | Al-An'am 6:25
+
+=== quran-fatihah-kursi-words
+prompt: Say an Arabic word from Surat al-Fatihah or Ayat al-Kursi, and you will see its meaning (like hamd, praise)
+ar: اذكر كلمة من سورة الفاتحة أو آية الكرسي، وسترى معناها (مثل «الحمد»)
+difficulty: easy
+source: Qur'an 1:1-7 and 2:255
+stopwords: word, the
+answers:
+level: 1
+Allah | الله | Allahu; lillah; lillahi; Lafz al-jalalah | Allah | Qur'an 1:2; 2:255
+al-Rahman | الرحمن | Rahman; ar-Rahman; Arrahman; rahmani | The Most Merciful | Qur'an 1:3
+al-Rahim | الرحيم | Raheem; ar-Raheem; Arraheem; Rahim | The Especially Merciful | Qur'an 1:3
+hamd | الحمد | alhamdu; al-hamd; alhamd; alhamdulillah | Praise | Qur'an 1:2
+rabb | رب | rab; rabbi; rabbil | Lord | Qur'an 1:2
+kursi | الكرسي | kursiyyuhu; kursiyy; kursee; kursiyuhu | His Footstool, which gives the verse its name | Qur'an 2:255
+bismillah | بسم الله | bism; bismi; bismillahi; ism | In the name of Allah; ism is name | Qur'an 1:1
+level: 2
+'alamin | العالمين | alamin; al-alamin; aalameen; alameen; alamina | The worlds | Qur'an 1:2
+malik | مالك | maalik; maliki; maaliki | Master, owner | Qur'an 1:4
+yawm | يوم | yaum; yawmi; yaumi; yom; youm | Day | Qur'an 1:4
+din | الدين | deen; ad-din; ad-deen; yawm al-din | The recompense, in "the Day of Recompense" | Qur'an 1:4
+sirat | الصراط | siraat; as-sirat; assirat; sirata | Path | Qur'an 1:6
+mustaqim | المستقيم | mustaqeem; al-mustaqim; mustaqeema; sirat al-mustaqim | Straight | Qur'an 1:6
+iyyaka | إياك | iyaka; iyyaaka; iyyaka na'budu | You alone | Qur'an 1:5
+na'budu | نعبد | nabudu; nabudo; na'bud; nabud | We worship | Qur'an 1:5
+nasta'in | نستعين | nastain; nastaeen; nasta'een; nastaeenu; nasta'inu | We ask for help | Qur'an 1:5
+ihdina | اهدنا | ihdinas; ihdena; ahdina; ehdina | Guide us | Qur'an 1:6
+al-Hayy | الحي | Hayy; al-Hay; Hayyu; al-Hayyu | The Ever-Living | Qur'an 2:255
+al-Qayyum | القيوم | Qayyum; Qayyoom; al-Qayyoom; Qayoom; Qayyoum | The One who sustains all that exists | Qur'an 2:255
+ilah | إله | ilaha; ilaah; la ilaha | God, one who is worshipped | Qur'an 2:255
+samawat | السماوات | samawaat; as-samawat; samaawaat; samawati; sama | The heavens | Qur'an 2:255
+ard | الأرض | al-ard; ardh; arz; ardi | The earth | Qur'an 2:255
+'ilm | علم | ilmihi; ilmi; min ilmihi | Knowledge | Qur'an 2:255
+level: 3
+dallin | الضالين | daallin; dalleen; daaleen; ad-dallin; walad daalleen; dhalleen; zalleen | Those who go astray | Qur'an 1:7
+maghdub | المغضوب | maghdoob; al-maghdub; maghdubi; maghzoob; maghdoobi | Those who earned anger | Qur'an 1:7
+an'amta | أنعمت | anamta; an'amt; anaamta | You have blessed | Qur'an 1:7
+'alayhim | عليهم | alaihim; alayhim; alaihem; alayhem | On them | Qur'an 1:7
+ghayr | غير | ghair; ghayri; ghairi; gair | Not, other than | Qur'an 1:7
+alladhina | الذين | allazeena; alladheena; allatheena; allazina; alladhin | Those who | Qur'an 1:7
+huwa | هو | hua; huwal; howa | He | Qur'an 2:255
+nawm | نوم | naum; nawmun; noum; nawmu | Sleep; it never takes Him | Qur'an 2:255
+sinah | سنة | sinatun; sina; sinat; sinatu | Drowsiness; it never takes Him | Qur'an 2:255
+al-'Aliyy | العلي | al-Ali; aliyy; aliyyu; al-aliyyu; al-Aliy | The Most High | Qur'an 2:255
+al-'Azim | العظيم | Azim; Azeem; al-Azeem; Adheem; al-Adhim; Atheem | The Magnificent | Qur'an 2:255
+illa | إلا | ila hu; illah | Except | Qur'an 2:255
+level: 4
+shay' | شيء | shay; shai; shayin; bishay'; bishayin | A thing, anything | Qur'an 2:255
+idhn | إذن | bi-idhnihi; biidhnihi; idhnih; izn; iznihi; idhnihi | Permission | Qur'an 2:255
+yashfa'u | يشفع | yashfau; yashfa; yashfa'; yashfaoo | He intercedes | Qur'an 2:255
+ya'lamu | يعلم | yalamu; yalam; ya'lam; yalamo | He knows | Qur'an 2:255
+ta'khudhuhu | تأخذه | takhudhuhu; takhuzuhu; ta'khuzuhu; takhudhu; takhuthuhu | It takes hold of Him, said of sleep with "not" | Qur'an 2:255
+bayna | بين | baina; bayna aydihim; baynah; baina aydeehim | Between; "before them" with aydihim | Qur'an 2:255
+aydihim | أيديهم | aydeehim; aidihim; aideehim; aydihem | Their hands | Qur'an 2:255
+khalfahum | خلفهم | khalf; khalfahom; khalfa | Behind them | Qur'an 2:255
+'inda | عنده | indahu; inda; indah; indahoo | With Him | Qur'an 2:255
+level: 5
+yuhituna | يحيطون | yuheetuna; yuheetoona; yuhitun; yuhitoona; yuheetoon | They encompass, they grasp | Qur'an 2:255
+sha'a | شاء | shaa; shaaa; bima shaa; bima sha'a | He willed | Qur'an 2:255
+wasi'a | وسع | wasia; wasi; wasiya; wasea | It is wide enough for, it extends over | Qur'an 2:255
+hifz | حفظهما | hifzuhuma; hifdh; hifdhuhuma; hifzuhumaa; hifthuhuma | Guarding; hifzuhuma is guarding them both | Qur'an 2:255
+level: 6
+ya'uduhu | يئوده | yauduhu; ya'ooduhu; yaooduhu; yauduhoo; yaudu | It tires Him, said with "not" | Qur'an 2:255
+man dha | من ذا | mandha; man dhal; man zal; man thal; man dhalladhi | Who is it that…? | Qur'an 2:255
+near:
+amin | It is said after al-Fatihah, but it is not part of the surah. | ameen; aameen; amen | | تقال بعد الفاتحة وليست من السورة.
+taghut | It is in the verses after Ayat al-Kursi (2:256 and 2:257). | taghoot; tagut | | وردت في الآيتين بعد آية الكرسي (2:256 و2:257).
+
+=== quran-maryam
+prompt: Name a person, thing or event mentioned in Surat Maryam (19)
+ar: اذكر شخصًا أو شيئًا أو حدثًا ورد في سورة مريم (19)
+difficulty: easy
+source: The verse is given with each answer.
+stopwords: the, a, of, in, for, to, and, is, his, her
+answers:
+level: 1
+Maryam | مريم | Mary; Maryam bint Imran; Mariam | The mother of 'Isa; the surah has her name | Qur'an 19:16
+'Isa | عيسى عليه السلام | Jesus; Isa ibn Maryam; Jesus son of Mary; Eesa | | Qur'an 19:34
+Zakariyya | زكريا عليه السلام | Zechariah; Zakariya; Zakaria | He prayed in secret for a son | Qur'an 19:2-3
+Yahya | يحيى عليه السلام | John; John the Baptist; Yahia | No one before him had his name | Qur'an 19:7
+Ibrahim | إبراهيم عليه السلام | Abraham; Ibraheem | He called his father to worship Allah alone | Qur'an 19:41-48
+The palm tree | جذع النخلة | date palm; palm trunk; trunk of the palm tree; palm | Maryam gave birth beside its trunk | Qur'an 19:23-25
+level: 2
+Fresh dates | الرطب الجني | dates; ripe dates; rutab; fresh ripe dates | They fell when she shook the trunk | Qur'an 19:25
+Jibril | جبريل عليه السلام | Gabriel; the Angel; Our Spirit; the Spirit; Ruh | "Our Spirit", who came to Maryam as a man | Qur'an 19:17
+Musa | موسى عليه السلام | Moses; Moosa | Called from the right side of the mountain | Qur'an 19:51-52
+Harun | هارون عليه السلام | Aaron; Haroon; sister of Aaron; sister of Harun | The brother of Musa; the people also called Maryam "sister of Harun" | Qur'an 19:28; 19:53
+Isma'il | إسماعيل عليه السلام | Ishmael; Ismail; Ismaeel | "True to his promise" | Qur'an 19:54
+Idris | إدريس عليه السلام | Idrees; Enoch | Raised to a high place | Qur'an 19:56-57
+Ishaq | إسحاق عليه السلام | Isaac; Is-haq | Given to Ibrahim after he left his people | Qur'an 19:49
+Ya'qub | يعقوب عليه السلام | Jacob; Yaqub; Yaqoob; family of Jacob; Israel | Zakariyya asked for an heir to Ya'qub's family | Qur'an 19:6; 19:49
+The baby who spoke | كلام عيسى في المهد | speaking in the cradle; baby speaking; cradle; talking baby; Isa speaking as a baby | "I am the servant of Allah" | Qur'an 19:29-30
+Ibrahim's father | أبو إبراهيم | Azar; father of Ibrahim; Abraham's father | He threatened to stone him | Qur'an 19:42-46
+Paradise | الجنة | Jannah; gardens of Eden; Jannat Adn; gardens; Garden | | Qur'an 19:61-63
+Hell | جهنم | Jahannam; Hellfire; the Fire | | Qur'an 19:68; 19:86
+level: 3
+Nuh | نوح عليه السلام | Noah; Nooh; the ark; those carried with Nuh | "Those We carried with Nuh" | Qur'an 19:58
+Adam | آدم عليه السلام | Aadam; descendants of Adam; children of Adam | The prophets are from his children | Qur'an 19:58
+The stream | السري | stream; brook; rivulet; water beneath her; sariyy | Put beneath Maryam | Qur'an 19:24
+Vow of silence | نذر الصوم عن الكلام | fast of silence; not speaking; Maryam's fast; fast from speech; vow | Maryam vowed not to speak to anyone that day | Qur'an 19:26
+Three nights without speech | ثلاث ليال سويا | three nights; Zakariyya's sign; three days of silence; sign of Zechariah | The sign given to Zakariyya | Qur'an 19:10
+Barren wife | امرأة زكريا العاقر | Zakariyya's wife; wife of Zechariah; barren woman; Elizabeth; infertility | | Qur'an 19:5; 19:8
+White hair | اشتعال الرأس شيبا | grey hair; old age; gray hair; hair filled with white; weak bones | "My head has filled with white" | Qur'an 19:4
+Pains of childbirth | المخاض | labour; labor pains; childbirth; birth of Isa; birth pangs | | Qur'an 19:23
+Prayer | الصلاة | salah; salat; namaz; neglecting prayer | 'Isa and Isma'il were told of it; later people neglected it | Qur'an 19:31; 19:55; 19:59
+Zakah | الزكاة | zakat; alms | | Qur'an 19:31; 19:55
+Kindness to parents | بر الوالدين | dutiful to parents; kindness to mother; obeying parents; dutiful to my mother | Said of Yahya to his parents, and of 'Isa to his mother | Qur'an 19:14; 19:32
+The Scripture | الكتاب | the Book; al-Kitab; Injil; Torah; kitab; scripture | "Yahya, take the Scripture with strength" | Qur'an 19:12; 19:30
+Shaytan | الشيطان | Satan; the devil; devils; shaytan; shayateen | "Do not worship Satan" | Qur'an 19:44; 19:68; 19:83
+"Be", and it is | كن فيكون | kun fayakun; be and it is; kun fa yakun | | Qur'an 19:35
+level: 4
+Day of Regret | يوم الحسرة | yawm al-hasrah; day of remorse; regret | | Qur'an 19:39
+The prayer chamber | المحراب | mihrab; sanctuary; prayer niche | Zakariyya came out of it to his people | Qur'an 19:11
+Ibrahim's "peace be on you" | سلام عليك | salam; peace; peace be upon you; salamun alayk; forgiveness for his father | His answer to his father's threat | Qur'an 19:47
+The eastern place | المكان الشرقي | a place to the east; place toward the east; the east; eastern place | Where Maryam withdrew from her family | Qur'an 19:16
+The screen | الحجاب | hijab; curtain; veil; partition | Maryam put it between herself and her family | Qur'an 19:17
+The straight path | الصراط المستقيم | sirat mustaqim; straight path; straight way | | Qur'an 19:36
+Crossing over Hell | الورود على النار | sirat bridge; wurud; everyone will come to it; passing over the Fire; the bridge over Hell | "There is none of you but will come to it" | Qur'an 19:71-72
+The mountain | جانب الطور | Mount Sinai; al-Tur; Tur; Mount Tur; Sinai; the mount | Musa was called from its right side | Qur'an 19:52
+Falling down in prostration | خروا سجدا | sajdah; prostration; prostrating and weeping; weeping; crying | The prophets did so when they heard Allah's verses | Qur'an 19:58
+The idols | ما يعبدون من دون الله | idols; false gods; other gods; gods besides Allah; idol worship | | Qur'an 19:42; 19:81
+Maryam's wish for death | تمني مريم الموت | wishing for death; I wish I had died; oblivion; forgotten; nasyan mansiyya | "I wish I had died before this" | Qur'an 19:23
+level: 5
+The mountains falling | خرور الجبال هدا | mountains collapsing; mountains crumble; heavens rupture; sky tearing; mountains | At the claim that Allah has a son | Qur'an 19:90-91
+Love from Allah | الود | wudd; affection; love; mawaddah; love for the believers | Given to those who believe and do good | Qur'an 19:96
+The delegation | وفد المتقين | wafd; delegation of the righteous; the righteous gathered; delegates | The righteous are brought to Allah as honoured guests | Qur'an 19:85
+Boasting of wealth and children | من قال لأوتين مالا وولدا | wealth and children; I will be given wealth; al-As ibn Wail; wealth; Khabbab | The disbeliever's claim about the next life | Qur'an 19:77-80
+Intercession | الشفاعة | shafaah; shafa'ah; shafaat | | Qur'an 19:87
+level: 6
+Kaf Ha Ya 'Ayn Sad | كهيعص | Kaf Ha Ya Ain Saad; the opening letters; disjointed letters; muqattaat; kaaf haa yaa ayn saad | The letters that open the surah | Qur'an 19:1
+Ghayy | غي | ghayya; gayy | What those who neglected prayer will meet: loss or, some said, a valley in Hell | Qur'an 19:59
+A whisper | الركز | rikz; faint sound; not a whisper; sound; sound of the destroyed | Not even a whisper is heard from the destroyed peoples | Qur'an 19:98
+near:
+Yusuf | His story is in Surat Yusuf (12); he is not named in Surat Maryam. | Joseph; Yousuf | | قصته في سورة يوسف (12)، ولم يذكر في سورة مريم.
+The table spread | It is in Surat al-Ma'idah (5:112-115). | al-Ma'idah; maidah; table from heaven | | وردت في سورة المائدة (5:112-115).
+'Imran | He is named in Surat Al 'Imran and Surat al-Tahrim, not in Surat Maryam. | Imran; Maryam's father | | ذُكر في سورتي آل عمران والتحريم، لا في سورة مريم.
+
+=== quran-luqman-hujurat
+prompt: Name a teaching, person or thing found in Surat Luqman (31) or Surat al-Hujurat (49) (like not spying on people)
+ar: اذكر تعليمًا أو شخصًا أو شيئًا ورد في سورة لقمان (31) أو سورة الحجرات (49) (مثل النهي عن التجسس)
+difficulty: easy
+source: The verse is given with each answer.
+stopwords: the, a, of, in, for, to, and, is, his, do, not, don't, no, avoid, avoiding, being, be
+answers:
+level: 1
+Luqman | لقمان | Luqman the wise; Luqmaan; Hakim Luqman; Lokman | Given wisdom by Allah | Qur'an 31:12
+Backbiting | الغيبة | ghibah; gheebah; gheebat; backbite; not backbiting | Like eating a dead brother's flesh | Qur'an 49:12
+Spying | التجسس | tajassus; not spying; spy; snooping | | Qur'an 49:12
+Shirk | الشرك | not associating partners with Allah; associating partners; no shirk; worship only Allah; tawhid | "A great wrong", Luqman told his son | Qur'an 31:13
+Kindness to parents | بر الوالدين | parents; good to parents; obeying parents; gratitude to parents; birr al-walidayn | | Qur'an 31:14-15
+Prayer | الصلاة | salah; salat; establish prayer; namaz; praying | | Qur'an 31:17
+Mocking others | السخرية | mockery; making fun of people; ridicule; laughing at others; sukhriyah | "They may be better than them" | Qur'an 49:11
+level: 2
+The Prophet's ﷺ rooms | الحجرات | hujurat; the chambers; the rooms; apartments; private chambers | People called him from behind them; the surah's name | Qur'an 49:4
+Luqman's son | ابن لقمان | son of Luqman; O my son; ya bunayya; advice to a son | "O my dear son" | Qur'an 31:13
+Suspicion | سوء الظن | bad assumptions; assumption; zann; su al-zann; bad thoughts about others; suspicion of others | "Some suspicion is sin" | Qur'an 49:12
+Insulting nicknames | التنابز بالألقاب | bad nicknames; name calling; nicknames; offensive names; calling names | | Qur'an 49:11
+Patience | الصبر | sabr; being patient; patient over what befalls you | | Qur'an 31:17
+Gratitude | الشكر | shukr; thankfulness; being grateful; thank Allah; be thankful | "Whoever is grateful is grateful for his own good" | Qur'an 31:12
+Lowering the voice | غض الصوت | lower your voice; speaking softly; quiet voice; not shouting | Luqman's advice; also in the presence of the Prophet ﷺ | Qur'an 31:19; 49:2-3
+Donkeys | الحمير | donkey; voice of donkeys; braying | Theirs is the ugliest of voices | Qur'an 31:19
+Arrogance | الكبر | pride; kibr; boasting; walking proudly; showing off; being boastful | | Qur'an 31:18
+Peoples and tribes | الشعوب والقبائل | nations and tribes; tribes; nations; shuub wa qabail; to know one another | Made so "that you may know one another" | Qur'an 49:13
+Brotherhood | الأخوة | believers are brothers; ukhuwwah; brothers; muslim brotherhood | "The believers are but brothers" | Qur'an 49:10
+Making peace | الإصلاح بين الناس | reconciliation; islah; settling disputes; reconcile between people; peacemaking | Between two groups or two brothers who quarrel | Qur'an 49:9-10
+Checking the news | التبين | verify news; tabayyun; fact checking; verifying information; check information; fasiq with news | When an unreliable person brings it | Qur'an 49:6
+level: 3
+Taqwa | التقوى | fear of Allah; God-consciousness; piety; most righteous; fear Allah | "The noblest of you is the one with most taqwa" | Qur'an 49:13
+Enjoining good | الأمر بالمعروف والنهي عن المنكر | forbidding evil; enjoin good and forbid evil; amr bil maruf; commanding good | | Qur'an 31:17
+The mustard seed | حبة الخردل | grain of mustard; mustard; khardal | Allah brings out even a deed of its weight | Qur'an 31:16
+Turning the cheek away | تصعير الخد | turning your face from people; turning your cheek; looking down on people; contempt | Looking away from people in pride | Qur'an 31:18
+Walking at a moderate pace | القصد في المشي | moderate walking; walking; walk moderately; modest walk | | Qur'an 31:19
+A mother's pregnancy | حمل الأم | pregnancy; mother carrying; the mother; weakness upon weakness; mother | "Weakness upon weakness" | Qur'an 31:14
+Weaning | الفصال | two years of nursing; breastfeeding; fisal; nursing for two years | "In two years" | Qur'an 31:14
+Seas of ink | البحر والأقلام | pens and ink; trees as pens; seven seas; sea as ink; pens; words of Allah | If trees were pens and the sea ink, Allah's words would not run out | Qur'an 31:27
+Rain | الغيث | sending down rain; rainfall; ghayth | | Qur'an 31:10; 31:34
+Ships | الفلك | ship; boats; sailing ships; boat | | Qur'an 31:31
+Male and female | الذكر والأنثى | created from a man and a woman; man and woman; Adam and Hawwa; Adam and Eve | | Qur'an 49:13
+Zakah | الزكاة | zakat; alms | | Qur'an 31:4
+level: 4
+The five things only Allah knows | مفاتح الغيب الخمس | the Hour; keys of the unseen; what is in the wombs; where one will die; knowledge of the Hour; five unseen things | The Hour, the rain, the wombs, tomorrow, and where one dies | Qur'an 31:34
+The Bedouins | الأعراب | bedouin; desert arabs; a'rab; arabs of the desert | Told to say "we have submitted", as faith had not yet entered their hearts | Qur'an 49:14
+Waves like canopies | موج كالظلل | waves; waves at sea; storm at sea; calling Allah in a storm | People at sea then call on Allah alone | Qur'an 31:32
+Mountains | الرواسي | mountain; firm mountains; rawasi; pegs of the earth | | Qur'an 31:10
+Heavens without pillars | السماوات بغير عمد | sky without pillars; the heavens; sky; pillars; seven heavens | | Qur'an 31:10
+Idle talk | لهو الحديث | lahw al-hadith; amusement of speech; music; singing; distracting talk | Bought to lead people away from Allah | Qur'an 31:6
+Wisdom | الحكمة | hikmah; hikma; wisdom given to Luqman | | Qur'an 31:12
+Justice | القسط | fairness; acting justly; being just; qist | "Allah loves those who act justly" | Qur'an 49:9
+Not going ahead of Allah and His Messenger | عدم التقدم بين يدي الله ورسوله | putting yourself before Allah and His Messenger; not putting yourself forward; going ahead of the Prophet | | Qur'an 49:1
+level: 5
+Sun and moon | الشمس والقمر | sun; moon; the sun and moon; night and day; day and night | | Qur'an 31:29
+Following one's forefathers blindly | اتباع الآباء | following fathers; blind following; forefathers; following ancestors; way of our fathers | "We follow what we found our fathers on" | Qur'an 31:21
+The firmest handhold | العروة الوثقى | al-urwah al-wuthqa; trustworthy handhold; firm handhold; urwatul wuthqa | Held by whoever submits to Allah and does good | Qur'an 31:22
+Striving with wealth and life | الجهاد بالمال والنفس | jihad; striving in the way of Allah; jihad with wealth; striving with property | The sign of true believers | Qur'an 49:15
+Deafness | الوقر في الأذنين | deaf; waqr; deaf ears; heaviness in the ears; not hearing | Of the one who turns away from the verses | Qur'an 31:7
+level: 6
+Reminding others of one's Islam as a favour | المن بالإسلام | mann; considering Islam a favour; boasting of becoming Muslim; reminding of favours | "Allah has done you the favour of guiding you to faith" | Qur'an 49:17
+The rock | الصخرة | a rock; inside a rock; stone | Where a tiny deed could be hidden, yet Allah would bring it out | Qur'an 31:16
+The deceiver | الغرور | al-gharur; gharoor; great deceiver; shaytan; satan; devil | Shaytan, who deludes people about Allah | Qur'an 31:33
+near:
+Entering houses without permission | Asking permission is taught in Surat al-Nur (24:27). | asking permission; seeking permission; knocking | | الاستئذان في سورة النور (24:27).
+Hijab | It is in Surat al-Nur and Surat al-Ahzab. | headscarf; veil | | ورد في سورتي النور والأحزاب.

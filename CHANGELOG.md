@@ -1,5 +1,21 @@
 # Changelog
 
+## 2 January 2027: 19 new easy questions, so each comes back about every 64 days
+
+**Merge after #84, by 9 January.** No dive before 10 January changes. If it waits longer, run `npm run schedule` again.
+
+- 128 easy questions are in play (109 before), so a normal dive's easy questions usually come back after 64 days (54 before), and
+  after 53 at the soonest. 559 questions are in play.
+- 19 new questions with 989 answers in English, Arabic and Urdu. Qur'an: `quran-fatihah-kursi-words`, `quran-maryam`, `quran-luqman-hujurat`.
+  Hadith: `hadith-famous-lists`. Prophets: `prophets-daily-life`, `prophets-childhood`. Companions: `sahabah-abu-bakr-umar-uthman`,
+  `sahabah-ali-fatimah-family`. Scholars: `scholars-speakers`, `scholars-birth-countries`. Fiqh: `fiqh-adhan-congregation`, `fiqh-halal-check`.
+  History: `history-jerusalem`, `history-independence`, `history-modern-leaders`. Books: `books-mushaf`. Arabic:
+  `arabic-adhan-tashahhud-words`, `arabic-nationalities`. Geography: `geography-big-cities`.
+- Verses and hadiths were read at their numbers; people, places and dates were looked up on their Wikipedia pages, and words in Wiktionary.
+  Answers that could only be given from general knowledge say "Check in:".
+- `scholars-speakers` lists people because they are known for talks, not as approval of every view, and `fiqh-halal-check` says what people
+  check, not what is halal; each question's note says so.
+
 ## 1 January 2027: 13 new questions, and 11 more answers on two scholars' books
 
 **Merge by 8 January.** No dive before 9 January changes. If it waits longer, run `npm run schedule` again.
@@ -45,6 +61,13 @@
 - Three of the new answers did not fit their question and are left out: Shu'ayb al-Arna'ut in `scholars-anatolia-balkans` (born in Damascus),
   Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
   Pakistan).
+
+## 1 January 2027: the disliked prayer question says what it accepts
+
+**Merge on 2 January (UK time) or later:** `fiqh-prayer-disliked` is in the dive of 1 January.
+
+- It asked only for a "place, time or situation", but its list also has things done in the prayer, like reciting Qur'an in bowing. It now also asks
+  for "something disliked or forbidden during prayer", in English, Arabic and Urdu (an owner's call). No answer, level or dive changed.
 
 ## 31 December 2026: 19 new questions, and 34 more answers for four short ones
 

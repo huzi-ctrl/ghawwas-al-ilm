@@ -2711,8 +2711,8 @@ Kalalah | الكلالة | One without parent or child
 The heir who admits another heir | المقر بالنسب
 
 === fiqh-prayer-disliked
-prompt: Name a place, time or situation in which prayer is forbidden or disliked, in at least one school
-ar: اذكر مكانًا أو وقتًا أو حالًا تُنهى الصلاة فيها أو تُكره، في مذهب واحد على الأقل
+prompt: Name a place, time or state in which prayer is forbidden or disliked, or something disliked or forbidden during prayer, in at least one school
+ar: اذكر مكانًا أو وقتًا أو حالًا يُنهى عن الصلاة فيه أو تُكره، أو أمرًا يُكره أو يُنهى عنه أثناء الصلاة، في مذهب واحد على الأقل
 difficulty: medium
 source: Check in: Ibn Rushd, Bidayat al-Mujtahid (the times and places of prayer); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 1
 stopwords: the, a, in, at, while, when, praying, prayer, on, with, of
@@ -4517,3 +4517,136 @@ level: 6
 Sukuk al-ijarah | صكوك الإجارة | Ijarah sukuk; Lease certificates; Ijara sukuk | Certificates paid from the rent of an asset
 Profit equalisation reserve | احتياطي معدل الأرباح | PER; Profit equalization reserve; Investment risk reserve | Money held back to smooth savers' profit
 Hamish jiddiyyah | هامش الجدية | Hamish jiddiyah; Security deposit; Earnest margin | A deposit showing the customer means to buy | Bank Negara Malaysia, Shariah Parameter Reference 1: Murabahah (2009), paragraph 106
+
+=== fiqh-adhan-congregation
+prompt: Name a person, act or rule to do with the adhan, the iqamah or praying in congregation
+ar: اذكر شخصًا أو عملًا أو حكمًا يتعلق بالأذان أو الإقامة أو صلاة الجماعة
+difficulty: easy
+source: The hadith collection and number are given with each answer.
+stopwords: the, a, of, in, for, to, and, is, his, when, prayer
+answers:
+level: 1
+Bilal | بلال بن رباح | Bilal ibn Rabah; Hazrat Bilal; Bilal al-Habashi | The first mu'adhdhin | Sahih al-Bukhari 604
+The imam | الإمام | imam; leader of the prayer; the one who leads | "The imam is there to be followed" | Sahih al-Bukhari 722
+The mu'adhdhin | المؤذن | muezzin; muazzin; muadhin; mu'adhin; caller to prayer | | Sahih al-Bukhari 609
+Straight rows | تسوية الصفوف | straighten the rows; standing in rows; rows; saff; lines; straight lines | | Sahih al-Bukhari 723
+Repeating the adhan | إجابة المؤذن | repeat after the muezzin; answering the adhan; saying what the muadhin says; listening to the adhan | | Sahih al-Bukhari 611
+Saying amin | قول آمين | amin; ameen; aameen; saying ameen | When it meets the angels' amin, past sins are forgiven | Sahih al-Bukhari 780
+Twenty-seven times the reward | سبع وعشرون درجة | 27 times reward; twenty seven degrees; 27; more reward; 27 times better; extra reward | Over praying alone | Sahih al-Bukhari 645
+level: 2
+The first row | الصف الأول | front row; first saff; first line; standing in the first row | People would draw lots for it if they knew its reward | Sahih al-Bukhari 615
+Du'a after the adhan | الدعاء بعد الأذان | adhan dua; al-wasilah; allahumma rabba hadhihi al-da'wah; wasila; dua after azan | Whoever says it will receive the Prophet's ﷺ intercession | Sahih al-Bukhari 614
+Following the imam | متابعة الإمام | not going before the imam; do not precede the imam; following the leader; bowing with the imam | | Sahih al-Bukhari 722
+"Prayer is better than sleep" | الصلاة خير من النوم | as-salatu khayrun minan-nawm; tathwib; prayer better than sleep; assalatu khairum minan naum | Added in the adhan of Fajr | Sunan Abi Dawud 500
+"Come to prayer" | حي على الصلاة | hayya ala al-salah; hayya alas salah; hayya alassalah; come to salah | | Sunan Abi Dawud 500
+"Come to success" | حي على الفلاح | hayya ala al-falah; hayya alal falah; come to salvation; come to prosperity; falah | | Sunan Abi Dawud 500
+Takbir | الله أكبر | Allahu akbar; Allah is the greatest; opening takbir; takbeer | The adhan begins with it | Sunan Abi Dawud 500
+Walking calmly to the prayer | المشي بسكينة | not running; do not run; walking calmly; going with calmness; not rushing | "Pray what you catch and complete what you missed" | Sahih al-Bukhari 636
+Women behind the men | صف النساء خلف الرجال | women's row; women's rows; women praying behind; women at the back | Anas's mother stood in a row behind him | Sahih al-Bukhari 727
+Fajr and 'Isha' | صلاة الفجر والعشاء | fajr in congregation; isha; fajr; fajr prayer; isha prayer | The two hardest for the hypocrites | Sahih al-Bukhari 657
+level: 3
+Ibn Umm Maktum | ابن أم مكتوم | Abdullah ibn Umm Maktum; the blind muezzin; the blind muadhin; Ibn Umm Maktoum | The blind mu'adhdhin of Madinah | Sahih al-Bukhari 617
+'Abd Allah ibn Zayd's dream | رؤيا عبد الله بن زيد للأذان | Abdullah ibn Zayd; the dream of the adhan; dream; who saw the adhan in a dream | He was taught the words of the adhan in a dream | Sunan Abi Dawud 499
+'Umar's suggestion | مشورة عمر بن الخطاب | Umar; Umar ibn al-Khattab; Umar suggested calling people | He was the first to suggest that a man call the people | Sahih al-Bukhari 604
+The bell | الناقوس | bell; naqus; church bell | An idea turned down before the adhan | Sahih al-Bukhari 604
+The horn | البوق | trumpet; buq; bugle; shofar | An idea turned down before the adhan | Sahih al-Bukhari 604
+Du'a between adhan and iqamah | الدعاء بين الأذان والإقامة | dua between the adhan and iqama; time of accepted dua; dua is not rejected | It is not turned away | Sunan Abi Dawud 521
+Salawat after the adhan | الصلاة على النبي بعد الأذان | durood after adhan; salawat; durood; blessings on the Prophet; darood | | Sahih Muslim 384
+Shaytan running away | هروب الشيطان من الأذان | satan flees; shaytan runs from the adhan; shaytan; satan runs away; devil | From the sound of the adhan | Sahih al-Bukhari 608
+The best reciter leads | يؤم القوم أقرؤهم | best at Quran leads; most knowledgeable of Quran; who should lead; best reciter; hafiz leads | | Sahih Muslim 673
+Keeping it short | تخفيف الصلاة | shortening the prayer; short prayer; making the prayer light; imam should not make it long | For the weak, the sick and the old behind the imam | Sahih al-Bukhari 703
+Raising one's head before the imam | رفع الرأس قبل الإمام | head of a donkey; lifting head before imam; donkey's head; raising the head early | A warning: his head could become a donkey's | Sahih al-Bukhari 691
+Steps to the mosque | الخطى إلى المسجد | walking to the mosque; every step; reward for each step; footsteps to the masjid | Each one raises a rank and removes a sin | Sahih al-Bukhari 647
+Two people are a group | الاثنان جماعة | one person stands on the right; standing on the imam's right; two people; standing on the right of the imam; Ibn Abbas | The one person stands on the imam's right, as Ibn 'Abbas did | Sahih al-Bukhari 698
+Qad qamat al-salah | قد قامت الصلاة | qad qamatis salah; qad qamat; prayer has begun; the prayer is established | The words that only the iqamah has | Sunan Abi Dawud 499
+level: 4
+The blind man who asked to pray at home | الأعمى الذي استأذن في الصلاة في بيته | blind man; do you hear the adhan; then answer it | "Do you hear the call?" "Yes." "Then answer it" | Sahih Muslim 653
+Praying at home in heavy rain | الصلاة في الرحال | rain; pray in your homes; cold night; sallu fi rihalikum; bad weather | "Pray in your homes" was called out | Sahih al-Bukhari 632
+Food served before prayer | تقديم الطعام على الصلاة | food is ready; eating first; supper before prayer; hunger; eat before prayer | Eat first if it is already served | Sahih al-Bukhari 673
+Garlic and onion | الثوم والبصل | garlic; onion; smell of garlic; bad smell; onions | Whoever ate garlic was told to keep away from the mosque | Sahih al-Bukhari 853
+Sunnah prayer between the two calls | بين كل أذانين صلاة | prayer between adhan and iqama; two rakahs before the prayer; nafl between adhan and iqamah; tahiyyat al-masjid | | Sahih al-Bukhari 627
+Turning the face right and left | الالتفات يمينا وشمالا في الأذان | turning the head in the adhan; turning left and right; turning his face | Bilal did so in the adhan | Sahih al-Bukhari 634
+Fingers in the ears | جعل الأصبعين في الأذنين | putting fingers in ears; fingers in his ears; hands on ears | Bilal did so in the adhan | Jami' al-Tirmidhi 197
+Saying the adhan twice, the iqamah once | شفع الأذان وإيتار الإقامة | adhan words twice; iqamah once; even and odd; phrases twice | How Bilal was told to call them | Sahih al-Bukhari 607
+Waiting for the prayer | انتظار الصلاة | waiting in the mosque; staying in the mosque; angels pray for you; angels' du'a | The angels keep praying for the one who waits | Sahih al-Bukhari 659
+Hearing a child cry | بكاء الصبي | crying baby; baby crying; child crying; a mother's worry | The Prophet ﷺ then shortened the prayer | Sahih al-Bukhari 708
+level: 5
+Abu Mahdhurah | أبو محذورة | Abu Mahzura; Abu Mahdhura; Abu Mahzoorah | The Prophet ﷺ taught him the adhan himself | Sahih Muslim 379
+Clapping to alert the imam | التصفيق للنساء | clapping; tasbih for men; women clap; subhanallah to correct the imam; correcting the imam | Women clap; men say "Subhan Allah" | Sahih al-Bukhari 684
+Witness of all who hear the adhan | شهادة من سمع المؤذن | everything testifies for the muezzin; jinn and men testify; witness for the muadhin; raising the voice | Jinn, people and every thing will testify for the caller | Sahih al-Bukhari 609
+The adhan as a sign for an army | الأذان عصمة من الغارة | holding back an attack; no attack when adhan is heard; Khaybar | The Prophet ﷺ held back from attacking a town where he heard it | Sahih al-Bukhari 610
+Salim | سالم مولى أبي حذيفة | Salim mawla Abi Hudhayfah; Salim the freed slave; Salim mawla Abu Hudhaifa | He led the first emigrants in prayer at Quba' | Sahih al-Bukhari 692
+level: 6
+The extra Friday adhan at al-Zawra' | النداء الثالث على الزوراء | Zawra; Uthman's adhan; third adhan; second adhan on friday; adhan of Uthman | 'Uthman added it as the people grew in number | Sahih al-Bukhari 912
+Abu Bakrah bowing before the row | ركوع أبي بكرة دون الصف | Abu Bakra; bowing before reaching the row; Abu Bakrah | "May Allah make you keener, but do not do it again" | Sahih al-Bukhari 783
+near:
+Khutbah | The sermon belongs to Friday and the 'Ids, not to every prayer in congregation. | friday sermon; sermon | | الخطبة للجمعة والعيدين، لا لكل صلاة جماعة.
+
+=== fiqh-halal-check
+prompt: Name a food, ingredient or product that Muslims often check before buying, to be sure it is halal (like gelatine)
+ar: اذكر طعامًا أو مكوّنًا أو منتجًا يتأكد المسلمون كثيرًا من حِلّه قبل شرائه (مثل الجيلاتين)
+difficulty: easy
+source: The source is given with each answer.
+note: The notes say what is checked. They are not rulings; scholars differ on some of these.
+stopwords: the, a, of, in, for, to, and, is, halal, some, food
+answers:
+level: 1
+Gelatine | الجيلاتين | gelatin; jelly; jello; gelatin powder; E441 | Made from the skin or bones of pigs or cattle | en.wikipedia.org, Gelatin; jummahmasjid.org/halal/ingredients
+Sweets | الحلوى الجيلاتينية | gummy bears; candy; Haribo; gummies; jelly sweets; sweeties; gummy sweets; jelly babies | Many jelly sweets have gelatine | en.wikipedia.org, Gummy candy; Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Meat | اللحم | red meat; beef; lamb; mutton; steak; burger; burgers; hamburger | How the animal was slaughtered | en.wikipedia.org, Halal
+Chicken | الدجاج | fried chicken; KFC; chicken nuggets; nuggets; poultry; chicken wings | How the bird was slaughtered | en.wikipedia.org, Halal
+Sausages | النقانق | sausage; hot dog; hot dogs; frankfurter; salami; pepperoni | Often pork, or in a pork casing | en.wikipedia.org, Sausage
+Marshmallows | المارشملو | marshmallow; marsh mallow; marshmellow | Usually set with gelatine | en.wikipedia.org, Marshmallow; jummahmasjid.org/halal/ingredients; Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Cheese | الجبن | cheddar; parmesan; cheeses; mozzarella; pizza cheese | The rennet used to curdle it may be from an animal | en.wikipedia.org, Rennet; jummahmasjid.org/halal/ingredients
+level: 2
+Lard | شحم الخنزير | pig fat; pork fat; lard shortening | Pig fat, used in some pastry and frying | en.wikipedia.org, Lard; jummahmasjid.org/halal/ingredients
+Alcohol in food | الكحول في الطعام | alcohol; wine; cooking wine; beer; wine sauce; alcoholic ingredients; beer batter; ethanol | Wine in sauces, beer in batter | en.wikipedia.org, Alcohol and Islam
+Vanilla extract | مستخلص الفانيليا | vanilla; vanilla essence; vanilla flavouring | The flavour is drawn out with alcohol | en.wikipedia.org, Vanilla extract; jummahmasjid.org/halal/ingredients; Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Medicine capsules | كبسولات الدواء | capsules; capsule; medicine; tablets; pills; vitamins; gel capsules; omega 3 capsules; medication | The shell is often gelatine | en.wikipedia.org, Capsule (pharmacy)
+Cake | الكعك | cakes; pastry; pastries; pies; biscuits; cookies; tiramisu; donuts; doughnuts; rum cake | Lard, gelatine or spirits such as rum may be in it | en.wikipedia.org, Rum cake; Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Pizza | البيتزا | pizza toppings; pepperoni pizza; pizzas | The meat on it, and the cheese | en.wikipedia.org, Pepperoni; seekersguidance.org, A Guide for Consuming Various Meats, Foods, Alcohol, Animal By-Product Ingredients, and Cosmetics
+Yoghurt | الزبادي | yogurt; yoghurts; low fat yoghurt; mousse; dessert; desserts | Some are thickened with gelatine | en.wikipedia.org, Gelatin; Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Crisps | رقائق البطاطس | potato chips; chips; crisps flavouring; Doritos; flavoured crisps; smoky bacon crisps | The flavouring may have cheese, whey or meat extract | jummahmasjid.org/halal/ingredients
+Chocolate | الشوكولاتة | chocolates; chocolate bar; Mars bar; liqueur chocolates; Snickers; chocolate liqueur | Some have gelatine or spirits in the filling | seekersguidance.org, A Guide for Consuming Various Meats, Foods, Alcohol, Animal By-Product Ingredients, and Cosmetics
+level: 3
+E-numbers | أرقام E للمضافات | e numbers; E codes; food additives; additives; emulsifiers; emulsifier; E471; E numbers on labels | Some additives can come from animals | en.wikipedia.org, E number
+Rennet | المنفحة | animal rennet; renet; rennin; enzymes; cheese enzymes | From the stomach of a calf, or from microbes or plants | en.wikipedia.org, Rennet; jummahmasjid.org/halal/ingredients
+Carmine | القرمز | cochineal; E120; red colouring; carminic acid; red dye; natural red 4 | A red colour made from insects | en.wikipedia.org, Carmine; jummahmasjid.org/halal/ingredients
+Whey powder | مسحوق مصل اللبن | whey; whey protein; protein powder; protein shake | A by-product of cheese, so the rennet matters | en.wikipedia.org, Whey; jummahmasjid.org/halal/ingredients
+Instant noodles | المعكرونة سريعة التحضير | noodles; ramen; pot noodle; Maggi; instant ramen; cup noodles; indomie | The soup powder may have pork or other meat | en.wikipedia.org, Ramen
+Stock cubes | مكعبات المرق | stock; broth; bouillon; soup; soups; gravy; bouillon cubes; gravy granules | The meat they are made from | en.wikipedia.org, Bouillon cube; Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Soy sauce | صلصة الصويا | soya sauce; shoyu; soy | Brewing it leaves a little alcohol | en.wikipedia.org, Soy sauce
+Vinegar | الخل | wine vinegar; balsamic vinegar; spirit vinegar; malt vinegar | Made from wine, cider or other alcohol | en.wikipedia.org, Vinegar; jummahmasjid.org/halal/ingredients
+Perfume | العطور | aftershave; cologne; perfumes; deodorant; scent | Many are mixed in alcohol | en.wikipedia.org, Perfume
+Toothpaste | معجون الأسنان | tooth paste; mouthwash; mouth wash | The glycerine in it can come from animal fat | en.wikipedia.org, Toothpaste
+Lipstick | أحمر الشفاه | makeup; make up; cosmetics; lip balm; lip gloss | It may have carmine or animal fat | en.wikipedia.org, Lipstick
+Chewing gum | العلكة | gum; bubble gum; chewing gums; mints | The glycerine and stearic acid in it may come from animal fat | en.wikipedia.org, Chewing gum
+Soap | الصابون | soaps; soap bar; shampoo; body wash | Made from fats, sometimes tallow or lard | en.wikipedia.org, Soap; seekersguidance.org, A Guide for Consuming Various Meats, Foods, Alcohol, Animal By-Product Ingredients, and Cosmetics
+Ice cream | المثلجات | icecream; ice creams; ice lolly; gelato | It may have gelatine, or emulsifiers from animal fat | en.wikipedia.org, Ice cream; Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+level: 4
+Glycerine | الغليسرين | glycerol; glycerin; E422 | From plant oil or animal fat | en.wikipedia.org, Glycerol; jummahmasjid.org/halal/ingredients
+Mono- and diglycerides | أحاديات وثنائيات الغليسريد | monoglycerides; diglycerides; mono and diglycerides; mono-glycerides | An emulsifier made from plant or animal fat | en.wikipedia.org, Mono- and diglycerides of fatty acids; jummahmasjid.org/halal/ingredients
+Leather shoes | الأحذية الجلدية | leather; pigskin; leather jacket; leather bag; shoes; pig skin lining | Some linings are pigskin | en.wikipedia.org, Leather
+Vaccines | اللقاحات | vaccine; flu vaccine; nasal flu vaccine; injections; vaccination | Gelatine is used in some to keep them stable | en.wikipedia.org, Gelatin
+Bread | الخبز | bagels; buns; bread flour; loaf; pitta | L-cysteine, a flour improver, or animal fat may be in it | Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Margarine | السمن النباتي | butter spread; shortening; spread; vegetable spread | Some had animal fat | en.wikipedia.org, Margarine
+Salad dressing | صلصة السلطة | Caesar dressing; mayonnaise; salad cream; sauces; sauce; dressing | It may have wine vinegar, gelatine or animal emulsifiers | Toronto Public Health, Halal Foods fact sheet (toronto.ca)
+Sushi | السوشي | mirin; sushi rice; Japanese food; teriyaki; teriyaki sauce | The rice may be seasoned with mirin, a rice wine | en.wikipedia.org, Mirin
+Non-alcoholic beer | الجعة الخالية من الكحول | alcohol free beer; zero beer; malt drink; 0% beer; non alcoholic drinks; alcohol free wine | It may still have a trace of alcohol | en.wikipedia.org, Low-alcohol beer
+level: 5
+Magnesium stearate | ستيارات المغنيسيوم | stearic acid; stearate; E572; E470b | In tablets; from plant or animal fat | jummahmasjid.org/halal/ingredients
+Tallow | الشحم الحيواني | beef fat; animal fat; suet; dripping; beef dripping | Beef or mutton fat, used for frying and in some puddings | jummahmasjid.org/halal/ingredients
+Casein | الكازين | caseinate; sodium caseinate; milk protein | A milk protein; what curdled it is checked | jummahmasjid.org/halal/ingredients
+Natural flavourings | المنكهات الطبيعية | flavourings; natural flavours; flavoring; natural flavors; flavourings on the label | May be from animals or carried in alcohol | jummahmasjid.org/halal/ingredients
+L-cysteine | السيستين | E920; cysteine; l cysteine | A flour improver made from feathers, hair, or by fermentation | en.wikipedia.org, Cysteine; jummahmasjid.org/halal/ingredients
+Collagen | الكولاجين | collagen powder; collagen supplements; collagen peptides | From the skin and bones of cattle, pigs or fish | en.wikipedia.org, Collagen; jummahmasjid.org/halal/ingredients
+Pepsin | الببسين | pepsine; digestive enzyme | An enzyme, often from pig stomachs | en.wikipedia.org, Pepsin; jummahmasjid.org/halal/ingredients
+Shellac | اللك | E904; shellac glaze; confectioner's glaze; glazing agent | A shiny coating from an insect, on some sweets | en.wikipedia.org, Shellac; jummahmasjid.org/halal/ingredients
+Paintbrushes | الفرش | brush; brushes; pastry brush; hog hair brush; bristle brush; shaving brush | Some bristles are pig hair | en.wikipedia.org, Paintbrush
+Heparin | الهيبارين | blood thinner; blood thinners; heparin injection | A medicine mostly taken from pig gut | en.wikipedia.org, Heparin
+level: 6
+Bone china | الخزف العظمي | china plates; china cups; bone ash; crockery; plates | It has the ash of animal bones in it | en.wikipedia.org, Bone china
+Sugar refined with bone char | السكر المكرر بفحم العظام | bone char; white sugar; sugar; refined sugar | Some sugar is whitened through burnt bones | en.wikipedia.org, Bone char; jummahmasjid.org/halal/ingredients
+near:
+Fruit and vegetables | Plain fruit and vegetables are halal and need no check of this kind. | fruit; vegetables; apples | | الفواكه والخضروات حلال ولا تحتاج إلى هذا التأكد.
+Water | Water is halal. | | | الماء حلال.

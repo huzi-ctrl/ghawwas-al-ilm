@@ -5833,3 +5833,63 @@ al-mukhadramin | المخضرمین
 al-ighrab | الاغراب
 qadaya-al-sahabah-wa-al-tabi-in | قضایا الصحابہ والتابعین
 afrad-al-shamiyyin | افراد الشامیین
+
+=== books-mushaf
+prompt: مصحف (لکھے ہوئے قرآن) کا کوئی حصہ، علامت یا خصوصیت، یا اس کی تاریخ کا کوئی شخص یا مشہور نسخہ بتائیں (جیسے پارہ)
+answers:
+surah | سورت | سورہ
+ayah | آیت
+juz | پارہ | جزء; سپارہ
+bismillah | بسم اللہ | بسملہ
+uthman | عثمان | مصحف عثمانی; رسم عثمانی
+dots-on-letters | نقطے | نقطہ
+fathah-kasrah-and-dammah | زبر زیر پیش | اعراب; حرکات
+sajdah-mark | سجدے کی علامت | سجدہ تلاوت
+hizb | حزب | آدھا پارہ
+ruku | رکوع
+waqf-signs | وقف کی علامتیں | رموز اوقاف; وقف
+manzil | منزل
+shaddah | تشدید | شد
+sukun | سکون | جزم
+tanwin | تنوین | دو زبر
+madd-sign | مد کی علامت | مد
+verse-numbers | آیت نمبر | گول نشان
+surah-headings | سورت کا عنوان | سورتوں کے نام
+zayd-ibn-thabit | زید بن ثابت
+abu-bakr | ابو بکر صدیق | ابو بکر
+colours-for-tajwid | تجویدی رنگ | رنگین تجوید
+hafsah | حفصہ
+makki-or-madani | مکی یا مدنی | مکی; مدنی
+rub-al-hizb | ربع | ربع الحزب
+madinah-mushaf | مصحف مدینہ | شاہ فہد کمپلیکس
+uthman-taha | عثمان طہٰ
+hafs | حفص | روایت حفص
+warsh | ورش | روایت ورش
+kufic-script | خط کوفی | کوفی
+naskh-script | خط نسخ | نسخ
+indopak-script | ہند و پاک رسم الخط | انڈو پاک
+gold-decoration | سنہری نقش | تذہیب; بیل بوٹے
+the-birmingham-manuscript | برمنگھم مخطوطہ | برمنگھم قرآن
+the-samarkand-copy | سمرقند کا مصحف | تاشقند کا مصحف
+the-topkapi-copy | توپ قاپی کا مصحف
+the-sana-a-manuscript | صنعاء مخطوطہ
+the-blue-qur-an | نیلا قرآن
+abu-al-aswad-al-du-ali | ابو الاسود دؤلی
+al-hajjaj | حجاج بن یوسف | حجاج
+the-cairo-edition | قاہرہ ایڈیشن | شاہ فواد کا مصحف
+dagger-alif | کھڑا زبر | چھوٹا الف
+hamzat-al-wasl | ہمزۂ وصل
+disjointed-letters | حروف مقطعات | الم
+leather-cover | جلد | چمڑے کی جلد
+parchment | جھلی | چمڑے کا ورق
+palm-stalks-and-bones | کھجور کی ٹہنیاں | ہڈیاں; پتھر
+ubayy-ibn-ka-b | ابی بن کعب
+ibn-mas-ud | ابن مسعود | عبد اللہ بن مسعود
+ibn-al-bawwab | ابن البواب
+saktah | سکتہ
+hijazi-script | خط حجازی | حجازی
+the-kazan-printing | قازان کا نسخہ
+paganini-s-printing | پاگانینی کا نسخہ | وینس کا نسخہ
+near:
+Hadith | حدیث | مصحف میں صرف قرآن ہوتا ہے۔
+Tafsir | تفسیر | تفسیر مصحف کا حصہ نہیں، اگرچہ بعض طباعتوں میں حاشیے پر ہوتی ہے۔
