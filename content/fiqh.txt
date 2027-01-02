@@ -2711,8 +2711,8 @@ Kalalah | الكلالة | One without parent or child
 The heir who admits another heir | المقر بالنسب
 
 === fiqh-prayer-disliked
-prompt: Name a place, time or situation in which prayer is forbidden or disliked, in at least one school
-ar: اذكر مكانًا أو وقتًا أو حالًا تُنهى الصلاة فيها أو تُكره، في مذهب واحد على الأقل
+prompt: Name a place, time or state in which prayer is forbidden or disliked, or something disliked or forbidden during prayer, in at least one school
+ar: اذكر مكانًا أو وقتًا أو حالًا يُنهى عن الصلاة فيه أو تُكره، أو أمرًا يُكره أو يُنهى عنه أثناء الصلاة، في مذهب واحد على الأقل
 difficulty: medium
 source: Check in: Ibn Rushd, Bidayat al-Mujtahid (the times and places of prayer); Wahbah al-Zuhayli, al-Fiqh al-Islami wa Adillatuh, vol. 1
 stopwords: the, a, in, at, while, when, praying, prayer, on, with, of

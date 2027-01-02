@@ -77,6 +77,10 @@ const worker = {
       now: () => new Date(),
       loadQuestion: (id) => loadQuestion(env, origin, id),
       verifier: chooseVerifier(env),
+    }).catch((error: unknown) => {
+      // The summary email must still go out.
+      console.error("rechecks failed:", error instanceof Error ? error.message : String(error));
+      return { checked: 0, decided: 0 };
     });
     if (result.checked) console.log(JSON.stringify({ recheck: result }));
     if (event.cron === SUMMARY_CRON) await sendDailySummary(env, new Date());
