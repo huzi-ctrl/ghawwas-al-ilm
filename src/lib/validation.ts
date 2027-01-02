@@ -22,6 +22,7 @@
 import type { Answer, NearMiss, Question } from "./questions";
 import type { GradeId } from "./grades";
 import { answerRarity } from "./rarity";
+import { arabicTitle, authorDied, authorNames, bareName, isBookQuestion, titleForms } from "./bookTitles";
 
 /** "suggested": the player confirmed a "Did you mean …?" suggestion (suggestAnswer). */
 export type MatchMethod = "exact" | "spelling" | "keyword" | "close" | "fuller" | "name" | "suggested";
@@ -29,7 +30,7 @@ export type MatchMethod = "exact" | "spelling" | "keyword" | "close" | "fuller" 
 export type ValidationResult =
   | { status: "accepted"; answer: Answer; grade: GradeId; points: number; method: MatchMethod }
   | { status: "rejected"; nearMiss: NearMiss | null }
-  /** A bare name that several books share: the player should add the author. Books only. */
+  /** A title that several listed books share: the player should add the author. Books only. */
   | { status: "ambiguous"; answers: Answer[] }
   | { status: "empty" };
 
@@ -295,6 +296,8 @@ interface QuestionIndex {
   nearMisses: Entry<NearMiss>[];
   answerKeywords: KeywordEntry<Answer>[];
   nearMissKeywords: KeywordEntry<NearMiss>[];
+  /** Which books go by each title; null when the question is not about books. */
+  books: BookIndex | null;
   /** For an answer in Arabic letters, once the question has its Urdu. */
   urdu: { stopwords: Set<string>; answers: UrduEntry<Answer>[]; nearMisses: UrduEntry<NearMiss>[] } | null;
 }
@@ -366,6 +369,7 @@ export function indexQuestion(question: Question, script: Script = "any"): Quest
     nearMisses: question.nearMisses.flatMap((n) => entriesFor(n, [n.text, ...n.aliases], stopwords, script)),
     answerKeywords,
     nearMissKeywords,
+    books: isBookQuestion(question) ? indexBooks(question, stopwords, script) : null,
     urdu: script !== "latin" && question.promptUr ? indexUrdu(question) : null,
   };
   indexCache.set(question, { ...cached, [script]: index });
@@ -375,6 +379,164 @@ export function indexQuestion(question: Question, script: Script = "any"): Quest
 /** Forgets a question's index, after its answers were given their Urdu in place (addUrdu). */
 export function clearIndex(question: Question): void {
   indexCache.delete(question);
+}
+
+// ── Books that share a title ──
+
+interface BookIndex {
+  /** Every title, folded, with the books that go by it. */
+  titles: Map<string, Answer[]>;
+  /** Only the titles that books by different authors share: the player is asked for the author. */
+  shared: Map<string, Answer[]>;
+}
+
+/**
+ * A title's folded words as one key, without "kitab" before it ("Kitab al-Sunnah" is also called
+ * "al-Sunnah") and without an article joined to the word before it ("Fathul Bari", "Fiqhus Sirah").
+ */
+function titleKey(loose: readonly string[]): string {
+  return loose
+    .slice(loose.length > 1 && (loose[0] === "kitab" || loose[0] === "كتاب") ? 1 : 0)
+    .map((word, i, all) => (i + 1 < all.length && /^[a-z]{3,}u[a-z]$/.test(word) && ["l", all[i + 1][0]].includes(word.at(-1)!) ? word.slice(0, -2) : word))
+    .join("");
+}
+
+/** The books, by different authors, that share this title; null when it says which book is meant. */
+function sharing(index: Pick<QuestionIndex, "books">, tokens: readonly string[]): Answer[] | null {
+  return index.books?.shared.get(titleKey(tokens.map(foldToken))) ?? null;
+}
+
+/** Words around an author's name that do not say who it is. */
+const AUTHOR_LINKS = stopwordSet([
+  "of", "by", "li", "from", "imam", "shaykh", "sheikh", "shaikh", "qadi", "hafiz", "allamah", "allama", "mulla", "mawlana", "maulana", "hazrat", "author",
+  "الإمام", "للإمام", "الشيخ", "للشيخ", "القاضي", "للقاضي", "الحافظ", "للحافظ", "العلامة", "للعلامة", "تأليف", "المؤلف", "از", "کا", "کی", "کے", "مولانا", "حضرت", "ملا",
+]);
+const FOLDED_LINKS = new Set([...AUTHOR_LINKS].map(foldToken));
+const isLink = (word: string) => AUTHOR_LINKS.has(word) || FOLDED_LINKS.has(word);
+/** Words that many names have: one of these alone does not name an author. */
+const NAME_PARTS = new Set(["ibn", "abu", "ابن", "بن", "ابو", "ابي"]);
+
+/** An author's name as folded words, without titles such as "imam". */
+function authorWords(name: string): string[] {
+  return tokenize(name, AUTHOR_LINKS).map(foldToken);
+}
+
+/** Whether the notes name two different authors. Unknown authors are not taken to differ. */
+function differentAuthors(a: Answer, b: Answer): boolean {
+  const [one, two] = [a, b].map((book) => authorNames(book).map(authorWords).filter((name) => name.length));
+  if (!one.length || !two.length) return false;
+  const [diedA, diedB] = [authorDied(a), authorDied(b)];
+  if (diedA && diedB && diedA !== diedB) return true;
+  const within = (x: string[], y: string[]) => x.every((w) => y.includes(w));
+  return !one.some((x) => two.some((y) => within(x, y) || within(y, x)));
+}
+
+/** Whether a title that all these books go by needs the author to say which is meant. */
+function needAuthor(books: readonly Answer[]): boolean {
+  return books.some((a, i) => books.slice(i + 1).some((b) => differentAuthors(a, b)));
+}
+
+function indexBooks(question: Question, stop: Set<string>, script: Script): BookIndex {
+  const titles = new Map<string, Answer[]>();
+  const key = (form: string) => titleKey(tokenize(form, stop).map(foldToken));
+  const add = (title: string, book: Answer) => {
+    const books = titles.get(title) ?? [];
+    if (title && !books.includes(book)) titles.set(title, [...books, book]);
+  };
+  for (const answer of question.answers) {
+    for (const form of titleForms(answer)) {
+      if (inScript(form, script)) add(key(form), answer);
+    }
+  }
+  if (script !== "latin") {
+    // A title shared in English is shared in Arabic too, though the list may not say so: al-Asl is
+    // also called Al-Mabsut, and so "المبسوط".
+    for (const [title, books] of indexQuestion(question, "latin").books?.shared ?? []) {
+      for (const book of books) {
+        const arabic = key(bareName(book)) === title ? arabicTitle(book) : null;
+        if (arabic) books.forEach((other) => add(key(arabic), other));
+      }
+    }
+  }
+  const shared = new Map([...titles].filter(([, books]) => books.length > 1 && needAuthor(books)));
+  return { titles, shared };
+}
+
+/** Whether a typed word is this word of an author's name, perhaps with a slip: "marghinany", "Marghinani's", "للمرغيناني". */
+function isAuthorWord(typed: string, word: string): boolean {
+  const forms = [typed, typed.replace(/s$/, ""), ...(ARABIC.test(typed) ? [typed.replace(/^لل?/u, "")] : [])];
+  return forms.some((form) => form.length > 1 && (form === word || editDistance(form, word, 2) <= wordEdits(word)));
+}
+
+/**
+ * The book meant by a title with its author before or after it, in any wording: "Al-Hidayah by
+ * al-Marghinani", "Ibn Kathir's Sirah", "الكافي لابن قدامة". Null when no listed book of that title is
+ * by that author; several when the author's name given fits more than one.
+ */
+function byTitleAndAuthor(index: QuestionIndex, tokens: string[]): Answer[] {
+  if (!index.books) return [];
+  const loose = tokens.map(foldToken);
+  for (let size = loose.length - 1; size > 0; size--) {
+    for (const [title, rest] of [
+      [loose.slice(0, size), loose.slice(size)],
+      [loose.slice(-size), loose.slice(0, -size)],
+    ]) {
+      const books = index.books.titles.get(titleKey(title));
+      const author = rest.filter((w) => !isLink(w));
+      if (!books || !author.some((w) => !NAME_PARTS.has(w))) continue;
+      const names = (book: Answer) => authorNames(book).map(authorWords);
+      const fits = books.filter((book) => names(book).some((name) => author.every((w) => name.some((n) => isAuthorWord(w, n)))));
+      if (!fits.length) continue;
+      const whole = fits.filter((book) => names(book).some((name) => name.join(" ") === author.join(" ")));
+      return whole.length ? whole : fits;
+    }
+  }
+  return [];
+}
+
+const BRACKETS = /[()[\]]/g;
+
+/** The verdict when the input names one book, or still fits several, by title and author; otherwise null. */
+function titleAndAuthor(question: Question, index: QuestionIndex, text: string): ValidationResult | null {
+  // The author may be given in brackets, which are otherwise left out of an answer.
+  const books = byTitleAndAuthor(index, tokenize(text.replace(BRACKETS, " "), index.stopwords));
+  if (!books.length) return null;
+  return needAuthor(books) ? { status: "ambiguous", answers: books } : accepted(question, books, "fuller");
+}
+
+/**
+ * The verdict on what a player typed after being asked whose `title` they mean (null when they were
+ * not asked): the author alone is enough, "al-Marghinani" after "Al-Hidayah".
+ */
+export function validateReply(question: Question, title: string | null, input: string): ValidationResult {
+  if (title && input.trim()) {
+    const text = `${title} ${input}`;
+    const found = titleAndAuthor(question, indexQuestion(question, scriptOf(text)), text);
+    if (found?.status === "accepted") return found;
+  }
+  return validateAnswer(question, input);
+}
+
+/**
+ * Whether a spelling the answer checker took for this listed book leaves open whose book it is: it is
+ * no longer than a title the book shares, and does not name the author.
+ */
+export function leavesAuthorOpen(question: Question, book: Answer, input: string): boolean {
+  const { books, stopwords } = indexQuestion(question);
+  if (!books) return false;
+  const typed = tokenize(input, stopwords).map(foldToken);
+  const names = authorNames(book).flatMap(authorWords).filter((w) => !NAME_PARTS.has(w));
+  if (typed.some((w) => names.some((n) => isAuthorWord(w, n)))) return false;
+  return titleForms(book).some((form) => {
+    const title = tokenize(form, stopwords);
+    return title.length >= typed.length && !!sharing({ books }, title)?.includes(book);
+  });
+}
+
+/** The listed answer with exactly this name, as a verdict: a title it shares with another book does not matter here. */
+export function listedAnswer(question: Question, name: string): ValidationResult {
+  const answer = question.answers.find((a) => a.text === name);
+  return answer ? accepted(question, [answer], "exact") : validateAnswer(question, name);
 }
 
 // ── Urdu ──
@@ -573,10 +735,15 @@ function exactMatches<T>(
 }
 
 function closeMatches<T>(entries: Entry<T>[], probe: Probe): T[] {
+  return [...new Set(closeEntries(entries, probe).map((e) => e.target))];
+}
+
+/** The names nearest to the input, within the slips allowed. */
+function closeEntries<T>(entries: Entry<T>[], probe: Probe): Entry<T>[] {
   if (probe.loose.length < 4) return [];
   const inputDigits = digits(probe.loose);
   let best = Infinity;
-  let targets: T[] = [];
+  let nearest: Entry<T>[] = [];
   for (const e of entries) {
     if (digits(e.loose) !== inputDigits) continue;
     if (ARABIC.test(e.loose) !== probe.arabic || (e.urdu && !probe.urdu)) continue;
@@ -587,12 +754,12 @@ function closeMatches<T>(entries: Entry<T>[], probe: Probe): T[] {
     if (d > max) continue;
     if (d < best) {
       best = d;
-      targets = [e.target];
-    } else if (d === best && !targets.includes(e.target)) {
-      targets.push(e.target);
+      nearest = [e];
+    } else if (d === best) {
+      nearest.push(e);
     }
   }
-  return targets;
+  return nearest;
 }
 
 /**
@@ -828,14 +995,19 @@ export function validateAnswer(question: Question, input: string): ValidationRes
   const strict = question.strictSpelling;
   const { probes, slips } = strict ? { probes: probesFor(text, index.stopwords).slice(0, 1), slips: [] } : formsOfInput(index, text);
   if (!probes[0].canonical) return { status: "rejected", nearMiss: null };
+  const ask = (answers: Answer[]): ValidationResult => ({ status: "ambiguous", answers });
+
+  // A title that several books share is never right on its own, however well known one of them is.
+  for (const probe of probes) {
+    const books = sharing(index, probe.tokens);
+    if (books) return titleAndAuthor(question, index, text) ?? ask(books);
+  }
   const spelled = spelledAsNearMiss(question, text);
   if (spelled) return { status: "rejected", nearMiss: spelled };
   const urdu = strict ? null : index.urdu;
-
   for (const singular of [false, true]) {
     for (const probe of probes) {
       const exact = exactMatches(index.answers, probe, strict, singular);
-      if (exact && exact.targets.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: exact.targets };
       if (exact) return accepted(question, exact.targets, exact.method === "exact" && probe !== probes[0] ? "spelling" : exact.method);
     }
     for (const probe of probes) {
@@ -847,13 +1019,15 @@ export function validateAnswer(question: Question, input: string): ValidationRes
     const keys = urduKeys(text, urdu.stopwords);
     for (const verbs of [false, true]) {
       const said = urduMatches(urdu.answers, keys, verbs);
-      if (said.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: said };
+      if (index.books && needAuthor(said)) return ask(said);
       if (said.length === 1 || (said.length && !verbs)) return accepted(question, said, "spelling");
       if (said.length) break; // The verb left out would have told them apart.
       const near = urduMatches(urdu.nearMisses, keys, verbs);
       if (near.length) return { status: "rejected", nearMiss: near[0] };
     }
   }
+  const authored = titleAndAuthor(question, index, text);
+  if (authored) return authored;
   if (!strict && (index.answerKeywords.length || index.nearMissKeywords.length)) {
     const tokens = keywordTokens(text);
     const qualified = keywordMatches(index.nearMissKeywords, tokens);
@@ -862,10 +1036,15 @@ export function validateAnswer(question: Question, input: string): ValidationRes
     if (described.length) return accepted(question, described, "keyword");
   }
   if (!strict) {
-    const slip = (probe: Probe) => (index.others.has(probe.loose) ? [] : closeMatches(index.answers, probe));
+    const slip = (probe: Probe): ValidationResult | null => {
+      const close = index.others.has(probe.loose) ? [] : closeEntries(index.answers, probe);
+      if (!close.length) return null;
+      const shared = close.map((e) => sharing(index, e.tokens)).find((books) => books);
+      return shared ? ask(shared) : accepted(question, [...new Set(close.map((e) => e.target))], "close");
+    };
     for (const probe of slips) {
       const close = slip(probe);
-      if (close.length) return accepted(question, close, "close");
+      if (close) return close;
     }
     for (const probe of slips) {
       const closeNear = closeMatches(index.nearMisses, probe);
@@ -879,12 +1058,11 @@ export function validateAnswer(question: Question, input: string): ValidationRes
       const probe = makeProbe(plain.map((w) => w.token).join(" "), bare);
       probe.verbatim = "";
       const exact = exactMatches(index.answers, probe, false) ?? exactMatches(index.answers, probe, false, true);
-      if (exact && exact.targets.length > 1 && question.id.startsWith("books-")) return { status: "ambiguous", answers: exact.targets };
       if (exact) return accepted(question, exact.targets, "spelling");
       const near = exactMatches(index.nearMisses, probe, false);
       if (near) return { status: "rejected", nearMiss: near.targets[0] };
       const close = slip(probe);
-      if (close.length) return accepted(question, close, "close");
+      if (close) return close;
     }
     const fuller = fullerMatches(index, plain);
     if (fuller.length) return accepted(question, fuller, "fuller");
@@ -894,6 +1072,10 @@ export function validateAnswer(question: Question, input: string): ValidationRes
       const named = nameFormMatches(index.answers, plain);
       if (named.length) return accepted(question, named, "name");
     }
+    // Too far off to be taken as read, but like nothing but a shared title: "Ahkam Sultania".
+    const meant = index.books && nearestName(index, text);
+    const shared = meant && sharing(index, meant.tokens);
+    if (shared) return ask(shared);
   }
   return { status: "rejected", nearMiss: null };
 }
@@ -949,11 +1131,17 @@ function wordwiseEdits(typed: readonly string[], listed: readonly string[]): num
 export function suggestAnswer(question: Question, input: string): Answer | null {
   const text = input.trim().slice(0, MAX_ANSWER_LENGTH);
   if (!text || question.strictSpelling) return null;
-  const index = indexQuestion(question, scriptOf(text));
+  const nearest = nearestName(indexQuestion(question, scriptOf(text)), text)?.target;
+  // A known wrong answer lines up best: say nothing rather than suggest it.
+  return nearest && question.answers.includes(nearest as Answer) ? (nearest as Answer) : null;
+}
+
+/** The one name, of an answer or a near miss, that the text is a word-by-word misspelling of. */
+function nearestName(index: QuestionIndex, text: string): Entry<Answer | NearMiss> | null {
   const typed = tokenize(text, index.stopwords).map(withoutGluedArticle).map(foldToken);
   if (typed.length < 2 || index.others.has(typed.join(""))) return null;
   let best = Infinity;
-  let bestTarget: Answer | NearMiss | null = null;
+  let nearest: Entry<Answer | NearMiss> | null = null;
   let tied = false;
   for (const entries of [index.answers, index.nearMisses] as Entry<Answer | NearMiss>[][]) {
     for (const e of entries) {
@@ -961,14 +1149,12 @@ export function suggestAnswer(question: Question, input: string): Answer | null 
       if (d === null) continue;
       if (d < best) {
         best = d;
-        bestTarget = e.target;
+        nearest = e;
         tied = false;
-      } else if (d === best && e.target !== bestTarget) {
+      } else if (d === best && e.target !== nearest?.target) {
         tied = true;
       }
     }
   }
-  if (!bestTarget || tied) return null;
-  // A known wrong answer lines up best: say nothing rather than suggest it.
-  return question.answers.includes(bestTarget as Answer) ? (bestTarget as Answer) : null;
+  return tied ? null : nearest;
 }

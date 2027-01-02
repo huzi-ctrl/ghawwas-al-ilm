@@ -32,6 +32,20 @@
   Yasin al-Fadani in `scholars-southeast-asia` (born in Makkah, where he taught), and the Khyber Pass in `geography-afghanistan` (it is in
   Pakistan).
 
+## 1 January 2027: a title that several books share needs its author
+
+- In every question about books, a title that two or more of its right answers share is no longer right on its own (an owner's call).
+  "Al-Hidayah" had counted as al-Marghinani's, though Abu al-Khattab's book has the same name; only a few titles, like "Al-Mabsut", asked.
+  The player now reads "There are several books called …. Please add the author's name." It is not a wrong answer and uses no try, and the
+  breath waits up to five seconds while it is read. The same in a Halaqa.
+- The note no longer lists the books and their authors, which gave the answers away.
+- The author may come before or after the title, in English, Arabic or Urdu letters, or alone once the game has asked.
+- This includes the best-known books: *Fath al-Bari* (Ibn Hajar's and Ibn Rajab's) and *Kitab al-Tawhid* need the author where both are
+  on the question's list. Where only one is ("Al-Hidayah" among the Hanafi books), the title is enough.
+- The answer checker follows the same rule when it matches an answer to a listed book. A shared title that is on no list is still judged
+  as before. Books are found by `src/lib/bookTitles.ts`; authors' Arabic names are in `src/lib/bookAuthors.ts`.
+- No question, answer, level or dive changed, and there is no migration.
+
 ## 1 January 2027: the disliked prayer question says what it accepts
 
 **Merge on 2 January (UK time) or later:** `fiqh-prayer-disliked` is in the dive of 1 January.

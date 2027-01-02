@@ -79,6 +79,12 @@ players then see a general Arabic line and the English note, and `npm run bank` 
 ("Zambia" beside The Gambia) needs no near miss if it is an answer to another question: the site
 build finds those (`src/lib/others.ts`), so they are never taken for a typing slip.
 
+**Books that share a title.** When two or more answers of a book question go by the same title and have
+different authors, the bare title is never right: the player is asked for the author, and no try is used.
+Nothing has to be marked. The game finds them from the names ("Al-Kafi of Ibn Qudamah", "Al-Kafi of Ibn 'Abd
+al-Barr", or the same alias on two books) and from the author in the note ("By Ibn Qudamah (d. 620)"). If a
+unit test says an author is missing, add the name to `src/lib/bookAuthors.ts`.
+
 **Includes.** `include: a, b -x -y` adds every answer of questions `a` and `b` (except answers
 `x` and `y` of the question just before them) to this question, so a general question ("name a
 book of fiqh") accepts everything its narrower questions list ("name a Hanafi book…"). Included

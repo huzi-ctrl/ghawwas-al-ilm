@@ -252,6 +252,7 @@ export function verdictFrom(reply: CheckReply, question: Question): CheckVerdict
     const { id, text, textUr, level } = reply.answer;
     return { kind: "accepted", answer: { id, text, textUr, level: level as Question["answers"][number]["level"] } };
   }
+  if (reply.status === "ambiguous") return { kind: "ambiguous" };
   if (reply.status === "rejected") return { kind: "rejected", reason: reply.reason, reasonAr: reply.reasonAr, reasonUr: reply.reasonUr };
   return { kind: "unknown", tooSlow: false };
 }

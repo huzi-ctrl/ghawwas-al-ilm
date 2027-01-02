@@ -249,6 +249,8 @@ type CheckReply =
   | { status: "listed"; answerId: string; reason: string | null }
   | { status: "accepted"; answer: ArchiveAnswerDto; verdict: "ai_accepted" | "verified" }
   | { status: "rejected"; reason: string; reasonAr?: string | null; reasonUr?: string | null; verdict: string; sources?: { title: string; url: string }[] }
+  /** A title several books share: the player is asked for the author. */
+  | { status: "ambiguous" }
   | { status: "pending"; reason: string; reasonAr?: string | null; reasonUr?: string | null };
 
 /** Sends an answer that is not on the question's list to the answer checker. */
@@ -268,6 +270,8 @@ export async function checkAnswerRemotely(question: Question, input: string, sig
     return { kind: "unverified", check: status === 429 ? TOO_MANY : UNREACHABLE };
   }
   switch (reply.status) {
+    case "ambiguous":
+      return { kind: "ambiguous" };
     case "listed": {
       const answer = question.answers.find((a) => a.id === reply.answerId);
       if (!answer) return { kind: "unverified", check: { ...UNREACHABLE, reason: "Saved for review." } };

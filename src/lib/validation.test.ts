@@ -205,7 +205,7 @@ describe("typos and plurals", () => {
     expect(level("Nur al-Idah")).toBe(1); // a first primer, borrowed from the Hanafi list
     expect(level("Fath al-Qarib")).toBe(2);
     expect(level("Fath al-Qadir")).toBe(2); // taught with al-Hidayah in the Dars-i Nizami
-    expect(level("Al-Hidayah")).toBe(2);
+    expect(level("Al-Hidayah al-Marghinani")).toBe(2);
     expect(level("Al-Siyar al-Kabir")).toBe(3);
     expect(level("Radd al-Muhtar")).toBe(2); // an owner approved 2 on 29 December: known far outside the Hanafi madhhab
     expect(level("Al-'Utbiyyah")).toBe(6);
@@ -484,9 +484,8 @@ describe("found in play, 16 December 2026", () => {
     expect(accepted("arabic-time-words", "subh")).toBe("Subh");
   });
 
-  it("explains that several books are called al-Maghazi, and accepts them by author", () => {
-    const r = validateAnswer(q("books-sirah"), "Maghazi");
-    expect(r.status === "rejected" && r.nearMiss?.text).toBe("Al-Maghazi");
+  it("asks whose al-Maghazi is meant, and accepts them by author", () => {
+    expect(validateAnswer(q("books-sirah"), "Maghazi").status).toBe("ambiguous");
     expect(accepted("books-sirah", "Maghazi Waqidi")).toBe("Al-Maghazi of al-Waqidi");
     expect(accepted("books-sirah", "Maghazi of Ibn Ishaq")).toBe("Sirat Ibn Ishaq");
   });

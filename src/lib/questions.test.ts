@@ -110,7 +110,8 @@ describe("question bank integrity", () => {
           // "Za" is both ز (accepted) and ظ (a near miss): the answer wins.
           if (answers.has(written(form))) continue;
           const r = validateAnswer(q, form);
-          expect(r.status, `${q.id}: near-miss "${form}"`).toBe("rejected");
+          // A title several books share asks for the author, which is no acceptance either.
+          expect(["rejected", "ambiguous"], `${q.id}: near-miss "${form}"`).toContain(r.status);
         }
       }
     }
@@ -157,7 +158,7 @@ describe("question bank integrity", () => {
 
   it("knows the best-known commentaries, and that a singular is not a plural", () => {
     const sharh = QUESTIONS.find((q) => q.id === "books-sharh")!;
-    for (const book of ["Fath al-Bari", "Fath al-Qadir", "Al-Mughni", "Nayl al-Awtar"]) expect(validateAnswer(sharh, book), book).toMatchObject({ status: "accepted" });
+    for (const book of ["Fath al-Bari Ibn Hajar", "Fath al-Qadir", "Al-Mughni", "Nayl al-Awtar"]) expect(validateAnswer(sharh, book), book).toMatchObject({ status: "accepted" });
     const plurals = QUESTIONS.find((q) => q.id === "arabic-plurals")!;
     expect(validateAnswer(plurals, "masajid")).toMatchObject({ status: "accepted", answer: { text: "Masajid" } });
     for (const word of ["masjid", "kitab", "hadith", "شيخ"]) expect(validateAnswer(plurals, word), word).toMatchObject({ status: "rejected" });

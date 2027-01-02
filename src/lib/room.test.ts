@@ -221,7 +221,8 @@ describe("answers a Halaqa cannot settle", () => {
     const s = { ...started(), questionId: books.id };
     const asked = stateOf(submit(s, "a", "al-Mabsut", books, NOW + 1_000));
     expect(asked.entries.a).toMatchObject({ status: "thinking", wrong: [], whichBook: { text: "al-Mabsut" } });
-    expect(asked.entries.a.whichBook!.books.length).toBeGreaterThan(1);
+    // The author alone then says which.
+    expect(stateOf(submit(asked, "a", "Sarakhsi", books, NOW + 2_000)).entries.a).toMatchObject({ status: "right", wrong: [] });
     const then = stateOf(submit(asked, "a", "Wxyzzy Qqqq", books, NOW + 2_000));
     expect(then.entries.a.whichBook).toBeNull();
   });
@@ -242,11 +243,10 @@ describe("a Halaqa with Urdu speakers", () => {
     expect(first.textUr).toBe("شہد کی مکھی");
   });
 
-  it("gives the reason for a wrong try in Arabic and Urdu too, and the books that share a name in Urdu", () => {
+  it("gives the reason for a wrong try in Arabic and Urdu too, and asks for the author of a title typed in Arabic letters", () => {
     const wrong = stateOf(submit(asking(animals), "a", "بلی", animals, NOW + 1_000)).entries.a.wrong[0];
     expect(wrong).toMatchObject({ text: "بلی", nearMiss: true, reasonAr: expect.stringMatching(/القطة/), reasonUr: expect.stringMatching(/قرآن/) });
-    const { whichBook } = stateOf(submit(asking(books), "a", "al-Mabsut", books, NOW + 1_000)).entries.a;
-    expect(whichBook!.booksUr).toHaveLength(whichBook!.books.length);
+    expect(stateOf(submit(asking(books), "a", "المبسوط", books, NOW + 1_000)).entries.a).toMatchObject({ wrong: [], whichBook: { text: "المبسوط" } });
     const s = stateOf(submit(asking(animals), "a", "Wxyzzy Qqqq", animals, NOW + 1_000));
     const no = checked(s, "a", "Wxyzzy Qqqq", { kind: "rejected", reason: "No.", reasonUr: "نہیں۔" }, NOW + 2_000);
     expect(no.entries.a.wrong).toEqual([{ text: "Wxyzzy Qqqq", reason: "No.", reasonUr: "نہیں۔" }]);

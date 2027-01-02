@@ -250,9 +250,9 @@ export const en = {
   reason: (...[reason]: ReasonArgs): string | null => reason ?? null,
   /** A near miss's note from the question files: written in English, with Arabic and Urdu versions. */
   nearMissNote: (...[note]: [note: string, noteAr?: string | null, noteUr?: string | null]): ReactNode => note,
-  ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
+  ambiguousNotice: (typed: ReactNode): ReactNode => (
     <>
-      {typed} could be more than one book: {books}. Be more specific about the author.
+      There are several books called {typed}. Please add the author&rsquo;s name.
     </>
   ),
   wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (
@@ -870,9 +870,9 @@ export const ar: Messages = {
         </span>
       </>
     ),
-  ambiguousNotice: (typed: ReactNode, books: ReactNode): ReactNode => (
+  ambiguousNotice: (typed: ReactNode): ReactNode => (
     <>
-      {typed} قد يعني أكثر من كتاب: <span dir="auto">{books}</span>. <strong>حدّد المؤلف في إجابتك.</strong>
+      هناك أكثر من كتاب بعنوان {typed}. <strong>أضف اسم المؤلف من فضلك.</strong>
     </>
   ),
   wrongNotice: (typed: ReactNode, reason: ReactNode): ReactNode => (

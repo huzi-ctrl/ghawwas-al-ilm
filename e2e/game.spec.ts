@@ -23,7 +23,9 @@ async function currentQuestion(page: Page): Promise<Question> {
 
 /** An answer of the given familiarity level (1 = best known … 5 = rarest), with the points the game should give it. */
 function answerOfLevel(question: Question, level: number) {
-  const answer = question.answers.find((a) => a.level === level) ?? question.answers[0];
+  // A title that several books share is not accepted without its author.
+  const sure = question.answers.filter((a) => validateAnswer(question, a.text).status === "accepted");
+  const answer = sure.find((a) => a.level === level) ?? sure[0];
   const verdict = validateAnswer(question, answer.text);
   if (verdict.status !== "accepted") throw new Error(`${answer.text} is not accepted for ${question.id}`);
   return { text: answer.text, textAr: answer.textAr, grade: verdict.grade, points: verdict.points };
@@ -549,6 +551,22 @@ test("shows your place among everyone once enough have dived, and offers a frien
   // No group on this device yet: the results offer one.
   await expect(page.getByRole("heading", { name: "Dive with friends" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Make a group" })).toBeVisible();
+});
+
+test("asks for the author of a title that several books share, without using a try", async ({ page }) => {
+  await open(page, { todayQuestionIds: ["books-fiqh", "quran-animals", "sahabah-badr", "fiqh-madhhabs", "history-ghazawat", "quran-plants", "hadith-collections"] });
+  await begin(page);
+  await openAnswers(page);
+  for (let i = 0; i < 4; i++) {
+    await submit(page, "Al-Hidayah");
+    await expect(page.locator(".answer-notice")).toHaveText("There are several books called “Al-Hidayah”. Please add the author’s name.");
+  }
+  await expect(page.locator(".answer-skip")).toHaveText("Skip");
+  await noSidewaysScroll(page);
+  if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT });
+  await submit(page, "al-Marghinani");
+  await expect(page.locator(".reveal-next")).toBeVisible();
+  await expect(page.getByText("Al-Hidayah", { exact: true }).first()).toBeVisible();
 });
 
 test("replays a past daily dive from the archive, without touching the streak", async ({ page }) => {

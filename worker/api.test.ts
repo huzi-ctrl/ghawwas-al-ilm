@@ -539,6 +539,23 @@ describe("limits and abuse", () => {
     expect((await check("prophets-opponents", "Abu Sufyan Sakhr", { deps: deps(unsure) })).body.status).toBe("pending");
   });
 
+  it("asks for the author of a title several listed books share, and remembers that it did", async () => {
+    const none = fakeVerifier(new Error("the checker should not be asked"));
+    expect((await check("books-fiqh", "Al-Hidayah", { deps: deps(none) })).body).toMatchObject({ status: "ambiguous" });
+    expect(none.calls).toBe(0);
+    // Another way of writing it, which the checker knows for the listed book.
+    const alias = fakeVerifier(verdict({ sameAsListed: "Al-Hidayah" }));
+    for (let i = 0; i < 2; i++) expect((await check("books-fiqh", "The Guidance", { deps: deps(alias) })).body).toMatchObject({ status: "ambiguous" });
+    expect(alias.calls).toBe(1);
+    // The checker gives only the shared title as its name.
+    const named = fakeVerifier(verdict({ canonical: "Al-Kafi" }));
+    for (let i = 0; i < 2; i++) expect((await check("books-fiqh", "The Sufficient", { deps: deps(named) })).body).toMatchObject({ status: "ambiguous" });
+    expect(named.calls).toBe(1);
+    // With the author it is the listed book.
+    const full = fakeVerifier(verdict({ sameAsListed: "Al-Hidayah" }));
+    expect((await check("books-fiqh", "The Guidance by Burhanuddin Marghinani", { deps: deps(full) })).body).toMatchObject({ status: "listed", answerId: "al-hidayah" });
+  });
+
   it("still files a close spelling of a listed answer without a source", async () => {
     const v = fakeVerifier(verdict({ sameAsListed: "Warsh", sources: [] }));
     const r = await check("quran-reciters", "Usmaan ibn Saeed Misri", { deps: deps(v) });
