@@ -4303,3 +4303,56 @@ level: 6
 Sha'ya (Isaiah) | شعيا | Sha'ya; Shaya; Isaiah; Ash'iya; Ashiya; Shia ibn Amsiya | A prophet of Jerusalem in the time of King Hizqiya | Ibn Kathir, al-Bidaya wa al-nihaya; shamela.ws/book/932/729
 Dhu al-Qarnayn | ذو القرنين | Dhul Qarnayn; Zulqarnain; Dhul Qarnain; Zul Qarnain | The just king of al-Kahf; a few counted him a prophet | Qur'an 18:83; en.wikipedia.org, Prophets and messengers in Islam
 Maryam (Mary) | مريم | Maryam; Mary; Mariam; Maryam bint Imran | Counted a prophet by Ibn Hazm and al-Qurtubi; most scholars say no woman was one | Qur'an 3:42; en.wikipedia.org, Prophets and messengers in Islam
+
+=== prophets-food
+prompt: Name a food or drink that the Prophet ﷺ ate, drank or praised
+ar: اذكر طعامًا أو شرابًا أكله النبي ﷺ أو شربه أو مدحه
+difficulty: medium
+source: The hadith collection and number are given with each answer.
+stopwords: the, a, of, with, and, food, drink
+answers:
+level: 1
+Dates | التمر | date; tamr; tamar; khajoor | He ate some before the Eid al-Fitr prayer | Sahih al-Bukhari 953
+Honey | العسل | 'asal; asal; shahad | He loved sweet things and honey | Sahih al-Bukhari 5431
+Milk | اللبن | laban; halib; camel milk; goat milk | He drank it, rinsed his mouth and said, "It contains fat" | Sahih al-Bukhari 5609
+Zamzam water | ماء زمزم | zamzam; zam zam; water | He drank it standing | Sahih al-Bukhari 1637
+level: 2
+Olive oil | زيت الزيتون | olive; olives; zayt | "Eat the oil and use it, for it is from a blessed tree" | Jami' al-Tirmidhi 1852
+'Ajwah dates | العجوة | ajwa; ajwah; ajwa dates; ajwa khajoor | Seven in the morning | Sahih al-Bukhari 5445
+Barley bread | خبز الشعير | bread; barley; khubz; sha'ir | He never ate his fill of it | Sahih al-Bukhari 5414
+Mutton | لحم الضأن | lamb; sheep meat; meat; goat meat; shoulder of a sheep; lamb shoulder; lahm | He ate from the shoulder, then prayed without new wudu | Sahih al-Bukhari 207
+Gourd | الدباء | pumpkin; dubba; squash; lauki; kaddu; bottle gourd | He picked its pieces out of the dish | Sahih al-Bukhari 2092
+Chicken | الدجاج | dajaj; hen | Abu Musa saw him eating it | Sahih al-Bukhari 5517
+Vinegar | الخل | khall; sirka | "Vinegar is a good condiment" | Sahih Muslim 2052
+Black seed | الحبة السوداء | nigella; kalonji; habbat al-sawda; habbatus sauda; black cumin; nigella seed | Praised as a cure | Sahih al-Bukhari 5687
+level: 3
+Tharid | الثريد | tharid; sareed; thareed; bread and meat broth; bread in broth | 'A'ishah is above other women as it is above other food | Sahih al-Bukhari 3411
+Melon | البطيخ | watermelon; melon with dates; bittikh | He ate it with fresh dates | Sunan Abi Dawud 3836
+Cucumber | القثاء | qiththa; cucumbers; cucumber with dates; snake cucumber | He ate it with fresh dates | Sahih Muslim 2043
+Fresh dates | الرطب | rutab; ripe dates; rutab dates | He ate them with melon and with cucumber | Sunan Abi Dawud 3836; Sahih Muslim 2043
+Cheese | الجبن | jubn; jubnah; piece of cheese | He cut a piece with a knife at Tabuk | Sunan Abi Dawud 3819
+Butter | الزبد | zubd; butter and dates; makkhan | He liked it with dates | Sunan Abi Dawud 3837
+Sawiq | السويق | sawiq; saweeq; sattu; barley meal; parched barley; roasted barley flour | The only food brought near Khaybar | Sahih al-Bukhari 209
+Talbinah | التلبينة | talbina; barley porridge; barley soup; talbeena | "It rests the heart of the sick" | Sahih al-Bukhari 5689
+Cool sweet drink | الشراب الحلو البارد | sweet cold drink; cold water; sweet drink; cool water; sherbet | The drink he loved most | Jami' al-Tirmidhi 1895
+Milk mixed with water | اللبن المشوب بالماء | milk and water; diluted milk; watered milk | Then he passed it to the right | Sahih al-Bukhari 5619
+level: 4
+Truffles | الكمأة | truffle; kam'ah; desert truffle; kama'ah; kamah; mushroom | "Their water is a cure for the eye" | Sahih al-Bukhari 4478
+Hays | الحيس | hais; hays; dates butter and sawiq; haysah | Served at his wedding to Safiyyah | Sahih al-Bukhari 371
+Dried meat | القديد | qadid; jerky; jerked meat; dried salted meat | In the tailor's stew | Sahih al-Bukhari 2092
+Nabidh | نقيع التمر | naqi; date water; soaked dates; dates soaked in water; nabeez; nabidh al-tamr; date infusion | Dates soaked overnight, at Abu Usayd's wedding | Sahih al-Bukhari 5176
+Onager | الحمار الوحشي | wild ass; wild donkey; himar wahshi; foreleg of an onager | He ate the foreleg Abu Qatadah kept for him | Sahih al-Bukhari 2570
+Rabbit | الأرنب | hare; arnab | He accepted the legs Abu Talhah sent | Sahih al-Bukhari 5489
+Locusts | الجراد | locust; jarad; grasshoppers | The Companions ate them on his campaigns | Sahih al-Bukhari 5495
+Roast liver | سواد البطن المشوي | liver; kabid; grilled liver; roasted liver; kaleji | Shared among a hundred and thirty | Sahih al-Bukhari 2618
+Melted fat | الإهالة | ihalah; dissolved fat; animal fat; rancid fat | Anas brought it with barley bread | Sahih al-Bukhari 2069
+level: 5
+Arak fruit | الكباث | kabath; fruit of the arak tree; miswak tree fruit; arak berries; black arak fruit | "Pick the black ones, for they are the best" | Sahih al-Bukhari 3406
+Khazirah | الخزيرة | khazira; khazeerah; meat and flour stew | Made for him at 'Itban's house | Sahih al-Bukhari 425
+Sea creature called al-'Anbar | العنبر | whale; sperm whale; anbar; fish; the great fish; ambergris whale; 'anbar | He ate some that Abu 'Ubaydah's men had brought back | Sahih al-Bukhari 4362
+level: 6
+Palm heart | الجمار | jummar; heart of palm; palm pith; jumar; palm marrow | He asked which tree is like a Muslim as he ate it | Sahih al-Bukhari 2209
+Jashishah | الجشيشة | jashisha; cracked wheat stew; crushed wheat | Sahih Muslim's name for the dish at 'Itban's house | Sahih Muslim 33
+near:
+Lizard | He did not eat it: "It is not found in the land of my people". Khalid ate it. | mastigure; dabb; desert lizard | | لم يأكله وقال: «لم يكن بأرض قومي»، وأكله خالد.
+Garlic | He did not eat it, because of its smell. | thum; raw garlic; lehsan | | لم يأكله لأجل ريحه.

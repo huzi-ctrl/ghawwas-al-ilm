@@ -1,5 +1,19 @@
 # Changelog
 
+## 1 January 2027: 13 new questions, and 11 more answers on two scholars' books
+
+**Merge by 8 January.** No dive before 9 January changes. If it waits longer, run `npm run schedule` again.
+
+- 13 new questions with 737 answers in English, Arabic and Urdu; 540 questions are in play. Qur'an: `quran-anam` (Surat al-An'am, by verse). Hadith:
+  `hadith-grave` (dying, the funeral and the grave), `hadith-last-day` (the Day of Resurrection). Prophets: `prophets-food` (what the Prophet ﷺ
+  ate, drank or praised). History: `history-britain`, `history-america`. Arabic: `arabic-capitals`, `arabic-government-words`,
+  `arabic-portuguese-words`, `arabic-bosnian-words`. Geography: `geography-cairo`, `geography-damascus`, `geography-spain-arabic-names`.
+- `prophets-food` takes the place of the retired `hadith-prophet-foods`, which had 16 answers; each of its 36 has its own hadith.
+- More answers: `books-nawawi` (+7) and `books-ali-qari` (+4). Four of al-Nawawi's books that said "Check in:" now name the page of
+  al-Sakhawi's life of him that lists them.
+- Every hadith was read at its number, and a hadith graded weak was left out. Places, people and capitals were looked up on
+  their Wikipedia pages, and words in Wiktionary.
+
 ## 1 January 2027: the hourly rechecks and the nightly email work again
 
 - The hourly job that asks the checker again about saved answers failed on every run (all 175 in the week to 1 January, by the logs): its

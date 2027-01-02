@@ -6469,3 +6469,341 @@ carbuun | عربون | arbuun; carbun | Deposit, pledge; from عربون | en.wi
 leben | لبنة | lebenka; leban | Brick, from لبنة | en.wiktionary.org, leben
 beesad | بيسة | beeso; besad | A small coin, from بيسة | en.wiktionary.org, beesad
 kiis | كيس | kis; kiiska | A bag or pocket, from كيس | en.wiktionary.org, kiis
+
+=== arabic-capitals
+prompt: Say the name of a capital city in Arabic (like al-Qahirah for Cairo)
+ar: اذكر اسم عاصمة من عواصم العالم بالعربية (مثل القاهرة)
+difficulty: easy
+source: en.wikipedia.org, the city's page and the Arabic Wikipedia page it links to
+note: The names most different from English score more.
+stopwords: al, the, city, capital, madinat, مدينة, عاصمة
+answers:
+level: 1
+Al-Qahirah | القاهرة | Qahira; Cairo; Al-Qahira | Cairo, Egypt
+Al-Riyad | الرياض | Riyadh; Ar-Riyad; Riyad | Riyadh, Saudi Arabia
+Landan | لندن | London; Lundun | London, United Kingdom
+Al-Quds | القدس | Quds; Jerusalem; Al-Quds al-Sharif; Bayt al-Maqdis | Jerusalem, Palestine's declared capital
+Dimashq | دمشق | Damascus; Dimishq | Damascus, Syria
+Baghdad | بغداد | Bagdad | Baghdad, Iraq
+level: 2
+Bayrut | بيروت | Beirut; Beyrouth; Bairut | Beirut, Lebanon
+'Amman | عمّان | Amman | Amman, Jordan
+Al-Dawhah | الدوحة | Doha; Ad-Dawha; Dawha; Ad-Doha | Doha, Qatar
+Abu Zaby | أبو ظبي | Abu Dhabi; Abu Dhaby; Abu Zabi | Abu Dhabi, the UAE
+Al-Khartum | الخرطوم | Khartoum; Khartum | Khartoum, Sudan
+Tunis | تونس | Tunis City; Tunus | Tunis, Tunisia
+Al-Kuwayt | الكويت | Kuwait City; Kuwait; Al-Kuwait | Kuwait City, Kuwait
+Baris | باريس | Paris; Bariz | Paris, France
+Ruma | روما | Rome; Roma; Rumah | Rome, Italy
+Islam Abad | إسلام آباد | Islamabad | Islamabad, Pakistan
+Madrid | مدريد | Madreed | Madrid, Spain
+level: 3
+Tarabulus | طرابلس | Tripoli; Tarablus; Trablus; Tarabulus al-Gharb | Tripoli, Libya
+Al-Jaza'ir | الجزائر | Algiers; Al-Jazair; Jazair | Algiers, Algeria
+Al-Ribat | الرباط | Rabat; Ar-Rabat; Ribat | Rabat, Morocco
+Al-Manamah | المنامة | Manama; Al-Manama | Manama, Bahrain
+Masqat | مسقط | Muscat; Maskat | Muscat, Oman
+San'a' | صنعاء | Sanaa; Sana'a; Sana | Sanaa, Yemen
+Anqarah | أنقرة | Ankara; Anqara | Ankara, Turkey
+Tihran | طهران | Tehran; Tahran; Teheran | Tehran, Iran
+Kabul | كابل | Kabol; Cabul; كابول | Kabul, Afghanistan
+Dakka | دكا | Dhaka; Dacca | Dhaka, Bangladesh
+Niyu Dilhi | نيودلهي | New Delhi; Nyu Dilhi; Delhi; Dilhi; نيو دلهي | New Delhi, India
+Musku | موسكو | Moscow; Mosku; Moskow | Moscow, Russia
+Washintun | واشنطن | Washington; Washinton; Washington DC; Washintan | Washington, the United States
+Barlin | برلين | Berlin; Birlin | Berlin, Germany
+Kuwala Lumbur | كوالالمبور | Kuala Lumpur; Kuala Lumbur; كوالا لمبور | Kuala Lumpur, Malaysia
+Jakarta | جاكرتا | Jakarta City; Djakarta | Jakarta, Indonesia
+Tukyu | طوكيو | Tokyo; Tokio; Tukyo | Tokyo, Japan
+level: 4
+Bikin | بكين | Beijing; Bakin; Peking; Bekin | Beijing, China
+Muqdishu | مقديشو | Mogadishu; Maqdishu; Muqdisho; مقديشيو | Mogadishu, Somalia
+Nuwakshut | نواكشوط | Nouakchott; Nawakshut | Nouakchott, Mauritania
+Tashqand | طشقند | Tashkent; Tashqant | Tashkent, Uzbekistan
+Athina | أثينا | Athens; Athena City; Atheena | Athens, Greece
+Lishbunah | لشبونة | Lisbon; Lishbuna; Lisboa | Lisbon, Portugal
+Fiyanna | فيينا | Vienna; Viyanna; Fiyenna; Vienna Wien | Vienna, Austria
+Sarayifu | سراييفو | Sarajevo; Sarayevo | Sarajevo, Bosnia and Herzegovina
+Baku | باكو | Bakou; Bakoo | Baku, Azerbaijan
+Bruksil | بروكسل | Brussels; Bruksel; Bruxelles | Brussels, Belgium
+Amstirdam | أمستردام | Amsterdam; Amstardam | Amsterdam, the Netherlands
+Nayrubi | نيروبي | Nairobi; Nirobi | Nairobi, Kenya
+Adis Ababa | أديس أبابا | Addis Ababa; Addis Abeba | Addis Ababa, Ethiopia
+Dablin | دبلن | Dublin; Dublen | Dublin, Ireland
+Uslu | أوسلو | Oslo; Oslu | Oslo, Norway
+Dakar | دكار | Dakkar; Dacar | Dakar, Senegal
+level: 5
+Bilghrad | بلغراد | Belgrade; Balghrad; Belgrad | Belgrade, Serbia
+Warsu | وارسو | Warsaw; Warso; Warszawa | Warsaw, Poland
+Budabist | بودابست | Budapest; Budabest | Budapest, Hungary
+Bukharist | بوخارست | Bucharest; Bukharest; Bucuresti | Bucharest, Romania
+Kubinhaghin | كوبنهاغن | Copenhagen; Kobenhagen; كوبنهاجن | Copenhagen, Denmark
+Stukhulm | ستوكهولم | Stockholm; Stokholm; Istukhulm | Stockholm, Sweden
+Hilsinki | هلسنكي | Helsinki; Halsinki | Helsinki, Finland
+Birn | برن | Bern; Berne | Bern, Switzerland
+Kiyif | كييف | Kyiv; Kiev; Kyif | Kyiv, Ukraine
+Niqusiya | نيقوسيا | Nicosia; Nikosia; Lefkosa | Nicosia, Cyprus
+Utawa | أوتاوا | Ottawa; Otawa | Ottawa, Canada
+Brishtina | برشتينا | Pristina; Prishtina; بريشتينا | Pristina, Kosovo
+Tirana | تيرانا | Teerana; Tirane | Tirana, Albania
+Injamina | انجمينا | N'Djamena; Ndjamena; Njamena; Anjamina; نجامينا | N'Djamena, Chad
+Bwinus Ayris | بوينس آيرس | Buenos Aires; Buenos Ayres | Buenos Aires, Argentina
+level: 6
+Bragh | براغ | Prague; Biragh; Praha | Prague, the Czech Republic
+Falitta | فاليتا | Valletta; Valetta; Faleta | Valletta, Malta
+Muruni | موروني | Moroni | Moroni, the Comoros
+Nyami | نيامي | Niamey; Niyami | Niamey, Niger
+Tiblisi | تبليسي | Tbilisi; Tiflis; تفليس | Tbilisi, Georgia
+Baramaribu | باراماريبو | Paramaribo | Paramaribo, Suriname
+near:
+Istanbul | It was the Ottoman capital. Turkey's capital today is Ankara. | Istambul; Constantinople | | كانت عاصمة العثمانيين. وعاصمة تركيا اليوم أنقرة.
+Dubai | The capital of the UAE is Abu Dhabi. | Dubayy | | عاصمة الإمارات أبو ظبي.
+
+=== arabic-government-words
+prompt: Give an Arabic word to do with government, politics or law (like hukumah, government)
+ar: اذكر كلمة عربية من كلمات الحكم والسياسة والقانون (مثل حكومة)
+difficulty: medium
+source: en.wiktionary.org, the Arabic word
+stopwords: al, the, word
+answers:
+level: 1
+hukumah | حكومة | hukuma; government; hukoomat | Government
+malik | ملك | king; Malek | King
+sultan | سلطان | | Sultan; the word first meant power
+khalifah | خليفة | khalifa; caliph; caliphate; khilafah; خلافة | Caliph; khilafah is the caliphate
+amir | أمير | ameer; emir; prince | Prince, commander
+qadi | قاض | qadhi; judge; kazi; قاضي; القاضي | Judge
+qanun | قانون | kanun; law; qanoon | Law
+wazir | وزير | vizier; minister; wazeer | Minister
+level: 2
+ra'is | رئيس | rais; president; raees; head | President, head
+dawlah | دولة | dawla; state; country; daulah | State
+jaysh | جيش | army; jaish; geish | Army
+'alam | علم | flag; alam | Flag
+shurtah | شرطة | police; shurta; shorta | Police
+siyasah | سياسة | politics; policy; siyasa; siyasat | Politics
+shura | شورى | consultation; shoora | Consultation; "their affair is by consultation" is Qur'an 42:38
+hakim | حاكم | ruler; haakim | Ruler
+shari'ah | شريعة | sharia; shariah; Islamic law | Islamic law
+mahkamah | محكمة | court; mahkama | Court
+mamlakah | مملكة | kingdom; mamlaka | Kingdom
+wizarah | وزارة | ministry; wizara | Ministry
+majlis | مجلس | council; majlis al-shura; parliament council | Council, a place of sitting
+level: 3
+jumhuriyyah | جمهورية | republic; jumhuriya; jumhuriyah | Republic
+intikhabat | انتخابات | elections; election; intikhab; انتخاب | Elections
+safir | سفير | ambassador; safeer; embassy; sifarah; سفارة | Ambassador; sifarah is the embassy
+hizb | حزب | party; political party; hezb | Party
+'asimah | عاصمة | capital; asima; capital city | Capital city
+muwatin | مواطن | citizen; muwaatin | Citizen
+barlaman | برلمان | parliament; barliman | Parliament
+dustur | دستور | constitution; dustoor; destour | Constitution
+dimuqratiyyah | ديمقراطية | democracy; demokratiya; dimuqratiya | Democracy
+jawaz safar | جواز سفر | passport; jawaz; جواز | Passport
+hudud | حدود | borders; border; hadd; hudood | Borders; also the fixed punishments
+wilayah | ولاية | province; wilaya; state province; velayat | Province, authority
+istiqlal | استقلال | independence; istiqlaal | Independence
+bay'ah | بيعة | allegiance; bayah; baya; pledge of allegiance | The pledge to a ruler
+thawrah | ثورة | revolution; thawra; saura | Revolution
+level: 4
+daribah | ضريبة | tax; dariba; taxes | Tax
+mu'ahadah | معاهدة | treaty; muahada | Treaty
+hudnah | هدنة | truce; ceasefire; hudna | Truce
+jinsiyyah | جنسية | nationality; jinsiya; citizenship | Nationality
+na'ib | نائب | deputy; naib; representative; MP | Deputy, member of parliament
+muhafazah | محافظة | governorate; muhafaza; province governorate | Governorate
+baladiyyah | بلدية | municipality; baladiya; town hall | Municipality
+imarah | إمارة | emirate; imara | Emirate
+murashshah | مرشح | candidate; murashah; nominee | Candidate
+taswit | تصويت | voting; vote; tasweet | Voting
+mu'aradah | معارضة | opposition; muarada | Opposition
+qunsul | قنصل | consul; qunsuliyyah; consulate; قنصلية | Consul; qunsuliyyah is the consulate
+laji' | لاجئ | refugee; laji; asylum seeker | Refugee
+diwan | ديوان | register; government office; deewan | A register, then a government office
+muzaharah | مظاهرة | demonstration; protest; muzahara | Demonstration
+inqilab | انقلاب | coup; coup d'etat; inkilab | In Arabic a coup; in Urdu, a revolution
+wali | وال | waali; والي; الوالي | Governor
+level: 5
+'umdah | عمدة | mayor; umda; omda | Mayor
+siyadah | سيادة | sovereignty; siyada | Sovereignty
+naqabah | نقابة | union; trade union; niqabah; syndicate | Trade union
+idrab | إضراب | strike; idraab | A strike, stopping work
+aghlabiyyah | أغلبية | majority; aghlabiya | Majority
+istifta' | استفتاء | referendum; istifta | Referendum; also asking for a fatwa
+nakhib | ناخب | voter; elector; nakhibun | Voter
+i'tilaf | ائتلاف | coalition; itilaf | Coalition
+diktatur | دكتاتور | dictator; dictatorship; diktator | Dictator
+level: 6
+marsum | مرسوم | decree; marsoom | Decree
+'aridah | عريضة | petition; areeda | Petition
+tajnis | تجنيس | naturalisation; naturalization; tajnees | Granting nationality
+
+=== arabic-portuguese-words
+prompt: Name a Portuguese word that comes from Arabic (like azeite, "olive oil")
+ar: اذكر كلمة برتغالية أصلها عربي (مثل azeite من «الزيت»)
+difficulty: hard
+source: en.wiktionary.org, the Portuguese word and Category:Portuguese terms derived from Arabic
+note: The word may have come through Spanish, Latin, French or Turkish. Names of people and places do not count.
+stopwords: word, that, comes, from, like
+answers:
+level: 1
+açúcar | السكر | acucar; sugar; sukkar | From سكر: sugar
+azeite | الزيت | olive oil; zayt | From زيت: oil
+café | قهوة | cafe; coffee; qahwa | From قهوة: coffee
+álcool | الكحل | alcool; alcohol; al-kuhl | From الكحل: kohl
+sultão | سلطان | sultao; sultan | From سلطان
+level: 2
+arroz | الأرز | rice; ruzz | From أرز: rice
+algodão | القطن | algodao; cotton; qutn | From قطن: cotton
+azeitona | الزيتونة | olive; zaytunah | From زيتونة: an olive
+limão | ليمون | limao; lemon; laymun | From ليمون: lemon
+álgebra | الجبر | algebra; al-jabr | From الجبر: algebra
+girafa | زرافة | giraffe; zarafah | From زرافة: giraffe
+zero | صفر | sifr | From صفر: nothing
+mesquita | مسجد | mosque; masjid | From مسجد
+laranja | نارنج | orange; naranj | From نارنج: orange
+califa | خليفة | caliph; khalifah | From خليفة
+level: 3
+alface | الخس | lettuce; khass | From الخس: lettuce
+almofada | المخدة | cushion; pillow; mikhaddah | From المخدة: the pillow
+aldeia | الضيعة | village; day'ah | From الضيعة: the village
+alcachofra | الخرشوف | artichoke; kharshuf | From الخرشوف: artichoke
+algarismo | الخوارزمي | digit; algorismo; al-Khwarizmi | From the name of al-Khwarizmi; it means a digit
+oxalá | إن شاء الله | oxala; hopefully; in sha Allah | "If only"; from the Arabic words for "if Allah wills"
+xadrez | شطرنج | chess; shatranj | From شطرنج: chess
+armazém | المخزن | armazem; warehouse; storehouse; makhzan | From المخزن: the store
+azulejo | الزليج | tile; zulayj; zellij | From الزليج: polished tile
+almirante | أمير | admiral; amir; ameer | From أمير: commander
+açafrão | الزعفران | acafrao; saffron; za'faran | From زعفران: saffron
+tâmara | تمرة | tamara; date; tamrah | From تمرة: a date
+garrafa | غراف | bottle; gharraf | From غرّاف
+jarra | جرة | jug; jar; jarrah | From جرّة: jar
+alfaiate | الخياط | tailor; khayyat | From الخياط: the tailor
+xarope | شراب | syrup; sharab | From شراب: a drink
+level: 4
+fulano | فلان | so-and-so; fulan | From فلان: so-and-so
+beringela | باذنجان | aubergine; eggplant; berinjela; badhinjan | From باذنجان: aubergine
+alfândega | الفندق | alfandega; customs; funduq | From الفندق: the inn; it means the customs house
+almôndega | البندقة | almondega; meatball; bunduq | From بندق: hazelnut
+bairro | بري | neighbourhood; neighborhood; barri | From برّي: outside, of the open land
+açougue | السوق | acougue; butcher's shop; suq | From السوق: the market; it means a butcher's shop
+enxaqueca | الشقيقة | migraine; shaqiqah | From الشقيقة: migraine
+azar | الزهر | bad luck; zahr | From الزهر: the dice; it means bad luck
+até | حتى | ate; until; hatta | Perhaps from حتى: until; its origin is uncertain
+açude | السد | acude; dam; weir; sudd | From السدّ: the dam
+alfazema | الخزامى | lavender; khuzama | From الخزامى: lavender
+alcatrão | القطران | alcatrao; tar; qatran | From القطران: tar
+almíscar | المسك | almiscar; musk; misk | From المسك: musk
+atum | التن | tuna; tunn | From التنّ: tuna
+talco | طلق | talc; talq | From طلق: talc
+marfim | عظم الفيل | ivory; 'azm al-fil | From عظم الفيل: the elephant's bone
+mesquinho | مسكين | stingy; miser; miskin | From مسكين: poor; it means stingy
+level: 5
+alecrim | الإكليل | rosemary; iklil | From إكليل الجبل: rosemary
+alicate | اللقاط | pliers; laqqat | From لقّاط
+alfinete | الخلال | pin; khilal | From خلال: a pin
+algema | اللجام | handcuffs; handcuff; shackle; lijam | From لجام: a bridle
+alvará | البراءة | alvara; permit; licence; bara'ah | A permit or charter; from البراءة
+refém | رهين | refem; hostage; rahin | From رهين: a pledge, a hostage
+alfarroba | الخروب | carob; kharrub | From خرّوب: carob
+alcaparra | الكبار | caper; capers; kabbar | From الكبّار: capers
+atalaia | الطليعة | watchtower; tali'ah | From الطليعة: the scout
+alforje | الخرج | saddlebag; khurj | From الخرج: the saddlebag
+acelga | السلقة | chard; silq | From السلق: chard
+chafariz | صهريج | fountain; sihrij | From صهريج: a cistern
+masmorra | مطمورة | dungeon; matmurah | From مطمورة: an underground store
+javali | جبلي | wild boar; jabali | From جبلي: of the mountain
+level: 6
+algoz | الغز | executioner; ghuzz | From الغزّ: the Oghuz, a Turkic people
+alcateia | القطيع | wolf pack; qati' | From القطيع: the herd
+lezíria | الجزيرة | leziria; marshland; jazirah | From جزيرة: island
+almoxarife | المشرف | storekeeper; mushrif | From المشرف: the overseer
+near:
+azul | It means "blue" and comes from a Persian word, not from Arabic. | blue | | معناها «أزرق»، وأصلها فارسي.
+
+=== arabic-bosnian-words
+prompt: Name a Bosnian word that comes from Arabic (like kalem, "pen")
+ar: اذكر كلمة بوسنية أصلها عربي (مثل kalem من «قلم»)
+difficulty: hard
+source: en.wiktionary.org, the word under Serbo-Croatian and Category:Serbo-Croatian terms derived from Arabic
+note: Most came through Ottoman Turkish, and many are used in Serbian and Croatian too. Names of people do not count.
+stopwords: word, that, comes, from, like
+answers:
+level: 1
+kalem | قلم | pen; pencil; qalam | From قلم: pen
+imam | إمام | imām | From إمام
+islam | إسلام | Islam | From إسلام
+ramazan | رمضان | ramadan; Ramazan | From رمضان
+hadž | حج | hadz; hajj; hadj | From حجّ
+Kur'an | القرآن | Kuran; Quran; Koran | From القرآن
+halva | حلوى | helva; halwa; halawa | From حلوى: a sweet
+sultan | سلطان | sultān | From سلطان
+kurban | قربان | qurbani; qurban; kurbani | From قربان: a sacrifice
+level: 2
+džamija | جامع | dzamija; mosque; jami; djamija | From جامع: the Friday mosque
+kafa | قهوة | kahva; kava; coffee; qahwa | From قهوة: coffee
+ezan | أذان | adhan; azan; athan | From أذان
+zekat | زكاة | zakat; zakah | From زكاة
+dova | دعاء | dua; du'a | From دعاء
+hidžab | حجاب | hidzab; hijab | From حجاب
+merhaba | مرحبا | marhaba; hello; hi | A Muslim greeting; from مرحبًا
+ćevap | كباب | cevap; cevapi; ćevapi; kebab; kabab; ćevapčići; cevapcici | From كباب: grilled meat
+limun | ليمون | lemon; laymun | From ليمون: lemon
+mujezin | مؤذن | muezzin; mu'adhdhin; muadhin | From مؤذّن
+sadaka | صدقة | sadaqah; sadaqa | From صدقة
+level: 3
+dućan | دكان | ducan; shop; dukkan | From دكّان: shop
+sat | ساعة | sahat; clock; watch; hour; sa'ah | From ساعة: hour
+duhan | دخان | tobacco; duvan; dukhan | From دخان: smoke; it means tobacco
+džep | جيب | dzep; pocket; jayb | From جيب: pocket
+mahala | محلة | neighbourhood; neighborhood; mahalla | From محلّة: a quarter
+džehenem | جهنم | dzehenem; hell; jahannam | From جهنّم
+melek | ملك | angel; malak | From ملَك: angel
+šejtan | شيطان | sejtan; devil; shaytan | From شيطان
+sabah | صباح | morning; sabaah | From صباح: morning
+haber | خبر | news; khabar | From خبر: news
+džemat | جماعة | dzemat; jama'ah; congregation | From جماعة
+dženaza | جنازة | dzenaza; janazah; funeral | From جنازة: funeral
+mekteb | مكتب | maktab; Islamic school | A children's Qur'an school; from مكتب
+munara | منارة | minaret; manarah | From منارة: minaret
+muftija | مفت | mufti | From مفتٍ: mufti
+level: 4
+sevdah | سوداء | love; sevdalinka music; sawda | From سوداء: black bile; it means lovesick longing, and a kind of song
+inat | عناد | spite; stubbornness; 'inad | From عناد: stubbornness
+merak | مراق | pleasure; enjoyment; maraqq | Deep enjoyment; from مراقّ
+kismet | قسمة | fate; qismah; destiny | From قسمة: a share; it means fate
+fildžan | فنجان | fildzan; coffee cup; finjan | From فنجان: a small cup
+džezva | جذوة | dzezva; coffee pot; jadhwah | The long-handled coffee pot; from جذوة: an ember
+musafir | مسافر | guest; traveller | From مسافر: traveller; it means guest
+adet | عادة | custom; 'adah | From عادة: custom
+belaj | بلاء | trouble; misfortune; bala | From بلاء: affliction
+ders | درس | lesson; dars | From درس: a lesson
+tespih | تسبيح | prayer beads; tasbih | From تسبيح: glorifying Allah; it means the beads
+majmun | ميمون | monkey; maymun | From ميمون
+vakuf | وقف | waqf | From وقف: an endowment
+sevap | ثواب | thawab; good deed | From ثواب: reward
+kibla | قبلة | qiblah | From قبلة
+hava | هواء | air; hawa | From هواء: air
+kasaba | قصبة | town; qasabah | From قصبة: a town
+amanet | أمانة | trust; amanah | From أمانة: a trust
+level: 5
+zanat | صنعة | craft; trade; san'ah | From صنعة: a craft
+alat | آلة | tool; alah | From آلة: a tool
+sanduk | صندوق | box; chest; sunduq | From صندوق: a box
+karanfil | قرنفل | carnation; qaranful; clove | From قرنفل: cloves; it means the carnation flower
+hećim | حكيم | hecim; doctor; hakim | From حكيم: wise; it means a doctor
+sahan | صحن | plate; dish; sahn | From صحن: a plate
+ćeif | كيف | ceif; whim; kayf; cejf; ćejf | From كيف; it means one's own pleasure
+mezar | مزار | grave; tomb | From مزار: a place visited; it means a grave
+fajda | فائدة | benefit; use; fa'idah | From فائدة: benefit
+kadifa | قطيفة | velvet; qatifah | From قطيفة: velvet
+kavez | قفص | cage; qafas | From قفص: cage
+level: 6
+miraz | ميراث | dowry; mirath | From ميراث: inheritance; it means a dowry
+kirija | كراء | rent; kira | From كراء: rent
+dželat | جلاد | dzelat; executioner; jallad | From جلّاد: executioner
+grimiz | قرمز | crimson; scarlet; qirmiz | From قرمز, the insect that gave a red dye
+mangup | منكوب | rascal; idler; mankub | From منكوب: afflicted; it means a rascal
+near:
+namaz | The word for prayer came from Persian, not Arabic. | prayer | | كلمة الصلاة هذه فارسية الأصل لا عربية.
+abdest | The word for wudu came from Persian: "water" and "hand". | wudu | | كلمة الوضوء هذه فارسية الأصل: «ماء» و«يد».
